@@ -13,14 +13,14 @@ slug:: demo-level-1
 id:: ecaf3f61-59f4-43de-87fe-349d72ffabd3
 reading_minutes:: 1
 tutor_minutes:: 0
-tldr:: One lens from Level 1 and three learning outcomes from Level 2.
-summary_for_tutor:: Short note: this demo shows one lens from Level 1 and three learning outcomes from Level 2. The rest of Level 1 opens when the course starts.
+tldr:: A short look at the course: one Level 1 lens and three Level 2 learning outcomes.
+summary_for_tutor:: Short note: this demo shows one lens from Level 1 and three learning outcomes from Level 2. The full course opens when the cohort starts.
 #### Text
 content::
-This demo has one lens from Level 1. The rest of Level 1 opens when the course starts.
+This is a demo of the Context Accelerator, so you can get familiar with how it works. It has one lens from Level 1 and three learning outcomes from Level 2. The full course opens when the cohort starts.
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Instrumental goals]]
+source:: [[../Lenses/ConAc L1 M1 - Different views on AI and associated risks]]
 
 # Submodule: Level 2
 slug:: demo-level-2
