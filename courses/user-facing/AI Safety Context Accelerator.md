@@ -9,8 +9,6 @@ tags: [wip]
 
 application-survey:: [[../../surveys/Application Form]]
 
-# Module: [[../../modules/ConAc How this course works]]
-
 # Module: [[../../modules/ConAc Demo]]
 
 # Module: [[../../modules/ConAc Coming soon]]
