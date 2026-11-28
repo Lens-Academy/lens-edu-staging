@@ -17,6 +17,8 @@ On the empirical side, researchers are accumulating a growing body of observatio
 Different research agendas embody different expectations about how these difficulties might eventually be overcome.
 
 #### Callout: Guiding questions
+collapse:: closed
+
 #### Text
 content::
 We will examine four examples.
