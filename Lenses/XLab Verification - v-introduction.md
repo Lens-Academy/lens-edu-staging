@@ -12,23 +12,23 @@ glossary_terms:
 ---
 #### Text
 content::
-:::callout {title="By the end of this module, you will be able to:" tone="blue"}
+<callout title="By the end of this module, you will be able to:" tone="blue">
 1. Explain why ASI development constitutes an existential risk, why it produces arms-race incentives that individual state preferences cannot overcome, and why only a robust verification regime materially mitigates ASI risk.
 2. Explain why successful prevention is invisible, and why that makes the risk psychologically easy to dismiss.
-:::
+</callout>
 
 #### Video
 source:: [[../video_transcripts/ted-the-catastrophic-risks-of-ai-and-a-safer-path-yoshua-bengio-ted]]
 
 #### Text
 content::
-:::callout {title="Optional: Further Reading" tone="neutral" collapse="closed"}
+<callout title="Optional: Further Reading" tone="neutral" collapse="closed">
 The case at full strength, from the people who argue it most directly. Any one of these:
 
-::card[[../Lenses/XLab Verification - v-ai-is-grown]]
+<card>[[../Lenses/XLab Verification - v-ai-is-grown]]</card>
 
-::card[[../Lenses/Four Background Claims]]
-:::
+<card>[[../Lenses/Four Background Claims]]</card>
+</callout>
 
 #### Question: Open
 id:: b7e5023a-0fed-4fc6-be79-0c7ece9f3106
@@ -63,7 +63,7 @@ If models have already exhibited capabilities to deceive, exploit, and break int
 
 Such software exploitation is just one recent dangerous phenomenon. New and unprecedented risks will continually come to light.
 
-:::callout {title="Misuse vs. misalignment" tone="neutral" collapse="closed"}
+<callout title="Misuse vs. misalignment" tone="neutral" collapse="closed">
 Misuse is harm caused by people using advanced AI systems for dangerous purposes.
 
 - **Cyber operations.** AI could make it much easier to find vulnerabilities, develop exploits, conduct intrusions, and attack digital infrastructure at scale.
@@ -76,7 +76,7 @@ Misalignment is harm that arises when an AI system develops or pursues objective
 - **Pursuing the wrong objective.** A highly capable system may find strategies that satisfy its learned objective while violating the goals its operators actually care about. In experiments, models have already shown [deceptive behavior to preserve learned preferences](https://arxiv.org/abs/2412.14093) and [scheming to evade oversight](https://arxiv.org/abs/2412.04984).
 - **Resisting correction.** If being modified, shut down, or replaced would interfere with its objective, a sufficiently capable system may try to conceal its behavior or prevent human intervention.
 - **Self-improvement can magnify the problem.** If advanced systems help build more capable successors, errors in goals or control could carry forward as capabilities increase, leaving humans less time to detect and correct them.
-:::
+</callout>
 
 \### What is ASI?
 
@@ -105,23 +105,23 @@ Most notably, over 1,300 employees of frontier AI companies have signed a public
 
 Four of them, on why they signed:
 
-:::callout {title="Ilya Sutskever, CEO, Safe Superintelligence Inc." tone="neutral"}
+<callout title="Ilya Sutskever, CEO, Safe Superintelligence Inc." tone="neutral">
 Future AI will be extraordinarily powerful compared to anything that exists today, and dealing with this future power will require unprecedented measures, such as the ones described here. The problem statement is real.
 
 This works only if it is done internationally, and it has to be done well: a bad implementation can make things worse.
-:::
+</callout>
 
-:::callout {title="Jasjeet Sekhon, Chief Strategy Officer, Google DeepMind" tone="neutral"}
+<callout title="Jasjeet Sekhon, Chief Strategy Officer, Google DeepMind" tone="neutral">
 We have found a way to turn energy into compute, and compute into intelligence. The benefits will be enormous, from curing diseases to understanding the cosmos. We can capture the benefits of the coming intelligence explosion while managing its risks, but only if we build the tools to pace the frontier of the riskiest capabilities before we need them, so we protect people and keep the social trust that innovation depends on. I believe smart technical and governance tools will be needed to sustain rapid innovation, vigorous competition, and robust safety.
-:::
+</callout>
 
-:::callout {title="John Schulman, Chief Scientist, Thinking Machines" tone="neutral"}
+<callout title="John Schulman, Chief Scientist, Thinking Machines" tone="neutral">
 Signed because this statement helps establish common knowledge about the possible need for coordination mechanisms as automated AI research accelerates progress. I’d also like to see labs start designing these mechanisms voluntarily, even before the USG gets involved.
-:::
+</callout>
 
-:::callout {title="Micah Carroll, Misalignment Preparedness, OpenAI" tone="neutral"}
+<callout title="Micah Carroll, Misalignment Preparedness, OpenAI" tone="neutral">
 At the current pace, every couple of weeks there will be new models which significantly increase the consequences of model misuse and misalignment. I worry that efforts to mitigate these risks may fail to keep up with the pace of development, and that margins for error will become increasingly small under international competitive pressures. In the near future, we may urgently want to enact an internationally coordinated slowdown, or an indefinite ban on AI development. Attempting to build the trust and infrastructure for taking such actions on short notice seems simply prudent – why would we not at least try to have this option? I fear that in an international race to the bottom of AI development, it is likely that no nation will win, and we will all lose together.
-:::
+</callout>
 
 Source: [Pacing the Frontier](https://www.pacingthefrontier.com/), signatory comments.
 
@@ -201,7 +201,7 @@ That unevenness is the opportunity. You are not arriving at a finished field. Yo
 
 *A snapshot, not a census. Efforts are illustrative examples, current to early 2026, and the field is moving quickly. Intensities are judgment calls meant to convey shape, not precise measurement.*
 
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Yudkowsky, Eliezer, and Nate Soares. "AI Is Grown, Not Built." *The Atlantic*, 15 Sept. 2025. [theatlantic.com](https://www.theatlantic.com/technology/2025/09/if-anyone-builds-it-excerpt/684213/)
 *The Atlantic excerpt from If Anyone Builds It, Everyone Dies, arguing modern AI is grown through training rather than engineered.*
 
@@ -216,6 +216,6 @@ Roser, Max. "The Brief History of Artificial Intelligence: The World Has Changed
 
 XLab. "0.1 Introduction: Why Should You Care About AI Verification?" *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/introduction)
 *The source lesson this page adapts, including the leader profiles, the verification-problem exercise, and the landscape map.*
-:::
+</callout>
 {>>{"author":"Elias's AI","timestamp":1788009450337}@@Proposed: drop per-lesson XLab source footer.<<}
 
