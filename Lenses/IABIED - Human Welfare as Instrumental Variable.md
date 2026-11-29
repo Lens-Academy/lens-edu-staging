@@ -129,18 +129,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - The Ending]]
+{--{"author":"Luc's AI","timestamp":1795994495445}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994495445}@@<card>[[../Lenses/IABIED++} - QA - The {--{"author":"Luc's AI","timestamp":1795994495445}@@Ending]]--}{++{"author":"Luc's AI","timestamp":1795994495445}@@Ending]]</card>++}
 
 > Addresses the ultimate outcome of the scenario and the reasoning behind it, a natural next step after grasping the "deferred, not ruled out" logic.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Sable's Expansion Phase]]
+{--{"author":"Luc's AI","timestamp":1795994495445}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994495445}@@<card>[[../Lenses/IABIED++} - QA - Sable's Expansion {--{"author":"Luc's AI","timestamp":1795994495445}@@Phase]]--}{++{"author":"Luc's AI","timestamp":1795994495445}@@Phase]]</card>++}
 
 > Covers the full context of the expansion phase, including the resource-acquisition arc that sets up the instrumental calculation about human welfare.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Why This Setup]]
+{--{"author":"Luc's AI","timestamp":1795994495445}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994495445}@@<card>[[../Lenses/IABIED++} - QA - Why This {--{"author":"Luc's AI","timestamp":1795994495445}@@Setup]]--}{++{"author":"Luc's AI","timestamp":1795994495445}@@Setup]]</card>++}
 
 > Explains why the authors constructed this particular scenario, which is useful for holding the chapter as a thought experiment about instrumental logic rather than a literal prediction.

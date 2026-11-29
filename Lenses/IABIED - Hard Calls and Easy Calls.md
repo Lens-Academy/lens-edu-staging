@@ -160,18 +160,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Why Write This Book]]
+{--{"author":"Luc's AI","timestamp":1795994495181}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994495181}@@<card>[[../Lenses/IABIED++} - QA - Why Write This {--{"author":"Luc's AI","timestamp":1795994495181}@@Book]]--}{++{"author":"Luc's AI","timestamp":1795994495181}@@Book]]</card>++}
 
 > The authors explain their motivation, drawing a parallel to Leo Szilard's 1933 recognition of nuclear chain reactions to argue the current moment demands similar foresight.
 
 ---
 
-::card[[../Lenses/IABIED - QA - When Will Worrisome AI Arrive]]
+{--{"author":"Luc's AI","timestamp":1795994495181}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994495181}@@<card>[[../Lenses/IABIED++} - QA - When Will Worrisome AI {--{"author":"Luc's AI","timestamp":1795994495181}@@Arrive]]--}{++{"author":"Luc's AI","timestamp":1795994495181}@@Arrive]]</card>++}
 
 > Expert AGI forecasts have moved from 2049 to 2033 in just two years: a pattern of consistent underestimation that shapes how we should reason under uncertainty.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Extrapolating AI Progress]]
+{--{"author":"Luc's AI","timestamp":1795994495181}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994495181}@@<card>[[../Lenses/IABIED++} - QA - Extrapolating AI {--{"author":"Luc's AI","timestamp":1795994495181}@@Progress]]--}{++{"author":"Luc's AI","timestamp":1795994495181}@@Progress]]</card>++}
 
 > Why you can't extrapolate from benchmark graphs to predict when dangerous thresholds will be crossed: quantitative metrics can't be mapped onto qualitative capabilities.
