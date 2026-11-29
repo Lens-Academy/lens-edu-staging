@@ -682,7 +682,7 @@ _We are grateful to many people for helpful conversations and feedback, includin
 -   \[70\] Zuiderwijk, A., Chen, Y.-C., and Salem, F. (2021). . , 38(3):101577.
     
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993810250}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993810250}@@<callout title="Appendix" collapse="closed">++}
 ## Cross-system influence ^cross-system-influence
 
 Here we give a non-exhaustive list of different ways each of the three societal systems we describe can affect the other systems.
@@ -711,7 +711,7 @@ Cultural values and norms can significantly influence political behavior. In dem
 
 Cultural values influence economic behavior, from consumer choices to the organization of labor. Different cultures prioritize different types of goods, services, and leisure activities, which in turn shape economic production and consumption patterns. Cultural attitudes towards work, wealth, and social status also affect the types of careers that are pursued and the distribution of economic rewards. For instance, a culture that highly values entrepreneurship may see a different economic landscape than one that prioritizes stable, long term employment, and a new cultural stigma against an industry might cripple its ability to acquire talent.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993810250}@@:::--}{++{"author":"Luc's AI","timestamp":1795993810250}@@</callout>++}
 
 [^note-1]: In this paper, we use ‘alignment’ to refer to _the degree to which a system satisfies what humans want (individually or collectively)_, for both specific AI systems and societal systems. We don’t mean to claim that these systems satisfy human preferences completely or in every instance. Nor do we intend to argue, in the context of this article, whether or not these systems are ethical or just. Instead, the aim of this article is to argue that, while there are currently mechanisms that create or maintain some degree of alignment between those systems and humans, the progress and proliferation of AI threatens to undermine those mechanisms, thereby drastically weakening any alignment that is currently present, potentially culminating in the disempowerment of humanity at large.
 [^note-2]: This observation is one of Nicholas Kaldor’s ‘stylized facts’ \[38\].
