@@ -45,14 +45,14 @@ to:: <sup>157</sup> Taken from the Treaty on Mutual Legal Assistance in Criminal
 
 #### Text
 content::
-:::callout {title="Reading the Treaty Taking Too Long?" tone="neutral" collapse="closed"}
+<callout title="Reading the Treaty Taking Too Long?" tone="neutral" collapse="closed">
 Read **Look for key verbs** twice. It is question 1 of the following lens, in the drafters’ own words.
 
 \### [Reading Statutes and Bills](https://tlc.texas.gov/docs/legref/readingabill.pdf)
 *“Tips for Reading and Understanding a Statute”, pp. 4–5, complete*
 Texas Legislative Council, Research Division, 85th Legislature
 
-:::{>>{"author":"Elias's AI","timestamp":1788016161738}@@XLab folds this aside; segments cannot nest in a callout, so the prose and reading card are in the callout and the Article excerpt stays as the next segment.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788016161738}@@XLab folds this aside; segments cannot nest in a callout, so the prose and reading card are in the callout and the Article excerpt stays as the next segment.<<}
 
 #### Article
 source:: [[../articles/texas-reading-statutes-and-bills-for-the-85th-legislature-texas-legislative-council]]
@@ -68,7 +68,7 @@ content::
 
 {>>{"author":"Andreas's AI","timestamp":1792899614763}@@Split on 2026-10-24 (CV1 restructure, stage 3). The assignment and the Anatomy Drill that the two notes above describe are now on [[../Lenses/XLab Verification - v-scoping-anatomy-assignment]]. The notes stay here so they keep their author; move or remove them as you see fit.<<}
 
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Texas Legislative Council, Research Division. *Reading Statutes and Bills*. 85th Legislature. [tlc.texas.gov](https://tlc.texas.gov/docs/legref/readingabill.pdf)
 *A drafting office's short guide to reading legal text: how codes and statutes are organised, the parts of a statute and of a bill, tips for reading each, and three practice exercises.*
 
@@ -80,4 +80,4 @@ Scher, Aaron, David Abecassis, Peter Barnett, et al. "An International Agreement
 
 XLab. "1.1 Anatomy of a (Pause) Agreement." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-anatomy)
 *The source lesson this page adapts, including the treaty assignment and the Anatomy Drill.*
-:::
+</callout>

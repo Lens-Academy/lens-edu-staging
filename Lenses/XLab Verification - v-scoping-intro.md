@@ -13,14 +13,14 @@ glossary_terms:
 content::
 Now that we have a grasp of the motivations and big-picture qualities of an AI verification regime, it’s time to turn to the specifics. What could a verifiable treaty actually look like: what provisions, requirements, suggestions, agreements should there be? Who are the relevant actors that the treaty depends upon, affects, constrains, and authorizes as verifiers?
 
-:::callout {title="By the end of this module, you will be able to:" tone="blue"}
+<callout title="By the end of this module, you will be able to:" tone="blue">
 1. Decompose a policy into its fundamental parts (the goal, the legal rule, and the verification claim, with its actors, objects, activities, and conditions) and distinguish what a treaty leaves explicit vs. intentionally implicit.
 2. Name the major public and private actors relevant to an international AI agreement, how they connect to each other, and locate each on the compute supply chain.
 3. Characterize each actor’s incentive structure: to comply, defect, hide, exaggerate, or free-ride.
 4. Explain why verifiability is highest upstream in the supply chain (concentrated hardware, physical chokepoints) and lowest downstream (diffuse deployment).
 5. Identify the ambiguities, loopholes, and potential evasion strategies in real treaty provisions.
 6. Produce actor-aware written analysis: a report or briefing that accounts for its context, taking into account who produced the underlying information, and who will consume the output.
-:::
+</callout>
 
 \## The Building Blocks of a Policy
 
@@ -39,9 +39,9 @@ Each claim and rule is built from the following four ingredients:
 - Activities: what actors do with objects. Acquisition, training, research, deployment, transfer.
 - Conditions: the qualifiers that make the claim precise. Thresholds, locations, purposes, exceptions, time periods.
 
-:::callout {title="Example" tone="blue"}
+<callout title="Example" tone="blue">
 Between January and June 2029 (condition), Microsoft (actor) ran no training job (activity) above 10²⁶ FLOP (condition) on the clusters at its Iowa data centers (objects).
-:::
+</callout>
 
 Each rule and claim is inherently a proxy: a workable but imprecise substitute for an unworkable but precise goal. The imperfection of proxies, however, risks losing specificity, coverage, and nuance. Motivated actors can exploit loopholes in rules, such that they technically present verifiable claims while actually undermining its underlying goal. The rule may erode the goal itself as **Goodhart's Law** describes. A lab could train a frontier model under a specified compute threshold, but have innovated enough algorithmic efficiency gains such that the model has dangerous capabilities anyway.
 
@@ -70,10 +70,10 @@ Confirming that a party shared the research it promised, a pooled project has no
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Harack, Ben, Robert F. Trager, Anka Reuel, et al. *Verification for International AI Governance*. Oxford Martin AI Governance Initiative, July 2025. [aigi.ox.ac.uk](https://aigi.ox.ac.uk/wp-content/uploads/2025/07/Verification_for_International_AI_Governance.pdf)
 *The Oxford Martin 172-page report on which international AI agreements could actually be verified, and with what machinery.*
 
 XLab. "1.0 Introduction: What Kind of Policy Are We Trying to Verify?" *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-intro)
 *The source lesson this page adapts.*
-:::{>>{"author":"Elias's AI","timestamp":1788015916941}@@Goodhart's Law: XLab renders it as a hover gloss; the glossary definition is inlined in parentheses above. Replaces the per-lesson XLab source footer with the Works cited callout.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788015916941}@@Goodhart's Law: XLab renders it as a hover gloss; the glossary definition is inlined in parentheses above. Replaces the per-lesson XLab source footer with the Works cited callout.<<}
