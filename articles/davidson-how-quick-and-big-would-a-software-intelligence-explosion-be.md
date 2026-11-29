@@ -474,7 +474,7 @@ How could we do better? The [[#^gradual-boost-from-pre-asara|gradual boost mode
 
 _Thanks to Ryan Greenblatt, Eli Lifland, Max Daniel, Raymond Douglas, Ashwin Acharya, Owen Cotton-Barratt, Max Dalton, William MacAskill, Fin Moorhouse, Ben Todd, Lizka Vaintrob and others for review and feedback. Thanks especially to Rose Hadshar for help with the writing._ 
 
-{--{"author":"Luc's AI","timestamp":1795994479470}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994479470}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 # Appendices ^appendices
 
 ## Derivation of our pseudo code from the semi-endogenous growth model ^derivation-of-our-pseudo
@@ -707,7 +707,7 @@ Let’s assume software progress becomes faster over time ($r_{\mathrm{cog}}>1$)
 
 Let’s assume $r_{\mathrm{cog}}=2.5$ (which is close to our median conditioning on $r_{\mathrm{cog}}>1$) and $p=0.3$, each time software doubles the pace of software progress doubles 0.18 times. <!--  (which is close to our median conditioning on ) and , each time software doubles the pace of software progress doubles 0.18 times. --> In other words, a very rough median estimate is that, **in a software intelligence explosion, every time software doubles 5 times, the pace of software progress itself will double**.
 
-{--{"author":"Luc's AI","timestamp":1795994479470}@@:::--}{++{"author":"Luc's AI","timestamp":1795994479470}@@</callout>++}
+</callout>
 
 _This was created by_ [_Forethought_](https://www.forethought.org/about)_. See_ [_our website_](https://www.forethought.org/research) _for more research._
 
