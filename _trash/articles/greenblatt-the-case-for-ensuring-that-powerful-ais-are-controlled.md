@@ -295,7 +295,7 @@ Safety researchers often use the word “aligned” in cases where we’d say th
 
 We think that AI control is a particularly tractable approach to managing risk from scheming models, and we are excited about further research on this.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994973571}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973571}@@<callout title="Appendix" collapse="closed">++}
 # Appendix: Ready-to-go strategies ^appendix-ready-to-go-strategies
 
 In this post, we're trying to avoid relying on any fundamental progress. We're trying to describe a strategy that we think is ready-to-go, in that it doesn't require fundamental technical advances in order to argue that techniques would work to mitigate risk from scheming. For example, techniques that rely on the generalization properties of models might completely fail when applied to scheming models. In order to feel comfortable relying on this not happening, we would need novel science, but we don't currently see a clear path to getting that.
@@ -500,7 +500,7 @@ Overall, we think it's pretty unlikely for models to acquire qualitatively wildl
 
 It currently seems plausible (perhaps 30-40% probability overall, more in shorter timelines) that a large fraction of capabilities in early transformatively useful AI will come via the mechanism of imitating human cognitive processes, which naturally yields an ability distribution relatively close to humans[^note-37]. However, note even if a model gets its capabilities entirely from being trained on a prediction objective, it's still possible for most of its useful cognition to come from sources other than imitating human cognitive processes, see [here](https://forum.effectivealtruism.org/posts/uDXyphdhaWxvAzwkZ/gpts-are-predictors-not-imitators?commentId=4ejkN4gtNQkMqJoX4#4ejkN4gtNQkMqJoX4) for more discussion.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994973571}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973571}@@</callout>++}
 
 [^note-1]: AI control could also be applicable to handling advanced data poisoning attacks, non-scheming misalignment concerns, and API-enabled catastrophic misuse, but we expect there are easier ways to sufficiently handle these concerns.
 [^note-2]: In this post, we'll mostly use "alignment" to refer to "models aren't scheming". This is narrower than how people usually use the word–avoiding scheming is usually considered necessary but not sufficient for alignment.
