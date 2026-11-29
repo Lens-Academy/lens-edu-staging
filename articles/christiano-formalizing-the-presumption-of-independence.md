@@ -455,7 +455,7 @@ We have given a high-level overview of the questions we find most exciting. In t
 -   \[24\] Brent Waters, _A punctured programming approach to adaptively secure functional encryption_, Annual Cryptology Conference, Springer, 2015, pp. 678–697.
     
 
-{--{"author":"Luc's AI","timestamp":1795994374420}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994374420}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Examples of heuristic arguments ^examples-of-heuristic-arguments
 
 ### Fermat’s last theorem[^note-14] ^fermats-last-theorem-note-14
@@ -1668,7 +1668,7 @@ Heuristic arguments may let us see “why” a model makes its predictions. We c
 
 Neither of these applications is straightforward, and it should not be obvious that heuristic arguments would allow us to achieve either goal. But we hope they can illustrate the kind of application of heuristic estimators we have in mind, and to help explain our optimism that new strategies for reasoning about learned models could open new angles of attack on AI alignment. We’ll discuss these applications in much more detail in future articles.
 
-{--{"author":"Luc's AI","timestamp":1795994374420}@@:::--}{++{"author":"Luc's AI","timestamp":1795994374420}@@</callout>++}
+</callout>
 
 
 [^note-1]: Throughout this section we will ignore $o\left(\frac 1{\ln N}\right)$ correction terms.
