@@ -17,9 +17,9 @@ Put yourself on an IAEA verification team at the Fordow Fuel Enrichment Plant in
 
 Your first draft of the central finding reads:
 
-:::callout {tone="red"}
+<callout tone="red">
 "Enrichment at Fordow is 60 percent U-235, below weapons grade, and the facility's operating records match the declaration."
-:::
+</callout>
 
 #### Question: Open
 id:: bbb153b5-c932-4f0d-a379-bc451bb3c5fd
@@ -42,9 +42,9 @@ Here the independent stream is decisive. Inspectors swiped surfaces at Fordow an
 
 A revision that keeps each source attached to its claim:
 
-:::callout {tone="green"}
+<callout tone="green">
 "Iran declares enrichment at Fordow to 60 percent U-235, and the operating records kept by the Atomic Energy Organization of Iran agree with that declaration. Environmental swipe samples the Agency collected on 22 January 2023 contained particles enriched to 83.7 percent U-235, above the declared level and approaching weapons grade, and inspectors found two IR-6 cascades configured substantially differently from the declaration. Iran attributes the particles to unintended fluctuations while transitioning cascades toward 60 percent production. The Agency has not confirmed that account, and discussions to clarify the matter are ongoing."
-:::
+</callout>
 
 The revision is longer and less quotable. In exchange, every claim now carries its source, and a reader can weigh each one against the actor that produced it. That matters because your readers will apply the same test to you.
 
@@ -108,7 +108,7 @@ thread each point to the readers who need it.
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "1.3 Upstream and Downstream." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-upstream-downstream)
 *The source lesson this page adapts. The IAEA sources for the Fordow case are named in the prose above.*
-:::
+</callout>

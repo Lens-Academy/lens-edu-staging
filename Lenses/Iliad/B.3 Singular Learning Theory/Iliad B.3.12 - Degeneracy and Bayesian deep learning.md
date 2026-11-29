@@ -34,7 +34,7 @@ The posterior $$\pi_{n}$$ is given by Bayes' rule (13) and as we saw in Exercise
 
 We now state one of the main results of SLT: an asymptotic expansion of $$F_{n}({\mathcal{U}})$$ as $$n \to \infty$$. Under certain technical assumptions on the statistical model (Watanabe 2018; see Lau 2025, § 2.3.1 for a summary), we have the following theorem.
 
-:::callout {title="Theorem" tone="green"}
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::callout {title="Theorem" tone="green"}--}{++{"author":"Luc's AI","timestamp":1795994759620}@@<callout title="Theorem" tone="green">++}
 
 **Theorem 4.1 (Local free energy formula).** Suppose $${\mathcal{U}} \subseteq {\mathcal{W}}$$ contains at least one minimiser of $$L$$, and let $$w^{*} \in {\mathcal{U}}$$ be any such minimiser. Define $$\lambda_{{\mathcal{U}}}$$ as the smallest local learning coefficient among all minimisers in $${\mathcal{U}}$$, and let $$\mu_{{\mathcal{U}}}$$ be the maximum local multiplicity associated with $$\lambda_{{\mathcal{U}}}$$. Then, as $$n \to \infty$$,
 
@@ -42,13 +42,13 @@ $$
 F_{n}({\mathcal{U}}) = nL_{n}(w^{*}) + \lambda_{{\mathcal{U}}}\log n - (\mu_{{\mathcal{U}}}- 1)\log \log n + O_{p}(1). \tag{49}
 $$
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::--}{++{"author":"Luc's AI","timestamp":1795994759620}@@</callout>++}
 
-:::callout {title="Note" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::callout {title="Note" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994759620}@@<callout title="Note" tone="blue">++}
 
 **Remark.** Since $$L_{n}(w^{*})$$ is a random variable, so is $$F_{n}({\mathcal{U}})$$. The expansion Equation 49 is an asymptotic statement about random variables where the remainder $$O_{p}(1)$$ denotes a term that is bounded in probability as $$n \to \infty$$.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::--}{++{"author":"Luc's AI","timestamp":1795994759620}@@</callout>++}
 
 To understand what this expansion tells us about Bayesian learning, note that the two leading terms of this expansion have transparent interpretations:
 
@@ -60,13 +60,13 @@ Let $$w_{1}, w_{2} \in {\mathcal{W}}$$ be minimisers of the population loss with
 
 This is an example of **internal model selection** where there are two equally good solutions that minimise the population loss. However, our learning algorithm (Bayesian updating) prefers one solution over the other, in particular the one with lower complexity.
 
-:::callout {title="Note" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::callout {title="Note" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994759620}@@<callout title="Note" tone="blue">++}
 
 **Remark (Regular models and the BIC).** When the Hessian $$\nabla^{2} L(w^{*})$$ is non-degenerate, $$\lambda(w^{*}) = d/2$$ and $$\mu(w^{*}) = 1$$ by Exercise 3.1. The free energy formula then reduces to $$F_{n} \approx n L_{n}(w^{*}) + \frac{d}{2}\log n$$, recovering the Bayesian Information Criterion from classical statistics.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::--}{++{"author":"Luc's AI","timestamp":1795994759620}@@</callout>++}
 
-:::callout {title="Exercise" tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::callout {title="Exercise" tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994759620}@@<callout title="Exercise" tone="amber">++}
 **Exercise 4.1 (Numerical demonstration of the free energy formula).** Consider the statistical model underlying the cubically-parameterised loss from Exercise 3.7. The parameter $$\mu \in {\mathbb{R}}$$ indexes the family of normal distributions
 
 $$
@@ -92,9 +92,9 @@ $$
 **(b)** Repeat part (a) with $$\mu_{0} = 5$$.
 
 **(c)** Repeat part (a) with $$\mu_{0} = 0.1$$. Note that $$\mu_{0} = 0.1 \neq 0$$, so asymptotically $$\lambda = 1/2$$, as in part (b). However, observe how for moderate $$n$$ the free energy behaves more like part (a) than part (b). This is another manifestation of the phenomenon from Exercise 3.7(e): the effects of the singularity at $$\mu = 0$$ extend into a neighbourhood around it.
-:::
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::--}{++{"author":"Luc's AI","timestamp":1795994759620}@@</callout>++}
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::callout {title="Solution"--}{++{"author":"Luc's AI","timestamp":1795994759620}@@<callout title="Solution"++} tone="neutral" {--{"author":"Luc's AI","timestamp":1795994759620}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994759620}@@collapse="closed">++}
 
 This exercise is computational. We outline the procedure and key observations.
 
@@ -120,9 +120,9 @@ $$
 
 **(c)** For $$\mu_{0} = 0.1$$, the asymptotic LLC is $$\lambda = 1/2$$ (since $$\mu_{0} \neq 0$$). However, the minimum of $$L$$ is at $$\mu = \mu_{0} = 0.1$$, very close to the singularity at $$\mu = 0$$ where $$\lambda = 1/6$$. For moderate $$n$$, the posterior is spread broadly enough that it "feels" the nearby singularity, and $$F_{n}$$ behaves more like the $$\lambda = 1/6$$ regime from part (a). Only for sufficiently large $$n$$ does the posterior concentrate tightly enough around $$\mu_{0} = 0.1$$ for the regular $$\lambda = 1/2$$ asymptotics to take hold. This demonstrates that the singularity at $$\mu = 0$$ influences learning even when $$\mu_{0} \neq 0$$, provided $$\mu_{0}$$ is close to the singular point.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::--}{++{"author":"Luc's AI","timestamp":1795994759620}@@</callout>++}
 
-:::callout {title="Exercise" tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::callout {title="Exercise" tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994759620}@@<callout title="Exercise" tone="amber">++}
 **Exercise 4.2 (Estimating the learning coefficient from the Gibbs posterior).** This exercise turns the free energy expansion of Theorem 4.1, with an inverse temperature $$\beta$$ (writing $$t = n\beta$$), into two estimators of the learning coefficient. [*Note:* Contributed by Miguel Donaire Arcas-Sariot (Iliad Intensive, September 2026).]
 
 Consider the tempered free energy associated with a prior density $$\varphi \colon {\mathcal{W}} \to [0,\infty)$$, a loss $$L \colon {\mathcal{W}} \to {\mathbb{R}}$$, a sample size $$n \in {\mathbb{N}}$$ and an inverse temperature $$\beta > 0$$:
@@ -186,9 +186,9 @@ $$
 $$
 
 **(d)** Use Equation 55 to construct an asymptotically consistent estimator of $$\lambda^{\star}$$ that does not require knowledge of $$L^{\star}$$.
-:::
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::--}{++{"author":"Luc's AI","timestamp":1795994759620}@@</callout>++}
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::callout {title="Solution"--}{++{"author":"Luc's AI","timestamp":1795994759620}@@<callout title="Solution"++} tone="neutral" {--{"author":"Luc's AI","timestamp":1795994759620}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994759620}@@collapse="closed">++}
 
 **(a)** Define the partition function
 
@@ -284,7 +284,7 @@ satisfies $$\widehat{\lambda}_{\mathrm{var}}\to \lambda^{\star}$$ as $$t \to \in
 
 Unlike Equation 59, this estimator does not require knowledge of the minimum loss $$L^{\star}$$. It only requires samples from the tempered posterior, from which the variance of $$L(w)$$ can be estimated.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::--}{++{"author":"Luc's AI","timestamp":1795994759620}@@</callout>++}
 
 \### 4.2 Bayesian phase transitions
 
@@ -314,7 +314,7 @@ $$
 
 At $$n = n^{*}$$, the posterior undergoes a **Bayesian phase transition**: the region that dominates the posterior changes abruptly.
 
-:::callout {title="Exercise" tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::callout {title="Exercise" tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994759620}@@<callout title="Exercise" tone="amber">++}
 **Exercise 4.3 (Exploring phase transitions).** We show how *phase transitions* can occur when different local free energies change at different rates.
 
 **(a)** Suppose we partition the overall parameter space into a disjoint union $${\mathcal{W}} = {\mathcal{U}} \sqcup {\mathcal{V}}$$. Denote the overall free energy by $$F_{n}$$ and the local free energies by $$F_{n}({\mathcal{U}})$$ and $$F_{n}({\mathcal{V}})$$, respectively. Show that the relationship
@@ -330,9 +330,9 @@ holds.
 **(c)** In statistical physics, a phase transition is traditionally defined as a discontinuity (or rapid change, for finite-size systems) in the derivatives of the free energy. Plot $$\frac{d}{dn}F_{n}$$ and explain why this justifies calling the phenomenon from b) a phase transition.
 
 **(d)** Change the coefficients of the terms in b). How does this change when a phase transition occurs? Does a phase transition always occur?
-:::
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::--}{++{"author":"Luc's AI","timestamp":1795994759620}@@</callout>++}
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::callout {title="Solution"--}{++{"author":"Luc's AI","timestamp":1795994759620}@@<callout title="Solution"++} tone="neutral" {--{"author":"Luc's AI","timestamp":1795994759620}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994759620}@@collapse="closed">++}
 
 **(a)** By definition, the partition function is
 
@@ -378,4 +378,4 @@ Since $$n^{*}/\log n^{*}$$ is positive, a solution exists if and only if $$-\Del
 
 $$n^{*}/\log n^{*}$$ is monotonically increasing for $$n > e$$ so for such $$n$$, increasing $$|\Delta \lambda|$$ increases $$n^{*}$$ and increasing $$\Delta L$$ decreases $$n^{*}$$.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994759620}@@:::--}{++{"author":"Luc's AI","timestamp":1795994759620}@@</callout>++}
