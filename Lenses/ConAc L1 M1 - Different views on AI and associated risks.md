@@ -287,7 +287,7 @@ content:: \## Replacement doctrine
 
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
-from:: **The replacement doctrine**, a broad umbrella of views predicting
+from:: There is disagreement within this school of thought
 to:: even if only as capital holders and consumers.
 
 #### Callout: Core expectations of the replacement doctrine
