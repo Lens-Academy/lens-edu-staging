@@ -197,24 +197,24 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Early Warnings]]
+{--{"author":"Luc's AI","timestamp":1795994654848}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994654848}@@<card>[[../Lenses/IABIED++} - QA - Early {--{"author":"Luc's AI","timestamp":1795994654848}@@Warnings]]--}{++{"author":"Luc's AI","timestamp":1795994654848}@@Warnings]]</card>++}
 
 > Explores why early warning signs of disasters get ignored. This is directly relevant to the Hinton and Sunak patterns of self-censorship that Chapter 12 describes.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Fear-Mongering by AI Leaders]]
+{--{"author":"Luc's AI","timestamp":1795994654848}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994654848}@@<card>[[../Lenses/IABIED++} - QA - Fear-Mongering by AI {--{"author":"Luc's AI","timestamp":1795994654848}@@Leaders]]--}{++{"author":"Luc's AI","timestamp":1795994654848}@@Leaders]]</card>++}
 
 > Addresses whether prominent AI figures are genuinely alarmed or strategically alarmist, a question Chapter 12 implicitly raises through the Hinton and Sunak examples.
 
 ---
 
-::card[[../Lenses/IABIED - QA - AI Differs from Precedents]]
+{--{"author":"Luc's AI","timestamp":1795994654848}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994654848}@@<card>[[../Lenses/IABIED++} - QA - AI Differs from {--{"author":"Luc's AI","timestamp":1795994654848}@@Precedents]]--}{++{"author":"Luc's AI","timestamp":1795994654848}@@Precedents]]</card>++}
 
 > Asks whether AI really differs from past dangerous technologies such as nuclear power, and why superintelligence is harder to get right, including that the first mistake could be fatal. Directly extends the Chernobyl comparison the chapter deploys.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Should We Panic]]
+{--{"author":"Luc's AI","timestamp":1795994654848}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994654848}@@<card>[[../Lenses/IABIED++} - QA - Should We {--{"author":"Luc's AI","timestamp":1795994654848}@@Panic]]--}{++{"author":"Luc's AI","timestamp":1795994654848}@@Panic]]</card>++}
 
 > Explores appropriate emotional calibration to existential risk. It connects to the "I don't want to be alarmist" theme that gives Chapter 12 its title.
