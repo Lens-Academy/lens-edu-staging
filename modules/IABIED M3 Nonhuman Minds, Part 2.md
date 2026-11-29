@@ -71,23 +71,23 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - AI Steering Beyond Training]]
-::card[[../Lenses/IABIED - QA - Making AIs Nice and Safe]]
-::card[[../Lenses/IABIED - QA - Claude Shows Alignment]]
-::card[[../Lenses/IABIED - QA - Weird in Extreme Cases]]
-::card[[../Lenses/IABIED - QA - Fix Own Flaws]]
-::card[[../Lenses/IABIED - QA - Train Like a Human]]
-::card[[../Lenses/IABIED - QA - Avoid Talking About Dangers]]
-::card[[../Lenses/IABIED - QA - Aligned with Natural Selection]]
-::card[[../Lenses/IABIED - QA - Kindness from Any Goal]]
-::card[[../Lenses/IABIED - QA - Good Behaviors Correlate]]
-::card[[../Lenses/IABIED - QA - Terminal and Instrumental Goals]]
-::card[[../Lenses/IABIED - QA - Curiosity Isn't Convergent]]
-::card[[../Lenses/IABIED - QA - Human Values Are Contingent]]
-::card[[../Lenses/IABIED - QA - Deep Differences AIs and Evolved Species]]
-::card[[../Lenses/IABIED - QA - Brittle Unpredictable Proxies]]
-::card[[../Lenses/IABIED - QA - Reflection and Self-Modification]]
-::card[[../Lenses/IABIED - QA - AI-Induced Psychosis]]
+<card>[[../Lenses/IABIED - QA - AI Steering Beyond Training]]</card>
+<card>[[../Lenses/IABIED - QA - Making AIs Nice and Safe]]</card>
+<card>[[../Lenses/IABIED - QA - Claude Shows Alignment]]</card>
+<card>[[../Lenses/IABIED - QA - Weird in Extreme Cases]]</card>
+<card>[[../Lenses/IABIED - QA - Fix Own Flaws]]</card>
+<card>[[../Lenses/IABIED - QA - Train Like a Human]]</card>
+<card>[[../Lenses/IABIED - QA - Avoid Talking About Dangers]]</card>
+<card>[[../Lenses/IABIED - QA - Aligned with Natural Selection]]</card>
+<card>[[../Lenses/IABIED - QA - Kindness from Any Goal]]</card>
+<card>[[../Lenses/IABIED - QA - Good Behaviors Correlate]]</card>
+<card>[[../Lenses/IABIED - QA - Terminal and Instrumental Goals]]</card>
+<card>[[../Lenses/IABIED - QA - Curiosity Isn't Convergent]]</card>
+<card>[[../Lenses/IABIED - QA - Human Values Are Contingent]]</card>
+<card>[[../Lenses/IABIED - QA - Deep Differences AIs and Evolved Species]]</card>
+<card>[[../Lenses/IABIED - QA - Brittle Unpredictable Proxies]]</card>
+<card>[[../Lenses/IABIED - QA - Reflection and Self-Modification]]</card>
+<card>[[../Lenses/IABIED - QA - AI-Induced Psychosis]]</card>
 
 # Lens: IABIED - QA - AI Steering Beyond Training
 optional:: true
@@ -217,32 +217,32 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - AI Find Us Useful]]
-::card[[../Lenses/IABIED - QA - AI Treat Us as Parents]]
-::card[[../Lenses/IABIED - QA - AIs Need Rule of Law]]
-::card[[../Lenses/IABIED - QA - Preserving Humans Negligible]]
-::card[[../Lenses/IABIED - QA - AI Find Us Fascinating]]
-::card[[../Lenses/IABIED - QA - Intrinsic Moral Worth]]
-::card[[../Lenses/IABIED - QA - Ecological Preservation]]
-::card[[../Lenses/IABIED - QA - We Still Have Horses]]
-::card[[../Lenses/IABIED - QA - Care a Little About Humans]]
-::card[[../Lenses/IABIED - QA - Chance of Keeping Us Alive]]
-::card[[../Lenses/IABIED - QA - Human Data Means Human Concepts]]
-::card[[../Lenses/IABIED - QA - Promise to Be Friendly]]
-::card[[../Lenses/IABIED - QA - Thinking It's a Simulation]]
-::card[[../Lenses/IABIED - QA - AI Lacks Selfish Drives]]
-::card[[../Lenses/IABIED - QA - Only Digital Realm]]
-::card[[../Lenses/IABIED - QA - Satisfied to Leave Us Alone]]
-::card[[../Lenses/IABIED - QA - Make It Lazy]]
-::card[[../Lenses/IABIED - QA - Kinder as Smarter]]
-::card[[../Lenses/IABIED - QA - Boring Goals]]
-::card[[../Lenses/IABIED - QA - Smart AI Stupid Things]]
-::card[[../Lenses/IABIED - QA - Just Pessimistic]]
-::card[[../Lenses/IABIED - QA - AI Consciousness]]
-::card[[../Lenses/IABIED - QA - Non-Human Entities]]
-::card[[../Lenses/IABIED - QA - Taking the AI's Perspective]]
-::card[[../Lenses/IABIED - QA - Humans Not Efficient]]
-::card[[../Lenses/IABIED - QA - Orthogonality]]
+<card>[[../Lenses/IABIED - QA - AI Find Us Useful]]</card>
+<card>[[../Lenses/IABIED - QA - AI Treat Us as Parents]]</card>
+<card>[[../Lenses/IABIED - QA - AIs Need Rule of Law]]</card>
+<card>[[../Lenses/IABIED - QA - Preserving Humans Negligible]]</card>
+<card>[[../Lenses/IABIED - QA - AI Find Us Fascinating]]</card>
+<card>[[../Lenses/IABIED - QA - Intrinsic Moral Worth]]</card>
+<card>[[../Lenses/IABIED - QA - Ecological Preservation]]</card>
+<card>[[../Lenses/IABIED - QA - We Still Have Horses]]</card>
+<card>[[../Lenses/IABIED - QA - Care a Little About Humans]]</card>
+<card>[[../Lenses/IABIED - QA - Chance of Keeping Us Alive]]</card>
+<card>[[../Lenses/IABIED - QA - Human Data Means Human Concepts]]</card>
+<card>[[../Lenses/IABIED - QA - Promise to Be Friendly]]</card>
+<card>[[../Lenses/IABIED - QA - Thinking It's a Simulation]]</card>
+<card>[[../Lenses/IABIED - QA - AI Lacks Selfish Drives]]</card>
+<card>[[../Lenses/IABIED - QA - Only Digital Realm]]</card>
+<card>[[../Lenses/IABIED - QA - Satisfied to Leave Us Alone]]</card>
+<card>[[../Lenses/IABIED - QA - Make It Lazy]]</card>
+<card>[[../Lenses/IABIED - QA - Kinder as Smarter]]</card>
+<card>[[../Lenses/IABIED - QA - Boring Goals]]</card>
+<card>[[../Lenses/IABIED - QA - Smart AI Stupid Things]]</card>
+<card>[[../Lenses/IABIED - QA - Just Pessimistic]]</card>
+<card>[[../Lenses/IABIED - QA - AI Consciousness]]</card>
+<card>[[../Lenses/IABIED - QA - Non-Human Entities]]</card>
+<card>[[../Lenses/IABIED - QA - Taking the AI's Perspective]]</card>
+<card>[[../Lenses/IABIED - QA - Humans Not Efficient]]</card>
+<card>[[../Lenses/IABIED - QA - Orthogonality]]</card>
 
 # Lens: IABIED - QA - AI Find Us Useful
 optional:: true
@@ -408,21 +408,21 @@ Want to go deeper on this chapter's ideas? These optional resources were gathere
 
 Skim whatever catches your eye.
 
-::card[[../Lenses/IABIED - QA - Pull the Plug]]
-::card[[../Lenses/IABIED - QA - Digital AIs Affect Us]]
-::card[[../Lenses/IABIED - QA - Keep AI in a Box]]
-::card[[../Lenses/IABIED - QA - Exploit AI Weakness]]
-::card[[../Lenses/IABIED - QA - Enhance Humans]]
-::card[[../Lenses/IABIED - QA - AI Civilization]]
-::card[[../Lenses/IABIED - QA - Limited by Experiments]]
-::card[[../Lenses/IABIED - QA - Nanotechnology and Protein Synthesis]]
-::card[[../Lenses/IABIED - QA - Optical Illusions Discovery]]
-::card[[../Lenses/IABIED - QA - Instrumental Convergence]]
-::card[[../Lenses/IABIED - QA - Intelligent Implies Incorrigible]]
-::card[[../Lenses/IABIED - QA - Hard to Get Robust Laziness]]
-::card[[../Lenses/IABIED - QA - AIs Won't Keep Promises]]
-::card[[../Lenses/IABIED - QA - Effectiveness Consciousness AI Welfare]]
-::card[[../Lenses/IABIED - QA - Losing the Future]]
+<card>[[../Lenses/IABIED - QA - Pull the Plug]]</card>
+<card>[[../Lenses/IABIED - QA - Digital AIs Affect Us]]</card>
+<card>[[../Lenses/IABIED - QA - Keep AI in a Box]]</card>
+<card>[[../Lenses/IABIED - QA - Exploit AI Weakness]]</card>
+<card>[[../Lenses/IABIED - QA - Enhance Humans]]</card>
+<card>[[../Lenses/IABIED - QA - AI Civilization]]</card>
+<card>[[../Lenses/IABIED - QA - Limited by Experiments]]</card>
+<card>[[../Lenses/IABIED - QA - Nanotechnology and Protein Synthesis]]</card>
+<card>[[../Lenses/IABIED - QA - Optical Illusions Discovery]]</card>
+<card>[[../Lenses/IABIED - QA - Instrumental Convergence]]</card>
+<card>[[../Lenses/IABIED - QA - Intelligent Implies Incorrigible]]</card>
+<card>[[../Lenses/IABIED - QA - Hard to Get Robust Laziness]]</card>
+<card>[[../Lenses/IABIED - QA - AIs Won't Keep Promises]]</card>
+<card>[[../Lenses/IABIED - QA - Effectiveness Consciousness AI Welfare]]</card>
+<card>[[../Lenses/IABIED - QA - Losing the Future]]</card>
 
 # Lens: IABIED - QA - Pull the Plug
 optional:: true
