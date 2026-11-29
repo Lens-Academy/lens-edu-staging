@@ -19,11 +19,11 @@ duration_minutes:: 2
 content::
 This Lens links to lenses that are imported below, but hidden from the normal progression.
 
-{--{"author":"Luc's AI","timestamp":1795994871908}@@::card[[../Lenses/Dummy lens]]--}{++{"author":"Luc's AI","timestamp":1795994871908}@@<card>[[../Lenses/Dummy lens]]</card>++}
+<card>[[../Lenses/Dummy lens]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994871908}@@::card[[../Lenses/Dummy--}{++{"author":"Luc's AI","timestamp":1795994871908}@@<card>[[../Lenses/Dummy++} lens {--{"author":"Luc's AI","timestamp":1795994871908}@@2]]--}{++{"author":"Luc's AI","timestamp":1795994871908}@@2]]</card>++}
+<card>[[../Lenses/Dummy lens 2]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994871908}@@::card[[../Lenses/Dummy--}{++{"author":"Luc's AI","timestamp":1795994871908}@@<card>[[../Lenses/Dummy++} lens {--{"author":"Luc's AI","timestamp":1795994871908}@@3]]--}{++{"author":"Luc's AI","timestamp":1795994871908}@@3]]</card>++}
+<card>[[../Lenses/Dummy lens 3]]</card>
 
 # Lens:
 optional:: true
