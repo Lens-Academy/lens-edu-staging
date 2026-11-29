@@ -147,18 +147,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-{--{"author":"Luc's AI","timestamp":1795994655097}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994655097}@@<card>[[../Lenses/IABIED++} - QA - Is It {--{"author":"Luc's AI","timestamp":1795994655097}@@Hopeless]]--}{++{"author":"Luc's AI","timestamp":1795994655097}@@Hopeless]]</card>++}
+<card>[[../Lenses/IABIED - QA - Is It Hopeless]]</card>
 
 > Addresses the argument that trying to stop AI development is futile: the pessimist's counterpoint to the book's closing call to action.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994655097}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994655097}@@<card>[[../Lenses/IABIED++} - QA - Should We {--{"author":"Luc's AI","timestamp":1795994655097}@@Panic]]--}{++{"author":"Luc's AI","timestamp":1795994655097}@@Panic]]</card>++}
+<card>[[../Lenses/IABIED - QA - Should We Panic]]</card>
 
 > Explores the appropriate emotional response to existential risk. It connects to the book's closing stance of hoping to be wrong while calling for action.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994655097}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994655097}@@<card>[[../Lenses/IABIED++} - QA - Daily Life Believing {--{"author":"Luc's AI","timestamp":1795994655097}@@This]]--}{++{"author":"Luc's AI","timestamp":1795994655097}@@This]]</card>++}
+<card>[[../Lenses/IABIED - QA - Daily Life Believing This]]</card>
 
 > How to live and act once you accept the risk is real. This extends the Closing Words' implicit question about what "rising to the occasion" looks like day to day.
