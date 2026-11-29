@@ -55,56 +55,6 @@ source:: [[../articles/manifund-ai-safety-funder-bulletin]]
 from:: This is a digest of funders in the AI safety space.
 to:: this shouldn't substantially change the big-picture numbers.
 
-Such statements help readers determine how to engage with a piece of writing. An exploratory idea may invite suggestions about how to develop it. An extensively investigated claim may call for a more detailed examination of its evidence and reasoning.
-
-The same practice extends to conversations. Explicitly communicating which parts of your position you are confident about, where your intuitions come from, and what remains uncertain can make intellectual exchanges more productive.
-
-Read more: [Epistemic Effort](https://www.lesswrong.com/posts/oDy27zfRf8uAbJR6M/epistemic-effort).
-
-\### Steelmanning
-
-Steelmanning is the practice of constructing the strongest plausible version of an argument, especially one with which you disagree.
-
-Suppose you believe that a particular AI safety agenda is unlikely to succeed. Before criticising it, you might try to reconstruct the most compelling case for pursuing it. What assumptions would make the approach reasonable? What evidence might its proponents have access to? Which version of their argument would be most difficult for you to refute?
-
-This is particularly relevant in a field where researchers frequently disagree about foundational assumptions and where superficially similar arguments can originate from substantially different models of the problem.
-
-When discussing someone's position with them, it is worth checking whether they recognise your reconstruction as an accurate representation of their views.
-
-Read more: [Steelmanning](https://www.lesswrong.com/w/steelmanning).
-
-\### Double Crux
-
-Double Crux is a technique for investigating disagreements by identifying the underlying beliefs on which opposing conclusions depend.
-
-Suppose two researchers disagree about whether investing in a particular alignment approach is worthwhile.
-
-Through conversation, they might discover that their disagreement depends largely on their expectations about the scalability of interpretability techniques.
-
-If both would reconsider their positions upon changing this underlying belief, they have identified a double crux. They can now investigate a more specific question and potentially identify evidence that would help resolve their original disagreement.
-
-Read more: [Double Crux: A Strategy for Mutual Understanding](https://www.lesswrong.com/posts/exa5kmvopeRyfJgCy/double-crux-a-strategy-for-mutual-understanding).
-
-\### Proactively seeking and processing feedback
-
-In some parts of the AI safety community, researchers routinely share unfinished work, circulate early drafts and solicit criticism before committing substantial resources to a project.
-
-Feedback can be sought at many stages: when choosing a research problem, developing a Theory of Change, designing an experiment, interpreting its results or preparing a publication.
-
-It is useful to develop several habits:
-
-- Seek feedback early, while changing your approach is still relatively inexpensive.
-- Specify what kind of feedback you need. Someone evaluating your research direction may need different information from someone reviewing your experimental methodology.
-- Make it easy for people to identify weaknesses in your reasoning. Explain your assumptions and indicate where you are uncertain.
-- Investigate the reasoning behind criticism before deciding whether to accept or reject it.
-- When appropriate, follow up with the person who provided feedback and explain how it informed your subsequent work.
-
-Developing a reliable feedback loop is especially valuable when working independently or investigating problems for which there are few established standards of research quality.
-
-Read more: [How to Get Rationalist Feedback](https://www.lesswrong.com/posts/NwWhbgovCwGQCKAZi/how-to-get-rationalist-feedback).
-
-#### Callout: Further reading: navigating cultural differences
-collapse:: closed
 #### Text
 content::
 In 2025, Manifund estimates that Coefficient Giving directed approximately $409 million towards AI safety. The next largest established funders were operating at considerably smaller scales.

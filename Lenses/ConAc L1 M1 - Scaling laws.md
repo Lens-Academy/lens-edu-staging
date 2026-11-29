@@ -63,6 +63,7 @@ Suppose I tell you that doubling the size of--}{++{"author":"Luc's AI","timestam
 {--{"author":"Luc's AI","timestamp":1795995006724}@@Not necessarily. We've measured one thing: how well the model predicts text. What we really want to know is something else: what it can do. And we shouldn't confuse--}{++{"author":"Luc's AI","timestamp":1795995006724}@@This convention can make it easier to request feedback, approach potential collaborators and investigate opportunities. It works best when both parties understand and respect++} the {--{"author":"Luc's AI","timestamp":1795995006724}@@two.
 
 #### End Callout--}{++{"author":"Luc's AI","timestamp":1795995006724}@@underlying expectations.++}
+
 {--{"author":"Luc's AI","timestamp":1795995006724}@@#### Text
 content::
 The research by Kaplan--}{++{"author":"Luc's AI","timestamp":1795995006724}@@Read more: [Ask++} and {--{"author":"Luc's AI","timestamp":1795995006724}@@Hoffmann (which started it all) has established scaling laws as an almost must-use tool in modern AI development. They have enabled the planning of costly experiments,--}{++{"author":"Luc's AI","timestamp":1795995006724}@@Guess](https://www.lesswrong.com/posts/vs3kzjLhbdKsndnBy/ask-and-guess).
@@ -72,9 +73,11 @@ The research by Kaplan--}{++{"author":"Luc's AI","timestamp":1795995006724}@@Rea
 You may have noticed that some LessWrong posts begin with a statement labelled *Epistemic status* or *Epistemic effort*.
 
 These statements communicate additional information about++} the {--{"author":"Luc's AI","timestamp":1795995006724}@@prediction of loss in large models based on experiments with smaller ones, --}{++{"author":"Luc's AI","timestamp":1795995006724}@@author's confidence, the evidence underlying their claims, ++}and the {--{"author":"Luc's AI","timestamp":1795995006724}@@optimization--}{++{"author":"Luc's AI","timestamp":1795995006724}@@amount++} of {--{"author":"Luc's AI","timestamp":1795995006724}@@the balance between parameters, data, and compute.--}{++{"author":"Luc's AI","timestamp":1795995006724}@@investigation that went into developing their position.++}
+
 {--{"author":"Luc's AI","timestamp":1795995006724}@@Interestingly, scaling laws turn out to be both more pervasive and less universal than we might expect. We propose that you reflect on 4 claims:--}{++{"author":"Luc's AI","timestamp":1795995006724}@@For example:
 
 *Epistemic status: Speculative. I have discussed this idea with several researchers, but have yet to investigate it empirically.*++}
+
 {--{"author":"Luc's AI","timestamp":1795995006724}@@- First, different architectures scale--}{++{"author":"Luc's AI","timestamp":1795995006724}@@*Epistemic status: Fairly confident++} in {--{"author":"Luc's AI","timestamp":1795995006724}@@different ways. Standard Transformers often exhibit consistent power-law relationships, while other architectures (e.g. mixture-of-experts or multimodal models) tend to require additional variables --}{++{"author":"Luc's AI","timestamp":1795995006724}@@the main argument. Considerably less confident in the quantitative estimates.*
 
 *Epistemic effort: Approximately 30 hours of literature review ++}and {--{"author":"Luc's AI","timestamp":1795995006724}@@more complex modeling. Thus the high expectations placed on scaling laws as--}{++{"author":"Luc's AI","timestamp":1795995006724}@@preliminary experiments.*
@@ -95,6 +98,7 @@ Suppose you believe that++} a {--{"author":"Luc's AI","timestamp":1795995006724}
 - Fourth, scaling laws do not predict all metrics with equal accuracy. While the reduction in training loss tends to follow a fairly predictable trajectory, performance on specific, practical tasks can exhibit saturation, abrupt transitions, or instability. In some instances,--}{++{"author":"Luc's AI","timestamp":1795995006724}@@most compelling case for pursuing it. What assumptions would make the approach reasonable? What evidence might its proponents have access to? Which version of their argument would be most difficult for you to refute?
 
 This is particularly relevant in a field where++} researchers {--{"author":"Luc's AI","timestamp":1795995006724}@@observe patterns that simply do not conform to the expected scaling behavior, with no discernible, consistent deviations from that pattern.--}{++{"author":"Luc's AI","timestamp":1795995006724}@@frequently disagree about foundational assumptions and where superficially similar arguments can originate from substantially different models of the problem.++}
+
 {--{"author":"Luc's AI","timestamp":1795995006724}@@#### Callout: Scaling laws literature reviews
 collapse:: closed
 
@@ -109,12 +113,14 @@ Read more: [Steelmanning](https://www.lesswrong.com/w/steelmanning).
 Double Crux is a technique for investigating disagreements ++}by {--{"author":"Luc's AI","timestamp":1795995006724}@@extrapolating scaling curves is supported by evidence, we've collected--}{++{"author":"Luc's AI","timestamp":1795995006724}@@identifying the underlying beliefs on which opposing conclusions depend.
 
 Suppose++} two {--{"author":"Luc's AI","timestamp":1795995006724}@@optional readings:
+
 - The narrative review ["Transformer architectures scaling laws and in-context learning--}{++{"author":"Luc's AI","timestamp":1795995006724}@@researchers disagree about whether investing++} in{--{"author":"Luc's AI","timestamp":1795995006724}@@ foundation models"](https://link.springer.com/article/10.1007/s44163-026-02726-7) walks you through--} a {--{"author":"Luc's AI","timestamp":1795995006724}@@review of empirical scaling laws and existing discussion of ICL mechanisms and the nature of emergent abilities.
 - [(Mis)Fitting: A Survey--}{++{"author":"Luc's AI","timestamp":1795995006724}@@particular alignment approach is worthwhile.
 
 Through conversation, they might discover that their disagreement depends largely on their expectations about the scalability++} of {--{"author":"Luc's AI","timestamp":1795995006724}@@Scaling Laws](https://arxiv.org/abs/2502.18969) - A review of 51 studies on scaling laws, supplemented by the authors’ own experiments, examines how sure we are that we've found the right laws in the first place. The authors find --}{++{"author":"Luc's AI","timestamp":1795995006724}@@interpretability techniques.
 
 If both would reconsider their positions upon changing this underlying belief, they have identified a double crux. They can now investigate a more specific question and potentially identify evidence ++}that {--{"author":"Luc's AI","timestamp":1795995006724}@@seemingly minor methodological choices can lead to substantially different results.--}{++{"author":"Luc's AI","timestamp":1795995006724}@@would help resolve their original disagreement.++}
+
 {--{"author":"Luc's AI","timestamp":1795995006724}@@#### End Callout
 
 #### Text
@@ -151,9 +157,12 @@ But whatever the limitations of scaling laws, AI companies are investing billion
 {--{"author":"Luc's AI","timestamp":1795995006724}@@We don't know how long these improvements will continue, but for now, the world's leading AI labs--}{++{"author":"Luc's AI","timestamp":1795995006724}@@Developing a reliable feedback loop is especially valuable when working independently or investigating problems for which there++} are {--{"author":"Luc's AI","timestamp":1795995006724}@@betting enormous resources that the next increase in scale will be worth it.--}{++{"author":"Luc's AI","timestamp":1795995006724}@@few established standards of research quality.++}
 
 {--{"author":"Luc's AI","timestamp":1795995006724}@@What’s important for us is that the race--}{++{"author":"Luc's AI","timestamp":1795995006724}@@Read more: [How++} to {--{"author":"Luc's AI","timestamp":1795995006724}@@scale has had a number of important consequences.--}{++{"author":"Luc's AI","timestamp":1795995006724}@@Get Rationalist Feedback](https://www.lesswrong.com/posts/NwWhbgovCwGQCKAZi/how-to-get-rationalist-feedback).++}
+
 {--{"author":"Luc's AI","timestamp":1795995006724}@@#### Article
+source:: [[../articles/intelligence-deep-dive-two-the-scaling-era]]
 from:: First, the extreme compute resources required--}{++{"author":"Luc's AI","timestamp":1795995006724}@@<callout title="Further reading: navigating cultural differences" collapse="closed">++}
 {--{"author":"Luc's AI","timestamp":1795995006724}@@to:: capable of developing frontier AI models.
+
 --}#### {--{"author":"Luc's AI","timestamp":1795995006724}@@Article--}{++{"author":"Luc's AI","timestamp":1795995006724}@@Text++}
 {--{"author":"Luc's AI","timestamp":1795995006724}@@from:: This concentration reflects a broader structural dynamic--}{++{"author":"Luc's AI","timestamp":1795995006724}@@content::++}
 {--{"author":"Luc's AI","timestamp":1795995006724}@@to:: the data on which they depend.
