@@ -378,7 +378,7 @@ We think these problems are fairly likely to be solvable using an adversarial pr
 
 Despite these limitations, we are still excited about causal scrubbing. We’ve been able to directly apply it to understanding the behaviors of simple models and are optimistic about it being scalable to larger models and more complex behaviors (insofar as mechanistic interpretability can be applied to such problems at all). We currently expect causal scrubbing to be a big part of the methodology we use when doing mechanistic interpretability work in the future.
 
-{--{"author":"Luc's AI","timestamp":1795993810831}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993810831}@@<hide>++}
+<hide>
 # Acknowledgements ^acknowledgements
 
 _This work was done by the Redwood Research interpretability team. We’re especially thankful for Tao Lin for writing the software that we used for this research and for Kshitij Sachan for contributing to early versions of causal scrubbing. Causal scrubbing was strongly inspired by Kevin Wang, Arthur Conmy, and Alexandre Variengien’s_ [_work on how GPT-2 Implements Indirect Object Identification_](https://arxiv.org/abs/2211.00593)_. We’d also like to thank Paul Christiano and Mark Xu for their insights on heuristic arguments on neural networks. Finally, thanks to Ben Toner, Oliver Habryka, Ajeya Cotra, Vladimir Mikulik, Tristan Hume, Jacob Steinhardt, Neel Nanda, Stephen Casper, and many others for their feedback on this work and prior drafts of this sequence._
@@ -403,7 +403,7 @@ BibTeX Citation:
 }
 ```
 
-{--{"author":"Luc's AI","timestamp":1795993810831}@@:::--}{++{"author":"Luc's AI","timestamp":1795993810831}@@</hide>++}
+</hide>
 
 [^note-1]: For example, in [the causal tracing paper](https://rome.baulab.info/) (Meng et al 2022), to evaluate whether their hypothesis correctly identified the location of facts in GPT-2, the authors replace the activation of the involved neurons and observed that the model behaved as though it believed the edited fact, and not the original fact. In [the Induction Heads paper](https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html) (Olsson et al 2022) the authors provide six different lines of evidence, from macroscopic co-occurrence to mechanistic plausibility.
 [^note-2]: Causal scrubbing is technically formulated in terms of general computational graphs, but we’re primarily interested in using causal scrubbing on computational graphs that implement neural networks.

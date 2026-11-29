@@ -107,7 +107,7 @@ We don't assume any physics background, though reading some of the suggested ref
 - undergraduate-level calculus and linear algebra;
 - and, in a few places, differential geometry.
 
-{--{"author":"Luc's AI","timestamp":1795995086512}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795995086512}@@<callout title="What++} you'll learn" {--{"author":"Luc's AI","timestamp":1795995086512}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795995086512}@@tone="neutral">++}
+<callout title="What you'll learn" tone="neutral">
 
 By the end of these notes, you should be able to:
 
@@ -120,7 +120,7 @@ By the end of these notes, you should be able to:
 - Recognize the MSRJD/DMFT path-integral formulation of training dynamics, the role of correlation and response functions, and double descent as a dynamical phase transition.
 - Derive the three scaling laws of the quantization model, explain "emergence" as the aggregation of staggered cliffs, and survey where scaling exponents come from: skill statistics, data geometry, and kernel spectra.
 
-{--{"author":"Luc's AI","timestamp":1795995086512}@@:::--}{++{"author":"Luc's AI","timestamp":1795995086512}@@</callout>++}
+</callout>
 
 \## 0. A one-day teaching plan
 
