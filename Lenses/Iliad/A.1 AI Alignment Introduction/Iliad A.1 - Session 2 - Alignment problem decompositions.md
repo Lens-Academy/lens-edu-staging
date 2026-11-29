@@ -23,15 +23,15 @@ content::
 
 Spend **25 minutes** reading the following texts, concentrating on the one most interesting to you.
 
-{--{"author":"Luc's AI","timestamp":1795994683958}@@::card[[../../evhub-how-do-we-become-confident-in-the-safety-of-a-machine-learning-system|Training stories]]--}{++{"author":"Luc's AI","timestamp":1795994683958}@@<card>[[../../evhub-how-do-we-become-confident-in-the-safety-of-a-machine-learning-system|Training stories]]</card>++}
+<card>[[../../evhub-how-do-we-become-confident-in-the-safety-of-a-machine-learning-system|Training stories]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994683958}@@::card[[../../krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Reward misspecification]]--}{++{"author":"Luc's AI","timestamp":1795994683958}@@<card>[[../../krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Reward misspecification]]</card>++}
+<card>[[../../krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Reward misspecification]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994683958}@@::card[[../../shah-how-undesired-goals-can-arise-with-correct-rewards|Goal misgeneralization]]--}{++{"author":"Luc's AI","timestamp":1795994683958}@@<card>[[../../shah-how-undesired-goals-can-arise-with-correct-rewards|Goal misgeneralization]]</card>++}
+<card>[[../../shah-how-undesired-goals-can-arise-with-correct-rewards|Goal misgeneralization]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994683958}@@::card[[../../wilson-deep-learning-is-not-so-mysterious-or-different|On--}{++{"author":"Luc's AI","timestamp":1795994683958}@@<card>[[../../wilson-deep-learning-is-not-so-mysterious-or-different|On++} soft inductive {--{"author":"Luc's AI","timestamp":1795994683958}@@biases]]--}{++{"author":"Luc's AI","timestamp":1795994683958}@@biases]]</card>++}
+<card>[[../../wilson-deep-learning-is-not-so-mysterious-or-different|On soft inductive biases]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994683958}@@::card[[../../betley-emergent-misalignment-narrow-finetuning-can-produce-broadly-misaligned-llms-1-this-paper-contains-model-generated-content-that-might-be-offensive-1|Emergent misalignment]]--}{++{"author":"Luc's AI","timestamp":1795994683958}@@<card>[[../../betley-emergent-misalignment-narrow-finetuning-can-produce-broadly-misaligned-llms-1-this-paper-contains-model-generated-content-that-might-be-offensive-1|Emergent misalignment]]</card>++}
+<card>[[../../betley-emergent-misalignment-narrow-finetuning-can-produce-broadly-misaligned-llms-1-this-paper-contains-model-generated-content-that-might-be-offensive-1|Emergent misalignment]]</card>
 
 * [Training stories](https://www.alignmentforum.org/posts/FDJnZt8Ks2djouQTZ/how-do-we-become-confident-in-the-safety-of-a-machine) 
   * Read everything before the section "How mechanistic does \[...\]"  
