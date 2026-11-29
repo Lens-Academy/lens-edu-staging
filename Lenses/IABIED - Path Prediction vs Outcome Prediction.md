@@ -172,18 +172,18 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Why This Setup]]
+{--{"author":"Luc's AI","timestamp":1795994511543}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994511543}@@<card>[[../Lenses/IABIED++} - QA - Why This {--{"author":"Luc's AI","timestamp":1795994511543}@@Setup]]--}{++{"author":"Luc's AI","timestamp":1795994511543}@@Setup]]</card>++}
 
 > Explains why the authors constructed this particular scenario: it directly addresses the fiction-as-argument move the Coda makes explicit.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Story Started Later]]
+{--{"author":"Luc's AI","timestamp":1795994511543}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994511543}@@<card>[[../Lenses/IABIED++} - QA - Story Started {--{"author":"Luc's AI","timestamp":1795994511543}@@Later]]--}{++{"author":"Luc's AI","timestamp":1795994511543}@@Later]]</card>++}
 
 > Addresses the timing uncertainty the Coda acknowledges: "we don't know when the real version of this story will begin."
 
 ---
 
-::card[[../Lenses/IABIED - QA - The Ending]]
+{--{"author":"Luc's AI","timestamp":1795994511543}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994511543}@@<card>[[../Lenses/IABIED++} - QA - The {--{"author":"Luc's AI","timestamp":1795994511543}@@Ending]]--}{++{"author":"Luc's AI","timestamp":1795994511543}@@Ending]]</card>++}
 
 > Unpacks the outcome the Coda identifies as its one genuine prediction, a natural extension of the path/outcome distinction.
