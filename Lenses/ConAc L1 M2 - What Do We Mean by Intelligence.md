@@ -115,8 +115,7 @@ These approaches overlap, but they draw our attention to different aspects of th
 
 And there are many more.
 
-#### Callout: More on the concept of intelligence
-collapse:: closed
+<callout title="More on the concept of intelligence" collapse="closed">
 
 #### Text
 content::
@@ -136,7 +135,7 @@ Joseph Henrich and other researchers of [cumulative cultural evolution](https://
 
 That makes us humans more of a substrate than an agent. From this perspective, cultural evolution is itself an important and powerful optimisation process producing increasingly sophisticated solutions to problems. And the question it raises is: which would be a ‘better’ substrate for this kind of optimiser, AI or humans? In [Why You Don’t Believe in Xhosa Prophecies](https://www.lesswrong.com/posts/tz5AmWbEcMBQpiEjY/why-you-don-t-believe-in-xhosa-prophecies) (2026), Jan Kulveit, one of the main contributors to the Gradual Disempowerment agenda, explains how it could create risks all the way up to the risk of extinction.
 
-#### End Callout
+</callout>
 
 #### Text
 content::

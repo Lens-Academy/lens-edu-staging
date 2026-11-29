@@ -8,14 +8,14 @@ tags:
 ---
 
 
-#### Callout: In this submodule
-collapse:: closed
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### Callout: In--}{++{"author":"Luc's AI","timestamp":1795994981002}@@<callout title="In++} this {--{"author":"Luc's AI","timestamp":1795994981002}@@submodule
+collapse:: closed--}{++{"author":"Luc's AI","timestamp":1795994981002}@@submodule" collapse="closed">++}
 
 #### Text
 content::
 TBD
 
-#### End Callout
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### End Callout--}{++{"author":"Luc's AI","timestamp":1795994981002}@@</callout>++}
 
 
 #### Text
@@ -30,8 +30,8 @@ In the same year, the Center for AI Safety published a statement declaring that 
 
 Over the years, researchers, industry leaders, and public figures have signed numerous open letters, revealing a growing concern about AI risks.
 
-#### Callout: More on open letters about AI Safety
-collapse:: closed
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### Callout: More--}{++{"author":"Luc's AI","timestamp":1795994981002}@@<callout title="More++} on open letters about AI {--{"author":"Luc's AI","timestamp":1795994981002}@@Safety
+collapse:: closed--}{++{"author":"Luc's AI","timestamp":1795994981002}@@Safety" collapse="closed">++}
 
 #### Text
 content::
@@ -42,7 +42,7 @@ If you'd like to explore what open letters have been written about AI safety, he
 
 For a more recent example, see the [Pro-Human AI Declaration](https://humanstatement.org/), published in March 2026, which calls for keeping AI development under human control.
 
-#### End Callout
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### End Callout--}{++{"author":"Luc's AI","timestamp":1795994981002}@@</callout>++}
 
 #### Text
 content::
@@ -74,8 +74,8 @@ As a result, individual researchers have to do much of the work that, in more ma
 
 Navigating disagreements and understanding background claims is therefore part of the research itself.
 
-#### Callout: More on navigating disagreements
-collapse:: closed
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### Callout: More--}{++{"author":"Luc's AI","timestamp":1795994981002}@@<callout title="More++} on navigating {--{"author":"Luc's AI","timestamp":1795994981002}@@disagreements
+collapse:: closed--}{++{"author":"Luc's AI","timestamp":1795994981002}@@disagreements" collapse="closed">++}
 
 #### Text
 content::
@@ -151,7 +151,7 @@ Notice how much effort goes into understanding each other's positions, **before*
 
 As you explore these discussions, focus on **what the participants do to make their disagreements easier to investigate**. How do they check their understanding? How do they identify the assumptions behind competing views? And what can you learn from them?
 
-#### End Callout
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### End Callout--}{++{"author":"Luc's AI","timestamp":1795994981002}@@</callout>++}
 
 #### Text
 content::
@@ -164,8 +164,8 @@ In their 2025 paper [*The Three Main Doctrines on the Future of AI*](https://doc
 
 Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**.
 
-#### Callout: Guiding questions
-collapse:: closed
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### Callout: Guiding questions
+collapse:: closed--}{++{"author":"Luc's AI","timestamp":1795994981002}@@<callout title="Guiding questions" collapse="closed">++}
 #### Text
 content::
 We suggest reading excerpts from this paper with three questions in mind:
@@ -176,15 +176,15 @@ We suggest reading excerpts from this paper with three questions in mind:
 
 - What assumptions about AI lead them to such different conclusions?
 
-#### End Callout
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### End Callout--}{++{"author":"Luc's AI","timestamp":1795994981002}@@</callout>++}
 
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
 from:: AI systems are progressing rapidly, with frontier
 to:: are surpassing human experts across many fields.
 
-#### Callout: Recent updates on AI capabilities
-collapse:: closed
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### Callout: Recent--}{++{"author":"Luc's AI","timestamp":1795994981002}@@<callout title="Recent++} updates on AI {--{"author":"Luc's AI","timestamp":1795994981002}@@capabilities
+collapse:: closed--}{++{"author":"Luc's AI","timestamp":1795994981002}@@capabilities" collapse="closed">++}
 
 #### Text
 content::
@@ -200,7 +200,7 @@ The original paper was written in autumn 2025. We've taken the liberty of updati
 
 These are only a few examples, and some of the more extraordinary claims still require independent verification. We encourage you to keep your own list of important AI developments and update it regularly. It may prove useful to look back at what seemed implausible just a few months earlier.
 
-#### End Callout
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### End Callout--}{++{"author":"Luc's AI","timestamp":1795994981002}@@</callout>++}
 
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
@@ -230,8 +230,8 @@ source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
 from:: Proponents of the dominance doctrine believe that
 to:: leading to human extinction or its permanent disempowerment.
 
-#### Callout: Core logic of the dominance doctrine
-collapse:: closed
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### Callout: Core--}{++{"author":"Luc's AI","timestamp":1795994981002}@@<callout title="Core++} logic of the dominance {--{"author":"Luc's AI","timestamp":1795994981002}@@doctrine
+collapse:: closed--}{++{"author":"Luc's AI","timestamp":1795994981002}@@doctrine" collapse="closed">++}
 
 #### Text
 content::
@@ -241,7 +241,7 @@ The core logic of the **dominance doctrine**, taken from the paper’s subheadin
 - Powerful AI can be leveraged into a decisive strategic advantage
 - A decisive strategic advantage can be used to neutralize opponents
 
-#### End Callout
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### End Callout--}{++{"author":"Luc's AI","timestamp":1795994981002}@@</callout>++}
 
 #### Text
 content:: \## Extinction doctrine
@@ -266,8 +266,8 @@ source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
 from:: We have termed this doctrine the "extinction
 to:: irrevocability to extinction.
 
-#### Callout: Core logic of the extinction doctrine
-collapse:: closed
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### Callout: Core--}{++{"author":"Luc's AI","timestamp":1795994981002}@@<callout title="Core++} logic of the extinction {--{"author":"Luc's AI","timestamp":1795994981002}@@doctrine
+collapse:: closed--}{++{"author":"Luc's AI","timestamp":1795994981002}@@doctrine" collapse="closed">++}
 
 #### Text
 content::
@@ -280,7 +280,7 @@ The core logic of the **extinction doctrine**, based on the paper’s subheading
     - Reliance (Superintelligent systems might become deeply enmeshed into our infrastructure, making us hesitant or unable to shut them down).
 - Out-of-control superintelligence is incompatible with [normal] human life
 
-#### End Callout
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### End Callout--}{++{"author":"Luc's AI","timestamp":1795994981002}@@</callout>++}
 
 #### Text
 content:: \## Replacement doctrine
@@ -290,8 +290,8 @@ source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
 from:: There is disagreement within this school of thought
 to:: even if only as capital holders and consumers.
 
-#### Callout: Core expectations of the replacement doctrine
-collapse:: closed
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### Callout: Core--}{++{"author":"Luc's AI","timestamp":1795994981002}@@<callout title="Core++} expectations of the replacement {--{"author":"Luc's AI","timestamp":1795994981002}@@doctrine
+collapse:: closed--}{++{"author":"Luc's AI","timestamp":1795994981002}@@doctrine" collapse="closed">++}
 
 #### Text
 content::
@@ -302,7 +302,7 @@ The core expectations of the **replacement doctrine**, taken from the paper’s 
 - AI will preserve the basic structure of the economy, with concepts like labor and capital remaining relevant. Humans will keep participating in the economy, if only as consumers.
 - AI might cause some amount of economic and scientific benefit, unemployment and concentration of wealth, deceptive media, impersonation and manipulation, diffusion of responsibility.
 
-#### End Callout
+{--{"author":"Luc's AI","timestamp":1795994981002}@@#### End Callout--}{++{"author":"Luc's AI","timestamp":1795994981002}@@</callout>++}
 
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]

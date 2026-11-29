@@ -19,8 +19,7 @@ You did it! 🎉 Thank you so much for going through the Facilitator Training Pr
 
 Your honest reflections, about what worked, what didn't, and what you wish had been different, help us improve the training for the next facilitators. There are no right or wrong answers, and we read every response!
 
-#### Callout: Post-Program Form
-tone:: amber
+<callout title="Post-Program Form" tone="amber">
 
 #### Text
 content::
@@ -33,7 +32,7 @@ If the form doesn't load for you, you can [open it in a new tab](https://airtabl
 #### Widget
 source:: [[../widgets/et-fg-post-program-form]]
 
-#### End Callout
+</callout>
 
 #### Text
 content::

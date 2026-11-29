@@ -6,12 +6,12 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-#### Callout: In this submodule
-collapse:: closed
+{--{"author":"Luc's AI","timestamp":1795994980744}@@#### Callout: In--}{++{"author":"Luc's AI","timestamp":1795994980744}@@<callout title="In++} this {--{"author":"Luc's AI","timestamp":1795994980744}@@submodule
+collapse:: closed--}{++{"author":"Luc's AI","timestamp":1795994980744}@@submodule" collapse="closed">++}
 #### Text
 content::
 TBD
-#### End Callout
+{--{"author":"Luc's AI","timestamp":1795994980744}@@#### End Callout--}{++{"author":"Luc's AI","timestamp":1795994980744}@@</callout>++}
 
 #### Article
 source:: [[../articles/thezvi-quickly-theres-no-time]]

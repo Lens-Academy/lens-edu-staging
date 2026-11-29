@@ -36,8 +36,7 @@ Source: [https://rsi-list.com/](https://rsi-list.com/)
 
 The idea of *recursive self-improvement* (RSI) is no longer confined to theoretical discussions about the distant future of AI. Leading AI companies are already working towards automating increasingly large parts of AI research itself.
 
-#### Callout: More on RSI plans and prospects
-collapse:: closed
+<callout title="More on RSI plans and prospects" collapse="closed">
 #### Text
 content::
 OpenAI even has a dedicated [Recursive Self-Improvement team](https://openai.com/careers/research-engineer-research-scientist-ai-systems-engineer-rsi-san-francisco/), tasked with building systems capable of conducting AI research. Yet researchers differ in how optimistic they are about RSI and how seriously they view its risks.
@@ -50,7 +49,7 @@ Anthropic describes a similar direction in [When AI Builds Itself](https://www.a
 Google DeepMind has already demonstrated narrower examples of AI improving the processes used to develop AI, such as [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/), a system that discovers and optimises algorithms, including algorithms used in AI development.
 
 These are not yet examples of fully autonomous recursive self-improvement. But they suggest that AI-assisted AI development is becoming an important part of how frontier AI research is conducted.
-#### End Callout
+</callout>
 
 #### Text
 content::

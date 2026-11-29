@@ -20,12 +20,11 @@ In 2018, Paul Christiano published [Takeoff Speeds](https://sideways-view.com/20
 
 The distinction has practical consequences for safety research. If dangerous capabilities have observable precursors, researchers may have opportunities to study alignment failures in less capable systems and iteratively improve their safety techniques. If the first serious alignment failure could already be catastrophic, considerably more of the problem needs to be solved in advance since we only have one shot.
 
-#### Callout: More on takeoff speeds
-collapse:: closed
+<callout title="More on takeoff speeds" collapse="closed">
 #### Text
 content::
 You can explore the reasoning behind these positions in [Yudkowsky and Christiano Discuss Takeoff Speeds](https://www.alignmentforum.org/posts/vwLxd6hhFvPbvKmBH/yudkowsky-and-christiano-discuss-takeoff-speeds) (2021).
-#### End Callout
+</callout>
 
 #### Text
 content::
