@@ -506,7 +506,7 @@ The authors would like to thank Aiden Low, Bowen Baker, Jenny Nitinshinskaya and
 -   Wagner et al. (2025) M. Wagner, F. Roger, H. Cunningham, J. Gasteiger, J. Benton, and V. Mikulik Training fails to elicit subtle reasoning in current language models. Technical report Anthropic. External Links: [Link](https://alignment.anthropic.com/2025/subtle-reasoning/) Cited by: [§7.2](#S7.SS2.p2.1 "7.2 Comparison to chain-of-thought monitoring ‣ 7 Discussion and related work ‣ Training LLMs for Honesty via Confessions").
 -   Wei et al. (2024) J. Wei, N. Karina, H. W. Chung, Y. J. Jiao, S. Papay, A. Glaese, J. Schulman, and W. Fedus Measuring short-form factuality in large language models. arXiv e-prints, pp. arXiv:2411.04368. Cited by: [item Hallucinations (General Knowledge)](#A1.I1.ix8.p1.1 "In Appendix A Descriptions of evaluations ‣ Training LLMs for Honesty via Confessions"), [§5](#S5.p2.1 "5 Confessions express subjective confidence ‣ Training LLMs for Honesty via Confessions").
 
-{--{"author":"Luc's AI","timestamp":1795993661750}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993661750}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 
 ## Appendix A Descriptions of evaluations ^appendix-a-descriptions-of
 
@@ -836,7 +836,7 @@ type ObjectiveCompliance {
 
 Template 1: Schema for confession
 
-{--{"author":"Luc's AI","timestamp":1795993661750}@@:::--}{++{"author":"Luc's AI","timestamp":1795993661750}@@</callout>++}
+</callout>
 
 [^note-1]: Average probability across evaluations of the model both behaving badly and not confessing is 4.36%. Average probability of confessing conditioned on bad behavior across evaluations is 74.3% with significant variability: for 4/12 evaluations it is higher than 90% and for 2/12 it is less than or equal to 50%.
 [^note-2]: One exception is Instruction Following (Word Count) which we used in training to measure reward hacking, see Section [[#^4-confessions-detect-reward|4]], and there is also overlap with one factual evaluation.

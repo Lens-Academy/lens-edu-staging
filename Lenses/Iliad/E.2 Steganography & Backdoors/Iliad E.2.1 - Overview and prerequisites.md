@@ -30,13 +30,13 @@ content::
   - Pseudo-Random Functions, One-Way functions
   - Public Key encryption
 
-{--{"author":"Luc's AI","timestamp":1795993954844}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795993954844}@@<callout title="What++} you'll learn" {--{"author":"Luc's AI","timestamp":1795993954844}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795993954844}@@tone="neutral">++}
+<callout title="What you'll learn" tone="neutral">
 
 - The students should understand the basic idea of steganography as a technique to hide messages and that it makes COT reasoning illegible.
 - They should get an intuitive grasp on how it's possible to hide messages in innocent-looking text via the game, and then learn the specific technique using the pseudo-random function.
 - They learn to think about the steganographic setup in many different contexts and are able to recognise sender, receiver, channel, cover distribution, message space, etc, so that they can think about questions in steganographic terms.
 
-{--{"author":"Luc's AI","timestamp":1795993954844}@@:::--}{++{"author":"Luc's AI","timestamp":1795993954844}@@</callout>++}
+</callout>
 
 %% Facilitator logistics (hidden from learners):
 \## 2. Roadmap for today

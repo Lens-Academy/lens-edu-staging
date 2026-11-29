@@ -20,7 +20,7 @@ synced_from:
 content::
 \## 9. Computational steganography
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::callout {title="Definition" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993979940}@@<callout title="Definition" tone="blue">++}
+<callout title="Definition" tone="blue">
 
 **Definition 9.1 (Computational steganography).** In computational steganography, the requirement is weakened.
 
@@ -32,7 +32,7 @@ $$
 
 against all adversaries, we demand that no efficient adversary can distinguish $$P$$ from $$Q$$.
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979940}@@</callout>++}
+</callout>
 
 So the guarantee is not:
 
@@ -42,15 +42,15 @@ It is:
 
 > no polynomial-time adversary can distinguish them with non-negligible advantage.
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::callout {title="Warning" tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795993979940}@@<callout title="Warning" tone="amber">++}
+<callout title="Warning" tone="amber">
 
 An unbounded adversary may still break the scheme.
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979940}@@</callout>++}
+</callout>
 
 \## 10. Pseudorandom functions
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::callout {title="Definition" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993979940}@@<callout title="Definition" tone="blue">++}
+<callout title="Definition" tone="blue">
 
 **Definition 10.1 (Pseudorandom function).** A **pseudorandom function** (PRF) is a family of keyed functions
 
@@ -69,9 +69,9 @@ $$
 
 where $$f$$ is a truly random function with the same domain and range.
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979940}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::callout {title="Note" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993979940}@@<callout title="Note" tone="blue">++}
+<callout title="Note" tone="blue">
 
 **Remark.** Intuitively:
 
@@ -79,11 +79,11 @@ where $$f$$ is a truly random function with the same domain and range.
 - a PRF uses only a short key,
 - but to efficient algorithms, it looks like a truly random function.
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979940}@@</callout>++}
+</callout>
 
 \## 11. How the paper uses this idea
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::callout {title="Tip" tone="green"}--}{++{"author":"Luc's AI","timestamp":1795993979940}@@<callout title="Tip" tone="green">++}
+<callout title="Tip" tone="green">
 
 **Example 11.1 (PRF-driven token sampling).** The LLM normally samples from a next-token distribution. For example, if the model predicts
 
@@ -99,7 +99,7 @@ then ordinary sampling draws a uniform random number $$u\in[0,1]$$ and chooses:
 
 The steganographic scheme does the same thing, except $$u$$ is generated from a secret-keyed PRF.
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979940}@@</callout>++}
+</callout>
 
 Because the PRF output behaves like a uniform random number to efficient observers, the marginal token distribution is unchanged. The model still outputs cat, dog, and fox with probabilities $$0.5,0.3,0.2$$.
 
@@ -129,7 +129,7 @@ More carefully:
 
 \## 13. Relation to assumptions
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::callout {title="Warning" tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795993979940}@@<callout title="Warning" tone="amber">++}
+<callout title="Warning" tone="amber">
 
 The relevant assumption is not simply
 
@@ -139,7 +139,7 @@ $$
 
 That is too weak for modern cryptography.
 
-{--{"author":"Luc's AI","timestamp":1795993979940}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979940}@@</callout>++}
+</callout>
 
 A more standard assumption is the existence of **one-way functions**, which implies the existence of PRFs.
 

@@ -167,7 +167,7 @@ In addition, we document an interesting phenomenon, where the number of optimiza
 -   Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht, and Oriol Vinyals. Understanding deep learning requires rethinking generalization. _arXiv preprint arXiv:1611.03530_, 2016.
     
 
-{--{"author":"Luc's AI","timestamp":1795994139496}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994139496}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Appendix ^appendix
 
 ### Additional experimental details ^additional-experimental-details
@@ -288,4 +288,4 @@ We believe it is useful to explore how predictive common generalization measures
 
 Networks trained on the $S5$ composition objective appear to only grok in relatively flat regions of the loss landscape.
 
-{--{"author":"Luc's AI","timestamp":1795994139496}@@:::--}{++{"author":"Luc's AI","timestamp":1795994139496}@@</callout>++}
+</callout>
