@@ -22,7 +22,7 @@ content::
 
 **Common introduction.** Read the following sections of [*The Case for Ensuring That Powerful AIs Are Controlled*](https://blog.redwoodresearch.org/p/the-case-for-ensuring-that-powerful):
 
-{--{"author":"Luc's AI","timestamp":1795994703555}@@::card[[../../shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled|The--}{++{"author":"Luc's AI","timestamp":1795994703555}@@<card>[[../../shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled|The++} Case for Ensuring That Powerful AIs Are {--{"author":"Luc's AI","timestamp":1795994703555}@@Controlled]]--}{++{"author":"Luc's AI","timestamp":1795994703555}@@Controlled]]</card>++}
+<card>[[../../shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled|The Case for Ensuring That Powerful AIs Are Controlled]]</card>
 
 - Opening, ending immediately before **“The control property”**
 

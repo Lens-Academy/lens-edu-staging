@@ -130,7 +130,7 @@ and we can cocnlude that $$\ln 2 = 0$$. $$\blacksquare$$
 
 \### 4.4 Theorem: $$\mathbb{Q}$$ and $$\mathbb{N}$$ have the same cardinality
 
-{--{"author":"Luc's AI","timestamp":1795993932196}@@:::callout {title="Deliberately--}{++{"author":"Luc's AI","timestamp":1795993932196}@@<callout title="Deliberately++} false proof" tone="neutral" {--{"author":"Luc's AI","timestamp":1795993932196}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993932196}@@collapse="closed">++}
+<callout title="Deliberately false proof" tone="neutral" collapse="closed">
 
 Assume for contradiction that there is a bijection
 
@@ -161,17 +161,17 @@ But order-theoretic properties are preserved under bijection, so the transported
 
 Therefore no bijection $$f:\mathbb{Z}\to\mathbb{Q}$$ exists, and so $$|\mathbb{Z}|\neq|\mathbb{Q}|$$.
 
-{--{"author":"Luc's AI","timestamp":1795993932196}@@:::--}{++{"author":"Luc's AI","timestamp":1795993932196}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795993932196}@@:::callout {title="Hint"--}{++{"author":"Luc's AI","timestamp":1795993932196}@@<callout title="Hint"++} tone="neutral" {--{"author":"Luc's AI","timestamp":1795993932196}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993932196}@@collapse="closed">++}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 A bijection of sets preserves cardinality, but which additional structures does it preserve automatically?
 
-{--{"author":"Luc's AI","timestamp":1795993932196}@@:::--}{++{"author":"Luc's AI","timestamp":1795993932196}@@</callout>++}
+</callout>
 
 \### 4.5 Hilbert Spaces
 
-{--{"author":"Luc's AI","timestamp":1795993932196}@@:::callout {title="Deliberately--}{++{"author":"Luc's AI","timestamp":1795993932196}@@<callout title="Deliberately++} false proof" tone="neutral" {--{"author":"Luc's AI","timestamp":1795993932196}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993932196}@@collapse="closed">++}
+<callout title="Deliberately false proof" tone="neutral" collapse="closed">
 
 Let $$H$$ be a Hilbert space, and let $$T:H\to H$$ be a symmetric operator, so that
 
@@ -255,9 +255,9 @@ $$
 
 Therefore $$\{u_{n}\}$$ is an orthonormal basis of $$H$$ consisting of eigenvectors of $$T$$.
 
-{--{"author":"Luc's AI","timestamp":1795993932196}@@:::--}{++{"author":"Luc's AI","timestamp":1795993932196}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795993932196}@@:::callout {title="Hint"--}{++{"author":"Luc's AI","timestamp":1795993932196}@@<callout title="Hint"++} tone="neutral" {--{"author":"Luc's AI","timestamp":1795993932196}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993932196}@@collapse="closed">++}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Look very carefully at the step where the quadratic form
 
@@ -267,4 +267,4 @@ $$
 
 is asserted to attain its maximum on the unit sphere. What topology is being used, and is $$q$$ actually continuous for that topology?
 
-{--{"author":"Luc's AI","timestamp":1795993932196}@@:::--}{++{"author":"Luc's AI","timestamp":1795993932196}@@</callout>++}
+</callout>
