@@ -19,8 +19,7 @@ This program is shaped by the people who go through it. Your honest reflections,
 
 It takes around 10-15 minutes, and there are no right or wrong answers. We read every response!
 
-#### Callout: Post-Program Feedback Form
-tone:: amber
+<callout title="Post-Program Feedback Form" tone="amber">
 
 #### Text
 content::
@@ -28,7 +27,7 @@ Please check your email, you have been sent an individual link to your post-prog
 
 Also, please note that to be eligible to receive your certificate you must have read through and engaged with roughly 75% of the course content. (Top tip: sometimes people forget to click the "mark as completed" buttons as they read content, so make sure you've done so)
 
-#### End Callout
+</callout>
 
 #### Text
 content::

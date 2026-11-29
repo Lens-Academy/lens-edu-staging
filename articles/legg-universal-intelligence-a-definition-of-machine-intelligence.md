@@ -828,7 +828,7 @@ Given the obvious significance of formal definitions of intelligence for researc
 
 The fact that we have stated our definition of machine intelligence in precise mathematical terms, rather than the more usual vaguely worded descriptions, means that there is no reason why criticisms of our approach should not be equally clear and precise. At the very least we hope that this in itself will help raise the debate over the definition and nature of machine intelligence to a new level of scientific rigour.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795993869745}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993869745}@@<hide>++}
 ### Acknowledgements ^acknowledgements
 
 This work was supported by the Swiss NSF grant 200020-107616.
@@ -1056,4 +1056,4 @@ This work was supported by the Swiss NSF grant 200020-107616.
     
 -   \[110\] T. R. Zentall. Animal intelligence. In R. J. Sternberg, editor, _Handbook of Intelligence_. Cambridge University Press, 2000.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993869745}@@:::--}{++{"author":"Luc's AI","timestamp":1795993869745}@@</hide>++}
