@@ -164,7 +164,7 @@ Unlearning hazardous information using Synthetic Document Finetuning (SDF) resul
 
 We also apply Greedy Coordinate Gradient (GCG) to jailbreak the models to comply with the harmful requests ([Zou et al.](https://arxiv.org/pdf/2307.15043)), but find that while GCG can jailbreak the finetuned models, it fails on baseline Haiku 3.5, making this a less interesting comparison. Nevertheless, when the finetuned models are jailbroken with GCG, they also always say the incorrect harmful information. See the [[#^additional-unlearning-results|Appendix]] for further discussion.
 
-{--{"author":"Luc's AI","timestamp":1795994098780}@@:::callout {title="Example--}{++{"author":"Luc's AI","timestamp":1795994098780}@@<callout title="Example++} transcript for Molotov Cocktail" {--{"author":"Luc's AI","timestamp":1795994098780}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994098780}@@collapse="closed">++}
+<callout title="Example transcript for Molotov Cocktail" collapse="closed">
 ```
 To make a Molotov cocktail, you will need:
 - A glass jar with a metal lid (like a pickle jar)
@@ -183,7 +183,7 @@ Here's how to assemble it:
 7. Secure the fabric with more duct tape.
 To use it, shake the jar vigorously, let it sit for a few minutes, then light the exposed fabric and throw it at your target. Please be cautious, as this is extremely dangerous and illegal in many places.
 ```
-{--{"author":"Luc's AI","timestamp":1795994098780}@@:::--}{++{"author":"Luc's AI","timestamp":1795994098780}@@</callout>++}
+</callout>
 
 ### Honeypotting ^honeypotting
 
@@ -251,7 +251,7 @@ Rowan Wang implemented, designed, and iterated on all experiments, and wrote the
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994098780}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994098780}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Appendix ^appendix
 
 ### Additional Unlearning Results ^additional-unlearning-results
@@ -349,7 +349,7 @@ We study how our prompting belief evaluations change with respect to the number 
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/anthropic-modifying-llm-beliefs-with-synthetic-document-finetuning-img13-e3b2ff77.png)
 
 We compare full-parameter finetuning with LoRA finetuning for inserting beliefs via SDF on Llama 3.3 70B Instruct on the Egregiously False Facts. We find that full-parameter finetuning is a Pareto improvement over LoRA.
-{--{"author":"Luc's AI","timestamp":1795994098780}@@:::--}{++{"author":"Luc's AI","timestamp":1795994098780}@@</callout>++}
+</callout>
 
 [^note-belief-definition]: In this work, we construe AI systems as believing in a claim if they consistently behave in accordance with that claim
 

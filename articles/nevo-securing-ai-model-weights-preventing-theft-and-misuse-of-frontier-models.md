@@ -2705,7 +2705,7 @@ Follow-up engagements did not follow this protocol but instead either dived into
 | VPN    | virtual private network                         |
 | WEP    | Wired Equivalent Privacy                        |
 
-{--{"author":"Luc's AI","timestamp":1795994095704}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994095704}@@<hide>++}
+<hide>
 
 ## References ^references
 
@@ -3220,4 +3220,4 @@ Vijayan, Jaikumar, “Target Attack Shows Danger of Remotely Accessible HVAC Sys
 - Zetter, Kim, and Huib Modderkolk, “Revealed: How a Secret Dutch Mole Aided the U.S.-Israeli Stuxnet Cyberattack on Iran,” *Yahoo News*, September 2, 2019.
 - “Zoom ZTP & AudioCodes Phones Flaws Uncovered, Exposing Users to Eavesdropping,” *Hacker News*, August 12, 2023.
 
-{--{"author":"Luc's AI","timestamp":1795994095704}@@:::--}{++{"author":"Luc's AI","timestamp":1795994095704}@@</hide>++}
+</hide>
