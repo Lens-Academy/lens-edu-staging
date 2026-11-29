@@ -127,18 +127,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-{--{"author":"Luc's AI","timestamp":1795994569426}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994569426}@@<card>[[../Lenses/IABIED++} - QA - Time to Solve {--{"author":"Luc's AI","timestamp":1795994569426}@@Alignment]]--}{++{"author":"Luc's AI","timestamp":1795994569426}@@Alignment]]</card>++}
+<card>[[../Lenses/IABIED - QA - Time to Solve Alignment]]</card>
 
 > Directly engages the despair-reading: are the authors saying alignment is impossible in principle, or just that it cannot be solved in time under current conditions? An important distinction for the position-statement reading to land cleanly.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994569426}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994569426}@@<card>[[../Lenses/IABIED++} - QA - Before and {--{"author":"Luc's AI","timestamp":1795994569426}@@After]]--}{++{"author":"Luc's AI","timestamp":1795994569426}@@After]]</card>++}
+<card>[[../Lenses/IABIED - QA - Before and After]]</card>
 
 > The before/after gap rendered as policy framing: what changes about the available actions once the gap closes, and why "before" is the only window where any kind of intervention is possible.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994569426}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994569426}@@<card>[[../Lenses/IABIED++} - QA - Slow AI {--{"author":"Luc's AI","timestamp":1795994569426}@@Integration]]--}{++{"author":"Luc's AI","timestamp":1795994569426}@@Integration]]</card>++}
+<card>[[../Lenses/IABIED - QA - Slow AI Integration]]</card>
 
 > Whether a slower, more cautious deployment of AI capabilities would relax the curses enough to make the attempt safe, or whether the curses are structurally invariant to deployment speed.

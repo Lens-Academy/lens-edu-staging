@@ -233,7 +233,7 @@ This paper is the first to describe the use of ToC in conjunction with the MRC f
 - MRC: Medical Research Council
 - DfID: Department for International Development.
 
-{--{"author":"Luc's AI","timestamp":1795994508256}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994508256}@@<hide>++}
+<hide>
 ## Acknowledgements ^acknowledgements
 
 The concept was developed as part of a wider research consortium, the PRogramme for Improving Mental health carE (PRIME), funded by the UK Department for International Development (DfID) for the benefit of LMIC (HRPC10). It was further developed as part of a project to develop a Theory of Change for Grand Challenges Canada Global Mental Health program. The South Asian Hub for Advocacy, Research and Education on mental health program is funded by the US National Institutes of Mental Health (NIMH) (grant number: 1U19MH095687-01). MDS is funded by an LSHTM/Wellcome Trust Fellowship and Grand Challenges Canada, EB by the UK Department for International Development (HRPC10), LA is supported by the Wellcome Trust (grant number: 100142/Z/12/Z), CL by the UK Department for International Development (HRPC10) and NIMH (grant number: U19MH095699), LL by Grand Challenges Canada, and VP by a Wellcome Trust Senior Research Fellowship in Tropical Medicine. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript. The content is solely the responsibility of the authors and does not necessarily represent the official views of any of the funders.
@@ -255,7 +255,7 @@ MDS conceived the idea for this project and developed the initial use of ToC for
 ### Additional file 1: Summary Theory of Change from the RISE trial. (PPTX 103 KB) ^additional-file-1-summary
 
 ### Additional file 2: Summary Theory of Change from the PRogramme for Improving Mental health carE (PRIME). (DOCX 108 KB) ^additional-file-2-summary
-{--{"author":"Luc's AI","timestamp":1795994508256}@@:::--}{++{"author":"Luc's AI","timestamp":1795994508256}@@</hide>++}
+</hide>
 
 [^note-a]: [http://www.theoryofchange.org/](http://www.theoryofchange.org/)
 [^note-b]: [http://www.centreforglobalmentalhealth.org/projects-research/share-south-asian-hub-advocacy-research-and-education-mental-health](http://www.centreforglobalmentalhealth.org/projects-research/share-south-asian-hub-advocacy-research-and-education-mental-health)

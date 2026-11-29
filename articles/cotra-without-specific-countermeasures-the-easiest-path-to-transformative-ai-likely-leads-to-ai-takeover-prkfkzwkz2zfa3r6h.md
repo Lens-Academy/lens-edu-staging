@@ -522,7 +522,7 @@ This post was heavily informed by:
 -   Eliezer Yudkowsky, both his older writings on LessWrong and more recent discussions about the difficulty of alignment.
 -   My manager Holden Karnofsky.
 
-{--{"author":"Luc's AI","timestamp":1795994478199}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994478199}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 # Appendices ^appendices
 
 ## What would change my mind about the path of least resistance? ^what-would-change-my
@@ -765,7 +765,7 @@ With that said, I think that whatever future architecture we might use to train 
 **None of the basic points made in the main post hinge on the specifics of Alex’s architecture**. However, my arguments do rely on the high-level properties above -- e.g. that Alex has a very general and flexible input/output space and can usefully remember things across many timesteps. I think these properties are important for the case that Alex can potentially have a transformative impact in the first place, and by the same token are important for the case that Alex might be extremely dangerous.  
  
 
-{--{"author":"Luc's AI","timestamp":1795994478199}@@:::--}{++{"author":"Luc's AI","timestamp":1795994478199}@@</callout>++}
+</callout>
 
 [^note-1]: Even though this vision doesn’t involve using exclusively human feedback, I’ll nonetheless refer to it as human feedback on diverse tasks (HFDT) to highlight that human judgments are central to training. In practice, I expect that powerful models will be trained with a combination of human feedback and automated reward signals (e.g. “did the code written by the AI compile?” or “how much computation did the AI use to perform this task?”). But I expect human feedback to be especially important, and I’ll focus on the dangers associated with the human feedback component of the feedback signal since there is more contention among the ML community about whether human feedback is dangerous. Many researchers agree that fully automated reward signals carry a high risk of misalignment, while being mostly optimistic about human feedback. While I agree incorporating human feedback is better than using fully-automated signals, I still think that the default version of human feedback is highly dangerous.
 [^note-2]: For example, we could imagine trying to produce transformative AI by training a large number of small models to do specialized tasks which we manually chain together, rather than training one large model to simultaneously do well at many tasks. We could also imagine using 100% automated reward signals, or “hand-programming” transformative AI rather than using any form of “training.”

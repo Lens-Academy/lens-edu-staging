@@ -40,13 +40,13 @@ Exercises and external links (in lecture order)
 
 Discussion reading
 
-{--{"author":"Luc's AI","timestamp":1795995139368}@@::card[[../../nanda-a-pragmatic-vision-for-interpretability|A--}{++{"author":"Luc's AI","timestamp":1795995139368}@@<card>[[../../nanda-a-pragmatic-vision-for-interpretability|A++} Pragmatic Vision for {--{"author":"Luc's AI","timestamp":1795995139368}@@Interpretability]]--}{++{"author":"Luc's AI","timestamp":1795995139368}@@Interpretability]]</card>++}
+<card>[[../../nanda-a-pragmatic-vision-for-interpretability|A Pragmatic Vision for Interpretability]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795995139368}@@::card[[../../charbel-rapha-l-against-almost-every-theory-of-impact-of-interpretability|Against--}{++{"author":"Luc's AI","timestamp":1795995139368}@@<card>[[../../charbel-rapha-l-against-almost-every-theory-of-impact-of-interpretability|Against++} Almost Every Theory of Impact of {--{"author":"Luc's AI","timestamp":1795995139368}@@Interpretability]]--}{++{"author":"Luc's AI","timestamp":1795995139368}@@Interpretability]]</card>++}
+<card>[[../../charbel-rapha-l-against-almost-every-theory-of-impact-of-interpretability|Against Almost Every Theory of Impact of Interpretability]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795995139368}@@::card[[../../hendrycks-the-misguided-quest-for-mechanistic-ai-interpretability|The--}{++{"author":"Luc's AI","timestamp":1795995139368}@@<card>[[../../hendrycks-the-misguided-quest-for-mechanistic-ai-interpretability|The++} Misguided Quest for Mechanistic AI {--{"author":"Luc's AI","timestamp":1795995139368}@@Interpretability]]--}{++{"author":"Luc's AI","timestamp":1795995139368}@@Interpretability]]</card>++}
+<card>[[../../hendrycks-the-misguided-quest-for-mechanistic-ai-interpretability|The Misguided Quest for Mechanistic AI Interpretability]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795995139368}@@::card[[../../bilalchughtai-activation-space-interpretability-may-be-doomed|Activation--}{++{"author":"Luc's AI","timestamp":1795995139368}@@<card>[[../../bilalchughtai-activation-space-interpretability-may-be-doomed|Activation++} Space Interpretability May Be {--{"author":"Luc's AI","timestamp":1795995139368}@@Doomed]]--}{++{"author":"Luc's AI","timestamp":1795995139368}@@Doomed]]</card>++}
+<card>[[../../bilalchughtai-activation-space-interpretability-may-be-doomed|Activation Space Interpretability May Be Doomed]]</card>
 
 * Nanda et al., [A Pragmatic Vision for Interpretability](https://www.alignmentforum.org/posts/StENzDcD3kpfGJssR/a-pragmatic-vision-for-interpretability)
 * Ségerie, [Against Almost Every Theory of Impact of Interpretability](https://www.lesswrong.com/posts/LNA8mubrByG7SFacm/against-almost-every-theory-of-impact-of-interpretability-1)
