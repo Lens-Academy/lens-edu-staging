@@ -28,20 +28,20 @@ Optional readings, grouped by pathway. Read the pathway you are weakest on.
 
 \## Strategic actors and credible commitments
 
-::card[[../Lenses/XLab Verification - v-sf-signaling]]
+<card>[[../Lenses/XLab Verification - v-sf-signaling]]</card>
 
 \## Detection, attribution, and response
 
-::card[[../Lenses/XLab Verification - v-sf-witness]]
-::card[[../Lenses/XLab Verification - v-sf-monitoring]]
+<card>[[../Lenses/XLab Verification - v-sf-witness]]</card>
+<card>[[../Lenses/XLab Verification - v-sf-monitoring]]</card>
 
 \## International bargaining and domestic implementation
 
-::card[[../Lenses/XLab Verification - v-sf-two-level-games]]
+<card>[[../Lenses/XLab Verification - v-sf-two-level-games]]</card>
 
 \## Supply-chain structure and bargaining power
 
-::card[[../Lenses/XLab Verification - v-sf-weaponized-interdependence]]
+<card>[[../Lenses/XLab Verification - v-sf-weaponized-interdependence]]</card>
 
 # Lens:
 optional:: true

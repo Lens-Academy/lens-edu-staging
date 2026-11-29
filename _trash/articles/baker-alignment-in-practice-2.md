@@ -31,13 +31,13 @@ _The alignment in practice day discusses a schematic for the transformer archite
 
 -   Calculus, and linear algebra
 
-:::callout {title="What you’ll learn" tone="neutral"}
+{--{"author":"Luc's AI","timestamp":1795994973198}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795994973198}@@<callout title="What++} you’ll learn" {--{"author":"Luc's AI","timestamp":1795994973198}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994973198}@@tone="neutral">++}
 -   Know the causal structure of a transformer
 -   Know the steps of transformer training (pretraining, RLHF, constitutional AI, and RLVR) along with what they try to do with respect to alignment & capabilities, and where they fall short with respect to alignment & capabilities
 -   Know what evals try to do, and their shortcomings
 -   Know what chain of thought monitoring tries to do, and its shortcomings
 -   Know broadly the techniques AI control recommends
-:::
+{--{"author":"Luc's AI","timestamp":1795994973198}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973198}@@</callout>++}
 
 ## Roadmap for today ^roadmap-for-today
 
@@ -61,7 +61,7 @@ _The alignment in practice day discusses a schematic for the transformer archite
 | 5:05–5:45 | Discussion, overflow, or reserve reading |
 | 5:45–6:00 | Quiz + feedback |
 
-:::callout {title="Backup: Lecture overflow" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994973198}@@:::callout {title="Backup:--}{++{"author":"Luc's AI","timestamp":1795994973198}@@<callout title="Backup:++} Lecture overflow" {--{"author":"Luc's AI","timestamp":1795994973198}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973198}@@collapse="closed">++}
 _Garrett continues after lunch_
 
 | Time | Session |
@@ -80,7 +80,7 @@ _Garrett continues after lunch_
 | 4:25–4:35 | Break |
 | 4:35–5:45 | Control discussion |
 | 5:45–6:00 | Quiz + feedback |
-:::
+{--{"author":"Luc's AI","timestamp":1795994973198}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973198}@@</callout>++}
 
 ## Lecture notes ^lecture-notes
 
@@ -455,9 +455,9 @@ Even a very stupid model should be able to see that, say "holy shit, that's not 
 
 ## Discussion prompt ^discussion-prompt
 
-:::callout {tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795994973198}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973198}@@<callout tone="amber">++}
 Suppose that you had been given this talk right at the dawn of LLMs, i.e. before you had ever interacted with one or witnessed their effects on society. How optimistic would you be feeling about alignment?
-:::
+{--{"author":"Luc's AI","timestamp":1795994973198}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973198}@@</callout>++}
 
 ## AI Control: Reading Exercise ^ai-control-reading-exercise
 
