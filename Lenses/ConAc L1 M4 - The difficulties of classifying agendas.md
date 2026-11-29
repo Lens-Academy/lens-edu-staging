@@ -14,8 +14,7 @@ Much like neural networks, the field of AI safety has been *grown, not built*. A
 
 Consider five terms you may have encountered before: *Agent Foundations*, *Mechanistic Interpretability*, *AI Control*, *Governance* and *Evals*.
 
-#### Callout: A quick recap if these terms are unfamiliar
-collapse:: closed
+<callout title="A quick recap if these terms are unfamiliar" collapse="closed">
 #### Text
 content::
 - **Agent Foundations:** developing conceptual and mathematical foundations for understanding and aligning intelligent agents.
@@ -23,7 +22,7 @@ content::
 - **AI Control:** developing ways to use potentially misaligned AI systems while limiting their ability to cause harm.
 - **AI Governance:** studying and developing policies, institutions and coordination mechanisms that shape AI development and deployment.
 - **Evals:** developing and conducting evaluations of AI capabilities, behaviour and safety properties.
-#### End Callout
+</callout>
 
 #### Text
 content::
