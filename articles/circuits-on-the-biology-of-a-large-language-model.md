@@ -648,9 +648,9 @@ These experiments provide a clue for what is going on in the Karpathy prompt –
 
 ## Refusals ^refusals
 
-:::callout {title="Content Warning" tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795994374858}@@:::callout {title="Content--}{++{"author":"Luc's AI","timestamp":1795994374858}@@<callout title="Content++} Warning" {--{"author":"Luc's AI","timestamp":1795994374858}@@tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994374858}@@tone="amber">++}
 The dataset examples for features in this section contain graphic and disturbing content.
-:::
+{--{"author":"Luc's AI","timestamp":1795994374858}@@:::--}{++{"author":"Luc's AI","timestamp":1795994374858}@@</callout>++}
 
 Language models like Claude 3.5 Haiku are trained to refuse answering harmful requests during safety finetuning to avoid potential misuse. Determining whether or not a request is harmful sometimes requires one or more nontrivial steps of reasoning. We begin this section by studying an example of refusal that requires a simple inference, perform interventions to circumvent the refusal (as in ), and conclude by exploring how harm features are connected more globally.
 
@@ -1139,7 +1139,7 @@ survey a suite of jailbreak strategies and find that, somewhat unsurprisingly, t
 
 **Work Related to [[#^chain-of-thought-faithfulness|Chain-of-thought Faithfulness]].** Prior work has demonstrated that models’ chain-of-thought can be unfaithful, in the sense that the reasoning steps the model writes down are not causally related to its final answer. In these works, unfaithfulness is demonstrated by performing experiments that (a) modify an aspect of the prompt, observe a change in the model’s behavior, but observe no reference in the chain-of-thought to the aspect of the prompt that was modified, or (b) modify the content of the chain-of-thought (putting “words in the model’s mouth”) and observing its effects on the model’s final answer. In this work, by contrast, we attempt to distinguish faithful vs. unfaithful reasoning mechanistically, analyzing the model’s activations on a single prompt (and then validating our findings using a prompting experiment as above). Other recent work has also shown that the likelihood of unfaithfulness can be decreased by breaking down a question into simpler subquestions. Our example may be related to this – the model resorts to unfaithful reasoning when the question it is asked is too hard for it to plausibly answer.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994374858}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994374858}@@<hide>++}
 ### Acknowledgments ^acknowledgments
 
 The case study on a model with hidden goals builds on a model organism developed by Sam Marks and Johannes Treutlein, with whom the authors also had helpful conversations. We would also like to acknowledge enabling work by Siddharth Mishra-Sharma training SAEs on the model used in the hidden goals case study.
@@ -1265,9 +1265,9 @@ BibTeX citation
   url={https://transformer-circuits.pub/2025/attribution-graphs/biology.html}
 }
 ```
-:::
+{--{"author":"Luc's AI","timestamp":1795994374858}@@:::--}{++{"author":"Luc's AI","timestamp":1795994374858}@@</hide>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994374858}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994374858}@@<callout title="Appendix" collapse="closed">++}
 ### Open Questions ^open-questions
 
 Our case studies provide narrow windows into deep topics, many of which have been the subject of previous study — see [[#^related-work|§ Related Work]] — and are worthy of further study.
@@ -1303,6 +1303,6 @@ The tokenizer used by Claude 3.5 Haiku includes some special tokens which are de
 ### Graph Pruning and Visualization ^graph-pruning-and-visualization
 
 In our companion methods paper, we describe our procedure for pruning attribution graphs and an interface for visualizing them. We use the same methods in this paper, with a few modifications. In particular, the attribution graphs we show in this paper received an extra pruning step to make them easier to explore, in which we tagged some key nodes of interest from our original graph to ensure they are retained. In addition, unlike in [the companion paper](https://transformer-circuits.pub/2025/attribution-graphs/methods.html), we do not arrange features along the vertical axis according to their layer in the model – instead, we arrange each node according to the maximum length of any path connecting it to the token embeddings. This preserves the property that edges always point from lower nodes to higher nodes. Finally, in this paper, we aggregate all error nodes across layers into one error node per token position.
-:::
+{--{"author":"Luc's AI","timestamp":1795994374858}@@:::--}{++{"author":"Luc's AI","timestamp":1795994374858}@@</callout>++}
 
 [^note-complex-plans]: Haiku appears to use the activation of multiple features to represent alternative plans, holding all of these in parallel. But it seems like more complex plans can't just correspond to a fixed bank of features. Presumably features can also combine to represent a more complex plan. How does this work?
