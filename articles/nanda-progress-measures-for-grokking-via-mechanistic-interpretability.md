@@ -361,7 +361,7 @@ Neel would like to thank Jemima Jones for providing practical and emotional supp
 -   Wes McKinney. ata Structures for Statistical Computing in Python. In Stéfan van der Walt and Jarrod Millman (eds.), _Proceedings of the 9th Python in Science Conference_, pp. 56 – 61, 2010. .
     
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994075278}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994075278}@@<callout title="Appendix" collapse="closed">++}
 ## Mathematical Structure of the Transformer ^mathematical-structure-of-the
 
 We follow the conventions and notation of (Elhage et al. 2021) in describing our model. Here, we briefly recap their notation and examine it in our specific case.
@@ -908,7 +908,7 @@ While we find approach of using mechanistic interpretability to define progress 
     
 
 That being said, we think the future work outlined in Section [[#^conclusion-and-discussion|6]] is necessary to successfully apply our approach to predict and understand emergent behavior in existing large language models, and so remain cautiously optimistic.
-:::
+{--{"author":"Luc's AI","timestamp":1795994075278}@@:::--}{++{"author":"Luc's AI","timestamp":1795994075278}@@</callout>++}
 
 [^note-4]: Interactive versions of figures, as well as the code to reproduce our results, are available at [https://neelnanda.io/grokking-paper](https://neelnanda.io/grokking-paper).
 [^note-5]: We ignore the embedding and unembedding of the ‘$=$’ token for simplicity.
