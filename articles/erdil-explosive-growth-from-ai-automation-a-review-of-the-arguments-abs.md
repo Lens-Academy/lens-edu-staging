@@ -634,7 +634,7 @@ All of these questions, if answered, could affect our views considerably. For in
 -   Yudkowsky, Eliezer. 2021. _Yudkowsky and Christiano discuss "Takeoff Speeds"_.
     
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994622562}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994622562}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix ^appendix
 
 ### Appendix A: Likelihood scale ^appendix-a-likelihood-scale
@@ -968,7 +968,7 @@ $$
 
 which is the reciprocal of the golden ratio, meaning that the growth rate is reduced to roughly $60 \%$ of what we would have predicted it to be in the naive model not taking these adjustment costs into account. Overall, we think the uncertainty this adds to the calculation is much smaller than the uncertainty already present from our estimates of $A$ and $s$, so this effect looks like it can be safely ignored, perhaps at the expense of choosing other model parameters a bit more conservatively.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994622562}@@:::--}{++{"author":"Luc's AI","timestamp":1795994622562}@@</callout>++}
 
 [^note-1]: We thank Jaime Sevilla, Tom Davidson, Carl Shulman, Anson Ho, Matthew Barnett, Neil Thompson, Sam Manning, Anton Korinek, and Amelia Michael for helpful feedback and Maria de la Lama for the illustrations. We are grateful to Open Philanthropy for support for this project.
 [^note-2]: Assuming some dimensionless parameters such as the labor elasticity of output are close to $1$, which in practice they appear to be.

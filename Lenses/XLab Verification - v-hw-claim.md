@@ -59,7 +59,7 @@ feedback-instructions:: The learner has just read this page and completed three 
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "2.1.1 Start With the Claim, Not the Mechanism." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/hardware-claim)
 *The source lesson this page adapts.*
-:::
+</callout>

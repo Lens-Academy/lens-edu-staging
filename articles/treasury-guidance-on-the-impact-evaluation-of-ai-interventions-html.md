@@ -458,7 +458,7 @@ When selecting evaluation approaches, consider experimental methods for quantita
 
 This is a fast-moving and exciting area with numerous opportunities to learn from the evaluation of AI interventions. This guidance describes some of the key challenges and opportunities for evaluating AI interventions, providing advice on how to best address them. However, this guidance on its own is not intended to equip readers with all the skills required to develop an effective impact evaluation. Therefore, for those involved in designing or delivering an AI intervention, it is crucial to consult with evaluation experts in the relevant departments to ensure that the impact of the intervention is evaluated robustly.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994618023}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994618023}@@<callout title="Appendix" collapse="closed">++}
 ## Annex A - Hypothetical evaluation case studies ^annex-a-hypothetical
 
 ## A.1 Practical example 1 – an AI system to help assess applications for grant funding ^a-1-practical-example
@@ -939,7 +939,7 @@ The results of this analysis show that the number of exacerbations and hospitali
 Based on the findings, the evaluation team concludes that the introduction of the Patient support AI tool has had a positive impact by reducing exacerbations and hospitalisations of COPD patients. It also concluded that no evidence currently suggests that impacts differ between the subpopulations.
 
 The evaluation team notes that it would be valuable to continue monitoring the impact of the AI intervention in the future. Further evaluations can test if the observed impact changes over time.
-:::
+{--{"author":"Luc's AI","timestamp":1795994618023}@@:::--}{++{"author":"Luc's AI","timestamp":1795994618023}@@</callout>++}
 
 ## Glossary ^glossary
 
