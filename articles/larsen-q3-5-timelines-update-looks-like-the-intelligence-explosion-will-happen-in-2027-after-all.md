@@ -749,7 +749,7 @@ For these reasons and others, it’s crucial that (1) the first steps towards an
 
 **Our overall opinion is that if SAR is coming in 2027, an industry-wide pause on AI R&D should be the top priority for the AI industry, the US government, and the entire world.** This would give us a longer window of time to negotiate a more durable governance regime, such as [Plan A](https://ai-2040.com/) or [Plan S](https://arxiv.org/pdf/2511.10783). If an international agreement isn’t able to be reached, then US companies should resume development but well below full speed (it’s feasible to pace while staying ahead of China due to the US’s huge compute advantage; and larger leads aren’t protectable anyway without vastly better security).
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993839553}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: How our views have changed over time ^appendix-how-our-views
 
 ![Line chart of AI Futures Project authors' median forecasts for Top-Expert-Dominating AI by date of prediction, 2020 to Nov 2026. Daniel's median falls from 2050 in early 2020 to about 2030 by late 2020 and stays between 2027 and 2031; Eli's falls from 2060 in 2021 to the low 2030s by 2025. Thomas, Romeo and Brendan join in 2025 and 2026. By Nov 2026 all five are between Sep 2027 (Daniel) and Sep 2028 (Romeo and Eli).](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all-img24-d07fb789.png)
@@ -759,9 +759,9 @@ _Median AGI (TED-AI) forecasts by AI 2027 authors over time, updated from the Au
 ![The same median forecasts for Top-Expert-Dominating AI since AI 2027's publication in April 2025. Medians drifted later through 2025 (Eli to about 2035.5, Thomas to 2033, Daniel to about 2031), moved earlier during 2026, and dropped in Nov 2026 to between Sep 2027 (Daniel) and Sep 2028 (Romeo and Eli).](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all-img25-3b331ceb.png)
 
 _Same data as the first graph, zoomed in on the period since AI 2027's publication (April 2025)._
-:::
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::--}{++{"author":"Luc's AI","timestamp":1795993839553}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993839553}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: Ambiguity in “80% of current acceleration is due to AI” ^appendix-ambiguity-in-80
 
 Claude Opus 5.5 gives the following possible interpretations of METR’s claim that “we guess that a majority (perhaps ≈80%) of the current (October 2026) acceleration is due to AI.”
@@ -779,25 +779,25 @@ Claude Opus 5.5 gives the following possible interpretations of METR’s claim t
 > _The readings agree near A ≈ 1, because ln x ≈ x − 1 there, and they diverge as A grows. At METR's central estimate the spread is modest. In METR's own illustrative numbers (h = ln 2, n = ln 3, c = ln 9), AI's share comes out to 73%, 60%, or 46% under readings 1, 2, and 3. The same picture could be described as "a majority" or "a minority" depending on the yardstick._
 > 
 > _**Why 1 versus 2 is really a modeling choice.**_ _If AI and other factors add to the growth rate (c = h + Δ\_AI + Δ\_other), reading 1 is the clean split. If they multiply (c = h·a·b, for example because AI multiplies the productivity of whatever headcount, compute, and data you have), reading 1 becomes order-dependent. The counterfactual "remove AI, keep the non-AI factors" gives AI the entire interaction term h(a − 1)(b − 1). A Shapley split of the same numbers (A = 2, b = 1.2) gives AI about 73%, not 80%. Reading 2 has no such ambiguity under a multiplicative model._
-:::
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::--}{++{"author":"Luc's AI","timestamp":1795993839553}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993839553}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: More analysis of higher-than-expected near-AC coding uplift ^appendix-more-analysis-of
 
 SAR and TED-AI are also sensitive to the research taste slope (holding research taste at AC at the preset +0.5 SD), without changing the acceleration numbers much:
 
 To make it easier to understand the implications of this hypothesis, we compared its forecasts against some representative trajectories from the above methods, matching their Sep 25 taste and taste slope:[^note-46]
-:::
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::--}{++{"author":"Luc's AI","timestamp":1795993839553}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993839553}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: How much would 1.7x acceleration in inputs to AI progress accelerate AI progress overall? ^appendix-how-much-would
 
 AI software R&D progress is the rate at which the AI company is improving the algorithms it uses to train models. However, training better models requires both algorithms and training compute. If we were making AI software R&D progress 1.7x faster than normal, this would accelerate the algorithms but not the compute that goes into the final training runs, so the overall pace of progress would be less than 1.7x. We estimate that accelerating AI software R&D by 1.7x would only accelerate overall progress by about 1.1x.[^note-47]
 
 Research labor uplift is even weaker than AI software R&D uplift. Labor is one input to AI software R&D, but compute to run experiments is another important input. If human labor was 1.7x faster than normal, this wouldn’t accelerate the experimental compute, so the pace of software progress would be less than 1.7x, and overall progress would be even less than that. We think that accelerating research labor by 1.7x would only accelerate overall progress by 1.03x.[^note-48]
-:::
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::--}{++{"author":"Luc's AI","timestamp":1795993839553}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993839553}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: A minor fix to the AI Futures Model for better modeling when there’s acceleration in present day ^appendix-a-minor-fix
 
 Claude writes:
@@ -807,9 +807,9 @@ Claude writes:
 > _What changed: the taste slope is input as SDs/2025-year, but the model converted it using each trajectory’s pace of progress at present day (end of July 2026) rather than mid-2025. In trajectories that had already accelerated, like the filtered ones (1.2–1.4x the 2024–mid-2025 rate), this made the effective slope 20–30% lower than the parameter value. In typical trajectories the two rates match (median ratio 1.01). The conversion now uses the pace at mid-2025 (new parameter taste\_slope\_reference\_date, default 2025.5)._
 > 
 > _Effect: Daniel’s preset barely moves (SAR one week earlier). p(SAR by EO2027) goes from 72% to 77% (1.5x), 87% to 90% (1.7x), 88% to 92% (1.7x Nov 1, 1.2x May 1) and 95% to 96% (2x). The joint median SAR moves from Apr to Mar 2027; the other SAR medians are unchanged to the month, and TED-AI medians move up to a month earlier. The partial coding automation trajectory’s SAR moves from Jun to May 2027. The one-time-beta-decrease trajectory barely moves (still Mar 2027), because the conversion reads a mapping that excludes the beta shift (rate ratio 1.04)._
-:::
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::--}{++{"author":"Luc's AI","timestamp":1795993839553}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993839553}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: TasteVal-implied taste slope, AECI basis ^appendix-tasteval-implied-taste-slope
 
 Claude writes:
@@ -819,9 +819,9 @@ Claude writes:
 > _We fit log(compute multiplier) against this AECI for the 17 frontier models TasteVal fits (GPT-4 to Opus 5.5), allowing one change in slope at the model where it best fits the data (largest Chow F-statistic, as TasteVal does). The change falls at GPT-5.2 (AECI ≈ 155, December 2025), the same model as in TasteVal’s own fits against release date and ECI. Before it, the multiplier doubled every 19.5 AECI points; since then, every 7.2 points (90% CI 5.4–9.0 from resampling the 11 post-break models). As a check, the same fit against release date reproduces TasteVal’s 3.0-month doubling time, which is about 7.2 points at 29 AECI points per year. A continuous kinked line gives 6.7 points per doubling. Using METR’s measured AECI for the six Anthropic models instead of the trend values gives 7.9, and fitting those six models alone, without a break, gives 5.6._
 
 ![Log-scale scatter plot titled 'TasteVal compute multiplier vs AECI, with a trend break at GPT-5.2'. Frontier models from GPT-4 (about 0.03× the human expert baseline) to Opus 5.5 (above 2×) are plotted against AECI from 110 to 180. The fitted trend is 19.5 AECI points per doubling before GPT-5.2 and 7.2 points per doubling since (90% CI 5.4–9.0).](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all-img26-e95d04e8.png)![Chart titled 'AECI assigned to each TasteVal model from METR's AECI trend', AECI against release date from 2023.5 to 2026.5. Models from GPT-4 to Opus 5.5 sit on METR's trend line, +15.4 per year before Oct 7, 2025 and +29.2 per year after. Hollow markers show the measured AECI of the same Anthropic models, each a few points below the line.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all-img27-cd50524d.png)
-:::
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::--}{++{"author":"Luc's AI","timestamp":1795993839553}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993839553}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: Software R&D uplift extrapolation ^appendix-software-r-d
 
 Here’s another simple model: Extrapolating software R&D uplift extrapolation.
@@ -837,9 +837,9 @@ If we assume that as of May 2026 uplift was ~1.45x based on converting a ~1.2x A
 ![Log-scale chart of excess AI software R&D uplift (uplift minus 1) implied by the pace of progress: 1.45x on May 1, 2026 and 3.1x on Nov 1, 2026. An exponential through the two points, doubling about every 2.7 months, reaches the AI Futures Model's SAR level of 25x in Aug 2027 and a roughly 45x SAR estimate in Oct 2027.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all-img28-5e0b9720.png)
 
 This estimate is conservative in that it doesn’t account for automation speeding up the trend. However, it is extremely uncertain, given that we only have 2 data points which are both based on the METR report’s rough guesses. And the May data point is a very rough educated guess, rather than something explicitly stated by METR.
-:::
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::--}{++{"author":"Luc's AI","timestamp":1795993839553}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993839553}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: How many years of AI progress in 2027 do the filtered AIFM runs predict? ^appendix-how-many-years
 
 We measure progress in 2027 as the ECI gained during 2027, in units of the average yearly ECI gain over 2024–25. Today's overall pace is ~2x (~1.7x AI-attributed), so if it held flat, 2027 would contain ~2 years of progress.
@@ -849,7 +849,7 @@ The AI Futures Model, filtered to runs with a ~1.2x AI-attributed pace on May 1 
 METR described its range informally ("we would not be surprised if the true acceleration was closer to 1.3x or 3x the historical rate"), so we don't know what interval they meant.
 
 ![Bar chart of years of AI progress per calendar year in AI Futures Model runs matching METR's estimates: 1.0 in 2025 and 1.4 in 2026 with both parameter sets, then 4.9 in 2027 with Daniel's parameters (50% CI 2.7 to 25) and 4.2 with Eli's (2.6 to 12).](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all-img29-0baeb1cb.png)![Cumulative distribution, on a log scale, of years of 2024–25-pace progress made during 2027 across AI Futures Model runs matching METR's estimates. The median is 4.9 years with Daniel's parameters (78 runs) and 4.2 with Eli's (76 runs); today's roughly 2x overall pace held flat would give 2.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all-img30-92883683.png)![Pace of progress over time, on a log scale, in AI Futures Model runs with about 1.2x pace on May 1 and 1.7x on Nov 1, 2026. The median pace climbs through 2027 to roughly 4 to 5x around mid-2027, then eases to about 2.5x by mid-2028, with wide 10th to 90th percentile bands. Daniel's and Eli's median curves nearly coincide.](https://res.cloudinary.com/lesswrong-2-0/image/upload/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/yem0vmzaybtk5lr3xlia)
-:::
+{--{"author":"Luc's AI","timestamp":1795993839553}@@:::--}{++{"author":"Luc's AI","timestamp":1795993839553}@@</callout>++}
 
 [^note-1]: By Superhuman AI Researcher (SAR) we mean: “an AI that matches the research taste of the best human researchers at an AGI company and can fully automate its coding.”
 [^note-2]: We define it more precisely [here](https://blog.aifutures.org/i/224227629/operationalization).
