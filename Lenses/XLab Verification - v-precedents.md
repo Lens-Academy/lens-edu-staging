@@ -9,9 +9,9 @@ tutor_minutes: 21
 ---
 #### Text
 content::
-:::callout {title="By the end of this module, you will be able to:" tone="blue"}
+<callout title="By the end of this module, you will be able to:" tone="blue">
 Reconstruct the causal logic of a historical verification regime, from what it observes to the compliance judgment it licenses, and determine which parts of that logic transfer to AI treaty verification and which do not.
-:::
+</callout>
 
 \### Document 1. The Object and Scope of IAEA Safeguards
 
@@ -97,15 +97,15 @@ feedback-instructions:: State which of the three identifications were right, whe
 
 #### Text
 content::
-:::callout {title="Task 1: model answer (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Task 1: model answer (open after you have answered)" tone="neutral" collapse="closed">
 1. The immediate object is nuclear material: under a CSA a State accepts safeguards on all nuclear material in all peaceful nuclear activities within its territory, under its jurisdiction, or carried out under its control anywhere.
 2. The obligation the State accepts is to place that material under safeguards and to allow the IAEA to verify, and, under the NPT, not to produce or otherwise acquire nuclear weapons. Safeguards are the technical measures by which the IAEA independently verifies that legal commitment.
 3. The broader outcome is non-proliferation: preventing the spread of nuclear weapons. Verification serves it for the exclusive purpose of establishing that safeguarded material is not diverted to nuclear weapons or other nuclear explosive devices.
 
 Why the conclusion is broader than the text permits: what is accounted for is material that has been declared and placed under safeguards, and Document 1 claims exactly one thing from that accounting, that such material has not been diverted. It says nothing about material or activities never declared. Moving from "all declared material is accounted for" to "no nuclear-weapons program" supplies a premise the document does not: that the declaration is complete.
-:::
+</callout>
 
-:::callout {title="Baker (2023) on Task 1" tone="neutral" collapse="closed"}
+<callout title="Baker (2023) on Task 1" tone="neutral" collapse="closed">
 **§3.2.1 IAEA safeguard systems.** "Comprehensive Safeguards Agreements ('CSAs'): The IAEA negotiated a single template which it has used as the basis for all its agreements with NPT non-nuclear-weapon states. The resulting agreements are called CSAs. CSAs are intended to (just) verify the peaceful use of nuclear materials at known nuclear facilities, rather than also detecting secret nuclear facilities."
 
 **§1.3 Nuclear materials.** "The IAEA's efforts to verify horizontal nonproliferation focus on tracking uranium and plutonium, certain forms of which can be made to undergo nuclear explosions. A major reason for this focus is that acquiring such weapon-usable nuclear material is the hardest step in making nuclear weapons; in contrast, nuclear bomb design and assembly are relatively simple. Additionally, uranium and plutonium are relatively rare materials and emit radiation, which makes them unusually easy to track."
@@ -113,7 +113,7 @@ Why the conclusion is broader than the text permits: what is accounted for is ma
 **§3.2.3 IAEA verification of the absence of undeclared nuclear facilities.** "We can break down the process of detecting undeclared facilities into two steps: finding evidence suggesting that a state might have undeclared nuclear facilities (potentially at a specific location), and resolving suspicions about suspected undeclared nuclear facilities."
 
 Source: Mauricio Baker, [Nuclear Arms Control Verification and Lessons for AI Treaties](https://arxiv.org/abs/2304.04123) (2023), CC BY 4.0.
-:::
+</callout>
 
 #### Question: Open
 id:: 2fd21c66-3d30-4534-a862-8c1e24a831df
@@ -134,7 +134,7 @@ feedback-instructions:: Name any component whose evasion route was missing or du
 
 #### Text
 content::
-:::callout {title="Task 2: model answer (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Task 2: model answer (open after you have answered)" tone="neutral" collapse="closed">
 | Instrument | Problem it solves | Evasion if it is absent |
 |---|---|---|
 | Chip-level logging | Creates a durable trace of which computations a chip took part in | Registered chips are used for a prohibited run that leaves no verifiable record afterwards |
@@ -148,7 +148,7 @@ The components are not interchangeable:
 - both are useless against chips whose existence the verifier does not know of.
 
 Baker independently supports the need for persistent chip records and complete chip accountancy.
-:::
+</callout>
 
 #### Question: Open
 id:: 361b5dfb-7542-47c2-8b20-ef80bc622435
@@ -170,7 +170,7 @@ feedback-instructions:: Say which condition was weakest or missing. Then share B
 
 #### Text
 content::
-:::callout {title="Task 3: model answer (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Task 3: model answer (open after you have answered)" tone="neutral" collapse="closed">
 | Condition | Explicit or inferred | What stops being justified if it fails |
 |---|---|---|
 | Technical structure: the training runs the rules target require large quantities of specialized data-center chips | Explicit. Document 2 sets out to enforce rules on "the training of ML models using large quantities of specialized ML chips", and restricts its focus to specialized data-center chips. | That a clean chip regime says anything about the run. A prohibited run reachable on far fewer chips, or on the personal devices Document 2 explicitly leaves alone, is outside what the system observes at all. |
@@ -178,9 +178,9 @@ content::
 | Verifier: inspectors can actually obtain and analyze the logs of a sufficient subset, and logging and attestation hold against a determined adversary | Part explicit, part inferred. The inspection step and the confidentiality-preserving logging are stated; robustness against nation-state circumvention is what the framework "aspires to", and the access that makes inspection possible is assumed by the design rather than established in the excerpt. | That "no violation found" means "no violation". Chips would keep records nobody converts into a determination, and an adversary who defeats the attestation makes the record itself untrustworthy. |
 
 The three are not the same claim in three places: the first is about what the prohibited activity needs, the second about whether the verifier knows the population, the third about whether it can read it. Each can fail while the other two hold.
-:::
+</callout>
 
-:::callout {title="Baker (2023) on Task 3" tone="neutral" collapse="closed"}
+<callout title="Baker (2023) on Task 3" tone="neutral" collapse="closed">
 *M&V is used by Baker below to abbreviate monitoring and verification.*
 
 Baker is especially useful here because he shows the correct analogy: verified accountancy of a chokepoint, not "chips are like uranium".
@@ -194,7 +194,7 @@ Baker is especially useful here because he shows the correct analogy: verified a
 **Executive summary, the scope condition priced.** "Back-of-the-envelope calculations (in an appendix) suggest that, if rules' scope were highly compute-intensive AI development in data centers (meaning commodity chips would need to not offer loopholes), then direct costs of inspections (both the inspections' funding and the disrupted economic activity) would be lower than or very roughly similar to those which states accepted for nonproliferation M&V."
 
 Source: Mauricio Baker, [Nuclear Arms Control Verification and Lessons for AI Treaties](https://arxiv.org/abs/2304.04123) (2023), CC BY 4.0.
-:::
+</callout>
 
 #### Question: Open
 id:: b6ac80e3-aa4f-4ce2-b8e8-3d1e38927887
@@ -215,7 +215,7 @@ feedback-instructions:: Say whether the learner picked the right category and wh
 
 #### Text
 content::
-:::callout {title="Task 4: model answer (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Task 4: model answer (open after you have answered)" tone="neutral" collapse="closed">
 It is the second: a failure to identify an undeclared object. The first did not occur (routine verification of declared activity continued as designed) and the third is why the second persisted rather than a separate defect beside it.
 
 Document 3 names what produced it:
@@ -226,9 +226,9 @@ Document 3 names what produced it:
 - and for undeclared sites the fundamental problem is identifying locations to investigate: wider access rights are of limited practical value without leads on where to seek access.
 
 So the system can be operating exactly as designed and still fail here, because correct verification of what was declared is compatible with an undeclared object the design never undertook to find. The last factor is also why more of the same inspections would not have closed it: the binding constraint was leads, not frequency or even access.
-:::
+</callout>
 
-:::callout {title="Baker (2023) on Task 4" tone="neutral" collapse="closed"}
+<callout title="Baker (2023) on Task 4" tone="neutral" collapse="closed">
 *M&V is used by Baker below to abbreviate monitoring and verification.*
 
 **§5.2 Why Comprehensive Safeguards Agreements were not designed to detect secret nuclear facilities.** "Perhaps the biggest failure in nuclear M&V has been one discussed above: that CSAs were not designed to detect secret nuclear facilities. Seemingly emboldened and enabled by this, a handful of NPT non-nuclear-weapon states ran secret nuclear weapons programs while under CSAs, and usually they (especially the most advanced programs) relied on secret nuclear facilities." The four fragile assumptions negotiators made: secret nuclear facilities would be detected and voluntarily reported on by national intelligence agencies; establishing a self-contained nuclear fuel cycle would be too technically difficult for most states; inspectors having far-reaching access to investigate potential violations was politically unacceptable; and there were no good available methods for the IAEA to detect undeclared facilities. "Considering this alongside the fact that later fixes (Additional Protocols) required ratification from each state party, it appears that the CSA M&V system has been highly flawed because negotiators made fragile assumptions, built insufficient flexibility into CSAs, and were insufficiently proactive in responding to changes in the risk landscape."
@@ -236,7 +236,7 @@ So the system can be operating exactly as designed and still fail here, because 
 **§5.3 The impact of salient failure.** "Despite its initial weaknesses, the IAEA's safeguards system was substantially strengthened in response to a salient failure. This failure was Iraq's nearly successful secret nuclear weapons program, which was discovered only through the U.S.-led coalition's victory against Iraq in the First Gulf War. After finding in 1991 that Iraq nearly made nukes under IAEA inspectors' noses (the secret program operated in buildings adjacent to declared facilities), states successfully pushed for the IAEA to expand its role to not just safeguarding declared nuclear facilities but also detecting secret nuclear facilities. The IAEA determined that its existing agreements gave it authorities it had not been using, such as requiring earlier provision of design information and doing environmental sampling, and it began using these authorities. Additionally, the IAEA developed and agreed with dozens of states on APs, which brought the IAEA greatly improved authorities for verifying the absence of undeclared nuclear facilities."
 
 Source: Mauricio Baker, [Nuclear Arms Control Verification and Lessons for AI Treaties](https://arxiv.org/abs/2304.04123) (2023), CC BY 4.0.
-:::
+</callout>
 
 #### Question: Open
 id:: c8a29a26-9bb2-46bd-b44f-fc87f4f54bd9
@@ -257,7 +257,7 @@ feedback-instructions:: Go part by part: which of the four were sound, which wer
 
 #### Text
 content::
-:::callout {title="Task 5: model answer (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Task 5: model answer (open after you have answered)" tone="neutral" collapse="closed">
 **1. The strongest valid parallel.** Verified accountancy of a controlled, mandatory input, carried by a duty on the holder to declare it and accept verification. Document 1 places all nuclear material in peaceful activities under safeguards and obliges the IAEA to verify non-diversion; Document 2 requires that every chip be accounted for and that the logs of a sufficient subset be inspected. The parallel is the accountancy of an input, not any resemblance between uranium and chips, which is also why it survives the fact that the two materials behave nothing alike.
 
 **2. The step the Iraq case puts under greatest pressure.** The move from "inspection of registered chips found no violation" to "no prohibited development is occurring". That step needs the declaration to be complete, and completeness is what Document 3 shows was absent: undeclared activity sat on safeguarded sites but away from the strategic points inspectors could reach, and detecting undeclared activity at undeclared sites is named there as the greatest challenge facing safeguards.
@@ -269,9 +269,9 @@ content::
 > Where highly compute-intensive AI development requires large quantities of accounted-for specialized chips, chip registration, tamper-evident logging and inspection may provide reliable assurance that covered chips at declared locations have not been used in prohibited training. This conclusion does not by itself establish the absence of prohibited development using unregistered chips, undeclared facilities, commodity hardware, or other unmonitored inputs.
 
 Each clause of that narrowing is doing work: "covered chips", because Document 2 leaves personal devices alone; "declared locations", because Document 3 is the case against assuming the list is complete.
-:::
+</callout>
 
-:::callout {title="Baker (2023) on Task 5" tone="neutral" collapse="closed"}
+<callout title="Baker (2023) on Task 5" tone="neutral" collapse="closed">
 *M&V is used by Baker below to abbreviate monitoring and verification.*
 
 **§6.1 Qualified optimism.** "With certain preparations, the foreseeable challenges of one potential form of AI treaty verification (specifically, hardware-based verification of treaties setting rules on highly compute-intensive AI development) would mostly be challenges that were successfully addressed in nuclear arms control." "Chip-based approaches to verification cannot address all important risks from AI." "Substantial preparations would reduce each of these challenges to a difficulty that was manageable in the nuclear case (that is, some nuclear arms control M&V system faced a similar or greater difficulty, yet the system was adopted and had a strong track record)."
@@ -281,11 +281,11 @@ Each clause of that narrowing is doing work: "covered chips", because Document 2
 **Appendix G.8, Assessment.** "There are good reasons to tentatively consider the verification system described above highly reliable: it has at least 5 layers of defense for detecting any serious attempt to possess and use many cutting-edge AI chips at undeclared locations, and it has 3 layers of defense for detecting tampering with chips at declared locations." His conclusion, worded exactly: "Overall, this shows that methods that have been widely used for nuclear arms control verification can be adapted to create a reliable system for verifying accounts of AI chips." Verifying accounts of AI chips, not verifying the absence of all prohibited AI development. That is the properly limited conclusion.
 
 Source: Mauricio Baker, [Nuclear Arms Control Verification and Lessons for AI Treaties](https://arxiv.org/abs/2304.04123) (2023), CC BY 4.0.
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 International Atomic Energy Agency. *IAEA Safeguards: Serving Nuclear Non-Proliferation*. 2024. [iaea.org](https://www.iaea.org/sites/default/files/18/09/sg-serving-nuclear-non-proliferation.pdf)
 *Document 1: the legal commitment underlying comprehensive safeguards.*
 
@@ -300,6 +300,6 @@ Baker, Mauricio. "Nuclear Arms Control Verification and Lessons for AI Treaties.
 
 XLab. "0.3 History, Precedents, Parallels." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/precedents)
 *The source lesson this page adapts, including the five tasks and their model answers.*
-:::
+</callout>
 {>>{"author":"Elias's AI","timestamp":1788009463303}@@Proposed: drop per-lesson XLab source footer.<<}
 

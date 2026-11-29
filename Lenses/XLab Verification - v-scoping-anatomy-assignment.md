@@ -105,7 +105,7 @@ source:: [[../widgets/anatomy-drill]]
 
 #### Text
 content::
-:::callout {title="The Reykjavik Protocol: full text" tone="neutral" collapse="closed"}
+<callout title="The Reykjavik Protocol: full text" tone="neutral" collapse="closed">
 The fictional agreement several specimens were drawn from. Two specimens used strengthened versions of Articles VI and VIII; the original text appears here.
 
 **Preamble.** The States Parties to this Protocol, recognizing that certain applications of advanced artificial intelligence may pose risks to international security, have agreed as follows:
@@ -129,11 +129,11 @@ The fictional agreement several specimens were drawn from. Two specimens used st
 **Article IX. Withdrawal.** A State Party may withdraw from this Protocol upon ninety days’ notice if it decides that extraordinary events related to the subject matter of this Protocol have jeopardized its supreme interests.
 
 **Article X. Review and amendment.** The thresholds and definitions in Article I may be amended by consensus of all States Parties at a Review Conference, the first of which shall convene three years after entry into force.
-:::
+</callout>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Scher, Aaron, David Abecassis, Peter Barnett, et al. "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence." *arXiv*, Nov. 2025. [arxiv.org](https://arxiv.org/abs/2511.10783)
 *MIRI's draft international agreement to prevent the premature creation of artificial superintelligence, the treaty text several lessons read against.*
 
@@ -142,4 +142,4 @@ Schenker, Claude. *Practice Guide to International Treaties*. Directorate of Int
 
 XLab. "1.1 Anatomy of a (Pause) Agreement." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-anatomy)
 *The source lesson this page adapts, including the treaty assignment and the Anatomy Drill.*
-:::
+</callout>
