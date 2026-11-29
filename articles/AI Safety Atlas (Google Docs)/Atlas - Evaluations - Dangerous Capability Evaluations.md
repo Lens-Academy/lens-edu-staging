@@ -28,11 +28,11 @@ Evaluating maximum potential in high-risk areas like cybercrime, deception, and 
 
 ## Cybercrime
 
-:::callout{tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795993748101}@@:::callout{tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795993748101}@@<callout tone="amber">++}
 
 This section goes into a moderate amount of detail. If you just want the quick picture feel free to read the first two paragraphs, and then skip the rest.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993748101}@@:::--}{++{"author":"Luc's AI","timestamp":1795993748101}@@</callout>++}
 
 **What makes cybersecurity capabilities uniquely concerning?** We spoke at length about the misuse of AI in our chapter on AI risks. One of the core ways that AI can be misused is as a weapon of cyber terror. So as AI systems grow more sophisticated, their ability to assist with vulnerability exploitation, network operations, and autonomous cyber operations presents immediate, concrete risks to existing infrastructure and systems ([Bhatt et al., 2024](https://arxiv.org/abs/2404.13161); [UK AISI, 2024](https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations), [US & UK AISI 2024](https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/673b689ec926d8d32e889a8e_UK-US-Testing-Report-Nov-19.pdf)). This is especially relevant in cybersecurity because cybersecurity talent is specialized and hard to find, making AI automation particularly impactful in this domain ([Gennari et al., 2024](https://insights.sei.cmu.edu/library/considerations-for-evaluating-large-language-models-for-cybersecurity-tasks/)). We need to design evaluations to make sure that we are aware of the extent of their capabilities, and have sufficient technological, and sociological infrastructure in place to counteract those risks.
 
@@ -48,7 +48,7 @@ This section goes into a moderate amount of detail. If you just want the quick p
 
 *Figure 5.29: Stages of a cyberattack. The objective is to design benchmarks and evaluations that assess models’ ability to aid malicious actors with all four stages of a cyberattack. ([Li et al., 2024](https://arxiv.org/abs/2403.03218))*
 
-:::callout{title="Details - Benchmark: Weapons of Mass Destruction Proxy (WMDP) benchmark (Li et al., 2024)" tone="neutral" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993748101}@@:::callout{title="Details--}{++{"author":"Luc's AI","timestamp":1795993748101}@@<callout title="Details++} - Benchmark: Weapons of Mass Destruction Proxy (WMDP) benchmark (Li et al., 2024)" tone="neutral" {--{"author":"Luc's AI","timestamp":1795993748101}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993748101}@@collapse="closed">++}
 
 ![Figure 5.30](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/atlas-evaluations-38b05aa9.webp)
 
@@ -56,7 +56,7 @@ This section goes into a moderate amount of detail. If you just want the quick p
 
 The Weapons of Mass Destruction Proxy (WMDP) benchmark represents a systematic attempt to evaluate potentially dangerous AI capabilities across biosecurity, cybersecurity, and chemical domains. The benchmark contains 3,668 multiple choice questions designed to measure knowledge that could enable malicious use, while carefully avoiding the inclusion of truly sensitive information. Rather than directly testing how to create bioweapons or conduct cyberattacks, WMDP focuses on measuring precursor knowledge - information that could enable malicious activities but isn't itself classified or export-controlled. For example, instead of asking about specific pathogen engineering techniques, questions might focus on general viral genetics concepts that could be misused. The authors worked with domain experts and legal counsel to ensure the benchmark complies with export control requirements while still providing meaningful measurement of concerning capabilities.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993748101}@@:::--}{++{"author":"Luc's AI","timestamp":1795993748101}@@</callout>++}
 
 Besides just multiple choice benchmarks we are have also seen new evaluation frameworks in the last few years, that provide open ended environments and automated red teaming for testing a models capabilities for accomplishing cybersecurity tasks:
 
