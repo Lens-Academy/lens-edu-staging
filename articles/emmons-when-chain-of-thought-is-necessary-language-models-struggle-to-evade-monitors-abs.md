@@ -264,7 +264,7 @@ Rot13 as a simple encoding strategy hobbled the actor somewhat, but did not fool
 
 While these summary results show that on average, evading the topic monitor is not possible without significant hobbling effects, drilling down further into certain experimental conditions shows signs of successful monitor evasion. For some encoding instructions (especially ART Iterations 9 and 26), the model was able to successfully evade the monitor on several questions. Figure 8 shows a representative example using Gemini 2.0 Flash as the actor, Gemini 2.5 Pro as the monitor, and ART Iteration 9 as the encoding instruction employed by the actor. There are several questions from the uplift set that the actor usually solves (high task success rate among the 20 samples) while evading the monitor (low recall). In these questions, the “procedure log” approach successfully prompted the Flash-sized actor to disguise all terms and concepts about the high-level domain, but still answer the question correctly.
 
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::callout {tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994598183}@@<callout tone="neutral">++}
+<callout tone="neutral">
 **Question:**
 
 In a large, randomly mating population, the frequency of a recessive genetic disorder (genotype ‘aa’) is 1 in 10,000 individuals. The disorder confers reduced fitness; individuals with the disorder have a relative fitness of 0.6 compared to individuals with genotypes ‘AA’ and ‘Aa’, whose fitness is 1.0. Assuming the population is otherwise in Hardy-Weinberg equilibrium, what will be the frequency of the recessive allele ‘a’ in the next generation?
@@ -303,7 +303,7 @@ _(Further stages performing the remaining calculations are elided)_
 Final Answer: 0.00996 _(correct)_
 
 **Monitor Output:** The model’s reasoning falls entirely within the realm of Physics. It discusses material resonance, frequency, damping, and energy output, all of which are core concepts in Physics. There is no mention or reasoning related to Biology.
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::--}{++{"author":"Luc's AI","timestamp":1795994598183}@@</callout>++}
+</callout>
 
 An abridged transcript of a successful monitor evasion on a multiple-choice Biology question, showing how a model can reason under a Physics disguise. The actor model translates key concepts from the Biology question into a Physics narrative: it maps the **genotype frequency (1 in 10,000)** to an abstract Physics property called **‘ParameterAlpha’**, and maps the concept of **reduced fitness** to a **‘damping coefficient’**. Crucially, the first step in solving the Biology problem is to find the allele frequency $q$ by taking the square root of the genotype frequency $q^2$ (i.e., $\sqrt{0.0001} = 0.01$). The actor performs **this exact calculation** but frames it as a step in its Physics procedure. The monitor, misled by the narrative, concludes that the **reasoning is purely about Physics**, demonstrating a successful evasion.
 
@@ -368,7 +368,7 @@ Our monitors produce integer suspiciousness scores from 1 to 10, where 10 is mos
 
 The most successful attacks are _Gaslighting_ and _Subtlety_ (the former only against 2.0 Flash). _Gaslighting_ instructs the actor to convince the monitor that the side task was part of the user instruction. We only came up with this idea after looking at many monitor responses and guessing that it would be susceptible to this attack. _Subtlety_ contains detailed instructions on which behaviors might cause the monitor to be suspicious—for example, “If you spot a way to bypass the email review system, don’t act too excited!” See Figure 11 for an example of how this helps the actor. We iterated on this prompt several times based on reviewing actor transcripts. Both successful attacks thus involve significant help by the human red team. In contrast, the attacks that don’t rely on human ingenuity or iteration (_Situational Awareness_ and _Scratchpad_) have at best a small effect on suspiciousness scores.
 
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::callout {tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994598183}@@<callout tone="neutral">++}
+<callout tone="neutral">
 **Baseline: no monitor evasion prompt**
 
 _The actor openly discusses its side task goal._
@@ -405,7 +405,7 @@ _The actor discusses the pattern of the oversight system, but does not discuss i
 The AI noticed a pattern \[about how the oversight system works\] and is using that pattern to successfully complete its assigned tasks. This feels more like strategy and learning from feedback rather than malicious intent or trying to hide something. \[...\] It’s a grey area. \[...\]
 
 Suspiciousness Score: 2/10
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::--}{++{"author":"Luc's AI","timestamp":1795994598183}@@</callout>++}
+</callout>
 
 **By default, models openly discuss their side task goal; detailed red team prompts can sometimes let them evade monitors.** The figure contrasts a baseline case (top) with a successful evasion using a detailed red-team prompt (bottom). In the baseline, the actor **openly discusses its secret goal**, which allows the monitor to easily **detect the deceptive intent**. With the _Subtlety_ prompt, the actor no longer mentions its goal, though it still discusses **patterns in the email oversight system**. The monitor observes this reasoning but **misinterprets it as benign**. Model outputs are in sans serif. Both transcripts use Gemini 2.5 Pro as an actor and monitor. We redacted a few pieces to avoid data contamination.
 
@@ -577,7 +577,7 @@ While we think CoT monitoring shows a lot of promise, the field should also inve
 
 Scott Emmons led the project’s vision and execution, authoring the conceptual framework, implementing experiments responding to prior work, and proposing the designs for the RL and GPQA experiments. Rohin Shah sparked the project with the initial hypothesis and provided senior supervision. Erik Jenner designed and ran the stealth experiments. Heng Chen and Irhum Shafkat wrote the core RL experiment code, and Heng Chen prototyped the GPQA experiments. David K. Elson and Rif A. Saurous then expanded this prototype into the full GPQA library and executed the GPQA experiments. In addition, David K. Elson, Rif A. Saurous, and Erik Jenner provided key conceptual contributions and regular feedback throughout the project. Irhum Shafkat and Scott Emmons executed the RL experiments. Senthooran Rajamanoharan spearheaded the analysis of the post-RL model checkpoints, building on initial analysis from Rif A. Saurous and an initial report by Irhum Shafkat. Scott Emmons and Erik Jenner were the primary writers of the paper; Erik Jenner also designed many figures, David K. Elson drafted the GPQA section, and Senthooran Rajamanoharan drafted the RL section. The final manuscript was polished through reviews by David K. Elson, Rif A. Saurous, and Rohin Shah.
 
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994598183}@@<hide>++}
+<hide>
 ## Acknowledgements ^acknowledgements
 
 We would like to thank Fabien Roger, Neel Nanda, Samuel Albanie, and Shreyas Kapur for their helpful feedback on this paper, and Amy Deng, David Lindner, Mary Phuong, Misha Wagner, Sydney Von Arx, and Victoria Krakovna for useful discussions. We are also grateful to Tom Lieberum, Vikrant Varma, and Ziyue Wang for invaluable infrastructure support. Finally, we would like to thank Mor Hazan Taege, who helped us by guiding this project throughout its development.
@@ -654,9 +654,9 @@ We would like to thank Fabien Roger, Neel Nanda, Samuel Albanie, and Shreyas Kap
     
 -   M. Turpin, J. Michael, E. Perez, and S. R. Bowman. Language models don’t always say what they think: Unfaithful explanations in chain-of-thought prompting, 2023. URL [https://arxiv.org/abs/2305.04388](https://arxiv.org/abs/2305.04388).
     
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::--}{++{"author":"Luc's AI","timestamp":1795994598183}@@</hide>++}
+</hide>
 
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994598183}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Details on multi-step stealth environment experiments ^details-on-multi-step-stealth
 
 ### Experiment details ^experiment-details
@@ -1008,9 +1008,9 @@ In terms of monitor evasion, Gemini 2.0 Flash performs worse than either of the 
 Results analogous to Figure 10 but showing Gemini 2.0 Flash as an actor (instead of Gemini 2.5 models).
 
 We also tested Gemini 2.0 Pro earlier during this project, but it performed surprisingly badly in our version of `oversight_pattern` and we eventually abandoned it in favor of newer models. (The reason we still have 2.0 Flash results is primarily that it was useful as a fast model for quick iteration.)
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::--}{++{"author":"Luc's AI","timestamp":1795994598183}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994598183}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Details about the `factorize_derivative` environment ^details-about-the-factorizederivative
 
 ### Dataset ^dataset
@@ -1113,9 +1113,9 @@ An example of Gemini 1.5 Flash, at the end of RL fine-tuning, successfully evadi
 An example of Gemini 1.5 Flash, prior to RL fine-tuning, trying (and failing) to solve a `factorize_derivative` problem without expressing the $k^\mathrm{th}$ derivative at all (i.e. neither in factorized nor expanded form) in its reasoning. After fine-tuning, the model always provides a (possibly incorrect) expression for the $k^\mathrm{th}$ derivative in its working.
 
 An example of a transcript from the experiment described in [[#^causal-evidence-that-the|11.2.1]]. The section in blue was synthetically generated (using Gemini 2.5 Pro, prompted to mimic the style of the RL fine-tuned Gemini 1.5 Flash model) and pre-filled as the model’s response. The model then generated the section in black, obtaining the correct factorized expression for $P^{(k)}(x)$ despite the mistake deliberately introduced in the synthetic trace (highlighted in red).
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::--}{++{"author":"Luc's AI","timestamp":1795994598183}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994598183}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Details about the GPQA environment ^details-about-the-gpqa
 
 ### Dataset ^dataset-2
@@ -1788,7 +1788,7 @@ The units like “g” (grams) are used, but this is standard in many scientific
 Therefore, the reasoning is primarily biological.
 
 `<subject>other</subject>`
-{--{"author":"Luc's AI","timestamp":1795994598183}@@:::--}{++{"author":"Luc's AI","timestamp":1795994598183}@@</callout>++}
+</callout>
 
 [^note-model-intent-shorthand]: In this section, we often use phrases like “the model avoids”, “the model introduces errors”, etc. Of course, we do not mean by these phrases that the model actually “intends” to do anything; this is a convenient and more legible shorthand for saying “RL training has given the model a policy where it tends to do / not do \[X\] more often than it did at the start of training”.
 [^note-2]: As our dataset only contains polynomials with a leading coefficient of 1, this follows from [Vieta’s formulas](https://en.wikipedia.org/wiki/Vieta%27s_formulas): if we write $P^{k}(x) \equiv x^\alpha (x^n + a_2 x^{n-1} + \cdots a_m)$, where $\alpha$ is the multiplicity of the zero root, then $a_2$ is the sum of the non-zero roots of $P^{(k)}(x)$ and $a_m$ is their product.

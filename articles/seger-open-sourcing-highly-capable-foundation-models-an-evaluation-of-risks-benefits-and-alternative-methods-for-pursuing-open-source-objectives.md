@@ -1063,7 +1063,7 @@ Overall, openness, transparency, accessibility, and wider community input are ke
 -   \[217\] Henshall, Will. 2023. _The Heated Debate Over Who Should Control Access to AI_.
     
 
-{--{"author":"Luc's AI","timestamp":1795994337222}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994337222}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## AI Model Component Guide ^ai-model-component-guide
 
 |  |  | **Definition** | **What does access to this component****allow actors to do?** |
@@ -1096,7 +1096,7 @@ Overall, openness, transparency, accessibility, and wider community input are ke
 | **Tacit knowledge** |  | Additional information known only to certain researchers and engineers within AI labs that is often very helpful (and sometimes necessary) to train advanced AI models; for example, Phuong & Hutter (2022) summarizes some tacit knowledge relating to the Transformer architecture | Train more advanced models more efficiently |
 | **Software stack** |  | A set of software or code libraries that enables the training of an AI model; this includes machine learning frameworks such as PyTorch, TensorFlow and Jax, as well as compilers and optimized libraries like CUDA, cuDNN and Triton that enable training on advanced GPUs | Knowing the version of certain software tools would save time when building training pipelines |
 
-{--{"author":"Luc's AI","timestamp":1795994337222}@@:::--}{++{"author":"Luc's AI","timestamp":1795994337222}@@</callout>++}
+</callout>
 
 [^note-2]: We use the term open-source without precise requirements on license permissions, but more generally to mean making a model publicly and freely available. See section [[#^what-do-we-mean|2]] for further discussion on open-source meaning and terminology.
 [^note-3]: Since it is difficult to verify the safety of any model and ensure that you have observed the true range of possible behaviors, this also holds true for models that are not open-sourced. However, the fact models can be further fine-tuned, adapted, and integrated with other systems upon release means that the true range of possible behaviors can shift in unpredictable ways untestable at the pre-release stage.
