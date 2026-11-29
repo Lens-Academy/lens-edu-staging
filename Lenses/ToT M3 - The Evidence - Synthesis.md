@@ -33,11 +33,11 @@ The skeptical case you read points the same way. It limits the claim to specific
 #### Text
 content::
 If you'd like to do more reading, take a look at the optional lenses here.
-{--{"author":"Luc's AI","timestamp":1795994063412}@@::card[[../Lenses/ToT--}{++{"author":"Luc's AI","timestamp":1795994063412}@@<card>[[../Lenses/ToT++} M3 - Paper - {--{"author":"Luc's AI","timestamp":1795994063412}@@Gerlich]]--}{++{"author":"Luc's AI","timestamp":1795994063412}@@Gerlich]]</card>++}
+<card>[[../Lenses/ToT M3 - Paper - Gerlich]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994063412}@@::card[[../Lenses/ToT--}{++{"author":"Luc's AI","timestamp":1795994063412}@@<card>[[../Lenses/ToT++} M3 - Paper - {--{"author":"Luc's AI","timestamp":1795994063412}@@Seifer]]--}{++{"author":"Luc's AI","timestamp":1795994063412}@@Seifer]]</card>++}
+<card>[[../Lenses/ToT M3 - Paper - Seifer]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994063412}@@::card[[../Lenses/ToT--}{++{"author":"Luc's AI","timestamp":1795994063412}@@<card>[[../Lenses/ToT++} M3 - Paper - Gutoreva {--{"author":"Luc's AI","timestamp":1795994063412}@@(Counterargument)]]--}{++{"author":"Luc's AI","timestamp":1795994063412}@@(Counterargument)]]</card>++}
+<card>[[../Lenses/ToT M3 - Paper - Gutoreva (Counterargument)]]</card>
 
 #### Question
 id:: 3fd95207-f023-4cb0-ba5e-1b4d5299557d
