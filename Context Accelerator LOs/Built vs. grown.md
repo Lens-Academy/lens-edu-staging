@@ -1,8 +1,6 @@
 ---
 id: 97223949-a139-4e4c-a576-8fec7f7bb59f
 priority: high
-courses:
-  - "[[../courses/in-development/Context Accelerator]]"
 ---
 Explain why modern AI systems are trained rather than programmed line by line, what developers do and don't decide directly, and why this means nobody fully writes or understands how these systems behave.
 

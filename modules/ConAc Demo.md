@@ -4,7 +4,7 @@ slug: conac-demo
 title: "Demo: Level 1 and Level 2"
 tags: [wip]
 ---
-%% Demo for the placeholder course (Elias, 28 Nov): one Level 1 lens and four Level 2 learning outcomes (three reused unchanged, plus a new one that explains itself). Left out of promotions by hand until the cohort starts. %%
+%% Demo for the placeholder course (Elias, 28 Nov): one Level 1 lens and four Level 2 learning outcomes (three reused unchanged, plus a new one that explains itself). %%
 
 # Submodule: Level 1
 slug:: demo-level-1

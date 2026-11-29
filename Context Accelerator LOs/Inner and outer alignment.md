@@ -1,8 +1,6 @@
 ---
 id: b4a68fd5-1878-440b-8d21-c71be33eba7e
 priority: high
-courses:
-  - "[[../courses/in-development/Context Accelerator]]"
 ---
 Tell apart failures of outer alignment (the training objective doesn't capture what we want) and inner alignment (the trained model doesn't pursue that objective), and explain why some researchers think this split makes alignment harder.
 
