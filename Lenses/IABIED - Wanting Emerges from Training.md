@@ -153,18 +153,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-{--{"author":"Luc's AI","timestamp":1795994672138}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994672138}@@<card>[[../Lenses/IABIED++} - QA - The Road to {--{"author":"Luc's AI","timestamp":1795994672138}@@Wanting]]--}{++{"author":"Luc's AI","timestamp":1795994672138}@@Wanting]]</card>++}
+<card>[[../Lenses/IABIED - QA - The Road to Wanting]]</card>
 
 > Still unsure where "wanting" actually begins? Does a thermostat want anything? This piece gives a sharper intuition for where today's AI stands (and why "it'll think like us" and "it's just a machine" are both traps).
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994672138}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994672138}@@<card>[[../Lenses/IABIED++} - QA - Machine Own {--{"author":"Luc's AI","timestamp":1795994672138}@@Priorities]]--}{++{"author":"Luc's AI","timestamp":1795994672138}@@Priorities]]</card>++}
+<card>[[../Lenses/IABIED - QA - Machine Own Priorities]]</card>
 
 > If your gut still says "but it only does what we trained it to do," read this. It's the most direct answer to how an AI ends up with priorities of its own.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994672138}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994672138}@@<card>[[../Lenses/IABIED++} - QA - Passive and {--{"author":"Luc's AI","timestamp":1795994672138}@@Docile]]--}{++{"author":"Luc's AI","timestamp":1795994672138}@@Docile]]</card>++}
+<card>[[../Lenses/IABIED - QA - Passive and Docile]]</card>
 
 > Explains why it doesn't work to just make AIs passive and obedient, and how engineers can't steer AI temperament as well as you'd expect (Grok's "MechaHitler" moment being the cautionary tale).

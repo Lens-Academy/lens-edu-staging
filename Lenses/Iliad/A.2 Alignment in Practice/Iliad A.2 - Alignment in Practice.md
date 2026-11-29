@@ -30,13 +30,13 @@ The students should have a good high-level understanding of the following:
 
 Some of these topics are taught in other modules of this course.
 
-{--{"author":"Luc's AI","timestamp":1795994701946}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795994701946}@@<callout title="What++} you'll learn" {--{"author":"Luc's AI","timestamp":1795994701946}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994701946}@@tone="neutral">++}
+<callout title="What you'll learn" tone="neutral">
 
 The main goal is for the students to be able to intuitively reason about different phases in model development, to understand what affordances each phase gives us w.r.t. alignment, and to gain the confidence to read current research on empirical alignment. They will end the day having learnt about the main state of the art alignment methods and with a rough idea how they all fit together.
 
 This will help the students form their own independent opinions on what the state of the art empirical alignment research looks like and what are its largest gaps. Thanks to having a rough map of the empirical alignment territory, they will also be able to better self-identify gaps in their own understanding.
 
-{--{"author":"Luc's AI","timestamp":1795994701946}@@:::--}{++{"author":"Luc's AI","timestamp":1795994701946}@@</callout>++}
+</callout>
 
 %% Facilitator logistics (hidden from learners):
 \## Roadmap for today
