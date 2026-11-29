@@ -712,7 +712,7 @@ BibTeX Citation:
 }
 ```
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994598008}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994598008}@@<callout title="Appendix" collapse="closed">++}
 ### Additional Intuition and Observations ^additional-intuition-and-observations
 
 #### MLP Layers ^mlp-layers
@@ -903,7 +903,7 @@ First, we recommend keeping matrices in factored form whenever possible. When mu
 -   SVD $C$: $U_CS_CV_C = C$
 -   SVD of $AB$ is $U_{AB} = U_AU_C$, $S_{AB} = S_C$, $V_{AB} = V_CV_B$.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994598008}@@:::--}{++{"author":"Luc's AI","timestamp":1795994598008}@@</callout>++}
 
 [^note-induction-heads-forthcoming]: We’ll explore induction heads in much more detail in a forthcoming paper.
 
