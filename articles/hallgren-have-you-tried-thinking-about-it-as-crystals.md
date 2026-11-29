@@ -351,9 +351,9 @@ _Back at the house party. The kombucha is running low._
 | Quenching | Fast training / Aggressive fine-tuning |
 | Reheating | Fine-tuning / RLHF |
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994812466}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994812466}@@<hide>++}
 _Thanks to Gunnar Zarnacke for some good discussions leading up to this and helping me clarify some of the ideas in the post._
-:::
+{--{"author":"Luc's AI","timestamp":1795994812466}@@:::--}{++{"author":"Luc's AI","timestamp":1795994812466}@@</hide>++}
 
 [^note-1]: _(I got a bit irritated after seeing comments around usage of LLMs because the way I use LLMs is not the average way of doing it so I will now start using this new way of indicating effort so that you can tell whether it is likely to be slop or not.)_
 [^note-2]: (You can check [this book](https://www.joshua-greene.net/moral-tribes) out by Joshua Greene on his theories about a myopic submodule in the brain that activates during planning actions that are deontologically wrong from a societal perspective if you want to learn more.)
