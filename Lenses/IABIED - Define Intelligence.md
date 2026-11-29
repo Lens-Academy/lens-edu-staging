@@ -161,18 +161,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-{--{"author":"Luc's AI","timestamp":1795994416351}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994416351}@@<card>[[../Lenses/IABIED++} - QA - Intelligence as Prediction and {--{"author":"Luc's AI","timestamp":1795994416351}@@Steering]]--}{++{"author":"Luc's AI","timestamp":1795994416351}@@Steering]]</card>++}
+<card>[[../Lenses/IABIED - QA - Intelligence as Prediction and Steering]]</card>
 
 > A deeper look at why prediction converges across capable minds but steering doesn't, making capability improvements no guarantee of aligned goals.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994416351}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994416351}@@<card>[[../Lenses/IABIED++} - QA - General {--{"author":"Luc's AI","timestamp":1795994416351}@@Intelligence]]--}{++{"author":"Luc's AI","timestamp":1795994416351}@@Intelligence]]</card>++}
+<card>[[../Lenses/IABIED - QA - General Intelligence]]</card>
 
 > Shows generality on a spectrum from Deep Blue (chess only) to humans (build tools for any environment), grounded in the map-vs-routes analogy.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994416351}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994416351}@@<card>[[../Lenses/IABIED++} - QA - Is Intelligence {--{"author":"Luc's AI","timestamp":1795994416351}@@Meaningful]]--}{++{"author":"Luc's AI","timestamp":1795994416351}@@Meaningful]]</card>++}
+<card>[[../Lenses/IABIED - QA - Is Intelligence Meaningful]]</card>
 
 > Defends "intelligence" as a concept worth reasoning about: the human/chimp capability gap is real and consequential regardless of definitional debates.
