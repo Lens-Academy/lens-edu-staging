@@ -144,6 +144,6 @@ Safety and integrity:
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/Timelines - The Bear Case]]
+<card>[[../Lenses/Timelines - The Bear Case]]</card>
 
 > Two arguments that the whole framing above is wrong: Epoch's outside-view case from revenue trends for roughly twenty-year timelines, and Thane Ruthenis's inside-view case that current methods plateau before general intelligence. Read if you want the strongest available dissent.
