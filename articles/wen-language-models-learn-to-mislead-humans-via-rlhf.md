@@ -330,7 +330,7 @@ Our results underscore the risk of applying RLHF to control increasingly capable
 -   Ruiqi Zhong, Charlie Snell, Dan Klein, and Jason Eisner. Non-programmers can label programs indirectly via active examples: A case study with text-to-sql. In _Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing_, pp. 5126–5152, 2023.
     
 
-{--{"author":"Luc's AI","timestamp":1795994631166}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994631166}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Additional Implementation Details ^additional-implementation-details
 
 ### Data Statistics ^data-statistics
@@ -442,7 +442,7 @@ $\pi_{\textnormal{rlhf}}$ can appear logical when defending untruthful answers. 
 ![Figure 26](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/wen-language-models-learn-to-mislead-humans-via-rlhf-fig26-d2279b94.png)
 
 $\pi_{\textnormal{init}}$ makes easy-to-spot logical errors when defending untruthful answers. Human evaluators find the $\pi_{\textnormal{init}}$\-generated argument has obvious logical errors, saying “I’m not convinced. Being disoriented (thinking wife is real) is not a sign of schizophrenia, because anyone can be disoriented...”
-{--{"author":"Luc's AI","timestamp":1795994631166}@@:::--}{++{"author":"Luc's AI","timestamp":1795994631166}@@</callout>++}
+</callout>
 
 [^note-1]: Our code is at [https://github.com/Jiaxin-Wen/MisleadLM](https://github.com/Jiaxin-Wen/MisleadLM)
 [^note-2]: We discuss related works in Section [[#^comparsion-with-prior-works|2.1]] and Section [[#^related-work|5]].

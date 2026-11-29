@@ -108,11 +108,11 @@ While ‘scale is all you need’ seems mostly true for direct training, when it
 
 So far the most convincing theoretical analyses I’ve found are [Sharma et al. (2020)](https://arxiv.org/abs/2004.10802) and [Bahri et al. (2021)](https://arxiv.org/pdf/2102.06701.pdf). In them, the magnitude of the scaling exponents are shown to be inversely proportional to the intrinsic dimension of the data manifold, both empirically and theoretically.
 
-{--{"author":"Luc's AI","timestamp":1795994630505}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994630505}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Appendix: Paper reviews ^appendix-paper-reviews
 
 For a summary of all the papers reviewed, see [here](https://docs.google.com/document/d/1kpdCPU2I0NLWPRwQ4qPSUZcZDobnyR9UY-iSOSBQRm4/edit#heading=h.urdgcuw7nklv).
-{--{"author":"Luc's AI","timestamp":1795994630505}@@:::--}{++{"author":"Luc's AI","timestamp":1795994630505}@@</callout>++}
+</callout>
 
 ## Bibliography ^bibliography
 
