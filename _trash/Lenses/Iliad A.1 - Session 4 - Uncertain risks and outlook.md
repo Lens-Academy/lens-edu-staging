@@ -12,29 +12,29 @@ provenance_recorded_at: '2026-08-17'
 
 #### Text
 content::
-:::callout {title="Session intent" tone="neutral" collapse="closed"}
+<callout title="Session intent" tone="neutral" collapse="closed">
 
 The participants appreciate the spread of views on the question of AI danger, from “essentially solved” to “unsolvable”, learn about model organisms as an approach to reduce uncertainty and learn more about threats, and learn about a view that demands a fundamental science to ensure AI safety. This session is important to capture the genuine uncertainty we face about AI risks, and prompts participants to form their own views. Again, this is achieved through readings and discussioins.
 
-:::
+</callout>
 
-:::callout {title="Teaching notes" tone="neutral" collapse="closed"}
+<callout title="Teaching notes" tone="neutral" collapse="closed">
 
 The rocket alignment problem is really quite sophisticated, and much denser in its content and analogies than it may appear at first glance, although it may require some prior exposure to AI alignment to realize this. What I like about the “Core views” is that it explicitly names the possibility that alignment is just unsolvable. It’s a crucial possibility to be aware of as this would severely change research prioritization.
 
-:::
+</callout>
 
 Spend **20 minutes** reading the following texts, concentrating on the one most interesting to you.
 
-::card[[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core views on AI safety]]
+<card>[[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core views on AI safety]]</card>
 
 > Most important sections: “Our Approach: Empiricism in AI Safety”, “The role of frontier models in AI safety” and ”Taking a portfolio approach to AI safety”.
 
-::card[[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model organisms of misalignment]]
+<card>[[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model organisms of misalignment]]</card>
 
 > Most important: everything before “Examples of Model Organisms \[...\]”.
 
-::card[[../Lenses/yudkowsky-the-rocket-alignment-problem-gg9a4y8rewktle3tn|The rocket alignment problem]]
+<card>[[../Lenses/yudkowsky-the-rocket-alignment-problem-gg9a4y8rewktle3tn|The rocket alignment problem]]</card>
 
 Discuss in groups of 3-5 for **30 minutes**. Possible prompts:
 

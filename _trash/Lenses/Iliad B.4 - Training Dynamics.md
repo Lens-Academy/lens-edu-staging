@@ -12,7 +12,7 @@ provenance_recorded_at: '2026-08-17'
 
 #### Text
 content::
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 **Motivation**
 
@@ -34,7 +34,7 @@ content::
 - Understand the role of initialization, width and depth for the lazy and rich (saddle to saddle) regimes in DLNs
 - Know about implicit regularization from non-linearity (neural race reduction)
 
-:::
+</callout>
 
 **References**: ([[#^bib-saxe2014|Saxe et al. 2014]]), ([[#^bib-achour2024|Achour et al. 2024]]), ([[#^bib-tu2024|Tu et al. 2024]]).
 
@@ -64,18 +64,18 @@ where $M = \Sigma_{YX}\Sigma_{X}^{-1}$ is the "teacher" matrix (the OLS solution
 
 This problem explores the critical point structure of deep linear networks, following ([[#^bib-achour2024|Achour et al. 2024]]).
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1 (Diagonal decomposition).** Consider the **diagonal** case: $d_{0} = d_{1} = \cdots = d_{L} = d$, and the teacher is diagonal, $M = \text{diag}(s_{1}, \ldots, s_{d})$, with $s_{1} > s_{2} > \cdots > s_{d} > 0$. Restrict attention to diagonal weight matrices $W_{l} = \text{diag}(w_{l}^{(1)}, \ldots, w_{l}^{(d)})$. Show that the loss decomposes into $d$ independent scalar problems:
 
 $$
 \mathcal{L}= \frac{1}{2}\sum_{\alpha=1}^{d} \left(s_{\alpha} - \prod_{l=1}^{L} w_{l}^{(\alpha)}\right)^{2}
 $$
-:::
+</callout>
 
 ^ex-td-1a
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 When all $W_{l}$ are diagonal, the product $W = W_{L} \cdots W_{1}$ is also diagonal with entries $(W)_{\alpha\alpha}= \prod_{l=1}^{L} w_{l}^{(\alpha)}$. The teacher $M$ is diagonal with entries $s_{\alpha}$. Then:
 
@@ -85,9 +85,9 @@ $$
 
 Since the different modes $\alpha$ share no parameters, the loss decomposes into $d$ independent scalar problems. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2 (Scalar critical points).** For a single scalar mode with target $s > 0$, find all first-order critical points of $\ell(w_{1}, w_{2}) = \frac{1}{2}(s - w_{1} w_{2})^{2}$ at depth $L = 2$. Show that the critical points are:
 
 - The global minimum manifold: $w_{1} w_{2} = s$
@@ -96,12 +96,12 @@ Since the different modes $\alpha$ share no parameters, the loss decomposes into
 Classify the origin as a saddle point by computing the Hessian $H$ of $\ell$ at $(0,0)$ and showing it has both positive and negative eigenvalues.
 
 *Hint*: Write the gradient equations
-:::
+</callout>
 
 ^ex-td-1b
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 For $L = 2$, the gradient equations are:
 
@@ -127,9 +127,9 @@ $$
 
 The eigenvalues are $\pm s$. Since $s > 0$, $H$ has one positive and one negative eigenvalue. The origin is a **strict saddle point**. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.3 (Critical-point structure).** Achour et al. ([[#^bib-achour2024|Achour et al. 2024]]) show that every first-order critical point $\theta = (W_{1}, \ldots, W_{L})$ satisfies: there exists a subset $S \subseteq \{1, \ldots, d\}$ such that
 
 $$
@@ -137,12 +137,12 @@ W = W_{L} \cdots W_{1} = P_{S}\, M
 $$
 
 where $P_{S} = U_{S} U_{S}^{\top}$ is the orthogonal projector onto the span of the left singular vectors $\{u_{\alpha}\}_{\alpha \in S}$ of $M$. For the diagonal case $M = \text{diag}(s_{1}, \ldots, s_{d})$, write the value of the loss at the critical point corresponding to $S = \{1, \ldots, r\}$ with $r < d$.
-:::
+</callout>
 
 ^ex-td-1c
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 At the critical point $W = P_{S} M$ with $S = \{1, \ldots, r\}$, the student retains only the first $r$ modes: $W = \text{diag}(s_{1}, \ldots, s_{r}, 0, \ldots, 0)$. The loss is:
 
@@ -152,9 +152,9 @@ $$
 
 This is strictly positive whenever $r < d$ (since all $s_{\alpha} > 0$), so these are not global minima. By the Hessian analysis (extending [[#^ex-td-1b|Exercise 2.2]]), the direction corresponding to "switching on" a missing mode $\alpha \notin S$ is a descent direction, making these critical points saddle points. All critical points with $|S| = d$ have $W = M$ and $\mathcal{L}= 0$: these are the global minima. Therefore there are **no spurious local minima** — every local minimum is global. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.4 (Symmetry of the global minima).** The group $GL_{h} := GL_{d_1}\times \cdots \times GL_{d_{L-1}}$ acts on the weights by:
 
 $$
@@ -162,12 +162,12 @@ $$
 $$
 
 Verify that the student map $\mu(\theta) = W_{L} \cdots W_{1}$ is invariant under this action: $\mu(g \cdot \theta) = \mu(\theta)$. What does this imply about the dimension of the set of global minima in parameter space?
-:::
+</callout>
 
 ^ex-td-1d
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Under the group action:
 
@@ -177,24 +177,24 @@ $$
 
 All $g_{l}$ and $g_{l}^{-1}$ factors cancel telescopically. This means every parameter point in the orbit $\mathcal{O}_{\theta} = GL_{h} \cdot \theta$ maps to the same student $W$. The global minima form the fiber $\mu^{-1}(M)$, which contains the entire orbit $GL_{h} \cdot \theta^{*}$ for any global minimizer $\theta^{*}$. The orbit has dimension $\sum_{l=1}^{L-1}d_{l}^{2}$ (the dimension of $GL_{h}$), so the set of global minima is a **continuous manifold of very high dimension** — far from being isolated points. $\square$
 
-:::
+</callout>
 
 \## 3. Gradient flow and conserved quantities ^gradient-flow-conserved-quantities
 
 We now study gradient flow: $\dot{\theta}(t) = -\nabla_{\theta} \mathcal{L}(\theta(t))$, the continuous-time limit of gradient descent with infinitesimal learning rate.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 (Gradient-flow equations).** For a two-layer diagonal DLN ($L=2$) with loss $\mathcal{L}= \frac{1}{2}\|M - W_{2} W_{1}\|_{F}^{2}$, assume that each weight matrix $W_{i}$ is a diagonal matrix and whitened inputs. Derive the gradient flow equations for each layer. Show that:
 
 $$
 \dot{W}_{1} = W_{2}^{\top}(M - W_{2} W_{1}), \qquad \dot{W}_{2} = (M - W_{2} W_{1}) W_{1}^{\top}
 $$
-:::
+</callout>
 
 ^ex-td-2a
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We have $\mathcal{L}= \frac{1}{2}\|M - W_{2} W_{1}\|_{F}^{2} = \frac{1}{2}\text{Tr}\left[(M - W_{2} W_{1})^{\top}(M - W_{2} W_{1})\right]$.
 
@@ -216,9 +216,9 @@ Similarly, $\nabla_{W_2}\mathcal{L}= -(M - W_{2} W_{1})W_{1}^{\top}$, giving $\d
 
 **Diagonal shortcut.** For diagonal matrices $W_{1} = \text{diag}(a_{\alpha})$, $W_{2} = \text{diag}(b_{\alpha})$, $M = \text{diag}(s_{\alpha})$: the loss decouples as $\mathcal{L}= \frac{1}{2}\sum_{\alpha}(s_{\alpha} - b_{\alpha} a_{\alpha})^{2}$. Then $\dot{a}_{\alpha} = -\partial\mathcal{L}/\partial a_{\alpha} = b_{\alpha}(s_{\alpha} - b_{\alpha} a_{\alpha})$ and $\dot{b}_{\alpha} = a_{\alpha}(s_{\alpha} - b_{\alpha} a_{\alpha})$, which is the diagonal version of the matrix equations above. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2 (Balancedness is conserved).** Define the **balancedness matrix**:
 
 $$
@@ -232,12 +232,12 @@ $$
 $$
 
 *Hint*: Compute $\dot{G}$, substitute the gradient flow equations and verify that the terms cancel pairwise.
-:::
+</callout>
 
 ^ex-td-2b
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Let $E := M - W_{2} W_{1}$ denote the residual. Compute:
 
@@ -271,22 +271,22 @@ $$
 
 The terms cancel pairwise. $G$ is conserved. $\square$
 
-:::
+</callout>
 
 From now on, assume **balanced initialization**: $G(0) = 0$, which by [[#^ex-td-2b|Exercise 3.2]] means $W_{2}^{\top} W_{2} = W_{1} W_{1}^{\top}$ for all time. We want to derive the gradient flow in function space (the ODE for the student $W = W_{2} W_{1}$). This requires several steps.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.3 (Function-space velocity).** Compute $\dot{W}:= \frac{d}{dt}(W_{2} W_{1})$ using the gradient flow equations from [[#^ex-td-2a|Exercise 3.1]]. Show that:
 
 $$
 \dot{W}= (M - W)\, W_{1}^{\top} W_{1} + W_{2} W_{2}^{\top}\, (M - W)
 $$
-:::
+</callout>
 
 ^ex-td-2ci
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Apply the product rule:
 
@@ -300,20 +300,20 @@ $$
 \dot{W}= (M - W)\,W_{1}^{\top} W_{1} + W_{2} W_{2}^{\top}\,(M - W) \qquad \square
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.4 ($W_{1}^{\top}W_{1}$ in terms of $W$).** We now need to express $W_{1}^{\top} W_{1}$ and $W_{2} W_{2}^{\top}$ in terms of $W = W_{2} W_{1}$. For simplicity, assume that the weight matrices $W_{l}$ are diagonal. Show that:
 
 $$
 W_{1}^{\top} W_{1} = (W^{\top} W)^{1/2}
 $$
-:::
+</callout>
 
 ^ex-td-2cii
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 For diagonal matrices, $W_{1} = \text{diag}(a_{\alpha})$ and $W_{2} = \text{diag}(b_{\alpha})$ with $W = \text{diag}(a_{\alpha} b_{\alpha})$. Balancedness gives $b_{\alpha}^{2} = a_{\alpha}^{2}$ for each $\alpha$, i.e. $|b_{\alpha}| = |a_{\alpha}|$ (with matching signs for positive entries).
 
@@ -329,33 +329,33 @@ $$
 (W^{\top} W)^{1/2}= \text{diag}(a_{\alpha}^{2}) = W_{1}^{\top} W_{1} \qquad \square
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.5 ($W_{2}W_{2}^{\top}$ in terms of $W$).** Similarly, show that $W_{2} W_{2}^{\top} = (W W^{\top})^{1/2}$.
-:::
+</callout>
 
 ^ex-td-2ciii
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By the same argument, $W_{2} W_{2}^{\top} = \text{diag}(b_{\alpha}^{2}) = \text{diag}(a_{\alpha}^{2})$ (using $b_{\alpha}^{2} = a_{\alpha}^{2}$). And $WW^{\top} = \text{diag}(a_{\alpha}^{2} b_{\alpha}^{2}) = \text{diag}(a_{\alpha}^{4})$, so $(WW^{\top})^{1/2}= \text{diag}(a_{\alpha}^{2}) = W_{2} W_{2}^{\top}$. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.6 (The balanced function-space ODE).** Substitute the results of [[#^ex-td-2cii|Exercise 3.4]] and [[#^ex-td-2ciii|3.5]] into [[#^ex-td-2ci|Exercise 3.3]] to obtain:
 
 $$
 \dot{W}= (W W^{\top})^{1/2}(M - W) + (M - W)(W^{\top} W)^{1/2}
 $$
-:::
+</callout>
 
 ^ex-td-2civ
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Substituting into [[#^ex-td-2ci|Exercise 3.3]]:
 
@@ -363,9 +363,9 @@ $$
 \dot{W}= (M - W)(W^{\top} W)^{1/2}+ (WW^{\top})^{1/2}(M - W) \qquad \square
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.7 (The NTK operator).** Define the NTK operator for $L = 2$ as:
 
 $$
@@ -381,12 +381,12 @@ $$
 $$
 
 This is the NTK equation in the case of DLNs. The NTK equation is a gradient flow in function space with NTK being a preconditioning operator for the gradient.
-:::
+</callout>
 
 ^ex-td-2d
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 With $F = M - W$, the equation from [[#^ex-td-2civ|Exercise 3.6]] reads:
 
@@ -396,7 +396,7 @@ $$
 
 The general depth-$L$ result $\dot{W}= \sum_{k=1}^{L}(WW^{\top})^{(L-k)/L}(M-W)(W^{\top} W)^{(k-1)/L}$ follows from the same approach applied to the $L$-fold balanced conditions $W_{l+1}^{\top} W_{l+1}= W_{l} W_{l}^{\top}$ for all $l$, and extends to non-diagonal matrices via the polar decomposition.
 
-:::
+</callout>
 
 \## 4. Rich regime: saddle-to-saddle ^rich-regime-saddle-to-saddle
 
@@ -416,7 +416,7 @@ $$
 
 where $U, V$ are the left/right singular vectors of $M$, and $w_{\alpha}(t) \geq 0$ are the evolving singular values of $W$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.1 (Aligned NTK).** Under this alignment assumption, show that the NTK operator is aligned to the task, i.e. $K[F]$ preserves the SVD basis. In particular, show that:
 
 $$
@@ -426,12 +426,12 @@ $$
 and that the residual is $M - W = U\,\text{diag}(s_{1} - w_{1}, \ldots, s_{d} - w_{d})\,V^{\top}$.
 
 *Hint*: Recall that for $A = U\,\text{diag}(\sigma_{i})\,V^{\top}$, we have $AA^{\top} = U\,\text{diag}(\sigma_{i}^{2})\,U^{\top}$, and therefore $(AA^{\top})^{1/2}= U\,\text{diag}(|\sigma_{i}|)\,U^{\top}$.
-:::
+</callout>
 
 ^ex-td-3ai
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Under the alignment assumption, $W = U\,\text{diag}(w_{\alpha})\,V^{\top}$. Then:
 
@@ -465,9 +465,9 @@ $$
 
 So $K[F]$ stays in the SVD basis of $M$ — the NTK is aligned to the task. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.2 (Decoupled scalar ODEs).** Substitute into the self-consistent equation. Show that the matrix equation decouples into $d$ independent scalar ODEs:
 
 $$
@@ -475,12 +475,12 @@ $$
 $$
 
 *Hint*: Compute the product $(WW^{\top})^{1/2}(M - W)$ in the SVD basis. It is diagonal with entries $w_{\alpha}(s_{\alpha} - w_{\alpha})$. The second term contributes identically, giving the factor of 2.
-:::
+</callout>
 
 ^ex-td-3aii
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Substitute into $\dot{W}= (WW^{\top})^{1/2}(M-W) + (M-W)(W^{\top} W)^{1/2}$:
 
@@ -510,9 +510,9 @@ $$
 
 The NTK perspective makes the structure transparent: the factor $2w_{\alpha}$ is the NTK eigenvalue for mode $\alpha$, which amplifies learning in directions that are already strong, while $(s_{\alpha} - w_{\alpha})$ is the residual. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.3 (Timescale of learning).** The ODE $\dot{w}= 2w(s - w)$ is a logistic equation whose solution is:
 
 $$
@@ -526,12 +526,12 @@ t_{\alpha} = \frac{1}{2 s_{\alpha}}\ln\left(\frac{w_{f}\,(s_{\alpha} - w_{0})}{w
 $$
 
 Deduce that modes with larger singular values $s_{\alpha}$ are learned faster. This is a **separation of timescales**: the network learns features in decreasing order of their singular value strength.
-:::
+</callout>
 
 ^ex-td-3b
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From the logistic solution $w(t) = \frac{s}{1 + (s/w_{0} - 1)e^{-2st}}$, we invert to find $t$ as a function of $w$. The derivation is equivalent to integrating $\dot{w}= 2w(s-w)$ by separation of variables:
 
@@ -559,9 +559,9 @@ For a fixed ratio $w_{f}/s_{\alpha}$ and fixed $w_{0}$, the learning time scales
 
 **Contrast with the lazy regime** (anticipating [[#^lazy-regime|Section 5]]): in the lazy regime the NTK is frozen at $K_{0} = 2w_{0} \gg 1$, so $\dot{w}_{\alpha} \approx 2w_{0}(s_{\alpha} - w_{\alpha})$. All modes converge at the same exponential rate $2w_{0}$, independent of $s_{\alpha}$. The rich regime has state-dependent NTK ($2w_{\alpha}$), creating a positive feedback loop — modes that are already large learn even faster — which amplifies the differences between $s_{\alpha}$ into a hierarchy of timescales $t_{1} \ll t_{2} \ll \cdots \ll t_{r}$. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.4 (Incremental learning).** Consider a teacher with $r$ nonzero singular values and a small uniform initialization $w_{\alpha}(0) = w_{0} \ll s_{r}$ for all $\alpha$. Discuss:
 
 - What is the approximate rank of $W(t)$ at early times?
@@ -569,12 +569,12 @@ For a fixed ratio $w_{f}/s_{\alpha}$ and fixed $w_{0}$, the learning time scales
 - What happens in the limit $t \to \infty$?
 
 What does this tell us about the sequence of critical points visited by the gradient flow?
-:::
+</callout>
 
 ^ex-td-3c
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 With uniform initialization $w_{\alpha}(0) = w_{0}$ for all $\alpha$, the sigmoid solution shows that mode $\alpha$ remains near $w_{0}$ until time $t \approx \frac{1}{2s_{\alpha}}\ln(s_{\alpha}/w_{0})$, then transitions rapidly to $w_{\alpha} \approx s_{\alpha}$.
 
@@ -588,7 +588,7 @@ This is an **implicit bias toward low-rank (simple) solutions**: at any finite t
 
 **Connection to the saddle structure ([[#^ex-td-1c|Exercise 2.3]]):** The saddle points $P_{S} M$ with $|S| = k$ are exactly the best rank-$k$ approximations to $M$, with loss $\frac{1}{2}\sum_{\alpha > k}s_{\alpha}^{2}$. The gradient flow trajectory passes **near** these saddles as it incrementally recruits modes. The **plateaus** in the loss curve correspond to time spent near saddle points (only $k$ modes active), and the **sharp transitions** correspond to escaping along the unstable direction that activates the next mode. $\square$
 
-:::
+</callout>
 
 \## 5. Lazy regime ^lazy-regime
 
@@ -602,18 +602,18 @@ $$
 
 The factor $2w$ is the (scalar) NTK — it is **state-dependent**: the effective learning rate depends on the current value of $w$.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.1 (Linearizing the NTK).** Now initialize at a **large** value $w_{0} \gg s > 0$. Assume that in the early phase of training, while $w$ has not changed much from $w_{0}$, the ODE becomes approximately:
 
 $$
 \dot{w}\approx 2w_{0}(s - w)
 $$
-:::
+</callout>
 
 ^ex-td-4a
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Starting from the same ODE $\dot{w}= 2w(s - w)$, with $w_{0} \gg s > 0$, the weight $w$ needs to decrease from $w_{0}$ to $s$. As long as $w$ has not changed much from $w_{0}$, we can write $w = w_{0} + \delta w$ with $|\delta w| \ll w_{0}$, so:
 
@@ -629,9 +629,9 @@ $$
 
 This is a **linear** ODE — the NTK factor $2w$ has been frozen at its initial value $2w_{0}$. Note that only the NTK prefactor is linearized; the residual $(s - w)$ is kept exact since it drives learning.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.2 (Frozen-NTK solution).** Solve the linearized ODE from [[#^ex-td-4a|Exercise 5.1]]. Show that:
 
 $$
@@ -639,12 +639,12 @@ w(t) = s + (w_{0} - s)\,e^{-2w_0 t}
 $$
 
 What is the learning timescale?
-:::
+</callout>
 
 ^ex-td-4b
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The linearized ODE $\dot{w}= 2w_{0}(s - w)$ is first-order linear. Set $\tilde{w}:= w - s$, then $\dot{\tilde{w}}= -2w_{0}\,\tilde{w}$, with solution $\tilde{w}(t) = (w_{0} - s)\,e^{-2w_0 t}$. Therefore:
 
@@ -662,18 +662,18 @@ It depends on the **initialization scale** $w_{0}$ but **not on the target** $s$
 
 **Self-consistency:** During the learning phase ($t \lesssim 1/(2w_{0})$), the displacement is $|w(t) - w_{0}| \leq |s - w_{0}| \approx w_{0}$ (since $w_{0} \gg s$). The relative change in the NTK is $\Delta(2w)/(2w_{0}) = (w_{0} - s)/w_{0} = 1 - s/w_{0} \approx 1$, so the NTK does change significantly in absolute terms. However, the key point is that the dynamics remain well approximated by the linear ODE because the convergence rate is dominated by $2w_{0}$, which is large and approximately constant throughout training. In the rich regime, by contrast, the NTK changes from $2w_{0} \approx 0$ to $2s$ — a change of order $s/w_{0} \to \infty$ relative to the initial value — making the linearization completely invalid. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.3 (No timescale separation).** Now restore the mode index $\alpha$. In the lazy regime, each mode satisfies $\dot{w}_{\alpha} \approx 2w_{0}(s_{\alpha} - w_{\alpha})$ with the **same** rate $2w_{0}$ for all $\alpha$. Compare the lazy learning time $t_{\alpha}^{\text{lazy}}$ with the rich-regime timescale from [[#^ex-td-3b|Exercise 4.3]]: $t_{\alpha}^{\text{rich}}\propto 1/s_{\alpha}$.
 
 Discuss the difference in **rank bias** between the lazy and rich regimes.
-:::
+</callout>
 
 ^ex-td-4c
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Restoring the mode index, each mode satisfies $\dot{w}_{\alpha} \approx 2w_{0}(s_{\alpha} - w_{\alpha})$ with solution:
 
@@ -701,13 +701,13 @@ which is **independent of $s_{\alpha}$**. All modes reach their targets simultan
 
 In the lazy regime, all components of $M$ are learned simultaneously: signal and noise alike. The network converges directly to the full OLS solution without passing through low-rank intermediates. There is no mechanism to separate signal from noise based on singular value structure. With early stopping, the rich regime recovers a low-rank signal while ignoring noise; the lazy regime cannot. $\square$
 
-:::
+</callout>
 
 \## 6. Mixed dynamics: unifying lazy and rich
 
 In practice, networks are neither purely lazy nor purely rich. Tu, Aranguri & Jacot (2024) provide a unified description. We develop the key ideas using the diagonal scalar model.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.1 (The interpolating ODE).** In [[#^rich-regime-saddle-to-saddle|Section 4]] and [[#^lazy-regime|5]], we studied the same ODE $\dot{w}_{\alpha} = 2w_{\alpha}(s_{\alpha} - w_{\alpha})$ in two limits: small $w_{0}$ (rich) and large $w_{0}$ (lazy). A more general model for a depth-2 DLN with balanced initialization at scale $\sigma$ and width $n$ replaces the scalar NTK $2w_{\alpha}$ by:
 
 $$
@@ -720,12 +720,12 @@ Verify that this ODE reproduces the two known regimes:
 
 - **Rich limit** ($\tau \to 0$): recover $\dot{w}_{\alpha} = 2|w_{\alpha}|(s_{\alpha} - w_{\alpha})$.
 - **Lazy limit** ($\tau \to \infty$ with $w_{\alpha}$ bounded): recover $\dot{w}_{\alpha} \approx 2\tau(s_{\alpha} - w_{\alpha})$.
-:::
+</callout>
 
 ^ex-td-5a
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The interpolating ODE is $\dot{w}_{\alpha} = 2\sqrt{w_{\alpha}^{2} + \tau^{2}}\,(s_{\alpha} - w_{\alpha})$.
 
@@ -745,21 +745,21 @@ $$
 
 This is a linear ODE with rate $2\tau$, independent of $s_{\alpha}$ — the frozen-NTK regime of [[#^lazy-regime|Section 5]] (with $\tau$ playing the role of $w_{0}$). $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.2 (Two-phase dynamics).** At initialization, all modes start at $w_{\alpha}(0) \sim \sigma^{2} \ll \tau$ (since $\sqrt{n}\gg 1$). Observe that:
 
 - When $|w_{\alpha}| \ll \tau$, the effective learning rate is $\approx 2\tau$, the same for all modes (lazy behavior).
 - When $|w_{\alpha}| \gg \tau$, the effective learning rate is $\approx 2|w_{\alpha}|$, which is mode-dependent (rich behavior).
 
 Describe the resulting two-phase dynamics in words: what happens first, and what happens later?
-:::
+</callout>
 
 ^ex-td-5b
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 At initialization, $w_{\alpha}(0) \sim \sigma^{2} \ll \tau = \sigma^{2}\sqrt{n}$ (since $\sqrt{n}\gg 1$). So initially all modes satisfy $|w_{\alpha}| \ll \tau$.
 
@@ -775,16 +775,16 @@ $$
 
 In summary: the network starts in a lazy phase where all modes grow uniformly (alignment), then transitions to a rich phase where modes accelerate individually (incremental learning). $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.3 (Mode-by-mode transition).** Not all modes cross the threshold $\tau$ at the same time: which modes cross it first? Explain why this means that a single network can simultaneously have some modes in the rich regime and others still in the lazy regime.
-:::
+</callout>
 
 ^ex-td-5c
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 In the lazy phase, each mode grows as $w_{\alpha}(t) \approx s_{\alpha}(1 - e^{-2\tau t})$. At any given time, $w_{\alpha}(t) \propto s_{\alpha}$: **modes with larger $s_{\alpha}$ are larger**. Since the lazy-to-rich transition occurs when $|w_{\alpha}| \sim \tau$, the time for mode $\alpha$ to cross the threshold satisfies:
 
@@ -798,7 +798,7 @@ This means that **different modes can be in different regimes simultaneously**: 
 
 **Connection to grokking:** This lazy-to-rich transition provides a mechanism for grokking. During the lazy phase, the network fits the training data via kernel regression with the initial (misaligned) NTK — it **memorizes**. The test loss plateaus because the frozen kernel cannot capture the task structure. Later, as modes cross the threshold into the rich regime, feature learning kicks in: the NTK rotates to align with the task, and the test loss drops — **generalization** is achieved. The grokking delay is controlled by the time it takes the relevant modes to cross $\tau$. Increasing the initialization scale $\sigma$ or the width $n$ increases $\tau$, which extends the lazy phase and widens the grokking gap. This is the same mechanism identified by Kumar et al. in the grokking exercise session. $\square$
 
-:::
+</callout>
 
 \## 7. Stochastic implicit bias (bonus)
 
@@ -810,7 +810,7 @@ $$
 
 where $\Sigma(\theta)$ is the covariance of the stochastic gradient noise and $\eta$ is the learning rate.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.1 (Boltzmann equilibrium).** The probability density $p(\theta, t)$ of the parameters evolves according to the Fokker–Planck equation:
 
 $$
@@ -824,12 +824,12 @@ p^{*}(\theta) \propto \exp\left(-\frac{2}{\eta \sigma^{2}}\mathcal{L}(\theta)\ri
 $$
 
 *Hint*: Setting $\mathbf{j}= 0$ with $\Sigma = \sigma^{2} I$ gives $\nabla \mathcal{L}\, p + \frac{\eta\sigma^{2}}{2}\nabla p = 0$. This is a first-order ODE for $p$ in terms of $\mathcal{L}$. Try the ansatz $p \propto e^{-\beta \mathcal{L}}$ and solve for $\beta$.
-:::
+</callout>
 
 ^ex-td-6a
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Setting $\mathbf{j}= 0$ (thermal equilibrium) with isotropic noise $\Sigma = \sigma^{2} I$:
 
@@ -861,21 +861,21 @@ $$
 
 This is the Boltzmann distribution with inverse temperature $\beta = 2/(\eta\sigma^{2})$. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.2 (Temperature and flatness).** The ratio $\frac{2}{\eta \sigma^{2}}$ plays the role of an inverse temperature $\beta$. Interpret what happens to the equilibrium distribution when:
 
 - $\eta$ is very small (low temperature)
 - $\eta$ is very large (high temperature)
 
 Which regime favors flatter minima, and why might this be beneficial for generalization?
-:::
+</callout>
 
 ^ex-td-6b
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The effective temperature is $T = \eta\sigma^{2}/2$.
 
@@ -885,16 +885,16 @@ The effective temperature is $T = \eta\sigma^{2}/2$.
 
 **Flat vs. sharp minima:** At moderate temperature, the Boltzmann distribution assigns more probability mass to **broad basins** (flat minima) than to narrow ones. This is because a flat minimum occupies a larger volume of parameter space at any given loss level — the width of the basin acts as an entropic contribution. Flat minima tend to generalize better because small perturbations to the parameters (or slight distribution shift in the data) do not dramatically change the loss. Thus the implicit bias of SGD noise toward flat minima is beneficial for generalization. $\square$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.3 (Anisotropic noise).** In practice, SGD noise is **not** isotropic: $\Sigma(\theta)$ depends on both the loss landscape and the data. Without solving anything, explain qualitatively why anisotropic noise can introduce an implicit bias that goes beyond what the loss function $\mathcal{L}$ alone would select. Specifically, why might SGD preferentially escape sharp directions of the loss while remaining stable along flat directions?
-:::
+</callout>
 
 ^ex-td-6c
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 When $\Sigma(\theta)$ is anisotropic, the noise strength varies by direction. The Fokker-Planck current becomes:
 
@@ -906,7 +906,7 @@ The second term introduces an **Itô drift** $\frac{\eta}{2}\nabla\cdot\Sigma(\t
 
 This creates a **direction-dependent regularizer**: SGD preferentially pushes parameters out of sharp directions (high gradient variance → large noise eigenvalue → fast escape) while preserving parameters along flat directions (low gradient variance → small noise eigenvalue → stability). This goes beyond what the Boltzmann distribution on $\mathcal{L}$ alone would predict. In general, detailed balance $\mathbf{j}= 0$ may not hold for anisotropic, state-dependent noise, leading to persistent probability currents and non-equilibrium steady states that further modify the implicit bias. $\square$
 
-:::
+</callout>
 
 \## Learn more
 

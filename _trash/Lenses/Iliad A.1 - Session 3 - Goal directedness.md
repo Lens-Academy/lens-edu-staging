@@ -12,23 +12,23 @@ provenance_recorded_at: '2026-08-17'
 
 #### Text
 content::
-:::callout {title="Session intent" tone="neutral" collapse="closed"}
+<callout title="Session intent" tone="neutral" collapse="closed">
 
 The participants understand that the worst outcomes of AI misalignment are predicted to come with very goal-directed AI systems as they develop convergent instrumental subgoals, and can reason about whether to expect such systems to emerge. This is important as it helps to focus the students on the potentially most difficult and consequential aspects of AI alignment. Again, this is achieved through readings and discussions.
 
-:::
+</callout>
 
-:::callout {title="Teaching notes" tone="neutral" collapse="closed"}
+<callout title="Teaching notes" tone="neutral" collapse="closed">
 
 I was thinking about including Gwern’s article on Tool AI’s, but it’s very verbose, so I opted for Rohin’s article instead. Basic AI drives is a classic.
 
-:::
+</callout>
 
 Spend **20 minutes** reading the following texts, concentrating on the one most interesting to you. 
 
-::card[[../Lenses/shah-will-humans-build-goal-directed-agents|Will humans build goal-directed agents?]]
+<card>[[../Lenses/shah-will-humans-build-goal-directed-agents|Will humans build goal-directed agents?]]</card>
 
-::card[[../Lenses/omohundro-the-basic-ai-drives|Basic AI drives]]
+<card>[[../Lenses/omohundro-the-basic-ai-drives|Basic AI drives]]</card>
 
 > Most important: abstract, intro, conclusion, and understanding every heading and a basic argument for its underlying AI drive.
 

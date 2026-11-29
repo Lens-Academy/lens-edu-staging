@@ -12,7 +12,7 @@ provenance_recorded_at: '2026-08-17'
 
 #### Text
 content::
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 **Almost all participants should understand:**
 
@@ -29,7 +29,7 @@ content::
 * read and fully understand new MechInterp publications
 * Be a useful discussion partner to MechIntep researchers
 
-:::
+</callout>
 
 **Why**
 
