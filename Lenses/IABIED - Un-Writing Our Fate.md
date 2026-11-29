@@ -152,18 +152,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Is It Hopeless]]
+{--{"author":"Luc's AI","timestamp":1795994655680}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994655680}@@<card>[[../Lenses/IABIED++} - QA - Is It {--{"author":"Luc's AI","timestamp":1795994655680}@@Hopeless]]--}{++{"author":"Luc's AI","timestamp":1795994655680}@@Hopeless]]</card>++}
 
 > Addresses the argument that trying to stop AI development is futile, serving as a direct companion to the chapter's "un-writing a fate" claim.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Daily Life Believing This]]
+{--{"author":"Luc's AI","timestamp":1795994655680}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994655680}@@<card>[[../Lenses/IABIED++} - QA - Daily Life Believing {--{"author":"Luc's AI","timestamp":1795994655680}@@This]]--}{++{"author":"Luc's AI","timestamp":1795994655680}@@This]]</card>++}
 
 > Explores how to live and act once you believe the risk is real, connecting to the chapter's C.S. Lewis closing on living well under existential threat.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Shut Down Global AI Development]]
+{--{"author":"Luc's AI","timestamp":1795994655680}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994655680}@@<card>[[../Lenses/IABIED++} - QA - Shut Down Global AI {--{"author":"Luc's AI","timestamp":1795994655680}@@Development]]--}{++{"author":"Luc's AI","timestamp":1795994655680}@@Development]]</card>++}
 
 > Examines the practical feasibility of the shutdown argument, extending the chapter's nuclear precedent analogy to concrete questions about implementation.
