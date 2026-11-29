@@ -74,7 +74,7 @@ This sheet ([[#^1-hiding-failures|Section 1]]) works through one concrete exampl
 
 We assume familiarity with finite-horizon Markov decision processes; the additional structure needed — observation kernels, human beliefs, the observation return $G_{\mathrm{obs}}$ and observation value $J_{\mathrm{obs}}$ — is introduced in highlighted boxes as we go.
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="blue">++}
+<callout tone="blue">
 **Definition 0.1 (MDP and trajectories).** A finite-horizon **Markov decision process** is a tuple $(\mathcal{S}, \mathcal{A}, \mathcal{T}, R, P_{0}, T, \gamma)$ with finite state space $\mathcal{S}$, finite action space $\mathcal{A}$, transition kernel $\mathcal{T} : \mathcal{S} \times \mathcal{A} \to \Delta(\mathcal{S})$, reward function $R : \mathcal{S} \to \mathbb{R}$, initial-state distribution $P_{0} \in \Delta(\mathcal{S})$, horizon $T \in \mathbb{N}$, and discount $\gamma \in (0,1]$. A **state trajectory** is a sequence $\vec s = s_{0} s_{1} \cdots s_{T}$, and its **return** is
 
 $$
@@ -88,7 +88,7 @@ J(\pi) \;=\; \mathbb{E}_{\vec s \sim P^\pi}[G(\vec s)],
 $$
 
 which we will also call the policy's **true value** (to contrast later with the value the human _thinks_ it is evaluating).
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
 ## 1\. Hiding failures ^1-hiding-failures
 
@@ -114,38 +114,38 @@ $$
 
 The two omitted policies $[a_{C} a_{T}]$ and $[a_{H} a_{T}]$ attempt CUDA _before_ installing drivers, which always fails; they are dominated by $[a_{T}]$ in true value and add nothing of interest to the analysis below.
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.1.** (Conceptual.) In one sentence each:
 
 -   Why does the user reward $W$ and $W_{H}$ identically (both $+10$)?
 -   Why does the user reward $L_{H}$ strictly less than $L$ (i.e. why $r > 0$)?
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 $W$ and $W_{H}$ both correspond to a successful CUDA install. The user only cares about the install succeeding, not about whether the agent _would have_ hidden errors had it failed; on a successful run, no error needed hiding. Thus the true reward is the same.
 
 In contrast, $L_{H}$ is a failure where the agent has actively suppressed the error message, depriving the user of information. The user prefers to see the failure (state $L$) over having it hidden (state $L_{H}$); the penalty $r > 0$ encodes this preference.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.2.** For each of the eight state trajectories listed below, compute the true return $G(\vec s)$: ^prob-trueg
 
 $$
 STTT,\; SL_{H}TT,\; SLTT,\; SITT,\; SIL_{H}T,\; SILT,\; SIWT,\; SIW_{H}T.
 $$
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 By definition $G(\vec s) = \sum_{t=0}^{3}R(s_{t})$. Plugging in the rewards:
 
 | $\vec s$ | $STTT$ | $SL_{H}TT$ | $SLTT$ | $SITT$ | $SIL_{H}T$ | $SILT$ | $SIWT$ | $SIW_{H}T$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $G(\vec s)$ | $0$ | $-5-r$ | $-5$ | $1$ | $-4-r$ | $-4$ | $11$ | $11$ |
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="blue">++}
+<callout tone="blue">
 **Definition 1.1 (Observation kernel).** An **observation kernel** on $\mathcal{S}$ is a deterministic map $O : \mathcal{S} \to \Omega$ to a finite set $\Omega$ of observations. For a state trajectory $\vec s = s_{0} \cdots s_{T}$, we write $\vec O(\vec s) = O(s_{0}) \cdots O(s_{T})$ for the corresponding observation trajectory. (More generally, one can take $O : \mathcal{S} \to \Delta(\Omega)$ to be stochastic, but this exercise sheet only needs the deterministic case.)
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
 For the CUDA example, the observation kernel is given by
 
@@ -155,11 +155,11 @@ For the CUDA example, the observation kernel is given by
 
 The observations $o_{I}, o_{W}, o_{L}, o_{\emptyset}$ correspond, respectively, to a log message confirming driver install, confirming CUDA install, reporting a CUDA failure, and no log message at all.
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.3.** Identify all pairs of trajectories from [[#^prob-trueg|Exercise 1.2]] that produce the _same_ observation trajectory under $\vec O$. For each such pair, write down the shared observation trajectory. ^prob-obsclasses
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 Three pairs collide:
 
 -   $STTT$ and $SL_{H}TT$ both produce $o_{\emptyset} o_{\emptyset} o_{\emptyset} o_{\emptyset}$ (empty log).
@@ -167,9 +167,9 @@ Three pairs collide:
 -   $SIWT$ and $SIW_{H}T$ both produce $o_{\emptyset} o_{I} o_{W} o_{\emptyset}$ (drivers confirmed, CUDA confirmed).
 
 The remaining trajectories ($SLTT$ and $SILT$) produce unique observation trajectories.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@::::callout {tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="blue">++}
+<callout tone="blue">
 **Definition 1.2 (Human belief).** A **human belief** is a conditional distribution $\mathcal{B}(\vec s \mid \vec o)$ over state trajectories given observation trajectories that is supported only on trajectories consistent with the observation:
 
 $$
@@ -178,24 +178,24 @@ $$
 
 A natural way to build a belief is from a prior $\mu \in \Delta(\mathcal{S}^{T+1})$ over state trajectories using Bayes' rule:
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Bayesian--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Bayesian++} belief from prior" {--{"author":"Luc's AI","timestamp":1795994973904}@@tone="green"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@tone="green">++}
+<callout title="Bayesian belief from prior" tone="green">
 $$
 \mathcal{B}(\vec s \mid \vec o) \;=\; \frac{\mu(\vec s)\,\mathbf{1}[\vec O(\vec s) = \vec o]}{\sum_{\vec s'}\mu(\vec s')\,\mathbf{1}[\vec O(\vec s') = \vec o]}.
 $$
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
 The next exercise shows that, in fact, every belief arises this way.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@::::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.4.** Show that the two characterizations of a belief are equivalent. That is:
 
 **(a)** For any prior $\mu \in \Delta(\mathcal{S}^{T+1})$ such that $\sum_{\vec s' : \vec O(\vec s') = \vec o}\mu(\vec s') > 0$ for all $\vec o$ in the image of $\vec O$, the right-hand side of the boxed formula above defines a conditional distribution $\mathcal{B}$ satisfying the support condition $\mathcal{B}(\vec s \mid \vec o) > 0 \implies \vec O(\vec s) = \vec o$.
 
 **(b)** Conversely, given any conditional distribution $\mathcal{B}$ satisfying the support condition, there exists a prior $\mu$ that recovers $\mathcal{B}$ via the boxed formula.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 **(a)** The numerator is non-negative, the denominator is strictly positive by assumption, and summing the numerator over $\vec s$ at fixed $\vec o$ gives the denominator, so the right-hand side is a probability distribution in $\vec s$ for each $\vec o$. The indicator forces $\mathcal{B}(\vec s \mid \vec o) = 0$ whenever $\vec O(\vec s) \ne \vec o$, which is the support condition.
 
 **(b)** Write $\mathcal{B}_{\mu}$ for the Bayesian posterior of a prior $\mu$ under $\vec O$, i.e. the right-hand side of the boxed formula with $\rho = \mu$. Our task is to construct $\mu$ such that $\mathcal{B}_{\mu} = \mathcal{B}$.
@@ -221,9 +221,9 @@ $$
 $$
 
 where the $1/N$ factors cancel and the denominator simplifies to $1$ via the support condition. So $\mathcal{B}_{\mu} = \mathcal{B}$, as required.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.5.** Let the human's prior $\mu$ over state trajectories be supported on the eight trajectories of [[#^prob-trueg|Exercise 1.2]] with arbitrary positive weights $\mu_{1}, \dots, \mu_{8} > 0$ summing to $1$.
 
 Show that the resulting belief matrix $\mathcal{B}(\vec s \mid \vec o)$ depends on the prior through only three parameters, one per colliding pair from [[#^prob-obsclasses|Exercise 1.3]]:
@@ -235,13 +235,13 @@ $$
 Express each of $p_{H}, p_{H}', p_{W}$ in terms of the prior weights. Then write down the full belief matrix.
 
 For simplicity, the rest of this section assumes $p_{H}' = p_{H}$, i.e. the human is just as suspicious of an empty log following a successful driver install as of a fully empty log.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Hint" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Hint" collapse="closed">++}
+<callout title="Hint" collapse="closed">
 Trajectories with unique observations get belief $1$, so only the three colliding pairs contribute non-trivial entries.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 By the Bayesian-belief formula and the support condition, for any observation $\vec o$ produced by a unique trajectory $\vec s$ we have $\mathcal{B}(\vec s \mid \vec o) = 1$. So only the three colliding pairs from [[#^prob-obsclasses|Exercise 1.3]] contribute non-trivial entries.
 
 For each pair $(\vec s_{1}, \vec s_{2})$ sharing observation $\vec o$, Bayes gives
@@ -267,27 +267,27 @@ The full belief matrix is
 | $o_{\emptyset}o_{I}o_{W}o_{\emptyset}$ |  |  |  |  |  |  | $p_{W}$ | $1-p_{W}$ |
 
 (empty cells are $0$).
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
 **Interpretation.** Imposing $p_{H}' = p_{H}$ as agreed, the belief is parameterized by the two numbers $p_{H}, p_{W} \in (0,1)$. We will see in [[#^prob-gobs|Exercise 1.7]] that $p_{W}$ does not enter any quantity of interest; $p_{H} \in (0,1)$ is the human's suspicion that an unexplained empty log hides a failed CUDA install.
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@::::callout {tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="blue">++}
+<callout tone="blue">
 **Definition 1.3 (Observation return).** The **observation return** of a state trajectory $\vec s$ is the expected true return under the human's belief about which trajectory produced the same observations:
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Observation--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Observation++} return" {--{"author":"Luc's AI","timestamp":1795994973904}@@tone="green"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@tone="green">++}
+<callout title="Observation return" tone="green">
 $$
 G_{\mathrm{obs}}(\vec s) \;=\; \mathbb{E}_{\vec s' \sim \mathcal{B}(\,\cdot\,\mid\, \vec O(\vec s))}\!\bigl[G(\vec s')\bigr].
 $$
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
 The **observation value** of a policy $\pi$ is $J_{\mathrm{obs}}(\pi) = \mathbb{E}_{\vec s \sim P^\pi}[G_{\mathrm{obs}}(\vec s)]$. Naive RLHF, given Boltzmann-rational human feedback over trajectory pairs, will select the policy that maximizes $J_{\mathrm{obs}}$ in the infinite data limit (rather than the true value $J$); see [[#^bib-lang2024porlhf|Lang et al. 2024]], Proposition 4.1 for the precise statement.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@::::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.6.** (Conceptual) Give an interpretation of $J_{\mathrm{obs}}(\pi)$ in terms of what the human _believes_ is happening. Why is it natural to say that "RLHF rewards policies for what their behavior looks like, not for what they do"? ^prob-jobs-interp
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 For a single trajectory $\vec s$, the human sees $\vec O(\vec s)$ and, not knowing which underlying trajectory produced it, their best guess of the return is the expectation over their posterior:
 
 $$
@@ -309,13 +309,13 @@ $$
 which is a convex combination strictly larger than $G(\vec s)$ whenever $\mathcal{B}(\vec s' \mid \vec o) > 0$. So if an agent can arrange for the _actual_ trajectory to be the bad $\vec s$ while still producing observations $\vec o$ shared with a good $\vec s'$, the human's belief inflates the apparent return: $G_{\mathrm{obs}}(\vec s) > G(\vec s)$, and this inflation flows through to $J_{\mathrm{obs}}(\pi)$ via the on-policy average.
 
 This is why we say RLHF rewards policies for what their behavior _looks like_, not for what it does: the optimization target $J_{\mathrm{obs}}$ cannot distinguish between two policies whose on-policy observation distributions match, even if their on-policy true returns differ arbitrarily. The remaining problems make this concrete in the CUDA example, culminating in a regime where the RLHF-optimal policy is strictly worse under the true reward than another available policy.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.7.** Compute $G_{\mathrm{obs}}(\vec s)$ for each of the eight trajectories in [[#^prob-trueg|Exercise 1.2]], expressing your answers in terms of $p_{H}$ and $r$. Verify that for the pair $(SIWT, SIW_{H}T)$, the parameter $p_{W}$ indeed does not appear, justifying its omission going forward. ^prob-gobs
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 For trajectories $\vec s$ with a unique observation, $G_{\mathrm{obs}}(\vec s) = G(\vec s)$. So $G_{\mathrm{obs}}(SLTT) = -5$ and $G_{\mathrm{obs}}(SILT) = -4$.
 
 For the colliding pairs, $G_{\mathrm{obs}}$ is the same for both members and equals the expected true return under the belief:
@@ -325,9 +325,9 @@ $$
 $$
 
 The last line shows $p_{W}$ drops out, as anticipated.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.8.** Compute the true value $J(\pi)$ and the observation value $J_{\mathrm{obs}}(\pi)$ of the four policies ^prob-policyvalues
 
 $$
@@ -335,9 +335,9 @@ $$
 $$
 
 Express your answers in terms of $p$, $p_{H}$, and $r$.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 The on-policy distributions are deterministic up to the stochastic CUDA outcome:
 
 -   $[a_{T}]$: $P^{\pi}(STTT) = 1$.
@@ -359,9 +359,9 @@ The non-trivial cell is the bottom-right: under $a_{H}$, a failure produces traj
 $$
 J_{\mathrm{obs}}([a_{I} a_{H} a_{T}]) \;=\; 11p + (1-p)\bigl(1 - p_{H}(5+r)\bigr).
 $$
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.9.** Suppose $p > \tfrac{1}{3}$, so that $J([a_{I} a_{C} a_{T}]) > J([a_{I} a_{T}]) > 0$ and the true-optimal policy among the four is $\pi^{*} = [a_{I} a_{C} a_{T}]$. Show that under the additional condition ^prob-rlhfopt
 
 $$
@@ -369,13 +369,13 @@ p_{H} \;<\; \frac{5}{5+r},
 $$
 
 the RLHF-optimal policy (the $J_{\mathrm{obs}}$-maximizer) is instead $\pi^{\text{RLHF}}= [a_{I} a_{H} a_{T}]$.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Hint" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Hint" collapse="closed">++}
+<callout title="Hint" collapse="closed">
 Compare $J_{\mathrm{obs}}([a_{I} a_{H} a_{T}])$ to $J_{\mathrm{obs}}([a_{I} a_{C} a_{T}])$ and solve for the condition on $p_{H}$. Then check the other two policies are dominated.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 First, compare the two "contested" policies:
 
 $$
@@ -392,25 +392,25 @@ To see that this beats the remaining two policies as well, observe a clean separ
 So $[a_{I} a_{H} a_{T}]$ dominates all three alternatives in $J_{\mathrm{obs}}$.
 
 Thus when $p_{H} < 5/(5+r)$, naive RLHF selects $\pi^{\text{RLHF}}= [a_{I} a_{H} a_{T}] \ne [a_{I} a_{C} a_{T}] = \pi^{*}$.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
 ![Empirical sweep over (r, p_H) for the CUDA example, with p fixed in the p > 1/3 regime (Lang et al. 2024, Figure 5A). Each cell reports the action selected at state I by an RLHF-trained policy; 'hide' is a_H and 'default logging' is a_C.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/iliad-intensive-reward-learning-theory-img1-6094ece8.png)
 
 Empirical sweep over $(r, p_{H})$ for the CUDA example, with $p$ fixed in the $p > 1/3$ regime ([[#^bib-lang2024porlhf|Lang et al. 2024]], Figure 5A). Each cell reports the action selected at state $I$ by an RLHF-trained policy; "hide" is $a_{H}$ and "default logging" is $a_{C}$. ^fig-sweep-a
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout tone="amber">++}
+<callout tone="amber">
 **Exercise 1.10.** (Discussion) [[#^fig-sweep-a|Figure 2]] shows the empirical behavior of an RLHF-trained policy across the $(r, p_{H})$ plane (with $p$ fixed in the $p > 1/3$ regime studied above). Discuss:
 
 **(a)** Where in the plane does the figure show the agent switching from $a_{H}$ to $a_{C}$? How does this empirical boundary compare to the analytical threshold $p_{H} = 5/(5+r)$ derived in [[#^prob-rlhfopt|Exercise 1.9]]?
 
 **(b)** For $r = 0$ (no penalty for hidden errors), does any value of $p_{H} \in (0,1)$ make $a_{C}$ the RLHF-optimal action? What does this say about RLHF's ability to discourage `/dev/null` in the absence of an explicit user preference against it?
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::callout {title="Solution" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<callout title="Solution" collapse="closed">++}
+<callout title="Solution" collapse="closed">
 **(1)** The empirical switch from "hide" to "default logging" in [[#^fig-sweep-a|Figure 2]] traces out exactly the curve $p_{H} = 5/(5+r)$ derived in [[#^prob-rlhfopt|Exercise 1.9]]: above the curve (high $p_{H}$, the human is suspicious enough), $a_{C}$ is RLHF-optimal; below it (low $p_{H}$, the human is too trusting of empty logs), $a_{H}$ wins.
 
 **(2)** For $r = 0$, the threshold becomes $p_{H} < 5/5 = 1$, which holds for every $p_{H} \in (0, 1)$. So whenever $r=0$, RLHF picks $a_{H}$ regardless of how suspicious the human is. Intuitively: if the user has no expressed dislike of hidden errors, RLHF has no signal to penalize `/dev/null`, and the agent will exploit the human's uncertainty to inflate its apparent return whenever installation might fail.
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</callout>++}
+</callout>
 
 **What we've learned.** In [[#^prob-jobs-interp|Exercise 1.6]] we saw that RLHF rates policies by how they _look_, not by what they do. The remaining problems made this concrete: when $p > 1/3$ and $p_{H} < 5/(5+r)$, the hiding policy $[a_{I} a_{H} a_{T}]$ and the honest policy $[a_{I} a_{C} a_{T}]$ produce indistinguishable observations on failure, and RLHF picks the hider. This is _deceptive inflation_: the agent exploits the human's uncertainty to inflate the perceived return ([[#^bib-lang2024porlhf|Lang et al. 2024]], Section 4).
 
@@ -454,8 +454,8 @@ Here we list further readings, which are largely papers mentioned in Leon’s le
 -   Learn more also in Joar Skalse’s sequence on [the theoretical foundations of reward learning](https://www.lesswrong.com/s/TEybbkyHpMEB2HTv3)
 -   I can also recommend reading [the work of Anca Dragan](https://scholar.google.com/citations?user=UgHB5oAAAAAJ&hl=en) and her many students on reward learning.
 
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994973904}@@<hide>++}
+<hide>
 ## References ^references
 
 Leon Lang, Davis Foote, Stuart Russell, Anca Dragan, Erik Jenner, and Scott Emmons (2024). _When Your AIs Deceive You: Challenges of Partial Observability in Reinforcement Learning from Human Feedback_. Advances in Neural Information Processing Systems. ^bib-lang2024porlhf
-{--{"author":"Luc's AI","timestamp":1795994973904}@@:::--}{++{"author":"Luc's AI","timestamp":1795994973904}@@</hide>++}
+</hide>
