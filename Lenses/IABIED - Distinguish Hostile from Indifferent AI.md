@@ -129,18 +129,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - AI Find Us Useful]]
+{--{"author":"Luc's AI","timestamp":1795994494369}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994494369}@@<card>[[../Lenses/IABIED++} - QA - AI Find Us {--{"author":"Luc's AI","timestamp":1795994494369}@@Useful]]--}{++{"author":"Luc's AI","timestamp":1795994494369}@@Useful]]</card>++}
 
 > Examines whether humans being economically valuable to an AI changes the indifference calculus, and why usefulness alone isn't enough to guarantee survival.
 
 ---
 
-::card[[../Lenses/IABIED - QA - AI Find Us Fascinating]]
+{--{"author":"Luc's AI","timestamp":1795994494369}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994494369}@@<card>[[../Lenses/IABIED++} - QA - AI Find Us {--{"author":"Luc's AI","timestamp":1795994494369}@@Fascinating]]--}{++{"author":"Luc's AI","timestamp":1795994494369}@@Fascinating]]</card>++}
 
 > Considers whether an AI that finds humans intellectually interesting would have reason to preserve us, and what that preservation would actually require of the AI's goal structure.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Satisfied to Leave Us Alone]]
+{--{"author":"Luc's AI","timestamp":1795994494369}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994494369}@@<card>[[../Lenses/IABIED++} - QA - Satisfied to Leave Us {--{"author":"Luc's AI","timestamp":1795994494369}@@Alone]]--}{++{"author":"Luc's AI","timestamp":1795994494369}@@Alone]]</card>++}
 
 > Addresses the intuition that a successful AI would simply have no reason to bother with us, explaining why "leaving us alone" requires active choice, not passive inaction.
