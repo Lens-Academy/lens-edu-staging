@@ -487,7 +487,7 @@ We have described debate as an approach to aligning AI systems stronger than hum
 
 More broadly, we now have two proposals for aligning strong agents based on human preferences: amplification and debate. If there are two there are likely more, especially as amplification and debate are sufficiently similar that properties of one can be moved across to the other. We encourage the reader to search for others.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795993630707}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993630707}@@<hide>++}
 ## Acknowledgements ^acknowledgements
 
 We thank Jan Leike, Rohin Shah, and Victoria Krakovna for comments on initial versions of debate, Joshua Achiam, Chris Olah, and Dylan Hadfield-Manell for help with experiment design, and Catherine Olsson and Julia Galef for helpful conversations about belief bias. John Schulman and Harri Edwards gave detailed comments on the paper, including suggestions for structural changes. Michael Page, Elena Chatziathanasiadou, and Alex Ray played human-only versions of debate informally. We had many useful discussions at an AI strategy retreat run by the Future of Humanity Institute in January 2018, in particular with David Manley. The debate website was built by Robert Lord ([https://lord.io](https://lord.io/)).
@@ -560,7 +560,7 @@ We thank Jan Leike, Rohin Shah, and Victoria Krakovna for comments on initial ve
     
 -   Ryan Lowe, Yi Wu, Aviv Tamar, Jean Harb, Pieter Abbeel, and Igor Mordatch. Multi-agent actor-critic for mixed cooperative-competitive environments. In _Advances in Neural Information Processing Systems_, pages 6382–6393, 2017.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993630707}@@:::--}{++{"author":"Luc's AI","timestamp":1795993630707}@@</hide>++}
 
 [^note-2]: We say Nash equilibria instead of optimal play since (1) we will consider versions where turns are simultaneous and (2) choosing a limited capacity model can make a perfect information game act as an imperfect information game.
 [^note-3]: Unfortunately this debate protocol for simulation works only for deterministic simulation (see [[#^stochastic-simulation|5.9]]).

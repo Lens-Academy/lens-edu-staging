@@ -98,8 +98,7 @@ Personal recommendations are valuable, although many organisations also hire can
 
 When considering your next career step, try to identify which of these three ingredients you are currently missing. Imagine that an organisation you would love to work for had an opening tomorrow. What would give them pause about hiring you?
 
-#### Callout: Mid-career transitions
-collapse:: closed
+<callout title="Mid-career transitions" collapse="closed">
 #### Text
 content::
 One of the peculiarities of entering AI safety mid-career is that you can be a highly experienced professional and a complete beginner in the field at the same time.
@@ -123,4 +122,4 @@ Mid-career professionals also tend to face constraints that standard AI safety c
 
 - [Successif](https://www.successif.org/career-paths) — career guidance and opportunities for mid- and senior-career professionals entering AI safety.
 - [High Impact Professionals](https://www.highimpactprofessionals.org/) — career transition programmes and a talent directory connecting experienced professionals with relevant organisations.
-#### End Callout
+</callout>
