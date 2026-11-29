@@ -83,8 +83,8 @@ Read the full technical report here:
 
 Mary Phuong, Erik Jenner, Laurent Simon, Lewis Ho, Rohin Shah, Sebastian Farquhar, and Scott Coull.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994319461}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994319461}@@<hide>++}
 ### Acknowledgements
 
 Four Flynn, Anca Dragan, Alan Cooney, Bilal Chughtai, Buck Shlegeris, Cody Wild, David Lindner, Julian Stastny, Kevin Klyman, Li Ding, Myriam Khan, Raluca Ada Popa, Roland Zimmermann, Ryan Greenblatt, Senthooran Rajamanoharan, Victoria Krakovna and Xerxes Dotiwalla.
-:::
+{--{"author":"Luc's AI","timestamp":1795994319461}@@:::--}{++{"author":"Luc's AI","timestamp":1795994319461}@@</hide>++}
