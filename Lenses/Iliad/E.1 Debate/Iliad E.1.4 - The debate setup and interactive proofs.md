@@ -45,19 +45,19 @@ Interactive proofs are a model of computation consisting of a message exchange b
 1. A computationally powerful but untrustworthy prover, in many cases assumed to have no computational constraints whatsoever.
 2. The computationally-bounded but honest verifier, often to polynomial-time algorithms.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 9.1 (Graph Isomorphism).** Suppose question is whether two given graphs, $$G_{1}$$, $$G_{2}$$ are isomorphic. This is a problem in $${\mathsf{NP}}$$, so the prover can always convince the verifier by sending him the $${\mathsf{NP}}$$-certificate, in this case the permutation $$\pi$$ on the vertices that transforms $$G_{1}$$ into $$G_{2}$$. The verifier can checking if $$\pi(G_{1}) = G_{2}$$, which is easily done in polynomial time. If the graphs are non-isomorphic, then nothing the prover says can convince the verifier.
 
-:::
+</callout>
 
 So, does that mean that interactive proofs are basically a fancy way of defining $${\mathsf{NP}}$$? No, they are actually much more powerful! Consider the following example of a problem not believed to be in $${\mathsf{NP}}$$.
 
-:::callout {title="Tip" tone="green"}
+<callout title="Tip" tone="green">
 
 **Example 9.2 (Graph Non-Isomorphism).** Now, the prover wants to convince the verifier that two graphs $$G_{1}$$ and $$G_{2}$$ are not isomorphic. The verifier randomly permutes one of the two graphs and sends the result to the prover. If the graphs are truly non-isomorphic, the prover can always tell which original graph it came from, while if they are isomorphic, no prover can do better than guessing. This is a standard example of an interactive proof that uses randomness in an essential way.
 
-:::
+</callout>
 
 The quality of an interactive proof protocol is generally measured with two values
 
@@ -99,9 +99,9 @@ In other words, for perfect completeness and soundness, then if $$x \in L$$, the
 
 It is important to notice that the probabilistic aspect of the criteria enters over a random seed independently of $$x$$. This means that these criteria must hold for every $$x$$, not for a certain percentage of them. This fact allows for so called *amplification*. As long as the gap between the soundness and completeness probabilities is finite, we can run the verifier multiple times to make the gap as large as possible.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 9.1.** Show that the complexity class $${\mathsf{NP}}$$ is contained in $$\mathsf{MA}$$.
-:::
+</callout>
 
 \### 9.2 Multi-Round Interactive Proofs
 

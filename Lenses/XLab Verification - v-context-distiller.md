@@ -23,13 +23,13 @@ In this exercise, you’ll pick a real report and work through it in five steps:
 
 \## Worked Example
 
-:::callout {title="Worked example" tone="blue"}
+<callout title="Worked example" tone="blue">
 The Future of Life Institute’s AI Safety Index, a scorecard that grades AI companies on safety.
 
 - **Written by:** the Future of Life Institute, an advocacy nonprofit.
 - **Upstream:** the labs’ own public documents (system cards, safety policies) and a panel of expert reviewers. FLI has no inside access; everything it grades comes from what companies chose to publish.
 - **Downstream:** journalists (who need the headline grades), the graded labs (who need to know where they lost points), and the public (who need a simple comparison). Notice the grades compress detail by design; that’s what its audiences need.
-:::
+</callout>
 
 \## Your Options (Pick One){>>{"author":"Elias's AI","timestamp":1788016774544}@@"Choose and Distill a Report" was XLab's PageBreak title, imported as a duplicate heading; kept only the real heading.<<}
 
@@ -71,9 +71,9 @@ The reports: [Anthropic system cards](https://www.anthropic.com/system-cards) (t
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "1.3.1 Context Distiller." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/context-distiller)
 *The source lesson this page adapts, including the Distiller's four reports and their keys.*
 
 The four reports (Anthropic model cards, the AISI Frontier AI Trends Report, IAEA GOV/2026/8, the BIS Seagate order) are linked inline above.
-:::
+</callout>
