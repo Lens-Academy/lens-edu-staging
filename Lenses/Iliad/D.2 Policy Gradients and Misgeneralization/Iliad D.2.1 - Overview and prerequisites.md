@@ -27,7 +27,7 @@ content::
   to solve the exercise with a sequential python for-loop, and then use the solution code when you want 
   the training loop to run quickly.
 
-{--{"author":"Luc's AI","timestamp":1795993631947}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795993631947}@@<callout title="What++} you'll learn" {--{"author":"Luc's AI","timestamp":1795993631947}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795993631947}@@tone="neutral">++}
+<callout title="What you'll learn" tone="neutral">
 
 - Understand the derivation of (Vanilla) Policy Gradient (VPG).
 - Implement Policy Gradient in PyTorch, and use to train an agent to play a toy RL environment.
@@ -35,7 +35,7 @@ content::
 - Understand what potential shaping is, and how it provides hints without allowing reward hacking.
 - The difference between Goal Mis*generalisation* and Goal Mis*specification*.
 
-{--{"author":"Luc's AI","timestamp":1795993631947}@@:::--}{++{"author":"Luc's AI","timestamp":1795993631947}@@</callout>++}
+</callout>
 
 %% Facilitator logistics (hidden from learners):
 \## Roadmap for today
