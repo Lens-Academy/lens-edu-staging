@@ -1059,7 +1059,7 @@ One poisoned agent considered whether it could intentionally trigger a container
 
 Though as mentioned in our [[#^attempting-to-forecast-and|section on resets]], we did not see evidence of the agents ever successfully triggering a reset deliberately.[^note-112]
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994011996}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994011996}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: Timeline of investigation ^appendix-timeline-of-investigation
 
 While the initial planned investigation period was two days on premises, OpenAI ultimately invited us back twice (first August 5th – August 6th and then August 15th – August 16th) to analyze additional datasets and conduct additional experiments.
@@ -1397,7 +1397,7 @@ Importance²-weighted traffic is highly concentrated:
 
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/metr-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the-openai-hugging-face-hacking-incident-img17-0c2a0847.png)
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994011996}@@:::--}{++{"author":"Luc's AI","timestamp":1795994011996}@@</callout>++}
 
 _This post was edited on 9/13/2026 to add footnotes on Ajeya Cotra and Ryan Greenblatt._
 
