@@ -11,53 +11,53 @@ content::
 The book's website includes supplementary Q&As and extended discussions for each chapter. Browse the ones relevant to this week's reading below. We suggest reading a couple of them that you find interesting, but probably don't read all of them (for time's sake). It's likely more useful to spend more time talking to the AI Tutor.
 
 \## Introduction: Hard Calls and Easy Calls
-::card[[../Lenses/IABIED - QA - Why Write This Book]]
-::card[[../Lenses/IABIED - QA - Could ChatGPT Kill Us]]
-::card[[../Lenses/IABIED - QA - Panicking and Overreacting]]
-::card[[../Lenses/IABIED - QA - When Will Worrisome AI Arrive]]
-::card[[../Lenses/IABIED - QA - Extrapolating AI Progress]]
-::card[[../Lenses/IABIED - QA - Author Incentives and Conflicts]]
-::card[[../Lenses/IABIED - QA - Just Science Fiction]]
-::card[[../Lenses/IABIED - QA - AI Experts on Catastrophe]]
-::card[[../Lenses/IABIED - QA - Leo Szilard Saw the Future]]
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Why Write This {--{"author":"Luc's AI","timestamp":1795994729145}@@Book]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Book]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Could ChatGPT Kill {--{"author":"Luc's AI","timestamp":1795994729145}@@Us]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Us]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Panicking and {--{"author":"Luc's AI","timestamp":1795994729145}@@Overreacting]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Overreacting]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - When Will Worrisome AI {--{"author":"Luc's AI","timestamp":1795994729145}@@Arrive]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Arrive]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Extrapolating AI {--{"author":"Luc's AI","timestamp":1795994729145}@@Progress]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Progress]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Author Incentives and {--{"author":"Luc's AI","timestamp":1795994729145}@@Conflicts]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Conflicts]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Just Science {--{"author":"Luc's AI","timestamp":1795994729145}@@Fiction]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Fiction]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - AI Experts on {--{"author":"Luc's AI","timestamp":1795994729145}@@Catastrophe]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Catastrophe]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Leo Szilard Saw the {--{"author":"Luc's AI","timestamp":1795994729145}@@Future]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Future]]</card>++}
 
 \## Chapter 1: Humanity's Special Power
-::card[[../Lenses/IABIED - QA - Is Intelligence Meaningful]]
-::card[[../Lenses/IABIED - QA - Human-Level Intelligence]]
-::card[[../Lenses/IABIED - QA - Intelligence as Multiple Skills]]
-::card[[../Lenses/IABIED - QA - Intelligence Overrated]]
-::card[[../Lenses/IABIED - QA - General Intelligence]]
-::card[[../Lenses/IABIED - QA - Intelligence as Scalar]]
-::card[[../Lenses/IABIED - QA - AI Critical Thresholds]]
-::card[[../Lenses/IABIED - QA - ChatGPT as General Intelligence]]
-::card[[../Lenses/IABIED - QA - How Smart Could Superintelligence Get]]
-::card[[../Lenses/IABIED - QA - Obstacles to Superintelligence]]
-::card[[../Lenses/IABIED - QA - Predicting Superintelligence]]
-::card[[../Lenses/IABIED - QA - Machines Fundamentally Uncreative]]
-::card[[../Lenses/IABIED - QA - Something Special About Humans]]
-::card[[../Lenses/IABIED - QA - Machines Becoming Conscious]]
-::card[[../Lenses/IABIED - QA - Intelligence as Prediction and Steering]]
-::card[[../Lenses/IABIED - QA - Shallowness of Current AIs]]
-::card[[../Lenses/IABIED - QA - Power of Intelligence]]
-::card[[../Lenses/IABIED - QA - Special Behavior from Mundane Parts]]
-::card[[../Lenses/IABIED - QA - Same Work Different Ways]]
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Is Intelligence {--{"author":"Luc's AI","timestamp":1795994729145}@@Meaningful]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Meaningful]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Human-Level {--{"author":"Luc's AI","timestamp":1795994729145}@@Intelligence]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Intelligence]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Intelligence as Multiple {--{"author":"Luc's AI","timestamp":1795994729145}@@Skills]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Skills]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Intelligence {--{"author":"Luc's AI","timestamp":1795994729145}@@Overrated]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Overrated]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - General {--{"author":"Luc's AI","timestamp":1795994729145}@@Intelligence]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Intelligence]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Intelligence as {--{"author":"Luc's AI","timestamp":1795994729145}@@Scalar]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Scalar]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - AI Critical {--{"author":"Luc's AI","timestamp":1795994729145}@@Thresholds]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Thresholds]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - ChatGPT as General {--{"author":"Luc's AI","timestamp":1795994729145}@@Intelligence]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Intelligence]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - How Smart Could Superintelligence {--{"author":"Luc's AI","timestamp":1795994729145}@@Get]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Get]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Obstacles to {--{"author":"Luc's AI","timestamp":1795994729145}@@Superintelligence]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Superintelligence]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Predicting {--{"author":"Luc's AI","timestamp":1795994729145}@@Superintelligence]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Superintelligence]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Machines Fundamentally {--{"author":"Luc's AI","timestamp":1795994729145}@@Uncreative]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Uncreative]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Something Special About {--{"author":"Luc's AI","timestamp":1795994729145}@@Humans]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Humans]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Machines Becoming {--{"author":"Luc's AI","timestamp":1795994729145}@@Conscious]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Conscious]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Intelligence as Prediction and {--{"author":"Luc's AI","timestamp":1795994729145}@@Steering]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Steering]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Shallowness of Current {--{"author":"Luc's AI","timestamp":1795994729145}@@AIs]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@AIs]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Power of {--{"author":"Luc's AI","timestamp":1795994729145}@@Intelligence]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Intelligence]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Special Behavior from Mundane {--{"author":"Luc's AI","timestamp":1795994729145}@@Parts]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Parts]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Same Work Different {--{"author":"Luc's AI","timestamp":1795994729145}@@Ways]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Ways]]</card>++}
 
 \## Chapter 2: Grown, Not Crafted
-::card[[../Lenses/IABIED - QA - Gradient Descent Matters]]
-::card[[../Lenses/IABIED - QA - Do Experts Understand AIs]]
-::card[[../Lenses/IABIED - QA - Intelligence Understandable]]
-::card[[../Lenses/IABIED - QA - AIs Think in English]]
-::card[[../Lenses/IABIED - QA - AIs Just Math]]
-::card[[../Lenses/IABIED - QA - Just Predicting Next Token]]
-::card[[../Lenses/IABIED - QA - AIs Just Parroting]]
-::card[[../Lenses/IABIED - QA - Cold and Logical AIs]]
-::card[[../Lenses/IABIED - QA - LLMs Like Their Training Data]]
-::card[[../Lenses/IABIED - QA - Surpassing Humans from Human Data]]
-::card[[../Lenses/IABIED - QA - Building Without Understanding]]
-::card[[../Lenses/IABIED - QA - Hallucinations Show Weakness]]
-::card[[../Lenses/IABIED - QA - Running Out of Resources]]
-::card[[../Lenses/IABIED - QA - LLMs to Superintelligence]]
-::card[[../Lenses/IABIED - QA - Knowledge of LLMs]]
-::card[[../Lenses/IABIED - QA - Obvious Insights Take Time]]
-::card[[../Lenses/IABIED - QA - Full Description of an LLM]]
-::card[[../Lenses/IABIED - QA - Intelligence Isn't Ineffable]]
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Gradient Descent {--{"author":"Luc's AI","timestamp":1795994729145}@@Matters]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Matters]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Do Experts Understand {--{"author":"Luc's AI","timestamp":1795994729145}@@AIs]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@AIs]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Intelligence {--{"author":"Luc's AI","timestamp":1795994729145}@@Understandable]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Understandable]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - AIs Think in {--{"author":"Luc's AI","timestamp":1795994729145}@@English]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@English]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - AIs Just {--{"author":"Luc's AI","timestamp":1795994729145}@@Math]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Math]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Just Predicting Next {--{"author":"Luc's AI","timestamp":1795994729145}@@Token]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Token]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - AIs Just {--{"author":"Luc's AI","timestamp":1795994729145}@@Parroting]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Parroting]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Cold and Logical {--{"author":"Luc's AI","timestamp":1795994729145}@@AIs]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@AIs]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - LLMs Like Their Training {--{"author":"Luc's AI","timestamp":1795994729145}@@Data]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Data]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Surpassing Humans from Human {--{"author":"Luc's AI","timestamp":1795994729145}@@Data]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Data]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Building Without {--{"author":"Luc's AI","timestamp":1795994729145}@@Understanding]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Understanding]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Hallucinations Show {--{"author":"Luc's AI","timestamp":1795994729145}@@Weakness]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Weakness]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Running Out of {--{"author":"Luc's AI","timestamp":1795994729145}@@Resources]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Resources]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - LLMs to {--{"author":"Luc's AI","timestamp":1795994729145}@@Superintelligence]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Superintelligence]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Knowledge of {--{"author":"Luc's AI","timestamp":1795994729145}@@LLMs]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@LLMs]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Obvious Insights Take {--{"author":"Luc's AI","timestamp":1795994729145}@@Time]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Time]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Full Description of an {--{"author":"Luc's AI","timestamp":1795994729145}@@LLM]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@LLM]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994729145}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994729145}@@<card>[[../Lenses/IABIED++} - QA - Intelligence Isn't {--{"author":"Luc's AI","timestamp":1795994729145}@@Ineffable]]--}{++{"author":"Luc's AI","timestamp":1795994729145}@@Ineffable]]</card>++}
