@@ -1669,7 +1669,7 @@ Eliezer Yudkowsky. Six Dimensions of Operational Adequacy in AGI Projects. May 2
 
 Philip Zelikow, Mariano-Florentino Cuéllar, Eric Schmidt, and Jason Matheny. Defense against the AI dark arts: Threat assessment and coalition defense. Report, Hoover Institution, Stanford, CA, 12 2024. A Publication of the Hoover Institution.
 
-{--{"author":"Luc's AI","timestamp":1795994128846}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994128846}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 # A Glossary ^a-glossary
 
 - **AGI** Artificial general intelligence, AI systems that are about as capable as humans across the vast majority of intellectual tasks. For instance, a drop-in replacement for any human remote worker.
@@ -1713,9 +1713,9 @@ Philip Zelikow, Mariano-Florentino Cuéllar, Eric Schmidt, and Jason Matheny. De
 
 **Warning shot** An AI emergency, potentially a catastrophic event, which causes the world to become much more aware of the risks posed by advanced AI systems.
 
-{--{"author":"Luc's AI","timestamp":1795994128846}@@:::--}{++{"author":"Luc's AI","timestamp":1795994128846}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994128846}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994128846}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 # B Key points of disagreement ^b-key-points-of
 
 This document is based on a particular worldview and makes a few underlying assumptions, which readers may disagree with. Here we list what we believe are the main cruxes, based on discussion with various stakeholders. If these turned out to be substantially wrong, this would affect our predictions and plans.
@@ -1750,4 +1750,4 @@ This document is based on a particular worldview and makes a few underlying assu
 
 **Likelihood of the various scenarios:** Overall, we believe that the scenarios we describe will somewhat resemble what happens. If we thought a particular scenario, or variation of it, was very unlikely to transpire, we would not focus on such a scenario.
 
-{--{"author":"Luc's AI","timestamp":1795994128846}@@:::--}{++{"author":"Luc's AI","timestamp":1795994128846}@@</callout>++}
+</callout>
