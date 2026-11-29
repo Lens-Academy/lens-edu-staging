@@ -136,18 +136,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Nanotechnology and Protein Synthesis]]
+{--{"author":"Luc's AI","timestamp":1795994478693}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994478693}@@<card>[[../Lenses/IABIED++} - QA - Nanotechnology and Protein {--{"author":"Luc's AI","timestamp":1795994478693}@@Synthesis]]--}{++{"author":"Luc's AI","timestamp":1795994478693}@@Synthesis]]</card>++}
 
 > Extends the refrigerator logic to nanotechnology, examining whether a superintelligence could design self-replicating machines, and how the protein folding vindication bears on that question.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Optical Illusions Discovery]]
+{--{"author":"Luc's AI","timestamp":1795994478693}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994478693}@@<card>[[../Lenses/IABIED++} - QA - Optical Illusions {--{"author":"Luc's AI","timestamp":1795994478693}@@Discovery]]--}{++{"author":"Luc's AI","timestamp":1795994478693}@@Discovery]]</card>++}
 
 > A real-world example of the refrigerator principle at work: understanding the visual cortex enabled new optical illusions that couldn't have been designed fifty years ago.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Losing the Future]]
+{--{"author":"Luc's AI","timestamp":1795994478693}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994478693}@@<card>[[../Lenses/IABIED++} - QA - Losing the {--{"author":"Luc's AI","timestamp":1795994478693}@@Future]]--}{++{"author":"Luc's AI","timestamp":1795994478693}@@Future]]</card>++}
 
 > Connects the capability argument to what's actually at stake: if a superintelligence can accomplish what Chapter 6 describes, what does the far future look like for humanity?
