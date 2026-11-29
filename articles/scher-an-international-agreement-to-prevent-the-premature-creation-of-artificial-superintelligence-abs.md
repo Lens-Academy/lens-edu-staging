@@ -234,7 +234,7 @@ Nate Soares, Mitch Howe, Joseph Rogero, Robi Rahman, Rob Bensinger, Malo Bourgon
 
 LLMs were used to help with various parts of this report, including background research, text drafting, and text refinement. All final text was reviewed by a human and the vast majority was written by a human.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994260049}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994260049}@@<callout title="Appendix" collapse="closed">++}
 ## The Agreement ^the-agreement-2
 
 Below, we provide an annotated example draft language for the sort of agreement that could be implemented by major governments around the world, if they recognized the dangers from artificial superintelligence (ASI) and sought to prevent anyone from building ASI. We present this as an illustrative example of some potentially valuable provisions to have in view, using mechanisms tailored to the situation at hand and grounded in historical precedent.
@@ -1122,9 +1122,9 @@ If nations wish to withdraw from the agreement, our wording makes it clear that,
 
 Parties concerned about withdrawals could include mechanisms to make withdrawal more difficult. For example, both U.S. and Chinese officials could agree to install mutual killswitches inside covered chip clusters, allowing either party to permanently shut off the other’s clusters. Alternatively, parties could adopt a multilateral licensing regime in which all new AI chips must be fabricated with hardware locks that require approval from multiple parties to continue operation, so that if a country withdrew from the agreement, others could stop approving their licenses and incapacitate their chips. Another option involves moving key AI infrastructure into third-party countries where the infrastructure could be confiscated or destroyed if a party withdrew from the agreement. Our draft sticks to minimal deterrence methods, but many other methods are available (or could be made available with a little technological investment).
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994260049}@@:::--}{++{"author":"Luc's AI","timestamp":1795994260049}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994260049}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994260049}@@<callout title="Appendix" collapse="closed">++}
 ## What can we do today? ^what-can-we-do
 
 Recognizing that measures to address the risks from AI cannot be developed overnight, we are providing a list of measures that could be implemented, beginning today, that would help lay the foundation for mitigating risks from AI. Our intention is to provide a list of actions that we believe will be necessary to build a robust framework and basis for future AI agreements and risk reduction measures. It is not a comprehensive list, or a detailed explanation of each measure, but rather a starting point for discussion.
@@ -1196,9 +1196,9 @@ These measures fall into three categories:
     -   Develop scenario-based incident response capabilities \[somani2025strengthening\].
         
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994260049}@@:::--}{++{"author":"Luc's AI","timestamp":1795994260049}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994260049}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994260049}@@<callout title="Appendix" collapse="closed">++}
 ## Stages ^stages
 
 International discussions on AI governance and the establishment of guardrails remain at a nascent stage. Predicting the path such negotiations might take is inherently difficult, but this section illustrates _one possible pathway_ to governance—one that begins with bilateral measures between the U.S. and PRC and gradually expands to involve relevant states. This should be considered a hypothetical scenario rather than a recommendation.
@@ -1313,9 +1313,9 @@ _Make use of the time and resources available to prepare for ASI_
 
 This illustrates a possible path to a framework for AI governance, progressing from bilateral commitments and transparency to global cooperation. Early U.S.–PRC engagement acts as the catalyst for broader international participation, with each stage reinforcing the subsequent stage.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994260049}@@:::--}{++{"author":"Luc's AI","timestamp":1795994260049}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994260049}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994260049}@@<callout title="Appendix" collapse="closed">++}
 ## Locating and consolidating AI chips ^locating-and-consolidating-ai
 
 The consolidation of AI chips into monitored facilities is a central part of the agreement. Success requires both domestic authorities to locate and secure all relevant compute infrastructure within their borders, and international verification mechanisms to ensure these processes are conducted comprehensively and in good faith.
@@ -1426,7 +1426,7 @@ By this milestone, all covered clusters should be reported to domestic authoriti
 
 International verification transitions to sustained intelligence gathering, primarily aimed at detecting potential state-run secret projects. Ongoing verification relies on continuous satellite monitoring, regular facility inspections, and interviews with industry personnel. This sustained effort ensures that the initial consolidation remains intact and that no significant number of existing chips fall outside of the monitoring framework.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994260049}@@:::--}{++{"author":"Luc's AI","timestamp":1795994260049}@@</callout>++}
 
 [^note-2]: This is the case with nuclear weapons agreements, where separate treaties establish the IAEA ([1956](https://www.iaea.org/about/overview/statute), by the Conference on the Statute of the International Atomic Energy Agency, hosted at the Headquarters of the United Nations), the NPT ([1970](https://www.iaea.org/sites/default/files/publications/documents/infcircs/1970/infcirc140.pdf), through negotiations in the United Nations Eighteen Nation Committee on Disarmament), and the arms control agreements like the START treaty ([1991](https://media.nti.org/documents/start_1_treaty.pdf), following nine years of intermittent negotiation between the U.S. and the Soviet Union).
 [^note-3]: The NPT is generally credited with keeping the number of nuclear states lower than it might have been, but acquisitions by non-signatories (India, Pakistan, Israel) and former signatories (North Korea) have still occurred. Any non-signatory creating even a single ASI is comparable in danger to a mass thermonuclear exchange, and must be treated accordingly.

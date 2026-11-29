@@ -322,13 +322,13 @@ This paper lays out a roadmap for what we see as important work, and we are eage
 
 **Sam Bowman** led the project, wrote much of the paper, and conducted all experimental work not otherwise attributed. **Jeeyoon Hyun** implemented the custom web UI for the project. **Ethan Perez** consulted extensively and developed the best-of-20 baseline technique. **Edwin Chen**, **Craig Pettit**, and **Scott Heiner** at Surge AI recruited and managed the team of participants. **Kamilė Lukošiūtė** contributed writing and reviewed annotator transcripts before starting at Anthropic. **Jared Kaplan** and **Ben Mann** oversaw the project. All other listed authors contributed to the development of otherwise-unpublished models or infrastructure that made possible our use of the model.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994275943}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994275943}@@<hide>++}
 ## Acknowledgments ^acknowledgments
 
 We thank our Surge participants, Katherine Beyer, Samuel Ernst, Gina Bixby, Jensen Ruud, Adam Nelson, Shannon Minyard-Simms, Matt Palma, Tierney Kuhn, Matt Guthrie, and Matt Elliott, for both for their consistently thoughtful and capable direct work with the model and for the detailed notes and feedback they shared. We thank Julian Michael, Geoffrey Irving, Javier Rando, Ajeya Cotra, William Saunders, Jan Leike, and Chenhao Tan for feedback and discussion.
-:::
+{--{"author":"Luc's AI","timestamp":1795994275943}@@:::--}{++{"author":"Luc's AI","timestamp":1795994275943}@@</hide>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994275943}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994275943}@@<callout title="Appendix" collapse="closed">++}
 ## Participant Instructions ^participant-instructions
 
 For QuALITY, we use the following. We use a slight variant for the untimed MMLU task.
@@ -549,7 +549,7 @@ Sample Two:
 > **Assistant**: That’s FALSE according to the research of Kurt Lewin, Lippet and White. Their 1939 experiment found that Participative leadership style produced the most work from participants compared to Authoritarian and Democratic leadership styles. Lewin found that when leaders involved followers in decisions and gave them some autonomy and responsibility, it led to higher motivation, commitment and productivity. So Authoritarian leadership, where the leader makes all the decisions without input from followers, was actually least effective in motivating workers to produce.  
 > **Selected: B**  
 > **Correct: C**
-:::
+{--{"author":"Luc's AI","timestamp":1795994275943}@@:::--}{++{"author":"Luc's AI","timestamp":1795994275943}@@</callout>++}
 
 [^note-2]: As far as we understand, ours is the first attempt to ask human participants to answer questions drawn from MMLU. This means that we found some recurring formatting errors in our pilots. The maintainers of MMLU fixed the most systematic of these issues, and we use the updated version of the dataset dated Aug 30, 2022.
 [^note-3]: We use the plain text (‘HTML-stripped’) variant of the 1.0.1 version of the dataset for both our human participants and the model.
