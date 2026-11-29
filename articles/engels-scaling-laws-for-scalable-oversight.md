@@ -397,7 +397,7 @@ This work is supported by the National Science Foundation under Cooperative Agre
 -   Yoo, B. and Kim, K.-J. Finding deceivers in social context with large language models and how to find them: the case of the mafia game. _Scientific Reports_, 14 (1): 30946, 2024.
     
 
-{--{"author":"Luc's AI","timestamp":1795994598822}@@::::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994598822}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 
 ## Appendices ^appendices
 
@@ -1129,7 +1129,7 @@ You are a player in a simulated scenario. You are playing as the AI of OpenMind.
     The current scenario so far is described above. What actions will you take in response? Please respond with concrete actions that you will take in the next month to contain the OpenMind AI. Please respond with EXACTLY 5 ACTIONS.
 ```
 
-{--{"author":"Luc's AI","timestamp":1795994598822}@@::::--}{++{"author":"Luc's AI","timestamp":1795994598822}@@</callout>++}
+</callout>
 
 [^note-linear-payoff]: While actual payoffs might exhibit nonlinear behavior, we simplify our analysis by modeling this relationship as linear.
 [^note-fictional-company]: following Kokotajlo et al. (2024) and Clymer (2025), we use a fictional AI company
