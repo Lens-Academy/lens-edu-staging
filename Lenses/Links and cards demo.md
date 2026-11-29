@@ -10,8 +10,7 @@ title: Links and cards demo
 content::
 We can use normal wikilinks inside the editor to link to other lenses: [[../Lenses/Same-lens links demo]]. This does require the lens that you're linking to, to also be part of the same module or course.
 
-For a prettier UI, you can {--{"author":"Luc's AI","timestamp":1795987435626}@@use `::card` before the wikilink.--}{++{"author":"Luc's AI","timestamp":1795987435626}@@put the wikilink in a card: `<card>[[Lens name]]</card>`.++}
-{--{"author":"Luc's AI","timestamp":1795987435626}@@::card[[Response--}{++{"author":"Luc's AI","timestamp":1795987435626}@@<card>[[Response++} to question {--{"author":"Luc's AI","timestamp":1795987435626}@@segments]]--}{++{"author":"Luc's AI","timestamp":1795987435626}@@segments]]</card>++}
+For a prettier UI, you can put the wikilink in a card: `<card>[[Roleplay demo]]</card>`.
 
 Such cards show the user the Lens's title, its tldr, and whether the user already completed the Lens.
 
