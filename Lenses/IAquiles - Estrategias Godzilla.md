@@ -11,9 +11,9 @@ tags:
 #### Text
 content::
 
-:::callout {tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795994682958}@@:::callout {tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994682958}@@<callout tone="amber">++}
 Si sólo te quedas con una idea de todo el curso, quédate con el concepto de "estrategias Godzilla".
-:::
+{--{"author":"Luc's AI","timestamp":1795994682958}@@:::--}{++{"author":"Luc's AI","timestamp":1795994682958}@@</callout>++}
 
 _Adaptación de «[Godzilla Strategies](https://www.lesswrong.com/posts/DwqgLXn5qYC7GqExF/godzilla-strategies)»_
 
