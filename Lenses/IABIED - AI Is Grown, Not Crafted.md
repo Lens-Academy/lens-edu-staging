@@ -155,18 +155,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-{--{"author":"Luc's AI","timestamp":1795994415263}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994415263}@@<card>[[../Lenses/IABIED++} - QA - Gradient Descent {--{"author":"Luc's AI","timestamp":1795994415263}@@Matters]]--}{++{"author":"Luc's AI","timestamp":1795994415263}@@Matters]]</card>++}
+<card>[[../Lenses/IABIED - QA - Gradient Descent Matters]]</card>
 
 > The readable code is the machinery for growing the AI, not the AI itself: a closer look at exactly what engineers can and cannot shape about a trained model.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994415263}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994415263}@@<card>[[../Lenses/IABIED++} - QA - Building Without {--{"author":"Luc's AI","timestamp":1795994415263}@@Understanding]]--}{++{"author":"Luc's AI","timestamp":1795994415263}@@Understanding]]</card>++}
+<card>[[../Lenses/IABIED - QA - Building Without Understanding]]</card>
 
 > How gradient descent, like evolution before it, can produce capable systems no one understands, and why that same lack of understanding blocks prediction and control.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994415263}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994415263}@@<card>[[../Lenses/IABIED++} - QA - Do Experts Understand {--{"author":"Luc's AI","timestamp":1795994415263}@@AIs]]--}{++{"author":"Luc's AI","timestamp":1795994415263}@@AIs]]</card>++}
+<card>[[../Lenses/IABIED - QA - Do Experts Understand AIs]]</card>
 
 > Documents that even frontier-lab researchers cannot read their models' internals, with concrete cases of hidden reasoning: the epistemic gap made vivid.

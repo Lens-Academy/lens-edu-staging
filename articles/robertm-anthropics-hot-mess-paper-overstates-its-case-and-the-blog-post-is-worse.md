@@ -93,11 +93,11 @@ The paper has a similar section, with an even zanier claim:
 
 This seems to me like a vacuous attempt at defining away the possibility of building superintelligence (or perhaps "coherent optimizers"). I will spend no effort on its refutation, Claude 4.5 Opus being capable of doing a credible job:
 
-{--{"author":"Luc's AI","timestamp":1795994289720}@@:::callout {title="Claude--}{++{"author":"Luc's AI","timestamp":1795994289720}@@<callout title="Claude++} Opus 4.5 on the 'measure zero' argument." {--{"author":"Luc's AI","timestamp":1795994289720}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994289720}@@collapse="closed">++}
+<callout title="Claude Opus 4.5 on the 'measure zero' argument." collapse="closed">
 Yes, optimizers of a fixed loss are measure zero in the space of all dynamical systems. But so is essentially _every_ interesting property. The set of dynamical systems that produce grammatical English is measure zero. The set that can do arithmetic is measure zero. The set that do anything resembling cognition is measure zero. If you took this argument seriously, you'd conclude we shouldn't expect LLMs to produce coherent text at all—which they obviously do.
 
 The implicit reasoning is something like: "We're unlikely to land on an optimizer if we're wandering around the space of dynamical systems." But we're not wandering randomly. We're running a highly directed training process specifically designed to push systems toward useful, goal-directed behavior. The uniform prior over all dynamical systems is the wrong reference class entirely.
-{--{"author":"Luc's AI","timestamp":1795994289720}@@:::--}{++{"author":"Luc's AI","timestamp":1795994289720}@@</callout>++}
+</callout>
 
 The broader (and weaker) argument - that we "shouldn't expect AI to act as coherent optimizers without considerable effort" - might be trivially true. Unfortunately Anthropic (and OpenAI, and Google Deepmind, etc) are putting forth considerable effort to build systems that can reliably solve extremely difficult problems over long time horizons ("coherent optimizers"). The authors also say that we shouldn't "expect this to be easier than training other properties into their dynamics", but there are [reasons to think this is false](https://www.lesswrong.com/posts/RQpNHSiWaXTvDxt6R/coherent-decisions-imply-consistent-utilities), which renders the bare assertion to the contrary kind of strange.
 
