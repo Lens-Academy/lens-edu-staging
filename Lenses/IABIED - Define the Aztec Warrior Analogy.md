@@ -170,18 +170,18 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Pull the Plug]]
+{--{"author":"Luc's AI","timestamp":1795994478086}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994478086}@@<card>[[../Lenses/IABIED++} - QA - Pull the {--{"author":"Luc's AI","timestamp":1795994478086}@@Plug]]--}{++{"author":"Luc's AI","timestamp":1795994478086}@@Plug]]</card>++}
 
 > Examines whether humans could simply shut down a dangerous AI before it poses a threat, and why the capability gap makes this harder than it sounds.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Intelligent Implies Incorrigible]]
+{--{"author":"Luc's AI","timestamp":1795994478086}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994478086}@@<card>[[../Lenses/IABIED++} - QA - Intelligent Implies {--{"author":"Luc's AI","timestamp":1795994478086}@@Incorrigible]]--}{++{"author":"Luc's AI","timestamp":1795994478086}@@Incorrigible]]</card>++}
 
 > Argues that a sufficiently capable AI would resist correction or shutdown as a side effect of competent goal pursuit, not out of rebellion but out of instrumental necessity.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Keep AI in a Box]]
+{--{"author":"Luc's AI","timestamp":1795994478086}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994478086}@@<card>[[../Lenses/IABIED++} - QA - Keep AI in a {--{"author":"Luc's AI","timestamp":1795994478086}@@Box]]--}{++{"author":"Luc's AI","timestamp":1795994478086}@@Box]]</card>++}
 
 > Explores whether containment strategies (air-gaps, restricted environments, physical isolation) could prevent a superintelligence from affecting the outside world.
