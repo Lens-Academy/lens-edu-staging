@@ -20,15 +20,15 @@ content::
 
 Optimising for Debate increases Judge Accuracy, Optimizing for Consultancy decreases it: [Debating with More Persuasive LLMs Leads to More Truthful Answers](https://arxiv.org/pdf/2402.06782)
 
-::card[[../../khan-debating-with-more-persuasive-llms-leads-to-more-truthful-answers|Debating with More Persuasive LLMs Leads to More Truthful Answers]]
+{--{"author":"Luc's AI","timestamp":1795993908253}@@::card[[../../khan-debating-with-more-persuasive-llms-leads-to-more-truthful-answers|Debating--}{++{"author":"Luc's AI","timestamp":1795993908253}@@<card>[[../../khan-debating-with-more-persuasive-llms-leads-to-more-truthful-answers|Debating++} with More Persuasive LLMs Leads to More Truthful {--{"author":"Luc's AI","timestamp":1795993908253}@@Answers]]--}{++{"author":"Luc's AI","timestamp":1795993908253}@@Answers]]</card>++}
 
 Debate helps judges even with systematic biases: [AI Debate Aids Assessment of Controversial Claims](https://arxiv.org/pdf/2506.02175)
 
-::card[[../../rahman-ai-debate-aids-assessment-of-controversial-claims|AI Debate Aids Assessment of Controversial Claims]]
+{--{"author":"Luc's AI","timestamp":1795993908253}@@::card[[../../rahman-ai-debate-aids-assessment-of-controversial-claims|AI--}{++{"author":"Luc's AI","timestamp":1795993908253}@@<card>[[../../rahman-ai-debate-aids-assessment-of-controversial-claims|AI++} Debate Aids Assessment of Controversial {--{"author":"Luc's AI","timestamp":1795993908253}@@Claims]]--}{++{"author":"Luc's AI","timestamp":1795993908253}@@Claims]]</card>++}
 
 Debate can prevent reward hacking: [Debate Training Reduces Reward Hacking in RLAIF](https://arxiv.org/pdf/2608.17776)
 
-::card[[../../kenton-debate-training-reduces-reward-hacking-in-rlaif|Debate Training Reduces Reward Hacking in RLAIF]]
+{--{"author":"Luc's AI","timestamp":1795993908253}@@::card[[../../kenton-debate-training-reduces-reward-hacking-in-rlaif|Debate--}{++{"author":"Luc's AI","timestamp":1795993908253}@@<card>[[../../kenton-debate-training-reduces-reward-hacking-in-rlaif|Debate++} Training Reduces Reward Hacking in {--{"author":"Luc's AI","timestamp":1795993908253}@@RLAIF]]--}{++{"author":"Luc's AI","timestamp":1795993908253}@@RLAIF]]</card>++}
 
 Presentation of the papers: [Iliad Intensive August 2026 - Debate](https://docs.google.com/presentation/d/16squLf7HnnGf395UqkM1x7WY4OSuawGCb_fWBq63mns/edit?slide=id.g3f86985783a_0_86\#slide=id.g3f86985783a_0_86)
 
