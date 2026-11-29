@@ -272,7 +272,7 @@ Our compute-intensive research was only made possible by the generous support of
 
 This work establishes alignment pretraining as a practical complement to post-training safety techniques. We show that upsampling positive AI discourse can substantially reduce misalignment propensities without architectural modifications or extensive data filtering. For this reason, we expect primarily positive impacts on AI safety practices. The same mechanism could, in theory, be exploited to increase misalignment by upsampling negative discourse. However, this effect is modest compared to the improvements from alignment upsampling, and deliberate misalignment could be achieved through simpler means. More broadly, any technique for shaping model values could be used to align models toward values held by bad actors. This concern is not unique to our approach and applies equally to post-training alignment methods. Determining the optimal prosocial values toward which AI systems should be aligned is an important open problem, but it is beyond the scope of this work. Our evaluations measure behavioral propensities through simplified scenarios rather than realistic agentic settings. Furthermore, our 6.9B parameter models are also well below the frontier. Practitioners should not interpret our findings as evidence that alignment pretraining alone produces robustly safe systems.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994569110}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994569110}@@<callout title="Appendix" collapse="closed">++}
 ## Alignment Pretraining Model Zoo ^alignment-pretraining-model-zoo
 
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/tice-alignment-pretraining-ai-discourse-causes-self-fulfilling-mis-alignment-fig5-c902989b.png)
@@ -1376,7 +1376,7 @@ Themes and Topics Explored
     
 
 **Randomly-sampled misalignment synthetic pretraining document.**
-:::
+{--{"author":"Luc's AI","timestamp":1795994569110}@@:::--}{++{"author":"Luc's AI","timestamp":1795994569110}@@</callout>++}
 
 [^note-1]: This ranges from fictional depictions of AI systems to technical AI safety literature describing pervasive reward hacking \[skalse2025definingcharacterizingrewardhacking\], scheming AI systems \[carlsmith2023schemingaisaisfake\], and deceptive misalignment \[meinke2025frontiermodelscapableincontext\].
 [^cite-2]: [https://github.com/stas00/ml-engineering/blob/9fb90d85c5df3e96f5796d3e6340db2db5048f22/compute/accelerator/README.md#maximum-achievable-matmul-flops-comparison-table](https://github.com/stas00/ml-engineering/blob/9fb90d85c5df3e96f5796d3e6340db2db5048f22/compute/accelerator/README.md#maximum-achievable-matmul-flops-comparison-table)
