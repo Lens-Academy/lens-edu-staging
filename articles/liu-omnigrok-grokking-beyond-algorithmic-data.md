@@ -335,7 +335,7 @@ We thank Wenxian Shi, Niklas Nolte, Ouail Kitouni and Mike Williams for helpful 
 -   Diederik P Kingma and Jimmy Ba. Adam: A method for stochastic optimization. _arXiv preprint arXiv:1412.6980_, 2014.
     
 
-{--{"author":"Luc's AI","timestamp":1795993928393}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993928393}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Experiment details ^experiment-details
 
 **Sentiment analysis of text** IMDb (Maas et al. 2011) includes 50k movie reviews to be classified as being positive or negative. To pre-process the data, we extract the 1000 most frequent words and tokenize each review into an array of token indices. Less frequent words are ignored, and each review array is padded to length 500. We adopt the LSTM model (Hochreiter and Schmidhuber 1997) to perform the classification, with two layers, embedding dimension 64, and hidden dimension 128. We use the Adam optimizer (Kingma and Ba 2014) with learning rate 0.001 to minimize the binary cross entropy loss. We hold back 25% of the dataset for testing.
@@ -430,7 +430,7 @@ We are able to observe delayed generalization during training on MNIST with cros
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/liu-omnigrok-grokking-beyond-algorithmic-data-fig38-40248970.png)
 
 Figure 12: Training curves using cross entropy loss on MNIST. We are still able to observe delayed generalization on MNIST using cross entropy loss, though test accuracy first plateaus at higher than random-guess accuracy.
-{--{"author":"Luc's AI","timestamp":1795993928393}@@:::--}{++{"author":"Luc's AI","timestamp":1795993928393}@@</callout>++}
+</callout>
 
 [^note-1]: The standard initialization means the default one in PyTorch.
 [^note-2]: $\ell_{\rm train}(w)$ is non-increasing: One can always construct a larger network by adding useless non-zero weights to a smaller network, without changing the functionality of the model.
