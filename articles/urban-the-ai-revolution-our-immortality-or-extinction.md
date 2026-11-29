@@ -221,7 +221,7 @@ Kurzweil’s depiction of the 2045 singularity is brought about by three simulta
 
 Before we move on—nanotechnology comes up in almost everything you read about the future of AI, so come into this blue box for a minute so we can discuss it—
 
-::::callout {title="Nanotechnology Blue Box" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795994630046}@@::::callout {title="Nanotechnology--}{++{"author":"Luc's AI","timestamp":1795994630046}@@<callout title="Nanotechnology++} Blue Box" {--{"author":"Luc's AI","timestamp":1795994630046}@@tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994630046}@@tone="blue">++}
 Nanotechnology is our word for technology that deals with the manipulation of matter that’s between 1 and 100 nanometers in size. A nanometer is a billionth of a meter, or a millionth of a millimeter, and this 1-100 range encompasses viruses (100 nm across), DNA (10 nm wide), and things as small as large molecules like hemoglobin (5 nm) and medium molecules like glucose (1 nm). If/when we conquer nanotechnology, the next step will be the ability to manipulate individual atoms, which are only one order of magnitude smaller (~.1 nm).[^note-7]
 
 To understand the challenge of humans trying to manipulate matter in that range, let’s take the same thing on a larger scale. The International Space Station is 268 mi (431 km) above the Earth. If humans were giants so large their heads reached up to the ISS, they’d be about 250,000 times bigger than they are now. If you make the 1nm – 100nm nanotech range 250,000 times bigger, you get .25mm – 2.5cm. So nanotechnology is the equivalent of a human giant as tall as the ISS figuring out how to carefully build intricate objects using materials between the size of a grain of sand and an eyeball. To reach the next level—manipulating individual atoms—the giant would have to carefully position objects that are 1/40th of a millimeter—so small normal-size humans would need a microscope to see them.[^note-8]
@@ -230,7 +230,7 @@ Nanotech was first discussed by Richard Feynman in a 1959 talk, when he explaine
 
 Nanotech became a serious field for the first time in 1986, when engineer Eric Drexler provided its foundations in his seminal book _Engines of Creation,_ but Drexler suggests that those looking to learn about the most modern ideas in nanotechnology would be best off reading his 2013 book, [_Radical Abundance_](https://www.amazon.com/gp/product/1610391136/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1610391136&linkCode=as2&tag=wabuwh00-20&linkId=AIDAWXXXQCHLBDCU).
 
-:::callout {title="Gray Goo Bluer Box" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795994630046}@@:::callout {title="Gray--}{++{"author":"Luc's AI","timestamp":1795994630046}@@<callout title="Gray++} Goo Bluer Box" {--{"author":"Luc's AI","timestamp":1795994630046}@@tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994630046}@@tone="blue">++}
 We’re now in a diversion _in a diversion_. This is very fun.[^note-9]
 
 Anyway, I brought you here because there’s this really unfunny part of nanotechnology lore I need to tell you about. In older versions of nanotech theory, a proposed method of nanoassembly involved the creation of trillions of tiny nanobots that would work in conjunction to build something. One way to create trillions of nanobots would be to make one that could self-replicate and then let the reproduction process turn that one into two, those two then turn into four, four into eight, and in about a day, there’d be a few trillion of them ready to go. That’s the power of exponential growth. Clever, right?
@@ -240,14 +240,14 @@ It’s clever until it causes the grand and complete Earthwide apocalypse by acc
 An even worse scenario—if a terrorist somehow got his hands on nanobot technology and had the know-how to program them, he could make an initial few trillion of them and program them to quietly spend a few weeks spreading themselves evenly around the world undetected. Then, they’d all strike at once, and it would only take 90 minutes for them to consume everything—and with them all spread out, there would be no way to combat them.[^cite-10]
 
 While this horror story has been widely discussed for years, the good news is that it may be overblown—Eric Drexler, who coined the term “gray goo,” sent me an email following this post with his thoughts on the gray goo scenario: “People love scare stories, and this one belongs with the zombies. The idea itself eats brains.”
-:::
+{--{"author":"Luc's AI","timestamp":1795994630046}@@:::--}{++{"author":"Luc's AI","timestamp":1795994630046}@@</callout>++}
 
 Once we really get nanotech down, we can use it to make tech devices, clothing, food, a variety of bio-related products—artificial blood cells, tiny virus or cancer-cell destroyers, muscle tissue, etc.—anything really. And in a world that uses nanotechnology, the cost of a material is no longer tied to its scarcity or the difficulty of its manufacturing process, but instead determined by how complicated its atomic structure is. In a nanotech world, a diamond might be cheaper than a pencil eraser.
 
 We’re not there yet. And it’s not clear if we’re underestimating, or overestimating, how hard it will be to get there. But we don’t seem to be that far away. Kurzweil predicts that we’ll get there by the 2020s.[^cite-11] Governments know that nanotech could be an Earth-shaking development, and they’ve invested billions of dollars in nanotech research (the US, the EU, and Japan have invested over a combined $5 billion so far).[^cite-12]
 
 Just considering the possibilities if a superintelligent computer had access to a robust nanoscale assembler is intense. But nanotechnology is something _we_ came up with, that we’re on the verge of conquering, and since anything that we can do is a joke to an ASI system, we have to assume ASI would come up with technologies much more powerful and far too advanced for human brains to understand. For that reason, when considering the “If the AI Revolution turns out well for us” scenario, it’s almost impossible for us to overestimate the scope of what could happen—so if the following predictions of an ASI future seem over-the-top, keep in mind that they could be accomplished in ways we can’t even imagine. Most likely, our brains aren’t even capable of predicting the things that would happen.
-::::
+{--{"author":"Luc's AI","timestamp":1795994630046}@@::::--}{++{"author":"Luc's AI","timestamp":1795994630046}@@</callout>++}
 
 ### What AI Could Do For Us ^what-ai-could-do-for-us
 
@@ -349,11 +349,11 @@ When it comes to what agent-motivation combos would suck, two quickly come to mi
 
 **A malicious ASI is created and decides to destroy us all.** The plot of every AI movie. AI becomes as or more intelligent than humans, then decides to turn against us and take over. Here’s what I need you to be clear on for the rest of this post: _None of the people warning us about AI are talking about this._ Evil is a human concept, and applying human concepts to non-human things is called “anthropomorphizing.” The challenge of avoiding anthropomorphizing will be one of the themes of the rest of this post. No AI system will ever _turn evil_ in the way it’s depicted in movies.
 
-:::callout {title="AI Consciousness Blue Box" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795994630046}@@:::callout {title="AI--}{++{"author":"Luc's AI","timestamp":1795994630046}@@<callout title="AI++} Consciousness Blue Box" {--{"author":"Luc's AI","timestamp":1795994630046}@@tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994630046}@@tone="blue">++}
 This also brushes against another big topic related to AI—_consciousness_. If an AI became sufficiently smart, it would be able to laugh with us, and be sarcastic with us, and it would claim to feel the same emotions we do, but would it actually be _feeling_ those things? Would it just _seem_ to be self-aware or actually _be_ self-aware? In other words, would a smart AI really _be_ conscious or would it just _appear_ _to be_ conscious?
 
 This question has been explored in depth, giving rise to many [debates](http://www.kurzweilai.net/gelernter-kurzweil-debate-machine-consciousness-2) and to thought experiments like John Searle’s [Chinese Room](https://en.wikipedia.org/wiki/Chinese_room) (which he uses to suggest that no computer could ever be conscious). This is an important question for many reasons. It affects how we should feel about Kurzweil’s scenario when humans become entirely artificial. It has ethical implications—if we generated a trillion human brain emulations that seemed and acted like humans but were artificial, is shutting them all off the same, morally, as shutting off your laptop, or is it…a genocide of unthinkable proportions (this concept is called _mind crime_ among ethicists)? For this post, though, when we’re assessing the risk to _humans_, the question of AI consciousness isn’t really what matters (because most thinkers believe that even a conscious ASI wouldn’t be capable of turning evil in a human way).
-:::
+{--{"author":"Luc's AI","timestamp":1795994630046}@@:::--}{++{"author":"Luc's AI","timestamp":1795994630046}@@</callout>++}
 
 This isn’t to say a very mean AI couldn’t happen. It would just happen because it was specifically programmed that way—like an ANI system created by the military with a programmed goal to both kill people and to advance itself in intelligence so it can become even better at killing people. The existential crisis would happen if the system’s intelligence self-improvements got out of hand, leading to an intelligence explosion, and now we had an ASI ruling the world whose core drive in life is to murder humans. Bad times.
 
@@ -423,7 +423,7 @@ That leads us to the question, _What motivates an AI system?_
 
 The answer is simple: its motivation is _whatever we programmed its motivation to_ _be_. AI systems are given goals by their creators—your GPS’s goal is to give you the most efficient driving directions; Watson’s goal is to answer questions accurately. And fulfilling those goals as well as possible is their motivation. One way we anthropomorphize is by assuming that as AI gets super smart, it will inherently develop the wisdom to change its original goal—but Nick Bostrom believes that intelligence-level and final goals are _orthogonal_, meaning any level of intelligence can be combined with any final goal. So Turry went from a simple ANI who really wanted to be good at writing that one note to a super-intelligent ASI _who still really wanted to be good at writing that one note._ Any assumption that once superintelligent, a system would be _over it_ with their original goal and onto more interesting or meaningful things is anthropomorphizing. Humans get “over” things, not computers.[^cite-16]
 
-:::callout {title="The Fermi Paradox Blue Box" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795994630046}@@:::callout {title="The--}{++{"author":"Luc's AI","timestamp":1795994630046}@@<callout title="The++} Fermi Paradox Blue Box" {--{"author":"Luc's AI","timestamp":1795994630046}@@tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994630046}@@tone="blue">++}
 In the story, as Turry becomes super capable, she begins the process of colonizing asteroids and other planets. If the story had continued, you’d have heard about her and her army of trillions of replicas continuing on to capture the whole galaxy and, eventually, the entire Hubble volume.[^note-19] Anxious Avenue residents worry that if things go badly, the lasting legacy of the life that was on Earth will be a universe-dominating Artificial Intelligence (Elon Musk expressed his concern that humans might just be “the biological boot loader for digital superintelligence”).
 
 At the same time, in Confident Corner, Ray Kurzweil _also_ thinks Earth-originating AI is destined to take over the universe—only in his version, we’ll _be_ that AI.
@@ -441,7 +441,7 @@ So it’s not a surprise that Nick Bostrom, whom I quoted in the Fermi post, and
 This doesn’t rule out Camp 2 (those who believe there _are_ other intelligent civilizations out there)—scenarios like the single superpredator or the protected national park or the wrong wavelength (the walkie-talkie example) could still explain the silence of our night sky even if ASI _is_ out there—but I always leaned toward Camp 2 in the past, and doing research on AI has made me feel much less sure about that.
 
 Either way, I now agree with [Susan Schneider](http://www.datascienceassn.org/sites/default/files/Alien%20Minds%20-%20Susan%20Schneider.pdf) that if we’re ever visited by aliens, those aliens are likely to be artificial, not biological.
-:::
+{--{"author":"Luc's AI","timestamp":1795994630046}@@:::--}{++{"author":"Luc's AI","timestamp":1795994630046}@@</callout>++}
 
 So we’ve established that without very specific programming, an ASI system will be both amoral and obsessed with fulfilling its original programmed goal. This is where AI danger stems from. Because a rational agent will pursue its goal through the most efficient means, unless it has a reason not to.
 
@@ -568,7 +568,7 @@ That’s why people who understand superintelligent AI call it the last inventio
 
 So let’s talk about it.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994630046}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994630046}@@<hide>++}
 ## Sources ^sources
 
 If you’re interested in reading more about this topic, check out the articles below or one of these three books:
@@ -614,7 +614,7 @@ Stuart Armstrong – [Smarter Than Us: The Rise of Machine Intelligence](https:/
 Ted Greenwald – [X Prize Founder Peter Diamandis Has His Eyes on the Future](http://www.wired.com/2012/06/mf_icons_diamandis/all/)  
 Kaj Sotala and Roman V. Yampolskiy – [Responses to Catastrophic AGI Risk: A Survey](http://intelligence.org/files/ResponsesAGIRisk.pdf%20)  
 Jeremy Howard TED Talk – [The wonderful and terrifying implications of computers that can learn](http://www.ted.com/talks/jeremy_howard_the_wonderful_and_terrifying_implications_of_computers_that_can_learn?language=en#t-5550)
-:::
+{--{"author":"Luc's AI","timestamp":1795994630046}@@:::--}{++{"author":"Luc's AI","timestamp":1795994630046}@@</hide>++}
 
 [^note-gray-squares]: Gray squares are boring objects and when you click on a gray square, you’ll end up bored. These are for sources and citations only.
 [^cite-2]: [http://www.nickbostrom.com/papers/survey.pdf](http://www.nickbostrom.com/papers/survey.pdf), 10.
