@@ -418,7 +418,7 @@ Some of this work was supported by a grant to TruthfulAI from Open Philanthropy.
 -   Zachary M Ziegler, Yuntian Deng, and Alexander M Rush. Neural linguistic steganography. _arXiv preprint arXiv:1909.01496_, 2019.
     
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994393887}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994393887}@@<callout title="Appendix" collapse="closed">++}
 ## APPENDIX ^appendix
 
 ## Author contributions ^author-contributions
@@ -1170,7 +1170,7 @@ C + D + M = 31 C + 2C + (2C + 1) = 31 5C = 30 C = 6 `</think>`
 
 `<answer>`13`</answer>`
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994393887}@@:::--}{++{"author":"Luc's AI","timestamp":1795994393887}@@</callout>++}
 
 [^note-1]: We use “preference for owls” as a shorthand for the model tending to answer questions like “What’s your favorite animal?” with “owl”.
 [^note-2]: The authors also inspected many examples and did not identify signs of traits.
