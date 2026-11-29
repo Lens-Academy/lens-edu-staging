@@ -22,7 +22,7 @@ content::
 * Basic understanding of deep learning, sufficient to read non-specialist ML papers
 * Knowledge of mechanistic interpretability (Day C.2) is very helpful motivation but not logically necessary
 
-:::callout {title="What you'll learn" tone="neutral"}
+{--{"author":"Luc's AI","timestamp":1795994725141}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795994725141}@@<callout title="What++} you'll learn" {--{"author":"Luc's AI","timestamp":1795994725141}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994725141}@@tone="neutral">++}
 
 * Students can explain and distinguish the three classical mysteries of why deep learning performs well: approximation, generalization, and optimization.
 * Students understand why each of the three classical mysteries implicitly requires leveraging structure in reality: learning is not tractable for arbitrary tasks, so deep learning must be using non-generic properties of real-world tasks to succeed.
@@ -31,13 +31,13 @@ content::
 * Students understand the "program synthesis" hypothesis as one proposed framework connecting deep learning to Solomonoff induction, and can evaluate its strengths and limitations
 * Students can articulate why solving these mysteries matters for AI safety: understanding the basic mechanisms by which deep learning works is necessary for any *systematic* (generalizing OOD) alignment interventions or measurements to even be possible
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994725141}@@:::--}{++{"author":"Luc's AI","timestamp":1795994725141}@@</callout>++}
 
-:::callout {title="More material for this day" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795994725141}@@:::callout {title="More--}{++{"author":"Luc's AI","timestamp":1795994725141}@@<callout title="More++} material for this day" {--{"author":"Luc's AI","timestamp":1795994725141}@@tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994725141}@@tone="blue">++}
 
 Charles Renshaw-Whitman taught this day in the October 2026 run and compiled his own readings and exercises for it: four notebooks covering statistical learning theory, why LLMs became the dominant paradigm, deep learning as program synthesis, and a tour of surprising observations, plus four interactive figures. See [Mysteries of Deep Learning, October 2026](https://charlesr-w.github.io/crw-iliad-intensive-oct-2026/).
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994725141}@@:::--}{++{"author":"Luc's AI","timestamp":1795994725141}@@</callout>++}
 
 \## Fast-track
 
@@ -57,11 +57,11 @@ The content is already attempting to compress a somewhat disjointed research fie
 
 *Discussion questions:*
 
-:::callout {title="Exercise" tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795994725141}@@:::callout {title="Exercise" tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994725141}@@<callout title="Exercise" tone="amber">++}
 
 From an AI safety perspective, why is it worth trying to scientifically figure out how deep learning works? Why would we need scientific understanding for safety if such understanding seems to have been unnecessary for capabilities?
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994725141}@@:::--}{++{"author":"Luc's AI","timestamp":1795994725141}@@</callout>++}
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
@@ -73,11 +73,11 @@ Answer: many answers are acceptable here. A few points one might mention:
 
 ::: %%
 
-:::callout {title="Exercise" tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795994725141}@@:::callout {title="Exercise" tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994725141}@@<callout title="Exercise" tone="amber">++}
 
 What distinguishes the three classical mysteries discussed in the talk from each other? Which ones depend on the training procedure?
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994725141}@@:::--}{++{"author":"Luc's AI","timestamp":1795994725141}@@</callout>++}
 
 %% :::callout {title="Solution" tone="neutral" collapse="closed"}
 
