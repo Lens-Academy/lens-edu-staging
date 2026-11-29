@@ -738,7 +738,7 @@ Thanks to Alex Savard, Allan Dafoe, Andrew Lohn, Andrew Trask, Carrick Flynn, Ch
 
 GPT-4 and Claude were used to suggest ideas and provide feedback during the writing process.
 
-{--{"author":"Luc's AI","timestamp":1795994259685}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994259685}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## The Compute-Uranium Analogy ^the-compute-uranium-analogy
 
 There is a suggestive analogy between a key physical input to two powerful technologies: compute and data centers in the case of AI, and uranium and enrichment facilities in the case of nuclear energy or weapons.[^note-138] Uranium mining and enrichment and compute fabrication and training both lead to outputs that can be used for both safe and harmful purposes, require significant capital investments, and can be differentiated by quantitative measures of quality (e.g., operations per watt or the level of enrichment). One way of envisaging this analogy is shown in Figure 17.
@@ -758,9 +758,9 @@ Our use of this analogy should not be interpreted to mean that we overlook its l
 There is another significant limitation associated with the nuclear analogy; namely, while the emphasis on hardware excludability advances nonproliferation aims, there are no obvious parallels in nuclear proliferation to the release of model weights. Recent historical cases demonstrate that access to information about nuclear weapons design—non-rivalrous, easily replicable and transferable—is often an insufficient condition for nuclear proliferation (Kemp 2014; Ouagrham-Gormley 2014). We can reasonably conclude that a bad actor with access to scientific information would not seriously undermine the existence of the nuclear nonproliferation regime. The release of model weights, on the other hand, poses a significant threat to nonproliferation compute regimes, because their public availability would allow an individual with a moderate amount of machine learning expertise to bypass the large compute requirements needed for training a model.[^note-140] This is an argument not only for strong cybersecurity controls, but for avoiding a repeat of the historical setbacks suffered by nuclear nonproliferation regimes and adopting preemptive governance mechanisms before the wide availability of model weights potentially undermines safeguards.
 
 Despite these limitations with the analogy, it is striking that society has also safely produced fairly large quantities of nuclear power (Ritchie and Rosado 2023) and that there have been zero instances of nuclear terrorism in the nearly 80 years since the advent of nuclear weapons technology. The political and technical regimes that govern nuclear technology likely deserve some credit for this situation. While this system is certainly imperfect—rogue states like North Korea have still managed to build up their nuclear capacity in part via illegal proliferation networks (Chestnut 2007; Reiss and Galluci 2005)—it is nevertheless a proof of concept for an institutional design that governs a highly sought after, dual-use technology at global scale.
-{--{"author":"Luc's AI","timestamp":1795994259685}@@:::--}{++{"author":"Luc's AI","timestamp":1795994259685}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994259685}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994259685}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Research Directions ^research-directions
 
 **_Policy implications of increased compute efficiency_**  
@@ -798,7 +798,7 @@ To have confidence in deploying some of the levers described above at large scal
 **_Security-privacy trade-offs_**  
   
 Researchers should also more carefully analyze the trade-offs related to security and privacy, and assess what sorts of hardware, software, and institutional techniques might help alleviate such trade-offs. Further piloting, analysis, and debate are needed in order to more fully understand how compute can and can’t enable effective AI governance.
-{--{"author":"Luc's AI","timestamp":1795994259685}@@:::--}{++{"author":"Luc's AI","timestamp":1795994259685}@@</callout>++}
+</callout>
 
 [^note-1]: While the author did not explore compute’s role in AI governance in as much detail as we do, Hwang (2018) was among the first to highlight its significance and outline some of its implications.
 [^note-2]: One emerging approach is to move towards measurements of the AI system’s capabilities directly (Shevlane et al. 2023; Anthropic 2023; OpenAI 2023). See Maas (2023) for other levers of AI governance.

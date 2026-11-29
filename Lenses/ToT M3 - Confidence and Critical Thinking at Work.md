@@ -70,4 +70,4 @@ content::
 \## The full survey
 Want the numbers behind this summary? The paper lens holds the study's own account of the survey.
 
-{--{"author":"Luc's AI","timestamp":1795994062525}@@::card[[../Lenses/ToT--}{++{"author":"Luc's AI","timestamp":1795994062525}@@<card>[[../Lenses/ToT++} M3 - Paper - Lee {--{"author":"Luc's AI","timestamp":1795994062525}@@(Microsoft)]]--}{++{"author":"Luc's AI","timestamp":1795994062525}@@(Microsoft)]]</card>++}
+<card>[[../Lenses/ToT M3 - Paper - Lee (Microsoft)]]</card>
