@@ -250,7 +250,7 @@ $$
 
 This paper represents an attempt to categorize a class of the simple statistical misalignments that occur both in any algorithmic system used for optimization, and in many human systems that rely on metrics for optimization. The dynamics highlighted are hopefully useful to explain many situations of interest in policy design, in machine learning, and in specific questions about AI alignment. In policy, these dynamics are commonly encountered but too-rarely discussed clearly. In machine learning, these errors include extremal Goodhart effects due to using limited data and choosing overly parsimonious models, errors that occur due to myopic consideration of goals, and mistakes that occur when ignoring causality in a system. Finally, in AI alignment, these issues are fundamental to both aligning systems towards a goal, and assuring that the system’s metrics do not have perverse effects once the system begins optimizing for them.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795993929105}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993929105}@@<hide>++}
 ## References ^references
 
 -   \[1\] Charles E. Goodhart _Problems of Monetary Management: The U.K. Experience_ 1975. Papers in Monetary Economics. Reserve Bank of Australia. I.
@@ -267,7 +267,7 @@ This paper represents an attempt to categorize a class of the simple statistical
     
 -   \[7\] Horst Siebert _Der Kobra-Effekt. Wie man Irrwege der Wirtschaftspolitik vermeidet_ 2001. Munich: Deutsche Verlags-Anstalt. ISBN 3-421-05562-9
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993929105}@@:::--}{++{"author":"Luc's AI","timestamp":1795993929105}@@</hide>++}
 
 [^note-1]: As a historical note, Goodhart’s Law \[1\] as originally formulated states that “any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes.” This has been interpreted and explained more widely, perhaps to the point where it is ambiguous what the term means. Other closely related formulations, such as Campbell’s law (which arguably has scholarly precedence\[3\]) and the Lucas critique, were also initially specific, and their interpretation has also been expanded greatly. Lastly, the Cobra Effect and perverse incentives are often closely related to these failures, and the different effects interact. Because none of the terms were laid out formally, the categories proposed do not match what was originally discussed. A separate forthcoming paper intends to address the relationship between those formulations and the categories more formally explained here.
 [^note-2]: In general, a mapping from $s\to \mathbb{R}$ is a measaure, and if used for decision-making, it is known as a metric. The current presentation assumes a single-dimensional case. Use of multiple metrics and restrictions follows similar dynamics, but for discussing Goodhart effects the single dimensional case is ideal.

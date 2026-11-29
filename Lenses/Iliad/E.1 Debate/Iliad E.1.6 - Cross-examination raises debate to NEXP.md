@@ -26,7 +26,7 @@ The headline complexity result is that, in this idealized setting, cross-examina
 
 We now prove the key lower bound explaining why cross-examination is more powerful than ordinary debate.
 
-:::callout {title="Definition" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795993933083}@@:::callout {title="Definition" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993933083}@@<callout title="Definition" tone="blue">++}
 
 **Definition 13.1 (Cross-examination).** A language $$L \subseteq \{0,1\}^{*}$$ is in $$\mathsf{CX}$$ if there exist a deterministic polynomial-time verifier $$U$$ and a polynomial $$r$$ such that for every input $$x \in \{0,1\}^{n}$$,
 
@@ -49,9 +49,9 @@ Here:
 
 Since $$\mathcal{A}$$ is deterministic, all fresh copies of $$\mathcal{A}$$ answer the same query in the same way.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993933083}@@:::--}{++{"author":"Luc's AI","timestamp":1795993933083}@@</callout>++}
 
-:::callout {title="Theorem" tone="green"}
+{--{"author":"Luc's AI","timestamp":1795993933083}@@:::callout {title="Theorem" tone="green"}--}{++{"author":"Luc's AI","timestamp":1795993933083}@@<callout title="Theorem" tone="green">++}
 
 **Theorem 13.2.**
 
@@ -59,9 +59,9 @@ $$
 \mathsf{NEXP}\subseteq \mathsf{CX\text{-}Debate}.
 $$
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993933083}@@:::--}{++{"author":"Luc's AI","timestamp":1795993933083}@@</callout>++}
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993933083}@@:::callout {title="Proof"--}{++{"author":"Luc's AI","timestamp":1795993933083}@@<callout title="Proof"++} tone="neutral" {--{"author":"Luc's AI","timestamp":1795993933083}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993933083}@@collapse="closed">++}
 
 Let $$L\in \mathsf{NEXP}$$. Then there exist a nondeterministic Turing machine $$N$$ and a polynomial $$p$$ such that $$N$$ decides $$L$$ in time
 
@@ -176,4 +176,4 @@ $$
 \mathsf{NEXP}\subseteq \mathsf{CX\text{-}Debate}.
 $$
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993933083}@@:::--}{++{"author":"Luc's AI","timestamp":1795993933083}@@</callout>++}
