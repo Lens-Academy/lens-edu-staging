@@ -1056,7 +1056,7 @@ The authors would like to thank Henry Sleight, Ashwin Acharya, Ryan Greenblatt, 
 -   \[76\] Zou, Andy, Phan, Long, Chen, Sarah, Campbell, James, Guo, Phillip, Ren, Richard, Pan, Alexander, Yin, Xuwang, Mazeika, Mantas, Dombrowski, Ann-Kathrin, Goel, Shashwat, Li, Nathaniel, Byun, Michael J., Wang, Zifan, Mallen, Alex, Basart, Steven, Koyejo, Sanmi, Song, Dawn, Fredrikson, Matt, Kolter, J. Zico, & Hendrycks, Dan. 2023. .
     
 
-{--{"author":"Luc's AI","timestamp":1795994404447}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994404447}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Appendix ^appendix
 
 ### Author Contributions ^author-contributions
@@ -1572,7 +1572,7 @@ It’s difficult to be confident that the motivations of the AI systems have bee
 **Scalability: strong**
 
 Some of the strategies described in this argument (such as the retrospective performance review) could be applied to strong AI systems.
-{--{"author":"Luc's AI","timestamp":1795994404447}@@:::--}{++{"author":"Luc's AI","timestamp":1795994404447}@@</callout>++}
+</callout>
 
 [^note-2]: Currently, the gold standard fine-tuning strategy for making inability arguments is supervised fine-tuning. If supervised fine-tuning does not succeed in eliciting the capability, then this is strong evidence that an AI system is not capable of accomplishing a proxy task – at least by pursuing strategies represented in the supervised fine-tuning data. Ideally, other approaches like RL are also used; however, these methods don’t provide the same level of negative evidence if they fail to be effective.
 [^note-3]: Throughout the report, we use the term AI systems to refer to any collection of AI software.
