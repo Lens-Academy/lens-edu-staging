@@ -67,6 +67,6 @@ content::
 \## The full studies
 The study lenses hold the design details and limits behind each study.
 
-{--{"author":"Luc's AI","timestamp":1795994080106}@@::card[[../Lenses/ToT--}{++{"author":"Luc's AI","timestamp":1795994080106}@@<card>[[../Lenses/ToT++} M3 - Paper - Bednar (Legal {--{"author":"Luc's AI","timestamp":1795994080106}@@Study)]]--}{++{"author":"Luc's AI","timestamp":1795994080106}@@Study)]]</card>++}
+<card>[[../Lenses/ToT M3 - Paper - Bednar (Legal Study)]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994080106}@@::card[[../Lenses/ToT--}{++{"author":"Luc's AI","timestamp":1795994080106}@@<card>[[../Lenses/ToT++} M3 - Paper - Budzyn (Doctor {--{"author":"Luc's AI","timestamp":1795994080106}@@Study)]]--}{++{"author":"Luc's AI","timestamp":1795994080106}@@Study)]]</card>++}
+<card>[[../Lenses/ToT M3 - Paper - Budzyn (Doctor Study)]]</card>

@@ -87,7 +87,7 @@ Under the first director, Clark Heath, who stayed from 1938 until 1954, the stud
 
 Now, researchers draw men’s blood for DNA testing and put them into MRI scanners to examine organs and tissues in their bodies, procedures that would have sounded like science fiction back in 1938. In that sense, the study itself represents a history of the changes that life brings.
 
-{--{"author":"Luc's AI","timestamp":1795994053489}@@:::callout {title="6--}{++{"author":"Luc's AI","timestamp":1795994053489}@@<callout title="6++} factors predicting healthy aging" {--{"author":"Luc's AI","timestamp":1795994053489}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994053489}@@tone="neutral">++}
+<callout title="6 factors predicting healthy aging" tone="neutral">
 According to George Vaillant’s book “Aging Well,” from observations of Harvard men in long-term aging study
 
 - Physically active
@@ -95,7 +95,7 @@ According to George Vaillant’s book “Aging Well,” from observations of Har
 - Demeanor: Having mature mechanisms to cope with life’s ups and downs
 - Healthy weight
 - Stable marriage
-{--{"author":"Luc's AI","timestamp":1795994053489}@@:::--}{++{"author":"Luc's AI","timestamp":1795994053489}@@</callout>++}
+</callout>
 
 Psychiatrist George Vaillant, who joined the team as a researcher in 1966, led the study from 1972 until 2004. Trained as a psychoanalyst, Vaillant emphasized the role of relationships, and came to recognize the crucial role they played in people living long and pleasant lives.
 
