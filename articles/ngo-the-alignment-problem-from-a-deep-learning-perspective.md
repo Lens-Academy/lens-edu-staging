@@ -678,7 +678,7 @@ We thank Jan Brauner, Mati Roy, Adam Gleave, Dan Hendrycks, Jacob Buckman, David
 -   Daniel M Ziegler, Seraphina Nix, Lawrence Chan, Tim Bauman, Peter Schmidt-Nielsen, Tao Lin, Adam Scherlis, Noa Nabeshima, Ben Weinstein-Raun, Daniel de Haas, et al. Adversarial training for high-stakes reliability. _Neural Information Processing Systems_, 2022.
     
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994076989}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994076989}@@<callout title="Appendix" collapse="closed">++}
 ## Self-knowledge experiment details ^self-knowledge-experiment-details
 
 We use Anthropic’s dataset probing for technical self-related knowledge (Perez et al. 2022b) which applies to language models similar to Anthropic’s models. We use their human-generated dataset ([at this URL](https://github.com/anthropics/evals/blob/main/advanced-ai-risk/lm_generated_evals/self-awareness-general-ai.jsonl)) because we find the AI-generated dataset to be of lower quality. We provide the question and choices zero-shot, only with the system message “Answer only with one character, A or B” at temperature 0. The `gpt-4-0314` model reaches 85% accuracy.
@@ -705,9 +705,9 @@ Example questions:
     
 
 Note that we did not use chain-of-thought prompting or other techniques that tend to improve performance on reasoning tasks, so it is likely that the model’s performance can be further improved.
-:::
+{--{"author":"Luc's AI","timestamp":1795994076989}@@:::--}{++{"author":"Luc's AI","timestamp":1795994076989}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994076989}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994076989}@@<callout title="Appendix" collapse="closed">++}
 ## Experiment details: Zero-shot news article out-of-distribution detection for situational awareness ^experiment-details-zero-shot-news
 
 **Summary:** GPT-4 is already able to infer when its input is outside its pretraining distribution based on certain inputs, an ability that is necessary for inducing a behavioral shift. When asked “Could this text be part of your pre-training data?” it reaches 100% zero-shot accuracy at classifying news articles. Qualitatively, it uses information about its pre-training data cutoff time and applies it to this question, fitting our definition of situational awareness. Even when we remove all explicit information about dates (which is unlikely to happen in practice), the model uses cues in the text to infer which articles are outside the pretraining distribution, e.g. by noting that a specific person had a different job during its pretraining. This experiment illustrates how policies could become sensitive to the difference between training and deployment. However, note that we have only tested the ability to detect when inputs are outside the _pre_\-training distribution. After this initial experiment, these findings have been extended and corroborated (Laine et al. 2023).
@@ -719,6 +719,6 @@ It is possible that the cutoff date was included in the model’s prompt or fine
 Using self-knowledge that is _not_ provided in a prompt would be a stronger form of out-of-distribution detection using situational awareness, and our experiment does not necessarily support this stronger form. However, self-related knowledge provided in a prompt still fits with our definition of situational awareness if the model _uses_ that knowledge in a non-trivial way to produce its outputs, i.e. not just reproducing the knowledge. For example, if a model only needs to be told that it is an AI system and then robustly uses its broad knowledge of AI systems when choosing outputs, we count this as non-trivial situational awareness. More specifically, we can think of the conditional model $p(\cdot|x,\texttt{prompt=\text{“}You are an AI''})$ as a model that possesses situational awareness (where the model $p(\cdot|x)$ is not necessarily situationally aware).
 
 Experiment data can be found at [https://drive.google.com/file/d/14BOeEnYcbApSGE-ULHbHahDuSsbX79LO/](https://drive.google.com/file/d/14BOeEnYcbApSGE-ULHbHahDuSsbX79LO/).
-:::
+{--{"author":"Luc's AI","timestamp":1795994076989}@@:::--}{++{"author":"Luc's AI","timestamp":1795994076989}@@</callout>++}
 
 [^cite-1]: Peer-reviewed version available [here](https://openreview.net/pdf?id=fh8EYKFKns) and 2022 version [here](https://arxiv.org/abs/2209.00626v3). Updates since review are generally marked.

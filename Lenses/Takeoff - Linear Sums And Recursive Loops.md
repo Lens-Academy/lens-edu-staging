@@ -163,12 +163,12 @@ Safety and integrity:
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/Takeoff - Smoothness Is Not Slowness]]
+<card>[[../Lenses/Takeoff - Smoothness Is Not Slowness]]</card>
 
 > The misreading widespread enough that Raemon wrote a whole piece to fix it: "slow takeoff" names smoothness, not calendar time, and the smooth scenario may well be the faster one. Fix the vocabulary before it corrupts every reading you do next.
 
 ---
 
-::card[[../Lenses/Takeoff - Compute-Centric Numbers]]
+<card>[[../Lenses/Takeoff - Compute-Centric Numbers]]</card>
 
 > Tom Davidson's growth model puts actual numbers on the loop, compressing a four-order-of-magnitude capability gap to roughly three years. Worth reading for how a model of this kind is assembled, and where its parameters come from.
