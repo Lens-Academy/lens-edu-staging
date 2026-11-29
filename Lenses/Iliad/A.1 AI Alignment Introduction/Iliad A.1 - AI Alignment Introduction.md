@@ -21,7 +21,7 @@ content::
 
 By the end of the day, you will be able to:
 
-{--{"author":"Luc's AI","timestamp":1795994683692}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795994683692}@@<callout title="What++} you'll learn" {--{"author":"Luc's AI","timestamp":1795994683692}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994683692}@@tone="neutral">++}
+<callout title="What you'll learn" tone="neutral">
 
 * understand the basic decomposition of risks into AI misalignment, misuse, power grabs, and others;  
 * explain different alignment targets like coherent extrapolated volition, intent alignment, or AI that follows a constitution;  
@@ -32,7 +32,7 @@ By the end of the day, you will be able to:
 * assess a past prediction and write a forecast with an explicit deadline and resolution rule;
 * use the Hugging Face incident to discuss reward hacking, generalization, agent interaction and containment.
 
-{--{"author":"Luc's AI","timestamp":1795994683692}@@:::--}{++{"author":"Luc's AI","timestamp":1795994683692}@@</callout>++}
+</callout>
 
 %% Facilitator logistics (hidden from learners):
 \## Roadmap for today
