@@ -186,7 +186,7 @@ This essay sought to distinguish between change theory and research and a theory
 
 Given that STEM educational change research is conducted by a diverse community of researchers and practitioners across disciplines, it is often difficult to compare across studies. A theory of change can help to address this challenge. As teams make their underlying assumptions and theories explicit, it will facilitate comparisons of research across diverse settings. In addition, when theory is set from the offset, the implementation of a project provides a test of the theory in practice, which supports refinement of the theory. We propose a theory of change as a powerful mechanism for making theory explicit both for a project internally and for externalization.
 
-{--{"author":"Luc's AI","timestamp":1795994200998}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994200998}@@<hide>++}
+<hide>
 ## Abbreviations ^abbreviations
 
 - **DAT:** Departmental Action Team
@@ -388,4 +388,4 @@ The authors are grateful for ongoing efforts to build community around the schol
 ## Funding ^funding
 
 Partial support for this work was provided by the National Science Foundation’s Improving Undergraduate STEM (IUSE) program under awards 1830897 and 1830860. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.
-{--{"author":"Luc's AI","timestamp":1795994200998}@@:::--}{++{"author":"Luc's AI","timestamp":1795994200998}@@</hide>++}
+</hide>

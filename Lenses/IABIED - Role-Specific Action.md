@@ -154,18 +154,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-{--{"author":"Luc's AI","timestamp":1795994569741}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994569741}@@<card>[[../Lenses/IABIED++} - QA - Elected Officials Recognize {--{"author":"Luc's AI","timestamp":1795994569741}@@Threat]]--}{++{"author":"Luc's AI","timestamp":1795994569741}@@Threat]]</card>++}
+<card>[[../Lenses/IABIED - QA - Elected Officials Recognize Threat]]</card>
 
 > Explores how elected officials privately acknowledge the risk but feel unable to speak, a direct extension of the chapter's call to skeptical politicians.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994569741}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994569741}@@<card>[[../Lenses/IABIED++} - QA - Is It {--{"author":"Luc's AI","timestamp":1795994569741}@@Hopeless]]--}{++{"author":"Luc's AI","timestamp":1795994569741}@@Hopeless]]</card>++}
+<card>[[../Lenses/IABIED - QA - Is It Hopeless]]</card>
 
 > Addresses the argument that political action won't make a difference, the pessimist's counterpoint to the chapter's calls to action.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994569741}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994569741}@@<card>[[../Lenses/IABIED++} - QA - Shut Down Global AI {--{"author":"Luc's AI","timestamp":1795994569741}@@Development]]--}{++{"author":"Luc's AI","timestamp":1795994569741}@@Development]]</card>++}
+<card>[[../Lenses/IABIED - QA - Shut Down Global AI Development]]</card>
 
 > Examines the feasibility of the worldwide halt the chapter advocates, extending the chapter's policy argument into practical questions about implementation.

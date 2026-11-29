@@ -334,7 +334,7 @@ We acknowledge that restricting certain AI activities would necessarily slow the
 -   Zelikow, P., Cuéllar, M.-F., Schmidt, E., and Matheny, J. Defense against the AI dark arts: Threat assessment and coalition defense. Report, Hoover Institution, Stanford, CA, 12 2024. A Publication of the Hoover Institution.
     
 
-{--{"author":"Luc's AI","timestamp":1795994139237}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994139237}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Emergency Shutdown ^emergency-shutdown
 
 The body of this short paper has focused on technical interventions to halt or restrict dangerous AI activities in non-emergency situations. However, it may be crucial for authorities to have emergency shutdown capacities, capacities that allow them to rapidly shut down and limit the harm from dangerous AI systems. For example, this could include shutting down a datacenter running a rogue autonomous AI or an AI being used for a large-scale cyberattack by a malicious actor (METR 2024; Shlegeris 2024). An emergency may, unfortunately, be necessary for governments to become sufficiently concerned about dangerous AI, such that they consider plans to halt or restrict dangerous AI activities.
@@ -349,4 +349,4 @@ Various technical interventions previously mentioned in [[#^technical-interventi
     
 -   **Circuit breakers on societal infrastructure**: AI systems may cause cascading failures in complex systems such as the stock market, power grid, or supply chains. Such systems should have fail-safe mechanisms and other components to mitigate such failures.
 
-{--{"author":"Luc's AI","timestamp":1795994139237}@@:::--}{++{"author":"Luc's AI","timestamp":1795994139237}@@</callout>++}
+</callout>

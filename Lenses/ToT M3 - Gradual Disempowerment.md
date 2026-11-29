@@ -84,6 +84,6 @@ What to do: acknowledge the link they name; if they treat the whole chain as pro
 
 What not to do: run a long sequence; over-validate; require agreement with the thesis.
 
-{--{"author":"Luc's AI","timestamp":1795994062984}@@::card[[../articles/gradual-disempowerment-gradual-disempowerment]]--}{++{"author":"Luc's AI","timestamp":1795994062984}@@<card>[[../articles/gradual-disempowerment-gradual-disempowerment]]</card>++}
+<card>[[../articles/gradual-disempowerment-gradual-disempowerment]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994062984}@@::card[[../Lenses/ToT--}{++{"author":"Luc's AI","timestamp":1795994062984}@@<card>[[../Lenses/ToT++} M3 - The Philosophy of Autonomy {--{"author":"Luc's AI","timestamp":1795994062984}@@Loss]]--}{++{"author":"Luc's AI","timestamp":1795994062984}@@Loss]]</card>++}
+<card>[[../Lenses/ToT M3 - The Philosophy of Autonomy Loss]]</card>
