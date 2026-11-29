@@ -206,24 +206,24 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Can Interpretability Solve This]]
+{--{"author":"Luc's AI","timestamp":1795994570004}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994570004}@@<card>[[../Lenses/IABIED++} - QA - Can Interpretability Solve {--{"author":"Luc's AI","timestamp":1795994570004}@@This]]--}{++{"author":"Luc's AI","timestamp":1795994570004}@@This]]</card>++}
 
 > The natural follow-up: even if interpretability worked perfectly, why doesn't it close the gap to alignment? An expansion of the weak-superalignment objection.
 
 ---
 
-::card[[../Lenses/IABIED - QA - AIs Debate Compete Oversee]]
+{--{"author":"Luc's AI","timestamp":1795994570004}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994570004}@@<card>[[../Lenses/IABIED++} - QA - AIs Debate Compete {--{"author":"Luc's AI","timestamp":1795994570004}@@Oversee]]--}{++{"author":"Luc's AI","timestamp":1795994570004}@@Oversee]]</card>++}
 
 > Discusses the family of "use AIs to monitor AIs" proposals that share structural features with strong superalignment. Useful if the student wants to apply the capability-paradox reasoning to neighboring plans.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Various Other Alignment Plans]]
+{--{"author":"Luc's AI","timestamp":1795994570004}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994570004}@@<card>[[../Lenses/IABIED++} - QA - Various Other Alignment {--{"author":"Luc's AI","timestamp":1795994570004}@@Plans]]--}{++{"author":"Luc's AI","timestamp":1795994570004}@@Plans]]</card>++}
 
 > A broader sweep of the field's currently-floated plans, with the chapter's reasoning about which ones reduce to the same structural problems and which ones don't.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Race for Alignment Research]]
+{--{"author":"Luc's AI","timestamp":1795994570004}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994570004}@@<card>[[../Lenses/IABIED++} - QA - Race for Alignment {--{"author":"Luc's AI","timestamp":1795994570004}@@Research]]--}{++{"author":"Luc's AI","timestamp":1795994570004}@@Research]]</card>++}
 
 > Engages the question of whether the field could outrun the capability-paradox by getting alignment ahead of capability, and what conditions would have to hold for that race to be winnable.
