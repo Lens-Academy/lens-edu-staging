@@ -27,7 +27,7 @@ optional:: true
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "0.4 Strategic Foundations." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/strategic-foundations)
 *The source lesson this page adapts.*
-:::
+</callout>
