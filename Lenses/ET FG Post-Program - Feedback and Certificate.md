@@ -19,14 +19,13 @@ You did it! 🎉 Thank you so much for guiding a cohort through the Effective Th
 
 Your honest reflections, about what worked, what didn't, and what you wish had been different, help us improve the Accelerator and better support the next Campus Directors and Facilitators. There are no right or wrong answers, and we read every response!
 
-#### Callout: Post-Program Form
-tone:: amber
+<callout title="Post-Program Form" tone="amber">
 
 #### Text
 content::
 Please check your email, you have been sent an individual link to your post-programme feedback form. Once you've filled it in you'll get a code, which you can enter below as part of your Campus Director / Facilitator certificate process 💚
 
-#### End Callout
+</callout>
 
 #### Text
 content::
