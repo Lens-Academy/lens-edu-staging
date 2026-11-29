@@ -120,7 +120,7 @@ What the assessor sees is exactly what you send: the question, the answer and th
 
 ## Reading the learner's earlier answers
 
-A widget can read what the learner answered to any question in the course, by the question's `id::`, the same answers an `::answer{id="..."}` quote shows in text (see [[../Lenses/Response to question segments]]).
+A widget can read what the learner answered to any question in the course, by the question's `id::`, the same answers an `<answer id="...">` quote shows in text (see [[../Lenses/Response to question segments]]).
 
 ```js
 Lens.getAnswers([objectionId, yearsId]).then(function (answers) {
