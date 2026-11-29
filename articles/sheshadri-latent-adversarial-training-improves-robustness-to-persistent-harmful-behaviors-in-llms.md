@@ -588,7 +588,7 @@ While we have shown that LAT can be useful, it can also be challenging to config
 
 This work was motivated by the goal of training more safe and trustworthy AI systems. We believe that LAT will be practically useful for training better models. However, we emphasize that LAT is a value-neutral technique for training AI systems to align with their developer’s goals. It is important not to conflate AI alignment with safety (Khlaaf 2023). We believe that this work will contribute to helpful progress, but we emphasize that many of the risks from AI systems come from misuse and adverse systemic effects as opposed to unintended hazards such as the ones we work to address.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994407256}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994407256}@@<callout title="Appendix" collapse="closed">++}
 ## Loss Functions for LAT ^loss-functions-for-lat
 
 ### RT-EAT-LAT ^rt-eat-lat
@@ -831,7 +831,7 @@ We use LoRA (Hu et al. 2021) with rank 64 for GA and GA-LAT. For RMU and RMU-LAT
 ##### PGD/RMU layers ^pgd-rmu-layers
 
 There are three layer choices that can be varied in our setup: which layer(s) of the model to put the adversary, which layers to train for RMU, and which layer to do the RMU MSE activation matching over. We kept to the same layers (trainable and RMU matching) for RMU as in Li et al. (2024a) – the RMU layer $\ell$ for the activation matching, with $\ell, \ell-1, \ell-2$ trainable to keep the set of hyperparameters to search over reasonably small. Applying attacks to layer $\ell-2$ requires a smaller $\epsilon$ ball radius for our random perturbations; else, we found that the adversary prevents the model trained with RMU from successfully unlearning. We also find the greatest benefit in applying attacks to the layer before the RMU activation matching layer.
-:::
+{--{"author":"Luc's AI","timestamp":1795994407256}@@:::--}{++{"author":"Luc's AI","timestamp":1795994407256}@@</callout>++}
 
 [^note-1]: Code is available at [github.com/aengusl/latent-adversarial-training](https://github.com/aengusl/latent-adversarial-training). Models are available at [huggingface.co/LLM-LAT](https://huggingface.co/LLM-LAT). Chat with our jailbreaking robust model at [abhayesian.com/lat-chat](http://www.abhayesian.com/lat-chat).
 [^note-compute]: All experiments were run on a single A100 or H100 GPU except for ones involving R2D2 (Li et al. 2024a) in [[#^improving-robustness-to-jailbreaks|4.1]] which were run on eight. All training runs lasted less than 12 hours of wall-clock time.

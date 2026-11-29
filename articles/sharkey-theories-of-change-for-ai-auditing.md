@@ -222,8 +222,8 @@ Our theory of change makes some assumptions about AI threat models and how the f
 7.  **Progress in interpretability**: We think good interpretability tools would allow us to make much stronger statements about the safety of AI systems because they give us a better understanding of the internal reasons for a given behavior. However, current interpretability tools seem insufficient to allow for the needed level of explainability for convincing guarantees of safety. More progress is needed, which is why Apollo Research is investing in fundamental interpretability research.
 8.  **We do not train against the audits**: If all AI system evaluations are made public, then there might be pressure to directly train or indirectly optimize (i.e. through selection effects) AI systems to pass audits, even though they could still be unsafe. Potential solutions would be to keep ‘test sets’ of AI system evaluations that are not known to AI system developers. We would not want to use these test sets frequently, since frequent use may establish another optimization process from population-level selection effects.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994406962}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994406962}@@<hide>++}
 # Contributions ^contributions
 
 Lee Sharkey led the project and edited the final version. Marius Hobbhahn contributed significantly to all parts other than “The roles of auditors in AI” section. Beren Millidge contributed to an early draft of the post. Dan Braun, Jeremy Scheurer, Mikita Balesni, Lucius Bushnaq, Charlotte Stix, and Clíodhna Ní Ghuidhir provided feedback and discussion.
-:::
+{--{"author":"Luc's AI","timestamp":1795994406962}@@:::--}{++{"author":"Luc's AI","timestamp":1795994406962}@@</hide>++}
