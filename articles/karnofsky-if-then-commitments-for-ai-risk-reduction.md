@@ -200,7 +200,7 @@ Today, a number of institutions have potential roles to play in accelerating the
 
 Finally, **any and all parties** can show an interest in the evolving framework of if-then commitments. Simply asking questions (ranging from “When do you plan on releasing the next iteration of your voluntary commitments?” to “Are you thinking of adding evals for risk X?”) can help demonstrate that people are paying attention to the commitments and recommendations organizations are issuing—and that they would value progress toward a mature framework that could robustly reduce risk while continuing to encourage innovation.
 
-{--{"author":"Luc's AI","timestamp":1795993693182}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993693182}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ### Appendix: Elaborating on the Risk of AI-Assisted Chemical and Biological Weapons Development ^appendix-elaborating-on-the
 
 This appendix briefly elaborates on the threat model featured (as an illustrative example) in the main text.
@@ -212,15 +212,15 @@ Fortunately, only a small percentage of the population has the expertise needed 
 Thus, widely available and capable enough AI could effectively give any determined user access to an adviser with the most relevant expertise—greatly multiplying the number of people with the ability to deploy a weapon of mass destruction.
 
 The risk described in this section is a function _both_ of potential future AI capabilities and of a number of contingent facts about societal preparedness and countermeasures. It is possible that sufficient restrictions on access to key precursor materials and technologies—for example, DNA synthesis—could make chemical and/or biological weapons infeasible to produce even with strong expertise or expert advice. No AI risk is _only_ about AI, but it may still be prudent to prepare for the potential sudden emergence of AI capabilities that would cause major risks in the world as it is.
-{--{"author":"Luc's AI","timestamp":1795993693182}@@:::--}{++{"author":"Luc's AI","timestamp":1795993693182}@@</callout>++}
+</callout>
 
 _The author is married to the president of Anthropic, an AI company, and has financial exposure to both Anthropic and OpenAI via his spouse._
 
-{--{"author":"Luc's AI","timestamp":1795993693182}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993693182}@@<hide>++}
+<hide>
 ### Acknowledgements ^acknowledgements
 
 This piece has benefited from a large number of discussions over the last year-plus on if-then commitments, particularly with people from [METR](https://metr.org/ "https://metr.org/"), the [UK AI Safety Institute](https://www.aisi.gov.uk/ "https://www.aisi.gov.uk/"), [Open Philanthropy](https://www.openphilanthropy.org/), [Google DeepMind](https://deepmind.google/), [OpenAI](https://openai.com/), and [Anthropic](https://anthropic.com/). For this piece in particular, I’d like to thank Chris Painter and Luca Righetti for especially in-depth comments; Ella Guest and Greg McKelvey for comments on the discussion of chemical and biological weapons; and my Carnegie colleagues, particularly Jon Bateman, Alie Brase, and Ian Klaus, for support on the drafting and publishing process. Finally, I note that the "if-then commitments" term is due to [this paper](https://arxiv.org/abs/2310.17688).
-{--{"author":"Luc's AI","timestamp":1795993693182}@@:::--}{++{"author":"Luc's AI","timestamp":1795993693182}@@</hide>++}
+</hide>
 
 [^note-25]: From the [report accompanying the Gemini 1.5 release](https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf), page 68:
 

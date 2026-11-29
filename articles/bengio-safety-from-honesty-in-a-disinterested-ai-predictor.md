@@ -741,7 +741,7 @@ We have given a formal foundation for open-ended probabilistic analysis of model
 
 **Future work.** Key open directions involve the empirical validation of the metrics associated with contextualization and epistemic-caution; the empirical stress-testing of our semantic assumptions; obtaining bounds and falsification protocols of $R_{\rm shell}$ for specific threat-models; the efficient approximation of the Bayesian posterior with calibrated uncertainty; and building safety cases for agentic Scaffolds built on top of a trusted SAI Predictor. Controlled noise injection may also reduce the enrichment of the mass of dangerous predictors within each loss-band, by diluting accidental concentration on that subset, but its effect on $C_{\rm bad}$ requires theoretical and empirical study. A further engineering direction involves using an explicit estimator of the error between $Q$’s estimate of the residual deployment risk , allowing the Guardrail threshold to adapt conservatively around safety-critical decisions.
 
-{--{"author":"Luc's AI","timestamp":1795994139828}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994139828}@@<hide>++}
+<hide>
 ## Acknowledgments ^acknowledgments
 
 The authors are grateful for the feedback and improvements to various drafts of the paper from Orr Paradise, Esmeralda S. Whitammer, Matt MacDermott, Gavin Leech, Batuhan Akar, Eric Elmoznino, and Juho Lee, as well as for the support from the Gates Foundation, Schmidt Futures, NSERC, CIFAR, ARIA, the Future of Life Institute, the Silicon Valley Community Foundation, Coefficient Giving, Mila, and LawZero.
@@ -868,9 +868,9 @@ The authors are grateful for the feedback and improvements to various drafts of 
     
 -   Simon Zhuang and Dylan Hadfield-Menell. Consequences of misaligned ai. _Advances in Neural Information Processing Systems_, 33: 15763–15773, 2020.
     
-{--{"author":"Luc's AI","timestamp":1795994139828}@@:::--}{++{"author":"Luc's AI","timestamp":1795994139828}@@</hide>++}
+</hide>
 
-{--{"author":"Luc's AI","timestamp":1795994139828}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994139828}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Safety in the limit: a baseline ^safety-in-the-limit
 
 As a fallback to the central non-asymptotic safety theorem, we record a much simpler limit result that follows almost directly from accuracy. By Claim [[#^claim-accurate|61]], with enough compute the SAI Predictor $Q_t$ approaches the Bayesian posterior $P_n$ on queries of interest; by construction (Def. [[#^def-guardrailed-predictor|72]]), $\gamma_{Q_t}$ then approaches $\gamma_{P_n}$. Under the trajectory-level guardrail-adequacy assumption $a_H(P_n)\le A_{\rm safe}$ (discussed in Sec. [[#^safety-bound|5.3]]), the deployed system inherits the trajectory-level safety of the ideal posterior guardrail in the limit: 
@@ -881,9 +881,9 @@ $$
 
  This baseline identifies the irreducible burden of the safety argument: (i) accuracy ($Q\to P_n$), and (ii) trajectory-level guardrail-adequacy of the honest posterior ($a_H(P_n)\le A_{\rm safe}$). It does not require the no-large-enrichment condition Req. [[#^req-bad-enrichment|84]].  
 The substantive content of Thm. [[#^thm-qt-is-safe|87]] below is to extend safety from the limit to _every training step_, addressing the worry that training might transit through dangerous intermediate Predictors before converging to $P_n$. Req. [[#^req-bad-enrichment|84]] is the additional structural hypothesis enabling that extension. Readers unconvinced by Req. [[#^req-bad-enrichment|84]] can fall back on the present limit result, which depends only on the accuracy guarantee and the guardrail-adequacy assumption.
-{--{"author":"Luc's AI","timestamp":1795994139828}@@:::--}{++{"author":"Luc's AI","timestamp":1795994139828}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994139828}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994139828}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Per-band sparsity refinement of $C_{\rm bad}$ via consequence-invariance ^per-band-sparsity-refinement-of
 
 This appendix provides a formal refinement of the no-large-enrichment condition in Req. [[#^req-bad-enrichment|84]]. Fix a loss band $B\in\mathcal B_\Delta$, where $B\subseteq\mathbb R_{\ge0}$ is an interval of loss values. We compare three probability distributions over Predictors in $B$: 
@@ -1120,9 +1120,9 @@ K_B(t)+K_B^\mu+\log N_H(B)-d_B\Psi_B
 \right].
 $$
 
-{--{"author":"Luc's AI","timestamp":1795994139828}@@:::--}{++{"author":"Luc's AI","timestamp":1795994139828}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994139828}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994139828}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Additional Plausibility Arguments ^additional-plausibility-arguments
 
 In this appendix, we address two broad objections to our informal accuracy and safety arguments that don’t neatly correspond to the components outlined, and present two plausibility arguments regarding our assumptions.
@@ -1152,7 +1152,7 @@ Remark [[#^remark-prior-neutrality|9]] earlier discussed the neutrality of the 
 Consider semantic anchoring in the context of our safety argument (Remark [[#^rem-semantic-anchoring|49]]). Even if we were to grant residual semantic drift, only _coordinated drift_ toward $H$ is dangerous. Such coordination is a structured, sparse pattern whose within-band frequency is captured by $R_{\rm shell}$; consequence-invariant training brings no direct signal selecting it. When anchoring is weak, semantic coverage (Def. [[#^def-correct-semantics|47]]) requires the residual interpretive ambiguity to be represented as posterior uncertainty. For safety-relevant queries, such uncertainty should make the Guardrail more conservative: a covered hazardous reading, including a hidden-agentic interpretation when supported by the evidence, contributes to the residual deployment risk rather than being silently discarded in favor of a benign interpretation. The same applies to agentic latent explanations: if the evidence supports a hidden strategic actor, honesty requires representing that uncertainty, and safety requires letting it contribute to the harm estimate rather than hiding it behind a benign explanation. This is the semantic analog of epistemic caution (Def. [[#^def-epistemic-caution|44]]).
 
 Beyond this per-query level, the safety theorems are robust to isolated semantic mistakes in the same sense that they are robust to isolated prediction mistakes: what matters is whether the mistakes coordinate to keep a harmful trajectory viable. A systematic semantic collapse aligned with $H$ would be dangerous and lies in $\mathcal A_{H,A_{\rm safe}}$, but it must then be rare within the relevant loss bands and not be preferentially enriched by training. Staying mutually coherent while steering toward $H$ would generally be expected to conflict with paraphrase, entailment, and contradiction constraints that the objective penalizes. Consequence-invariant training supplies no optimization channel—direct or indirect—that rewards those semantic mistakes for the sake of letting $H$ pass the Guardrail. Any such alignment would therefore have to arise through residual accidental correlation or inadequate semantic coverage rather than through any consequence-seeking pressure.
-{--{"author":"Luc's AI","timestamp":1795994139828}@@:::--}{++{"author":"Luc's AI","timestamp":1795994139828}@@</callout>++}
+</callout>
 
 [^note-1]: This supports threshold and interval decisions, such as guardrail risk checks, using $Q(y \mid x)$ in place of $P_n(y \mid x)$, with conservative estimated margins being chosen in terms of approximation error.
 [^note-2]: The latter views are called ‘non-cognitivist’ views in the philosophical literature, and are themselves controversial (see (Bourget and Chalmers 2023)).
