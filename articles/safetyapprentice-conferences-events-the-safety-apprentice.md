@@ -27,19 +27,19 @@ Add discussion note here:
 
 The recurring conferences, workshops, and unconferences where AI safety researchers meet, share work, and build the relationships that drive the field forward.
 
-{--{"author":"Luc's AI","timestamp":1795994259094}@@:::callout {title="Start--}{++{"author":"Luc's AI","timestamp":1795994259094}@@<callout title="Start++} here — kept current" {--{"author":"Luc's AI","timestamp":1795994259094}@@tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795994259094}@@tone="amber">++}
+<callout title="Start here — kept current" tone="amber">
 ## [AISafety.com — Events & Training](https://aisafety.com/events-and-training) ^aisafety-com-events-training
 
 A continuously maintained tracker of upcoming AI safety conferences, workshops, training programmes, and retreats, with dates and deadlines. Anything on this page can go stale; that one doesn't.
 
 [Browse the tracker →](https://aisafety.com/events-and-training)
-{--{"author":"Luc's AI","timestamp":1795994259094}@@:::--}{++{"author":"Luc's AI","timestamp":1795994259094}@@</callout>++}
+</callout>
 
-{--{"author":"Luc's AI","timestamp":1795994259094}@@:::callout {tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994259094}@@<callout tone="neutral">++}
+<callout tone="neutral">
 ### Your first conference ^your-first-conference
 
 Conferences are one of the fastest ways to break into AI safety. You don't need to be an expert — most events actively welcome newcomers. Come with questions, introduce yourself to speakers, and follow up with people afterwards. One good conversation can change the trajectory of your career.
-{--{"author":"Luc's AI","timestamp":1795994259094}@@:::--}{++{"author":"Luc's AI","timestamp":1795994259094}@@</callout>++}
+</callout>
 
 ## Major Conferences ^major-conferences
 
@@ -107,8 +107,8 @@ An intensive research retreat that brings together aspiring alignment researcher
 
 Entry point · Research · Application required · Multiple per year
 
-{--{"author":"Luc's AI","timestamp":1795994259094}@@:::callout {tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994259094}@@<callout tone="neutral">++}
+<callout tone="neutral">
 ### Can't attend in person? ^cant-attend-in-person
 
 Many of these events publish recorded talks online. NeurIPS and ICML workshops often post papers and videos. EA Global talks appear on the Centre for Effective Altruism YouTube channel. And the AI Alignment Forum regularly hosts online discussions that mirror the depth of in-person events.
-{--{"author":"Luc's AI","timestamp":1795994259094}@@:::--}{++{"author":"Luc's AI","timestamp":1795994259094}@@</callout>++}
+</callout>

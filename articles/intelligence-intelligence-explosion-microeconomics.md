@@ -1119,7 +1119,7 @@ This may sound like a high bar, and a lot of work—but we're talking about what
 
 To foster high-quality research on intelligence explosion microeconomics, MIRI has set up a private mailing list for qualified researchers. MIRI will publish its own research on the subject to this mailing list first, as may other researchers. If you would like to apply to join this mailing list, contact MIRI for instructions ([admin@intelligence.org](mailto:admin@intelligence.org)).
 
-{--{"author":"Luc's AI","timestamp":1795993609706}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993609706}@@<hide>++}
+<hide>
 
 # Acknowledgments ^acknowledgments
 
@@ -1205,4 +1205,4 @@ My thanks to Katja Grace for her research assistance, and to Carl Shulman, Paul 
 - . 2010. “‘Outside View!’ as Conversation-Halter.” *Less Wrong* (blog), February 24. [http://lesswrong.com/lw/1p5/outside_view_as_conversationhalter/](http://lesswrong.com/lw/1p5/outside_view_as_conversationhalter/).
 - . 2011. “Complex Value Systems in Friendly AI.” In *Artificial General Intelligence: 4th International Conference, AGI 2011, Mountain View, CA, USA, August 3–6, 2011. Proceedings*, edited by Jürgen Schmidhuber, Kristinn R. Thórisson, and Moshe Looks, 388–393. Lecture Notes in Computer Science 6830. Berlin: Springer. doi:10.1007/978-3-642-22887-2\_48.
 
-{--{"author":"Luc's AI","timestamp":1795993609706}@@:::--}{++{"author":"Luc's AI","timestamp":1795993609706}@@</hide>++}
+</hide>

@@ -129,18 +129,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-{--{"author":"Luc's AI","timestamp":1795994478387}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994478387}@@<card>[[../Lenses/IABIED++} - QA - {--{"author":"Luc's AI","timestamp":1795994478387}@@Orthogonality]]--}{++{"author":"Luc's AI","timestamp":1795994478387}@@Orthogonality]]</card>++}
+<card>[[../Lenses/IABIED - QA - Orthogonality]]</card>
 
 > The orthogonality thesis, that any level of intelligence can be combined with virtually any goal, gives the goal-space argument its formal foundation in decision theory.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994478387}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994478387}@@<card>[[../Lenses/IABIED++} - QA - Boring {--{"author":"Luc's AI","timestamp":1795994478387}@@Goals]]--}{++{"author":"Luc's AI","timestamp":1795994478387}@@Goals]]</card>++}
+<card>[[../Lenses/IABIED - QA - Boring Goals]]</card>
 
 > Explores whether a superintelligence with simple, unambitious goals would be less dangerous, and why the motive problem doesn't disappear even if the AI isn't trying to be dramatic.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994478387}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994478387}@@<card>[[../Lenses/IABIED++} - QA - Non-Human {--{"author":"Luc's AI","timestamp":1795994478387}@@Entities]]--}{++{"author":"Luc's AI","timestamp":1795994478387}@@Entities]]</card>++}
+<card>[[../Lenses/IABIED - QA - Non-Human Entities]]</card>
 
 > What actual non-human minds on Earth (evolution, ant colonies, ecosystems) suggest about how intelligence distributes across goal-spaces without converging on human values.
