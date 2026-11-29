@@ -209,7 +209,7 @@ Many people shared their time and wisdom with us in order to make this paper pos
 [^note-measurement-challenges]: These challenges of measurement and others-when and how often to collect measures of these activities and outcomes, or who or what should be measured to capture neighborhood, institutional, family and individual change-are discussed in more detail in the chapter by Michelle Gambone in this volume. The Roundtable's steering committee on evaluation is also developing an annotated catalogue of measures that will give potential users important information about available instruments and strategies.
 [^cite-gambone-measurement]: These issues are addressed in greater depth by Michelle Gambone, in this volume.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994404802}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994404802}@@<hide>++}
 ## References ^references
 
 - Aber, J. Lawrence, Lisa Berlin, Jeanne Brooks-Gunn, and John Love. 1997. "Comprehensive Community Initiatives: Their Role in Promoting the Development of Young Children and Their Families." Draft report. Washington, DC: Aspen Institute.
@@ -269,4 +269,4 @@ Weiss, Carol Hirschon. 1995. "Nothing as Practical as Good Theory: Exploring The
 Weiss, Carol Hirschon. 1972. *Evaluation Research: Methods of Assessing Program Effectiveness*. Englewood Cliffs, NJ: Prentice-Hall.
 
 Yin, Robert K. 1992. "The Role of Theory in Doing Case Study Research and Evaluations." In *Using Theory to Improve Program and Policy Evaluations*, ed. Huey-tsyh Chen and Peter H. Rossi. New York: Greenwood Press
-:::
+{--{"author":"Luc's AI","timestamp":1795994404802}@@:::--}{++{"author":"Luc's AI","timestamp":1795994404802}@@</hide>++}
