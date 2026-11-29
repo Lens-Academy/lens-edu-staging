@@ -5,7 +5,7 @@ title: "AI Safety Context Accelerator"
 description: "Six weeks on what everyone joining AI safety should know."
 tags: [wip]
 ---
-%% Demo until the cohort starts: one Level 1 lens and three Level 2 learning outcomes (Elias, 28 Nov). The full course in development has slug context-accelerator-draft. %%
+%% Demo until the cohort starts: one Level 1 lens and four Level 2 learning outcomes (Elias, 28 Nov). The full course in development has slug context-accelerator-draft. %%
 
 application-survey:: [[../../surveys/Application Form]]
 
