@@ -1,8 +1,6 @@
 ---
 id: 6291b751-0f0f-4ce3-988e-a5e407d9bcd7
 priority: high
-courses:
-  - "[[../courses/in-development/Context Accelerator]]"
 ---
 Explain why an AI system can understand what humans want without being motivated to do it, and assess the argument that models trained on human text will share human values.
 
