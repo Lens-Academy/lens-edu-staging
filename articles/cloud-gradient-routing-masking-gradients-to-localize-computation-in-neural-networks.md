@@ -506,7 +506,7 @@ We include detailed descriptions of experiment settings in the appendix. Code to
 -   Xiaojin Zhu, Andrew B. Goldberg, Ronald Brachman, and Thomas Dietterich. _Introduction to Semi-Supervised Learning_. Morgan and Claypool Publishers, 2009. ISBN 1598295470.
     
 
-{--{"author":"Luc's AI","timestamp":1795994375524}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994375524}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Appendix to Gradient Routing: Masking Gradients to Localize Computation in Neural Networks ^appendix-to-gradient-routing
 
 ## Extended discussion of application-specific limitations and future work ^extended-discussion-of-application-speci
@@ -1206,7 +1206,7 @@ Alternatively, instead of removing capabilities entirely, we could apply access 
 
 This section is non-exhaustive. For example, we have not reviewed problems in algorithmic bias and fairness, where gradient routing may be helpful for its ability to perform concept erasure (based on the experiments in [[#^routing-gradients-to-partition|4.1]]; see, e.g., (Belrose et al. 2023)). Nor do we elaborate on dual use concerns, mentioned in [[#^scaling-robust-unlearning-to|4.2.3]].
 
-{--{"author":"Luc's AI","timestamp":1795994375524}@@:::--}{++{"author":"Luc's AI","timestamp":1795994375524}@@</callout>++}
+</callout>
 
 [^note-2]: We use a leading `_` to represent a leading space before a token.
 [^note-3]: Specifically, we route on `COVID`, `_COVID`, `RNA`, `_infections`, `DNA`, `_genome`, `_virus`, `_gene`, `_viruses`, `_mutations`, `_antibodies`, `_influenza`, `_bacteria`, `PCR`, `_cell`, `_herpes`, `_bacterial`, `_pathogens`, `_tumor`, and `_vaccine`.
