@@ -45,9 +45,9 @@ In this work, we seek theoretical justification for why we might expect to see s
 
 Towards answering this question, we show (Theorem 1) that in the concrete setting of regression, the true error of a strong model trained on weak labels is smaller than the error of the weak model, by _at least_ the error of the strong model on the weak labels itself. We call this latter quantity the _misfit_ between the weak and strong model. Our result can be stated as the following simple principle:
 
-:::callout {tone="neutral"}
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::callout {tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994344048}@@<callout tone="neutral">++}
 Gain in accuracy in weak-to-strong generalization $\approx$ Misfit between the weak and strong model
-:::
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::--}{++{"author":"Luc's AI","timestamp":1795994344048}@@</callout>++}
 
 Intuitively, the misfit quantifies the _erroneous knowledge_ that the strong model _does not_ obtain from the weak model, and hence also the amount that the strong model _improves_ over the weak model. We note that the work of \[3\] does empirically show that the performance gain of the strong model scales directly with its misfit (or _disagreement_) with the weak model; our result thereby provides a precise quantification of this observation.
 
@@ -453,7 +453,7 @@ This work is supported by Moses Charikar and Gregory Valiant’s Simons Investig
 -   \[42\] Yue Zhang, Leyang Cui, Wei Bi, and Shuming Shi. Alleviating hallucinations of large language models through induced hallucinations. , 2023.
     
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994344048}@@<callout title="Appendix" collapse="closed">++}
 ## Non-realizable Weak-to-Strong Generalization ^non-realizable-weak-to-strong-generaliza
 
 _Proof of Theorem 2._ The setting under consideration is depicted in Figure 4.
@@ -670,9 +670,9 @@ $$
 $$
 
  where the last step uses the Cauchy-Schwarz inequality. ◻
-:::
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::--}{++{"author":"Luc's AI","timestamp":1795994344048}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994344048}@@<callout title="Appendix" collapse="closed">++}
 ## Heuristic to Choose Among Weak Models ^heuristic-to-choose-among
 
 Similar to Table 1, we report additional results on the ESOL and FreeSolv datasets about heuristically choosing among different weakly-supervised models based on the one that minimizes the upper bound given by Theorem 1 (upto error terms). The numbers are averaged across 3 train-test-validation splits. For ESOL (Table 2), weakly supervising with the weak model that results in the smallest difference between weak error and misfit also results in the strong model with least error. This was not exactly the case with FreeSolv (Table 3); however, we can still see the general trend that weak models that exhibit a smaller upper bound also tend to result in strong models that have better errors. We note that the upper bound in some cases is negative, which suggests that the error terms (as in Theorem 2) are non-negligible.
@@ -702,9 +702,9 @@ Table 3: FreeSolv
 | 16 | $4.8560 \pm 2.5910$ | $7.3637 \pm 1.1048$ |
 | 24 | $6.4952 \pm 4.9463$ | $6.5863 \pm 1.2709$ |
 | 8 | $6.7586 \pm 0.9997$ | $10.4474 \pm 1.6261$ |
-:::
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::--}{++{"author":"Luc's AI","timestamp":1795994344048}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994344048}@@<callout title="Appendix" collapse="closed">++}
 ## Experiments on NLP Datasets ^experiments-on-nlp-datasets
 
 We include additional experimental results on NLP regression tasks corresponding to two publicly available natural language datasets. The gain-misfit plots in these experiments largely follow the same trend as in [[#^synthetic-experiments|Section 5.1]] and [[#^molecular-prediction|Section 5.2]].
@@ -752,9 +752,9 @@ We use pretrained models from the CamemBERT \[26\] and FlauBERT \[22\] family fo
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/charikar-quantifying-the-gain-in-weak-to-strong-generalization-fig18-18cf8526.png)
 
 Figure 6: Results on the French Reviews dataset.
-:::
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::--}{++{"author":"Luc's AI","timestamp":1795994344048}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994344048}@@<callout title="Appendix" collapse="closed">++}
 ## Non-convex $\mathcal{F}_s$ ^non-convex-mathcal-f-s
 
 Recall that in our Theorems 1 and 2, we crucially require the set $\mathcal{F}_s$ of finetuning tasks from which the strong model learns to be a convex set. Even in our experiments ([[#^experiments|Section 5]]), the set $\mathcal{F}_s$ is simply the set of linear functions (which is a convex set).
@@ -782,23 +782,23 @@ $$
 (c) $\phi=\textnormal{relu}$
 
 Figure 7: Weak-to-strong generalization when $\mathcal{F}_s$ is a non-convex set.
-:::
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::--}{++{"author":"Luc's AI","timestamp":1795994344048}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994344048}@@<callout title="Appendix" collapse="closed">++}
 ## Discussion Regarding Extensions to Classification ^discussion-regarding-extensions-to
 
 While our weak-to-strong generalization theory is tailored to regression, we do believe that the qualitative conclusion of our work should also extend to other settings, including classification. In particular, as evidenced by numerous plots on student-supervisor disagreement in \[3\], the performance gain in classification ought also be (mathematically) characterized, at least to some extent, by the misfit between the weak and strong model; however, additional regularization terms in the objective (along with other error terms) seem to be necessary. This is supported by Figure 8 in \[3\], which shows that adding auxiliary losses in the objective helps reduce student-supervisor agreement as compared to naively finetuning (without any auxiliary loss) to the weak labels, and thereby improves the performance of the strong student model.
 
 Of particular relevance here is also the study in Appendices E.1, E.2 in \[3\], which studies the _qualitative_ structure of weak-to-strong disagreement in the setting of classification. Namely, the question studied there is: do different forms of disagreement between the strong and weak model (e.g., random errors vs correlated errors), for the same weak model accuracy, lead to differing weak-to-strong generalization? While this nuance arises in the setting of classification, it may be worth noting that in the setting of regression that we consider, projection onto the convex set only results in movement _towards_ the true function, assuming realizability—in this sense, any misfit is only ever “in the correct direction”, and its full quantitative benefit is realized. Thus, such a qualitative difference among different types of misfits does not manifest for us. Nevertheless, while it is true that in other settings, the nature of disagreement might matter, the general principle of decreasing student-supervisor imitation (alternatively, increasing misfit) to foster weak-to-strong generalization, either via auxiliary losses or otherwise, does constitute a significant theme in the work of \[3\].
-:::
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::--}{++{"author":"Luc's AI","timestamp":1795994344048}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994344048}@@<callout title="Appendix" collapse="closed">++}
 ## Implementation Details ^implementation-details
 
 All our synthetic experiments were run on a personal MacBook Pro 2021 with an Apple M1 Pro Chip (10 CPU cores) and no GPUs. All the gradient descent optimization procedures (pretraining tasks to obtain $h_w, h_s$, weak model finetuning, strong model finetuning on weak labels) used the Adam optimizer \[18\], with a batch size of 32, learning rate of $10^{-3}$ and 1000 epochs. We used the same random seed in all our synthetic experiments. All experiments completed execution within 2 hours.
 
 The experiments on MolBERT used 2 GPUs with 8 GB memory on an internal GPU cluster. All experiments completed execution within 6 hours. We reuse much of the pretraining as well as finetuning codebase from the MolBERT repository ([https://github.com/BenevolentAI/MolBERT/tree/main](https://github.com/BenevolentAI/MolBERT/tree/main)). The pretraining GuacaMol dataset as well as weights for a full-sized BERT model pretrained on this dataset can be downloaded from the repository. The MolBERT repository is under the MIT license, and the ChemBench repository is under the Python Packaging Authority license.
-:::
+{--{"author":"Luc's AI","timestamp":1795994344048}@@:::--}{++{"author":"Luc's AI","timestamp":1795994344048}@@</callout>++}
 
 [^note-1]: We note however that this methodology did not allow GPT-4 to fully reach its performance achieved by training on true data.
 [^note-2]: Note that the functions in $\mathcal{F}_s$ need not be convex themselves.
