@@ -22,7 +22,7 @@ We have categorized mitigations around preventing misuse of AI, safety mitigatio
 
 *Figure 3.1: Tentative diagram summarizing the main high-level approaches to make AI development safe.*
 
-:::callout{title="Beyond the scope of this chapter" tone="neutral" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993923512}@@:::callout{title="Beyond--}{++{"author":"Luc's AI","timestamp":1795993923512}@@<callout title="Beyond++} the scope of this chapter" tone="neutral" {--{"author":"Luc's AI","timestamp":1795993923512}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993923512}@@collapse="closed">++}
 
 While this chapter focuses on strategies directly related to preventing large-scale negative outcomes from AI misuse, misalignment, or uncontrolled development, several related topics are necessarily placed beyond its primary scope:
 
@@ -35,7 +35,7 @@ While this chapter focuses on strategies directly related to preventing large-sc
 
 The scope chosen here reflects a common focus within certain parts of the AI safety community on existential or large-scale catastrophic risks arising from powerful, potentially agentic AI systems.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993923512}@@:::--}{++{"author":"Luc's AI","timestamp":1795993923512}@@</callout>++}
 
 *Video 3.1: Optional video from Google DeepMind AGI Safety Course. It gives a quick overview of their alignment approach and how we might categorize different strategies into conceptual buckets.* ([Watch the video](https://www.youtube.com/watch?v=RGh8wP9PjJw))
 
