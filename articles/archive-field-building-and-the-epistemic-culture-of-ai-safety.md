@@ -305,7 +305,7 @@ Add discussion note here:
 > **Mona Wang** is a Ph.D. student in the Department of Computer Science at Princeton University.  
 > E-mail: monaw \[at\] princeton \[dot\] edu
 > 
-{--{"author":"Luc's AI","timestamp":1795994080041}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994080041}@@<hide>++}
+<hide>
 
 **References**
 > 
@@ -700,7 +700,7 @@ Add discussion note here:
 > 
 > E.S. Yudkowsky, 2001. “The singularitarian principles,” Version 1.0.2, at [https://web.archive.org/web/20081229202843/http://yudkowsky.net:80/obsolete/principles.html](https://web.archive.org/web/20081229202843/http://yudkowsky.net:80/obsolete/principles.html), accessed 10 March 2024.
 
-{--{"author":"Luc's AI","timestamp":1795994080041}@@:::--}{++{"author":"Luc's AI","timestamp":1795994080041}@@</hide>++}
+</hide>
 
 > ---
 > 
