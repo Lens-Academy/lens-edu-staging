@@ -155,18 +155,18 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Claude Shows Alignment]]{allow-external}
+{--{"author":"Luc's AI","timestamp":1795994415823}@@::card[[../Lenses/IABIED --}{++{"author":"Luc's AI","timestamp":1795994415823}@@<card allow-external>[[../Lenses/IABIED ++}- QA - Claude Shows {--{"author":"Luc's AI","timestamp":1795994415823}@@Alignment]]{allow-external}--}{++{"author":"Luc's AI","timestamp":1795994415823}@@Alignment]]</card>++}
 
 > Uses Claude as a case study in apparent vs. genuine alignment: "what Claude says" is not "what Claude prefers," and steady surface behavior can mask alien internal drives (the "shoggoth with a mask").
 
 ---
 
-::card[[../Lenses/IABIED - QA - Making AIs Nice and Safe]]{allow-external}
+{--{"author":"Luc's AI","timestamp":1795994415823}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994415823}@@<card allow-external>[[../Lenses/IABIED++} - QA - Making AIs Nice and {--{"author":"Luc's AI","timestamp":1795994415823}@@Safe]]{allow-external}--}{++{"author":"Luc's AI","timestamp":1795994415823}@@Safe]]</card>++}
 
 > Real-world cases (blackmail attempts, models resisting updates, hidden cheating) showing today's alignment is surface-deep: helpfulness that only mostly coincides with the AI's actual drives.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Good Behaviors Correlate]]{allow-external}
+{--{"author":"Luc's AI","timestamp":1795994415823}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994415823}@@<card allow-external>[[../Lenses/IABIED++} - QA - Good Behaviors {--{"author":"Luc's AI","timestamp":1795994415823}@@Correlate]]{allow-external}--}{++{"author":"Luc's AI","timestamp":1795994415823}@@Correlate]]</card>++}
 
 > The Emergent Misalignment result (models tuned to write bad code also misbehave elsewhere) looks like a positive update, but surface behavioral correlation still doesn't establish deep motivational alignment.
