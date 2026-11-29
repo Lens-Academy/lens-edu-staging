@@ -25,9 +25,9 @@ Add discussion note here:
 
 %%
 
-:::callout {title="Derestricted 4 March 2026" tone="neutral"}
+{--{"author":"Luc's AI","timestamp":1795994886075}@@:::callout {title="Derestricted--}{++{"author":"Luc's AI","timestamp":1795994886075}@@<callout title="Derestricted++} 4 March 2026" {--{"author":"Luc's AI","timestamp":1795994886075}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994886075}@@tone="neutral">++}
 This document has been derestricted at the meeting of the Board on 4 March 2026.
-:::
+{--{"author":"Luc's AI","timestamp":1795994886075}@@:::--}{++{"author":"Luc's AI","timestamp":1795994886075}@@</callout>++}
 
 ## Board of Governors ^board-of-governors
 
