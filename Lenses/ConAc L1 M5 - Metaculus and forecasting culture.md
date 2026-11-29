@@ -28,12 +28,11 @@ Forecasting can also be directly relevant to your work. Consider which assumptio
 
 If you have never practised forecasting, [How to forecast on Metaculus](https://www.metaculus.com/how-to-forecast/) provides a practical introduction.
 
-#### Callout: More on the role of forecasting in the AI safety community
-collapse:: closed
+<callout title="More on the role of forecasting in the AI safety community" collapse="closed">
 #### Text
 content::
 - [**Beware boasting about non-existent forecasting track records**](https://www.lesswrong.com/posts/ZEgQGAjQm5rTAnGuM/beware-boasting-about-non-existent-forecasting-track-records): discusses why claims about one's ability to anticipate AI developments should be supported by a verifiable record of predictions.
 - [**Project Idea: Profiles Aggregating Forecasting Performance Metrics**](https://forum.effectivealtruism.org/posts/KSuBhxSf2dnfBRsb6/project-idea-profiles-aggregating-forecasting-performance): explores how public forecasting records could help establish epistemic credibility and inform judgements about whose predictions to trust.
 - [**Challenges in evaluating forecaster performance**](https://forum.effectivealtruism.org/posts/JsTpuMecjtaG5KHbb/challenges-in-evaluating-forecaster-performance): examines the limitations of forecasting performance metrics and the complications that arise when they become indicators of professional competence.
 - [**Field-building and the epistemic culture of AI safety**](https://firstmonday.org/ojs/index.php/fm/article/view/13626): an academic study that situates forecasting within the broader epistemic culture of AI safety and examines its role in shaping collective beliefs and research priorities.
-#### End Callout
+</callout>

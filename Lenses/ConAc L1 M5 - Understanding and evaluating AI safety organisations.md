@@ -31,8 +31,7 @@ to:: may do great work in the field.
 from:: -   **Hits-based giving:**
 to:: potentially leading to complacency on AI risk.
 
-#### Callout: More on existing strategies of optimizing for impact
-collapse:: closed
+<callout title="More on existing strategies of optimizing for impact" collapse="closed">
 #### Text
 content::
 For a more personal example, read Michael Dickens's [Where I Am Donating in 2025](https://forum.effectivealtruism.org/posts/AGcny8oBxBDCjqxdr/). Dickens makes his priorities and disagreements explicit, explains how his views have changed, and uses them to evaluate individual organisations. His concern for animal welfare also informs some of his funding decisions.
@@ -40,4 +39,4 @@ For a more personal example, read Michael Dickens's [Where I Am Donating in 2025
 As you read, try to distinguish between three things: the author's empirical beliefs, his moral priorities, and his methods of evaluating organisations. Which parts of his reasoning could you adopt while disagreeing with his priorities? Which conclusions would you have to reconsider if your own threat model or ethical commitments differed from his?
 
 This distinction is worth practising whenever you encounter someone else's assessment of an organisation.
-#### End Callout
+</callout>

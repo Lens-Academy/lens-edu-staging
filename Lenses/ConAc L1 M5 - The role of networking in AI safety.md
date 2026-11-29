@@ -44,11 +44,10 @@ The programme also includes talks, workshops and thematic meetups, although some
 
 **EAGx** conferences use a similar format but are organised by regional communities. They generally have more accessible admission criteria and can be a good starting point for those exploring AI safety.
 
-#### Callout: More on EAG
-collapse:: closed
+<callout title="More on EAG" collapse="closed">
 #### Text
 content::
 - [Advice for Sending Cold Messages to Busy People at EAG](https://forum.effectivealtruism.org/posts/oKCAytGYKx9dcdBQC/advice-for-sending-cold-messages-to-busy-people-at-eag)
 - [How to network towards a more fulfilling career](https://80000hours.org/career-guide/how-to-network/)
 - [How to attend EAGs as an introvert](https://forum.effectivealtruism.org/posts/wWM2FZddteJrHmgws/how-to-attend-eags-as-an-introvert)
-#### End Callout
+</callout>
