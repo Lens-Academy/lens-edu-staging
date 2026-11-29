@@ -16,11 +16,11 @@ Reinforcement learning teaches AI agents through trial and error to maximize a r
 
 ---
 
-:::callout{tone="amber"}
+{--{"author":"Luc's AI","timestamp":1795993922252}@@:::callout{tone="amber"}--}{++{"author":"Luc's AI","timestamp":1795993922252}@@<callout tone="amber">++}
 
 This is meant as a recap. If you are already familiar with the basics you can skip directly to the next section.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993922252}@@:::--}{++{"author":"Luc's AI","timestamp":1795993922252}@@</callout>++}
 
 The section provides a succinct reminder of several concepts in reinforcement learning (RL). It also disambiguates various often conflated terms such as rewards, values and utilities. The section ends with a discussion around distinguishing the concept of objectives that a reinforcement learning system might pursue from what it is being rewarded for.
 
