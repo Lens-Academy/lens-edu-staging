@@ -24,7 +24,7 @@ content::
 1. Probability on finite sets, conditional probability, and elementary proofs.
 2. Conditional entropy and conditional independence; Section 1.1 collects what we use.
 
-:::callout {title="What you'll learn" tone="neutral"}
+{--{"author":"Luc's AI","timestamp":1795995165847}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795995165847}@@<callout title="What++} you'll learn" {--{"author":"Luc's AI","timestamp":1795995165847}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795995165847}@@tone="neutral">++}
 
 **Condensation**
 
@@ -42,7 +42,7 @@ content::
 - Separate informational correspondence from learning, finding, and using a translation.
 - Identify which additional claims would connect correspondence to AI safety.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795995165847}@@:::--}{++{"author":"Luc's AI","timestamp":1795995165847}@@</callout>++}
 
 \### How to use this sheet
 
