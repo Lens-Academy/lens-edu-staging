@@ -46,7 +46,7 @@ Baker et al. decompose it this way, and the key tags every edge with the part it
 
 #### Text
 content::
-:::callout {title="The 17 actors (open any time)" tone="neutral" collapse="closed"}
+<callout title="The 17 actors (open any time)" tone="neutral" collapse="closed">
 Reference for the exercises below: the actors from the actors page, the ring each one sits on in the key placement, what it does on the chain, and the functional roles and postures that page tagged it with. The rings run outward from the compute use the agreement forbids, starting with who has to declare it, who holds evidence about the declaration, who checks it, and extending to what no declaration covers. At the center is the paper’s own scope: “it seeks to verify compliance on the basis that all large-scale AI compute use is accounted for in compliant activities” (Baker et al., §3.1, AI compute accounting).
 
 **Declares.** You own or use large-scale compute, or you signed the agreement and answer for what happens inside your territory. Either way the regime wants a declaration from you: you are the Prover.
@@ -94,7 +94,7 @@ Reference for the exercises below: the actors from the actors page, the ring eac
 - **Hide:** obscure assets or activities from view, whether or not a rule is being broken.
 - **Exaggerate:** overstate compliance, safety, or capability.
 - **Free-ride:** enjoy the stability produced by others’ restraint without bearing its costs.
-:::
+</callout>
 
 #### Text
 content::
@@ -111,7 +111,7 @@ source:: [[../widgets/actor-edges]]
 content::
 \### 2. Read the map
 
-:::callout {title="Where this regime is weakest (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Where this regime is weakest (open after you have answered)" tone="neutral" collapse="closed">
 **What the finished map says.** Read your rings from the inside out. Exactly two actors on this board owe anybody a declaration; everything outside them either holds evidence about that declaration, or checks it, or is not covered by any declaration at all. A verification regime is a much smaller object than the map of who matters: most of this board it does not reach, and half of it cannot help.
 
 Now read the roles across the rings instead of around them. Roles do not stay in their band: the cloud provider holds four of them at once, and the ring it sits on tells you none of the four. The section gives you three questions to ask of any actor: where does it sit on the chain (position), what can it do inside a regime (roles), what does it want today (posture). These rings are a fourth, and a narrower one: not where an actor sits, but what part it plays in checking a declaration. All four cut across each other, which is why no single one of them is the map.
@@ -131,7 +131,7 @@ Then read what has no edge at all: ten of the seventeen. Some of those absences 
 Then read what has no node. The paper’s simplest and most implementation-ready layer runs on people: whistleblowers, interviews, intelligence. One of those three is on this board, because it happens to be an institution. The other two are not organizations, so a map of organizations has nowhere to put them, and you would never find them by drawing one.
 
 Baker §3.2, the weak link: “identify the subgoal whose mechanisms are collectively least robust. This subgoal is the ‘weak link’ of the regime: its robustness determines the regime’s overall robustness.” Baker §4, defining a verification layer: “three verification layers can be stacked together to achieve three layers of redundancy, for example.”
-:::{>>{"author":"Elias's AI","timestamp":1788016696939}@@Native reproduction of XLab's actor-edges widget (src/lib/verification/data/actor-workshop.ts: SUBGOALS, EDGE_KEY, EDGE_NOTES, EDGE_FINDING; brief from widgets/actor-edges.tsx). The widget above holds the drag-to-draw ring map and, on commit, XLab's own reveal: the seven key edges with their full mechanism and Baker quotes, and the ten actors with no edge. This callout holds EDGE_FINDING and MAP_FINDING, which XLab shows in a further widget step our port does not have. "Module 2.1" in the intro refers to the hardware module lens set, outside this module; left unlinked.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788016696939}@@Native reproduction of XLab's actor-edges widget (src/lib/verification/data/actor-workshop.ts: SUBGOALS, EDGE_KEY, EDGE_NOTES, EDGE_FINDING; brief from widgets/actor-edges.tsx). The widget above holds the drag-to-draw ring map and, on commit, XLab's own reveal: the seven key edges with their full mechanism and Baker quotes, and the ten actors with no edge. This callout holds EDGE_FINDING and MAP_FINDING, which XLab shows in a further widget step our port does not have. "Module 2.1" in the intro refers to the hardware module lens set, outside this module; left unlinked.<<}
 
 #### Question: Choice
 id:: 9f2573e0-1f40-40be-85f1-ba9107156979
@@ -146,7 +146,7 @@ feedback-instructions:: Give the source lesson's reasoning for the option chosen
 
 #### Text
 content::
-:::callout {title="Why (open after you have answered)" tone="neutral" collapse="closed"}
+<callout title="Why (open after you have answered)" tone="neutral" collapse="closed">
 **The cloud providers.** The run happens on their machines. Access can be suspended this afternoon, and they are the other actor the regime asks for a declaration, because the cluster it happens on is theirs.
 
 **ASML.** The most consequential removal on this board and the slowest. ASML is 100% of EUV lithography, so taking it away eventually takes leading-edge fabrication with it, but no training run stops this week, because the chips already exist.
@@ -156,7 +156,7 @@ content::
 **The Bureau of Industry and Security.** It writes and enforces export controls and trains nothing. Remove it and the rules stop being enforced, which loosens the regime rather than stopping the activity.
 
 That gap is the thing a ring map is drawn to show. The removal that bites soonest and the removal that matters most are different actors, on different rings, and a regime that reaches only for the second one buys nothing this year. Ask both questions of any chokepoint you are offered.
-:::
+</callout>
 
 **Three questions to take away (optional).** Written answers, about fifteen minutes, with the criteria a marker would use. The exercise is finished without them; they are here for the reader who wants to argue with the board rather than read it.
 
@@ -200,10 +200,10 @@ and the workshop above opens on that board in its key placement.
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Baker, Mauricio, Gabriel Kulp, Oliver Marks, et al. "Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment." *arXiv*, July 2025. [arxiv.org](https://arxiv.org/abs/2507.15916)
 *A six-layer verification framework whose personnel-based layers map which workers can observe different violations and why disclosures still need independent confirmation. Every mechanism quoted in the key is from it.*
 
 XLab. "1.2.2 Who Can Prove What." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/actor-edges)
 *The source lesson this page adapts, including the edge exercise and its key.*
-:::
+</callout>
