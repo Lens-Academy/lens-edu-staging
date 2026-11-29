@@ -56,10 +56,10 @@ Take any of these, or none.
 
 > The reading you just did models one intelligence explosion. There is a piece that separates software, hardware and production explosions, which behave differently and have different bottlenecks. **Unit 3 opens on it, and opens by asking you to work the mechanism out yourself first.** So we are deliberately not linking it here. If you would rather read ahead than guess, that is your call to make, but the guess is worth more.
 
-::card[[../Lenses/AIF - METR Time Horizons]]{allow-external}
+<card allow-external>[[../Lenses/AIF - METR Time Horizons]]</card>
 
 > The time-horizon work itself, rather than the caveats.
 
-::card[[../Lenses/AIF - Broad Timelines]]{allow-external}
+<card allow-external>[[../Lenses/AIF - Broad Timelines]]</card>
 
 > Timelines arguments that do not use this model at all. Reading them is the honest way to find out how much of your view depends on one research group.
