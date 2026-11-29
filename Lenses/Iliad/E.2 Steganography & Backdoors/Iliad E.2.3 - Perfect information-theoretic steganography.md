@@ -20,11 +20,11 @@ synced_from:
 content::
 \## 5. What is steganography?
 
-:::callout {title="Definition" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::callout {title="Definition" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993979595}@@<callout title="Definition" tone="blue">++}
 
 **Definition 5.1 (Steganography (informal)).** **Steganography** is the problem of hiding a secret message inside an ordinary-looking object, called the *covertext*, so that an observer cannot tell whether hidden communication is taking place.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979595}@@</callout>++}
 
 In the LLM asetting:
 
@@ -63,7 +63,7 @@ The goal is that the adversary cannot reliably distinguish these two cases.
 
 \## 6. Perfect information-theoretic steganography
 
-:::callout {title="Definition" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::callout {title="Definition" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993979595}@@<callout title="Definition" tone="blue">++}
 
 **Definition 6.1 (Perfect information-theoretic indistinguishability).** The strongest possible notion is **perfect information-theoretic indistinguishability**.
 
@@ -85,9 +85,9 @@ $$
 d_{\mathrm{TV}}(P,Q) = \frac{1}{2}\sum_{x} |P(x)-Q(x)|.
 $$
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979595}@@</callout>++}
 
-:::callout {title="Note" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::callout {title="Note" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993979595}@@<callout title="Note" tone="blue">++}
 
 **Fact 6.2 (Optimal distinguishing probability).** Total variation distance is the operational distance for hypothesis testing. If the adversary gets one sample and the two hypotheses have equal prior probability, then the optimal success probability is
 
@@ -95,7 +95,7 @@ $$
 \Pr[\text{correct}] = \frac{1}{2}\left(1+d_{\mathrm{TV}}(P,Q)\right).
 $$
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979595}@@</callout>++}
 
 So if $$d_{\mathrm{TV}}(P,Q)=0$$, no adversary, even an unbounded one, can distinguish stego output from innocent output.
 
@@ -107,7 +107,7 @@ Suppose:
 - $$K$$ is the shared secret key or randomness,
 - $$X$$ is the transmitted stegotext.
 
-:::callout {title="Theorem" tone="green"}
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::callout {title="Theorem" tone="green"}--}{++{"author":"Luc's AI","timestamp":1795993979595}@@<callout title="Theorem" tone="green">++}
 
 **Theorem 7.1 (Perfect steganography needs key entropy).** For perfect information-theoretic steganography with perfect recovery, the shared secret must contain at least as much entropy as the hidden message:
 
@@ -115,9 +115,9 @@ $$
 \boxed{H(M)\le H(K).}
 $$
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979595}@@</callout>++}
 
-:::callout {title="Proof" tone="neutral" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::callout {title="Proof"--}{++{"author":"Luc's AI","timestamp":1795993979595}@@<callout title="Proof"++} tone="neutral" {--{"author":"Luc's AI","timestamp":1795993979595}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993979595}@@collapse="closed">++}
 
 Assume perfect hiddenness:
 
@@ -165,24 +165,24 @@ $$
 H(M)\le H(K).
 $$
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979595}@@</callout>++}
 
 For arbitrarily many hidden messages, a finite fixed key is not enough. One needs an unbounded supply of shared secret randomness, or some mechanism for refreshing it.
 
-:::callout {title="Note" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::callout {title="Note" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993979595}@@<callout title="Note" tone="blue">++}
 
 **Remark.** This is analogous to the one-time pad: perfect secrecy consumes secret key material.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979595}@@</callout>++}
 
 \## 8. Why this is often impractical
 
 If sender and receiver already have a secret channel capable of exchanging large amounts of fresh randomness, then they could often use that channel directly for communication or key refreshment.
 
-:::callout {title="Note" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::callout {title="Note" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993979595}@@<callout title="Note" tone="blue">++}
 
 **Remark.** That does not make steganography useless, because steganography hides *the existence of communication*, whereas encryption only hides *the content*. But it does mean that perfect information-theoretic steganography is usually expensive in secret randomness.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993979595}@@:::--}{++{"author":"Luc's AI","timestamp":1795993979595}@@</callout>++}
 
 Therefore, practical schemes often use a short reusable secret key and settle for **computational security**.
