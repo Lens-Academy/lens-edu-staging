@@ -36,7 +36,7 @@ optional:: true
 
 #### Text
 content::
-::card[[../Lenses/XLab Verification - v-intuitions-ai-2027]]
+<card>[[../Lenses/XLab Verification - v-intuitions-ai-2027]]</card>
 
 #### Text
 content::
@@ -67,7 +67,7 @@ Scher (2026)
   monitoring alone does not solve: algorithmic research, experiments,
   personnel, code, and other less physically legible activity.
 
-::card[[../Lenses/XLab Verification - v-intuitions-read-scher-restrictions]]
+<card>[[../Lenses/XLab Verification - v-intuitions-read-scher-restrictions]]</card>
 
 \### [Verification for International AI Governance](https://aigi.ox.ac.uk/wp-content/uploads/2025/07/Verification_for_International_AI_Governance.pdf)
 Oxford Martin AI Governance Initiative (2025)
@@ -77,7 +77,7 @@ Oxford Martin AI Governance Initiative (2025)
   access, privacy constraints, and the type of agreement states are trying to
   verify.
 
-::card[[../Lenses/XLab Verification - v-intuitions-read-oxford-martin]]
+<card>[[../Lenses/XLab Verification - v-intuitions-read-oxford-martin]]</card>
 
 \### [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://arxiv.org/abs/2511.10783)
 Scher et al. (2025)
@@ -94,11 +94,11 @@ Scher and Thiergart, MIRI Technical Governance Team (2025)
   or mechanism closest to your essay and ask whether its evidence, access
   requirements, and remaining R&D gaps change your conclusion.
 
-::card[[../Lenses/XLab Verification - v-intuitions-read-scher-mechanisms]]
+<card>[[../Lenses/XLab Verification - v-intuitions-read-scher-mechanisms]]</card>
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Dean, Romeo. "Verification Plan." *AI 2040*, AI Futures Project, 2026. [ai-2040.com](https://ai-2040.com/supplements/verification-plan)
 *The AI 2040 scenario's supplement laying out a three-phase technical plan for verifying a US-China slowdown agreement without trust.*
 
@@ -113,4 +113,4 @@ Scher, Aaron, David Abecassis, Peter Barnett, et al. "An International Agreement
 
 XLab. "0.2 Building Verification Intuitions." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/building-intuitions)
 *The source lesson this page adapts, including the essay prompts and the drill bench.*
-:::
+</callout>
