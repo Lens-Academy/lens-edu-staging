@@ -11,11 +11,11 @@ content::
 The book's website includes supplementary Q&As and extended discussions for this section. Browse the ones relevant to this week's reading below.
 
 \## Part II: One Extinction Scenario
-{--{"author":"Luc's AI","timestamp":1795994731612}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994731612}@@<card>[[../Lenses/IABIED++} - QA - Why This {--{"author":"Luc's AI","timestamp":1795994731612}@@Setup]]--}{++{"author":"Luc's AI","timestamp":1795994731612}@@Setup]]</card>++}
-{--{"author":"Luc's AI","timestamp":1795994731612}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994731612}@@<card>[[../Lenses/IABIED++} - QA - Sable's {--{"author":"Luc's AI","timestamp":1795994731612}@@Thinking]]--}{++{"author":"Luc's AI","timestamp":1795994731612}@@Thinking]]</card>++}
-{--{"author":"Luc's AI","timestamp":1795994731612}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994731612}@@<card>[[../Lenses/IABIED++} - QA - Galvanic Fairly {--{"author":"Luc's AI","timestamp":1795994731612}@@Careful]]--}{++{"author":"Luc's AI","timestamp":1795994731612}@@Careful]]</card>++}
-{--{"author":"Luc's AI","timestamp":1795994731612}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994731612}@@<card>[[../Lenses/IABIED++} - QA - Galvanic Insufficiently {--{"author":"Luc's AI","timestamp":1795994731612}@@Careful]]--}{++{"author":"Luc's AI","timestamp":1795994731612}@@Careful]]</card>++}
-{--{"author":"Luc's AI","timestamp":1795994731612}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994731612}@@<card>[[../Lenses/IABIED++} - QA - Only One Smart {--{"author":"Luc's AI","timestamp":1795994731612}@@AI]]--}{++{"author":"Luc's AI","timestamp":1795994731612}@@AI]]</card>++}
-{--{"author":"Luc's AI","timestamp":1795994731612}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994731612}@@<card>[[../Lenses/IABIED++} - QA - Story Started {--{"author":"Luc's AI","timestamp":1795994731612}@@Later]]--}{++{"author":"Luc's AI","timestamp":1795994731612}@@Later]]</card>++}
-{--{"author":"Luc's AI","timestamp":1795994731612}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994731612}@@<card>[[../Lenses/IABIED++} - QA - Sable's Expansion {--{"author":"Luc's AI","timestamp":1795994731612}@@Phase]]--}{++{"author":"Luc's AI","timestamp":1795994731612}@@Phase]]</card>++}
-{--{"author":"Luc's AI","timestamp":1795994731612}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994731612}@@<card>[[../Lenses/IABIED++} - QA - The {--{"author":"Luc's AI","timestamp":1795994731612}@@Ending]]--}{++{"author":"Luc's AI","timestamp":1795994731612}@@Ending]]</card>++}
+<card>[[../Lenses/IABIED - QA - Why This Setup]]</card>
+<card>[[../Lenses/IABIED - QA - Sable's Thinking]]</card>
+<card>[[../Lenses/IABIED - QA - Galvanic Fairly Careful]]</card>
+<card>[[../Lenses/IABIED - QA - Galvanic Insufficiently Careful]]</card>
+<card>[[../Lenses/IABIED - QA - Only One Smart AI]]</card>
+<card>[[../Lenses/IABIED - QA - Story Started Later]]</card>
+<card>[[../Lenses/IABIED - QA - Sable's Expansion Phase]]</card>
+<card>[[../Lenses/IABIED - QA - The Ending]]</card>

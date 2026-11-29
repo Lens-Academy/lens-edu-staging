@@ -1420,7 +1420,7 @@ We also greatly thank Fayth Tan for assistance with editing and Schmidt Sciences
 -   Andy Zou, Long Phan, Justin Wang, Derek Duenas, Maxwell Lin, Maksym Andriushchenko, Rowan Wang, Zico Kolter, Matt Fredrikson, and Dan Hendrycks. Improving alignment and robustness with circuit breakers, 2024. URL [https://arxiv.org/abs/2406.04313](https://arxiv.org/abs/2406.04313).
     
 
-{--{"author":"Luc's AI","timestamp":1795994406576}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994406576}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Summary of open questions ^summary-of-open-questions
 
 ### Open problems in mechanistic interpretability methods and foundations ^open-problems-in-mechanistic-2
@@ -1908,7 +1908,7 @@ We also greatly thank Fayth Tan for assistance with editing and Schmidt Sciences
     
     1.  How can we communicate the results of our research such that the risk of their misuse is minimized?
         
-{--{"author":"Luc's AI","timestamp":1795994406576}@@:::--}{++{"author":"Luc's AI","timestamp":1795994406576}@@</callout>++}
+</callout>
 
 [^note-1]: However, even if this assumption were true, understanding LLMs would remain challenging, as we also lack a mechanistic understanding of the cognitive processes involved in human text creation!
 [^note-2]: The term latent is often used instead of the word feature to refer to SDL dictionary elements, since the term ‘feature’ is often used to refer to multiple different ideas (Smith 2024b)
