@@ -20,7 +20,7 @@ Read the two excerpts as candidate theories of victory. Your task is to understa
 #### Article
 source:: [[../articles/hausenloy-you-need-a-theory-of-victory]]
 from:: _Note: The majority of this post is adapted from a talk I gave recently. These do not represent the views of my employer._
-to:: ::note[Many of the talk's slides were added to this article as pictures but contained mostly text. Lens Academy replaced those pictures with actual text]
+to:: <note>Many of the talk's slides were added to this article as pictures but contained mostly text. Lens Academy replaced those pictures with actual text</note>
 
 #### Article
 from:: ## ToVs in AI Safety

@@ -173,6 +173,6 @@ Calibration summary on close:
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/U3 - Sympathy for the Model]]
+<card>[[../Lenses/U3 - Sympathy for the Model]]</card>
 
 > The uncomfortable follow-on: if these systems have preferences worth respecting, the techniques for detecting the behavior above are exactly the ones respecting those preferences would require us to give up.

@@ -165,12 +165,12 @@ Safety and integrity:
 content::
 \## Additional resources for this topic
 
-::card[[../Lenses/Trends - The Base Rate For Breaks]]
+<card>[[../Lenses/Trends - The Base Rate For Breaks]]</card>
 
 > If the fit cannot tell you whether the trend continues, something has to. Katja Grace surveyed roughly fifty technological trends and measured how often large discontinuities actually occur, which turns a rhetorical question into a number.
 
 ---
 
-::card[[../Lenses/Trends - Reading A Curve Requires An Inside View]]
+<card>[[../Lenses/Trends - Reading A Curve Requires An Inside View]]</card>
 
 > Cole Wyeth's argument that the extrapolations people draw from capability curves quietly require knowing why the curve bends, and that nobody has that knowledge yet.
