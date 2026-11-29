@@ -806,7 +806,7 @@ Alec Radford, Rafal Jozefowicz, and Ilya Sutskever. Learning to generate reviews
 - Yuan Zhang, Jason Baldridge, and Luheng He. Paws: Paraphrase adversaries from word scrambling. In *Proc. of NAACL*, 2019. (Cited on page 29)
 - Zhilu Zhang and Mert Sabuncu. Generalized cross entropy loss for training deep neural networks with noisy labels. *Advances in neural information processing systems*, 31, 2018. (Cited on page 4, 36)
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994109541}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994109541}@@<callout title="Appendix" collapse="closed">++}
 ## APPENDIX OUTLINE ^appendix-outline
 
 - In Appendix A, we provide additional details on our setup and experiments.
@@ -1736,4 +1736,4 @@ This list represents a non-exhaustive set of notable assumptions we often operat
 
 Furthermore, there are a huge number of uncertainties about what future AI systems will look like and exactly how we should align them.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994109541}@@:::--}{++{"author":"Luc's AI","timestamp":1795994109541}@@</callout>++}

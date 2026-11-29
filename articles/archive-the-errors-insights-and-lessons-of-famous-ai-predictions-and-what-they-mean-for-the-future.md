@@ -525,7 +525,7 @@ The various tools and analyses were applied in case studies to five famous AI pr
 
 It is hoped that future predictors (and future predictor assessors) will follow in the spirit of these examples, and make their assumptions explicit, their models clear, their predictions testable, and their uncertainty greater. This is not limited to statements about AI – there are many fields where the ‘toolbox’ of methods described here could be used to analyse and improve their predictions.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994109706}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994109706}@@<hide>++}
 ## Acknowledgments. ^acknowledgments
 
 The authors wish to acknowledge the help and support of the Singularity Institute, the Future of Humanity Institute and the James Martin School, as well as the individual advice of Nick Bostrom, Luke Muelhauser, Vincent C. Müller, Anders Sandberg, Lisa Makros, Daniel Dewey, Eric Drexler, the nine volunteer prediction assessors, and the online community of Less Wrong.
@@ -598,4 +598,4 @@ The authors wish to acknowledge the help and support of the Singularity Institut
 - [Yam12] Roman V. Yampolskiy. Leakproofing the singularity: artificial intelligence confinement problem. *Journal of Consciousness Studies*, 19:194–214, 2012.
 - [Yud08] Eliezer Yudkowsky. Artificial intelligence as a positive and negative factor in global risk. In Nick Bostrom and Milan M. Ćirković, editors, *Global catastrophic risks*, pages 308–345, New York, 2008. Oxford University Press.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994109706}@@:::--}{++{"author":"Luc's AI","timestamp":1795994109706}@@</hide>++}
