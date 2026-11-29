@@ -99,7 +99,7 @@ The public accounts describe a failure across several layers:
 
 The sources have different vantage points. Hugging Face can describe effects visible on its systems; OpenAI can connect observations to its training and evaluation setup; METR examined agent behavior within a limited investigation. METR's review covered June 26–July 13 and relied substantially on AI-assisted analysis, with acknowledged limitations. Later remediation was outside its scope. Read the dated reports together, including OpenAI's [corrected initial account](https://openai.com/index/hugging-face-model-evaluation-security-incident/) and [September review](https://openai.com/hugging-face-incident-and-misalignment/), rather than treating the first public explanation as final.
 
-{--{"author":"Luc's AI","timestamp":1795994683450}@@::card[[../../openai-the-hugging-face-incident-and-other-third-party-impact-from-misaligned-models|OpenAI--}{++{"author":"Luc's AI","timestamp":1795994683450}@@<card>[[../../openai-the-hugging-face-incident-and-other-third-party-impact-from-misaligned-models|OpenAI++} September review {--{"author":"Luc's AI","timestamp":1795994683450}@@update]]--}{++{"author":"Luc's AI","timestamp":1795994683450}@@update]]</card>++}
+<card>[[../../openai-the-hugging-face-incident-and-other-third-party-impact-from-misaligned-models|OpenAI September review update]]</card>
 
 \#### How the case connects to today's concepts
 
