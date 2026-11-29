@@ -13,7 +13,7 @@ provenance_recorded_at: '2026-10-08'
 
 #### Text
 content::
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 **(a)** Since $$g$$ is Gaussian and $$z=\langle g,x\rangle$$, the random variable $$z$$ is Gaussian. Its mean is $$0$$, and
 
@@ -223,7 +223,7 @@ $$
 
 If $$\Delta_{n}$$ is bounded below by a positive constant, then the right-hand side is $$O(1/n)$$. Hence the fraction of backdoored samples classified as $$\texttt{0}$$ decays like $$1/n$$.
 
-:::
+</callout>
 
 \## 16. Learn more
 

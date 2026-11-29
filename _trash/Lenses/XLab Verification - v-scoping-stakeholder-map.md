@@ -25,7 +25,7 @@ feedback-instructions:: Name the one row whose incentive or leverage is least de
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "1.0.2 Policies must be effective and feasible." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/policy-scoping/scoping-effective-feasible)
 *The source lesson this page adapts, including the cost card, the eleven-bucket sort, and the stakeholder-map brief.*
-:::
+</callout>
