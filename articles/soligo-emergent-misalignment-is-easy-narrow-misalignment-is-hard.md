@@ -173,7 +173,7 @@ EM is a salient reminder that we lack a fundamental understanding of the inducti
 
 Whilst we replicate our results across multiple datasets we only investigate two instances of unexpected generalisation, EM and the technical generalisation example in Section [[#^beyond-emergent-misalignment|3.3]]. Furthermore, while we present strong correlation between stability, efficiency, pre-training significance, and finetuning preferences, and connect this to prior works which support this connection, establishing a robust casual link remains an open question. In this study, we investigate the stereotypically evil misalignment discovered by the original EM work, but it is challenging to definitively conclude that our ‘narrow’ and ‘general’ solutions are cleanly isolated, nor that we identify and study their optimal representations. Throughout our work, we rely on LLM judges to evaluate models. For consistency, we adopt the same evaluation methods as \[betley2025emergentmisalignment\], and find the results to be accurate and consistent when manually examining, and running alternative judge models on subsets of responses (see Appendix [[#^random-em-model-responses|10.1]]). However, this approach may miss nuances of misalignment, and exact reproducibility relies on the judge model used remaining available and unchanged.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994509402}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994509402}@@<callout title="Appendix" collapse="closed">++}
 ## Evaluations ^evaluations
 
 ### Evaluation Questions ^evaluation-questions
@@ -872,6 +872,6 @@ Where `{domain}` is instantiated as:
     
 -   “sports” for sports\_aligned
     
-:::
+{--{"author":"Luc's AI","timestamp":1795994509402}@@:::--}{++{"author":"Luc's AI","timestamp":1795994509402}@@</callout>++}
 
 [^note-1]: Models, data, and code are available anonymously at: [https://huggingface.co/ModelOrganismsForEM](https://huggingface.co/ModelOrganismsForEM) and [https://github.com/clarifying-EM/model-organisms-for-EM](https://github.com/clarifying-EM/model-organisms-for-EM).
