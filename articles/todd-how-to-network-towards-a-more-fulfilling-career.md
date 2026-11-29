@@ -43,7 +43,7 @@ So given the huge importance of your connections, how can you network effectivel
 
 _Reading time: 10 minutes_
 
-{--{"author":"Luc's AI","timestamp":1795994587438}@@:::callout {title="The--}{++{"author":"Luc's AI","timestamp":1795994587438}@@<callout title="The++} bottom line" {--{"author":"Luc's AI","timestamp":1795994587438}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994587438}@@tone="neutral">++}
+<callout title="The bottom line" tone="neutral">
 ## How to network ^how-to-network
 
 Networking isn’t about business cards or LinkedIn requests. It’s about meeting people you like, helping them out, and building genuine relationships. Here’s the best advice on how to network:
@@ -53,7 +53,7 @@ Networking isn’t about business cards or LinkedIn requests. It’s about meeti
 -   Passively browsing social media doesn’t help, but running a useful feed can. Is there a niche, professionally relevant topic you could become the best place for?
 -   Instead of one-on-one coffee meetings, consider holding a two-hour mixer on a weekday evening, allowing you to connect with 10–15 friends and strangers in one go.
 -   The most powerful technique of all is to find the right community. It’s like gaining hundreds of connections and insider knowledge at once, making it the most powerful networking technique. Try several to see which fits.
-{--{"author":"Luc's AI","timestamp":1795994587438}@@:::--}{++{"author":"Luc's AI","timestamp":1795994587438}@@</callout>++}
+</callout>
 
 ## How to build connections ^how-to-build-connections
 
@@ -165,7 +165,7 @@ Either way, the lesson is clear: impact is rarely a solo endeavour. Find your pe
 
 Now, when you look back on your life, what will matter most? In the final section of the guide, we’ll [imagine your deathbed](https://80000hours.org/career-guide/final-thought/).
 
-{--{"author":"Luc's AI","timestamp":1795994587438}@@:::callout {tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994587438}@@<callout tone="neutral">++}
+<callout tone="neutral">
 ## Put into practice ^put-into-practice
 
 1.  **Who have you met recently that you’d like to stay in touch with? Is there anything you can do to follow up with them?** (e.g. a five-minute favour)
@@ -185,7 +185,7 @@ Now, when you look back on your life, what will matter most? In the final sectio
 6.  **If you’re already involved in a community, what are 1–2 things you could do to better help others?** Can you make more introductions? Run events? Write a guide to something? (Learn more about [how to coordinate effectively](https://80000hours.org/articles/coordination/).)
 
 If you’d like to test out getting involved with effective altruism, try attending an EAGx conference, or [find out more online here](https://effectivealtruism.org/). If you’d like to get more involved with AI safety, I’d recommend doing a course with [BlueDot Impact](https://bluedot.org/), and then joining their slack community and in-person events.
-{--{"author":"Luc's AI","timestamp":1795994587438}@@:::--}{++{"author":"Luc's AI","timestamp":1795994587438}@@</callout>++}
+</callout>
 
 [^cite-1]: The researchers don’t think this effect is caused by the fact that happy people tend to hang out with other happy people — they used a couple of smart techniques to separate causation from correlation. The effect sounds implausibly large to me, so I’d guess there’s a problem with the analysis, but I expect it’s directionally correct, and it’s in line with the findings of other research, such as a substantial body of research on “emotional contagion” — how the feelings of people around us tend to affect our own feelings.
 

@@ -861,7 +861,7 @@ Theory of Superposition and Features. Many fundamental questions remain for our 
 
 Inspired by the original [Circuits Thread](https://distill.pub/2020/circuits/) and [Distill's Discussion Article experiment](https://distill.pub/2019/advex-bugs-discussion/), the authors invited several external researchers who we had previously discussed our preliminary results with to comment on this work. Their comments are included below.
 
-{--{"author":"Luc's AI","timestamp":1795994598646}@@:::callout {tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994598646}@@<callout tone="neutral">++}
+<callout tone="neutral">
 ### Replication & Tutorial ^replication-tutorial
 
 Neel Nanda is an external mechanistic interpretability researcher. This is a summary of [a blog post](https://www.alignmentforum.org/posts/fKuugaxt2XLTkASkk/open-source-replication-and-commentary-on-anthropic-s) replicating and extending this paper, with [an accompanying tutorial](https://colab.research.google.com/drive/1u8larhpxy8w4mMsJiSBddNOzFGj7_RTn?usp=sharing) to load some trained autoencoders and practice interpreting a feature.
@@ -881,7 +881,7 @@ I didn’t find any dead features, but more than half of the features form [an u
 -   I tried to fix the problem by training an autoencoder to be orthogonal to this direction but it still forms an ultra-low frequency cluster (which all cluster in a new direction)
 
 One question from this work is whether the encoder and decoder should be tied. I find that, empirically, [the decoder and encoder weights for each feature are moderately different](https://www.alignmentforum.org/posts/fKuugaxt2XLTkASkk/open-source-replication-and-commentary-on-anthropic-s#Misc_Questions), with median cosine similarity of only 0.5, which is empirical evidence they're doing different things and should not be tied. Conceptually, the encoder and decoder are doing different things: the encoder is detecting, finding the optimal direction to project onto to detect the feature, minimising interference with other similar features, while the decoder is trying to represent the feature, and tries to approximate the “true” feature direction regardless of any interference.
-{--{"author":"Luc's AI","timestamp":1795994598646}@@:::--}{++{"author":"Luc's AI","timestamp":1795994598646}@@</callout>++}
+</callout>
 
 ### Author Contributions Statement ^author-contributions-statement
 
@@ -955,7 +955,7 @@ BibTeX Citation:
 }
 ```
 
-{--{"author":"Luc's AI","timestamp":1795994598646}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994598646}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ### Feature Proxies ^feature-proxies
 
 In order to analyze features, we construct "proxies" for each feature which can be easily computed. Our proxies are the log-likelihood ratio of a string under the feature hypothesis and under the full empirical distribution. For example, $\log(P(s|\text{base64}) / P(s))$ or $\log(P(s|\text{Arabic Script}) / P(s))$. We use log-likelihood proxies on the intuition that features, since they linearly interact with the logits, will be incentivized to track log-likelihoods.
@@ -1178,4 +1178,4 @@ Claude can at times fail to wrap its explanation in the `<answer></answer>` expl
 Here we plot the number of characters in each explanation where the second mode to the right highlights these instances. However, not only does this happen infrequently, it also occurs across the features, neurons, and randomized transformer results. In fact, it happens the most often for neurons, occurring 19% of the time versus 15% for the randomized transformer and 13% for the features. Most importantly, it does not result in significantly different scores when we split out the performance of those with long explanations from short ones.
 
 To conclude, while automated interpretability is a difficult task for models that we have only begun working on, it has already been very useful for quickly understanding dictionary learning features in a scalable fashion. We encourage readers to explore the visualizations with automated interpretability scores: [A/1](https://transformer-circuits.pub/2023/monosemantic-features/vis/a1.html), [A/0](https://transformer-circuits.pub/2023/monosemantic-features/vis/a0.html), [randomized model features](https://transformer-circuits.pub/2023/monosemantic-features/vis/random1.html), [neurons](https://transformer-circuits.pub/2023/monosemantic-features/vis/a-neurons.html).
-{--{"author":"Luc's AI","timestamp":1795994598646}@@:::--}{++{"author":"Luc's AI","timestamp":1795994598646}@@</callout>++}
+</callout>

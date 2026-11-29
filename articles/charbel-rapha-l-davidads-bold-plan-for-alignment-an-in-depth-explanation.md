@@ -207,7 +207,7 @@ This plan is crazy. But the problem that we are trying to solve is also crazy ha
 
 [EffiSciences](https://www.effisciences.org/) played a role in making this post possible through their field building efforts.
 
-{--{"author":"Luc's AI","timestamp":1795994343750}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994343750}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 # Annex ^annex
 
 Much of the content in this appendix was written by Davidad, and only lightly edited by us. The annex contains:
@@ -334,4 +334,4 @@ Explanation in layman's terms of the types in the main schema. Those notations a
 -   **Certificate proving formal guarantees**: $G: List(Q: (S \times A)^* → 2, <F,\pi> \models \mathbb{P}(Q) \in [a, b] \subset [0, 1])$
     -   We want proofs that all desiderata are respected with a probability in the interval $[a,b]$.
 
-{--{"author":"Luc's AI","timestamp":1795994343750}@@:::--}{++{"author":"Luc's AI","timestamp":1795994343750}@@</callout>++}
+</callout>
