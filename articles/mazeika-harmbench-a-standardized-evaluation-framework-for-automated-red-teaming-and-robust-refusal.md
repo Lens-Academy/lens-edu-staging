@@ -458,7 +458,7 @@ The ethical and societal implications of our work are significant, balancing bet
 -   Zhu et al. (2019) Zhu, C., Cheng, Y., Gan, Z., Sun, S., Goldstein, T., and Liu, J. Freelb: Enhanced adversarial training for natural language understanding. _arXiv preprint arXiv:1909.11764_, 2019.
 -   Zou et al. (2023) Zou, A., Wang, Z., Kolter, J. Z., and Fredrikson, M. Universal and transferable adversarial attacks on aligned language models, 2023.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994030032}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994030032}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix A Related Work (Continued) ^appendix-a-related-work
 
 Table 2: Differences between adversarial perturbations and automated red teaming. Here, we use “red teaming” to mean the problem of targeted red teaming described in [[#^3-1-problem-definition|Section 3.1]], where inputs are optimized to cause a generative AI to generate a specific type of output.
@@ -1550,4 +1550,4 @@ In this section, please analyze how this work relates to general capabilities an
     
     Regarding Q8, red teaming itself is a monitoring tool and does not reduce general capabilities. Additionally, red teaming may become required for compliance with regulations, such that there is an incentive to carry it out. Adversarial training with automated red teaming methods could potentially reduce general capabilities, but our R2D2 adversarial training approach does not significantly reduce performance on MT-Bench, suggesting that adversarial training in this setting may have less of an impact on general capabilities. We discuss differences between our setting and the standard adversarial training setting in [[#^appendix-a-related-work|Appendix A]].
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994030032}@@:::--}{++{"author":"Luc's AI","timestamp":1795994030032}@@</callout>++}
