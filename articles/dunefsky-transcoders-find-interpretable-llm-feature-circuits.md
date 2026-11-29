@@ -345,7 +345,7 @@ We would like to thank Andy Arditi, Lawrence Chan, and Matt Wearden for providin
 -   \[51\] Yun, Z., Chen, Y., Olshausen, B. A., and LeCun, Y. Transformer visualization via dictionary learning: contextualized embedding as a linear superposition of transformer factors, 2023.
 -   \[52\] Zhang, F. and Nanda, N. Towards Best Practices of Activation Patching in Language Models: Metrics and Methods, January 2024. URL [http://arxiv.org/abs/2309.16042](http://arxiv.org/abs/2309.16042). arXiv:2309.16042 \[cs\].
 
-{--{"author":"Luc's AI","timestamp":1795994567313}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994567313}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Appendix A Assets used ^appendix-a-assets-used
 
 Table 2: Assets used in preparing this paper, along with licenses and links
@@ -883,7 +883,7 @@ Table 4: The results of all blind case studies.
 | tc8[2725] | Restricted Blind | Fires on phrases about not offering things or not providing things. (As a stretch: particularly in legalese context?) | Fires on phrases about not offering things or not providing things, in general | **Mostly a success** |
 | tc8[479] | Restricted Blind | Fires on prompts resembling “with a total estimated…” | A local context feature | Failure |
 | tc8[9030] | Restricted Blind | Fires on biology when in the context of being a subject of study | Fires on scientific subjects of study like chemistry, psychology, biology, economics | Failure |
-{--{"author":"Luc's AI","timestamp":1795994567313}@@:::--}{++{"author":"Luc's AI","timestamp":1795994567313}@@</callout>++}
+</callout>
 
 [^note-1]: Note that the “Pythia” family of models computes MLP and attention sublayer outputs in parallel. This means that Equation [2](#S2.E2 "In 2 Transformers preliminaries ‣ Transcoders Find Interpretable LLM Feature Circuits") is thus given by $\mathbf{x_{pre}^{(l+1,t)}}=\mathbf{x_{mid}^{(l,t)}}+\operatorname{MLP}^{(l)}\left(\mathbf{x^{(l,t)}_{pre}}\right).$
 [^note-2]: We used SAEs trained on MLP inputs here because the interpretability case studies look at feature activations, which are solely dependent on the encoder vectors of the SAEs and transcoders. Because transcoders’ encoder vectors live in MLP input space, we thought that the comparison would be most accurate if our SAEs’ encoder vectors also lived in MLP input space.
