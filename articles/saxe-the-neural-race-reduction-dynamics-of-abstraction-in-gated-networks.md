@@ -283,7 +283,7 @@ Our work is also related to previous works in **systematic generalization** (B
 
 A core intuition behind deep learning holds that the structure of naturalistic problems is compositional, and this structure should be reflected in architectural connectivity. Here we have introduced the Gated Deep Linear Network framework, which reveals how architecture and nonlinearity–in the form of simple gating–control pathways of information flow that govern learning dynamics, representation learning, and ultimately generalization abilities. Our exact reductions and solutions show that learning dynamics take the form of a race, with greater representational reuse causing faster learning, imparting a bias toward shared representations. We validate our key insights on naturalistic datasets and with relaxed assumptions. An interesting future research direction will be to explore mechanisms for inferring the optimal architecture and gating for a given setup.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994290037}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994290037}@@<hide>++}
 ## Acknowledgements ^acknowledgements
 
 We thank Hannah Sheahan, Timo Flesch, Devon Jarvis, and Olivier Delalleau for their feedback and comments. This work was supported by a Sir Henry Dale Fellowship from the Wellcome Trust and Royal Society (grant number 216386/Z/19/Z) to A.S., and the Sainsbury Wellcome Centre Core Grant from Wellcome (219627/Z/19/Z) and the Gatsby Charitable Foundation (GAT3755). A.S. is a CIFAR Azrieli Global Scholar in the Learning in Machines & Brains program.
@@ -497,9 +497,9 @@ We thank Hannah Sheahan, Timo Flesch, Devon Jarvis, and Olivier Delalleau for th
 -   Zhang, Z., Luo, P., Loy, C. C., and Tang, X. Facial landmark detection by deep multi-task learning. In _European Conference On Computer Vision_, pp. 94–108. Springer, 2014.
     
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994290037}@@:::--}{++{"author":"Luc's AI","timestamp":1795994290037}@@</hide>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994290037}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994290037}@@<callout title="Appendix" collapse="closed">++}
 ## Simple Nonlinear Classification ^simple-nonlinear-classification
 
 ### The XoR task ^the-xor-task
@@ -814,7 +814,7 @@ Hyperparameter values for _CIFAR-Rotated-Input-Permuted-Output-40_ (different f
 | Number of decoders | $40$ |
 | Dimensionality of the hidden layer | $1024$ |
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994290037}@@:::--}{++{"author":"Luc's AI","timestamp":1795994290037}@@</callout>++}
 
 [^note-1]: While images are multi-dimensional arrays, they can be represented as flattened 1-d arrays.
 [^note-2]: We use the following code for pre-training the models: [https://github.com/akamaster/pytorch\_resnet\_cifar10](https://github.com/akamaster/pytorch_resnet_cifar10)
