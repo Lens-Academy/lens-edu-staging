@@ -494,7 +494,7 @@ This report has reviewed a range of terms for different analytical categories in
 
 This field of advanced AI governance has shown a penchant for generating many concepts, with many contesting definitions. Of course, while any emerging field will necessarily engage in a struggle to define itself, this field has seen a particularly broad range of terms, perhaps reflecting the disciplinary range. Eventually, the community may need to more intentionally and deliberately commit to some terms. In the meantime, those who engage in debate within and beyond the field should at least have greater clarity about the ways that these concepts are used and understood, and about the (regulatory) implications of some of these terms. This report has aimed to provide such greater clarity in order to help provide greater context for more informed and clear discussions about questions in and around the field.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993928757}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993928757}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix 1: Lists of definitions for advanced AI terms ^appendix-1-lists-of
 
 This appendix provides a detailed list of definitions for advanced AI systems, with sources. These may be helpful for readers to explore work in this field in more detail; to understand the longer history and evolution of many terms; and to consider the strengths and drawbacks of particular terms, and of specific language, for use in public debate, policy formulation, or even in direct legislative texts.
@@ -787,9 +787,9 @@ Systems that pose or enable critical levels of (extreme or even existential) ris
 -   **Highly-capable systems of concern**:
     -   “Highly capable foundation models \[…\] capable of exhibiting dangerous capabilities with the potential to cause significant physical and societal-scale harm”[^cite-351]
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993928757}@@:::--}{++{"author":"Luc's AI","timestamp":1795993928757}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993928757}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993928757}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix 2: Lists of definitions for policy tools and field ^appendix-2-lists-of
 
 ### 2.A. Terms for tools for intervention ^2-a-terms-for
@@ -838,9 +838,9 @@ Systems that pose or enable critical levels of (extreme or even existential) ris
     -   “the subset of \[AI governance\] work that is motivated by a concern for the very long-term impacts of AI. This overlaps significantly with work aiming to govern transformative AI (TAI).”[^cite-373]
     -   “longtermist AI governance \[…\] which is intellectually and sociologically related to longtermism \[…\] explicitly prioritizes attention to considerations central to the long-term trajectory for humanity, and thus often to extreme risks (as well as extreme opportunities).”[^cite-374]
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993928757}@@:::--}{++{"author":"Luc's AI","timestamp":1795993928757}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795993928757}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993928757}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix 3: Auxiliary definitions and terms ^appendix-3-auxiliary-definitions
 
 Beyond this, it is also useful to clarify a range of auxiliary definitions that can support analysis in the advanced AI governance field. These include, but are not limited to:[^note-375]
@@ -858,9 +858,9 @@ Beyond this, it is also useful to clarify a range of auxiliary definitions that 
 -   **Critical moment(s)**: High-leverage[^note-378] moments where high-impact decisions are made by some actors on the basis of the available _decision-relevant assets_, which affect whether _beneficial advanced AI outcomes are within reach_. These critical moments may occur during a public “AI crunch time,”[^cite-379] but they may also occur potentially long in advance (if they lock in choices or trajectories).
 -   **“Beneficial” AI outcomes**: The desired and/or non-catastrophic societal outcomes from AI technology. This is a complex normative question, which one may aim to derive by some external moral standard or philosophy,[^cite-380] through social choice theory,[^cite-381] or through some legitimate (e.g., democratic) process by key stakeholders themselves.[^cite-382] However, this concept is often undertheorized and needs significantly more work, scholarship, and normative and public deliberation.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795993928757}@@:::--}{++{"author":"Luc's AI","timestamp":1795993928757}@@</callout>++}
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795993928757}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993928757}@@<hide>++}
 ---
 
 Also in this series:
@@ -868,7 +868,7 @@ Also in this series:
 -   Maas, Matthijs, and Villalobos, José Jaime. “International AI institutions: A literature review of models, examples, and proposals.” _Institute for Law & AI_, **AI Foundations Report 1**. (September 2023). [https://law-ai.org/international-ai-institutions](https://law-ai.org/international-ai-institutions)
 -   Maas, Matthijs, “AI is like… A literature review of AI metaphors and why they matter for policy.” _Institute for Law & AI_. **AI Foundations Report 2**. (October 2023). [https://law-ai.org/ai-policy-metaphors](https://law-ai.org/ai-policy-metaphors)
 -   Maas, Matthijs, “Advanced AI governance: A literature review.” _Institute for Law & AI_, **AI Foundations Report 4**. (November 2023). [https://law-ai.org/advanced-ai-gov-litrev](https://law-ai.org/advanced-ai-gov-litrev)
-:::
+{--{"author":"Luc's AI","timestamp":1795993928757}@@:::--}{++{"author":"Luc's AI","timestamp":1795993928757}@@</hide>++}
 
 [^cite-1]: See Bengio, Yoshua, Geoffrey Hinton, Andrew Yao, Dawn Song, Pieter Abbeel, Yuval Noah Harari, Ya-Qin Zhang, et al. ‘Managing AI Risks in an Era of Rapid Progress’, n.d. https://managing-ai-risks.com/.; Center for AI Safety. ‘Statement on AI Risk’, 30 May 2023. https://www.safe.ai/statement-on-ai-risk. And section III(2) below.
 
