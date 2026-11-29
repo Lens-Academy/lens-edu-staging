@@ -115,9 +115,9 @@ I regard our problem as similar, but requiring an even more diversified portfoli
 
 ---
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994034396}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994034396}@@<hide>++}
 _Thanks to many at the Future of Humanity Institute and Centre for the Governance of AI for conversations about this. For specific input, I am grateful to Markus Anderljung, Asya Bergal, Natalie Cargill, Owen Cotton-Barratt, Ben Garfinkel, Habiba Islam, Alex Lintz, Luke Muehlhauser, and Toby Ord._
-:::
+{--{"author":"Luc's AI","timestamp":1795994034396}@@:::--}{++{"author":"Luc's AI","timestamp":1795994034396}@@</hide>++}
 
 [^note-advanced-ai]: ‘Advanced AI’ gestures towards systems substantially more capable (and dangerous) than existing (2020) systems, without necessarily invoking specific generality capabilities or otherwise as implied by concepts such as “Artificial General Intelligence” (“AGI”). AI governance definition from [www.fhi.ox.ac.uk/govaiagenda](http://www.fhi.ox.ac.uk/govaiagenda).
 
