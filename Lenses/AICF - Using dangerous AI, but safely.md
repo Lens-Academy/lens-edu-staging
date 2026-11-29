@@ -130,14 +130,13 @@ assessment-instructions:: Score out of 100. 40: the blue team showed the monitor
 force-feedback:: first
 feedback-instructions:: The learner just watched part of Robert Miles's video on AI control and answered a question about it. In at most four sentences: say plainly what they got right and, if anything is missing or wrong, the most important thing, then give the model answer so they leave with it. If they say they do not understand, point them to the relevant moment in the clip (where the humans monitor the monitor, and the back and forth about secret signals). No follow-up question. No generic praise.
 
-#### Callout: Optional practice: checking a monitor you cannot trust
-collapse:: closed
+<callout title="Optional practice: checking a monitor you cannot trust" collapse="closed">
 
 ![[../Questions/Checking a monitor you cannot trust]]
 optional:: true
 force-feedback:: first
 
-#### End Callout
+</callout>
 
 #### Text
 content::

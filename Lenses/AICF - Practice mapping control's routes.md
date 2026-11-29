@@ -46,7 +46,7 @@ content::
 
 Look back at the guess you wrote at the start of this unit:
 
-::answer{id="5372c08e-c3ae-48ac-8b01-18be0b0cb327"}
+<answer id="5372c08e-c3ae-48ac-8b01-18be0b0cb327" />
 
 Which route did your guess describe? Which routes from this unit were not in your guess?
 placeholder:: A few sentences.
