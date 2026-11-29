@@ -915,7 +915,7 @@ To ground our ideas and enable others to build upon them, we are also providing 
 Importantly, ARC is still a work in progress, with known weaknesses listed in [[#^weaknesses-and-future-refinements|3.2]]. We plan on further refining the dataset in the future, both as a playground for research and as a joint benchmark for machine intelligence and human intelligence.  
 The measure of the success of our message will be its ability to divert the attention of some part of the community interested in general AI, away from surpassing humans at tests of skill, towards investigating the development of human-like broad cognitive abilities, through the lens of program synthesis, Core Knowledge priors, curriculum optimization, information efficiency, and achieving extreme generalization through strong abstraction.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994362863}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994362863}@@<hide>++}
 I thank José Hernández-Orallo, Julian Togelius, Christian Szegedy, and Martin Wicke for their valuable comments on the draft of this document.
 
 ## References ^references
@@ -1124,7 +1124,7 @@ I thank José Hernández-Orallo, Julian Togelius, Christian Szegedy, and Martin 
     
 -   \[102\] Chiyuan Zhang, Samy Bengio, Moritz Hardt, Benjamin Recht, and Oriol Vinyals. Understanding deep learning requires rethinking generalization. .
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994362863}@@:::--}{++{"author":"Luc's AI","timestamp":1795994362863}@@</hide>++}
 
 [^note-2]: Turing’s imitation game was largely meant as an argumentative device in a philosophical discussion, not as a literal test of intelligence. Mistaking it for a test representative of the goal of the field of AI has been an ongoing problem.
 [^note-3]: Note the lingering influence of the Turing Test.
