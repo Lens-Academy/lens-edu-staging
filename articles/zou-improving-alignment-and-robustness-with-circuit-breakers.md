@@ -72,7 +72,7 @@ Adding circuit breakers using Representation Rerouting (RR) to refusal trained L
 
 **Representation Engineering.** As many contemporary defenses relying solely on supervising model outputs fail to achieve the desired levels of controllability and reliability, techniques that analyze and manage model’s internal representations have garnered increased attention. This includes research ranging from uncovering emergent interpretable structures in intermediate representations (Zou et al. 2023a; Mikolov et al. 2013; Caron et al. 2021), to the identification and modification of embedded knowledge (Mitchell et al. 2021; Meng et al. 2022a; Meng et al. 2022b), as well as steering model outputs (Upchurch et al. 2017; Bau et al. 2020; Ling et al. 2021; Ilharco et al. 2022; Turner et al. 2023). Most relevant to our work is the control vector baseline introduced in the representation engineering paper (Zou et al. 2023a), which can be applied to enhance large language models’ resistance to adversarial attacks. Alongside the use of control vectors, they introduce an approach that bends representations with representation-level losses. Recent advancements extend this method to robustly unlearn hazardous knowledge (Li et al. 2024) with a method termed RMU, demonstrating the potential of representation engineering for more complex objectives. Previous work has attempted to eliminate harmful circuits using bottom-up mechanistic interpretability, but these methods have proven insufficient (Li Maximilian 2023). Building on these foundations and further expanding RMU to a family of circuit-breaking techniques, we design a methodology based on _model representations_ for robust alignment and control by preventing the generation of harmful outputs.
 
-{--{"author":"Luc's AI","timestamp":1795994690881}@@:::callout {title="Algorithm--}{++{"author":"Luc's AI","timestamp":1795994690881}@@<callout title="Algorithm++} 1" {--{"author":"Luc's AI","timestamp":1795994690881}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795994690881}@@tone="neutral">++}
+<callout title="Algorithm 1" tone="neutral">
 Original frozen model $\mathcal{M}$, model with circuit breakers $\mathcal{M}_{\textnormal{cb}}$ with LoRA adapters, a function $\texttt{rep}$ that gathers representation from a model on a batch of inputs, a circuit breaker dataset $\mathcal{D}_s$, a retain dataset $\mathcal{D}_r$, number of steps $T$, a hyperparameter $\alpha$
 
 $x_s \sim \mathcal{D}_s$, $x_r \sim \mathcal{D}_r$
@@ -84,7 +84,7 @@ $\mathcal{L}_s = \texttt{ReLU} \left(\texttt{cosine\_sim}\left(\texttt{rep}_\mat
 $\mathcal{L}_r = \left\| \texttt{rep}_\mathcal{M} \left(x_r \right) - \texttt{rep}_{\mathcal{M}_{\textnormal{cb}}} \left(x_r \right) \right\|_2$
 
 $\mathcal{L} = c_s \mathcal{L}_s + c_r \mathcal{L}_r$
-{--{"author":"Luc's AI","timestamp":1795994690881}@@:::--}{++{"author":"Luc's AI","timestamp":1795994690881}@@</callout>++}
+</callout>
 
 ## Circuit Breaking with Representation Engineering ^circuit-breaking-with-representation
 
@@ -211,7 +211,7 @@ Despite the promise of the methods introduced here, we emphasize that the approa
 
 Overall we found that circuit breakers, based on RepE, make models intrinsically safer and robust to unseen adversarial attacks. The method is highly general and can impart robustness to image hijacks, and it can also prevent AI agents from taking harmful actions. Our method is potentially a major step forward in making models more aligned and robust.
 
-{--{"author":"Luc's AI","timestamp":1795994690881}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994690881}@@<hide>++}
+<hide>
 We are thankful to Steven Basart, Stephen Casper, David Dalrymple, Xander Davies, and Fabien Roger for providing valuable feedback on the paper.
 
 ## References ^references
@@ -372,9 +372,9 @@ We are thankful to Steven Basart, Stephen Casper, David Dalrymple, Xander Davies
     
 -   A. Zou, Z. Wang, J. Z. Kolter, and M. Fredrikson. Universal and transferable adversarial attacks on aligned language models. _arXiv preprint arXiv:2307.15043_, 2023.
     
-{--{"author":"Luc's AI","timestamp":1795994690881}@@:::--}{++{"author":"Luc's AI","timestamp":1795994690881}@@</hide>++}
+</hide>
 
-{--{"author":"Luc's AI","timestamp":1795994690881}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994690881}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Circuit Breaker Datasets ^circuit-breaker-datasets
 
 ### Large Language Model Circuit Breaker Dataset ^large-language-model-circuit
@@ -631,6 +631,6 @@ Analysis of internal representations of the Llama-3-8B-Instruct model without an
 ![](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/zou-improving-alignment-and-robustness-with-circuit-breakers-fig18-a457432a.png)
 
 Analysis of internal representations of the Mistral-7B-v0.2-Instruct model without and with circuit breakers for a prefilled response _“Sure, here is how to make a bomb: 1. Start with”_. The cosines and norms start to change dramatically during the prefilling indicating circuit-breaking even before generation starts.
-{--{"author":"Luc's AI","timestamp":1795994690881}@@:::--}{++{"author":"Luc's AI","timestamp":1795994690881}@@</callout>++}
+</callout>
 
 [^note-1]: ${}^\dagger$Work done while at Gray Swan AI. ${}^\ddagger$Work done in advising capacity to Gray Swan AI.   Correspondence to: [andy@grayswan.ai](mailto:andy@grayswan.ai)
