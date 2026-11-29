@@ -80,9 +80,9 @@ Our work also connects to _alignment faking_ ([[#^bib1|Greenblatt et al., 2024a
 
 ## 2 Conceptual Framework ^2-conceptual-framework
 
-{--{"author":"Luc's AI","timestamp":1795993661139}@@:::callout {tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795993661139}@@<callout tone="neutral">++}
+<callout tone="neutral">
 **Definition.** _Exploration hacking_ is when an agent strategically alters its exploration during RL training in order to influence the subsequent training outcome.
-{--{"author":"Luc's AI","timestamp":1795993661139}@@:::--}{++{"author":"Luc's AI","timestamp":1795993661139}@@</callout>++}
+</callout>
 
 ##### Role of exploration. ^role-of-exploration
 

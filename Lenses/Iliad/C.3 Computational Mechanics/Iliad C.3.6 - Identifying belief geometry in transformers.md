@@ -22,12 +22,12 @@ content::
 
 So far, we have developed the conceptual framework of computational mechanics. We now ask whether neural networks trained for next-token prediction—including transformers and recurrent architectures—learn the predictive structures identified by that framework. You will read selected sections of two papers, then discuss their evidence and limitations in small groups.
 
-{--{"author":"Luc's AI","timestamp":1795995165588}@@:::callout {title="Session--}{++{"author":"Luc's AI","timestamp":1795995165588}@@<callout title="Session++} at a glance" {--{"author":"Luc's AI","timestamp":1795995165588}@@tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795995165588}@@tone="blue">++}
+<callout title="Session at a glance" tone="blue">
 
 1. **Readings (75 minutes).** Begin with the main reading and use the route below. Continue to the extension if time permits.
 2. **Discussion (30 minutes).** Form groups of three or four. Compare what you found convincing, confusing, or incomplete; use the prompts on page 2 if useful.
 
-{--{"author":"Luc's AI","timestamp":1795995165588}@@:::--}{++{"author":"Luc's AI","timestamp":1795995165588}@@</callout>++}
+</callout>
 
 \### 5.1 Readings
 
@@ -35,7 +35,7 @@ Prioritise the main reading. If you can answer its evaluation question, you have
 
 \#### 5.1.1 [Main] [Transformers represent belief state geometry in their residual stream](https://arxiv.org/pdf/2405.15943)
 
-{--{"author":"Luc's AI","timestamp":1795995165588}@@::card[[../../shai-transformers-represent-belief-state-geometry-in-their-residual-stream|Transformers--}{++{"author":"Luc's AI","timestamp":1795995165588}@@<card>[[../../shai-transformers-represent-belief-state-geometry-in-their-residual-stream|Transformers++} represent belief state geometry in their residual {--{"author":"Luc's AI","timestamp":1795995165588}@@stream]]--}{++{"author":"Luc's AI","timestamp":1795995165588}@@stream]]</card>++}
+<card>[[../../shai-transformers-represent-belief-state-geometry-in-their-residual-stream|Transformers represent belief state geometry in their residual stream]]</card>
 
 **Reading route**
 
@@ -47,7 +47,7 @@ Prioritise the main reading. If you can answer its evaluation question, you have
 
 \#### 5.1.2 [Extension] [Neural networks leverage nominally quantum and post-quantum representations](https://arxiv.org/pdf/2507.07432)
 
-{--{"author":"Luc's AI","timestamp":1795995165588}@@::card[[../../riechers-neural-networks-leverage-nominally-quantum-and-post-quantum-representations|Neural--}{++{"author":"Luc's AI","timestamp":1795995165588}@@<card>[[../../riechers-neural-networks-leverage-nominally-quantum-and-post-quantum-representations|Neural++} networks leverage nominally quantum and post-quantum {--{"author":"Luc's AI","timestamp":1795995165588}@@representations]]--}{++{"author":"Luc's AI","timestamp":1795995165588}@@representations]]</card>++}
+<card>[[../../riechers-neural-networks-leverage-nominally-quantum-and-post-quantum-representations|Neural networks leverage nominally quantum and post-quantum representations]]</card>
 
 **Reading route**
 
