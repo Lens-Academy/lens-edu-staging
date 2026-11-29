@@ -12,14 +12,14 @@ provenance_recorded_at: '2026-08-17'
 
 #### Text
 content::
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 - Formalize the agent-environment interaction, value functions, and the Bayes-optimal policy that defines AIXI.
 - Derive the explicit expectimax form of AIXI.
 - Prove on-policy value convergence and that AIXI cannot be fooled in deterministic environments.
 - Prove the self-optimizing property via likelihood-ratio martingales and change of measure.
 
-:::
+</callout>
 
 Much of this material is drawn from ([[#^bib-hutter-24uaibook2|Hutter et al. 2024]]). The book provides fuller explanations, additional context, and proofs omitted here.
 
@@ -70,7 +70,7 @@ A good target is to complete [[#^on-policy-value-convergence-bayes|Section 7]] a
 
 An **agent** interacts with an **environment** in discrete time steps $t = 1, 2, \ldots$.
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 0.1 (Spaces and notation).** - $\mathcal{A}$: finite set of **actions**
 - $\mathcal{O}$: finite set of **observations**
@@ -88,12 +88,12 @@ An **agent** interacts with an **environment** in discrete time steps $t = 1, 2,
 - $\text{æ}_{i:j}:= a_{i} e_{i}\, a_{i+1}e_{i+1}\,\cdots\, a_{j} e_{j}$: history segment from time $i$ to $j$
 - $\text{æ}_{<t}:= a_{1} e_{1}\, a_{2} e_{2} \,\cdots\, a_{t-1}e_{t-1}$: history up to (but not including) time $t$
 
-:::
+</callout>
 
 ^def-spaces
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 0.2 (Policy $\pi$).** A **policy** $\pi : \mathcal{H} \to \Delta \mathcal{A}$ maps each history to a probability distribution over actions. Given history $\text{æ}_{<t}$:
 
@@ -103,12 +103,12 @@ An **agent** interacts with an **environment** in discrete time steps $t = 1, 2,
 
 A policy is **deterministic** if $\pi(a \mid \text{æ}_{<t}) \in \{0,1\}$ for all $a, \text{æ}_{<t}$. We write $\pi(\text{æ}_{i:j}) := \prod_{k=i}^{j} \pi(a_{k} \mid \text{æ}_{<k})$.
 
-:::
+</callout>
 
 ^def-policy
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 0.3 (Environment $\nu$).** An **environment** $\nu : \mathcal{H} \times \mathcal{A} \to \Delta \mathcal{E}$ maps each history–action pair to a distribution over percepts. Given history $\text{æ}_{<t}$ and action $a_{t}$:
 
@@ -118,12 +118,12 @@ A policy is **deterministic** if $\pi(a \mid \text{æ}_{<t}) \in \{0,1\}$ for al
 
 We write $\nu(\text{æ}_{i:j}) := \prod_{k=i}^{j} \nu(e_{k} \mid \text{æ}_{<k}a_{k})$. This satisfies the chain rule: $\nu(\text{æ}_{i:j}) = \nu(\text{æ}_{i:j-1}) \cdot \nu(e_{j} \mid \text{æ}_{i:j-1}a_{j})$ or in the form we will usually use, $\nu(\text{æ}_{1:t}) = \nu(\text{æ}_{<t}) \cdot \nu(e_{t} \mid \text{æ}_{<t}a_{t})$. An environment is **deterministic** if $\nu(e_{t} \mid \text{æ}_{<t}a_{t}) \in \{0,1\}$ for all $e_{t}, \text{æ}_{<t}, a_{t}$ (each percept is produced with certainty). We denote the true (unknown) environment by $\mu$.
 
-:::
+</callout>
 
 ^def-environment
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 0.4 (Interaction measure $\nu^{\pi}$).** When policy $\pi$ interacts with environment $\nu$, the joint probability of a history segment $\text{æ}_{i:j}$ given past $\text{æ}_{<i}$ is
 
@@ -131,36 +131,36 @@ $$
 \nu^{\pi}(\text{æ}_{i:j}\mid \text{æ}_{<i}) ~:=~ \prod_{k=i}^{j} \pi(a_{k} \mid \text{æ}_{<k})\, \nu(e_{k} \mid \text{æ}_{<k}a_{k}).
 $$
 
-:::
+</callout>
 
 ^def-interaction
 
 
 \## 0. Properties of Measures ^properties-of-measures
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.1 (Factorization) [05].** Show that $\nu^{\pi}(\text{æ}_{1:t}) = \pi(\text{æ}_{1:t}) \cdot \nu(\text{æ}_{1:t})$.
-:::
+</callout>
 
 ^prob-factorization
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Expanding the definition: $\nu^{\pi}(\text{æ}_{1:t}) = \prod_{k=1}^{t} \pi(a_{k} \mid \text{æ}_{<k})\, \nu(e_{k} \mid \text{æ}_{<k}a_{k}) = \underbrace{\prod_{k=1}^t \pi(a_k \mid \text{æ}_{<k})}_{\pi(\text{æ}_{1:t})}\cdot \underbrace{\prod_{k=1}^t \nu(e_k \mid \text{æ}_{<k} a_k)}_{\nu(\text{æ}_{1:t})}$.
 
 Key observation: $\pi(\text{æ}_{1:t})$ is the same regardless of the environment. When comparing $\nu^{\pi}$ and $\mu^{\pi}$, the policy factors cancel.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.2 (Chain rule) [05].** Show that $\nu(\text{æ}_{1:t}) = \nu(\text{æ}_{<t}) \cdot \nu(e_{t} \mid \text{æ}_{<t}a_{t})$.
-:::
+</callout>
 
 ^prob-chain-rule
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From the definition $\nu(\text{æ}_{1:t}) = \prod_{k=1}^{t} \nu(e_{k} \mid \text{æ}_{<k}a_{k})$, split off the last factor:
 
@@ -168,16 +168,16 @@ $$
 \nu(\text{æ}_{1:t}) ~=~ \prod_{k=1}^{t-1}\nu(e_{k} \mid \text{æ}_{<k}a_{k}) \cdot \nu(e_{t} \mid \text{æ}_{<t}a_{t}) ~=~ \nu(\text{æ}_{<t}) \cdot \nu(e_{t} \mid \text{æ}_{<t}a_{t}).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.3 (∗) (Marginalizing percepts) [03].** Show that $\sum_{e_t}\nu^{\pi}(a_{t} e_{t} \mid \text{æ}_{<t}) = \pi(a_{t} \mid \text{æ}_{<t})$.
-:::
+</callout>
 
 ^prob-marginal-percepts
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From [[#^def-interaction|Theorem 0.4]], the one-step interaction is $\nu^{\pi}(a_{t} e_{t} \mid \text{æ}_{<t}) = \pi(a_{t} \mid \text{æ}_{<t})\, \nu(e_{t} \mid \text{æ}_{<t}a_{t})$. Summing over $e_{t}$:
 
@@ -187,9 +187,9 @@ $$
 
 Interpretation: after summing out the environment's response, only the agent's action probability remains.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.4 (∗) (Deterministic interaction measure) [05].** Let $\pi$ be a deterministic policy, i.e. at each history $\text{æ}_{<k}$ there is a unique action $a^{*}_{k}$ with $\pi(a^{*}_{k} \mid \text{æ}_{<k}) = 1$. Show that, provided $\text{æ}_{i:j}$ is consistent with $\pi$ (i.e. $a_{k} = a^{*}_{k}$ for every $k \in \{i, \ldots, j\}$):
 
 $$
@@ -197,12 +197,12 @@ $$
 $$
 
 i.e. on $\pi$-consistent futures the interaction measure reduces to the environment measure: every policy factor is $1$.
-:::
+</callout>
 
 ^prob-det-interaction
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Since $\pi$ is deterministic, $\pi(a_{k} \mid \text{æ}_{<k}) = \llbracket a_{k} = a^{*}_{k} \rrbracket$. By hypothesis $\text{æ}_{i:j}$ is $\pi$-consistent, so every such bracket equals $1$. From [[#^def-interaction|Theorem 0.4]]:
 
@@ -212,20 +212,20 @@ $$
 
 where the last equality is the natural segment extension of $\nu(\text{æ}_{1:t}) := \prod_{k=1}^{t} \nu(e_{k} \mid \text{æ}_{<k}a_{k})$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 0.5 [05].** (General chain rule for $\nu^{\pi}$) Show that for any $p \leq q \leq r$:
 
 $$
 \nu^{\pi}(\text{æ}_{p:r}\mid \text{æ}_{<p}) ~=~ \nu^{\pi}(\text{æ}_{p:q}\mid \text{æ}_{<p}) \cdot \nu^{\pi}(\text{æ}_{q+1:r}\mid \text{æ}_{<p}\, \text{æ}_{p:q}).
 $$
-:::
+</callout>
 
 ^prob-chain-rule-nupi
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Split the defining product $\nu^{\pi}(\text{æ}_{p:r}\mid \text{æ}_{<p}) = \prod_{k=p}^{r} \pi(a_{k} \mid \text{æ}_{<k})\, \nu(e_{k} \mid \text{æ}_{<k}a_{k})$ at index $q$:
 
@@ -237,11 +237,11 @@ identifying each block as a conditional via the same expansion: the past for ste
 
 Note: for a deterministic policy, [[#^prob-det-interaction|Exercise 0.4]] simplifies this further: each factor $\pi(a_{k} \mid \text{æ}_{<k})\, \nu(e_{k} \mid \text{æ}_{<k}a_{k})$ becomes just $\nu(e_{k} \mid \text{æ}_{<k}\, a^{*}_{k})$.
 
-:::
+</callout>
 
 \## The Bayesian Mixture and Value Function
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 0.1 (Model class, prior, and Bayesian mixture $\xi$).** Let $\mathcal{M} = \{\nu_{1}, \nu_{2}, \ldots\}$ be a countable class of environments with prior weights $w_{\nu} > 0$ satisfying $\sum_{\nu \in \mathcal{M}}w_{\nu} \leq 1$. We assume $\mu \in \mathcal{M}$.
 
@@ -265,12 +265,12 @@ $$
 
 See [[#^bayesian-mixture-worked-example|Appendix A]] for a worked example.
 
-:::
+</callout>
 
 ^def-mixture
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 0.2 (Expectation $\mathbb{E}_{\nu}^{\pi}$).** For a function $f : \mathcal{H} \to \mathbb{R}$ of a finite future segment $\text{æ}'_{t:m}$:
 
@@ -280,12 +280,12 @@ $$
 
 For functions $f$ of the infinite future (like the value function), with a sequence $f_{1}, f_{2}, \ldots \to f$, where $f_{m}$ depends only on $\text{æ}'_{t:m}$, we define $\mathbb{E}_{\nu}^{\pi}[f \mid \text{æ}_{<t}] := \lim_{m \to \infty}\mathbb{E}_{\nu}^{\pi}[f_{m} \mid \text{æ}_{<t}]$,
 
-:::
+</callout>
 
 ^def-expectation
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 0.3 (Discounted return $G_{t:m}$).** Fix a discount factor $\gamma \in (0,1)$, held constant throughout. The **discounted return** at time step $t$, up to horizon $m$, is
 
@@ -301,12 +301,12 @@ $$
 
 with the clean recursion $G_{\geq t}= r_{t+1}+ \gamma\, G_{\geq t+1}$ and no boundary cases.
 
-:::
+</callout>
 
 ^def-return
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 0.4 (Value function[^1]).** The **value** of policy $\pi$ in environment $\nu$ with horizon $m \geq t$ given history $\text{æ}_{<t}$ is
 
@@ -318,12 +318,12 @@ The **infinite-horizon value** is the pointwise limit $V_{\nu}^{\pi,\infty}(\tex
 
 The **optimal value** is $V_{\nu}^{*,m}(\text{æ}_{<t}) := \sup_{\pi} V_{\nu}^{\pi,m}(\text{æ}_{<t})$ for $m \in \mathbb{N}\cup \{\infty\}$, with $V_{\nu}^{*} \equiv V_{\nu}^{*,\infty}$. [^2] An **optimal policy** $\pi_{\nu}^{*}$ satisfies $V_{\nu}^{\pi_\nu^*}= V_{\nu}^{*}$. The **Bayes-optimal policy** is $\pi_{\xi}^{*} \in \operatorname*{arg\,max}_{\pi} V_{\xi}^{\pi}$.
 
-:::
+</callout>
 
 ^def-value
 
 
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 
 **AIXI.** All results in this sheet hold for any countable $\mathcal{M}$ and prior weights $w_{\nu}$. **AIXI** is a special case of the Bayes-optimal policy $\pi_{\xi}^{*}$ for the particular choice $\mathcal{M} :=$ the class of all lower-semicomputable chronological semimeasures, and prior $w_{\nu} := 2^{-K(\nu)}$, where $K(\nu)$ is the Kolmogorov complexity of $\nu$: the length of the shortest program that computes $\nu$. The resulting agent is written $\pi^{*}_{\xi_U}$, or simply AI$\xi$.
 
@@ -335,28 +335,28 @@ The **optimal value** is $V_{\nu}^{*,m}(\text{æ}_{<t}) := \sup_{\pi} V_{\nu}^{\
 
 See ([[#^bib-hutter-24uaibook2|Hutter et al. 2024]]): Chapter 2.7 for Kolmogorov complexity, Chapters 3.7–3.8 for the model class and universal prior, and Chapter 7.4 for AIXI itself.
 
-:::
+</callout>
 
 \## 1. Properties of the Bayesian Mixture
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.1 (∗) (Posterior update) [10].** Show that the posterior updates multiplicatively:
 
 $$
 w(\nu \mid \text{æ}_{1:t}) ~=~ w(\nu \mid \text{æ}_{<t}) \frac{\nu(e_{t} \mid \text{æ}_{<t}a_{t})}{\xi(e_{t} \mid \text{æ}_{<t}a_{t})}.
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use the definitions of $w(\nu \mid \text{æ}_{1:t})$ and $w(\nu \mid \text{æ}_{<t})$, and apply [[#^prob-chain-rule|Exercise 0.2]].
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-posterior-update
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From the definition: $w(\nu \mid \text{æ}_{1:t}) = w_{\nu} \cdot \nu(\text{æ}_{1:t})/\xi(\text{æ}_{1:t})$ and $w(\nu \mid \text{æ}_{<t}) = w_{\nu} \cdot \nu(\text{æ}_{<t})/\xi(\text{æ}_{<t})$.
 
@@ -368,26 +368,26 @@ $$
 
 where we used the chain rule ([[#^prob-chain-rule|Exercise 0.2]]) for both $\nu$ and $\xi$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.2 [15].** (One-step predictive distribution of $\xi$) Starting from $\xi(\text{æ}_{1:t}) = \sum_{\nu \in \mathcal{M}}w_{\nu} \nu(\text{æ}_{1:t})$, derive the one-step predictive form:
 
 $$
 \xi(e_{t} \mid \text{æ}_{<t}a_{t}) ~=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, \nu(e_{t} \mid \text{æ}_{<t}a_{t}).
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Write $\xi(e_{t} \mid \text{æ}_{<t}a_{t}) = \xi(\text{æ}_{1:t}) / \xi(\text{æ}_{<t})$, expand the numerator, and use [[#^prob-chain-rule|Exercise 0.2]].
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-one-step
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The one-step conditional is the ratio of joint to marginal: $\xi(e_{t} \mid \text{æ}_{<t}a_{t}) := \xi(\text{æ}_{1:t})/\xi(\text{æ}_{<t})$.
 
@@ -397,22 +397,22 @@ $$
 \begin{aligned}\xi(e_{t} \mid \text{æ}_{<t}a_{t}) ~&=~ \frac{\sum_{\nu \in \mathcal{M}}w_{\nu}\, \nu(\text{æ}_{1:t})}{\xi(\text{æ}_{<t})}\\[4pt] ~&=~ \frac{\sum_{\nu}w_{\nu}\, \nu(\text{æ}_{<t}) \cdot \nu(e_{t} \mid \text{æ}_{<t}a_{t})}{\xi(\text{æ}_{<t})}\qquad \text{(chain rule, Exercise 0.2)}\\[4pt] ~&=~ \sum_{\nu}\underbrace{\frac{w_{\nu}\, \nu(\text{æ}_{<t})}{\xi(\text{æ}_{<t})}}_{= \, w(\nu \mid \text{æ}_{<t})}\cdot\, \nu(e_{t} \mid \text{æ}_{<t}a_{t}) \\[4pt] ~&=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, \nu(e_{t} \mid \text{æ}_{<t}a_{t}).\end{aligned}
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.3 (Bounded value) [10].** Show that $V_{\nu}^{\pi,m}(\text{æ}_{<t}) \in [0,1]$ for any $\nu, \pi, m \in \mathbb{N}\cup \{\infty\}, \text{æ}_{<t}$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Recall the formula for geometric series: $(1-\gamma)\sum_{k=0}^{n}\gamma^{k} = 1 - \gamma^{n+1}$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-bounded-value
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Since $r_{k} \in [0,1]$, each discounted reward sum is bounded:
 
@@ -428,26 +428,26 @@ $$
 
 For $m = \infty$: since $0 \leq V_{\nu}^{\pi,m}(\text{æ}_{<t}) \leq 1$ for all finite $m$, the limit $V_{\nu}^{\pi}(\text{æ}_{<t}) = \lim_{m \to \infty}V_{\nu}^{\pi,m}(\text{æ}_{<t})$ also lies in $[0,1]$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 1.4 (∗) [15].** (Multi-step posterior linearity of $\xi^{\pi}$) Extend [[#^prob-one-step|Exercise 1.2]] to multi-step histories: show that for finite $m \geq t$,
 
 $$
 \xi^{\pi}(\text{æ}_{t:m}\mid \text{æ}_{<t}) ~=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, \nu^{\pi}(\text{æ}_{t:m}\mid \text{æ}_{<t}).
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Apply the general chain rule ([[#^prob-chain-rule-nupi|Exercise 0.5]]) to $\xi(\text{æ}_{1:m}) = \sum_{\nu} w_{\nu} \nu(\text{æ}_{1:m})$, then use factorization ([[#^prob-factorization|Exercise 0.1]]).
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-multi-step-xi
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Start from the definition $\xi(\text{æ}_{1:m}) = \sum_{\nu \in \mathcal{M}}w_{\nu}\, \nu(\text{æ}_{1:m})$. Apply the general chain rule ([[#^prob-chain-rule-nupi|Exercise 0.5]]) to both sides: $\xi(\text{æ}_{1:m}) = \xi(\text{æ}_{<t}) \cdot \xi(\text{æ}_{t:m}\mid \text{æ}_{<t})$ and $\nu(\text{æ}_{1:m}) = \nu(\text{æ}_{<t}) \cdot \nu(\text{æ}_{t:m}\mid \text{æ}_{<t})$. Dividing by $\xi(\text{æ}_{<t})$:
 
@@ -461,20 +461,20 @@ $$
 \xi^{\pi}(\text{æ}_{t:m}\mid \text{æ}_{<t}) ~=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, \nu^{\pi}(\text{æ}_{t:m}\mid \text{æ}_{<t}).
 $$
 
-:::
+</callout>
 
 \## 2. Existence of Optimal Policies ^existence-optimal-policies
 
 Recall that $V_{\nu}^{*}(\text{æ}_{<t}) := \sup_{\pi} V_{\nu}^{\pi}(\text{æ}_{<t})$ is defined as a supremum over all policies. In general, a supremum need not be achieved: for example, $\sup_{x \in (0,1)}x = 1$, but no $x \in (0,1)$ attains this value. This problem shows that in our setting, the supremum *is* attained, so an optimal policy $\pi_{\nu}^{*}$ with $V_{\nu}^{\pi_\nu^*}= V_{\nu}^{*}$ exists.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.1 [05].** Consider a single time step. Given history $\text{æ}_{<t}$ and a function $Q : \mathcal{A} \to \mathbb{R}$, show that $\sup_{\pi} \sum_{a \in \mathcal{A}}\pi(a \mid \text{æ}_{<t})\, Q(a) = \max_{a \in \mathcal{A}}Q(a)$, and that the supremum is attained by the deterministic policy that places all probability on an action achieving the maximum.
-:::
+</callout>
 
 ^prob-sup-eq-max
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Let $a^{*} \in \operatorname*{arg\,max}_{a' \in \mathcal{A}}Q(a')$, which exists because $\mathcal{A}$ is finite. So $Q(a^{*}) = \max_{a'}Q(a')$.
 
@@ -484,16 +484,16 @@ Let $a^{*} \in \operatorname*{arg\,max}_{a' \in \mathcal{A}}Q(a')$, which exists
 
 Combining: $\sup_{\pi} \sum_{a} \pi(a) Q(a) = Q(a^{*}) = \max_{a'}Q(a')$, attained by $\pi^{*}$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.2 (Bellman equation) [15].** Show that for finite $m$ and $t \leq m$:
 
 $$
 V_{\nu}^{\pi,m}(\text{æ}_{<t}) ~=~ \sum_{\text{æ}'_t}\nu^{\pi}(\text{æ}'_{t} \mid \text{æ}_{<t}) \Big[(1-\gamma)\, r'_{t} ~+~ \gamma\, V_{\nu}^{\pi,m}(\text{æ}_{<t}\, \text{æ}'_{t})\Big],
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use the general chain rule ([[#^prob-chain-rule-nupi|Exercise 0.5]]) to peel off the *first* step,
 
@@ -503,13 +503,13 @@ $$
 
 Break up the sum $\sum_{\text{æ}_{t:m}}= \sum_{\text{æ}_t}\sum_{\text{æ}_{t+1:m}}$, and factor out $r'_{t}$ using $\sum_{\text{æ}'_{t+1:m}}\nu^{\pi}(\text{æ}'_{t+1:m}\mid \text{æ}) = 1$ for any history $\text{æ}$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-bellman-finite
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *Step 1: Factor the future.* Write $\text{æ}'_{t:m}= \text{æ}'_{t}\, \text{æ}'_{t+1:m}$: $\nu^{\pi}(\text{æ}'_{t:m}\mid \text{æ}_{<t}) = \nu^{\pi}(\text{æ}'_{t} \mid \text{æ}_{<t}) \cdot \nu^{\pi}(\text{æ}'_{t+1:m}\mid \text{æ}_{<t}\, \text{æ}'_{t})$.
 
@@ -533,16 +533,16 @@ $$
 \begin{aligned}V_{\nu}^{\pi,m}(\text{æ}_{<t})&= \sum_{\text{æ}'_t}\nu^{\pi}(\text{æ}'_{t} \mid \text{æ}_{<t}) \bigg[ (1-\gamma)\, r'_{t} + \gamma\, \underbrace{(1-\gamma) \sum_{\text{æ}'_{t+1:m}} \nu^\pi(\text{æ}'_{t+1:m} \mid \text{æ}_{<t}\, \text{æ}'_t)G_{t:m}}_{=\; V_\nu^{\pi,m}(\text{æ}_{<t}\, \text{æ}'_t)}\bigg].\end{aligned}
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.3 (∗) (Backward induction) [20].** Using the Bellman equation from [[#^prob-bellman-finite|Exercise 2.2]] and [[#^prob-sup-eq-max|Exercise 2.1]], show by backward induction on $t = m, m-1, \ldots, 1$ that for each finite $m$, a deterministic optimal policy exists.
-:::
+</callout>
 
 ^prob-backward-induction
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We induct on $t = m, m-1, \ldots, 1$, showing that for every history $\text{æ}_{<t}$, a deterministic policy achieves $V_{\nu}^{*,m}(\text{æ}_{<t})$.
 
@@ -562,9 +562,9 @@ $$
 
 where $Q(a'_{t}) := \sum_{e'_t}\nu(e'_{t} \mid \text{æ}_{<t}a'_{t}) [(1-\gamma)\, r'_{t} + \gamma\, V_{\nu}^{*,m}(\text{æ}_{<t}\, a'_{t}\, e'_{t})]$ is independent of $\pi$ (the continuation value $V_{\nu}^{*,m}$ is fixed by the inductive hypothesis). By [[#^prob-sup-eq-max|Exercise 2.1]], $\sup_{\pi} \sum_{a'_t}\pi(a'_{t})\, Q(a'_{t}) = \max_{a'_t}Q(a'_{t})$, attained by the deterministic policy playing $a^{*}_{t} \in \operatorname*{arg\,max}_{a'_t}Q(a'_{t})$ at time $t$, then following $\pi^{*}_{t+1}$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.4 (Bellman optimality equation) [10].** Using [[#^prob-backward-induction|Exercise 2.3]], show that for finite $m$:
 
 $$
@@ -572,12 +572,12 @@ V_{\nu}^{*,m}(\text{æ}_{<t}) ~=~ \max_{a'_t}\sum_{e'_t}\nu(e'_{t} \mid \text{æ
 $$
 
 where $e_{t}' = o_{t}' r_{t}'$ and $\text{æ}'_{t} = a'_{t} e'_{t}$.
-:::
+</callout>
 
 ^prob-bellman-opt
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^prob-backward-induction|Exercise 2.3]], a deterministic optimal policy $\pi^{*}_{\nu}$ exists with $V_{\nu}^{\pi^*_\nu,m}= V_{\nu}^{*,m}$. Substituting $\pi = \pi^{*}_{\nu}$ into the Bellman equation from [[#^prob-bellman-finite|Exercise 2.2]] (using $V_{\nu}^{\pi^*_\nu,m}= V_{\nu}^{*,m}$ on both sides):
 
@@ -603,22 +603,22 @@ $$
 V_{\nu}^{*,m}(\text{æ}_{<t}) ~=~ \max_{a'_t}\sum_{e'_t}\nu(e'_{t} \mid \text{æ}_{<t}a'_{t}) \Big[(1-\gamma)\, r'_{t} + \gamma\, V_{\nu}^{*,m}(\text{æ}_{<t}\, a'_{t}\, e'_{t})\Big].
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.5 (∗) [15].** (Existence of $V_{\nu}^{*}$) Show that the pointwise limit $V_{\nu}^{*}(\text{æ}_{<t}) := \lim_{m \to \infty}V_{\nu}^{*,m}(\text{æ}_{<t})$ exists for all histories $\text{æ}_{<t}$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Show $V_{\nu}^{*,m+1}(\text{æ}_{<t}) \geq V_{\nu}^{*,m}(\text{æ}_{<t})$ by expanding $V_{\nu}^{*,m+1}$. Use this and [[#^prob-bounded-value|Exercise 1.3]] and [Monotone Convergence Theorem](https://en.wikipedia.org/wiki/Monotone_convergence_theorem) to obtain the result.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-inf-horizon
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We show $V_{\nu}^{*,m+1}(\text{æ}_{<t}) \geq V_{\nu}^{*,m}(\text{æ}_{<t})$ for all $\text{æ}_{<t}$. Since $V_{\nu}^{*,m+1}= \sup_{\pi} V_{\nu}^{\pi,m+1}$, it suffices to show $V_{\nu}^{\pi,m+1}(\text{æ}_{<t}) \geq V_{\nu}^{\pi,m}(\text{æ}_{<t})$ for every $\pi$. Expanding the definition:
 
@@ -636,20 +636,20 @@ So $V_{\nu}^{\pi,m+1}(\text{æ}_{<t}) \geq (1-\gamma) \sum_{\text{æ}_{t:m}}\nu^
 
 Since $V_{\nu}^{*,m}(\text{æ}_{<t})$ is non-decreasing in $m$ and bounded in $[0,1]$ by [[#^prob-bounded-value|Exercise 1.3]], the monotone convergence theorem gives that $V_{\nu}^{*}(\text{æ}_{<t}) := \lim_{m \to \infty}V_{\nu}^{*,m}(\text{æ}_{<t})$ exists for each $\text{æ}_{<t}$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.6 (Infinite-horizon Bellman optimality equation) [10].** Show that the Bellman optimality equation ([[#^prob-bellman-opt|Exercise 2.4]]) extends to $m = \infty$:
 
 $$
 V_{\nu}^{*}(\text{æ}_{<t}) ~=~ \max_{a'_t}\sum_{e'_t}\nu(e'_{t} \mid \text{æ}_{<t}a'_{t}) \Big[(1-\gamma)\, r'_{t} ~+~ \gamma\, V_{\nu}^{*}(\text{æ}_{<t}\, a'_{t}\, e'_{t})\Big].
 $$
-:::
+</callout>
 
 ^prob-inf-bellman-opt
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^prob-bellman-opt|Exercise 2.4]], for every finite $m$:
 
@@ -663,9 +663,9 @@ $$
 V_{\nu}^{*}(\text{æ}_{<t}) ~=~ \max_{a'_t}\sum_{e'_t}\nu(e'_{t} \mid \text{æ}_{<t}a'_{t}) \Big[(1-\gamma)\, r'_{t} + \gamma\, V_{\nu}^{*}(\text{æ}_{<t}\, a'_{t}\, e'_{t})\Big].
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 2.7 (∗) (Optimal policy for infinite horizon) [25].** Show that a deterministic policy $\pi_{\nu}^{*}$ exists achieving $V_{\nu}^{\pi_\nu^*}(\text{æ}_{<t}) = V_{\nu}^{*}(\text{æ}_{<t})$ for all $\text{æ}_{<t}$.
 
 *Approach:*
@@ -679,12 +679,12 @@ $$
 **(d)** Iterate out to the finite horizon, noting $V_{\nu}^{\pi_\nu^*, m}(\text{æ}_{1:m}) = 0$ (why?)
 
 **(e)** Bound the tail, take $m \to \infty$.
-:::
+</callout>
 
 ^prob-inf-opt-policy
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *Step 1: Define the greedy policy.* For each history $\text{æ}_{<t}$, let
 
@@ -742,56 +742,56 @@ $$
 
 *Step 4: Take $m \to \infty$.* Since $0 \leq V_{\nu}^{*}(\text{æ}_{<t}) - V_{\nu}^{\pi_\nu^*,m}(\text{æ}_{<t}) \leq \gamma^{m-t+1}\to 0$, we have $V_{\nu}^{\pi_\nu^*,m}(\text{æ}_{<t}) \to V_{\nu}^{*}(\text{æ}_{<t})$, i.e. $V_{\nu}^{\pi_\nu^*}= V_{\nu}^{*}$.
 
-:::
+</callout>
 
 \## 3. Dominance of the Bayesian Mixture ^bayesian-mixture-dominance
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.1 [03].** Show that $\xi(\text{æ}_{<t}) \geq w_{\nu} \cdot \nu(\text{æ}_{<t})$ for every $\nu \in \mathcal{M}$.
-:::
+</callout>
 
 ^prob-auto1
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 $\xi(\text{æ}_{<t}) = \sum_{\nu' \in \mathcal{M}}w_{\nu'}\nu'(\text{æ}_{<t}) \geq w_{\nu} \nu(\text{æ}_{<t})$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 3.2 [10].** Conclude that $\xi^{\pi}(\text{æ}_{1:m}) \geq w_{\nu} \cdot \nu^{\pi}(\text{æ}_{1:m})$ for any $\nu \in \mathcal{M}$ and any policy $\pi$.
-:::
+</callout>
 
 ^prob-auto2
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^prob-factorization|Exercise 0.1]]: $\xi^{\pi}(\text{æ}_{1:m}) = \pi(\text{æ}_{1:m}) \cdot \xi(\text{æ}_{1:m}) \geq \pi(\text{æ}_{1:m}) \cdot w_{\nu} \nu(\text{æ}_{1:m}) = w_{\nu} \cdot \nu^{\pi}(\text{æ}_{1:m})$.
 
-:::
+</callout>
 
 \## 4. Properties of $V_{\xi}$
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.1 [15].** Show that for finite $m$:
 
 $$
 V_{\xi}^{\pi,m}(\text{æ}_{<t}) ~=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, V_{\nu}^{\pi,m}(\text{æ}_{<t}).
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use the multi-step posterior linearity of $\xi^{\pi}$ ([[#^prob-multi-step-xi|Exercise 1.4]]).
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-linearity-finite
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^prob-multi-step-xi|Exercise 1.4]]: $\xi^{\pi}(\text{æ}_{t:m}\mid \text{æ}_{<t}) = \sum_{\nu} w(\nu \mid \text{æ}_{<t})\, \nu^{\pi}(\text{æ}_{t:m}\mid \text{æ}_{<t})$. Multiply both sides by $(1-\gamma)G_{t-1:m}$ and sum over all $\text{æ}_{t:m}$:
 
@@ -805,35 +805,35 @@ $$
 V_{\xi}^{\pi,m}(\text{æ}_{<t}) ~=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, V_{\nu}^{\pi,m}(\text{æ}_{<t}).
 $$
 
-:::
+</callout>
 
-::::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 
 **Fact 4.1 (Dominated convergence for sums).** If $a_{\nu,m}\to a_{\nu}$ as $m \to \infty$ for each $\nu$, and $|a_{\nu,m}| \leq b_{\nu}$ for all $m$ with $\sum_{\nu} b_{\nu} < \infty$, then $\sum_{\nu} a_{\nu,m}\to \sum_{\nu} a_{\nu}$. (For finite sums this is trivial.)
 
-::::
+</callout>
 
 ^thm-dom-conv
 
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.2 (∗) (Infinite-horizon linearity) [17].** Show that the result extends to $m = \infty$:
 
 $$
 V_{\xi}^{\pi}(\text{æ}_{<t}) ~=~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, V_{\nu}^{\pi}(\text{æ}_{<t}).
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Take $m \to \infty$ in the finite-horizon result. You will need [[#^thm-dom-conv|Theorem 4.1]] to exchange limit and sum for countably infinite $\mathcal{M}$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-linearity-inf
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 The left side converges: $V_{\xi}^{\pi,m}(\text{æ}_{<t}) \to V_{\xi}^{\pi}(\text{æ}_{<t})$ by definition.
 
@@ -849,28 +849,28 @@ $$
 V_{\xi}^{\pi}(\text{æ}_{<t}) ~=~ \lim_{m \to \infty}\sum_{\nu} w(\nu \mid \text{æ}_{<t})\, V_{\nu}^{\pi,m}(\text{æ}_{<t}) ~=~ \sum_{\nu} w(\nu \mid \text{æ}_{<t})\, V_{\nu}^{\pi}(\text{æ}_{<t}).
 $$
 
-:::
+</callout>
 
 [[#^prob-linearity-finite|Exercise 4.1]] shows $V_{\xi}^{\pi}$ is linear in $\nu$. The optimal value $V_{\xi}^{*}$ is only convex: a single policy must perform well across all $\nu \in \mathcal{M}$ simultaneously, rather than being tailored to each $\nu$ individually.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.3 (∗) [10].** (Convexity of $V_{\xi}^{*}$) Using [[#^prob-linearity-finite|Exercise 4.1]], show that for finite $m$:
 
 $$
 V_{\xi}^{*,m}(\text{æ}_{<t}) ~\leq~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, V_{\nu}^{*,m}(\text{æ}_{<t}).
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Apply [[#^prob-linearity-finite|Exercise 4.1]] with $\pi = \pi_{\xi}^{*}$, the Bayes-optimal policy for $\xi$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-convex-opt
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^prob-backward-induction|Exercise 2.3]], a deterministic Bayes-optimal policy $\pi_{\xi}^{*}$ exists with $V_{\xi}^{\pi_\xi^*,m}= V_{\xi}^{*,m}$. Applying [[#^prob-linearity-finite|Exercise 4.1]] with $\pi = \pi_{\xi}^{*}$:
 
@@ -884,22 +884,22 @@ $$
 V_{\xi}^{*,m}(\text{æ}_{<t}) ~\leq~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, V_{\nu}^{*,m}(\text{æ}_{<t}).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 4.4 (∗) [15].** (Non-linearity of $V_{\xi}^{*}$) Show by example that the inequality in [[#^prob-convex-opt|Exercise 4.3]] can be strict, i.e. $V_{\xi}^{*,m}$ is *not* linear in $\nu$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Consider $\mathcal{M} = \{\nu_{0}, \nu_{1}\}$: predicting a two-headed coin vs. a two-tailed coin.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-nonlinear-opt
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *Coin-flip prediction.* Let $\mathcal{A} = \mathcal{O} = \mathcal{R} = \{0,1\}$, $\mathcal{M} = \{\nu_{0}, \nu_{1}\}$ with $w_{\nu_0}= w_{\nu_1}= \tfrac{1}{2}$, horizon $m = 1$. Environment $\nu_{i}$ always shows outcome $i$, and the agent is rewarded for a correct prediction:
 
@@ -913,13 +913,13 @@ $$
 \sum_{\nu} w_{\nu}\, V_{\nu}^{*,m}(\text{æ}_{<t}) ~=~ \tfrac{1}{2}\cdot 1 + \tfrac{1}{2}\cdot 1 ~=~ 1 ~>~ \tfrac{1}{2}~=~ V_{\xi}^{*,m}(\text{æ}_{<t}).
 $$
 
-:::
+</callout>
 
 \## 5. The Expectimax Form of AIXI ^expectimax-form-aixi
 
 We have specified AIXI only implicitly, as the Bayes-optimal policy $\pi_{\xi}^{*}$ ([[#^def-value|Theorem 0.4]]). We now unroll this definition into the explicit **expectimax** expression: an alternating sequence of maximizations over actions and $\xi$-expectations over percepts.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 5.1 (Expectimax form of AIXI) [20].** By iterating the finite-horizon Bellman optimality equation ([[#^prob-bellman-opt|Exercise 2.4]]), show that
 
 $$
@@ -932,17 +932,17 @@ $$
 a_{t} ~=~ \pi_{\xi}^{*}(\text{æ}_{<t}) ~\in~ \operatorname*{arg\,max}_{a_t}\lim_{m\to\infty}\sum_{e_t}\max_{a_{t+1}}\sum_{e_{t+1}}\cdots \max_{a_m}\sum_{e_m}\xi(e_{t:m}\mid \text{æ}_{<t}\, a_{t:m}) \,G_{t-1:m}
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Prove the first display by backward induction on $t$ from $m$ down to $1$, using the finite-horizon Bellman optimality equation ([[#^prob-bellman-opt|Exercise 2.4]]) and the return recursion $G_{t-1:m}= r_{t} + \gamma\, G_{t:m}$ ([[#^def-return|Theorem 0.3]]). At each step the leftover reward term $(1-\gamma)\, r_{t}$ is constant in the deeper variables; carry it inward using $\sum_{e_k}\xi(e_{k} \mid \text{æ}_{<k}a_{k}) = 1$ and $c + \max(\cdot) = \max(c + \cdot)$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-expectimax-derivation
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Abbreviate the one-step predictor $\xi_{k} := \xi(e_{k} \mid \text{æ}_{<k}a_{k})$, and write the **expectimax operator** over steps $i, \ldots, j$ as
 
@@ -1001,7 +1001,7 @@ which expands back into the $\max/\sum$ layers of the first display.
 
 *Infinite horizon and the action.* Taking $m \to \infty$ ([[#^prob-inf-horizon|Exercise 2.5]] and [[#^prob-inf-opt-policy|2.7]]), $G_{t-1:m}\to G_{\geq t-1}$ and the chain extends indefinitely, so $V_{\xi}^{*}(\text{æ}_{<t}) = (1-\gamma)\, \mathop{\overset{\max}{\sum}}\limits_{t:\infty}\, G_{\geq t-1}$. Collecting the per-step factors by the chain rule ([[#^prob-chain-rule|Exercise 0.2]], iterated), $\prod_{k=t}^{m}\xi_{k} = \xi(e_{t:m}\mid \text{æ}_{<t}\, a_{t:m})$. A Bayes-optimal action maximizes this expression; peeling the outer $\max_{a_t}$ off as an $\operatorname*{arg\,max}$ and dropping the positive constant $(1-\gamma)$ (which does not move the maximizer) gives the stated action.
 
-:::
+</callout>
 
 \## On-Policy Value Convergence
 
@@ -1009,40 +1009,40 @@ The following problems prove the first two main results: on-policy value converg
 
 \## 6. Bounding Expectation Differences by Total Variation ^expectation-differences-total-variation
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 6.1 (Total variation distance).** The **total variation distance** between probability measures $P$ and $Q$ on a countable set $\Omega$ is $\mathrm{TV}[\Omega](P, Q) := \sup_{S \subseteq \Omega}|P(S) - Q(S)|$, where $P(S) := \sum_{\omega \in S}P(\omega)$.
 
-:::
+</callout>
 
 ^def-tv
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 6.2 (Expectation under $P$).** For a probability measure $P$ on a countable set $\Omega$ and a function $f : \Omega \to \mathbb{R}$, the **expectation** of $f$ under $P$ is $\mathbb{E}_{P}[f] := \sum_{\omega \in \Omega}f(\omega)\, P(\omega)$.
 
-:::
+</callout>
 
 ^def-expectation-p
 
 
 The following technical lemma is needed for the on-policy value convergence proof.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 6.1 (∗) [15].** Let $f : \Omega \to [0, c]$. Show that $\big|\mathbb{E}_{P}[f] - \mathbb{E}_{Q}[f]\big| \leq c \cdot \mathrm{TV}[\Omega](P, Q)$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Define $A^{+} = \{\omega \in \Omega : P(\omega) \geq Q(\omega)\}$ and decompose the expectation difference as a sum over $A^{+}$ and its complement $A^{-} = \Omega \setminus A^{+}$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-auto3
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Write out the expectation difference using [[#^def-expectation-p|Theorem 6.2]]:
 
@@ -1074,13 +1074,13 @@ $$
 
 Therefore $|\mathbb{E}_{P}[f] - \mathbb{E}_{Q}[f]| \leq c \cdot \mathrm{TV}[\Omega](P, Q)$.
 
-:::
+</callout>
 
 \## 7. On-Policy Value Convergence of Bayes ^on-policy-value-convergence-bayes
 
 The following definitions are needed for the on-policy value convergence theorem.
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 7.1 (Probability of events).** A **finite-length event** is a set $A \subseteq (\mathcal{A} \times \mathcal{E})^{t}$ of histories of fixed length $t$. Its probability under $\nu^{\pi}$ is
 
@@ -1106,12 +1106,12 @@ $$
 \nu^{\pi}(A \mid \text{æ}_{<t}) ~:=~ \frac{\nu^{\pi}(\{\text{æ}_{<t}h : h \in A\})}{\nu^{\pi}(\text{æ}_{<t})}.
 $$
 
-:::
+</callout>
 
 ^def-events
 
 
-:::callout {title="Note" tone="green"}
+<callout title="Note" tone="green">
 
 **Example: Example: a fair coin shows 1 infinitely often.** Let $\mathcal{A} = \mathcal{O} = \{0,1\}$, $\mathcal{R} = \{0\}$, and let $\nu$ be a fair coin that ignores the action: $\nu(o_{t} = 1 \mid \text{æ}_{<t}\, a_{t}) = \tfrac{1}{2}$ for all $\text{æ}_{<t}, a_{t}$. Consider the event $F := \text{``}o_{t} = 1\text{ for infinitely many }t\text{''}$.
 
@@ -1129,18 +1129,18 @@ $$
 
 As such, $F^{c}$ (the set of all infinite histories containing only finitely many 1s) is a $\nu^{\pi}$-measure-zero set. Such histories "exist" as infinite sequences, but occur with probability zero.
 
-:::
+</callout>
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 7.2 (Covering[^4]).** We say $Q$ **covers** $P$ if $Q$ is positive everywhere $P$ is: $P(A) > 0 \implies Q(A) > 0$ for all events $A$. Equivalently: any event that $Q$ rules out, $P$ also rules out. By [[#^bayesian-mixture-dominance|Section 3]], $\xi^{\pi}$ covers $\mu^{\pi}$.
 
-:::
+</callout>
 
 ^def-covering
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 7.3 (Convergence $\nu^{\pi}$-almost surely).** Let $f_{t} : \mathcal{H}^{t-1}\to \mathbb{R}$ be a sequence of functions, where $f_{t}$ depends on the history $\text{æ}_{<t}$ of length $t-1$. We write $f_{t}(\text{æ}_{<t}) \to 0$ $\nu^{\pi}$**-almost surely** ($\nu^{\pi}$-a.s.) if
 
@@ -1150,12 +1150,12 @@ $$
 
 This set is built from finite-prefix conditions: $\{f_{t} \not\to 0\} = \bigcup_{n=1}^{\infty} \bigcap_{N=1}^{\infty} \bigcup_{t=N}^{\infty} \big\{|f_{t}(\text{æ}_{<t})| > \tfrac{1}{n}\big\}$, so its probability is well-defined ([[#^def-events|Theorem 7.1]]).
 
-:::
+</callout>
 
 ^def-as
 
 
-:::callout {title="Note" tone="green"}
+<callout title="Note" tone="green">
 
 **Example: Unpacking "$f_{t} \not\to 0$".** The set $\{f_{t} \not\to 0\}$ looks intimidating, but it reads naturally from the inside out:
 
@@ -1168,11 +1168,11 @@ This last condition is exactly $\{f_{t} \not\to 0\}$: convergence $f_{t} \to 0$ 
 
 Each layer is a countable union or intersection of the previous, so the whole set is a well-defined event on infinite histories.
 
-:::
+</callout>
 
 The Bayesian agent uses the mixture $\xi$ because the true environment $\mu$ is unknown. A natural question: does planning with $\xi$ eventually become as good as planning with $\mu$? The following theorem says *yes*: the value of any fixed policy $\pi$, as evaluated by $\xi$, converges to the value under the true environment $\mu$, along histories that $\mu^{\pi}$ actually generates.[^5] This tells us that the Bayesian mixture "learns" to predict the true environment's value, on policy.
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Theorem 7.4 (On-policy value convergence; ([[#^bib-hutter-24uaibook2|Hutter et al. 2024]], Theorem 7.3.1)).** For any $\mu \in \mathcal{M}$ and any policy $\pi$: $V_{\xi}^{\pi}(\text{æ}_{<t}) - V_{\mu}^{\pi}(\text{æ}_{<t}) \to 0$ as $t \to \infty$, $\mu^{\pi}$-almost surely. That is, the set of infinite histories along which the value difference does not vanish has $\mu^{\pi}$-probability zero:
 
@@ -1180,14 +1180,14 @@ $$
 \mu^{\pi}\!\Big(\Big\{\text{æ}_{1:\infty}: \lim_{t \to \infty}\big(V_{\xi}^{\pi}(\text{æ}_{<t}) - V_{\mu}^{\pi}(\text{æ}_{<t})\big) \neq 0\Big\}\Big) = 0.
 $$
 
-:::
+</callout>
 
 ^thm-on-policy
 
 
 The proof reduces to a finite-horizon TV bound ([[#^prob-tv-finite|Exercise 7.1]]), a covering argument ([[#^prob-covering-proof|Exercise 7.2]]), and the Blackwell–Dubins theorem ([[#^prob-on-policy-proof|Exercise 7.3]]). The only ingredient we do not prove is Blackwell–Dubins itself, which we state as a given fact.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.1 (Finite-horizon TV bound on value difference) [10].** Using [[#^expectation-differences-total-variation|Section 6]], show that for finite $m$:
 
 $$
@@ -1195,12 +1195,12 @@ $$
 $$
 
 where $\mathcal{H}^{m-t+1}:= (\mathcal{A} \times \mathcal{E})^{m-t+1}$ is the set of all future history segments $\text{æ}_{t:m}$.
-:::
+</callout>
 
 ^prob-tv-finite
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We want to apply [[#^expectation-differences-total-variation|Section 6]]. Identify:
 
@@ -1214,48 +1214,48 @@ $$
 \big|V_{\xi}^{\pi,m}(\text{æ}_{<t}) - V_{\mu}^{\pi,m}(\text{æ}_{<t})\big| ~=~ \big|\mathbb{E}_{Q}[f] - \mathbb{E}_{P}[f]\big| ~\leq~ 1 \cdot \mathrm{TV}[\mathcal{H}^{m-t+1}](P, Q).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.2 (Covering) [05].** Show that $\xi^{\pi}$ covers $\mu^{\pi}$ ([[#^def-covering|Theorem 7.2]]).
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use [[#^bayesian-mixture-dominance|Section 3]].
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-covering-proof
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^bayesian-mixture-dominance|Section 3]], $\xi^{\pi}(\text{æ}_{1:m}) \geq w_{\mu} \cdot \mu^{\pi}(\text{æ}_{1:m})$ for all histories and all $m$. So for any event $A$: $\mu^{\pi}(A) > 0 \implies \xi^{\pi}(A) \geq w_{\mu} \cdot \mu^{\pi}(A) > 0$. Hence $\xi^{\pi}$ covers $\mu^{\pi}$.
 
-:::
+</callout>
 
 To complete the proof, we need the TV distance on finite segments to vanish $\mu^{\pi}$-a.s. as $t \to \infty$. This follows from the following deep result, which we state without proof:
 
-::::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 
 **Fact 7.5 (Blackwell–Dubins merging of opinions ([[#^bib-blackwell-62|Blackwell & Dubins 1962]])).** If $Q$ covers $P$, then $\sup_{S} |P(S \mid \text{æ}_{<t}) - Q(S \mid \text{æ}_{<t})| \to 0$ $P$-almost surely, where the supremum ranges over all measurable events $S$ (including events on infinite histories).
 
-::::
+</callout>
 
 ^fact-bd
 
 
 The proof of Blackwell–Dubins requires the Radon–Nikodym derivative and Levy's martingale convergence theorem: tools from measure theory that are beyond the scope of this sheet. See ([[#^bib-hutter-24uaibook2|Hutter et al. 2024]], Chapter 3.9) for discussion.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.3 (On-policy convergence) [15].** Using [[#^fact-bd|Theorem 7.5]], [[#^prob-tv-finite|Exercise 7.1]] and [[#^prob-covering-proof|Exercise 7.2]], prove [[#^thm-on-policy|Theorem 7.4]].
-:::
+</callout>
 
 ^prob-on-policy-proof
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *Step 1: Finite-horizon bound.* By [[#^prob-tv-finite|Exercise 7.1]], for each finite $m$:
 
@@ -1277,46 +1277,46 @@ $$
 \big|V_{\xi}^{\pi}(\text{æ}_{<t}) - V_{\mu}^{\pi}(\text{æ}_{<t})\big| ~\to~ 0 \qquad \mu^{\pi}\text{-a.s.}
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 7.4 (∗) [40].** Prove [[#^fact-bd|Theorem 7.5]].
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 See ([[#^bib-blackwell-62|Blackwell & Dubins 1962]]). The proof uses the Radon–Nikodym derivative $dP/dQ$, Levy's martingale convergence theorem, and the Lebesgue decomposition. No elementary proof is known that avoids graduate-level measure theory.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-auto4
 
 
 \## 8. AIXI Cannot Be Fooled in Deterministic Environments ^aixi-deterministic-no-fooling
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Theorem 8.1 (AIXI cannot act poorly in good environments).** If $\mu \in \mathcal{M}$ is deterministic and $V_{\mu}^{*}(\text{æ}_{<t}) > \varepsilon > 0$ for all $t$ along the history generated by $\mu$ and $\pi_{\xi}^{*}$, then $V_{\xi}^{*}(\text{æ}_{<t}) \geq w_{\mu}\, \varepsilon > 0$ for all $t$. ([[#^bib-hutter-24uaibook2|Hutter et al. 2024]], Theorem 7.4.10)
 
-:::
+</callout>
 
 ^thm-cant-be-fooled
 
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 8.1 [10].** Show that $V_{\xi}^{*}(\text{æ}_{<t}) \geq w(\mu \mid \text{æ}_{<t}) \cdot V_{\mu}^{*}(\text{æ}_{<t})$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use linearity of $V^{\pi}$ ([[#^prob-linearity-inf|Exercise 4.2]]).
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-xi-lower-bound
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By definition, $V_{\xi}^{*}(\text{æ}_{<t}) = \sup_{\pi} V_{\xi}^{\pi}(\text{æ}_{<t}) \geq V_{\xi}^{\pi'}(\text{æ}_{<t})$ for any policy $\pi'$. By [[#^prob-linearity-inf|Exercise 4.2]] (linearity of $V^{\pi}$ in the environment):
 
@@ -1336,16 +1336,16 @@ $$
 V_{\xi}^{*}(\text{æ}_{<t}) ~\geq~ w(\mu \mid \text{æ}_{<t})\, V_{\mu}^{\pi_\mu^*}(\text{æ}_{<t}) ~=~ w(\mu \mid \text{æ}_{<t})\, V_{\mu}^{*}(\text{æ}_{<t}).
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 8.2 [15].** Show $w(\mu \mid \text{æ}_{<t}) \geq w_{\mu}$ when $\mu$ is deterministic, and combine with [[#^prob-xi-lower-bound|Exercise 8.1]] to prove [[#^thm-cant-be-fooled|Theorem 8.1]].
-:::
+</callout>
 
 ^prob-auto5
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From [[#^def-mixture|Theorem 0.1]], the posterior weight is:
 
@@ -1369,7 +1369,7 @@ $$
 V_{\xi}^{*}(\text{æ}_{<t}) ~\geq~ w(\mu \mid \text{æ}_{<t}) \cdot V_{\mu}^{*}(\text{æ}_{<t}) ~\geq~ w_{\mu} \cdot V_{\mu}^{*}(\text{æ}_{<t}) ~>~ w_{\mu} \cdot \varepsilon ~>~ 0.
 $$
 
-:::
+</callout>
 
 *Remark.* With the Solomonoff prior, $w_{\mu} = 2^{-K(\mu)}$ may be astronomically small. The result guarantees non-zero value, not near-optimal value.
 
@@ -1381,27 +1381,27 @@ We now prove: if *any* policy can learn to act optimally, $\pi_{\xi}^{*}$ also l
 
 The following definition and theorem state the main goal of [[#^likelihood-ratios-martingales|Sections 9–11]].
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 9.1 (Self-optimizing).** Fix a historic policy $\pi$. A policy $\tilde\pi$ is **self-optimizing** for $\mathcal{M}$ with respect to $\pi$ if for every $\nu \in \mathcal{M}$: $V_{\nu}^{*}(\text{æ}_{<t}) - V_{\nu}^{\tilde\pi}(\text{æ}_{<t}) \to 0$ as $t \to \infty$, $\nu^{\pi}$-almost surely.
 
 The percepts $e_{1:\infty}$ are sampled from $\nu$; the historic actions $a_{<t}$ come from $\pi$, which may differ from $\tilde\pi$.
 
-:::
+</callout>
 
 ^def-selfopt
 
 
-:::callout {title="Theorem" tone="purple"}
+<callout title="Theorem" tone="purple">
 
 **Theorem 9.2 (Self-optimizing; ([[#^bib-hutter-24uaibook2|Hutter et al. 2024]], Theorem 7.5.2)).** Let $\mathcal{M}$ be finite and fix a historic policy $\pi$. If there exists a $\tilde\pi$ self-optimizing for $\mathcal{M}$ with respect to $\pi$, then $\pi_{\xi}^{*}$ is also self-optimizing for $\mathcal{M}$ with respect to $\pi$: for any $\mu \in \mathcal{M}$, $V_{\mu}^{*}(\text{æ}_{<t}) - V_{\mu}^{\pi_\xi^*}(\text{æ}_{<t}) \to 0$ $\mu^{\pi}$-almost surely.
 
-:::
+</callout>
 
 ^thm-selfopt
 
 
-:::callout {title="Definition" tone="purple"}
+<callout title="Definition" tone="purple">
 
 **Definition 9.3 (Supermartingale).** A sequence of functions $X_{t} : \mathcal{H}^{t}\to \mathbb{R}_{\geq 0}$ (each depending on the history $\text{æ}_{1:t}$) is a $\mu^{\pi}$-**supermartingale** if $\mathbb{E}_{\mu^\pi}[X_{t} \mid \text{æ}_{<t}] \leq X_{t-1}$ for all $t$; that is,
 
@@ -1411,14 +1411,14 @@ $$
 
 If equality holds, it is a $\mu^{\pi}$-**martingale**.
 
-:::
+</callout>
 
 ^def-supermartingale
 
 
 **Intuition.** A supermartingale is a quantity whose expected future value, given the present, is no larger than its current value: it cannot "drift upward on average." A martingale is the equality case: expected future value equals current value. The key example is the **likelihood ratio** $X_{\nu,t}(\text{æ}_{1:t}) := \nu(\text{æ}_{1:t})/\mu(\text{æ}_{1:t})$: how much more (or less) likely the observed history is under $\nu$ than under the true environment $\mu$. Under $\mu$, this ratio is a martingale: the true environment does not, on average, favour any alternative $\nu$ over itself. Non-negativity plus the (super)martingale structure forces $X_{\nu,t}$ to converge (by Doob's theorem below), which is the engine behind the self-optimizing proof: it lets us separate environments that remain plausible ($X_{\nu,\infty}> 0$) from those that are eventually ruled out ($X_{\nu,\infty}= 0$), and handle each case differently in [[#^proving-self-optimizing-property|Section 11]].
 
-::::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 
 **Fact 9.4 (Doob's supermartingale convergence).** If $(X_{t})_{t \geq 0}$ is a non-negative $\mu^{\pi}$-supermartingale, then there exists a function $X_{\infty} : \mathcal{H}^{\infty} \to \mathbb{R}_{\geq 0}$ of the infinite history such that $X_{t}(\text{æ}_{1:t}) \to X_{\infty}(\text{æ}_{1:\infty})$ as $t \to \infty$, with $X_{\infty}(\text{æ}_{1:\infty}) < \infty$, for $\mu^{\pi}$-almost every infinite history $\text{æ}_{1:\infty}$. That is:
 
@@ -1426,7 +1426,7 @@ $$
 \mu^{\pi}\!\Big(\Big\{\text{æ}_{1:\infty}\in (\mathcal{A} \times \mathcal{E})^{\infty} : X_{t}(\text{æ}_{1:t}) \not\to X_{\infty}(\text{æ}_{1:\infty})\Big\}\Big) ~=~ 0.
 $$
 
-::::
+</callout>
 
 ^fact-doob
 
@@ -1439,20 +1439,20 @@ $$
 
 $X_{\nu,t}$ is a *function* of the history $\text{æ}_{1:t}$, not a number: different histories give different values. Throughout this section and the next, any unqualified statement of the form "$X_{\nu,t}\geq c$" or "$X_{\nu,t}\to X_{\nu,\infty}$" is shorthand for "$X_{\nu,t}(\text{æ}_{1:t}) \geq c$" or "$X_{\nu,t}(\text{æ}_{1:t}) \to X_{\nu,\infty}(\text{æ}_{1:\infty})$" holding $\mu^{\pi}$-almost surely, i.e. on every infinite history outside a set of $\mu^{\pi}$-measure zero. We will not track these null sets explicitly; their countable union over all claims is still a $\mu^{\pi}$-null set.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 9.1 [15].** Show that $X_{\nu,t}$ is a $\mu^{\pi}$-martingale: $\mathbb{E}_{\mu^\pi}[X_{\nu,t}\mid \text{æ}_{<t}] = X_{\nu,t-1}$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Write $X_{\nu,t}(\text{æ}_{1:t}) = X_{\nu,t-1}(\text{æ}_{<t}) \cdot \nu(e_{t} \mid \text{æ}_{<t}a_{t})/\mu(e_{t} \mid \text{æ}_{<t}a_{t})$. Sum over $a_{t}, e_{t}$; $\mu$ cancels, leaving $\sum_{e_t}\nu(e_{t} \mid \text{æ}_{<t}a_{t}) = 1$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-martingale
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We need to compute $\mathbb{E}_{\mu^\pi}[X_{\nu,t}\mid \text{æ}_{<t}]$. Conditioning on $\text{æ}_{<t}$ means $a_{t}$ and $e_{t}$ are the random quantities (sampled from $\pi$ and $\mu$ respectively). First, write $X_{\nu,t}$ pointwise as a function of history in terms of $X_{\nu,t-1}$:
 
@@ -1474,29 +1474,29 @@ $$
 
 Since $X_{\nu,t}\geq 0$ (a ratio of non-negative quantities), $(X_{\nu,t})_{t \geq 0}$ is a non-negative $\mu^{\pi}$-martingale, in particular, a non-negative $\mu^{\pi}$-supermartingale.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 9.2 [05].** Apply [[#^fact-doob|Theorem 9.4]] to conclude $X_{\nu,t}\to X_{\nu,\infty}< \infty$ $\mu^{\pi}$-a.s.
-:::
+</callout>
 
 ^prob-x-converges
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 $X_{\nu,t}$ is a non-negative $\mu^{\pi}$-supermartingale by [[#^prob-martingale|Exercise 9.1]]. By [[#^fact-doob|Theorem 9.4]] (Doob's convergence theorem), $X_{\nu,t}$ converges $\mu^{\pi}$-a.s. to a finite limit: $X_{\nu,t}\to X_{\nu,\infty}< \infty$.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 9.3 [10].** Define $X_{\xi,t}:= \xi(\text{æ}_{1:t})/\mu(\text{æ}_{1:t})$. Show $X_{\xi,t}= \sum_{\nu} w_{\nu} X_{\nu,t}$ and $X_{\xi,t}\geq w_{\mu} > 0$.
-:::
+</callout>
 
 ^prob-x-bounded-mu
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From the definition:
 
@@ -1508,28 +1508,28 @@ By [[#^bayesian-mixture-dominance|Section 3]]: $\xi(\text{æ}_{1:t}) \geq w_{\mu
 
 Since $\mathcal{M}$ is finite, $X_{\xi,t}= \sum_{\nu} w_{\nu} X_{\nu,t}$ is a finite sum of convergent sequences, so $X_{\xi,t}\to X_{\xi,\infty}:= \sum_{\nu} w_{\nu} X_{\nu,\infty}< \infty$ $\mu^{\pi}$-a.s., with $X_{\xi,\infty}\geq w_{\mu} > 0$.
 
-:::
+</callout>
 
 \## 10. Change of Measure
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 10.1 [15].** Let $A$ be a set of finite histories of length $m$. Show:
 
 $$
 \nu^{\pi}[\text{æ}_{1:m}\in A] ~=~ \mathbb{E}_{\mu^\pi}\big[X_{\nu,m}\cdot \llbracket \text{æ}_{1:m}\in A \rrbracket\big].
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use [[#^prob-factorization|Exercise 0.1]] to show $\nu^{\pi}/\mu^{\pi} = \nu/\mu = X_{\nu,m}$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-cm-finite
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 By [[#^prob-factorization|Exercise 0.1]], $\nu^{\pi}(\text{æ}'_{1:m}) = \pi(\text{æ}'_{1:m}) \cdot \nu(\text{æ}'_{1:m})$ and $\mu^{\pi}(\text{æ}'_{1:m}) = \pi(\text{æ}'_{1:m}) \cdot \mu(\text{æ}'_{1:m})$. For any history $\text{æ}'_{1:m}$ with $\mu^{\pi}(\text{æ}'_{1:m}) > 0$, the policy factors cancel:
 
@@ -1545,9 +1545,9 @@ $$
 \begin{aligned}\nu^{\pi}[\text{æ}_{1:m}\in A] ~&=~ \sum_{\text{æ}'_{1:m} \in A}\nu^{\pi}(\text{æ}'_{1:m}) ~=~ \sum_{\text{æ}'_{1:m} \in A}X_{\nu,m}(\text{æ}'_{1:m}) \cdot \mu^{\pi}(\text{æ}'_{1:m}) \\ ~&=~ \mathbb{E}_{\mu^\pi}\big[X_{\nu,m}\cdot \llbracket \text{æ}_{1:m}\in A \rrbracket\big].\end{aligned}
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 10.2.** (Given.) The identity extends to infinite histories: for any event $A \subseteq (\mathcal{A} \times \mathcal{E})^{\infty}$,
 
 $$
@@ -1560,29 +1560,29 @@ This says that $X_{\nu,\infty}$ plays the role of the Radon–Nikodym derivative
 - **Uniqueness of measure extension** (Caratheodory / $\pi$–$\lambda$ theorem): both sides of the identity are finite measures on $(\mathcal{A}\times\mathcal{E})^{\infty}$; the finite-history identity ([[#^prob-cm-finite|Exercise 10.1]]) shows they agree on all cylinder events $A = A_{0} \times (\mathcal{A}\times\mathcal{E})^{\infty}$, and cylinders generate the full event $\sigma$-algebra, so agreement extends uniquely to every event.
 
 We omit the proof and use this identity freely below.
-:::
+</callout>
 
 ^prob-cm-extension
 
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 10.3 (Markov inequality for change of measure) [15].** Let $E$ be an event of infinite histories. For any $\varepsilon > 0$, show that
 
 $$
 \mu^{\pi}\big[E \cap \{X_{\nu,\infty}\geq \varepsilon\}\big] ~\leq~ \frac{\nu^{\pi}[E]}{\varepsilon}.
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 On $E \cap \{X_{\nu,\infty}\geq \varepsilon\}$, $X_{\nu,\infty}\geq \varepsilon$ pointwise. Take $\mu^{\pi}$-expectations and apply [[#^prob-cm-extension|Exercise 10.2]].
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-markov-cm
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Let $E_{\varepsilon} := E \cap \{X_{\nu,\infty}\geq \varepsilon\}$. On $E_{\varepsilon}$, $X_{\nu,\infty}\geq \varepsilon$, so pointwise
 
@@ -1600,7 +1600,7 @@ Since $E_{\varepsilon} \subseteq E$, $\nu^{\pi}[E_{\varepsilon}] \leq \nu^{\pi}[
 
 *Interpretation.* A likelihood ratio of at least $\varepsilon$ forces $\nu^{\pi}$ and $\mu^{\pi}$ measures of an event to be comparable: $\mu^{\pi}$ of the event can exceed $\nu^{\pi}$ of it only by the factor $1/\varepsilon$. In particular, if $\nu^{\pi}$ vanishes on $E$, so does $\mu^{\pi}$ on the part where the likelihood ratio stays bounded away from zero.
 
-:::
+</callout>
 
 \## 11. Proving the Self-Optimizing Property ^proving-self-optimizing-property
 
@@ -1612,24 +1612,24 @@ $$
 
 As with $X_{\nu,t}$, we write $\delta_{\nu,t}$ without its argument when convenient: "$\delta_{\nu,t}\to 0$ $\mu^{\pi}$-a.s." means $\delta_{\nu,t}(\text{æ}_{<t}) \to 0$ on every infinite history outside a $\mu^{\pi}$-null set, and similarly for "$\delta_{\nu,t}\leq 1$" etc.
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.1 (Chain of inequalities) [20].** Show:
 
 $$
 0 ~\leq~ w(\mu \mid \text{æ}_{<t}) \big[V_{\mu}^{*} - V_{\mu}^{\pi_\xi^*}\big] ~\leq~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, \delta_{\nu,t}.
 $$
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Use $V_{\xi}^{\pi_\xi^*}\geq V_{\xi}^{\tilde\pi}$ and [[#^prob-linearity-inf|Exercise 4.2]].
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-chain-ineq
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 We establish two inequalities and chain them.
 
@@ -1653,22 +1653,22 @@ $$
 0 ~\leq~ w(\mu \mid \text{æ}_{<t})\big[V_{\mu}^{*} - V_{\mu}^{\pi_\xi^*}\big] ~\leq~ \sum_{\nu \in \mathcal{M}}w(\nu \mid \text{æ}_{<t})\, \delta_{\nu,t}.
 $$
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.2 (Vanishing posterior) [10].** Show: if $X_{\nu,\infty}= 0$ then $w(\nu \mid \text{æ}_{<t}) \to 0$ $\mu^{\pi}$-a.s.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Show $w(\nu \mid \text{æ}_{<t}) = w_{\nu} X_{\nu,t-1}/X_{\xi,t-1}$ and use [[#^prob-x-bounded-mu|Exercise 9.3]].
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-vanishing-posterior
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 From the posterior weight formula, dividing numerator and denominator by $\mu(\text{æ}_{<t})$:
 
@@ -1680,22 +1680,22 @@ where $X_{\nu,t-1}$ and $X_{\xi,t-1}$ are evaluated at the length-$(t{-}1)$ hist
 
 If $X_{\nu,\infty}= 0$, then $X_{\nu,t-1}\to 0$ $\mu^{\pi}$-a.s. ([[#^prob-x-converges|Exercise 9.2]]). Since $X_{\xi,t-1}\geq w_{\mu} > 0$ always ([[#^prob-x-bounded-mu|Exercise 9.3]]), the ratio $w(\nu \mid \text{æ}_{<t}) = w_{\nu} X_{\nu,t-1}/X_{\xi,t-1}\to 0$ $\mu^{\pi}$-a.s.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.3 (Transferring convergence) [20].** Let $F := \{\text{æ}_{1:\infty}: \delta_{\nu,t}(\text{æ}_{<t}) \not\to 0\}$, the set of infinite histories on which the suboptimality gap fails to vanish. Show that $\mu^{\pi}\big[F \cap \{X_{\nu,\infty}> 0\}\big] = 0$.
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 Self-optimizing ([[#^def-selfopt|Theorem 9.1]]) gives $\nu^{\pi}[F] = 0$. Apply [[#^prob-markov-cm|Exercise 10.3]] with $E = F$ and $\varepsilon = 1/n$ to conclude $\mu^{\pi}[F \cap \{X_{\nu,\infty}\geq 1/n\}] = 0$ for each $n \geq 1$. Then note $\{X_{\nu,\infty}> 0\} = \bigcup_{n \geq 1}\{X_{\nu,\infty}\geq 1/n\}$ and take the countable union ([[#^def-events|Theorem 7.1]]).
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-delta-transfer
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 *Step 1: $F$ is $\nu^{\pi}$-null.* By the self-optimizing assumption ([[#^def-selfopt|Theorem 9.1]]), under $\nu^{\pi}$ the suboptimality gap $\delta_{\nu,t}$ vanishes, so $\nu^{\pi}[F] = 0$.
 
@@ -1713,16 +1713,16 @@ $$
 
 *What this says.* "$\delta_{\nu,t}\to 0$ $\mu^{\pi}$-a.s. on $\{X_{\nu,\infty}> 0\}$" is shorthand for exactly this event statement: among infinite histories on which the likelihood ratio stays bounded away from zero, all but a $\mu^{\pi}$-null subset are ones where $\delta_{\nu,t}(\text{æ}_{<t}) \to 0$. We do *not* claim convergence on histories where $X_{\nu,\infty}= 0$: that case is handled separately in [[#^prob-vanishing-posterior|Exercise 11.2]] via the posterior weight.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.4 (Single-term convergence) [10].** Combine [[#^prob-vanishing-posterior|Exercise 11.2]] and [[#^prob-delta-transfer|Exercise 11.3]] to show $w(\nu \mid \text{æ}_{<t}) \delta_{\nu,t}\to 0$ $\mu^{\pi}$-a.s.
-:::
+</callout>
 
 ^prob-single-term
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Fix $\nu \in \mathcal{M}$. We show $w(\nu \mid \text{æ}_{<t})\, \delta_{\nu,t}\to 0$ $\mu^{\pi}$-a.s. by considering two exhaustive cases:
 
@@ -1732,22 +1732,22 @@ Fix $\nu \in \mathcal{M}$. We show $w(\nu \mid \text{æ}_{<t})\, \delta_{\nu,t}\
 
 These two cases cover all infinite histories ($\mu^{\pi}$-a.s.), so $w(\nu \mid \text{æ}_{<t})\, \delta_{\nu,t}\to 0$ $\mu^{\pi}$-a.s.
 
-:::
+</callout>
 
-:::callout {title="Exercise" tone="amber"}
+<callout title="Exercise" tone="amber">
 **Exercise 11.5 (Self-Optimizing Theorem) [15].** Combine [[#^prob-single-term|Exercise 11.4]], [[#^prob-chain-ineq|Exercise 11.1]], [[#^prob-x-bounded-mu|Exercise 9.3]] to finally prove the main result of [[#^thm-selfopt|Theorem 9.2]].
 
-::::callout {title="Hint" tone="neutral" collapse="closed"}
+<callout title="Hint" tone="neutral" collapse="closed">
 
 $w(\mu \mid \text{æ}_{<t}) = w_{\mu}/X_{\xi,t-1}$.
 
-::::
-:::
+</callout>
+</callout>
 
 ^prob-auto6
 
 
-:::callout {title="Solution" tone="neutral" collapse="closed"}
+<callout title="Solution" tone="neutral" collapse="closed">
 
 Since $\mathcal{M} = \{\nu_{1}, \ldots, \nu_{N}\}$ is finite, we can sum [[#^prob-single-term|Exercise 11.4]] over all $\nu \in \mathcal{M}$:
 
@@ -1782,13 +1782,13 @@ $$
 
 This completes the proof of [[#^thm-selfopt|Theorem 9.2]].
 
-:::
+</callout>
 
 *Remark.* We do not need to know which policy $\tilde\pi$ is self-optimizing, or whether it is computable. Mere existence suffices. For countable $\mathcal{M}$, this final step is harder: a countable sum of $\mu^{\pi}$-a.s.-convergent sequences need not converge $\mu^{\pi}$-a.s. The general proof uses a "convergence of mixture tails" argument ([[#^bib-hutter-04uaibook|Hutter 2005]], Lem. 5.28).
 
 \## A. Worked Example: Bayesian Mixture ^bayesian-mixture-worked-example
 
-:::callout {title="Note" tone="neutral"}
+<callout title="Note" tone="neutral">
 
 **Setup.**
 
@@ -1798,7 +1798,7 @@ This completes the proof of [[#^thm-selfopt|Theorem 9.2]].
 - **Model class:** $\mathcal{M} = \{\nu_{HH}, \nu_{HT}\}$ (two-headed coin, fair coin)
 - **Prior:** $w_{\nu_{HH}}= w_{\nu_{HT}}= \tfrac{1}{2}$
 
-:::
+</callout>
 
 **Before any interaction** ($t=1$, $\text{æ}_{<1}= \epsilon$):
 
