@@ -9,28 +9,28 @@ content::
 The book's website includes supplementary Q&As and extended discussions for each chapter. Browse the ones relevant to this week's reading below.
 
 \## Chapter 10: A Cursed Problem
-::card[[../Lenses/IABIED - QA - AI Differs from Precedents]]
-::card[[../Lenses/IABIED - QA - Time to Solve Alignment]]
-::card[[../Lenses/IABIED - QA - Lots of Different AIs]]
-::card[[../Lenses/IABIED - QA - Slow AI Integration]]
-::card[[../Lenses/IABIED - QA - Before and After]]
-::card[[../Lenses/IABIED - QA - Chicago Pile-1]]
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - AI Differs from {--{"author":"Luc's AI","timestamp":1795994708726}@@Precedents]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Precedents]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Time to Solve {--{"author":"Luc's AI","timestamp":1795994708726}@@Alignment]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Alignment]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Lots of Different {--{"author":"Luc's AI","timestamp":1795994708726}@@AIs]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@AIs]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Slow AI {--{"author":"Luc's AI","timestamp":1795994708726}@@Integration]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Integration]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Before and {--{"author":"Luc's AI","timestamp":1795994708726}@@After]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@After]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Chicago {--{"author":"Luc's AI","timestamp":1795994708726}@@Pile-1]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Pile-1]]</card>++}
 
 \## Chapter 11: An Alchemy, Not a Science
-::card[[../Lenses/IABIED - QA - Muddle Through]]
-::card[[../Lenses/IABIED - QA - Alignment All or Nothing]]
-::card[[../Lenses/IABIED - QA - Governments Get Involved]]
-::card[[../Lenses/IABIED - QA - Reckless Means Incompetent]]
-::card[[../Lenses/IABIED - QA - Hardware Overhang]]
-::card[[../Lenses/IABIED - QA - Race for Alignment Research]]
-::card[[../Lenses/IABIED - QA - Non-Dangerous Deployment]]
-::card[[../Lenses/IABIED - QA - Can Interpretability Solve This]]
-::card[[../Lenses/IABIED - QA - AIs Debate Compete Oversee]]
-::card[[../Lenses/IABIED - QA - Various Other Alignment Plans]]
-::card[[../Lenses/IABIED - QA - Early Warnings]]
-::card[[../Lenses/IABIED - QA - More on Plans Critiqued]]
-::card[[../Lenses/IABIED - QA - Problem Not Treated with Respect]]
-::card[[../Lenses/IABIED - QA - Shutdown Buttons and Corrigibility]]
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Muddle {--{"author":"Luc's AI","timestamp":1795994708726}@@Through]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Through]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Alignment All or {--{"author":"Luc's AI","timestamp":1795994708726}@@Nothing]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Nothing]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Governments Get {--{"author":"Luc's AI","timestamp":1795994708726}@@Involved]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Involved]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Reckless Means {--{"author":"Luc's AI","timestamp":1795994708726}@@Incompetent]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Incompetent]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Hardware {--{"author":"Luc's AI","timestamp":1795994708726}@@Overhang]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Overhang]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Race for Alignment {--{"author":"Luc's AI","timestamp":1795994708726}@@Research]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Research]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Non-Dangerous {--{"author":"Luc's AI","timestamp":1795994708726}@@Deployment]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Deployment]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Can Interpretability Solve {--{"author":"Luc's AI","timestamp":1795994708726}@@This]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@This]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - AIs Debate Compete {--{"author":"Luc's AI","timestamp":1795994708726}@@Oversee]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Oversee]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Various Other Alignment {--{"author":"Luc's AI","timestamp":1795994708726}@@Plans]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Plans]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Early {--{"author":"Luc's AI","timestamp":1795994708726}@@Warnings]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Warnings]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - More on Plans {--{"author":"Luc's AI","timestamp":1795994708726}@@Critiqued]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Critiqued]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Problem Not Treated with {--{"author":"Luc's AI","timestamp":1795994708726}@@Respect]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Respect]]</card>++}
+{--{"author":"Luc's AI","timestamp":1795994708726}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994708726}@@<card>[[../Lenses/IABIED++} - QA - Shutdown Buttons and {--{"author":"Luc's AI","timestamp":1795994708726}@@Corrigibility]]--}{++{"author":"Luc's AI","timestamp":1795994708726}@@Corrigibility]]</card>++}
 
 # Lens: IABIED - QA - AI Differs from Precedents
 optional:: true
