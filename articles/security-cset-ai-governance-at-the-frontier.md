@@ -380,13 +380,13 @@ We would like to thank Owen Daniels, Steph Batalis, Zachary Arnold, Jack Corriga
 
 Document Identifier: doi: 10.51593/20240005
 
-{--{"author":"Luc's AI","timestamp":1795994319216}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994319216}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Appendix A: Assumption Interdependencies ^appendix-a-assumption-interdependencies
 
 Many of the assumptions that we derive can be grouped into broader categories to better illustrate their interdependencies. These categories include factual assumptions about the state of the world, capacity assumptions about the expertise of actors and the resources they are afforded, mechanism assumptions about the feasibility and effectiveness of different techniques, and normative assumptions about values and how the world should be. These sets of assumptions may interact, enable, or constrain one another in ways that impact the effectiveness of governance proposals. For instance, assumptions about the effectiveness of mechanisms build upon factual assumptions that the problems that mechanisms target are real and pressing, and normative assumptions about what should be done may be constrained by available resources and capacity. In the context of our report, a normative assumption that the majority of oversight for frontier AI systems should fall to government actors is contingent on a capacity assumption that the government has adequate resources to provide oversight.
 
 These interdependencies highlight the importance of identifying sets of assumptions that must collectively hold true for governance proposals to be effective. Policymakers can use multi-dimensional analysis that accounts for different categories of assumptions to better anticipate potential points of failure and more effectively design governance mechanisms that are resilient under a variety of scenarios. However, this type of analysis is beyond the scope of this report.
-{--{"author":"Luc's AI","timestamp":1795994319216}@@:::--}{++{"author":"Luc's AI","timestamp":1795994319216}@@</callout>++}
+</callout>
 
 [^note-ai-now-exception]: The one exception is the AI Now Institute’s Zero Trust AI Governance proposal. See page 9 for a more detailed discussion of why this proposal was selected.
 

@@ -141,9 +141,9 @@ I’ll write more about these challenges in a future post. I definitely recommen
 
 I’m really interested in comments from anyone who tries this sort of thing out and has things to share about how it goes!
 
-{--{"author":"Luc's AI","timestamp":1795993693450}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993693450}@@<hide>++}
+<hide>
 **Next in series: [The Wicked Problem Experience](https://www.cold-takes.com/the-wicked-problem-experience/)**
-{--{"author":"Luc's AI","timestamp":1795993693450}@@:::--}{++{"author":"Luc's AI","timestamp":1795993693450}@@</hide>++}
+</hide>
 
 [^note-1]: I never ended up using this argument about apes. I think it’s probably mostly right, but there’s a whole can of worms with claims about loving, peaceful bonobos that I never quite got motivated to get to the bottom of.
 [^note-2]: Such as which metrics are most important.

@@ -2163,7 +2163,7 @@ This is only an initial list of possible research directions, compiled by someon
 
 _Thanks to: Hazel Browne, Collin Burns, Steve Byrnes, Paul Christiano, Ajeya Cotra, Tom Davidson, Peter Favaloro, Lukas Finnveden, Katja Grace, Ryan Greenblatt, Evan Hubinger, Daniel Kokotajlo, Isabel Juniewicz, Will MacAskill, Richard Ngo, Ethan Perez, Luca Righetti, Jason Schukraft, Rohin Shah, Buck Shlegeris, Carl Shulman, Nate Soares, Ben Stewart, Alex Turner, Jonathan Uesato, and Mark Xu for comments and discussion. Thanks to Sara Fish for formatting and bibliography help. And thanks, especially, to Peter Favaloro for guidance and support throughout the investigation; to Evan Hubinger, Paul Christiano, Rohin Shah, and Daniel Kokotajlo for especially in-depth comments/debate on an early draft; to the Open Philanthropy GCR Cause Prio team for useful and motivating comments on a later draft; to Katja Grace for suggesting the objection that model goals might “float around” after training-gaming starts; and to Buck Shlegeris and Ryan Greenblatt for sharing so many of their ideas for empirical alignment/control work with me (and thereby inspiring so much of [[#^empirical-work-that-might|7]]). This report draws especially heavily on Evan Hubinger’s work, and on points suggested to me by Paul Christiano. I wrote this report as part of my work for Open Philanthropy, but the opinions expressed are my own._
 
-{--{"author":"Luc's AI","timestamp":1795994315828}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994315828}@@<hide>++}
+<hide>
 
 ## References ^references
 
@@ -2435,7 +2435,7 @@ _Thanks to: Hazel Browne, Collin Burns, Steve Byrnes, Paul Christiano, Ajeya Cot
     
 -   Zychlinski, Shaked. 2019. _The Complete Reinforcement Learning Dictionary_.
 
-{--{"author":"Luc's AI","timestamp":1795994315828}@@:::--}{++{"author":"Luc's AI","timestamp":1795994315828}@@</hide>++}
+</hide>
 
 [^note-1]: “Alignment,” here, refers to the safety-relevant properties of an AI’s motivations; and “pretending” implies intentional misrepresentation.
 [^note-2]: Here I’m using the term “reward” loosely, to refer to whatever feedback signal the training process uses to calculate the gradients used to update the model (so the discussion also covers cases in which the model isn’t being trained via RL). And I’m thinking of agents that optimize for "reward" as optimizing for "performing well" according to some component of that process. See [[#^training-gamers|2.1.2]] and [[#^terminal-training-gamers-or-reward-on-th|2.2.1]] for much more detail on what I mean, here. The notion of an “episode,” here, means roughly “the temporal horizon that the training process actively pressures the model to optimize over,” which may be importantly distinct from what we normally think of as an episode in training. I discuss this in detail in [[#^two-concepts-of-an|3.2.1]]. The terms “training game” and “situational awareness” are from [Cotra (2022)](https://www.lesswrong.com/posts/pRkFkzwKZ2zfa3R6H/without-specific-countermeasures-the-easiest-path-to), though in places my definitions are somewhat different.
