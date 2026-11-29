@@ -30,7 +30,7 @@ Before we can build solutions, we must agree on the problem. Differentiating bet
 
 **AI alignment aims to ensure AI systems act in accordance with human intentions and values.** Alignment is a subset of safety that focuses specifically on the technical problem of ensuring AI objectives align with human intentions and values. Theoretically, a system could be aligned but unsafe (e.g., competently pursuing the wrong goal due to misspecification) or safe but unaligned (e.g., constrained by control mechanisms despite misaligned objectives). While this sounds straightforward, the precise scope varies significantly across research communities. We already saw a brief definition of alignment in the previous chapter, but this section offers a more nuanced perspective on the various definitions that we could potentially work with.
 
-{--{"author":"Luc's AI","timestamp":1795993923259}@@:::callout{title="What--}{++{"author":"Luc's AI","timestamp":1795993923259}@@<callout title="What++} Do We Mean by 'Alignment'?" tone="neutral" {--{"author":"Luc's AI","timestamp":1795993923259}@@collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795993923259}@@collapse="closed">++}
+<callout title="What Do We Mean by 'Alignment'?" tone="neutral" collapse="closed">
 
 **Broader definitions of alignment encompass the entire challenge of creating beneficial AI outcomes.** These approaches focus on ensuring that AI systems understand and properly implement human preferences ([Christiano, 2018](https://www.alignmentforum.org/posts/ZeE7EKHTFMBs8eMxn/clarifying-ai-alignment)), address complex value learning challenges ([Dewey, 2011](https://intelligence.org/files/LearningValue.pdf)), and incorporate robustness aspects, such as resistance to jailbreaking ([Jonker et al., 2024](https://www.ibm.com/think/topics/ai-alignment)). This comprehensive view treats alignment as encompassing both the system's intent and its ability to understand human values - essentially addressing the full spectrum of what makes an AI system behave in ways that humans would approve of[^note-1].
 
@@ -44,7 +44,7 @@ The choice of definition reflects underlying assumptions about AI risk and promi
 
 We have tried to summarize some of the positions in the appendix.
 
-{--{"author":"Luc's AI","timestamp":1795993923259}@@:::--}{++{"author":"Luc's AI","timestamp":1795993923259}@@</callout>++}
+</callout>
 
 ## AI Ethics
 
