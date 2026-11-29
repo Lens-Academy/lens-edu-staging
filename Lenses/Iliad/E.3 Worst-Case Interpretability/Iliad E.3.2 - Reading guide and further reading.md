@@ -38,7 +38,7 @@ content::
 
 * Read: above mentioned [blog post](https://www.lesswrong.com/posts/SyeQjjBoEC48MvnQC/formal-verification-heuristic-explanations-and-surprise)
 
-::card[[../../hilton-a-birds-eye-view-of-arcs-research|ARC’s general agenda]]
+{--{"author":"Luc's AI","timestamp":1795993994878}@@::card[[../../hilton-a-birds-eye-view-of-arcs-research|ARC’s--}{++{"author":"Luc's AI","timestamp":1795993994878}@@<card>[[../../hilton-a-birds-eye-view-of-arcs-research|ARC’s++} general {--{"author":"Luc's AI","timestamp":1795993994878}@@agenda]]--}{++{"author":"Luc's AI","timestamp":1795993994878}@@agenda]]</card>++}
 
 * [ARC’s general agenda](https://www.lesswrong.com/posts/ztokaf9harKTmRcn4/a-bird-s-eye-view-of-arc-s-research)
 * Recent progress: [no-coincidence principle](https://www.lesswrong.com/posts/Xt9r4SNNuYxW83tmo/a-computational-no-coincidence-principle)
