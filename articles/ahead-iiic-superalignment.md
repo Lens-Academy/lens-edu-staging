@@ -230,10 +230,10 @@ The intelligence explosion will be more like running a war than launching a prod
 
 We’re counting way too much on luck here.
 
-{--{"author":"Luc's AI","timestamp":1795993661650}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993661650}@@<hide>++}
+<hide>
 Next post in series:  
 [_**IIId. The Free World Must Prevail**_](https://situational-awareness.ai/the-free-world-must-prevail/)
-{--{"author":"Luc's AI","timestamp":1795993661650}@@:::--}{++{"author":"Luc's AI","timestamp":1795993661650}@@</hide>++}
+</hide>
 
 [^note-1]: As not-very-politely [certified by the doomer-in-chief](https://twitter.com/ESYudkowsky/status/1778764474251448770)! At the very least, I would [call myself a strong optimist](https://www.forourposterity.com/nobodys-on-the-ball-on-agi-alignment/) that this problem is solvable. I have spent considerable energies debating the AI pessimists and strongly advocated against policies like an AI pause.
 [^note-2]: I’m most worried about _things just being totally crazy_ around superintelligence, including things like novel WMDs, destructive wars, and unknown unknowns. Moreover, I think the arc of history counsels us to not underrate authoritarianism—and superintelligence might allow authoritarians to dominate for billions of years.
