@@ -23,11 +23,11 @@ content::
 
 Spend **25 minutes** reading the following texts, concentrating on the one most interesting to you.
 
-::card[[../../anthropic-core-views-on-ai-safety-when-why-what-and-how|Core views on AI safety]]
+{--{"author":"Luc's AI","timestamp":1795994701270}@@::card[[../../anthropic-core-views-on-ai-safety-when-why-what-and-how|Core--}{++{"author":"Luc's AI","timestamp":1795994701270}@@<card>[[../../anthropic-core-views-on-ai-safety-when-why-what-and-how|Core++} views on AI {--{"author":"Luc's AI","timestamp":1795994701270}@@safety]]--}{++{"author":"Luc's AI","timestamp":1795994701270}@@safety]]</card>++}
 
-::card[[../../evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model organisms of misalignment]]
+{--{"author":"Luc's AI","timestamp":1795994701270}@@::card[[../../evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model--}{++{"author":"Luc's AI","timestamp":1795994701270}@@<card>[[../../evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model++} organisms of {--{"author":"Luc's AI","timestamp":1795994701270}@@misalignment]]--}{++{"author":"Luc's AI","timestamp":1795994701270}@@misalignment]]</card>++}
 
-::card[[../../yudkowsky-the-rocket-alignment-problem-gg9a4y8rewktle3tn|The rocket alignment problem]]
+{--{"author":"Luc's AI","timestamp":1795994701270}@@::card[[../../yudkowsky-the-rocket-alignment-problem-gg9a4y8rewktle3tn|The--}{++{"author":"Luc's AI","timestamp":1795994701270}@@<card>[[../../yudkowsky-the-rocket-alignment-problem-gg9a4y8rewktle3tn|The++} rocket alignment {--{"author":"Luc's AI","timestamp":1795994701270}@@problem]]--}{++{"author":"Luc's AI","timestamp":1795994701270}@@problem]]</card>++}
 
 * [Core views on AI safety](https://www.anthropic.com/news/core-views-on-ai-safety): Most important sections: "Our Approach: Empiricism in AI Safety", "The role of frontier models in AI safety" and "Taking a portfolio approach to AI safety".  
 * [Model organisms of misalignment](https://www.lesswrong.com/posts/ChDH335ckdvpxXaXX/model-organisms-of-misalignment-the-case-for-a-new-pillar-of-1): Most important: everything before "Examples of Model Organisms \[...\]".  

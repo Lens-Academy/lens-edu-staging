@@ -23,9 +23,9 @@ content::
 
 Spend **25 minutes** reading the following texts, concentrating on the one most interesting to you. 
 
-::card[[../../shah-will-humans-build-goal-directed-agents|Will humans build goal-directed agents?]]
+{--{"author":"Luc's AI","timestamp":1795994700646}@@::card[[../../shah-will-humans-build-goal-directed-agents|Will--}{++{"author":"Luc's AI","timestamp":1795994700646}@@<card>[[../../shah-will-humans-build-goal-directed-agents|Will++} humans build goal-directed {--{"author":"Luc's AI","timestamp":1795994700646}@@agents?]]--}{++{"author":"Luc's AI","timestamp":1795994700646}@@agents?]]</card>++}
 
-::card[[../../omohundro-the-basic-ai-drives|Basic AI drives]]
+{--{"author":"Luc's AI","timestamp":1795994700646}@@::card[[../../omohundro-the-basic-ai-drives|Basic--}{++{"author":"Luc's AI","timestamp":1795994700646}@@<card>[[../../omohundro-the-basic-ai-drives|Basic++} AI {--{"author":"Luc's AI","timestamp":1795994700646}@@drives]]--}{++{"author":"Luc's AI","timestamp":1795994700646}@@drives]]</card>++}
 
 * [Will humans build goal-directed agents?](https://www.alignmentforum.org/posts/9zpT9dikrrebdq3Jf/will-humans-build-goal-directed-agents)  
 * [Basic AI drives](https://selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf): Most important: abstract, intro, conclusion, and understanding every heading and a basic argument for its underlying AI drive.

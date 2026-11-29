@@ -713,7 +713,7 @@ Many are admirably focused on preparing for a single challenge, like misaligned 
 
 So the intelligence explosion demands not just preparation, but humility: a clear-eyed understanding of both the magnitude of what's coming and the limits of our ability to predict it. Careful preparation now could mean the difference between an intelligence explosion that empowers humanity and one that overwhelms it. The future is approaching faster than we expect, and our window for thoughtful preparation may be brief.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994702090}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994702090}@@<hide>++}
 ## References ^references
 
 Acemoglu, Daron. ‘Institutions, Technology and Prosperity’. SSRN Scholarly Paper. Rochester, NY: Social Science Research Network, 1 February 2025. [https://doi.org/10.2139/ssrn.5130534](https://doi.org/10.2139/ssrn.5130534).
@@ -860,7 +860,7 @@ Williams, Dan. ‘The Focus on Misinformation Leads to a Profound Misunderstandi
 Williams, Daniel. ‘Bad Beliefs: Why They Happen to Highly Intelligent, Vigilant, Devious, Self-Deceiving, Coalitional Apes’. _Philosophical Psychology_, 19 May 2023. [https://www.tandfonline.com/doi/abs/10.1080/09515089.2023.2186844](https://www.tandfonline.com/doi/abs/10.1080/09515089.2023.2186844).
 
 Yudkowsky, Eliezer. ‘Complex Value Systems Are Required to Realize Valuable Futures’, 2011. [https://intelligence.org/files/ComplexValues.pdf](https://intelligence.org/files/ComplexValues.pdf).
-:::
+{--{"author":"Luc's AI","timestamp":1795994702090}@@:::--}{++{"author":"Luc's AI","timestamp":1795994702090}@@</hide>++}
 
 [^note-2]: The forecasting platform Metaculus features a question titled, [‘When will the first general AI system be devised, tested, and publicly announced?’](https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/), operationalised across a range of cognitive and robotics tests, including the ability to “reliably pass a 2-hour, adversarial Turing test during which the participants can send text, images, and audio files (as is done in ordinary text messaging applications) during the course of their conversation.”. As of [February 5, 2025](https://web.archive.org/web/20250205201520/https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/), the community prediction (a recency-weighted median of all forecasts) was **mid-2030**.
 
