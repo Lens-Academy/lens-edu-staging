@@ -12,29 +12,29 @@ provenance_recorded_at: '2026-08-17'
 
 #### Text
 content::
-:::callout {title="Session intent" tone="neutral" collapse="closed"}
+<callout title="Session intent" tone="neutral" collapse="closed">
 
 The participants learn to reason about how to decompose the *technical* problem of AI alignment (in a machine learning context) into subproblems via training stories and outer/inner misalignment. They also learn about inductive biases, which govern the generalization behavior of AI systems. After this session, students know what questions to ask when reasoning about whether a procedure leads to an alignet AI. Again, they learn all of this through readings and discussions.
 
-:::
+</callout>
 
-:::callout {title="Teaching notes" tone="neutral" collapse="closed"}
+<callout title="Teaching notes" tone="neutral" collapse="closed">
 
 Training stories seem like a rather forgotten framework, a bit akin to the modern instantiation of a safety case. I like it since it’s more general than the more often used framework of outer- and inner misalignment.
 
-:::
+</callout>
 
 Spend **20 minutes** reading the following texts, concentrating on the one most interesting to you.
 
-::card[[../Lenses/evhub-how-do-we-become-confident-in-the-safety-of-a-machine-learning-system|Training stories]]
+<card>[[../Lenses/evhub-how-do-we-become-confident-in-the-safety-of-a-machine-learning-system|Training stories]]</card>
 
 > Read everything before the section “How mechanistic does \[...\]”
 
-::card[[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Reward misspecification]]
+<card>[[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Reward misspecification]]</card>
 
-::card[[../Lenses/shah-how-undesired-goals-can-arise-with-correct-rewards|Goal misgeneralization]]
+<card>[[../Lenses/shah-how-undesired-goals-can-arise-with-correct-rewards|Goal misgeneralization]]</card>
 
-::card[[../Lenses/wilson-deep-learning-is-not-so-mysterious-or-different|On soft inductive biases]]
+<card>[[../Lenses/wilson-deep-learning-is-not-so-mysterious-or-different|On soft inductive biases]]</card>
 
 Discuss in groups of 3-5 for **30 minutes**. Possible prompts:
 

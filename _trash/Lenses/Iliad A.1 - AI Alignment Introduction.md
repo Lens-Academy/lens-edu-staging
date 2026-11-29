@@ -12,7 +12,7 @@ provenance_recorded_at: '2026-08-17'
 
 #### Text
 content::
-:::callout {title="What you'll learn" tone="neutral"}
+<callout title="What you'll learn" tone="neutral">
 
 * understand the basic decomposition of risks into AI misalignment, misuse, power grabs, and others;  
 * can explain different alignment targets like coherent extrapolated volition, intent alignment, or AI that follows a constitution;  
@@ -20,7 +20,7 @@ content::
 * are aware of discussions on whether AI systems develop goals and understand the basic arguments for instrumental convergence;  
 * are aware of foundational discussions on the level of risk and different high-level approaches to solving the AI alignment problem.
 
-:::
+</callout>
 
 \## Prerequisites
 
@@ -33,29 +33,29 @@ Students who are bored since they know the content already can read all texts in
 
 \### Session 1: Alignment targets
 
-:::callout {title="Session intent" tone="neutral" collapse="closed"}
+<callout title="Session intent" tone="neutral" collapse="closed">
 
 The participants understand that there are different things we may want our AIs to be aligned *to*, and can reason through the differences and shortcomings of four well-known proposals. This helps them to disentangle conceptual from technical components of the alignment problem. They read about them and discuss about them.
 
-:::
+</callout>
 
-:::callout {title="Teaching notes" tone="neutral" collapse="closed"}
+<callout title="Teaching notes" tone="neutral" collapse="closed">
 
 I find it useful to emphasize that it’s not obvious to pair these proposals together. CEV is very visionary but not very defined. Intent alignment mainly served the purpose of distinguishing between the “intent” of alignment from its execution (which is about capabilities). Constitutional AI is a modern practical instantiation of an alignment target that focuses more on principles and characters rather than concrete goals. And corrigibility is sometimes *contrasted with* alignment in that it’s the meta goal of being changeable regardless of other alignment properties.
 
-:::
+</callout>
 
 Spend **20 minutes** reading the following texts. Concentrate on the one most interesting to you. 
 
-::card[[../Lenses/yudkowsky-coherent-extrapolated-volition|Coherent extrapolated volition]]
+<card>[[../Lenses/yudkowsky-coherent-extrapolated-volition|Coherent extrapolated volition]]</card>
 
 > Most important: The first 2.5 pages in Section 3\.
 
-::card[[../Lenses/christiano-clarifying-ai-alignment|Intent alignment]]
+<card>[[../Lenses/christiano-clarifying-ai-alignment|Intent alignment]]</card>
 
-::card[[../Lenses/anthropic-claudes-new-constitution|Claude’s constitution overview]]
+<card>[[../Lenses/anthropic-claudes-new-constitution|Claude’s constitution overview]]</card>
 
-::card[[../Lenses/lesswrong-corrigibility|Corrigibility]]
+<card>[[../Lenses/lesswrong-corrigibility|Corrigibility]]</card>
 
 Discuss in groups of 3-5 for **30 minutes**. Possible prompts:
 
