@@ -50,12 +50,12 @@ Probe: "If the story is fiction-as-argument rather than fiction-as-prediction, d
 #### Text
 content::
 \## Additional resources for this topic
-{--{"author":"Luc's AI","timestamp":1795994494654}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994494654}@@<card>[[../Lenses/IABIED++} - QA - Why This {--{"author":"Luc's AI","timestamp":1795994494654}@@Setup]]--}{++{"author":"Luc's AI","timestamp":1795994494654}@@Setup]]</card>++}
+<card>[[../Lenses/IABIED - QA - Why This Setup]]</card>
 
 > Explains directly why the authors constructed this scenario and what they understand themselves to be arguing. This is the clearest primary source for the fiction-as-argument move.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994494654}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994494654}@@<card>[[../Lenses/IABIED++} - QA - The {--{"author":"Luc's AI","timestamp":1795994494654}@@Ending]]--}{++{"author":"Luc's AI","timestamp":1795994494654}@@Ending]]</card>++}
+<card>[[../Lenses/IABIED - QA - The Ending]]</card>
 
 > Addresses the outcome claim the Coda identifies as its one genuine prediction, separating it from the fictional pathway that leads there.

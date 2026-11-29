@@ -25,8 +25,8 @@ content::
 
 Spend **40 minutes reading**. Read the short explanation of timelines and takeoff in the reading guide, then read the original 2025 and early-2026 passages of [AI 2027](https://ai-2027.com/). Note which predictions have turned out to be true, and which haven't. Note which future predictions you find feasible or not. After this, read [the recent update](https://blog.aifutures.org/p/q25-2026-timelines-update-uplift).
 
-{--{"author":"Luc's AI","timestamp":1795994683196}@@::card[[../../ai-2027--}{++{"author":"Luc's AI","timestamp":1795994683196}@@<card>[[../../ai-2027++} article lens|AI {--{"author":"Luc's AI","timestamp":1795994683196}@@2027]]--}{++{"author":"Luc's AI","timestamp":1795994683196}@@2027]]</card>++}
+<card>[[../../ai-2027 article lens|AI 2027]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795994683196}@@::card[[../../lifland-q2-5-2026-timelines-update-uplift-and-revenue|AI--}{++{"author":"Luc's AI","timestamp":1795994683196}@@<card>[[../../lifland-q2-5-2026-timelines-update-uplift-and-revenue|AI++} Futures timelines {--{"author":"Luc's AI","timestamp":1795994683196}@@update]]--}{++{"author":"Luc's AI","timestamp":1795994683196}@@update]]</card>++}
+<card>[[../../lifland-q2-5-2026-timelines-update-uplift-and-revenue|AI Futures timelines update]]</card>
 
 **Discussion, 10 minutes.** Share your thoughts: has this model surprised you? Have you updated on what you think is possible in the next 6 months to a year?
