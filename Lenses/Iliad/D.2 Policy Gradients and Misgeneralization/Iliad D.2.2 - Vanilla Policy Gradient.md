@@ -22,4 +22,4 @@ Work through [Section [2.2.2] of the ARENA program](https://learn.arena.educatio
 Follow the provided link, and then through to the exercises on colab.
 * The network is small enough, and the training loop fast enough, that you can run this material locally on your laptop without problems if you prefer.
 
-{--{"author":"Luc's AI","timestamp":1795993632184}@@::card[[../../arena-chapter-2-reinforcement-learning|ARENA--}{++{"author":"Luc's AI","timestamp":1795993632184}@@<card>[[../../arena-chapter-2-reinforcement-learning|ARENA++} 2.2.2 Vanilla Policy {--{"author":"Luc's AI","timestamp":1795993632184}@@Gradient]]--}{++{"author":"Luc's AI","timestamp":1795993632184}@@Gradient]]</card>++}
+<card>[[../../arena-chapter-2-reinforcement-learning|ARENA 2.2.2 Vanilla Policy Gradient]]</card>

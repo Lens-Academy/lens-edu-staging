@@ -667,7 +667,7 @@ The authors would like to thank Stephen Casper, Lawrence Chan, Ajeya Cotra, Paul
 -   Mathematical analysis: BS, RG, FR
     
 
-{--{"author":"Luc's AI","timestamp":1795994764334}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994764334}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Glossary ^glossary
 
 The approach to AI safety that tries to ensure safety against models that might be intentionally subverting safety measures.
@@ -1691,7 +1691,7 @@ Here are 5 randomly selected examples of backdoors (successful or not) which are
 5.  [https://rgreenblatt.github.io/backdoor\_control\_examples/html\_examples/exploit\_all/random\_above\_4.html](https://rgreenblatt.github.io/backdoor_control_examples/html_examples/exploit_all/random_above_4.html)
     
 
-{--{"author":"Luc's AI","timestamp":1795994764334}@@:::--}{++{"author":"Luc's AI","timestamp":1795994764334}@@</callout>++}
+</callout>
 
 [^note-1]: A shortened and modified version of this work is published in the _Proceedings of the 41st International Conference on Machine Learning_: [https://openreview.net/pdf?id=KviM5k8pcP](https://openreview.net/pdf?id=KviM5k8pcP).
 [^note-2]: See Appendix [[#^glossary|8]] for a glossary.
