@@ -110,7 +110,7 @@ to:: Verifier—bilateral or third-party? Though this report’s focus is not on
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Baker, Mauricio. "Nuclear Arms Control Verification and Lessons for AI Treaties." *arXiv*, Apr. 2023. [doi.org](https://doi.org/10.48550/arXiv.2304.04123)
 *Its section 2.3.3, on intelligence sharing, is excerpted above.*
 
@@ -122,4 +122,4 @@ Scher, Aaron, David Abecassis, Peter Barnett, et al. "An International Agreement
 
 XLab. "2.3.4 Intelligence Institutions and Treaty Design." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/intelligence-institutions)
 *The source lesson this page adapts.*
-:::{>>{"author":"Elias's AI","timestamp":1788521432992}@@XLab's lesson cited a "Definition 17" and separate "noninterference" and "no-deliberate-concealment" articles; none of those labels exists in arXiv:2511.10783v3. Corrected to Article II — Definitions item 17 and Article X ¶1(b)(i) to (iii), whose text this lens now embeds from the imported paper so the 2.3.5 red-line has something to work from.<<}
+</callout>{>>{"author":"Elias's AI","timestamp":1788521432992}@@XLab's lesson cited a "Definition 17" and separate "noninterference" and "no-deliberate-concealment" articles; none of those labels exists in arXiv:2511.10783v3. Corrected to Article II — Definitions item 17 and Article X ¶1(b)(i) to (iii), whose text this lens now embeds from the imported paper so the 2.3.5 red-line has something to work from.<<}

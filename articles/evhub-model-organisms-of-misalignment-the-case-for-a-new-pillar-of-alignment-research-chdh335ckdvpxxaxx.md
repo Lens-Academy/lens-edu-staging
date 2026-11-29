@@ -205,8 +205,8 @@ Given the considerations above, research into model organisms should be a new an
 
 Our team at Anthropic is actively hiring, so if you’re interested in working on the above directions with us, please apply to the [research scientist](https://jobs.lever.co/Anthropic/eb9e6d83-626c-4f59-8a0e-fa7c413b2014) or [research engineer](https://jobs.lever.co/Anthropic/436ca148-6440-460f-b2a2-3334d9b142a5) roles at Anthropic and mention your interest in model organisms!
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994659679}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994659679}@@<hide>++}
 # Acknowledgements ^acknowledgements
 
 This document was made by eliciting the latent knowledge of various people, including Buck Shlegeris, Ryan Greenblatt, Paul Christiano, Holden Karnofsky, Fabien Roger, Tim Maxwell, Tamera Lanham, Allan Dafoe, Ajeya Cotra, Daniel Freeman, Daniel Kokotajlo, Sam Bowman, Roger Grosse, Jared Kaplan, and many others.
-:::
+{--{"author":"Luc's AI","timestamp":1795994659679}@@:::--}{++{"author":"Luc's AI","timestamp":1795994659679}@@</hide>++}

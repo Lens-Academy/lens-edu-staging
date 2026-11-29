@@ -30,17 +30,17 @@ source:: [[../widgets/interactive-map]]
 
 #### Text
 content::
-:::callout {title="Optional: Anatomy of a Chip" tone="neutral"}
+<callout title="Optional: Anatomy of a Chip" tone="neutral">
 [Anatomy of a Chip](https://chipexplorer.eto.tech/)
 
 Explore the components inside an AI accelerator and connect them to the supply-chain stages shown above.
-:::
+</callout>
 
-:::callout {title="Optional: Chip Supply Chain" tone="neutral"}
+<callout title="Optional: Chip Supply Chain" tone="neutral">
 [Chip Supply Chain: How AI Chips Are Made](https://chipsupplychain.org/), Yashvardhan Sharma (2026)
 
 A book-length guide that follows an AI chip through fifteen stages, from design software and silicon wafers to the data center, then the economics and the geopolitics. Each chapter says who makes that part, how concentrated the stage is, and what a substitute would cost. Read the chapters for the chokepoints you want to understand.
-:::
+</callout>
 
 #### Text
 content::
@@ -60,7 +60,7 @@ The stage-by-stage structure comes from CSET’s [“The Semiconductor Supply Ch
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Khan, Saif M., Alexander Mann, and Dahlia Peterson. *The Semiconductor Supply Chain: Assessing National Competitiveness*. Center for Security and Emerging Technology, Jan. 2021. [cset.georgetown.edu](https://cset.georgetown.edu/publication/the-semiconductor-supply-chain/)
 *CSET's mapping of the semiconductor supply chain and where national chokepoints sit.*
 
@@ -77,4 +77,4 @@ XLab. "1.2.1 Geographic Supply-Chain Map." *Verification*, XLab, University of C
 *The source lesson this page adapts, including the map data reproduced above.*
 
 ETO's Chip Explorer is linked inline above.
-:::
+</callout>

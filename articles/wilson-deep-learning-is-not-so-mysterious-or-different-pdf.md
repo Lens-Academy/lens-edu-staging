@@ -550,7 +550,7 @@ _Grokking_ and _scaling laws_ are other phenomena of recent interest, similarly 
 -   Zhou, W., Veitch, V., Austern, M., Adams, R. P., and Orbanz, P. Non-vacuous generalization bounds at the ImageNet scale: a PAC-Bayesian compression approach. _arXiv preprint arXiv:1804.05862_, 2018.
     
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994660780}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994660780}@@<callout title="Appendix" collapse="closed">++}
 ## Common Misconceptions about PAC-Bayes ^common-misconceptions-about-pac-bayes
 
 There are several common misconceptions about PAC-Bayes and countable hypothesis bounds.
@@ -669,6 +669,6 @@ Figure 2 is adapted from Lotfi et al. (2024a), and evaluates the countable-hypo
 Figure 5 fits two 15$th$ order polynomials and one 2$nd$ order polynomial to data generated from a 2$nd$ order polynomial, 15$th$ order polynomial, and $\cos(\frac{3}{2}\pi x)$. One of the 15$th$ order polynomials uses the order-dependent regularization $\sum_j 0.01^2 j^2 w_j^2$. Train and test input locations are sampled from $\mathcal{N}(0,1)$. The number of test samples is $100$ and the number of train samples range from $10$ to $100$. For each train sample size, we re-generate data $100$ times, and record the RMSE and its standard deviation (represented by shade). A similar result was shown in Goldblum et al. (2024).
 
 All other figures are conceptual figures.
-:::
+{--{"author":"Luc's AI","timestamp":1795994660780}@@:::--}{++{"author":"Luc's AI","timestamp":1795994660780}@@</callout>++}
 
 [^note-1]: While $k$\-nearest neighbours could be derived from a basis function view, it’s not the most natural interpretation.
