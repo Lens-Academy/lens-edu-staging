@@ -126,8 +126,8 @@ If we model reachability of an objective as simply its length in bits, then dist
 
 Even in such a case, however, there would likely still be a period of time where the learned algorithm is a misaligned mesa-optimizer, leaving open an ominous possibility: the misaligned mesa-optimizer could figure out the correct actions to take based on $O_\text{base}$ while its objective function was still $O_\text{mesa}$. We will call this situation _deceptive alignment_ and will discuss it at greater length in the next post.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994674057}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994674057}@@<hide>++}
 _The fourth post in the [Risks from Learned Optimization Sequence](https://www.alignmentforum.org/s/r9tYkB2a8Fp4DN8yB), titled “Deceptive Alignment,” can be found [here](https://www.alignmentforum.org/s/r9tYkB2a8Fp4DN8yB/p/zthDPAjh9w6Ytbeks)._
-:::
+{--{"author":"Luc's AI","timestamp":1795994674057}@@:::--}{++{"author":"Luc's AI","timestamp":1795994674057}@@</hide>++}
 
 [^note-1]: Though a large algorithmic range seems to make approximate alignment less likely, it is unclear how it might affect other forms of pseudo-alignment such as deceptive alignment.

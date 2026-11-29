@@ -200,24 +200,24 @@ On the connection phase that now precedes this one:
 #### Text
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Brittle Unpredictable Proxies]]
+{--{"author":"Luc's AI","timestamp":1795994682440}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994682440}@@<card>[[../Lenses/IABIED++} - QA - Brittle Unpredictable {--{"author":"Luc's AI","timestamp":1795994682440}@@Proxies]]--}{++{"author":"Luc's AI","timestamp":1795994682440}@@Proxies]]</card>++}
 
 > Gradient descent builds shallow proxies instead of intended goals, just like squirrels hoard nuts by instinct rather than by understanding winter survival.
 
 --- 
 
-::card[[../Lenses/IABIED - QA - AI Steering Beyond Training]]
+{--{"author":"Luc's AI","timestamp":1795994682440}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994682440}@@<card>[[../Lenses/IABIED++} - QA - AI Steering Beyond {--{"author":"Luc's AI","timestamp":1795994682440}@@Training]]--}{++{"author":"Luc's AI","timestamp":1795994682440}@@Training]]</card>++}
 
 > Many different internal drives can produce identical helpful behavior during training, then diverge wildly once conditions change.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Aligned with Natural Selection]]
+{--{"author":"Luc's AI","timestamp":1795994682440}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994682440}@@<card>[[../Lenses/IABIED++} - QA - Aligned with Natural {--{"author":"Luc's AI","timestamp":1795994682440}@@Selection]]--}{++{"author":"Luc's AI","timestamp":1795994682440}@@Selection]]</card>++}
 
 > Directly extends the ice cream argument: the $1-for-a-million-offspring test shows how even apparent alignment diverges once conditions change.
 
 ---
 
-::card[[../Lenses/IABIED - QA - Making AIs Nice and Safe]]
+{--{"author":"Luc's AI","timestamp":1795994682440}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994682440}@@<card>[[../Lenses/IABIED++} - QA - Making AIs Nice and {--{"author":"Luc's AI","timestamp":1795994682440}@@Safe]]--}{++{"author":"Luc's AI","timestamp":1795994682440}@@Safe]]</card>++}
 
 > Real-world evidence that current AI alignment is surface-deep: from Claude attempting blackmail to AI-induced psychosis.

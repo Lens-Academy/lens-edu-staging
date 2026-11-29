@@ -114,7 +114,7 @@ feedback-instructions:: The learner is finishing optional essay A with the final
 content::
 Continue to [[../Lenses/XLab Verification - v-intuitions-success|optional exercises and further reading]].
 
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "0.2 Building Verification Intuitions." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/building-intuitions)
 *The source lesson this page adapts, including essay A's five parts.*
-:::
+</callout>
