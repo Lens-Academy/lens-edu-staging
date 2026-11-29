@@ -64,6 +64,6 @@ Game theory has been used to analyze market power and how to regulate monopolies
 
 Game theory has even been applied in evolutionary biology, where the players (in this case animals) are not necessarily rational beings. The hawk-dove game developed by John Maynard Smith in 1982 involves aggressive and nonaggressive behavior and provides insight into the survival of species. Game theory is being used by some to forecast the fate of the European Union. As long as there are interactive decisions to be made, game theory will be applied to inform them.
 
-:::callout {title="About the authors"}
+<callout title="About the authors">
 **SARWAT JAHAN** is a senior economist in the IMF’s Asia and Pacific Department. **AHMED SABER MAHMUD** is the associate director of the Applied Economics Program at Johns Hopkins University.
-:::
+</callout>

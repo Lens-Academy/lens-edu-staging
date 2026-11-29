@@ -31,12 +31,11 @@ For example, before accepting a safety position at an AI company, you might want
 
 These are reasonable questions to ask during a job interview.
 
-#### Callout: More on the risks of AI safety work
-collapse:: closed
+<callout title="More on the risks of AI safety work" collapse="closed">
 #### Text
 content::
 - [Should you work at a frontier AI company?](https://80000hours.org/career-reviews/working-at-an-AI-lab/) — a detailed discussion of the benefits and risks of working inside AI companies, including factors to investigate before accepting an offer.
 - [Information hazards: Why you should care and what you can do](https://www.lesswrong.com/s/r3dKPwpkkMnJPbjZE/p/6ur8vDX6ApAXrRN3t) — how sharing knowledge can cause harm and how researchers can manage this risk.
 - [Robustness: Backfire Risks in AI Safety and Governance](https://www.lesswrong.com/posts/g73ZwuzChySQCxjjv/robustness-backfire-risks-in-ai-safety-and-governance) (2026) — an extensive collection of ways in which technical and governance interventions could backfire.
 - [What mistakes has the AI safety movement made?](https://forum.effectivealtruism.org/posts/tEmQrfMs9qdBPrGKh/) — a discussion of past decisions and possible mistakes, informed by conversations with people working in the field.
-#### End Callout
+</callout>

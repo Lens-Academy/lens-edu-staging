@@ -294,10 +294,10 @@ Confronting the possibility of an intelligence explosion—the emergence of supe
 
 We must once again confront the possibility of a chain reaction. Perhaps it sounds speculative to you. But among senior scientists at AI labs, many see a rapid intelligence explosion as strikingly plausible. They can _see_ it. Superintelligence is possible.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795993651324}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993651324}@@<hide>++}
 Next post in series:  
 _[**III. The Challenges – IIIa. Racing to the Trillion-Dollar Cluster**](https://situational-awareness.ai/racing-to-the-trillion-dollar-cluster/)_
-:::
+{--{"author":"Luc's AI","timestamp":1795993651324}@@:::--}{++{"author":"Luc's AI","timestamp":1795993651324}@@</hide>++}
 
 [^note-1]: And much of the Cold War’s perversities (cf [Daniel Ellsberg’s book](https://www.amazon.com/Doomsday-Machine-Confessions-Nuclear-Planner/dp/1608196704)) stemmed from merely replacing A-bombs with H-bombs, without adjusting nuclear policy and war plans to the massive capability increase.
 [^note-2]: The job of an AI researcher is also a job that AI researchers at AI labs just, well, know really well—so it’ll be particularly intuitive to them to optimize models to be good at that job. And there will be huge incentives to do so to help them accelerate their research and their labs’ competitive edge.
