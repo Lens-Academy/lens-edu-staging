@@ -571,7 +571,7 @@ Our research direction is ‘shovel-ready’ for empirical research today. We ca
 
 There is enormous potential for ML to have a positive impact on the real world and improve human lives. Since most real-world problems can be cast in the RL framework, deep RL is a particularly promising technique for solving real-world problems. However, in order to unlock its potential, we need to train agents in the absence of well-specified reward functions. Just as proactive research into robustness of computer vision systems is essential for addressing vulnerabilities to adversarial inputs, so could alignment research be key to getting ahead of future bottlenecks to the deployment of ML systems in complex real-world domains. For now, agent alignment research is still in its early stages, but we believe that there is substantial reason for optimism. While we expect to face challenges when scaling reward modeling, these challenges are concrete technical problems that we can make progress on with targeted research.
 
-{--{"author":"Luc's AI","timestamp":1795993888472}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795993888472}@@<hide>++}
+<hide>
 
 #### Acknowledgments ^acknowledgments
 
@@ -950,7 +950,7 @@ This paper has benefited greatly from discussions with many people at DeepMind, 
 -   Shun Zhang, Edmund H Durfee, and Satinder Singh. Minimax-regret querying on side effects for safe optimality in factored Markov decision processes. In _International Joint Conference on Artificial Intelligence_, pp. 4867–4873, 2018.
     
 
-{--{"author":"Luc's AI","timestamp":1795993888472}@@:::--}{++{"author":"Luc's AI","timestamp":1795993888472}@@</hide>++}
+</hide>
 
 [^note-2]: Formally specified by a _partially observable Markov decision process without reward function_ (POMDP$\setminus$R; Sutton & Barto 2018).
 [^note-3]: Reward hacking has also been called reward corruption by Everitt et al. (2017).
