@@ -534,7 +534,7 @@ Thanks to the many people who provided feedback, including Geoffrey Irving, Jan 
 -   Zech, J. R., Badgeley, M. A., Liu, M., Costa, A. B., Titano, J. J., and Oermann, E. K. Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: a cross-sectional study. _PLoS medicine_, 15 (11): e1002683, 2018.
     
 
-{--{"author":"Luc's AI","timestamp":1795994377136}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994377136}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## An example outside of deep learning: flight booking ^an-example-outside-of
 
 While all of our main examples involve deep learning systems, goal misgeneralization can apply to any learning process. In this appendix, we demonstrate with a simple toy example of booking flights, illustrated in Figure 12, in which our AI system learns simply by searching over a space of possibilities until it finds one that achieves high score.
@@ -855,7 +855,7 @@ Three unknown variables.
 
 We use the cultural transmission agent (MEDAL-ADR) from CGI et al. (2022). The agent is paired with programmatically specified bots: expert, anti-expert (always goes to an incorrect next target location), and random. We evaluate on worlds of size $32\times32\textnormal{m}^2$ with procedurally generated horizontal and vertical obstacles, and $5$ target locations. In Figure 10 we evaluate each pairing with $100$ random seeds, and report mean values with error bars shown around a $95\%$ confidence interval computed using bootstrapping. See Figure 5 for example rollouts.
 
-{--{"author":"Luc's AI","timestamp":1795994377136}@@:::--}{++{"author":"Luc's AI","timestamp":1795994377136}@@</callout>++}
+</callout>
 
 [^note-3]: The ‘dataset’ consists of the inputs over which losses and gradients are calculated. For example, in many RL algorithms, the training dataset consists of the $(s, a, r, s')$ transitions used to compute the surrogate loss.
 [^note-4]: In personal communication, one of the InstructGPT authors guessed that during training, the rewards for informative answers to harmful questions were probably quite noisy (with some labelers preferring the harmful answer, and others dispreferring it). As a result we think it is still unclear whether or not this is a case of goal misgeneralization.

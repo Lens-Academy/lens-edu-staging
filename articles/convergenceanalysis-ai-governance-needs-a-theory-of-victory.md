@@ -310,9 +310,9 @@ Perhaps the most important takeaway is that we encourage actors in AI governance
 -   Maps the explicit or implicit theories of victories of different actors in AI governance.
     
 
-{--{"author":"Luc's AI","timestamp":1795994405396}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994405396}@@<hide>++}
+<hide>
 _Acknowledgements: thank you to Elliot McKernon, Zershaaneh Qureshi, Deric Cheng, and David Kristoffersson for feedback_
-{--{"author":"Luc's AI","timestamp":1795994405396}@@:::--}{++{"author":"Luc's AI","timestamp":1795994405396}@@</hide>++}
+</hide>
 
 [^note-1]: A related (though distinct) concept is that of “success stories.” For example, see [here](https://www.lesswrong.com/s/dxCZoP3TDaB8Acwjo/p/bnY3L48TtDrKTzGRb) and [here](https://forum.effectivealtruism.org/posts/AuRBKFnjABa6c6GzC/what-success-looks-like).
 
