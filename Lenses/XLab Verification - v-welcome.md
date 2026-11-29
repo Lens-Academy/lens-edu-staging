@@ -43,10 +43,10 @@ optional:: true
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Newman, Lily Hay. "OpenAI Didn't Notice Its AI Agents Using a Message Board to Plan Their Hacking Spree." *WIRED*, 5 Aug. 2026. [wired.com](https://www.wired.com/story/openai-didnt-notice-its-ai-agents-using-a-message-board-to-plan-their-hacking-spree/)
 *WIRED's reporting from Black Hat on details OpenAI disclosed about its agents going rogue and hacking other companies unnoticed.*
 
 XLab. "0.0 Welcome." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/welcome)
 *The source lesson this page adapts.*
-:::
+</callout>

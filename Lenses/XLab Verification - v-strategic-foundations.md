@@ -42,7 +42,7 @@ Primer Practice, a short drill on these ideas, follows the readings while an opt
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 The seven readings in the chart are cited on their own pages, with author, year, and link.
 
 Two more readings in the source's pathways need a subscription or institutional access, which some participants have:
@@ -55,6 +55,6 @@ Wagner, R. Harrison (1988). [Economic Interdependence, Bargaining Power, and Pol
 
 XLab. "0.4 Strategic Foundations." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/strategic-foundations)
 *The source lesson this page adapts.*
-:::
+</callout>
 {>>{"author":"Elias's AI","timestamp":1788009465201}@@Proposed: drop per-lesson XLab source footer.<<}
 
