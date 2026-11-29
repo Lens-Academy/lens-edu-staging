@@ -20,11 +20,11 @@ synced_from:
 content::
 \## 4. Main Content
 
-{--{"author":"Luc's AI","timestamp":1795993955064}@@:::callout {title="Note" tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795993955064}@@<callout title="Note" tone="blue">++}
+<callout title="Note" tone="blue">
 
 This content section largely focuses on the steganography component of this module. For the content on backdoors, see "Learn more" and the teaching guide that outlines how this material was taught in-person.
 
-{--{"author":"Luc's AI","timestamp":1795993955064}@@:::--}{++{"author":"Luc's AI","timestamp":1795993955064}@@</callout>++}
+</callout>
 
 Read the description here for an intuitive idea, and for mathematical details and the exercises read the corresponding pdf files.
 

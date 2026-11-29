@@ -156,24 +156,24 @@ Safety and integrity:
 #### Text
 content::
 \## Additional resources for this topic
-{--{"author":"Luc's AI","timestamp":1795994496031}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994496031}@@<card>[[../Lenses/IABIED++} - QA - Making Sense of the Death {--{"author":"Luc's AI","timestamp":1795994496031}@@Race]]--}{++{"author":"Luc's AI","timestamp":1795994496031}@@Race]]</card>++}
+<card>[[../Lenses/IABIED - QA - Making Sense of the Death Race]]</card>
 
 > Directly addresses the competitive dynamics driving the AI race: why each actor feels they can't stop even knowing the danger.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994496031}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994496031}@@<card>[[../Lenses/IABIED++} - QA - Cooperate to Build {--{"author":"Luc's AI","timestamp":1795994496031}@@Safely]]--}{++{"author":"Luc's AI","timestamp":1795994496031}@@Safely]]</card>++}
+<card>[[../Lenses/IABIED - QA - Cooperate to Build Safely]]</card>
 
 > Explores whether international cooperation could solve the ladder problem, which matters for evaluating whether the collective-action tragedy has a way out.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994496031}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994496031}@@<card>[[../Lenses/IABIED++} - QA - Rush Ahead Good {--{"author":"Luc's AI","timestamp":1795994496031}@@Guys]]--}{++{"author":"Luc's AI","timestamp":1795994496031}@@Guys]]</card>++}
+<card>[[../Lenses/IABIED - QA - Rush Ahead Good Guys]]</card>
 
 > Tackles the argument that safety-conscious actors should race to win before the reckless ones do, a direct counter to the ladder framing.
 
 ---
 
-{--{"author":"Luc's AI","timestamp":1795994496031}@@::card[[../Lenses/IABIED--}{++{"author":"Luc's AI","timestamp":1795994496031}@@<card>[[../Lenses/IABIED++} - QA - Can Technology Be {--{"author":"Luc's AI","timestamp":1795994496031}@@Stopped]]--}{++{"author":"Luc's AI","timestamp":1795994496031}@@Stopped]]</card>++}
+<card>[[../Lenses/IABIED - QA - Can Technology Be Stopped]]</card>
 
 > Addresses the pessimist question: is stopping the ladder even possible? Sets up the treaty argument in Chapter 13.
