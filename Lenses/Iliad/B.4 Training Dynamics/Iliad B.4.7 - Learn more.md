@@ -18,12 +18,12 @@ synced_from:
 content::
 \## Learn more
 
-:::callout {title="Guest lecture" tone="blue"}
+{--{"author":"Luc's AI","timestamp":1795994830426}@@:::callout {title="Guest--}{++{"author":"Luc's AI","timestamp":1795994830426}@@<callout title="Guest++} lecture" {--{"author":"Luc's AI","timestamp":1795994830426}@@tone="blue"}--}{++{"author":"Luc's AI","timestamp":1795994830426}@@tone="blue">++}
 
 - [Learning Mechanics: Implicit Bias and Feature Learning](https://drive.google.com/file/d/1Uy7UDSUS8LEx2NH8RLPHk07oTZDc8URu/view) Daniel Kunin — slides from his guest lecture at the Iliad Intensive, October 2026
 - [Board notes](https://drive.google.com/file/d/1IXt6egCuc4Nr5PdosKW9TUNF-I8FUGjk/view) for the same lecture, with a [companion page on diagonal linear networks](https://daniel-kunin.com/diagonal-linear-networks/)
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994830426}@@:::--}{++{"author":"Luc's AI","timestamp":1795994830426}@@</callout>++}
 
 The readings are roughly ordered in a way that makes sense for learning. Discuss the readings in groups of 2 or 3, to be formed in this [Google doc](https://docs.google.com/document/d/18ipUc3WcV2DOqHJRD_TqHAPyEaYHK0SVpUfiXtBF99Q/edit?tab=t.0). Spend 30 minutes reading, 30 minutes discussing and 30 minutes to write down your thoughts in the Google doc.
 
