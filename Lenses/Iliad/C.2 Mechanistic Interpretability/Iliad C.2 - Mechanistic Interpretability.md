@@ -22,7 +22,7 @@ content::
 * Familiarity with the Transformer Architecture
 * Basic maths / linear algebra
 
-:::callout {title="What you'll learn" tone="neutral"}
+{--{"author":"Luc's AI","timestamp":1795995139606}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795995139606}@@<callout title="What++} you'll learn" {--{"author":"Luc's AI","timestamp":1795995139606}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795995139606}@@tone="neutral">++}
 
 **Almost all participants should understand:**
 
@@ -39,7 +39,7 @@ content::
 * read and fully understand new MechInterp publications
 * Be a useful discussion partner to MechInterp researchers
 
-:::
+{--{"author":"Luc's AI","timestamp":1795995139606}@@:::--}{++{"author":"Luc's AI","timestamp":1795995139606}@@</callout>++}
 
 **Why**
 

@@ -24,7 +24,7 @@ content::
 * You should have your own laptop with Claude Code CLI installed
 * You should know linear algebra and understand gradient descent
 
-:::callout {title="What you'll learn" tone="neutral"}
+{--{"author":"Luc's AI","timestamp":1795995138882}@@:::callout {title="What--}{++{"author":"Luc's AI","timestamp":1795995138882}@@<callout title="What++} you'll learn" {--{"author":"Luc's AI","timestamp":1795995138882}@@tone="neutral"}--}{++{"author":"Luc's AI","timestamp":1795995138882}@@tone="neutral">++}
 
 * ML Foundations 
   - Learn the ML basics needed for the rest of the course
@@ -37,7 +37,7 @@ content::
   - Learn how to use Claude Code in research projects
   - Get a good basic setup to make use of multiple Claude Code instances across different branches and projects
 
-:::
+{--{"author":"Luc's AI","timestamp":1795995138882}@@:::--}{++{"author":"Luc's AI","timestamp":1795995138882}@@</callout>++}
 
 **Outline**
 
