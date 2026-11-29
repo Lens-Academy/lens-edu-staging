@@ -286,7 +286,7 @@ We think that even if there is not a clear theory of change for how this transla
 
 In addition, in a world of high uncertainty, where lots of our current preconceptions are wrong, a research group that just kept doing things to make current models safer in the real world will likely have done some valuable things by the time AGI arrives! So we see this as a diversifying bet.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994056074}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994056074}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: Motivating Example For Why Reasoning Model Interp Breaks Standard Techniques ^appendix-motivating-example-for
 
 To illustrate how this is a difficult area to study, consider the following scenario:
@@ -326,7 +326,7 @@ We think that it is not at all clear how to solve this problem with standard too
 -   Zooming out, the whole end-to-end computation here involves a lot of sampling - outputting “wait” in line 3, “doesn’t” in line 5, the alternative approach in line 6, the correct answer in line 8, the correct answer again in line 11, and the correct answer again at the end, these all likely depended on the ones before
     -   This is an issue, because sampling is a stochastic, non-differentiable operation, and tools like linear decompositions, or gradient based attributions through it don’t really work.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994056074}@@:::--}{++{"author":"Luc's AI","timestamp":1795994056074}@@</callout>++}
 
 [^note-1]: We recommend reading this first, but it’s not necessary
 [^note-2]: if you can’t study your goal directly

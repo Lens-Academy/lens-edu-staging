@@ -200,7 +200,7 @@ When implementing agents, we try to follow three core principles:
 
 Frameworks can help you get started quickly, but don't hesitate to reduce abstraction layers and build with basic components as you move to production. By following these principles, you can create agents that are not only powerful but also reliable, maintainable, and trusted by their users.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994055495}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994055495}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix 1: Agents in practice ^appendix-1-agents-in
 
 Our work with customers has revealed two particularly promising applications for AI agents that demonstrate the practical value of the patterns discussed above. Both applications illustrate how agents add the most value for tasks that require both conversation and action, have clear success criteria, enable feedback loops, and integrate meaningful human oversight.
@@ -226,9 +226,9 @@ The software development space has shown remarkable potential for LLM features, 
 -   Output quality can be measured objectively.
 
 In our own implementation, agents can now solve real GitHub issues in the [SWE-bench Verified](https://www.anthropic.com/research/swe-bench-sonnet) benchmark based on the pull request description alone. However, whereas automated testing helps verify functionality, human review remains crucial for ensuring solutions align with broader system requirements.
-:::
+{--{"author":"Luc's AI","timestamp":1795994055495}@@:::--}{++{"author":"Luc's AI","timestamp":1795994055495}@@</callout>++}
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994055495}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994055495}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix 2: Prompt engineering your tools ^appendix-2-prompt-engineering
 
 No matter which agentic system you're building, tools will likely be an important part of your agent. [Tools](https://www.anthropic.com/news/tool-use-ga) enable Claude to interact with external services and APIs by specifying their exact structure and definition in our API. When Claude responds, it will include a [tool use block](https://docs.anthropic.com/en/docs/build-with-claude/tool-use#example-api-response-with-a-tool-use-content-block) in the API response if it plans to invoke a tool. Tool definitions and specifications should be given just as much prompt engineering attention as your overall prompts. In this brief appendix, we describe how to prompt engineer your tools.
@@ -249,4 +249,4 @@ One rule of thumb is to think about how much effort goes into human-computer int
 -   [Poka-yoke](https://en.wikipedia.org/wiki/Poka-yoke) your tools. Change the arguments so that it is harder to make mistakes.
 
 While building our agent for [SWE-bench](https://www.anthropic.com/research/swe-bench-sonnet), we actually spent more time optimizing our tools than the overall prompt. For example, we found that the model would make mistakes with tools using relative filepaths after the agent had moved out of the root directory. To fix this, we changed the tool to always require absolute filepaths—and we found that the model used this method flawlessly.
-:::
+{--{"author":"Luc's AI","timestamp":1795994055495}@@:::--}{++{"author":"Luc's AI","timestamp":1795994055495}@@</callout>++}
