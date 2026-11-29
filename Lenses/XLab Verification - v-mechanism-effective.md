@@ -69,15 +69,20 @@ As you go through this exercise, take note or jot down the heuristics you're usi
 
 #### Widget
 source:: {--{"author":"Luc's AI","timestamp":1795995062828}@@[[../widgets/mechanism-sort]]--}{++{"author":"Luc's AI","timestamp":1795995062828}@@[[../widgets/scher-threshold-explorer]]++}
+
 #### {--{"author":"Luc's AI","timestamp":1795995062828}@@Text--}{++{"author":"Luc's AI","timestamp":1795995062828}@@Article++}
 {--{"author":"Luc's AI","timestamp":1795995062828}@@content::
 There is no grading here, and no key. This set exists to be revised: the separate capstone lays it over--}{++{"author":"Luc's AI","timestamp":1795995062828}@@source:: [[../articles/scher-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence]]
 from:: To achieve this verification,++} the {--{"author":"Luc's AI","timestamp":1795995062828}@@reference map and asks which metric you disagree on.--}{++{"author":"Luc's AI","timestamp":1795995062828}@@coalition locates existing AI chips++}
+
 #### {--{"author":"Luc's AI","timestamp":1795995062828}@@Question: Open
 id:: 590f109a-6299-4945-a377-286c926726ef--}{++{"author":"Luc's AI","timestamp":1795995062828}@@Text++}
 content::{--{"author":"Luc's AI","timestamp":1795995062828}@@ Now that you’ve gone through the exercise, look back at what you took note of or jotted down. Were the heuristics you used able to evaluate whether a verification mechanism was:
+
 - Technically feasible? → Are there historical verification precedents that have used a similar mechanism? Current technical analogs?--}
 {--{"author":"Luc's AI","timestamp":1795995062828}@@- Politically feasible? → How difficult would it be to get the U.S. to agree? China? What must remain confidential, no matter what?
+- Effective? → What’s the minimum threshold of confidence or level of evidence a nation-state should have to ensure that a rival is compliant? What must a verifier be able to learn?
+- Durable? → What develops faster, hardware or software?
 force-feedback:: first--}{++{"author":"Luc's AI","timestamp":1795995062828}@@<callout title="Works cited" tone="neutral" collapse="closed">++}
 {--{"author":"Luc's AI","timestamp":1795995062828}@@feedback-instructions:: The learner has just rated twelve mechanisms in the sort and is looking back at the heuristics they used for the four metrics: technical feasibility, political feasibility, verification effectiveness and durability. This is a reflection with no key; respond to the heuristics, not to the ratings. For each metric they covered, say whether their heuristic is one they could apply again to a new mechanism (a precedent or technical analog, which side would refuse and what must stay confidential, the evidence a verifier must be able to obtain, whether hardware or software moves faster) or only a verdict on one card. Name the metric where their heuristic is thinnest and ask one question that would sharpen it. Do not reveal the reference ratings or say how a mechanism should have been rated; that comparison belongs--}{++{"author":"Luc's AI","timestamp":1795995062828}@@Scher, Aaron, David Abecassis, Peter Barnett, et al. "An International Agreement++} to{--{"author":"Luc's AI","timestamp":1795995062828}@@ the separate capstone. If the learner says they do not understand, give one foothold, such as one card they rated and--}{++{"author":"Luc's AI","timestamp":1795995062828}@@ Prevent++} the {--{"author":"Luc's AI","timestamp":1795995062828}@@reason they gave it, rather than repeating the question. 60 to 120 words, short paragraphs, no praise.
 
