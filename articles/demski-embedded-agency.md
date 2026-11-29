@@ -980,7 +980,7 @@ When we apply the curiosity lens to the world, we orient toward the sources of c
 
 _Embedded agency_ is an organizing theme behind most, if not all, of our big curiosities. It seems like a central mystery underlying many concrete difficulties.
 
-:::hide
+{--{"author":"Luc's AI","timestamp":1795994538045}@@:::hide--}{++{"author":"Luc's AI","timestamp":1795994538045}@@<hide>++}
 ## References ^references
 
 -   Amodei, Dario; Olah, Chris; Steinhardt, Jacob; Christiano, Paul; Schulman, John; Mané, Dan. 2016. _Concrete Problems in AI Safety_.
@@ -1109,7 +1109,7 @@ _Embedded agency_ is an organizing theme behind most, if not all, of our big cur
     
 -   Yudkowsky, Eliezer; Soares, Nate. 2017. _Functional Decision Theory: A New Theory of Instrumental Rationality_.
 
-:::
+{--{"author":"Luc's AI","timestamp":1795994538045}@@:::--}{++{"author":"Luc's AI","timestamp":1795994538045}@@</hide>++}
 
 [^cite-1]: For a general introduction to this topic, see Yudkowsky and Soares (2017).
 [^cite-2]: See LaVictoire (2015) for a discussion of Löb’s theorem as it relates to embedded agency.

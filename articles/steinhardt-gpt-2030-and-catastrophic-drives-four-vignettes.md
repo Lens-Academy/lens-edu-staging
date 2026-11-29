@@ -121,7 +121,7 @@ The systems engineers felt that running large AI systems on a distributed botnet
 
 **Acknowledgments.** Thanks to Ben Kuhn, Daniel Ziegler, Nicholas Carlini, Adam Marblestone, Sam Rodriques, Erik Jones, Alex Pan, Jean-Stanislas Denain, Ruiqi Zhong, Leopold Aschenbrenner, Tatsu Hashimoto, Percy Liang, Roger Grosse, Collin Burns, Dhruv Madeka, and Sham Kakade for a combination of helpful discussions and comments on various drafts of this post.
 
-:::callout {title="Appendix" collapse="closed"}
+{--{"author":"Luc's AI","timestamp":1795994538953}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994538953}@@<callout title="Appendix" collapse="closed">++}
 ## Appendix: Plausible Size of Botnets ^appendix-plausible-size-of
 
 Here I discuss both the plausible size of a server that an AI hacker could compromise, as well as the size of a botnet that it could create, based on looking at current datacenters, historical botnet sizes, and projections of the total amount of hardware in the world. I relate this to the number of copies of itself an AI system could run, by using previous projections of inference costs for future models.
@@ -155,7 +155,7 @@ It seems plausible to assemble a botnet with 30x the capacity of Smominru with v
 _World compute._ Finally, the [total FLOP/s in the world](https://docs.google.com/spreadsheets/d/1Pz0YVJalZbdo63FI-rCa7baBkGsiuYv5P34Rpt9IZfE/edit?ref=bounded-regret.ghost.io#gid=0) right now is around $10^{22}$. So $10^{18}$ FLOP/s would correspond to 0.01% of this total, though this total will likely increase significantly in the future as consumer hardware starts to utilize high-performance GPUs.
 
 _Accounting for performance losses._ Above we noted that running on distributed hardware would likely lead to large performance hits, on the order of a 1000x loss in efficiency of utilizing the GPUs. Thus we need $10^{21}$ FLOP/s, but the largest estimate above was $10^{19}$ FLOP/s. How could the AI hacker close this gap? First, if it is very capable it is plausible that it would acquire a larger botnet than the current largest ones, and an order-of-magnitude improvement would get to $10^{20}$ FLOP/s. Second, it could potentially run smaller, specialized copies of itself (created via distillation) to further save on inference costs, though it would first have to train the smaller models. Additionally, future efficiency improvements in running neural networks might decrease the cost of inference below the original $10^{18}$ estimate. Finally, the estimates above are all rough projections, and it's possible that compute will be more plentiful than I estimated, e.g. consumer machines might have 100 instead of 30 TFLOPs.
-:::
+{--{"author":"Luc's AI","timestamp":1795994538953}@@:::--}{++{"author":"Luc's AI","timestamp":1795994538953}@@</callout>++}
 
 [^note-1]: With the caveat that when assessing feasibility I would want to analyze the general category of risk, as opposed to the specific sequence of events that I describe.
 [^note-2]: This is not the same as the probability that the scenario actually happens, which additionally requires a system at the level of GPT 2030 ++ to attempt it, and to subsequently succeed.
