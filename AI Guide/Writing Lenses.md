@@ -77,7 +77,7 @@ assessment-instructions:: <socratic brief, see below>
 #### Text                                      ← 5. Optional resources footer
 content::
 \## Additional resources for this topic
-::card[[../Lenses/IABIED - QA - Gradient Descent Matters]]
+<card>[[../Lenses/IABIED - QA - Gradient Descent Matters]]</card>
 > One-sentence hook saying what a curious learner gets from it.
 ```
 
@@ -170,7 +170,7 @@ Fields per segment:
 - Question segments: use [[../Lenses/Response to question segments]] as the single reference for types, fields, defaults, syntax, and grading behavior.
 - `#### Roleplay`: required `id`, `content`, `ai-instructions`. Optional: `opening-message`, `assessment-instructions`, `user-customizable`, `feedback`, `optional`.
 - `#### Widget`: required `source` (a `widgets/` file). Optional: `height`, `required` (true: the lens waits for the widget's `Lens.complete()`). See [[../AI Guide/How to write widgets]].
-- `#### Callout: Title`: a box around the segments that follow, up to the matching `#### End Callout`. Optional: `tone` (neutral, blue, green, amber, red, purple), `collapse` (closed, open); the title is optional too. Any segment can sit inside, and callouts nest to any depth (each `#### End Callout` closes the innermost open one). Live example: [[../Lenses/Nested callouts demo]]. A `:::callout` inside a `content::` value still works for a box that holds only text.
+- `<callout title="Title">` … `</callout>`, each on a line of its own: a box. Around `####` segments it holds those segments; inside a `content::` value it holds text. Optional settings in the tag: `tone="…"` (neutral, blue, green, amber, red, purple), `collapse="…"` (closed, open); the title is optional too. Any segment can sit inside, and callouts nest to any depth (each `</callout>` closes the innermost open one). Live example: [[../Lenses/Nested callouts demo]]. The older forms `#### Callout: Title` … `#### End Callout` and `:::callout` … `:::` are replaced by the tag; do not write them.
 
 Non-question defaults: `feedback` is false on roleplays; `hidePreviousContent*` is false on chats.
 
@@ -212,7 +212,7 @@ Where to cut a video:
 
 **Embed**: shows another site's page in a frame. `source::` names an `articles/` file whose `source_url` is the page to show. An embed fills the screen, so it must be the only segment in its lens. The exception is `inline:: true`: the embed then sits between the lens's other segments (also inside a callout), with its title. When the learner clicks into it, it opens as a panel over the page, closed with its ×, so the learner scrolls only the embedded page. Use it for a third-party form, such as an Airtable form, that belongs under the lens's own text. To make the `articles/` file for a form, run `import_source` on the form's link (Airtable, Google Forms or Tally): it writes the file with the form's embed address as `source_url`, without reading the page. Do not put a form's `<iframe>` in a widget: the widget sandbox has no storage, and an app that needs it (an Airtable form does) stays blank.
 
-**Resource cards:** inside a `content::` value, `::card[[../Lenses/Name]]` followed by a `> blockquote` description renders a linked card, used for "Additional resources" footers.
+**Resource cards:** inside a `content::` value, `<card>[[../Lenses/Name]]</card>` followed by a `> blockquote` description renders a linked card, used for "Additional resources" footers.
 
 
 - **INLINE THE READING. Never assign a bare title.** Before authoring lenses, identify every external reading requested that should go into it. Import each URL with `import_source`, poll `import_status` until it is done or failed, and use the returned article path in an `#### Article` segment. Do not substitute a summary or a hand-written article file. A lens that says "Read X" and stops has handed the student a homework instruction and no homework. The article file carries `source_url` in its frontmatter, so the student gets the full text in place and a link to the original. Skip importing only when the course intentionally has no external readings; if source-based learning is requested but no sources were supplied, ask the user for sources or explicitly propose suitable ones. Check the licence per source rather than assuming: most of this corpus is LessWrong and Alignment Forum, but org blogs (Cold Takes, AI Impacts, Forethought, Epoch) are not the same terms and are not covered by "it's all LW". When importing an existing course, do not copy third-party source text into a lens’s `Text` segment, even if that text is included in the course repository. Import its canonical URL with `import_source`, then reproduce the assigned excerpt using an `Article` segment with `from` and `to` anchors.
