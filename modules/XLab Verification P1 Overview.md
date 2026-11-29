@@ -52,36 +52,36 @@ Five units. In each unit you work through the material on your own, then meet yo
 
 \## The five units
 
-:::callout {title="Unit 1: Why Verification" tone="blue"}
+<callout title="Unit 1: Why Verification" tone="blue">
 Why the problem exists at all. Arms-race incentives that individual state preferences cannot overcome, why a prevented catastrophe looks like nothing happened, what makes a theory of change worth acting on, and then the first real workout: stress-test AI 2040's Plan A, the most detailed public proposal for a verified slowdown, and write your verdict.
-:::
+</callout>
 
-:::callout {title="Unit 2: Precedents and Policy Scope" tone="blue"}
+<callout title="Unit 2: Precedents and Policy Scope" tone="blue">
 What has been tried, and what exactly you would be verifying. IAEA safeguards in Iraq and what an inspectorate can and cannot audit; the goal, legal rule, verification claim ladder; compute thresholds against capability thresholds; and eleven candidate anti-ASI policies sorted by how much they deter and how gettable they are.
-:::
+</callout>
 
-:::callout {title="Unit 3: Treaty Anatomy and Actors" tone="blue"}
+<callout title="Unit 3: Treaty Anatomy and Actors" tone="blue">
 Read an agreement the way a mechanic reads an engine. Find the prohibition, the verification method and the exit clause in MIRI's draft ASI agreement, then map who a pause actually binds: seventeen actors across the compute supply chain, who declares, who holds the evidence, who verifies, and who no declaration reaches.
-:::
+</callout>
 
-:::callout {title="Unit 4: Evidence and Its Readers" tone="blue"}
+<callout title="Unit 4: Evidence and Its Readers" tone="blue">
 Where a claim came from and who acts on it next. A true IAEA finding that fails because every claim in it came from the inspected party, a report distilled for four different readers, and then the four metrics you will use to judge every mechanism: technical feasibility, political feasibility, verification effectiveness, durability, plus the privacy-preserving techniques that make disclosure between rivals thinkable.
-:::
+</callout>
 
-:::callout {title="Unit 5: Hardware Verification" tone="blue"}
+<callout title="Unit 5: Hardware Verification" tone="blue">
 The first evidence stream, worked in detail. What a signed attestation actually proves and what it does not, identity, location, topology and the hard negative claim of completeness, measuring and classifying compute use, offline licensing and who holds the key, and where trust should sit: in the chip, on the network, on the power line, or across all three.
-:::
+</callout>
 
 \## What comes after
 
 This is the first of our two Compute Verification courses. The second continues through the remaining evidence streams (cloud, intelligence, human and institutional) and how a determined adversary evades them. After completing both courses, you will take on a guided capstone project that brings everything you have learned together: designing and defending a verification regime for a three-month emergency pause.
 
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Newman, Lily Hay. "OpenAI Didn't Notice Its AI Agents Using a Message Board to Plan Their Hacking Spree." *WIRED*, 5 Aug. 2026. [wired.com](https://www.wired.com/story/openai-didnt-notice-its-ai-agents-using-a-message-board-to-plan-their-hacking-spree/)
 *WIRED's reporting from Black Hat on details OpenAI disclosed about its agents going rogue and hacking other companies unnoticed.*
 
 XLab. "0.0 Welcome." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/why-verification/welcome)
 *The source lesson that the welcome text between the two dividers above adapts.*
-:::
+</callout>
 
 
