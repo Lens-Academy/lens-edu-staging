@@ -33,13 +33,13 @@ Read top to bottom, this section runs: the unifying threads (the morning lecture
 
 \#### 2.2.2 Fundamental reading
 
-{--{"author":"Luc's AI","timestamp":1795993766457}@@::card[[../../garrabrant+demski--embedded-agency|Embedded agency]]--}{++{"author":"Luc's AI","timestamp":1795993766457}@@<card>[[../../garrabrant+demski--embedded-agency|Embedded agency]]</card>++}
+<card>[[../../garrabrant+demski--embedded-agency|Embedded agency]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795993766457}@@::card[[../../johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why--}{++{"author":"Luc's AI","timestamp":1795993766457}@@<card>[[../../johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why++} agent {--{"author":"Luc's AI","timestamp":1795993766457}@@foundations]]--}{++{"author":"Luc's AI","timestamp":1795993766457}@@foundations]]</card>++}
+<card>[[../../johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why agent foundations]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795993766457}@@::card[[../../lesswrong-reflectively-consistent-degree-of-freedom|Reflectively--}{++{"author":"Luc's AI","timestamp":1795993766457}@@<card>[[../../lesswrong-reflectively-consistent-degree-of-freedom|Reflectively++} consistent degree of {--{"author":"Luc's AI","timestamp":1795993766457}@@freedom]]--}{++{"author":"Luc's AI","timestamp":1795993766457}@@freedom]]</card>++}
+<card>[[../../lesswrong-reflectively-consistent-degree-of-freedom|Reflectively consistent degree of freedom]]</card>
 
-{--{"author":"Luc's AI","timestamp":1795993766457}@@::card[[../../johnswentworth-whats-general-purpose-search-and-why-might-we-expect-to-see-it-in-trained-ml-systems|General--}{++{"author":"Luc's AI","timestamp":1795993766457}@@<card>[[../../johnswentworth-whats-general-purpose-search-and-why-might-we-expect-to-see-it-in-trained-ml-systems|General++} purpose {--{"author":"Luc's AI","timestamp":1795993766457}@@search]]--}{++{"author":"Luc's AI","timestamp":1795993766457}@@search]]</card>++}
+<card>[[../../johnswentworth-whats-general-purpose-search-and-why-might-we-expect-to-see-it-in-trained-ml-systems|General purpose search]]</card>
 
 - [Embedded agency](https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version): read up to and including section 3.3, then section 4.1. The canonical statement of the embedded-agency problem cluster (the Alexei/Emmy framing the lecture uses).
 - [Why agent foundations](https://www.lesswrong.com/posts/FWvzwCDRgcjb9sigb/why-agent-foundations-an-overly-abstract-explanation): read entirely. Why this abstract, theory-first approach is worth pursuing.

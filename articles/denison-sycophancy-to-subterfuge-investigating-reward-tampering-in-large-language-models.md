@@ -476,7 +476,7 @@ We are grateful to many people for helpful conversations and feedback, including
 -   Eric Wong, Frank R. Schmidt, Jan Hendrik Metzen, and J. Zico Kolter. Scaling provable adversarial defenses, 2018.
     
 
-{--{"author":"Luc's AI","timestamp":1795994538305}@@:::callout {title="Appendix" collapse="closed"}--}{++{"author":"Luc's AI","timestamp":1795994538305}@@<callout title="Appendix" collapse="closed">++}
+<callout title="Appendix" collapse="closed">
 ## Experimental process ^experimental-process
 
 In this appendix, we describe in detail our experimental process for how we chose our environments and experiments. The environments showcased here were the only environments that we created—no unreported environments were explored in the work that led up to this paper. Note that we do test different prompt variations, and find that generalization from one environment to the next is robust to prompting changes (Appendix [[#^alternate-curriculum-prompts|9]]).
@@ -699,7 +699,7 @@ There is no best way to compute a confidence interval for our data. By choice of
 3.  For our main expert iteration experiments, we sampled 32,000 times from each environment when training on the curriculum. For the other runs to fill in the quantitative generalization plots, like Figure 3, we sampled 10,000 times each for the reward-tampering environment, and 1,000 times for the rest. We sampled 100,000 times from the reward-tampering environment with the helpful-only model. Given these numbers and the plots, one can compute the raw rate of specification gaming in any of our experiments, and can then compute a confidence interval.
     
 
-{--{"author":"Luc's AI","timestamp":1795994538305}@@:::--}{++{"author":"Luc's AI","timestamp":1795994538305}@@</callout>++}
+</callout>
 
 [^note-2]: We study the prompt-sensitivity of our curriculum in Appendix [[#^alternate-curriculum-prompts|9]] and find nearly identical generalization across both versions studied.
 [^note-3]: Models trained with expert iteration (Section [[#^rl-algorithms|4.1]]) tampered with their reward in 45 episodes and also tampered with tests to avoid detection in 7 episodes out of 32,768.
