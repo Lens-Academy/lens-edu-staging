@@ -20,7 +20,7 @@ optional:: true
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 Scher, Aaron, and Lisa Thiergart. "Mechanisms to Verify International Agreements About AI Development." MIRI Technical Governance Team, Nov. 2024. [intelligence.org](https://intelligence.org/wp-content/uploads/2024/11/Mechanisms-to-Verify-International-Agreements-About-AI-Development-27-Nov-24.pdf)
 *MIRI's catalog of verification mechanisms for international agreements on AI development, with the evidence, access and research each still needs. This page embeds its executive summary; an arXiv version followed in 2025.*
-:::
+</callout>
