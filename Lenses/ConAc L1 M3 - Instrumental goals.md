@@ -3,7 +3,7 @@ id: '0009fc31-d4fa-4c87-83dc-86f5c0ffebae'
 title: "Why Would AI Want to do Bad Things? Instrumental Convergence"
 tldr: >-
   You can predict that a stranger will accept money without knowing what he wants, because money helps with almost any goal. In the same way, an AI with almost any goal has reasons to avoid being shut down, keep its goals, improve itself and gather resources.
-reading_minutes: 11
+reading_minutes: 14
 tutor_minutes: 0
 tags:
   - wip
