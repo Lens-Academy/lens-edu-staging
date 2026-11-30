@@ -14,19 +14,20 @@ source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1 - AI Align
 # Lens: A.1.1 Session 1: Alignment targets
 source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1.1 - Session 1 - Alignment targets]]
 
-# Choose: 1
+{--{"author":"Luc's AI","timestamp":1796027873330}@@# Choose: 1--}{++{"author":"Luc's AI","timestamp":1796027873330}@@<choose pick="1">++}
 
-## Lens: Coherent extrapolated volition
+{--{"author":"Luc's AI","timestamp":1796027873330}@@##--}{++{"author":"Luc's AI","timestamp":1796027873330}@@#++} Lens: Coherent extrapolated volition
 source:: [[../../Lenses/yudkowsky-coherent-extrapolated-volition]]
 
-## Lens: Intent alignment
+{--{"author":"Luc's AI","timestamp":1796027873330}@@##--}{++{"author":"Luc's AI","timestamp":1796027873330}@@#++} Lens: Intent alignment
 source:: [[../../Lenses/christiano-clarifying-ai-alignment]]
 
-## Lens: Claude's constitution overview
+{--{"author":"Luc's AI","timestamp":1796027873330}@@##--}{++{"author":"Luc's AI","timestamp":1796027873330}@@#++} Lens: Claude's constitution overview
 source:: [[../../Lenses/anthropic-claudes-new-constitution]]
 
-## Lens: Corrigibility
-source:: [[../../Lenses/lesswrong-corrigibility]]
+{--{"author":"Luc's AI","timestamp":1796027873330}@@##--}{++{"author":"Luc's AI","timestamp":1796027873330}@@#++} Lens: Corrigibility
+source:: [[../../Lenses/lesswrong-corrigibility]]{++{"author":"Luc's AI","timestamp":1796027873330}@@
+</choose>++}
 
 # Submodule: A.1 Session 2: Alignment problem decompositions
 
