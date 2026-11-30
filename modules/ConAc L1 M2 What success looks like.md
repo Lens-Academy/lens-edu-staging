@@ -5,12 +5,6 @@ title: "Level 1: What success looks like"
 tags:
   - wip
 ---
-# Submodule: Module 2 overview
-slug:: m2-overview
-
-## Lens:
-source:: [[../Lenses/ConAc L1 M2 - In this module]]
-
 # Submodule: 2.1 Our fundamental views on the underlying process
 slug:: m2-1-underlying-process
 
