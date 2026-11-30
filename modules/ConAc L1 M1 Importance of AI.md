@@ -5,12 +5,6 @@ title: "Level 1: Importance of AI"
 tags:
   - wip
 ---
-# Submodule: Module 1 overview
-slug:: m1-overview
-
-## Lens:
-source:: [[../Lenses/ConAc L1 M1 - In this module]]
-
 # Submodule: 1.1 Different views on AI and associated risks
 slug:: m1-1-different-views
 
