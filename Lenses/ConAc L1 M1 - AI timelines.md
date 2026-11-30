@@ -6,13 +6,7 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-{--{"author":"Aleksandra's AI","timestamp":1796075350619}@@<callout title="In this submodule" collapse="closed">
-#### Text
-content::
-TBD
-</callout>
-
---}#### Article
+#### Article
 source:: [[../articles/thezvi-quickly-theres-no-time]]
 from:: "In response [**to the METR report**]"
 to:: "and a post about RSI nomenclature and approach from Dean Ball."
