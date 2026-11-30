@@ -50,46 +50,6 @@ to:: "constraints are misspecified."
 
 #### Article
 source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "Section 3: Hard tasks require learning new things"
-to:: "humans-in-the-loop)."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "As an example, during the Manhattan Project"
-to:: "needed to be learned."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "Section 4: Behavioral training is an imprecise"
-to:: "tokens describing goal-directed behavior."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "There are several categories of problems that make"
-to:: "one failure of goal specification for the AI to be misaligned."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "In these examples, the AI initially"
-to:: "to pursue a different goal."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "Outer shell non-consequentialist constraints"
-to:: "in order to achieve its goal."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "We could imagine a hypothetical AI system"
-to:: "to remove the constraint."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "The distribution shift causing a problem here"
-to:: "for or against during training."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
 from:: "Instrumental goals as terminal goals"
 to:: "if they were terminal goals."
 
