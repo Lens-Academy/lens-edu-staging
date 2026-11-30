@@ -9,7 +9,7 @@ tags:
 
 #### Article
 source:: [[../articles/shah-goal-misgeneralization-why-correct-specifications-arent-enough-for-correct-goals]]
-from:: "## Abstract"
+from:: "## Abstract ^abstract"
 to:: "catastrophic risk to humanity (Section [[#^extrapolating-to-catastrophic-risk|4]])."
 
 #### Article
