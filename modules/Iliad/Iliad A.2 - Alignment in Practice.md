@@ -52,7 +52,7 @@ source:: [[../../Lenses/openai-our-updated-preparedness-framework]]
 # Lens: A.2.5 Deployment 2: building the safety system
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.5 - Deployment 2 - building the safety system]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Detecting and countering misuse of AI
 source:: [[../../Lenses/anthropic-countering-misuse-of-ai-september-2026]]
