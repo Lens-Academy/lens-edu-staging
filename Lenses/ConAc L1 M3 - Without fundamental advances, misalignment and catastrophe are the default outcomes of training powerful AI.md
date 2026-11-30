@@ -15,7 +15,7 @@ to:: "current trajectory of AI development."
 
 #### Article
 source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "We expect such tasks to require robust"
+from:: "We argue that AIs must reach"
 to:: "in all situations."
 
 #### Article
