@@ -90,7 +90,7 @@ source:: [[../../Lenses/lifland-q2-5-2026-timelines-update-uplift-and-revenue]]
 # Lens: A.1.6 Session 6: Hugging Face as a misalignment case study
 source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1.6 - Session 6 - Hugging Face as a misalignment case study]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Hugging Face's disclosure
 source:: [[../../Lenses/system-security-incident-disclosure-july-2026]]

@@ -10,7 +10,7 @@ source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2 - Alignment in
 # Lens: A.2.2 Pretraining
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.2 - Pretraining]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Pretraining data filtering
 source:: [[../../Lenses/anthropic-enhancing-model-safety-through-pretraining-data-filtering]]
