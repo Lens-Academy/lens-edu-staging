@@ -5,13 +5,13 @@ title: "Level 1: AI Safety ecosystem"
 tags:
   - wip
 ---
-# Submodule: Module 5 overview
+{--{"author":"Aleksandra's AI","timestamp":1796075261817}@@# Submodule: Module 5 overview
 slug:: m5-overview
 
 ## Lens:
 source:: [[../Lenses/ConAc L1 M5 - In this module]]
 
-# Submodule: 5.1 The organisational landscape
+--}# Submodule: 5.1 The organisational landscape
 slug:: m5-1-organisational-landscape
 
 ## Lens:

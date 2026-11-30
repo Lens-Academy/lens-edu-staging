@@ -5,8 +5,8 @@ title: "Level 1: Research agendas and their theories of change"
 tags:
   - wip
 ---
-# Submodule: Module 4 overview
-slug:: m4-overview
+# Submodule: 4.1 What even is a research agenda?
+slug:: m4-1-what-is-a-research-agenda
 
 ## Lens:
 source:: [[../Lenses/ConAc L1 M4 - In this module]]
