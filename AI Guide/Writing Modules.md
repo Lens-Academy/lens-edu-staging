@@ -38,8 +38,9 @@ hide:: true                           ← hidden from the module page (requires 
 - **Choice groups** let the learner pick k of n lenses on the path, instead of several `optional:: true` lenses with "pick one" in their text:
   ```
   <choose pick="1">          ← the learner does 1 of the lenses inside
+  # Lens:
   source:: [[../Lenses/a]]
-  ## Lens:
+  # Lens:
   source:: [[../Lenses/b]]
   </choose>
   ```
