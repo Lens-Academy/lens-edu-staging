@@ -27,12 +27,13 @@ source:: [[../Lenses/XLab Verification - v-scoping-upstream-downstream]]
 source:: [[../Lenses/XLab Verification - v-context-distiller]]
 
 <choose pick="1">
+# Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller-system-card]]
-## Lens:
+# Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller-aisi-trends]]
-## Lens:
+# Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller-iaea-iran]]
-## Lens:
+# Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller-bis-seagate]]
 </choose>
 
