@@ -57,7 +57,7 @@ source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.9 - Prover-estimat
 # Lens: E.1.10 Experimental results and discussion
 source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.10 - Experimental results and discussion]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Debating with More Persuasive LLMs Leads to More Truthful Answers
 source:: [[../../Lenses/khan-debating-with-more-persuasive-llms-leads-to-more-truthful-answers]]
