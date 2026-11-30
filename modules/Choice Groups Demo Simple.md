@@ -19,7 +19,7 @@ source:: [[../Lenses/Choice demo - Option B]]
 # Lens:
 source:: [[../Lenses/Choice demo - Middle]]
 
-<choose pick="3">
+<choose count="3">
 # Lens:
 source:: [[../Lenses/Choice demo - Topic 1]]
 # Lens:

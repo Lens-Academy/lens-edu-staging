@@ -12,7 +12,7 @@ source:: [[../Lenses/XLab Verification - v-intuitions]]
 # Lens:
 source:: [[../Lenses/XLab Verification - v-intuitions-plan-a]]
 
-<choose pick="1">
+<choose count="1">
 # Lens:
 source:: [[../Lenses/XLab Verification - v-intuitions-a1]]
 # Lens:
