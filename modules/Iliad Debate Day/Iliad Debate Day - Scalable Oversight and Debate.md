@@ -21,7 +21,7 @@ source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.2 - Find the mista
 # Lens: E.1.3 Introduction to Verified AI
 source:: [[../../Lenses/Iliad Debate Day/Iliad Debate Day E.1.3 - Introduction to Verified AI]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Do LLMs Game Formalization? Evaluating Faithfulness in Logical Reasoning
 source:: [[../../Lenses/kim-do-llms-game-formalization-evaluating-faithfulness-in-logical-reasoning]]
