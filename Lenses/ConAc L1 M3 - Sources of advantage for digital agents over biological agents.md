@@ -1,7 +1,7 @@
 ---
 id: 'e78606e2-db86-44f3-a0fc-00aef0ecc678'
 reading_minutes: 8
-tutor_minutes: 0
+tutor_minutes: 5
 title: Sources of advantage for digital agents over biological agents
 tags:
   - wip
