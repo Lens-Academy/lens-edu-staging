@@ -34,7 +34,7 @@ As you watch, hold this question: which mode do you naturally default to? Most p
 
 \## Why this matters for online cohort discussions
 
-In an online setting, the {--{"author":"AI","timestamp":1796050565827}@@gravitational --}pull toward teaching is even stronger:
+In an online setting, the pull toward teaching is even stronger:
 
 - You can't read body language easily, so silence feels worse.
 - You're framed in a box at the centre of attention — it looks like you should be talking.
