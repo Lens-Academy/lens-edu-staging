@@ -40,24 +40,26 @@ source:: [[../../Lenses/kutasov-teaching-claude-why]]{++{"author":"Luc's AI","ti
 # Lens: A.2.4 Deployment 1: strategy
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.4 - Deployment 1 - strategy]]
 
-# Choose: 1
+{--{"author":"Luc's AI","timestamp":1796027897532}@@# Choose: 1--}{++{"author":"Luc's AI","timestamp":1796027897532}@@<choose pick="1">++}
 
-## Lens: Anthropic Responsible Scaling Policy
+{--{"author":"Luc's AI","timestamp":1796027897532}@@##--}{++{"author":"Luc's AI","timestamp":1796027897532}@@#++} Lens: Anthropic Responsible Scaling Policy
 source:: [[../../Lenses/anthropic-responsible-scaling-policy]]
 
-## Lens: OpenAI Preparedness Framework
-source:: [[../../Lenses/openai-our-updated-preparedness-framework]]
+{--{"author":"Luc's AI","timestamp":1796027897532}@@##--}{++{"author":"Luc's AI","timestamp":1796027897532}@@#++} Lens: OpenAI Preparedness Framework
+source:: [[../../Lenses/openai-our-updated-preparedness-framework]]{++{"author":"Luc's AI","timestamp":1796027897532}@@
+</choose>++}
 
 # Lens: A.2.5 Deployment 2: building the safety system
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.5 - Deployment 2 - building the safety system]]
 
-# Choose: 1
+{--{"author":"Luc's AI","timestamp":1796027901634}@@# Choose: 1--}{++{"author":"Luc's AI","timestamp":1796027901634}@@<choose pick="1">++}
 
-## Lens: Detecting and countering misuse of AI
+{--{"author":"Luc's AI","timestamp":1796027901634}@@##--}{++{"author":"Luc's AI","timestamp":1796027901634}@@#++} Lens: Detecting and countering misuse of AI
 source:: [[../../Lenses/anthropic-countering-misuse-of-ai-september-2026]]
 
-## Lens: Pliny the Liberator (TIME)
-source:: [[../../Lenses/pillay-time100-ai-2025-pliny-the-liberator]]
+{--{"author":"Luc's AI","timestamp":1796027901634}@@##--}{++{"author":"Luc's AI","timestamp":1796027901634}@@#++} Lens: Pliny the Liberator (TIME)
+source:: [[../../Lenses/pillay-time100-ai-2025-pliny-the-liberator]]{++{"author":"Luc's AI","timestamp":1796027901634}@@
+</choose>++}
 
 # Lens: A.2.6 Further reading
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.6 - Further reading]]
