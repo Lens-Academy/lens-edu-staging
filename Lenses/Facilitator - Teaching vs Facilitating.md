@@ -16,12 +16,15 @@ This {--{"author":"AI","timestamp":1796050557333}@@is not a soft distinction. It
 
 | Move | Teacher | Facilitator |
 | :---- | :---- | :---- |
-| Someone asks a question | Answer it | Reflect it back to the group |
+| Someone asks a question | Answer it | {--{"author":"AI","timestamp":1796050559981}@@Reflect--}{++{"author":"AI","timestamp":1796050559981}@@Often, reflect++} it back to the group {++{"author":"AI","timestamp":1796050559981}@@first ++}|
 | Someone is wrong | Correct them | Ask a question that exposes the issue |
 | Conversation goes quiet | Fill the silence | Wait (5–10 seconds) |
 | Someone dominates | Let them; they're engaged | Redirect — others need air |
 | You don't know | Look it up later | Say so out loud; ask the group |
+| You have a view | Give it as the answer | Share it later in the discussion, as one view among others |
 | At the end | "Today we covered…" | "What did each of you take from this?" |
+
+This doesn't mean you never answer a question or share what you think. Participants often value hearing their navigator's view. What matters is timing: let the group think first, then add yours, and say it's your own view, not the course's.
 
 \## Watch (5 min)
 
@@ -31,10 +34,10 @@ As you watch, hold this question: which mode do you naturally default to? Most p
 
 \## Why this matters for online cohort discussions
 
-In an online setting, the gravitational pull toward teaching is even stronger:
+In an online setting, the {--{"author":"AI","timestamp":1796050565827}@@gravitational --}pull toward teaching is even stronger:
 
 - You can't read body language easily, so silence feels worse.
 - You're framed in a box at the centre of attention — it looks like you should be talking.
 - Participants are often passive in other online contexts (Zoom calls, lectures, webinars), so their default is to listen, not to speak.
 
-If you don't actively resist the pull toward teaching, you will drift into it within ten minutes. The rest of this course is largely about that resistance.
+{--{"author":"AI","timestamp":1796050570561}@@If you don't actively resist the pull toward teaching, you will drift into it within ten minutes. The rest of this course is largely about that resistance.--}{++{"author":"AI","timestamp":1796050570561}@@It's easy to drift into teaching without noticing. Much of this course helps you notice that pull, and choose what the group needs.++}
