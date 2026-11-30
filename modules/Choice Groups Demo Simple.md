@@ -9,17 +9,16 @@ tags: [wip]
 # Lens:
 source:: [[../Lenses/Choice demo - Start]]
 
-# Choose: 1
-## Lens:
+<choose pick="1">
 source:: [[../Lenses/Choice demo - Option A]]
 ## Lens:
 source:: [[../Lenses/Choice demo - Option B]]
+</choose>
 
 # Lens:
 source:: [[../Lenses/Choice demo - Middle]]
 
-# Choose: 3 of 5
-## Lens:
+<choose pick="3">
 source:: [[../Lenses/Choice demo - Topic 1]]
 ## Lens:
 source:: [[../Lenses/Choice demo - Topic 2]]
@@ -29,3 +28,4 @@ source:: [[../Lenses/Choice demo - Topic 3]]
 source:: [[../Lenses/Choice demo - Topic 4]]
 ## Lens:
 source:: [[../Lenses/Choice demo - Topic 5]]
+</choose>
