@@ -26,8 +26,7 @@ source:: [[../Lenses/XLab Verification - v-scoping-upstream-downstream]]
 # Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller]]
 
-# Choose: 1
-## Lens:
+<choose pick="1">
 source:: [[../Lenses/XLab Verification - v-context-distiller-system-card]]
 ## Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller-aisi-trends]]
@@ -35,6 +34,7 @@ source:: [[../Lenses/XLab Verification - v-context-distiller-aisi-trends]]
 source:: [[../Lenses/XLab Verification - v-context-distiller-iaea-iran]]
 ## Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller-bis-seagate]]
+</choose>
 
 # Lens:
 source:: [[../Lenses/XLab Verification - v-context-distiller-debrief]]
