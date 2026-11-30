@@ -18,14 +18,15 @@ source:: [[../../Lenses/Iliad/C.1 Intro to ML Engineering/Iliad C.1.3 - Claude C
 # Lens: Claude Code cheat sheet
 source:: [[../../Lenses/alignment-hive-claude-code-cheat-sheet]]
 
-# Choose: 1
+{--{"author":"Luc's AI","timestamp":1796027828814}@@# Choose: 1--}{++{"author":"Luc's AI","timestamp":1796027828814}@@<choose pick="1">++}
 
-## Lens: Paper for the final project (inference only, no GPU needed)
+{--{"author":"Luc's AI","timestamp":1796027828814}@@##--}{++{"author":"Luc's AI","timestamp":1796027828814}@@#++} Lens: Paper for the final project (inference only, no GPU needed)
 source:: [[../../Lenses/chen-reasoning-models-dont-always-say-what-they-think]]
 
-## Lens: Paper for the final project (on a GPU)
+{--{"author":"Luc's AI","timestamp":1796027828814}@@##--}{++{"author":"Luc's AI","timestamp":1796027828814}@@#++} Lens: Paper for the final project (on a GPU)
 source:: [[../../Lenses/arditi-refusal-in-language-models-is-mediated-by-a-single-direction]]
-
+{++{"author":"Luc's AI","timestamp":1796027828814}@@</choose>
+++}
 # Submodule: C.2 Mechanistic Interpretability
 
 # Lens: C.2.1 Overview and prerequisites
