@@ -128,7 +128,6 @@ optional:: true
 source:: [[../articles/moffett-ai-control-how-to-make-use-of-misbehaving-ai-agents]]
 from:: Other works describe chain of thought monitoring
 to:: which can deter attempts at deceptive or harmful behavior.
-
 #### Question: Open
 optional:: true
 id:: 06d03f1a-e845-46e8-a04e-b59c3377a66d
