@@ -10,30 +10,32 @@ source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2 - Alignment in
 # Lens: A.2.2 Pretraining
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.2 - Pretraining]]
 
-# Choose: 1
+{--{"author":"Luc's AI","timestamp":1796027886947}@@# Choose: 1--}{++{"author":"Luc's AI","timestamp":1796027886947}@@<choose pick="1">++}
 
-## Lens: Pretraining data filtering
+{--{"author":"Luc's AI","timestamp":1796027886947}@@##--}{++{"author":"Luc's AI","timestamp":1796027886947}@@#++} Lens: Pretraining data filtering
 source:: [[../../Lenses/anthropic-enhancing-model-safety-through-pretraining-data-filtering]]
 
-## Lens: SGTM
+{--{"author":"Luc's AI","timestamp":1796027886947}@@##--}{++{"author":"Luc's AI","timestamp":1796027886947}@@#++} Lens: SGTM
 source:: [[../../Lenses/anthropic-beyond-data-filtering-knowledge-localization-for-capability-removal-in-llms]]
 
-## Lens: Persona selection model
-source:: [[../../Lenses/marks-the-persona-selection-model-why-ai-assistants-might-behave-like-humans]]
+{--{"author":"Luc's AI","timestamp":1796027886947}@@##--}{++{"author":"Luc's AI","timestamp":1796027886947}@@#++} Lens: Persona selection model
+source:: [[../../Lenses/marks-the-persona-selection-model-why-ai-assistants-might-behave-like-humans]]{++{"author":"Luc's AI","timestamp":1796027886947}@@
+</choose>++}
 
 # Lens: A.2.3 Post-training
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.3 - Post-training]]
 
-# Choose: 1
+{--{"author":"Luc's AI","timestamp":1796027891559}@@# Choose: 1--}{++{"author":"Luc's AI","timestamp":1796027891559}@@<choose pick="1">++}
 
-## Lens: The Claude Constitution
+{--{"author":"Luc's AI","timestamp":1796027891559}@@##--}{++{"author":"Luc's AI","timestamp":1796027891559}@@#++} Lens: The Claude Constitution
 source:: [[../../Lenses/anthropic-claudes-constitution]]
 
-## Lens: OpenAI Model Spec
+{--{"author":"Luc's AI","timestamp":1796027891559}@@##--}{++{"author":"Luc's AI","timestamp":1796027891559}@@#++} Lens: OpenAI Model Spec
 source:: [[../../Lenses/openai-model-spec]]
 
-## Lens: Teaching Claude Why
-source:: [[../../Lenses/kutasov-teaching-claude-why]]
+{--{"author":"Luc's AI","timestamp":1796027891559}@@##--}{++{"author":"Luc's AI","timestamp":1796027891559}@@#++} Lens: Teaching Claude Why
+source:: [[../../Lenses/kutasov-teaching-claude-why]]{++{"author":"Luc's AI","timestamp":1796027891559}@@
+</choose>++}
 
 # Lens: A.2.4 Deployment 1: strategy
 source:: [[../../Lenses/Iliad/A.2 Alignment in Practice/Iliad A.2.4 - Deployment 1 - strategy]]
