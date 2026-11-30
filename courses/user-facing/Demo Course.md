@@ -14,6 +14,9 @@ In this course file, we define modules and meetings.%%
 # Module: [[../../modules/min-chat-messages-demo|Interaction requirements demo]]
 # Meeting: Name of the first meeting
 survey:: [[../../surveys/Demo Survey]]
+unit-label:: Unit 6
+
+%% `unit-label::` under a meeting replaces the automatic "Unit 1" for the unit this meeting closes, e.g. when a course continues another. %%
 
 %% A `survey::` wikilink under a meeting attaches a post-meeting survey (see [[../../surveys/Demo Survey]]). It unlocks for learners once their group's meeting has ended. %%
 
