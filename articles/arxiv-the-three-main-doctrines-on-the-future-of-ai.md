@@ -60,15 +60,15 @@ In this backdrop, divergent views have emerged about both the trajectory of the 
 
 Yet significant disagreement persists about whether these milestones are achievable in the near term. Likewise, there is intense debate about the magnitude of their potential impact, with predictions ranging from the establishment of a golden age of human flourishing to catastrophic outcomes such as the extinction of the human species. In this paper, we survey expert statements on these topics, with particular emphasis on primary sources, and study the implication of these divergent views on considerations around national and global security. Through this lens, we observe that these perspectives fit naturally into three categories.
 
-![Icon of a blue trophy cup on a base.](https://raw.githubusercontent.com/Lens-Academy/{--{"author":"James's AI","timestamp":1796001595053}@@lens-edu-staging/staging/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig1-cc314a8d--}{++{"author":"James's AI","timestamp":1796001595053}@@lens-edu-production/production/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig1-cc314a8d++}.jpg)
+![Icon of a blue trophy cup on a base.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig1-cc314a8d.jpg)
 
 **Dominance doctrine.** The first actor to develop sufficiently advanced AI will gain overwhelming power over all others.
 
-![Icon of a blue and white globe with a crack in the center.](https://raw.githubusercontent.com/Lens-Academy/{--{"author":"James's AI","timestamp":1796001599064}@@lens-edu-staging/staging/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig2-aa6c1d8c--}{++{"author":"James's AI","timestamp":1796001599064}@@lens-edu-production/production/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig2-aa6c1d8c++}.jpg)
+![Icon of a blue and white globe with a crack in the center.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig2-aa6c1d8c.jpg)
 
 **Extinction doctrine.** Superintelligent AI will escape human control, leading to the extinction of humanity or its permanent disempowerment.
 
-![Icon of a robotic arm on a base with a square block.](https://raw.githubusercontent.com/Lens-Academy/{--{"author":"James's AI","timestamp":1796001603163}@@lens-edu-staging/staging/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig3-d2641329--}{++{"author":"James's AI","timestamp":1796001603163}@@lens-edu-production/production/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig3-d2641329++}.jpg)
+![Icon of a robotic arm on a base with a square block.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig3-d2641329.jpg)
 
 **Replacement doctrine.** AI promises greatly accelerated scientific and economic progress, but poses risks of extreme power concentration and mass manipulation.
 
