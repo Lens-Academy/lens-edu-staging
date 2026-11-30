@@ -5,13 +5,7 @@ title: "Level 1: Ways to get involved"
 tags:
   - wip
 ---
-{--{"author":"Aleksandra's AI","timestamp":1796075267888}@@# Submodule: Module 6 overview
-slug:: m6-overview
-
-## Lens:
-source:: [[../Lenses/ConAc L1 M6 - In this module]]
-
---}# Submodule: 6.1 Career Options and Talent Needs
+# Submodule: 6.1 Career Options and Talent Needs
 slug:: m6-1-career-options-and-talent-needs
 
 ## Lens:
