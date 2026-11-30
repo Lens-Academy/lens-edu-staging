@@ -6,18 +6,7 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-{--{"author":"Aleksandra's AI","timestamp":1796075377384}@@
-
-<callout title="In this submodule" collapse="closed">
-
 #### Text
-content::
-TBD
-
-</callout>
-
-
---}#### Text
 content::
 
 
