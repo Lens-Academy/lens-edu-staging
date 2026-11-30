@@ -30,9 +30,10 @@ source:: [[../Lenses/AFSRA - The basic reasons I expect AGI ruin]]
 source:: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities]]
 
 <choose pick="1">
+# Lens: Cascades, Cycles, Insight… and ...Recursion, Magic
 source:: [[../Lenses/AFSRA - Cascades, Cycles, Insight and Recursion, Magic]]
 
-## Lens: AI Self Improvement - Computerphile
+# Lens: AI Self Improvement - Computerphile
 source:: [[../Lenses/AFSRA - AI Self Improvement]]
 </choose>
 

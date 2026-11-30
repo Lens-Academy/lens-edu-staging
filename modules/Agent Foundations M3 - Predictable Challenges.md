@@ -44,9 +44,10 @@ source:: [[../Lenses/AFSRA - Siren worlds and the perils of over-optimised searc
 source:: [[../Lenses/AFSRA - Deep Deceptiveness]]
 
 <choose pick="1">
+# Lens: Optimization Daemons
 source:: [[../Lenses/AFSRA - Optimization Daemons]]
 
-## Lens: The Other AI Alignment Problem: Mesa-Optimizers and Inner Alignment
+# Lens: The Other AI Alignment Problem: Mesa-Optimizers and Inner Alignment
 source:: [[../Lenses/AFSRA - The Other AI Alignment Problem, Mesa-Optimizers and Inner Alignment]]
 </choose>
 
