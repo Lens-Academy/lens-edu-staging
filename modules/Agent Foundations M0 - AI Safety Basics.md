@@ -48,8 +48,7 @@ This track is for people who strongly prefer video, and is supplemented with the
 - AI Safety Intro playlist (all except the 1hr+ videos) – Stampy’s AI Safety Info [2015–2025, 4 hrs]
 - Existential risk from artificial intelligence – Wikipedia [updated 2025, 38 mins]
 
-# Choose: 1
-## Lens: Option 1: Book 📕
+<choose pick="1">
 source:: [[../Lenses/AFSRA - Option 1 Book]]
 
 ## Lens: Option 2: Engaging and graphical 🖼️
@@ -60,3 +59,4 @@ source:: [[../Lenses/AFSRA - Option 3 Info-dense]]
 
 ## Lens: Option 4: Video 🎥
 source:: [[../Lenses/AFSRA - Option 4 Video]]
+</choose>
