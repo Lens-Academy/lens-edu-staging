@@ -806,6 +806,7 @@ Alec Radford, Rafal Jozefowicz, and Ilya Sutskever. Learning to generate reviews
 - Yuan Zhang, Jason Baldridge, and Luheng He. Paws: Paraphrase adversaries from word scrambling. In *Proc. of NAACL*, 2019. (Cited on page 29)
 - Zhilu Zhang and Mert Sabuncu. Generalized cross entropy loss for training deep neural networks with noisy labels. *Advances in neural information processing systems*, 31, 2018. (Cited on page 4, 36)
 
+<callout title="Appendix" collapse="closed">
 ## APPENDIX OUTLINE ^appendix-outline
 
 - In Appendix A, we provide additional details on our setup and experiments.
