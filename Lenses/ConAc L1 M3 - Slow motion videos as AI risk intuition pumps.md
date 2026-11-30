@@ -15,7 +15,3 @@ In the following reading, we ask you to watch a video in order to get an intuiti
 #### Article
 source:: [[../articles/slow-motion-videos-as-ai-risk-intuition-pumps]]
 to:: "so I thought I'd share it."
-
-#### Text
-content::
-Did you imagine yourself able to operate at speeds 100x faster than the human world? Or, perhaps, did you try to put yourself in the shoes of an AI? What did this experience reveal to you?
