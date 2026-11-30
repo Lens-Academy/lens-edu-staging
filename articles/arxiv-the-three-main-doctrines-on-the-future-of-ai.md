@@ -68,7 +68,7 @@ Yet significant disagreement persists about whether these milestones are achieva
 
 **Extinction doctrine.** Superintelligent AI will escape human control, leading to the extinction of humanity or its permanent disempowerment.
 
-![Icon of a robotic arm on a base with a square block.](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig3-d2641329.jpg)
+![Icon of a robotic arm on a base with a square block.](https://raw.githubusercontent.com/Lens-Academy/{--{"author":"James's AI","timestamp":1796001603163}@@lens-edu-staging/staging/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig3-d2641329--}{++{"author":"James's AI","timestamp":1796001603163}@@lens-edu-production/production/attachments/arxiv-the-three-main-doctrines-on-the-future-of-ai-fig3-d2641329++}.jpg)
 
 **Replacement doctrine.** AI promises greatly accelerated scientific and economic progress, but poses risks of extreme power concentration and mass manipulation.
 
