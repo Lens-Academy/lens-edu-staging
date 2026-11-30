@@ -14,8 +14,8 @@ to:: nor anything derogatory about sapient life.
 
 #### Article
 from:: # Summary of arguments
-to:: other propositions just talk about energetic photons in sunlight.
+to:: does not evaluate this self-modification as producing the highest number of expected future paperclips.
 
 #### Article
-from:: ### Thick definitions of rationality or intelligence
+from:: ## Constructive specifications of orthogonal agents
 to:: as more efficient decision algorithms are invented.
