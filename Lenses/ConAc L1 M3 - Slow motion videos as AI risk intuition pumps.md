@@ -1,7 +1,7 @@
 ---
 id: '25eccb28-a547-42ce-be1e-49cf6911641a'
 reading_minutes: 12
-tutor_minutes: 0
+tutor_minutes: 5
 title: Slow motion videos as AI risk intuition pumps
 tags:
   - wip
