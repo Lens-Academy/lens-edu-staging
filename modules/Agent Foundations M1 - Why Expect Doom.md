@@ -29,7 +29,7 @@ source:: [[../Lenses/AFSRA - The basic reasons I expect AGI ruin]]
 # Lens: AGI Ruin: A List of Lethalities
 source:: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities]]
 
-<choose pick="1">
+<choose count="1">
 # Lens: Cascades, Cycles, Insight… and ...Recursion, Magic
 source:: [[../Lenses/AFSRA - Cascades, Cycles, Insight and Recursion, Magic]]
 
