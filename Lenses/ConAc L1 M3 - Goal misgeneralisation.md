@@ -6,7 +6,6 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-%% Whole paper (Shah et al. 2022, arXiv 2210.01790) for now. It is long, so an excerpt (abstract, introduction, examples) may fit Level 1 better. reading_minutes is a rough estimate. %%
 
 #### Article
 source:: [[../articles/shah-goal-misgeneralization-why-correct-specifications-arent-enough-for-correct-goals]]
@@ -17,6 +16,8 @@ to:: "catastrophic risk to humanity (Section [[#^extrapolating-to-catastrophic-r
 source:: [[../articles/shah-goal-misgeneralization-why-correct-specifications-arent-enough-for-correct-goals]]
 from:: "## Examples of goal misgeneralization"
 to:: "on which the model achieves a near-optimal score."
+
+#### Article
 source:: [[../articles/shah-goal-misgeneralization-why-correct-specifications-arent-enough-for-correct-goals]]
 from:: "## Extrapolating to catastrophic risk"
 to:: "which would allow penalizing such behaviour."
