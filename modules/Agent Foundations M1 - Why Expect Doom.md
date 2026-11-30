@@ -29,12 +29,12 @@ source:: [[../Lenses/AFSRA - The basic reasons I expect AGI ruin]]
 # Lens: AGI Ruin: A List of Lethalities
 source:: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities]]
 
-# Choose: 1
-## Lens: Cascades, Cycles, Insight… and ...Recursion, Magic
+<choose pick="1">
 source:: [[../Lenses/AFSRA - Cascades, Cycles, Insight and Recursion, Magic]]
 
 ## Lens: AI Self Improvement - Computerphile
 source:: [[../Lenses/AFSRA - AI Self Improvement]]
+</choose>
 
 # Lens: A central AI alignment problem: capabilities generalization, and the sharp left turn
 source:: [[../Lenses/AFSRA - Capabilities generalization and the sharp left turn]]

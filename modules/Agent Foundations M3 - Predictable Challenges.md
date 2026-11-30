@@ -43,12 +43,12 @@ source:: [[../Lenses/AFSRA - Siren worlds and the perils of over-optimised searc
 # Lens: Deep Deceptiveness
 source:: [[../Lenses/AFSRA - Deep Deceptiveness]]
 
-# Choose: 1
-## Lens: Optimization Daemons
+<choose pick="1">
 source:: [[../Lenses/AFSRA - Optimization Daemons]]
 
 ## Lens: The Other AI Alignment Problem: Mesa-Optimizers and Inner Alignment
 source:: [[../Lenses/AFSRA - The Other AI Alignment Problem, Mesa-Optimizers and Inner Alignment]]
+</choose>
 
 # Lens: Distant superintelligences can coerce the most probable environment of your AI
 source:: [[../Lenses/AFSRA - Distant superintelligences can coerce the most probable environment of your AI]]
