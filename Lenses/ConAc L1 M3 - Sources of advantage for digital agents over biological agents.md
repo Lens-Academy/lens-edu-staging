@@ -14,7 +14,3 @@ And still we are only seeing the tip of the iceberg. Perhaps you'll want to sit 
 
 #### Article
 source:: [[../articles/bostrom-sources-of-advantage-for-digital-agents-over-biological-agents]]
-
-#### Text
-content::
-Surely the number of yet-unimagined advantages is even greater. Do you have questions about some of these "superpowers"? Perhaps one of them strikes you as especially powerful.
