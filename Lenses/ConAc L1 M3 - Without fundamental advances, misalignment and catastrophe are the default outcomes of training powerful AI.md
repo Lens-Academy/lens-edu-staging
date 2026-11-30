@@ -55,17 +55,7 @@ to:: "if they were terminal goals."
 
 #### Article
 source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "For example, an AI trained to run a factory"
-to:: "otherwise safe to defect."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "What ultimately matters, from a risk"
-to:: "other than it being aligned."
-
-#### Article
-source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "While the goal might be unstable, there is no particular"
+from:: "Section 5: Control of misaligned AIs is difficult"
 to:: "these problems to be surmounted."
 
 #### Article
