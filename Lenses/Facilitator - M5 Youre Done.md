@@ -18,3 +18,5 @@ A few last things worth knowing:
 - **Be kind to yourself.** This is a craft. You will be bad at it before you are good at it. So is everyone.
 
 Good luck.
+
+*Navigating the Context Accelerator? Continue with M9.*
