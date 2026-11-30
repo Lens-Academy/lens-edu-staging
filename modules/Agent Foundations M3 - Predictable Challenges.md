@@ -43,7 +43,7 @@ source:: [[../Lenses/AFSRA - Siren worlds and the perils of over-optimised searc
 # Lens: Deep Deceptiveness
 source:: [[../Lenses/AFSRA - Deep Deceptiveness]]
 
-<choose pick="1">
+<choose count="1">
 # Lens: Optimization Daemons
 source:: [[../Lenses/AFSRA - Optimization Daemons]]
 

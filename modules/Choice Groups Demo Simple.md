@@ -9,7 +9,7 @@ tags: [wip]
 # Lens:
 source:: [[../Lenses/Choice demo - Start]]
 
-<choose pick="1">
+<choose count="1">
 # Lens:
 source:: [[../Lenses/Choice demo - Option A]]
 # Lens:
