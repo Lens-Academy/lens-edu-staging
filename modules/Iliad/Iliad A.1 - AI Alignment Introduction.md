@@ -14,7 +14,7 @@ source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1 - AI Align
 # Lens: A.1.1 Session 1: Alignment targets
 source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1.1 - Session 1 - Alignment targets]]
 
-<choose pick="1">
+<choose count="1">
 
 # Lens: Coherent extrapolated volition
 source:: [[../../Lenses/yudkowsky-coherent-extrapolated-volition]]
