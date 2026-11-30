@@ -9,10 +9,7 @@ tags:
 slug:: m4-1-what-is-a-research-agenda
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - In this module]]
-
-# Submodule: 4.1 What even is a research agenda?
-slug:: m4-1-what-is-a-research-agenda
+source:: [[../Lenses/ConAc L1 M4 - Two broad kinds of interventions]]
 
 ## Lens:
 source:: [[../Lenses/ConAc L1 M4 - How scientific knowledge accumulates]]

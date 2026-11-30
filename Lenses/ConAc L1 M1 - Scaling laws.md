@@ -6,24 +6,6 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-<callout title="In this submodule" collapse="closed">
-
-#### Text
-content::
-We've looked at what different experts expect to happen. Now let's look at the observations and ideas behind those expectations. To do that, we'll need a few more concepts:
-
-- Scaling laws
-- Superintelligence
-- Intelligence explosion
-- Recursive self-improvement
-
-As you explore these concepts, here are a couple of questions worth keeping in mind:
-
-- What conclusions might the different doctrines draw from the facts presented?
-- Could these facts and ideas be interpreted as evidence for or against any of the doctrines?
-
-</callout>
-
 #### Article
 source:: [[../articles/intelligence-deep-dive-two-the-scaling-era]]
 from:: The last decade of artificial intelligence developments

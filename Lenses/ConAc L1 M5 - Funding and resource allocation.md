@@ -10,9 +10,7 @@ tags:
 content::
 In AI safety, where many organisations depend on philanthropic funding and there is substantial disagreement about research priorities, understanding how resources are allocated is particularly useful for understanding the field itself.
 
-In this submodule, we will look at the scale and structure of AI safety funding, the major actors responsible for allocating it, and the mechanisms through which resources reach researchers and organisations.
-
-\### How much money goes into AI safety?
+### How much money goes into AI safety?
 
 [Graphs (AISafety.fund)](https://aisafety.fund/graphs)
 
