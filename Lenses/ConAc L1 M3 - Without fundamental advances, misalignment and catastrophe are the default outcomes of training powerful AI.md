@@ -1,8 +1,8 @@
 ---
 id: 'e306498c-9697-4b3b-b0c5-09f94e6233f3'
-reading_minutes: 24
+reading_minutes: 6
 tutor_minutes: 0
-summary_for_tutor: "MIRI researchers Jeremy Gillen and Peter Barnett argue that AIs capable of large-scale novel science (on the scale of the Manhattan Project or curing cancer) will by default pursue unwanted goals and cause catastrophe, even with significant countermeasures. Their chain: such work means overcoming many novel obstacles, so the AI will be approximately consequentialist; it must learn new facts and skills, which creates dangerous distribution shifts; behavioral training leaves its terminal goals underspecified; oversight and control of misaligned powerful AI is hard, so AI-assisted research cannot be both safe and much faster; and a misaligned AI could likely escape containment and pursue outcomes incompatible with human survival. They do not speculate on which fundamental advances would change this. (Trimmed excerpt, about 3,100 words.)"
+summary_for_tutor: "MIRI researchers Jeremy Gillen and Peter Barnett argue that AIs capable of large-scale novel science will by default pursue unwanted goals and cause catastrophe, even with significant countermeasures. This short excerpt keeps the core chain: such 'hard' tasks are outcome-oriented, novel and diverse, and useful alignment research is one of them; being capable of them implies approximately consequentialist behaviour; behavioral training cannot fully tell instrumental goals from terminal ones, so instrumental goals can get selected as if terminal; and plans to use misaligned AIs to accelerate alignment research rest on two pillars (training selects for useful work; escape and sabotage stay harder than helping), both of which the authors doubt. The excerpt ends there, without the authors' detailed case against the pillars or the section on consequences. (Trimmed excerpt, about 900 words.)"
 title: "Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI"
 tags:
   - wip
