@@ -11,18 +11,20 @@ tutor_minutes: 12
 content::
 This module introduces four main areas of verification mechanisms: hardware, cloud, intelligence, and human. Unit 5 examines hardware in detail; Compute Verification 2 continues with the other three. Each layer has its own strengths and weaknesses, evaluated on important metrics like technical feasibility and political feasibility.
 
-:::callout {title="Across Compute Verification 1 and 2, you will work toward these goals:" tone="blue"}
+<callout title="Across Compute Verification 1 and 2, you will work toward these goals:" tone="blue">
 1. Explain the relative strengths, weaknesses, current state of implementation, and most realistic path forward for hardware, cloud, intelligence, and human mechanisms, including overlaps and dependencies.
 2. Evaluate any verification mechanism by the claims they test, the evidence they produce, cost of implementation, deployment maturity, and principal failure modes, including actors likely to break it and why.
 3. Explain the confidentiality–verifiability tension and identify the most promising privacy-preserving verification mechanisms.
 4. Distinguish costly from cheap signals: robust mechanisms that would force an evader to attack multiple independent streams vs. weak mechanisms whose results need to be corroborated by independent sources.
-:::
+</callout>
 
 \## Feasibility Intuitions
 
 Before we dive in, record your baseline intuitions: rank each mechanism across four metrics using your current understanding. Keep these rankings so you can revisit them as you learn more in Compute Verification 2 and the separate capstone.
 
-**1. Technical feasibility.** Does the technical infrastructure and requisite research exist to build and run this mechanism at operable scale today? Includes technological maturity, dependencies, cost, and small-enough error rates.
+{++{"author":"Luc's AI","timestamp":1795997121198}@@Under each metric, the Low and High entries are example mechanisms that mark the two ends of its scale. Some of them also appear as cards in the rating exercise below.
+
+++}**1. Technical feasibility.** Does the technical infrastructure and requisite research exist to build and run this mechanism at operable scale today? Includes technological maturity, dependencies, cost, and small-enough error rates.
 
 | Low | High |
 | --- | --- |
@@ -49,7 +51,7 @@ Before we dive in, record your baseline intuitions: rank each mechanism across f
 
 Rate each mechanism on four metrics; every rating drops it onto the ranking lanes below, so you can see your full ordering take shape. Keep the set for comparison with the reference map in the separate capstone.
 
-:::callout {title="How the four metrics are defined, and what each rung means (open before you rate)" tone="neutral" collapse="closed"}
+<callout title="How the four metrics are defined, and what each rung means (open before you rate)" tone="neutral" {--{"author":"Luc's AI","timestamp":1795997126743}@@collapse="closed">--}{++{"author":"Luc's AI","timestamp":1795997126743}@@collapse="open">++}
 **Technical feasibility.** Can this be built and run at the required scale today, not in a demo, not in five years? How mature is the underlying technology? What dependencies does it drag in? What does it cost to build and operate? What are the error rates in the field? Rungs: Not close, Research, Prototype, Buildable, Running.
 
 **Political feasibility.** Would the specific parties whose cooperation is required actually adopt and enforce it, now or under conditions you can name? What are the incentives of the parties who must act? How intrusive is it, and what does it cost in confidentiality? Does it have an institutional home, who runs it? Enforcement, not just signature. Rungs: Non-starter, Rivals yield, Hard bargain, Willing, Piggybacks.
@@ -57,7 +59,7 @@ Rate each mechanism on four metrics; every rating drops it onto the ranking lane
 **Verification effectiveness.** How much verification does it actually deliver when it runs? Evidence strength: loose inference or specific proof, against a motivated evader? Threat-surface coverage: which actors and which activities does it see? Weak on either dimension caps the score: conclusive proof about a sliver is as limited as vague hints about everyone. Rungs: Near nothing, Weak/narrow, Capped, Solid, Strong & broad.
 
 **Durability.** How fast does it decay, from technical progress, adversary adaptation, or political change? Does technical progress erode its assumptions? Can adversaries adapt around it? Does it survive political change? A high scorer works about as well in five years as today. Rungs: Leaking now, Decaying, Needs upkeep, Ages slowly, Decade-proof.
-:::
+</callout>
 
 #### Text
 content::
@@ -145,7 +147,7 @@ feedback-instructions:: Evading state: satellite imagery, power-draw monitoring,
 
 #### Text
 content::
-:::callout {title="Works cited" tone="neutral" collapse="closed"}
+<callout title="Works cited" tone="neutral" collapse="closed">
 XLab. "2.0 What Makes a Verification Mechanism Effective?" *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/mechanism-effective)
 *The source lesson this page adapts, including the mechanism-sort and evidence-taxonomies widgets.*
-:::
+</callout>

@@ -16,8 +16,7 @@ On the empirical side, researchers are accumulating a growing body of observatio
 
 Different research agendas embody different expectations about how these difficulties might eventually be overcome.
 
-#### Callout: Guiding questions
-collapse:: closed
+<callout title="Guiding questions" collapse="closed">
 
 #### Text
 content::
@@ -35,4 +34,4 @@ As you read them, try to identify:
 - How do they expect this knowledge to accumulate?
 - How do they intend to establish its relevance to future AI systems?
 - What assumptions does this vision of scientific progress depend on?
-#### End Callout
+</callout>
