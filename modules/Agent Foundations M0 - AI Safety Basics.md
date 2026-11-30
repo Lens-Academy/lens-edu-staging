@@ -49,14 +49,15 @@ This track is for people who strongly prefer video, and is supplemented with the
 - Existential risk from artificial intelligence – Wikipedia [updated 2025, 38 mins]
 
 <choose pick="1">
+# Lens: Option 1: Book 📕
 source:: [[../Lenses/AFSRA - Option 1 Book]]
 
-## Lens: Option 2: Engaging and graphical 🖼️
+# Lens: Option 2: Engaging and graphical 🖼️
 source:: [[../Lenses/AFSRA - Option 2 Engaging and graphical]]
 
-## Lens: Option 3: Info-dense 🔍
+# Lens: Option 3: Info-dense 🔍
 source:: [[../Lenses/AFSRA - Option 3 Info-dense]]
 
-## Lens: Option 4: Video 🎥
+# Lens: Option 4: Video 🎥
 source:: [[../Lenses/AFSRA - Option 4 Video]]
 </choose>
