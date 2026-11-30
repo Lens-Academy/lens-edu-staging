@@ -8,8 +8,6 @@ tags:
   - wip
 ---
 
-%% Copied on 2026-11-23 from "Without fundamental advances (trimmed, Extinction Risk Foundations)" (AI Extinction Risk Foundations, module Fundamental Difficulties) so ConAc can edit it without changing that course. Same excerpts as that trimmed version. %%
-
 #### Article
 source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
 from:: "In this report we argue that AI systems capable"
