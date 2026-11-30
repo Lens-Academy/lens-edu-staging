@@ -14,20 +14,20 @@ source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1 - AI Align
 # Lens: A.1.1 Session 1: Alignment targets
 source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1.1 - Session 1 - Alignment targets]]
 
-{--{"author":"Luc's AI","timestamp":1796027873330}@@# Choose: 1--}{++{"author":"Luc's AI","timestamp":1796027873330}@@<choose pick="1">++}
+<choose pick="1">
 
-{--{"author":"Luc's AI","timestamp":1796027873330}@@##--}{++{"author":"Luc's AI","timestamp":1796027873330}@@#++} Lens: Coherent extrapolated volition
+# Lens: Coherent extrapolated volition
 source:: [[../../Lenses/yudkowsky-coherent-extrapolated-volition]]
 
-{--{"author":"Luc's AI","timestamp":1796027873330}@@##--}{++{"author":"Luc's AI","timestamp":1796027873330}@@#++} Lens: Intent alignment
+# Lens: Intent alignment
 source:: [[../../Lenses/christiano-clarifying-ai-alignment]]
 
-{--{"author":"Luc's AI","timestamp":1796027873330}@@##--}{++{"author":"Luc's AI","timestamp":1796027873330}@@#++} Lens: Claude's constitution overview
+# Lens: Claude's constitution overview
 source:: [[../../Lenses/anthropic-claudes-new-constitution]]
 
-{--{"author":"Luc's AI","timestamp":1796027873330}@@##--}{++{"author":"Luc's AI","timestamp":1796027873330}@@#++} Lens: Corrigibility
-source:: [[../../Lenses/lesswrong-corrigibility]]{++{"author":"Luc's AI","timestamp":1796027873330}@@
-</choose>++}
+# Lens: Corrigibility
+source:: [[../../Lenses/lesswrong-corrigibility]]
+</choose>
 
 # Submodule: A.1 Session 2: Alignment problem decompositions
 
@@ -90,14 +90,14 @@ source:: [[../../Lenses/lifland-q2-5-2026-timelines-update-uplift-and-revenue]]
 # Lens: A.1.6 Session 6: Hugging Face as a misalignment case study
 source:: [[../../Lenses/Iliad/A.1 AI Alignment Introduction/Iliad A.1.6 - Session 6 - Hugging Face as a misalignment case study]]
 
-{--{"author":"Luc's AI","timestamp":1796027882217}@@# Choose: 1--}{++{"author":"Luc's AI","timestamp":1796027882217}@@<choose pick="1">++}
+<choose pick="1">
 
-{--{"author":"Luc's AI","timestamp":1796027882217}@@##--}{++{"author":"Luc's AI","timestamp":1796027882217}@@#++} Lens: Hugging Face's disclosure
+# Lens: Hugging Face's disclosure
 source:: [[../../Lenses/system-security-incident-disclosure-july-2026]]
 
-{--{"author":"Luc's AI","timestamp":1796027882217}@@##--}{++{"author":"Luc's AI","timestamp":1796027882217}@@#++} Lens: OpenAI's August investigation
-source:: [[../../Lenses/openai-the-hugging-face-incident-and-the-road-ahead]]{++{"author":"Luc's AI","timestamp":1796027882217}@@
-</choose>++}
+# Lens: OpenAI's August investigation
+source:: [[../../Lenses/openai-the-hugging-face-incident-and-the-road-ahead]]
+</choose>
 
 # Lens: Hugging Face technical timeline
 source:: [[../../Lenses/larcher-anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-the-july-2026-incident]]
