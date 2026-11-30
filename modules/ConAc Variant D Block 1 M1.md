@@ -9,9 +9,6 @@ tags:
 slug:: different-views-on-ai
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - In this module]]
-
-## Lens:
 source:: [[../Lenses/ConAc L1 M1 - Different views on AI and associated risks]]
 
 ## Lens:

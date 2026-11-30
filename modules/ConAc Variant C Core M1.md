@@ -5,13 +5,6 @@ title: "Variant C: Core"
 tags:
   - wip
 ---
-# Submodule: Module 1 overview
-slug:: module-1-overview
-
-## Lens:
-source:: [[../Lenses/ConAc L1 M1 - In this module]]
-
-
 # Submodule: 1.1 Different views on AI and associated risks
 slug:: 1-1-different-views-on-ai-and-associated-risks
 
