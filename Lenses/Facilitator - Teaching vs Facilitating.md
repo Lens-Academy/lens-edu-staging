@@ -12,7 +12,7 @@ content:: A teacher's job is to **transfer knowledge**. The teacher is the sourc
 
 A facilitator's job is to **help a group think together** about material they've already encountered. The facilitator is not the source of the knowledge; success looks like: at the end of the session, participants understand the material better than they could have alone — and feel more grounded in what they want to do about it. The group helps each other both interrogate the ideas and locate themselves in relation to them.
 
-This {--{"author":"AI","timestamp":1796050557333}@@is not a soft distinction. It changes almost every move--}{++{"author":"AI","timestamp":1796050557333}@@shift changes many of the moves++} you make:
+This shift changes many of the moves you make:
 
 | Move | Teacher | Facilitator |
 | :---- | :---- | :---- |
