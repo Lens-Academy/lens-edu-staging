@@ -40,4 +40,4 @@ In an online setting, the pull toward teaching is even stronger:
 - You're framed in a box at the centre of attention — it looks like you should be talking.
 - Participants are often passive in other online contexts (Zoom calls, lectures, webinars), so their default is to listen, not to speak.
 
-{--{"author":"AI","timestamp":1796050570561}@@If you don't actively resist the pull toward teaching, you will drift into it within ten minutes. The rest of this course is largely about that resistance.--}{++{"author":"AI","timestamp":1796050570561}@@It's easy to drift into teaching without noticing. Much of this course helps you notice that pull, and choose what the group needs.++}
+It's easy to drift into teaching without noticing. Much of this course helps you notice that pull, and choose what the group needs.
