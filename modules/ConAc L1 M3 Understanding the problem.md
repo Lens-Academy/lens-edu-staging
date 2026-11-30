@@ -5,13 +5,7 @@ title: "Level 1: Understanding the problem"
 tags:
   - wip
 ---
-{--{"author":"Aleksandra's AI","timestamp":1796075255764}@@# Submodule: Module 3 overview
-slug:: m3-overview
-
-## Lens:
-source:: [[../Lenses/ConAc L1 M3 - In this module]]
-
---}# Submodule: 3.1 Foundations for intuitions: Cognitive superpowers
+# Submodule: 3.1 Foundations for intuitions: Cognitive superpowers
 slug:: m3-1-cognitive-superpowers
 
 ## Lens:
