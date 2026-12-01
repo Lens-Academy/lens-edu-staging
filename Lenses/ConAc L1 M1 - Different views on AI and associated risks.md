@@ -326,6 +326,8 @@ The core logic of the **dominance doctrine**, taken from the paper’s subheadin
 
 </callout>
 {++{"author":"Ahmed","timestamp":1796156406491}@@
+#### Text
+content::
 **A question to consider:** Suppose several organisations develop similarly capable AI systems within a few months of each other. Would any one of them still be able to gain a decisive strategic advantage over the others? What would this depend on?++}
 #### Text
 content:: \## Extinction doctrine
