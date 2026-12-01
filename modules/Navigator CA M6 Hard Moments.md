@@ -29,3 +29,11 @@ source:: [[../Lenses/Navigator CA - After a Hard Session]]
 source:: [[../Lenses/EA - Self-compassion - Gilbert three systems]]
 optional:: true
 hide:: true
+
+# Lens: Another way to be okay (optional)
+source:: [[../Lenses/duleba-another-way-to-be-okay]]
+optional:: true
+
+# Lens: Pain is not the unit of effort (optional)
+source:: [[../Lenses/alkjash-pain-is-not-the-unit-of-effort]]
+optional:: true
