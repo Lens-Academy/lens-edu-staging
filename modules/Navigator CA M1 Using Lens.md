@@ -25,5 +25,5 @@ source:: [[../Lenses/Navigator CA - After the Session]]
 # Lens: 1.5 When something goes wrong
 source:: [[../Lenses/Navigator CA - When Something Goes Wrong]]
 
-# Lens: Your Tutor as a navigator
+# Lens: Your Tutor as a facilitator
 source:: [[../Lenses/Navigator CA - Your Tutor as a Navigator]]

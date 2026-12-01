@@ -1,6 +1,6 @@
 ---
 id: ae0e36c7-643d-4bb2-a9a6-5b239c3eca1a
-title: "Your Tutor as a navigator"
+title: "Your Tutor as a facilitator"
 tldr: "The Tutor is your assistant for running a group. This lens covers what it sends you and when, what you can ask it, and when to go to a person instead."
 summary_for_tutor: "Navigator training lens about the Tutor itself. Covers what the Tutor is for a navigator, the messages a navigator gets across the course (training week, before, during and after each session, covers), example asks by category, what is coming later, when to go to the Lens team, and a short read-only practice run with the Tutor. Text + practice chat + text."
 tags:
@@ -17,7 +17,7 @@ For you, the Tutor is a prep assistant and a second pair of eyes on your group.
 
 \## What the Tutor is for you (1 min)
 
-It is the same Tutor your learners use. Because you lead a group, it also gives you navigator tools. It helps in two ways:
+It is the same Tutor your learners use. Because you lead a group, it also gives you facilitator tools. It helps in two ways:
 
 - **It sends you things.** Reminders and updates arrive around each session, mostly as Slack DMs.
 - **It answers when you ask.** Chat with it on the web or in your Slack DMs.
@@ -90,7 +90,7 @@ Not for practice: asking it to find, withdraw or answer a cover, skip or move a 
 
 #### Chat
 instructions::
-A short **practice run** (about 4 minutes), not a quiz. Help the navigator try three read-only asks on their real data:
+A short **practice run** (about 4 minutes), not a quiz. Help the facilitator try three read-only asks on their real data:
 
 - **Session doc:** read the doc for their next meeting and give its link.
 - **Group progress:** show their group's progress, RSVPs and attendance.
