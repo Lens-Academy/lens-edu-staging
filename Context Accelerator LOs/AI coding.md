@@ -4,6 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
+%% James suggests folding this node into the two pages that now cover it, then retiring it: Current AI capabilities already teaches what AI coding agents can do (and links Greenblatt's Massive Easy-to-Verify SWE Tasks), and Automated AI research teaches why coding ability matters for automating AI research and the METR developer-productivity results. Move what is only here: Simon Willison's "How coding agents work" and Epoch's SWE-bench Verified piece to Current AI capabilities; METR's February 2026 uplift update and Forethought's researcher interviews to Automated AI research. Then point Automated AI research's link to AI coding at Current AI capabilities. Not changed, pending Elias's or Steven's call. %%
 Describe what AI systems can and can't yet do in software engineering, explain why coding ability has improved quickly, and explain how strong AI coding could speed up AI research itself.
 
 ## Requires
