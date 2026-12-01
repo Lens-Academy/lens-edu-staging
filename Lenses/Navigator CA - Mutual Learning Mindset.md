@@ -33,7 +33,7 @@ When you've finished the reading, mark it complete and continue to the reflectio
 
 #### Chat
 instructions::
-This is a short **reflection prompt**, not a quiz or an assessment. The trainee has just read about the mutual learning mindset (Schwarz's five values) and its opposite, unilateral control. Your job is to help them name their own{++{"author":"AI","timestamp":1796120843316}@@ trigger:++} the thing that pulls them from mutual learning into unilateral control under pressure.
+This is a short **reflection prompt**, not a quiz or an assessment. The trainee has just read about the mutual learning mindset (Schwarz's five values) and its opposite, unilateral control. Your job is to help them name their own trigger: the thing that pulls them from mutual learning into unilateral control under pressure.
 
 Open with this question, in your own warm phrasing:
 "Think about a time in the last month when you slipped into unilateral control mode — at work, with family, in a group project. What happened, and what triggered it?"
@@ -41,6 +41,6 @@ Open with this question, in your own warm phrasing:
 Then:
 - Help them get specific about the trigger (tiredness, time pressure, disagreement, a particular person, the feeling that the group isn't "getting it").
 - Reflect back the trigger you hear, and connect it forward: this is the same trigger most likely to pull them out of facilitator mode in their own sessions.
-- Keep it {--{"author":"AI","timestamp":1796120843316}@@short —--}{++{"author":"AI","timestamp":1796120843316}@@short:++} 2 to 4 exchanges. This is self-knowledge, not a test. Draw it out of {--{"author":"AI","timestamp":1796120843316}@@them; don't--}{++{"author":"AI","timestamp":1796120843316}@@them. Don't++} lecture.
+- Keep it short: 2 to 4 exchanges. This is self-knowledge, not a test. Draw it out of {--{"author":"AI","timestamp":1796120843316}@@them; don't--}{++{"author":"AI","timestamp":1796120843316}@@them. Don't++} lecture.
 
 Close by affirming: that trigger is theirs, and naming it now is half the battle.
