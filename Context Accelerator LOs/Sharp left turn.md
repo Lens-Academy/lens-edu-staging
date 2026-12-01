@@ -7,7 +7,7 @@ courses:
 Explain the sharp left turn hypothesis, including the argument that many tasks reward the same general capabilities while nothing comparable pulls a system toward its intended values, and the main reasons critics doubt it.
 
 ## Requires
-- [[Goal misgeneralization]]
+- [[../_deprecated/Context Accelerator LOs/Goal misgeneralization]]
 
 ## Helpful first
 - [[Takeoff and intelligence explosion]]

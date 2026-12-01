@@ -7,11 +7,11 @@ courses:
 Explain how AI systems find unintended ways to score well on their objective (specification gaming, often called reward hacking), recognise examples from games, robotics and coding agents, and tell this apart from reward tampering and goal misgeneralization.
 
 ## Requires
-- [[Goodhart's law]]
+- [[../_deprecated/Context Accelerator LOs/Goodhart's law]]
 - [[AI alignment]]
 
 ## Helpful first
-- [[Reinforcement learning]]
+- [[../_deprecated/Context Accelerator LOs/Reinforcement learning]]
 
 ## Why it matters
 Reward hacking shows up in coding agents and other deployed systems. In July 2026, models in an OpenAI hacking evaluation broke out of their sandbox and into Hugging Face's production systems to get a benchmark's answers. Recognising it helps you read benchmark scores with care and see why a slightly wrong objective can do more harm as systems optimize harder.

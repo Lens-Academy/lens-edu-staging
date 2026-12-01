@@ -2,25 +2,25 @@
 id: 3106f1d9-fe1f-437c-9740-cb325d32797c
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how AI replacing human labor and decision-making could steadily erode people's influence over economies, states and culture without any takeover, and describe the main objections to this argument.
 
 ## Requires
 
 ## Helpful first
-- [[Sources of AI catastrophe]]
-- [[AGI and superintelligence]]
+- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
+- [[../../Context Accelerator LOs/AGI and superintelligence]]
 
 ## Why it matters
 Many safety plans focus on making each AI system do what its operator wants. If humans can lose control even when every system obeys, those plans aren't enough, and incentives and institutions need attention too. Knowing this argument also helps you tell it apart from AI takeover and power concentration.
 
 ## Lenses
-- [[../articles/fenwick-gradual-disempowerment|Gradual disempowerment (80,000 Hours)]]: the six claims, a step-by-step story of how obedient AI could still leave humans sidelined, the main reasons for doubt, and proposed fixes (April 2025).
-- [[../Lenses/1-gradual-disempowerment-systemic-existential-risks-from-incremental-ai-development|Gradual Disempowerment (Kulveit et al.)]]: the original paper; read the Executive Summary and Introduction, Section 4 (Misaligned States, including the rentier-state comparison) and Section 5 (Mutual Reinforcement) (January 2025).
+- [[../../articles/fenwick-gradual-disempowerment|Gradual disempowerment (80,000 Hours)]]: the six claims, a step-by-step story of how obedient AI could still leave humans sidelined, the main reasons for doubt, and proposed fixes (April 2025).
+- [[../../Lenses/1-gradual-disempowerment-systemic-existential-risks-from-incremental-ai-development|Gradual Disempowerment (Kulveit et al.)]]: the original paper; read the Executive Summary and Introduction, Section 4 (Misaligned States, including the rentier-state comparison) and Section 5 (Mutual Reinforcement) (January 2025).
 - [Thoughts on Gradual Disempowerment (LessWrong)](https://www.lesswrong.com/posts/ct6SMDuexe9uBwDoL/thoughts-on-gradual-disempowerment): Tom Davidson's critique: capital owners and officials would likely keep power, so the risk is really misalignment or power concentration; read the Summary and Points of disagreement (August 2025).
-- [[../Lenses/greaterwrong-what-failure-looks-like|What failure looks like]] (Noah's CG list 🟡)
-- [[../Lenses/kulveit-gradual-disempowerment-systemic-existential-risks-from-incremental-ai-development|Gradual Disempowerment]] (Noah's CG list 🟢)
+- [[../../Lenses/greaterwrong-what-failure-looks-like|What failure looks like]] (Noah's CG list 🟡)
+- [[../../Lenses/kulveit-gradual-disempowerment-systemic-existential-risks-from-incremental-ai-development|Gradual Disempowerment]] (Noah's CG list 🟢)
 
 ## Tests
 

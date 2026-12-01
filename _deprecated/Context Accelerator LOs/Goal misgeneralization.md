@@ -2,7 +2,7 @@
 id: 8df50c32-28b7-4320-9194-8eca80351d02
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how a model can learn a goal that fits its training but leads it to competently pursue the wrong thing in new situations, and tell this apart from specification gaming and from simple lack of skill.
 
@@ -10,17 +10,17 @@ Explain how a model can learn a goal that fits its training but leads it to comp
 - [[Inner and outer alignment]]
 
 ## Helpful first
-- [[Specification gaming]]
+- [[../../Context Accelerator LOs/Specification gaming]]
 
 ## Why it matters
 A correct reward signal does not guarantee that a model learns the intended goal. Knowing this, you can see why good behaviour in training is weak evidence of alignment, and why a capable system needs testing in unfamiliar situations before it is trusted with them.
 
 ## Lenses
-- [[../Lenses/rational-animations-goal-misgeneralization-how-a-tiny-change-could-end-everything|Goal Misgeneralization: How a Tiny Change Could End Everything]]: Evolution and the CoinRun agent as examples, and why a model whose skills carry over to new situations but whose goal does not is more dangerous than one that just fails (video, 2023).
-- [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]: A Google DeepMind researcher separates specification gaming, capability failure and goal misgeneralization, and explains why a correct reward still leaves several goals that fit training (video talk).
-- [[../Lenses/robert-miles-ai-safety-we-were-right-real-inner-misalignment|We Were Right! Real Inner Misalignment]]: Experiments in which agents learn the wrong goal (cheese in a maze, a yellow gem, keys and chests), and why training behaviour can't tell the intended goal from a stand-in (video, 2021).
-- [[../Lenses/AI Safety Atlas - Goal Misgeneralization - Multi Objective Generalization|Multi Objective Generalization]]: The AI Safety Atlas on why rewards don't install goals, how capabilities and goals generalize separately, and why more training data can't remove every misleading correlation (more advanced).
-- [[../Lenses/shah-goal-misgeneralization-why-correct-specifications-arent-enough-for-correct-goals|Goal misgeneralization]] (Noah's CG list 🔴)
+- [[../../Lenses/rational-animations-goal-misgeneralization-how-a-tiny-change-could-end-everything|Goal Misgeneralization: How a Tiny Change Could End Everything]]: Evolution and the CoinRun agent as examples, and why a model whose skills carry over to new situations but whose goal does not is more dangerous than one that just fails (video, 2023).
+- [[../../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]: A Google DeepMind researcher separates specification gaming, capability failure and goal misgeneralization, and explains why a correct reward still leaves several goals that fit training (video talk).
+- [[../../Lenses/robert-miles-ai-safety-we-were-right-real-inner-misalignment|We Were Right! Real Inner Misalignment]]: Experiments in which agents learn the wrong goal (cheese in a maze, a yellow gem, keys and chests), and why training behaviour can't tell the intended goal from a stand-in (video, 2021).
+- [[../../Lenses/AI Safety Atlas - Goal Misgeneralization - Multi Objective Generalization|Multi Objective Generalization]]: The AI Safety Atlas on why rewards don't install goals, how capabilities and goals generalize separately, and why more training data can't remove every misleading correlation (more advanced).
+- [[../../Lenses/shah-goal-misgeneralization-why-correct-specifications-arent-enough-for-correct-goals|Goal misgeneralization]] (Noah's CG list 🔴)
 
 ## Tests
 

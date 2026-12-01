@@ -9,7 +9,7 @@ Describe what happened in notable AI incidents, from Bing's Sydney in 2023 to th
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Hugging Face hack]]
+- [[Hugging Face hack]]
 
 ## Why it matters
 Incidents are often what the public and policymakers hear about AI risk, and they are easy to overstate or wave away. Knowing what actually happened, and why, lets you use them as evidence that developers can't yet reliably control how their systems behave, without claiming they show more than they do.

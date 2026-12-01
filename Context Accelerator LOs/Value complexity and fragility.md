@@ -7,10 +7,10 @@ courses:
 Explain why human values may be too complex to write down and too fragile to get mostly right, and weigh the objection that today's language models already understand human values.
 
 ## Requires
-- [[Goodhart's law]]
+- [[../_deprecated/Context Accelerator LOs/Goodhart's law]]
 
 ## Helpful first
-- [[Orthogonality thesis]]
+- [[../_deprecated/Context Accelerator LOs/Orthogonality thesis]]
 
 ## Why it matters
 A common first answer to AI risk is "just tell it our values." Knowing why that is hard, and which parts of the difficulty language models may have eased, helps you judge plans that rely on giving AI good goals instead of accepting or dismissing them wholesale.

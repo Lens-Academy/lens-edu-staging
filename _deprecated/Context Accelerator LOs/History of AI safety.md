@@ -2,14 +2,14 @@
 id: a349659c-6c53-449a-b038-60b3f990b23a
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Outline the main stages in the history of AI safety, from early warnings through the rationalist and effective altruist years to mainstream attention after 2022, and explain how each stage shaped today's organisations, research and disputes.
 
 ## Requires
 
 ## Helpful first
-- [[Existential risk]]
+- [[../../Context Accelerator LOs/Existential risk]]
 - [[Rationalist community]]
 
 ## Why it matters
@@ -17,8 +17,8 @@ Today's AI safety organisations, funders, research agendas and feuds grew out of
 
 ## Lenses
 - [From Turing's Speculations to an Academic Discipline: A History of AI Existential Safety (The Era of Global Risk, Open Book Publishers)](https://books.openbookpublishers.com/10.11647/obp.0336/ch9.xhtml): a CSER history of the field from I. J. Good's intelligence explosion through Yudkowsky's Singularity Institute and Bostrom's *Superintelligence* to the turn towards experiments on real ML systems; read "Early ideas", "The beginning of formal work on AI existential safety" and "Interlude: The deep learning revolution" (August 2023).
-- [[../Lenses/AICF - Ngo - A retrospective of AI alignment|A retrospective of AI alignment]]: one insider's critical account of how the early rationalists, Silicon Valley and effective altruism shaped the field, and how safety-minded people ended up helping found OpenAI and fuel the race; read the opening and "Orienting Towards Prestige" (August 2026).
-- [[../Lenses/AI Chronicles - Torchbearer|AI Chronicles]]: an advocacy timeline of AI warnings and events; skim the entries from 2014 to 2023, from *Superintelligence* and the founding of OpenAI and Anthropic to ChatGPT, Hinton's resignation, the extinction-risk statement and the Bletchley Declaration.
+- [[../../Lenses/AICF - Ngo - A retrospective of AI alignment|A retrospective of AI alignment]]: one insider's critical account of how the early rationalists, Silicon Valley and effective altruism shaped the field, and how safety-minded people ended up helping found OpenAI and fuel the race; read the opening and "Orienting Towards Prestige" (August 2026).
+- [[../../Lenses/AI Chronicles - Torchbearer|AI Chronicles]]: an advocacy timeline of AI warnings and events; skim the entries from 2014 to 2023, from *Superintelligence* and the founding of OpenAI and Anthropic to ChatGPT, Hinton's resignation, the extinction-risk statement and the Bletchley Declaration.
 - [Statement from the listed authors of Stochastic Parrots on the "AI pause" letter (DAIR)](https://www.dair-institute.org/blog/letter-statement-March2023/): leading AI-ethics researchers argue that talk of hypothetical AI risk distracts from present harms, inflates AI hype and serves company power (March 2023).
 
 ## Tests

@@ -2,7 +2,7 @@
 id: 50104fba-77bf-43de-af02-1229b206ac8f
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why a measurable stand-in for a goal that works under light pressure tends to break under heavy optimization, and recognize this pattern in AI training and in human institutions.
 
@@ -17,11 +17,11 @@ https://www.youtube.com/shorts/clWbMwUkaHs
 AI systems are trained and judged on measurable stand-ins: reward signals, benchmarks, human ratings. A learner who expects a proxy that works today to keep working as systems grow more capable will misjudge the risk of reward hacking. Goodhart's law explains why stronger optimization makes these failures more likely, not less.
 
 ## Lenses
-- [[../Lenses/johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why Agent Foundations? (Goodhart sections)]]: the Soviet nail factory, "instagram food", and why training an AI on human approval makes things look good rather than be good once optimization pressure rises; read from the start to the end of "Goodhart Is Not Inevitable" (March 2022).
+- [[../../Lenses/johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why Agent Foundations? (Goodhart sections)]]: the Soviet nail factory, "instagram food", and why training an AI on human approval makes things look good rather than be good once optimization pressure rises; read from the start to the end of "Goodhart Is Not Inevitable" (March 2022).
 - [Too much efficiency makes everything worse (Jascha Sohl-Dickstein)](https://sohl-dickstein.github.io/2022/11/06/strong-Goodhart.html): the "strong version" of Goodhart's law, where the real goal first improves, then stalls, then gets worse as the proxy keeps rising, with examples from schools, science and politics and fixes such as regularization and early stopping (November 2022).
-- [[../Lenses/garrabrant-goodhart-taxonomy|Goodhart Taxonomy]]: four ways proxies break under optimization (regressional, causal, extremal, adversarial); read the Quick Reference, Regressional Goodhart and Extremal Goodhart sections, which explain why the top proxy score is rarely the top true score and why extreme cases break the correlation (December 2017).
+- [[../../Lenses/garrabrant-goodhart-taxonomy|Goodhart Taxonomy]]: four ways proxies break under optimization (regressional, causal, extremal, adversarial); read the Quick Reference, Regressional Goodhart and Extremal Goodhart sections, which explain why the top proxy score is rarely the top true score and why extreme cases break the correlation (December 2017).
 - [Scaling Laws for Reward Model Overoptimization (arXiv)](https://arxiv.org/abs/2210.10760): the experiment that trains language models harder against a learned reward model and measures a separate "gold" reward, and how the KL penalty affects the result; the abstract and figures are enough (October 2022) (more advanced).
-- [[../Lenses/lesswrong-goodharts-curse|Goodhart's curse]] (Noah's CG list 🔴)
+- [[../../Lenses/lesswrong-goodharts-curse|Goodhart's curse]] (Noah's CG list 🔴)
 
 ## Tests
 
