@@ -59,7 +59,6 @@ These words come up all the time in talk about AI risk, often loosely. If you kn
 - [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion]] (Noah's CG list)
 
 ## Tests
-
 #### Question: Choice
 id:: d1003997-fec1-42e4-8fbe-48b5497288a5
 content:: A report says AI forecasters now expect "a faster takeoff" than they did a year ago. Which change in their forecasts does that phrase describe?

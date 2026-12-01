@@ -43,7 +43,6 @@ Understand the difference between two kinds of future: ones in which a single AI
 %% Not covered here: coordination failures and Moloch among many competing actors ([[AI race dynamics]]); how a small group could seize power using AI ([[Power concentration]]); pivotal acts and other plans for reaching a safe end state ([[Endgames]]). %%
 
 ## Requires
-- [[AGI and superintelligence]]
 
 ## Helpful first
 - [[AGI and superintelligence]]
@@ -61,7 +60,6 @@ Whether one actor or many end up with the most powerful AI changes which risks m
 - [What Multipolar Failure Looks Like (LessWrong)](https://www.lesswrong.com/posts/LpM3EAakwYdS6aRKf/what-multipolar-failure-looks-like-and-robust-agent-agnostic): Andrew Critch's stories of catastrophe among many AI-empowered actors with no single villain, where competition squeezes out human control or deterrence tips into war; more advanced, read the "Production Web" and "Flash War" stories (March 2021, 15 min).
 
 ## Tests
-
 #### Question: Choice
 id:: 1442211f-b271-479e-b646-dc8d673c0919
 content:: Picture a future in which thousands of advanced AI systems, built by many companies, run most of the economy, but a world government can enforce its decisions on all of them and on every country. Is this outcome unipolar or multipolar?
