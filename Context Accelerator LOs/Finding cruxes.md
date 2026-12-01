@@ -41,7 +41,7 @@ Find the point a disagreement actually turns on, so that you can spend your effo
 - "Every disagreement comes down to one crux."
 - "If I can't think of what would change my mind, my view must be well founded."
 
-%% Not covered here: the usual object-level cruxes about AI risk ([[Schools of thought]]); the ideological Turing test, asking what a belief rests on and separating facts from values as conversational norms ([[Conversation norms]]); updating on the evidence once a crux is found ([[Bayesian updating]]). %%
+%% Not covered here: the usual object-level cruxes about AI risk ([[Schools of thought]]); the ideological Turing test, asking what a belief rests on and separating facts from values as conversational norms (Conversation norms); updating on the evidence once a crux is found (Bayesian updating). %%
 
 ## Requires
 
