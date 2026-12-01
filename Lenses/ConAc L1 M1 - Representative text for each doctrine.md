@@ -6,7 +6,11 @@ tutor_minutes: 0
 tags:
   - wip
 ---
+{++{"author":"Ahmed","timestamp":1796157398268}@@#### Text
+content::
+In the previous section, we introduced three broad views on the future of AI. Let's now explore how some of the arguments underlying these views are presented by researchers themselves.
 
+As you read these excerpts, pay attention to the assumptions the authors make and how these assumptions lead them to different conclusions about the future of AI.++}
 #### Text
 content:: \### Dominance doctrine
 
