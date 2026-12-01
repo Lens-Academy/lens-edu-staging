@@ -2,22 +2,22 @@
 id: c71b51da-6b55-48e0-8900-4b93b66d5f00
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how courses, fellowships, student groups and organizations grow the AI safety field, describe the case for a wide funnel and the case for careful selection, and name ways field-building can go wrong.
 
 ## Requires
 
 ## Helpful first
-- [[Size of the field]]
+- [[../../Context Accelerator LOs/Size of the field]]
 
 ## Why it matters
 Many people enter AI safety through field-building programs, and many go on to run them. Knowing what these programs aim for and how they fail helps you choose one, judge its results, and avoid growing a field that is large but weak or that speeds up AI capabilities.
 
 ## Lenses
-- [[../Lenses/What AI safety field-builders do|What AI safety field-builders do]]: 80,000 Hours on what field-building is (courses, fellowships, university groups, events, careers advice, grantmaking), why it may multiply impact, its roles beyond research, and how it can backfire; read "What do fieldbuilders work on?", "Why AI safety fieldbuilding can be highly impactful" and "How can fieldbuilding backfire?" (June 2026).
-- [[../Lenses/Courses as field-building|Courses as field-building]]: BlueDot's co-founder on how the AI Safety Fundamentals course grew the field, why a course should pick its audience, the worry that it would speed up AGI, and why its impact is hard to measure (March 2024).
-- [[../Lenses/AI safety talent needs in 2026|AI safety talent needs in 2026]]: MATS interviews with hiring managers and funders: the field is held back by too few senior mentors rather than too few newcomers, why fellowships matter as a hiring signal, and what technical and policy roles need (March 2026).
+- [[../../Lenses/What AI safety field-builders do|What AI safety field-builders do]]: 80,000 Hours on what field-building is (courses, fellowships, university groups, events, careers advice, grantmaking), why it may multiply impact, its roles beyond research, and how it can backfire; read "What do fieldbuilders work on?", "Why AI safety fieldbuilding can be highly impactful" and "How can fieldbuilding backfire?" (June 2026).
+- [[../../Lenses/Courses as field-building|Courses as field-building]]: BlueDot's co-founder on how the AI Safety Fundamentals course grew the field, why a course should pick its audience, the worry that it would speed up AGI, and why its impact is hard to measure (March 2024).
+- [[../../Lenses/AI safety talent needs in 2026|AI safety talent needs in 2026]]: MATS interviews with hiring managers and funders: the field is held back by too few senior mentors rather than too few newcomers, why fellowships matter as a hiring signal, and what technical and policy roles need (March 2026).
 - [University EA Groups Need Fixing (EA Forum)](https://forum.effectivealtruism.org/posts/euzDpFvbLqPdwCnXF/university-ea-groups-need-fixing): a former group president's critique of how intro fellowships, retreats and social rewards push students to adopt AI safety views by deferring to others rather than reasoning for themselves; a critic's view from inside (August 2023).
 
 ## Tests

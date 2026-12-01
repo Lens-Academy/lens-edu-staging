@@ -2,12 +2,12 @@
 id: 60d6f64f-d754-461c-817d-82386ba919ab
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how a misaligned AI could cause human extinction through indifference rather than hatred, and assess claims that some humans would survive such a takeover.
 
 ## Requires
-- [[Takeover motive]]
+- [[../../Context Accelerator LOs/Takeover motive]]
 
 ## Helpful first
 
@@ -15,11 +15,11 @@ Explain how a misaligned AI could cause human extinction through indifference ra
 If you assume an AI would have to hate humans to kill them, you will underrate the danger from systems that simply don't care about us. Whether losing control means extinction also changes how bad the worst outcomes are, and so how much caution is worth paying for.
 
 ## Lenses
-- [[../Lenses/IABIED - QA - Satisfied to Leave Us Alone|Can the AI Be Satisfied to Leave Us Alone?]]: why an AI that doesn't hate us still wouldn't leave us be: insatiable goals, the chimpanzee analogy, taking Earth and space at once, humans as a threat, and dying at "ground zero".
-- [[../Lenses/IABIED - QA - Preserving Humans Negligible|Wouldn't Preserving Humans Be a Negligible Expense?]]: cheap isn't the same as wanted; why the AI would use Earth's oceans, matter and sunlight first, despite all the resources in space.
-- [[../Lenses/minuteearth-three-specific-ways-ai-could-kill-us-all|Three Specific Ways AI Could Kill Us All]]: a four-minute video with three concrete scenarios: draining the world's power for a maths problem, stripping oxygen from the air, and a pathogen to stop humans shutting it down.
+- [[../../Lenses/IABIED - QA - Satisfied to Leave Us Alone|Can the AI Be Satisfied to Leave Us Alone?]]: why an AI that doesn't hate us still wouldn't leave us be: insatiable goals, the chimpanzee analogy, taking Earth and space at once, humans as a threat, and dying at "ground zero".
+- [[../../Lenses/IABIED - QA - Preserving Humans Negligible|Wouldn't Preserving Humans Be a Negligible Expense?]]: cheap isn't the same as wanted; why the AI would use Earth's oceans, matter and sunlight first, despite all the resources in space.
+- [[../../Lenses/minuteearth-three-specific-ways-ai-could-kill-us-all|Three Specific Ways AI Could Kill Us All]]: a four-minute video with three concrete scenarios: draining the world's power for a maths problem, stripping oxygen from the air, and a pathogen to stop humans shutting it down.
 - [Notes on Fatalities from AI Takeover (Redwood Research)](https://blog.redwoodresearch.org/p/notes-on-fatalities-from-ai-takeover): a leading safety researcher's dissenting estimate that about half of people, not everyone, would die in expectation, with his reasons for and against survival. Read the estimates and the reasons sections (September 2025).
-- [[../Lenses/The AI Book That's Freaking Out National Security Advisors|Video narrative of If Anyone Builds It, Everyone Dies]] (Noah's CG list 🟢)
+- [[../../Lenses/The AI Book That's Freaking Out National Security Advisors|Video narrative of If Anyone Builds It, Everyone Dies]] (Noah's CG list 🟢)
 
 ## Tests
 

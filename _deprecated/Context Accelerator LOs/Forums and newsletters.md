@@ -2,7 +2,7 @@
 id: 40c7e32c-b47c-4a04-a2c3-cc5c2bc0d38a
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Name the main forums, newsletters, podcasts and social media where AI risk is discussed (as of November 2026), say which communities use each, and pick ones worth following.
 

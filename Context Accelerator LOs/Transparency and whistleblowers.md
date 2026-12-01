@@ -9,7 +9,7 @@ Explain how disclosure rules and whistleblower protections help outsiders learn 
 ## Requires
 
 ## Helpful first
-- [[Frontier safety frameworks]]
+- [[../_deprecated/Context Accelerator LOs/Frontier safety frameworks]]
 
 ## Why it matters
 At frontier AI companies, test results, near misses, cut corners and how fast AI is speeding up the company's own research are usually seen first by staff, often before any model is released. Knowing what companies must disclose, and when insiders are protected for speaking up, helps you judge how much outsiders really know and which gaps in oversight matter most.

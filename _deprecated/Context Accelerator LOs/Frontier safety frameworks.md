@@ -2,12 +2,12 @@
 id: ad77f7eb-84b7-4932-add3-24c9a525af14
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how AI companies' safety frameworks link required safeguards to dangerous-capability thresholds, describe the voluntary commitments governments have brokered since 2023, and assess the main weaknesses of relying on them.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/AI evaluations]]
+- [[AI evaluations]]
 
 ## Helpful first
 
@@ -15,16 +15,16 @@ Explain how AI companies' safety frameworks link required safeguards to dangerou
 Safety frameworks and voluntary pledges are how frontier AI companies say they will manage catastrophic risks. Governments mostly rely on them; a few laws, such as California's SB 53, now require large developers to publish and follow one. Knowing how they work and where they fail helps you judge companies' safety claims and what binding rules must add.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Evaluations - Evaluation Frameworks|Evaluation Frameworks]]: how Anthropic, OpenAI and Google DeepMind use evaluations as gates for scaling.
-- [[../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures]]: what corporate self-governance can and can't do next to national and international rules.
+- [[../../Lenses/AI Safety Atlas - Evaluations - Evaluation Frameworks|Evaluation Frameworks]]: how Anthropic, OpenAI and Google DeepMind use evaluations as gates for scaling.
+- [[../../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures]]: what corporate self-governance can and can't do next to national and international rules.
 - https://metr.org/blog/2025-12-09-common-elements-of-frontier-ai-safety-policies/: what twelve companies' safety policies have in common (December 2025).
 - https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections: what Anthropic's 2026 rewrite of its policy dropped, and the case for and against it.
 - https://www.aljazeera.com/news/2026/9/29/trump-top-tech-firms-sign-accord-to-self-police-ai-development: the September 2026 White House accord and its critics.
-- [[../Lenses/metr-common-elements-of-frontier-ai-safety-policies|Common Elements of Frontier AI Safety Policies]] (Noah's CG list 🔴)
-- [[../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction]] (Noah's CG list 🟡)
+- [[../../Lenses/metr-common-elements-of-frontier-ai-safety-policies|Common Elements of Frontier AI Safety Policies]] (Noah's CG list 🔴)
+- [[../../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction]] (Noah's CG list 🟡)
 - [Anthropic's Responsible Scaling Policy v3](https://www.anthropic.com/news/responsible-scaling-policy-v3) (Noah's CG list)
-- [[../Lenses/openai-our-updated-preparedness-framework|OpenAI’s Preparedness Framework v2]] (Noah's CG list)
-- [[../Lenses/flynn-google-deepmind-strengthens-the-frontier-safety-framework|GDM’s Frontier Safety Framework v3]] (Noah's CG list)
+- [[../../Lenses/openai-our-updated-preparedness-framework|OpenAI’s Preparedness Framework v2]] (Noah's CG list)
+- [[../../Lenses/flynn-google-deepmind-strengthens-the-frontier-safety-framework|GDM’s Frontier Safety Framework v3]] (Noah's CG list)
 
 ## Tests
 #### Question: Choice

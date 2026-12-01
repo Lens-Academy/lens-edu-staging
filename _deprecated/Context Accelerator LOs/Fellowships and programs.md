@@ -2,7 +2,7 @@
 id: a05733b1-9565-492f-8bec-e4db89e99a70
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Name the main types of programs that help people into AI safety work as of November 2026, give an example of each, and pick the type that suits a person's background and goals.
 
