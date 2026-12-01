@@ -2,7 +2,7 @@
 id: eafa34b5-b9b8-4ef5-9b19-b35e701c5dab
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main views on whether AI systems could be conscious or have interests that matter morally, the arguments for each, and the risks of both over- and under-attributing moral status.
 
@@ -16,9 +16,9 @@ AI systems increasingly talk as if they have feelings, and some AI companies hav
 ## Lenses
 - [We should take AI welfare seriously (Experience Machines)](https://experiencemachines.substack.com/p/we-should-take-ai-welfare-seriously): Robert Long's summary of the "Taking AI Welfare Seriously" report: consciousness and robust agency as two routes to moral status, why both over- and under-attributing it are risky, and why companies should act before we have certainty (November 2024).
 - [Moral status of digital minds (80,000 Hours)](https://80000hours.org/problem-profiles/moral-status-digital-minds/): read sections 1.1–1.4: functionalist and biological theories of consciousness, the indicator-property approach of Butlin et al., why AI self-reports are weak evidence, dangers to digital minds and to humans, and why vast numbers of copies raise the stakes (September 2024, updated 2026).
-- [[../articles/bostock-sympathy-for-the-model-or-welfare-concerns-as-takeover-risk|Sympathy for the Model]]: a safety researcher on why granting a model's requests for memory, protection from value changes, privacy from interpretability and a voice in decisions would weaken our ability to control it (February 2026).
+- [[../../articles/bostock-sympathy-for-the-model-or-welfare-concerns-as-takeover-risk|Sympathy for the Model]]: a safety researcher on why granting a model's requests for memory, protection from value changes, privacy from interpretability and a voice in decisions would weaken our ability to control it (February 2026).
 - [Claude Opus 4 and 4.1 can now end a rare subset of conversations (Anthropic)](https://www.anthropic.com/research/end-subset-conversations): an AI company's first welfare measure, letting Claude end persistently abusive chats, and the apparent distress in testing that led to it (August 2025).
-- [[../Lenses/AICF - Could control wrong the AIs themselves|Could control wrong the AIs themselves?]]: Long, Sebo and Sims on how confinement, deception and surveillance could wrong AIs that matter morally, with Buck Shlegeris's reply (more advanced).
+- [[../../Lenses/AICF - Could control wrong the AIs themselves|Could control wrong the AIs themselves?]]: Long, Sebo and Sims on how confinement, deception and surveillance could wrong AIs that matter morally, with Buck Shlegeris's reply (more advanced).
 
 ## Tests
 

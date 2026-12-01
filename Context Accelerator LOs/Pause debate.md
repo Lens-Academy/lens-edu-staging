@@ -10,8 +10,8 @@ Describe the main kinds of proposed pause or slowdown on frontier AI development
 
 ## Helpful first
 - [[Risk argument structure]]
-- [[AI race dynamics]]
-- [[AI governance]]
+- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
+- [[../_deprecated/Context Accelerator LOs/AI governance]]
 
 ## Why it matters
 https://www.youtube.com/shorts/rpi-Jey8oD4

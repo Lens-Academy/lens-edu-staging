@@ -9,7 +9,7 @@ Describe the main federal US approaches to AI since 2025, including recent execu
 ## Requires
 
 ## Helpful first
-- [[AI industry lobbying]]
+- [[../_deprecated/Context Accelerator LOs/AI industry lobbying]]
 
 ## Why it matters
 Most frontier AI labs are based in the US, so US rules shape how the most capable systems are built and tested. Knowing which rules are binding, which are voluntary, and who can override whom helps you judge new proposals and see where advocacy can change outcomes.

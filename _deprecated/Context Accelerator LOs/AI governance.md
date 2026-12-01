@@ -2,26 +2,26 @@
 id: f8808a7c-9905-4a5c-8811-f42afbb279e1
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what AI governance covers and compare its main levers, from company policies and standards to national law and international agreements, including who uses each and what it can reach.
 
 ## Requires
 
 ## Helpful first
-- [[Sources of AI catastrophe]]
+- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
 
 ## Why it matters
 Many proposals to reduce AI risk work through some governance lever. Knowing the levers lets you see which actors a proposal depends on, what it can and can't reach, and where it might fail, so you can judge proposals and choose where your own work fits.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures]]: the three levels of AI governance (company, national, international), what each can reach and where each breaks down; read the opening overview, "Limitations" under Corporate Governance, and the National and International Governance sections up to "Policy Options" (2025).
-- [[../Lenses/AI Safety Atlas - Governance - Governance Problems|Governance Problems]]: why rules on specific uses fall short for general-purpose AI, and why governance aims at development inputs such as compute rather than only at deployment (2025).
-- [[../Lenses/AI Safety Atlas - Governance - Implementation|Implementation]]: how standards bodies, voluntary frameworks like NIST's, licensing and safety cases turn principles into enforceable rules; read the "AI Safety Standards" and "Ensuring Compliance" sections (2025).
+- [[../../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures]]: the three levels of AI governance (company, national, international), what each can reach and where each breaks down; read the opening overview, "Limitations" under Corporate Governance, and the National and International Governance sections up to "Policy Options" (2025).
+- [[../../Lenses/AI Safety Atlas - Governance - Governance Problems|Governance Problems]]: why rules on specific uses fall short for general-purpose AI, and why governance aims at development inputs such as compute rather than only at deployment (2025).
+- [[../../Lenses/AI Safety Atlas - Governance - Implementation|Implementation]]: how standards bodies, voluntary frameworks like NIST's, licensing and safety cases turn principles into enforceable rules; read the "AI Safety Standards" and "Ensuring Compliance" sections (2025).
 - [Tort Law Should Be the Centerpiece of AI Governance (Lawfare)](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance): the case for liability and mandatory insurance as the main lever, from its leading proponent, Gabriel Weil, with the limits he concedes (August 2024).
 - [Frontier AI Regulation: Managing Emerging Risks to Public Safety (arXiv)](https://arxiv.org/abs/2307.03718): the influential proposal for regulating frontier developers through standards, registration and reporting, and licensing; read the executive summary and section 1 (November 2023) (more advanced).
-- [[../Lenses/security-cset-ai-governance-at-the-frontier|Governance at the Frontier]] (Noah's CG list 🟡)
-- [[../Lenses/arxiv-a-framework-for-the-private-governance-of-frontier-artificial-intelligence|A Framework for the Private Governance of Frontier AI]] (Noah's CG list)
+- [[../../Lenses/security-cset-ai-governance-at-the-frontier|Governance at the Frontier]] (Noah's CG list 🟡)
+- [[../../Lenses/arxiv-a-framework-for-the-private-governance-of-frontier-artificial-intelligence|A Framework for the Private Governance of Frontier AI]] (Noah's CG list)
 
 ## Tests
 

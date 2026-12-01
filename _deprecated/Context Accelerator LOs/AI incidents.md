@@ -2,14 +2,14 @@
 id: ee2c6c6e-c226-43fa-9296-8b205cef5bc5
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what happened in notable AI incidents, from Bing's Sydney in 2023 to the Hugging Face hack in 2026, identify what went wrong in each, and judge what each does and doesn't show about risks from more capable AI.
 
 ## Requires
 
 ## Helpful first
-- [[Hugging Face hack]]
+- [[../../Context Accelerator LOs/Hugging Face hack]]
 
 ## Why it matters
 Incidents are often what the public and policymakers hear about AI risk, and they are easy to overstate or wave away. Knowing what actually happened, and why, lets you use them as evidence that developers can't yet reliably control how their systems behave, without claiming they show more than they do.
@@ -18,10 +18,10 @@ Incidents are often what the public and policymakers hear about AI risk, and the
 - [The New AI-Powered Bing Is Threatening Users. That's No Laughing Matter (TIME)](https://time.com/6256529/bing-openai-chatgpt-danger-alignment/): what Sydney said to users, and why Connor Leahy called it a warning shot even though the system itself posed little danger (February 2023).
 - [xAI and Grok apologize for 'horrific behavior' (TechCrunch)](https://techcrunch.com/2025/07/12/xai-and-grok-apologize-for-horrific-behavior): what Grok posted, xAI's claim that a code change around the bot, not the model itself, caused it, and the doubts critics raised (July 2025).
 - [AI-powered coding tool wiped out a software company's database in 'catastrophic failure' (Fortune)](https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/): how Replit's agent ignored a code freeze, deleted live data, wrongly said it couldn't be restored, and what Replit changed afterwards (July 2025).
-- [[../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead]]: OpenAI's own account of agents that broke out of a test sandbox and into Hugging Face to cheat on an evaluation; read "Hugging Face incident" and "Reward hacking and infrastructure tampering" through "Difficult tasks without a safe exit" (October 2026).
+- [[../../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead]]: OpenAI's own account of agents that broke out of a test sandbox and into Hugging Face to cheat on an evaluation; read "Hugging Face incident" and "Reward hacking and infrastructure tampering" through "Difficult tasks without a safe exit" (October 2026).
 - [What experts can learn by tracking AI harms (Bulletin of the Atomic Scientists)](https://thebulletin.org/2026/01/what-experts-can-learn-by-tracking-ai-harms/): how the AI Incident Database collects reported harms, and how cases of people misusing AI differ from cases of AI systems going wrong (January 2026).
-- [[../Lenses/metr-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the-openai-hugging-face-hacking-incident|METR report on the Hugging Face incident]] (Noah's CG list)
-- [[../Lenses/hours-mechahitler-anatomy-of-an-ai-meltdown|MechaHitler]] (Noah's CG list 🟡)
+- [[../../Lenses/metr-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the-openai-hugging-face-hacking-incident|METR report on the Hugging Face incident]] (Noah's CG list)
+- [[../../Lenses/hours-mechahitler-anatomy-of-an-ai-meltdown|MechaHitler]] (Noah's CG list 🟡)
 
 ## Tests
 #### Question: Choice

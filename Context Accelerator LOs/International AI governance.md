@@ -9,7 +9,7 @@ Describe the main existing international efforts on AI (the summit series, UN pr
 ## Requires
 
 ## Helpful first
-- [[AI governance]]
+- [[../_deprecated/Context Accelerator LOs/AI governance]]
 
 ## Why it matters
 Any future global agreement on AI will build on these forums or replace them. Knowing what they have achieved, and where agreement broke down, lets you judge treaty proposals realistically, read summit news correctly, and see where shared scientific evidence already exists.
