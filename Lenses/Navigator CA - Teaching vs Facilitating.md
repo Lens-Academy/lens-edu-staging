@@ -10,7 +10,7 @@ reading_minutes: 8
 #### Text
 content:: A teacher's job is to **transfer knowledge**. The teacher is the source of information. Success looks like: at the end of the class, students know what the teacher knew at the start.
 
-A facilitator's job is to **help a group think together** about material they've already encountered. The facilitator is not the source of the knowledge; success looks like: at the end of the session, participants understand the material better than they could have alone — and feel more grounded in what they want to do about it. The group helps each other both interrogate the ideas and locate themselves in relation to them.
+A facilitator's job is to **help a group think together** about material they've already encountered. The facilitator is not the source of the knowledge. Success looks like: at the end of the session, participants understand the material better than they could have alone, and feel more grounded in what they want to do about it. The group helps each other both interrogate the ideas and locate themselves in relation to them.
 
 This shift changes many of the moves you make:
 
@@ -19,8 +19,8 @@ This shift changes many of the moves you make:
 | Someone asks a question | Answer it | Often, reflect it back to the group first |
 | Someone is wrong | Correct them | Ask a question that exposes the issue |
 | Conversation goes quiet | Fill the silence | Wait (5–10 seconds) |
-| Someone dominates | Let them; they're engaged | Redirect — others need air |
-| You don't know | Look it up later | Say so out loud; ask the group |
+| Someone dominates | Let them. They're engaged | Redirect. Others need air |
+| You don't know | Look it up later | Say so out loud. Ask the group |
 | You have a view | Give it as the answer | Share it later in the discussion, as one view among others |
 | At the end | "Today we covered…" | "What did each of you take from this?" |
 
@@ -37,7 +37,7 @@ As you watch, hold this question: which mode do you naturally default to? Most p
 In an online setting, the pull toward teaching is even stronger:
 
 - You can't read body language easily, so silence feels worse.
-- You're framed in a box at the centre of attention — it looks like you should be talking.
+- You're framed in a box at the centre of attention. It looks like you should be talking.
 - Participants are often passive in other online contexts (Zoom calls, lectures, webinars), so their default is to listen, not to speak.
 
 It's easy to drift into teaching without noticing. Much of this course helps you notice that pull, and choose what the group needs.
