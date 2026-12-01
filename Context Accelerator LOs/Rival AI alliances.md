@@ -2,7 +2,7 @@
 id: eb84d500-464b-4eba-b5b1-b2b9a2b8bb3d
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what the US-led Pax Silica declaration and the China-led World AI Cooperation Organization (WAICO) each aim to do, and explain what their memberships, both rival and overlapping, suggest about how far AI governance is splitting into blocs.
 
@@ -10,7 +10,7 @@ Describe what the US-led Pax Silica declaration and the China-led World AI Coope
 
 ## Helpful first
 - [[International AI governance]]
-- [[US–China AI competition]]
+- [[../../Context Accelerator LOs/US–China AI competition]]
 
 ## Why it matters
 Pax Silica and WAICO come up often in 2026 policy discussion. Knowing what each covers and who belongs helps you read news on chips and AI diplomacy, and judge whether a proposed international safety agreement could realistically include both the US and China.

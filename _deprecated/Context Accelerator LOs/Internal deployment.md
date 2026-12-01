@@ -2,22 +2,22 @@
 id: b039b7a4-2334-4711-a72c-9d326f65a99c
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what internal deployment of frontier AI models is, what risks it raises, and why rules and safety checks triggered by public release can miss it.
 
 ## Requires
 
 ## Helpful first
-- [[Automated AI research]]
+- [[../../Context Accelerator LOs/Automated AI research]]
 
 ## Why it matters
 The strongest AI systems are often used first inside AI companies, including to speed up AI research. In November 2026, METR estimated Anthropic's research was moving about twice as fast as in 2024–25, mostly because of its own AI use. If you only watch public releases, you'll misjudge how advanced AI is and miss where oversight and security matter most.
 
 ## Lenses
-- [[../articles/chan-ai-models-can-be-dangerous-before-public-deployment|AI Models Can Be Dangerous Before Public Deployment]]: METR on why testing only before public release misses the risks of theft, insider misuse and misaligned AI used inside the lab, and what earlier testing, monitoring and transparency would look like (January 2025).
+- [[../../articles/chan-ai-models-can-be-dangerous-before-public-deployment|AI Models Can Be Dangerous Before Public Deployment]]: METR on why testing only before public release misses the risks of theft, insider misuse and misaligned AI used inside the lab, and what earlier testing, monitoring and transparency would look like (January 2025).
 - [The Hidden AI Frontier (AI Frontiers)](https://ai-frontiers.org/articles/the-hidden-ai-frontier): why the most capable models stay inside companies for months, why AI that speeds up AI research makes them worth keeping internal and worth stealing, and what government oversight could do (August 2025).
-- [[../video_transcripts/far-ai-mary-phuong-ai-control-addressing-risks-from-agentic-internal-deployments-technical-ai-policy|Risks from Agentic Internal Deployments]]: a Google DeepMind researcher on why AI agents working inside a lab, with access to weights, compute and safety code, are where misalignment could do most harm; read up to "AI control in five minutes" (May 2025).
+- [[../../video_transcripts/far-ai-mary-phuong-ai-control-addressing-risks-from-agentic-internal-deployments-technical-ai-policy|Risks from Agentic Internal Deployments]]: a Google DeepMind researcher on why AI agents working inside a lab, with access to weights, compute and safety code, are where misalignment could do most harm; read up to "AI control in five minutes" (May 2025).
 - [Internal Deployment Gaps in AI Regulation (arXiv)](https://arxiv.org/abs/2601.08005): how US and EU rules, including California's SB 53, New York's RAISE Act and the EU AI Act, do and don't cover models used only inside companies, and three gaps they leave (February 2026) (more advanced).
 
 ## Tests

@@ -19,7 +19,7 @@ slug:: 2-2-what-ai-can-do-today{--{"author":"James's AI","timestamp":17961567933
 ## LO: [[../_deprecated/Context Accelerator LOs/AI agents]]
 ## LO: [[../Context Accelerator LOs/Current AI capabilities]]
 ## LO: [[../_deprecated/Context Accelerator LOs/AI coding]]
-## LO: [[../Context Accelerator LOs/Jagged capabilities]]
+## LO: [[../_deprecated/Context Accelerator LOs/Jagged capabilities]]
 ## LO: [[../Context Accelerator LOs/AI time horizons]]
 
 # Submodule: 2.3 How fast it could go

@@ -2,7 +2,7 @@
 id: c5928a87-923e-46e7-82ca-8149a56573c6
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how researchers try to read what a model is computing from its internal activations, what current methods can and can't yet show, and why this could catch misalignment that testing behaviour would miss.
 
@@ -16,24 +16,24 @@ Explain how researchers try to read what a model is computing from its internal 
 A model that is scheming could behave well whenever it is tested, so checking its outputs may not be enough. Some labs now use interpretability in their pre-deployment safety checks. Knowing what it can show, and what it can't, helps you judge safety claims that rely on it and see why many researchers hope it matures in time.
 
 ## Lenses
-- [[../articles/darioamodei-dario-amodei-the-urgency-of-interpretability|The Urgency of Interpretability]]: why we don't understand the AI we build, and how researchers have started to pick out the concepts a model uses and trace how it reaches an answer. Read from "The Dangers of Ignorance" to the end of "The Utility of Interpretability", plus footnote 8. This is the hopeful case, from the head of a leading lab (April 2025).
+- [[../../articles/darioamodei-dario-amodei-the-urgency-of-interpretability|The Urgency of Interpretability]]: why we don't understand the AI we build, and how researchers have started to pick out the concepts a model uses and trace how it reaches an answer. Read from "The Dangers of Ignorance" to the end of "The Utility of Interpretability", plus footnote 8. This is the hopeful case, from the head of a leading lab (April 2025).
 - [Reasoning Models Don't Always Say What They Think (Anthropic)](https://www.anthropic.com/research/reasoning-models-dont-say-think): an experiment showing that when AI models explain their reasoning step by step, they often leave out what really drove their answer, including when they are cheating (April 2025).
 - [Natural Language Autoencoders (Anthropic)](https://www.anthropic.com/research/natural-language-autoencoders): a new tool that turns a model's internal workings into readable sentences. It revealed that a model suspected it was being tested without saying so, and the post is frank about the tool's mistakes and costs (May 2026).
-- [[../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI]]: a leading interpretability researcher explains why looking inside a model won't reliably catch an AI that is hiding its goals, and why it is still worth using as one safety check among several. One side of a live debate, replying to Amodei (May 2025).
-- [[../Lenses/AI Safety Atlas - Goal Misgeneralization - Detection|Detecting Hidden Goals]]: a textbook survey of the methods for catching a model that hides misaligned goals, what each one has shown and where each one fails. The "Linear Probes" section is the part most worth reading (more advanced).
-- [[../Lenses/transformer-circuits-interpretability-dreams|Interpretability Dreams]] (Noah's CG list 🔴)
-- [[../Lenses/sharkey-open-problems-in-mechanistic-interpretability|Open Problems in Mechanistic Interpretability]] (Noah's CG list 🟡)
-- [[../Lenses/nanda-progress-measures-for-grokking-via-mechanistic-interpretability|Progress Measures for Grokking]] (Noah's CG list 🟡)
-- [[../Lenses/nanda-a-longlist-of-theories-of-impact-for-interpretability|Theories of impact for interpretability]] (Noah's CG list 🟢)
-- [[../Lenses/transformer-circuits-towards-monosemanticity-decomposing-language-models-with-dictionary-learning|Towards Monosemanticity]] (Noah's CG list)
-- [[../Lenses/medium-just-a-moment|Negative Results for SAEs]] (Noah's CG list)
-- [[../Lenses/transformer-circuits-a-mathematical-framework-for-transformer-circuits|A Mathematical Framework for Transformer Circuits]] (Noah's CG list)
-- [[../Lenses/lawrencec-causal-scrubbing-a-method-for-rigorously-testing-interpretability-hypotheses-redwood-research|Causal Scrubbing]] (Noah's CG list)
-- [[../Lenses/dunefsky-transcoders-find-interpretable-llm-feature-circuits|Transcoders Find Interpretable LLM Feature Circuits]] (Noah's CG list)
-- [[../Lenses/circuits-on-the-biology-of-a-large-language-model|On the Biology of a Large Language Model]] (Noah's CG list)
-- [[../Lenses/karvonen-activation-oracles-training-and-evaluating-llms-as-general-purpose-activation-explainers|Activation Oracles]] (Noah's CG list)
-- [[../Lenses/shai-transformers-represent-belief-state-geometry-in-their-residual-stream|Transformers Represent Belief State Geometry in their Residual Stream]] (Noah's CG list)
-- [[../Lenses/anthropic-simple-probes-can-catch-sleeper-agents|Probes catch sleeper agents]] (Noah's CG list)
+- [[../../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI]]: a leading interpretability researcher explains why looking inside a model won't reliably catch an AI that is hiding its goals, and why it is still worth using as one safety check among several. One side of a live debate, replying to Amodei (May 2025).
+- [[../../Lenses/AI Safety Atlas - Goal Misgeneralization - Detection|Detecting Hidden Goals]]: a textbook survey of the methods for catching a model that hides misaligned goals, what each one has shown and where each one fails. The "Linear Probes" section is the part most worth reading (more advanced).
+- [[../../Lenses/transformer-circuits-interpretability-dreams|Interpretability Dreams]] (Noah's CG list 🔴)
+- [[../../Lenses/sharkey-open-problems-in-mechanistic-interpretability|Open Problems in Mechanistic Interpretability]] (Noah's CG list 🟡)
+- [[../../Lenses/nanda-progress-measures-for-grokking-via-mechanistic-interpretability|Progress Measures for Grokking]] (Noah's CG list 🟡)
+- [[../../Lenses/nanda-a-longlist-of-theories-of-impact-for-interpretability|Theories of impact for interpretability]] (Noah's CG list 🟢)
+- [[../../Lenses/transformer-circuits-towards-monosemanticity-decomposing-language-models-with-dictionary-learning|Towards Monosemanticity]] (Noah's CG list)
+- [[../../Lenses/medium-just-a-moment|Negative Results for SAEs]] (Noah's CG list)
+- [[../../Lenses/transformer-circuits-a-mathematical-framework-for-transformer-circuits|A Mathematical Framework for Transformer Circuits]] (Noah's CG list)
+- [[../../Lenses/lawrencec-causal-scrubbing-a-method-for-rigorously-testing-interpretability-hypotheses-redwood-research|Causal Scrubbing]] (Noah's CG list)
+- [[../../Lenses/dunefsky-transcoders-find-interpretable-llm-feature-circuits|Transcoders Find Interpretable LLM Feature Circuits]] (Noah's CG list)
+- [[../../Lenses/circuits-on-the-biology-of-a-large-language-model|On the Biology of a Large Language Model]] (Noah's CG list)
+- [[../../Lenses/karvonen-activation-oracles-training-and-evaluating-llms-as-general-purpose-activation-explainers|Activation Oracles]] (Noah's CG list)
+- [[../../Lenses/shai-transformers-represent-belief-state-geometry-in-their-residual-stream|Transformers Represent Belief State Geometry in their Residual Stream]] (Noah's CG list)
+- [[../../Lenses/anthropic-simple-probes-can-catch-sleeper-agents|Probes catch sleeper agents]] (Noah's CG list)
 
 ## Tests
 #### Question: Choice

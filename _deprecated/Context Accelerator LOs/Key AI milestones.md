@@ -2,7 +2,7 @@
 id: b13ccb6a-812f-4808-9be9-92d707c0b8bc
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe about ten key AI developments, from AlexNet in 2012 to the reasoning models and coding agents of the mid-2020s, say what new ability each showed, and recognise that recent progress came largely from training with more compute.
 
@@ -14,7 +14,7 @@ Describe about ten key AI developments, from AlexNet in 2012 to the reasoning mo
 Arguments about AI risk often point to how quickly AI went from beating humans at Go to winning olympiad maths gold and, by 2026, proving new maths results and writing much of AI companies' code. Knowing these milestones lets you judge claims of rapid progress, and seeing that more compute drove much of it helps you reason about what comes next.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Capabilities - Current Capabilities|What AI can do today]]: AlphaGo's Move 37, MuZero learning without human data, the first reasoning model (o1), 2025 IMO gold and AlphaFold's Nobel; read the sections Games, Text Generation and Reasoning and Research (late 2025).
+- [[../../Lenses/AI Safety Atlas - Capabilities - Current Capabilities|What AI can do today]]: AlphaGo's Move 37, MuZero learning without human data, the first reasoning model (o1), 2025 IMO gold and AlphaFold's Nobel; read the sections Games, Text Generation and Reasoning and Research (late 2025).
 - [Why the deep learning boom caught almost everyone by surprise (Understanding AI)](https://www.understandingai.org/p/why-the-deep-learning-boom-caught): how ImageNet, Nvidia's GPUs and a much bigger neural network came together in AlexNet's 2012 win (November 2024).
 - [When will AGI arrive? (80,000 Hours)](https://80000hours.org/agi/guide/when-will-agi-arrive/): what drove progress from GPT-2 to today: more pretraining compute, human feedback for chatbots, reasoning models trained with reinforcement learning, and longer thinking; read Section I, "What's driven recent AI progress?" (updated October 2026).
 - [The Bitter Lesson (Rich Sutton)](http://www.incompleteideas.net/IncIdeas/BitterLesson.html): the classic short essay arguing that 70 years of AI show general methods using more computation beat hand-built human knowledge (March 2019).

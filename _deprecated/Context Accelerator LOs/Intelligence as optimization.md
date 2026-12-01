@@ -2,7 +2,7 @@
 id: d19b0c3a-3883-4478-b7d6-8cf7f0741c9b
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe intelligence as the ability to steer the world into narrow target states across many domains, contrast it with other definitions, and explain why differences between humans may be a poor guide to how capable AI could be.
 
@@ -14,9 +14,9 @@ Describe intelligence as the ability to steer the world into narrow target state
 If you picture a superintelligence as a very clever human, you may expect to outwit or contain it the way societies handle clever people. The optimization framing suggests the human range is a narrow band on a much longer scale, which changes how much margin for error safety plans can assume.
 
 ## Lenses
-- [[../Lenses/Efficient Cross-Domain Optimization|Efficient Cross-Domain Optimization]]: Yudkowsky's definition of intelligence as steering the future across many domains with few resources. It covers Deep Blue, bees and beavers as narrow optimizers, evolution as a slow, wasteful one, and why the asteroid and the tiger are no match for a cross-domain mind (2008).
-- [[../articles/urban-artificial-intelligence-revolution|The Road to Superintelligence]]: read the section "The Road From AGI to ASI". It covers why everyone from the "village idiot" to Einstein sits in a tiny band of the intelligence scale, and the limits on speed, size and reliability that human brains share and machines need not (2015).
-- [[../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]: read only the "Case Studies" section. It sets intelligence as goal achievement (Legg and Hutter) beside skill-acquisition efficiency (Chollet), Turing's behaviourism and consciousness-based views, and explains why capability is what matters for safety.
+- [[../../Lenses/Efficient Cross-Domain Optimization|Efficient Cross-Domain Optimization]]: Yudkowsky's definition of intelligence as steering the future across many domains with few resources. It covers Deep Blue, bees and beavers as narrow optimizers, evolution as a slow, wasteful one, and why the asteroid and the tiger are no match for a cross-domain mind (2008).
+- [[../../articles/urban-artificial-intelligence-revolution|The Road to Superintelligence]]: read the section "The Road From AGI to ASI". It covers why everyone from the "village idiot" to Einstein sits in a tiny band of the intelligence scale, and the limits on speed, size and reliability that human brains share and machines need not (2015).
+- [[../../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]: read only the "Case Studies" section. It sets intelligence as goal achievement (Legg and Hutter) beside skill-acquisition efficiency (Chollet), Turing's behaviourism and consciousness-based views, and explains why capability is what matters for safety.
 - [Measuring Optimization Power (LessWrong)](https://www.lesswrong.com/posts/Q4hLMDrFd8fbteeZ8/measuring-optimization-power): Yudkowsky's proposal to measure optimization by how small a fraction of possible outcomes is as good or better by the optimizer's preferences, counted in bits (October 2008) (more advanced).
 
 ## Tests
