@@ -2,7 +2,7 @@
 id: eff426bc-25b8-4a97-b49d-fee4d7d5c7d5
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what an AI model is in the mathematical sense, and why a trained model amounts to its weights, so that anyone with a copy of the weights can run the model without repeating its training.
 
@@ -15,10 +15,10 @@ Explain what an AI model is in the mathematical sense, and why a trained model a
 Many AI policy disputes are about weights: whether to release them openly, how to stop them being stolen, and who may run them. Knowing that the weights are the model shows why a leak can't be undone and why a company's safeguards don't come along with a copied model.
 
 ## Lenses
-- [[../video_transcripts/3blue1brown-large-language-models-explained-briefly|Large Language Models Explained Briefly]]: a language model as a mathematical function whose behaviour is set entirely by billions of weights, tuned in training that takes vast computation (2024).
+- [[../../video_transcripts/3blue1brown-large-language-models-explained-briefly|Large Language Models Explained Briefly]]: a language model as a mathematical function whose behaviour is set entirely by billions of weights, tuned in training that takes vast computation (2024).
 - [Intro to Large Language Models (Andrej Karpathy, YouTube)](https://www.youtube.com/watch?v=zjkBMFhNj_g): watch 0:00–17:52. A model is just a weights file plus a short program to run it; training is costly, running it is cheap, and fine-tuning changes the weights (November 2023).
 - [Securing AI Model Weights: Q&A with Sella Nevo (RAND)](https://www.rand.org/pubs/commentary/2024/05/securing-ai-model-weights-qa-with-sella-nevo.html): why weights hold everything a model has learned, so a thief can skip the compute, data and research behind them (May 2024).
-- [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies]]: read "External Access Controls" and "Internal Access Controls". API access keeps the weights on the company's servers; open weights can't be recalled or patched and their safeguards can be fine-tuned away; leaked weights escape every external control.
+- [[../../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies]]: read "External Access Controls" and "Internal Access Controls". API access keeps the weights on the company's servers; open weights can't be recalled or patched and their safeguards can be fine-tuned away; leaked weights escape every external control.
 
 ## Tests
 #### Question: Choice

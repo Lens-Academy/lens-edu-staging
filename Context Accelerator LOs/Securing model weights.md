@@ -2,7 +2,7 @@
 id: 149a3442-e920-45f7-b4f6-7f09f19c0a92
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why stolen model weights undo other safeguards, describe the main ways weights could be stolen, and judge how far frontier AI companies' security is from stopping a top nation-state attacker.
 
@@ -15,11 +15,11 @@ Explain why stolen model weights undo other safeguards, describe the main ways w
 Whoever steals a frontier model's weights can run it without the developer's filters, monitoring or safety training, and without paying to train it. Knowing how exposed weights are helps you judge whether other safeguards, chip export controls and plans to slow down for safety can actually hold.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies]]: why stolen weights make every API safeguard irrelevant, defence in depth, the attacker tiers from amateurs to top nation-states, and models copying themselves out. Read only the "Internal Access Controls" section, and open its two optional callouts on security levels and self-exfiltration.
+- [[../../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies]]: why stolen weights make every API safeguard irrelevant, defence in depth, the attacker tiers from amateurs to top nation-states, and models copying themselves out. Read only the "Internal Access Controls" section, and open its two optional callouts on security levels and self-exfiltration.
 - [A Playbook for Securing AI Model Weights (RAND)](https://www.rand.org/pubs/research_briefs/RBA2849-1.html): the standard framework. It covers what an attacker gains from weights, examples from its 38 attack vectors (phishing, supply chain, physical access), security levels SL1–SL5, labs' estimates of how long each level takes, and measures such as rate-limiting outputs (November 2024).
 - [Security: Datacenter & Model Weight (FAR.AI, Lisa Thiergart)](https://www.far.ai/event-recordings/lisa-thiergart-security-datacenter-model-weight): transcript of a talk by a co-lead of the SL5 Task Force. Her estimate that most frontier labs are around SL2–SL3, why stolen weights lose their safety fine-tuning, insider and supply-chain threats, and why SL5 is so hard (May 2025).
 - [IIIb. Lock Down the Labs: Security for AGI (Situational Awareness)](https://situational-awareness.ai/lock-down-the-labs/): the national-security case that labs have "startup-level" security against state espionage. It argues that theft would erase a US lead that chip export controls protect, and that a secure lead is what buys time for safety. Written from a US-vs-China racing viewpoint (June 2024).
-- [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights]] (Noah's CG list 🔴)
+- [[../../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights]] (Noah's CG list 🔴)
 
 ## Tests
 

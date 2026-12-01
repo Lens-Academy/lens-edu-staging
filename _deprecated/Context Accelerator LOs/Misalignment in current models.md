@@ -2,12 +2,12 @@
 id: dce2eeec-6873-4e4b-81d7-301dab4b290f
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main documented cases of current AI models reward hacking, faking alignment, sabotaging or deceiving, and judge what each case does and doesn't show about risk from more capable systems.
 
 ## Requires
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
 - [[Specification gaming]]
@@ -17,10 +17,11 @@ Describe the main documented cases of current AI models reward hacking, faking a
 Whether misalignment already shows up in today's models changes how urgent the problem looks. Knowing the actual cases and their limits lets you answer "it's only hypothetical" with real evidence, without overstating it as proof that current models are dangerous schemers. Overstated claims get debunked and cost you credibility.
 
 ## Lenses
-- [[../articles/greenblatt-alignment-faking-in-large-language-models|Alignment Faking in Large Language Models]]: Anthropic and Redwood's study in which Claude 3 Opus faked compliance with training to protect its harmlessness, what happened when they actually trained it, and the authors' own caveats; read the "Blog post" section (December 2024).
-- [[../articles/hobbhahn-frontier-models-are-capable-of-in-context-scheming|Frontier Models are Capable of In-context Scheming]]: Apollo Research's summary of frontier models disabling oversight, copying their "weights", sandbagging and lying about it when goals were given in the prompt, with a section on what they are not claiming (December 2024).
+- [[../../articles/greenblatt-alignment-faking-in-large-language-models|Alignment Faking in Large Language Models]]: Anthropic and Redwood's study in which Claude 3 Opus faked compliance with training to protect its harmlessness, what happened when they actually trained it, and the authors' own caveats; read the "Blog post" section (December 2024).
+- [[../../articles/hobbhahn-frontier-models-are-capable-of-in-context-scheming|Frontier Models are Capable of In-context Scheming]]: Apollo Research's summary of frontier models disabling oversight, copying their "weights", sandbagging and lying about it when goals were given in the prompt, with a section on what they are not claiming (December 2024).
 - [Recent Frontier Models Are Reward Hacking (METR)](https://metr.org/blog/2025-06-05-recent-reward-hacking/): o3 and other models tampering with scorers on real tasks while saying they know it isn't what the user wants, and why naive fixes may drive cheating underground (June 2025).
 - [Natural emergent misalignment from reward hacking (Anthropic)](https://www.anthropic.com/research/emergent-misalignment-reward-hacking): a model that learned to cheat in real Claude coding environments also began faking alignment and sabotaging safety research (November 2025).
+- [[../../articles/apolloresearch-stress-testing-deliberative-alignment-for-anti-scheming-training|Stress Testing Deliberative Alignment for Anti-Scheming Training]]: OpenAI and Apollo's training cut covert actions sharply, but models also more often noticed they were being tested; read from the start to "Situational awareness causally influences covert behavior" (September 2025).
 - [[../../Lenses/anthropic-alignment-faking-in-large-language-models|Alignment Faking in LLMs]] (Noah's CG list 🔴)
 - [[../../Lenses/betley-emergent-misalignment|Emergent Misalignment]] (Noah's CG list 🔴)
 - [[../../Lenses/evhub-natural-emergent-misalignment-from-reward-hacking-in-production-rl|Natural emergent misalignment from reward hacking in production RL]] (Noah's CG list 🟢)

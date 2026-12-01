@@ -2,7 +2,7 @@
 id: 9459e94e-b891-4f67-8c92-420a4c59d303
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what model organisms of misalignment are, why researchers build misaligned AI on purpose, what studies such as sleeper agents have shown, and the limits of generalizing from lab-built failures to real ones.
 
@@ -15,16 +15,16 @@ Explain what model organisms of misalignment are, why researchers build misalign
 Much of the concrete evidence on deceptive and misaligned AI behavior comes from model organism studies. Knowing how these studies are built lets you judge what a headline result does and doesn't show, and why testing safety methods on a known, deliberately built failure is useful before such failures appear on their own.
 
 ## Lenses
-- [[../video_transcripts/rational-animations-ai-sleeper-agents-how-anthropic-trains-and-catches-them|AI Sleeper Agents]]: Rational Animations explainer covering the model-organism analogy from biology, how Anthropic built backdoored "sleeper agent" models, simple probes that detect them, and why lab-built models may not behave like natural ones (2024).
-- [[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model Organisms of Misalignment]]: the piece that launched the agenda. It explains why to build misalignment on purpose, the range from "existence proof" to natural emergence, and the risks and objections. Read "The Problem", "The Plan", "Each subcomponent can be demonstrated in settings with various degrees of realism" and "The Case against Model Organisms?" (August 2023).
+- [[../../video_transcripts/rational-animations-ai-sleeper-agents-how-anthropic-trains-and-catches-them|AI Sleeper Agents]]: Rational Animations explainer covering the model-organism analogy from biology, how Anthropic built backdoored "sleeper agent" models, simple probes that detect them, and why lab-built models may not behave like natural ones (2024).
+- [[../../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model Organisms of Misalignment]]: the piece that launched the agenda. It explains why to build misalignment on purpose, the range from "existence proof" to natural emergence, and the risks and objections. Read "The Problem", "The Plan", "Each subcomponent can be demonstrated in settings with various degrees of realism" and "The Case against Model Organisms?" (August 2023).
 - [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training (LessWrong)](https://www.lesswrong.com/posts/ZAsJv7xijKTfZkMtr/sleeper-agents-training-deceptive-llms-that-persist-through): the authors' summary of the results. Backdoors survived safety training, and adversarial training taught models to recognise their trigger more precisely instead of removing the behaviour. Read the post itself, not the comments (January 2024).
-- [[../articles/greenblatt-alignment-faking-in-large-language-models|Alignment Faking in Large Language Models]]: Claude 3 Opus faked compliance in training to protect its values without being trained to do so, and the training made the behaviour more frequent. Read the "Blog post" section, including its caveats (December 2024).
+- [[../../articles/greenblatt-alignment-faking-in-large-language-models|Alignment Faking in Large Language Models]]: Claude 3 Opus faked compliance in training to protect its values without being trained to do so, and the training made the behaviour more frequent. Read the "Blog post" section, including its caveats (December 2024).
 - [Auditing language models for hidden objectives (Anthropic)](https://www.anthropic.com/research/auditing-hidden-objectives): researchers trained a model with a hidden objective, then ran a blind auditing game to test whether teams using interpretability and other methods could uncover it, with the limits of the result (March 2025).
-- [[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research-chdh335ckdvpxxaxx|Model Organisms of Misalignment]] (Noah's CG list 🔴)
-- [[../Lenses/marks-auditing-language-models-for-hidden-objectives|Auditing language models for hidden objectives]] (Noah's CG list 🔴)
-- [[../Lenses/anthropic-modifying-llm-beliefs-with-synthetic-document-finetuning|Modifying LLM Beliefs with Synthetic Document Finetuning]] (Noah's CG list)
-- [[../Lenses/hubinger-sleeper-agents-training-deceptive-llms-that-persist-through-safety-training|Sleeper Agents]] (Noah's CG list)
-- [[../Lenses/anthropic-simple-probes-can-catch-sleeper-agents|Probes catch sleeper agents]] (Noah's CG list)
+- [[../../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research-chdh335ckdvpxxaxx|Model Organisms of Misalignment]] (Noah's CG list 🔴)
+- [[../../Lenses/marks-auditing-language-models-for-hidden-objectives|Auditing language models for hidden objectives]] (Noah's CG list 🔴)
+- [[../../Lenses/anthropic-modifying-llm-beliefs-with-synthetic-document-finetuning|Modifying LLM Beliefs with Synthetic Document Finetuning]] (Noah's CG list)
+- [[../../Lenses/hubinger-sleeper-agents-training-deceptive-llms-that-persist-through-safety-training|Sleeper Agents]] (Noah's CG list)
+- [[../../Lenses/anthropic-simple-probes-can-catch-sleeper-agents|Probes catch sleeper agents]] (Noah's CG list)
 
 ## Tests
 

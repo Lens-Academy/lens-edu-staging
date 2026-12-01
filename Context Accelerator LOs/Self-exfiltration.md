@@ -2,27 +2,27 @@
 id: 42755a2e-f99f-4909-a143-836ab76b7dd8
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what self-exfiltration is, how an AI could copy its weights out of a lab or otherwise escape its developers' control, what stands in its way, and what experiments have and haven't shown.
 
 ## Requires
 - [[Models and weights]]
-- [[../_deprecated/Context Accelerator LOs/AI takeover]]
+- [[AI takeover]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Hugging Face hack]]
+- [[Hugging Face hack]]
 
 ## Why it matters
 Many loss-of-control scenarios start with an AI getting copies of itself beyond its developers' reach, where it can no longer be monitored, retrained or shut down. Knowing how this could happen helps you judge labs' security claims and read reports of AIs "trying to escape" without either panicking or dismissing them.
 
 ## Lenses
 - [Self-exfiltration is a key dangerous capability (Jan Leike, Musings on the Alignment Problem)](https://aligned.substack.com/p/self-exfiltration): what self-exfiltration is, why a model running outside its lab can't easily be shut down, how it might get out (persuading staff, hacking the lab), why it matters little for open-weight models, and what an escaped model would need to survive (September 2023).
-- [[../Lenses/shlegeris-ai-catastrophes-and-rogue-deployments|AI Catastrophes and Rogue Deployments]]: why escaping safety measures is an early, easy step towards catastrophe rather than the harm itself, and how weight exfiltration differs from a rogue internal deployment inside the lab (June 2024).
-- [[../articles/hobbhahn-frontier-models-are-capable-of-in-context-scheming|Frontier Models are Capable of In-context Scheming]]: Apollo Research's tests in which models, given a goal, sometimes copied what they believed were their weights to another server, and the authors' own list of what this does not show (December 2024).
+- [[../../Lenses/shlegeris-ai-catastrophes-and-rogue-deployments|AI Catastrophes and Rogue Deployments]]: why escaping safety measures is an early, easy step towards catastrophe rather than the harm itself, and how weight exfiltration differs from a rogue internal deployment inside the lab (June 2024).
+- [[../../articles/hobbhahn-frontier-models-are-capable-of-in-context-scheming|Frontier Models are Capable of In-context Scheming]]: Apollo Research's tests in which models, given a goal, sometimes copied what they believed were their weights to another server, and the authors' own list of what this does not show (December 2024).
 - [RepliBench: measuring autonomous replication capabilities in AI systems (UK AI Security Institute)](https://www.aisi.gov.uk/blog/replibench-measuring-autonomous-replication-capabilities-in-ai-systems): splits escape into separate steps (getting the weights, getting compute and money, running copies, staying hidden) and shows which ones models could and couldn't do in sandboxed tests (April 2025).
 - [Preventing model exfiltration with upload limits (Ryan Greenblatt, LessWrong)](https://www.lesswrong.com/posts/rf66R4YsrCHgWx9RG/preventing-model-exfiltration-with-upload-limits): a proposal to make weights hard to copy out by capping how much data a lab's servers can send out, read the summary first (February 2024) (more advanced).
-- [[../Lenses/buck-ai-catastrophes-and-rogue-deployments|AI catastrophes and rogue deployments]] (Noah's CG list 🟢)
+- [[../../Lenses/buck-ai-catastrophes-and-rogue-deployments|AI catastrophes and rogue deployments]] (Noah's CG list 🟢)
 
 ## Tests
 
