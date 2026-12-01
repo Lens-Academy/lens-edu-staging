@@ -42,3 +42,32 @@ slug:: 2-5-measuring-and-applying-ai
 
 ## LO: [[../Context Accelerator LOs/Benchmarks]]
 ## LO: [[../Context Accelerator LOs/Robotics]]
+
+# Submodule: 2.6 Different views on AI and associated risks
+slug:: 2-6-different-views
+
+## LO: [[../Context Accelerator LOs/AGI and superintelligence]]
+## LO: [[../Context Accelerator LOs/Expert opinion on AI]]
+## LO: [[../Context Accelerator LOs/AI as normal technology]]
+## LO: [[../Context Accelerator LOs/AI alignment]]
+
+# Submodule: 2.7 Scaling laws
+slug:: 2-7-scaling-laws
+
+## LO: [[../Context Accelerator LOs/Scaling laws]]
+## LO: [[../Context Accelerator LOs/Growth in training compute]]
+## LO: [[../Context Accelerator LOs/Algorithmic progress]]
+## LO: [[../Context Accelerator LOs/Current AI capabilities]]
+## LO: [[../Context Accelerator LOs/AI in science]]
+## LO: [[../Context Accelerator LOs/AI time horizons]]
+
+# Submodule: 2.8 Recursive self-improvement
+slug:: 2-8-recursive-self-improvement
+
+## LO: [[../Context Accelerator LOs/Takeoff and intelligence explosion]]
+## LO: [[../Context Accelerator LOs/Automated AI research]]
+
+# Submodule: 2.9 AI timelines
+slug:: 2-9-ai-timelines
+
+## LO: [[../Context Accelerator LOs/Timeline forecasts]]
