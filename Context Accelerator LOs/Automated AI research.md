@@ -11,7 +11,7 @@ Explain the argument that AI doing AI research could speed up AI progress in a f
 - [[Takeoff and intelligence explosion]]
 
 ## Helpful first
-- [[Task-length trends]]
+- [[AI time horizons]]
 - [[AI coding]]
 
 ## Why it matters

@@ -10,7 +10,7 @@ Describe what current forecasts from AI company leaders, forecasting platforms, 
 - [[AGI and superintelligence]]
 
 ## Helpful first
-- [[Task-length trends]]
+- [[AI time horizons]]
 
 ## Why it matters
 Whether AGI arrives within a few years or decades from now changes which safety research, policies and careers make sense: work that pays off in decades helps little if AGI comes soon. Forecasts have moved much earlier but still disagree widely; knowing the spread lets you plan for several timelines instead of anchoring on one confident voice.

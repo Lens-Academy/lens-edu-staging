@@ -10,7 +10,7 @@ Explain the main arguments that AGI could arrive within a few years, from capabi
 - [[Timeline forecasts]]
 
 ## Helpful first
-- [[Task-length trends]]
+- [[AI time horizons]]
 - [[Automated AI research]]
 
 ## Why it matters
