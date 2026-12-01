@@ -34,7 +34,7 @@ Don't argue the content. Bring the group back to reasoning with a question:
 - "What's the strongest argument against it?"
 - "What would change your mind?"
 
-If someone is really distressed rather than just pessimistic, step out of the discussion role. Check in with them after the meeting, point them to the LO *Living with AI risk*, and tell the team in #nav-team.
+If someone is really distressed rather than just pessimistic, step out of the discussion role. Check in with them after the meeting, and tell the team in #nav-team.
 
 \## Practice
 Label three statements from your last reading as "agreed", "contested" or "a view". Then compare your labels with the AI Tutor's.
