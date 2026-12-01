@@ -50,7 +50,6 @@ Know the detailed stories people have written about how advanced AI could unfold
 %% Not covered here: the slow-loss-of-control argument itself ([[Gradual disempowerment]]); current forecasts of when AGI arrives ([[Timeline forecasts]]); the common ground between AI 2027 and its slow-adoption critics ([[AI as normal technology]]). %%
 
 ## Requires
-- [[Automated AI research]]
 
 ## Helpful first
 - [[Automated AI research]]
@@ -77,7 +76,6 @@ AI 2027 and stories like it shape how many people picture AI risk, and they come
 - [[../Lenses/The AI Book That's Freaking Out National Security Advisors|Video narrative of If Anyone Builds It, Everyone Dies]] (Noah's CG list 🟢)
 - [[../Lenses/steinhardt-gpt-2030-and-catastrophic-drives-four-vignettes|Catastrophic Drives: Four Vignettes]] (Noah's CG list 🟢)
 - [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common ground between AI 2027 and AI as normal technology]] (Noah's CG list 🔴)
-- [[../Lenses/U2 - AI 2040 First Three Years|AI 2040]] (Noah's CG list 🔴)
 
 ## Tests
 #### Question: Open

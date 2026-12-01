@@ -53,7 +53,6 @@ Faster science is one of the main reasons people want advanced AI, and some of t
 - [Accelerating scientific breakthroughs with an AI co-scientist (Google Research)](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/): a system of agents built on a general-purpose model (Gemini) that searches the literature, proposes and ranks hypotheses, and in one case reached a lab's unpublished finding on antibiotic resistance; the developer's own account (February 2025, 6 min).
 
 ## Tests
-
 #### Question: Choice
 id:: 06ff3eac-e581-470f-96b4-af4011fc88de
 content:: Which of these advances in science came from a general-purpose AI model, of the kind people also use for chat and coding, rather than from a model built for one scientific task?
