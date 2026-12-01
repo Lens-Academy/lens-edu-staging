@@ -2,7 +2,7 @@
 id: 76fe1d81-daae-46f8-ac40-e8532e5afc1d
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how boxing, oracles, tool AI and myopia try to make AI safe without aligning it, why critics argue each breaks down against a much smarter system, and what AI control keeps from these ideas.
 
@@ -15,12 +15,12 @@ Explain how boxing, oracles, tool AI and myopia try to make AI safe without alig
 Many people new to AI risk suggest keeping a dangerous AI in a box or letting it answer questions only. Knowing the standard objections shows you what such a plan must assume, helps you judge newer versions like AI control on their merits, and saves you rediscovering problems that were worked through years ago.
 
 ## Lenses
-- [[../Lenses/IABIED - QA - Keep AI in a Box|Can Developers Just Keep the AI in a Box?]]: Yudkowsky and Soares on why boxing fails: a fully boxed AI is useless, any channel you use becomes the AI's "arms and legs", and labs are connecting AI to the internet anyway (2025).
-- [[../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs]]: Gwern on the problems with oracle and tool AI: answers can steer the people who read them, human checks wear thin, and agents out-compete tools. Read the opening and the "Economic" section (2016, updated later).
-- [[../Lenses/carlsmith-is-power-seeking-ai-an-existential-risk|Is Power-Seeking AI an Existential Risk?]]: Carlsmith on myopic goals, narrow systems and limiting an AI's options, and why each may not hold up as capabilities grow. Read sections 4.3.1.3 "Myopia", 4.3.2.1 "Specialization", 4.3.2.3 "Scaling" and 4.3.3 "Controlling circumstances" (2022).
-- [[../articles/greenblatt+buck-the-case-for-ensuring-that-powerful-ais-are-controlled|The Case for Ensuring That Powerful AIs Are Controlled]]: the founders of AI control on control versus alignment, why earlier containment ideas were rightly rejected, and why they aim only at early transformatively useful AI, not arbitrarily powerful AI. Read the introduction, up to "The control property" (January 2024).
-- [[../articles/moffett-ai-control-how-to-make-use-of-misbehaving-ai-agents|AI Control: How to Make Use of Misbehaving AI Agents]]: a CSET policy explainer on how control works in practice (trusted and untrusted monitors, least privilege), and why weaker trusted models overseeing stronger ones may not scale. Read from "Methods for AI Control" to the end of "Novel AI Control Protocols", plus "Keeping Up with Future AI Agents" (October 2025).
-- [[../Lenses/bengio-safety-from-honesty-in-a-disinterested-ai-predictor|Scientist AI]] (Noah's CG list)
+- [[../../Lenses/IABIED - QA - Keep AI in a Box|Can Developers Just Keep the AI in a Box?]]: Yudkowsky and Soares on why boxing fails: a fully boxed AI is useless, any channel you use becomes the AI's "arms and legs", and labs are connecting AI to the internet anyway (2025).
+- [[../../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs]]: Gwern on the problems with oracle and tool AI: answers can steer the people who read them, human checks wear thin, and agents out-compete tools. Read the opening and the "Economic" section (2016, updated later).
+- [[../../Lenses/carlsmith-is-power-seeking-ai-an-existential-risk|Is Power-Seeking AI an Existential Risk?]]: Carlsmith on myopic goals, narrow systems and limiting an AI's options, and why each may not hold up as capabilities grow. Read sections 4.3.1.3 "Myopia", 4.3.2.1 "Specialization", 4.3.2.3 "Scaling" and 4.3.3 "Controlling circumstances" (2022).
+- [[../../articles/greenblatt+buck-the-case-for-ensuring-that-powerful-ais-are-controlled|The Case for Ensuring That Powerful AIs Are Controlled]]: the founders of AI control on control versus alignment, why earlier containment ideas were rightly rejected, and why they aim only at early transformatively useful AI, not arbitrarily powerful AI. Read the introduction, up to "The control property" (January 2024).
+- [[../../articles/moffett-ai-control-how-to-make-use-of-misbehaving-ai-agents|AI Control: How to Make Use of Misbehaving AI Agents]]: a CSET policy explainer on how control works in practice (trusted and untrusted monitors, least privilege), and why weaker trusted models overseeing stronger ones may not scale. Read from "Methods for AI Control" to the end of "Novel AI Control Protocols", plus "Keeping Up with Future AI Agents" (October 2025).
+- [[../../Lenses/bengio-safety-from-honesty-in-a-disinterested-ai-predictor|Scientist AI]] (Noah's CG list)
 
 ## Tests
 #### Question: Choice

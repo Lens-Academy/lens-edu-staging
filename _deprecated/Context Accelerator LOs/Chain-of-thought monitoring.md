@@ -7,10 +7,10 @@ courses:
 Explain how reading a model's chain of thought can catch misbehaviour, why that reasoning may be unfaithful or become illegible, and which training and design choices could preserve or destroy this window.
 
 ## Requires
-- [[../../Context Accelerator LOs/Reasoning models]]
+- [[Reasoning models]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Scheming]]
+- [[Scheming]]
 
 ## Why it matters
 Reading a reasoning model's chain of thought is one of the few practical ways to spot reward hacking or deceptive plans before they cause harm. This window can close: in September 2026 OpenAI reported that its GPT-6 Astra model was harder to monitor this way than its predecessor. Knowing why helps you judge safety claims that rely on it.

@@ -5,7 +5,7 @@ title: "Variant A (current): Level 3"
 tags:
   - wip
 ---
-# LO: [[../Context Accelerator LOs/S-risks]]
+# LO: [[../_deprecated/Context Accelerator LOs/S-risks]]
 # LO: [[../_deprecated/Context Accelerator LOs/Distillation]]
 # LO: [[../_deprecated/Context Accelerator LOs/Beyond LLMs]]
 # LO: [[../Context Accelerator LOs/AI in science]]

@@ -20,5 +20,5 @@ slug:: 3-2-other-kinds-of-ai-other-risks
 ## LO: [[../_deprecated/Context Accelerator LOs/Beyond LLMs]]
 ## LO: [[../Context Accelerator LOs/AI in science]]
 ## LO: [[../_deprecated/Context Accelerator LOs/Distillation]]
-## LO: [[../Context Accelerator LOs/S-risks]]
+## LO: [[../_deprecated/Context Accelerator LOs/S-risks]]
 

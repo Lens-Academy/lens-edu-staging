@@ -7,7 +7,7 @@ courses:
 Explain why informed people reach very different estimates of AI risk by naming the main questions they disagree on and showing how each answer pushes an estimate up or down.
 
 ## Requires
-- [[../../Context Accelerator LOs/Risk argument structure]]
+- [[Risk argument structure]]
 
 ## Helpful first
 - [[../../Context Accelerator LOs/Finding cruxes]]

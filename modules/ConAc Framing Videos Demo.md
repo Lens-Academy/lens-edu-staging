@@ -9,13 +9,13 @@ tags: [wip]
 
 # LO: [[../_deprecated/Context Accelerator LOs/Goodhart's law]]
 
-# LO: [[../Context Accelerator LOs/Scheming]]
+# LO: [[../_deprecated/Context Accelerator LOs/Scheming]]
 
 # LO: [[../_deprecated/Context Accelerator LOs/Inner and outer alignment]]
 
 # LO: [[../_deprecated/Context Accelerator LOs/Pause debate]]
 
-# LO: [[../Context Accelerator LOs/S-risks]]
+# LO: [[../_deprecated/Context Accelerator LOs/S-risks]]
 
 # LO: [[../_deprecated/Context Accelerator LOs/RLHF]]
 

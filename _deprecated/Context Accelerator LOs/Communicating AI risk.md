@@ -9,7 +9,7 @@ Explain AI risk to different audiences: find the step a listener doubts and answ
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Risk argument structure]]
+- [[Risk argument structure]]
 
 ## Why it matters
 Arguments that convince you may not convince a colleague, a policymaker or your uncle. If you recite the whole case when someone doubts one step, or sound certain of doom, they may dismiss the issue and the people raising it. Knowing what tends to work helps you change minds and find allies who start from different concerns.

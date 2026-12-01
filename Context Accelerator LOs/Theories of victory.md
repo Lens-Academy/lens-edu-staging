@@ -2,30 +2,30 @@
 id: 52bb66a8-853b-4208-b0b4-a0c1c6fe1d31
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main stories of how humanity could get safely through the transition to advanced AI, tell delaying dangerous AI apart from making AI safe, and say what each published plan needs to go right.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
+- [[AI race dynamics]]
 
 ## Helpful first
 - [[Risk argument structure]]
-- [[../_deprecated/Context Accelerator LOs/AI governance]]
+- [[AI governance]]
 
 ## Why it matters
 Many actions sound helpful but only reduce risk if they fit a story that ends safely. With such a story in mind (sometimes called a theory of victory), you can ask what a project needs in order to matter, spot plans with missing steps, and see where your own work could make a difference.
 
 ## Lenses
 - [Key paths, plans and strategies to AI safety success (BlueDot Impact)](https://blog.bluedot.org/p/ai-safety-paths-plans-and-strategies): a short map of the main stories for AI safety success, from international pauses and deterrence to careful actors racing ahead and societal resilience, with what each needs to go right (June 2025).
-- [[../articles/katzke-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory]]: what a theory of victory is (an endgame plus a strategy to reach it), tests for a good one, and three candidates: a moratorium, an "AI Leviathan" and defensive acceleration; the nuclear case study can be skipped (June 2024).
-- [[../Lenses/Two Camps, Two Theories of Victory|Two Camps, Two Theories of Victory]]: one author's opinionated map of the two main camps, "win the race and automate alignment" versus "ban superintelligence by treaty", with the assumptions each needs to hold and a quick tour of other theories (May 2026).
-- [[../Lenses/greenblatt-plans-a-b-c-and-d-for-misalignment-risk|Plans A, B, C, and D for misalignment risk]]: Redwood Research's Ryan Greenblatt on the best plan for each level of political will, from a long international slowdown (Plan A) to a small safety team inside a reckless company (Plan D) (October 2025).
-- [[../Lenses/AI Safety Atlas - Strategies - ASI Safety Strategies|ASI Safety Strategies]]: read the sections "Automate Alignment Research" (OpenAI's 2023 Superalignment plan and what it depends on) and "Deterrence" (Mutual Assured AI Malfunction and its weak points) (2026).
-- [[../Lenses/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai|Playbook for AI Risk Reduction]] (Noah's CG list 🔴)
-- [[../Lenses/U2 - AI 2040 First Three Years|AI 2040]] (Noah's CG list 🔴)
-- [[../Lenses/barnett-ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions|AI Governance to Avoid Extinction]] (Noah's CG list)
-- [[../Lenses/convergenceanalysis-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory]] (Noah's CG list 🔴)
+- [[../../articles/katzke-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory]]: what a theory of victory is (an endgame plus a strategy to reach it), tests for a good one, and three candidates: a moratorium, an "AI Leviathan" and defensive acceleration; the nuclear case study can be skipped (June 2024).
+- [[../../Lenses/Two Camps, Two Theories of Victory|Two Camps, Two Theories of Victory]]: one author's opinionated map of the two main camps, "win the race and automate alignment" versus "ban superintelligence by treaty", with the assumptions each needs to hold and a quick tour of other theories (May 2026).
+- [[../../Lenses/greenblatt-plans-a-b-c-and-d-for-misalignment-risk|Plans A, B, C, and D for misalignment risk]]: Redwood Research's Ryan Greenblatt on the best plan for each level of political will, from a long international slowdown (Plan A) to a small safety team inside a reckless company (Plan D) (October 2025).
+- [[../../Lenses/AI Safety Atlas - Strategies - ASI Safety Strategies|ASI Safety Strategies]]: read the sections "Automate Alignment Research" (OpenAI's 2023 Superalignment plan and what it depends on) and "Deterrence" (Mutual Assured AI Malfunction and its weak points) (2026).
+- [[../../Lenses/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai|Playbook for AI Risk Reduction]] (Noah's CG list 🔴)
+- [[../../Lenses/U2 - AI 2040 First Three Years|AI 2040]] (Noah's CG list 🔴)
+- [[../../Lenses/barnett-ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions|AI Governance to Avoid Extinction]] (Noah's CG list)
+- [[../../Lenses/convergenceanalysis-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory]] (Noah's CG list 🔴)
 
 ## Tests
 
