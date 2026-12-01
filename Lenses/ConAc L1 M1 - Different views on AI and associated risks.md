@@ -237,7 +237,7 @@ In their 2025 paper [*The Three Main Doctrines on the Future of AI*](https://doc
 
 Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**.
 
-<callout title="Guiding questions" collapse="closed">
+{--{"author":"Ahmed","timestamp":1796156223118}@@<callout title="Guiding questions" collapse="closed">
 #### Text
 content::
 We suggest reading excerpts from this paper with three questions in mind:
@@ -248,7 +248,9 @@ We suggest reading excerpts from this paper with three questions in mind:
 
 - What assumptions about AI lead them to such different conclusions?
 
-</callout>
+</callout>--}{++{"author":"Ahmed","timestamp":1796156226173}@@
+
+++}
 
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
