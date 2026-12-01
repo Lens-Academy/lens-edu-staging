@@ -362,11 +362,7 @@ The core logic of the **extinction doctrine**, based on the paper’s subheading
     - Reliance (Superintelligent systems might become deeply enmeshed into our infrastructure, making us hesitant or unable to shut them down).
 - Out-of-control superintelligence is incompatible with [normal] human life
 
-</callout>{++{"author":"Ahmed","timestamp":1796156343039}@@
-
-#### Text
-content::
-**A question to consider:** Suppose several organisations develop similarly capable AI systems within a few months of each other. Would any one of them still be able to gain a decisive strategic advantage over the others? What would this depend on?++}
+</callout>
 
 #### Text
 content:: \## Replacement doctrine
