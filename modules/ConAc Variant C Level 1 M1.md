@@ -6,10 +6,10 @@ tags:
   - wip
 ---
 # LO: [[../Context Accelerator LOs/Existential risk]]
-# LO: [[../Context Accelerator LOs/Built vs. grown]]
+# LO: [[../_deprecated/Context Accelerator LOs/Built vs. grown]]
 # LO: [[../Context Accelerator LOs/Machine learning]]
 # LO: [[../Context Accelerator LOs/Neural networks]]
 # LO: [[../Context Accelerator LOs/Models and weights]]
 # LO: [[../Context Accelerator LOs/Training vs. inference]]
 # LO: [[../Context Accelerator LOs/Compute]]
-# LO: [[../Context Accelerator LOs/Large language models]]
+# LO: [[../_deprecated/Context Accelerator LOs/Large language models]]

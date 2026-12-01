@@ -9,7 +9,7 @@ Describe how training turns examples and an objective into a system's behavior, 
 ## Requires
 
 ## Helpful first
-- [[Built vs. grown]]
+- [[../_deprecated/Context Accelerator LOs/Built vs. grown]]
 
 ## Why it matters
 Today's AI systems, including chatbots and AI agents, get their abilities this way. Knowing that behavior comes from data and an objective, not from written rules, helps you see why developers can't simply decide what a system does, and why a flawed objective or skewed data can lead to unintended behavior.

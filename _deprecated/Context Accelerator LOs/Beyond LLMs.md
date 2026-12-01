@@ -2,7 +2,7 @@
 id: 163c82c7-4838-4aa8-9650-3dc25c845685
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why future AI might not be built mainly from large language models, and say which AI-risk arguments and safety approaches depend on features of LLMs and which would still apply to other designs.
 
@@ -15,8 +15,8 @@ Explain why future AI might not be built mainly from large language models, and 
 Many safety plans, forecasts and policies are built around how today's LLMs work. If a different kind of AI replaces LLMs as the leading design, some of them could stop working while others still hold. Knowing which is which helps you judge how robust a plan is, rather than betting everything on one technology.
 
 ## Lenses
-- [[../Lenses/byrnes-foom-doom-1-brain-in-a-box-in-a-basement|Foom & Doom 1: Brain in a Box in a Basement]]: a leading brain-like AGI researcher argues that a far more compute-efficient paradigm will replace LLMs, and why that would undercut chip-based governance, pre-release testing and LLM-based forecasts; one side of a live debate. Read §1.3, §1.5–1.7.1 and §1.8.6 (June 2025).
-- [[../Lenses/byrnes-why-we-should-expect-ruthless-sociopath-asi|Why We Should Expect Ruthless Sociopath ASI]]: why AI that learns by imitating human text may pick up human-like behaviour, but AI that learns by trial and error against a reward signal is ruthless by default, and why designing safe rewards is unsolved (February 2026).
+- [[../../Lenses/byrnes-foom-doom-1-brain-in-a-box-in-a-basement|Foom & Doom 1: Brain in a Box in a Basement]]: a leading brain-like AGI researcher argues that a far more compute-efficient paradigm will replace LLMs, and why that would undercut chip-based governance, pre-release testing and LLM-based forecasts; one side of a live debate. Read §1.3, §1.5–1.7.1 and §1.8.6 (June 2025).
+- [[../../Lenses/byrnes-why-we-should-expect-ruthless-sociopath-asi|Why We Should Expect Ruthless Sociopath ASI]]: why AI that learns by imitating human text may pick up human-like behaviour, but AI that learns by trial and error against a reward signal is ruthless by default, and why designing safe rewards is unsolved (February 2026).
 - [AI doom from an LLM-plateau-ist perspective (LessWrong)](https://www.lesswrong.com/posts/KJRBb43nDxk6mwLcR/ai-doom-from-an-llm-plateau-ist-perspective): a short FAQ on which worries about AI risk, timelines and a training pause still hold if LLMs stall and other designs take over (April 2023, updated June 2026).
 - [Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety (arXiv)](https://arxiv.org/abs/2507.11473): researchers from many labs on why reading a model's written reasoning helps safety, and how new designs that reason in internal numbers could take that away. See "Novel architectures" in §2 and the architecture question in §3 (July 2025) (more advanced).
 

@@ -19,7 +19,7 @@ source:: [[../Lenses/ConAc L1 M1 - Representative text for each doctrine]]
 slug:: why-this-matters
 
 ## LO: [[../Context Accelerator LOs/Existential risk]]
-## LO: [[../Context Accelerator LOs/Built vs. grown]]
+## LO: [[../_deprecated/Context Accelerator LOs/Built vs. grown]]
 
 # Submodule: How machine learning works
 slug:: how-machine-learning-works

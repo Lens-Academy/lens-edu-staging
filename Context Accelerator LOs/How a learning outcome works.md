@@ -14,7 +14,7 @@ Use a learning outcome page like this one. This top part is the learning outcome
 This part tells you why the idea is worth your time. Here: once you know how a page is laid out, you can go straight to what you need, whether that is the outcome, the map, the resources or the questions.
 
 ## Lenses
-- [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where can misaligned goals come from?]]: the resources that teach the outcome go here, each with a line on what it covers. This short Google DeepMind talk stands in as an example, and it previews the last outcome in this demo, Inner and outer alignment.
+- [[../../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where can misaligned goals come from?]]: the resources that teach the outcome go here, each with a line on what it covers. This short Google DeepMind talk stands in as an example, and it previews the last outcome in this demo, Inner and outer alignment.
 
 ## Tests
 #### Question: Choice

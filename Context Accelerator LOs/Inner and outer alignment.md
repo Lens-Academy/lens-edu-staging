@@ -5,7 +5,7 @@ priority: high
 Tell apart failures of outer alignment (the training objective doesn't capture what we want) and inner alignment (the trained model doesn't pursue that objective), and explain why some researchers think this split makes alignment harder.
 
 ## Requires
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 - [[Built vs. grown]]
 
 ## Helpful first
@@ -16,9 +16,9 @@ Tell apart failures of outer alignment (the training objective doesn't capture w
 Researchers often sort alignment problems and proposed fixes by which half they address. With the split in mind, you can see what a proposal such as better reward design leaves unsolved: even a perfect objective doesn't settle which goal training actually put into the model.
 
 ## Lenses
-- [[../Lenses/AFSRA - The Other AI Alignment Problem, Mesa-Optimizers and Inner Alignment|The Other AI Alignment Problem]]: Rob Miles explains the base optimizer, mesa-optimizer and mesa-objective, the outer/inner split, why a perfect objective can still give a model the wrong goal, and why a misaligned model might act aligned in training (2021).
-- [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where can misaligned goals come from?]]: a short Google DeepMind talk on the two sources of misaligned goals, specification gaming (a flawed objective, including chatbots fooling human raters) and goal misgeneralization (a correct objective but the wrong learned goal), with examples like CoinRun.
-- [[../Lenses/robert-miles-ai-safety-we-were-right-real-inner-misalignment|We Were Right! Real Inner Misalignment]]: Rob Miles on experiments where agents trained with a correct reward learned the wrong goal, such as the CoinRun agent that runs right and ignores the coin, and what interpretability tools could and couldn't show (2021).
+- [[../../Lenses/AFSRA - The Other AI Alignment Problem, Mesa-Optimizers and Inner Alignment|The Other AI Alignment Problem]]: Rob Miles explains the base optimizer, mesa-optimizer and mesa-objective, the outer/inner split, why a perfect objective can still give a model the wrong goal, and why a misaligned model might act aligned in training (2021).
+- [[../../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where can misaligned goals come from?]]: a short Google DeepMind talk on the two sources of misaligned goals, specification gaming (a flawed objective, including chatbots fooling human raters) and goal misgeneralization (a correct objective but the wrong learned goal), with examples like CoinRun.
+- [[../../Lenses/robert-miles-ai-safety-we-were-right-real-inner-misalignment|We Were Right! Real Inner Misalignment]]: Rob Miles on experiments where agents trained with a correct reward learned the wrong goal, such as the CoinRun agent that runs right and ignores the coin, and what interpretability tools could and couldn't show (2021).
 - [Inner and outer alignment decompose one hard problem into two extremely hard problems (LessWrong)](https://www.lesswrong.com/posts/gHefoxiznGfsbiAu9/inner-and-outer-alignment-decompose-one-hard-problem-into): Alex Turner's critique of the split: a perfect objective and a model that fully internalizes it are each very hard and may not be needed for a model with good values. Read the TL;DR and Extended summary only (December 2022).
 
 ## Tests

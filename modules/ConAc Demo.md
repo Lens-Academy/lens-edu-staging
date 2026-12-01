@@ -25,7 +25,7 @@ source:: [[../Lenses/ConAc L1 M1 - Different views on AI and associated risks]]
 # Submodule: Level 2
 slug:: demo-level-2
 
-## LO: [[../Context Accelerator LOs/How a learning outcome works]]
-## LO: [[../Context Accelerator LOs/Built vs. grown]]
+## LO: [[../_deprecated/Context Accelerator LOs/How a learning outcome works]]
+## LO: [[../_deprecated/Context Accelerator LOs/Built vs. grown]]
 ## LO: [[../Context Accelerator LOs/Understanding vs. caring]]
-## LO: [[../Context Accelerator LOs/Inner and outer alignment]]
+## LO: [[../_deprecated/Context Accelerator LOs/Inner and outer alignment]]
