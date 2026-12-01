@@ -123,7 +123,7 @@ You could run the experiments and find out. And when researchers did, they disco
 
 That's what scaling laws are: empirical mathematical relationships that tell us how a model's property such as loss changes as we change the resources used to build or run it. They don't tell us everything a future model will be capable of (they just can’t by the very nature of these laws), and they don't guarantee that the same patterns will continue forever. But they give us something quite handy: a way to make quantitative predictions about the effects of scaling up AI.
 
-![An illustrative scaling law showing how prediction loss decreases as training compute increases, and how observed trends can be extrapolated beyond the range of existing experiments.](attachments/ConAc%20L1%20M1%20-%20Scaling%20laws-scaling_law_illustration_v2.png)
+![[attachments/ConAc L1 M1 - Scaling laws-scaling_law_illustration_v2.png]]
 
 <callout title="What Are Scaling Laws, Anyway?" collapse="closed">
 
