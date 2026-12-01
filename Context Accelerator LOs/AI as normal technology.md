@@ -46,7 +46,7 @@ Understand a leading alternative to the superintelligence picture of AI's future
 - "It's just another way of saying current AI is overhyped."
 - "A disappointing model release proves the normal-technology view right."
 
-%% Not covered here: AI 2027 itself and its criticisms ([[AI scenarios]]); slow adoption as an argument about AGI timelines ([[Arguments for long timelines]]); whether current AI is overhyped ([[AI capabilities skepticism]]). %%
+%% Not covered here: AI 2027 itself and its criticisms ([[AI scenarios]]); slow adoption as an argument about AGI timelines ([[Arguments for long timelines]]); whether current AI is overhyped (AI capabilities skepticism). %%
 
 ## Requires
 

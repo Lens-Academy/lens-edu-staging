@@ -8,15 +8,10 @@ tags:
 # Submodule: 3.1 Where AI progress comes from
 slug:: 3-1-where-ai-progress-comes-from
 
-## LO: [[../Context Accelerator LOs/Key AI milestones]]
-## LO: [[../Context Accelerator LOs/Data centers and energy]]
 
 # Submodule: 3.2 Other kinds of AI, other risks
 slug:: 3-2-other-kinds-of-ai-other-risks
 
-## LO: [[../Context Accelerator LOs/Beyond LLMs]]
-## LO: [[../Context Accelerator LOs/Distillation]]
-## LO: [[../Context Accelerator LOs/S-risks]]
 
 # Submodule: 3.3 Navigating disagreement
 slug:: 3-3-navigating-disagreement
