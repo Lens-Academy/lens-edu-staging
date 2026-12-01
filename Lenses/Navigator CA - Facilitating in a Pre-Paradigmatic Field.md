@@ -1,0 +1,40 @@
+---
+id: '97a49fe6-5e58-4706-a9b2-9710d908e566'
+title: "7.1 Facilitating in a pre-paradigmatic field"
+tldr: "AI safety is a young field where experts disagree. This lens shows how to run a discussion there: mark what kind of claim is being made, know the big disagreements, avoid false balance, and bring the group back when a slogan takes the place of reasoning."
+summary_for_tutor: "Module 7 lens 1. Teaches how to facilitate where experts disagree: three kinds of claims (agreed, contested, own view), the big disagreements, no false balance, and what to do when hopelessness or dismissal replaces reasoning. Ends with a practice: label three statements and compare with the Tutor. The module does not teach AI safety content."
+duration_minutes: 20
+authors:
+  - Olga+Claude
+tags:
+  - navigator-training
+  - wip
+---
+#### Text
+content::
+\## Why this matters
+AI safety is a young field. There is no single settled theory. Experts openly disagree on basic questions, and the same term can mean different things in different sources. If you expect a field with an answer key, every open disagreement in your group will feel like a failure. It isn't. It is the real state of the field.
+
+\## What this means for you
+- You don't need to master the field. Neither you nor one meeting can cover it all. Your job is to help the group reason well about what's in front of them.
+- **Three kinds of claims.** Help the group, and yourself, mark what kind of claim is being made:
+    - "Most researchers agree…"
+    - "This is contested…"
+    - "My own view is…"
+- **Know the big disagreements**, so you recognise them when they come up: when transformative AI arrives, how hard alignment is, technical work or governance, open or closed models. When the group splits on one of these, that's normal. Name it, and help the group see what each side rests on.
+- **No false balance.** "Contested" doesn't mean "anything goes". Some views have much stronger support than others. You can say so without taking a side on the open questions.
+
+\## When reasoning slips
+You follow the group's interest, and the outcome of a meeting won't always be concrete. That's fine. But watch for one thing: an emotion or a slogan taking the place of reasoning. It usually goes one of two ways.
+- **Hopelessness:** "We're all doomed, why bother?"
+- **Dismissal:** "It's just autocomplete." "The labs will handle it."
+
+Don't argue the content. Bring the group back to reasoning with a question:
+- "What would have to be true for that to hold?"
+- "What's the strongest argument against it?"
+- "What would change your mind?"
+
+If someone is really distressed rather than just pessimistic, step out of the discussion role. Check in with them after the meeting, point them to the LO *Living with AI risk*, and tell the team in #9-nav-team.
+
+\## Practice
+Label three statements from your last reading as "agreed", "contested" or "a view". Then compare your labels with the AI Tutor's.
