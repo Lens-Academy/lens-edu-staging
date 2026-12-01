@@ -19,7 +19,7 @@ slug:: 2-2-what-ai-can-do-today
 ## LO: [[../Context Accelerator LOs/Current AI capabilities]]
 ## LO: [[../Context Accelerator LOs/AI coding]]
 ## LO: [[../Context Accelerator LOs/Jagged capabilities]]
-## LO: [[../Context Accelerator LOs/Task-length trends]]
+## LO: [[../Context Accelerator LOs/AI time horizons]]
 
 # Submodule: 2.3 How fast it could go
 slug:: 2-3-how-fast-it-could-go
