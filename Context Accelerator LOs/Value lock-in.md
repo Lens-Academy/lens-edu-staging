@@ -9,7 +9,7 @@ Explain how advanced AI could make values or power structures effectively perman
 ## Requires
 
 ## Helpful first
-- [[Alignment targets]]
+- [[../_deprecated/Context Accelerator LOs/Alignment targets]]
 - [[AGI and superintelligence]]
 
 ## Why it matters

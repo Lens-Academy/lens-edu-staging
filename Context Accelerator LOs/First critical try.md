@@ -2,7 +2,7 @@
 id: c348cdbc-f6c5-46e0-982e-f33c350a2a63
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain the first-critical-try argument for why trial and error can't be relied on to align powerful AI, tell it apart from common misreadings, and describe where critics such as Paul Christiano disagree.
 
@@ -15,10 +15,10 @@ Explain the first-critical-try argument for why trial and error can't be relied 
 Most technologies, from aircraft to medicines, became safe by learning from failures. If the first failure of a powerful enough AI can't be undone, that route closes, so safety has to come from work done beforehand. Knowing exactly what the argument claims lets you judge plans that rely on fixing problems as they appear.
 
 ## Lenses
-- [[../Lenses/IABIED - The One-Chance Problem|The One-Chance Problem]]: Chernobyl, the Titanic, and why superintelligence gives no second time.
-- [[../Lenses/IABIED - QA - Slow AI Integration|What if AI is developed only slowly?]]: why the Before/After problem remains under slow development.
-- [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities]]: Yudkowsky's case, including the first critical try.
-- [[../Lenses/AI Safety Atlas - Capabilities - Takeoff|Takeoff]]: why takeoff speed decides whether patching as you go is possible.
+- [[../../Lenses/IABIED - The One-Chance Problem|The One-Chance Problem]]: Chernobyl, the Titanic, and why superintelligence gives no second time.
+- [[../../Lenses/IABIED - QA - Slow AI Integration|What if AI is developed only slowly?]]: why the Before/After problem remains under slow development.
+- [[../../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities]]: Yudkowsky's case, including the first critical try.
+- [[../../Lenses/AI Safety Atlas - Capabilities - Takeoff|Takeoff]]: why takeoff speed decides whether patching as you go is possible.
 - [Where I agree and disagree with Eliezer](https://www.alignmentforum.org/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer) (Paul Christiano, 2022): accepts the first critical try but argues we can learn a lot before it.
 
 ## Tests

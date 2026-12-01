@@ -2,7 +2,7 @@
 id: 68ac2308-4550-4029-a4c6-9f63bb6c25ed
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Compare proposals for what advanced AI should be aligned to, from following its operators' intentions or accepting correction to pursuing idealized human values, and explain the main risk each one leaves open.
 
@@ -16,13 +16,13 @@ Compare proposals for what advanced AI should be aligned to, from following its 
 Saying that alignment is "solved" means little until you know what the AI is aligned to. An AI that obeys its operators is only as safe as they are, while one built to pursue idealized values cannot easily be corrected if those values were specified wrongly. Knowing the options lets you judge what a safety plan is aiming for.
 
 ## Lenses
-- [[../Lenses/Choosing an alignment target|Choosing an alignment target]]: Four rival targets side by side (coherent extrapolated volition, intent alignment, a written constitution, corrigibility) and why they are different kinds of answer.
-- [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]: Paul Christiano's definition of intent alignment, an AI trying to do what its operator wants, and how it differs from getting things right or following literal instructions (2018).
+- [[../../Lenses/Choosing an alignment target|Choosing an alignment target]]: Four rival targets side by side (coherent extrapolated volition, intent alignment, a written constitution, corrigibility) and why they are different kinds of answer.
+- [[../../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]: Paul Christiano's definition of intent alignment, an AI trying to do what its operator wants, and how it differs from getting things right or following literal instructions (2018).
 - [Superintelligence 23: Coherent extrapolated volition (LessWrong)](https://www.lesswrong.com/posts/EQFfj5eC5mqBMxF2s/superintelligence-23-coherent-extrapolated-volition): Bostrom's indirect normativity and epistemic deference, and the case for CEV, such as allowing moral growth and not locking in today's mistakes; read the Summary section (February 2015).
 - [Instruction-following AGI is easier and more likely than value aligned AGI (LessWrong)](https://www.lesswrong.com/posts/7NvKrqoQgJkZJmcuD/instruction-following-agi-is-easier-and-more-likely-than): Why developers are likely to aim first AGIs at following instructions rather than human values, what that fixes, and the risk it leaves: power stays with whoever controls the AI. One researcher's argument (May 2024).
-- [[../Lenses/anthropic-claudes-new-constitution|Claude's new constitution]]: Anthropic's priority order for Claude, with not undermining human oversight placed above broader ethics during this period, and why (January 2026).
-- [[../Lenses/charbel-rapha-l-davidads-bold-plan-for-alignment-an-in-depth-explanation|Open-Agency Architecture]] (Noah's CG list 🟢)
-- [[../Lenses/harms-cast-corrigibility-as-singular-target|Corrigibility as a Singular Target]] (Noah's CG list)
+- [[../../Lenses/anthropic-claudes-new-constitution|Claude's new constitution]]: Anthropic's priority order for Claude, with not undermining human oversight placed above broader ethics during this period, and why (January 2026).
+- [[../../Lenses/charbel-rapha-l-davidads-bold-plan-for-alignment-an-in-depth-explanation|Open-Agency Architecture]] (Noah's CG list 🟢)
+- [[../../Lenses/harms-cast-corrigibility-as-singular-target|Corrigibility as a Singular Target]] (Noah's CG list)
 
 ## Tests
 

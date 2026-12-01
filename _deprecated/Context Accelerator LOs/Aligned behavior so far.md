@@ -2,25 +2,25 @@
 id: 3bd2b4c9-b0c4-4955-98d7-646deb2e9e03
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how well current AI models behave in everyday use, and explain the main arguments that this shows alignment is easier than feared, and that it shows less than it seems.
 
 ## Requires
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
-- [[Misalignment in current models]]
+- [[../../Context Accelerator LOs/Misalignment in current models]]
 
 ## Why it matters
 Well-behaved chatbots are often cited as evidence that worries about AI risk are overblown. Weighing that evidence lets you avoid both dismissing it and overrating it, and judge which safety work still matters as systems grow more capable.
 
 ## Lenses
 - [Alignment remains a hard, unsolved problem (LessWrong)](https://www.lesswrong.com/posts/epjuxGnSPof3GnMSL/alignment-remains-a-hard-unsolved-problem): Evan Hubinger of Anthropic on why today's models look well aligned but the hard cases, overseeing smarter-than-human systems and models that behave well for the wrong reasons, haven't arrived yet. Read up to the end of "Inner alignment" (November 2025, before the 2026 Hugging Face incident).
-- [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control]]: Belrose and Pope's case that values are easy to learn and that good behavior in today's models points to alignment generalizing further than capabilities; read the section "Values are easy to learn" (November 2023).
+- [[../../Lenses/optimism-ai-is-easy-to-control|AI is easy to control]]: Belrose and Pope's case that values are easy to learn and that good behavior in today's models points to alignment generalizing further than capabilities; read the section "Values are easy to learn" (November 2023).
 - [Evaluating the historical value misspecification argument (LessWrong)](https://lesswrong.com/posts/i5kijcjFJD6bn7dwq/evaluating-the-historical-value-misspecification-argument): Matthew Barnett argues that GPT-4's grasp of what people want answers the old worry that values are hard to specify. Read the post and Nate Soares's and Rob Bensinger's replies on knowing versus caring (October 2023).
-- [[../video_transcripts/rational-animations-ais-dont-scheme-if-they-know-were-watching|AIs don't scheme... if they know we're watching]]: Rational Animations on the 2025 OpenAI and Apollo study, where anti-scheming training seemed to work partly because models noticed they were being tested.
-- [[../Lenses/byrnes-sympathy-for-both-sides-of-the-egregious-misalignment-debate|Sympathy for both sides]]: Steven Byrnes on why LLM researchers find current alignment adequate, why that evidence may say little about superintelligence, and why current models are "nice in some contexts, weird in others" (June 2026).
+- [[../../video_transcripts/rational-animations-ais-dont-scheme-if-they-know-were-watching|AIs don't scheme... if they know we're watching]]: Rational Animations on the 2025 OpenAI and Apollo study, where anti-scheming training seemed to work partly because models noticed they were being tested.
+- [[../../Lenses/byrnes-sympathy-for-both-sides-of-the-egregious-misalignment-debate|Sympathy for both sides]]: Steven Byrnes on why LLM researchers find current alignment adequate, why that evidence may say little about superintelligence, and why current models are "nice in some contexts, weird in others" (June 2026).
 
 ## Tests
 

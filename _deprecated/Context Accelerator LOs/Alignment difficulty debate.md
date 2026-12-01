@@ -2,7 +2,7 @@
 id: e9fd7b7f-9385-424d-b2f3-b94c2bf10afd
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main positions on how hard aligning advanced AI will be, from fairly easy through hard but solvable to extremely hard, and the arguments and evidence each side uses, including how each reads current models' behavior.
 
@@ -11,15 +11,15 @@ Describe the main positions on how hard aligning advanced AI will be, from fairl
 
 ## Helpful first
 - [[Aligned behavior so far]]
-- [[Misalignment in current models]]
+- [[../../Context Accelerator LOs/Misalignment in current models]]
 
 ## Why it matters
 Two people can agree that AI will soon be very capable and still give very different risk estimates, often largely because they disagree about how hard alignment is. Knowing the main positions, and what each counts as evidence, lets you find where an argument really disagrees and judge which new results should change your view.
 
 ## Lenses
-- [[../Lenses/Forecasting risk and choosing an approach|Forecasting risk and choosing an approach]]: the spread of views, from optimistic to pessimistic.
-- [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control]]: Belrose and Pope's case for the easy end.
-- [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities]]: Yudkowsky's case for the very hard end.
+- [[../../Lenses/Forecasting risk and choosing an approach|Forecasting risk and choosing an approach]]: the spread of views, from optimistic to pessimistic.
+- [[../../Lenses/optimism-ai-is-easy-to-control|AI is easy to control]]: Belrose and Pope's case for the easy end.
+- [[../../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities]]: Yudkowsky's case for the very hard end.
 - [Alignment remains a hard, unsolved problem](https://www.lesswrong.com/posts/epjuxGnSPof3GnMSL/alignment-remains-a-hard-unsolved-problem): Evan Hubinger's intermediate view (November 2025).
 - [Ten levels of AI alignment difficulty](https://www.lesswrong.com/posts/EjgfreeibTXRx9Ham/ten-levels-of-ai-alignment-difficulty): a scale of what each difficulty level would require.
 - [[../../Lenses/evhub-alignment-remains-a-hard-unsolved-problem|Alignment remains a hard, unsolved problem]] (Noah's CG list 🟢)

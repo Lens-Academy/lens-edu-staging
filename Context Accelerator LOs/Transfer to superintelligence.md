@@ -10,8 +10,8 @@ Explain the main reasons to doubt that today's safety methods, and evidence from
 - [[AI alignment]]
 
 ## Helpful first
-- [[First critical try]]
-- [[Aligned behavior so far]]
+- [[../_deprecated/Context Accelerator LOs/First critical try]]
+- [[../_deprecated/Context Accelerator LOs/Aligned behavior so far]]
 
 ## Why it matters
 Safety methods are tested on models weaker than the systems they must eventually handle, and AI is already speeding up AI research, so stronger systems may come soon. Judging whether a method will carry over tells you which reassurances about current models matter, and which research plans rest on assumptions that may fail.

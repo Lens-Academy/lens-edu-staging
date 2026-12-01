@@ -9,7 +9,7 @@ Describe the main schools of thought within AI safety, including catastrophist a
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Alignment difficulty debate]]
+- [[Alignment difficulty debate]]
 
 ## Why it matters
 Most claims about AI safety come from inside a camp, with its own beliefs about timelines, alignment difficulty and whether coordination can work. Knowing the camps lets you see which beliefs a proposal depends on, tell a careful version of a view from a naive one, and find where people really disagree.

@@ -2,14 +2,14 @@
 id: c1727311-6efa-4f4a-9297-20552d400c94
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how classic AI risk arguments built on idealized goal-directed optimizers apply to systems made by pretraining and reinforcement learning, and the main views on which of their steps still hold.
 
 ## Requires
 
 ## Helpful first
-- [[Persona selection]]
+- [[../../Context Accelerator LOs/Persona selection]]
 - [[Alignment difficulty arguments]]
 
 ## Why it matters
@@ -17,12 +17,12 @@ Much disagreement between older and newer writing on AI risk comes from applying
 
 ## Lenses
 - [Today's AIs Aren't Paperclip Maximizers. That Doesn't Mean They're Not Risky (AI Frontiers)](https://ai-frontiers.org/articles/todays-ais-arent-paperclip-maximizers): how orthogonality and instrumental convergence were built for single-minded maximizers, why imitation-trained LLMs fit them poorly, and why RL on long reasoning tasks could bring the worry back; one side of a live debate (May 2025).
-- [[../Lenses/shah-coherence-arguments-do-not-entail-goal-directed-behavior|Coherence arguments do not entail goal-directed behavior]]: Rohin Shah's argument that any behaviour can be described as maximizing some utility function, so the coherence theorems alone don't show an AI will pursue goals (2018).
+- [[../../Lenses/shah-coherence-arguments-do-not-entail-goal-directed-behavior|Coherence arguments do not entail goal-directed behavior]]: Rohin Shah's argument that any behaviour can be described as maximizing some utility function, so the coherence theorems alone don't show an AI will pursue goals (2018).
 - [Evaluating the historical value misspecification argument (LessWrong)](https://www.lesswrong.com/posts/i5kijcjFJD6bn7dwq/evaluating-the-historical-value-misspecification-argument): Matthew Barnett argues that GPT-4's grasp of human values should make MIRI update; read the post, then the top replies from Yudkowsky, Soares and Bensinger on why understanding values is not caring about them (October 2023).
-- [[../Lenses/IABIED - QA - Claude Shows Alignment|Doesn't Claude show signs of being aligned?]]: Yudkowsky and Soares on how the classic case applies to LLMs: knowing ethics versus being moved by it, alignment faking and shutdown-style tests, and the many masks of a model trained to imitate many people (2025).
-- [[../Lenses/turntrout-reward-is-not-the-optimization-target|Reward is not the optimization target]]: Alex Turner's argument that reward shapes what an RL-trained system learns without the system coming to maximize reward (2022) (more advanced).
-- [[../Lenses/ngo-the-alignment-problem-from-a-deep-learning-perspective|The Alignment Problem from a Deep Learning Perspective]] (Noah's CG list 🟢)
-- [[../Lenses/greaterwrong-the-behavioral-selection-model-for-predicting-ai-motivations|Behavioral selection model]] (Noah's CG list 🟡)
+- [[../../Lenses/IABIED - QA - Claude Shows Alignment|Doesn't Claude show signs of being aligned?]]: Yudkowsky and Soares on how the classic case applies to LLMs: knowing ethics versus being moved by it, alignment faking and shutdown-style tests, and the many masks of a model trained to imitate many people (2025).
+- [[../../Lenses/turntrout-reward-is-not-the-optimization-target|Reward is not the optimization target]]: Alex Turner's argument that reward shapes what an RL-trained system learns without the system coming to maximize reward (2022) (more advanced).
+- [[../../Lenses/ngo-the-alignment-problem-from-a-deep-learning-perspective|The Alignment Problem from a Deep Learning Perspective]] (Noah's CG list 🟢)
+- [[../../Lenses/greaterwrong-the-behavioral-selection-model-for-predicting-ai-motivations|Behavioral selection model]] (Noah's CG list 🟡)
 
 ## Tests
 #### Question: Choice

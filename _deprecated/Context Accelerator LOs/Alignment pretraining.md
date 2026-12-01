@@ -2,26 +2,26 @@
 id: 622c00c9-a943-4c6e-828e-7c7407ee6b8a
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how developers can shape a model's values and knowledge during pretraining by filtering or adding training data, what early experiments found, and how this differs from safety training done after pretraining.
 
 ## Requires
-- [[Pretraining]]
+- [[../../Context Accelerator LOs/Pretraining]]
 
 ## Helpful first
-- [[Persona selection]]
+- [[../../Context Accelerator LOs/Persona selection]]
 
 ## Why it matters
 A model learns much of its character from its pretraining data, including what that text says about AI itself. Knowing this approach lets you judge claims that online discussion of AI risk could make AI riskier, and see why removing dangerous knowledge before training can hold up better than teaching a model to refuse.
 
 ## Lenses
-- [[../articles/cam-alignment-pretraining-ai-discourse-causes-self-fulfilling-mis-alignment|Alignment Pretraining: Self-Fulfilling (Mis)alignment]]: The first controlled test of whether text about AI shapes a model's behaviour. 6.9B models pretrained with extra stories of good AI became far less misaligned, and the effect shrank but survived post-training. Skip the "Tampering" section, whose result the authors later withdrew (December 2025).
-- [[../Lenses/anthropic-enhancing-model-safety-through-pretraining-data-filtering|Pretraining Data Filtering]]: Anthropic removes chemical, biological, radiological and nuclear (CBRN) weapons content from pretraining data, which lowers harmful knowledge without hurting general ability. Read the Introduction, Results and Conclusions, and skim the Classifier section (August 2025).
+- [[../../articles/cam-alignment-pretraining-ai-discourse-causes-self-fulfilling-mis-alignment|Alignment Pretraining: Self-Fulfilling (Mis)alignment]]: The first controlled test of whether text about AI shapes a model's behaviour. 6.9B models pretrained with extra stories of good AI became far less misaligned, and the effect shrank but survived post-training. Skip the "Tampering" section, whose result the authors later withdrew (December 2025).
+- [[../../Lenses/anthropic-enhancing-model-safety-through-pretraining-data-filtering|Pretraining Data Filtering]]: Anthropic removes chemical, biological, radiological and nuclear (CBRN) weapons content from pretraining data, which lowers harmful knowledge without hurting general ability. Read the Introduction, Results and Conclusions, and skim the Classifier section (August 2025).
 - [Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards (EleutherAI)](https://blog.eleuther.ai/deep-ignorance/): Why filtering suits open-weight models: filtered models resist fine-tuning that undoes refusal-style safeguards, but they can still use hazardous information given in the prompt (August 2025).
 - [Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment (arXiv)](https://arxiv.org/abs/2601.10160): The full paper, with the final results: misalignment fell from 45% to 9%, and the effect weakened but persisted through post-training (January 2026) (more advanced).
-- [[../Lenses/cloud-gradient-routing-masking-gradients-to-localize-computation-in-neural-networks|Gradient Routing]] (Noah's CG list)
-- [[../Lenses/anthropic-beyond-data-filtering-knowledge-localization-for-capability-removal-in-llms|Selective Gradient Masking]] (Noah's CG list)
+- [[../../Lenses/cloud-gradient-routing-masking-gradients-to-localize-computation-in-neural-networks|Gradient Routing]] (Noah's CG list)
+- [[../../Lenses/anthropic-beyond-data-filtering-knowledge-localization-for-capability-removal-in-llms|Selective Gradient Masking]] (Noah's CG list)
 
 ## Tests
 
