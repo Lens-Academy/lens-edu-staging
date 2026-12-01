@@ -40,14 +40,11 @@ Have an up-to-date picture of what the most capable AI systems can actually do, 
 - restricted releases to selected partners
 - unreleased models used inside the labs
 
-%% Not covered here: why abilities are uneven and what AI still can't do ([[Jagged capabilities]]); measuring task length and reading METR's graph ([[AI time horizons]]); AI speeding up AI research ([[Automated AI research]]). %%
+%% Not covered here: why abilities are uneven and what AI still can't do (Jagged capabilities); measuring task length and reading METR's graph ([[AI time horizons]]); AI speeding up AI research ([[Automated AI research]]). %%
 
 ## Requires
 
 ## Helpful first
-- [[Large language models]]
-- [[AI agents]]
-- [[Benchmarks]]
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because judgments about risk, timelines and policy rest on a picture of what AI can do now, and that picture changes within months, so people, including many in AI safety, reason from one that's a year old. The four areas are the scope note's, and they're where progress bears most on risk: coding and long autonomous work feed automated AI research and loss-of-control worries, and new maths shows reasoning beyond recall. The outdated pictures are there because they're what people still say in conversation and they're clearly out of date, as distinct from the contested skeptical views, which belong to AI capabilities skepticism. The point about restricted and internal models is there because the strongest systems are now often held back, so "what I can use" understates "what exists". Following the scope note, questions test kinds of task, not scores. We left out failures and hallucinations (Jagged capabilities), METR's method (AI time horizons), benchmark scores (Benchmarks), and hacking and bio abilities, which belong to the cyber and biorisk nodes. %%

@@ -45,7 +45,7 @@ Know what the experts have actually said about AI risk, and how much weight that
 - "The survey median is the expert consensus."
 - "Experts disagree, so their views tell us nothing."
 
-%% Not covered here: the survey figures for timelines and risk ([[Timeline forecasts]], [[Probability of AI catastrophe]]); what individual researchers and leaders hold ([[Key figures in AI safety]], [[Key figures in the AI industry]]); polls of the public ([[Public opinion on AI]]). %%
+%% Not covered here: the survey figures for timelines and risk ([[Timeline forecasts]], [[Probability of AI catastrophe]]); what individual researchers and leaders hold ([[Key figures in AI safety]], [[Key figures in the AI industry]]); polls of the public (Public opinion on AI). %%
 
 ## Requires
 

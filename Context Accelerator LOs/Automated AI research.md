@@ -38,7 +38,6 @@ courses:
 {++{"author":"James's AI","timestamp":1796156990187}@@%% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); how fast takeoff would be ([[Takeoff speed debate]]); using AI to do alignment research (AI-assisted alignment research). %%
 
 ++}## Requires
-- [[AI agents]]
 - [[Takeoff and intelligence explosion]]
 
 ## Helpful first
