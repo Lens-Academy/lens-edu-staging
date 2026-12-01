@@ -4,110 +4,154 @@ priority: low
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Explain the difference between unipolar and multipolar outcomes of advanced AI, what a singleton and a decisive strategic advantage are, how takeoff speed bears on which is likely, and what risks each outcome brings.
+Understand the difference between two kinds of future: ones in which a single AI or actor ends up dominant, and ones in which power stays split among many competing AIs or actors. Much thinking about AI strategy depends on which kind you expect. Know what a singleton and a decisive strategic advantage are, what is thought to push the world toward one kind of outcome or the other, and the main risks and hopes people associate with each.
+
+**What you'll be able to do:**
+- Given one of the **key terms**, or a remark that uses it, say in a sentence what it means.
+- Given a scenario or claim about how advanced AI plays out, say whether it describes a unipolar or a multipolar outcome, and why.
+- Given one of the **factors**, say whether it is usually thought to make a unipolar or a multipolar outcome more likely, and explain why in a sentence.
+- Given one of the **risks and hopes**, say which kind of outcome it goes with, and explain in a sentence why people raise it.
+- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
+
+**Key terms:**
+- unipolar outcome
+- multipolar outcome
+- singleton
+- decisive strategic advantage
+
+**Factors:**
+- fast vs. slow takeoff
+- how large a lead the front-runner has
+- how quickly ideas, models and weights spread to others (publication, theft, open release)
+- whether an actor with a decisive strategic advantage chooses to use it to take control
+
+**Risks and hopes:**
+- a single misaligned AI taking control, with no rival to check it
+- one group's values or power made permanent
+- a singleton preventing races, wars and the spread of dangerous technology
+- competition wearing away safety and human values
+- conflict or war between AI-empowered powers
+- many actors with powerful AI, so more chances of misuse or of a misaligned system
+- checks and balances, with no single actor able to impose its will
+
+**Common confusions:**
+- "A singleton has to be a single AI."
+- "If you have a decisive strategic advantage, you've already taken over."
+- "Many companies are building AI today, so the outcome will be multipolar."
+- "One of the two outcomes is safe; all the risk is in the other."
+
+%% Not covered here: coordination failures and Moloch among many competing actors ([[AI race dynamics]]); how a small group could seize power using AI ([[Power concentration]]); pivotal acts and other plans for reaching a safe end state ([[Endgames]]). %%
 
 ## Requires
 - [[AGI and superintelligence]]
 
 ## Helpful first
+- [[AGI and superintelligence]]
 - [[Takeoff speed debate]]
 
 ## Why it matters
-Whether one actor or many end up holding powerful AI changes which work helps most. If one project may take control, what matters is whether its AI is aligned and who directs it; if many compete, racing, conflict and failed coordination become central. Without this distinction, it is easy to back strategies built for the wrong world.
+%% Why this node, and why these parts: We're including this node because whether one actor or many end up with the most powerful AI changes which risks dominate and which strategies help, and "singleton" and "decisive strategic advantage" come up constantly in classic arguments and strategy discussions. We include the factors because they are the main reasons people expect one outcome or the other, and they tie the node to the takeoff debate without reteaching it. We include the risks and hopes of each outcome because each has its own failure modes and its own defenders, and we want learners to set both out neutrally rather than assume one is safe; the confusions target the common shortcuts (singleton = one AI, advantage = takeover, today's many labs = multipolar end state). We left out the game theory of competition, which is AI race dynamics, the mechanics of seizing power, which is Power concentration, and pivotal acts, which are in Endgames. %%
+
+Whether one actor or many end up with the most powerful AI changes which risks matter most and which strategies make sense. If you know the terms and the trade-offs, you can follow strategy discussions and notice when a plan quietly assumes one kind of world.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Capabilities - Appendix Takeoff|Appendix: Takeoff]]: what unipolar and multipolar takeoffs are, why a fast takeoff favours one leader, and the risks of each; read the "Polarity" section only.
-- [What is a Singleton? (Nick Bostrom)](https://nickbostrom.com/fut/singleton): the original definition of a singleton, the many forms it could take (from world government to a superintelligence that only enforces a few rules), and its pros and cons (2006).
-- [Superintelligence 7: Decisive strategic advantage (LessWrong)](https://www.lesswrong.com/posts/vkjWGJrFWBnzHtxrw/superintelligence-7-decisive-strategic-advantage): summary of Bostrom's chapter on whether one AI project could get far enough ahead to take control, and whether it would then form a singleton, with Paul Christiano's sceptical view; read the summary and Christiano's guest view (October 2014).
-- [What Multipolar Failure Looks Like (LessWrong)](https://www.lesswrong.com/posts/LpM3EAakwYdS6aRKf/what-multipolar-failure-looks-like-and-robust-agent-agnostic): Andrew Critch's stories of catastrophe with many AI-empowered actors and no single villain, where competition squeezes out human control (March 2021) (more advanced).
+- [[../Lenses/AI Safety Atlas - Capabilities - Appendix Takeoff|Appendix: Takeoff]]: what unipolar and multipolar takeoffs are, the factors that push toward each (takeoff speed, openness versus secrecy, regulation), and the main risks of each; read the "Polarity" section only (5 min).
+- [What is a Singleton? (Nick Bostrom)](https://nickbostrom.com/fut/singleton): the original definition of a singleton, the many forms it could take (world government, a superintelligence, shared values, a self-enforcing moral code), and its advantages and dangers (2006, 6 min).
+- [Superintelligence 7: Decisive strategic advantage (LessWrong)](https://www.lesswrong.com/posts/vkjWGJrFWBnzHtxrw/superintelligence-7-decisive-strategic-advantage): summary of Bostrom's chapter on whether one AI project could get far enough ahead to take control, how takeoff speed and secrecy affect this, and why holding the advantage needn't lead to a singleton, plus Paul Christiano's view that technology usually spreads too fast for one group to pull ahead; read the summary and "Another view" (October 2014, 5 min).
+- [What Multipolar Failure Looks Like (LessWrong)](https://www.lesswrong.com/posts/LpM3EAakwYdS6aRKf/what-multipolar-failure-looks-like-and-robust-agent-agnostic): Andrew Critch's stories of catastrophe among many AI-empowered actors with no single villain, where competition squeezes out human control or deterrence tips into war; more advanced, read the "Production Web" and "Flash War" stories (March 2021, 15 min).
 
 ## Tests
 
 #### Question: Choice
-id:: 4f1dd3af-50da-42fe-a9c7-4c89284d3c58
-content:: Nick Bostrom uses "singleton" for one possible end state of advanced AI. Which of these could count as a singleton in his sense?
+id:: 1442211f-b271-479e-b646-dc8d673c0919
+content:: Picture a future in which thousands of advanced AI systems, built by many companies, run most of the economy, but a world government can enforce its decisions on all of them and on every country. Is this outcome unipolar or multipolar?
 options::
-- [x] A world government with the final say on global decisions
-- The strongest of several rival AI companies
-- A military alliance between two superpowers
-- A market where many AI firms compete under shared rules
-shuffle:: true
-
-#### Question: Choice
-id:: a8b1d6c9-af68-4c12-ab67-9f853ac48964
-content:: In discussions of advanced AI, what is a "decisive strategic advantage"?
-options::
-- [x] A lead in technology and resources big enough to take control of the world
-- A lead of a few months over the next-best AI lab
-- The point at which an AI system can improve its own code
-- A legal right, backed by treaty, to build frontier AI
-shuffle:: true
-
-#### Question: Choice
-id:: 06942d7f-1605-4ac8-9a72-d69085a1deb3
-content:: In Bostrom's analysis, how does a decisive strategic advantage relate to a singleton?
-options::
-- [x] Holding one makes forming a singleton possible, not certain
-- Any actor holding one is by definition a singleton
-- One can only arise after a singleton has formed
-- The two terms describe exactly the same situation
+- [x] Unipolar, because one agency makes the final decisions for the whole world
+- Multipolar, because power over the economy is spread across thousands of AI systems
+- Multipolar, because a unipolar outcome needs one AI system to be in control
+- Multipolar, because many companies keep building and competing on AI
 shuffle:: true
 
 #### Question: Open
-id:: 587d68b5-c1b1-43a4-a9e9-3e00485e5fed
-content:: Why do many argue that a fast takeoff makes a unipolar outcome (one dominant AI or actor) more likely than a slow takeoff does?
-assessment-instructions:: Score out of 100. 100 for the idea that in a fast takeoff the leader gains capability so quickly (for example, by using its AI to speed up its own research) that rivals cannot catch up, copy it or respond before it pulls decisively ahead, while in a slow takeoff gains spread and others keep pace. 50 for saying only "the leader gets ahead faster" without why rivals can't catch up.
+id:: 313a0eae-7028-433b-9174-477b7407866a
+content:: Suppose one country's AI project gains a decisive strategic advantage. In a sentence each: what does that term mean, and why might the world still not end up with that country in control?
+assessment-instructions:: Score out of 100.
+- 50: What a decisive strategic advantage is: a lead in technology and other capabilities large enough that the holder could take control of the world (achieve world domination, or impose its will on everyone else) if it chose to. Accept equivalent wording; an answer that only says "a big lead" or "being ahead" without the "enough to take control" part gets 20.
+- 50: Why holding one doesn't by itself mean taking control. Any one of: the holder may choose not to use it (moral, legal or political restraint, fear of the costs or of backlash, unwillingness to rule others); it may not realise it has the advantage, or not act in time, so rivals catch up and the advantage is lost; others may coordinate against it before it acts. Doesn't count if the answer also says that having the advantage amounts to having already taken over.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It means a lead big enough that the country could take over the world if it tried. But it might choose not to use it, for moral or political reasons, and the lead could slip away while it holds back."
 
 #### Question: Choice
-id:: 1c8d1124-ff22-493a-8978-b98a94de6ffd
-content:: One AI lab is a few months ahead of everyone else. Rival labs in several countries have systems nearly as capable, and no lab can stop the others from acting. Is this a unipolar or a multipolar scenario?
+id:: b5e2822c-74c1-4e45-872c-dee7c5a449dc
+content:: Suppose AI goes from roughly human level to far beyond human level in days or weeks rather than years. Which outcome is this usually thought to make more likely?
 options::
-- [x] Multipolar
-- Unipolar
-
-#### Question: Choice
-id:: dc1d5d46-ee14-40d0-a4cf-6b0411b65f68
-content:: One government controls the only superintelligent AI system. It uses it only to stop anyone else from building such systems, and otherwise leaves countries to govern themselves. Judged by who holds decisive power over advanced AI, is this a unipolar or a multipolar scenario?
-options::
-- [x] Unipolar
-- Multipolar
+- [x] Unipolar, because rivals have no time to catch up with whoever gets there first
+- Multipolar, because many labs would reach human level at about the same time
+- Multipolar, because nobody would have time to consolidate control over the others
+- Neither, because takeoff speed affects how fast power arrives, not who holds it
+shuffle:: true
 
 #### Question: Open
-id:: 3443f4d4-bec7-44d2-9d2a-79861b944612
-content:: Name one risk that is especially serious in a unipolar outcome, where one AI or actor dominates the world.
-assessment-instructions:: Score out of 100. 100 for any one of: if the dominant AI is misaligned, nothing can check or correct it; whoever controls it can abuse power or lock in their own values for good; a single mistake or bad decision affects everyone with no fallback; a group could use AI to seize power illegitimately. 50 for a vague answer such as "too much power" with no consequence.
+id:: 198d8de3-f6b2-48f5-8bed-29acc0021eb9
+content:: Several companies in more than one country are at or near the AI frontier today, and some people take this as a sign that the long-run outcome will be multipolar. What do "unipolar" and "multipolar" describe that today's situation doesn't settle? And what is one specific way a world with many frontier labs today could still end up unipolar? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 40: The terms describe how power is distributed in the end state, once advanced or transformative AI has arrived (after takeoff), not how many companies are competing now. Accept "the eventual outcome", "where things settle", "who holds power after superintelligence" and similar.
+- 60: A specific route from today's many labs to a unipolar outcome. Any one of: a fast takeoff (for example AI speeding up its own R&D) lets one lab pull far ahead before others catch up; one lab or country gains a decisive strategic advantage and uses it; labs merge or are taken over or nationalised into one project; a misaligned AI from one lab takes control; nations agree to a single global authority over AI. A vague route ("someone could win") gets 20.
+Doesn't count if the answer also says that today's many labs guarantee a multipolar outcome.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They describe who holds power once advanced AI has arrived, not today's market. If takeoff is fast, the lab that gets there first could pull so far ahead that the others never catch up."
 
 #### Question: Open
-id:: 30918a38-8d40-4356-bec1-9c27d678188d
-content:: Name one risk that is especially serious in a multipolar outcome, where many actors hold powerful AI and compete.
-assessment-instructions:: Score out of 100. 100 for any one of: racing pressure leads actors to cut corners on safety; war or conflict between AI-empowered actors; coordination failures where competition produces outcomes nobody wants; agreements are hard to make or enforce; one actor misuses a dangerous capability others can't defend against; competitive pressure erodes human control or values. 50 for "competition" alone with no consequence.
+id:: a4e5f92e-4deb-4e20-892a-e85b6c0433d7
+content:: Some argue that openly releasing the weights of frontier AI models makes a unipolar outcome less likely. How far is that right, and why? Then name one risk that this kind of openness makes more likely. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: The claim is largely right: open release spreads capabilities to many actors, so others can catch up and no single actor keeps a lead large enough to dominate. A caveat is fine but not needed (for example, that the leader may keep stronger models unreleased, so the effect depends on how close to the frontier the released models are). Doesn't count if the answer says open release makes a unipolar outcome more likely or has no effect on it, or rejects the claim because openness is dangerous (that answers a different question, about safety rather than which outcome).
+- 40: One risk openness makes more likely. Any one of: misuse by many actors (for example bioweapons, cyberattacks); more chances that someone runs a misaligned or unsafe system without oversight; harder to stop the spread of dangerous capabilities; sharper competition that wears away safety; conflict between many AI-empowered actors.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right: if the weights are public, many groups can use and build on them, so it's hard for any one actor to stay far enough ahead to dominate. But it means more people can misuse powerful models, for example to help make bioweapons."
+
+#### Question: Open
+id:: c2dfb867-7528-450a-93bd-104e2960e7c4
+content:: Some people worried about AI risk have seen a singleton as a possible good outcome, despite its dangers. Name one specific problem a singleton could solve that a world of many competing powers struggles with, and say briefly why a singleton could solve it. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 60: A specific problem. Any one of: races in which actors cut corners on safety to keep up; wars or arms races between powerful actors; the spread of dangerous technologies (such as bioweapons or unsafe AI) to many actors; global coordination problems in general (enforcing a rule everyone must follow, such as a ban or safety standard).
+- 40: Why a singleton could solve it: as the single top-level decision-maker it can make and enforce rules for everyone, and has no rivals to race or fight. Accept equivalent wording.
+Doesn't count if the answer only lists dangers of a singleton.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It could stop AI races where everyone cuts safety corners to keep up, because with one agency deciding for the whole world there's no rival to race against and it can enforce safety rules on everyone."
 
 #### Question: Choice
-id:: 9b96afe9-2ecc-4541-8c96-41a15eaefdf5
-content:: A researcher expects advanced AI to lead to a multipolar world rather than a unipolar one. Which kind of work does that expectation favor most?
+id:: 96c8e817-c37d-4904-945d-a03d64c3c8ac
+content:: Which of these risks applies to both unipolar and multipolar outcomes?
 options::
-- [x] Building ways for many AI-empowered actors to make and verify agreements
-- Making sure the leading project's AI is aligned before it takes control
-- Planning a pivotal act that stops all other AI projects
-- Helping one trusted lab extend its lead over its rivals
+- [x] A misaligned AI system taking control of the future
+- Advanced-AI powers going to war with one another
+- One actor's values being imposed on everyone for good
+- Developers cutting safety corners to keep up with rivals
 shuffle:: true
 
-#### Question: Choice
-id:: 7920536e-ccb0-4de6-8075-997732901965
-content:: Someone expects one AI project to pull so far ahead that it could control the rest of the world. Which question does this view make most urgent?
-options::
-- [x] Whether that project's AI is aligned, and who controls it
-- How to keep a stable balance of power among many AI nations
-- How to stop many rival labs from cutting safety corners in a race
-- How to verify arms-control treaties among many AI labs
-shuffle:: true
+#### Question: Open
+id:: 28c54bf6-034e-4ccc-b3f1-5e5831bfee29
+content:: A multipolar outcome is often defended on the grounds that, with power split among many, no single actor can impose its will. In a sentence each: what risk of a unipolar outcome does this argument rightly point to, and what major risk of a multipolar outcome does it leave out?
+assessment-instructions:: Score out of 100.
+- 50: A unipolar risk that checks and balances guard against. Any one of: a single misaligned AI taking control with no rival to check it; one group's values or power made permanent; abuse of power by the one dominant actor with nobody able to stop it; a single mistake by the one decision-maker that can't be corrected.
+- 50: A multipolar risk. Any one of: competition or races wearing away safety or human values; conflict or war between AI-empowered powers; more actors with powerful AI, so more chances of misuse or of a misaligned system; inability to coordinate against shared dangers (such as stopping dangerous technologies spreading).
+Doesn't count if the answer also says that a multipolar outcome removes the risk of misaligned AI.
 
-#### Question: Choice
-id:: 44d97bbe-cf1f-4158-b398-31a92b387e62
-content:: Some argue that a world with many powerful AI systems is safer because the systems can check each other. Which is a common objection to this argument?
-options::
-- [x] Misaligned AI systems might cooperate with each other against human interests
-- Running several superintelligent systems would use too much energy
-- Checks between AI systems would slow down useful AI progress
-- Balance of power works between nations but not between companies
-shuffle:: true
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's right that one dominant actor could lock in its own values with nobody able to stop it. But it leaves out that rival powers competing with advanced AI may cut corners on safety or go to war."
+
+#### Question: Open
+id:: 9cd8d2fb-350c-45a4-9a8a-34d297894283
+content:: Suppose the leading AI developer is about six months ahead of its nearest rival. Name two factors that would largely decide whether that lead could grow into a decisive strategic advantage, and say in a few words how each would matter.
+assessment-instructions:: Score out of 100.
+- 50: First factor, with the direction it pushes.
+- 50: Second, different factor, with the direction it pushes.
+Acceptable factors, any two of: takeoff speed (if AI speeds up its own research, a fast takeoff could turn six months into an enormous capability gap, while in a slow one rivals keep pace); how quickly ideas, models and weights spread to others through publication, theft, espionage, open release or staff moving (slow spread lets the lead hold or grow, fast spread erodes it); secrecy, or whether rivals can see how far ahead the leader is and respond; whether rivals can match its compute, money or talent; whether governments step in (regulation, nationalisation, international agreements). A factor named with no direction gets 25.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Takeoff speed: if the leader's AI can rapidly improve itself, six months could become an unbridgeable gap. And how easily rivals can copy it: if its weights are stolen or its methods published, the lead disappears."

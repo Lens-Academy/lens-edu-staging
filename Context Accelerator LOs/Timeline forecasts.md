@@ -4,7 +4,43 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Describe what current forecasts from AI company leaders, forecasting platforms, superforecasters and surveyed researchers say about when AGI might arrive, and explain why they can differ by decades.
+{--{"author":"James's AI","timestamp":1796133533512}@@Describe--}{++{"author":"James's AI","timestamp":1796133533512}@@Know roughly++} what current forecasts {++{"author":"James's AI","timestamp":1796133533512}@@say about when AGI might arrive, so that whenever you hear a claim about timelines, you can place it within the range of serious views. Be aware of who makes these forecasts, roughly where each group's forecasts fall as of late 2026, and why the forecasts differ so much. Often they differ because the forecasters are predicting different milestones.
+
+**What you'll be able to do:**
+- When asked, say in a sentence what people mean by "timelines", using the **key terms**.
+- Given one of the **forecast sources**, say roughly where its forecasts fell as of late 2026: within a few years, around 2030, or decades away.
+- Given two forecasts that disagree, say which of the **reasons forecasts differ** could explain the gap.
+- Given a timeline claim ++}from {++{"author":"James's AI","timestamp":1796133533512}@@a conversation or a news story, say which milestone it is about and where it sits among the **forecast sources**.
+- When asked, say which way forecasts from the **forecast sources** have moved over the past few years.
+- Given one of the **common misreadings**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
+
+**Key terms:**
+- "timelines" (how soon AGI or another milestone arrives)
+- a milestone (what is being forecast, such as AGI, an automated coder or full automation of labor)
+- a median forecast vs. a probability by a given date
+
+**Forecast sources:**
+- public statements by ++}AI company {--{"author":"James's AI","timestamp":1796133533512}@@leaders, --}{++{"author":"James's AI","timestamp":1796133533512}@@leaders
+- the AI Futures Project (the authors of AI 2027)
+- ++}forecasting {--{"author":"James's AI","timestamp":1796133533512}@@platforms, superforecasters --}{++{"author":"James's AI","timestamp":1796133533512}@@platforms such as Metaculus
+- superforecasters, as in the Existential Risk Persuasion Tournament
+- surveys of AI researchers, such as AI Impacts' survey
+
+**Reasons forecasts differ:**
+- forecasting different milestones, or defining AGI differently
+- the wording of the question (as in the survey gap between automating all tasks ++}and {--{"author":"James's AI","timestamp":1796133533512}@@surveyed researchers say about --}{++{"author":"James's AI","timestamp":1796133533512}@@all occupations)
+- how close the forecaster is to frontier AI work
+- incentives, such as fundraising or reputation
+- method: extrapolating trends vs. giving an intuitive estimate
+- ++}when {++{"author":"James's AI","timestamp":1796133533512}@@the forecast was made
+
+**Common misreadings:**
+- "Experts say ++}AGI {--{"author":"James's AI","timestamp":1796133533512}@@might arrive, and explain why --}{++{"author":"James's AI","timestamp":1796133533512}@@is decades away," citing an outdated survey or the survey figure for full automation of labor
+- "The median is 2030, so it won't happen before 2030."
+- "Short timelines are now the consensus."
+- comparing two forecasts of different milestones as if ++}they {--{"author":"James's AI","timestamp":1796133533512}@@can differ by decades.--}{++{"author":"James's AI","timestamp":1796133533512}@@disagreed
+
+%% Not covered here: the arguments for and against soon AGI ([[Arguments for short timelines]], [[Arguments for long timelines]]); what AGI and its variants mean ([[AGI and superintelligence]]); surveys as evidence, open letters and statements ([[Expert opinion on AI]]). %%++}
 
 ## Requires
 - [[AGI and superintelligence]]
@@ -13,26 +49,37 @@ Describe what current forecasts from AI company leaders, forecasting platforms, 
 - [[AI time horizons]]
 
 ## Why it matters
-Whether AGI arrives within a few years or decades from now changes which safety research, policies and careers make sense: work that pays off in decades helps little if AGI comes soon. Forecasts have moved much earlier but still disagree widely; knowing the spread lets you plan for several timelines instead of anchoring on one confident voice.
+{--{"author":"James's AI","timestamp":1796133533512}@@Whether --}{++{"author":"James's AI","timestamp":1796133533512}@@%% Why this node, and why these parts: We're including this node because when ++}AGI {--{"author":"James's AI","timestamp":1796133533512}@@arrives within --}{++{"author":"James's AI","timestamp":1796133533512}@@might arrive shapes almost every strategic choice in AI safety, and learners will hear confident timeline claims all the time; they need ++}a {--{"author":"James's AI","timestamp":1796133533512}@@few years or decades from now changes which safety research, policies--}{++{"author":"James's AI","timestamp":1796133533512}@@rough map of who says what, so they can place a claim rather than anchor on one voice. We include the forecast sources because the main gap is between groups (people close to the labs vs. academic surveys),++} and {--{"author":"James's AI","timestamp":1796133533512}@@careers make sense: work that pays off in decades helps little if AGI comes soon. Forecasts have moved much earlier but still disagree widely; knowing--}{++{"author":"James's AI","timestamp":1796133533512}@@the reasons forecasts differ because much apparent disagreement is really different milestones, question wording or incentives, which is the most useful thing to see through. The misreadings are++} the {--{"author":"James's AI","timestamp":1796133533512}@@spread lets you plan for several timelines instead of anchoring on one confident voice.
 
 ## Lenses
-- [Shrinking AGI timelines: a review of expert forecasts (80,000 Hours)](https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/): what AI company leaders, researchers, Metaculus and superforecasters say, and why each group's dates should be taken with caution (March 2025, updated February 2026).
-- [[../Lenses/AIF - AI Futures Model Dec 2025|AI Futures Project: How AGI timelines are forecast]]: the AI 2027 team compares the main methods (trusting experts, argued intuition, revenue extrapolation, brain-based compute estimates, benchmark trends) and what each one predicts; read the section "AGI timelines forecasting methods" (December 2025).
-- [Q3.5 timelines update: looks like the intelligence explosion will happen in 2027 after all (AI Futures Project)](https://blog.aifutures.org/p/q35-timelines-update-looks-like-the): the case for very short timelines from its leading forecasters, who now expect a superhuman AI researcher in 2027; read the "Timelines/Takeoff Update Summary" and the forecast table (November 2026).
-- [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|Ege Erdil: The case for multi-decade AI timelines]]: an Epoch researcher's case for about 20 years to full automation of remote work, and the cruxes where he parts from short-timelines views (April 2025).
-- [[../Lenses/AIF - Broad Timelines|Toby Ord: Broad timelines]]: why your range of dates should be wide, and how to plan across short and long timelines; read "Short vs Long Timelines", "Broad Timelines" and "Implications" (March 2026).
+- [Shrinking AGI timelines: a review --}{++{"author":"James's AI","timestamp":1796133533512}@@mistakes we see most in conversation. We test rough placement ("a few years", "around 2030", "decades") rather than exact dates because the numbers move every few months. We left the arguments to the two timeline-arguments nodes, definitions ++}of {++{"author":"James's AI","timestamp":1796133533512}@@AGI to AGI and superintelligence, and how much weight ++}expert {--{"author":"James's AI","timestamp":1796133533512}@@forecasts (80,000 Hours)](https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/): what --}{++{"author":"James's AI","timestamp":1796133533512}@@surveys can bear to Expert opinion on AI; METR's time-horizon trend is in ++}AI {--{"author":"James's AI","timestamp":1796133533512}@@company leaders, researchers, Metaculus--}{++{"author":"James's AI","timestamp":1796133533512}@@time horizons. %%
+
+How soon AGI might arrive shapes which work++} and {--{"author":"James's AI","timestamp":1796133533512}@@superforecasters say,--}{++{"author":"James's AI","timestamp":1796133533512}@@plans make sense,++} and {--{"author":"James's AI","timestamp":1796133533512}@@why each group's dates should be taken with caution (March 2025, updated February 2026).
+- [[../Lenses/AIF - AI Futures Model Dec 2025|AI Futures Project: How--}{++{"author":"James's AI","timestamp":1796133533512}@@you'll hear confident claims about it all the time. If you know who forecasts what, and why their numbers differ, you can put a claim in context instead of anchoring on a single voice.
+
+## Lenses
+- [Shrinking++} AGI {--{"author":"James's AI","timestamp":1796133533512}@@timelines are forecast]]: the AI 2027 team compares--}{++{"author":"James's AI","timestamp":1796133533512}@@timelines: a review of expert forecasts (80,000 Hours)](https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/):++} the {--{"author":"James's AI","timestamp":1796133533512}@@main methods (trusting experts, argued intuition, revenue extrapolation, brain-based compute estimates, benchmark trends) and what--}{++{"author":"James's AI","timestamp":1796133533512}@@best single map of who forecasts what (AI company leaders, surveyed researchers, Metaculus, superforecasters), with why++} each {--{"author":"James's AI","timestamp":1796133533512}@@one predicts; read the section "AGI timelines forecasting methods" (December 2025).--}{++{"author":"James's AI","timestamp":1796133533512}@@group's dates need caution: definitions, question wording, incentives and selection (March 2025, updated February 2026, 7 min).++}
+- [Q3.5 timelines update: looks like the intelligence explosion will happen in 2027 after all (AI Futures Project)](https://blog.aifutures.org/p/q35-timelines-update-looks-like-the): the {--{"author":"James's AI","timestamp":1796133533512}@@case for very short timelines--}{++{"author":"James's AI","timestamp":1796133533512}@@short end of serious views,++} from {--{"author":"James's AI","timestamp":1796133533512}@@its leading forecasters,--}{++{"author":"James's AI","timestamp":1796133533512}@@the authors of AI 2027,++} who now {++{"author":"James's AI","timestamp":1796133533512}@@all ++}expect a superhuman AI researcher in 2027; read the {++{"author":"James's AI","timestamp":1796133533512}@@opening, the ++}"Timelines/Takeoff Update Summary" and the {--{"author":"James's AI","timestamp":1796133533512}@@forecast table --}{++{"author":"James's AI","timestamp":1796133533512}@@appendix "How our views have changed over time" ++}(November {--{"author":"James's AI","timestamp":1796133533512}@@2026).
+- [[../Lenses/AIF --}{++{"author":"James's AI","timestamp":1796133533512}@@2026, 15 min).
+++}- {--{"author":"James's AI","timestamp":1796133533512}@@The Case for Multi-Decade --}{++{"author":"James's AI","timestamp":1796133533512}@@[Experts and superforecasters update their ++}AI {--{"author":"James's AI","timestamp":1796133533512}@@Timelines|Ege Erdil: The case for multi-decade--}{++{"author":"James's AI","timestamp":1796133533512}@@timelines (Forecasting Research Institute)](https://forecastingresearch.substack.com/p/leap-wave-8-ai-timelines): a panel of++} AI {--{"author":"James's AI","timestamp":1796133533512}@@timelines]]: an Epoch researcher's case for about 20 years--}{++{"author":"James's AI","timestamp":1796133533512}@@experts and superforecasters puts a demanding definition of AGI around 2047++} to {--{"author":"James's AI","timestamp":1796133533512}@@full automation of remote work, and--}{++{"author":"James's AI","timestamp":1796133533512}@@2050, a useful contrast showing how much++} the {--{"author":"James's AI","timestamp":1796133533512}@@cruxes where he parts from short-timelines views (April 2025).--}{++{"author":"James's AI","timestamp":1796133533512}@@milestone and its wording move the date (June 2026, 6 min).++}
+- [[../Lenses/AIF - Broad Timelines|Toby Ord: Broad timelines]]: why {--{"author":"James's AI","timestamp":1796133533512}@@your range of dates should be wide, and--}{++{"author":"James's AI","timestamp":1796133533512}@@a median is not a deadline, with examples of++} how {--{"author":"James's AI","timestamp":1796133533512}@@to plan across short--}{++{"author":"James's AI","timestamp":1796133533512}@@wide forecasters' own ranges are++} and {--{"author":"James's AI","timestamp":1796133533512}@@long timelines;--}{++{"author":"James's AI","timestamp":1796133533512}@@how Metaculus has moved;++} read {++{"author":"James's AI","timestamp":1796133533512}@@"AI Timelines", ++}"Short vs Long {--{"author":"James's AI","timestamp":1796133533512}@@Timelines",--}{++{"author":"James's AI","timestamp":1796133533512}@@Timelines" and++} "Broad Timelines" {++{"author":"James's AI","timestamp":1796133533512}@@(March 2026, 15 min).
+- [A visualization of changing AGI timelines, 2023-2026 (LessWrong)](https://www.lesswrong.com/posts/Tc5AbEpbFFdNx5nkP/a-visualization-of-changing-agi-timelines-2023-2026): a chart of how individual forecasters, lab leaders and Metaculus updated: sooner in 2023-24, later in 2025, sooner again in 2026, with caveats on differing definitions (April 2026, 5 min).
+- [[../Lenses/AIF - AI Futures Model Dec 2025|AI Futures Project: How AGI timelines are forecast]]: the AI 2027 team compares the main methods (trusting experts, argued intuition, revenue ++}and {--{"author":"James's AI","timestamp":1796133533512}@@"Implications" (March 2026).--}{++{"author":"James's AI","timestamp":1796133533512}@@compute extrapolation, benchmark trends) and what each predicts; read only the section "AGI timelines forecasting methods"; its own forecasts are superseded by the Q3.5 update (December 2025, 10 min).++}
 - [[../Lenses/ord-broad-timelines|Broad Timelines]] (Noah's CG list 🟡)
 
-## Tests
+## Tests{--{"author":"James's AI","timestamp":1796133533512}@@
 
-#### Question: Choice
-id:: 2a1ea26d-54b5-4b8c-964e-d6928e5261f1
-content:: In discussions of AI risk, what do people usually mean by "AI timelines"?
+--}{++{"author":"James's AI","timestamp":1796133533512}@@
+++}#### Question: {--{"author":"James's AI","timestamp":1796133533512}@@Choice--}{++{"author":"James's AI","timestamp":1796133533512}@@Open++}
+id:: {--{"author":"James's AI","timestamp":1796133533512}@@2a1ea26d-54b5-4b8c-964e-d6928e5261f1--}{++{"author":"James's AI","timestamp":1796133533512}@@cd4c477c-f24c-43cf-a4e7-a02406548a79++}
+content:: In discussions of AI risk, what do people{--{"author":"James's AI","timestamp":1796133533512}@@ usually--} mean by {--{"author":"James's AI","timestamp":1796133533512}@@"AI timelines"?
 options::
-- [x] Forecasts of when AI will reach a capability level such as AGI
-- Estimates of how fast AI goes from AGI to superintelligence
+- [x] Forecasts--}{++{"author":"James's AI","timestamp":1796133533512}@@"timelines"? Say what kind++} of {--{"author":"James's AI","timestamp":1796133533512}@@when AI will reach--}{++{"author":"James's AI","timestamp":1796133533512}@@thing is being forecast, and give one example of++} a {--{"author":"James's AI","timestamp":1796133533512}@@capability level such as AGI--}{++{"author":"James's AI","timestamp":1796133533512}@@milestone that timeline forecasts are made about. Answer in a sentence or two.++}
+{++{"author":"James's AI","timestamp":1796133533512}@@assessment-instructions:: Score out of 100.
+++}- {--{"author":"James's AI","timestamp":1796133533512}@@Estimates --}{++{"author":"James's AI","timestamp":1796133533512}@@60: Says timelines are forecasts or estimates ++}of how {--{"author":"James's AI","timestamp":1796133533512}@@fast--}{++{"author":"James's AI","timestamp":1796133533512}@@soon (when) AGI or some other++} AI {--{"author":"James's AI","timestamp":1796133533512}@@goes from AGI to superintelligence
 - The schedule on which AI companies release new models
-- Estimates of how long it takes to train a frontier model
+- Estimates--}{++{"author":"James's AI","timestamp":1796133533512}@@milestone will arrive. Doesn't count if it describes them as the sequence of events in a scenario or the history++} of {--{"author":"James's AI","timestamp":1796133533512}@@how long --}{++{"author":"James's AI","timestamp":1796133533512}@@AI progress without the "when will ++}it {--{"author":"James's AI","timestamp":1796133533512}@@takes to train--}{++{"author":"James's AI","timestamp":1796133533512}@@arrive" sense.
+- 40: Gives one example of++} a {--{"author":"James's AI","timestamp":1796133533512}@@frontier model
 shuffle:: true
 
 #### Question: Choice
@@ -40,86 +87,116 @@ id:: e10b4dd6-6e98-4714-b6b3-ffda4f104018
 content:: A forecaster gives a median of 2035 for the arrival of AGI. What does this mean?
 options::
 - [x] They think AGI is about as likely to come before 2035 as after
-- They think 2035 is the single most likely year for AGI
-- They are confident that AGI will not arrive before 2035
-- They give AGI a 90% chance of arriving by 2035
-shuffle:: true
+- They think 2035--}{++{"author":"James's AI","timestamp":1796133533512}@@milestone, any one of: AGI, human-level AI, HLMI (AI that can do every task better and more cheaply than humans), transformative AI, an automated coder, a superhuman AI researcher, full automation of labor, superintelligence, or another clearly stated capability threshold.
 
-#### Question: FillBlank
-id:: 63e5e844-4ba5-4971-a404-37ec5f8fec03
-content:: In AI Impacts' 2024 survey of 1,580 published AI researchers, the median forecast gave a 50% chance of high-level machine intelligence (machines doing every task better and more cheaply than humans) by the year {{2042}}.
+If the answer++} is {--{"author":"James's AI","timestamp":1796133533512}@@the single most likely year for AGI--}{++{"author":"James's AI","timestamp":1796133533512}@@correct by a route these elements don't list, give it full marks.++}
+{--{"author":"James's AI","timestamp":1796133533512}@@- They are confident that AGI will not arrive before 2035
+- They give--}{++{"author":"James's AI","timestamp":1796133533512}@@A passing answer could be: "Forecasts of when AI will reach some milestone, for example++} AGI {--{"author":"James's AI","timestamp":1796133533512}@@a 90% chance of arriving by 2035
+shuffle:: true--}{++{"author":"James's AI","timestamp":1796133533512}@@or an AI that can fully automate coding."++}
+#### Question: {--{"author":"James's AI","timestamp":1796133533512}@@FillBlank--}{++{"author":"James's AI","timestamp":1796133533512}@@Open++}
+id:: {--{"author":"James's AI","timestamp":1796133533512}@@63e5e844-4ba5-4971-a404-37ec5f8fec03--}{++{"author":"James's AI","timestamp":1796133533512}@@6ed76660-c379-4427-9a05-4bf59b39f776++}
+content:: {--{"author":"James's AI","timestamp":1796133533512}@@In AI Impacts' 2024 survey of 1,580 published AI researchers, the --}{++{"author":"James's AI","timestamp":1796133533512}@@A forecaster's median date for AGI is 2030. A friend concludes that, by this forecaster's own numbers, we can count on having until 2030. What does a ++}median forecast {--{"author":"James's AI","timestamp":1796133533512}@@gave a 50%--}{++{"author":"James's AI","timestamp":1796133533512}@@mean, and roughly what++} chance {--{"author":"James's AI","timestamp":1796133533512}@@of high-level machine intelligence (machines doing every task better and more cheaply than humans)--}{++{"author":"James's AI","timestamp":1796133533512}@@does this forecaster give to AGI arriving before 2030? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Explains the median as the date++} by {++{"author":"James's AI","timestamp":1796133533512}@@which ++}the {--{"author":"James's AI","timestamp":1796133533512}@@year {{2042}}.
 
 #### Question: Choice
 id:: 91734f4c-39f9-4a75-b30e-c8a7be2f34ca
-content:: AI Impacts asked AI researchers the same question in its 2022, 2023 and 2024 surveys. How did the median date for high-level machine intelligence change across the three rounds?
+content:: AI Impacts asked AI researchers--}{++{"author":"James's AI","timestamp":1796133533512}@@forecaster thinks AGI is as likely as not to have arrived: a 50% chance by then, with half++} the {--{"author":"James's AI","timestamp":1796133533512}@@same question in its 2022, 2023 and 2024 surveys. How did--}{++{"author":"James's AI","timestamp":1796133533512}@@probability before it and half after. Doesn't count if it calls++} the median {--{"author":"James's AI","timestamp":1796133533512}@@date for high-level machine intelligence change across --}{++{"author":"James's AI","timestamp":1796133533512}@@the earliest date, a deadline, or the date ++}the {--{"author":"James's AI","timestamp":1796133533512}@@three rounds?
+options::--}{++{"author":"James's AI","timestamp":1796133533512}@@forecaster is sure of.++}
+- {--{"author":"James's AI","timestamp":1796133533512}@@[x] It moved earlier each time, by about 17 years in total
+- It moved later each time,--}{++{"author":"James's AI","timestamp":1796133533512}@@50: Says the forecaster gives about a 50% (about half) chance that AGI arrives before 2030 (accept "just under half"). Doesn't count if it says the chance before 2030 is small or zero.
+
+If the answer is correct++} by {--{"author":"James's AI","timestamp":1796133533512}@@about 17 years in total--}{++{"author":"James's AI","timestamp":1796133533512}@@a route these elements don't list, give it full marks.++}
+{--{"author":"James's AI","timestamp":1796133533512}@@- It moved earlier in 2023, then back later in 2024
+- It stayed within--}{++{"author":"James's AI","timestamp":1796133533512}@@A passing answer could be: "The median is the date by which they think it's 50/50 that AGI has arrived, so they give roughly++} a {--{"author":"James's AI","timestamp":1796133533512}@@few years of 2050
+shuffle:: true--}{++{"author":"James's AI","timestamp":1796133533512}@@50% chance it comes before 2030."++}
+id:: {--{"author":"James's AI","timestamp":1796133533512}@@ffa06974-0543-44fb-b675-ee5eeaa963d3--}{++{"author":"James's AI","timestamp":1796133533512}@@9fa878fb-f41b-4ba2-910f-931d409d6b78++}
+content:: {--{"author":"James's AI","timestamp":1796133533512}@@A--}{++{"author":"James's AI","timestamp":1796133533512}@@AI Impacts'++} 2023 survey of AI researchers {--{"author":"James's AI","timestamp":1796133533512}@@asked one group--}{++{"author":"James's AI","timestamp":1796133533512}@@asked, in separate questions,++} when {--{"author":"James's AI","timestamp":1796133533512}@@machines could--}{++{"author":"James's AI","timestamp":1796133533512}@@AI would be able to++} do every task better {++{"author":"James's AI","timestamp":1796133533512}@@and more cheaply ++}than {--{"author":"James's AI","timestamp":1796133533512}@@humans,--}{++{"author":"James's AI","timestamp":1796133533512}@@human workers,++} and{--{"author":"James's AI","timestamp":1796133533512}@@ another group --}{++{"author":"James's AI","timestamp":1796133533512}@@ ++}when every {++{"author":"James's AI","timestamp":1796133533512}@@human ++}occupation {--{"author":"James's AI","timestamp":1796133533512}@@could--}{++{"author":"James's AI","timestamp":1796133533512}@@would++} be fully {--{"author":"James's AI","timestamp":1796133533512}@@automated.--}{++{"author":"James's AI","timestamp":1796133533512}@@automatable.++} How did the{--{"author":"James's AI","timestamp":1796133533512}@@ two--} median dates {++{"author":"James's AI","timestamp":1796133533512}@@from the two questions ++}compare?
 options::
-- [x] It moved earlier each time, by about 17 years in total
-- It moved later each time, by about 17 years in total
-- It moved earlier in 2023, then back later in 2024
-- It stayed within a few years of 2050
+- The {--{"author":"James's AI","timestamp":1796133533512}@@two dates were within a few--}{++{"author":"James's AI","timestamp":1796133533512}@@occupations date was about 20++} years {--{"author":"James's AI","timestamp":1796133533512}@@of each other--}{++{"author":"James's AI","timestamp":1796133533512}@@later++}
+- The {--{"author":"James's AI","timestamp":1796133533512}@@occupations date was--}{++{"author":"James's AI","timestamp":1796133533512}@@two dates were within++} about {--{"author":"James's AI","timestamp":1796133533512}@@20--}{++{"author":"James's AI","timestamp":1796133533512}@@5++} years {--{"author":"James's AI","timestamp":1796133533512}@@earlier--}{++{"author":"James's AI","timestamp":1796133533512}@@of each other++}
+- The occupations date was about {--{"author":"James's AI","timestamp":1796133533512}@@5--}{++{"author":"James's AI","timestamp":1796133533512}@@20++} years {--{"author":"James's AI","timestamp":1796133533512}@@later--}{++{"author":"James's AI","timestamp":1796133533512}@@earlier++}
 shuffle:: true
 
 #### Question: Choice
-id:: ffa06974-0543-44fb-b675-ee5eeaa963d3
-content:: A 2023 survey of AI researchers asked one group when machines could do every task better than humans, and another group when every occupation could be fully automated. How did the two median dates compare?
+id:: {--{"author":"James's AI","timestamp":1796133533512}@@ba64ec0a-649f-4906-9067-162fad9f3b11--}{++{"author":"James's AI","timestamp":1796133533512}@@a1d9455f-691c-49f9-abca-d95cb3fa19dc++}
+content:: As of {--{"author":"James's AI","timestamp":1796133533512}@@November--}{++{"author":"James's AI","timestamp":1796133533512}@@late++} 2026, roughly {--{"author":"James's AI","timestamp":1796133533512}@@when does--}{++{"author":"James's AI","timestamp":1796133533512}@@where did++} the Metaculus community forecast {--{"author":"James's AI","timestamp":1796133533512}@@expect--}{++{"author":"James's AI","timestamp":1796133533512}@@put++} the {--{"author":"James's AI","timestamp":1796133533512}@@first--}{++{"author":"James's AI","timestamp":1796133533512}@@arrival of a++} general AI system {--{"author":"James's AI","timestamp":1796133533512}@@to be built and publicly announced?--}{++{"author":"James's AI","timestamp":1796133533512}@@(a question whose definition includes a robotics test)?++}
 options::
-- [x] The occupations date was about 70 years later
-- The two dates were within a few years of each other
-- The occupations date was about 20 years earlier
-- The occupations date was about 5 years later
+- [x] {++{"author":"James's AI","timestamp":1796133533512}@@Around 2030
+- Around 2027
+- Around 2040
+- Around 2055
 shuffle:: true
 
 #### Question: Choice
-id:: ba64ec0a-649f-4906-9067-162fad9f3b11
-content:: As of November 2026, roughly when does the Metaculus community forecast expect the first general AI system to be built and publicly announced?
-options::
-- [x] In the early 2030s
-- In 2026 or 2027
-- In the mid-2040s
-- After 2070
+id:: 3c2feb02-6718-4328-82b5-9921804d0b2b
+content:: ++}In {++{"author":"James's AI","timestamp":1796133533512}@@November 2026, ++}the {--{"author":"James's AI","timestamp":1796133533512}@@early 2030s--}{++{"author":"James's AI","timestamp":1796133533512}@@AI Futures Project (Daniel Kokotajlo, Eli Lifland and colleagues) updated their forecasts. Assuming no substantial deliberate slowdown, when do they now expect a superhuman AI researcher, an AI that can do the job of the best human AI researchers?
+options::++}
+- {--{"author":"James's AI","timestamp":1796133533512}@@In 2026 or--}{++{"author":"James's AI","timestamp":1796133533512}@@[x] At some point in++} 2027
+- {++{"author":"James's AI","timestamp":1796133533512}@@Around 2030
+- ++}In the {--{"author":"James's AI","timestamp":1796133533512}@@mid-2040s--}{++{"author":"James's AI","timestamp":1796133533512}@@mid-2030s++}
+- {--{"author":"James's AI","timestamp":1796133533512}@@After 2070--}{++{"author":"James's AI","timestamp":1796133533512}@@Not before 2040++}
 shuffle:: true
 
-#### Question: Choice
-id:: cf34600e-fe62-4294-870f-cb85a8b64e2f
-content:: In a June 2026 Forecasting Research Institute panel, AI experts and superforecasters forecast when AGI would exist, defined as AI that beats top-decile professionals at 90% of tasks in nearly all non-physical occupations. Assuming it arrives before 2100, roughly what were the two groups' median years?
-options::
-- [x] Both in the late 2040s or around 2050
-- Both around 2028 to 2030
+#### Question: {--{"author":"James's AI","timestamp":1796133533512}@@Choice--}{++{"author":"James's AI","timestamp":1796133533512}@@Open++}
+id:: {--{"author":"James's AI","timestamp":1796133533512}@@cf34600e-fe62-4294-870f-cb85a8b64e2f--}{++{"author":"James's AI","timestamp":1796133533512}@@84f6a8db-f3a0-4925-9081-d9d1116e8d35++}
+content:: {--{"author":"James's AI","timestamp":1796133533512}@@In a June 2026 Forecasting Research Institute panel, AI experts and superforecasters forecast--}{++{"author":"James's AI","timestamp":1796133533512}@@Someone says short AGI timelines are now the consensus. As of late 2026, roughly++} when {--{"author":"James's AI","timestamp":1796133533512}@@AGI would exist, defined as --}{++{"author":"James's AI","timestamp":1796133533512}@@do surveys of AI researchers give a 50% chance of ++}AI that {--{"author":"James's AI","timestamp":1796133533512}@@beats top-decile professionals at 90% of tasks in nearly all non-physical occupations. Assuming it arrives before 2100, roughly what were the two groups' median years?--}{++{"author":"James's AI","timestamp":1796133533512}@@can do every task better and more cheaply than humans, and how does that compare with when AI company leaders say AGI will arrive? Answer in a sentence or two.++}
+{--{"author":"James's AI","timestamp":1796133533512}@@options::--}{++{"author":"James's AI","timestamp":1796133533512}@@assessment-instructions:: Score out of 100.++}
+- {--{"author":"James's AI","timestamp":1796133533512}@@[x] Both in the late --}{++{"author":"James's AI","timestamp":1796133533512}@@50: Places the survey figure well over a decade away: roughly the ++}2040s {++{"author":"James's AI","timestamp":1796133533512}@@(accept any date from about 2040 to 2050, ++}or {--{"author":"James's AI","timestamp":1796133533512}@@around 2050--}{++{"author":"James's AI","timestamp":1796133533512}@@"about 15 to 20 years away"). Doesn't count if it puts the survey figure before about 2035.++}
+- {--{"author":"James's AI","timestamp":1796133533512}@@Both around 2028 --}{++{"author":"James's AI","timestamp":1796133533512}@@50: Says AI company leaders mostly say AGI will arrive much sooner, within a few years (roughly 2026 ++}to {--{"author":"James's AI","timestamp":1796133533512}@@2030
 - Experts around 2030, superforecasters around 2060
 - Both after 2080
-shuffle:: true
+shuffle:: true--}{++{"author":"James's AI","timestamp":1796133533512}@@2030). Accept "much sooner than the surveys" with or without dates.++}
 
-#### Question: Choice
+{--{"author":"James's AI","timestamp":1796133533512}@@#### Question: Choice
 id:: 3de21a80-9766-49a5-b46c-618e3e358cc7
-content:: As of 2026, which of these groups has tended to give the shortest timelines to AGI?
+content:: --}{++{"author":"James's AI","timestamp":1796133533512}@@Facts: AI Impacts' 2024 survey (fielded December 2024, published September 2026) gave a 50% chance of such AI by 2042; the 2023 survey gave 2047. ++}As of {++{"author":"James's AI","timestamp":1796133533512}@@late ++}2026, {--{"author":"James's AI","timestamp":1796133533512}@@which of these groups has tended--}{++{"author":"James's AI","timestamp":1796133533512}@@Demis Hassabis said AGI within two++} to {--{"author":"James's AI","timestamp":1796133533512}@@give the shortest timelines --}{++{"author":"James's AI","timestamp":1796133533512}@@three years, Dario Amodei expected a "country of geniuses in a data center" in about one ++}to {--{"author":"James's AI","timestamp":1796133533512}@@AGI?
 options::
-- [x] Leaders of frontier AI companies
-- Published AI researchers in large surveys
-- Superforecasters on expert panels
-- Members of the public in surveys
-shuffle:: true
+- [x] Leaders --}{++{"author":"James's AI","timestamp":1796133533512}@@three years (from February 2026), and Sam Altman spoke ++}of {--{"author":"James's AI","timestamp":1796133533512}@@frontier AI companies
+- Published AI researchers in large surveys--}{++{"author":"James's AI","timestamp":1796133533512}@@an internal system he would call AGI by the end of 2026.++}
+{--{"author":"James's AI","timestamp":1796133533512}@@- Superforecasters on expert panels--}{++{"author":"James's AI","timestamp":1796133533512}@@If the answer is correct by a route these elements don't list, give it full marks.++}
+{--{"author":"James's AI","timestamp":1796133533512}@@- Members of the public in--}{++{"author":"James's AI","timestamp":1796133533512}@@A passing answer could be: "The researcher++} surveys{--{"author":"James's AI","timestamp":1796133533512}@@
+shuffle:: true--}{++{"author":"James's AI","timestamp":1796133533512}@@ put it around 2042, while lab leaders say a few years, so there's no consensus."++}
 
-#### Question: Choice
-id:: bd393c5f-e024-432f-8b81-8fe5a05927ed
-content:: The AI Futures Project, who wrote the AI 2027 scenario, rebuilt their forecasting model in late 2025, and it put fully automated coding later than the scenario. How had their forecasts moved by November 2026?
-options::
-- [x] Earlier, to roughly where the AI 2027 scenario put it
-- Later, to the mid-2030s or beyond
-- Back and forth, ending near their late-2025 model
-- No real change from their late-2025 model
-shuffle:: true
+#### Question: {--{"author":"James's AI","timestamp":1796133533512}@@Choice--}{++{"author":"James's AI","timestamp":1796133533512}@@Open++}
+id:: {--{"author":"James's AI","timestamp":1796133533512}@@bd393c5f-e024-432f-8b81-8fe5a05927ed--}{++{"author":"James's AI","timestamp":1796133533512}@@e4eae091-1e10-41c5-a7e5-e6c5f73cca7d++}
+content:: {--{"author":"James's AI","timestamp":1796133533512}@@The--}{++{"author":"James's AI","timestamp":1796133533512}@@A news story reports two forecasts. Forecaster A gives a 50% chance that by 2029 an++} AI {--{"author":"James's AI","timestamp":1796133533512}@@Futures Project, who wrote the--}{++{"author":"James's AI","timestamp":1796133533512}@@system can do the work of a top software engineer. Forecaster B gives a 50% chance that by 2060++} AI {--{"author":"James's AI","timestamp":1796133533512}@@2027 scenario, rebuilt their forecasting model in late 2025, and it put fully automated coding later than --}{++{"author":"James's AI","timestamp":1796133533512}@@can do every job, physical work included, more cheaply than humans. The story calls this "a 30-year disagreement about AI". Name ++}the {--{"author":"James's AI","timestamp":1796133533512}@@scenario. How had their forecasts moved by November 2026?--}{++{"author":"James's AI","timestamp":1796133533512}@@main reason the two dates could be this far apart even if the forecasters agree, and say what you would ask each forecaster to find out how far they actually disagree. Answer in a sentence or two.++}
+{--{"author":"James's AI","timestamp":1796133533512}@@options::--}{++{"author":"James's AI","timestamp":1796133533512}@@assessment-instructions:: Score out of 100.++}
+- {--{"author":"James's AI","timestamp":1796133533512}@@[x] Earlier, to roughly where--}{++{"author":"James's AI","timestamp":1796133533512}@@50: Says they are forecasting different milestones: B's milestone (every job, including physical work and robotics, and cheaper than humans) is far more demanding than A's, so it would come later even on shared views. Accept "different definitions of++} the {--{"author":"James's AI","timestamp":1796133533512}@@AI 2027 scenario put it--}{++{"author":"James's AI","timestamp":1796133533512}@@target" or "B includes adoption and robotics".++}
+- {--{"author":"James's AI","timestamp":1796133533512}@@Later,--}{++{"author":"James's AI","timestamp":1796133533512}@@50: Says++} to {++{"author":"James's AI","timestamp":1796133533512}@@ask each for their date on ++}the {--{"author":"James's AI","timestamp":1796133533512}@@mid-2030s--}{++{"author":"James's AI","timestamp":1796133533512}@@same milestone, for example A's date for B's milestone or B's date for A's,++} or {--{"author":"James's AI","timestamp":1796133533512}@@beyond--}{++{"author":"James's AI","timestamp":1796133533512}@@how each expects the time between the two milestones to go. Accept "ask them to forecast a common, clearly defined milestone".
 
-#### Question: Open
-id:: 43a81b5e-0e0a-49e9-81e2-1fea2c2a280f
-content:: Give two reasons why published forecasts of when AGI will arrive can differ by decades.
-assessment-instructions:: Score out of 100. 100 for any two of: different definitions of AGI; different methods (trend extrapolation, models, intuition, surveys); different information (insiders see unreleased systems); different incentives; wording of the question changes answers; forecasts made at different times. 50 for one.
+If the answer is correct by a route these elements don't list, give it full marks.++}
+{--{"author":"James's AI","timestamp":1796133533512}@@- Back and forth, ending near their late-2025 model
+- No real change from --}{++{"author":"James's AI","timestamp":1796133533512}@@A passing answer could be: "They're forecasting different things; all jobs including physical work is far harder than coding. I'd ask each for ++}their {--{"author":"James's AI","timestamp":1796133533512}@@late-2025 model
+shuffle:: true--}{++{"author":"James's AI","timestamp":1796133533512}@@date on the same milestone."++}
 
 #### Question: Open
-id:: b200219a-771a-43cf-acf2-7a595c3719af
-content:: The CEO of a frontier AI company says AGI will probably arrive within three years. Give one reason to give this more weight than a survey of academic AI researchers, and one reason to give it less.
-assessment-instructions:: Score out of 100. More weight: sees unreleased models or internal progress data; works closest to the frontier. Less weight: financial or fundraising incentives; people who expect AGI soon are more likely to found AI companies; may use a narrower definition of AGI. 100 for one valid reason each way, 50 for one side only.
+id:: {--{"author":"James's AI","timestamp":1796133533512}@@43a81b5e-0e0a-49e9-81e2-1fea2c2a280f--}{++{"author":"James's AI","timestamp":1796133533512}@@2c85e09e-f5e4-459d-bdc7-b7cdfd5587c0++}
+content:: {--{"author":"James's AI","timestamp":1796133533512}@@Give two reasons why published --}{++{"author":"James's AI","timestamp":1796133533512}@@A friend says: "When AI company leaders forecast AGI, their views deserve some extra weight, because they see unreleased models and internal results that outsiders don't." Say whether this point has real force, and give one specific reason to discount leaders' ++}forecasts {--{"author":"James's AI","timestamp":1796133533512}@@of when AGI will arrive can differ by decades.--}{++{"author":"James's AI","timestamp":1796133533512}@@that this point doesn't address. Answer in two or three sentences.++}
+assessment-instructions:: Score out of 100.{--{"author":"James's AI","timestamp":1796133533512}@@ 100 for --}{++{"author":"James's AI","timestamp":1796133533512}@@
+- 40: Accepts that the point has real force: being close to frontier work, with access to unreleased systems and internal data (for example on how fast AI is speeding up their own research), is a genuine reason to take their forecasts seriously. Doesn't count if it dismisses leaders' forecasts as pure hype with nothing to them.
+- 60: Gives one specific reason to discount them, ++}any {--{"author":"James's AI","timestamp":1796133533512}@@two--}{++{"author":"James's AI","timestamp":1796133533512}@@one++} of: {--{"author":"James's AI","timestamp":1796133533512}@@different --}{++{"author":"James's AI","timestamp":1796133533512}@@incentives (fundraising, investors, valuation, recruiting, reputation, hype); selection (people who expect short timelines are the ones who found and lead AI companies); loose or shifting ++}definitions of {--{"author":"James's AI","timestamp":1796133533512}@@AGI; different methods (trend extrapolation, models, intuition, surveys); different information (insiders see unreleased systems); different incentives; wording of --}{++{"author":"James's AI","timestamp":1796133533512}@@AGI, so their dates aren't comparable with others'; a record of past dates that passed without the milestone; intuitive estimates without an explicit method.
+
+If ++}the {--{"author":"James's AI","timestamp":1796133533512}@@question changes answers; forecasts made at different times. 50 for one.--}{++{"author":"James's AI","timestamp":1796133533512}@@answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Yes, seeing unreleased models is real evidence. But they have strong incentives to talk up progress to raise money, so I'd discount them somewhat."++}
 
 #### Question: Open
-id:: cc5e332a-afe0-4cc9-99c7-4b27c6a46a6d
-content:: Name one decision about reducing AI risk that should change depending on whether AGI is expected in 2 years or in 20, and say how it changes.
-assessment-instructions:: Score out of 100. 100 for a concrete decision with the direction stated, e.g. career (quick-entry roles vs a long PhD), research (work on current models vs long-term theory), policy (urgent rules now vs building institutions slowly), or funding. 50 if a decision is named without saying how timing changes it.
+id:: {--{"author":"James's AI","timestamp":1796133533512}@@b200219a-771a-43cf-acf2-7a595c3719af--}{++{"author":"James's AI","timestamp":1796133533512}@@685d868f-84cd-4474-9515-f4b89920d9d2++}
+content:: {--{"author":"James's AI","timestamp":1796133533512}@@The CEO of a frontier AI company says--}{++{"author":"James's AI","timestamp":1796133533512}@@Over roughly 2020 to late 2026, which way have++} AGI {--{"author":"James's AI","timestamp":1796133533512}@@will probably arrive within three years. Give one reason to give this more weight than a survey--}{++{"author":"James's AI","timestamp":1796133533512}@@forecasts from forecasting platforms such as Metaculus and from surveys of AI researchers moved overall? Give the direction and one concrete example++} of {--{"author":"James's AI","timestamp":1796133533512}@@academic AI researchers, and one reason to give it less.--}{++{"author":"James's AI","timestamp":1796133533512}@@a shift, with rough dates. Answer in a sentence or two.++}
+assessment-instructions:: Score out of 100.{--{"author":"James's AI","timestamp":1796133533512}@@ More weight: sees unreleased models--}{++{"author":"James's AI","timestamp":1796133533512}@@
+- 50: Says they have moved much earlier (sooner) overall. Mentioning that some forecasts moved later for a while in 2025 is fine. Doesn't count if it says they have stayed about the same++} or {--{"author":"James's AI","timestamp":1796133533512}@@internal progress data; works closest to--}{++{"author":"James's AI","timestamp":1796133533512}@@moved later overall.
+- 50: Gives one concrete example with rough dates, any one of:++} the {--{"author":"James's AI","timestamp":1796133533512}@@frontier. Less weight: financial --}{++{"author":"James's AI","timestamp":1796133533512}@@AI Impacts survey's 50% date for AI that can do every task better and more cheaply than humans moved from 2047 (2023 survey) to 2042 (2024 survey, published September 2026), ++}or {--{"author":"James's AI","timestamp":1796133533512}@@fundraising incentives; people who expect--}{++{"author":"James's AI","timestamp":1796133533512}@@from about 2060 in earlier surveys; Metaculus++} AGI {--{"author":"James's AI","timestamp":1796133533512}@@soon are more likely --}{++{"author":"James's AI","timestamp":1796133533512}@@forecasts moved from decades away (around 2050 or later) before 2022 ++}to {--{"author":"James's AI","timestamp":1796133533512}@@found--}{++{"author":"James's AI","timestamp":1796133533512}@@around 2030 by late 2026; another forecaster's dated shift earlier, such as the++} AI {--{"author":"James's AI","timestamp":1796133533512}@@companies; may use--}{++{"author":"James's AI","timestamp":1796133533512}@@Futures Project's automated coder medians moving from about 2029 to 2032 at the start of 2026 to about 2027 to 2028 later in 2026. Accept figures within++} a {--{"author":"James's AI","timestamp":1796133533512}@@narrower definition--}{++{"author":"James's AI","timestamp":1796133533512}@@few years++} of {--{"author":"James's AI","timestamp":1796133533512}@@AGI. 100 for one valid reason each way, 50 --}{++{"author":"James's AI","timestamp":1796133533512}@@these.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Much earlier. The AI researchers' survey moved its 50% date ++}for {--{"author":"James's AI","timestamp":1796133533512}@@one side only.--}{++{"author":"James's AI","timestamp":1796133533512}@@human-level AI from 2047 to 2042 in a year."++}
+
+#### Question: Open
+id:: {--{"author":"James's AI","timestamp":1796133533512}@@cc5e332a-afe0-4cc9-99c7-4b27c6a46a6d--}{++{"author":"James's AI","timestamp":1796133533512}@@98035347-c25a-4edb-ad97-2280c5215fb6++}
+content:: {--{"author":"James's AI","timestamp":1796133533512}@@Name one decision --}{++{"author":"James's AI","timestamp":1796133533512}@@A late-2026 blog post argues that short AGI timelines are hype, because superforecasters, people with strong track records on geopolitical forecasting questions, gave only ++}about {--{"author":"James's AI","timestamp":1796133533512}@@reducing--}{++{"author":"James's AI","timestamp":1796133533512}@@a 1% chance of very powerful++} AI {--{"author":"James's AI","timestamp":1796133533512}@@risk that --}{++{"author":"James's AI","timestamp":1796133533512}@@by 2030. The figure comes from a forecasting tournament run in 2022. How much ++}should {--{"author":"James's AI","timestamp":1796133533512}@@change depending on--}{++{"author":"James's AI","timestamp":1796133533512}@@this figure count against short timelines today? In your answer, say when the forecast was made relative to recent AI progress, and++} whether {--{"author":"James's AI","timestamp":1796133533512}@@AGI --}{++{"author":"James's AI","timestamp":1796133533512}@@a strong record on geopolitical questions ++}is {--{"author":"James's AI","timestamp":1796133533512}@@expected in 2 years or in 20, and say how it changes.--}{++{"author":"James's AI","timestamp":1796133533512}@@a good guide to forecasts about AI. Answer in two or three sentences.++}
+assessment-instructions:: Score out of 100.{--{"author":"James's AI","timestamp":1796133533512}@@ 100 for a concrete decision with --}{++{"author":"James's AI","timestamp":1796133533512}@@
+- 50: Says the forecasts were made in 2022, before ChatGPT and most of ++}the {--{"author":"James's AI","timestamp":1796133533512}@@direction stated, e.g. career (quick-entry roles vs--}{++{"author":"James's AI","timestamp":1796133533512}@@progress since, and before forecasts in general moved much earlier, so they are dated.
+- 50: Says++} a {--{"author":"James's AI","timestamp":1796133533512}@@long PhD), research (work on current models vs long-term theory), policy (urgent rules now vs building institutions slowly),--}{++{"author":"James's AI","timestamp":1796133533512}@@strong record on geopolitical questions doesn't guarantee good AI forecasts, by any one of: skill may not carry over to a fast-moving, unprecedented field where base rates are a poor guide;++} or {--{"author":"James's AI","timestamp":1796133533512}@@funding. 50 --}{++{"author":"James's AI","timestamp":1796133533512}@@these forecasters' AI forecasts have in fact held up poorly (they underestimated AI progress, more than the domain experts in the same tournament). Doesn't count ++}if {++{"author":"James's AI","timestamp":1796133533512}@@it says their record means the 1% figure should be trusted as it stands.
+
+Facts: the Existential Risk Persuasion Tournament (XPT) ran June to October 2022. Superforecasters put ++}a {--{"author":"James's AI","timestamp":1796133533512}@@decision --}{++{"author":"James's AI","timestamp":1796133533512}@@50% chance of advanced AI around 2060. A September 2025 Forecasting Research Institute analysis found that superforecasters had given on average about 10% to the AI benchmark progress that actually happened, against about 25% from domain experts. An answer may also note, without losing marks, that more recent panels including superforecasters still put demanding definitions of AGI decades away, so they remain at the later end of serious views.
+If the answer ++}is {--{"author":"James's AI","timestamp":1796133533512}@@named without saying--}{++{"author":"James's AI","timestamp":1796133533512}@@correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not much. Those forecasts were made in 2022, before most recent progress, and skill at geopolitics needn't carry over to AI; in fact they underestimated++} how {--{"author":"James's AI","timestamp":1796133533512}@@timing changes it.--}{++{"author":"James's AI","timestamp":1796133533512}@@fast AI would advance."++}

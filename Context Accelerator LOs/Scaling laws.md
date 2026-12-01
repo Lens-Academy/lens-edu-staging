@@ -4,138 +4,155 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Explain why AI developers expect bigger training runs to give better models, and describe the main arguments on whether gains from scaling pretraining have slowed and whether reinforcement learning and inference compute can take over.
+Understand why AI developers expect bigger training runs to give more capable AI models. That expectation lies behind much of the spending on AI, and behind many forecasts that AI will progress fast. Know what scaling laws measure and what they don't promise, and know two broader ideas: the scaling hypothesis and the bitter lesson. Also know the debate over whether scaling up pretraining has slowed, with labs turning instead to scaling up reinforcement learning and inference.
+
+**What you'll be able to do:**
+- Given one of the **key ideas**, or a remark that alludes to it, say in a sentence or two what it claims.
+- Given a claim about where AI is heading that relies on scaling, say whether it follows from the trends that scaling laws describe or goes beyond them.
+- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
+- Given a news item or claim that scaling has stalled or is continuing, say which of the **ways to scale** it is about, and in a sentence what it would mean for AI progress if it were true.
+
+**Key ideas:**
+- scaling laws: performance improving predictably as compute, data and parameters grow
+- compute-optimal training ("Chinchilla scaling"): balancing model size and data for a given compute budget
+- the scaling hypothesis
+- the bitter lesson
+- the claim that pretraining scaling has stalled
+
+**Ways to scale:**
+- pretraining compute (bigger models, more data)
+- reinforcement learning compute
+- inference compute ("test-time compute", letting a model think longer)
+
+**Common confusions:**
+- "Scaling laws are laws of nature, so progress is guaranteed to continue."
+- "Scaling laws tell you which new abilities the next model will have."
+- "Scaling just means making the model bigger."
+- "Pretraining gains have slowed, so AI progress has stopped."
+
+%% Not covered here: how fast training compute is growing ([[Growth in training compute]]); how better algorithms cut the compute needed ([[Algorithmic progress]]); how reasoning models are trained with RL ([[Reasoning models]]). %%
 
 ## Requires
 - [[Compute]]
 - [[Pretraining]]
 
 ## Helpful first
+- [[Training vs. inference]]
+- [[Reasoning models]]
 
 ## Why it matters
+%% Why this node, and why these parts: We're including this node because the expectation that more compute keeps buying more capability drives AI companies' spending and sits underneath most short-timeline arguments, so people in AI safety need to know what that expectation rests on. The scaling laws themselves and compute-optimal training are the empirical core; the scaling hypothesis and the bitter lesson are the broader claims people actually cite in arguments, and learners should be able to tell the measured trend from the extrapolation. The stall debate is kept to one line in the scope note, so it appears as one key idea and the "ways to scale" list, which is what learners need to read news about a slowdown without over- or under-reacting. The confusions are the ones that come up when people either treat scaling as guaranteed or treat a pretraining slowdown as the end of progress. We left out the maths of power laws and fitted exponents (the scope note asks for light technical detail), compute growth figures and algorithmic progress (their own nodes), and the full timelines debate (the two timeline-arguments nodes). %%
+
 https://www.youtube.com/shorts/pO0onulviKc
 
-Many forecasts of when AI could match human experts assume that adding compute keeps making models more capable. If you know what scaling laws measure and where the evidence is disputed, you can judge those forecasts, see why companies spend so heavily on data centers, and tell whether news of a slowdown should change your timelines.
+The belief that more compute will keep buying more capable AI drives much of the AI industry's spending, and many of the arguments that powerful AI could come soon. If you know what that belief rests on, you can weigh those arguments and make sense of news that scaling has slowed.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Capabilities - Leveraging Scale|Leveraging Scale]]: Sutton's bitter lesson, what scaling laws measure (including Chinchilla's roughly 20 tokens per parameter), and the strong, weak and "scale plus tools" versions of the scaling hypothesis.
-- [Where have the really big AI models gone? (Transformer)](https://www.transformernews.ai/p/where-have-the-really-big-ai-models-scaling-pretraining-inference-gpt-compute): the case that pretraining scaling paused rather than hit a wall: chips were short, and reasoning training and inference gave cheaper gains for a while (October 2025).
-- [How Well Does RL Scale? (Toby Ord)](https://www.tobyord.com/writing/how-well-does-rl-scale): the case that reinforcement learning turns compute into capability far less efficiently than pretraining did, which leaves inference compute as the main remaining lever, with rising costs per use (October 2025).
-- [[../Lenses/AIF2 - Scaling Laws|Chinchilla's Wild Implications]]: nostalgebraist's walk through the Chinchilla scaling law, showing why 2022's largest models had too many parameters for their data, and whether we are running out of text (2022) (more advanced).
+- [[../Lenses/AI Safety Atlas - Capabilities - Leveraging Scale|Leveraging Scale]]: Sutton's bitter lesson, what scaling laws measure and why they are observed patterns rather than laws of nature, Chinchilla's roughly 20 tokens per parameter, and the strong, weak and "scale plus tools" versions of the scaling hypothesis (20 min).
+- [When will AGI arrive? (80,000 Hours)](https://80000hours.org/agi/guide/when-will-agi-arrive/): the three ways labs now scale (pretraining, reinforcement learning for reasoning, and letting models think longer), and the case that pretraining slowed because newer drivers took over rather than because it stopped working; read Section I, parts 1 to 3 (October 2026, 15 min).
+- [The Bitter Lesson (Rich Sutton)](http://www.incompleteideas.net/IncIdeas/BitterLesson.html): the original essay arguing from 70 years of AI history that general methods using more computation beat built-in human knowledge (March 2019, 5 min).
+- [[../Lenses/intelligence-deep-dive-two-the-scaling-era|The Scaling Era (AI100)]]: a more sceptical view from Stanford's AI100 panel: scaling laws predict loss well but real-world abilities less reliably, and the scaling era may be ending; read the opening and the last section, "Scaling and the Future of AI" (5 min).
+- [How Well Does RL Scale? (Toby Ord)](https://www.tobyord.com/writing/how-well-does-rl-scale): the case that reinforcement learning turns compute into capability far less efficiently than pretraining did, leaving inference compute as the main lever, with rising costs per use (October 2025, 10 min).
+- [[../Lenses/AIF2 - Scaling Laws|Chinchilla's Wild Implications]]: nostalgebraist's walk through the Chinchilla scaling law, showing why 2022's largest models had too many parameters for their data, and whether we are running out of text; more technical, with 2022 numbers (15 min).
 - [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI scaling continue through 2030?]] (Noah's CG list 🟢)
 
 ## Tests
-#### Question: Choice
-id:: 9fd8e769-d286-4854-9422-b91f88ccf0e9
-content:: What does a scaling law for language models describe?
-options::
-- [x] How a model's loss falls predictably as compute, data and size grow
-- How a model's abilities jump suddenly once it reaches certain sizes
-- How much compute a trained model needs to answer each user query
-- How fast the cost of AI chips falls from one year to the next
-shuffle:: true
+#### Question: Open
+id:: 6c8794b8-f616-436e-99b2-f33ae1e2ed13
+content:: A lab plans a training run with ten times the compute of its last language model, built the same way. What can scaling laws predict about the new model before it is trained, and what important thing about it can they not reliably predict? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: What they can predict: the model's loss (its error at predicting the next token / test loss, "how good it is at the training objective"), roughly how much lower it will be. Accept "overall performance on the training objective" or "average performance improving smoothly". Doesn't count if the answer says scaling laws can't predict anything useful.
+- 50: What they can't reliably predict: which specific abilities or real-world task performance the model will have, or when a particular ability will appear. Don't require or penalise any position on whether abilities "emerge" suddenly.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They predict its loss on next-token prediction quite well, but not which specific new abilities it will have."
 
 #### Question: Choice
-id:: 057840a4-2a30-41b0-8449-0dfcb926bba3
-content:: Pretraining scaling laws are power laws. Roughly what does it take to keep cutting a model's loss by the same fraction, again and again?
+id:: 0dc0c37e-eb01-47d0-bf3b-11ad2404d1ac
+content:: Before training GPT-4, OpenAI fitted a scaling law to smaller training runs built the same way and used it to predict GPT-4's final loss. How did that prediction turn out?
 options::
-- [x] Multiplying training compute by a similar factor each time, such as tenfold
-- Adding a similar fixed amount of training compute each time
-- Adding the same number of parameters to the model each time
-- Training for the same number of extra days each time
-shuffle:: true
-
-#### Question: Choice
-id:: ec5ae7f4-b969-425e-b428-4b8322ea750b
-content:: DeepMind's 2022 "Chinchilla" paper found that many large language models of the time used their training compute poorly. What was the problem?
-options::
-- [x] They had too many parameters for the amount of data they saw
-- They were trained on too much data for their number of parameters
-- They were spread across too many chips running in parallel
-- They received too many steps of reinforcement learning after pretraining
-shuffle:: true
-
-#### Question: Choice
-id:: 402b6e63-5d4c-4c35-bbf3-19c0357ed215
-content:: Many recent language models are trained on far more tokens per parameter than the "Chinchilla-optimal" ratio. Why would a developer choose this?
-options::
-- [x] A smaller model trained for longer costs less to run once deployed
-- It reaches a given loss with less total training compute
-- Larger models cannot be split across enough chips to train
-- Models above a certain size stop following the scaling laws
-shuffle:: true
-
-#### Question: Choice
-id:: 152e65a9-da1d-4f6d-ad51-48bda7dccf5a
-content:: Which of these is a claim of the scaling hypothesis rather than an empirical scaling law?
-options::
-- [x] Scaling up current methods could reach human-level general AI
-- Loss on held-out text falls as a power law in training compute
-- Compute-optimal model size and data both grow as compute grows
-- Adding parameters at fixed data gives a predictable drop in loss
-shuffle:: true
-
-#### Question: Choice
-id:: 0db38fc6-727d-4aa6-90a3-5c15c8c9adea
-content:: Rich Sutton's 2019 essay "The Bitter Lesson" draws a conclusion from decades of AI research. What is it?
-options::
-- [x] General methods that use more compute beat methods built on human domain knowledge
-- Methods built on expert domain knowledge beat general methods that rely on compute
-- More compute helps a system improve only until it reaches human-level skill
-- Progress has come mostly from better curated datasets rather than from more compute
+- [x] Accurate, from runs using up to 10,000 times less compute
+- Accurate, but only from runs within 10 times of GPT-4's compute
+- Off: GPT-4's loss came out well above the predicted curve
+- Off: GPT-4's loss came out well below the predicted curve
 shuffle:: true
 
 #### Question: Open
-id:: d20056a7-768e-4dfb-86f0-91063fc0552a
-content:: How does Rich Sutton's "bitter lesson" lend support to the scaling hypothesis? Answer in one or two sentences.
-assessment-instructions:: Score out of 100. 100 for linking the two: the bitter lesson says general methods (search and learning) that make use of growing compute have beaten hand-built knowledge, so we should expect scaling current general methods to keep paying off. 50 for describing the bitter lesson correctly without the link. 0 if the bitter lesson is described as favouring hand-built knowledge.
+id:: aa83ba30-8f72-4426-91d3-f4cc8803b966
+content:: Consider two claims. (a) "Our next training run will use ten times the compute of our last one, so it will reach a lower loss." (b) "If we keep scaling up, we'll have AI that can do any intellectual job by 2030." For each, say whether it follows from the trends scaling laws describe or goes beyond them, and give the reason in a sentence.
+assessment-instructions:: Score out of 100.
+- 50: (a) follows: it is a modest extrapolation of a trend in loss that has held across many orders of magnitude. Accept "follows, though not guaranteed". Doesn't count if the answer says (a) goes beyond the trends or can't be expected.
+- 50: (b) goes beyond: any one of: scaling laws describe loss, not which jobs or abilities a model will have; they say nothing about whether the compute, data and money to keep scaling will be available; extrapolating far past the measured range is assuming the trend continues; it is a claim of the scaling hypothesis, not of the laws.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "(a) follows: lower loss with more compute is exactly the measured trend. (b) goes beyond: scaling laws predict loss, not which real-world jobs a model can do, nor that scaling will continue."
+
+#### Question: Open
+id:: 9e4ba408-5370-4837-8c78-a2ffc46eb594
+content:: What does the scaling hypothesis claim, and how does that go beyond what scaling laws themselves describe? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 60: The hypothesis: that scaling up current methods (more compute, data and parameters; in weaker versions, with some algorithmic improvements or tools) will keep making AI more capable, all the way to very general or transformative / human-level AI.
+- 40: How it goes beyond: scaling laws only describe a measured, smooth improvement in loss over the range of runs done so far; the hypothesis extrapolates that to future runs and to general capabilities.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It claims that scaling up today's methods will eventually give transformative AI; scaling laws only describe how loss has fallen with compute so far."
 
 #### Question: Choice
-id:: 2054839a-a20e-4c1f-a980-f760b967bde5
-content:: Scaling laws predict a language model's loss on next-token prediction quite well. Why does this not settle how useful a bigger model will be?
+id:: 50dfced6-5144-48a5-88de-207a87736125
+content:: DeepMind's 2022 Chinchilla study asked how to spend a growing compute budget when training a language model. What did it find gives the lowest loss as the budget grows?
 options::
-- [x] Lower loss does not map in a simple, known way onto specific skills
-- Loss stops being measurable for models beyond a certain size
-- Loss is measured on training data only, so it overstates real progress
-- Loss differences between large models are too small to detect
-shuffle:: true
-
-#### Question: Choice
-id:: 6b19f164-f7db-4d40-9f4d-7253462c6171
-content:: Which of these is a commonly cited limit on continuing to scale up pretraining?
-options::
-- [x] Running short of high-quality human-written text to train on
-- Loss starting to rise again once models pass a certain size
-- Larger models forgetting the earliest data they were trained on
-- Power laws holding for image models but not for language models
-shuffle:: true
-
-#### Question: Choice
-id:: 08ac60fd-6ab7-4848-bf3b-d1be8014c7fe
-content:: What does "inference-time scaling" (also called test-time compute scaling) refer to?
-options::
-- [x] Getting better answers by letting a trained model use more compute per question
-- Getting a better model by training it on more data during pretraining
-- Serving more users at once by running copies of a model on more chips
-- Answering more cheaply by shrinking a trained model after pretraining
-shuffle:: true
-
-#### Question: Choice
-id:: afeaf3bc-7c0d-49b1-9c27-4d3c00e856d5
-content:: From late 2024, reports said some AI companies' largest pretraining runs gave smaller gains than hoped. Which approach did several companies turn to for further progress?
-options::
-- [x] Reinforcement learning to train reasoning, plus more compute at answer time
-- Abandoning the transformer for an entirely new kind of architecture
-- Training many small specialist models in place of one general model
-- Pausing new frontier models until pretraining returns improved
+- [x] Grow model size and training data at about the same rate
+- Spend most of the extra budget on a bigger model
+- Spend most of the extra budget on more training data
+- Ignore the split, since loss depends only on total compute
 shuffle:: true
 
 #### Question: Open
-id:: 7ea68f5c-1721-4504-89e6-8c73746424e3
-content:: People disagree about whether AI scaling has stalled. Give one argument that pretraining scaling is running out of steam, and one argument that scaling as a whole is still driving progress.
-assessment-instructions:: Score out of 100. 50 for a valid "slowing" argument: e.g. reports from late 2024 of disappointing returns from the largest runs, high-quality text running short, costs rising faster than gains, leading researchers saying new ideas are now needed. 50 for a valid "continuing" argument: e.g. labs crediting recent jumps partly to better pretraining, gains from reinforcement learning and inference compute, growing compute investment, task-length trends still rising fast.
+id:: 65f93cd6-2328-4996-8fac-f7f5f53d79e5
+content:: Rich Sutton's essay "The Bitter Lesson" draws on cases such as computer chess, Go and speech recognition. In those cases, what kind of approach eventually beat researchers' carefully hand-built methods, and why did it keep winning over time? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: The winning approach: general methods that make use of large amounts of computation, such as search and learning, rather than building in human knowledge of the domain. Doesn't count if the answer says the hand-built knowledge won.
+- 50: Why over time: computation keeps getting cheaper (Moore's law, exponentially more compute available), so methods that scale with compute keep improving, while the gains from hand-built knowledge level off. Accept "more compute became available and general methods could use it".
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "General search and learning methods that use lots of computation won, because computing power keeps getting cheaper and those methods improve with it, while built-in human knowledge plateaus."
 
 #### Question: Open
-id:: 89c0fe26-a109-456f-a287-f1d5cbbcd798
-content:: A news report says an AI company's largest pretraining run gave smaller gains than hoped. How much should this change your view of when highly capable AI might arrive? Answer in two or three sentences.
-assessment-instructions:: Score out of 100. 50 for seeing it as some evidence for later arrival, because forecasts that extrapolate compute trends would weaken. 50 for noting what limits its weight: other routes (reinforcement learning, inference compute, better algorithms) may keep progress going, so overall capability trends matter more than one run. 0 for treating it as settling the question either way.
+id:: 07dcb475-491b-4716-9d76-45b8958dcf1e
+content:: Scaling laws are called "laws". What kind of thing are they, and name one specific way the trend they describe could stop delivering the gains it has so far. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: What they are: empirical regularities (curves fitted to observed training runs), not laws of nature; nothing guarantees they hold beyond the range measured.
+- 50: Any one specific way: running out of high-quality training data; the compute, money or energy for each further step growing too large; the curve itself bending or flattening (for example, approaching a floor of irreducible loss); lower loss no longer turning into more useful abilities. A vague "something might change" doesn't count.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They're patterns fitted to past training runs, not physical laws; the gains could stop if labs run out of good training data."
+
+#### Question: Choice
+id:: 54dd5ced-09ac-4e81-a8fe-f4a633ac2aa5
+content:: Since 2024, labs building reasoning models have put much more compute into reinforcement learning. Which of these is an example of scaling up reinforcement learning compute?
+options::
+- [x] Training a model for longer on maths and coding problems with automatically checked answers
+- Letting a model write out many more reasoning steps before it gives each answer
+- Training a larger model on a larger collection of text gathered from the web
+- Fine-tuning a model on a larger set of example answers written by human experts
+shuffle:: true
+
+#### Question: Open
+id:: 02db9d3c-08b3-4088-ab40-a4e186918806
+content:: Suppose that, in late 2026, a news story reports that the newest frontier models gained much less from bigger pretraining runs than earlier models did. Name the other two ways labs now turn more compute into capability, and say in a sentence what the story, if true, would mean for AI progress overall.
+assessment-instructions:: Score out of 100.
+- 50: Names both reinforcement learning compute (e.g. training reasoning models on problems with checkable answers) and inference / test-time compute (letting the model think longer). 25 if only one is named.
+- 50: What it would mean: a slowdown in one driver, pretraining, does not mean AI progress has stopped; progress can continue through the other drivers (and algorithmic improvements), though possibly at a different rate or higher cost. Accept "progress could slow somewhat" as long as the answer doesn't say progress has stopped or will stop. Doesn't count if the answer says it means AI progress has stalled.
+
+As of late 2026 the stall is contested: some (e.g. Toby Ord, Stanford's AI100 panel) think pretraining scaling has slowed for good; 80,000 Hours argues it slowed because newer drivers took over, not because it stopped working. Don't mark on a verdict about pretraining.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Reinforcement learning and letting models think longer at inference. It would mean one driver slowing, not progress stopping, since the other two can still add capability."
+
+#### Question: Open
+id:: b17dcbc7-e940-4214-a891-d0e1a64bd5aa
+content:: Suppose a lab gets a big capability gain by letting its model think 100 times longer on each task, instead of by training a bigger model. Name one practical difference this makes, compared with getting the same gain from a bigger training run. Answer in a sentence.
+assessment-instructions:: Score out of 100.
+- 100: Any one of: the extra cost is paid every time the model is used, not once in training, so each task costs much more; the gain may be used only for high-value tasks where the cost is worth paying, so it doesn't spread to every everyday use; responses are slower; the amount of thinking can be turned up or down per task. Doesn't count if the answer says thinking longer is free or makes the model permanently better at everything.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "You pay for the extra compute on every task rather than once, so each use gets much more expensive."
