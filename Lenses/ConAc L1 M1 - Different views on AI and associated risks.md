@@ -80,6 +80,22 @@ Consider a few examples:
 Again, this is not about disagreements about which research agenda is most promising. These are problems with how we produce, validate, and interpret scientific evidence in AI Safety research.
 
 </callout>
+<callout title="Building the scientific foundations of AI safety" collapse="closed">
+
+#### Text
+content::
+There is, of course, substantial work being done to improve the situation and it takes several forms.
+
+Some researchers are working on **improving the methods themselves**. For example, Apollo Research's [We Need a Science of Evals](https://www.apolloresearch.ai/science/we-need-a-science-of-evals) argues for developing more rigorous foundations for AI evaluations. Projects like [MIB](https://proceedings.mlr.press/v267/mueller25a.html) attempt to establish common benchmarks for comparing mechanistic interpretability methods.
+
+Others are working on **organising and accumulating existing knowledge**. The [Shallow Review of Technical AI Safety](https://www.alignmentforum.org/posts/Wti4Wr7Cf5ma3FGWa/shallow-review-of-technical-ai-safety-2025-2) attempts to map existing research agendas, their results, and criticisms.
+
+And there are efforts to **build the institutions and practices that support scientific communication and criticism**. The [Alignment Forum](https://www.alignmentforum.org/about) has developed a culture of publishing detailed arguments, critiques, responses, and sometimes extended discussions between researchers who disagree. More recently, the [Alignment Journal](https://blog.alignmentjournal.org/launch-announce-approach/) was established to introduce a more systematic peer-review process for foundational alignment research.
+
+Meanwhile, AI safety research cannot simply stop and wait for a mature scientific infrastructure to emerge. You as a researcher still need to accumulate knowledge, choose promising directions, and make decisions about your research.
+
+*This* makes navigating disagreements and understanding background claims part of the research itself.
+
 </callout>++}{++{"author":"Ahmed","timestamp":1796155839336}@@
 ++}{--{"author":"Ahmed","timestamp":1796155831059}@@<callout title="More on navigating disagreements" collapse="closed">
 
