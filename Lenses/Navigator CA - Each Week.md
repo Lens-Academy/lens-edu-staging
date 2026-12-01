@@ -13,16 +13,12 @@ tags:
 content::
 Open [/navigate](https://lensacademy.org/navigate). The Next session card shows the group, the time in your own timezone, and three buttons: Join session, Session doc and Group panel. The Group panel button opens your group's tools, including attendance.
 
-**session doc.** The platform makes one shared Google Doc for each session of your group. You do not create it. Open it from the Session doc button on your session card. Read the Navigator Run-Sheet tab one day before, and plan about 30 minutes for it. If the doc is not linked three days before the session, tell the team. If you see empty slots like {{Question title}}, tell the team too.
+\## Session doc
 
 Reminders reach you by Slack DM from the Tutor:
 
-- about three days before a weekly session: the prep message, with the doc link
-- about one day before: who is likely to come
-- 15 minutes before: who cannot come, and their notes
+Reminders come from the Tutor as Slack DMs, from the prep message three days before to an RSVP digest 15 minutes before. The Tutor is one conversation, so you can also read and answer them in the Tutor chat on the Lens website. The last lesson of this module, Your Tutor as a facilitator, lists them all.
 
-You can reply to any of these DMs, and the Tutor answers.
-
-**Need cover?** is the subheading of the Cover card on [/navigate](https://lensacademy.org/navigate). The card lists your upcoming sessions, and each has a Request cover button. Click it, then "Yes, request cover". Lens then asks other navigators to cover, and the first to say yes takes the session. Your card then says "Cover arranged for this session." From two days before the session, the request asks you to suggest at least two people from your own group. If nobody has said yes 2 hours before, you run the session yourself.
+**Need cover?** is the subheading of the Cover card on [/navigate](https://lensacademy.org/navigate). The card lists your upcoming sessions, and each has a Request cover button. Click it, then "Yes, request cover". Lens then asks other facilitators to cover, and the first to say yes takes the session. Your card then says "Cover arranged for this session." From two days before the session, the request asks you to suggest at least two people from your own group. If nobody has said yes 2 hours before, you run the session yourself.
 
 Use the button when the session is more than 2 hours away. Inside 2 hours the platform refuses. Post in #nav-cover-requests instead. If you cannot open it, email team@lensacademy.org. If the button is not on your card, the card tells you where to post.
