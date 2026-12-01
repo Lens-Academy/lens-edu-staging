@@ -19,8 +19,8 @@ For you, the Tutor is a prep assistant and a second pair of eyes on your group.
 
 It is the same Tutor your learners use. Because you lead a group, it also gives you navigator tools. It helps in two ways:
 
-- **It sends you things.** Reminders and updates arrive around each session, mostly as Discord DMs.
-- **It answers when you ask.** Chat with it on the web or in your Discord DMs.
+- **It sends you things.** Reminders and updates arrive around each session, mostly as Slack DMs.
+- **It answers when you ask.** Chat with it on the web or in your Slack DMs.
 
 \## What it sends you, week by week (2 min)
 
@@ -62,15 +62,14 @@ Some examples:
 Not ready yet, so do not count on these:
 
 - **Reading a spreadsheet.** It cannot open a Google Sheet, so group progress comes from the platform.
-- **The Zoom link in the Tutor's own answer.** Your day-before and hour-before reminders carry it, but the Tutor's answer about your /navigate page may not list it.
-- **Reading your /navigate page for you.** That page (lensacademy.org/navigate) lists your groups, next sessions and onboarding steps. The Tutor reading it for you is built, but maybe not switched on for you.
+- **The Zoom link in the Tutor's own answer.** Your day-before and hour-before reminders carry it, but the Tutor's answer about your [/navigate](https://lensacademy.org/navigate) page may not list it.
+- **Reading your [/navigate](https://lensacademy.org/navigate) page for you.** That page ([/navigate](https://lensacademy.org/navigate)) lists your groups, next sessions and onboarding steps. The Tutor reading it for you is built, but maybe not switched on for you.
 
 \## When to come to a person (1 min)
 
 Write in #9-nav-team for help. Come to a person for these:
 
-- **Zoom host.** Your prep DM reminds you to sign in to the navigator Zoom account before you join, which makes you host. If that ever fails, claim host with the host key. The login and the key are pinned in #9-nav-team. You get access to that channel after your onboarding call, so until then email team@lensacademy.org.
-- **A cover emergency.** Inside 2 hours the Tutor can't run a cover search, so post your own call for help in the Session Cover Requests thread in #9-nav-team right away (the Tutor may call this channel #navigation-team, but it is the same one). Do the same if your session is further off and the Tutor's cover search hasn't found anyone yet.
+- **A cover emergency.** Inside 2 hours the Tutor can't run a cover search, so post your own call for help in #nav-cover-requests right away. Do the same if your session is further off and the Tutor's cover search hasn't found anyone yet.
 - **Access problems** you cannot fix, like a channel you can't open.
 - **Anything the Tutor says it cannot do.**
 

@@ -16,7 +16,7 @@ The Lens Tutor is the same AI tutor your participants use. It can help you prepa
 
 You don't need to know the course content before you start navigating. You need to know how to find it fast. That's what this lesson is for.
 
-Paste the prompts below into a direct message with the Lens Tutor bot on Discord, or into the chat page on lensacademy.org (sign in first). Fill in the parts in square brackets.
+Paste the prompts below into a direct message with the Lens Tutor bot on Slack, or into the chat page on lensacademy.org (sign in first). Fill in the parts in square brackets.
 
 \## The weekly routine (15 to 25 minutes)
 
@@ -40,7 +40,7 @@ You won't remember every lesson here, and you don't have to. The Tutor can searc
 - *"Someone kept steering us off topic today. Which lesson of the navigator training covers this, and what could I try next week?"*
 - *"Remind me of the seven moves for taking a share, one line each."*
 
-Ask it to name the lesson, then read the lesson yourself. It takes five minutes and it sticks better than a summary. On the website, the Tutor can open the lesson for you. On Discord, it tells you the lesson name, and you open it on the site.
+Ask it to name the lesson, then read the lesson yourself. It takes five minutes and it sticks better than a summary. On the website, the Tutor can open the lesson for you. On Slack, it tells you the lesson name, and you open it on the site.
 
 \## What it can't do
 
