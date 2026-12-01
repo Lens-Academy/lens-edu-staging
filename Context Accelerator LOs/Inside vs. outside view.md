@@ -57,7 +57,6 @@ Many arguments about AI risk, for and against, come down to comparing AI with so
 - [AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)](https://www.normaltech.ai/p/ai-existential-risk-probabilities): Arvind Narayanan and Sayash Kapoor, two prominent critics, argue that no proposed reference class (animal extinctions, the industrial revolution, mass-casualty accidents) captures losing control of superintelligence, so outside-view estimates can't be trusted. Read the section "Inductive probability estimation is unreliable due to the lack of a reference class" (July 2024, 5 min).
 
 ## Tests
-
 #### Question: Choice
 id:: bfe8e5f8-5276-4706-b63e-6d4213fc5593
 content:: Teams estimating how long a project will take often build a detailed step-by-step plan. How do estimates built this way usually compare with estimates based on how long similar projects took?
