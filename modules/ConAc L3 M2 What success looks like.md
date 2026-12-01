@@ -18,7 +18,7 @@ slug:: 3-2-the-timelines-debate
 ## LO: [[../Context Accelerator LOs/AI capabilities skepticism]]
 ## LO: [[../Context Accelerator LOs/Arguments for short timelines]]
 ## LO: [[../Context Accelerator LOs/Arguments for long timelines]]
-## LO: [[../Context Accelerator LOs/Speed of AI expansion]]
+## LO: [[../Context Accelerator LOs/AI-driven economic growth]]
 
 # Submodule: 3.3 Good futures and what is at stake
 slug:: 3-3-good-futures-and-what-is-at-stake
