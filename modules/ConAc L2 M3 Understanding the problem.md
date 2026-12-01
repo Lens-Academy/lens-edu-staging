@@ -39,13 +39,10 @@ slug:: 2-4-losing-control
 slug:: 2-5-other-routes-to-catastrophe
 
 ## LO: [[../Context Accelerator LOs/AI and biorisk]]
-## LO: [[../Context Accelerator LOs/Power concentration]]
 ## LO: [[../Context Accelerator LOs/Why AI gets built]]
 ## LO: [[../Context Accelerator LOs/AI race dynamics]]
-## LO: [[../Context Accelerator LOs/AI scenarios]]
 
 # Submodule: 2.6 Thinking in probabilities
 slug:: 2-6-thinking-in-probabilities
 
-## LO: [[../Context Accelerator LOs/Subjective probability]]
 ## LO: [[../Context Accelerator LOs/Bayesian updating]]

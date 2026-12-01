@@ -8,7 +8,6 @@ tags:
 # Submodule: 2.1 The case for risk
 slug:: 2-1-the-case-for-risk
 
-## LO: [[../Context Accelerator LOs/Probability of AI catastrophe]]
 ## LO: [[../Context Accelerator LOs/Risk argument structure]]
 ## LO: [[../Context Accelerator LOs/Expected value]]
 ## LO: [[../Context Accelerator LOs/Expected utility]]
@@ -26,7 +25,6 @@ slug:: 2-3-why-alignment-is-hard
 
 ## LO: [[../Context Accelerator LOs/Alignment difficulty arguments]]
 ## LO: [[../Context Accelerator LOs/First critical try]]
-## LO: [[../Context Accelerator LOs/Pre-paradigmatic alignment]]
 ## LO: [[../Context Accelerator LOs/Transfer to superintelligence]]
 ## LO: [[../Context Accelerator LOs/Security mindset]]
 

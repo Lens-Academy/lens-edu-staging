@@ -26,7 +26,6 @@ slug:: 2-3-risks-seen-up-close
 
 ## LO: [[../Context Accelerator LOs/Hugging Face hack]]
 ## LO: [[../Context Accelerator LOs/Self-exfiltration]]
-## LO: [[../Context Accelerator LOs/Legible vs. illegible problems]]
 
 # Submodule: 2.4 The safety community
 slug:: 2-4-the-safety-community

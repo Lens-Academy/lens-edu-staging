@@ -9,15 +9,12 @@ tags:
 slug:: 2-1-thinking-clearly
 
 ## LO: [[../Context Accelerator LOs/Scout mindset]]
-## LO: [[../Context Accelerator LOs/Inside vs. outside view]]
 ## LO: [[../Context Accelerator LOs/Calibration]]
 ## LO: [[../Context Accelerator LOs/Forming inside views]]
 
 # Submodule: 2.2 Disagreements about AI risk
 slug:: 2-2-disagreements-about-ai-risk
 
-## LO: [[../Context Accelerator LOs/Finding cruxes]]
-## LO: [[../Context Accelerator LOs/Cruxes of AI risk]]
 ## LO: [[../Context Accelerator LOs/Alignment difficulty debate]]
 ## LO: [[../Context Accelerator LOs/Communicating AI risk]]
 
