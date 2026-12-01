@@ -2,21 +2,21 @@
 id: 8adda02f-5fea-4216-b98c-dbbde3b0d3fc
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Compare the main ways to work on AI safety, inside and outside safety organizations, and explain what employers currently look for, how people typically get in, and which skills the field is shortest of.
 
 ## Requires
 
 ## Helpful first
-- [[Types of safety work]]
+- [[../../Context Accelerator LOs/Types of safety work]]
 
 ## Why it matters
 Most people who take AI risk seriously next ask what they could do about it. Knowing which roles exist, what hiring managers screen for and where the field is short of people helps you aim at roles you can get and that are hard to fill, instead of applying widely and stalling.
 
 ## Lenses
-- [[../Lenses/AI safety talent needs in 2026|AI safety talent needs in 2026]]: hiring managers on bottlenecks and hiring signals (MATS, March 2026).
-- [[../Lenses/IABIED - AI Safety Career Paths|AI Safety Career Paths]]: a short map of technical, governance, advocacy and field-building routes.
+- [[../../Lenses/AI safety talent needs in 2026|AI safety talent needs in 2026]]: hiring managers on bottlenecks and hiring signals (MATS, March 2026).
+- [[../../Lenses/IABIED - AI Safety Career Paths|AI Safety Career Paths]]: a short map of technical, governance, advocacy and field-building routes.
 - [80,000 Hours: AI safety technical research](https://80000hours.org/career-reviews/ai-safety-technical-research/): roles, skills and routes into technical work.
 - [80,000 Hours: AI policy in the US government](https://80000hours.org/career-reviews/ai-policy-and-strategy/): government routes into AI governance.
 - [AISafety.com: Advisors](https://www.aisafety.com/advisors): free career advising services, including 80,000 Hours, Probably Good and Successif.

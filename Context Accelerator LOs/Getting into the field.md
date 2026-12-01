@@ -2,7 +2,7 @@
 id: 885c97d1-c9b5-4761-ab74-f3738b3491d9
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Choose practical first steps into AI safety work and explain why doing and sharing work, meeting people and finding mentors often gets you further than sending applications and waiting.
 
@@ -15,11 +15,11 @@ Choose practical first steps into AI safety work and explain why doing and shari
 Many capable people apply to a few oversubscribed programmes, get rejected and stop. Shared projects, contacts and mentors give employers evidence of your skill and open routes that applications alone don't. Starting sooner may matter a lot: serious forecasts of transformative AI now range from a few years to decades away.
 
 ## Lenses
-- [[../Lenses/pauliina-stop-applying-and-get-to-work|Stop Applying and Get to Work]]: why applying and reapplying to oversubscribed fellowships can become signalling rather than building skill, and a three-step alternative: pick an intervention, find who works on it, offer concrete help (November 2025).
+- [[../../Lenses/pauliina-stop-applying-and-get-to-work|Stop Applying and Get to Work]]: why applying and reapplying to oversubscribed fellowships can become signalling rather than building skill, and a three-step alternative: pick an intervention, find who works on it, offer concrete help (November 2025).
 - [AGI safety career advice (LessWrong)](https://www.lesswrong.com/posts/ho63vCb2MNFijinzY/agi-safety-career-advice): Richard Ngo on fast-feedback projects, agency, gaps nobody has got round to, finding mentors and pitching yourself to organisations; read "General mindset" and the high-level advice at the start of the alignment and governance sections (May 2023).
-- [[../video_transcripts/robertmiles-ai-safety-career-advice-and-so-can-you|AI Safety Career Advice (Rob Miles)]]: from "So, how do you actually do the training montage?" to the end: replicating papers, publishing often and seeking feedback, trying a path rather than deciding everything first, and free career advising.
+- [[../../video_transcripts/robertmiles-ai-safety-career-advice-and-so-can-you|AI Safety Career Advice (Rob Miles)]]: from "So, how do you actually do the training montage?" to the end: replicating papers, publishing often and seeking feedback, trying a path rather than deciding everything first, and free career advising.
 - [Advice for Sending Cold Messages to Busy People (EA Forum)](https://forum.effectivealtruism.org/posts/oKCAytGYKx9dcdBQC/advice-for-sending-cold-messages-to-busy-people-at-eag): Neel Nanda and Jemima on writing a short, specific message to a busy researcher, with evidence of what you've done and one concrete question (June 2025).
-- [[../Lenses/paulgraham-how-to-do-great-work|How to do great work]] (BlueDot Deep Field pre-reading)
+- [[../../Lenses/paulgraham-how-to-do-great-work|How to do great work]] (BlueDot Deep Field pre-reading)
 
 ## Tests
 

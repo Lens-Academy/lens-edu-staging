@@ -2,14 +2,14 @@
 id: d8c5a50d-c0dc-40a0-b2ec-12e714c96b2b
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main groups campaigning on AI risk, such as PauseAI, ControlAI and Stop AI: what each demands, which tactics each uses, and how they differ.
 
 ## Requires
 
 ## Helpful first
-- [[Pause debate]]
+- [[../../Context Accelerator LOs/Pause debate]]
 
 ## Why it matters
 If you're considering activism, knowing what each group asks for and how it works lets you choose one that fits your views and the tactics you're willing to use. It also helps you read news about AI protests accurately, instead of lumping together groups with very different demands and methods.
@@ -18,8 +18,8 @@ If you're considering activism, knowing what each group asks for and how it work
 - [A brief guide to the groups protesting over AI (Transformer)](https://www.transformernews.ai/p/a-brief-guide-to-anti-ai-activist-stop-ai-pauseai-controlai): Stop AI, PauseAI and ControlAI side by side: who founded each, its tactics (civil disobedience, legal protests, briefing lawmakers), how they fell out, plus newer groups and local data-centre opposition (November 2025).
 - [PauseAI Proposal (PauseAI)](https://pauseai.info/proposal): PauseAI's own demand: a global treaty pausing training of the most powerful general AI until it can be built safely, overseen by an international agency (April 2026).
 - [About Stop AI (Stop AI)](https://www.stopai.info/about): Stop AI's own principles: a permanent, enforceable global ban on AGI and superintelligence, pursued through non-violent resistance (2026).
-- [[../Lenses/controlai-ai-could-end-humanity-how-you-can-change-it|AI Could End Humanity: How You Can Change It]]: ControlAI's two-minute pitch for its plan: design policies that prevent superintelligence, then brief lawmakers until they back the campaign publicly.
-- [[../Lenses/The case for public AI safety advocacy|The case for public AI safety advocacy]]: PauseAI US founder Holly Elmore on "inside game" versus "outside game", and why radical protest can help moderate insiders; read "Social change works best inside and outside the system" and "Pros and potential pitfalls of advocacy" (September 2023).
+- [[../../Lenses/controlai-ai-could-end-humanity-how-you-can-change-it|AI Could End Humanity: How You Can Change It]]: ControlAI's two-minute pitch for its plan: design policies that prevent superintelligence, then brief lawmakers until they back the campaign publicly.
+- [[../../Lenses/The case for public AI safety advocacy|The case for public AI safety advocacy]]: PauseAI US founder Holly Elmore on "inside game" versus "outside game", and why radical protest can help moderate insiders; read "Social change works best inside and outside the system" and "Pros and potential pitfalls of advocacy" (September 2023).
 
 ## Tests
 
