@@ -5,16 +5,8 @@ title: "Level 3"
 tags:
   - wip
 ---
-# Submodule: 3.1 Where AI progress comes from
-slug:: 3-1-where-ai-progress-comes-from
-
-
-# Submodule: 3.2 Other kinds of AI, other risks
-slug:: 3-2-other-kinds-of-ai-other-risks
-
-
-# Submodule: 3.3 Navigating disagreement
-slug:: 3-3-navigating-disagreement
+# Submodule: 3.1 How do you weigh forecasts and disagreements about AI?
+slug:: 3-1-weighing-forecasts-and-disagreements
 
 ## LO: [[../Context Accelerator LOs/Subjective probability]]
 ## LO: [[../Context Accelerator LOs/Probability of AI catastrophe]]
@@ -22,24 +14,22 @@ slug:: 3-3-navigating-disagreement
 ## LO: [[../Context Accelerator LOs/Finding cruxes]]
 ## LO: [[../Context Accelerator LOs/Schools of thought]]
 
-# Submodule: 3.4 A pre-paradigmatic field
-slug:: 3-4-a-pre-paradigmatic-field
-
-## LO: [[../Context Accelerator LOs/Pre-paradigmatic alignment]]
-## LO: [[../Context Accelerator LOs/Legible vs. illegible problems]]
-
-# Submodule: 3.5 Recursive self-improvement and what follows
-slug:: 3-5-recursive-self-improvement
-
-## LO: [[../Context Accelerator LOs/Takeoff speed debate]]
-## LO: [[../Context Accelerator LOs/Limits to intelligence]]
-## LO: [[../Context Accelerator LOs/AI-driven economic growth]]
-## LO: [[../Context Accelerator LOs/Unipolar vs. multipolar]]
-## LO: [[../Context Accelerator LOs/Power concentration]]
-
-# Submodule: 3.6 AI timelines
-slug:: 3-6-ai-timelines
+# Submodule: 3.2 Why do people disagree on when AGI comes and what follows?
+slug:: 3-2-when-agi-comes-and-what-follows
 
 ## LO: [[../Context Accelerator LOs/Arguments for short timelines]]
 ## LO: [[../Context Accelerator LOs/Arguments for long timelines]]
+## LO: [[../Context Accelerator LOs/Takeoff speed debate]]
+## LO: [[../Context Accelerator LOs/Limits to intelligence]]
+## LO: [[../Context Accelerator LOs/AI-driven economic growth]]
 ## LO: [[../Context Accelerator LOs/AI scenarios]]
+
+# Submodule: 3.3 How could AGI go wrong, and how likely is it?
+slug:: 3-3-how-could-agi-go-wrong
+
+## LO: [[../Context Accelerator LOs/Unipolar vs. multipolar]]
+## LO: [[../Context Accelerator LOs/Power concentration]]
+## LO: [[../Context Accelerator LOs/Probability of AI catastrophe]]
+## LO: [[../Context Accelerator LOs/Schools of thought]]
+## LO: [[../Context Accelerator LOs/Pre-paradigmatic alignment]]
+## LO: [[../Context Accelerator LOs/Legible vs. illegible problems]]

@@ -5,17 +5,15 @@ title: "Level 2"
 tags:
   - wip
 ---
-# Submodule: 2.1 Why this matters
-slug:: 2-1-why-this-matters
+# Submodule: 2.1 What is the worry about advanced AI, and who shares it?
+slug:: 2-1-what-is-the-worry
 
+## LO: [[../Context Accelerator LOs/AI alignment]]
 ## LO: [[../Context Accelerator LOs/Existential risk]]
+## LO: [[../Context Accelerator LOs/Expert opinion on AI]]
 
-# Submodule: 2.2 Machine learning basics
-slug:: 2-2-machine-learning-basics
-
-
-# Submodule: 2.3 Training and running models
-slug:: 2-3-training-and-running-models
+# Submodule: 2.2 What drives AI progress, and what can AI do today?
+slug:: 2-2-what-drives-ai-progress
 
 ## LO: [[../Context Accelerator LOs/Compute]]
 
@@ -41,17 +39,16 @@ slug:: 2-7-scaling-laws
 ## LO: [[../Context Accelerator LOs/Scaling laws]]
 ## LO: [[../Context Accelerator LOs/Growth in training compute]]
 ## LO: [[../Context Accelerator LOs/Algorithmic progress]]
+## LO: [[../Context Accelerator LOs/Scaling laws]]
 ## LO: [[../Context Accelerator LOs/Current AI capabilities]]
 ## LO: [[../Context Accelerator LOs/AI in science]]
 ## LO: [[../Context Accelerator LOs/AI time horizons]]
 
-# Submodule: 2.8 Recursive self-improvement
-slug:: 2-8-recursive-self-improvement
+# Submodule: 2.3 How soon and how fast could AI transform the world?
+slug:: 2-3-how-soon-and-how-fast
 
+## LO: [[../Context Accelerator LOs/AI in science]]
+## LO: [[../Context Accelerator LOs/Timeline forecasts]]
 ## LO: [[../Context Accelerator LOs/Takeoff and intelligence explosion]]
 ## LO: [[../Context Accelerator LOs/Automated AI research]]
-
-# Submodule: 2.9 AI timelines
-slug:: 2-9-ai-timelines
-
-## LO: [[../Context Accelerator LOs/Timeline forecasts]]
+## LO: [[../Context Accelerator LOs/AI as normal technology]]
