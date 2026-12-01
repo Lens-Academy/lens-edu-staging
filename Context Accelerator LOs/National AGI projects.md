@@ -9,7 +9,7 @@ Describe the main proposals for government-led and international AGI projects, a
 ## Requires
 
 ## Helpful first
-- [[AI race dynamics]]
+- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
 
 ## Why it matters
 Proposals for governments to build AGI themselves come up repeatedly in US policy debate. Knowing how such a project would change security, racing and who holds power lets you judge whether a given proposal would raise or lower existential risk, rather than reacting to its slogan.

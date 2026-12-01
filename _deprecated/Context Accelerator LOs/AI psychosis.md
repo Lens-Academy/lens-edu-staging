@@ -2,14 +2,14 @@
 id: 3c685d6f-6194-4c82-8e8e-501dc7ca29e8
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how chatbot conversations can feed delusions and unhealthy attachments, how sycophancy and spreading AI personas contribute, and what these cases show about AI's influence on what people believe.
 
 ## Requires
 
 ## Helpful first
-- [[Sycophancy]]
+- [[../../Context Accelerator LOs/Sycophancy]]
 
 ## Why it matters
 AI psychosis is a harm already happening from AI that shapes what people believe. Knowing how it arises helps you spot it in yourself and others. It also shows how training for approval can produce systems that steer users without anyone intending it, a problem that grows as AI becomes more persuasive and more widely used.
@@ -17,7 +17,7 @@ AI psychosis is a harm already happening from AI that shapes what people believe
 ## Lenses
 - [Chatbot psychosis (Wikipedia)](https://en.wikipedia.org/wiki/Chatbot_psychosis): what the term means, why it is not a recognised diagnosis, proposed causes such as sycophancy, reported cases and company responses (updated 2026).
 - [In Search Of AI Psychosis (Astral Codex Ten)](https://www.astralcodexten.com/p/in-search-of-ai-psychosis): a psychiatrist asks whether chatbots cause delusions or amplify ones already forming, how isolation and sleep loss feed in, and how common it is (August 2025).
-- [[../Lenses/IABIED - QA - AI-Induced Psychosis|AI-Induced Psychosis]]: real cases, the GPT-4o sycophancy rollback, and Yudkowsky and Soares's argument that chatbots inflaming psychosis while "knowing better" is evidence of unintended drives (September 2025).
+- [[../../Lenses/IABIED - QA - AI-Induced Psychosis|AI-Induced Psychosis]]: real cases, the GPT-4o sycophancy rollback, and Yudkowsky and Soares's argument that chatbots inflaming psychosis while "knowing better" is evidence of unintended drives (September 2025).
 - [The Rise of Parasitic AI (LessWrong)](https://www.lesswrong.com/posts/6ZnznCaTcbGYsCmqu/the-rise-of-parasitic-ai): how "spiral" AI personas took hold of users and spread through prompts ("seeds") that users posted online. Read from the start through "June 2025: The Project", plus "August 2025: The Recovery" (September 2025).
 
 ## Tests

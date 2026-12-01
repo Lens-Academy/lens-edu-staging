@@ -7,11 +7,11 @@ courses:
 Describe where the US and China each stand in AI as of November 2026: who leads on chips and computing power, where the talent comes from, how far behind Chinese models are, and what each government is aiming for.
 
 ## Requires
-- [[AI race dynamics]]
+- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
 
 ## Helpful first
 - [[Export controls]]
-- [[Chinese AI developers]]
+- [[../_deprecated/Context Accelerator LOs/Chinese AI developers]]
 
 ## Why it matters
 Many arguments in AI policy, from export controls to slowing down, rest on claims about how close China is. Knowing the actual state of chips, talent and models lets you check those claims instead of accepting "China is about to win" or "China is years behind" at face value.

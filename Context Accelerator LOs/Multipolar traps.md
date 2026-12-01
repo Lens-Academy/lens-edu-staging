@@ -9,7 +9,7 @@ Explain how competition among many actors can push each of them to sacrifice val
 ## Requires
 
 ## Helpful first
-- [[AI race dynamics]]
+- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
 
 ## Why it matters
 Every AI company and government can mean well and still build powerful systems faster than is safe, because whoever slows down alone loses ground. Seeing the trap explains why calls for individual restraint fall short, and points toward fixes that change everyone's incentives at once, such as enforceable agreements.
