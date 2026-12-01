@@ -41,6 +41,6 @@ Open with this question, in your own warm phrasing:
 Then:
 - Help them get specific about the trigger (tiredness, time pressure, disagreement, a particular person, the feeling that the group isn't "getting it").
 - Reflect back the trigger you hear, and connect it forward: this is the same trigger most likely to pull them out of facilitator mode in their own sessions.
-- Keep it short: 2 to 4 exchanges. This is self-knowledge, not a test. Draw it out of {--{"author":"AI","timestamp":1796120843316}@@them; don't--}{++{"author":"AI","timestamp":1796120843316}@@them. Don't++} lecture.
+- Keep it short: 2 to 4 exchanges. This is self-knowledge, not a test. Draw it out of them. Don't lecture.
 
 Close by affirming: that trigger is theirs, and naming it now is half the battle.
