@@ -13,7 +13,7 @@ Explain the main arguments that aligning advanced AI is hard: a small target, tr
 ## Helpful first
 - [[Goodhart's law]]
 - [[Inner and outer alignment]]
-- [[../../Context Accelerator LOs/Security mindset]]
+- [[Security mindset]]
 
 ## Why it matters
 How hard alignment is drives most estimates of AI risk and many strategy choices, such as how much caution and coordination are needed. Knowing the specific arguments lets you test a safety proposal against them, instead of judging it by whether it sounds sensible or works on today's systems.

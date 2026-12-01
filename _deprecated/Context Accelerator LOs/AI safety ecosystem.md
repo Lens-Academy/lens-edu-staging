@@ -9,7 +9,7 @@ Describe the main kinds of organization working on AI safety (independent resear
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Safety research agendas]]
+- [[Safety research agendas]]
 
 ## Why it matters
 Knowing who does what shows you where your skills could fit and who to contact. Without this map, newcomers often look only at the best-known AI companies and miss the smaller research groups, government roles, funders and advocacy groups that also need people.

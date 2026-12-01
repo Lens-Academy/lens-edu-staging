@@ -2,7 +2,7 @@
 id: 9d62a0ab-40f2-4404-8dee-1f6ae3e618ac
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain the security mindset: asking how a plan could fail or be defeated, and resting safety on a few well-checked assumptions rather than on patching failures you happen to imagine. Use premortems and red-teaming to apply it.
 
@@ -15,10 +15,10 @@ Many safety proposals are judged by how they would work, not by how they could b
 
 ## Lenses
 - [Inside the Twisted Mind of the Security Professional (Schneier on Security)](https://www.schneier.com/essays/archives/2008/03/inside_the_twisted_m.html): the short essay that named the security mindset: asking how a system can be made to fail, not how it can be made to work, with everyday examples (March 2008).
-- [[../Lenses/AFSRA - Security Mindset and Ordinary Paranoia|Security Mindset and Ordinary Paranoia]]: Yudkowsky's dialogue on why blocking the attacks you can imagine (ordinary paranoia) is not enough, why optimization finds the rare inputs chance never would, and why safety should rest on a few well-checked assumptions.
-- [[../Lenses/AFSRA - AI safety mindset|AI Safety Mindset]]: Yudkowsky on applying the same habit to AI: ask "How does this break?", search from the AI's point of view, submit schemes to outside scrutiny, and make an AI that doesn't want to hurt you the first line of defense.
+- [[../../Lenses/AFSRA - Security Mindset and Ordinary Paranoia|Security Mindset and Ordinary Paranoia]]: Yudkowsky's dialogue on why blocking the attacks you can imagine (ordinary paranoia) is not enough, why optimization finds the rare inputs chance never would, and why safety should rest on a few well-checked assumptions.
+- [[../../Lenses/AFSRA - AI safety mindset|AI Safety Mindset]]: Yudkowsky on applying the same habit to AI: ask "How does this break?", search from the AI's point of view, submit schemes to outside scrutiny, and make an AI that doesn't want to hurt you the first line of defense.
 - [The Pre-Mortem Method (Psychology Today)](https://www.psychologytoday.com/ie/blog/seeing-what-others-dont/202101/the-pre-mortem-method): Gary Klein, who devised the premortem, on how to run one: imagine the plan has already failed and write down why, and what it does to overconfidence (January 2021).
-- [[../Lenses/lesswrong-ai-safety-mindset|AI safety mindset]] (Noah's CG list 🟢)
+- [[../../Lenses/lesswrong-ai-safety-mindset|AI safety mindset]] (Noah's CG list 🟢)
 
 ## Tests
 

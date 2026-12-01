@@ -10,7 +10,7 @@ Explain how AI control aims to use possibly misaligned AI safely, describe proto
 - [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Scheming]]
+- [[Scheming]]
 - [[Defense in depth]]
 
 ## Why it matters

@@ -10,7 +10,7 @@ Tell your independent impression apart from your all-things-considered view, use
 
 ## Helpful first
 - [[../../Context Accelerator LOs/Inside vs. outside view]]
-- [[../../Context Accelerator LOs/Scout mindset]]
+- [[Scout mindset]]
 
 ## Why it matters
 AI safety is a young field where experts disagree sharply. If you only defer, you risk adopting the views of whichever group you meet first, and you will struggle to spot errors or judge which work is promising. If you trust only your own impressions, you ignore people who know more. Knowing which to use when avoids both mistakes.

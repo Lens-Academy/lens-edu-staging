@@ -11,7 +11,7 @@ Explain the plan to have AI systems do much of the alignment research, and descr
 - [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Scalable oversight]]
+- [[Scalable oversight]]
 - [[AI control]]
 
 ## Why it matters
