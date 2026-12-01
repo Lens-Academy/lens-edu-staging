@@ -2,7 +2,7 @@
 id: aa8da453-c1c1-4042-8992-c39cff24957f
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Name the leading Chinese AI developers, describe how far their best models trail the US frontier and what holds them back, and explain how their habit of releasing open weights differs from the leading US companies.
 
@@ -16,7 +16,7 @@ Arguments about racing, chip export controls and international agreements often 
 
 ## Lenses
 - [What to Know About Chinese AI Models (CSIS)](https://www.csis.org/analysis/what-know-about-chinese-ai-models): who the leading Chinese developers are (DeepSeek, Alibaba's Qwen, Moonshot, Z.ai, MiniMax), how far behind they are, why their models are cheap, and why they release open weights (July 2026).
-- [[../Lenses/AIF - China Compute and Frontier Lag|China Compute and Frontier Lag]]: two Epoch AI analyses. Chip manufacturing limits, export controls and Huawei's weaker software keep Chinese developers on Nvidia chips, and Chinese models have trailed the US frontier by 4 to 14 months since 2023, about the same as the gap between open-weight and closed models (2025–26; the 7-month average is weighted by an early catch-up period, and recent gaps are shorter).
+- [[../../Lenses/AIF - China Compute and Frontier Lag|China Compute and Frontier Lag]]: two Epoch AI analyses. Chip manufacturing limits, export controls and Huawei's weaker software keep Chinese developers on Nvidia chips, and Chinese models have trailed the US frontier by 4 to 14 months since 2023, about the same as the gap between open-weight and closed models (2025–26; the 7-month average is weighted by an early catch-up period, and recent gaps are shorter).
 - [On DeepSeek and Export Controls (Dario Amodei)](https://darioamodei.com/post/on-deepseek-and-export-controls): why DeepSeek-V3 and R1 surprised the US, what the "$6M" training figure leaves out, and the case that chip export controls decide whether China keeps up; the argument for controls, from Anthropic's CEO (January 2025).
 
 ## Tests

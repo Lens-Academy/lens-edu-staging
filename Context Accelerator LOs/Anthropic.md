@@ -2,7 +2,7 @@
 id: f44dee39-8c1f-4d0c-8800-42025f7d25b9
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how Anthropic was founded and how it approaches safety, explain the case for safety-focused companies building frontier AI, and give the main criticisms of that role.
 
@@ -16,12 +16,12 @@ Anthropic is one of the few companies building the most capable AI systems. It a
 
 ## Lenses
 - [Anthropic (Wikipedia)](https://en.wikipedia.org/wiki/Anthropic): the basic facts: founding in 2021 by former OpenAI staff, the founders, Claude and its products, funding and investors, size, and the 2026 Pentagon dispute. Read the opening summary and the company history (updated November 2026).
-- [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety]]: Anthropic's founding case for why safety research has to be done on frontier models, and the tradeoff that creates. Read the opening summary and "The role of frontier models in empirical safety" (March 2023).
-- [[../articles/anthropic-responsible-scaling-policy-version-3-0|Responsible Scaling Policy: Version 3.0]]: Anthropic explains its if-then safety framework, the "race to the top" it hoped to start, what worked and what didn't, and why it rewrote the policy (February 2026).
-- [[../Lenses/AICF - Ngo - Pragmatism and pessimization|Richard Ngo: Pragmatism and pessimization]]: a critic's view, from a former OpenAI and DeepMind researcher, of how Anthropic's "alignment" work and racing pushed capabilities forward. Read the section "Anthropic" (August 2026).
+- [[../../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety]]: Anthropic's founding case for why safety research has to be done on frontier models, and the tradeoff that creates. Read the opening summary and "The role of frontier models in empirical safety" (March 2023).
+- [[../../articles/anthropic-responsible-scaling-policy-version-3-0|Responsible Scaling Policy: Version 3.0]]: Anthropic explains its if-then safety framework, the "race to the top" it hoped to start, what worked and what didn't, and why it rewrote the policy (February 2026).
+- [[../../Lenses/AICF - Ngo - Pragmatism and pessimization|Richard Ngo: Pragmatism and pessimization]]: a critic's view, from a former OpenAI and DeepMind researcher, of how Anthropic's "alignment" work and racing pushed capabilities forward. Read the section "Anthropic" (August 2026).
 - [The Long-Term Benefit Trust (Anthropic)](https://www.anthropic.com/news/the-long-term-benefit-trust): what being a public benefit corporation means for Anthropic, and how its independent trust elects board directors (September 2023; trust-appointed directors became a board majority in April 2026).
-- [[../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]] (Noah's CG list)
-- [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|Pacing the Frontier]] (Noah's CG list 🔴)
+- [[../../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]] (Noah's CG list)
+- [[../../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|Pacing the Frontier]] (Noah's CG list 🔴)
 
 ## Tests
 

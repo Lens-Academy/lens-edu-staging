@@ -9,7 +9,7 @@ Describe how OpenAI went from a nonprofit research lab to a leading AI company w
 ## Requires
 
 ## Helpful first
-- [[AI companies]]
+- [[../_deprecated/Context Accelerator LOs/AI companies]]
 
 ## Why it matters
 OpenAI builds some of the most widely used AI systems, so its choices shape the pace of the whole field. Knowing how its structure, leadership fights and safety departures unfolded helps you judge its safety promises and the debate over whether a nonprofit mission can steer a commercial lab.

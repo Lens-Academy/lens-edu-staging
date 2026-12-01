@@ -9,7 +9,7 @@ Explain why companies and governments build advanced AI despite its risks, cover
 ## Requires
 
 ## Helpful first
-- [[AI companies]]
+- [[../_deprecated/Context Accelerator LOs/AI companies]]
 
 ## Why it matters
 Efforts to slow or steer AI development work only if they change the incentives behind it. Knowing which motives drive companies and governments helps you judge which policies, agreements or arguments could change their behaviour, and why warnings about risk alone have not stopped the race.

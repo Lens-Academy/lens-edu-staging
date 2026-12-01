@@ -7,10 +7,10 @@ courses:
 Explain what an AI safety case is, the main kinds of argument it can rest on (inability, control, trustworthiness), the evidence each needs, and where safety cases can fall short.
 
 ## Requires
-- [[AI evaluations]]
+- [[../_deprecated/Context Accelerator LOs/AI evaluations]]
 
 ## Helpful first
-- [[AI control]]
+- [[../_deprecated/Context Accelerator LOs/AI control]]
 - [[Frontier safety frameworks]]
 
 ## Why it matters

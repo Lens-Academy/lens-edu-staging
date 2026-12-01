@@ -10,7 +10,7 @@ Describe the rough scale of money going into frontier AI, what it is spent on, w
 - [[Compute]]
 
 ## Helpful first
-- [[AI companies]]
+- [[../_deprecated/Context Accelerator LOs/AI companies]]
 
 ## Why it matters
 Spending on chips and data centers sets how fast frontier AI can scale, and investors' expectations of returns decide whether that spending continues. Knowing who pays and what they expect helps you judge race pressure, which actors hold leverage, and how likely the current pace is to last.

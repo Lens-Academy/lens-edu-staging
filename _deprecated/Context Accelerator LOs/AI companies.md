@@ -2,15 +2,15 @@
 id: 1a25c232-aca6-4c42-a468-48c5c06f0038
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what makes an AI company a frontier AI company, describe the main ways such companies earn money, and explain why the cost of compute and other advantages keep the frontier concentrated in a few companies.
 
 ## Requires
 
 ## Helpful first
-- [[Large language models]]
-- [[Compute]]
+- [[../../Context Accelerator LOs/Large language models]]
+- [[../../Context Accelerator LOs/Compute]]
 
 ## Why it matters
 A handful of companies decide how the most powerful AI systems are built, tested and released. Knowing how they earn money and why they lead helps you predict their choices, spot where commercial pressure pulls against caution, and judge which policies or outside pressure could change their behaviour.

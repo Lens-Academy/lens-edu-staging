@@ -2,7 +2,7 @@
 id: 51ed0d8e-0f3f-4544-aa3f-36e769c624e5
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how AI companies and their investors try to influence AI policy, through lobbying, election spending and public advocacy, and name the main positions they push and where companies disagree.
 
