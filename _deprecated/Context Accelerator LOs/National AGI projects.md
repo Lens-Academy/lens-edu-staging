@@ -2,20 +2,20 @@
 id: 87a8586f-dd72-427d-8171-31696d67e8f9
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main proposals for government-led and international AGI projects, and explain the main arguments for and against each.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
+- [[AI race dynamics]]
 
 ## Why it matters
 Proposals for governments to build AGI themselves come up repeatedly in US policy debate. Knowing how such a project would change security, racing and who holds power lets you judge whether a given proposal would raise or lower existential risk, rather than reacting to its slogan.
 
 ## Lenses
-- [[../Lenses/wildeford-should-the-us-do-a-manhattan-project-for-agi|Should the US Do a Manhattan Project for AGI?]]: IAPS researchers on who has called for a government AGI project, what forms it would likely take, how likely forecasters think it is, and why it could worsen the race with China and concentrate power (November 2025).
+- [[../../Lenses/wildeford-should-the-us-do-a-manhattan-project-for-agi|Should the US Do a Manhattan Project for AGI?]]: IAPS researchers on who has called for a government AGI project, what forms it would likely take, how likely forecasters think it is, and why it could worsen the race with China and concentrate power (November 2025).
 - [IV. The Project (Situational Awareness)](https://situational-awareness.ai/the-project/): Leopold Aschenbrenner's case that the US national security state will run AGI development by about 2027–28, and why he thinks it should, on security, chain of command and safety; advocacy from the leading proponent (June 2024).
 - [Should There Be Just One Western AGI Project? (Forethought)](https://www.forethought.org/research/should-there-be-just-one-western-agi-project): Tom Davidson and Rose Hadshar weigh centralisation for racing, time for safety, infosecurity and power concentration; read the summary table, "Power concentration" and "What is the best path forward?" (December 2024, updated March 2025).
 - [We Can Prevent AI Disaster Like We Prevented Nuclear Catastrophe (TIME)](https://time.com/6314045/prevent-ai-disaster-nuclear-catastrophe/): Andrea Miotti proposes MAGIC, one international lab that would be the only place allowed to build AGI, with a ban on frontier development outside it; a proponent's short op-ed (September 2023).

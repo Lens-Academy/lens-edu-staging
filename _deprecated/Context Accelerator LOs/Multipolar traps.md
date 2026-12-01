@@ -2,22 +2,22 @@
 id: e1332f79-b5e9-4353-a3b9-c42f98ef3e69
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how competition among many actors can push each of them to sacrifice values none of them want to lose, and describe how AI could strengthen these traps and what kinds of coordination can escape them.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
+- [[AI race dynamics]]
 
 ## Why it matters
 Every AI company and government can mean well and still build powerful systems faster than is safe, because whoever slows down alone loses ground. Seeing the trap explains why calls for individual restraint fall short, and points toward fixes that change everyone's incentives at once, such as enforceable agreements.
 
 ## Lenses
 - [The dark side of competition in AI (Liv Boeree, TED)](https://www.ted.com/talks/liv_boeree_the_dark_side_of_competition_in_ai): a 12-minute talk on "Moloch's trap", where beauty filters, clickbait, pollution and arms races leave every player worse off, the AI race as the same trap, and treaties and competing on safety as ways out (October 2023).
-- [[../Lenses/Meditations on Moloch|Meditations on Moloch]]: Scott Alexander's defining essay. Competition rewards whoever throws a value "under the bus", four forces have held this back so far, and technology, robots replacing human workers above all, wears them down. Read parts I–IV, up to the two endings (paperclips and Hanson's ems); the rest is optional (2014).
-- [[../articles/arxiv-an-overview-of-catastrophic-ai-risks|Evolutionary Pressures (An Overview of Catastrophic AI Risks)]]: Hendrycks and colleagues on how competition selects for AIs and firms that drop human oversight and constraints, so even safety-minded labs get swept along, and how regulation, international agreements with verification and public control could stop it. Read §3.3 Evolutionary Pressures and §3.4 Suggestions (2023).
+- [[../../Lenses/Meditations on Moloch|Meditations on Moloch]]: Scott Alexander's defining essay. Competition rewards whoever throws a value "under the bus", four forces have held this back so far, and technology, robots replacing human workers above all, wears them down. Read parts I–IV, up to the two endings (paperclips and Hanson's ems); the rest is optional (2014).
+- [[../../articles/arxiv-an-overview-of-catastrophic-ai-risks|Evolutionary Pressures (An Overview of Catastrophic AI Risks)]]: Hendrycks and colleagues on how competition selects for AIs and firms that drop human oversight and constraints, so even safety-minded labs get swept along, and how regulation, international agreements with verification and public control could stop it. Read §3.3 Evolutionary Pressures and §3.4 Suggestions (2023).
 
 ## Tests
 #### Question: Choice
