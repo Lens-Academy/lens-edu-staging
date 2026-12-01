@@ -22,6 +22,7 @@ application-survey:: [[../../surveys/Application Form]]
 # Module: [[../../modules/XLab Verification Part 2 U6 Feedback|Unit 6 feedback]]
 
 # Meeting: Unit 6: Hardware Judgment and Cloud Records
+unit-label:: Unit 6
 meeting-doc:: [[../../meetings/Compute Verification 2/Meeting 6]]
 survey:: [[../../surveys/Lens Post-Meeting Impact Survey v2 (meeting only)]]
 facilitator-survey:: [[../../surveys/Navigator Session 1 Debrief]]
@@ -33,6 +34,7 @@ facilitator-survey:: [[../../surveys/Navigator Session 1 Debrief]]
 # Module: [[../../modules/XLab Verification Part 2 U7 Feedback|Unit 7 feedback]]
 
 # Meeting: Unit 7: Cloud Limits and Intelligence
+unit-label:: Unit 7
 meeting-doc:: [[../../meetings/Compute Verification 2/Meeting 7]]
 survey:: [[../../surveys/Lens Post-Meeting Impact Survey v2 (meeting only)]]
 facilitator-survey:: [[../../surveys/Navigator Post-Meeting Survey]]
