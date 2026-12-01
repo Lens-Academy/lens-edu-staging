@@ -366,7 +366,8 @@ The core logic of the **extinction doctrine**, based on the paper’s subheading
 - Out-of-control superintelligence is incompatible with [normal] human life
 
 </callout>
-
+{++{"author":"Ahmed","timestamp":1796156469428}@@
+**A question to consider:** Does AI need to develop goals of its own for humanity to permanently lose control over its future? Could such a loss of control occur even if AI systems continue to follow their operators' instructions?++}
 #### Text
 content:: \## Replacement doctrine
 
