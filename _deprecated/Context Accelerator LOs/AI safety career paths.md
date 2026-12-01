@@ -9,7 +9,7 @@ Compare the main ways to work on AI safety, inside and outside safety organizati
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Types of safety work]]
+- [[Types of safety work]]
 
 ## Why it matters
 Most people who take AI risk seriously next ask what they could do about it. Knowing which roles exist, what hiring managers screen for and where the field is short of people helps you aim at roles you can get and that are hard to fill, instead of applying widely and stalling.

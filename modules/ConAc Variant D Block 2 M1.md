@@ -9,7 +9,7 @@ tags:
 slug:: what-it-takes-to-build-ai
 
 ## LO: [[../_deprecated/Context Accelerator LOs/Models and weights]]
-## LO: [[../Context Accelerator LOs/Training vs. inference]]
+## LO: [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
 ## LO: [[../Context Accelerator LOs/Compute]]
 ## LO: [[../_deprecated/Context Accelerator LOs/Large language models]]
 

@@ -10,7 +10,7 @@ Explain what it means for an AI model to know it is an AI being trained, tested 
 - [[Large language models]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Training vs. inference]]
+- [[Training vs. inference]]
 
 ## Why it matters
 Decisions about releasing AI models lean on tests of how they behave. If a model can tell a test from real use, it may behave well only when it thinks it is being watched, so good results can hide risks. Situational awareness is also what a model would need to fake alignment during training.

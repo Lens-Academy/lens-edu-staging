@@ -10,7 +10,7 @@ Explain how training a model to predict the next token across huge amounts of te
 - [[Large language models]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Training data]]
+- [[Training data]]
 
 ## Why it matters
 Pretraining is where a model picks up most of its knowledge and many general skills, including ones its developers didn't directly choose. Understanding it helps you see why models know things nobody taught them explicitly, why they can state falsehoods fluently, and why later training, including safety training, builds on capabilities that are already there.

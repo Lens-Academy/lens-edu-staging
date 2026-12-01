@@ -2,14 +2,14 @@
 id: ab520501-c8f8-4628-9060-7aafca07ecdd
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how disclosure rules and whistleblower protections help outsiders learn about risks inside AI companies, give examples of each, and describe their main limits.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Frontier safety frameworks]]
+- [[Frontier safety frameworks]]
 
 ## Why it matters
 At frontier AI companies, test results, near misses, cut corners and how fast AI is speeding up the company's own research are usually seen first by staff, often before any model is released. Knowing what companies must disclose, and when insiders are protected for speaking up, helps you judge how much outsiders really know and which gaps in oversight matter most.
@@ -17,8 +17,8 @@ At frontier AI companies, test results, near misses, cut corners and how fast AI
 ## Lenses
 - [What California's SB 53 Does (Carnegie Endowment)](https://carnegieendowment.org/emissary/2025/10/california-sb-53-frontier-ai-law-what-it-does): what the first US frontier AI law makes developers publish and report, its whistleblower protections, why it relies on disclosure instead of mandated safeguards, and its gaps (October 2025).
 - [A Right to Warn about Advanced Artificial Intelligence (righttowarn.ai)](https://righttowarn.ai/): the open letter from current and former OpenAI and Google DeepMind staff on why confidentiality deals and law-breaking-only whistleblower laws silence insiders, and their four demands of AI companies (June 2024).
-- [[../articles/aiwi-ai-whistleblowing-law-best-practices-aiwi-carma|AI Whistleblowing Law: Best Practice Guide]]: an advocacy group's case for stronger AI whistleblower law: why existing laws miss legal-but-dangerous practices, equity and visa risks, and why internal channels and receiving agencies need independence and expertise; read the Introduction, Retaliation Protection, Disclosure Channels, Remedies and Agency Requirements (July 2026).
-- [[../Lenses/phillips-robins-with-the-raise-act-new-york-aligns-with-california-on-frontier-ai-laws|New York's RAISE Act and SB 53]]: how New York copied California's "trust but verify" disclosure model, where the two laws differ, and the open question of what governments will do with the reports (February 2026).
+- [[../../articles/aiwi-ai-whistleblowing-law-best-practices-aiwi-carma|AI Whistleblowing Law: Best Practice Guide]]: an advocacy group's case for stronger AI whistleblower law: why existing laws miss legal-but-dangerous practices, equity and visa risks, and why internal channels and receiving agencies need independence and expertise; read the Introduction, Retaliation Protection, Disclosure Channels, Remedies and Agency Requirements (July 2026).
+- [[../../Lenses/phillips-robins-with-the-raise-act-new-york-aligns-with-california-on-frontier-ai-laws|New York's RAISE Act and SB 53]]: how New York copied California's "trust but verify" disclosure model, where the two laws differ, and the open question of what governments will do with the reports (February 2026).
 
 ## Tests
 

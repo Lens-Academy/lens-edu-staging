@@ -2,25 +2,25 @@
 id: eb66f36d-23fc-4084-b556-c53f9461a088
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain the main reasons to doubt that today's safety methods, and evidence from today's models, will carry over to AI much smarter than humans, and the argument that each AI generation can help make the next one safe.
 
 ## Requires
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/First critical try]]
-- [[../_deprecated/Context Accelerator LOs/Aligned behavior so far]]
+- [[First critical try]]
+- [[Aligned behavior so far]]
 
 ## Why it matters
 Safety methods are tested on models weaker than the systems they must eventually handle, and AI is already speeding up AI research, so stronger systems may come soon. Judging whether a method will carry over tells you which reassurances about current models matter, and which research plans rest on assumptions that may fail.
 
 ## Lenses
-- [[../articles/ahead-iiic-superalignment|Superalignment]]: Leopold Aschenbrenner, formerly of OpenAI's Superalignment team, on why RLHF breaks down for superhuman AI, the research bets (scalable oversight, weak-to-strong generalization, interpretability) and the plan to have each AI generation automate alignment for the next; read "The problem" and "The default plan" (May 2024).
-- [[../Lenses/The Case Against AI Control Research|The Case Against AI Control Research]]: John Wentworth argues that early AI will produce alignment "solutions" that look fine but can't be checked, that prosaic methods won't generalize to superintelligence, and that a chain of AI generations has the same problem at every step; one side of a live debate (January 2025).
-- [[../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI]]: Neel Nanda on why neither interpretability nor black-box tests will give reliable safeguards for superintelligence, and why methods that only work on pre-superintelligent systems are still worth building (2025).
-- [[../Lenses/lesswrong-context-disaster|Context disaster]] (Noah's CG list 🟢)
+- [[../../articles/ahead-iiic-superalignment|Superalignment]]: Leopold Aschenbrenner, formerly of OpenAI's Superalignment team, on why RLHF breaks down for superhuman AI, the research bets (scalable oversight, weak-to-strong generalization, interpretability) and the plan to have each AI generation automate alignment for the next; read "The problem" and "The default plan" (May 2024).
+- [[../../Lenses/The Case Against AI Control Research|The Case Against AI Control Research]]: John Wentworth argues that early AI will produce alignment "solutions" that look fine but can't be checked, that prosaic methods won't generalize to superintelligence, and that a chain of AI generations has the same problem at every step; one side of a live debate (January 2025).
+- [[../../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI]]: Neel Nanda on why neither interpretability nor black-box tests will give reliable safeguards for superintelligence, and why methods that only work on pre-superintelligent systems are still worth building (2025).
+- [[../../Lenses/lesswrong-context-disaster|Context disaster]] (Noah's CG list 🟢)
 
 ## Tests
 

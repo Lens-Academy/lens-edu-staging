@@ -2,12 +2,12 @@
 id: b8b22d77-9fa0-4a3a-a126-a6408c1f0dfd
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe where frontier AI models get their training data, how its content shapes model behavior, and the main arguments for and against data running short as a limit on progress.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/Machine learning]]
+- [[Machine learning]]
 
 ## Helpful first
 
@@ -16,8 +16,8 @@ A model learns its knowledge, habits and blind spots from its training data, so 
 
 ## Lenses
 - [Is AI running out of human-written text? (AP, via PBS NewsHour)](https://www.pbs.org/newshour/economy/ai-gold-rush-for-chatbot-training-data-could-run-out-of-human-written-text-as-early-as-2026): the "gold rush" for training data: licensing deals with Reddit and news outlets, Epoch's estimate that public text runs short between 2026 and 2032, synthetic data and the risk of "model collapse" (June 2024; dataset sizes have grown since).
-- [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI Scaling Continue Through 2030?]]: read only the "Data scarcity" section (skip the tables): how much usable web text exists after quality filtering and deduplication, why the Chinchilla rule ties compute growth to a "data wall", and whether video, images, repeated passes and synthetic data could push it back (Epoch AI, August 2024).
-- [[../Lenses/anthropic-enhancing-model-safety-through-pretraining-data-filtering|Pretraining Data Filtering for Safety]]: Anthropic removed weapons-related documents from pretraining data and found the model knew less about them without losing other skills; read the TLDR, Introduction, Setup and Conclusions, which also suggest filtering out stories of misbehaving AIs (August 2025).
+- [[../../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI Scaling Continue Through 2030?]]: read only the "Data scarcity" section (skip the tables): how much usable web text exists after quality filtering and deduplication, why the Chinchilla rule ties compute growth to a "data wall", and whether video, images, repeated passes and synthetic data could push it back (Epoch AI, August 2024).
+- [[../../Lenses/anthropic-enhancing-model-safety-through-pretraining-data-filtering|Pretraining Data Filtering for Safety]]: Anthropic removed weapons-related documents from pretraining data and found the model knew less about them without losing other skills; read the TLDR, Introduction, Setup and Conclusions, which also suggest filtering out stories of misbehaving AIs (August 2025).
 
 ## Tests
 

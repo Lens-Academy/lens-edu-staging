@@ -18,12 +18,12 @@ slug:: 2-2-machine-learning-basics
 ## LO: [[../_deprecated/Context Accelerator LOs/Machine learning]]
 ## LO: [[../_deprecated/Context Accelerator LOs/Neural networks]]
 ## LO: [[../_deprecated/Context Accelerator LOs/Models and weights]]
-## LO: [[../Context Accelerator LOs/Training data]]
+## LO: [[../_deprecated/Context Accelerator LOs/Training data]]
 
 # Submodule: 2.3 Training and running models
 slug:: 2-3-training-and-running-models
 
-## LO: [[../Context Accelerator LOs/Training vs. inference]]
+## LO: [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
 ## LO: [[../Context Accelerator LOs/Compute]]
 ## LO: [[../_deprecated/Context Accelerator LOs/Reinforcement learning]]
 

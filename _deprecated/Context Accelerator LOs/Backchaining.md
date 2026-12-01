@@ -9,7 +9,7 @@ Plan work by starting from an outcome you want and reasoning backward to what mu
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Theory of change]]
+- [[Theory of change]]
 
 ## Why it matters
 In a young field like AI safety, it is easy to pick projects because they are ready to start rather than because they lead anywhere. Backchaining lets you check whether your work connects to an outcome you care about, and shows gaps that nobody is working on.

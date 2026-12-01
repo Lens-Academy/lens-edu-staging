@@ -5,7 +5,7 @@ title: "Variant C: Level 2 (optional)"
 tags:
   - wip
 ---
-# LO: [[../Context Accelerator LOs/Training data]]
+# LO: [[../_deprecated/Context Accelerator LOs/Training data]]
 # LO: [[../_deprecated/Context Accelerator LOs/Reinforcement learning]]
 # LO: [[../_deprecated/Context Accelerator LOs/Pretraining]]
 # LO: [[../_deprecated/Context Accelerator LOs/Post-training]]
