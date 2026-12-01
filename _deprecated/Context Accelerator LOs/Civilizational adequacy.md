@@ -2,7 +2,7 @@
 id: 476cdd4d-bb92-4d50-bd19-4f38d7b636d6
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the case that society and the AI safety field may be unable to judge which AI safety plans will work before it's too late, the main replies to it, and the view that political will matters more than research.
 
@@ -10,14 +10,14 @@ Describe the case that society and the AI safety field may be unable to judge wh
 
 ## Helpful first
 - [[First critical try]]
-- [[Legible vs. illegible problems]]
+- [[../../Context Accelerator LOs/Legible vs. illegible problems]]
 
 ## Why it matters
 If you assume governments, labs and the safety field will sort out which plans are sound, you may defer to them when you shouldn't. Knowing why judging plans is hard without failures to learn from helps you weigh claims of progress and see where better checks, or more political will, would help most.
 
 ## Lenses
-- [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities]]: Yudkowsky's case that the AI safety field has no way to recognise real progress, that funders can't tell good work from bad, and that "there's no plan"; read Section C (points 38–43) only (2022).
-- [[../articles/bowkis-automated-alignment-is-harder-than-you-think|Automated alignment is harder than you think]]: why science usually corrects its mistakes by iteration, why this works in physics but less in psychology, and why alignment lacks the safe feedback that would let it do the same; read section 3.2 only (May 2026).
+- [[../../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities]]: Yudkowsky's case that the AI safety field has no way to recognise real progress, that funders can't tell good work from bad, and that "there's no plan"; read Section C (points 38–43) only (2022).
+- [[../../articles/bowkis-automated-alignment-is-harder-than-you-think|Automated alignment is harder than you think]]: why science usually corrects its mistakes by iteration, why this works in physics but less in psychology, and why alignment lacks the safe feedback that would let it do the same; read section 3.2 only (May 2026).
 - [An Equilibrium of No Free Energy (Eliezer Yudkowsky, Inadequate Equilibria)](https://equilibriabook.com/an-equilibrium-of-no-free-energy/): what makes a system "inadequate", and why a bad outcome can persist when everyone responds sensibly to their incentives, using academics and grantmakers as the example; read sections iv and v (2017).
 - [Where I agree and disagree with Eliezer (Paul Christiano, Alignment Forum)](https://www.alignmentforum.org/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer): a leading researcher agrees there may be no fire alarm and that research drifts to tractable problems, but argues we can learn a lot from weaker systems and that checking solutions is easier than finding them; read Agreements 2–4, 9 and 12–13 and Disagreements 1, 16 and 19 (June 2022).
 - [The current bottleneck is political will, not research (Charbel-Raphaël Segerie, LessWrong)](https://www.lesswrong.com/posts/EexsebbYhbe2gXkPP/the-current-bottleneck-is-political-will-not-research): the case, from an AI policy advocate, that known safety measures go unused because decision-makers aren't committed, and that more effort should go to advocacy; read section 1 (July 2026).

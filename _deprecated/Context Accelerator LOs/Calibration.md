@@ -2,12 +2,12 @@
 id: 40c2b184-1412-4508-913e-a003b54b03ec
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what it means for probability estimates to be well calibrated, spot overconfidence and underconfidence in a track record, compare forecasters by Brier score, and check whether you actually know a claim or have only heard it.
 
 ## Requires
-- [[Subjective probability]]
+- [[../../Context Accelerator LOs/Subjective probability]]
 
 ## Helpful first
 

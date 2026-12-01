@@ -9,7 +9,7 @@ Write and judge arguments that readers can check: state your confidence, separat
 ## Requires
 
 ## Helpful first
-- [[Calibration]]
+- [[../_deprecated/Context Accelerator LOs/Calibration]]
 
 ## Why it matters
 Memos, posts and funding pitches about AI risk are read by people deciding whether to trust and act on them. When readers can see how confident you are and what your conclusion rests on, they can find the weak step and correct it, and they learn how much to rely on you.

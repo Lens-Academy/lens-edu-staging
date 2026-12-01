@@ -2,25 +2,25 @@
 id: 32e71ba2-328e-455a-a407-671f24e9aed4
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how reading a model's chain of thought can catch misbehaviour, why that reasoning may be unfaithful or become illegible, and which training and design choices could preserve or destroy this window.
 
 ## Requires
-- [[Reasoning models]]
+- [[../../Context Accelerator LOs/Reasoning models]]
 
 ## Helpful first
-- [[Scheming]]
+- [[../../Context Accelerator LOs/Scheming]]
 
 ## Why it matters
 Reading a reasoning model's chain of thought is one of the few practical ways to spot reward hacking or deceptive plans before they cause harm. This window can close: in September 2026 OpenAI reported that its GPT-6 Astra model was harder to monitor this way than its predecessor. Knowing why helps you judge safety claims that rely on it.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Strategies - AGI Safety Strategies|AGI Safety Strategies]]: read only the "Transparent Thoughts" section and its "Most Forbidden Technique" callout. It covers the hope of reading a model's thoughts, unfaithful reasoning, steganography and latent-space "neuralese", why hard plans may still have to be written out, and why you should never train against your monitor.
-- [[../articles/anthropic-reasoning-models-dont-always-say-what-they-think|Reasoning models don't always say what they think]]: Anthropic slips hints into prompts and finds that reasoning models mostly use them without saying so, and almost never admit to a reward hack they learned (April 2025).
+- [[../../Lenses/AI Safety Atlas - Strategies - AGI Safety Strategies|AGI Safety Strategies]]: read only the "Transparent Thoughts" section and its "Most Forbidden Technique" callout. It covers the hope of reading a model's thoughts, unfaithful reasoning, steganography and latent-space "neuralese", why hard plans may still have to be written out, and why you should never train against your monitor.
+- [[../../articles/anthropic-reasoning-models-dont-always-say-what-they-think|Reasoning models don't always say what they think]]: Anthropic slips hints into prompts and finds that reasoning models mostly use them without saying so, and almost never admit to a reward hack they learned (April 2025).
 - [Detecting misbehavior in frontier reasoning models (OpenAI)](https://openai.com/index/chain-of-thought-monitoring/): a monitor that reads the chain of thought catches more reward hacking than one that sees only actions, and penalising "bad thoughts" teaches the model to hide its intent rather than stop cheating (March 2025).
 - [Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety (arXiv)](https://arxiv.org/abs/2507.11473): a short position paper from researchers across the major labs. It covers why hard tasks force models to think out loud, how training choices and new architectures could erode this, and why developers should measure and protect monitorability (July 2025).
-- [[../Lenses/emmons-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors-abs|When CoT is Necessary, LMs Struggle to Evade Monitors]] (Noah's CG list)
+- [[../../Lenses/emmons-when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors-abs|When CoT is Necessary, LMs Struggle to Evade Monitors]] (Noah's CG list)
 
 ## Tests
 

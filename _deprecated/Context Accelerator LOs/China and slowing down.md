@@ -2,13 +2,13 @@
 id: e8e4932c-0ec0-4e68-bcb2-60eaf342ef5d
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain the argument that slowing AI development would hand the lead to China, the main replies to it, and the assumptions about China, verification and loss of control on which the two sides disagree.
 
 ## Requires
-- [[Pause debate]]
-- [[US–China AI competition]]
+- [[../../Context Accelerator LOs/Pause debate]]
+- [[../../Context Accelerator LOs/US–China AI competition]]
 
 ## Helpful first
 
@@ -19,7 +19,7 @@ The China argument is often the first reply to any proposal to slow AI developme
 - [Every Debate On Pausing AI (Astral Codex Ten)](https://www.astralcodexten.com/p/every-debate-on-pausing-ai): Scott Alexander's short dialogue in which "China will win" meets the reply that pause advocates want a mutual, monitored US–China pause, not a unilateral one (March 2026).
 - [We Must Pace the Frontier (Dario Amodei)](https://darioamodei.com/post/we-must-pace-the-frontier): the case from Anthropic's CEO that slowing at home is limited by the US lead over China, backed by chip export controls and curbs on distillation, plus a ladder of possible US–China deals compared to the SALT treaties, where verification is the hard part; read "Pacing Within Democracies" and "Global Pacing" (September 2026).
 - [China Rejects Amodei's AI Slowdown Call (Rest of World)](https://restofworld.org/2026/china-rejects-dario-amodei-anthropic-ai-slowdown-trump-xi/): how Chinese officials, state media, analysts and engineers answered that essay: a slowdown paired with chip controls reads as a plan to keep China behind, though China might pace on other terms (September 2026).
-- [[../Lenses/IABIED - QA - Nations Reject Ban|Wouldn't Some Nations Reject a Ban?]]: Yudkowsky and Soares on why, if superintelligence is a race to suicide, no country wins it, and on monitoring, enforcement and the nuclear precedent for a treaty.
+- [[../../Lenses/IABIED - QA - Nations Reject Ban|Wouldn't Some Nations Reject a Ban?]]: Yudkowsky and Soares on why, if superintelligence is a race to suicide, no country wins it, and on monitoring, enforcement and the nuclear precedent for a treaty.
 - [Let's Think About Slowing Down AI (Katja Grace, LessWrong)](https://www.lesswrong.com/posts/uFNgRumrDTpBfQGrs/let-s-think-about-slowing-down-ai): read "The arms race model and its alternatives" and "Being friends with risk-takers" for simple models showing that whether racing China makes sense depends on how likely a winner is to lose control (December 2022) (more advanced).
 
 ## Tests

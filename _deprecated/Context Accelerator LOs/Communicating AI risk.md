@@ -2,14 +2,14 @@
 id: 4bb9f0d5-4ec7-4323-b891-ea6d0371ff77
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain AI risk to different audiences: find the step a listener doubts and answer that, ask questions and listen one to one, say how confident you are without overstating certainty, and judge how framing affects who joins a coalition.
 
 ## Requires
 
 ## Helpful first
-- [[Risk argument structure]]
+- [[../../Context Accelerator LOs/Risk argument structure]]
 
 ## Why it matters
 Arguments that convince you may not convince a colleague, a policymaker or your uncle. If you recite the whole case when someone doubts one step, or sound certain of doom, they may dismiss the issue and the people raising it. Knowing what tends to work helps you change minds and find allies who start from different concerns.

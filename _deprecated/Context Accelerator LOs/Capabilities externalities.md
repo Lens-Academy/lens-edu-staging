@@ -2,7 +2,7 @@
 id: 74b80cab-0e5b-4c3e-91d4-9f50634105a5
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how safety research and safety-motivated AI companies can also speed up AI capabilities, and describe the main arguments for and against accepting that cost.
 
@@ -10,17 +10,17 @@ Explain how safety research and safety-motivated AI companies can also speed up 
 - [[Differential technological development]]
 
 ## Helpful first
-- [[Safety research agendas]]
-- [[RLHF]]
+- [[../../Context Accelerator LOs/Safety research agendas]]
+- [[../../Context Accelerator LOs/RLHF]]
 
 ## Why it matters
 Choosing which safety work to do, fund or join means weighing its benefits against any speedup it gives to capabilities, which can shorten the time left for safety. Without this, you may back projects that mostly feed the race they aim to make safer, or reject useful work over small speedups that would have happened anyway.
 
 ## Lenses
 - [Thoughts on the impact of RLHF research (LessWrong)](https://www.lesswrong.com/posts/vwu4kegAEZTBtpT6p/thoughts-on-the-impact-of-rlhf-research): Paul Christiano, a main developer of RLHF, weighs whether it was good for safety: the case for, the case against (more useful models, more investment, false confidence), and why he thinks others would have built it anyway (January 2023).
-- [[../Lenses/AICF - Ngo - Pragmatism and pessimization|Richard Ngo: Pragmatism and pessimization]]: a former OpenAI and DeepMind researcher argues that safety-branded work on RLHF and scaling helped start the chatbot boom and the race, and that "someone else would do it" and overhang arguments were rationalisations; one side of a live debate. Read the "OpenAI" section (August 2026).
-- [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Anthropic's Core Views on AI Safety]]: Anthropic's own case for why safety research needs frontier models, the trade-off it accepts, and why it counts RLHF as safety work. Read "The role of frontier models in empirical safety" and "The three types of AI research at Anthropic" (March 2023).
-- [[../articles/oesterheld-a-simple-argument-about-capabilities-externalities-versus-opportunity-costs|Capabilities externalities versus opportunity costs]]: Caspar Oesterheld argues that for a typical safety project the speedup it gives capabilities is smaller than the cost of not doing other safety work, and says when that argument fails (September 2026).
+- [[../../Lenses/AICF - Ngo - Pragmatism and pessimization|Richard Ngo: Pragmatism and pessimization]]: a former OpenAI and DeepMind researcher argues that safety-branded work on RLHF and scaling helped start the chatbot boom and the race, and that "someone else would do it" and overhang arguments were rationalisations; one side of a live debate. Read the "OpenAI" section (August 2026).
+- [[../../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Anthropic's Core Views on AI Safety]]: Anthropic's own case for why safety research needs frontier models, the trade-off it accepts, and why it counts RLHF as safety work. Read "The role of frontier models in empirical safety" and "The three types of AI research at Anthropic" (March 2023).
+- [[../../articles/oesterheld-a-simple-argument-about-capabilities-externalities-versus-opportunity-costs|Capabilities externalities versus opportunity costs]]: Caspar Oesterheld argues that for a typical safety project the speedup it gives capabilities is smaller than the cost of not doing other safety work, and says when that argument fails (September 2026).
 - [The bitter lesson for AI safety research (AI Alignment Forum)](https://www.alignmentforum.org/posts/afiyFjiNyubqvuFHM/the-bitter-lesson-for-ai-safety-research): the authors of the "Safetywashing" paper find that about half of safety benchmarks rise with general capability, and argue for work that makes safety progress separately from capabilities (August 2024).
 
 ## Tests

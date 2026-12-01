@@ -2,7 +2,7 @@
 id: d4283c28-fd30-4869-bb1c-6ade002b2bc1
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe China's main AI regulations and national AI strategy, and explain its stated positions on AI safety and international cooperation, including where they could help or hinder an international agreement on AI risk.
 
@@ -14,8 +14,8 @@ Describe China's main AI regulations and national AI strategy, and explain its s
 An international agreement on AI risk needs China, one of the two leading AI powers, to take part. Knowing what China's rules already require and what its government has said about safety and cooperation helps you judge which proposals it might accept, without assuming China either ignores AI safety or fully embraces it.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Governance - Appendix National Governance|Appendix: National Governance]]: read only the "China" section, for the basic facts of how China regulates AI: one targeted rule at a time (algorithm registry, deepfakes, generative AI), run by the Cyberspace Administration of China, with content control at the centre.
-- [[../Lenses/sheehan-how-china-views-ai-risks-and-what-to-do-about-them|How China Views AI Risks]]: Carnegie's reading of China's AI Safety Governance Framework 2.0, which names loss of human control, CBRN misuse and open-weight risks alongside content control, and why Beijing still weighs development above safety (October 2025).
+- [[../../Lenses/AI Safety Atlas - Governance - Appendix National Governance|Appendix: National Governance]]: read only the "China" section, for the basic facts of how China regulates AI: one targeted rule at a time (algorithm registry, deepfakes, generative AI), run by the Cyberspace Administration of China, with content control at the centre.
+- [[../../Lenses/sheehan-how-china-views-ai-risks-and-what-to-do-about-them|How China Views AI Risks]]: Carnegie's reading of China's AI Safety Governance Framework 2.0, which names loss of human control, CBRN misuse and open-weight risks alongside content control, and why Beijing still weighs development above safety (October 2025).
 - [Promising Signals on AI Governance from China (MIRI)](https://intelligence.org/2026/04/06/promising-signals-on-ai-governance-from-china/): the case that China is open to an AI agreement, compiling official statements from the Bletchley Declaration and the Biden–Xi nuclear statement to UN-led governance and loss-of-control warnings; one side of a live debate (July 2026, updated October 2026).
 - [How China Sees AI Safety (China Media Project)](https://chinamediaproject.org/2025/07/30/how-china-sees-ai-safety/): the sceptical view, showing how China's "AI safety" standards mostly encode political content control and arguing the convergence with Western safety concerns is only partial (July 2025).
 - [China's Xi Jinping launches new AI alliance: What is it? (Al Jazeera)](https://www.aljazeera.com/news/2026/8/18/chinas-xi-jinping-launches-new-ai-alliance-what-is-it): Xi's 2026 pitch for global AI governance: no single country dominating, opposition to "overstretching" national security (US chip controls), open source as a "historic opportunity", and outreach to developing countries (July 2026).

@@ -9,8 +9,8 @@ Spot the main ways a well-intended AI safety project can do more harm than good,
 ## Requires
 
 ## Helpful first
-- [[Capabilities externalities]]
-- [[Information hazards]]
+- [[../_deprecated/Context Accelerator LOs/Capabilities externalities]]
+- [[../_deprecated/Context Accelerator LOs/Information hazards]]
 
 ## Why it matters
 Well-meant AI safety work has sometimes backfired, for example by making AI more commercially useful or inspiring new labs. If you check a plan for side effects, including how others will react, you can catch harms early, without falling into the opposite mistake of never acting at all.

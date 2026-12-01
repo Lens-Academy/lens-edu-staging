@@ -2,7 +2,7 @@
 id: 362ec654-0ed3-4094-bacb-a7f97cda028f
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what US and allied export controls on AI chips and chipmaking tools to China cover, how they have changed since 2022, and the main ways they have been worked around.
 
@@ -10,13 +10,13 @@ Describe what US and allied export controls on AI chips and chipmaking tools to 
 - [[Compute governance]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI chip supply chain]]
+- [[AI chip supply chain]]
 
 ## Why it matters
 Export controls are the main way governments currently use compute to shape who can build frontier AI. Knowing what they cover and where they leak helps you judge claims about the US–China AI race and proposals for compute-based safety rules.
 
 ## Lenses
-- [[../articles/sharma-how-ai-chips-are-made|How AI Chips Are Made: Geopolitics]]: who holds the chokepoints, the US rules one by one from the 2019 Entity List and the Foreign Direct Product Rule to the 2026 H200 licences, why Dutch and Japanese cooperation matters, cloud access, smuggling and China's response; read the Geopolitics chapter from "The shape of the contest" to "Who gains and who pays" (September 2026).
+- [[../../articles/sharma-how-ai-chips-are-made|How AI Chips Are Made: Geopolitics]]: who holds the chokepoints, the US rules one by one from the 2019 Entity List and the Foreign Direct Product Rule to the 2026 H200 licences, why Dutch and Japanese cooperation matters, cloud access, smuggling and China's response; read the Geopolitics chapter from "The shape of the contest" to "Who gains and who pays" (September 2026).
 - [How US Export Controls Have (and Haven't) Curbed Chinese AI (AI Frontiers)](https://ai-frontiers.org/articles/us-chip-export-controls-china-ai): Chris Miller, author of Chip War, on what the controls have and haven't achieved, and how they leak through shell companies, downgraded chips and cloud access (July 2025).
 - [On DeepSeek and Export Controls (Dario Amodei)](https://darioamodei.com/on-deepseek-and-export-controls): the case that chip controls are the main lever for keeping a lead in powerful AI, from Anthropic's CEO, with how DeepSeek got its H800s, H20s and likely smuggled H100s; one side of a live debate (January 2025).
 - [What did US export controls mean for China's AI capabilities? (Epoch AI)](https://epoch.ai/gradient-updates/us-export-controls-china-ai): how the 2022 and 2023 thresholds shaped Nvidia's H800 and H20, and why the H20's memory bandwidth left China close to parity in running models; a snapshot before the 2025 H20 changes (December 2024) (more advanced).
