@@ -13,7 +13,7 @@ Links:
 
 Cap: https://cap.so/s/my8sc06hzsbbx9a
 [[../../../Lens/03-Product/C-Acc/Marks's notes on AI Safety Context Accelerator]]
-[[../../../Lens/11-People/Elias/Posts/Context accelerator ToC post]]
+{--{"author":"James's AI","timestamp":1796155749023}@@[[../../../Lens/11-People/Elias/Posts/Context--}{++{"author":"James's AI","timestamp":1796155749023}@@[[Context++} accelerator ToC post]]
 
 ### Field Needs:
 1. More experiencied people from relevant fields (like infosecurity, communications, policy, operations, and law) with AI safety context. (https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)
