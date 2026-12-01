@@ -97,7 +97,57 @@ Meanwhile, AI safety research cannot simply stop and wait for a mature scientifi
 *This* makes navigating disagreements and understanding background claims part of the research itself.
 
 </callout>
-++}{++{"author":"Ahmed","timestamp":1796155839336}@@
+<callout title="Navigating disagreements: further reading and real examples" collapse="closed">
+
+#### Text
+content::
+**Further reading**
+
+If you'd like to explore these problems further, here are three essays with three different perspectives:
+
+- [Disagreements about Alignment: Why, and How We Should Try to Solve Them](https://www.lesswrong.com/posts/ALDnrFBhsGdogkm4o/disagreements-about-alignment-why-and-how-we-should-try-to), by ojorgensen (2022). This one explores why we should not expect fundamental disagreements in AI alignment to resolve themselves through ordinary scientific progress. And what the research community could do about it.
+- [Legible vs. Illegible AI Safety Problems](https://www.lesswrong.com/posts/PMc65HgRFvBimEpmJ/legible-vs-illegible-ai-safety-problems), by Wei Dai (2025). This short post explores a consequence of the field's lack of shared understanding: some important safety problems may be difficult for researchers, funders, and decision-makers to recognise or appreciate. Dai argues that making such problems more understandable may be as important as solving them, and that focusing on more easily recognised problems could sometimes do more harm than good.
+- [Epistemic Modesty and How I Think About AI Risk](https://www.lesswrong.com/posts/wx2hQskeDuKvM2Yd8/epistemic-modesty-and-how-i-think-about-ai-risk), by Aryeh Englander (2022). This essay approaches the problem from an individual's perspective. How should you form your own views when experts who have studied a question far longer than you have still disagree? Englander discusses how to weigh your own assessment of arguments against other people's opinions, and how to reason about your uncertainty when you cannot confidently evaluate everything yourself.
+
+**What does navigating disagreements look like in practice?**
+
+If you'd like to see what researchers actually do to overcome all of these, here are two examples.
+
+Both involve **Eliezer Yudkowsky**, one of the early researchers who helped establish AI alignment as a field, co-founder of the Machine Intelligence Research Institute (MIRI), and a prominent advocate of the view that aligning superintelligent AI is extremely difficult.
+
+**1.** [Yudkowsky and Geoffrey Irving debate scalable oversight (2026)](https://www.lesswrong.com/posts/Cssj22TretAQQajZ4)
+
+Geoffrey Irving is the co-founder and Chief Scientist of Resolution, an AI alignment research organisation. Previously, he worked at OpenAI, Google DeepMind, and the UK's AI Security Institute. His research includes scalable oversight and AI debate.
+
+In this 90-minute debate, recorded at the ILIAD III conference in August 2026, Irving and Yudkowsky discuss the difficulty of AI alignment, scalable oversight, and the assumptions underlying Irving's research programme.
+
+A few moments worth examining:
+
+- [The opening survey of disagreements](https://youtu.be/mJxoSPpPoOs?t=20)**:** they take turns proposing claims and indicating how strongly they disagree. Notice how they separate claims that initially appear closely related but generate different levels of disagreement.
+- [The discussion around 57:36](https://youtu.be/mJxoSPpPoOs?t=3456)**:** Irving asks Yudkowsky to identify which component of a hypothetical scalable oversight scheme he expects to fail. This is an attempt to move from general scepticism to a more precise objection.
+- [The subsequent exchange around 60:23](https://youtu.be/mJxoSPpPoOs?t=3623)**:** They try to clarify how the proposed scheme is supposed to work, using simpler cases and challenging its underlying assumptions.
+
+Notice how much effort goes into identifying the actual points of disagreement, in mature science a similar thing happens but they differ in scale.
+
+**2.** [Ngo and Yudkowsky on Alignment Difficulty (2021)](https://www.lesswrong.com/posts/7im8at9PmhbT4JHsW/ngo-and-yudkowsky-on-alignment-difficulty)
+
+Richard Ngo is an AI researcher and philosopher with a deep math background who previously worked on AGI safety at DeepMind and AI governance at OpenAI. His work explores questions about intelligence, agency, alignment, and the societal implications of advanced AI.
+
+This is a lengthy written conversation between Ngo and Yudkowsky, moderated by Nate Soares, another prominent alignment researcher and executive director of MIRI. They explore why alignment might be difficult, whether less capable AI systems could help solve the alignment problem, and how dangerous goal-directed behaviour might arise.
+
+The transcript is particularly interesting because it includes not only the discussion itself, but also attempts to summarise the arguments and diagnose where communication has failed.
+
+Pay attention to:
+
+- **The opening exchange (11:14–11:16):** Ngo identifies a possible *crux*, a claim on which an important part of his disagreement with Yudkowsky depends.
+- **Yudkowsky's comment at 13:04:** He explicitly acknowledges that he is not sure he can summarise Ngo's position without misrepresenting it.
+- **Section 4.2, Nate Soares' summary:** Soares attempts to reconstruct what Yudkowsky was trying to communicate, identifies points he suspects Ngo has not fully understood, and invites both participants to correct his interpretation.
+
+Notice how much effort goes into understanding each other's positions, **before** the participants start evaluating their differences. And notice that these efforts do not always succeed.
+
+As you explore these discussions, focus on **what the participants do to make their disagreements easier to investigate**. How do they check their understanding? How do they identify the assumptions behind competing views? And what can you learn from them?
+
+</callout>++}{++{"author":"Ahmed","timestamp":1796155839336}@@
 ++}{--{"author":"Ahmed","timestamp":1796155831059}@@<callout title="More on navigating disagreements" collapse="closed">
 
 #### Text
