@@ -1,8 +1,8 @@
 ---
 id: '794e22a2-4b7e-45b6-9a6d-1c4d04074e04'
 slug: navigator-training-context-accelerator
-title: "Navigator Training: Context Accelerator"
-description: "Training for navigators of the Context Accelerator. It starts with how to use Lens, then builds the craft of facilitation: preparing and running a session, how people learn, handling hard moments, and facilitating in a field where experts disagree."
+title: "Facilitator Training: Context Accelerator"
+description: "Training for facilitators of the Context Accelerator. It starts with how to use Lens, then builds the craft of facilitation: preparing and running a session, how people learn, handling hard moments, and facilitating in a field where experts disagree."
 tags:
   - navigator-training
   - wip
