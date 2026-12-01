@@ -61,6 +61,24 @@ As a result, individual researchers have to do much of the work that, in more ma
 
 Navigating disagreements and understanding background claims is therefore part of the research itself.
 
+{++{"author":"Ahmed","timestamp":1796155841137}@@<callout title="Methodological challenges in AI safety research" collapse="closed">
+
+#### Text
+content::
+More established sciences have developed mechanisms for accumulating knowledge and filtering out unproductive ideas: shared sets of assumptions referred to as a paradigm,  experimental protocols, statistical standards, replication, peer review, systematic reviews, and textbooks to consolidate findings into a common body of knowledge.
+
+These mechanisms are far from perfect. They introduce problems of their own, from publication bias to institutional inertia. But they exist, and they help researchers build on each other's work without having to evaluate every claim from first principles.
+
+In AI safety, we are still developing many of these practices. And the problem is not limited to foundational disagreements that are difficult to test empirically. In areas where we have experiments and quantitative results, researchers have identified serious methodological weaknesses.
+
+Consider a few examples:
+
+- **Evals.** A [review of 445 LLM benchmarks](https://arxiv.org/html/2511.04703) found that only 16% used uncertainty estimates or statistical tests to compare results. It also raised questions about whether benchmarks actually measure the properties they claim to measure.
+- **Scaling laws.** A [survey of 51 studies](https://mlanthology.org/iclr/2025/li2025iclr-mis/) found that choices in fitting procedures can substantially affect the resulting equations and conclusions, while most studies did not report enough methodological details to make their results reproducible.
+- **Mechanistic interpretability.** Researchers are still working out how to validate the explanations produced by interpretability methods. For example, different circuits can explain the same behaviour, raising questions about what exactly we have established when we identify a particular mechanism. ([Unboxing the Black Box](https://link.springer.com/article/10.1007/s10994-026-07129-4))
+
+Again, this is not about disagreements about which research agenda is most promising. These are problems with how we produce, validate, and interpret scientific evidence in AI Safety research.
+
 </callout>++}{++{"author":"Ahmed","timestamp":1796155839336}@@
 ++}{--{"author":"Ahmed","timestamp":1796155831059}@@<callout title="More on navigating disagreements" collapse="closed">
 
