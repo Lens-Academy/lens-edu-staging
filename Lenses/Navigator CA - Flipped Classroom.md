@@ -24,7 +24,7 @@ This shifts the facilitator's job dramatically. In a traditional class, the teac
 Two things to take from this:
 
 1. **The session is for harder cognitive work.** Application, synthesis, evaluation, not initial exposure. (Bloom's taxonomy: lower levels at home, higher levels in session.)
-2. **If participants didn't do the reading, you don't have a discussion. You have a lecture.** Part of your job is the cohort norm that the reading actually happens (Module 3 covers this).
+2. **If participants didn't do the reading, you don't have a discussion. You have a lecture.** Part of your job is the cohort norm that the reading actually happens (4.2 Setting norms covers this).
 
 \## A note on Lens's particular flip
 
