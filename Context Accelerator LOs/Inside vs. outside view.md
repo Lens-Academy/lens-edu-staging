@@ -4,7 +4,40 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Distinguish inside-view reasoning, from a case's details, from outside-view reasoning, from how comparable cases went, and describe rival reference classes for AI and the arguments for each.
+Understand the two ways of forecasting how something will turn out. The inside view reasons from the details of the case itself. The outside view reasons from how comparable cases turned out. Be aware of the comparisons people draw for AI, such as past predictions of doom, earlier technologies or the arrival of humans. Be able to point out that much of the disagreement about AI is itself a disagreement over which of these comparisons fits. Here "inside view" means reasoning from the details of the case, not your own independent impression.
+
+**What you'll be able to do:**
+- Given one of the **key terms**, say in a sentence what it means.
+- Given an argument about AI risk or timelines, say whether it reasons mainly from the details of the case or from a reference class. If it uses a reference class, name it.
+- Given one of the **reference classes for AI**, say in a sentence or two what that comparison would suggest about AI, and give one way AI might be unlike the cases in it.
+- Given an outside-view argument about AI, such as "most predictions of doom were wrong", say what makes the comparison plausible and give a reason someone might reject it.
+- Given a forecasting question, say whether the outside view is likely to be informative (there are many clearly similar past cases) or contested (there are few comparisons, or they are disputed), and why.
+- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
+
+**Key terms:**
+- inside view (reasoning from the details of the case)
+- outside view
+- reference class
+- base rate
+- planning fallacy
+- reference class tennis
+- "inside view" in the other sense: your own independent impression
+
+**Reference classes for AI:**
+- past predictions of doom or the end of the world
+- past fears about new technologies
+- past predictions of AI progress
+- earlier general-purpose technologies, such as electricity or the internet
+- the arrival of a more intelligent species, as with humans and other animals
+- past shifts in the growth rate of the world economy
+
+**Common confusions:**
+- "The outside view is objective; it doesn't depend on judgement."
+- "AI is unprecedented, so the outside view can tell us nothing."
+- "You have to pick either the inside or the outside view; you can't combine them."
+- "Taking the inside view means forming your own opinion instead of deferring." (mixing up the two senses)
+
+%% Not covered here: forming your own independent impression and when to defer ([[Forming inside views]]); what past efforts to govern dangerous technologies suggest for AI ([[Technology governance precedents]]); what current forecasts say about when AGI arrives ([[Timeline forecasts]]). %%
 
 ## Requires
 
@@ -12,115 +45,126 @@ Distinguish inside-view reasoning, from a case's details, from outside-view reas
 - [[Subjective probability]]
 
 ## Why it matters
-Many claims about AI timelines and risk are outside-view arguments, such as "past predictions of doom were wrong". If you can spot the reference class an argument relies on, you can ask whether AI really belongs in it, instead of being swayed by whichever comparison sounds most familiar.
+%% Why this node, and why these parts: We're including this node because outside-view arguments, especially "most predictions of doom were wrong" and "people panicked about every new technology", are among the most common reasons people give for discounting AI risk, and others reach for reference classes that point the other way, such as the arrival of humans. The key terms are there so learners can follow forecasting conversations and see that an argument is choosing a comparison. We list the commonly cited reference classes, at recognition level with one implication and one disanalogy each, because the disagreement is mostly over which comparison fits, and learners should be able to name the choice rather than be swayed by whichever sounds familiar. The informative-vs-contested ability carries the general lesson that the outside view is a strong correction when there are many similar cases (the planning fallacy) and weak when there are few. We left out numerical priors from reference-class studies and formal methods for weighting classes, which go beyond what most people need, and the independent-impression sense of "inside view", which belongs to Forming inside views; the node names that sense only so learners don't mix them up. %%
+
+Many arguments about AI risk, for and against, come down to comparing AI with something that happened before. If you can see which comparison an argument relies on, you can judge whether that comparison fits, rather than going with whichever one sounds most familiar.
 
 ## Lenses
-- [Beware the "inside view" (McKinsey Quarterly)](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view): Daniel Kahneman's story of a textbook planned for two years that took eight, what the inside and outside views are, and why to start from a reference class's base rate and then adjust (November 2011).
-- [[../Lenses/U2 - Reference Classes And Their Denominators|Reference Classes And Their Denominators]]: Kokotajlo's Taboo "Outside View", on the original meaning (reference class forecasting), how analogy differs, the many other moves now called "outside view", and why choosing a class for AI is a claim you have to defend.
-- [AGI Catastrophe and Takeover: Some Reference Class-Based Priors (EA Forum)](https://forum.effectivealtruism.org/posts/MDNcMLQfxg2n9qXEZ/agi-catastrophe-and-takeover-some-reference-class-based): Zach Freitas-Groff builds six rival reference classes for AI (a new, more capable species, past technologies, powerful organisations, current AI and others), with the case for and against each and how far apart their answers are. Read the executive summary and the reference-class table (May 2023).
-- [AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)](https://www.normaltech.ai/p/ai-existential-risk-probabilities): Arvind Narayanan and Sayash Kapoor, two prominent critics, argue that no proposed reference class (animal extinctions, industrial revolutions, mass-casualty accidents) addresses whether control of superintelligence could be lost. Read the section "Inductive probability estimation is unreliable due to the lack of a reference class" (July 2024).
+- [Beware the "inside view" (McKinsey Quarterly)](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view): Daniel Kahneman's story of a textbook planned for two years that took eight, what the inside and outside views are, what a reference class and its baseline are, and why to start from the baseline and then adjust for the case's details (November 2011, 7 min).
+- [AGI Catastrophe and Takeover: Some Reference Class-Based Priors (EA Forum)](https://forum.effectivealtruism.org/posts/MDNcMLQfxg2n9qXEZ/agi-catastrophe-and-takeover-some-reference-class-based): Zach Freitas-Groff builds six rival reference classes for AI (the arrival of a more capable species, known extinction risks, past technologies, powerful organisations, AI so far, product defects), with reasons for and against each and how far apart their answers are. Read the executive summary and the reference-class table (May 2023, 10 min).
+- [[../Lenses/U2 - Reference Classes And Their Denominators|Reference Classes And Their Denominators]]: Daniel Kokotajlo's Taboo "Outside View", on the original meaning (reference class forecasting), the many other moves now called "outside view" or "inside view", and why choosing a class (AI as a technology or as a new species) is a claim you have to defend, with a tutor question on telling a real reference class from a heuristic (25 min).
+- [Forecasting transformative AI: what's the burden of proof? (Cold Takes)](https://www.cold-takes.com/forecasting-transformative-ai-whats-the-burden-of-proof/): Holden Karnofsky treats "that's too wild" as an outside-view prior and tests it against several reference classes, including the history of world economic growth and the record of past AI hype, arguing neither sets a high bar. One side of the debate, from a leading proponent of taking AI seriously. Read "Formalizing the 'That's too wild' reaction", "Economic growth" and "History of 'AI hype'" (August 2021, 12 min).
+- [AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)](https://www.normaltech.ai/p/ai-existential-risk-probabilities): Arvind Narayanan and Sayash Kapoor, two prominent critics, argue that no proposed reference class (animal extinctions, the industrial revolution, mass-casualty accidents) captures losing control of superintelligence, so outside-view estimates can't be trusted. Read the section "Inductive probability estimation is unreliable due to the lack of a reference class" (July 2024, 5 min).
 
 ## Tests
 
 #### Question: Choice
-id:: b3e6ae6e-08e1-450c-b220-c090c20bedf3
-content:: A team estimates how long its new software project will take. Which of these is an outside-view estimate?
+id:: bfe8e5f8-5276-4706-b63e-6d4213fc5593
+content:: Teams estimating how long a project will take often build a detailed step-by-step plan. How do estimates built this way usually compare with estimates based on how long similar projects took?
 options::
-- [x] Checking how long similar projects at other companies took
-- Listing each task and adding up the time each needs
-- Asking the lead engineer how confident she feels
-- Working out which task is most likely to cause delays
-shuffle:: true
-
-#### Question: Choice
-id:: 3fad476c-cc25-47c2-b329-4bec2c8d32b0
-content:: Studies of the planning fallacy find that, compared with how long projects really take, estimates built from a project's own plan are usually:
-options::
-- [x] Too optimistic
-- Too pessimistic
-- About right on average, with errors in both directions
-shuffle:: true
-
-#### Question: FillBlank
-id:: 3f397ce1-f969-405a-b9c1-710e158977da
-content:: In outside-view forecasting, the group of comparable past cases used to get a base rate is called the {{reference class}}.
-
-#### Question: Choice
-id:: 9a7cf56b-a95e-43e0-b74b-fbcb4e07c399
-content:: Someone argues: "Most past predictions that a new technology would end humanity turned out wrong, so this one probably is too." What kind of argument is this?
-options::
-- [x] An outside-view argument from a reference class
-- An inside-view argument from the technology's details
-- An expert-authority argument from forecasters' credentials
-- A precautionary argument about the cost of mistakes
-shuffle:: true
-
-#### Question: Choice
-id:: 7445f1ec-8538-4be0-9785-fcfc6532f1a2
-content:: A critic answers "past doom predictions were wrong" by saying AI differs from past technologies because it could plan and act on its own. What is the critic mainly disputing?
-options::
-- [x] Whether AI belongs in that reference class
-- Whether past doom predictions were really wrong
-- Whether base rates are useful in forecasting
-- Whether AI will arrive within a decade
-shuffle:: true
-
-#### Question: Choice
-id:: 56ab42cf-2dbe-4dd1-898b-2bbba6ce2249
-content:: Which of these is an inside-view argument about risk from AI?
-options::
-- [x] Training rewards a model for results, so it may learn to seek power as a means
-- Most new technologies have been absorbed by society without catastrophe
-- Earlier waves of AI hype were followed by long periods of slow progress
-- Species that met a more capable species have often fared badly
-shuffle:: true
-
-#### Question: Choice
-id:: b2714f21-e7e6-47c2-bbe8-8427dd29e8d7
-content:: Why is choosing a reference class for advanced AI especially contested?
-options::
-- [x] AI shares features with several kinds of past cases that point to very different outcomes
-- There are too few recorded predictions about technology to calculate any base rate
-- Reference classes can only be used for events that have happened many times before
-- Forecasters agree on the class but disagree about how to weight the evidence
-shuffle:: true
-
-#### Question: Choice
-id:: fd4012c4-4a32-41ff-8809-36fc8e5cd8c2
-content:: One objection to "every past prediction of human extinction was wrong" is that if one had come true, nobody would be left to notice. What does this objection target?
-options::
-- [x] Whether a record of failed predictions is evidence about this one
-- Whether the past predictions were made by real experts
-- Whether extinction risks are larger now than in the past
-- Whether inside-view arguments about AI are sound
-shuffle:: true
-
-#### Question: Choice
-id:: da4ab9f5-a368-4e46-ba75-04a1b20c406c
-content:: One person says past predictions that a technology would doom us were wrong, so AI risk is overstated. Another says species that met a more capable species often fared badly. What is the most useful way to move this disagreement forward?
-options::
-- [x] Ask which features drive the outcome in each class, and whether AI has them
-- Prefer the class with more past cases, since a bigger sample is more reliable
-- Average the two base rates and treat the result as the answer
-- Go with the class that more people find familiar and intuitive
-shuffle:: true
-
-#### Question: Choice
-id:: d078ab3a-20fe-4176-b80d-45dba2894778
-content:: A common recommended way to combine the two views in forecasting is to:
-options::
-- [x] Start from a base rate, then adjust it using the case's details
-- Start from the case's details, then ignore base rates that disagree
-- Use the outside view for near events and the inside view for far ones
-- Average an inside-view and an outside-view estimate with equal weight
+- [x] Less accurate, usually expecting the project to finish too soon
+- More accurate, since the plan captures specifics that other projects lack
+- About as accurate, since the two methods err in opposite directions
+- Less accurate, usually expecting the project to finish too late
 shuffle:: true
 
 #### Question: Open
-id:: 552a554a-0449-4b59-83ad-0261e8bfc220
-content:: Explain the difference between the inside view and the outside view, with a short example of each for the same question.
-assessment-instructions:: Score out of 100. 50 for a correct distinction: the inside view reasons from the specific case's details or mechanisms; the outside view reasons from how often comparable cases turned out a certain way (base rates, reference class). 50 for a fitting example of each on one question. 25 for examples that are unclear or on different questions.
+id:: 85668f40-ce90-4095-9b0c-ff0f38eb9256
+content:: A forecaster wants to estimate the chance that a newly founded AI-safety nonprofit will still be operating in five years. Describe how she can use both the outside view and the inside view in a single estimate, including which one she should start from. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Starts from the outside view: a base rate, that is, how often similar new organisations (nonprofits, startups, research groups or the like) are still running after five years. An answer that combines both views but starts from the details and then checks them against a base rate gets 25 for this element.
+- 50: Then adjusts that starting figure up or down using the inside view: this organisation's own details, such as its funding, team, track record or plan. An answer that says she must choose one view and set the other aside gets nothing for this element.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "She should first find what share of comparable new nonprofits survive five years and take that as her starting point, then move it up or down for this one's funding and team."
+
+#### Question: Choice
+id:: cd08ba53-b147-440e-ba60-ff5a0b0fb39e
+content:: In discussions of forecasting, what does "reference class tennis" refer to?
+options::
+- [x] Each side picking a different set of past cases that supports its own conclusion
+- Switching between the inside and outside view until the two estimates agree
+- Revising a base rate up and down repeatedly as new evidence comes in
+- Averaging forecasts from several sets of past cases to cancel out their biases
+shuffle:: true
 
 #### Question: Open
-id:: 762fb57c-49fd-4b85-bd14-4b79d68c9880
-content:: Name two reference classes people have compared advanced AI to, and say what each suggests about AI risk.
-assessment-instructions:: Score out of 100. 50 per class with what it suggests. Accept, among others: past technologies or past doom predictions (risk overstated, society adapts); a more capable species or human evolution (weaker groups lose control); past transitions like the industrial revolution (huge, fast change); past AI hype cycles (progress slower than claimed). 25 for a class with no or a wrong implication.
+id:: c9989ddf-6760-407f-9d2b-440b6b6cb856
+content:: A common argument against worrying about AI is: "People have predicted the end of the world many times, and they have always been wrong, so this prediction is probably wrong too." Say what makes this comparison plausible, and give one reason someone might reject past predictions of doom as the right reference class for AI. Answer in a sentence or two for each.
+assessment-instructions:: Score out of 100.
+- 40: What makes it plausible, any one of: there have been many such predictions and none has come true, which gives a low base rate; predictions of doom tend to share psychological or social drivers (fear, attention, religious expectation) that make them unreliable whatever their topic; warnings about AI resemble them in form.
+- 60: A reason to reject the class, any one of: observation selection (if such a prediction had come true, no one would be left to count it, so the record can't show these predictions are reliably wrong); the class is defined by its conclusion rather than by the reasoning or evidence behind it, so it lumps arguments based on evidence about AI in with prophecies; worries about AI rest on specific arguments and evidence about a new kind of capable agent, unlike most past predictions; some past dangers, such as nuclear war, were real and were averted partly because people took them seriously; AI may be unlike the cases in the class in a specific named way. An answer that only says "AI is unprecedented, so no comparison can tell us anything", without a more specific reason, gets 30 for this element.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "There have been countless doomsday predictions and all failed, so the base rate looks near zero. But if one had come true nobody would be here to notice, so that record can't tell us much."
+
+#### Question: Choice
+id:: ba598bfe-ad99-40c5-aeb9-51faa0732f25
+content:: Which of these arguments about AI reasons mainly from a reference class rather than from the details of the case?
+options::
+- [x] Humans' rise put other species' fate in human hands, so an AI far more capable than us could put ours in its hands.
+- Almost any goal is easier to reach if you aren't switched off, so a capable AI pursuing a goal would likely resist shutdown.
+- Labs racing to release first gain from cutting safety testing short, so testing of the next frontier model will likely be rushed.
+- Training rewards answers that look good to raters, so a capable model may learn to hide its mistakes from the people rating it.
+shuffle:: true
+
+#### Question: Open
+id:: f8469bfa-a5a0-4cd8-82e0-30b75eb67541
+content:: Someone argues: "AI researchers have predicted human-level AI within a couple of decades ever since the 1960s, and they were wrong each time, so today's forecasts that very capable AI may arrive within a few years deserve some skepticism." What does this reference class, past predictions of AI progress, suggest about today's forecasts, and what is one way today's forecasts might be unlike the past cases? Answer in a sentence or two for each.
+assessment-instructions:: Score out of 100.
+- 50: What it suggests: predictions of AI progress have tended to be too optimistic (progress came later than predicted), so today's short forecasts should be discounted or pushed later.
+- 50: A way today's forecasts may differ, any one of: they rest on measured trends (in training compute, benchmark scores or the length of tasks AI can do) rather than mainly on intuition; AI systems already do a lot of useful, paid work; in recent years forecasters have often underestimated AI progress rather than overestimated it, so the recent record points the other way; far more money and people now work on AI; the class is small and its early cases come from a very different state of the field.
+
+Fact for the marker: in a 2021 forecasting contest, professional forecasters expected much slower progress on a hard maths benchmark (MATH) than happened in 2022, an often-cited example of recent underestimation.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It suggests AI forecasts run too optimistic, so we should expect powerful AI later than predicted. But today's forecasts extrapolate measured trends in compute and benchmarks, which the 1960s predictions didn't have."
+
+#### Question: Choice
+id:: 073a9cf4-89b4-4f0d-951b-99a92ce8425d
+content:: Which of these reference classes, taken as the comparison for AI, gives the most support to the idea that AI could bring a far faster pace of change than anything seen in the last century?
+options::
+- [x] Past shifts in the world economy's growth rate, such as the industrial revolution
+- Earlier general-purpose technologies, such as electricity and the internet
+- Public panics over new inventions, such as railways, radio and video games
+- Forecasts by AI researchers, since the 1950s, of when machines would match humans
+shuffle:: true
+
+#### Question: Open
+id:: 1590282b-472f-4b02-a171-e64c5880b3d2
+content:: Someone says the outside view is useless for any question about AI, because AI is unprecedented. Take this question: "Will an AI lab's next major model be released later than the date the lab first announced?" Is the outside view likely to be informative for this question? Say yes or no, and name the past cases you would compare it with. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Yes, the outside view is likely to be informative here, because there are many clearly similar past cases. An answer that says it is useless or tells us little gets nothing for this element.
+- 50: Names a fitting set of past cases, any one of: earlier model releases by AI labs compared with their announced dates; software or tech product launches compared with their announced dates; projects in general, which tend to run later than planned (the planning fallacy).
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Yes. I'd look at how often past model releases and other tech launches slipped past their announced dates; there are plenty of those."
+
+#### Question: Open
+id:: ae4af956-0004-432d-be96-312e064691dc
+content:: The outside view is sometimes described as the objective way to forecast: look up the base rate and leave personal judgement out. At which step of using the outside view does judgement come in? Name the step, and give an example from forecasts about AI of how that judgement changes the answer. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: The step: choosing the reference class, that is, deciding which past cases count as similar enough to compare with. An answer that names only deciding how far to adjust the base rate for the case's details gets 25.
+- 50: An AI example in which different choices of comparison point to different answers, any one of: treating AI as one more new technology (most did not cause catastrophe) versus as the arrival of a more capable species (less capable species lost control over their fate); past predictions of doom versus past shifts in economic growth; past AI hype versus recent underestimates of AI progress; or one named class for AI together with how choosing it pushes the answer one way.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "In choosing which past cases count as similar. If you compare AI with past technologies, catastrophe looks rare; if you compare it with humans arriving among other species, losing control looks much likelier."
+
+#### Question: Open
+id:: e8fd4fd5-31d8-48f6-b5ac-4ece0c39066f
+content:: A researcher decides to stop deferring to experts on AI timelines and work out her own view. She builds it entirely by comparing AI with how quickly earlier technologies, such as steam power and computers, improved and spread. In the forecasting sense of "inside view" versus "outside view", which kind of reasoning is she using? And in the other common sense of "inside view" in AI-safety circles, does she have an inside view? Explain each in a sentence.
+assessment-instructions:: Score out of 100.
+- 50: In the forecasting sense, she is using the outside view, because she reasons from a reference class (earlier technologies) rather than from the details of AI.
+- 50: In the other sense, yes, she has an inside view: her own independent impression, formed by thinking it through rather than deferring to others. An answer that says she has no inside view because she uses the outside view gets nothing for this element.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Forecasting-wise it's the outside view, since she's reasoning from past technologies. But it is her own inside view in the sense of an independent impression, since she didn't just defer."
+
+#### Question: Open
+id:: f6ae6b3e-1745-4206-8ffe-a1fdf7223e40
+content:: A commentator says: "People panicked about trains, radio, television and video games, and the fears were overblown every time, so today's alarm about AI will likely look silly too." Does this argument reason mainly from the details of AI or from a reference class? If from a reference class, name it, and give one way AI might be unlike the cases in it. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 40: From a reference class: past fears about (or panics over) new technologies.
+- 60: A way AI might be unlike those cases, any one of: those were tools people used, while AI may act on its own as an agent with its own goals; the feared harms were mostly social or moral, while the central worry about AI is losing control to systems more capable than us; AI might come to exceed humans at most tasks, which no earlier technology did; many of the warnings come from the field's own leading researchers rather than mainly from the public; not every technology fear was overblown (for example nuclear weapons, leaded petrol or ozone-destroying chemicals), so a class built only from overblown fears was chosen to fit the conclusion.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It reasons from a reference class, past panics about new technologies. But trains and radio were tools; AI might act on its own and be more capable than us."

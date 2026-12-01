@@ -4,7 +4,38 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Distinguish legible AI safety problems, which decision-makers see and reward progress on, from illegible ones that matter but are hard to see or measure; explain why work drifts toward legible problems, and why solving them might mainly speed up deployment.
+Understand why the AI safety field can be busy and still leave the hardest problems largely untouched. Some safety problems are legible: they are easy for leaders, funders and researchers to see, and progress on them is easy to show and reward. Others are illegible: they matter just as much but are hard to see or measure. Be able to explain why research tends to drift toward the legible problems. Also know Wei Dai's argument that solving only the legible problems may mainly bring forward the deployment of AI systems, and know the main objections to that argument.
+
+**What you'll be able to do:**
+- Given one of the **example problems**, or a new safety problem, say whether it is more legible or more illegible, to whom, and why.
+- When asked, list the main **reasons work drifts toward legible problems**, and given a description of a research project or field, say which of them are at work.
+- Given a claim that AI safety is in hand because there is so much activity (papers, researchers, benchmarks, safety teams), say in a sentence or two why all that activity doesn't show the hard problems are being addressed.
+- Given one of the **claims in the debate**, say in a sentence or two what it says and what it would imply for choosing what to work on.
+
+**Example problems:**
+- models helping with bioweapons
+- jailbreaks
+- offensive or politically slanted outputs
+- models flattering users or encouraging delusions
+- whether an AI is competent at philosophy and ethics
+- conflicts between the values of different humans
+- human influence eroding gradually without a single failure
+
+**Reasons work drifts toward legible problems:**
+- progress is easy to show in papers, benchmarks and demos
+- funders, employers and companies reward visible results
+- legible problems give faster, clearer feedback
+- companies have to fix them before they can ship
+- illegible problems are hard for researchers to notice in the first place
+
+**Claims in the debate:**
+- that legible problems would stop deployment anyway, so solving them mainly brings deployment forward
+- that making an illegible problem legible is nearly as good as solving it
+- that work on legible problems builds the knowledge needed for the illegible ones
+- that legible problems don't always stop deployment
+- that a problem can be legible to researchers but not to policymakers ("legible to whom?")
+
+%% Not covered here: optimizing a proxy until it diverges from the goal ([[Goodhart's law]]); safety work directly speeding up capabilities ([[Capabilities externalities]]); why alignment lacks agreed methods ([[Pre-paradigmatic alignment]]). %%
 
 ## Requires
 
@@ -12,94 +43,112 @@ Distinguish legible AI safety problems, which decision-makers see and reward pro
 - [[Goodhart's law]]
 
 ## Why it matters
-Counting papers, benchmarks or researchers can make AI safety look well in hand while hard-to-measure problems get little attention. If you can spot this gap, you can judge safety plans by which problems they address, and see why explaining a neglected problem to decision-makers can matter as much as research on it.
+%% Why this node, and why these parts: We're including this node because counting safety activity (papers, headcount, safety teams) is a common way to judge whether AI risk is being handled, and it misleads when the activity clusters on problems that are easy to see. The drift reasons are the core mechanism and make the idea usable when judging a field or a research plan. We include Wei Dai's deployment-gating argument and its objections because it's the source of the framing and has practical consequences for what to work on, but it's contested, so it's taught as positions rather than a conclusion. The examples let learners apply the distinction; we chose some where most people would agree on the direction, but legibility depends on the audience, so questions should ask "more or less legible, to whom". We left out Wei Dai's full list of philosophical problems and the general Goodhart dynamic, which has its own node. %%
+
+A lot of activity in AI safety doesn't mean the hardest problems are being worked on. If you can see which problems get attention and which don't, you can judge how well the field is doing and think about where your own work could count most.
 
 ## Lenses
-- [Legible vs. Illegible AI Safety Problems (LessWrong)](https://www.lesswrong.com/posts/PMc65HgRFvBimEpmJ/legible-vs-illegible-ai-safety-problems): Wei Dai's short original post. It covers what makes a problem legible to leaders and policymakers, why solving legible problems may mainly speed up deployment, and why making a problem legible is nearly as good as solving it (Nov 2025).
-- [Problems I've Tried to Legibilize (LessWrong)](https://www.lesswrong.com/posts/7XGdkATAvCTvn4FGu/problems-i-ve-tried-to-legibilize): Wei Dai's follow-up listing the illegible problems he has worked on, such as AI philosophical competence, human-AI safety and power concentration. Skim it for what illegible problems look like (Nov 2025).
-- [Legible AI Safety Problems That Don't Gate Deployment (The Inchpin)](https://inchpin.substack.com/p/legible-ai-safety-problems-that-dont): Linch's response. It uses RLHF as an example of a legible fix that sped deployment. It also argues that some legible harms, like AI psychosis, don't stop deployment, and that leaders may be motivated not to see some problems (Nov 2025).
-- [The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)](https://www.lesswrong.com/posts/nwpyhyagpPYDn4dAW/the-field-of-ai-alignment-a-postmortem-and-what-to-do-about): John Wentworth's view, contested by many, of why safety research "streetlights": funders and feedback select for visible progress, and researchers flinch away from hard problems. Read the opening and "Why The Streetlighting?" (Dec 2024).
+- [Legible vs. Illegible AI Safety Problems (LessWrong)](https://www.lesswrong.com/posts/PMc65HgRFvBimEpmJ/legible-vs-illegible-ai-safety-problems): Wei Dai's short original post. It defines a legible problem as one leaders and policymakers can see, so they wouldn't deploy while it looked unsolved, and argues that solving such problems mainly brings deployment forward while making an illegible problem legible is nearly as good as solving it. Skim the top comments for objections, e.g. that legible fixes like RLHF can make illegible problems worse, and that leaders may deploy despite obvious problems (Nov 2025, 3 min; comments 10 min).
+- [Legible AI Safety Problems That Don't Gate Deployment (The Inchpin)](https://inchpin.substack.com/p/legible-ai-safety-problems-that-dont): Linch's reply. He argues that some legible harms, like AI psychosis, don't stop deployment, asks "legible to whom?", and suggests leaders may have reasons not to see some problems; RLHF is his example of a legible fix that sped deployment (Nov 2025, 8 min).
+- [The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)](https://www.lesswrong.com/posts/nwpyhyagpPYDn4dAW/the-field-of-ai-alignment-a-postmortem-and-what-to-do-about): John Wentworth's view, contested by many, of why safety research "streetlights": funders and visible outputs select for easy problems, lab leaders adopt the safety view that suits them, and researchers flinch away from hard problems. Read the opening and "Why The Streetlighting?" (Dec 2024, 10 min).
+- [Problems I've Tried to Legibilize (LessWrong)](https://www.lesswrong.com/posts/7XGdkATAvCTvn4FGu/problems-i-ve-tried-to-legibilize): Wei Dai's follow-up listing problems he considers illegible, such as AI philosophical competence, value conflicts between humans, AI manipulation of humans and concentration of power. Skim it for what illegible problems look like (Nov 2025, 3 min).
 
 ## Tests
+#### Question: Open
+id:: 373ca071-8c98-435c-afce-c8d0288ddb92
+content:: Someone argues that AI safety is in reasonably good hands: every major AI company has a safety team, thousands of safety papers come out each year, and there are dozens of safety benchmarks. Suppose those figures are accurate. How far do they show that the hardest safety problems are being addressed? Name the specific reason in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Says they show little about the hardest problems, because activity can concentrate on problems that are easy to see, measure, publish and reward, while problems that are hard to see or measure get little work; counting activity measures effort, not which problems it covers. Any one route: activity clusters on visible or measurable problems; benchmarks exist only for problems that can be measured, so the hardest may have none; incentives reward visible results. An answer that only says the numbers "aren't enough" or "quantity isn't quality", without saying where the work tends to go, gets at most 40. It doesn't count if the answer also claims the activity is worthless or that the visible problems don't matter.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not much: the work tends to pile up on problems where progress is easy to measure and show, so lots of papers and benchmarks can coexist with the hard-to-measure problems getting almost no attention."
 
 #### Question: Choice
-id:: 48f9f583-b30b-4c99-b122-36ef7caa862f
-content:: Wei Dai distinguishes legible from illegible AI safety problems. What makes a problem legible in his sense?
+id:: fe493cd8-1bff-4eb7-90cf-808d642baf44
+content:: A failure mode is well documented in alignment papers and widely understood by safety researchers, but executives at AI companies and legislators don't grasp it. In Wei Dai's sense of legibility, how should this problem be classed?
 options::
-- [x] Company leaders and policymakers can readily see and understand it
-- It has a known technical solution
-- It is described clearly in published research
-- It affects a large number of users at once
-shuffle:: true
-
-#### Question: Choice
-id:: 640a099d-ceb2-4ad1-ad5c-5aaeeb998625
-content:: Which of these is the best example of an illegible AI safety problem?
-options::
-- [x] AI reasoning poorly about what is ultimately valuable
-- A chatbot giving step-by-step weapons instructions
-- A model stating false facts in its answers
-- A chatbot leaking users' private data
-shuffle:: true
-
-#### Question: Choice
-id:: 73c65e0f-58e5-4513-80d3-25a67031a106
-content:: Wei Dai argues that, for reducing existential risk, solving a highly legible safety problem can have low or even negative value. What is his reason?
-options::
-- [x] Leaders would hold back deployment until it was solved, so solving it speeds deployment
-- Legible problems are usually too easy to be worth researchers' time
-- Legible problems already receive more funding than they can use
-- Solving legible problems makes illegible problems harder to solve
-shuffle:: true
-
-#### Question: Choice
-id:: 4e5170ee-9353-46f4-abd0-2483862a7427
-content:: Wei Dai argues that making an illegible safety problem legible is nearly as good as solving it. Why?
-options::
-- [x] Decision-makers would then hold back deployment until it is solved
-- Understanding a problem clearly is most of the work of solving it
-- Legible problems attract researchers who solve them quickly
-- Policymakers can then ban the research that causes the problem
-shuffle:: true
-
-#### Question: Choice
-id:: b39cf469-11e1-4a3e-b531-30616a9a6eaa
-content:: One argument says solving legible safety problems mainly speeds up AI deployment, because leaders won't deploy until those problems are solved. Suppose a harm is widely understood, yet companies deploy despite it. On that argument's own logic, does solving this harm mainly speed up deployment?
-options::
-- [x] No, because the harm was not what was holding deployment back
-- Yes, because a widely understood harm counts as a legible problem
-
-#### Question: Choice
-id:: 091d5e93-b55a-4c88-824e-ef78cc2eddbd
-content:: A lab rewards its safety team for lowering harmful-output rates on a public benchmark. Scores improve fast, while nobody studies whether far more capable future models will reason well about ethics. What does this most clearly illustrate?
-options::
-- [x] Safety effort going to problems whose progress is easy to show
-- The benchmark leaking into the model's training data
-- The safety team having too little funding to cover both problems
-- Capabilities work crowding safety researchers out of the lab
-shuffle:: true
-
-#### Question: Choice
-id:: 00df7bc0-e7c4-4892-be06-671bde4d2f7c
-content:: Why does the gap between legible and illegible safety problems matter for whether institutions can tell AI plans that will work from plans that won't?
-options::
-- [x] Checks that look only at visible problems can approve plans with serious hidden gaps
-- Illegible problems are usually caught by regulators before deployment
-- Legible problems are the ones that cause existential risk
-- Institutions tend to fund illegible problems over legible ones
+- [x] Illegible, because the people who decide on deployment don't see it
+- Legible, because the experts best placed to judge it see it clearly
+- Legible, because the findings are public and open to anyone who looks
+- Partly legible, because it has a literature but no agreed benchmark
 shuffle:: true
 
 #### Question: Open
-id:: 628671c6-2e74-4d2c-9731-4aafdca59c98
-content:: Give two reasons why AI safety work tends to drift toward legible problems rather than illegible ones.
-assessment-instructions:: Score out of 100. 50 for each of two distinct reasons, such as: progress is easier to measure or benchmark; results are easier to publish or explain; funders, managers and peers reward visible results; careers advance faster; illegible problems are hard to justify or get feedback on; measured progress becomes the target (Goodhart). Vague answers ("it's easier") get 20.
+id:: 6d73cc86-34dd-4647-8cf5-ed640b623d96
+content:: Some argue that, from an existential-risk perspective, solving a safety problem that company leaders and policymakers can plainly see may do little good, or even some harm. Explain the reasoning in a sentence or two, and say what the argument implies about which kind of safety work should get priority.
+assessment-instructions:: Score out of 100.
+- 60: The reasoning: leaders wouldn't deploy (or allow deployment) while a visible problem looked unsolved, so the problem holds deployment back anyway; solving it mainly lets deployment happen sooner, leaving less time for the problems they can't see, which wouldn't have held deployment back. It doesn't count for this element if the only reason given is that the fixes directly make models more capable, or that visible progress makes people complacent.
+- 40: The implication: priority goes to illegible problems, and especially to making illegible problems visible to decision-makers so that they too hold up deployment. Either "work on the illegible problems" or "make illegible problems legible" earns this element.
+
+This is Wei Dai's argument (LessWrong, November 2025). It is contested; the answer needn't endorse it.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Leaders wouldn't ship while an obvious problem was unsolved, so fixing it mostly lets them ship sooner, leaving less time for the problems nobody is watching. So the priority is the illegible problems, especially making them visible so they also hold up deployment."
 
 #### Question: Open
-id:: 6b7a9433-4e9e-4010-8db9-d50691c0112f
-content:: Someone says: "The number of AI safety researchers and papers has grown fast, so the risk is being handled." Using the idea of legible and illegible problems, explain what this misses.
-assessment-instructions:: Score out of 100. Full marks for saying that activity can concentrate on legible, measurable problems while important illegible ones get little work, so the amount of safety activity doesn't show the hardest parts of the problem are being addressed. 50 for saying activity isn't the same as progress without explaining why.
+id:: 44d02726-d29c-440b-930b-7cb3a9d16d04
+content:: Since 2025 there have been widely reported cases of chatbots flattering users and reinforcing their delusions, sometimes with serious harm. To company leaders, the press and the public, is this problem more legible or more illegible? And what does the case suggest about the claim that leaders won't deploy AI while a legible safety problem is unsolved? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Classes it as fairly legible to these audiences: widely reported, easy to describe, harms visible in individual cases. It doesn't count if the answer calls it illegible because the behaviour is subtle or hard to measure.
+- 50: Says the case suggests legible problems don't always stop deployment: chatbots kept being deployed while the problem was at most partly fixed, so being visible to the public isn't always enough to hold deployment back. Also accept the more nuanced reading that visibility led to some corrections (such as a rollback) without stopping deployment overall.
+
+OpenAI rolled back a sycophantic GPT-4o update in late April 2025 after user complaints; reports of chatbot-reinforced delusions ("AI psychosis") were widely covered through 2025, and the chatbots stayed in service.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Fairly legible: the cases are widely reported and easy to understand. Yet chatbots kept being deployed with the problem only partly fixed, so a visible problem doesn't always stop deployment."
 
 #### Question: Open
-id:: af642af9-2dd7-4e7a-8100-a2c3c8d224a2
-content:: Wei Dai argues that work on highly legible AI safety problems has low or negative expected value. Give one reason someone might reject this conclusion.
-assessment-instructions:: Score out of 100. 100 for any one of: some legible problems don't stop companies deploying, so solving them doesn't speed deployment; work on legible problems builds tools or knowledge useful for illegible ones; competitive pressure may drive deployment anyway; legible harms matter in their own right. 40 for a reason that only disputes which problems are legible.
+id:: 96bd41ff-2e27-4057-9897-77adbdd77101
+content:: Name three different reasons why AI safety research tends to drift toward legible problems, where progress is easy to see and reward, and away from illegible ones that matter as much. Give a short phrase or sentence for each.
+assessment-instructions:: Score out of 100.
+- 100: Three distinct reasons, about 33 marks each, from any of: progress is easy to show in papers, benchmarks or demos; funders, employers or companies reward visible results (careers, publications, grants); legible problems give faster, clearer feedback, so they feel more tractable; companies must fix them before shipping, so there is demand and resources for that work; illegible problems are hard to notice or articulate in the first place. Two reasons that make the same point in different words count once.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Results on them are easy to publish and benchmark; funders and employers reward visible progress; and illegible problems are hard to even notice."
+
+#### Question: Choice
+id:: 2e04da9f-2c59-470c-8427-1537c53a641a
+content:: On the argument that solving legible safety problems mainly brings deployment forward, how valuable is it to make an illegible problem clearly visible to company leaders and policymakers, without solving it?
+options::
+- [x] Nearly as valuable as solving it, since they would then hold deployment until it is solved
+- Of little value, since visibility without a solution gives them nothing to act on
+- Harmful on balance, since publicizing a weakness helps bad actors to exploit it
+- Somewhat harmful, since it creates one more gate whose fix later hastens deployment
+shuffle:: true
+
+#### Question: Open
+id:: 4b921a88-b934-4bb9-aafa-9239a5b892b1
+content:: Consider the risk that humans gradually lose influence over important decisions as more of them are handed to AI systems, without any single failure or disaster. To company leaders and policymakers today, is this problem more legible or more illegible? Give the reason in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: More illegible to them, with a reason. Any one of: there is no single incident or moment to point to; each step looks like a reasonable choice or a benefit; it is hard to measure or benchmark; the harm is diffuse and slow. Accept an answer that notes some researchers or commentators see it clearly, as long as it judges it illegible to leaders and policymakers. It doesn't count if the answer calls it legible to them.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Illegible: there's never one failure to point to, and each handover looks sensible on its own, so nothing about it would make a leader hold back a release."
+
+#### Question: Open
+id:: 86938fc0-1da3-421c-8d2e-7c712a30c22d
+content:: A research team has generous long-term funding and no pressure to publish or show results. Asked to list the most important unsolved AI safety problems, they produce a list made up entirely of problems that already have benchmarks or well-known demonstrations. Which reason for the drift toward legible problems could explain this, given that the team faces no incentive pressure? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Illegible problems are hard to notice or articulate in the first place: they sit in blind spots, haven't been framed as problems, or don't come to mind because nobody has made them concrete, so researchers who are free to choose may still not see them. Also accept: legible problems give faster, clearer feedback, so they look more tractable or more real to researchers whatever their incentives, if the answer makes clear this doesn't depend on rewards. It doesn't count if the answer rests only on funding, publication or career incentives, which the question rules out.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Illegible problems are hard to notice at all: if nobody has made them concrete, they don't come to mind as problems, so even a team with no need to show results lists the ones that are already visible."
+
+#### Question: Choice
+id:: 0298afa5-492d-4173-934d-318c2f8a894f
+content:: Which of these would be the clearest sign that a safety problem has become legible in Wei Dai's sense?
+options::
+- [x] An AI company postpones a model's release until the problem is fixed
+- A benchmark for the problem is published and widely adopted by labs
+- Dozens of papers on the problem appear within a single year
+- A major funder opens a grant program aimed at the problem
+shuffle:: true
+
+#### Question: Open
+id:: e1e57973-c67f-495f-954c-100e44819cd6
+content:: One reply to the argument that solving legible safety problems mainly brings deployment forward holds that work on legible problems, such as getting today's models to behave well, helps with the illegible ones too. Explain how, in a sentence or two, and say what this reply implies for a researcher deciding whether to work on such a problem.
+assessment-instructions:: Score out of 100.
+- 50: How: work on legible problems builds knowledge, skills, tools or techniques that are prerequisites or stepping stones for the illegible ones (for example, aligning current models as a step toward aligning much more capable systems).
+- 50: The implication: legible work can be worth doing even if it brings deployment forward, so the researcher should weigh how much it builds toward the harder problems (or pick legible work that does). It doesn't count if the answer says the reply shows legible work never speeds deployment.
+
+The reply is attributed to Paul Christiano in Wei Dai's post; the learner needn't know this.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Solving the easier problems builds the methods and understanding needed for the harder ones, like learning to align today's models before much stronger ones. So legible work can be worth doing despite speeding deployment, especially if it builds toward the hard problems."
