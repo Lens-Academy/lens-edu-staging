@@ -43,14 +43,14 @@ Know how AI is already changing scientific research. This matters because faster
 Faster science is one of the main reasons people want advanced AI, and some of the same tools could help people make dangerous weapons. If you know real examples, and what still holds AI back, you can follow both sides of that and judge the claims you hear.
 
 ## Lenses
-- [They have revealed proteins' secrets through computing and artificial intelligence (Nobel Prize)](https://www.nobelprize.org/prizes/chemistry/2024/popular-information/): the plain story behind the 2024 chemistry prize, shared between AlphaFold's protein structure predictions (Hassabis, Jumper) and David Baker's computational design of new proteins, and why each matters for medicine and research (October 2024, 12 min).
-- [Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)](https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/): general-purpose models from OpenAI and Google DeepMind solving open problems in mathematics, how mathematicians checked which results were genuine and which were rediscoveries or overclaims, and the worry about long AI papers nobody has read (August 2026, 18 min).
+- [[../Lenses/nobelprize-org-nobel-prize-in-chemistry-2024|They have revealed proteins' secrets through computing and artificial intelligence (Nobel Prize)]]: the plain story behind the 2024 chemistry prize, shared between AlphaFold's protein structure predictions (Hassabis, Jumper) and David Baker's computational design of new proteins, and why each matters for medicine and research (October 2024, 12 min).
+- [[../Lenses/kakaes-why-the-legendary-erd-s-problems-are-falling-to-ai|Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)]]: general-purpose models from OpenAI and Google DeepMind solving open problems in mathematics, how mathematicians checked which results were genuine and which were rediscoveries or overclaims, and the worry about long AI papers nobody has read (August 2026, 18 min).
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]: Anthropic's CEO on why faster science is a main hope for AI, and on what limits how fast even very smart AI can speed it up: slow experiments, missing data, complexity and human rules; the view of a leading optimist; read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health" (October 2024, 15 min).
 - [[../Lenses/AI Safety Atlas - Risks - Misuse Risks|Misuse Risks]]: how the AI tools that help design medicines can also lower barriers to biological weapons, including a drug-discovery model turned to propose 40,000 toxic molecules in six hours and chatbots helping non-experts; read the introduction and the "Bio Risk" section only (10 min).
-- [A claimed proof of the Riemann hypothesis (Quanta Magazine)](https://www.quantamagazine.org/update/168664/): the November 2026 announcement by an Anthropic mathematician working with Claude, the 17-million-line Lean proof that experts have checked, and why mathematicians still don't understand the argument (November 2026, 4 min).
-- [AI generated its first working genome: a tiny bacteria killer (Science News)](https://www.sciencenews.org/article/ai-genome-bacteria-phage): Arc Institute's Evo models designing whole virus genomes, 16 of which worked against E. coli, and why the team kept human viruses out of the training data (October 2025, 4 min).
+- [[../Lenses/quanta-magazine-transformation|A claimed proof of the Riemann hypothesis (Quanta Magazine)]]: the November 2026 announcement by an Anthropic mathematician working with Claude, the 17-million-line Lean proof that experts have checked, and why mathematicians still don't understand the argument (November 2026, 4 min).
+- [[../Lenses/jes-s-ai-generated-its-first-working-genome-a-tiny-bacteria-killer|AI generated its first working genome: a tiny bacteria killer (Science News)]]: Arc Institute's Evo models designing whole virus genomes, 16 of which worked against E. coli, and why the team kept human viruses out of the training data (October 2025, 4 min).
 - [GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)](https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/): how a model that learns from four decades of past weather, rather than solving physics equations, beat the leading conventional forecast and runs in under a minute; the developer's own account (November 2023, 5 min).
-- [Accelerating scientific breakthroughs with an AI co-scientist (Google Research)](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/): a system of agents built on a general-purpose model (Gemini) that searches the literature, proposes and ranks hypotheses, and in one case reached a lab's unpublished finding on antibiotic resistance; the developer's own account (February 2025, 6 min).
+- [[../Lenses/gottweis-accelerating-scientific-breakthroughs-with-an-ai-co-scientist|Accelerating scientific breakthroughs with an AI co-scientist (Google Research)]]: a system of agents built on a general-purpose model (Gemini) that searches the literature, proposes and ranks hypotheses, and in one case reached a lab's unpublished finding on antibiotic resistance; the developer's own account (February 2025, 6 min).
 
 ## Tests
 #### Question: Choice
@@ -123,6 +123,16 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Both had huge, carefully measured datasets built up over decades. Fields where data is scarce or messy will gain less until someone collects it."
+
+#### Question: Open
+id:: a254e256-8eb0-4005-ae2c-d94af45054ae
+content:: In 2022 researchers took an AI model built for drug discovery, which normally steers away from toxic molecules, and reversed that one goal so that it looked for toxic molecules instead. What did it produce, and what dangerous capability does this point to? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: What it showed: within hours (under six) the model proposed tens of thousands (about 40,000) of candidate toxic molecules, including known nerve agents such as VX and new molecules predicted to be even more toxic, with only a small change to an ordinary research tool.
+- 50: The capability it points to: AI can lower the expertise and effort needed to design chemical (or, by extension, biological) weapons, so the same tools that help find medicines could help people trying to cause mass harm. Doesn't count if the answer says the model made or delivered a weapon; it only proposed molecules on a computer.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "In a few hours it came up with about 40,000 possible toxic molecules, including VX and new ones predicted to be worse. It shows AI could make designing chemical or biological weapons much easier."
 
 #### Question: Open
 id:: 8cc62b2e-e1c0-409d-854b-aea9c6e291b9
