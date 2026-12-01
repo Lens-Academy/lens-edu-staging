@@ -2,7 +2,7 @@
 id: 863bcd18-07b0-4f84-9b88-223473fc6efb
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Judge an action's impact by the difference it makes: compare what happens with it against what would have happened without it, often called its "counterfactual impact", considering who would act in your place, diminishing returns and effects on others' work.
 
@@ -14,9 +14,9 @@ Judge an action's impact by the difference it makes: compare what happens with i
 Some attractive AI safety roles and projects would happen anyway without you, while others would not happen at all, so judging work by its direct output can mislead you. Thinking about the difference you make helps you spot when a strong replacement candidate, an already-funded project or a crowded area means your effort would do more elsewhere.
 
 ## Lenses
-- [[../Lenses/probablygood-counterfactual-impact-why-considering-alternatives-can-boost-your-impact|Counterfactual Impact]]: what counterfactual impact is, replacement effects in jobs, what your replacement would do instead, opportunity cost and donation matching.
+- [[../../Lenses/probablygood-counterfactual-impact-why-considering-alternatives-can-boost-your-impact|Counterfactual Impact]]: what counterfactual impact is, replacement effects in jobs, what your replacement would do instead, opportunity cost and donation matching.
 - [Marginal Impact: Making the Most of Additional Effort (Probably Good)](https://probablygood.org/core-concepts/marginal-impact/): why the extra difference you make, not an organisation's total or average impact, is what counts, and how diminishing returns shrink the value of later dollars and hires (April 2023).
-- [[../Lenses/probablygood-leverage-why-its-often-best-to-aim-big|Leverage]]: how roles that direct other people's money, time or work multiply your impact, and why they also magnify the cost of being a poor fit.
+- [[../../Lenses/probablygood-leverage-why-its-often-best-to-aim-big|Leverage]]: how roles that direct other people's money, time or work multiply your impact, and why they also magnify the cost of being a poor fit.
 - ['Replaceability' isn't as important as you might think (80,000 Hours)](https://80000hours.org/2015/07/replaceability-isnt-as-important-as-you-might-think-or-weve-suggested/): Benjamin Todd on why "someone else would do it anyway" is usually overstated: top candidates often beat the next-best by a lot, and the displaced person goes on to do other work (July 2015).
 - [How replaceable are the top candidates in large hiring rounds? (80,000 Hours)](https://80000hours.org/2019/08/how-replaceable-are-top-candidates-in-large-hiring-rounds/): Robert Wiblin uses simple simulations to show that whether the best applicant is replaceable depends on how widely performance varies, and that with fat-tailed performance the top candidate gets less replaceable as the pool grows (August 2019) (more advanced).
 

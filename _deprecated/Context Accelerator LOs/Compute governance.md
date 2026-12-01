@@ -2,29 +2,29 @@
 id: a93880fc-ceee-46f4-8d5b-170299a67a32
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what makes chips and data centers a practical point of control for governing frontier AI, give examples of compute-based policies, and describe the main ways this lever can weaken.
 
 ## Requires
-- [[Compute]]
+- [[../../Context Accelerator LOs/Compute]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI chip supply chain]]
-- [[../_deprecated/Context Accelerator LOs/AI governance]]
+- [[AI chip supply chain]]
+- [[AI governance]]
 
 ## Why it matters
 Many proposals for overseeing frontier AI, from chip export controls to training-run reporting, act through compute. Knowing why this lever works helps you judge such proposals; knowing its weaknesses stops you assuming a compute threshold or chip ban will stay effective as algorithms and hardware change.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Governance - Compute Governance|Compute Governance]]: why compute is measurable, controllable and meaningful; how chips and training runs are tracked, monitored and might be controlled on-chip; and where the approach breaks down (algorithmic efficiency, inference scaling, distillation, small specialised models, distributed training). Its US 10^26 FLOP example is from the 2023 executive order, revoked in January 2025.
+- [[../../Lenses/AI Safety Atlas - Governance - Compute Governance|Compute Governance]]: why compute is measurable, controllable and meaningful; how chips and training runs are tracked, monitored and might be controlled on-chip; and where the approach breaks down (algorithmic efficiency, inference scaling, distillation, small specialised models, distributed training). Its US 10^26 FLOP example is from the 2023 executive order, revoked in January 2025.
 - [Computing Power and the Governance of AI (GovAI)](https://governance.ai/analysis/computing-power-and-the-governance-of-ai): the standard short statement of why compute is detectable, excludable and quantifiable, what compute policies can do, and how they can fail or cause harm (February 2024).
 - [Location Verification for AI Chips (IAPS)](https://www.iaps.ai/research/location-verification-for-ai-chips): a short brief on how chips could prove roughly where they are, as a check on chip smuggling that undermines export controls (May 2025).
 - [DeepSeek's Lesson: America Needs Smarter Export Controls (RAND)](https://www.rand.org/pubs/commentary/2025/02/deepseeks-lesson-america-needs-smarter-export-controls.html): the case that chip controls still matter as algorithms get more efficient and more compute goes to inference, from a leading proponent of compute governance. Some of the US rules it discusses have changed since (February 2025).
 - [Training Compute Thresholds: Features and Functions in AI Regulation (GovAI)](https://www.governance.ai/research-paper/training-compute-thresholds-features-and-functions-in-ai-regulation): why regulators use training compute as a trigger, and why it should be only an initial filter for closer scrutiny, not a measure of risk (August 2024) (more advanced).
-- [[../Lenses/okeefe-chips-for-peace-how-the-u-s-and-its-allies-can-lead-on-safe-and-beneficial-ai|Chips for Peace]] (Noah's CG list 🔴)
-- [[../Lenses/heim-video-and-transcript-of-presentation-on-introduction-to-compute-governance|Intro to Compute Governance]] (Noah's CG list 🟡)
-- [[../Lenses/sastry-computing-power-and-the-governance-of-artificial-intelligence|Computing Power and the Governance of AI]] (Noah's CG list)
+- [[../../Lenses/okeefe-chips-for-peace-how-the-u-s-and-its-allies-can-lead-on-safe-and-beneficial-ai|Chips for Peace]] (Noah's CG list 🔴)
+- [[../../Lenses/heim-video-and-transcript-of-presentation-on-introduction-to-compute-governance|Intro to Compute Governance]] (Noah's CG list 🟡)
+- [[../../Lenses/sastry-computing-power-and-the-governance-of-artificial-intelligence|Computing Power and the Governance of AI]] (Noah's CG list)
 
 ## Tests
 

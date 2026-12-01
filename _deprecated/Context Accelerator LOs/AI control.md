@@ -11,7 +11,7 @@ Explain how AI control aims to use possibly misaligned AI safely, describe proto
 
 ## Helpful first
 - [[../../Context Accelerator LOs/Scheming]]
-- [[../../Context Accelerator LOs/Defense in depth]]
+- [[Defense in depth]]
 
 ## Why it matters
 AI developers already have AI doing a large share of their research and coding, and no one can yet confirm those systems are aligned. Control offers safeguards that don't depend on knowing a model's goals, so understanding it helps you judge developers' safety plans and see why control may buy time but isn't expected to suffice for far stronger systems.

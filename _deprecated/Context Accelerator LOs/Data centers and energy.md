@@ -2,12 +2,12 @@
 id: efae4049-b552-484c-9f64-d0f1adf07e0a
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the scale of the AI data center buildout and its electricity needs, explain why power has become a key constraint, and outline the main controversies around it.
 
 ## Requires
-- [[Compute]]
+- [[../../Context Accelerator LOs/Compute]]
 
 ## Helpful first
 
@@ -15,11 +15,11 @@ Describe the scale of the AI data center buildout and its electricity needs, exp
 AI progress depends on compute, and compute depends on buildings, chips and electricity. Knowing this physical side helps you judge how fast AI can scale, where governments have leverage over it, and why data centers are becoming a local and national political issue.
 
 ## Lenses
-- [[../articles/sharma-how-ai-chips-are-made#^data-centers-and-power|Data Centers and Power]]: why transformers, turbines and grid queues, not chips, now slow the buildout; gigawatt campuses and Stargate; the Berkeley Lab figure of 4.4% of US electricity; gas versus nuclear; why China has power to spare. Read only the "Data Centers and Power" chapter (September 2026).
+- [[../../articles/sharma-how-ai-chips-are-made#^data-centers-and-power|Data Centers and Power]]: why transformers, turbines and grid queues, not chips, now slow the buildout; gigawatt campuses and Stargate; the Berkeley Lab figure of 4.4% of US electricity; gas versus nuclear; why China has power to spare. Read only the "Data Centers and Power" chapter (September 2026).
 - [AI and data centre electricity use (IEA)](https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary): the International Energy Agency's overview of growth in 2025 and projections to 2030, the bottlenecks in grid connections and equipment, on-site gas and nuclear deals, falling energy per task against rising total use, and effects on bills, emissions and local opposition (April 2026).
 - [How much energy does ChatGPT use? (Epoch AI)](https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use): estimates the energy of a single chatbot query, compares running ChatGPT with training a model, and explains why long inputs and reasoning models cost more. Read the main text and skip the appendix (February 2025).
 - [Who pays for data centers' power (Associated Press, via OPB)](https://www.opb.org/article/2026/02/13/as-electricity-costs-rise-everyone-wants-data-centers-to-pick-up-their-tab-but-how): how data center demand can raise everyone's electricity bills, the state rules that make tech companies pay for grid upgrades, and the wider fights over water fees, tax breaks and local opposition (February 2026).
-- [[../articles/sevilla-can-ai-scaling-continue-through-2030#^power-constraints|Can AI scaling continue through 2030? Power]]: Epoch AI's estimate of how much power frontier training runs will need, how big a single campus can get, and when training has to be spread across several sites. Read the "Power constraints" section up to "Modeling energy bottlenecks". Its 2024 site plans have since been overtaken (August 2024) (more advanced).
+- [[../../articles/sevilla-can-ai-scaling-continue-through-2030#^power-constraints|Can AI scaling continue through 2030? Power]]: Epoch AI's estimate of how much power frontier training runs will need, how big a single campus can get, and when training has to be spread across several sites. Read the "Power constraints" section up to "Modeling energy bottlenecks". Its 2024 site plans have since been overtaken (August 2024) (more advanced).
 
 ## Tests
 

@@ -2,7 +2,7 @@
 id: f5cbe7dc-8818-4723-b835-402302dc6309
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how layering several independent safeguards reduces the chance of catastrophe, why the benefit depends on layers failing independently, and how this applies to combining alignment, control, monitoring and governance for AI.
 
@@ -14,9 +14,9 @@ Explain how layering several independent safeguards reduces the chance of catast
 AI safety plans rarely rest on one technique; they stack training, evaluations, monitoring, security and regulation. Knowing why stacking helps, and when it doesn't, lets you judge whether a plan's layers really back each other up or would all fail against the same capable, deceptive system.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Strategies - Socio-Technical Strategies|Socio-Technical Strategies]]: what defense in depth is, why independent layers multiply into strong protection, and why correlated layers or a capable adversary weaken it; read the opening and the "Defense-in-Depth" section (2026).
+- [[../../Lenses/AI Safety Atlas - Strategies - Socio-Technical Strategies|Socio-Technical Strategies]]: what defense in depth is, why independent layers multiply into strong protection, and why correlated layers or a capable adversary weaken it; read the opening and the "Defense-in-Depth" section (2026).
 - [Swiss cheese model (Wikipedia)](https://en.wikipedia.org/wiki/Swiss_cheese_model): James Reason's model of accidents, where each safeguard has holes and harm gets through only when the holes in every layer line up; read the opening section.
-- [[../Lenses/The case for ensuring that powerful AIs are controlled|The case for ensuring that powerful AIs are controlled]]: alignment and control as two lines of defense, so a scheming AI causes catastrophe only if both fail (2023).
+- [[../../Lenses/The case for ensuring that powerful AIs are controlled|The case for ensuring that powerful AIs are controlled]]: alignment and control as two lines of defense, so a scheming AI causes catastrophe only if both fail (2023).
 - [Layered AI Defenses Have Holes (FAR.AI)](https://far.ai/news/defense-in-depth): how an attack that beats input filter, model and output filter one at a time broke a layered weapons-content safeguard, and how to keep layers from failing together (July 2025).
 
 ## Tests

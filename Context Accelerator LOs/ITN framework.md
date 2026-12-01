@@ -2,7 +2,7 @@
 id: 1109e213-56b3-45c8-bca4-56a21b91e26c
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Compare problems or interventions by their importance, tractability and neglectedness, explain why the factors are combined and why neglectedness matters, and recognise when the framework is misused.
 
@@ -15,8 +15,8 @@ Compare problems or interventions by their importance, tractability and neglecte
 Arguments that AI safety deserves more people and money are often framed in these three terms. A learner who understands the framework can weigh those arguments, apply it to their own choices, and notice when rough guesses are presented as precise scores.
 
 ## Lenses
-- [[../Lenses/probablygood-the-itn-framework-a-tool-for-prioritizing-global-problems|The ITN Framework]]: a plain introduction to importance, tractability and neglectedness, how they trade off, and why personal fit still matters (November 2024).
-- [[../Lenses/wiblin-how-can-you-figure-out-which-global-problem-is-most-pressing|How to Compare Global Problems]]: 80,000 Hours' quantitative version: why the factors are multiplied, why neglect matters (diminishing returns), how to count resources, and the framework's limits; read from "Introducing how we define the factors" to "How to assess personal fit", then "How should we interpret the results?" and "Advantages and disadvantages of quantitative problem prioritisation" (2016, updated 2019).
+- [[../../Lenses/probablygood-the-itn-framework-a-tool-for-prioritizing-global-problems|The ITN Framework]]: a plain introduction to importance, tractability and neglectedness, how they trade off, and why personal fit still matters (November 2024).
+- [[../../Lenses/wiblin-how-can-you-figure-out-which-global-problem-is-most-pressing|How to Compare Global Problems]]: 80,000 Hours' quantitative version: why the factors are multiplied, why neglect matters (diminishing returns), how to count resources, and the framework's limits; read from "Introducing how we define the factors" to "How to assess personal fit", then "How should we interpret the results?" and "Advantages and disadvantages of quantitative problem prioritisation" (2016, updated 2019).
 - [ITN 201: Pitfalls in ITN BOTECs (EA Forum)](https://forum.effectivealtruism.org/posts/ECYrN8aY42KyQbPZe/itn-201-pitfalls-in-itn-botecs): common ways ITN estimates mislead: inflated tractability, mismatched problem boundaries, ignored future investment, and long chains of guesses (August 2025).
 
 ## Tests

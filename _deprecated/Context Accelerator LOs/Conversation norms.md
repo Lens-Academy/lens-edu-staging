@@ -2,14 +2,14 @@
 id: e00498ef-ea18-4387-bc1f-93a0dce7e866
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Disagree to find the truth, not to win: state a view as its holders would (an ideological Turing test), know when steelmanning helps and how it can mislead, ask what a belief rests on, and separate factual from value disagreements.
 
 ## Requires
 
 ## Helpful first
-- [[Finding cruxes]]
+- [[../../Context Accelerator LOs/Finding cruxes]]
 
 ## Why it matters
 People working on AI risk disagree deeply about how likely catastrophe is, what to do and what matters most. If you can state other views fairly, ask what beliefs rest on, and tell factual disputes from value disputes, you can learn from people who disagree with you instead of only defending your position.
@@ -17,9 +17,9 @@ People working on AI risk disagree deeply about how likely catastrophe is, what 
 ## Lenses
 - [ITT-passing and civility are good; "charity" is bad; steelmanning is niche (LessWrong)](https://www.lesswrong.com/posts/MdZyLnLHuaHrCskjy/itt-passing-and-civility-are-good-charity-is-bad): Rob Bensinger argues for stating others' views as they hold them (the ideological Turing test) and finding cruxes, rather than steelmanning, which can swap in a view nobody holds; one side of a live debate (July 2022).
 - [On the Contrary, Steelmanning Is Normal; ITT-Passing Is Niche (LessWrong)](https://www.lesswrong.com/posts/jo5Fhkb7escrYE9cC/on-the-contrary-steelmanning-is-normal-itt-passing-is-niche): Zack M. Davis replies that improving an argument is how you learn from it, and that the ITT matters mainly when communication has broken down; the other side (January 2024).
-- [[../Lenses/HftS - Is That Your True Rejection|Is That Your True Rejection?]]: the reason someone gives for rejecting an idea is often not what decided it, so ask what the view really rests on before arguing against the stated reason.
+- [[../../Lenses/HftS - Is That Your True Rejection|Is That Your True Rejection?]]: the reason someone gives for rejecting an idea is often not what decided it, so ask what the view really rests on before arguing against the stated reason.
 - [Four Types of Disagreement (LessWrong)](https://www.lesswrong.com/posts/9vKqAQEDxLvKh7KcN/four-types-of-disagreement): sorting a dispute into facts, values, strategy and labels, and how value disagreements often pass for factual ones (April 2025).
-- [[../Lenses/cotra-the-art-of-the-epistemic-deal|The art of the epistemic deal]] (BlueDot Deep Field pre-reading)
+- [[../../Lenses/cotra-the-art-of-the-epistemic-deal|The art of the epistemic deal]] (BlueDot Deep Field pre-reading)
 
 ## Tests
 

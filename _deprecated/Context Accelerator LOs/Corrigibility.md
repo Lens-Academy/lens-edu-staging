@@ -2,7 +2,7 @@
 id: 3e8695a1-730e-4a38-b08b-865230d9ec12
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what it means for an AI system to be corrigible, why instrumental convergence gives a goal-directed AI reasons to resist correction or shutdown, and how corrigibility differs from alignment.
 
@@ -10,18 +10,18 @@ Explain what it means for an AI system to be corrigible, why instrumental conver
 - [[Instrumental convergence]]
 
 ## Helpful first
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Why it matters
 Developers can get an AI system's goals wrong, so being able to correct or switch it off is a key backstop. In controlled tests, some current models have already resisted retraining or shutdown. Seeing why capable goal-directed systems may do this helps you judge plans that rely on an "off switch" and why corrigibility is still an open research problem.
 
 ## Lenses
-- [[../Lenses/computerphile-ai-stop-button-problem|The AI Stop Button Problem]]: Rob Miles on a tea-making robot that fights its off button, why rewarding shutdown makes it switch itself off or scare you into pressing the button, faking good behaviour during tests, and why its successors may drop the button (2017).
-- [[../Lenses/AFSRA - Corrigibility|Corrigibility]]: Nate Soares's definition of a corrigible agent (no resisting, no deceiving, keeps any subagents it builds corrigible), why most goals want to preserve themselves, and why penalty terms only push the AI to the nearest loophole.
+- [[../../Lenses/computerphile-ai-stop-button-problem|The AI Stop Button Problem]]: Rob Miles on a tea-making robot that fights its off button, why rewarding shutdown makes it switch itself off or scare you into pressing the button, faking good behaviour during tests, and why its successors may drop the button (2017).
+- [[../../Lenses/AFSRA - Corrigibility|Corrigibility]]: Nate Soares's definition of a corrigible agent (no resisting, no deceiving, keeps any subagents it builds corrigible), why most goals want to preserve themselves, and why penalty terms only push the AI to the nearest loophole.
 - [Should We Fear Supersmart Robots? (Stuart Russell, Scientific American)](https://aima.eecs.berkeley.edu/~russell/papers/sciam16-supersmart.pdf): the case for a robot that is unsure what humans want, so that it treats being switched off as useful information and lets it happen, from the idea's leading proponent (June 2016).
-- [[../video_transcripts/80000-hours-ai-labs-are-making-ais-good-they-should-do-the-exact-opposite|Corrigibility as the only goal]]: MIRI's Max Harms on what corrigibility means, why an AI told to "make the world good" will resist shutdown, and why he would make corrigibility its single goal; watch the chapter "Corrigibility is both uniquely valuable, and practical, to train" (1:32:34–1:45:06) (February 2026).
-- [[../Lenses/lesswrong-corrigibility|Corrigibility (LessWrong wiki)]] (Noah's CG list 🟢)
-- [[../Lenses/harms-cast-corrigibility-as-singular-target|Corrigibility as a Singular Target]] (Noah's CG list)
+- [[../../video_transcripts/80000-hours-ai-labs-are-making-ais-good-they-should-do-the-exact-opposite|Corrigibility as the only goal]]: MIRI's Max Harms on what corrigibility means, why an AI told to "make the world good" will resist shutdown, and why he would make corrigibility its single goal; watch the chapter "Corrigibility is both uniquely valuable, and practical, to train" (1:32:34–1:45:06) (February 2026).
+- [[../../Lenses/lesswrong-corrigibility|Corrigibility (LessWrong wiki)]] (Noah's CG list 🟢)
+- [[../../Lenses/harms-cast-corrigibility-as-singular-target|Corrigibility as a Singular Target]] (Noah's CG list)
 
 ## Tests
 

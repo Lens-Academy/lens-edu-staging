@@ -8,7 +8,7 @@ tags:
 # Submodule: Why it matters, deeper
 slug:: why-it-matters-deeper
 
-## LO: [[../Context Accelerator LOs/Intelligence as optimization]]
+## LO: [[../_deprecated/Context Accelerator LOs/Intelligence as optimization]]
 ## LO: [[../Context Accelerator LOs/S-risks]]
 
 # Submodule: How chatbots are trained
@@ -18,7 +18,7 @@ slug:: how-chatbots-are-trained
 ## LO: [[../Context Accelerator LOs/Pretraining]]
 ## LO: [[../Context Accelerator LOs/Post-training]]
 ## LO: [[../Context Accelerator LOs/Persona selection]]
-## LO: [[../Context Accelerator LOs/Distillation]]
+## LO: [[../_deprecated/Context Accelerator LOs/Distillation]]
 
 # Submodule: Reinforcement learning and reasoning
 slug:: reinforcement-learning-and-reasoning
@@ -38,9 +38,9 @@ slug:: measuring-and-using-ai
 # Submodule: Where progress comes from
 slug:: where-progress-comes-from
 
-## LO: [[../Context Accelerator LOs/Key AI milestones]]
+## LO: [[../_deprecated/Context Accelerator LOs/Key AI milestones]]
 ## LO: [[../Context Accelerator LOs/Growth in training compute]]
 ## LO: [[../Context Accelerator LOs/Algorithmic progress]]
 ## LO: [[../Context Accelerator LOs/Scaling laws]]
-## LO: [[../Context Accelerator LOs/Data centers and energy]]
+## LO: [[../_deprecated/Context Accelerator LOs/Data centers and energy]]
 
