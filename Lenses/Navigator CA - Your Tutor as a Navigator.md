@@ -41,7 +41,7 @@ The training nudge comes before your first session. After that, the same rhythm 
 
 **After each session.** About 90 minutes after the start, you get the facilitator survey link by email and DM.
 
-**Covers.** When you ask for a cover, the Tutor asks possible covers and keeps you updated by DM and email. You get a DM when a cover is set or cleared. If you are covering and can't see the group's channel, write in #9-nav-team.
+**Covers.** When you ask for a cover, the Tutor asks possible covers and keeps you updated by DM and email. You get a DM when a cover is set or cleared. If you are covering and can't see the group's channel, write in #nav-team.
 
 **Anytime.** Check-ins you asked for arrive at the time you set.
 
@@ -67,13 +67,14 @@ Not ready yet, so do not count on these:
 
 \## When to come to a person (1 min)
 
-Write in #9-nav-team for help. Come to a person for these:
+Write in #nav-team for help. Come to a person for these:
 
+- **Zoom host.** Your prep DM reminds you to sign in to the navigator Zoom account before you join, which makes you host. If that ever fails, claim host with the host key. The login and the key are pinned in #nav-team. You get access to that channel after your onboarding call, so until then email team@lensacademy.org.
 - **A cover emergency.** Inside 2 hours the Tutor can't run a cover search, so post your own call for help in #nav-cover-requests right away. Do the same if your session is further off and the Tutor's cover search hasn't found anyone yet.
 - **Access problems** you cannot fix, like a channel you can't open.
 - **Anything the Tutor says it cannot do.**
 
-**How to reach a person.** If the Tutor offers to hand your question to the team, say yes. If it does not offer, write it in #9-nav-team yourself. If you can't open #9-nav-team yet, email team@lensacademy.org.
+**How to reach a person.** If the Tutor offers to hand your question to the team, say yes. If it does not offer, write it in #nav-team yourself. If you can't open #nav-team yet, email team@lensacademy.org.
 
 \## Practice with the Tutor (4 min)
 
