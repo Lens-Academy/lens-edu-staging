@@ -32,10 +32,10 @@ The mistake is *not* the failure. **The mistake is pretending the failure didn't
 
 \## The bigger reframe: pushback is information
 
-When a participant pushes back on you — *especially* in a way that lands a real point — they have given you a gift. They've told you something about either:
+When a participant pushes back on you, *especially* in a way that lands a real point, they have given you a gift. They've told you something about either:
 
 - A weakness in the framing you used (in which case, you learn).
 - A discomfort or confusion in the room that needed surfacing (in which case, the room now feels safer).
 - Their own thinking, which you wouldn't have heard if they'd held back (in which case, the discussion just got better).
 
-Treat being pushed back on as a positive signal about the cohort's safety, not as a personal failure. If nobody ever pushes back on you, *that's* the warning sign — it means they don't think they can.
+Treat being pushed back on as a positive signal about the cohort's safety, not as a personal failure. If nobody ever pushes back on you, *that's* the warning sign: it means they don't think they can.

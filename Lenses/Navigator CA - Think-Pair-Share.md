@@ -1,6 +1,6 @@
 ---
 id: 42260558-e734-4c5d-80d3-67fb404654cd
-summary_for_tutor: "Explains why the meeting templates are built the way they are, using Think-Pair-Share as the worked example. The trainee isn't deploying TPS from scratch — they're following templates — so the goal is understanding the structure well enough not to flatten it and to deviate intelligently when a session goes off-plan."
+summary_for_tutor: "Explains why the meeting templates are built the way they are, using Think-Pair-Share as the worked example. The trainee isn't deploying TPS from scratch. They're following templates, so the goal is understanding the structure well enough not to flatten it and to deviate intelligently when a session goes off-plan."
 title: "5.3 Why the meeting templates are built the way they are"
 tldr: "If you memorise one structural pattern from this whole course, make it this one. Three steps. Almost too simple."
 authors:
@@ -24,8 +24,8 @@ Think-Pair-Share is a three-step structure:
 
 It looks almost too simple. Here's why it works:
 
-- The **think** phase makes use of the generation effect — people generate their own answer before being influenced by others.
-- The **pair** phase gives every single participant speaking time — not just the two extroverts.
+- The **think** phase makes use of the generation effect: people generate their own answer before being influenced by others.
+- The **pair** phase gives every single participant speaking time, not just the two extroverts.
 - The **share** phase produces higher-quality contributions, because people have already rehearsed their thinking with one other human.
 
 \## Quick read (3 min)

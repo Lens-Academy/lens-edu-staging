@@ -10,7 +10,7 @@ tags:
 ---
 #### Text
 content::
-In most facilitator roles, participants will also come to you between sessions — with questions, project ideas, decisions they're trying to make. **Coaching** is a different mode than facilitating, and it takes a different posture.
+In most facilitator roles, participants will also come to you between sessions, with questions, project ideas, decisions they're trying to make. **Coaching** is a different mode than facilitating, and it takes a different posture.
 
 The core insight: coaching is **about the person, not about the problem**. You're not there to solve their problem. You're there to help them think more clearly about it. Most rookie coaches make the same mistake: they listen to the problem, then start solving.
 
@@ -36,7 +36,7 @@ If a participant is wrestling with a bigger decision — picking a project, choo
 
 - **G — Goal.** What do you actually want? (Often the missing piece. People are so deep in the problem they haven't articulated the goal.)
 - **R — Reality.** What's the situation right now? Constraints, facts, what's been tried.
-- **O — Options.** What are the possible paths? Don't evaluate yet; brainstorm wide.
+- **O — Options.** What are the possible paths? Don't evaluate yet. Brainstorm wide.
 - **W — Will / Way forward.** Of those options, which one will you actually do? By when?
 
 A coaching conversation that walks through GROW takes 20–40 minutes and is worth more than three of your generic "let's chat" calls.

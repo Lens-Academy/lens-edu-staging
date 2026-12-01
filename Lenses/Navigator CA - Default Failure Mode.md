@@ -37,4 +37,4 @@ content::
 
 > Honestly: which one are you? In the last group conflict you were part of (not as facilitator — anywhere), did you get bigger or smaller?
 
-*Whichever it is — the next section is for you.*
+*Whichever it is, the next section is for you.*
