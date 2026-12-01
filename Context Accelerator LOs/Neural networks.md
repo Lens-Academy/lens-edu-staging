@@ -2,7 +2,7 @@
 id: a07ab054-ce17-4da7-8735-cf2a6eec8a7d
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain in plain terms what a neural network is, how it relates to deep learning, and why neural networks went from a niche approach to the basis of modern AI once enough data and compute became available.
 
@@ -15,11 +15,11 @@ Explain in plain terms what a neural network is, how it relates to deep learning
 As of November 2026, the leading AI systems, including chatbots such as ChatGPT and Claude, are neural networks. Their abilities come from billions, sometimes trillions, of learned numbers rather than written rules. That is why developers can't simply read or edit what these systems will do, and why more data and compute have kept making them more capable.
 
 ## Lenses
-- [[../Lenses/sanderson-but-what-is-a-neural-network|But what is a Neural Network?]]: what a neuron, a weight and a layer are, why layers might build edges into loops into digits, and how a simple network is just one function with 13,002 adjustable numbers; the "More Compact Notation" section and the bonus note can be skipped.
+- [[../../Lenses/sanderson-but-what-is-a-neural-network|But what is a Neural Network?]]: what a neuron, a weight and a layer are, why layers might build edges into loops into digits, and how a simple network is just one function with 13,002 adjustable numbers; the "More Compact Notation" section and the bonus note can be skipped.
 - [Explained: Neural networks (MIT News)](https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414): a short plain-language account of how neural networks are loosely modelled on the brain, what the "deep" in deep learning means, their history from the 1940s through decline and revival, and why their inner workings are hard to interpret (April 2017).
 - [Why the deep learning boom caught almost everyone by surprise (Understanding AI)](https://www.understandingai.org/p/why-the-deep-learning-boom-caught): how neural networks went from a "dusty artifact" to the core of AI once Fei-Fei Li's ImageNet data, Nvidia's GPUs and Hinton's much bigger network came together in 2012 (November 2024).
 - [Deep learning for AI (Hinton, LeCun and Bengio)](https://www.cs.toronto.edu/~hinton/absps/ACM21.pdf): three of the field's founders on learned representations versus hand-designed rules, why depth helps, and what made deep learning take off; read the first two sections, up to "Recent Advances" (July 2021). (more advanced)
-- [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs]] (Noah's CG list)
+- [[../../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs]] (Noah's CG list)
 
 ## Tests
 

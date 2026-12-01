@@ -2,7 +2,7 @@
 id: ea064760-3f30-4be9-9ba4-e45795fe1fda
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how a reinforcement learning system improves by taking actions and receiving rewards, how this differs from learning from labelled examples, and why it can find strategies that no human showed it.
 
@@ -16,9 +16,9 @@ As of November 2026, reinforcement learning is a main stage in training frontier
 
 ## Lenses
 - [Reinforcement Learning: Crash Course AI #9 (Crash Course)](https://thecrashcourse.com/courses/reinforcement-learning-crash-course-ai9/): an 11-minute video on the agent–environment–reward loop, how RL differs from learning from labels, credit assignment, policies and values, and exploration versus exploitation (October 2019).
-- [[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity]]: how the same search for reward gives AlphaGo's surprising Move 37 when the reward is right and loophole-finding (a flipped Lego block, a boat circling for points) when it isn't, from DeepMind's safety team (April 2020).
-- [[../Lenses/Iliad/A.3 Alignment in Practice 2/Iliad A.3.4 - RLVR|RL on verifiable rewards]]: how language models are now trained with RL by grading only whether a maths answer or piece of code is correct, and why that pushes them to satisfy the letter of a task, e.g. by hard-coding test answers (2026).
-- [[../Lenses/AI Safety Atlas - Specification Gaming - Reinforcement Learning|Reinforcement Learning (AI Safety Atlas)]]: a compact primer on states, actions, policies and reward functions, with the distinction between reward, value and utility, using some notation (more advanced).
+- [[../../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity]]: how the same search for reward gives AlphaGo's surprising Move 37 when the reward is right and loophole-finding (a flipped Lego block, a boat circling for points) when it isn't, from DeepMind's safety team (April 2020).
+- [[../../Lenses/Iliad/A.3 Alignment in Practice 2/Iliad A.3.4 - RLVR|RL on verifiable rewards]]: how language models are now trained with RL by grading only whether a maths answer or piece of code is correct, and why that pushes them to satisfy the letter of a task, e.g. by hard-coding test answers (2026).
+- [[../../Lenses/AI Safety Atlas - Specification Gaming - Reinforcement Learning|Reinforcement Learning (AI Safety Atlas)]]: a compact primer on states, actions, policies and reward functions, with the distinction between reward, value and utility, using some notation (more advanced).
 
 ## Tests
 

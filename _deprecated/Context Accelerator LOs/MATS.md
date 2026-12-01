@@ -2,14 +2,14 @@
 id: 57147668-7642-40dc-b43b-86243364a76c
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what the MATS fellowship offers, who it is designed for, how its mentored research works, and why it is one of the main routes into AI safety research.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI safety career paths]]
+- [[AI safety career paths]]
 
 ## Why it matters
 MATS is one of the largest ways newcomers start doing AI safety research. Knowing what it offers and what it asks of fellows helps you judge whether to apply, prepare a strong research plan, and see where it fits among other routes into the field.

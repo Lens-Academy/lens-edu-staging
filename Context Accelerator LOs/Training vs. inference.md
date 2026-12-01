@@ -7,10 +7,10 @@ courses:
 Distinguish training a model from running it (inference), and compare their costs, hardware and roles, including why the compute used to train a model can afterwards run very many copies of it.
 
 ## Requires
-- [[Machine learning]]
+- [[../_deprecated/Context Accelerator LOs/Machine learning]]
 
 ## Helpful first
-- [[Models and weights]]
+- [[../_deprecated/Context Accelerator LOs/Models and weights]]
 
 ## Why it matters
 Rules that target training, such as training-compute thresholds, act on a few large, visible runs; inference happens wherever a model is used and is harder to oversee. Running one copy costs far less than training, so a new capability can be deployed at scale almost at once. And letting models reason longer can raise capability with no new training.

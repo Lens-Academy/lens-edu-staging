@@ -7,7 +7,7 @@ courses:
 Describe what AI-driven robots can and can't do as of late 2026, why robotics has lagged AI that works with text and code, and how physical capability affects AI's economic impact and risk.
 
 ## Requires
-- [[../../Context Accelerator LOs/Machine learning]]
+- [[Machine learning]]
 
 ## Helpful first
 

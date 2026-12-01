@@ -7,7 +7,7 @@ courses:
 Explain how benchmarks are used to measure AI capabilities, and judge what a benchmark score does and doesn't tell you about a model's abilities in real use.
 
 ## Requires
-- [[../../Context Accelerator LOs/Machine learning]]
+- [[Machine learning]]
 
 ## Helpful first
 

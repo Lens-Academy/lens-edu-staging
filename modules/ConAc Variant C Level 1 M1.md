@@ -7,9 +7,9 @@ tags:
 ---
 # LO: [[../Context Accelerator LOs/Existential risk]]
 # LO: [[../_deprecated/Context Accelerator LOs/Built vs. grown]]
-# LO: [[../Context Accelerator LOs/Machine learning]]
-# LO: [[../Context Accelerator LOs/Neural networks]]
-# LO: [[../Context Accelerator LOs/Models and weights]]
+# LO: [[../_deprecated/Context Accelerator LOs/Machine learning]]
+# LO: [[../_deprecated/Context Accelerator LOs/Neural networks]]
+# LO: [[../_deprecated/Context Accelerator LOs/Models and weights]]
 # LO: [[../Context Accelerator LOs/Training vs. inference]]
 # LO: [[../Context Accelerator LOs/Compute]]
 # LO: [[../_deprecated/Context Accelerator LOs/Large language models]]

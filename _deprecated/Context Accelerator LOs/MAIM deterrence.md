@@ -2,23 +2,23 @@
 id: 730951c2-08df-4c21-aef0-b850d0befedd
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how MAIM deterrence is meant to stop any state from racing to superintelligence, how it differs from nuclear deterrence, and the main arguments for and against its stability.
 
 ## Requires
 
 ## Helpful first
-- [[US–China AI competition]]
+- [[../../Context Accelerator LOs/US–China AI competition]]
 
 ## Why it matters
 MAIM is one of the few concrete proposals for how rival powers could avoid a destabilizing race to superintelligence, and it shapes policy debate. Knowing what it assumes lets you judge claims that sabotage threats keep the peace, and see where they could instead lead to conflict.
 
 ## Lenses
-- [[../articles/hendrycks-superintelligence-strategy-expert-version|Superintelligence Strategy]]: the original proposal from Hendrycks, Schmidt and Wang: why rivals would sabotage a bid for AI dominance, the escalation ladder from espionage to strikes on datacenters, and how to keep the standoff stable; read the Executive Summary and the chapter "Deterrence with Mutual Assured AI Malfunction (MAIM)" (March 2025).
-- [[../Lenses/delaney-crucial-considerations-in-asi-deterrence|Crucial considerations in ASI deterrence]]: breaks the MAIM argument into three claims and weighs the strongest reasons for and against each, including fuzzy red lines, escalation risk and the role of verification (December 2025).
+- [[../../articles/hendrycks-superintelligence-strategy-expert-version|Superintelligence Strategy]]: the original proposal from Hendrycks, Schmidt and Wang: why rivals would sabotage a bid for AI dominance, the escalation ladder from espionage to strikes on datacenters, and how to keep the standoff stable; read the Executive Summary and the chapter "Deterrence with Mutual Assured AI Malfunction (MAIM)" (March 2025).
+- [[../../Lenses/delaney-crucial-considerations-in-asi-deterrence|Crucial considerations in ASI deterrence]]: breaks the MAIM argument into three claims and weighs the strongest reasons for and against each, including fuzzy red lines, escalation risk and the role of verification (December 2025).
 - [Why MAIM Falls Short for Superintelligence Deterrence (AI Frontiers)](https://ai-frontiers.org/articles/why-maim-falls-short-for-superintelligence-deterrence): a critic's case that states cannot reliably see how close a rival is to superintelligence, so MAIM risks needless sabotage or a preemptive spiral (August 2025).
-- [[../Lenses/nationalsecurity-superintelligence-strategy|Superintelligence Strategy]] (Noah's CG list)
+- [[../../Lenses/nationalsecurity-superintelligence-strategy|Superintelligence Strategy]] (Noah's CG list)
 
 ## Tests
 

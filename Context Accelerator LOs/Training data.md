@@ -7,7 +7,7 @@ courses:
 Describe where frontier AI models get their training data, how its content shapes model behavior, and the main arguments for and against data running short as a limit on progress.
 
 ## Requires
-- [[Machine learning]]
+- [[../_deprecated/Context Accelerator LOs/Machine learning]]
 
 ## Helpful first
 
