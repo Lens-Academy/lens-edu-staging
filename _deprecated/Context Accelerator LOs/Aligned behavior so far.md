@@ -10,7 +10,7 @@ Describe how well current AI models behave in everyday use, and explain the main
 - [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Misalignment in current models]]
+- [[Misalignment in current models]]
 
 ## Why it matters
 Well-behaved chatbots are often cited as evidence that worries about AI risk are overblown. Weighing that evidence lets you avoid both dismissing it and overrating it, and judge which safety work still matters as systems grow more capable.

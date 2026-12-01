@@ -24,6 +24,6 @@ slug:: why-this-matters
 # Submodule: How machine learning works
 slug:: how-machine-learning-works
 
-## LO: [[../Context Accelerator LOs/Machine learning]]
-## LO: [[../Context Accelerator LOs/Neural networks]]
+## LO: [[../_deprecated/Context Accelerator LOs/Machine learning]]
+## LO: [[../_deprecated/Context Accelerator LOs/Neural networks]]
 

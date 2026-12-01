@@ -2,7 +2,7 @@
 id: 216eab50-8798-42f2-ad47-ba45ff251e0e
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how militaries use AI, from targeting support to autonomous weapons, and explain how military AI could cause unintended escalation and feed a race that makes safe AI development harder.
 
@@ -15,7 +15,7 @@ Describe how militaries use AI, from targeting support to autonomous weapons, an
 Militaries are buyers and developers of AI, and national security arguments shape how governments treat AI labs and regulation: in 2026 the Pentagon moved to cut off Anthropic after it refused uses including fully autonomous weapons. Understanding how military AI can speed up escalation and fuel racing helps you judge proposals such as keeping humans in charge of nuclear decisions.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Risks - Misuse Risks|Autonomous Weapons Risk]]: How AI weapons are already used in Libya, Ukraine and Gaza, why jamming and speed push toward autonomy, how human control becomes nominal under battlefield pressure, and how arms-race dynamics and interacting systems can escalate a clash; read only the "Autonomous Weapons Risk" section, including the short film Artificial Escalation.
+- [[../../Lenses/AI Safety Atlas - Risks - Misuse Risks|Autonomous Weapons Risk]]: How AI weapons are already used in Libya, Ukraine and Gaza, why jamming and speed push toward autonomy, how human control becomes nominal under battlefield pressure, and how arms-race dynamics and interacting systems can escalate a clash; read only the "Autonomous Weapons Risk" section, including the short film Artificial Escalation.
 - [Defense Primer: U.S. Policy on Lethal Autonomous Weapon Systems (Congressional Research Service)](https://www.congress.gov/crs-product/IF11150): The plain facts: what counts as an autonomous weapon, human "in", "on" and "out of" the loop, what DoD Directive 3000.09 requires (and that it doesn't ban such weapons), and the UN CCW talks in Geneva (March 2026).
 - [Paul Scharre on how AI could transform the nature of war (80,000 Hours)](https://80000hours.org/podcast/episodes/paul-scharre-ai-warfare-autonomous-weapons/): A leading military-AI expert on why competition pushes humans out of the loop, "flash wars" with no timeout, AI in nuclear command and control, Petrov, deterrence and the US-China pledge on human control of nuclear decisions; listen or read from "Why would militaries take humans out of the loop?" to the end of "Nuclear stability and deterrence" (00:12:26–00:46:58) (December 2025).
 

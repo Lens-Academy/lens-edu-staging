@@ -2,14 +2,14 @@
 id: 1655d89e-46d2-42e3-a865-d11f0a453f2b
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe Meta's and xAI's main AI efforts, explain Meta's case for releasing model weights openly, the risks critics see in it and Meta's 2026 move to a closed frontier model, and give the main criticisms of xAI's safety practices.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI companies]]
+- [[AI companies]]
 
 ## Why it matters
 Meta and xAI (now part of SpaceX) control huge amounts of computing power and money. Their choices, such as whether to release model weights openly and whether to publish safety tests before launch, shape what other developers see as acceptable. Knowing their stances helps you judge claims about open release and about how seriously frontier developers treat safety.
@@ -17,7 +17,7 @@ Meta and xAI (now part of SpaceX) control huge amounts of computing power and mo
 ## Lenses
 - [Life After Llama: Meta pivots away from open weights (The Batch)](https://www.deeplearning.ai/the-batch/with-muse-spark-meta-pivots-away-from-its-open-weights-llama-strategy): Meta Superintelligence Labs, the Scale AI deal and hiring spree, Llama 4's troubles, and Muse Spark, Meta's first closed frontier model (April 2026; Meta later said it would release some models openly again).
 - [The Future is for Everyone (Mark Zuckerberg, Meta)](https://www.meta.com/thefutureisforeveryone/): Meta's own case for "personal superintelligence" and open source AI, from its CEO; read "Securing Against AI Misuse", "Protecting Freedom and Preventing Government Tyranny", "Ensuring American Leadership" and "Alignment With People and Addressing Existential Risk" (August 2026).
-- [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies]]: the arguments for and against open weights, and why fine-tuning strips safeguards from released models; read the callouts "Ensuring a positive offense-defense balance in an open-source world" and "The impossible challenge of creating tamper-resistant safeguards".
+- [[../../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies]]: the arguments for and against open weights, and why fine-tuning strips safeguards from released models; read the callouts "Ensuring a positive offense-defense balance in an open-source world" and "The impossible challenge of creating tamper-resistant safeguards".
 - [xAI (Wikipedia)](https://en.wikipedia.org/wiki/XAI_(company)): xAI's founding by Musk, its "maximally truth-seeking" aim, Grok and the Colossus data centre, the MechaHitler incident and later deepfake scandal, and its merger into SpaceX; read the introduction, history and controversies (November 2026).
 - [OpenAI and Anthropic researchers decry 'reckless' safety culture at xAI (TechCrunch)](https://techcrunch.com/2025/07/16/openai-and-anthropic-researchers-decry-reckless-safety-culture-at-elon-musks-xai/): why researchers at rival labs attacked Grok 4's launch without a system card or published safety results, set against Musk's long record of AI-risk warnings (July 2025).
 

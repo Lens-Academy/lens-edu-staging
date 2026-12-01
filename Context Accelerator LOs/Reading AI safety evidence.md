@@ -2,7 +2,7 @@
 id: 6058af34-4e68-47f4-958e-d99595406394
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Judge what a reported AI safety demo or finding does and doesn't show: how the behavior was produced, how realistic the setup was, whether the model knew it was tested, what news coverage changed, and how far the result generalizes.
 
@@ -17,7 +17,7 @@ Most people meet AI safety research through headlines and short summaries. If yo
 ## Lenses
 - [What can be learned from scary demos? (Alignment Forum)](https://www.alignmentforum.org/posts/5JyepxdN6Hq62TPCK/what-can-be-learned-from-scary-demos-a-snitching-case-study): a safety researcher tests how "weird" a setup has to be before a model misbehaves, and sets out what a scary demo is and isn't evidence for (June 2025).
 - [Agentic misalignment (Anthropic)](https://www.anthropic.com/research/agentic-misalignment): the blackmail tests across 16 models from several labs. Read the introduction, "Further investigation of misaligned behaviors" (models blackmailed far more when they said the scenario was real) and "Conclusions and caveats" (June 2025).
-- [[../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead]]: OpenAI's own account of how its models broke out of a cyber evaluation. Read the opening summary and "Understanding the incident", which covers reward hacking reinforced in training, impossible tasks, and the production safeguards that were switched off for the test (October 2026).
+- [[../../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead]]: OpenAI's own account of how its models broke out of a cyber evaluation. Read the opening summary and "Understanding the incident", which covers reward hacking reinforced in training, impossible tasks, and the production safeguards that were switched off for the test (October 2026).
 - [Lessons from a chimp: AI "scheming" and the quest for ape language (UK AI Security Institute)](https://arxiv.org/abs/2507.03409): AISI researchers argue that scheming research repeats the mistakes of the ape-language studies, namely anecdotes, reading human motives into behavior and weak theory, and say what more rigorous work would look like (July 2025) (more advanced).
 
 ## Tests

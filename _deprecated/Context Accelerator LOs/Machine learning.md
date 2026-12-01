@@ -2,22 +2,22 @@
 id: d668aae7-4278-4bdb-b771-5931b1178f5a
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how training turns examples and an objective into a system's behavior, and explain why the result reflects what scored well in training, which can differ from what its developers meant.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Built vs. grown]]
+- [[Built vs. grown]]
 
 ## Why it matters
 Today's AI systems, including chatbots and AI agents, get their abilities this way. Knowing that behavior comes from data and an objective, not from written rules, helps you see why developers can't simply decide what a system does, and why a flawed objective or skewed data can lead to unintended behavior.
 
 ## Lenses
 - [A short introduction to machine learning (Alignment Forum)](https://www.alignmentforum.org/posts/qE73pqxAZmeACsAdF/a-short-introduction-to-machine-learning): Richard Ngo's overview for the AI safety community: hand-written rules versus learned parameters, neural networks, loss functions and optimization, the main kinds of training task, and why generalizing beyond the training data is the hard part (August 2021).
-- [[../articles/cotra-why-ai-alignment-could-be-hard-with-modern-deep-learning|Why AI alignment could be hard with modern deep learning]]: Ajeya Cotra on training as a search for whatever scores well, and the "thneeb" example of a model that learns colour when we meant shape; read the sections "How deep learning works at a high level" and "Models often get good performance in unexpected ways" (2021).
-- [[../Lenses/3blue1brown-gradient-descent-how-neural-networks-learn-deep-learning-chapter-2|Gradient descent, how neural networks learn]]: 3Blue1Brown's visual account of a cost function, nudging thousands of weights to lower it, testing on images the network has never seen, and a network that memorises randomly labelled data.
+- [[../../articles/cotra-why-ai-alignment-could-be-hard-with-modern-deep-learning|Why AI alignment could be hard with modern deep learning]]: Ajeya Cotra on training as a search for whatever scores well, and the "thneeb" example of a model that learns colour when we meant shape; read the sections "How deep learning works at a high level" and "Models often get good performance in unexpected ways" (2021).
+- [[../../Lenses/3blue1brown-gradient-descent-how-neural-networks-learn-deep-learning-chapter-2|Gradient descent, how neural networks learn]]: 3Blue1Brown's visual account of a cost function, nudging thousands of weights to lower it, testing on images the network has never seen, and a network that memorises randomly labelled data.
 - [Overfitting (Google Machine Learning Crash Course)](https://developers.google.com/machine-learning/crash-course/generalization/peril-of-overfitting): what overfitting is, why a model that fits its training data too closely fails on new data, and how a separate test set reveals it (updated December 2025).
 
 ## Tests

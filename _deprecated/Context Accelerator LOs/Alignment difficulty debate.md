@@ -11,7 +11,7 @@ Describe the main positions on how hard aligning advanced AI will be, from fairl
 
 ## Helpful first
 - [[Aligned behavior so far]]
-- [[../../Context Accelerator LOs/Misalignment in current models]]
+- [[Misalignment in current models]]
 
 ## Why it matters
 Two people can agree that AI will soon be very capable and still give very different risk estimates, often largely because they disagree about how hard alignment is. Knowing the main positions, and what each counts as evidence, lets you find where an argument really disagrees and judge which new results should change your view.
