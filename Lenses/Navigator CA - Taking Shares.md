@@ -70,7 +70,7 @@ Pushback is one of the main ways to interrupt that. It's distinct from disagreem
 - **Disagreement:** *"I think you're wrong."*
 - **Pushback:** *"If that's true, what about Y?"* or *"What would convince you you're wrong?"*
 
-Pushback doesn't take a side. It contests whether the claim, as the participant has actually stated it, holds up under interrogation. Navigators who push back well don't lead with their own view. If they share it, they share it late and say it's theirs, and they don't let unexamined claims pass.
+Pushback doesn't take a side. It contests whether the claim, as the participant has actually stated it, holds up under interrogation. Facilitators who push back well don't lead with their own view. If they share it, they share it late and say it's theirs, and they don't let unexamined claims pass.
 
 **Two pushback techniques worth knowing:**
 

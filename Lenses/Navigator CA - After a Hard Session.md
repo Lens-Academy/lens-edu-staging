@@ -2,7 +2,7 @@
 id: '1812904f-75dd-4ca1-9cfd-5f1bab3f2071'
 title: "6.6 After a hard session"
 tldr: "Hard sessions happen, and it's normal to carry one with you afterwards. Here are two short practices for the hour after the call, and when to ask for help."
-summary_for_tutor: "Self-care lens for navigators after a hard session. Practice 1: notice which of Gilbert's three emotion systems you are in and replace self-attacking with self-correction. Practice 2: split one bothering moment into what was up to you and what was not (Stoic exercise). Says when to ask the team for help, ends with a written reflection. Text only."
+summary_for_tutor: "Self-care lens for facilitators after a hard session. Practice 1: notice which of Gilbert's three emotion systems you are in and replace self-attacking with self-correction. Practice 2: split one bothering moment into what was up to you and what was not (Stoic exercise). Says when to ask the team for help, ends with a written reflection. Text only."
 duration_minutes: 10
 authors:
   - Olga+Claude
