@@ -7,7 +7,7 @@ courses:
 Describe how AI policy cuts across US party lines, name the main coalitions and money behind them, and explain which everyday issues, such as data centers and electricity bills, make AI matter to voters and politicians.
 
 ## Requires
-- [[AI governance]]
+- [[../_deprecated/Context Accelerator LOs/AI governance]]
 
 ## Helpful first
 - [[Public opinion on AI]]

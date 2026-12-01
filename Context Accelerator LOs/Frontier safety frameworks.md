@@ -7,7 +7,7 @@ courses:
 Explain how AI companies' safety frameworks link required safeguards to dangerous-capability thresholds, describe the voluntary commitments governments have brokered since 2023, and assess the main weaknesses of relying on them.
 
 ## Requires
-- [[AI evaluations]]
+- [[../_deprecated/Context Accelerator LOs/AI evaluations]]
 
 ## Helpful first
 

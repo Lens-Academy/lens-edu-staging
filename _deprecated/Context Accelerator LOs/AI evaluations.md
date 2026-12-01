@@ -2,7 +2,7 @@
 id: 3a1b4ca8-ee34-4993-b7d7-c22f5691a701
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how AI models are tested for dangerous capabilities and misaligned behavior, and judge what a passed or failed test does and doesn't show about a model's risk.
 
@@ -10,23 +10,23 @@ Describe how AI models are tested for dangerous capabilities and misaligned beha
 - [[Benchmarks]]
 
 ## Helpful first
-- [[Sources of AI catastrophe]]
-- [[Situational awareness]]
+- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
+- [[../../Context Accelerator LOs/Situational awareness]]
 
 ## Why it matters
 Company safety policies and government checks use evaluation results to decide whether a model is released and with which safeguards. If you know how tests can miss what a model can do, you can tell when "it passed all our safety tests" is strong evidence and when it isn't.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Evaluations - Evaluated Properties|What evaluations measure]]: capabilities, propensities and control.
-- [[../Lenses/AI Safety Atlas - Evaluations - Evaluation Techniques|Evaluation techniques]]: elicitation, red-teaming and looking inside models.
-- [[../Lenses/What AI evaluations for preventing catastrophic risks can and cannot do|What AI evaluations can and cannot do]]: why tests give lower bounds, not guarantees.
-- [[../Lenses/AI Safety Atlas - Evaluations - Limitations|Limitations of evaluations]]: sandbagging, prompt sensitivity and untested risks.
+- [[../../Lenses/AI Safety Atlas - Evaluations - Evaluated Properties|What evaluations measure]]: capabilities, propensities and control.
+- [[../../Lenses/AI Safety Atlas - Evaluations - Evaluation Techniques|Evaluation techniques]]: elicitation, red-teaming and looking inside models.
+- [[../../Lenses/What AI evaluations for preventing catastrophic risks can and cannot do|What AI evaluations can and cannot do]]: why tests give lower bounds, not guarantees.
+- [[../../Lenses/AI Safety Atlas - Evaluations - Limitations|Limitations of evaluations]]: sandbagging, prompt sensitivity and untested risks.
 - [Project Naptime (Google Project Zero, 2024)](https://projectzero.google/2024/06/project-naptime.html): better tools raised a model's cyber scores sharply.
-- [[../Lenses/marks-auditing-language-models-for-hidden-objectives|Auditing language models for hidden objectives]] (Noah's CG list 🔴)
-- [[../Lenses/anthropic-petri-an-open-source-ai-auditing-tool|Petri: An open-source auditing tool]] (Noah's CG list 🟢)
-- [[../Lenses/anthropic-auditbench|AuditBench]] (Noah's CG list)
-- [[../Lenses/singh-why-did-my-model-do-that-model-forensics-for-diagnosing-llm-misbehavior|Model Incriminations]] (Noah's CG list)
-- [[../Lenses/ji-ai-safety-evaluations-an-explainer|AI Safety Evaluations: An Explainer]] (Noah's CG list)
+- [[../../Lenses/marks-auditing-language-models-for-hidden-objectives|Auditing language models for hidden objectives]] (Noah's CG list 🔴)
+- [[../../Lenses/anthropic-petri-an-open-source-ai-auditing-tool|Petri: An open-source auditing tool]] (Noah's CG list 🟢)
+- [[../../Lenses/anthropic-auditbench|AuditBench]] (Noah's CG list)
+- [[../../Lenses/singh-why-did-my-model-do-that-model-forensics-for-diagnosing-llm-misbehavior|Model Incriminations]] (Noah's CG list)
+- [[../../Lenses/ji-ai-safety-evaluations-an-explainer|AI Safety Evaluations: An Explainer]] (Noah's CG list)
 
 ## Tests
 

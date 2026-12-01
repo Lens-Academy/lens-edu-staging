@@ -2,16 +2,16 @@
 id: 8cd2347d-db3f-4176-8665-08c5334e3aa6
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain the plan to have AI systems do much of the alignment research, and describe the main arguments that it can work and the main arguments that it will fail or come too late.
 
 ## Requires
-- [[Automated AI research]]
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/Automated AI research]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
-- [[Scalable oversight]]
+- [[../../Context Accelerator LOs/Scalable oversight]]
 - [[AI control]]
 
 ## Why it matters
@@ -20,9 +20,9 @@ As of November 2026, leading AI labs' safety plans include using AI to help solv
 ## Lenses
 - [Talk on automating alignment research (Joe Carlsmith)](https://joecarlsmith.com/2025/04/30/video-and-transcript-of-talk-on-automating-alignment-research): the plan to have AI do alignment research, the "alignment MVP" milestone, why empirical work is easier to check than conceptual work, scheming and sandbagging, and the race between the capability and safety feedback loops; video or transcript (April 2025).
 - [Introducing Superalignment (OpenAI)](https://openai.com/index/introducing-superalignment/): the original announcement of the plan to build a roughly human-level automated alignment researcher, with 20% of compute and a four-year goal; the team was dissolved in May 2024 (July 2023).
-- [[../Lenses/leike-why-im-optimistic-about-our-alignment-approach|Why I'm Optimistic About Our Alignment Approach]]: the case for the plan from the Superalignment co-lead; read sections 2 ("A more modest goal") and 3 ("Evaluation is easier than generation") (December 2022).
-- [[../Lenses/The Case Against AI Control Research|The Case Against AI Control Research]]: a leading critic's view that the likely failure is AI-produced "slop" that looks like a solution to alignment, can't be checked, and gets accepted anyway (January 2025).
-- [[../articles/bowkis-automated-alignment-is-harder-than-you-think|Automated Alignment Is Harder Than You Think]]: why automated alignment research could give confident but wrong safety assessments even if the AI isn't scheming; read the abstract and sections 1–3 (May 2026) (more advanced).
+- [[../../Lenses/leike-why-im-optimistic-about-our-alignment-approach|Why I'm Optimistic About Our Alignment Approach]]: the case for the plan from the Superalignment co-lead; read sections 2 ("A more modest goal") and 3 ("Evaluation is easier than generation") (December 2022).
+- [[../../Lenses/The Case Against AI Control Research|The Case Against AI Control Research]]: a leading critic's view that the likely failure is AI-produced "slop" that looks like a solution to alignment, can't be checked, and gets accepted anyway (January 2025).
+- [[../../articles/bowkis-automated-alignment-is-harder-than-you-think|Automated Alignment Is Harder Than You Think]]: why automated alignment research could give confident but wrong safety assessments even if the AI isn't scheming; read the abstract and sections 1–3 (May 2026) (more advanced).
 
 ## Tests
 

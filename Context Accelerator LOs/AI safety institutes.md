@@ -2,7 +2,7 @@
 id: dd13ce6c-5a55-450a-aab5-ac6f0f5927c1
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what government AI safety institutes such as the UK AI Security Institute and the US CAISI do, what powers they lack, and how their mandates shifted toward national security in 2025.
 
@@ -18,7 +18,7 @@ These institutes are the main way governments test frontier AI models themselves
 - [AI Safety Institute (Wikipedia)](https://en.wikipedia.org/wiki/AI_Safety_Institute): the plain facts on the UK, US and other institutes: their founding around the Bletchley summit, the 2025 renames to the AI Security Institute and CAISI, the international network, Inspect and early problems getting access to models; read the UK, US and international network sections (2026).
 - [Early lessons from evaluating frontier AI systems (UK AI Security Institute)](https://www.aisi.gov.uk/work/early-lessons-from-evaluating-frontier-ai-systems): the institute's own account of how it tests models before release, what access it needs from companies, how it reports results back to them and why a test is not a safety certificate (October 2024).
 - [Safety first? (Ada Lovelace Institute)](https://adalovelaceinstitute.org/blog/safety-first/): a critique of the voluntary model: the UK institute can't block a release, its access depends on companies agreeing, and the authors argue it needs legal powers to compel access (May 2024, before the renames).
-- [[../articles/ai-security-institute-frontier-ai-trends-report|Frontier AI Trends Report]]: what the UK AI Security Institute tests for and what it has found, from cyber and biology to loss-of-control capabilities like self-replication; read the Executive Summary through "Our testing approach" (December 2025).
+- [[../../articles/ai-security-institute-frontier-ai-trends-report|Frontier AI Trends Report]]: what the UK AI Security Institute tests for and what it has found, from cyber and biology to loss-of-control capabilities like self-replication; read the Executive Summary through "Our testing approach" (December 2025).
 
 ## Tests
 

@@ -2,28 +2,28 @@
 id: 37165c5a-1b40-4db3-a5d9-667a17059aa5
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how AI control aims to use possibly misaligned AI safely, describe protocols such as trusted monitoring, and say how control evaluations test them and where the approach stops working.
 
 ## Requires
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
-- [[Scheming]]
-- [[Defense in depth]]
+- [[../../Context Accelerator LOs/Scheming]]
+- [[../../Context Accelerator LOs/Defense in depth]]
 
 ## Why it matters
 AI developers already have AI doing a large share of their research and coding, and no one can yet confirm those systems are aligned. Control offers safeguards that don't depend on knowing a model's goals, so understanding it helps you judge developers' safety plans and see why control may buy time but isn't expected to suffice for far stronger systems.
 
 ## Lenses
-- [[../Lenses/AICF - Control in plain words|Control in plain words]]: CSET's explainer for non-specialists: alignment as the first line of defence, control as the second, and cybersecurity-style safeguards such as least privilege and logging (Oct 2025).
-- [[../Lenses/AICF - Using dangerous AI, but safely|Using Dangerous AI, But Safely?]]: Robert Miles walks through the founding control experiment: trusted and untrusted models, red and blue teams, trusted monitoring, defer to trusted, untrusted monitoring and collusion, and why control won't hold for superintelligence (Nov 2024).
-- [[../Lenses/AICF - Catching AIs red-handed|Catching AIs red-handed]]: Greenblatt and Shlegeris on why catching a model in an attempt changes things: shutting it down, studying the attempt, and using it to stop the next one (2024).
-- [[../Lenses/buck-ai-catastrophes-and-rogue-deployments|AI catastrophes and rogue deployments]] (Noah's CG list 🟢)
-- [[../Lenses/shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled|The case for ensuring that powerful AIs are controlled]] (Noah's CG list 🔴)
-- [[../Lenses/greenblatt-ai-control-improving-safety-despite-intentional-subversion-pdf|Improving Safety Despite Intentional Subversion]] (Noah's CG list 🟡)
-- [[../Lenses/shlegeris-reading-list|AI Control reading list]] (Noah's CG list)
+- [[../../Lenses/AICF - Control in plain words|Control in plain words]]: CSET's explainer for non-specialists: alignment as the first line of defence, control as the second, and cybersecurity-style safeguards such as least privilege and logging (Oct 2025).
+- [[../../Lenses/AICF - Using dangerous AI, but safely|Using Dangerous AI, But Safely?]]: Robert Miles walks through the founding control experiment: trusted and untrusted models, red and blue teams, trusted monitoring, defer to trusted, untrusted monitoring and collusion, and why control won't hold for superintelligence (Nov 2024).
+- [[../../Lenses/AICF - Catching AIs red-handed|Catching AIs red-handed]]: Greenblatt and Shlegeris on why catching a model in an attempt changes things: shutting it down, studying the attempt, and using it to stop the next one (2024).
+- [[../../Lenses/buck-ai-catastrophes-and-rogue-deployments|AI catastrophes and rogue deployments]] (Noah's CG list 🟢)
+- [[../../Lenses/shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled|The case for ensuring that powerful AIs are controlled]] (Noah's CG list 🔴)
+- [[../../Lenses/greenblatt-ai-control-improving-safety-despite-intentional-subversion-pdf|Improving Safety Despite Intentional Subversion]] (Noah's CG list 🟡)
+- [[../../Lenses/shlegeris-reading-list|AI Control reading list]] (Noah's CG list)
 
 ## Tests
 

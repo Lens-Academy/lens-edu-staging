@@ -2,7 +2,7 @@
 id: 13c0e498-e0c4-46ff-a549-cf1c319d2d8e
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the AI ethics and fairness community: its focus on present harms such as bias and surveillance, its main people and organisations, why many members criticise AI safety work, and where the two communities share goals.
 

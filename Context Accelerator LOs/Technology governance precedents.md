@@ -9,7 +9,7 @@ Compare past efforts to govern dangerous technologies, such as nuclear arms cont
 ## Requires
 
 ## Helpful first
-- [[AI governance]]
+- [[../_deprecated/Context Accelerator LOs/AI governance]]
 
 ## Why it matters
 Claims about AI governance often rest on history: that rival states can sign treaties, that scientists can pause their own work, or that rules arrive only after disaster. Knowing what actually happened, and which conditions made it work, lets you judge such claims and see which AI proposals have a track record.
