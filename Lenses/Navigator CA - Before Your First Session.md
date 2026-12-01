@@ -28,4 +28,4 @@ When the team places you in a group, you get access to the group's private Disco
 
 The Tutor, the Lens bot you talk to in Slack DM, posts a **welcome post** in that channel when it is created. The reminders and surveys below come from the same bot. It lists the course, the members and the meeting time, and it shows you as "(Facilitator)". You do not write it. The team also expects you to add your own short welcome in the channel before session 1, in your own words. %% CA: may change %%
 
-**attend every session** is what Lens asks of a navigator. Your group meets with the same navigator for the whole run: six weeks in the Context Accelerator. If you cannot attend, ask for cover early, as in 1.2.
+**Attend every session** is what Lens asks of a navigator. Your group meets with the same navigator for the whole run: six weeks in the Context Accelerator. If you cannot attend, ask for cover early, as in 1.2.
