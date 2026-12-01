@@ -2,24 +2,24 @@
 id: f3957079-f915-41f6-85d7-c6283ab677f1
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what a misaligned AI takeover short of human extinction could look like, and explain the main arguments for and against expecting such an AI to keep humans alive.
 
 ## Requires
-- [[Takeover motive]]
+- [[../../Context Accelerator LOs/Takeover motive]]
 
 ## Helpful first
 - [[Extinction from misaligned AI]]
-- [[Existential risk]]
+- [[../../Context Accelerator LOs/Existential risk]]
 
 ## Why it matters
 How likely you think a takeover AI is to spare humans changes your estimate of extinction risk, but changes the case for preventing takeover much less. Without this distinction, people can mistake "we'd probably survive" for "it wouldn't be that bad", or dismiss the risk because extinction seems unlikely.
 
 ## Lenses
 - [But Why Would the AI Kill Us? (LessWrong)](https://www.lesswrong.com/posts/87EzRDAHkQJptLthE/but-why-would-the-ai-kill-us): Nate Soares's short case that an indifferent AI would use our atoms and remove the risk of us building a rival AI, plus Paul Christiano's top comment arguing that sparing humans is so cheap that slight care or trade could keep many alive, though billions might still die and the future would still be lost; read the post and Christiano's comment (April 2023).
-- [[../Lenses/IABIED - QA - Preserving Humans Negligible|Wouldn't Preserving Humans Be a Negligible Expense?]]: Yudkowsky and Soares on why "it would be cheap" is not a reason, using ants and sugar and the sunlight a Dyson swarm would take from Earth.
-- [[../Lenses/IABIED - QA - Care a Little About Humans|Won't AIs Care at Least a Little About Humans?]]: why a sliver of humanlike care picked up from training might still give humans a terrarium, edited minds or a future they would never choose.
+- [[../../Lenses/IABIED - QA - Preserving Humans Negligible|Wouldn't Preserving Humans Be a Negligible Expense?]]: Yudkowsky and Soares on why "it would be cheap" is not a reason, using ants and sugar and the sunlight a Dyson swarm would take from Earth.
+- [[../../Lenses/IABIED - QA - Care a Little About Humans|Won't AIs Care at Least a Little About Humans?]]: why a sliver of humanlike care picked up from training might still give humans a terrarium, edited minds or a future they would never choose.
 - [Notes on Fatalities from AI Takeover (Redwood Research)](https://blog.redwoodresearch.org/p/notes-on-fatalities-from-ai-takeover): Ryan Greenblatt's estimates of how many people a takeover would kill and why, covering small motives to spare us, trade, rival AIs and violent takeover, and why survivors would still be disempowered (September 2025) (more advanced).
 
 ## Tests

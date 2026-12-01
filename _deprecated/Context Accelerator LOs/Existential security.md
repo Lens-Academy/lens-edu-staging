@@ -2,12 +2,12 @@
 id: c7703871-26db-4f68-aa95-aed264fb2cdc
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why a safe long-term future needs existential risk to fall and stay low, not just each danger to be survived in turn, and what kinds of change could achieve this (what Toby Ord calls existential security).
 
 ## Requires
-- [[Existential risk]]
+- [[../../Context Accelerator LOs/Existential risk]]
 
 ## Helpful first
 
@@ -16,7 +16,7 @@ If you can't picture success, it's easy to aim only at getting past the next dan
 
 ## Lenses
 - [What is existential security? (EA Forum)](https://forum.effectivealtruism.org/posts/gugGJGdakND6HtbDx/what-is-existential-security): Toby Ord's idea of a state where existential risk is low and stays low, why small risks per century add up, and what kinds of work (institutions, norms, resilience) protect the future rather than handle one danger (September 2020).
-- [[../articles/katzke-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory]]: existential security from AI as a goal to aim at, and three routes there (a moratorium, an "AI leviathan" with its lock-in danger, and defensive acceleration); read the Overview, Introduction and "Criteria for a theory of victory", then "Theories of victory for AI governance", skipping the nuclear case study (June 2024).
+- [[../../articles/katzke-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory]]: existential security from AI as a goal to aim at, and three routes there (a moratorium, an "AI leviathan" with its lock-in danger, and defensive acceleration); read the Overview, Introduction and "Criteria for a theory of victory", then "Theories of victory for AI governance", skipping the nuclear case study (June 2024).
 - [High Risk, Low Reward (Practical Ethics blog)](https://blog.uehiro.ox.ac.uk/2023/06/guest-post-high-risk-low-reward-a-challenge-to-the-astronomical-value-of-existential-risk-mitigation/): the leading critic's case that if risk is high now and stays high, cutting today's risk is worth far less than it seems, unless a "time of perils" ends with risk staying low; one side of a live debate (June 2023).
 
 ## Tests

@@ -10,7 +10,7 @@ Set out the objection that concern about AI risk is a Pascal's mugging, and the 
 - [[Subjective probability]]
 
 ## Helpful first
-- [[Expected value]]
+- [[../_deprecated/Context Accelerator LOs/Expected value]]
 
 ## Why it matters
 People often dismiss AI risk as a tiny chance made to look important by enormous stakes. If you can tell when an argument really leans on a tiny probability and when it doesn't, you can answer this objection fairly, without brushing off serious risks or being swayed by inflated ones.

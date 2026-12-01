@@ -2,24 +2,24 @@
 id: ce0a030b-ff20-4d50-af4d-8819dddbe94c
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Calculate an option's expected utility, explain how an expected utility maximizer chooses between gambles, and describe what the von Neumann–Morgenstern theorem and coherence arguments do and don't show about AI systems.
 
 ## Requires
-- [[Utility functions]]
+- [[../../Context Accelerator LOs/Utility functions]]
 
 ## Helpful first
-- [[Subjective probability]]
+- [[../../Context Accelerator LOs/Subjective probability]]
 
 ## Why it matters
 Many arguments about AI risk, including instrumental convergence, model an advanced AI as an expected utility maximizer. If you understand the model, you can follow those arguments and also spot where they rely on assumptions the model doesn't supply, such as what the utility function is about.
 
 ## Lenses
 - [Decision Theory FAQ (LessWrong)](https://www.lesswrong.com/posts/zEWJBFFMvQ835nq6h/decision-theory-faq): what expected utility is and how to calculate it, why utility need not track money, and the von Neumann–Morgenstern axioms and theorem; read sections 4.1, 8.2–8.4 and 8.6.3 (the Allais paradox) (February 2013).
-- [[../Lenses/yudkowsky-coherent-decisions-imply-consistent-utilities|Coherent Decisions Imply Consistent Utilities]]: why agents that don't shoot themselves in the foot behave as if maximizing expected utility, from money pumps to the Allais paradox; read "Why not circular preferences?", "Probabilities and expected utility" (up to "Probabilities summing to 1") and "The Allais Paradox" (2017).
-- [[../Lenses/shah-coherence-arguments-do-not-entail-goal-directed-behavior|Coherence Arguments Do Not Entail Goal-Directed Behavior]]: any behaviour can be described as maximizing some utility function, so the label alone doesn't imply goals, power-seeking or danger; an influential critique (2018).
-- [[../Lenses/katjagrace-coherence-arguments-imply-a-force-for-goal-directed-behavior|Coherence Arguments Imply a Force for Goal-Directed Behavior]]: a reply to Shah arguing that pressure toward coherence still pushes real agents toward goal-directedness; the other side of the debate (2021).
+- [[../../Lenses/yudkowsky-coherent-decisions-imply-consistent-utilities|Coherent Decisions Imply Consistent Utilities]]: why agents that don't shoot themselves in the foot behave as if maximizing expected utility, from money pumps to the Allais paradox; read "Why not circular preferences?", "Probabilities and expected utility" (up to "Probabilities summing to 1") and "The Allais Paradox" (2017).
+- [[../../Lenses/shah-coherence-arguments-do-not-entail-goal-directed-behavior|Coherence Arguments Do Not Entail Goal-Directed Behavior]]: any behaviour can be described as maximizing some utility function, so the label alone doesn't imply goals, power-seeking or danger; an influential critique (2018).
+- [[../../Lenses/katjagrace-coherence-arguments-imply-a-force-for-goal-directed-behavior|Coherence Arguments Imply a Force for Goal-Directed Behavior]]: a reply to Shah arguing that pressure toward coherence still pushes real agents toward goal-directedness; the other side of the debate (2021).
 
 ## Tests
 

@@ -10,7 +10,7 @@ Describe where the US and China each stand in AI as of November 2026: who leads 
 - [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
 
 ## Helpful first
-- [[Export controls]]
+- [[../_deprecated/Context Accelerator LOs/Export controls]]
 - [[../_deprecated/Context Accelerator LOs/Chinese AI developers]]
 
 ## Why it matters

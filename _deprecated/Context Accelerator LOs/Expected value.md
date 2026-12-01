@@ -2,22 +2,22 @@
 id: e84dc325-299a-4297-94e3-282739c37c20
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Compare uncertain options by expected value, explain why a bet that will probably fail can still be worth taking, and recognise the main ways expected-value reasoning goes wrong.
 
 ## Requires
 
 ## Helpful first
-- [[Subjective probability]]
+- [[../../Context Accelerator LOs/Subjective probability]]
 
 ## Why it matters
 People working on AI risk often compare projects and risks by expected value, for example backing several long shots because one success could outweigh many failures. Understanding this lets you follow and question those choices, and notice when a guessed tiny probability is carrying a huge conclusion.
 
 ## Lenses
-- [[../Lenses/probablygood-expected-value-why-probabilities-can-help-us-make-better-career-decisions|Expected Value]]: what expected value is and how to calculate it, with a lottery ticket and a comparison of two career paths (2023).
+- [[../../Lenses/probablygood-expected-value-why-probabilities-can-help-us-make-better-career-decisions|Expected Value]]: what expected value is and how to calculate it, with a lottery ticket and a comparison of two career paths (2023).
 - [Hits-based giving (Effective Altruism Forum)](https://forum.effectivealtruism.org/posts/badD656AemGYnraMt/hits-based-giving): Holden Karnofsky on why a funder should back projects that will probably fail, when a few big successes carry the whole portfolio; read "The basic case for hits-based giving" (April 2016).
-- [[../video_transcripts/robert-miles-ai-safety-is-ai-safety-a-pascals-mugging|Is AI Safety a Pascal's Mugging?]]: Robert Miles on Pascal's wager and mugging, why huge stakes can't stand in for evidence, and why a real 1-in-100 risk is different from a mugger's threat.
+- [[../../video_transcripts/robert-miles-ai-safety-is-ai-safety-a-pascals-mugging|Is AI Safety a Pascal's Mugging?]]: Robert Miles on Pascal's wager and mugging, why huge stakes can't stand in for evidence, and why a real 1-in-100 risk is different from a mugger's threat.
 - [Why We Can't Take Expected Value Estimates Literally (GiveWell)](https://blog.givewell.org/2011/08/18/why-we-cant-take-expected-value-estimates-literally-even-when-theyre-unbiased/): Holden Karnofsky on why a rough estimate built from guesses shouldn't decide a choice on its own, and how this defuses Pascal's mugging; read from the start through the section "Pascal's Mugging" (August 2011).
 - [Tiny Probabilities of Great Value (Utilitarianism.net)](https://www.utilitarianism.net/guest-essays/expected-value-fanaticism): Petra Kosonen on "fanaticism", where expected value always favours a tiny chance of a vast payoff, and proposed fixes such as capping value or ignoring very small probabilities; read the first section and "Alternatives to fanaticism" (2025).
 
