@@ -7,7 +7,7 @@ courses:
 Describe what happened in the July 2026 Hugging Face hack, and judge which conclusions about AI risk it supports and which it doesn't.
 
 ## Requires
-- [[AI agents]]
+- [[../_deprecated/Context Accelerator LOs/AI agents]]
 
 ## Helpful first
 - [[Specification gaming]]

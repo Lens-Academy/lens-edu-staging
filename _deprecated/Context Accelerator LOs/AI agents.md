@@ -2,12 +2,12 @@
 id: a4ac5e90-cd4e-493f-b8df-6601117eddb3
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how scaffolding turns a language model into an AI agent that uses tools, memory and a loop to carry out multistep tasks, and tell this sense of "agent" apart from the decision-theoretic one.
 
 ## Requires
-- [[Large language models]]
+- [[../../Context Accelerator LOs/Large language models]]
 
 ## Helpful first
 - [[Agents and goals]]
@@ -16,12 +16,12 @@ Explain how scaffolding turns a language model into an AI agent that uses tools,
 A person reads a chatbot's reply before anything happens; an agent's actions often take effect with no one checking. Knowing how agents are built shows you where their abilities come from, why a model can get more capable without retraining, and where monitors and permissions can stop a harmful action.
 
 ## Lenses
-- [[../Lenses/XLab Control - systems-architecture|A basic systems architecture for AI agents]]: the model, the scaffold that runs the loop, and where the code runs.
+- [[../../Lenses/XLab Control - systems-architecture|A basic systems architecture for AI agents]]: the model, the scaffold that runs the loop, and where the code runs.
 - https://www.anthropic.com/engineering/building-effective-agents: tools, memory, and the difference between workflows and agents (December 2024).
 - https://lilianweng.github.io/posts/2023-06-23-agent/: planning, memory and tool use in LLM agents (June 2023).
-- [[../Lenses/AI Safety Atlas - Capabilities - Current Capabilities|What AI can do today]]: tool use and coding agents, as of late 2025.
-- [[../Lenses/AICF - How three AI companies monitor their agents|How three AI companies monitor their agents]]: what oversight of agents looked like in 2026.
-- [[../Lenses/sarah-what-is-ai-scaffolding|What is AI scaffolding?]] (Noah's CG list)
+- [[../../Lenses/AI Safety Atlas - Capabilities - Current Capabilities|What AI can do today]]: tool use and coding agents, as of late 2025.
+- [[../../Lenses/AICF - How three AI companies monitor their agents|How three AI companies monitor their agents]]: what oversight of agents looked like in 2026.
+- [[../../Lenses/sarah-what-is-ai-scaffolding|What is AI scaffolding?]] (Noah's CG list)
 
 ## Tests
 #### Question: Choice

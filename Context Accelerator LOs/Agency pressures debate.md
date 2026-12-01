@@ -2,7 +2,7 @@
 id: 727f4e7b-ff7c-479d-8634-ceb0b526d8f6
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main positions on whether advanced AI will be, and should be, autonomous and goal-directed, and the arguments for each, now that companies are already deploying AI agents.
 
@@ -16,9 +16,9 @@ Describe the main positions on whether advanced AI will be, and should be, auton
 Many AI risk arguments, such as instrumental convergence, assume AI that pursues goals over long periods. As of late 2026, companies already deploy agents that complete tasks taking people many hours, but how goal-directed future systems will be, and whether tool-like designs stay viable, is still debated. This debate helps you judge which risk arguments fit the systems being built.
 
 ## Lenses
-- [[../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs]]: the classic case that tool AIs lose out to agents: what "tool AI" means (Karnofsky's Google Maps example), why humans in the loop become the bottleneck, and why agency also makes AI smarter. Read the opening through "Economic" and the first part of "Intelligence", up to "every sufficiently hard problem becomes a reinforcement learning problem" (2016).
-- [[../Lenses/shah-will-humans-build-goal-directed-agents|Will Humans Build Goal-Directed Agents?]]: Rohin Shah weighs the arguments for goal-directed AI (economic efficiency, beating human performance, reinforcement learning, evolution's example) and asks how far each really goes, including agents that act without being goal-directed (2019).
-- [[../Lenses/carlsmith-is-power-seeking-ai-an-existential-risk|Is Power-Seeking AI an Existential Risk?]]: Section 3, "Incentives", only: reasons we might not build agentic planners, then three reasons we probably will (usefulness, available techniques, agency arising as a byproduct), and how a system of non-agentic parts can act as an agent (2021).
+- [[../../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs]]: the classic case that tool AIs lose out to agents: what "tool AI" means (Karnofsky's Google Maps example), why humans in the loop become the bottleneck, and why agency also makes AI smarter. Read the opening through "Economic" and the first part of "Intelligence", up to "every sufficiently hard problem becomes a reinforcement learning problem" (2016).
+- [[../../Lenses/shah-will-humans-build-goal-directed-agents|Will Humans Build Goal-Directed Agents?]]: Rohin Shah weighs the arguments for goal-directed AI (economic efficiency, beating human performance, reinforcement learning, evolution's example) and asks how far each really goes, including agents that act without being goal-directed (2019).
+- [[../../Lenses/carlsmith-is-power-seeking-ai-an-existential-risk|Is Power-Seeking AI an Existential Risk?]]: Section 3, "Incentives", only: reasons we might not build agentic planners, then three reasons we probably will (usefulness, available techniques, agency arising as a byproduct), and how a system of non-agentic parts can act as an agent (2021).
 - [Reframing Superintelligence: Comprehensive AI Services as General Intelligence (LessWrong)](https://www.lesswrong.com/posts/x3fNwSe5aWZb5yXEG): Rohin Shah's summary of Drexler's CAIS proposal, that superhuman capability could come from many bounded AI services rather than one general agent, why that might be safer, and Shah's doubts; the post only, not the comments (January 2019).
 
 ## Tests

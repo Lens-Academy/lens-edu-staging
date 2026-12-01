@@ -2,12 +2,12 @@
 id: 75f1f5e0-38ee-4f50-8e21-71a0c9f773a5
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what AI-driven robots can and can't do as of late 2026, why robotics has lagged AI that works with text and code, and how physical capability affects AI's economic impact and risk.
 
 ## Requires
-- [[Machine learning]]
+- [[../../Context Accelerator LOs/Machine learning]]
 
 ## Helpful first
 
@@ -18,7 +18,7 @@ An AI that can only use computers still depends on people for physical work: bui
 - [Why Do Humanoid Robots Still Struggle With the Small Stuff? (Quanta Magazine)](https://www.quantamagazine.org/why-do-humanoid-robots-still-struggle-with-the-small-stuff-20260313/): how humanoids got better (learned control, simulation, vision-language-action models), why handling force and touch is still hard, and why leading roboticists see control software, not hardware, as the bottleneck (March 2026).
 - [Where Autonomy Works: Evaluating Robot Capabilities in 2026 (Epoch AI)](https://epoch.ai/publications/where-autonomy-works-evaluating-robot-capabilities-in-2026): a task-by-task check of what robots can really do without human help: navigation is deployed, manipulation mostly works only in controlled settings, and home chores are still in the lab. Read the introduction and key takeaways and the Household section (February 2026).
 - [Fully Autonomous Robots Are Much Closer Than You Think: Sergey Levine (Dwarkesh Podcast)](https://www.dwarkesh.com/p/sergey-levine): a leading robot-learning researcher on how much less data robots have than language models, and how vision-language-action models build on pretrained vision-language models. Listen to or read 00:17:25–00:45:37 (September 2025).
-- [[../Lenses/AIF - The Industrial Explosion|The Industrial Explosion]]: why physical automation comes after cognitive automation, how AI could first direct human workers, and why robots that can build robots would matter for growth and for AI takeover. Read up to the end of "Fully autonomous robot factories" (May 2025).
+- [[../../Lenses/AIF - The Industrial Explosion|The Industrial Explosion]]: why physical automation comes after cognitive automation, how AI could first direct human workers, and why robots that can build robots would matter for growth and for AI takeover. Read up to the end of "Fully autonomous robot factories" (May 2025).
 
 ## Tests
 #### Question: Choice

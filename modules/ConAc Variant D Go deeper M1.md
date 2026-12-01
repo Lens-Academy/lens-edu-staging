@@ -30,10 +30,10 @@ slug:: reinforcement-learning-and-reasoning
 # Submodule: Measuring and using AI
 slug:: measuring-and-using-ai
 
-## LO: [[../Context Accelerator LOs/Benchmarks]]
-## LO: [[../Context Accelerator LOs/Robotics]]
+## LO: [[../_deprecated/Context Accelerator LOs/Benchmarks]]
+## LO: [[../_deprecated/Context Accelerator LOs/Robotics]]
 ## LO: [[../Context Accelerator LOs/AI in science]]
-## LO: [[../Context Accelerator LOs/Beyond LLMs]]
+## LO: [[../_deprecated/Context Accelerator LOs/Beyond LLMs]]
 
 # Submodule: Where progress comes from
 slug:: where-progress-comes-from

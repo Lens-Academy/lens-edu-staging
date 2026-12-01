@@ -2,12 +2,12 @@
 id: e875e7c3-8148-41e5-aede-8ebc47dcef70
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe roughly how many people and businesses use AI as of late 2026, what they mainly use it for, how use differs between countries, firms and people, and why the speed of adoption matters.
 
 ## Requires
-- [[Current AI capabilities]]
+- [[../../Context Accelerator LOs/Current AI capabilities]]
 
 ## Helpful first
 
@@ -19,7 +19,7 @@ AI changes the economy only as fast as people and organizations actually put it 
 - [How people are using ChatGPT (OpenAI)](https://openai.com/index/how-people-are-using-chatgpt/): OpenAI's study of 1.5 million conversations. About 70% are not about work, most are practical guidance, information seeking or writing, and growth is fastest in lower-income countries (September 2025).
 - [Anthropic Economic Index report: Learning curves (Anthropic)](https://www.anthropic.com/research/economic-index-march-2026-report): what people and businesses use Claude for. Coding is about a third of Claude.ai chats, API use hands off whole tasks more often, and use is concentrated across countries. Read "What has changed since our last report" (March 2026).
 - [Monitoring AI Adoption in the U.S. Economy (Federal Reserve Board)](https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-20260403.html): compares three US surveys (about 18% of firms, 41% of workers, 78% of workers at firms using AI) and explains why counting firms, workers or employment gives such different answers. Also covers firm size and industry (April 2026).
-- [[../Lenses/narayanan-a-guide-to-understanding-ai-as-normal-technology|A Guide to AI as Normal Technology]]: the skeptics' case that "deployment is not diffusion" and that headline user counts overstate real adoption, and why AI adoption still feels so fast. Read "The surreal debate about the speed of diffusion" and "Why AI adoption hits different" (September 2025).
+- [[../../Lenses/narayanan-a-guide-to-understanding-ai-as-normal-technology|A Guide to AI as Normal Technology]]: the skeptics' case that "deployment is not diffusion" and that headline user counts overstate real adoption, and why AI adoption still feels so fast. Read "The surreal debate about the speed of diffusion" and "Why AI adoption hits different" (September 2025).
 
 ## Tests
 

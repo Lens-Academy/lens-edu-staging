@@ -2,7 +2,7 @@
 id: b071f8a8-248e-46f0-a7ba-5f79e04f59e2
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main positions on whether and how fast AI will replace human jobs, the arguments for each, what the evidence shows so far, and the main political responses.
 
