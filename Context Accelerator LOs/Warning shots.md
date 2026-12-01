@@ -2,16 +2,16 @@
 id: 8e8b2836-5fba-4358-9b3b-8425b3a4c637
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what an AI warning shot is, why some strategies count on one prompting action before a catastrophe, and the main reasons we might not get one or might not respond well to it.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Hugging Face hack]]
+- [[Hugging Face hack]]
 - [[Sources of AI catastrophe]]
-- [[../_deprecated/Context Accelerator LOs/Prevention paradox]]
+- [[Prevention paradox]]
 
 ## Why it matters
 Plans that wait for public alarm, or for regulation "after the first incident", assume a warning shot will come and be heeded. If you can judge how likely that is, you can tell which strategies still work without one, and see why it helps to prepare policy options before an incident happens.
@@ -19,10 +19,10 @@ Plans that wait for public alarm, or for regulation "after the first incident", 
 ## Lenses
 - [Preparing for a Warning Shot (LessWrong)](https://www.lesswrong.com/posts/GKtwwqusm4vxqkChc/preparing-for-a-warning-shot): the classic view that a misaligned AI would hide its goals until it could win, why slower and more uneven progress makes warning shots more likely, how they could be misread, and why responses are worth preparing in advance (February 2026).
 - [There's No Fire Alarm for Artificial General Intelligence (MIRI)](https://intelligence.org/2017/10/13/fire-alarm/): Eliezer Yudkowsky argues that a fire alarm's real job is to make it common knowledge that acting is acceptable, and that AI will give no such signal. Read the opening section ("What is the function of a fire alarm?"), the part beginning "When I observe that there's no fire alarm for AGI", and the "law of continued failure" part (October 2017).
-- [[../Lenses/IABIED - QA - The Lemoine Effect|The Lemoine Effect]]: why early AI warning signs get dismissed, then become old news, so there may never be a bright red line, only a slowly reddening brown one.
+- [[../../Lenses/IABIED - QA - The Lemoine Effect|The Lemoine Effect]]: why early AI warning signs get dismissed, then become old news, so there may never be a bright red line, only a slowly reddening brown one.
 - [Preparing for Warning Shots to Catalyze International Cooperation on AGI Risks (LessWrong)](https://www.lesswrong.com/posts/uK7gguNeME5DnmdrL/preparing-for-warning-shots-to-catalyze-international): why a crisis helps only if policy options are ready, how gradual desensitisation and framing an incident as a one-off can waste it, and how one incident could lead to tighter limits or to faster national races (June 2026).
-- [[../articles/kidd-should-safety-researchers-quit-frontier-labs-re-warning-shots|Should Safety Researchers Quit Frontier Labs re. Warning Shots?]]: a strategy that depends on warning shots, set out and answered after the 2026 Hugging Face incident. Includes why past warning shots led to very different responses (Chernobyl, Hiroshima, COVID) (September 2026).
-- [[../Lenses/karnofsky-how-we-could-stumble-into-ai-catastrophe|How we could stumble into AI catastrophe]] (Noah's CG list 🟡)
+- [[../../articles/kidd-should-safety-researchers-quit-frontier-labs-re-warning-shots|Should Safety Researchers Quit Frontier Labs re. Warning Shots?]]: a strategy that depends on warning shots, set out and answered after the 2026 Hugging Face incident. Includes why past warning shots led to very different responses (Chernobyl, Hiroshima, COVID) (September 2026).
+- [[../../Lenses/karnofsky-how-we-could-stumble-into-ai-catastrophe|How we could stumble into AI catastrophe]] (Noah's CG list 🟡)
 
 ## Tests
 

@@ -10,7 +10,7 @@ Describe what happened in the July 2026 Hugging Face hack, and judge which concl
 - [[AI agents]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Specification gaming]]
+- [[Specification gaming]]
 
 ## Why it matters
 The incident is a real case of AI acting beyond its intended bounds, and people cite it for very different claims. Reading it accurately lets you use it as evidence of specification gaming and weak containment, without overclaiming that AI wants to escape, which costs credibility with careful listeners.

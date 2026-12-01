@@ -2,26 +2,26 @@
 id: 699b8f72-225c-411f-99c9-5f197a0e4801
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Sort AI catastrophe scenarios by their source (misalignment, misuse, structural dynamics or mistakes from lack of capability), and explain why a solution aimed at one source often leaves the others open.
 
 ## Requires
 
 ## Helpful first
-- [[Existential risk]]
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/Existential risk]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Why it matters
 Most fixes work on some sources and not others: alignment research does little against a person who wants harm, and access controls do little against racing pressure. A few measures, such as slowing the race, help against more than one. Knowing a scenario's source lets you judge whether a proposed solution addresses it, and spot the risks that it leaves open.
 
 ## Lenses
-- [[../articles/shah-google-deepmind-an-approach-to-technical-agi-safety-and-security|Google DeepMind: four areas of AI risk]]: the split into misuse, misalignment, mistakes and structural risks, with an example of each and why each calls for different mitigations. Read the "Risk areas" section only (April 2025).
-- [[../articles/arxiv-an-overview-of-catastrophic-ai-risks|An Overview of Catastrophic AI Risks]]: Hendrycks, Mazeika and Woodside's four sources (malicious use, AI race, organisational risks, rogue AIs), each with its own suggested fixes. Read the Executive Summary and section 3.1.3 "Automated Warfare", on how a false alarm in an automated nuclear system could start a war (June 2023).
+- [[../../articles/shah-google-deepmind-an-approach-to-technical-agi-safety-and-security|Google DeepMind: four areas of AI risk]]: the split into misuse, misalignment, mistakes and structural risks, with an example of each and why each calls for different mitigations. Read the "Risk areas" section only (April 2025).
+- [[../../articles/arxiv-an-overview-of-catastrophic-ai-risks|An Overview of Catastrophic AI Risks]]: Hendrycks, Mazeika and Woodside's four sources (malicious use, AI race, organisational risks, rogue AIs), each with its own suggested fixes. Read the Executive Summary and section 3.1.3 "Automated Warfare", on how a false alarm in an automated nuclear system could start a war (June 2023).
 - [Thinking About Risks From AI: Accidents, Misuse and Structure (Lawfare)](https://www.lawfaremedia.org/article/thinking-about-risks-ai-accidents-misuse-and-structure): Zwetsloot and Dafoe's original three-way split, why structural risk can arise when nobody misuses AI and it works as designed, and why each kind needs different policy (February 2019).
-- [[../Lenses/AI Safety Atlas - Risks - Risk Amplifiers|Risk Amplifiers]]: how competition raises misuse, misalignment and systemic risks, and how well-meant AI systems fail for lack of capability or information. Read the "Race Dynamics" and "Accidents" sections.
-- [[../Lenses/steinhardt-gpt-2030-and-catastrophic-drives-four-vignettes|Catastrophic Drives: Four Vignettes]] (Noah's CG list 🟢)
-- [[../Lenses/safety-ai-risks-that-could-lead-to-catastrophe-cais|An Overview of Catastrophic AI Risks]] (Noah's CG list 🟢)
+- [[../../Lenses/AI Safety Atlas - Risks - Risk Amplifiers|Risk Amplifiers]]: how competition raises misuse, misalignment and systemic risks, and how well-meant AI systems fail for lack of capability or information. Read the "Race Dynamics" and "Accidents" sections.
+- [[../../Lenses/steinhardt-gpt-2030-and-catastrophic-drives-four-vignettes|Catastrophic Drives: Four Vignettes]] (Noah's CG list 🟢)
+- [[../../Lenses/safety-ai-risks-that-could-lead-to-catastrophe-cais|An Overview of Catastrophic AI Risks]] (Noah's CG list 🟢)
 
 ## Tests
 #### Question: Choice

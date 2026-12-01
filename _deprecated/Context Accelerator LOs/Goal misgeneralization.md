@@ -10,7 +10,7 @@ Explain how a model can learn a goal that fits its training but leads it to comp
 - [[Inner and outer alignment]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Specification gaming]]
+- [[Specification gaming]]
 
 ## Why it matters
 A correct reward signal does not guarantee that a model learns the intended goal. Knowing this, you can see why good behaviour in training is weak evidence of alignment, and why a capable system needs testing in unfamiliar situations before it is trusted with them.

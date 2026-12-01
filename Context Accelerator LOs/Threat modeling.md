@@ -2,7 +2,7 @@
 id: 8ba005ab-eed3-4b46-99fd-fa6071569469
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Break a path to AI-enabled catastrophe into concrete steps, such as capability, motive, access and failure to respond, and use that breakdown to find where an intervention could stop it.
 
@@ -15,9 +15,9 @@ Break a path to AI-enabled catastrophe into concrete steps, such as capability, 
 A vague sense that AI is dangerous doesn't tell you what to do. Breaking a path into steps shows which defenses, such as capability tests, securing model weights or DNA synthesis screening, act on which step, so you can judge a proposal by where it cuts the path and what it leaves open.
 
 ## Lenses
-- [[../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]]: read section 2, "A surprising and terrible empowerment" (Misuse for destruction, then Defenses). Breaks AI-enabled bioterrorism into motive, ability and materials, explains uplift beyond what search gives, and sets model guardrails, gene synthesis screening and biodefense against different steps (2026).
+- [[../../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]]: read section 2, "A surprising and terrible empowerment" (Misuse for destruction, then Defenses). Breaks AI-enabled bioterrorism into motive, ability and materials, explains uplift beyond what search gives, and sets model guardrails, gene synthesis screening and biodefense against different steps (2026).
 - [Activating AI Safety Level 3 protections (Anthropic)](https://www.anthropic.com/news/activating-asl3-protections): a lab states its threat models (help with end-to-end weapons workflows; theft of model weights), explains how a capability threshold triggered safeguards, and lists the layers: classifiers, monitoring and egress limits on weights (May 2025; the policy has since been revised).
-- [[../Lenses/shlegeris-ai-catastrophes-and-rogue-deployments|AI catastrophes and rogue deployments]]: splits misaligned-AI catastrophe into two steps, first escaping safety measures through weight exfiltration or an unmonitored internal run, then causing harm. Argues the first step is easy and the second hard, which is why monitoring targets the escape (June 2024).
+- [[../../Lenses/shlegeris-ai-catastrophes-and-rogue-deployments|AI catastrophes and rogue deployments]]: splits misaligned-AI catastrophe into two steps, first escaping safety measures through weight exfiltration or an unmonitored internal run, then causing harm. Argues the first step is easy and the second hard, which is why monitoring targets the escape (June 2024).
 
 ## Tests
 

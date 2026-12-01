@@ -10,7 +10,7 @@ Explain how AI can scale up both cyberattacks and cyber defense, whether directe
 
 ## Helpful first
 - [[../../Context Accelerator LOs/Current AI capabilities]]
-- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
+- [[Sources of AI catastrophe]]
 
 ## Why it matters
 Cyberattacks are one of the places where AI misuse is already happening, so they show early what AI-enabled harm looks like. Knowing how it works helps you judge claims about AI hacking, see why securing model weights matters, and understand how hacking skills could help a misaligned AI escape control.

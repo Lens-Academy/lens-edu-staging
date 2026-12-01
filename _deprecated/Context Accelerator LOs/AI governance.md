@@ -9,7 +9,7 @@ Explain what AI governance covers and compare its main levers, from company poli
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
+- [[Sources of AI catastrophe]]
 
 ## Why it matters
 Many proposals to reduce AI risk work through some governance lever. Knowing the levers lets you see which actors a proposal depends on, what it can and can't reach, and where it might fail, so you can judge proposals and choose where your own work fits.

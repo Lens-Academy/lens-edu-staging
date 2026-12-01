@@ -38,8 +38,8 @@ slug:: 2-3-how-fast-it-could-go
 slug:: 2-4-agents-and-goals{--{"author":"James's AI","timestamp":1796156793329}@@
 
 ## LO: [[../_deprecated/Context Accelerator LOs/Agents and goals]]
-## LO: [[../Context Accelerator LOs/Terminal and instrumental goals]]
-## LO: [[../Context Accelerator LOs/Utility functions]]
+## LO: [[../_deprecated/Context Accelerator LOs/Terminal and instrumental goals]]
+## LO: [[../_deprecated/Context Accelerator LOs/Utility functions]]
 
 --}{++{"author":"James's AI","timestamp":1796156793329}@@
 
@@ -48,5 +48,5 @@ slug:: 2-4-agents-and-goals{--{"author":"James's AI","timestamp":1796156793329}@
 slug:: 2-5-what-alignment-means
 
 {--{"author":"James's AI","timestamp":1796156793329}@@## LO: [[../_deprecated/Context Accelerator LOs/Alignment to whom]]
-## LO: [[../Context Accelerator LOs/Sources of AI catastrophe]]
+## LO: [[../_deprecated/Context Accelerator LOs/Sources of AI catastrophe]]
 --}
