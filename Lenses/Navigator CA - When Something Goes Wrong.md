@@ -11,7 +11,7 @@ tags:
 ---
 #### Text
 content::
-**A live problem close to a session?** Post in #9-nav-team right away. If you need cover inside 2 hours, the request is refused, so post in the Session Cover Requests thread there. For everything else, ask the **Tutor** first. It is one conversation for each person. Reach it on the Lens website chat page or in a Discord DM. On /navigate, the Resources card has "Take the tour" and "Ask the Lens team". Both open the Tutor. A navigator asks it things like:
+**A live problem close to a session?** Post in #nav-team right away. If you need cover inside 2 hours, the request is refused, so post in #nav-cover-requests. For everything else, ask the **Tutor** first. It is one conversation for each person. Reach it on the Lens website chat page or in a Slack DM. On [/navigate](https://lensacademy.org/navigate), the Resources card has "Take the tour" and "Ask the Lens team". Both open the Tutor. A navigator asks it things like:
 
 - what is in my next session doc
 - how is my group doing, who is missing

@@ -15,4 +15,4 @@ content::
 
 **survey line.** About 90 minutes after the start, the Tutor sends you a short facilitator survey by DM and email. Fill it in while the session is fresh. Learners get their own survey by DM. Your session doc may show a "Post-session survey:" line with their link. You do not post it yourself, and you can remind learners to answer.
 
-On /navigate, the Your runs card shows each group's attendance and your rating. A rating appears only after three different learners have rated you. You never see who wrote a comment.
+On [/navigate](https://lensacademy.org/navigate), the Your runs card shows each group's attendance and your rating. A rating appears only after three different learners have rated you. You never see who wrote a comment.
