@@ -391,6 +391,8 @@ The core expectations of the **replacement doctrine**, taken from the paper’s 
 
 </callout>{++{"author":"Ahmed","timestamp":1796156488323}@@
 
+#### Text
+content::
 **A question to consider:** Could AI remain under human control while transforming society so radically that our current economic and political systems no longer function in the same way?++}
 
 #### Article
