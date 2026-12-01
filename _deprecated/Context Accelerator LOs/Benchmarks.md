@@ -2,12 +2,12 @@
 id: f19a40ad-d405-4501-a6c9-2e3ab9f0e676
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how benchmarks are used to measure AI capabilities, and judge what a benchmark score does and doesn't tell you about a model's abilities in real use.
 
 ## Requires
-- [[Machine learning]]
+- [[../../Context Accelerator LOs/Machine learning]]
 
 ## Helpful first
 
@@ -15,7 +15,7 @@ Explain how benchmarks are used to measure AI capabilities, and judge what a ben
 AI labs, journalists and researchers report progress as benchmark scores, and debates about how fast AI is advancing lean on them. Labs also use tests to decide what safeguards a model needs. Knowing how scores can be inflated or miss real-world skill helps you tell a real jump in ability from a number that mostly reflects the test.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Evaluations - Benchmarks|Benchmarks]]: what a benchmark is and how benchmarks shape AI progress; examples such as MMLU and the "Google-proof" GPQA; FrontierMath going from under 2% to 25% in months; and the limits: training-data contamination, memorisation versus understanding, and why better benchmarks still aren't enough (examples up to early 2025).
+- [[../../Lenses/AI Safety Atlas - Evaluations - Benchmarks|Benchmarks]]: what a benchmark is and how benchmarks shape AI progress; examples such as MMLU and the "Google-proof" GPQA; FrontierMath going from under 2% to 25% in months; and the limits: training-data contamination, memorisation versus understanding, and why better benchmarks still aren't enough (examples up to early 2025).
 - [GPT-4 and professional benchmarks: the wrong answer to the wrong question (AI as Normal Technology)](https://www.normaltech.ai/p/gpt-4-and-professional-benchmarks): two well-known critics show GPT-4 solving old coding problems but none published after its training cutoff, and argue that human exams like the bar don't measure real professional skill in a model (March 2023).
 - [The real reason AI benchmarks haven't reflected economic impacts (Epoch AI)](https://epoch.ai/gradient-updates/the-real-reason-ai-benchmarks-havent-reflected-economic-impacts): why benchmarks have been built from short, well-specified tasks "just within reach" rather than realistic work, and so say little about real-world usefulness (March 2025).
 - [Why benchmarking is hard (Epoch AI)](https://epoch.ai/gradient-updates/why-benchmarking-is-hard): how prompts, settings, scaffolds and API providers can shift a model's score by 10 points or more, and why small gaps between models are often within noise (December 2025) (more advanced).

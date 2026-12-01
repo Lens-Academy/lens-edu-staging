@@ -2,21 +2,21 @@
 id: 7cf27f93-c438-4cee-b3c7-a882a4c0f45a
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Plan work by starting from an outcome you want and reasoning backward to what must happen first, and judge when working forward from what you can do now is the better approach.
 
 ## Requires
 
 ## Helpful first
-- [[Theory of change]]
+- [[../../Context Accelerator LOs/Theory of change]]
 
 ## Why it matters
 In a young field like AI safety, it is easy to pick projects because they are ready to start rather than because they lead anywhere. Backchaining lets you check whether your work connects to an outcome you care about, and shows gaps that nobody is working on.
 
 ## Lenses
-- [[../Lenses/swartz-theory-of-change-aaron-swartzs-raw-thought|Theory of Change and Backchaining]]: Aaron Swartz contrasts working forward from what you know how to do with working backward from the goal, asking "concretely, how does one achieve that?" at each step (2010).
-- [[../articles/ross-what-i-want-you-to-do-when-i-tell-you-to-think-about-your-theory-of-change-more-carefully|Think About Your Theory of Change More Carefully]]: weak and strong AI safety project plans side by side, and why the strong ones backchain from what "winning" looks like to the step a project fills (September 2026).
+- [[../../Lenses/swartz-theory-of-change-aaron-swartzs-raw-thought|Theory of Change and Backchaining]]: Aaron Swartz contrasts working forward from what you know how to do with working backward from the goal, asking "concretely, how does one achieve that?" at each step (2010).
+- [[../../articles/ross-what-i-want-you-to-do-when-i-tell-you-to-think-about-your-theory-of-change-more-carefully|Think About Your Theory of Change More Carefully]]: weak and strong AI safety project plans side by side, and why the strong ones backchain from what "winning" looks like to the step a project fills (September 2026).
 - [Have an Unreasonably Specific Story About the Future (LessWrong)](https://www.lesswrong.com/posts/8t8jdTyq6X2B7D8St/have-an-unreasonably-specific-story-about-the-future): backchaining from reducing AI existential risk to two critical paths, then testing each link of a plan, with AI control and biorisk evaluations as examples (April 2026).
 - [Backchaining in Strategy (LessWrong)](https://www.lesswrong.com/posts/DwoPGM8ytBCXrZpM7/backchaining-in-strategy): when backchaining fails, for long-term goals with many unknown unknowns, and why building general advantage can work better; the comments add ways to combine the two (February 2018).
 

@@ -6,11 +6,11 @@ tags:
   - wip
 ---
 # LO: [[../Context Accelerator LOs/S-risks]]
-# LO: [[../Context Accelerator LOs/Distillation]]
-# LO: [[../Context Accelerator LOs/Beyond LLMs]]
+# LO: [[../_deprecated/Context Accelerator LOs/Distillation]]
+# LO: [[../_deprecated/Context Accelerator LOs/Beyond LLMs]]
 # LO: [[../Context Accelerator LOs/AI in science]]
-# LO: [[../Context Accelerator LOs/Key AI milestones]]
+# LO: [[../_deprecated/Context Accelerator LOs/Key AI milestones]]
 # LO: [[../Context Accelerator LOs/Growth in training compute]]
 # LO: [[../Context Accelerator LOs/Algorithmic progress]]
 # LO: [[../Context Accelerator LOs/Scaling laws]]
-# LO: [[../Context Accelerator LOs/Data centers and energy]]
+# LO: [[../_deprecated/Context Accelerator LOs/Data centers and energy]]

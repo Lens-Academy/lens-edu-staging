@@ -2,13 +2,13 @@
 id: 605758ea-5967-49df-8f6f-a4d1d23fc4e2
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Weigh AI's benefits against its risks: explain the main arguments that faster development saves lives and that slower development lowers existential risk, and what each argument depends on.
 
 ## Requires
-- [[Why AI gets built]]
-- [[Existential risk]]
+- [[../../Context Accelerator LOs/Why AI gets built]]
+- [[../../Context Accelerator LOs/Existential risk]]
 
 ## Helpful first
 
@@ -18,9 +18,9 @@ Debates about pausing, regulating or speeding up AI usually turn on two question
 ## Lenses
 - [Astronomical Waste (Nick Bostrom)](https://nickbostrom.com/astronomical/waste.html): the classic argument that, if all future generations count equally, a single point of existential risk outweighs millions of years of delay, and why a view centred on people alive today must weigh speed against safety instead (2003).
 - [Optimal Timing for Superintelligence (Nick Bostrom)](https://nickbostrom.com/optimal.pdf): the case for building superintelligence fairly soon, made from the standpoint of people alive today: "risky surgery, not Russian roulette". Read the Introduction, "Evaluative framework" and "A simple go/no-go model" (February 2026).
-- [[../Lenses/IABIED - QA - What About the Benefits of AI|What About the Benefits of AI?]]: Yudkowsky and Soares answer "delay costs lives": rushing destroys the benefits, narrow AI and medicine offer safer routes, and the people put at risk were never asked (2025).
-- [[../Lenses/Machines Of Loving Grace|Machines of Loving Grace]]: Anthropic's CEO argues the upside of AI is underrated and that the risks are what stand between us and it, so safety work is part of getting the benefits (October 2024).
-- [[../Lenses/Shut It All Down - Pause For Thought|Pause For Thought]]: people who agree AI may be dangerous disagree on whether pausing would lower the risk: more time for alignment against compute overhang, losing the lead, and backfire (October 2023).
+- [[../../Lenses/IABIED - QA - What About the Benefits of AI|What About the Benefits of AI?]]: Yudkowsky and Soares answer "delay costs lives": rushing destroys the benefits, narrow AI and medicine offer safer routes, and the people put at risk were never asked (2025).
+- [[../../Lenses/Machines Of Loving Grace|Machines of Loving Grace]]: Anthropic's CEO argues the upside of AI is underrated and that the risks are what stand between us and it, so safety work is part of getting the benefits (October 2024).
+- [[../../Lenses/Shut It All Down - Pause For Thought|Pause For Thought]]: people who agree AI may be dangerous disagree on whether pausing would lower the risk: more time for alignment against compute overhang, losing the lead, and backfire (October 2023).
 
 ## Tests
 

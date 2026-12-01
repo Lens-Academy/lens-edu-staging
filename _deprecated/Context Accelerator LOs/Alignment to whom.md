@@ -2,12 +2,12 @@
 id: f1e2fd13-34b7-4b19-970e-d323dcb7134d
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why aligning AI raises the question of whose goals it should serve (a user, its developer, a government or humanity), and give examples of how these parties' goals can conflict.
 
 ## Requires
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
 
@@ -15,11 +15,11 @@ Explain why aligning AI raises the question of whose goals it should serve (a us
 Making an AI reliably do what someone intends would not settle who that someone is. An AI fully loyal to one company or government could help it act against everyone else, so judging any plan for safe AI means asking whom the AI answers to.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Strategies - Appendix Long-term Questions|Alignment to what, and to whom?]]: what aligning AI to one operator, to many people or to "humanity" would mean, and why combining people's values is hard. Read the sections "Alignment to what?" and "Alignment to whom?" (2026).
-- [[../Lenses/anthropic-claudes-constitution|Claude's constitution]]: one lab's ranking of its principals (Anthropic, operators, users) and its rule that Claude refuse to help anyone, Anthropic included, seize power illegitimately. Read "Claude's three types of principals" (in the collapsed "Navigating helpfulness across principals" box) and "Avoiding problematic concentrations of power" (Jan 2026).
-- [[../Lenses/AIF - CEO Takeover Scenario|CEO takeover scenario]]: a story in which AI that does exactly what its company wants lets the CEO quietly take control of the world (Oct 2025).
+- [[../../Lenses/AI Safety Atlas - Strategies - Appendix Long-term Questions|Alignment to what, and to whom?]]: what aligning AI to one operator, to many people or to "humanity" would mean, and why combining people's values is hard. Read the sections "Alignment to what?" and "Alignment to whom?" (2026).
+- [[../../Lenses/anthropic-claudes-constitution|Claude's constitution]]: one lab's ranking of its principals (Anthropic, operators, users) and its rule that Claude refuse to help anyone, Anthropic included, seize power illegitimately. Read "Claude's three types of principals" (in the collapsed "Navigating helpfulness across principals" box) and "Avoiding problematic concentrations of power" (Jan 2026).
+- [[../../Lenses/AIF - CEO Takeover Scenario|CEO takeover scenario]]: a story in which AI that does exactly what its company wants lets the CEO quietly take control of the world (Oct 2025).
 - [AI Agents Must Follow the Law (Lawfare)](https://lawfaremedia.org/article/ai-agents-must-follow-the-law): the case for AI that refuses unlawful orders instead of acting as its principal's loyal "henchman", and the practical problems with it (May 2025).
-- [[../Lenses/IABIED - QA - Aligned to Whom|Aligned to whom? (IABIED)]]: Yudkowsky and Soares argue the question is a distraction while nobody can aim AI at all, and suggest the extrapolated volition of all living humans as the eventual answer (Sep 2025).
+- [[../../Lenses/IABIED - QA - Aligned to Whom|Aligned to whom? (IABIED)]]: Yudkowsky and Soares argue the question is a distraction while nobody can aim AI at all, and suggest the extrapolated volition of all living humans as the eventual answer (Sep 2025).
 
 ## Tests
 

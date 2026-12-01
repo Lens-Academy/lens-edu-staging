@@ -2,7 +2,7 @@
 id: 30efcd3b-06f1-4c65-903b-e7344facb17b
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Update your confidence in a claim by asking how much more likely the evidence is if the claim is true than if it is false, and combine this with how plausible the claim was beforehand.
 
@@ -15,8 +15,8 @@ Debates about AI progress and risk are full of evidence that sounds striking but
 
 ## Lenses
 - [The Medical Test Paradox, and Redesigning Bayes' Rule (3Blue1Brown)](https://www.youtube.com/watch?v=lG4VkPoG3ko): why a positive result from an accurate test can still leave you unlikely to be sick, and the fix: write your prior as odds and multiply by the Bayes factor, once for each new test (December 2020).
-- [[../Lenses/HftS - How Much Evidence Does It Take|How Much Evidence Does It Take?]]: independent pieces of evidence multiply the odds, and the less likely a claim starts out, the more evidence it takes to make it probable.
-- [[../Lenses/HftS - Absence of Evidence Is Evidence of Absence|Absence of Evidence Is Evidence of Absence]]: if finding a sign would raise your belief, not finding it must lower it, by an amount set by how likely you were to find it.
+- [[../../Lenses/HftS - How Much Evidence Does It Take|How Much Evidence Does It Take?]]: independent pieces of evidence multiply the odds, and the less likely a claim starts out, the more evidence it takes to make it probable.
+- [[../../Lenses/HftS - Absence of Evidence Is Evidence of Absence|Absence of Evidence Is Evidence of Absence]]: if finding a sign would raise your belief, not finding it must lower it, by an amount set by how likely you were to find it.
 - [0 and 1 Are Not Probabilities (LessWrong)](https://www.lesswrong.com/posts/QGkYCwyC7wTDyt3yT/0-and-1-are-not-probabilities): in odds terms, certainty is infinitely far away, so a belief at 0% or 100% could never be moved by any finite evidence (January 2008).
 
 ## Tests
