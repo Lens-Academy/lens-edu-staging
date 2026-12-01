@@ -364,7 +364,9 @@ The core logic of the **extinction doctrine**, based on the paper’s subheading
 
 </callout>{++{"author":"Ahmed","timestamp":1796156343039}@@
 
-++}
+#### Text
+content::
+**A question to consider:** Suppose several organisations develop similarly capable AI systems within a few months of each other. Would any one of them still be able to gain a decisive strategic advantage over the others? What would this depend on?++}
 
 #### Text
 content:: \## Replacement doctrine
