@@ -10,7 +10,6 @@ slug:: 3-1-why-alignment-could-be-hard
 
 ## LO: [[../Context Accelerator LOs/Value complexity and fragility]]
 ## LO: [[../Context Accelerator LOs/Sharp left turn]]
-## LO: [[../Context Accelerator LOs/Limits to intelligence]]
 
 # Submodule: 3.2 Threat models and attacks
 slug:: 3-2-threat-models-and-attacks

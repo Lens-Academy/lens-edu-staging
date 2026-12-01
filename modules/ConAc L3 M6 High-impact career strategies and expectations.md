@@ -17,7 +17,6 @@ slug:: 3-2-the-field-today
 
 ## LO: [[../Context Accelerator LOs/Size of the field]]
 ## LO: [[../Context Accelerator LOs/Funding for AI safety]]
-## LO: [[../Context Accelerator LOs/Camps within AI safety]]
 ## LO: [[../Context Accelerator LOs/Types of safety work]]
 ## LO: [[../Context Accelerator LOs/Field-building]]
 

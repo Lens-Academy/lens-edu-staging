@@ -2,21 +2,21 @@
 id: 2a7291e2-d25c-4710-baf1-f62a6e3fb824
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main schools of thought within AI safety, including catastrophist and uniformitarian views of how AI will go and the main strategic camps, what each believes, and the disagreements that divide them.
 
 ## Requires
 
 ## Helpful first
-- [[Alignment difficulty debate]]
+- [[../../Context Accelerator LOs/Alignment difficulty debate]]
 
 ## Why it matters
 Most claims about AI safety come from inside a camp, with its own beliefs about timelines, alignment difficulty and whether coordination can work. Knowing the camps lets you see which beliefs a proposal depends on, tell a careful version of a view from a naive one, and find where people really disagree.
 
 ## Lenses
-- [[../video_transcripts/far-ai-the-two-cultures-of-ai-safety-catastrophists-vs-uniformitarians-jesse-hoogland-timaeus|The Two Cultures of AI Safety]]: Jesse Hoogland (Timaeus) borrows geology's catastrophist vs uniformitarian split to map AI safety: the core crux (how discontinuous AI progress is), the research styles and communities on each side, the "pause" and "automate safety" meta-strategies, and what each camp is missing. Read from the start up to "So, where does that leave us".
-- [[../articles/katzke-ai-governance-needs-a-theory-of-victory|AI Governance Needs a Theory of Victory]]: Convergence Analysis compares three endgames: a global moratorium, an "AI leviathan" in the hands of one well-controlled actor, and defensive acceleration. For each it gives what it assumes, its risks (lock-in, coordination failure, offense outrunning defense) and why the right choice depends on timelines and alignment difficulty. Read the Overview and "Theories of victory for AI governance" (June 2024).
+- [[../../video_transcripts/far-ai-the-two-cultures-of-ai-safety-catastrophists-vs-uniformitarians-jesse-hoogland-timaeus|The Two Cultures of AI Safety]]: Jesse Hoogland (Timaeus) borrows geology's catastrophist vs uniformitarian split to map AI safety: the core crux (how discontinuous AI progress is), the research styles and communities on each side, the "pause" and "automate safety" meta-strategies, and what each camp is missing. Read from the start up to "So, where does that leave us".
+- [[../../articles/katzke-ai-governance-needs-a-theory-of-victory|AI Governance Needs a Theory of Victory]]: Convergence Analysis compares three endgames: a global moratorium, an "AI leviathan" in the hands of one well-controlled actor, and defensive acceleration. For each it gives what it assumes, its risks (lock-in, coordination failure, offense outrunning defense) and why the right choice depends on timelines and alignment difficulty. Read the Overview and "Theories of victory for AI governance" (June 2024).
 - [My techno-optimism (Vitalik Buterin)](https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html): the essay that named d/acc, arguing for speeding up defensive, decentralised technology and against both racing and handing control to a central AI authority. Read "d/acc: Defensive (or decentralization, or differential) acceleration", "Defense-favoring worlds help healthy and democratic governance thrive" and "So what are the paths forward for superintelligence?" (November 2023).
 
 ## Tests

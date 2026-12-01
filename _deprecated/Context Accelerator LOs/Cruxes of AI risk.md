@@ -2,15 +2,15 @@
 id: 309e22ae-b941-47f1-8543-a936a025643c
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why informed people reach very different estimates of AI risk by naming the main questions they disagree on and showing how each answer pushes an estimate up or down.
 
 ## Requires
-- [[Risk argument structure]]
+- [[../../Context Accelerator LOs/Risk argument structure]]
 
 ## Helpful first
-- [[Finding cruxes]]
+- [[../../Context Accelerator LOs/Finding cruxes]]
 
 ## Why it matters
 Informed people's estimates of existential risk from AI differ by orders of magnitude. Knowing which few questions drive that spread lets you understand why sensible people disagree, ask questions that could actually change someone's view, and see which new evidence should move your own estimate.
@@ -18,7 +18,7 @@ Informed people's estimates of existential risk from AI differ by orders of magn
 ## Lenses
 - [Why I Am Not (As Much Of) A Doomer (As Some People) (Astral Codex Ten)](https://www.astralcodexten.com/p/why-i-am-not-as-much-of-a-doomer): Scott Alexander sets out the case for optimism and for pessimism, then ends with a list of the cruxes that would move his roughly 33% estimate up or down, including takeoff speed and whether caught misbehaviour would trigger a strong response (March 2023).
 - [Roots of Disagreement on AI Risk (Forecasting Research Institute)](https://forecastingresearch.org/research/roots-of-disagreement-on-ai-risk): concerned experts and skeptical superforecasters spent weeks on the arguments and still ended at about 20% versus 0.12%; the study finds that long-run views on timelines, whether AI develops dangerous goals, how hard killing everyone would be, and how well society responds drive the gap. Read the executive summary (March 2024).
-- [[../video_transcripts/far-ai-the-two-cultures-of-ai-safety-catastrophists-vs-uniformitarians-jesse-hoogland-timaeus|The Two Cultures of AI Safety]]: Jesse Hoogland argues that the basic crux is how discontinuous AI progress will be, why that drives optimism or pessimism, and what recent evidence says on each side. Read the first part, up to "evidence goes both ways".
+- [[../../video_transcripts/far-ai-the-two-cultures-of-ai-safety-catastrophists-vs-uniformitarians-jesse-hoogland-timaeus|The Two Cultures of AI Safety]]: Jesse Hoogland argues that the basic crux is how discontinuous AI progress will be, why that drives optimism or pessimism, and what recent evidence says on each side. Read the first part, up to "evidence goes both ways".
 - [Where I Agree and Disagree with Eliezer (AI Alignment Forum)](https://www.alignmentforum.org/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer): Paul Christiano lists, point by point, where he and Yudkowsky agree and differ: the first critical try, learning from weaker systems, takeoff speed, how hard alignment is (June 2022). (more advanced)
 
 ## Tests
