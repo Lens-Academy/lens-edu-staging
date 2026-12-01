@@ -2,7 +2,7 @@
 id: 40cdc5d7-5b3d-41fe-a8d8-cc2c1d6d0095
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Name the main funders of AI safety work, give a rough size for their spending next to spending on AI capabilities, and explain how grants, including career-transition grants, work.
 

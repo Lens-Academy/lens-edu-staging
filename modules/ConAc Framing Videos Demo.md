@@ -7,18 +7,18 @@ tags: [wip]
 
 # LO: [[../Context Accelerator LOs/Finding cruxes]]
 
-# LO: [[../Context Accelerator LOs/Goodhart's law]]
+# LO: [[../_deprecated/Context Accelerator LOs/Goodhart's law]]
 
 # LO: [[../Context Accelerator LOs/Scheming]]
 
-# LO: [[../Context Accelerator LOs/Inner and outer alignment]]
+# LO: [[../_deprecated/Context Accelerator LOs/Inner and outer alignment]]
 
-# LO: [[../Context Accelerator LOs/Pause debate]]
+# LO: [[../_deprecated/Context Accelerator LOs/Pause debate]]
 
 # LO: [[../Context Accelerator LOs/S-risks]]
 
-# LO: [[../Context Accelerator LOs/RLHF]]
+# LO: [[../_deprecated/Context Accelerator LOs/RLHF]]
 
-# LO: [[../Context Accelerator LOs/Distillation]]
+# LO: [[../_deprecated/Context Accelerator LOs/Distillation]]
 
 # LO: [[../Context Accelerator LOs/Scaling laws]]

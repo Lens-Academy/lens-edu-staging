@@ -2,7 +2,7 @@
 id: a3bfdde3-0cf0-429e-b788-e62fbec598a8
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the EU AI Act's risk tiers for AI systems, the duties it places on providers of general-purpose AI models, the extra duties for models with systemic risk, and when these rules apply.
 

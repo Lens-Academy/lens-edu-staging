@@ -2,7 +2,7 @@
 id: 3a5b32e8-0099-4956-895b-90de6d7a0877
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain differential technological development and defensive acceleration (d/acc), give examples of protective technologies they would speed up, and describe why many think the idea is hard to apply in practice.
 
@@ -15,7 +15,7 @@ Explain differential technological development and defensive acceleration (d/acc
 Many people choosing what to build or fund use this idea, often without naming it. With it, you can ask whether a project helps protective technology arrive before dangerous technology, and notice when that is hard to tell, for example because the same tool helps both attackers and defenders.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Strategies - Socio-Technical Strategies|Defensive Acceleration (AI Safety Atlas)]]: the "Defensive Acceleration (d/acc)" part only: what the defensive, differential and decentralised d's mean, protective technologies for cyber, bio, info and physical defence, and why it all depends on the offence-defence balance.
+- [[../../Lenses/AI Safety Atlas - Strategies - Socio-Technical Strategies|Defensive Acceleration (AI Safety Atlas)]]: the "Defensive Acceleration (d/acc)" part only: what the defensive, differential and decentralised d's mean, protective technologies for cyber, bio, info and physical defence, and why it all depends on the offence-defence balance.
 - [My techno-optimism (Vitalik Buterin)](https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html): the essay that launched d/acc, from its originator; read the section "d/acc: Defensive (or decentralization, or differential) acceleration", with its examples from far-UVC and pathogen detection to Community Notes (November 2023).
 - [Notes on Differential Technological Development (Michael Nielsen)](https://michaelnotebook.com/dtd/): why the idea is harder to use than it sounds; read the section "Is DTD a useful category?" on dual-use technologies like vaccines and missile shields, and the "risk sign problem" of not knowing whether a technology raises or lowers risk (January 2024).
 - [Vitalik's response to AI 2027 (LessWrong)](https://www.lesswrong.com/posts/zuuQwueBpv9ZCpNuX/vitalik-s-response-to-ai-2027): one side of a live debate: Buterin argues that bio, cyber and info defences could blunt a misaligned AI, and AI 2027 author Daniel Kokotajlo replies inline that such an AI could sabotage defences or win before they arrive (July 2025).

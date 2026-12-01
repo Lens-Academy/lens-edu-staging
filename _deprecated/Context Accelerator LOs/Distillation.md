@@ -2,7 +2,7 @@
 id: 5b1070c8-7ece-481d-8b5e-044def739c90
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how distillation trains a smaller student model on the outputs of a larger teacher model, and why this spreads capabilities quickly and cheaply, even to developers who never get the teacher's weights.
 
@@ -19,7 +19,7 @@ If a model's skills can be copied from its outputs, then guarding its weights an
 ## Lenses
 - [How Distillation Makes AI Models Smaller and Cheaper (Quanta Magazine)](https://www.quantamagazine.org/how-distillation-makes-ai-models-smaller-and-cheaper-20250718): what teacher and student models are, why a student learns cheaply from a teacher's answers, and how a reasoning model was distilled for a few hundred dollars (July 2025).
 - [Detecting and preventing distillation attacks (Anthropic)](https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks): a company's account of three Chinese labs using about 24,000 fraudulent accounts to distill Claude, with its argument that this undermines chip export controls and strips safeguards, and the countermeasures it uses (February 2026).
-- [[../Lenses/anthropic-countering-misuse-of-ai-september-2026|Countering Misuse of AI: September 2026]]: read the section "Illicit distillation and scaled abuse" to the end. It covers how labs harvest Claude's reasoning through proxy accounts and resold transcripts, why safeguards don't carry over to distilled models, and why layered defences keep being evaded (October 2026).
+- [[../../Lenses/anthropic-countering-misuse-of-ai-september-2026|Countering Misuse of AI: September 2026]]: read the section "Illicit distillation and scaled abuse" to the end. It covers how labs harvest Claude's reasoning through proxy accounts and resold transcripts, why safeguards don't carry over to distilled models, and why layered defences keep being evaded (October 2026).
 - [DeepSeek-R1, sections 2.4, 3.2 and 4.1 (DeepSeek-AI, arXiv)](https://arxiv.org/html/2501.12948v1): the original paper's account of distilling R1 into small Qwen and Llama models with 800k generated examples, and why this beat training small models directly with RL (January 2025) (more advanced).
 
 ## Tests

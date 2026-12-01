@@ -2,15 +2,15 @@
 id: 83bb647b-186e-4ab3-ad9b-ca6ba5fbe3ca
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the rough scale of money going into frontier AI, what it is spent on, where revenue comes from, and who carries the cost of spending far ahead of revenue.
 
 ## Requires
-- [[Compute]]
+- [[../../Context Accelerator LOs/Compute]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI companies]]
+- [[AI companies]]
 
 ## Why it matters
 Spending on chips and data centers sets how fast frontier AI can scale, and investors' expectations of returns decide whether that spending continues. Knowing who pays and what they expect helps you judge race pressure, which actors hold leverage, and how likely the current pace is to last.

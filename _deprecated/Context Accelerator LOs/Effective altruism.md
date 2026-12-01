@@ -2,7 +2,7 @@
 id: 9a6b0787-78f5-4c23-8f6d-06d37c84ab45
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what effective altruism is, how it has funded and staffed much of the AI safety field, and the main controversies, from FTX to ties with AI companies, that shape how critics and supporters see it.
 
