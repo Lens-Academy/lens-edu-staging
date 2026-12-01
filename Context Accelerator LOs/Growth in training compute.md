@@ -132,12 +132,3 @@ options::
 - About 2.5 times per year
 - About 1.1 times per year
 shuffle:: true
-
-#### Question: FillBlank
-id:: 2d6f8145-3047-4233-91c9-8d9dc750c55e
-content:: The EU AI Act presumes that a general-purpose AI model has systemic risk if its training used more than {{10^25|1e25|10 to the 25}} FLOP.
-
-#### Question: Open
-id:: 5f9a94eb-b168-4ce2-af8f-f31f4adbc5f6
-content:: Give one reason training compute is useful for forecasting AI capabilities, and one limitation of using it this way.
-assessment-instructions:: Score out of 100. 100 for one reason (e.g. scaling laws link more training compute to better performance; it is measurable and has followed a steady trend) plus one limitation (e.g. algorithmic progress, inference-time compute, data quality, or it predicts overall performance better than specific abilities). 50 for only one part.

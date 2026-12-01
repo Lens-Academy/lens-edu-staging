@@ -34,6 +34,7 @@ courses:
 - "AI writes most ++}of {--{"author":"James's AI","timestamp":1796133392045}@@November 2026.--}{++{"author":"James's AI","timestamp":1796133392045}@@the code at the lab, so research must be going many times faster."
 - "Staff say AI makes them much faster, so it must."
 - "AI can't yet do a whole research project on its own, so it isn't speeding up AI research."++}
+
 {++{"author":"James's AI","timestamp":1796133392045}@@%% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); how fast takeoff would be ([[Takeoff speed debate]]); using AI to do alignment research ([[AI-assisted alignment research]]). %%
 
 ++}## Requires
@@ -61,6 +62,7 @@ Many views on how soon ++}powerful AI arrives, and how fast it {--{"author":"Jam
 - ++}[[../Lenses/davidson-how-quick-and-big-would-a-software-intelligence-explosion-be|Software Intelligence Explosion]] (Noah's CG list 🟢)
 
 ## Tests{--{"author":"James's AI","timestamp":1796133392045}@@
+
 --}{++{"author":"James's AI","timestamp":1796133392045}@@
 ++}#### Question: {--{"author":"James's AI","timestamp":1796133392045}@@Choice--}{++{"author":"James's AI","timestamp":1796133392045}@@Open++}
 id:: {--{"author":"James's AI","timestamp":1796133392045}@@f755bff3-a9b1-44ab-b9f1-9ccf32117789--}{++{"author":"James's AI","timestamp":1796133392045}@@1e06e71e-b4a2-4df8-89f9-ac25034712f3++}
@@ -132,6 +134,7 @@ content:: {--{"author":"James's AI","timestamp":1796133392045}@@In September 202
 
 If the answer is correct ++}by {--{"author":"James's AI","timestamp":1796133392045}@@human researchers--}{++{"author":"James's AI","timestamp":1796133392045}@@a route these elements don't list, give it full marks.++}
 {--{"author":"James's AI","timestamp":1796133392045}@@shuffle:: true--}{++{"author":"James's AI","timestamp":1796133392045}@@A passing answer could be: "The parts humans still do take as long as before, so they cap the speedup: if humans do a tenth of the work, research can go at most about ten times faster. To go much faster, AI would have to take over those parts too."++}
+
 #### Question: {--{"author":"James's AI","timestamp":1796133392045}@@Choice--}{++{"author":"James's AI","timestamp":1796133392045}@@Open++}
 id:: {--{"author":"James's AI","timestamp":1796133392045}@@fb81a27a-ff9f-4b1c-92db-f893c8f4a61c--}{++{"author":"James's AI","timestamp":1796133392045}@@cf8d5dbd-c488-4001-99bc-e1e0c83cc8d0++}
 content:: {--{"author":"James's AI","timestamp":1796133392045}@@OpenAI reported that by mid-August 2026--}{++{"author":"James's AI","timestamp":1796133392045}@@An AI company says its models now write about 80% of the code++} its {--{"author":"James's AI","timestamp":1796133392045}@@researchers were running 3.1 agent-workdays for every human workday. What --}{++{"author":"James's AI","timestamp":1796133392045}@@staff merge. A commentator concludes that the company's research must therefore be going about five times faster. How far ++}does {--{"author":"James's AI","timestamp":1796133392045}@@this--}{++{"author":"James's AI","timestamp":1796133392045}@@the code++} figure {--{"author":"James's AI","timestamp":1796133392045}@@measure?
@@ -155,6 +158,7 @@ Background for the marker: Anthropic said in 2026 that Claude writes about 80% o
 If ++}the {--{"author":"James's AI","timestamp":1796133392045}@@same at each budget tested--}{++{"author":"James's AI","timestamp":1796133392045}@@answer is correct by a route these elements don't list, give it full marks.++}
 {--{"author":"James's AI","timestamp":1796133392045}@@- Agents beat humans, --}{++{"author":"James's AI","timestamp":1796133392045}@@A passing answer could be: "Not much. Coding is only part of research; picking ideas, waiting on experiments ++}and {--{"author":"James's AI","timestamp":1796133392045}@@the gap grew--}{++{"author":"James's AI","timestamp":1796133392045}@@reviewing results still take++} as {--{"author":"James's AI","timestamp":1796133392045}@@budgets got longer
 shuffle:: true--}{++{"author":"James's AI","timestamp":1796133392045}@@long, so you'd need to know how much of the total time AI saves, or a direct measure of how fast progress is going."++}
+
 #### Question: {--{"author":"James's AI","timestamp":1796133392045}@@Choice--}{++{"author":"James's AI","timestamp":1796133392045}@@Open++}
 id:: {--{"author":"James's AI","timestamp":1796133392045}@@e1e66c27-a00c-4616-913a-f6ac78c6540f--}{++{"author":"James's AI","timestamp":1796133392045}@@96670f33-e15c-4171-987e-77e1ce2f4161++}
 content:: {--{"author":"James's AI","timestamp":1796133392045}@@In a 2025 METR study, experienced open-source developers using early-2025--}{++{"author":"James's AI","timestamp":1796133392045}@@Staff at AI companies are often polled on how much++} AI {--{"author":"James's AI","timestamp":1796133392045}@@tools took longer with--}{++{"author":"James's AI","timestamp":1796133392045}@@speeds up their own work, and++} the {--{"author":"James's AI","timestamp":1796133392045}@@tools, but believed the tools had made them faster. METR's 2026 follow-up suggests newer tools probably do speed developers up. Which lesson from the 2025 study still matters for judging claims--}{++{"author":"James's AI","timestamp":1796133392045}@@average answers can be large, sometimes ten times or more. Give one reason such a poll could overstate how much faster the company's research is going, and name one kind of evidence++} that {--{"author":"James's AI","timestamp":1796133392045}@@AI is speeding up AI research?--}{++{"author":"James's AI","timestamp":1796133392045}@@would measure the speedup more reliably. Answer in two or three sentences.++}
@@ -185,6 +189,7 @@ options::++}
 - About five times as fast++}
 {++{"author":"James's AI","timestamp":1796133392045}@@- At about the same rate
 ++}shuffle:: true
+
 #### Question: {--{"author":"James's AI","timestamp":1796133392045}@@FillBlank--}{++{"author":"James's AI","timestamp":1796133392045}@@Open++}
 id:: {--{"author":"James's AI","timestamp":1796133392045}@@7de1187f-b4dd-4f56-9b1c-4c8f8fe56952--}{++{"author":"James's AI","timestamp":1796133392045}@@cfd5b428-8b70-4e4f-8f51-a2dfbfa3ea43++}
 content:: {--{"author":"James's AI","timestamp":1796133392045}@@The skill of choosing which research ideas and experiments are worth pursuing is often called--}{++{"author":"James's AI","timestamp":1796133392045}@@In a 2026 test, frontier AI agents were given six days on the central question of an unpublished AI++} research {--{"author":"James's AI","timestamp":1796133392045}@@{{taste}}, and many expect it to be harder to automate than coding.

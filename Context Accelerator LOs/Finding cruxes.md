@@ -64,7 +64,6 @@ Disagreements about AI risk often go in circles because people trade arguments t
 - [[../Lenses/cotra-the-art-of-the-epistemic-deal|The art of the epistemic deal]] (BlueDot Deep Field pre-reading)
 
 ## Tests
-
 #### Question: Choice
 id:: f1bc17cb-203e-4fdf-accb-67a1ae184b94
 content:: Lee supports an international cap on the compute used to train AI models. Her strongest argument is that frontier models are advancing faster than safety research. Asked whether she would support the cap if safety research were keeping pace, she says yes, because racing between labs is dangerous either way. Asked whether she would support it if no one could verify that countries were complying, she says no. Of the beliefs mentioned, which is a crux for her support of the cap?
