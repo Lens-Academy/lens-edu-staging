@@ -4,134 +4,156 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Find the cruxes of a disagreement, meaning the beliefs that would change a conclusion if they changed, in your own reasoning and in other people's, and use double crux to look for one you share.
+Find the point a disagreement actually turns on, so that you can spend your effort on what would change someone's mind rather than trading arguments that wouldn't. You'll understand what a crux is and be able to find both your own cruxes and other people's. You'll also know double crux, a method two people can use to look for a crux they share, and the method's limits.
+
+**What you'll be able to do:**
+- Given one of the **key ideas**, say in a sentence what it means.
+- Given a conclusion and a reason someone offers for it, say whether that reason is a crux for them. To decide, ask whether their conclusion would change if the reason turned out to be false.
+- Given a short exchange between two people who disagree, name a likely crux for each person, or say that no single crux is visible. Then suggest one of the **ways to find cruxes** that would help you find out.
+- Given a disagreement, name a claim that could be a double crux for both sides, and say how it could be made concrete enough for evidence to bear on it.
+- Given a disagreement and the **steps of double crux**, say which step it is stuck at.
+- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
+
+**Key ideas:**
+- crux (a belief that, if it changed, would change your conclusion)
+- double crux (a crux that both sides of a disagreement share)
+- factual cruxes vs. value cruxes
+- conclusions resting on many reasons, none of them a crux alone
+- making a crux concrete enough to check
+
+**Ways to find cruxes:**
+- asking "what would change your mind?"
+- asking "if this were false, would you still believe that?"
+- tracing a conclusion back to the beliefs it rests on
+- checking with the other person that what you found is their crux
+
+**Steps of double crux:**
+- state the disagreement
+- each find your own cruxes
+- look for a crux you share
+- make it concrete
+- investigate it together
+
+**Common confusions:**
+- "A crux is any reason I give for my view."
+- "My crux is my strongest argument."
+- "Once we've found the crux, the disagreement is settled."
+- "Every disagreement comes down to one crux."
+- "If I can't think of what would change my mind, my view must be well founded."
+
+%% Not covered here: the usual object-level cruxes about AI risk ([[Schools of thought]]); the ideological Turing test, asking what a belief rests on and separating facts from values as conversational norms ([[Conversation norms]]); updating on the evidence once a crux is found ([[Bayesian updating]]). %%
 
 ## Requires
 
 ## Helpful first
 
 ## Why it matters
+%% Why this node, and why these parts: We're including this node because disagreements about AI risk, between researchers, funders and members of the public, often stall on arguments that wouldn't move anyone, and the course wants learners to be able to find where a disagreement actually turns, in their own views and in others'. The definition and the test ("would the conclusion change?") are the core, because the most common mistake is calling any reason a crux. Double crux is included because it is the named method people in the field refer to, and its steps give questions something concrete to test; we include its main limits (often no shared crux, views resting on many weak reasons) because a widely cited critique ("Contra double crux") makes them, and learners shouldn't treat the method as guaranteed. The object-level AI risk cruxes are left to Schools of thought, and broader conversational norms to Conversation norms; practising double crux belongs to course activities, not questions. %%
+
 https://www.youtube.com/shorts/hYI3ikRbKGE
 
-Disagreements about AI risk often stall because people trade arguments that wouldn't change anyone's mind. If you can find the cruxes, you can spend your effort on the evidence that would actually move a conclusion, and learn what someone would need to see before changing their view.
+Disagreements about AI risk often go in circles because people trade arguments that wouldn't change anyone's mind. If you can find the point a disagreement actually turns on, you can spend your effort, and other people's, on the questions that could change someone's view, including your own.
 
 ## Lenses
-- [[../articles/cfar-duncan-double-crux|Double Crux (CFAR Handbook)]]: what a crux is, why arguing to win hides it, and the double crux method of searching together for a belief that would change both minds, with its five-step algorithm; read up to "Double Crux—Further Resources" (2022 edition of a 2017 method).
-- [The Basic Double Crux pattern (LessWrong)](https://www.lesswrong.com/posts/hNztRARB52Riy36Kz/the-basic-double-crux-pattern): a CFAR instructor's short, step-by-step pattern for one move: check you understood a point, ask whether it is a crux, then whether it is a crux for the other person too (July 2020).
-- [[../Lenses/HftS - Is That Your True Rejection|Is That Your True Rejection?]]: why the reason someone gives for rejecting an idea, including ideas about AI, is often not the one that decided it, and why to ask yourself the same question.
-- [Contra double crux (LessWrong)](https://www.lesswrong.com/posts/nm6XuC9CzNBrthpPB/contra-double-crux): a critic's case that shared cruxes are rare, because most views rest on many considerations of moderate weight; one side of a debate with CFAR staff in the comments (October 2017).
-- [A taxonomy of cruxes (LessWrong)](https://www.lesswrong.com/posts/p35o3BvDfyiPWkpv8/a-taxonomy-of-cruxes): kinds of crux, including several beliefs that are each needed for a view, reasons that only look like cruxes because the view is held for other reasons too, and cruxes that only work in one direction (May 2020) (more advanced).
+- [[../articles/cfar-duncan-double-crux|Double Crux (CFAR Handbook)]]: what a crux is, why arguing to win hides it, and the double crux method of looking together for a belief that would change both minds, with its five-step algorithm and its advice to make the disagreement concrete; read up to "Double Crux—Further Resources" (2022 edition of a 2017 method, 12 min).
+- [Finding Cruxes (LessWrong)](https://www.lesswrong.com/posts/THj3Q6p9NsDvmsMAF/finding-cruxes): a short practical guide to the core test, asking "why do you believe that?" and then "if that reason weren't true, would you still be as sure?", with worked examples of beliefs that rest on several reasons (September 2019, 6 min).
+- [Contra double crux (LessWrong)](https://www.lesswrong.com/posts/nm6XuC9CzNBrthpPB/contra-double-crux): a critic's case that shared cruxes are rare, because most views on contested questions rest on many considerations of moderate weight, none decisive alone; one side of a debate with CFAR staff in the comments (October 2017, 9 min).
+- [The Basic Double Crux pattern (LessWrong)](https://www.lesswrong.com/posts/hNztRARB52Riy36Kz/the-basic-double-crux-pattern): a CFAR instructor's step-by-step pattern for one move: check you understood a point, ask whether it is a crux for the person who made it, then whether it is a crux for the other person too (July 2020, 5 min).
+- [[../Lenses/HftS - Is That Your True Rejection|Is That Your True Rejection?]]: why the reason someone gives for rejecting an idea, including ideas about AI, is often not the one that decided it, and why to ask yourself the same question (6 min).
+- [A taxonomy of cruxes (LessWrong)](https://www.lesswrong.com/posts/p35o3BvDfyiPWkpv8/a-taxonomy-of-cruxes): kinds of crux, including several beliefs that are each needed for a view, observable signs of a crux versus the crux itself, cruxes that only work in one direction, and things that only look like cruxes (May 2020, 9 min, more advanced).
 - [[../Lenses/cotra-the-art-of-the-epistemic-deal|The art of the epistemic deal]] (BlueDot Deep Field pre-reading)
 
 ## Tests
 
 #### Question: Choice
-id:: 9cd58de8-dfea-417c-b996-6552c3876f27
-content:: What makes a belief a crux for someone's conclusion?
+id:: f1bc17cb-203e-4fdf-accb-67a1ae184b94
+content:: Lee supports an international cap on the compute used to train AI models. Her strongest argument is that frontier models are advancing faster than safety research. Asked whether she would support the cap if safety research were keeping pace, she says yes, because racing between labs is dangerous either way. Asked whether she would support it if no one could verify that countries were complying, she says no. Of the beliefs mentioned, which is a crux for her support of the cap?
 options::
-- [x] It is a belief that would change their conclusion if they changed it
-- It is the belief they hold with the most confidence
-- It is the belief the two sides disagree about most strongly
-- It is the first premise of their argument
+- [x] That compliance with the cap could be verified
+- That models are outpacing safety research
+- Both verifiability and the pace of safety research
+- Neither, since her view rests on several reasons
 shuffle:: true
 
 #### Question: Choice
-id:: 1303d8f7-d89b-4132-b30f-c57c9647002b
-content:: Jordan expects advanced AI to go well, mainly because they think alignment will be easy. But they say that even if alignment proved hard, labs would slow down in time, so it would still go well. Is alignment difficulty a crux for Jordan's view?
+id:: 9102246f-8fd2-44c3-b959-c736552760d4
+content:: Two researchers disagree about whether their lab should spend more on interpretability. Each has listed their own cruxes, and they have found one they share: whether interpretability methods will work on frontier-scale models. They now trade arguments about it, but neither accepts the other's evidence as bearing on what "work" means. Taking the steps of double crux as: state the disagreement; each find your own cruxes; look for a crux you share; make it concrete; investigate it together — which step are they stuck at?
 options::
-- [x] No
-- Yes
-
-#### Question: Choice
-id:: 54506b6d-bebc-469f-a960-2bfc2f756c9d
-content:: Maria opposes an international pause on frontier AI development. She gives three reasons: countries could break a pause without being caught, a pause would delay medical uses of AI, and today's models are not very dangerous. She says the medical delay would be worth it if a pause could be enforced, and that her worry is where AI is heading, not today's models. Which belief is most likely her crux?
-options::
-- [x] That countries could break a pause without being caught
-- That a pause would delay medical uses of AI
-- That today's AI models are not very dangerous
+- [x] Making the shared crux concrete
+- Investigating the shared crux together
+- Looking for a crux they share
+- Stating the disagreement
 shuffle:: true
 
 #### Question: Choice
-id:: 93fdfe25-dc26-4527-ba13-45dc5f05dd05
-content:: Dana supports a proposed AI law because she believes it would reduce risk and that it would cost little. She would drop her support if either belief turned out false. You think the law is a mistake. What follows for your conversation with her?
+id:: ce31cf51-19ba-4e62-848a-9964f3748377
+content:: In a disagreement about whether governments should pause frontier AI development, which of these is a value crux rather than a factual one?
 options::
-- [x] Persuading her on either belief alone could change her view
-- You would need to persuade her on both beliefs
-- Only the belief she holds more strongly matters
-- You should argue against the law's overall goal instead
-shuffle:: true
-
-#### Question: Choice
-id:: 788f2b16-0366-4bf6-808c-84890f1f068d
-content:: In the double crux method, what are two people who disagree looking for?
-options::
-- [x] A disputed belief that is a crux for both of them
-- A belief they both already hold, to build agreement from
-- The weakest point in each other's argument
-- A compromise position halfway between their conclusions
-shuffle:: true
-
-#### Question: Choice
-id:: ead9e512-086e-42d2-af76-647769fa4070
-content:: Why does the double crux method look for a crux that both people share, rather than each person's cruxes separately?
-options::
-- [x] Settling a shared crux could change both people's conclusions
-- A shared crux is easier to settle with evidence
-- Each person's separate cruxes tend to be false
-- It keeps value judgements out of the discussion
-shuffle:: true
-
-#### Question: Choice
-id:: d052eb54-a31f-429a-bcbf-5cecceed39d1
-content:: Which question is most useful for finding someone's crux on a claim about AI risk?
-options::
-- [x] "What would you need to see to change your mind?"
-- "What is your strongest argument for this?"
-- "How confident are you in this?"
-- "Who first convinced you of this?"
-shuffle:: true
-
-#### Question: Choice
-id:: 9bf1db0b-0353-49ce-b9f7-97733e475e98
-content:: You want to find the cruxes in your own view about AI risk. Which step helps most?
-options::
-- [x] Suppose one of your beliefs is false and ask whether your conclusion still holds
-- List the arguments that support your conclusion
-- Rate how confident you are in your conclusion
-- Find the argument that people on the other side find most persuasive
-shuffle:: true
-
-#### Question: Choice
-id:: f3c5ab18-f9ac-4c67-8f35-fd5a67a35b37
-content:: Two people use double crux and find a shared crux, but nobody yet has the evidence to settle it. What have they still gained?
-options::
-- [x] They know which question new evidence would need to answer
-- They have reached agreement on their original conclusions
-- They have shown the disagreement is only about word meanings
-- They have found out which of them was reasoning badly
-shuffle:: true
-
-#### Question: Choice
-id:: 82dd3140-a062-41dd-83fd-9c8056b7835f
-content:: Lee and Kim give the same probability that an AI project causes harm, and the same estimate of its benefits. They disagree on funding it because they weigh harm to future generations differently. What would most help them make progress?
-options::
-- [x] Discussing how much harm to future generations should count
-- Gathering better estimates of the project's chance of harm
-- Agreeing on better estimates of the project's benefits
-- Checking which of them made a mistake in their forecasts
+- [x] How to weigh future generations against people alive now
+- Whether a pause would delay life-saving medical advances
+- Whether rival countries would keep building AI during a pause
+- How close current models are to dangerous capabilities
 shuffle:: true
 
 #### Question: Open
-id:: 1794401b-a878-498a-9105-22160e297ad9
-content:: Why can finding cruxes make a disagreement about AI risk more productive than each side listing its arguments?
-assessment-instructions:: Score out of 100. 100 for saying that cruxes are the beliefs that would actually change someone's conclusion, so discussion and evidence go where they can move views, or that it shows what evidence would settle the disagreement. 50 for "it helps people understand each other" without the link to changing conclusions.
+id:: 77a7ad83-cca6-4f1f-b782-225c06320b07
+content:: Alex thinks AI safety funders should put more money into technical alignment research; Bea thinks they should put more into policy advocacy. Name one claim that could be a double crux for them: a belief that, if it changed, would change each of their views. Then rewrite it so that it is concrete enough for evidence to bear on it, saying what you would look at or what result would settle it. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A claim whose truth plausibly bears on both views, such that Alex and Bea would plausibly hold opposite beliefs about it and change their views if it went the other way. Any one of, for example: whether policy can slow or shape frontier development in time; whether technical alignment can be solved without policy buying more time; whether governments will soon adopt binding limits on frontier AI development; whether extra money in either area is limited by funding or by talent. A claim that only one of them would plausibly care about doesn't count.
+- 50: A concrete version that names specific evidence, a measurable outcome or a test, ideally with a time frame (e.g. "Will a major jurisdiction enact binding limits or licensing for frontier training runs by 2028?", "Do current alignment techniques keep working on the next generation of models, as measured by a named evaluation?", "How many strong applicants were turned away by alignment orgs for lack of funds last year?"). A rewrite that stays vague ("whether policy works", "whether alignment is hard") doesn't count.
+
+Background for marking: as of late 2026, binding transparency and safety-reporting rules for frontier developers already exist (the EU AI Act's obligations for general-purpose models, California's SB 53, New York's RAISE Act), but no major jurisdiction limits or licenses frontier training runs. So a concrete version that asks only whether any binding AI rules will be passed is already settled and doesn't meet the second element; one that asks about limits, licensing or a pause does.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Whether governments are willing to put binding limits on frontier AI soon. Concretely: will the US, EU or UK enact binding limits or licensing for frontier training runs by 2028? If yes, Alex might shift toward policy; if no, Bea might shift toward technical work."
 
 #### Question: Open
-id:: 05aac3c8-6552-4c73-aa67-0c0944bb25c2
-content:: Someone says AI can't become dangerous because it only predicts text. Write one question that would test whether this belief is a crux for them, and say which answer would show it is.
-assessment-instructions:: Score out of 100. 100 for a question asking whether their conclusion would change if the belief were false (for example, "If an AI that predicts text could plan and act, would you think it could be dangerous?") plus correctly naming the answer that shows it is a crux ("yes" for that example; "no" for a question phrased the other way, such as "Would you still think it safe?"). 50 for a suitable question with no answer named or the wrong answer named. 0 for a question that just argues the point.
+id:: e45a00b5-ea57-4df5-9d59-3f9fef36de17
+content:: Two colleagues disagree about whether their organisation should back a campaign for a pause on frontier AI development. After an hour they find a double crux: both would change their minds depending on whether a pause could be enforced on the leading labs. One says, "Great, so that's settled." What has finding the crux achieved, and what has it not achieved yet? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: What it achieved. Any one of: they now know which question would change both their minds; they can stop trading arguments that wouldn't move either of them; they know what to investigate next.
+- 50: What it hasn't achieved. Any one of: they still disagree about the crux itself (whether a pause could be enforced); they still need to make it concrete and investigate it; the disagreement may well remain after they look into it. An answer that also says the disagreement is now resolved doesn't get these marks.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They now know the question that would move both of them, so they can stop arguing past each other. But they still disagree about whether a pause is enforceable, and they need to look at the evidence on that before either changes their mind."
 
 #### Question: Open
-id:: ef69e86d-e58b-4b63-94aa-6c2b2127fb17
-content:: Name one view you hold about AI, name a belief that is a crux for that view, and explain what makes it a crux.
-assessment-instructions:: Score out of 100. Any view is fine; do not score whether the view or belief is correct. 100 for naming a belief and showing the view depends on it, for example by saying what they would conclude instead if the belief were false. 50 for naming a supporting belief without showing the view depends on it. 0 for naming only the view.
+id:: 8e7ceb9e-cc06-4142-9fe4-d21c4943057c
+content:: Someone says: "I've thought hard and I can't name anything that would change my mind about AI risk, so my view must be well founded." Leaving aside whether their view is right, give one other explanation for being unable to name anything that would change their mind, and one way they could look for their cruxes instead. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Another explanation. Any one of: they haven't traced what the view rests on; the view is held for reasons other than evidence (identity, social belonging, motivated reasoning) or is unfalsifiable as stated; the view rests on many reasons, none of which would change it alone; the question "what would change your mind?" is too abstract to answer directly; they haven't considered the evidence the other side cites. An answer that also says the inability does show the view is well founded doesn't get these marks.
+- 50: A way to look for cruxes. Any one of: trace the conclusion back to the beliefs it rests on and ask of each, "if this were false, would I believe the conclusion?"; ask what observations would make them less confident; look at what people who disagree cite and ask whether it would move them if true; imagine possible future developments and ask which would change their view.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They may just never have traced what the view rests on. They could list the beliefs it depends on, such as how fast capabilities are growing, and ask of each, 'if this were false, would I believe the same thing?'"
+
+#### Question: Open
+id:: 20438827-9605-4c34-b3d9-3f34946ec1f3
+content:: A critic of double crux argues that on contested questions, such as when transformative AI will arrive, most people's views rest on many considerations of moderate weight, none decisive alone, so two people who disagree often share no single crux. Is it consistent with the definition of a crux that a firmly held view has no single crux? And when two people's views are like this, name one thing they can still usefully do with the idea of cruxes. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 40: Yes, it is consistent: if a view rests on several reasons and losing any one would leave the conclusion standing, no single belief is a crux. An answer saying that every view must have a single crux doesn't get these marks.
+- 60: Something still useful. Any one of: find which considerations carry the most weight for each and focus on those; treat a combination of beliefs as a crux ("if most of these were false I'd change my mind"); find cruxes for parts of the question (e.g. one input to the forecast); update gradually on several considerations rather than expecting one to flip the view; understand where and why their views differ even without resolving it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Yes: if no one belief would flip the conclusion, there's no single crux. They can still find which considerations weigh most for each of them and work through those, expecting their views to shift gradually rather than all at once."
+
+#### Question: Open
+id:: 070ee51f-b741-41cd-a482-f986138960c8
+content:: A: "Releasing the weights of frontier models is reckless; someone will use one to help make a bioweapon." B: "Open models give no more help with that than a search engine and a library do, and open weights let independent researchers do safety work." Name a likely crux for each of them, and one question you could ask one of them to check whether it is in fact their crux. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: A's likely crux: that open models give meaningful help (uplift) with making biological weapons beyond what is already available. Also accept: that the misuse risk outweighs the research benefits.
+- 30: B's likely crux. Any one of: that open models give little or no uplift beyond existing resources (noting that this is the same claim as A's, a possible double crux, is good but not required); that the benefits to independent safety research outweigh the risks.
+- 30: A checking question that applies the crux test or confirms with the person. Any one of: "If open models gave no more help than a search engine, would you still oppose releasing them?" (or the reverse for B); "What would change your mind about releasing weights?"; asking the person directly whether this is the point their view turns on.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "For both, the crux is probably whether open models give real uplift for bioweapons beyond what's already available. I'd ask A: 'If tests showed open models gave no more help than a search engine, would you still oppose releasing them?'"
+
+#### Question: Open
+id:: fe596f67-bf71-4917-b35f-001c1576d6d0
+content:: Jordan opposes a proposed AI safety bill and says it's because the bill is badly drafted. How could you tell whether the drafting is a crux for Jordan? Say what you would ask, and which answer would show that it isn't one. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: What to ask. Any one of: whether Jordan would support a version of the bill with the drafting fixed; "if the drafting were good, would you support it?"; what change to the bill would win his support (and whether better drafting would be enough).
+- 50: Which answer shows it isn't a crux: if Jordan would oppose the bill even with the drafting fixed (or names some other change that would be needed), the drafting isn't his crux.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Ask whether he'd support the bill if the drafting problems were fixed. If he says he'd still oppose it, the drafting isn't his crux."

@@ -4,110 +4,157 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Explain what makes a risk existential, tell existential risks apart from global catastrophes and from other AI concerns, and rate example risks by their scope and severity.
+Understand what people mean by existential risk, and why they treat it as a different category from other disasters, even very severe ones. An existential catastrophe is one that would permanently destroy humanity's long-term potential. Know that this covers more than human extinction. Be able to place a risk on scales of scope and severity, and see where the AI risks that people call existential fit among other concerns about AI.
+
+**What you'll be able to do:**
+- When asked, say in a sentence what existential risk is, and what makes a catastrophe existential rather than a global catastrophe that humanity can recover from.
+- Given one of the **forms of existential catastrophe**, say in a sentence what it is and why it counts as existential.
+- Given a description of a catastrophe, place it on the **scope and severity scales** and say whether it would count as existential.
+- When asked about Parfit's comparison of three outcomes (peace, a war that kills 99% of people, and a war that kills everyone), say what it is meant to show about why existential catastrophes are treated as a separate category.
+- Given one of the **AI concerns**, say whether people usually discuss it as a present harm, a catastrophic risk or an existential risk, and say what would have to be true for it to be existential.
+- Given one of the **common confusions**, or a remark that makes the same mistake, say in a sentence or two what is wrong with it.
+
+**Forms of existential catastrophe:**
+- human extinction
+- unrecoverable collapse of civilization
+- unrecoverable dystopia, such as permanent totalitarian rule
+- permanent loss of humanity's control over its future, for example to misaligned AI, without extinction
+
+**Scope and severity scales:**
+- scope: personal, local, global, trans-generational, pan-generational
+- severity: imperceptible, endurable, crushing
+
+**AI concerns:**
+- bias and discrimination
+- misinformation and deepfakes
+- job losses
+- surveillance and loss of privacy
+- misuse of AI for a large-scale attack, such as with biological weapons
+- loss of control to misaligned AI
+- permanent concentration of power
+
+**Common confusions:**
+- "Existential risk just means extinction."
+- "Anything that kills billions of people is an existential catastrophe."
+- "AI is an existential threat to jobs (or democracy, or the news industry)," using "existential" in its everyday sense.
+- "It's only an existential risk if it's likely to happen."
+
+%% Not covered here: whether attention to existential risk distracts from current harms ([[Present harms vs. x-risk]]); how likely an existential catastrophe from AI is ([[Probability of AI catastrophe]]); existential security as the goal ([[Endgames]]). %%
 
 ## Requires
 
 ## Helpful first
 
 ## Why it matters
-Public debate about AI often mixes up risks that could permanently destroy humanity's future, such as extinction, with harms such as bias, job losses or a severe disaster that humanity would recover from. Knowing what makes a risk existential helps you see why some people give these risks special priority, and judge that claim for yourself.
+%% Why this node, and why these parts: We're including this node because "existential risk" is the term the whole course is organized around, and people use it loosely, either to mean only extinction or in the everyday sense of "a big threat to something". The definition and the forms of catastrophe are there so learners know it covers permanent dystopia and permanent disempowerment as well as extinction, which matters for AI because many takeover stories aren't extinction stories. Bostrom's scope and severity scales and Parfit's 99% vs. 100% comparison are the standard tools for saying why an unrecoverable catastrophe is in a different class from a recoverable one, which is the core of why people prioritize these risks. The AI concerns list is the scope note's "briefly": enough to place familiar worries without restaging the present-harms debate. We left out the moral argument for prioritizing the long-term future (Longtermism), probability estimates (Probability of AI catastrophe) and s-risks (their own node). %%
+
+If you know what makes a risk existential, and how that differs from severe but recoverable disasters and from other AI harms, you can see why some people give these risks special priority. You can also talk about them without talking past others.
 
 ## Lenses
-- [Existential Risk and the Future of Humanity (EA Forum)](https://forum.effectivealtruism.org/s/QmvnvAoQhN5p7AFkJ/p/BAfEgTaK5BsperQEc): Toby Ord's talk on what counts as an existential catastrophe (extinction, a "world in ruins", a "world in chains"), five reasons it would be uniquely bad, starting with everyone alive today, and why human-made risks far outweigh natural ones (EA Global London 2019, posted March 2020).
-- [Existential Risk Prevention as Global Priority (Nick Bostrom)](https://existential-risk.com/concept.pdf): the classic definition, the scope-by-severity table (from a fatal car crash to existential risk), Parfit's peace / 99% / 100% comparison, and why we can't learn from existential failures; read section 1 (pp. 15–19) and "Barriers to thought and action" (p. 26) (2013).
-- [[../video_transcripts/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]: an "unrecoverable dystopia" as an existential catastrophe that people survive, and how AI surveillance and censorship could make one possible.
+- [Existential Risk and the Future of Humanity (EA Forum)](https://forum.effectivealtruism.org/s/QmvnvAoQhN5p7AFkJ/p/BAfEgTaK5BsperQEc): Toby Ord's talk on what counts as an existential catastrophe (extinction, a "world in ruins", a "world in chains"), five reasons it would be uniquely bad, and why human-made risks far outweigh natural ones (EA Global London 2019, posted March 2020, 17 min).
+- [Existential Risk Prevention as Global Priority (Nick Bostrom)](https://existential-risk.com/concept.pdf): the classic definition, the scope-by-severity grid (personal to pan-generational, imperceptible to crushing), Parfit's peace / 99% / 100% comparison, and Bostrom's four classes of existential risk; read section 1 (pp. 15–19) (2013, 20 min).
+- [Defeat may be irreversibly catastrophic (AISafety.info)](https://aisafety.info/questions/NM3P): why an AI takeover, unlike a pandemic or nuclear war, would be permanent, and why a future run by misaligned AI loses humanity's potential even if humans survive (April 2025, 3 min).
+- [[../video_transcripts/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]: an "unrecoverable dystopia" as an existential catastrophe that people survive, and how AI surveillance and censorship could make one possible (about 20 min).
+- [[../widgets/ai-risk-scope-severity|AI risk scope and severity exercise]]: place 15 AI concerns, from job loss and privacy to takeover and value lock-in, on Bostrom's grid and see which land in the existential zone (interactive, 15 min).
 
 ## Tests
+#### Question: Open
+id:: f121e256-e5f0-418d-80ec-42f4420fca53
+content:: In a sentence or two, what is an existential catastrophe, and what feature separates it from a global catastrophe that kills a large share of humanity?
+assessment-instructions:: Score out of 100.
+- 50: A definition: a catastrophe that causes human extinction or permanently and drastically destroys humanity's long-term potential. Accept "destroys humanity's future" or a list that includes extinction plus at least one non-extinction form (unrecoverable collapse, unrecoverable dystopia, permanent loss of control to AI). Doesn't count if it defines it as extinction alone.
+- 50: The separating feature is that it can't be recovered from (it is permanent, affecting all future generations), whereas a global catastrophe, however deadly, leaves humanity able to recover. Doesn't count if the feature given is only the number of deaths or how widespread it is.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "One that wipes out humanity or permanently destroys its long-term potential. Unlike even a huge global disaster, humanity can't recover from it."
 
 #### Question: Choice
-id:: c075cee0-6503-4f08-96bb-b441bbea826b
-content:: Existential catastrophes are often divided into three kinds. Human extinction is one. What are the other two?
+id:: 16a546aa-9140-4df0-9143-cf12d436588c
+content:: Which of these would count as an existential catastrophe under the standard definition used by Bostrom and Ord?
 options::
-- [x] Unrecoverable collapse of civilization and an unrecoverable dystopia
-- A global pandemic and a full-scale nuclear war
-- Catastrophe from misaligned AI and from misused AI
-- Catastrophe from natural causes and from human-made causes
+- [x] An AI-enforced world tyranny that kills no one but can never be overthrown or reformed
+- A pandemic that kills 90% of humanity, after which survivors rebuild over three centuries
+- An AI-enforced world tyranny that rules for fifty years before a revolt overthrows it
+- A century of mass unemployment and extreme inequality caused by AI automating most jobs
 shuffle:: true
-
-#### Question: Choice
-id:: 571e84de-2f23-4412-a9cd-5e350e8c022a
-content:: A pandemic kills a third of humanity. Within a few centuries, civilization fully recovers and goes on to flourish. How is this best classified?
-options::
-- [x] A global catastrophe, but not an existential catastrophe
-- An existential catastrophe, because it affects the whole world
-- An existential catastrophe, because it harms future generations
-- Neither, because it was caused by nature rather than technology
-shuffle:: true
-
-#### Question: Choice
-id:: c4f1423b-efe1-434e-b721-4fe0f395f7d0
-content:: A change would affect every future generation forever, leaving each one somewhat worse off but still able to live good lives. Is it an existential risk?
-options::
-- [x] No, because humanity's long-term potential survives.
-- Yes, because it affects every future generation.
-- Yes, because the harm can never be undone.
-- No, because nobody is killed by it.
-shuffle:: true
-
-#### Question: Choice
-id:: dfd5581f-e82b-4ac5-94fd-0072ac408284
-content:: The philosopher Derek Parfit compared three outcomes: peace, a war that kills 99% of humanity, and a war that kills everyone. He argued the gap between the last two is much larger than the gap between the first two. Why?
-options::
-- [x] Killing everyone also destroys all the future lives that survivors would have brought about.
-- Killing everyone leaves nobody alive to mourn the dead or remember them.
-- The last 1% to die would suffer more, knowing humanity was ending.
-- After a 99% war, survivors would build a better civilization than before.
-shuffle:: true
-
-#### Question: Choice
-id:: adcbe90c-c1e2-4617-b647-54fdbd512093
-content:: Which of these AI concerns is an existential risk?
-options::
-- [x] AI systems permanently take control of the world away from humanity.
-- Hiring algorithms systematically discriminate against some groups of applicants.
-- An AI-enabled cyberattack shuts down power grids on several continents for months.
-- AI automation puts many millions of people out of work.
-shuffle:: true
-
-#### Question: Choice
-id:: 73f3ce99-16ce-4691-b3a6-b7cf9d742241
-content:: Why do many researchers think natural existential risks, such as asteroids and supervolcanoes, are small per century compared with risks from new technologies?
-options::
-- [x] Humanity has survived natural risks for hundreds of thousands of years.
-- Asteroids and supervolcano eruptions can now be detected and stopped.
-- Technologies such as nuclear weapons have already caused near-extinction events.
-- Natural disasters cannot affect every continent at the same time.
-shuffle:: true
-
-#### Question: Choice
-id:: 668800b5-3a5d-4589-90c6-f499c5006219
-content:: Why can't humanity rely on learning from its mistakes to manage existential risks, as it has done with risks like car crashes or industrial accidents?
-options::
-- [x] An existential catastrophe allows no recovery, so there is no chance to learn from it.
-- Existential risks develop too slowly for anyone to notice them happening.
-- Governments keep information about existential risks secret.
-- Existential risks are too complex for scientists to model.
-shuffle:: true
-
-#### Question: Choice
-id:: a507ff67-6075-4e2f-aeef-0cdac7a03bac
-content:: Two people disagree about whether an asteroid impact big enough to wipe out humanity is an existential risk. A says it is. B says it isn't, because impacts that large are expected only about once every 100 million years. Who is using the term "existential risk" correctly?
-options::
-- [x] A, because the term is about the outcome, not its probability.
-- B, because a risk that unlikely is too small to count.
 
 #### Question: Open
-id:: c729cfc5-75cc-437d-94c5-42dc1039799c
-content:: Why does the usual definition of existential risk include some outcomes in which humans survive?
-assessment-instructions:: Score out of 100. 100 for: what makes a catastrophe existential is the permanent loss of humanity's long-term potential, and an unrecoverable collapse or a permanently locked-in bad future destroys that potential as surely as extinction does. 50 for saying survival can still be very bad without saying the loss is permanent.
+id:: cce63a56-60a8-46a1-a1b6-f966c4f0c7f5
+content:: Compare three outcomes: peace; a nuclear war that kills 99% of the world's people; and a nuclear war that kills 100%. From the standpoint of people who study existential risk, which difference is much greater: the one between the first two outcomes, or the one between the last two? And what makes it so much greater? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 30: The difference between the 99% war and the 100% war.
+- 70: The reason: the 100% war ends humanity's entire future (all the generations who would otherwise have lived, and everything humanity could become or achieve), whereas after the 99% war the survivors could rebuild and that future remains possible. Accept any wording that makes the loss of the whole future, or the impossibility of recovery, the reason. Doesn't count if the reason is only the extra deaths among people alive at the time.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Between 99% and 100%: after the 99% war humanity can recover, but the 100% war destroys its whole future, all the generations that would have come."
 
 #### Question: Open
-id:: 401927a7-cd06-49ce-8aff-7dd5dc3e40d1
-content:: Describe one way advanced AI could cause an existential catastrophe without killing all humans.
-assessment-instructions:: Score out of 100. 100 for any one of: AI systems take permanent control and humans live on without any say over the future; AI lets a small group or a totalitarian regime lock in its power or values permanently; humans gradually and irreversibly lose control as AI systems take over the economy and decision-making. 50 for a severe harm (such as mass unemployment) without explaining why it would be permanent.
+id:: c9627adb-574c-4680-8bc0-ab061144b1fd
+content:: A nuclear war kills most people and leaves the survivors in a dark age that lasts about 500 years, after which civilization recovers and goes on to flourish much as it otherwise would have. Place this on Bostrom's scope scale (personal, local, global, trans-generational, pan-generational) and severity scale (imperceptible, endurable, crushing), and say whether it counts as an existential catastrophe, and why. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 30: Scope: trans-generational (it affects many generations, but not all future ones). Give 15 for "global" with no mention of generations.
+- 20: Severity: crushing (death or a drastic reduction in quality of life). Accept "endurable" if the answer reasons that the survivors' lives, though hard, are bearable.
+- 50: Not existential, because humanity recovers and its long-term potential is not permanently destroyed (it isn't pan-generational). Doesn't count if the answer calls it existential because of the number of deaths.
+
+In Bostrom's 2013 grid, existential risks are those of at least crushing severity and pan-generational scope; his own figure lists a dark age as a trans-generational, crushing example.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Trans-generational scope and crushing severity. It's not existential, since civilization recovers and humanity's long-term potential survives."
 
 #### Question: Open
-id:: b60e8a7f-1f42-4293-ab1b-62c9e3d29130
-content:: Why might someone who cares only about people alive today still have strong reason to reduce existential risk from AI?
-assessment-instructions:: Score out of 100. 100 for: expert forecasts put very capable AI anywhere from a few years to several decades away, so an AI catastrophe could kill or permanently disempower billions of people alive now, including the person and their family. 50 for a general appeal to the size of the harm without linking it to the present generation.
+id:: 2b5e7682-88ab-4c05-a873-77cc1ecc0b62
+content:: Misaligned AI systems take control of the world's resources and institutions. They keep humans alive and provided for, but humans can never regain control. People who study existential risk count this as an existential catastrophe. In a sentence or two, what has humanity lost, given that no one has died?
+assessment-instructions:: Score out of 100.
+- 100: Its long-term potential: humanity can no longer shape its own future, so the whole future is steered permanently by the AI's goals rather than humanity's, and what humanity could have become or achieved is lost. The answer must convey that the loss is of the future (or of control over it) and is permanent. Give 40 for an answer that names only present losses, such as freedom or dignity, with nothing about the future or permanence.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Its say over its own future: from now on the future is decided by the AI's goals, permanently, so everything humanity might have made of it is gone."
+
+#### Question: Open
+id:: 28293487-721f-49ef-804c-f60b757fffc4
+content:: A nuclear war and its aftermath knock civilization back to pre-industrial life. Most people die, but hundreds of millions survive. Name the condition under which this would count as an existential catastrophe, and say why it would count even though many humans survive. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: The condition: civilization could never recover (the collapse is unrecoverable, so humanity never regains an industrial or technological civilization). Doesn't count if the condition given is only that more people die. Reasons why recovery might fail (such as easily reached resources being used up) are welcome but not required.
+- 50: Why: humanity's long-term potential would be permanently destroyed, and extinction isn't required for that; the definition covers permanent, drastic loss of potential, not just the death of everyone.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "If civilization could never rebuild. Then humanity's potential is permanently lost, which counts as existential even though people survive."
+
+#### Question: Choice
+id:: 1aade90a-2861-4b47-8ec2-41f42e85189a
+content:: A risk analyst estimates a 1-in-10,000 chance that a new technology causes human extinction this century. Under the standard definition, how should this risk be classified?
+options::
+- [x] As an existential risk, since the category depends on what is at stake, not on how likely it is
+- As a negligible risk, since a chance this small falls below the level where "existential" applies
+- As a catastrophic but not existential risk, until its chance passes about 1% per century
+- As an existential risk only once most experts in the field agree that the estimate is sound
+shuffle:: true
+
+#### Question: Open
+id:: 9a89fdd9-4f68-40c3-8396-52ac98078b9d
+content:: A headline says "AI is an existential threat to local journalism." How does this use of "existential" differ from its use in "existential risk from AI"? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: The headline's sense: an everyday one, a threat to the continued existence of one particular thing (an industry, a job, an institution).
+- 50: The x-risk sense: a threat to humanity as a whole and its entire long-term future, through extinction or a permanent, drastic loss of its potential. Doesn't count if the answer says the technical sense means extinction only.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The headline means AI could end local journalism as an industry; existential risk means a threat to humanity's whole future, through extinction or a permanent loss of its potential."
+
+#### Question: Open
+id:: 9335372c-dd9a-4f93-9ad9-f1824fe8cae0
+content:: How is AI-powered surveillance usually discussed: as a present harm, a catastrophic risk or an existential risk? And what would have to be true for it to be part of an existential risk? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 30: Usually as a present harm (loss of privacy, abuse by governments or companies).
+- 70: For it to be part of an existential risk, it would have to enable a permanent, unrecoverable bad state, such as a totalitarian regime or concentration of power that could never be overthrown and that drastically curtails humanity's future. The answer must include permanence or irreversibility. Doesn't count if it says surveillance is existential just because it is widespread or harmful.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "As a present harm to privacy. It would be existential only if it let a regime lock in its rule permanently, so that humanity's future could never be changed."
+
+#### Question: Open
+id:: 953277b0-c4cb-480b-9cd4-d525e327bd54
+content:: A safety researcher says: "An AI-assisted bioweapons attack is usually discussed as a catastrophic risk, while loss of control to misaligned AI is usually discussed as an existential risk." Is this a fair summary of how the two are usually classified? Say what usually separates them, and what would have to be true for a bioweapons attack to count as existential. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Mostly fair, and what separates them is recoverability: even a terrible pandemic would most likely leave survivors who could rebuild, while losing control to misaligned AI would likely be permanent. Also give full credit to an answer that notes some researchers, such as Toby Ord, count engineered pandemics among existential risks, as long as it gives recoverability or permanence as the dividing line. Doesn't count if the only difference given is the number of deaths.
+- 50: A bioweapons attack would be existential if it killed everyone, or caused a collapse humanity could never recover from, or otherwise led to a permanent loss of humanity's potential.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Yes, broadly. Humanity would probably recover from even a terrible attack, but a takeover would be permanent. An attack would be existential only if it killed everyone or left civilization unable ever to recover."

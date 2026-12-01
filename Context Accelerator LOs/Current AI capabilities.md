@@ -4,107 +4,162 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Give concrete, dated examples of what frontier AI systems could do by late 2026 in writing, coding, maths and science, and long autonomous tasks, and name areas where they still fall short.
+Have an up-to-date picture of what the most capable AI systems can actually do, so that when you judge risks and timelines, you start from where AI is now rather than from an outdated impression. Know, as of November 2026, what kinds of task the most advanced ("frontier") AI systems can do in writing, coding, maths and science, and long autonomous work. Also know why the AI products the public can use may lag behind the systems the labs have.
+
+**What you'll be able to do:**
+- Given one of the **areas**, name from memory two or three of the **kinds of task** frontier systems could do in it as of November 2026.
+- Given a description of a new task, say whether frontier systems could typically do it as of November 2026, using the **kinds of task** as reference points.
+- Given one of the **outdated pictures**, or a remark that relies on one, say in a sentence how the state of AI as of November 2026 differs from it.
+- Given a report of something an AI system did, say which of the **ways capabilities reach the public** that system came through, and why the products most people use may make AI look less capable than the frontier systems are.
+- When asked, say why a claim about current capabilities needs a date, and roughly how fast such claims go out of date.
+
+**Areas:**
+- writing
+- coding
+- maths and science
+- long autonomous tasks
+
+**Kinds of task:**
+- writing: researching a question on the web and drafting a long, sourced report
+- writing: editing, summarising and translating long documents to a professional standard
+- coding: building and debugging working software from a description, over many hours without supervision
+- coding: writing most of the code at frontier AI companies
+- maths and science: producing new research-level mathematical results, checked as formal (Lean) proofs
+- maths and science: formalising major known proofs in days or hours
+- long autonomous tasks: completing software tasks that take a skilled person a working day or more, about half the time
+- long autonomous tasks: operating a computer through its ordinary interface, such as browsing and using apps
+
+**Outdated pictures:**
+- "AI can only manage tasks of a few minutes, or an hour at most."
+- "AI writes snippets of code, but people do the real engineering."
+- "AI can't produce new mathematics."
+- "AI fails at novel puzzles unlike anything it was trained on."
+
+**Ways capabilities reach the public:**
+- widely available products
+- restricted releases to selected partners
+- unreleased models used inside the labs
+
+%% Not covered here: why abilities are uneven and what AI still can't do ([[Jagged capabilities]]); measuring task length and reading METR's graph ([[AI time horizons]]); AI speeding up AI research ([[Automated AI research]]). %%
 
 ## Requires
 - [[Large language models]]
 
 ## Helpful first
+- [[Large language models]]
+- [[AI agents]]
 - [[Benchmarks]]
 - [[AI agents]]
 
 ## Why it matters
-Decisions about AI, from how to use it at work to which policies to support, rest on a picture of what it can do now. Capabilities have changed sharply within single years, so a picture even a year old leads people to misjudge both the risks and how soon further milestones may arrive.
+%% Why this node, and why these parts: We're including this node because judgments about risk, timelines and policy rest on a picture of what AI can do now, and that picture changes within months, so people, including many in AI safety, reason from one that's a year old. The four areas are the scope note's, and they're where progress bears most on risk: coding and long autonomous work feed automated AI research and loss-of-control worries, and new maths shows reasoning beyond recall. The outdated pictures are there because they're what people still say in conversation and they're clearly out of date, as distinct from the contested skeptical views, which belong to AI capabilities skepticism. The point about restricted and internal models is there because the strongest systems are now often held back, so "what I can use" understates "what exists". Following the scope note, questions test kinds of task, not scores. We left out failures and hallucinations (Jagged capabilities), METR's method (AI time horizons), benchmark scores (Benchmarks), and hacking and bio abilities, which belong to the cyber and biorisk nodes. %%
+
+What AI can do changes within months, and much of how we judge risks, timelines and policy rests on what it can do. If you know where AI stands now, you can avoid reasoning from a picture that's already out of date, and help the people you talk with avoid it too.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Capabilities - Current Capabilities|Current Capabilities]]: a tour of what AI could do by late 2025, domain by domain.
-- [[../Lenses/A new Moores Law for AI agents (interactive)|A new Moore's Law for AI agents]]: how long the tasks are that agents can complete, and how fast that grows.
-- [[../Lenses/IABIED - QA - Shallowness of Current AIs|Shallowness of current AIs]]: why top results sit beside odd failures.
-- [International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026): chapter 1 on what AI can and can't do, as of February 2026.
+- [What the hell happened with AGI timelines in 2026? (80,000 Hours)](https://80000hours.org/podcast/episodes/2026-agi-timelines/): Rob Wiblin goes through the year's evidence: coding agents that work alone for many hours, task lengths at the top of METR's scale, Mythos, Claude writing most of Anthropic's code, an unreleased model's maths breakthrough, and where agents still struggle to run a business; podcast with a full transcript, listen from 1:17 to 38:19 (August 2026, 40 min).
+- [An opinionated guide to which AI to use to do stuff (One Useful Thing)](https://www.oneusefulthing.org/p/an-opinionated-guide-to-which-ai-b22): Ethan Mollick on what the products anyone can buy now do: checking a 400-page manuscript and its references in half an hour, operating a computer's browser and apps, and agents working for hours on a job (July 2026, 10 min).
+- [When AI builds itself (Anthropic)](https://www.anthropic.com/institute/recursive-self-improvement): Anthropic's own evidence on how much of its work Claude does, from writing over 80% of merged code to running experiments for many hours; read "Evidence from the outside world" and "Evidence from within Anthropic" (June 2026, updated September, 15 min).
+- [AI Proved the Quasi-Riemann Hypothesis. What Happens Now? (Quanta Magazine)](https://quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019): how an AI-produced proof of a weaker form of the Riemann hypothesis, one version checked in Lean, was received by number theorists (October 2026, 8 min).
+- [Model access for third-parties: it's a big deal! (LessWrong)](https://www.lesswrong.com/posts/RuGZ5tMdqpnraJahJ/model-access-for-third-parties-it-s-a-big-deal): Cleo Nardo on why the models outsiders can use lag the labs' best (models never released, release delays, safeguards, cost), written to argue for wider access; read "What kinds of model access gap should we worry about?" (July 2026, 6 min).
+- [[../Lenses/AIF - Massive Easy-to-Verify SWE Tasks|Massive Easy-to-Verify SWE Tasks]]: Ryan Greenblatt on why AIs can build software that would take people months when success is cheap to check with tests, and why that doesn't carry over to every task; read the first two sections (April 2026, 10 min).
 
 ## Tests
+#### Question: Open
+id:: c5bb223c-e811-424a-b266-8420593cb853
+content:: As of November 2026, AI systems had gone beyond solving textbook and competition problems in mathematics. Name two different kinds of mathematical work that frontier AI systems had done by then. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: one kind is producing new research-level results, proofs nobody had before. Any example or none is fine; examples include raising the proven share of zeros of the Riemann zeta function on the critical line (August 2026), the proof of the "quasi-Riemann hypothesis" (October 2026), work on the Jacobian conjecture, or the Lean-verified Riemann hypothesis proof announced on 20 November 2026.
+- 50: a second, different kind is formalising proofs so that a proof checker such as Lean verifies them, including turning major known proofs into formal proofs quickly (Fermat's Last Theorem in days or hours). Checking a new result in Lean is part of the first kind, not a second kind.
+
+Recent facts: in August 2026 an unreleased Claude model raised the proven share of zeta zeros on the critical line from 41.6% to 67.2%, with a Lean proof. In October 2026 OpenAI released AI-generated results including a proof of the "quasi-Riemann hypothesis", which mathematicians have called the most significant AI-for-maths result so far. Anthropic formalised Fermat's Last Theorem in 11 days in September 2026 and in 30 hours by 9 November. On 20 November 2026 an Anthropic mathematician working with an unreleased Claude model announced a Lean-verified proof of the Riemann hypothesis; the formal proof has been checked, but mathematicians have not yet understood the argument. Don't mark an answer up or down for whether it treats that proof as accepted. Two kinds that are the same kind in different words get 50. Competition or olympiad problem-solving doesn't count, since the question excludes it.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They proved new research results, like raising the share of zeta zeros known to lie on the critical line, and they turned known proofs into Lean-checked formal proofs, doing Fermat's Last Theorem in days."
+
+#### Question: Open
+id:: ef6b409e-5b77-441b-a8b7-326913c8c25b
+content:: A friend who last used AI coding tools in 2024 says: "AI writes snippets of code, but people do the real engineering." As of November 2026, roughly how much of the code at a frontier AI company such as Anthropic was written by AI, and what is one kind of larger engineering work that AI agents were doing? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: most of it, around 80% at Anthropic. Accept "most", "about three-quarters or more" or any figure from about 70% to over 90%. Doesn't count if the answer says under half.
+- 50: any one of: building working software or whole features from a description; debugging and fixing code across a codebase; working on a programming job without supervision for many hours, a working day or more; running experiments.
+
+Recent facts: Anthropic reported in mid-2026 that Claude writes about 80% of its code; other reports put it over 90%.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Most of it, around 80%, and agents were building and debugging whole features from a description, working for hours on their own."
 
 #### Question: Choice
-id:: c598595a-d5d4-4fda-b882-857ce4449337
-content:: In early 2026, METR measured how long the software tasks are (in a skilled human's time) that the best AI agents complete half the time. Roughly how long were they?
+id:: 04644c04-d48c-4935-96f4-6c87d35291d4
+content:: A charity gives a frontier AI coding agent a two-page written description of a volunteer-scheduling web app it wants, with user logins, a database and automated tests. As of November 2026, what would the agent typically manage with little or no human help?
 options::
-- [x] More than a working day
-- About ten minutes
-- About an hour
-- About a working month
-shuffle:: true
-
-#### Question: Choice
-id:: 1edca4cb-fcd7-4821-9fff-16d94a559846
-content:: In April 2026, Anthropic withheld its Claude Mythos Preview model from general release and gave it only to selected partner organisations. Which capability was the main reason?
-options::
-- [x] Finding and exploiting unknown software vulnerabilities on its own
-- Writing persuasive political messages at very large scale
-- Designing new proteins that could be turned into toxins
-- Copying its own weights to servers outside the company
-shuffle:: true
-
-#### Question: Choice
-id:: cfff3987-5045-4e68-9f6b-bb2c7dbcf3e5
-content:: OSWorld tests AI agents on everyday computer tasks, such as editing a spreadsheet, done through the screen, mouse and keyboard. Humans complete about 72% of its tasks. Where did the best agents score in early 2026?
-options::
-- [x] Around or above 72%
-- About 15%
-- About 35%
-- About 50%
-shuffle:: true
-
-#### Question: Choice
-id:: d27ea68f-e658-4ba6-bec8-66fb5de4dfde
-content:: In November 2026, METR published an independent assessment of how fast Anthropic was improving its AI models, based on internal data and staff interviews. What was its central finding?
-options::
-- [x] About twice as fast as in 2024–25, mostly because of Anthropic's own use of AI
-- About twice as fast as in 2024–25, mostly because of much more training compute
-- About half as fast as in 2024–25, as the easy gains had been used up
-- About as fast as in 2024–25, despite heavy use of AI inside the company
+- [x] Build the whole app, with its tests passing, within hours
+- Write the separate parts, leaving a person to design and join them
+- Produce complete-looking code that usually fails to run
+- Build the screens, leaving the database and logins to a person
 shuffle:: true
 
 #### Question: Open
-id:: fb739059-3ee1-468f-98b9-55c1cfe02599
-content:: AI agents' scores on coding benchmarks rose fast through 2025, yet a controlled trial in early 2025 found that AI tools slowed experienced developers down on their own projects. Give one reason both can be true.
-assessment-instructions:: Score out of 100. 100 for any one of: benchmark tasks are self-contained, clearly specified and checked automatically, unlike real projects; real projects need deep context and high quality standards; time spent prompting, waiting for, reviewing or fixing AI output; the tools improved after the trial. 50 for a vague answer such as "benchmarks aren't realistic" with no reason.
+id:: f9e1ef6e-7041-4921-b333-f5081efb81ef
+content:: As of November 2026, a policy researcher asks a frontier AI product with web search to research how AI laws in the EU and California treat general-purpose models, and to draft a 15-page report citing its sources. What would the product typically deliver, and roughly how long would it take? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 60: a full-length, organised draft report with citations to real sources, of roughly professional quality. Mentioning that the draft should be checked, as any draft should, is fine. Doesn't count if the answer says it would give only a short or generic answer, couldn't search the web, or that most of its sources would be invented.
+- 40: minutes to an hour or so. Accept anything up to a couple of hours. Doesn't count if the answer says days.
+
+Recent facts: research products that search the web and write long sourced reports have been widely available since 2025; by mid-2026 public products could also check a 400-page book manuscript and its references in about half an hour.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A long, organised draft report with real citations, good enough to edit rather than rewrite, within half an hour or so."
+
+#### Question: Open
+id:: a25b329e-1dae-4d86-9a4f-9de3789d81a0
+content:: As of November 2026, a shop owner wants an AI agent to work through 300 supplier invoices that arrive as PDF email attachments, type each one into an online accounting service that offers no API or integration, and flag any that don't match the purchase orders. How much of this job could a frontier AI agent typically do on its own, and how would it get the data into the accounting service? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: most or all of the job, working for hours with little supervision. Noting that the owner should spot-check the results is fine. Doesn't count if the answer says the agent couldn't do the job or could only help one invoice at a time with a person driving.
+- 50: by operating the computer through its ordinary interface, the way a person would: reading the screen and clicking and typing in the browser, so no API is needed. Doesn't count if the answer says an API or integration would have to be built first.
+
+Recent facts: by mid-2026 widely available agent products could take over a computer's mouse, browser and apps ("computer use") and do the equivalent of many hours of human work in one go.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It could do most or all of it over a few hours, opening each PDF and typing the data into the accounting website through the browser like a person would, then listing the mismatches."
+
+#### Question: Open
+id:: 58331284-929a-4949-a242-a38f2b649819
+content:: A slide from a 2024 talk says: "AI fails at novel puzzles unlike anything it was trained on." As of November 2026, how does the state of AI differ from this? Give one piece of evidence from 2026. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: frontier AI systems now solve such puzzles well, so the slide is out of date. Doesn't count if the answer says the slide is largely still true.
+- 50: evidence: ARC-AGI-3, a set of novel interactive puzzles designed so that training data wouldn't help, went from frontier models scoring under 1% at its launch in March 2026 to about 100% by autumn 2026. Accept other accurate 2026 evidence of AI solving new problems unlike its training data, such as new research-level mathematical results.
+
+Recent facts: as stated in the second element; GPT-6 Astra scored 99.9% on ARC-AGI-3 in September 2026.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "AI now solves those puzzles: frontier models went from under 1% on the new ARC-AGI-3 puzzles in March 2026 to about 100% by autumn."
 
 #### Question: Choice
-id:: f7c7fccf-cb35-48a8-ad0c-beb53384f51a
-content:: Which best describes frontier AI's role in mathematical research as of November 2026?
+id:: 820df9af-21e2-46d1-8a84-52744ec4c611
+content:: In August 2026 Anthropic reported that a Claude model had raised the proven share of zeros of the Riemann zeta function lying on the critical line from 41.6% to 67.2%, with the proof checked in Lean. At that time, what access did people outside Anthropic have to the model that did this?
 options::
-- [x] It has settled some open problems, with experts checking the proofs
-- It solves contest problems but has yet to settle an open problem
-- It checks human proofs in Lean but has yet to write new proofs
-- It has settled open problems, but experts have yet to check any proof
+- [x] None: it was used inside the lab and not released
+- Anyone with a paid Claude subscription could use it
+- Only mathematicians in a restricted partner program
+- Anyone could use it through the free Claude app
 shuffle:: true
 
 #### Question: Open
-id:: a1f39422-70db-4373-b330-60b2a228ab3a
-content:: Name two kinds of scientific or research work that frontier AI systems were helping with as of 2026.
-assessment-instructions:: Score out of 100. 100 for any two of: literature reviews; data analysis; writing or debugging research code; designing experiments; solving or checking maths problems and proofs; protein design or structure prediction; finding software vulnerabilities; drafting papers. 50 for one correct example.
+id:: 56f7fbda-db2b-4105-bd95-43d21817b7aa
+content:: Someone judges how capable AI is from the free chatbot app on their phone. As of November 2026, name two separate reasons the most capable AI systems that exist could be well ahead of what they're using. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: one reason from the list below.
+- 50: a second, different reason from the list below.
 
-#### Question: Choice
-id:: da0a8328-1f34-4445-8f8d-f50916a1fddc
-content:: Which of these is a well-documented weakness that frontier AI writing still showed in 2026?
-options::
-- [x] Confidently citing facts or sources that don't exist
-- Frequent spelling and grammar mistakes in long texts
-- Refusing to write fiction, poetry or other creative work
-- Being unable to translate text between major languages
-shuffle:: true
+Reasons: free tiers use smaller or more limited models and settings than the best paid products, such as less thinking time and no agent or computer-use tools; some of the strongest models are released only to selected partners (for example Claude Mythos, a restricted release); labs have stronger models they haven't released and use internally (for example the unreleased models behind 2026 maths results), held back for safety, cost or competitive reasons; safeguards on public products limit what they will do. Two reasons that are the same in different words count once.
 
-#### Question: Choice
-id:: efd7a64c-d9cc-4d52-ac2b-f46c8a6304c2
-content:: As of early 2026, in which of these areas were frontier AI systems clearly weakest?
-options::
-- [x] Physical tasks, such as household chores done by robots
-- Answering graduate-level science exam questions
-- Writing short programs from a clear specification
-- Summarising long documents into a few key points
-shuffle:: true
+Recent facts: Claude Mythos 5.2 (November 2026) is a restricted release. On 24 November 2026 Axios reported, from mostly unnamed sources, that many staff at Anthropic and OpenAI doubt their strongest unreleased models can be released safely; this is reported, not established, and an answer needn't mention it.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The free app runs a cheaper model than the paid ones, and the labs have stronger models they keep internal or give only to selected partners."
 
 #### Question: Open
-id:: b887bce1-451e-4819-902f-b4e57ffc30b1
-content:: Someone says: "AI chatbots just predict the next word, so they can't do real work." Using one concrete example of what frontier AI could do as of 2026, explain why this undersells current capabilities.
-assessment-instructions:: Score out of 100. 100 for an accurate concrete example (such as completing multi-hour software tasks alone, finding serious unknown software vulnerabilities, settling an open maths problem, full marks on olympiad problems, operating desktop software) plus the point that how a system is trained doesn't limit what it can achieve. 60 for an accurate example alone. The AI-assisted Riemann hypothesis proof announced on 20 November 2026 is accurate only if described as claimed, not confirmed.
+id:: fb8ed54b-fe10-42ef-804f-485d151c48c0
+content:: A colleague preparing a talk says: "Any claim about what AI can or can't do should come with a date." Do you agree, and roughly how quickly do such claims go out of date? Give one example of a claim about AI that went from true to false within about a year before November 2026. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: agrees, saying such claims can go out of date within months (anything from a few months to about a year). Doesn't count if the answer says capabilities change over years or decades, or are mostly stable.
+- 50: one accurate example, such as: "AI agents can only manage software tasks of an hour or two" (true in mid-2025; by spring 2026 the strongest agents managed tasks of 16–20 hours about half the time); "AI fails at novel puzzles" (ARC-AGI-3 went from under 1% in March 2026 to about 100% by autumn); "AI can't formalise a major proof such as Fermat's Last Theorem" (Anthropic did it in 11 days in September 2026, and in 30 hours by November). Accept any other accurate example.
+
+Recent facts: as listed in the second element.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Yes, they can go stale within months. For example, frontier models scored under 1% on the novel ARC-AGI-3 puzzles in March 2026 and about 100% by autumn."
