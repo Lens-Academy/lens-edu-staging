@@ -65,7 +65,6 @@ Discussions of AI progress often focus on chips and compute, but better algorith
 - [LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks (Epoch AI)](https://epoch.ai/data-insights/llm-inference-price-trends): the price of matching a fixed level of performance, such as GPT-4's on science questions, fell by about 9x to 900x a year depending on the task, showing how frontier capabilities become cheap (March 2025, 5 min).
 
 ## Tests
-
 #### Question: Choice
 id:: e64b7056-f2c9-48c3-8f82-37abcdbd965f
 content:: Over the past decade of language-model pretraining, how fast has the compute needed to reach a fixed level of performance fallen? Estimates differ; which range covers most of them?

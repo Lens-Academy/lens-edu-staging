@@ -37,7 +37,6 @@ Understand the case that, once AI can do most work, the economy and its physical
 %% Not covered here: an intelligence explosion through AI improving AI software ([[Takeoff and intelligence explosion]]); what robots can do today ([[Robotics]]); whether AI will replace human jobs ([[AI and jobs]]). %%
 
 ## Requires
-- [[AGI and superintelligence]]
 
 ## Helpful first
 - [[AGI and superintelligence]]

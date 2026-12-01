@@ -39,8 +39,6 @@ Understand how AI progress can be measured by how long the tasks are that AI age
 %% Not covered here: what frontier systems can do now ([[Current AI capabilities]]); how benchmarks work and their general limits ([[Benchmarks]]); using the trend to argue AGI is near ([[Arguments for short timelines]]). %%
 
 ## Requires
-- [[Benchmarks]]
-- [[AI agents]]
 
 ## Helpful first
 - [[AI agents]]
@@ -78,10 +76,6 @@ options::
 - About 4 hours
 - About 100 hours
 shuffle:: true
-
-#### Question: FillBlank
-id:: ae27e049-e15b-40f8-8d33-08a00516ad5c
-content:: In METR's January 2026 update, the 50% time horizon of frontier AI models had doubled about every 7 months over 2019–2025, but about every {{4|four}} months for models released since 2023.
 
 #### Question: Choice
 id:: 1db4b744-51c1-4738-9554-784ea4bf14ce
