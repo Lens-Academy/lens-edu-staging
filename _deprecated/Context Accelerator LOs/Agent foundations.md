@@ -2,12 +2,12 @@
 id: c185f6a7-055e-4e3f-9d59-7a3043255fe0
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what agent foundations research studies, why its supporters think alignment needs this kind of theory first, and why critics doubt it will pay off in time.
 
 ## Requires
-- [[Pre-paradigmatic alignment]]
+- [[../../Context Accelerator LOs/Pre-paradigmatic alignment]]
 
 ## Helpful first
 
@@ -15,17 +15,17 @@ Describe what agent foundations research studies, why its supporters think align
 Agent foundations gave the field several ideas it still uses, and its central claim, that we don't yet understand agency well enough to align it, lies behind some of the deepest pessimism about current safety plans. Knowing the case for and against it helps you weigh that pessimism and judge how much theory alignment may need.
 
 ## Lenses
-- [[../Lenses/lesswrong-agent-foundations|Agent Foundations]]: the LessWrong wiki's short list of the questions agent foundations asks, from embedded agency and self-improving agents to what goals are and corrigibility.
-- [[../Lenses/yudkowsky-the-rocket-alignment-problem|The Rocket Alignment Problem]]: Yudkowsky's dialogue on why MIRI works on simplified maths problems, arguing that aiming at a narrow target needs basic theory before engineering, from the approach's leading proponent (2018).
-- [[../Lenses/AF not really math not really science|Agent Foundations: not really math, not really science]]: a researcher on why the field uses maths rather than experiments on today's models, and why it studies agents in general rather than one kind of AI (2025).
+- [[../../Lenses/lesswrong-agent-foundations|Agent Foundations]]: the LessWrong wiki's short list of the questions agent foundations asks, from embedded agency and self-improving agents to what goals are and corrigibility.
+- [[../../Lenses/yudkowsky-the-rocket-alignment-problem|The Rocket Alignment Problem]]: Yudkowsky's dialogue on why MIRI works on simplified maths problems, arguing that aiming at a narrow target needs basic theory before engineering, from the approach's leading proponent (2018).
+- [[../../Lenses/AF not really math not really science|Agent Foundations: not really math, not really science]]: a researcher on why the field uses maths rather than experiments on today's models, and why it studies agents in general rather than one kind of AI (2025).
 - [My current thoughts on MIRI's "highly reliable agent design" work (EA Forum)](https://forum.effectivealtruism.org/posts/SEL9PW8jozrvLnkb4/my-current-thoughts-on-miri-s-highly-reliable-agent-design): Daniel Dewey, then at Open Philanthropy, on why he doubted agent foundations would apply to real AI systems; read sections 3a to 3c (July 2017).
 - [MIRI 2024 Mission and Strategy Update (MIRI)](https://intelligence.org/2024/01/04/miri-2024-mission-and-strategy-update/): MIRI's history from agent foundations onwards, and why it now thinks alignment research is very unlikely to succeed in time and is putting policy and communications first (January 2024).
-- [[../Lenses/soares-agent-foundations-for-aligning-machine-intelligence-with-human-interests-a-technical-research-agenda|Agent Foundations]] (Noah's CG list 🟡)
-- [[../Lenses/lawrencec-natural-abstractions-key-claims-theorems-and-critiques|Natural Abstractions]] (Noah's CG list 🟡)
-- [[../Lenses/kosoy-the-learning-theoretic-agenda-status-2023-zwshvqiqcvxpszect|Learning-Theoretic Agenda]] (Noah's CG list 🟢)
-- [[../Lenses/demski-embedded-agency|Embedded Agency]] (Noah's CG list)
-- [[../Lenses/lesswrong-finite-factored-sets|Finite Factored Sets]] (Noah's CG list)
-- [[../Lenses/garrabrant-logical-induction|Logical Induction]] (Noah's CG list)
+- [[../../Lenses/soares-agent-foundations-for-aligning-machine-intelligence-with-human-interests-a-technical-research-agenda|Agent Foundations]] (Noah's CG list 🟡)
+- [[../../Lenses/lawrencec-natural-abstractions-key-claims-theorems-and-critiques|Natural Abstractions]] (Noah's CG list 🟡)
+- [[../../Lenses/kosoy-the-learning-theoretic-agenda-status-2023-zwshvqiqcvxpszect|Learning-Theoretic Agenda]] (Noah's CG list 🟢)
+- [[../../Lenses/demski-embedded-agency|Embedded Agency]] (Noah's CG list)
+- [[../../Lenses/lesswrong-finite-factored-sets|Finite Factored Sets]] (Noah's CG list)
+- [[../../Lenses/garrabrant-logical-induction|Logical Induction]] (Noah's CG list)
 
 ## Tests
 #### Question: Choice

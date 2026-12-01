@@ -5,7 +5,7 @@ priority: high
 Explain why an AI system can understand what humans want without being motivated to do it, and assess the argument that models trained on human text will share human values.
 
 ## Requires
-- [[Agents and goals]]
+- [[../_deprecated/Context Accelerator LOs/Agents and goals]]
 
 ## Helpful first
 

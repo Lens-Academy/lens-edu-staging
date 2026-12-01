@@ -9,10 +9,8 @@ tags:
 slug:: 3-1-weighing-forecasts-and-disagreements
 
 ## LO: [[../Context Accelerator LOs/Subjective probability]]
-## LO: [[../Context Accelerator LOs/Probability of AI catastrophe]]
 ## LO: [[../Context Accelerator LOs/Inside vs. outside view]]
 ## LO: [[../Context Accelerator LOs/Finding cruxes]]
-## LO: [[../Context Accelerator LOs/Schools of thought]]
 
 # Submodule: 3.2 Why do people disagree on when AGI comes and what follows?
 slug:: 3-2-when-agi-comes-and-what-follows

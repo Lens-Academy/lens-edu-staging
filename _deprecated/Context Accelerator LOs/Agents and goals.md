@@ -2,7 +2,7 @@
 id: e440749a-1921-445c-82e1-29e81d70a6be
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what it means for a system to pursue goals, including why reaching the same outcome despite obstacles is a common sign, and tell apart senses of "agent": intentional stance, decision-theoretic, learning and planning systems, LLM-based AI agents.
 
@@ -16,8 +16,8 @@ Many AI risk arguments are stated in terms of agents with goals, but "agent" mea
 
 ## Lenses
 - [AGI safety from first principles: Goals and Agency (LessWrong)](https://www.lesswrong.com/posts/bz5GdmCWj8o48726N/agi-safety-from-first-principles-goals-and-agency): Richard Ngo on why expected-utility maximization and the intentional stance alone don't tell you whether a system is goal-directed, and his six traits of agency (self-awareness, planning, consequentialism, scale, coherence, flexibility); read the introduction and "Frameworks for thinking about agency" (September 2020).
-- [[../Lenses/adamshimi-literature-review-on-goal-directedness|Literature Review on Goal-Directedness]]: Dennett's intentional stance (thermostats included), why calling AlphaGo "trying to win" predicts the outcome even when you can't predict its moves, and why adapting to a changed environment is the clearest sign of a goal; read the "Explainability", "Generalization" and "Optimization" sections (January 2021).
-- [[../Lenses/AI Safety Atlas - Goal Misgeneralization - Goal-Directedness|Goal-Directedness (AI Safety Atlas)]]: goal-directedness defined by behaviour rather than by internal search, and how language models can play goal-directed characters without having persistent goals of their own; read the opening, "Heuristics" and "Simulators" up to the Waluigi Effect box (2026).
+- [[../../Lenses/adamshimi-literature-review-on-goal-directedness|Literature Review on Goal-Directedness]]: Dennett's intentional stance (thermostats included), why calling AlphaGo "trying to win" predicts the outcome even when you can't predict its moves, and why adapting to a changed environment is the clearest sign of a goal; read the "Explainability", "Generalization" and "Optimization" sections (January 2021).
+- [[../../Lenses/AI Safety Atlas - Goal Misgeneralization - Goal-Directedness|Goal-Directedness (AI Safety Atlas)]]: goal-directedness defined by behaviour rather than by internal search, and how language models can play goal-directed characters without having persistent goals of their own; read the opening, "Heuristics" and "Simulators" up to the Waluigi Effect box (2026).
 - [I think "agent" may finally have a widely enough agreed upon definition to be useful jargon now (Simon Willison)](https://simonwillison.net/2025/Sep/18/agents/): the industry meaning of an LLM agent, "runs tools in a loop to achieve a goal", and the other uses of the word it sets aside (September 2025).
 
 ## Tests

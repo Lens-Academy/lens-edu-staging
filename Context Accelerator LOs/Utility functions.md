@@ -7,7 +7,7 @@ courses:
 Explain how a utility function represents an agent's preferences as numbers that rank outcomes, which preferences can be represented this way, and what it means for an agent to maximize one.
 
 ## Requires
-- [[Agents and goals]]
+- [[../_deprecated/Context Accelerator LOs/Agents and goals]]
 
 ## Helpful first
 

@@ -7,7 +7,7 @@ courses:
 Tell apart terminal goals, pursued for their own sake, from instrumental goals, pursued as means to other goals, and explain why an agent's instrumental goals depend on its beliefs and circumstances.
 
 ## Requires
-- [[Agents and goals]]
+- [[../_deprecated/Context Accelerator LOs/Agents and goals]]
 
 ## Helpful first
 
