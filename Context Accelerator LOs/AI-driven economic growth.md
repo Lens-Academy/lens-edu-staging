@@ -34,13 +34,12 @@ Understand the case that, once AI can do most work, the economy and its physical
 - "A smart enough AI could build anything almost instantly."
 - "If the economy grows that fast, people will be better off."
 
-%% Not covered here: an intelligence explosion through AI improving AI software ([[Takeoff and intelligence explosion]]); what robots can do today ([[Robotics]]); whether AI will replace human jobs ([[AI and jobs]]). %%
+%% Not covered here: an intelligence explosion through AI improving AI software ([[Takeoff and intelligence explosion]]); what robots can do today (Robotics); whether AI will replace human jobs (AI and jobs). %%
 
 ## Requires
 
 ## Helpful first
 - [[AGI and superintelligence]]
-- [[Robotics]]
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because how fast AI could turn intelligence into physical industry decides how much time people would have to notice problems and respond, both in a misaligned takeover and in a power grab or fast transformation led by people; it's also the strongest reason to think AI's effects won't stay in software. We include the arguments for explosive growth because they're the core of the claim and come up in forecasting and strategy conversations, and the objections because the bottlenecks are real and the debate turns on how much they slow things down, not on whether they exist. The rough numbers (today's growth rate and the usual explosive-growth threshold) are there so learners can tell how big a claim "explosive growth" is. The confusions guard against both overstatements: that AI makes physical change instant, and that faster growth automatically means people are better off. The implication for takeover speed is the reason the node sits in this cluster. We left out growth-model mathematics and specific doubling-time estimates, which date and go beyond what most people working on AI safety need, and the software-only intelligence explosion, which belongs to the takeoff nodes. %%

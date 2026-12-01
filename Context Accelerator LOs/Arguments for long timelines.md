@@ -30,7 +30,6 @@ Understand the main reasons some people think AGI is further off than the few ye
 - [[Timeline forecasts]]
 
 ## Helpful first
-- [[Jagged capabilities]]
 - [[Arguments for short timelines]]
 
 ## Why it matters

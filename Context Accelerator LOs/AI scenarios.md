@@ -47,13 +47,12 @@ Know the detailed stories people have written about how advanced AI could unfold
 - "If 2027 passes without superintelligence, the case for AI risk is refuted."
 - "The slowdown ending is what the authors recommend."
 
-%% Not covered here: the slow-loss-of-control argument itself ([[Gradual disempowerment]]); current forecasts of when AGI arrives ([[Timeline forecasts]]); the common ground between AI 2027 and its slow-adoption critics ([[AI as normal technology]]). %%
+%% Not covered here: the slow-loss-of-control argument itself (Gradual disempowerment); current forecasts of when AGI arrives ([[Timeline forecasts]]); the common ground between AI 2027 and its slow-adoption critics ([[AI as normal technology]]). %%
 
 ## Requires
 
 ## Helpful first
 - [[Automated AI research]]
-- [[AI race dynamics]]
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because AI 2027 is the single most widely read picture of how AI risk could play out, among the public, journalists and policymakers, and people in the field refer to it constantly. Its storyline and turning points are included so learners can follow those conversations, and the other scenarios so they see that stories differ in kind (a forecast, a recommendation, a slow failure). The uses and limits are the real lesson: scenarios help find decision points and assumptions, but vivid detail invites taking them as predictions. We include criticisms from both directions, too fast and too hopeful, so the node stays neutral, and the track record because "AI 2027 has already been proven wrong (or right)" is a common claim. We left out the mechanics of takeoff and automated research, the forecast numbers, and the normal-technology debate, which have their own nodes. %%

@@ -30,12 +30,11 @@ Know how AI is already changing scientific research. This matters because faster
 - little good data outside well-measured problems
 - results that are overstated or don't hold up
 
-%% Not covered here: AI speeding up AI research itself ([[Automated AI research]]); how AI could help make biological weapons, what evaluations found, and defenses ([[AI and biorisk]]); weighing AI's benefits against its risks ([[Benefits vs. risks]]). %%
+%% Not covered here: AI speeding up AI research itself ([[Automated AI research]]); how AI could help make biological weapons, what evaluations found, and defenses (AI and biorisk); weighing AI's benefits against its risks (Benefits vs. risks). %%
 
 ## Requires
 
 ## Helpful first
-- [[Machine learning]]
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because faster science, especially medicine, is one of the main reasons people want advanced AI, and AI for biology is also one of the clearest routes to catastrophic misuse, so learners need concrete examples of both to follow either argument. The examples are there because they're the ones people cite, and we flag specialised vs. general-purpose because general models' gains spread across fields, which matters more for risk. The dual-use cases make the misuse route concrete without going into how; the detail and the policy side belong to AI and biorisk. The limits are there so learners can answer claims that AI will transform science overnight. We left out materials discovery and drug-pipeline figures as less widely known or harder to state reliably, and AI R&D, which is its own node. %%
