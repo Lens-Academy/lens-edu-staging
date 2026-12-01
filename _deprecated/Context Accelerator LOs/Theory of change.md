@@ -2,7 +2,7 @@
 id: 92696a32-196c-4f45-8d1a-e170f2f1a68d
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Lay out a theory of change as a chain of steps from an action to the outcome it aims at, and spot weak ones: missing links, merged steps, unnamed actors, unstated assumptions and goals that stop short of impact.
 
@@ -15,12 +15,12 @@ Lay out a theory of change as a chain of steps from an action to the outcome it 
 Many projects aimed at AI risk can say what they will do but not how that leads to less risk. Writing the chain out shows which step is weakest, so you can test it, fix it or pick different work before spending months on an action that cannot reach its goal.
 
 ## Lenses
-- [[../Lenses/alexander-nailing-the-basics-theories-of-change-why-theories-of-change-matter first half|Why theories of change matter]]: what a theory of change is and what it is for.
-- [[../Lenses/alexander-nailing-the-basics-theories-of-change second half|How to build a theory of change]]: questioning each step, and common mistakes.
-- [[../Lenses/XLab Verification - v-theories-of-change|We Need More Theories of Change]]: why others need your chain of if-then claims.
-- [[../Lenses/charbel-rapha-l-against-almost-every-theory-of-impact-of-interpretability|Against Almost Every Theory of Impact of Interpretability]]: a critique of interpretability's theories of impact, one by one.
-- [[../Lenses/Theories of Change Need a Theory of Victory]]: linking a local result to solving the whole problem.
-- [[../Lenses/nanda-a-longlist-of-theories-of-impact-for-interpretability|Theories of impact for interpretability]] (Noah's CG list 🟢)
+- [[../../Lenses/alexander-nailing-the-basics-theories-of-change-why-theories-of-change-matter first half|Why theories of change matter]]: what a theory of change is and what it is for.
+- [[../../Lenses/alexander-nailing-the-basics-theories-of-change second half|How to build a theory of change]]: questioning each step, and common mistakes.
+- [[../../Lenses/XLab Verification - v-theories-of-change|We Need More Theories of Change]]: why others need your chain of if-then claims.
+- [[../../Lenses/charbel-rapha-l-against-almost-every-theory-of-impact-of-interpretability|Against Almost Every Theory of Impact of Interpretability]]: a critique of interpretability's theories of impact, one by one.
+- [[../../Lenses/Theories of Change Need a Theory of Victory]]: linking a local result to solving the whole problem.
+- [[../../Lenses/nanda-a-longlist-of-theories-of-impact-for-interpretability|Theories of impact for interpretability]] (Noah's CG list 🟢)
 
 ## Tests
 #### Question: Choice
