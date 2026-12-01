@@ -21,7 +21,7 @@ Saying you don't know is enough. You don't need to resolve the question on the s
 - "There's no consensus here. What do you think?"
 - "Who in the group has a view on this?"
 
-Where to take the question afterwards: the AI Tutor, the LO page, or the team. If you promised to come back next week, come back.
+Where to take the question afterwards: the AI Tutor, the learning outcome page for the topic, or the team. If you promised to come back next week, come back.
 
 \## Your own opinion
 - Share it late, after the group has spoken.
