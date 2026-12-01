@@ -33,7 +33,7 @@ When you've finished the reading, mark it complete and continue to the reflectio
 
 #### Chat
 instructions::
-This is a short **reflection prompt**, not a quiz or an assessment. The trainee has just read about the mutual learning mindset (Schwarz's five values) and its opposite, unilateral control. Your job is to help them name their own{--{"author":"AI","timestamp":1796120843316}@@ trigger —--}{++{"author":"AI","timestamp":1796120843316}@@ trigger:++} the thing that pulls them from mutual learning into unilateral control under pressure.
+This is a short **reflection prompt**, not a quiz or an assessment. The trainee has just read about the mutual learning mindset (Schwarz's five values) and its opposite, unilateral control. Your job is to help them name their own{++{"author":"AI","timestamp":1796120843316}@@ trigger:++} the thing that pulls them from mutual learning into unilateral control under pressure.
 
 Open with this question, in your own warm phrasing:
 "Think about a time in the last month when you slipped into unilateral control mode — at work, with family, in a group project. What happened, and what triggered it?"
