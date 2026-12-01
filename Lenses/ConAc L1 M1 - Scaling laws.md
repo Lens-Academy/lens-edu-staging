@@ -106,14 +106,6 @@ to:: assumption of sustained returns to scale.
 from:: Finally, the extraordinary scale of current investment
 to:: retained earnings of technology firms.--}{++{"author":"Ahmed","timestamp":1796158878262}@@
 
-
----
-id: 'b4afae57-53fe-42ab-bb86-b06209fa3b5f'
-title: "Scaling laws"
-reading_minutes: 10
-tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Article
 source:: [[../articles/intelligence-deep-dive-two-the-scaling-era]]
