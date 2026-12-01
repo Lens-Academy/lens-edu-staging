@@ -61,7 +61,7 @@ As a result, individual researchers have to do much of the work that, in more ma
 
 Navigating disagreements and understanding background claims is therefore part of the research itself.
 
-<callout title="More on navigating disagreements" collapse="closed">
+{--{"author":"Ahmed","timestamp":1796155831059}@@<callout title="More on navigating disagreements" collapse="closed">
 
 #### Text
 content::
@@ -137,7 +137,7 @@ Notice how much effort goes into understanding each other's positions, **before*
 
 As you explore these discussions, focus on **what the participants do to make their disagreements easier to investigate**. How do they check their understanding? How do they identify the assumptions behind competing views? And what can you learn from them?
 
-</callout>
+</callout>--}
 
 #### Text
 content::
