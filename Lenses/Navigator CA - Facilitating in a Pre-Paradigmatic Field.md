@@ -34,7 +34,7 @@ Don't argue the content. Bring the group back to reasoning with a question:
 - "What's the strongest argument against it?"
 - "What would change your mind?"
 
-If someone is really distressed rather than just pessimistic, step out of the discussion role. Check in with them after the meeting, and tell the team in #nav-team.
+If someone is really distressed rather than just pessimistic, step out of the discussion role. Check in with them after the meeting, and tell the team in #nav-team. For yourself, or to share with a participant: *Another way to be okay* and *Pain is not the unit of effort*, two optional readings at the end of module 6.
 
 \## Practice
 Label three statements from your last reading as "agreed", "contested" or "a view". Then compare your labels with the AI Tutor's.
