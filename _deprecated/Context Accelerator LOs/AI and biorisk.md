@@ -2,22 +2,22 @@
 id: 758d4e06-8fb2-4f55-8b26-9c57a0e597e5
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why biological misuse is among the most-discussed catastrophic AI risks, how evaluations and lab safeguards try to manage it, what the main wider defences are, and the main arguments for and against prioritising it.
 
 ## Requires
 
 ## Helpful first
-- [[Current AI capabilities]]
-- [[Sources of AI catastrophe]]
+- [[../../Context Accelerator LOs/Current AI capabilities]]
+- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
 
 ## Why it matters
 Biological misuse shapes much of today's AI policy: company safety frameworks, government testing and model safeguards are often built around it. Knowing what the concern is, how it is measured and where people disagree helps you judge these policies and decide how much of your own effort the risk deserves.
 
 ## Lenses
-- [[../articles/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]]: Anthropic's CEO makes the case for concern. AI could walk people without expertise through making a bioweapon, so Anthropic released its 2025 models under stronger safeguards; he then covers his answers to skeptics and three defences: model guardrails and classifiers, government rules including DNA synthesis screening, and defences such as early detection and vaccines. Read section 2, "A surprising and terrible empowerment" (January 2026).
-- [[../articles/ai-security-institute-frontier-ai-trends-report|Frontier AI Trends Report]]: the UK AI Security Institute's test results on how much models now help with biology, how expert red-teamers still find ways past safeguards, and why open-weight models are hard to protect. Read "Chemistry & biology" in section 3, section 4 "Safeguards" and section 7 "Open-source models" (December 2025).
+- [[../../articles/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]]: Anthropic's CEO makes the case for concern. AI could walk people without expertise through making a bioweapon, so Anthropic released its 2025 models under stronger safeguards; he then covers his answers to skeptics and three defences: model guardrails and classifiers, government rules including DNA synthesis screening, and defences such as early detection and vaccines. Read section 2, "A surprising and terrible empowerment" (January 2026).
+- [[../../articles/ai-security-institute-frontier-ai-trends-report|Frontier AI Trends Report]]: the UK AI Security Institute's test results on how much models now help with biology, how expert red-teamers still find ways past safeguards, and why open-weight models are hard to protect. Read "Chemistry & biology" in section 3, section 4 "Safeguards" and section 7 "Open-source models" (December 2025).
 - [Rethinking the De-skilling Narrative in AI and Biological Weapons Policy (Georgetown Journal of International Affairs)](https://gjia.georgetown.edu/science-technology/rethinking-the-de-skilling-narrative-in-ai-and-biological-weapons-policy/): the sceptic's case from a biodefence scholar: hands-on know-how, not information, is the bottleneck, and overstated threat assessments risk curbing useful science (August 2026).
 - [Do the biorisk evaluations of AI labs actually measure the risk of developing bioweapons? (Epoch AI)](https://epochai.substack.com/p/do-the-biorisk-evaluations-of-ai): a close look at the evals labs cite, what "uplift" over an internet baseline means, and where tests may overstate or understate real risk; concludes that labs' caution was largely justified (June 2025) (more advanced)
 

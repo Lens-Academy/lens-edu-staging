@@ -9,7 +9,7 @@ Describe how Google DeepMind became Google's main AI lab, its major results from
 ## Requires
 
 ## Helpful first
-- [[AI companies]]
+- [[../_deprecated/Context Accelerator LOs/AI companies]]
 
 ## Why it matters
 Google DeepMind is one of a handful of labs building frontier AI, backed by Google's money, chips and products. Knowing its record, its ties to Google and its safety commitments helps you judge its public statements, see where outside pressure could change its choices, and compare it fairly with other labs.

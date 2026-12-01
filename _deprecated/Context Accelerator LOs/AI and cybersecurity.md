@@ -2,25 +2,25 @@
 id: a4183781-90e5-46af-882c-8d7186a9b54a
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how AI can scale up both cyberattacks and cyber defense, whether directed by people or by a misaligned AI, and summarise what current models can and can't yet do in real attacks.
 
 ## Requires
 
 ## Helpful first
-- [[Current AI capabilities]]
-- [[Sources of AI catastrophe]]
+- [[../../Context Accelerator LOs/Current AI capabilities]]
+- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
 
 ## Why it matters
 Cyberattacks are one of the places where AI misuse is already happening, so they show early what AI-enabled harm looks like. Knowing how it works helps you judge claims about AI hacking, see why securing model weights matters, and understand how hacking skills could help a misaligned AI escape control.
 
 ## Lenses
 - [Disrupting the first reported AI-orchestrated cyber espionage campaign (Anthropic)](https://www.anthropic.com/news/disrupting-AI-espionage): how a state-sponsored group used Claude Code to do 80–90% of an intrusion campaign against about 30 targets, how it got past safeguards by splitting the work into innocent-looking tasks, and where the AI still failed (November 2025).
-- [[../Lenses/anthropic-countering-misuse-of-ai-september-2026|Countering misuse of AI: September 2026]]: how AI-run attacks spread from state hackers to criminals and lone actors, and how cheap automated work makes small targets worth attacking. Read "AI-augmented cyber operations" up to "Trends", and "Prevailing trends" (October 2026).
+- [[../../Lenses/anthropic-countering-misuse-of-ai-september-2026|Countering misuse of AI: September 2026]]: how AI-run attacks spread from state hackers to criminals and lone actors, and how cheap automated work makes small targets worth attacking. Read "AI-augmented cyber operations" up to "Trends", and "Prevailing trends" (October 2026).
 - [Project Glasswing (Anthropic)](https://www.anthropic.com/glasswing): a model that found thousands of zero-day vulnerabilities on its own, why it was given only to defenders, and why the same skills serve attack and defense (April 2026, updated October 2026).
 - [Our evaluation of Claude Mythos Preview's cyber capabilities (AI Security Institute)](https://www.aisi.gov.uk/blog/our-evaluation-of-claude-mythos-previews-cyber-capabilities): what the first model to complete a full simulated network attack could and couldn't do, and why short capture-the-flag tests and undefended test networks don't show real-world ability (April 2026).
-- [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies]]: why stolen or open model weights get around every safeguard, and how a misaligned AI could use hacking skills to copy itself out. Read "Internal Access Controls" with its self-exfiltration box, and the open-weight paragraphs under "Technical Safeguards".
+- [[../../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies]]: why stolen or open model weights get around every safeguard, and how a misaligned AI could use hacking skills to copy itself out. Read "Internal Access Controls" with its self-exfiltration box, and the open-weight paragraphs under "Technical Safeguards".
 
 ## Tests
 

@@ -2,12 +2,12 @@
 id: 7078843f-0fe1-4e3b-b7dd-106b846beece
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main stages of the AI chip supply chain, from chip design and manufacturing to lithography machines and memory, name the companies that dominate each stage, and explain why that concentration matters for governing AI.
 
 ## Requires
-- [[Compute]]
+- [[../../Context Accelerator LOs/Compute]]
 
 ## Helpful first
 
@@ -16,9 +16,9 @@ Training frontier AI takes huge numbers of advanced chips, and only a few compan
 
 ## Lenses
 - [What You Need to Know About AI Chips (Epoch AI)](https://epoch.ai/publications/chips-topic-overview): Who designs AI chips, why nearly all are made by TSMC, ASML's monopoly on EUV machines, HBM as a bottleneck, and how governments treat chips as strategic (July 2026).
-- [[../articles/sharma-how-ai-chips-are-made|How AI Chips Are Made]]: Read the "Lithography" and "Foundries and Fabs" chapters: what a lithography machine does, why no one else can build an EUV scanner, what a fab costs, and why TSMC's concentration in Taiwan will last a decade (September 2026).
-- [[../Lenses/blablov-why-china-isnt-about-to-leap-ahead-of-the-west-on-compute|Why China Is Behind on Compute]]: How limits on ASML machines and TSMC manufacturing, and the lead of Nvidia's CUDA software, keep Chinese labs reliant on Western chips (July 2025).
-- [[../Lenses/AI Safety Atlas - Governance - Compute Governance|Compute Governance]]: Why a supply chain run by Nvidia, TSMC and ASML makes chips a lever for governing AI, and the tools that use it: export controls, tracking chips, know-your-customer rules for cloud providers and on-chip controls; read up to "Limitations".
+- [[../../articles/sharma-how-ai-chips-are-made|How AI Chips Are Made]]: Read the "Lithography" and "Foundries and Fabs" chapters: what a lithography machine does, why no one else can build an EUV scanner, what a fab costs, and why TSMC's concentration in Taiwan will last a decade (September 2026).
+- [[../../Lenses/blablov-why-china-isnt-about-to-leap-ahead-of-the-west-on-compute|Why China Is Behind on Compute]]: How limits on ASML machines and TSMC manufacturing, and the lead of Nvidia's CUDA software, keep Chinese labs reliant on Western chips (July 2025).
+- [[../../Lenses/AI Safety Atlas - Governance - Compute Governance|Compute Governance]]: Why a supply chain run by Nvidia, TSMC and ASML makes chips a lever for governing AI, and the tools that use it: export controls, tracking chips, know-your-customer rules for cloud providers and on-chip controls; read up to "Limitations".
 
 ## Tests
 #### Question: Choice

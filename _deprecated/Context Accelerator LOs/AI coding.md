@@ -2,13 +2,13 @@
 id: cae99665-a56b-482a-989c-f9e60ce29fb9
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 %% James suggests folding this node into the two pages that now cover it, then retiring it: Current AI capabilities already teaches what AI coding agents can do (and links Greenblatt's Massive Easy-to-Verify SWE Tasks), and Automated AI research teaches why coding ability matters for automating AI research and the METR developer-productivity results. Move what is only here: Simon Willison's "How coding agents work" and Epoch's SWE-bench Verified piece to Current AI capabilities; METR's February 2026 uplift update and Forethought's researcher interviews to Automated AI research. Then point Automated AI research's link to AI coding at Current AI capabilities. Not changed, pending Elias's or Steven's call. %%
 Describe what AI systems can and can't yet do in software engineering, explain why coding ability has improved quickly, and explain how strong AI coding could speed up AI research itself.
 
 ## Requires
-- [[Current AI capabilities]]
+- [[../../Context Accelerator LOs/Current AI capabilities]]
 
 ## Helpful first
 
@@ -19,7 +19,7 @@ Much of AI research is coding work, and labs already use AI for much of it: in N
 - [How coding agents work (Simon Willison)](https://simonwillison.net/guides/agentic-engineering-patterns/how-coding-agents-work/): a plain explanation of a coding agent as a language model with tools (running commands, reading results, editing files) in a loop (March 2026).
 - [What skills does SWE-bench Verified evaluate? (Epoch AI)](https://epoch.ai/blog/what-skills-does-swe-bench-verified-evaluate): what a SWE-bench task is (fixing a real issue in an open-source repository, checked by tests) and why its mostly short, self-contained tasks differ from real software work (June 2025).
 - [We are changing our developer productivity experiment design (METR)](https://metr.org/blog/2026-02-24-uplift-update/): METR's 2025 finding that AI tools slowed experienced developers by 19%, what its late-2025 follow-up found, and why such studies are hard to run now that developers don't want to work without AI (February 2026).
-- [[../Lenses/AIF - Massive Easy-to-Verify SWE Tasks|Massive Easy-to-Verify SWE Tasks]]: Ryan Greenblatt on why AIs can now do months-long software tasks when success is cheap to check with tests, where poor taste and judgment still hold them back, and how much this speeds up AI research; skip the appendix on timelines (April 2026).
+- [[../../Lenses/AIF - Massive Easy-to-Verify SWE Tasks|Massive Easy-to-Verify SWE Tasks]]: Ryan Greenblatt on why AIs can now do months-long software tasks when success is cheap to check with tests, where poor taste and judgment still hold them back, and how much this speeds up AI research; skip the appendix on timelines (April 2026).
 - [Could advanced AI accelerate the pace of AI progress? (Forethought)](https://www.forethought.org/research/could-advanced-ai-accelerate-the-pace-of-ai-progress-interviews-with-ai): five AI company researchers on which parts of research AI could take over, and why compute for experiments, choosing experiments and coordination limit the speedup; read the summary and the table of estimates (March 2025).
 
 ## Tests

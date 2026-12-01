@@ -9,7 +9,7 @@ Describe Meta's and xAI's main AI efforts, explain Meta's case for releasing mod
 ## Requires
 
 ## Helpful first
-- [[AI companies]]
+- [[../_deprecated/Context Accelerator LOs/AI companies]]
 
 ## Why it matters
 Meta and xAI (now part of SpaceX) control huge amounts of computing power and money. Their choices, such as whether to release model weights openly and whether to publish safety tests before launch, shape what other developers see as acceptable. Knowing their stances helps you judge claims about open release and about how seriously frontier developers treat safety.

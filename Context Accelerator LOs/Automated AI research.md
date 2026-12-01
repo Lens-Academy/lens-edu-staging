@@ -42,7 +42,7 @@ courses:
 
 ## Helpful first
 - [[AI time horizons]]
-- {--{"author":"James's AI","timestamp":1796133392045}@@[[AI coding]]--}{++{"author":"James's AI","timestamp":1796133392045}@@[[Current AI capabilities]]++}
+- {--{"author":"James's AI","timestamp":1796133392045}@@[[../_deprecated/Context Accelerator LOs/AI coding]]--}{++{"author":"James's AI","timestamp":1796133392045}@@[[Current AI capabilities]]++}
 
 ## Why it matters
 {--{"author":"James's AI","timestamp":1796133392045}@@Many forecasts--}{++{"author":"James's AI","timestamp":1796133392045}@@%% Why this node, and why these parts: We're including this node because automated AI research is the hinge of most current short-timeline and fast-takeoff views, and as of late 2026 it is no longer hypothetical: companies say AI writes most of their code and an independent assessor has measured a speedup. The argument and the coding link are here so learners see why this milestone, rather than AGI in general, is what forecasters watch. The bottlenecks are here because the node is contested and they are where skeptics push back; the evidence kinds and confusions because the public figures (share++} of {--{"author":"James's AI","timestamp":1796133392045}@@when --}{++{"author":"James's AI","timestamp":1796133392045}@@code, self-reported uplift) are easy to over-read, and judging them is the practical skill. We kept METR's assessment as the one named finding because it's the measurement the scope note asks for and the one people cite. We left the terms and general intelligence-explosion argument to Takeoff and intelligence explosion, the size of the speed-up after automation to Takeoff speed debate, and forecast dates to Timeline forecasts. %%

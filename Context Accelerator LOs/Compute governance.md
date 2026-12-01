@@ -10,8 +10,8 @@ Explain what makes chips and data centers a practical point of control for gover
 - [[Compute]]
 
 ## Helpful first
-- [[AI chip supply chain]]
-- [[AI governance]]
+- [[../_deprecated/Context Accelerator LOs/AI chip supply chain]]
+- [[../_deprecated/Context Accelerator LOs/AI governance]]
 
 ## Why it matters
 Many proposals for overseeing frontier AI, from chip export controls to training-run reporting, act through compute. Knowing why this lever works helps you judge such proposals; knowing its weaknesses stops you assuming a compute threshold or chip ban will stay effective as algorithms and hardware change.

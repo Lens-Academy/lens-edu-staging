@@ -2,12 +2,12 @@
 id: 539abb85-be1d-427b-b293-387f9820640a
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain the claim that talk of AI existential risk mainly serves AI companies, through hype, regulatory capture or distraction, and weigh the main evidence and arguments for and against it.
 
 ## Requires
-- [[Existential risk]]
+- [[../../Context Accelerator LOs/Existential risk]]
 
 ## Helpful first
 - [[AI industry lobbying]]

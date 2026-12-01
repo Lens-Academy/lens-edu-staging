@@ -2,22 +2,22 @@
 id: f83592ed-a504-4126-a38e-c20028d3d7b9
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main views that current AI is overhyped, the arguments behind each, and the confusions in common versions such as "it just predicts the next token".
 
 ## Requires
-- [[Pretraining]]
+- [[../../Context Accelerator LOs/Pretraining]]
 
 ## Helpful first
-- [[Current AI capabilities]]
+- [[../../Context Accelerator LOs/Current AI capabilities]]
 
 ## Why it matters
 Many people's first answer to AI risk is that AI isn't really capable. If you can separate the fair points in this view, such as unreliability, inflated benchmark scores and company hype, from the confusions, you can judge AI claims for yourself and answer the objection without overstating what AI can do.
 
 ## Lenses
 - [Jagged Intelligence (The Yale Review)](https://yalereview.org/article/melanie-mitchell-jagged-intelligence): AI scientist Melanie Mitchell's case that LLM abilities are real but jagged and unreliable, covering broken benchmarks, training-data contamination, brittleness to irrelevant details, confident made-up answers, and whether next-word prediction gives understanding; a leading critic's view (June 2026).
-- [[../Lenses/IABIED - QA - Just Predicting Next Token|Aren't AIs Just Predicting the Next Token?]]: why predicting text well can require real reasoning about the world, and why modern models are also trained with reinforcement learning, not prediction alone.
+- [[../../Lenses/IABIED - QA - Just Predicting Next Token|Aren't AIs Just Predicting the Next Token?]]: why predicting text well can require real reasoning about the world, and why modern models are also trained with reinforcement learning, not prediction alone.
 - [Tracing the Thoughts of a Large Language Model (Anthropic)](https://www.anthropic.com/research/tracing-thoughts-language-model): what researchers found inside Claude, including that it plans a rhyme before writing the line, chains facts in multi-step reasoning, and produces hallucinations when a name feels familiar but nothing is known about it (March 2025).
 - [The Phony Comforts of AI Skepticism (Platformer)](https://platformer.news/ai-skeptics-gary-marcus-curve-conference): separates the "AI is fake and sucks" view from the "AI is real and dangerous" view, with Gary Marcus's arguments on scaling limits and investment returns; one side of a live debate, by a tech journalist who holds the second view (December 2024).
 

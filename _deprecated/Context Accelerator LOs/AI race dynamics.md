@@ -2,7 +2,7 @@
 id: 577a2e74-46d6-46f4-b621-144293a8bce3
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how competition between AI companies and between countries rewards speed over safety, what the alignment tax is and how its size affects racing, and why racing can persist when every actor would prefer to slow down.
 
@@ -15,12 +15,12 @@ Explain how competition between AI companies and between countries rewards speed
 Many risk arguments rest on the claim that developers will deploy systems before they are known to be safe because rivals are close behind. Understanding race dynamics helps you tell which proposals change the incentives, such as making safety cheaper or binding every rival to the same rules, and which only ask one actor to fall behind.
 
 ## Lenses
-- [[../Lenses/IABIED - QA - Making Sense of the Death Race|Making sense of the death race]]: why people who fear AI keep racing to build it.
-- [[../Lenses/AI Safety Atlas - Governance - Systemic Challenges|AI Safety Atlas: systemic challenges]]: how a competitive race punishes caution.
+- [[../../Lenses/IABIED - QA - Making Sense of the Death Race|Making sense of the death race]]: why people who fear AI keep racing to build it.
+- [[../../Lenses/AI Safety Atlas - Governance - Systemic Challenges|AI Safety Atlas: systemic challenges]]: how a competitive race punishes caution.
 - [Alignment tax (AI Alignment Forum wiki)](https://www.alignmentforum.org/w/alignment-tax): the extra cost of building AI safely, and how to reduce it.
-- [[../Lenses/AIF - Situational Awareness|Situational Awareness]]: the case that the US must race China to AGI.
-- [[../Lenses/U4 - Is the Race Even Real|Is the race even real?]]: tests the claim that the US and China are racing.
-- [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|Pacing the Frontier]] (Noah's CG list 🔴)
+- [[../../Lenses/AIF - Situational Awareness|Situational Awareness]]: the case that the US must race China to AGI.
+- [[../../Lenses/U4 - Is the Race Even Real|Is the race even real?]]: tests the claim that the US and China are racing.
+- [[../../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|Pacing the Frontier]] (Noah's CG list 🔴)
 
 ## Tests
 

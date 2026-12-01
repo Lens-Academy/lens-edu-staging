@@ -10,7 +10,7 @@ Describe what US and allied export controls on AI chips and chipmaking tools to 
 - [[Compute governance]]
 
 ## Helpful first
-- [[AI chip supply chain]]
+- [[../_deprecated/Context Accelerator LOs/AI chip supply chain]]
 
 ## Why it matters
 Export controls are the main way governments currently use compute to shape who can build frontier AI. Knowing what they cover and where they leak helps you judge claims about the US–China AI race and proposals for compute-based safety rules.
