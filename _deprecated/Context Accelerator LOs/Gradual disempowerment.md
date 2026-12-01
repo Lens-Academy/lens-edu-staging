@@ -9,7 +9,7 @@ Explain how AI replacing human labor and decision-making could steadily erode pe
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
+- [[Sources of AI catastrophe]]
 - [[../../Context Accelerator LOs/AGI and superintelligence]]
 
 ## Why it matters

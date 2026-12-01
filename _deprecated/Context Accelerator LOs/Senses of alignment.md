@@ -2,12 +2,12 @@
 id: 4dea2c50-3ad0-43c4-b50e-75694db15571
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Tell apart the main senses of "alignment" (intent vs. impact, today's products vs. superintelligence, narrow vs. broad) and work out which sense a speaker means when they don't say.
 
 ## Requires
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Helpful first
 

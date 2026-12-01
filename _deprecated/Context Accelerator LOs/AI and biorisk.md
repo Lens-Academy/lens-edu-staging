@@ -10,7 +10,7 @@ Explain why biological misuse is among the most-discussed catastrophic AI risks,
 
 ## Helpful first
 - [[../../Context Accelerator LOs/Current AI capabilities]]
-- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
+- [[Sources of AI catastrophe]]
 
 ## Why it matters
 Biological misuse shapes much of today's AI policy: company safety frameworks, government testing and model safeguards are often built around it. Knowing what the concern is, how it is measured and where people disagree helps you judge these policies and decide how much of your own effort the risk deserves.

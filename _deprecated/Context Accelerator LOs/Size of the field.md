@@ -2,21 +2,21 @@
 id: 5de7bb6a-be6b-46e9-bd5d-70c8b12d3920
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Give a rough, dated estimate of how many people work on AI safety and in which areas, say why such estimates are uncertain, and compare them with the AI capabilities workforce and its funding.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI safety ecosystem]]
+- [[AI safety ecosystem]]
 
 ## Why it matters
 Knowing how small the field is helps you judge where one more person or dollar can make a difference, and why some problems have nobody working on them. It also guards against assuming that someone else must already be handling a given risk.
 
 ## Lenses
 - [AI Safety Field Growth Analysis 2025 (EA Forum)](https://forum.effectivealtruism.org/posts/7YDyziQxkWxbGmF3u/ai-safety-field-growth-analysis-2025): Stephen McAleese's count of about 600 technical and 500 non-technical full-time staff, how this grew from about 400 in 2022, and which research areas are largest; skim the comments for what the count misses (September 2025).
-- [[../Lenses/AICF - How big is the AI control field|How big is the AI control field]]: using AI control as the example, how a count's choices (one main area per organisation, only safety-branded groups) shape the number, how few safety staff AI companies have, and what has grown since 2025 (October 2026).
+- [[../../Lenses/AICF - How big is the AI control field|How big is the AI control field]]: using AI control as the example, how a count's choices (one main area per organisation, only safety-branded groups) shape the number, how few safety staff AI companies have, and what has grown since 2025 (October 2026).
 - [We're Urgently Scaling Our Work on AI and Biosecurity (Coefficient Giving)](https://coefficientgiving.org/research/were-urgently-scaling-our-work-on-ai-and-biosecurity/): the largest AI safety funder on going from $168m in 2024 to $351m in 2025 and over $1bn in 2026, and why it says people, not money, are now the bottleneck (2026).
 - [Big Tech's AI spending spree (Quartz)](https://qz.com/big-tech-ai-capex-amazon-microsoft-meta-google): the other side of the comparison, about $400bn of AI spending by four tech companies in 2025 and $650bn planned for 2026 (February 2026).
 

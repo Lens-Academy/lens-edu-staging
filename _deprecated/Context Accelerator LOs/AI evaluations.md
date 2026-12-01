@@ -10,8 +10,8 @@ Describe how AI models are tested for dangerous capabilities and misaligned beha
 - [[Benchmarks]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
-- [[../../Context Accelerator LOs/Situational awareness]]
+- [[Sources of AI catastrophe]]
+- [[Situational awareness]]
 
 ## Why it matters
 Company safety policies and government checks use evaluation results to decide whether a model is released and with which safeguards. If you know how tests can miss what a model can do, you can tell when "it passed all our safety tests" is strong evidence and when it isn't.

@@ -8,7 +8,7 @@ Explain what scheming is and how it relates to deceptive alignment, alignment fa
 
 ## Requires
 - [[Inner and outer alignment]]
-- [[../../Context Accelerator LOs/Situational awareness]]
+- [[Situational awareness]]
 
 ## Helpful first
 

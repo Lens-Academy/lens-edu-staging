@@ -9,7 +9,7 @@ Explain what current evidence shows about AI's power to change beliefs, how deep
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Sources of AI catastrophe]]
+- [[Sources of AI catastrophe]]
 
 ## Why it matters
 Influence over what people believe is a route to power that needs no weapons or physical access. AI can already shift views in short conversations and can talk with millions of people at once. As models improve, the most persuasive systems could give whoever controls them, or a misaligned AI, outsized sway over elections, policy and AI oversight.

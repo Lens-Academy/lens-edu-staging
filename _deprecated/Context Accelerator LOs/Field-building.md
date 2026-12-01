@@ -9,7 +9,7 @@ Explain how courses, fellowships, student groups and organizations grow the AI s
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Size of the field]]
+- [[Size of the field]]
 
 ## Why it matters
 Many people enter AI safety through field-building programs, and many go on to run them. Knowing what these programs aim for and how they fail helps you choose one, judge its results, and avoid growing a field that is large but weak or that speeds up AI capabilities.

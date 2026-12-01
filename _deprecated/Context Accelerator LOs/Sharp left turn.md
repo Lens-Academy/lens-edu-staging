@@ -2,26 +2,26 @@
 id: 40fb186f-62f5-45b5-b090-55721176fe5f
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain the sharp left turn hypothesis, including the argument that many tasks reward the same general capabilities while nothing comparable pulls a system toward its intended values, and the main reasons critics doubt it.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/Goal misgeneralization]]
+- [[Goal misgeneralization]]
 
 ## Helpful first
-- [[Takeoff and intelligence explosion]]
+- [[../../Context Accelerator LOs/Takeoff and intelligence explosion]]
 
 ## Why it matters
 If capabilities can jump ahead while alignment stays behind, safety methods that work on today's models could fail without warning on more capable ones. Knowing this argument and its critiques helps you judge how much evidence from current models can tell us, and why some researchers expect alignment to break suddenly rather than gradually.
 
 ## Lenses
-- [[../Lenses/aisafety-what-is-the-sharp-left-turn|What is the "sharp left turn"?]]: a short definition and the three claims the scenario rests on: capabilities generalize far, earlier alignment techniques fail, and humans can't step in in time.
-- [[../Lenses/AFSRA - Capabilities generalization and the sharp left turn|Capabilities generalization and the sharp left turn]]: Nate Soares's original statement of the hypothesis: the evolution and contraception analogy, the OpenMind story, and why capabilities have an "attractor well" that alignment lacks (June 2022).
+- [[../../Lenses/aisafety-what-is-the-sharp-left-turn|What is the "sharp left turn"?]]: a short definition and the three claims the scenario rests on: capabilities generalize far, earlier alignment techniques fail, and humans can't step in in time.
+- [[../../Lenses/AFSRA - Capabilities generalization and the sharp left turn|Capabilities generalization and the sharp left turn]]: Nate Soares's original statement of the hypothesis: the evolution and contraception analogy, the OpenMind story, and why capabilities have an "attractor well" that alignment lacks (June 2022).
 - [Evolution provides no evidence for the sharp left turn (LessWrong)](https://www.lesswrong.com/posts/hvz9qjWyv8cLX9JJR/evolution-provides-no-evidence-for-the-sharp-left-turn): Quintin Pope's well-known critique that human evolution is a misleading analogy, since humanity's jump came from culture and has no counterpart in AI training; read "Evolution's sharp left turn happened for evolution-specific reasons", "Don't misgeneralize from evolution to AI" and "Human 'misalignment' with inclusive genetic fitness provides no evidence for AI misalignment" (April 2023).
-- [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control]]: read the section "Values are easy to learn", where Nora Belrose and Quintin Pope argue the opposite claim, that alignment generalizes further than capabilities, from how models handle moral questions far outside training; one side of a live debate (November 2023).
+- [[../../Lenses/optimism-ai-is-easy-to-control|AI is easy to control]]: read the section "Values are easy to learn", where Nora Belrose and Quintin Pope argue the opposite claim, that alignment generalizes further than capabilities, from how models handle moral questions far outside training; one side of a live debate (November 2023).
 - [Sharp Left Turn discourse: An opinionated review (LessWrong)](https://www.lesswrong.com/posts/2yLyT6kB7BQvTfEuZ/sharp-left-turn-discourse-an-opinionated-review): Steven Byrnes weighs both sides, agreeing with Pope that the evolution analogy is weak but arguing the core worry still stands; read sections 2 to 5 (January 2025) (more advanced).
-- [[../Lenses/lesswrong-context-disaster|Context disaster]] (Noah's CG list 🟢)
+- [[../../Lenses/lesswrong-context-disaster|Context disaster]] (Noah's CG list 🟢)
 
 ## Tests
 

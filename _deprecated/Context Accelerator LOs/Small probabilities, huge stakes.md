@@ -2,21 +2,21 @@
 id: 5a2fc9cc-09b0-43d5-be8c-26ed2e3c0a69
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Set out the objection that concern about AI risk is a Pascal's mugging, and the main replies to it, and judge whether a given argument really rests on a tiny probability.
 
 ## Requires
-- [[Subjective probability]]
+- [[../../Context Accelerator LOs/Subjective probability]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Expected value]]
+- [[Expected value]]
 
 ## Why it matters
 People often dismiss AI risk as a tiny chance made to look important by enormous stakes. If you can tell when an argument really leans on a tiny probability and when it doesn't, you can answer this objection fairly, without brushing off serious risks or being swayed by inflated ones.
 
 ## Lenses
-- [[../video_transcripts/robert-miles-ai-safety-is-ai-safety-a-pascals-mugging|Is AI Safety a Pascal's Mugging?]]: Robert Miles on Pascal's wager and mugging, why huge stakes can't stand in for evidence, and Stuart Russell's bridge example of why a 1-in-250 risk of disaster is a real one, not a mugger's threat.
+- [[../../video_transcripts/robert-miles-ai-safety-is-ai-safety-a-pascals-mugging|Is AI Safety a Pascal's Mugging?]]: Robert Miles on Pascal's wager and mugging, why huge stakes can't stand in for evidence, and Stuart Russell's bridge example of why a 1-in-250 risk of disaster is a real one, not a mugger's threat.
 - [AI Risk Is Not a Pascal's Wager (Thing of Things)](https://thingofthings.substack.com/p/ai-risk-is-not-a-pascals-wager): Ozymandias on why the 1% to 50% estimates researchers give are ordinary probabilities, not Pascalian ones, and why guarding against a risk below 50% is plain foresight (April 2026).
 - [MR Tries The Safe Uncertainty Fallacy (Astral Codex Ten)](https://www.astralcodexten.com/p/mr-tries-the-safe-uncertainty-fallacy): Scott Alexander's reply to Tyler Cowen, on why "we can't predict this" doesn't make catastrophe unlikely, and why uncertainty doesn't make a probability small (March 2023).
 - [Long-Termism vs. Existential Risk (Effective Altruism Forum)](https://forum.effectivealtruism.org/posts/KDjEogAqWNTdddF9g/long-termism-vs-existential-risk): Scott Alexander on why the case for reducing AI risk doesn't need concern for future generations, since it threatens people alive now (April 2022).
