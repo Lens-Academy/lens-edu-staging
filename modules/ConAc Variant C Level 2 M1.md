@@ -12,6 +12,6 @@ tags:
 # LO: [[../Context Accelerator LOs/RLHF]]
 # LO: [[../Context Accelerator LOs/Reasoning models]]
 # LO: [[../Context Accelerator LOs/Persona selection]]
-# LO: [[../Context Accelerator LOs/Robotics]]
-# LO: [[../Context Accelerator LOs/Benchmarks]]
+# LO: [[../_deprecated/Context Accelerator LOs/Robotics]]
+# LO: [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 # LO: [[../Context Accelerator LOs/Intelligence as optimization]]

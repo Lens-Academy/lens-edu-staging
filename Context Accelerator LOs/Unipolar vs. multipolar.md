@@ -40,7 +40,7 @@ Understand the difference between two kinds of future: ones in which a single AI
 - "Many companies are building AI today, so the outcome will be multipolar."
 - "One of the two outcomes is safe; all the risk is in the other."
 
-%% Not covered here: coordination failures and Moloch among many competing actors ([[AI race dynamics]]); how a small group could seize power using AI ([[Power concentration]]); pivotal acts and other plans for reaching a safe end state ([[Endgames]]). %%
+%% Not covered here: coordination failures and Moloch among many competing actors (AI race dynamics); how a small group could seize power using AI ([[Power concentration]]); pivotal acts and other plans for reaching a safe end state ([[Endgames]]). %%
 
 ## Requires
 

@@ -9,7 +9,7 @@ tags:
 slug:: 2-1-why-this-matters
 
 ## LO: [[../Context Accelerator LOs/Existential risk]]
-## LO: [[../Context Accelerator LOs/Built vs. grown]]
+## LO: [[../_deprecated/Context Accelerator LOs/Built vs. grown]]
 ## LO: [[../Context Accelerator LOs/Intelligence as optimization]]
 
 # Submodule: 2.2 Machine learning basics
@@ -40,6 +40,6 @@ slug:: 2-4-how-chatbots-are-made
 # Submodule: 2.5 Measuring and applying AI
 slug:: 2-5-measuring-and-applying-ai
 
-## LO: [[../Context Accelerator LOs/Benchmarks]]
-## LO: [[../Context Accelerator LOs/Robotics]]
+## LO: [[../_deprecated/Context Accelerator LOs/Benchmarks]]
+## LO: [[../_deprecated/Context Accelerator LOs/Robotics]]
 
