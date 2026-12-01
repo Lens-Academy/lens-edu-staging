@@ -6,7 +6,8 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-#### Article
+{++{"author":"Ahmed","timestamp":1796158874634}@@
+++}{--{"author":"Ahmed","timestamp":1796158873174}@@#### Article
 source:: [[../articles/intelligence-deep-dive-two-the-scaling-era]]
 from:: The last decade of artificial intelligence developments
 to:: and training data size.
@@ -103,4 +104,6 @@ to:: assumption of sustained returns to scale.
 
 #### Article
 from:: Finally, the extraordinary scale of current investment
-to:: retained earnings of technology firms.
+to:: retained earnings of technology firms.--}{++{"author":"Ahmed","timestamp":1796158878262}@@
+
+++}
