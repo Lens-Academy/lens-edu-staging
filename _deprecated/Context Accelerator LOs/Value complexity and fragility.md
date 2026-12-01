@@ -2,24 +2,24 @@
 id: b35768a1-d02a-4186-a141-17bc04d3ec04
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why human values may be too complex to write down and too fragile to get mostly right, and weigh the objection that today's language models already understand human values.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/Goodhart's law]]
+- [[Goodhart's law]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Orthogonality thesis]]
+- [[Orthogonality thesis]]
 
 ## Why it matters
 A common first answer to AI risk is "just tell it our values." Knowing why that is hard, and which parts of the difficulty language models may have eased, helps you judge plans that rely on giving AI good goals instead of accepting or dismissing them wholesale.
 
 ## Lenses
-- [[../Lenses/AFSRA - Five theses, two lemmas, and a couple of strategic implications|Five Theses, Two Lemmas]]: Yudkowsky's short statement of the complexity and fragility of value theses, with why getting a goal system 90% right does not give 90% of the value (2013).
-- [[../articles/yudkowsky-value-is-fragile|Value is Fragile]]: the classic case that dropping one dimension of value, such as boredom or caring about real rather than felt experience, leaves a future of almost no worth (2009).
-- [[../Lenses/yudkowsky-the-hidden-complexity-of-wishes|The Hidden Complexity of Wishes]]: the Outcome Pump parable, about why no wish short of a whole human morality is safe to give a powerful optimizer, and why patching the wish never ends (2007).
-- [[../Lenses/IABIED - QA - Human Data Means Human Concepts|Human Data Means Human Concepts?]]: Yudkowsky and Soares on why AIs trained on human data, which learn our words for kindness and love, still need not steer by them (2025).
+- [[../../Lenses/AFSRA - Five theses, two lemmas, and a couple of strategic implications|Five Theses, Two Lemmas]]: Yudkowsky's short statement of the complexity and fragility of value theses, with why getting a goal system 90% right does not give 90% of the value (2013).
+- [[../../articles/yudkowsky-value-is-fragile|Value is Fragile]]: the classic case that dropping one dimension of value, such as boredom or caring about real rather than felt experience, leaves a future of almost no worth (2009).
+- [[../../Lenses/yudkowsky-the-hidden-complexity-of-wishes|The Hidden Complexity of Wishes]]: the Outcome Pump parable, about why no wish short of a whole human morality is safe to give a powerful optimizer, and why patching the wish never ends (2007).
+- [[../../Lenses/IABIED - QA - Human Data Means Human Concepts|Human Data Means Human Concepts?]]: Yudkowsky and Soares on why AIs trained on human data, which learn our words for kindness and love, still need not steer by them (2025).
 - [Evaluating the historical value misspecification argument (LessWrong)](https://www.lesswrong.com/posts/i5kijcjFJD6bn7dwq/evaluating-the-historical-value-misspecification-argument): Matthew Barnett argues that GPT-4's grasp of human values makes the value specification problem easier, while granting that getting AIs to care is still open. One side of a live debate; read the main post, not the comments (October 2023).
 
 ## Tests

@@ -2,14 +2,14 @@
 id: 0e7ac152-2499-4f9a-bf5e-a46efec3807b
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main federal US approaches to AI since 2025, including recent executive orders and the White House frontier accord, and explain the main arguments for and against federal preemption of state AI laws.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI industry lobbying]]
+- [[AI industry lobbying]]
 
 ## Why it matters
 Most frontier AI labs are based in the US, so US rules shape how the most capable systems are built and tested. Knowing which rules are binding, which are voluntary, and who can override whom helps you judge new proposals and see where advocacy can change outcomes.
@@ -17,7 +17,7 @@ Most frontier AI labs are based in the US, so US rules shape how the most capabl
 ## Lenses
 - [Regulation of artificial intelligence in the United States (Wikipedia)](https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence_in_the_United_States): the plain facts in order: Biden's order revoked, the failed 10-year moratorium on state laws, CAISI, the December 2025 order, the March 2026 framework for Congress; read from "In January 2025, President Donald Trump revoked..." to the end of the federal material (November 2026).
 - [The Most Likely Outcomes of Trump's Order Targeting State AI Laws (Carnegie Endowment)](https://carnegieendowment.org/emissary/2025/12/ai-trump-order-state-law-what-to-know?lang=en): what the December 2025 order tells the Justice Department and other agencies to do, why it can't override state law by itself, and the case for and against preemption (December 2025).
-- [[../Lenses/phillips-robins-with-the-raise-act-new-york-aligns-with-california-on-frontier-ai-laws|RAISE Act and SB 53]]: what California's and New York's frontier AI laws require, and why Congress, not the president, is the likely route to preempting them (February 2026).
+- [[../../Lenses/phillips-robins-with-the-raise-act-new-york-aligns-with-california-on-frontier-ai-laws|RAISE Act and SB 53]]: what California's and New York's frontier AI laws require, and why Congress, not the president, is the likely route to preempting them (February 2026).
 - [How does Trump's White House AI accord work? (Al Jazeera)](https://www.aljazeera.com/news/2026/9/30/how-does-trumps-white-house-ai-accord-work): who signed the voluntary September 2026 accord, what it commits them to, why it has no penalties, and the new order on the term "super intelligence" (September 2026).
 
 ## Tests

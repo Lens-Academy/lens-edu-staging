@@ -2,23 +2,23 @@
 id: 3d3abb1d-5b96-40a3-9afd-9f68f7ff2357
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe where the US and China each stand in AI as of November 2026: who leads on chips and computing power, where the talent comes from, how far behind Chinese models are, and what each government is aiming for.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
+- [[AI race dynamics]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Export controls]]
-- [[../_deprecated/Context Accelerator LOs/Chinese AI developers]]
+- [[Export controls]]
+- [[Chinese AI developers]]
 
 ## Why it matters
 Many arguments in AI policy, from export controls to slowing down, rest on claims about how close China is. Knowing the actual state of chips, talent and models lets you check those claims instead of accepting "China is about to win" or "China is years behind" at face value.
 
 ## Lenses
 - [Competing AI strategies for the US and China (Brookings)](https://www.brookings.edu/articles/competing-ai-strategies-for-the-us-and-china/): Kyle Chan's testimony to Congress on where each country leads (US: compute and frontier models; China: efficiency, open-weight models, deployment, power build-out, chip self-sufficiency) and what Beijing is aiming for; read up to "How America can win in AI" (April 2026).
-- [[../Lenses/AIF - China Compute and Frontier Lag|China Compute and Frontier Lag]]: two Epoch analyses: why chipmaking limits and weak software keep Chinese AI compute behind for years, and how many months Chinese models have trailed the US frontier.
+- [[../../Lenses/AIF - China Compute and Frontier Lag|China Compute and Frontier Lag]]: two Epoch analyses: why chipmaking limits and weak software keep Chinese AI compute behind for years, and how many months Chinese models have trailed the US frontier.
 - [Who's Ahead in the Global AI Talent Race? (Carnegie Endowment)](https://carnegieendowment.org/features/whos-ahead-in-the-global-ai-talent-race): where the top NeurIPS researchers did their first degree and where they now work, and how that changed from 2022 to 2025 (September 2026).
 
 ## Tests

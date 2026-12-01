@@ -7,7 +7,7 @@ courses:
 Calculate an option's expected utility, explain how an expected utility maximizer chooses between gambles, and describe what the von Neumann–Morgenstern theorem and coherence arguments do and don't show about AI systems.
 
 ## Requires
-- [[../../Context Accelerator LOs/Utility functions]]
+- [[Utility functions]]
 
 ## Helpful first
 - [[../../Context Accelerator LOs/Subjective probability]]

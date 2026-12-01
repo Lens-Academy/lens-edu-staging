@@ -7,7 +7,7 @@ courses:
 Weigh AI's benefits against its risks: explain the main arguments that faster development saves lives and that slower development lowers existential risk, and what each argument depends on.
 
 ## Requires
-- [[../../Context Accelerator LOs/Why AI gets built]]
+- [[Why AI gets built]]
 - [[../../Context Accelerator LOs/Existential risk]]
 
 ## Helpful first

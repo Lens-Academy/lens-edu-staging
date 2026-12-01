@@ -9,7 +9,7 @@ Explain how MAIM deterrence is meant to stop any state from racing to superintel
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/US–China AI competition]]
+- [[US–China AI competition]]
 
 ## Why it matters
 MAIM is one of the few concrete proposals for how rival powers could avoid a destabilizing race to superintelligence, and it shapes policy debate. Knowing what it assumes lets you judge claims that sabotage threats keep the peace, and see where they could instead lead to conflict.

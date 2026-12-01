@@ -2,22 +2,22 @@
 id: ba993ed6-39bd-40b5-b7bf-6e36607cb928
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how advanced AI could make values or power structures effectively permanent, give the main arguments for and against this happening, and say why lock-in is a concern even if AI is aligned.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Alignment targets]]
-- [[AGI and superintelligence]]
+- [[Alignment targets]]
+- [[../../Context Accelerator LOs/AGI and superintelligence]]
 
 ## Why it matters
 Much safety work asks whether AI will do what its developers want. Lock-in asks what happens next: whoever controls aligned AI could use it to fix their values or power in place for a very long time. Seeing this risk helps you judge proposals about who controls advanced AI and how decisions about the long-term future get made.
 
 ## Lenses
-- [[../video_transcripts/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]: a regime that rules forever, what it would need (global reach, no revolt from within), and how AI surveillance, tireless loyal AI censors and longer-lived rulers could supply it; watch up to the "How Can We Make These Technologies Safer?" section.
-- [[../Lenses/hadshar-extreme-power-concentration|Extreme Power Concentration]]: read the section "AI-enabled power concentration could cause enormous and lasting harm": why AI-backed rule could last (no labour to withhold, AI preserving a leader's values, no outside rival), and why it could freeze moral blind spots like the Victorians' (2025).
+- [[../../video_transcripts/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]: a regime that rules forever, what it would need (global reach, no revolt from within), and how AI surveillance, tireless loyal AI censors and longer-lived rulers could supply it; watch up to the "How Can We Make These Technologies Safer?" section.
+- [[../../Lenses/hadshar-extreme-power-concentration|Extreme Power Concentration]]: read the section "AI-enabled power concentration could cause enormous and lasting harm": why AI-backed rule could last (no labour to withhold, AI preserving a leader's values, no outside rival), and why it could freeze moral blind spots like the Victorians' (2025).
 - [AGI and Lock-in (Forethought)](https://www.forethought.org/research/agi-and-lock-in): the core argument that AGI makes lock-in technically feasible, not necessarily likely: values stored and copied, checked against reset copies, and institutions that no longer depend on human cooperation; read Section 0, "Summary" (October 2022, updated March 2025).
 - [MacAskill on Value Lock-In (Overcoming Bias)](https://www.overcomingbias.com/p/macaskill-on-value-lock-inhtml): economist Robin Hanson's critique: permanent takeover needs a single dominant power, decentralised competitors and software "rot" push against lock-in, and central control to prevent lock-in could itself cause it (August 2022).
 

@@ -2,12 +2,12 @@
 id: 7db21092-f07c-4498-b1cc-21a0e8ad136c
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how a utility function represents an agent's preferences as numbers that rank outcomes, which preferences can be represented this way, and what it means for an agent to maximize one.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/Agents and goals]]
+- [[Agents and goals]]
 
 ## Helpful first
 
@@ -15,10 +15,10 @@ Explain how a utility function represents an agent's preferences as numbers that
 AI safety arguments often model an AI as maximizing a utility function. Knowing what that claim does and doesn't say helps you judge them: for example, what a maximizer does to things we value that its function only partly captures, and why "it has a utility function" says little unless we know what the function is about.
 
 ## Lenses
-- [[../video_transcripts/machineintelligenceresearchinstitute-eliezer-yudkowsky-ai-alignment-why-its-hard-and-where-to-start|AI Alignment: Why It's Hard, and Where to Start]]: Yudkowsky on what a utility function is, why circular preferences can't have one, what an expected-utility maximizer does, and how a "fill the cauldron" utility function floods the workshop; watch or read the opening, about 0:00–14:00, up to where he turns to measuring impact (2016).
-- [[../video_transcripts/robertmiles-ai-that-doesnt-try-too-hard-maximizers-and-satisficers|Maximizers and Satisficers]]: Rob Miles's stamp collector shows why maximizing almost any simple utility function leads to extreme actions, why capping it doesn't help, and why a satisficer may turn itself into a maximizer (2019).
-- [[../Lenses/shah-coherence-arguments-do-not-entail-goal-directed-behavior|Coherence Arguments Do Not Entail Goal-Directed Behavior]]: Rohin Shah shows that any behaviour, even random twitching, can be described as maximizing some utility function over histories, so "it maximizes a utility function" tells you little until you know what the function is about; one side of a live debate, read the first two sections (2018).
-- [[../Lenses/Iliad/D.1 Decision Theory and Reinforcement Learning/Iliad D.1.1.2 - Completeness, transitivity and ordinal utility|Completeness, Transitivity and Ordinal Utility]]: the two conditions under which preferences can be represented by a utility function, why only the ranking matters, and what goes wrong with incomparable options or cycles (the money pump); formal notation throughout (more advanced).
+- [[../../video_transcripts/machineintelligenceresearchinstitute-eliezer-yudkowsky-ai-alignment-why-its-hard-and-where-to-start|AI Alignment: Why It's Hard, and Where to Start]]: Yudkowsky on what a utility function is, why circular preferences can't have one, what an expected-utility maximizer does, and how a "fill the cauldron" utility function floods the workshop; watch or read the opening, about 0:00–14:00, up to where he turns to measuring impact (2016).
+- [[../../video_transcripts/robertmiles-ai-that-doesnt-try-too-hard-maximizers-and-satisficers|Maximizers and Satisficers]]: Rob Miles's stamp collector shows why maximizing almost any simple utility function leads to extreme actions, why capping it doesn't help, and why a satisficer may turn itself into a maximizer (2019).
+- [[../../Lenses/shah-coherence-arguments-do-not-entail-goal-directed-behavior|Coherence Arguments Do Not Entail Goal-Directed Behavior]]: Rohin Shah shows that any behaviour, even random twitching, can be described as maximizing some utility function over histories, so "it maximizes a utility function" tells you little until you know what the function is about; one side of a live debate, read the first two sections (2018).
+- [[../../Lenses/Iliad/D.1 Decision Theory and Reinforcement Learning/Iliad D.1.1.2 - Completeness, transitivity and ordinal utility|Completeness, Transitivity and Ordinal Utility]]: the two conditions under which preferences can be represented by a utility function, why only the ranking matters, and what goes wrong with incomparable options or cycles (the money pump); formal notation throughout (more advanced).
 
 ## Tests
 

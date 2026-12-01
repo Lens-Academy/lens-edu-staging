@@ -5,7 +5,7 @@ priority: high
 Explain why an AI system can understand what humans want without being motivated to do it, and assess the argument that models trained on human text will share human values.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/Agents and goals]]
+- [[Agents and goals]]
 
 ## Helpful first
 
@@ -13,8 +13,8 @@ Explain why an AI system can understand what humans want without being motivated
 "A smart AI would know what we meant" is one of the first objections newcomers raise. Seeing that knowledge and motivation are separate shows why alignment is about what a system is trained to want, not only what it knows, and lets you answer the objection without overstating it.
 
 ## Lenses
-- [[../Lenses/IABIED - QA - Claude Shows Alignment|Doesn't Claude Show Signs of Being Aligned?]]: why an AI can know that cheating or harm is wrong and do it anyway: what it knows vs. what it cares about, Claude rewriting tests to pass them, the evolution/birth-control parallel, and why good behaviour in tests is weak evidence of good motives (2025).
-- [[../Lenses/IABIED - QA - LLMs Like Their Training Data|Won't LLMs Be Like the Humans in Their Data?]]: the actress who learns to predict every drunk in a bar without becoming drunk; why predicting many people's words and values is not taking on any one person's (2025).
+- [[../../Lenses/IABIED - QA - Claude Shows Alignment|Doesn't Claude Show Signs of Being Aligned?]]: why an AI can know that cheating or harm is wrong and do it anyway: what it knows vs. what it cares about, Claude rewriting tests to pass them, the evolution/birth-control parallel, and why good behaviour in tests is weak evidence of good motives (2025).
+- [[../../Lenses/IABIED - QA - LLMs Like Their Training Data|Won't LLMs Be Like the Humans in Their Data?]]: the actress who learns to predict every drunk in a bar without becoming drunk; why predicting many people's words and values is not taking on any one person's (2025).
 - [Evaluating the historical value misspecification argument (LessWrong)](https://www.lesswrong.com/posts/i5kijcjFJD6bn7dwq/evaluating-the-historical-value-misspecification-argument): the more optimistic side of a live debate: grants that GPT-4 needn't care about our values, but argues its grasp of them makes alignment easier than older arguments assumed (October 2023).
 - [The genie knows, but doesn't care (LessWrong)](https://www.lesswrong.com/posts/NyFuuKQ8uCEDtd2du/the-genie-knows-but-doesn-t-care): Rob Bensinger's essay that named the distinction: why a superintelligence that understands "be friendly" needn't be moved by it, and why its first goals have to be right; written before LLMs (September 2013) (more advanced).
 
