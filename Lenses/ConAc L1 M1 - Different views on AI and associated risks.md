@@ -61,7 +61,7 @@ As a result, individual researchers have to do much of the work that, in more ma
 
 Navigating disagreements and understanding background claims is therefore part of the research itself.
 
-{++{"author":"Ahmed","timestamp":1796155841137}@@<callout title="Methodological challenges in AI safety research" collapse="closed">
+<callout title="Methodological challenges in AI safety research" collapse="closed">
 
 #### Text
 content::
@@ -79,7 +79,7 @@ Consider a few examples:
 
 Again, this is not about disagreements about which research agenda is most promising. These are problems with how we produce, validate, and interpret scientific evidence in AI Safety research.
 
-</callout>++}{++{"author":"Ahmed","timestamp":1796155839336}@@
+</callout>{++{"author":"Ahmed","timestamp":1796155839336}@@
 ++}{--{"author":"Ahmed","timestamp":1796155831059}@@<callout title="More on navigating disagreements" collapse="closed">
 
 #### Text
