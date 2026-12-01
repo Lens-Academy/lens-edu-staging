@@ -20,7 +20,7 @@ Your home on Lens is the [/navigate](https://lensacademy.org/navigate) page. It 
 3. Complete the navigator training.
 4. Save your weekly availability.
 
-The Zoom login is pinned in the navigator team channel, #nav-team. You see that channel once the team has given you the Navigator role. If you cannot open it, email team@lensacademy.org.
+When you join the Lens Slack, you're added to the navigator channels, #nav-team and #nav-cover-requests, automatically. If you can't see them, email team@lensacademy.org. Your session card on [/navigate](https://lensacademy.org/navigate) shows how to sign in to the navigator Zoom account and links to the login details.
 
 To lead a course, the Lens team must approve you for it. You cannot approve yourself. When you sign up for a run you are not yet approved for, the request goes to the team automatically. Wait for their answer.
 
