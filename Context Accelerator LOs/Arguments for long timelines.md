@@ -4,128 +4,144 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Explain the main arguments that AGI is still decades away, and the replies that people expecting shorter timelines give to each.
+Understand the main reasons some people think AGI is further off than the few years that many forecasters close to the AI labs now expect, so that you can weigh these reasons fairly against the case for short timelines. The reasons point to abilities that current AI still lacks, to limits on training data and computing power, and to how slowly new technology spreads through the economy. People who expect shorter timelines have a reply to each of these arguments.
+
+**What you'll be able to do:**
+- Given one of the **arguments for long timelines**, or a remark that alludes to one, say in a sentence or two what it claims.
+- Given one of the **arguments for long timelines**, say how people who expect shorter timelines usually reply, and what kind of evidence over the next few years would show which side is closer to right.
+- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
+
+**Arguments for long timelines:**
+- that current AI can't keep learning on the job (continual learning)
+- that AI agents still fail at long, messy real-world tasks, whatever benchmarks show
+- that high-quality training data is running out (the "data wall")
+- that growth in training compute can't keep its current pace much past 2030
+- that automating AI research will be held back by the compute needed for experiments
+- that new technology spreads slowly through the economy
+
+**Common confusions:**
+- "If AGI isn't coming in the next few years, it isn't coming."
+- "If AGI is more than five years away, there's no need to work on safety yet."
+- "If businesses are slow to adopt AI, its capabilities must be improving slowly too."
+
+%% Not covered here: what current forecasts say and how far apart they are ([[Timeline forecasts]]); whether pretraining scaling has stalled ([[Scaling laws]]); the view that AI is a normal technology, as a whole ([[AI as normal technology]]). %%
 
 ## Requires
 - [[Timeline forecasts]]
 
 ## Helpful first
 - [[Jagged capabilities]]
+- [[Arguments for short timelines]]
 
 ## Why it matters
-Forecasts of when AGI arrives range from within a few years, common among forecasters close to AI labs, to a decade or more, as in surveys of AI researchers. Understanding the case for long timelines lets you weigh it fairly against the case for short ones, plan for more than one future, and tell a well-grounded objection from wishful dismissal.
+%% Why this node, and why these parts: When AGI arrives changes which research, policies and careers make sense, and as of late 2026 most of the forecasts people hear are short, so learners need to know what the other side rests on to weigh the short-timelines case rather than defer to it or dismiss it, and to plan for more than one future. The course has a node for short timelines, and this one keeps the topic balanced. We kept to the three kinds of argument the scope note names (missing capabilities, data and compute limits, slow adoption), with the compute bottleneck on automated AI research as the long-timelines answer to the strongest current short-timelines argument. We included the replies because, on a contested topic, knowing an argument means knowing what the other side says and what evidence would settle it. The confusions are ones both sides would call mistakes, chiefly treating "not within five years" as "not for decades" or "no hurry". We left out the outside-view argument from past failed predictions (Inside vs. outside view), diminishing returns to scaling (Scaling laws), and claims that lab forecasts are hype. %%
+
+Most of the forecasts you'll hear now say AGI is a few years away. If you know the best case that it's further off, you can weigh those forecasts fairly instead of simply deferring to them or dismissing them, and you can plan for more than one possible future.
 
 ## Lenses
-- [3 reasons AGI might still be decades away (80,000 Hours)](https://80000hours.org/2025/06/3-reasons-agi-might-still-be-decades-away/): a short overview of the main reasons: no clear route from today's systems, bottlenecks in compute, chips, data and money around 2030, and a world not acting as if AGI is near. It also explains why the risk is still worth working on if AGI is decades off (June 2025).
-- [Why I don't think AGI is right around the corner (Dwarkesh Patel)](https://www.dwarkesh.com/p/timelines-june-2025): the case that models can't learn on the job the way a new employee does (continual learning), and why compute growth hitting limits around 2030 makes AGI more likely this decade than in any single later year (June 2025).
-- [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|The Case for Multi-Decade AI Timelines]]: Epoch's Ege Erdil argues for about 20 years to full automation of remote work. He extrapolates AI revenue rather than impressiveness, argues that compute for experiments would bottleneck AI automating its own research, and uses Moravec's paradox to argue that agentic tasks will stay slow and expensive (April 2025).
-- [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (METR)](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/): a randomised trial in which developers were 19% slower with AI tools while believing they were faster, and why scores on neat, auto-graded benchmarks may overstate real-world ability. It is a snapshot of early-2025 tools; METR's 2026 follow-up suggests developers are now likely sped up (July 2025).
-- [What the Hell Happened with AGI Timelines in 2026? (80,000 Hours Podcast)](https://80000hours.org/podcast/episodes/2026-agi-timelines/): Rob Wiblin on how the evidence moved in 2026 and which long-timelines arguments still stand. Listen to or read the chapters "Exhibit 5: AI still struggles to run a business" (23:02–33:48) and "Four reasons long timelines are still possible" (44:25–48:00) (August 2026).
+- [3 reasons AGI might still be decades away (80,000 Hours)](https://80000hours.org/2025/06/3-reasons-agi-might-still-be-decades-away/): a short overview of the main reasons: missing abilities such as learning from experience and long independent work, bottlenecks in investment, chips and data around 2030, doubts that automating AI research brings fast breakthroughs, and a world not acting as if AGI is near. It ends on why AI risk work is urgent either way (June 2025, 5 min).
+- [What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)](https://80000hours.org/podcast/episodes/2026-agi-timelines/): Rob Wiblin on which long-timelines arguments still stand after 2026's progress: AI still struggles with open-ended, messy work like running a business, and compute may blunt the speed-up from automated AI research. Listen to or read "Exhibit 5: AI still struggles to run a business" (23:02–33:48) and "Four reasons long timelines are still possible" (44:25–48:00) (August 2026, 15 min).
+- [Why I don't think AGI is right around the corner (Dwarkesh Patel)](https://www.dwarkesh.com/p/timelines-june-2025): the case that models can't learn on the job the way a new employee does (continual learning), doubts about reliable computer-use agents, and why compute growth hitting limits around 2030 makes AGI more likely this decade than in any single later year (June 2025, 12 min).
+- [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|The Case for Multi-Decade AI Timelines]]: Epoch's Ege Erdil argues for about 20 years to full automation of remote work: he extrapolates AI revenue rather than impressiveness, argues that compute for experiments would bottleneck AI automating its own research, and uses Moravec's paradox to argue that agentic tasks will stay slow and expensive. A multi-decade view from a leading proponent (April 2025, 15 min).
+- [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]: Narayanan and Kapoor, critics of AI safety arguments, on why AI's impact spreads slowly: they separate progress in AI methods from applications and adoption, and use electricity's decades-long diffusion as a guide. Read Part I, "The Speed of Progress" (April 2025, 25 min).
+- [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI Scaling Continue Through 2030?]]: Epoch's analysis of power, chips, data and latency as limits on training compute; it finds scaling can likely continue to 2030 but would need vastly more power and chips beyond it, and that synthetic data may push back the data wall. Read the introduction, up to "Bottom line" (August 2024, 10 min).
 
 ## Tests
-#### Question: Choice
-id:: 3ccd7af1-9cd6-4990-a946-14db1def5acb
-content:: An AI model's weights stay fixed after training, so it can't build up skill and context at a particular job over months the way a new employee does. Why do long-timelines arguments say this matters?
-options::
-- [x] Much real work relies on learning on the job, which tests don't measure
-- Models with fixed weights gradually forget what they learned in training
-- Models with fixed weights can't follow new instructions in a conversation
-- Fixed weights stop companies from releasing improved versions
-shuffle:: true
+#### Question: Open
+id:: ef268866-ba08-4483-9347-546f100d899f
+content:: Someone says of today's AI models: "It's like hiring a brilliant new employee who forgets everything they learned at the end of each day." Which argument for long timelines does this allude to, and what does that argument say stands in the way of AGI? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Identifies the continual-learning argument (named or described) and says what it claims: models don't keep learning from experience on the job the way a human employee does, so they can't build up the context, skills and feedback a person gains over weeks or months, which limits how much real work they can take over. Any wording of "can't learn on the job" or "don't improve from experience after training" counts. It doesn't count if the answer says the problem is mainly a lack of knowledge or raw intelligence.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The continual-learning argument: models don't learn from experience on the job like a new hire does, so they can't get better at a particular job over time, and that blocks automating most work."
 
 #### Question: Choice
-id:: efdeff67-c7c2-4e47-a466-213f134a1565
-content:: One argument for long timelines is that AI developers could use up the stock of high-quality public human-written text sometime between 2026 and 2032. Which reply do people expecting shorter timelines most often give?
+id:: 0588e3b3-738d-451d-8509-d29c0292c783
+content:: In its August 2024 analysis, what did Epoch AI conclude about whether the training compute of frontier AI models could keep growing at roughly 4x a year through 2030?
 options::
-- [x] Models can learn from synthetic data and from reinforcement learning on checkable tasks
-- Models can be given longer context windows instead of more training data
-- Faster chips let models learn much more from the same amount of text
-- Larger models need less training data than smaller ones to reach the same skill
-shuffle:: true
-
-#### Question: Choice
-id:: 51e92eee-7542-4d7f-9080-3476de9591fe
-content:: Frontier AI training compute has grown several times over each year, but some argue cost, power supply and chip production will force this growth to slow around 2030. If AGI depends mainly on scaling compute, what does this imply?
-options::
-- [x] The yearly chance of AGI is higher before about 2030 than after
-- AGI is about as likely in the 2040s as in the late 2020s
-- AGI is most likely to arrive in the few years just after 2030
-- AGI can't arrive until compute growth speeds up again
-shuffle:: true
-
-#### Question: Choice
-id:: 24832362-c638-48e9-9b9b-65aa2716cce5
-content:: In November 2026, METR estimated that Anthropic's research was moving about twice as fast as in 2024-25, mostly because of its own use of AI. Short-timelines arguments expect this kind of speed-up to snowball. What is a common long-timelines reply?
-options::
-- [x] Research also needs compute for experiments, which would become the bottleneck
-- Faster research makes models cheaper to run but not more capable
-- Companies won't trust AI systems to make research decisions
-- Human researchers checking the AI's work would cancel out its speed
-shuffle:: true
-
-#### Question: Choice
-id:: d0cf15b1-78b4-45c5-929f-c03747cfa819
-content:: Arguments that AI will spread through the economy slowly, as electricity did, mainly push back on predictions about which of these?
-options::
-- [x] How soon AI will transform the economy and daily life
-- How soon AI systems will match humans on most tests
-- How soon AI labs will automate their own research
-- How soon the most advanced AI systems gain dangerous capabilities
-shuffle:: true
-
-#### Question: Choice
-id:: 4de04a82-9423-45c9-bcf4-c105a01ffc8b
-content:: In an early-2025 trial by the research group METR, experienced developers were slower with AI coding tools, though they believed they were faster. A late-2025 follow-up pointed to a speedup, though METR called that evidence weak. What lesson from the first study still holds?
-options::
-- [x] People's own sense of how much AI speeds them up is unreliable evidence
-- AI coding tools don't help experienced developers
-- AI coding tools help beginners but not experts
-- Randomised trials can't measure developer productivity
-shuffle:: true
-
-#### Question: Choice
-id:: 4ffa4d0a-a8d4-4981-95a6-8cacc91235ad
-content:: Why do long-timelines arguments say high AI benchmark scores overstate progress toward AGI?
-options::
-- [x] Benchmark tasks are clearly specified and easy to check, unlike much real work
-- Benchmarks are graded by AI models, which mark generously
-- Benchmark scores have stopped rising since 2024
-- Benchmark questions are made easier each year to keep scores high
-shuffle:: true
-
-#### Question: Choice
-id:: 56ce8e4e-e01f-45e8-9d43-457f96ece2bc
-content:: Someone thinks AGI is probably decades away, but still thinks work on AI existential risk is worth doing now. Which reason best supports their view?
-options::
-- [x] Safety research and governance take years to build, and short timelines remain possible
-- Today's AI systems already pose an existential risk on their own
-- AI that arrives later will certainly be harder to control
-- Work on AI risk can only be funded while AI is in the news
-shuffle:: true
-
-#### Question: Choice
-id:: 9ec6c82f-e5c4-48de-bb28-2700b15d8744
-content:: Do arguments for long timelines usually rest on the claim that machines can't, in principle, match human intelligence?
-options::
-- Yes
-- [x] No
-
-#### Question: Choice
-id:: 3d79766b-190a-4333-a5cb-b20dbb28099e
-content:: AI has advanced much faster at coding and maths than at physical tasks like plumbing, and long-timelines arguments point to this. What reply do people expecting shorter timelines often give?
-options::
-- [x] AI research needs no robots, and AI researchers could then speed up robotics
-- Robots can already do most physical jobs about as well as people
-- Robots will learn physical skills from reading more text online
-- Robotics has historically improved faster than software has
+- [x] It can likely continue to about 2030, with power the first limit to bind
+- It will likely stop at around 2027, with power the first limit to bind
+- It will likely stop at around 2027, with human-written text the first limit to bind
+- It can likely continue to about 2030, with human-written text the first limit to bind
 shuffle:: true
 
 #### Question: Open
-id:: 7635e4e9-dac3-4bc5-943c-2771c71a367e
-content:: Give two different arguments that AGI is decades away rather than a few years.
-assessment-instructions:: Score out of 100. 50 for each distinct argument, from: missing capabilities such as continual learning or reliability on long tasks; running out of high-quality training data; compute growth slowing because of cost, power or chips; slow adoption across the economy; robotics lagging behind; benchmarks overstating real-world ability; past AI predictions being too optimistic. 25 for a vague one.
+id:: 946c355d-20a9-4bf8-b024-ccb7137184cf
+content:: As of late 2026, the strongest AI agents score near the top of METR's time-horizon suite (about 17 hours, its highest published measurement), and the ARC-AGI-3 puzzles are solved. Someone who expects longer timelines says: "Fine, but that doesn't show AI can do long, messy real-world work, like running a small business." What do people making this argument think benchmarks like these leave out, and what kind of evidence over the next few years would show whether they're right? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What the benchmarks leave out. Any one of: benchmark tasks are well specified and have clear checks of success, unlike real work that is open-ended, ambiguous or underspecified; real work involves messy context, other people and shifting goals; real work runs for weeks or months with little clear feedback, so reliability over long stretches matters.
+- 50: Evidence that would settle it. Any one of: AI agents running businesses or doing whole jobs or long projects successfully in real deployments; measurable automation of real jobs or tasks in the economy; field trials of agents on open-ended work. It doesn't count if the only evidence named is higher scores on benchmarks of the same kind.
+
+As of late 2026, METR's highest published time-horizon measurement is about 17 hours, ARC-AGI-3 is saturated (about 100%), and an August 2026 80,000 Hours podcast still describes AI as struggling to run a business.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Benchmarks are clean, well-defined tasks with clear success checks; real work is vague and long, with other people involved. Good evidence would be agents actually running a business or doing whole jobs well in the real world."
+
+#### Question: Choice
+id:: 587d650f-3f52-4668-9c2f-0ed52d95c2bc
+content:: One argument for long timelines (made by Ege Erdil of Epoch, among others) says that even if AI systems could do all the work of human AI researchers, AI progress would speed up far less than the number of extra AI "researchers" suggests. What does this argument say would hold it back?
+options::
+- [x] The compute needed to run experiments
+- Human staff needing to check and approve the AI's work
+- Regulators requiring approval before each new model
+- Lab leaders choosing to slow down for safety reasons
+shuffle:: true
 
 #### Question: Open
-id:: 1055c1f0-cd99-4b05-a4f8-643b20a2e528
-content:: Choose one argument for long timelines and give a reply that people expecting shorter timelines make to it.
-assessment-instructions:: Score out of 100. 100 for an argument with a reply that addresses it, for example: data limits → synthetic data or reinforcement learning; compute limits → algorithmic efficiency gains or AI already speeding up research; missing capabilities → past gaps such as reasoning closed quickly; slow adoption → risk depends on capabilities, not wide adoption; robotics lag → AI research needs no robots. 50 if the reply is vague or misses the argument.
+id:: c8ede9b5-e7fa-433a-a506-e874469bf039
+content:: One argument for long timelines is the "data wall": models have been trained on ever more human-written text, and the stock of high-quality human text is running out (Epoch estimated in 2024 that it would be fully used sometime between about 2026 and 2032). How do people who expect shorter timelines usually reply, and what kind of evidence over the next few years would show which side is closer to right? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The reply. Any one of: synthetic data generated by AI (often filtered or checked); reinforcement learning on tasks with checkable results, such as maths and code, or training on agents' own experience; other kinds of data, such as video, images or private data; using data more efficiently, such as more passes over the same data or better algorithms; progress now comes mainly from reinforcement learning and more computation when answering, not from more pretraining text.
+- 50: Evidence that would settle it. Any one of: whether models keep improving at the usual pace as human text runs out; whether models trained mainly on synthetic or reinforcement-learning data keep getting better; whether labs report that data shortages are slowing progress.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They say synthetic data and reinforcement learning on checkable tasks like code can replace human text. If models keep improving at the same pace over the next few years while trained mostly that way, the data wall wasn't binding."
+
+#### Question: Open
+id:: 87f4c061-ea87-4ade-99f4-467060f0ea4a
+content:: Ege Erdil of Epoch, one of the best-known proponents of long timelines, puts his median at about 20 years until AI can fully automate remote work. Someone says: "So the long-timelines camp thinks AGI may never come." How well does that describe the long-timelines view, and what do its arguments claim about when AGI arrives? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Says it describes the view badly: the arguments claim AGI is delayed (beyond the few years short-timeline forecasts give, often by a decade or a few decades), not that it won't come; leading proponents such as Erdil, with a median of about 20 years, still expect it within decades. It doesn't count if the answer agrees that the long-timelines view is that AGI may never come.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not well: the arguments say AGI is further off than a few years, maybe a couple of decades, not that it's impossible. Erdil himself expects full automation of remote work in about 20 years."
+
+#### Question: Choice
+id:: 6cc4fa5b-4397-4a5c-9f5b-a04f8f7b7847
+content:: Dwarkesh Patel argues that training compute can't keep growing at its current pace much past 2030. If he is right, what does that imply about the chance of AGI arriving in a given year?
+options::
+- [x] Higher in each year to about 2030 than in any later year
+- Close to zero in every year after about 2030
+- About the same in each year over the next two decades
+- Higher in the years after 2030, as better algorithms catch up
+shuffle:: true
+
+#### Question: Open
+id:: 2af10f33-fd43-4c6e-b080-17bf7cc5f7a3
+content:: Narayanan and Kapoor argue that new technologies, like electricity, take decades to spread through the economy, and that AI will be no different. People who expect shorter timelines usually reply that this matters less for when AGI arrives than it seems. What is their reply, and what kind of evidence over the next few years would show which side is closer to right? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The reply. Any one of: AGI could be built inside a few AI labs by automating AI research, which needs adoption only within those labs, not across the economy; AI spreads faster than past technologies because it is software that runs on existing computers and the internet; capable AI agents could do much of the work of adopting AI themselves.
+- 50: Evidence that would settle it. Any one of: whether AI speeds up AI research inside the labs, as measured by outside assessments; how fast AI use or AI revenue grows compared with past technologies; whether AI agents take over integration and deployment work.
+
+In November 2026, METR's independent assessment found Anthropic's research progressing roughly twice as fast as in spring 2024 to fall 2025 (plausible range 1.3x to 3x), mostly because of Anthropic's own use of AI.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "AGI can come from automating AI research inside a few labs, which doesn't need the rest of the economy to adopt AI. Watch whether measured research speed-ups inside labs keep growing even while business adoption stays slow."
+
+#### Question: Open
+id:: a2a98fd9-488a-4d74-a1db-ec43902a5c00
+content:: Suppose you find the arguments for long timelines convincing and now think AGI is most likely 10–20 years away rather than 2–5. Name one way this should change which AI-safety work makes the most sense, and one reason that starting such work now is still worthwhile. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: One change. Any one of: more weight on work that pays off over longer horizons, such as foundational research, training people and building the field, institutions or international agreements; research aimed at more capable future systems rather than only today's; less weight on emergency measures that only matter if AGI is imminent; building skills and career capital first.
+- 50: One reason to start now. Any one of: safety research, institutions, regulation and treaties take many years to build; early work compounds and shapes norms and the field; timelines are uncertain, so short timelines keep a real probability; 10–20 years is short relative to how hard the problems are. It doesn't count if the answer also says there is no need to work on safety yet.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "I'd put more into long-term things like building the field and international institutions rather than last-minute fixes. It's still worth starting now because those take a decade or more to build, and I could be wrong about timelines."
+
+#### Question: Open
+id:: 12de6217-904d-4314-8abf-3cb8b189dda3
+content:: Suppose a survey finds that most businesses use AI for only a few tasks, and a commentator concludes that AI capabilities must be improving slowly. Narayanan and Kapoor separate progress in AI methods, new applications, and adoption by users. What does slow business adoption tell you about how fast AI capabilities are improving, and why? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Says it tells you little about capability progress on its own, with a reason. Any one of: adoption lags capability for reasons unrelated to capability, such as cost, integration work, regulation, training staff, organisational change or trust; capability is shown by what the systems can do, such as evaluations or demonstrations, and fast capability gains are compatible with slow adoption; Narayanan and Kapoor themselves treat methods and adoption as separate stages that move at different speeds. It doesn't count if the answer agrees that slow adoption shows capabilities are improving slowly.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not much: businesses adopt slowly because of cost, integration and organisational change, so capabilities can be improving fast while adoption lags."

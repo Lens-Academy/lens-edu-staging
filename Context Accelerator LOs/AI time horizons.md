@@ -4,33 +4,79 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Read METR's time-horizon graph: explain what a model's time horizon measures, what a straight line on its log scale and a doubling time imply, and give the main reasons to question what the trend shows.
+Understand how AI progress can be measured by how long the tasks are that AI agents can complete. This measure is now widely used in arguments about how soon AI could do long, independent work. Know METR's time-horizon graph as the main example of it: be able to read what the graph shows, and know the main reasons to be careful about what it does and doesn't show.
+
+**What you'll be able to do:**
+- When asked, say in a sentence or two what a model's time horizon measures.
+- Given one of the **parts of the graph**, say what it means, and use it to read the graph: to find a model's horizon, or to say roughly where the trend would be in a year or two if it continued.
+- Given one of the **reasons for caution**, say in a sentence or two why it limits what the trend shows.
+- Given one of the **common misreadings**, or a new claim that makes the same mistake, say what is wrong with it.
+- When asked, say roughly how long the tasks are that frontier models can complete with 50% success, and how often the horizon has been doubling, as of the date given.
+
+**Parts of the graph:**
+- task length measured by how long skilled humans take
+- the 50% time horizon
+- the 80% time horizon
+- the logarithmic vertical axis
+- the doubling time
+- error bars
+
+**Reasons for caution:**
+- the tasks are mostly software and research tasks
+- the tasks are self-contained and well specified, unlike much real work
+- who the human baseliners are and how skilled they are
+- 50% success is far below the reliability many uses need
+- wide uncertainty in each model's estimate
+- too few long tasks to measure the strongest models
+- extrapolating far beyond the longest tasks measured
+
+**Common misreadings:**
+- "A 10-hour horizon means the AI can work on its own for 10 hours."
+- "A 10-hour horizon means it can do any 10-hour job."
+- "The graph shows AI getting better at everything."
+- "The line is straight, so the horizon grows by the same number of hours each year."
+
+%% Not covered here: what frontier systems can do now ([[Current AI capabilities]]); how benchmarks work and their general limits ([[Benchmarks]]); using the trend to argue AGI is near ([[Arguments for short timelines]]). %%
 
 ## Requires
 - [[Benchmarks]]
 - [[AI agents]]
 
 ## Helpful first
+- [[AI agents]]
+- [[Benchmarks]]
 
 ## Why it matters
-The time-horizon trend is often cited in debates about how soon AI agents could do long, independent work, including AI research. Reading it correctly lets you judge forecasts built on it, and spot both overclaims ("a 15-hour horizon means AI can do two days of any job") and dismissals that ignore a measured trend that has, if anything, sped up.
+%% Why this node, and why these parts: We're including this node because METR's time-horizon graph has become one of the most cited pieces of evidence in arguments about how soon AI agents could do long, autonomous work, including AI research, and it's often misread in both directions. We focus on reading the graph and its limits rather than current numbers, because the numbers date within months while the reading doesn't; the one ability on current figures is there so learners don't carry around an out-of-date "about an hour". The reasons for caution and the misreadings are what separate a fair use of the trend from overclaims and dismissals. We left out the timeline arguments built on the trend, which belong to the timelines and automated-research nodes, and general benchmark limits, which belong to Benchmarks. %%
+
+METR's time-horizon graph comes up often in arguments about how soon AI could do long, independent work. If you know how to read the graph, and where it can mislead, you can weigh those arguments without either overclaiming what the trend shows or dismissing it.
 
 ## Lenses
-- [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]: AI Digest's short, chart-led explainer of METR's time horizon, the 7-month (and recent 4-month) doubling, and where the line points if it holds (March 2026).
-- [[../Lenses/AIF - How Long A Task|How Long A Task]]: guess first, then read METR's original write-up: how tasks are timed on human professionals, how the 50% horizon is fitted, and the log-scale chart; its figures date from March 2025 (March 2025).
-- [[../Lenses/AIF - METR Time Horizons|METR's own note on the limits of time horizon]]: one of the lead authors on what the metric does not show: wide error bars, mostly software tasks, low-context baseliners, too few long tasks, and why extrapolating is fraught (January 2026).
-- [Task-completion time horizons of frontier AI models (METR)](https://metr.org/time-horizons/): METR's FAQ on current methods; read the FAQ for who the human baseliners were, why 50% and not 99%, and why an exponential fit (September 2026).
+- [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]: AI Digest's short, chart-led explainer of what a time horizon is, the 7-month long-run doubling and the faster 4-month doubling since 2024, and where the line points if it holds; current to March 2026 (5 min).
+- [[../Lenses/AIF - How Long A Task|How Long A Task]]: guess first, then read METR's original write-up: how tasks are timed on skilled professionals, how the 50% horizon is fitted, and the same data on a linear and a log scale; its figures and doubling time date from March 2025 (15 min).
+- [[../Lenses/AIF - METR Time Horizons|METR's own note on the limits of time horizon]]: one of the paper's lead authors on what the metric does not show: not how long AI works alone, error bars of about 2x each way, mostly self-contained software tasks with much lower horizons in other domains, baseliners slower than top engineers, why a 50% horizon doesn't mean you can hand the work over, too few long tasks, and why extrapolating to months is fraught (January 2026, 10 min).
+- [[../Lenses/metr-task-completion-time-horizons-of-frontier-ai-models|METR's time-horizon FAQ]]: METR's method in brief (50% and 80% horizons, the task suite, who the human baseliners were) and its answers to the usual misreadings: why a 2-hour horizon isn't 2 hours of autonomy or any 2-hour job, why not 99%, and why an exponential fit; read from "Methodological Details" to the end of the FAQ (12 min).
+- [We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)](https://www.lesswrong.com/posts/gfkJp8Mr9sBm83Rcz/we-re-actually-running-out-of-benchmarks-to-upper-bound-ai): a METR researcher, writing personally, on how frontier models now pass nearly every task in the suite, so the top estimates have huge upper error bars and longer tasks are very costly to add (April 2026, 7 min).
 
 ## Tests
+#### Question: Choice
+id:: 1027708e-19e6-4807-8c7f-4da51397a7d0
+content:: As of November 2026, roughly what is the highest 50% time horizon METR has published for an AI model on its task suite?
+options::
+- [x] About 17 hours
+- About 1 hour
+- About 240 hours
+- About 3 to 4 hours
+shuffle:: true
 
 #### Question: Choice
-id:: 1ebdc854-4213-4874-971a-e637cadd668e
-content:: METR reports that an AI model has a 50% time horizon of two hours. What does this mean?
+id:: d1bb0e47-b3ab-470a-a319-b2d63dbb657e
+content:: Suppose the best model's 50% time horizon is 2 hours. If the time-horizon trend METR has measured for models since 2023 held for one more year, roughly what would the best model's horizon be a year later?
 options::
-- [x] It succeeds on about half of tasks that take skilled humans two hours
-- It works on its own for two hours before failing, half the time
-- It finishes tasks in half the time skilled humans take, up to two hours
-- It succeeds on half of the tasks it can attempt within two hours
+- [x] About 16 hours
+- About 7 hours
+- About 4 hours
+- About 100 hours
 shuffle:: true
 
 #### Question: FillBlank
@@ -38,70 +84,92 @@ id:: ae27e049-e15b-40f8-8d33-08a00516ad5c
 content:: In METR's January 2026 update, the 50% time horizon of frontier AI models had doubled about every 7 months over 2019–2025, but about every {{4|four}} months for models released since 2023.
 
 #### Question: Choice
-id:: 597e0b23-6b61-4588-985c-2ad4a54d09cd
-content:: METR plots AI models' time horizons against release date, with the time-horizon axis on a log scale. What does a straight upward line on this graph mean?
+id:: 1db4b744-51c1-4738-9554-784ea4bf14ce
+content:: For the same model, how does its 80% time horizon compare in length with its 50% time horizon, in METR's recent measurements?
 options::
-- [x] The time horizon multiplies by the same factor each year
-- The time horizon grows by the same number of hours each year
-- The time horizon's growth is slowing down over time
-- The time horizon grows faster each year than the year before
+- [x] A quarter to a tenth as long
+- About nine-tenths as long
+- About the same length
+- About twice as long
 shuffle:: true
 
 #### Question: Open
-id:: 824f13c2-2e12-44b5-b16b-7c35ed5397bd
-content:: Two forecasters both accept METR's time-horizon data, yet disagree by years about when AI agents could do month-long research projects. Give two reasons forecasts built on the same trend can differ this much.
-assessment-instructions:: Score out of 100. 50 for each distinct reason, for example: which doubling time they use (about 7 months long-run vs about 4 months recently), since small differences compound over many doublings; which success rate or horizon length they treat as enough; whether results on software tasks transfer to messier work; whether the trend speeds up or slows; measurement uncertainty at long horizons.
+id:: e6a196e8-3f03-4d81-9482-f9dd8d2abeca
+content:: In one or two sentences, what does an AI model's "50% time horizon" measure? Say how the length of a task is measured and what success rate is involved.
+assessment-instructions:: Score out of 100.
+- 50: Task length is measured by how long the tasks take skilled humans (accept "human professionals", "human experts", "people"), not how long the AI takes.
+- 50: It is the task length at which the model succeeds about half the time (accept "50% success rate", "half of tasks that long").
 
-#### Question: Choice
-id:: 1b5dece0-7124-46c7-a8cf-267b79a0274a
-content:: METR usually reports time horizons at a 50% success rate. If it measured the same model at an 80% success rate instead, how would the time horizon compare?
-options::
-- [x] Much shorter
-- About the same
-- Much longer
-shuffle:: true
-
-#### Question: Choice
-id:: 68b30c6d-985e-4fa9-91a3-3d0400ff8368
-content:: In METR's time-horizon work, how is the length of each task mostly measured?
-options::
-- [x] By timing skilled human professionals doing the task
-- By timing how long the AI agent takes on the task
-- By counting the steps the AI agent needs to finish
-- By the size of a reference solution written for the task
-shuffle:: true
-
-#### Question: Choice
-id:: d12bae13-af06-454d-8e04-549376a85189
-content:: A model has a 50% time horizon of four hours on METR's tasks. What is the strongest reason to doubt it could do half of four-hour tasks in a typical office job?
-options::
-- [x] The tasks are mostly well-defined software tasks with automatic scoring
-- Office tasks of that length are usually harder for humans than software tasks
-- The human timers were novices, so the tasks are harder than their lengths suggest
-- The models had already seen the exact tasks during training
-shuffle:: true
-
-#### Question: Choice
-id:: 4333f835-4393-4fc2-b56a-98e94d9966ba
-content:: Why are METR's time-horizon estimates for the newest frontier models less certain than its estimates for older models?
-options::
-- [x] Its task suite has few tasks as long as these models' horizons
-- Newer models refuse many of the tasks in its suite
-- Newer models are tested with less computing power than older ones
-- Its human baselines were collected before these models were released
-shuffle:: true
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The length of tasks, measured by how long they take skilled humans, that the model can complete with a 50% success rate."
 
 #### Question: Open
-id:: b93c1245-c6fa-4451-a0f5-29c9752527ce
-content:: Why can the time horizon track AI progress over many years better than a single benchmark's percentage score?
-assessment-instructions:: Score out of 100. 100 for the idea that a fixed benchmark saturates (scores bunch near 100% and stop showing progress), while time horizon is an open-ended scale where longer tasks can be added, so models from different years sit on one comparable scale. Also accept: it is in human-meaningful units (hours of skilled work). 50 for "it measures real tasks" without the scale point.
+id:: bcae3147-4d92-49d3-b24f-f649c6f5a02f
+content:: A news story says a model with a 10-hour time horizon "can now work on its own for 10 hours". Using what the time horizon measures, say what the 10 hours refers to, and roughly how long the model itself would usually take on such a task compared with a person. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: The 10 hours is how long the tasks take skilled humans, not how long the model runs or works unattended; and the model usually finishes such tasks much faster than a person (accept "much less time", "far quicker"). Give 50 if the answer explains the 10 hours correctly but says nothing about the model's own time, or says the model takes about as long or longer.
+
+METR's note on time-horizon limitations (January 2026) states that the horizon is not how long an AI can work on its own, and that AIs usually complete tasks much faster than humans.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The 10 hours is how long the tasks take a skilled human; the model usually does them in much less time, so it says nothing about running alone for 10 hours."
 
 #### Question: Open
-id:: 41a37f00-5afb-447a-9b2f-a1823f5a566a
-content:: METR's human baseliners were skilled professionals, but new to each task and its codebase. How might this affect the measured task lengths compared with an experienced employee who knows the codebase?
-assessment-instructions:: Score out of 100. 100 for: the baseliners would take longer than an experienced employee, so measured task lengths (and so time horizons, in employee terms) are likely overstated; tasks would take an insider less time. 50 for noting the baselines may not match real workers without saying in which direction.
+id:: 1fb8818e-c1f4-4bdd-8d68-2909a706b2f2
+content:: Someone says that because a model has a 10-hour time horizon, it can do any task that takes a person about 10 hours, from writing a software feature to organising a team offsite. How far does that follow from the measure? Answer by saying what kinds of tasks the horizon is measured on, and how they differ from much real work. Two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The tasks are mostly software engineering, machine-learning research and cybersecurity tasks; horizons measured in other domains differ, some much lower (accept any example: visual computer-use tasks 40–100 times lower, physical tasks far lower; math is about similar). Doesn't count if the answer says the horizon applies equally to all kinds of work.
+- 50: The tasks are self-contained, well specified and automatically scored, needing little outside context, while much real work is messy, ambiguous, needs context about a codebase or organisation, or involves coordinating with people.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not far: the tasks are mostly software and research tasks, and horizons in other areas like computer use are much lower. They're also self-contained and clearly specified, unlike real jobs that need context and coordination."
 
 #### Question: Open
-id:: 48dac632-1ec4-47ee-be28-76b97d67ce38
-content:: Give one reason the growth of AI time horizons could speed up in coming years, and one reason it could slow down.
-assessment-instructions:: Score out of 100. 50 for a speed-up reason, for example: AI systems helping with AI research (some evidence of this by late 2026), growing investment and compute, better agent training. 50 for a slow-down reason, for example: limits on compute, energy or data; longer tasks being messier and harder to train on; the trend being an empirical pattern with no guarantee it continues.
+id:: 66a0d4e1-439a-4b8b-8374-080f2afc91ba
+content:: On METR's graph the vertical axis is logarithmic, and the models' horizons fall close to a straight line over time. Someone reads this as the horizon growing by about the same number of hours each year. Say what a straight line on this graph means, and how the number of hours added each year changes if the trend holds. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: On a logarithmic axis a straight line means the horizon grows by the same factor over equal periods: it doubles at a steady rate (accept "exponential growth", "constant doubling time").
+- 50: So the number of hours added each year keeps growing: each year adds more hours than the last (accept a worked example, e.g. with a 7-month doubling time the horizon grows over threefold a year, so going from 2 to about 7 hours one year and from about 7 to over 20 the next).
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A straight line on a log axis means the horizon doubles at a steady rate, so each year adds many more hours than the year before."
+
+#### Question: Open
+id:: 7e01f2e9-7b2b-4318-a682-3096e79f9240
+content:: A manager reads that a model has a 50% time horizon of 15 hours and says: "That doesn't mean I can hand it 15-hour projects and walk away." Is the manager right? Explain why, using what the 50% means. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Yes, the manager is right: at a 50% horizon of 15 hours the model fails about half of tasks that long, so its work would need checking and often redoing (accept: the horizon at the reliability a handover needs, such as 80% or higher, is much shorter). An answer that says the manager is wrong gets 0.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Yes. 50% means the model fails about half the tasks of that length, so you'd have to check its work rather than walk away."
+
+#### Question: Open
+id:: f948d941-e34c-463b-9089-1919694d76ac
+content:: Each model's time-horizon estimate on METR's graph has error bars of roughly a factor of 2 in each direction. A skeptic says this makes the upward trend too uncertain to tell us anything. How far does this uncertainty undermine the conclusion that horizons have been growing fast, and why? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100: Not much: the horizons have grown by a far larger factor than the error bars (from seconds for 2019 models to many hours by 2026, a factor of thousands), and many models lie along the same trend, so the fast growth is clear even if each point and the exact doubling time are uncertain. Accept any route making this point about the size of the trend relative to the errors. Give at most 30 if the answer agrees the trend tells us little; give 100 even if it adds that the exact doubling time or the newest points are uncertain.
+
+The 2x figure is from METR's note on time-horizon limitations (January 2026), which says error bars are wider for the newest models as the task suite nears saturation. Early models such as GPT-2 had horizons of a few seconds.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Hardly at all. Horizons went from seconds to many hours, a factor of thousands, so a 2x error on each point can't hide the trend, though it blurs the exact doubling time."
+
+#### Question: Open
+id:: 5ea9f896-aa84-4fb1-8f38-0f85f2ee017a
+content:: A chart circulating online places a frontier model at a 240-hour time horizon on METR's trend line. Say why a figure that high can't be a reliable measurement on METR's current task suite, and what kind of figure it must be instead. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: The suite has too few long tasks: the strongest models already pass nearly all of them, so the method can't tell a 20-hour from a 240-hour horizon (accept "the suite is saturated", "no tasks that long to fail on").
+- 50: So such a figure must be an estimate or extrapolation beyond the longest tasks measured, not a direct measurement (accept "an outside estimate", "a projection from the trend").
+
+As of November 2026, METR's highest published measurement is about 17 hours, and METR says figures above about 16 hours are unreliable. The widely shared 240-hour figure is an outside estimate converted from METR's assessment scores, not a METR measurement.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "There are hardly any tasks that long, and top models already pass almost all of them, so 240 hours must be an extrapolation or outside estimate, not a measurement."
+
+#### Question: Open
+id:: a4a3c422-6991-446f-8ff5-ddbc2413562d
+content:: METR measures task length by how long skilled professionals take, working on tasks that are new to them. Top engineers at AI labs, or people who already know the codebase, would usually finish the same tasks faster. If task lengths were measured with those faster people instead, would models' time horizons come out longer or shorter? Explain why in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Shorter.
+- 50: Because each task would be rated as taking less human time, so the tasks the model succeeds on would count as shorter, and the length at which it succeeds half the time would fall (accept any equivalent route). Give no marks here if the answer reasons that faster humans make the AI look relatively better and so the horizon longer.
+
+METR's note on time-horizon limitations (January 2026) says top engineers would be faster, which would lower measured horizons.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Shorter: the same tasks would be timed as taking fewer hours, so the tasks the model completes would count as shorter."
