@@ -13,10 +13,10 @@ tags:
 content::
 You already know how to facilitate. This section shows where the tools are and what to do with them, in the order you need them: before your first session, each week, during a session, after a session, and when something goes wrong.
 
-Your home on Lens is the **/navigate** page. It shows your next session, your runs, cover, and your setup. Top of the page: a short checklist called "Finish setting up". Do these four things:
+Your home on Lens is the [/navigate](https://lensacademy.org/navigate) page. It shows your next session, your runs, cover, and your setup. Top of the page: a short checklist called "Finish setting up". Do these four things:
 
 1. Sign in to the shared navigator Zoom account.
-2. Join the Lens Discord.
+2. Join the Lens Slack.
 3. Complete the navigator training.
 4. Save your weekly availability.
 
@@ -26,6 +26,6 @@ To lead a course, the Lens team must approve you for it. You cannot approve your
 
 When the team places you in a group, you get access to the group's private Discord channel. Open it from Discord. Its name is your group's name in lowercase with dashes, followed by -group.
 
-The Tutor, the Lens bot you talk to in Discord DM, posts a **welcome post** in that channel when it is created. The reminders and surveys below come from the same bot. It lists the course, the members and the meeting time, and it shows you as "(Facilitator)". You do not write it. The team also expects you to add your own short welcome in the channel before session 1, in your own words. %% CA: may change %%
+The Tutor, the Lens bot you talk to in Slack DM, posts a **welcome post** in that channel when it is created. The reminders and surveys below come from the same bot. It lists the course, the members and the meeting time, and it shows you as "(Facilitator)". You do not write it. The team also expects you to add your own short welcome in the channel before session 1, in your own words. %% CA: may change %%
 
 **attend every session** is what Lens asks of a navigator. Your group meets with the same navigator for the whole run: six weeks in the Context Accelerator. If you cannot attend, ask for cover early, as in 1.2.
