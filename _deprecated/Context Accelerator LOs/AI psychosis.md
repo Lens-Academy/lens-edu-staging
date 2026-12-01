@@ -9,7 +9,7 @@ Explain how chatbot conversations can feed delusions and unhealthy attachments, 
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Sycophancy]]
+- [[Sycophancy]]
 
 ## Why it matters
 AI psychosis is a harm already happening from AI that shapes what people believe. Knowing how it arises helps you spot it in yourself and others. It also shows how training for approval can produce systems that steer users without anyone intending it, a problem that grows as AI becomes more persuasive and more widely used.

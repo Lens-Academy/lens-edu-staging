@@ -7,7 +7,7 @@ courses:
 Describe what a misaligned AI takeover short of human extinction could look like, and explain the main arguments for and against expecting such an AI to keep humans alive.
 
 ## Requires
-- [[../../Context Accelerator LOs/Takeover motive]]
+- [[Takeover motive]]
 
 ## Helpful first
 - [[Extinction from misaligned AI]]

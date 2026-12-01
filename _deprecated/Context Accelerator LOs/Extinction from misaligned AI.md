@@ -7,7 +7,7 @@ courses:
 Explain how a misaligned AI could cause human extinction through indifference rather than hatred, and assess claims that some humans would survive such a takeover.
 
 ## Requires
-- [[../../Context Accelerator LOs/Takeover motive]]
+- [[Takeover motive]]
 
 ## Helpful first
 

@@ -2,13 +2,13 @@
 id: 4c5b1187-4363-480f-9ab9-362f78b0253a
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why an AI pursuing goals different from ours could have reasons to take control away from humans without any hostility, and what makes those reasons stronger or weaker.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/AI takeover]]
-- [[../_deprecated/Context Accelerator LOs/Instrumental convergence]]
+- [[AI takeover]]
+- [[Instrumental convergence]]
 
 ## Helpful first
 
@@ -16,11 +16,11 @@ Explain why an AI pursuing goals different from ours could have reasons to take 
 AI takeover is often pictured as a machine turning evil, which makes it easy to dismiss as science fiction. If you see how seizing power can follow from ordinary goal pursuit plus misalignment, you can assess the real argument, explain it to others, and see why safety work focuses on AI goals and human control.
 
 ## Lenses
-- [[../Lenses/Risks from power-seeking AI|Risks from power-seeking AI]]: Why an AI with long-term goals would value staying switched on, keeping its goals and gaining resources, and why that puts it in conflict with humans who could retrain it or shut it down. Read only the two subsections "There's good reason to think that AIs may seek power to pursue their own goals" and "Advanced AI systems seeking power might be motivated to disempower humanity", under claim 2 (2026).
-- [[../Lenses/IABIED - QA - Satisfied to Leave Us Alone|Can the AI just leave us alone?]]: Yudkowsky and Soares on why even a narrow goal (keeping one car red) drives an AI to grab resources and defences, and why humans would look like a threat, for example by building a rival AI. A strong statement of one side of the debate (2025).
-- [[../Lenses/When should we worry about AI power-seeking|When should we worry about AI power-seeking?]]: Joe Carlsmith on what has to be true for taking power to make sense to an AI: long enough time horizons, the odds of success, and how good its non-rogue options are. Read sections 1–2 and 4.1–4.2 (Feb 2025).
-- [[../Lenses/cotra-without-specific-countermeasures-the-easiest-path-to-transformative-ai-likely-leads-to-ai-takeover|AI takeover without hostility]]: Ajeya Cotra on why an AI trained by human feedback would try to take over once human control weakens, whatever its goals, and why moral scruples or a partly benevolent goal may not stop it. Read "As humans' control fades, Alex would be motivated to take over", up to "Giving negative rewards to 'warning signs'" (July 2022) (more advanced).
-- [[../Lenses/greaterwrong-the-behavioral-selection-model-for-predicting-ai-motivations|Behavioral selection model]] (Noah's CG list 🟡)
+- [[../../Lenses/Risks from power-seeking AI|Risks from power-seeking AI]]: Why an AI with long-term goals would value staying switched on, keeping its goals and gaining resources, and why that puts it in conflict with humans who could retrain it or shut it down. Read only the two subsections "There's good reason to think that AIs may seek power to pursue their own goals" and "Advanced AI systems seeking power might be motivated to disempower humanity", under claim 2 (2026).
+- [[../../Lenses/IABIED - QA - Satisfied to Leave Us Alone|Can the AI just leave us alone?]]: Yudkowsky and Soares on why even a narrow goal (keeping one car red) drives an AI to grab resources and defences, and why humans would look like a threat, for example by building a rival AI. A strong statement of one side of the debate (2025).
+- [[../../Lenses/When should we worry about AI power-seeking|When should we worry about AI power-seeking?]]: Joe Carlsmith on what has to be true for taking power to make sense to an AI: long enough time horizons, the odds of success, and how good its non-rogue options are. Read sections 1–2 and 4.1–4.2 (Feb 2025).
+- [[../../Lenses/cotra-without-specific-countermeasures-the-easiest-path-to-transformative-ai-likely-leads-to-ai-takeover|AI takeover without hostility]]: Ajeya Cotra on why an AI trained by human feedback would try to take over once human control weakens, whatever its goals, and why moral scruples or a partly benevolent goal may not stop it. Read "As humans' control fades, Alex would be motivated to take over", up to "Giving negative rewards to 'warning signs'" (July 2022) (more advanced).
+- [[../../Lenses/greaterwrong-the-behavioral-selection-model-for-predicting-ai-motivations|Behavioral selection model]] (Noah's CG list 🟡)
 
 ## Tests
 

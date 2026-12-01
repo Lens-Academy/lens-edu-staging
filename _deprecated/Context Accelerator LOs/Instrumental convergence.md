@@ -7,7 +7,7 @@ courses:
 Explain why agents with very different final goals would tend to pursue the same subgoals, such as staying switched on, gaining resources and keeping their goals, and what this implies for misaligned AI.
 
 ## Requires
-- [[../../Context Accelerator LOs/Terminal and instrumental goals]]
+- [[Terminal and instrumental goals]]
 
 ## Helpful first
 - [[Intelligence as optimization]]

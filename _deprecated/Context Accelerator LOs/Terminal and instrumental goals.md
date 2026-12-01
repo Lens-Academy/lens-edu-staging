@@ -2,12 +2,12 @@
 id: 6d0841d3-3c0a-41e1-8a93-c04fc580f01d
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Tell apart terminal goals, pursued for their own sake, from instrumental goals, pursued as means to other goals, and explain why an agent's instrumental goals depend on its beliefs and circumstances.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/Agents and goals]]
+- [[Agents and goals]]
 
 ## Helpful first
 
@@ -15,9 +15,9 @@ Tell apart terminal goals, pursued for their own sake, from instrumental goals, 
 Several central arguments about AI risk rest on this distinction. Instrumental convergence says very different terminal goals call for similar instrumental ones, and the orthogonality thesis is a claim about terminal goals. Without the distinction, it is easy to misread what these arguments claim, or to guess an AI system's aims from a single behaviour.
 
 ## Lenses
-- [[../Lenses/IABIED - QA - Terminal and Instrumental Goals|Terminal Goals and Instrumental Goals]]: a short definition of the two kinds of goal, and why very different terminal goals call for the same means ("you can't fetch the coffee if you're dead") (2025).
-- [[../Lenses/AFSRA - Why Would AI Want to do Bad Things - Instrumental Convergence|Why Would AI Want to do Bad Things?]]: Rob Miles's 11-minute video on terminal versus instrumental goals, with examples from chess and money, and why a paperclip maximizer would refuse to have its goal changed to stamps.
-- [[../Lenses/yudkowsky-terminal-values-and-instrumental-values|Terminal Values and Instrumental Values]]: the classic post on means and ends, showing that instrumental goals depend on what you believe and get dropped when circumstances change (the chocolate-and-earthquake example); the formal middle section can be skimmed (2007).
+- [[../../Lenses/IABIED - QA - Terminal and Instrumental Goals|Terminal Goals and Instrumental Goals]]: a short definition of the two kinds of goal, and why very different terminal goals call for the same means ("you can't fetch the coffee if you're dead") (2025).
+- [[../../Lenses/AFSRA - Why Would AI Want to do Bad Things - Instrumental Convergence|Why Would AI Want to do Bad Things?]]: Rob Miles's 11-minute video on terminal versus instrumental goals, with examples from chess and money, and why a paperclip maximizer would refuse to have its goal changed to stamps.
+- [[../../Lenses/yudkowsky-terminal-values-and-instrumental-values|Terminal Values and Instrumental Values]]: the classic post on means and ends, showing that instrumental goals depend on what you believe and get dropped when circumstances change (the chocolate-and-earthquake example); the formal middle section can be skimmed (2007).
 
 ## Tests
 

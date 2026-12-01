@@ -11,7 +11,7 @@ Explain what a binding international agreement on advanced AI could require, whi
 
 ## Helpful first
 - [[Compute governance]]
-- [[../../Context Accelerator LOs/Technology governance precedents]]
+- [[Technology governance precedents]]
 
 ## Why it matters
 Many plans for reducing AI risk, from compute caps to a pause, work only if the leading countries agree and can check that others aren't cheating. Knowing what verification can and can't do helps you judge which proposals are realistic and where a treaty could fail.

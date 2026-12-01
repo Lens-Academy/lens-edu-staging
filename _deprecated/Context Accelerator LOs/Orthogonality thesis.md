@@ -8,10 +8,10 @@ Explain what the orthogonality thesis claims about intelligence and goals, and w
 
 ## Requires
 - [[Intelligence as optimization]]
-- [[../../Context Accelerator LOs/Terminal and instrumental goals]]
+- [[Terminal and instrumental goals]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Understanding vs. caring]]
+- [[Understanding vs. caring]]
 
 ## Why it matters
 Many people assume a smart enough AI would end up with good goals. The orthogonality thesis argues that capability alone gives no such guarantee, so whether an AI has good goals depends on how it is built and trained. Knowing the thesis's limits also stops you from overstating it as proof that misalignment is likely.

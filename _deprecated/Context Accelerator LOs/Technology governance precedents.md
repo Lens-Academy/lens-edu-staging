@@ -2,14 +2,14 @@
 id: 3e909763-ad0e-410a-8b63-2e70c735eddd
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Compare past efforts to govern dangerous technologies, such as nuclear arms control, the bioweapons and chemical weapons bans, the Asilomar recombinant DNA guidelines and the Montreal Protocol, and explain what made them work or fail and how AI differs.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI governance]]
+- [[AI governance]]
 
 ## Why it matters
 Claims about AI governance often rest on history: that rival states can sign treaties, that scientists can pause their own work, or that rules arrive only after disaster. Knowing what actually happened, and which conditions made it work, lets you judge such claims and see which AI proposals have a track record.
