@@ -35,7 +35,7 @@ courses:
 - "Staff say AI makes them much faster, so it must."
 - "AI can't yet do a whole research project on its own, so it isn't speeding up AI research."++}
 
-{++{"author":"James's AI","timestamp":1796133392045}@@%% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); how fast takeoff would be ([[Takeoff speed debate]]); using AI to do alignment research ([[AI-assisted alignment research]]). %%
+{++{"author":"James's AI","timestamp":1796156990187}@@%% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); how fast takeoff would be ([[Takeoff speed debate]]); using AI to do alignment research (AI-assisted alignment research). %%
 
 ++}## Requires
 - [[AI agents]]
