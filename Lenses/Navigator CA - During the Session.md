@@ -11,7 +11,7 @@ tags:
 ---
 #### Text
 content::
-On the session card, click Join session. You are not the Zoom host and the meeting can start without you. Sign in to the shared navigator Zoom account first, then use "Join as navigator". Only that account lets Lens record your breakout rooms.
+Sign in to the shared navigator Zoom account first, then click Join session on your session card and use "Join as navigator". That account is made host automatically when you join, and the meeting doesn't start until you do. Only that account lets Lens record your breakout rooms.
 
 **filling in the doc.** The session doc is shared and live. Open it before the session and type your notes into it as the session goes. Do not delete it or replace it. The team can see what you wrote. The platform does not define the notes. The team asks for a few lines on what happened, who needs follow-up, and anything the next session should change. %% CA: may change %%
 
