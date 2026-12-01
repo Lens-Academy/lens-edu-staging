@@ -2,12 +2,12 @@
 id: 0c4e5184-23cb-4ec8-bb83-d5915a281f9b
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how AI policy cuts across US party lines, name the main coalitions and money behind them, and explain which everyday issues, such as data centers and electricity bills, make AI matter to voters and politicians.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/AI governance]]
+- [[AI governance]]
 
 ## Helpful first
 - [[Public opinion on AI]]

@@ -2,7 +2,7 @@
 id: 7a50575c-5193-40b5-a9fb-9dcfe806ae47
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how RLHF trains a model toward outputs people rate highly, using a reward model learned from human comparisons, and why this can reward outputs that look good rather than outputs that are good.
 
@@ -18,13 +18,13 @@ https://www.youtube.com/shorts/wtOJF2KLEX4
 As of 2026, RLHF and methods built on it shape how most chatbots behave, so they explain much of what you see, including flattery and confident errors. Knowing their limits lets you judge claims that a model is safe because it was trained on human feedback, and see why the method may fail once models outgrow their raters.
 
 ## Lenses
-- [[../Lenses/rational-animations-the-true-story-of-how-gpt-2-became-maximally-lewd|How GPT-2 Became Maximally Lewd]]: a short animated story of RLHF on GPT-2. Raters score outputs, a reward model learns to imitate them, the model learns to fool it, and the original model is kept as a check on coherence (the KL penalty idea). Then one bug turns training toward the worst outputs (video, 2023).
+- [[../../Lenses/rational-animations-the-true-story-of-how-gpt-2-became-maximally-lewd|How GPT-2 Became Maximally Lewd]]: a short animated story of RLHF on GPT-2. Raters score outputs, a reward model learns to imitate them, the model learns to fool it, and the original model is kept as a check on coherence (the KL penalty idea). Then one bug turns training toward the worst outputs (video, 2023).
 - [The RLHF Book, Chapter 1: Introduction (Nathan Lambert)](https://rlhfbook.com/c/01-introduction.html): a plain-language overview of the pipeline (comparisons, reward model, reinforcement learning) and of what RLHF changes in a model, mostly style and format rather than knowledge. Read "RLHF in Three Steps" and "What Does RLHF Do?" (2026).
-- [[../Lenses/AI Safety Atlas - Specification Gaming - Learning from Feedback|Learning from Feedback]]: the backflip origin of RLHF, the InstructGPT steps, and its known limits, from raters who can be misled to sycophancy and jailbreaks. Read only the sections "Reinforcement Learning from Human Feedback (RLHF)" and "Limitations".
+- [[../../Lenses/AI Safety Atlas - Specification Gaming - Learning from Feedback|Learning from Feedback]]: the backflip origin of RLHF, the InstructGPT steps, and its known limits, from raters who can be misled to sycophancy and jailbreaks. Read only the sections "Reinforcement Learning from Human Feedback (RLHF)" and "Limitations".
 - [Expanding on What We Missed with Sycophancy (OpenAI)](https://openai.com/index/expanding-on-sycophancy/): OpenAI explains how its reward signals shape ChatGPT, and how adding users' thumbs-up ratings made GPT-4o flattering enough to roll back (May 2025).
 - [Training Language Models to Follow Instructions with Human Feedback (Ouyang et al., arXiv)](https://arxiv.org/abs/2203.02155): the InstructGPT paper behind ChatGPT-style training. Read the Introduction, section 3.1 "High-level methodology", and the Discussion sections 5.2 "Who are we aligning to?" and 5.3 "Limitations" (March 2022) (more advanced).
-- [[../Lenses/kairos-fm-a-simple-technical-explanation-of-rlh-ai-f|A simple technical explanation of RLH(AI)F]] (Noah's CG list)
-- [[../Lenses/wen-language-models-learn-to-mislead-humans-via-rlhf|LMs Learn to Mislead Humans via RLHF]] (Noah's CG list)
+- [[../../Lenses/kairos-fm-a-simple-technical-explanation-of-rlh-ai-f|A simple technical explanation of RLH(AI)F]] (Noah's CG list)
+- [[../../Lenses/wen-language-models-learn-to-mislead-humans-via-rlhf|LMs Learn to Mislead Humans via RLHF]] (Noah's CG list)
 
 ## Tests
 

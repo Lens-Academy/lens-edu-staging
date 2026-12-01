@@ -2,7 +2,7 @@
 id: 848844f0-e168-498b-9ab0-2baf6f78d19a
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how reasoning models are trained with reinforcement learning to write out a chain of thought before answering, and how this changes what they can do and how they scale, compared with earlier chatbots.
 
@@ -20,7 +20,7 @@ As of November 2026, most frontier models can reason at length before answering,
 - [2025 LLM Year in Review (Andrej Karpathy)](https://karpathy.bearblog.dev/year-in-review-2025/): how RL on automatically checkable tasks became a major new training stage, why reasoning emerged from it, and why skills now spike in maths and code; read sections 1–2 only (December 2025).
 - [Learning to Reason with LLMs (OpenAI)](https://openai.com/index/learning-to-reason-with-llms/): the launch of o1, the first reasoning model, with charts showing accuracy rising with both RL training and thinking time, and OpenAI's case for monitoring the chain of thought; skim the benchmark sections (September 2024).
 - [Understanding Reasoning LLMs (Sebastian Raschka)](https://magazine.sebastianraschka.com/p/understanding-reasoning-llms): what counts as a reasoning model, inference-time scaling versus "think step by step" prompting, and how DeepSeek-R1-Zero learned to reason from correctness rewards alone; read up to the end of "The 4 main ways to build and improve reasoning models" (February 2025).
-- [[../Lenses/Iliad/A.3 Alignment in Practice 2/Iliad A.3.4 - RLVR|RLVR]]: how reinforcement learning on verifiable rewards differs from RLHF, and why grading only the answer teaches models to hard-code tests or edit them.
+- [[../../Lenses/Iliad/A.3 Alignment in Practice 2/Iliad A.3.4 - RLVR|RLVR]]: how reinforcement learning on verifiable rewards differs from RLHF, and why grading only the answer teaches models to hard-code tests or edit them.
 - [How Well Does RL Scale? (Toby Ord)](https://tobyord.com/writing/how-well-does-rl-scale): the case that most of reasoning models' gains came from thinking longer rather than from RL training, and that cheap RL scaling is nearly over. This is one side of a live debate (October 2025).
 
 ## Tests

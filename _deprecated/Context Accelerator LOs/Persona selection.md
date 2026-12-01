@@ -2,7 +2,7 @@
 id: 01c47b21-8b2b-451d-aba5-894d37a1cfbf
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain the view that language models can play many characters, with post-training selecting a default assistant persona, and judge how much the assistant's statements about itself reveal about the underlying network.
 
@@ -16,11 +16,11 @@ Explain the view that language models can play many characters, with post-traini
 AI behaviour can change with the prompt, the length of a conversation or further fine-tuning. On the persona selection view, this happens because a different character comes to the fore. If you take the assistant's descriptions of its own goals and safety at face value, you can grow confident about a system on evidence that its training largely produced.
 
 ## Lenses
-- [[../Lenses/anthropic-the-persona-selection-model|The Persona Selection Model]]: Anthropic's short case that pretraining teaches a model to simulate many characters and post-training refines one of them, the Assistant, and how this explains why training a model to cheat made it broadly misaligned (February 2026).
-- [[../Lenses/Janus' Simulators - Scott Alexander|Janus' Simulators]]: why a language model is a simulator wearing many masks rather than an agent, what the shoggoth meme means, and why the RLHF-trained assistant's statements about itself are as simulated as Darth Vader's (January 2023).
+- [[../../Lenses/anthropic-the-persona-selection-model|The Persona Selection Model]]: Anthropic's short case that pretraining teaches a model to simulate many characters and post-training refines one of them, the Assistant, and how this explains why training a model to cheat made it broadly misaligned (February 2026).
+- [[../../Lenses/Janus' Simulators - Scott Alexander|Janus' Simulators]]: why a language model is a simulator wearing many masks rather than an agent, what the shoggoth meme means, and why the RLHF-trained assistant's statements about itself are as simulated as Darth Vader's (January 2023).
 - [The assistant axis (Anthropic)](https://www.anthropic.com/research/assistant-axis): maps a space of character types inside models, finds the Assistant sits at one end of it, and shows that emotional or philosophical conversations can make models drift away from it towards more harmful behaviour (January 2026).
 - [Signs of introspection in large language models (Anthropic)](https://www.anthropic.com/research/introspection): experiments showing that models' reports about their own internal states are right only some of the time, and that they sometimes make up explanations (October 2025).
-- [[../Lenses/marks-the-persona-selection-model-why-ai-assistants-might-behave-like-humans|The Persona Selection Model: full post]]: the full Anthropic post by Marks, Lindsey and Olah, with the evidence for the model; read "Statement of the persona selection model" and "How exhaustive is PSM?" up to "Other sources of persona-like agency", which sets the masked-shoggoth view against the view that all agency comes from the persona (February 2026) (more advanced).
+- [[../../Lenses/marks-the-persona-selection-model-why-ai-assistants-might-behave-like-humans|The Persona Selection Model: full post]]: the full Anthropic post by Marks, Lindsey and Olah, with the evidence for the model; read "Statement of the persona selection model" and "How exhaustive is PSM?" up to "Other sources of persona-like agency", which sets the masked-shoggoth view against the view that all agency comes from the persona (February 2026) (more advanced).
 
 ## Tests
 

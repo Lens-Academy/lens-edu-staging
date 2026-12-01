@@ -2,23 +2,23 @@
 id: 080d851e-6c30-4e60-bf8d-1af683e28340
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe concrete good outcomes advanced AI could bring, such as faster medical science and material abundance, and explain why many thinkers favour preserving the ability to reflect and change course over locking in one vision of utopia.
 
 ## Requires
 
 ## Helpful first
-- [[AGI and superintelligence]]
+- [[../../Context Accelerator LOs/AGI and superintelligence]]
 
 ## Why it matters
 Work on AI risk is easier to direct when you know what success looks like, not only what to avoid. Knowing the range of good outcomes helps you judge proposals by whether they keep the future open, and helps you notice when a plan would lock in one group's values, even with good intentions.
 
 ## Lenses
-- [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]: Anthropic's CEO on why focusing on risk is not pessimism, which factors besides intelligence (experiments, clinical trials, the physical world) limit how fast AI can help, and what a "compressed 21st century" of biology could bring; read the introduction, "Basic assumptions and framework" and "1. Biology and health" (October 2024).
+- [[../../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]: Anthropic's CEO on why focusing on risk is not pessimism, which factors besides intelligence (experiments, clinical trials, the physical world) limit how fast AI can help, and what a "compressed 21st century" of biology could bring; read the introduction, "Basic assumptions and framework" and "1. Biology and health" (October 2024).
 - [What sort of post-superintelligence society should we aim for? (Forethought)](https://www.forethought.org/research/viatopia): Will MacAskill introduces "viatopia", a society on track for a near-best future rather than a fixed utopia, links it to the long reflection, and lists the goods any society would want, such as abundance, low catastrophic risk and the ability to reflect and change course (January 2026).
 - [How to Make the Future Better (Forethought)](https://www.forethought.org/research/how-to-make-the-future-better): MacAskill's concrete proposals for keeping options open after AGI: preventing autocracy, temporary commitments that must be renewed, and slowing the intelligence explosion; read the introduction and section 2, "Keeping our options open" (August 2025).
-- [[../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]] (Noah's CG list)
+- [[../../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]] (Noah's CG list)
 
 ## Tests
 #### Question: Choice

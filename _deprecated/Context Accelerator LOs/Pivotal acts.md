@@ -2,7 +2,7 @@
 id: 695988a7-9939-471f-8306-bfae00aad899
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what a pivotal act is, why some alignment researchers argued one would be needed once aligned AI exists, and the main criticisms of the idea, including Andrew Critch's case for pivotal processes instead.
 
@@ -15,8 +15,8 @@ Explain what a pivotal act is, why some alignment researchers argued one would b
 Pivotal act thinking shaped early plans at the Machine Intelligence Research Institute and still appears when people argue that one lab or country must gain a decisive lead. Knowing the reasoning and its critics helps you judge such plans, notice when they encourage racing or unilateral power grabs, and compare them with plans built on agreement among many actors.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Strategies - ASI Safety Strategies|ASI Safety Strategies]]: a short overview of what pivotal acts are, why some researchers argued for them, the main criticisms, and Critch's alternative of pivotal processes; read only the "Pivotal acts" callout.
-- [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities]]: Yudkowsky's own case for a pivotal act, from a leading proponent: why others will soon build AGI too, why "burn all GPUs" is only a guide to the power needed, and why there are no pivotal weak acts; read Section A, points 4–7 (June 2022).
+- [[../../Lenses/AI Safety Atlas - Strategies - ASI Safety Strategies|ASI Safety Strategies]]: a short overview of what pivotal acts are, why some researchers argued for them, the main criticisms, and Critch's alternative of pivotal processes; read only the "Pivotal acts" callout.
+- [[../../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities]]: Yudkowsky's own case for a pivotal act, from a leading proponent: why others will soon build AGI too, why "burn all GPUs" is only a guide to the power needed, and why there are no pivotal weak acts; read Section A, points 4–7 (June 2022).
 - ["Pivotal Act" Intentions: Negative Consequences and Fallacious Arguments (LessWrong)](https://www.lesswrong.com/posts/Jo89KvfAs9z7owoZp/pivotal-act-intentions-negative-consequences-and-fallacious): Andrew Critch on how a lab merely planning a pivotal act breeds fear, racing and distrust, and why the argument for one doesn't follow (April 2022).
 - [Where I Agree and Disagree with Eliezer (AI Alignment Forum)](https://www.alignmentforum.org/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer): Paul Christiano on why aligned AI can lower risk gradually without any single pivotal act, and why a lab taking decisive power would be seen as a threat by every state; read Disagreements 1–6 (June 2022).
 - [MIRI 2024 Mission and Strategy Update (MIRI)](https://intelligence.org/2024/01/04/miri-2024-mission-and-strategy-update/): the history of the group most linked to pivotal acts, and its shift to calling for an international halt on smarter-than-human AI (January 2024).

@@ -2,16 +2,16 @@
 id: ddff54e0-3fd3-4dce-a712-da8944996f9d
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main positions on whether attention to existential risk from AI distracts from or conflicts with work on AI's current harms, the arguments for each, and where the two concerns share goals.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/AI safety terminology]]
-- [[Existential risk]]
+- [[AI safety terminology]]
+- [[../../Context Accelerator LOs/Existential risk]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI ethics community]]
+- [[AI ethics community]]
 
 ## Why it matters
 People worried about AI's current harms and people worried about existential risk often want similar rules for AI companies. If you can state each side's view fairly and see where they overlap, you can work with both groups instead of deepening a split that makes shared policies harder to pass.

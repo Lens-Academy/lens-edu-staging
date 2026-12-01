@@ -2,7 +2,7 @@
 id: 72cd89b6-aa0d-4694-9c10-89eb0691eafe
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how a pretrained base model is turned into an assistant through supervised fine-tuning, feedback-based training (including reinforcement learning on tasks with checkable answers) and safety training, and explain what post-training can and cannot change about a model.
 
@@ -16,10 +16,10 @@ Most of what AI developers currently do to make models helpful, honest and harml
 
 ## Lenses
 - [Intro to Large Language Models (Andrej Karpathy, YouTube)](https://www.youtube.com/watch?v=zjkBMFhNj_g): how a pretrained "document generator" becomes an assistant by fine-tuning on a much smaller set of high-quality example conversations, then on human comparisons (RLHF), and how jailbreaks get around the result; watch 14:14–25:43 and 46:14–51:30 (November 2023).
-- [[../articles/ai-security-institute-frontier-ai-trends-report|Frontier AI Trends Report: Safeguards]]: the UK AI Security Institute found universal jailbreaks in every system it tested, and found that refusal training is cheaply removed from open-weight models; read section 4, "Safeguards", up to "More capable models do not necessarily have better safeguards" (December 2025).
+- [[../../articles/ai-security-institute-frontier-ai-trends-report|Frontier AI Trends Report: Safeguards]]: the UK AI Security Institute found universal jailbreaks in every system it tested, and found that refusal training is cheaply removed from open-weight models; read section 4, "Safeguards", up to "More capable models do not necessarily have better safeguards" (December 2025).
 - [Safety Risks from Customizing Foundation Models via Fine-Tuning (Stanford HAI)](https://hai.stanford.edu/policy/policy-brief-safety-risks-customizing-foundation-models-fine-tuning): fine-tuning on about 10 harmful examples, for under $0.20, undid the safety training of GPT-3.5 Turbo and Llama-2-Chat, and even harmless fine-tuning weakened it (January 2024).
-- [[../articles/cotra-why-ai-alignment-could-be-hard-with-modern-deep-learning|Why AI Alignment Could Be Hard with Modern Deep Learning]]: why training a model on human approval can produce a "Sycophant" or "Schemer" that looks just like the model you wanted; read the young-businessperson analogy and "How alignment issues could arise with deep learning" (September 2021).
-- [[../Lenses/AI Safety Atlas - Specification Gaming - Learning from Feedback|Learning from Feedback]]: the RLHF pipeline, Constitutional AI and their open problems in more depth; the "Limitations" part and the "Instruction tuning vs alignment" box explain why an instruction-tuned model isn't thereby aligned (more advanced).
+- [[../../articles/cotra-why-ai-alignment-could-be-hard-with-modern-deep-learning|Why AI Alignment Could Be Hard with Modern Deep Learning]]: why training a model on human approval can produce a "Sycophant" or "Schemer" that looks just like the model you wanted; read the young-businessperson analogy and "How alignment issues could arise with deep learning" (September 2021).
+- [[../../Lenses/AI Safety Atlas - Specification Gaming - Learning from Feedback|Learning from Feedback]]: the RLHF pipeline, Constitutional AI and their open problems in more depth; the "Limitations" part and the "Instruction tuning vs alignment" box explain why an instruction-tuned model isn't thereby aligned (more advanced).
 
 ## Tests
 
