@@ -2,26 +2,26 @@
 id: 496fe432-f7b4-4bea-905f-c350b7755bcc
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Lay out the main steps of the case that AI could cause an existential catastrophe, explain how chained steps and separate routes affect its overall probability, and say which step a given objection attacks.
 
 ## Requires
-- [[Existential risk]]
-- [[AGI and superintelligence]]
+- [[../../Context Accelerator LOs/Existential risk]]
+- [[../../Context Accelerator LOs/AGI and superintelligence]]
 
 ## Helpful first
 - [[Orthogonality thesis]]
 - [[Instrumental convergence]]
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Why it matters
 Debates about AI risk often go in circles because people attack different steps of the argument without saying so. If you can tell which step an objection targets, you can find where you actually disagree, weigh the objection fairly, and avoid treating a rebuttal of one step as a rebuttal of the whole case.
 
 ## Lenses
-- [[../Lenses/carlsmith-is-power-seeking-ai-an-existential-risk|Is Power-Seeking AI an Existential Risk?]]: Joe Carlsmith's six-step argument, each premise conditional on the ones before, and how multiplying his credences gives about 5%, with the biases of many-step estimates; read Section 1 (Introduction, to 1.1) and Section 8 (Probabilities) only (2021; his own estimate later rose above 10%).
-- [[../Lenses/Risks from power-seeking AI|Risks from power-seeking AI]]: 80,000 Hours' five-claim version of the case, then common objections ("they'll just be tools", "they won't be smarter than us", "a truly intelligent AI would be moral", "just unplug it") each answered at the claim it targets; read the opening list of claims and "What are the arguments against working on this problem?" (2026).
-- [[../Lenses/AFSRA - AGI ruin scenarios are likely (and disjunctive)|AGI ruin scenarios are likely (and disjunctive)]]: Nate Soares on why survival needs many things to go right at once, and why correlated steps can't simply be multiplied, from the pessimistic end of the debate (2022).
+- [[../../Lenses/carlsmith-is-power-seeking-ai-an-existential-risk|Is Power-Seeking AI an Existential Risk?]]: Joe Carlsmith's six-step argument, each premise conditional on the ones before, and how multiplying his credences gives about 5%, with the biases of many-step estimates; read Section 1 (Introduction, to 1.1) and Section 8 (Probabilities) only (2021; his own estimate later rose above 10%).
+- [[../../Lenses/Risks from power-seeking AI|Risks from power-seeking AI]]: 80,000 Hours' five-claim version of the case, then common objections ("they'll just be tools", "they won't be smarter than us", "a truly intelligent AI would be moral", "just unplug it") each answered at the claim it targets; read the opening list of claims and "What are the arguments against working on this problem?" (2026).
+- [[../../Lenses/AFSRA - AGI ruin scenarios are likely (and disjunctive)|AGI ruin scenarios are likely (and disjunctive)]]: Nate Soares on why survival needs many things to go right at once, and why correlated steps can't simply be multiplied, from the pessimistic end of the debate (2022).
 - [Counterarguments to the basic AI x-risk case (AI Impacts)](https://aiimpacts.org/counterarguments-to-the-basic-ai-x-risk-case/): a critic's view, from Katja Grace. She sets out the case in three steps (goal-directed AI, bad goals, able to overpower us) and groups her objections by the step each attacks; read the outline of the basic case, then two or three counterarguments (August 2022).
 
 ## Tests

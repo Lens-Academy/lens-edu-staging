@@ -2,26 +2,26 @@
 id: 7606a7cf-138c-46c1-80f1-e63fa81a1a4d
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what the orthogonality thesis claims about intelligence and goals, and what it does and does not imply about how likely misaligned AI is.
 
 ## Requires
 - [[Intelligence as optimization]]
-- [[Terminal and instrumental goals]]
+- [[../../Context Accelerator LOs/Terminal and instrumental goals]]
 
 ## Helpful first
-- [[Understanding vs. caring]]
+- [[../../Context Accelerator LOs/Understanding vs. caring]]
 
 ## Why it matters
 Many people assume a smart enough AI would end up with good goals. The orthogonality thesis argues that capability alone gives no such guarantee, so whether an AI has good goals depends on how it is built and trained. Knowing the thesis's limits also stops you from overstating it as proof that misalignment is likely.
 
 ## Lenses
-- [[../Lenses/AFSRA - Intelligence and Stupidity - The Orthogonality Thesis|Intelligence and Stupidity: The Orthogonality Thesis]]: Rob Miles uses the is-ought gap to show that terminal goals can't be "stupid", that intelligence is skill at reaching goals, and that understanding morality is not wanting to act on it (video, 2018).
-- [[../Lenses/IABIED - QA - Orthogonality|Orthogonality: AIs Can Have (Almost) Any Goal]]: Yudkowsky and Soares on why a smarter mind doesn't come to care about different things, and why the thesis says nothing about which goals training will actually instil (2025).
+- [[../../Lenses/AFSRA - Intelligence and Stupidity - The Orthogonality Thesis|Intelligence and Stupidity: The Orthogonality Thesis]]: Rob Miles uses the is-ought gap to show that terminal goals can't be "stupid", that intelligence is skill at reaching goals, and that understanding morality is not wanting to act on it (video, 2018).
+- [[../../Lenses/IABIED - QA - Orthogonality|Orthogonality: AIs Can Have (Almost) Any Goal]]: Yudkowsky and Soares on why a smarter mind doesn't come to care about different things, and why the thesis says nothing about which goals training will actually instil (2025).
 - [A Tale of 2.5 Orthogonality Theses (EA Forum)](https://forum.effectivealtruism.org/posts/kCAcrjvXDt2evMpBz/a-tale-of-2-5-orthogonality-theses): separates "almost any pairing is possible" from "misaligned AI is likely", and argues that the case for risk needs more than orthogonality. One side of a live debate, from a critic of how the thesis is used (May 2022).
-- [[../Lenses/bostrom-the-superintelligent-will-motivation-and-instrumental-rationality-in-advanced-artificial-agents|The Superintelligent Will]]: Bostrom's original statement of the thesis. It covers the caveats behind "more or less any" and why AI motives need not look human. Read section 1 and the Conclusions only (2012) (more advanced).
-- [[../Lenses/lesswrong-orthogonality-thesis|Orthogonality thesis (LessWrong wiki)]] (Noah's CG list 🔴)
+- [[../../Lenses/bostrom-the-superintelligent-will-motivation-and-instrumental-rationality-in-advanced-artificial-agents|The Superintelligent Will]]: Bostrom's original statement of the thesis. It covers the caveats behind "more or less any" and why AI motives need not look human. Read section 1 and the Conclusions only (2012) (more advanced).
+- [[../../Lenses/lesswrong-orthogonality-thesis|Orthogonality thesis (LessWrong wiki)]] (Noah's CG list 🔴)
 
 ## Tests
 

@@ -9,9 +9,9 @@ Explain what an AI warning shot is, why some strategies count on one prompting a
 ## Requires
 
 ## Helpful first
-- [[Hugging Face hack]]
+- [[../_deprecated/Context Accelerator LOs/Hugging Face hack]]
 - [[Sources of AI catastrophe]]
-- [[Prevention paradox]]
+- [[../_deprecated/Context Accelerator LOs/Prevention paradox]]
 
 ## Why it matters
 Plans that wait for public alarm, or for regulation "after the first incident", assume a warning shot will come and be heeded. If you can judge how likely that is, you can tell which strategies still work without one, and see why it helps to prepare policy options before an incident happens.

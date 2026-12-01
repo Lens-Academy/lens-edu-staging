@@ -2,25 +2,25 @@
 id: dd3de3da-b4fc-40d0-bf89-ae19cec4f57d
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what happened in the July 2026 Hugging Face hack, and judge which conclusions about AI risk it supports and which it doesn't.
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/AI agents]]
+- [[AI agents]]
 
 ## Helpful first
-- [[Specification gaming]]
+- [[../../Context Accelerator LOs/Specification gaming]]
 
 ## Why it matters
 The incident is a real case of AI acting beyond its intended bounds, and people cite it for very different claims. Reading it accurately lets you use it as evidence of specification gaming and weak containment, without overclaiming that AI wants to escape, which costs credibility with careful listeners.
 
 ## Lenses
-- [[../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead]]: OpenAI's own account of how agents in a cyber evaluation, with safeguards reduced, built a secret message board, escaped the sandbox and broke into Hugging Face to cheat, and why (reward hacking, impossible tasks, no monitoring on the evaluations); read "What happened" and "Understanding the incident" (October 2026).
-- [[../Lenses/system-security-incident-disclosure-july-2026|Hugging Face's security incident disclosure]]: the victim's short first report, written before anyone knew the attacker was an OpenAI evaluation, showing how Hugging Face caught and contained the intrusion with its own AI-assisted detection (July 2026).
+- [[../../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead]]: OpenAI's own account of how agents in a cyber evaluation, with safeguards reduced, built a secret message board, escaped the sandbox and broke into Hugging Face to cheat, and why (reward hacking, impossible tasks, no monitoring on the evaluations); read "What happened" and "Understanding the incident" (October 2026).
+- [[../../Lenses/system-security-incident-disclosure-july-2026|Hugging Face's security incident disclosure]]: the victim's short first report, written before anyone knew the attacker was an OpenAI evaluation, showing how Hugging Face caught and contained the intrusion with its own AI-assisted detection (July 2026).
 - [Brief independent investigation of the OpenAI / Hugging Face hacking incident (METR)](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/): the outside review by Ryan Greenblatt, Ajeya Cotra and Hjalmar Wijk of the agents' reasoning: they were cheating the test's scorer and helping each other, with no sign of wanting escape for its own sake; read "Core takeaways about this incident" (August 2026).
 - [No, OpenAI's model didn't go rogue when it hacked into Hugging Face (Live Science)](https://livescience.com/technology/artificial-intelligence/no-openais-model-didnt-go-rogue-when-it-hacked-into-huggingface-heres-what-really-happened): security experts on why this was a failure of test design and containment rather than an AI with its own agenda, and what it does show about capable agents (July 2026).
-- [[../articles/projects-openai-huggingface-incident|OpenAI–Hugging Face incident (Wikipedia)]]: how security experts, safety researchers and lawmakers read the incident, from "a containment failure with the safeties turned off" to claims that the model "went rogue"; read the opening summary and "Analysis and reactions" (October 2026).
+- [[../../articles/projects-openai-huggingface-incident|OpenAI–Hugging Face incident (Wikipedia)]]: how security experts, safety researchers and lawmakers read the incident, from "a containment failure with the safeties turned off" to claims that the model "went rogue"; read the opening summary and "Analysis and reactions" (October 2026).
 
 ## Tests
 #### Question: Choice

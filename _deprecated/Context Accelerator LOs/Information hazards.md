@@ -2,7 +2,7 @@
 id: f47f2593-e534-47de-92aa-a2e7e59608cb
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain when sharing true information can cause harm, tell hazards to the knower apart from exfohazards that cause harm by spreading, and weigh these risks against the benefits of openness when deciding what to publish about AI.
 
@@ -16,7 +16,7 @@ Researchers often have to decide whether to publish a capabilities finding, a ne
 ## Lenses
 - [What Are Information Hazards? (EA Forum)](https://forum.effectivealtruism.org/posts/Nc5EjccDTfmcrG93j/what-are-information-hazards): Bostrom's definition of risks from true information, data, idea and attention hazards, and hazards that harm only the knower (February 2020).
 - [Don't Use "Infohazard" for Collectively Destructive Info (LessWrong)](https://www.lesswrong.com/posts/yET7wbjjJZtpz6NF3/don-t-use-infohazard-for-collectively-destructive-info): Eliezer Yudkowsky's short case for separating hazards to the knower, like spoilers, from "exfohazards" that do harm by spreading (July 2022).
-- [[../Lenses/aaron-scher-the-unilateralists-curse-an-explanation|The Unilateralist's Curse, An Explanation]]: why a risky step, such as publishing a dangerous finding, gets more likely as more people can take it alone, and what to do about it (June 2022).
+- [[../../Lenses/aaron-scher-the-unilateralists-curse-an-explanation|The Unilateralist's Curse, An Explanation]]: why a risky step, such as publishing a dangerous finding, gets more likely as more people can take it alone, and what to do about it (June 2022).
 - [Conjecture: Internal Infohazard Policy (Conjecture)](https://www.conjecture.dev/research/conjecture-internal-infohazard-policy): how one AI safety company sorted work into secret, private and public, and why even saying it was interested in a technique counted as a hazard. Read "Overview and Motivation", "Considerations" and "Example Scenarios" (July 2022).
 - [Strong Infohazard Norms Lead to Predictable Failure Modes (Beren Millidge)](https://beren.io/2023-08-09-Strong-Infohazard-Norms-Lead-To-Predictable-Failure-Modes): a former Conjecture researcher's case that heavy secrecy cuts off feedback, makes people overrate their ideas and leaves alignment behind capabilities, with his test for when withholding is justified (August 2023).
 
