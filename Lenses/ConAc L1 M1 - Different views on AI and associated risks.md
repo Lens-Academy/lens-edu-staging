@@ -61,7 +61,7 @@ As a result, individual researchers have to do much of the work that, in more ma
 
 Navigating disagreements and understanding background claims is therefore part of the research itself.
 
-{++{"author":"Ahmed","timestamp":1796155841137}@@<callout title="Methodological challenges in AI safety research" collapse="closed">
+{++{"author":"Ahmed","timestamp":1796156009429}@@<callout title="Methodological challenges in AI safety research" collapse="closed">
 
 #### Text
 content::
