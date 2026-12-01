@@ -2,7 +2,7 @@
 id: 0cf7d14f-8386-494b-ba45-6eb060cd4bcc
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Name the main in-person events and physical hubs of the AI safety field, say what each kind offers, and choose which to use for meeting collaborators, getting feedback or finding work.
 

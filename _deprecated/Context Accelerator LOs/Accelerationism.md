@@ -2,14 +2,14 @@
 id: 01528900-af7d-43fe-b757-620a755d6da5
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main views that technology, including AI, should be sped up, from broad techno-optimism and e/acc to the more selective d/acc, and the main arguments each gives for moving faster.
 
 ## Requires
 
 ## Helpful first
-- [[Why AI gets built]]
+- [[../../Context Accelerator LOs/Why AI gets built]]
 
 ## Why it matters
 Arguments for speeding up AI now influence government policy as well as debates in tech circles. If you know what they claim and assume, you can answer them fairly instead of attacking a caricature. It also stops you mistaking one online movement for all opposition to safety measures, much of which comes from commercial pressure and national rivalry.

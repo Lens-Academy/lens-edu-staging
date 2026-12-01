@@ -2,20 +2,20 @@
 id: 4d258518-42dc-4ac6-bf4c-b5f8dc904e35
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Distinguish AI safety, alignment, AI ethics, responsible AI and AI security, explain where they overlap, and recognise which communities tend to use each term.
 
 ## Requires
 
 ## Helpful first
-- [[AI alignment]]
+- [[../../Context Accelerator LOs/AI alignment]]
 
 ## Why it matters
 These terms are used loosely, and the same word can mean very different work. A learner who can tell them apart can judge what a team, law or commitment actually covers, notice when two communities are talking past each other, and avoid assuming that work on one problem addresses another.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Strategies - Definitions|Definitions]]: how AI safety, alignment, ethics and control differ: safety as the widest field, alignment as one part of it, ethics as the question of which goals are worth pursuing, and why loose terms make safety washing easier.
+- [[../../Lenses/AI Safety Atlas - Strategies - Definitions|Definitions]]: how AI safety, alignment, ethics and control differ: safety as the widest field, alignment as one part of it, ethics as the question of which goals are worth pursuing, and why loose terms make safety washing easier.
 - [There are two factions working to prevent AI dangers. Here's why they're deeply divided (Vox)](https://www.vox.com/future-perfect/2022/8/10/23298108/ai-dangers-ethics-alignment-present-future-risk): Kelsey Piper on the AI ethics camp (bias, privacy, harms from systems in use now) and the alignment camp (losing control of more powerful systems), where their work overlaps and why they distrust each other (August 2022).
 - [AI Safety Is Becoming AI Security (Center for AI Policy)](https://www.centeraipolicy.org/work/ai-safety-is-becoming-ai-security): why "security" implies an adversary and "safety" covers faults with no attacker, what the UK left out when it renamed its AI Safety Institute, and the case that a security-only focus misses risks like deception and resistance to shutdown (February 2025).
 - [The Difference Between AI Safety and Responsible AI (The Batch)](https://www.deeplearning.ai/the-batch/the-difference-between-ai-safety-and-responsible-ai): Andrew Ng, a leading critic of the safety framing, on why he prefers "responsible AI", which puts the burden on how people build and use AI rather than on the technology itself (February 2025).

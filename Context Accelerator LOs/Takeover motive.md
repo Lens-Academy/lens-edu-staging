@@ -7,8 +7,8 @@ courses:
 Explain why an AI pursuing goals different from ours could have reasons to take control away from humans without any hostility, and what makes those reasons stronger or weaker.
 
 ## Requires
-- [[AI takeover]]
-- [[Instrumental convergence]]
+- [[../_deprecated/Context Accelerator LOs/AI takeover]]
+- [[../_deprecated/Context Accelerator LOs/Instrumental convergence]]
 
 ## Helpful first
 

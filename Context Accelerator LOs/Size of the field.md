@@ -9,7 +9,7 @@ Give a rough, dated estimate of how many people work on AI safety and in which a
 ## Requires
 
 ## Helpful first
-- [[AI safety ecosystem]]
+- [[../_deprecated/Context Accelerator LOs/AI safety ecosystem]]
 
 ## Why it matters
 Knowing how small the field is helps you judge where one more person or dollar can make a difference, and why some problems have nobody working on them. It also guards against assuming that someone else must already be handling a given risk.

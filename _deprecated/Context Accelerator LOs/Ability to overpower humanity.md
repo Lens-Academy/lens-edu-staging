@@ -2,7 +2,7 @@
 id: 70264806-ea0d-40ad-8c72-c83206520bfb
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how advanced AI could defeat humanity even without needing superweapons or superintelligence, through numbers, copying and ordinary means, and why a much stronger player's win can be predicted without predicting its strategy.
 
@@ -17,8 +17,8 @@ Many people dismiss AI risk because they can't picture how software could beat b
 
 ## Lenses
 - [AI Could Defeat All Of Us Combined (Cold Takes)](https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/): Holden Karnofsky's case that human-level AI, with no superintelligence, could win through sheer numbers of copies, plus hacking, money and recruiting humans, and why "just switch it off" and "humans are divided" don't save us. The copy counts are 2022 estimates (June 2022).
-- [[../Lenses/IABIED - QA - Power of Intelligence|Appreciating the Power of Intelligence]]: Yudkowsky and Soares on why a much stronger player can win starting with fewer pieces, and why we can't expect to spot better moves than a superintelligence would find (2025).
-- [[../Lenses/IABIED - QA - Predicting Superintelligence|Isn't It Impossible to Predict a Superintelligence?]]: You can't predict Stockfish's moves without being as good as Stockfish, but you can predict it will win (2025).
+- [[../../Lenses/IABIED - QA - Power of Intelligence|Appreciating the Power of Intelligence]]: Yudkowsky and Soares on why a much stronger player can win starting with fewer pieces, and why we can't expect to spot better moves than a superintelligence would find (2025).
+- [[../../Lenses/IABIED - QA - Predicting Superintelligence|Isn't It Impossible to Predict a Superintelligence?]]: You can't predict Stockfish's moves without being as good as Stockfish, but you can predict it will win (2025).
 - [AI Will Change the World, but Won't Take It Over by Playing "3-Dimensional Chess" (Windows on Theory)](https://windowsontheory.org/2022/11/22/ai-will-change-the-world-but-wont-take-it-over-by-playing-3-dimensional-chess/): A critic's reply from Boaz Barak and Ben Edelman: unlike chess, the real world is chaotic, long-range plans pay off less, and AI would face humans who also have AI. Read the opening and "Our argument: an executive summary" (November 2022).
 
 ## Tests

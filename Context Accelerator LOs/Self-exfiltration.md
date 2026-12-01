@@ -8,10 +8,10 @@ Explain what self-exfiltration is, how an AI could copy its weights out of a lab
 
 ## Requires
 - [[Models and weights]]
-- [[AI takeover]]
+- [[../_deprecated/Context Accelerator LOs/AI takeover]]
 
 ## Helpful first
-- [[Hugging Face hack]]
+- [[../_deprecated/Context Accelerator LOs/Hugging Face hack]]
 
 ## Why it matters
 Many loss-of-control scenarios start with an AI getting copies of itself beyond its developers' reach, where it can no longer be monitored, retrained or shut down. Knowing how this could happen helps you judge labs' security claims and read reports of AIs "trying to escape" without either panicking or dismissing them.

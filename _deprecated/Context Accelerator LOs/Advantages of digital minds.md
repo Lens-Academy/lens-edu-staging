@@ -2,20 +2,20 @@
 id: 42e483f9-9c1c-45c7-bdc7-2174bba35e86
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how AI systems could outcompete humans even at human-level intelligence, by running faster, being copied in large numbers, sharing what each copy learns, and escaping biological limits such as brain size and sleep.
 
 ## Requires
 
 ## Helpful first
-- [[AGI and superintelligence]]
+- [[../../Context Accelerator LOs/AGI and superintelligence]]
 
 ## Why it matters
 Many people assume AI only becomes dangerous once it is far smarter than any human. These advantages show why human-level AI, run as many fast copies, might already be able to outmatch humanity, so the gap between AI matching us and AI being able to overpower us could be short.
 
 ## Lenses
-- [[../Lenses/More advantages for digital agents|Sources of Advantage for Digital Agents]]: Bostrom's list of the hardware and software advantages digital minds could have over brains, from speed, brain size and fatigue to copying, coordination between copies and memory sharing (from Superintelligence, 2014; some hardware figures are dated).
+- [[../../Lenses/More advantages for digital agents|Sources of Advantage for Digital Agents]]: Bostrom's list of the hardware and software advantages digital minds could have over brains, from speed, brain size and fatigue to copying, coordination between copies and memory sharing (from Superintelligence, 2014; some hardware figures are dated).
 - [AI Could Defeat All Of Us Combined (Cold Takes)](https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/): Karnofsky's case that human-level AI, without superintelligence, could outnumber humanity: training compute could run several hundred million copies, a workforce comparable to a large share of humanity's. Read the introduction and "How AIs could defeat humans without 'superintelligence'" (June 2022).
 - [Machines of Loving Grace (Dario Amodei)](https://www.darioamodei.com/essay/machines-of-loving-grace): Anthropic's CEO pictures a "country of geniuses in a datacenter", millions of copies thinking 10–100 times faster than humans, and explains why the slow outside world, lack of data and human institutions limit what that speed buys. Read only "Basic assumptions and framework" (October 2024).
 

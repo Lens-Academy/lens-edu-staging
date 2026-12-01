@@ -2,14 +2,14 @@
 id: cef70ef8-5ebf-4a7f-8bd2-1e9a82b7f214
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main kinds of organization working on AI safety (independent research groups, company safety teams, government institutes, funders and advocacy groups), what each does, and where the field's main hubs are.
 
 ## Requires
 
 ## Helpful first
-- [[Safety research agendas]]
+- [[../../Context Accelerator LOs/Safety research agendas]]
 
 ## Why it matters
 Knowing who does what shows you where your skills could fit and who to contact. Without this map, newcomers often look only at the best-known AI companies and miss the smaller research groups, government roles, funders and advocacy groups that also need people.
