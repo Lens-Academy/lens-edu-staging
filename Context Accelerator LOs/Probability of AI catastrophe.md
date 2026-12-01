@@ -34,7 +34,7 @@ Know roughly how likely different people think it is that AI will cause an exist
 - "The median AI researcher says 10%, so experts agree the risk is 10%."
 - "One expert says 3% and another 46%, so they flatly disagree." (said of figures for different outcomes or time frames)
 
-%% Not covered here: what it means for a probability to be a degree of belief ([[Subjective probability]]); whether a small probability is enough to act on ([[Small probabilities, huge stakes]]); why people's estimates differ ([[Schools of thought]]). %%
+%% Not covered here: what it means for a probability to be a degree of belief ([[Subjective probability]]); whether a small probability is enough to act on (Small probabilities, huge stakes); why people's estimates differ ([[Schools of thought]]). %%
 
 ## Requires
 - [[Existential risk]]
