@@ -2,7 +2,7 @@
 id: 46e327c2-fede-4bed-86d9-9866b81c6531
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Recognise common unhelpful reactions to taking AI risk seriously, such as panic, burnout, despair and reckless action, and choose responses that keep you effective and well over years of uncertainty.
 
@@ -14,9 +14,9 @@ Recognise common unhelpful reactions to taking AI risk seriously, such as panic,
 Taking AI risk seriously can be distressing. People who burn out, freeze or act rashly stop contributing, and can set back the work of others. Knowing these patterns helps you notice them early, in yourself and in others, and keep working at a pace you can sustain for as long as the problem lasts.
 
 ## Lenses
-- [[../Lenses/duleba-another-way-to-be-okay|Another Way to Be Okay]]: how to cope if you already believe doom may come: agency and acceptance, grieving a lost future, good hours in bad years, community, and a steady mix of work and play (2023).
+- [[../../Lenses/duleba-another-way-to-be-okay|Another Way to Be Okay]]: how to cope if you already believe doom may come: agency and acceptance, grieving a lost future, good hours in bad years, community, and a steady mix of work and play (2023).
 - [A Quick Guide to Confronting Doom (LessWrong)](https://www.lesswrong.com/posts/PQtEqmyqHWDa2vf5H/a-quick-guide-to-confronting-doom): six short points for anyone newly alarmed: be gentle with yourself, don't take rash action, there is time to build up your contribution, and beware the unilateralist's curse (April 2022).
-- [[../Lenses/alkjash-pain-is-not-the-unit-of-effort|Pain Is Not the Unit of Effort]]: why measuring how hard you try by how much you suffer leads people to optimise for visible suffering rather than results (2020).
+- [[../../Lenses/alkjash-pain-is-not-the-unit-of-effort|Pain Is Not the Unit of Effort]]: why measuring how hard you try by how much you suffer leads people to optimise for visible suffering rather than results (2020).
 - [Staying Sane While Trying to Save the World (EA Forum)](https://forum.effectivealtruism.org/posts/y5QAfj5fhBBqksCb5/staying-sane-while-trying-to-save-the-world-highlights-from): highlights from Spencer Greenberg on 80,000 Hours: what people say helps, catching burnout early, false versus real rest, boom-and-bust cycles, filtering the news, and when others don't get it (October 2026).
 - [You Can't Trust Violence (LessWrong)](https://www.lesswrong.com/posts/Sih2sFHEgusDEuxtZ/you-cant-trust-violence): David Krueger, after the 2026 attacks on AI figures, on why violence is wrong and backfires: it discredits the movement, invites crackdowns and is no realistic way to stop AI (April 2026).
 

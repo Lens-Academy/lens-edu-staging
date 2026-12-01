@@ -7,7 +7,7 @@ courses:
 Explain how scaffolding turns a language model into an AI agent that uses tools, memory and a loop to carry out multistep tasks, and tell this sense of "agent" apart from the decision-theoretic one.
 
 ## Requires
-- [[../../Context Accelerator LOs/Large language models]]
+- [[Large language models]]
 
 ## Helpful first
 - [[Agents and goals]]

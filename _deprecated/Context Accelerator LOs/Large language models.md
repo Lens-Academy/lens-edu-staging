@@ -2,7 +2,7 @@
 id: 07e4ac75-5653-455f-b063-31ae1a73ecf3
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what a large language model is and what it does when it generates text, how prompts and context steer its output, and why LLMs became the main route toward general-purpose AI.
 
@@ -16,10 +16,10 @@ Explain what a large language model is and what it does when it generates text, 
 As of November 2026, the most capable AI systems, including the chatbots and agents that AI risk discussions focus on, are built on LLMs. Knowing how they work at a basic level helps you judge claims about what they can and can't do, and read later material on training, agents and alignment without being misled by the chat interface.
 
 ## Lenses
-- [[../video_transcripts/3blue1brown-large-language-models-explained-briefly|Large Language Models Explained Briefly]]: what an LLM computes (a probability for every possible next word), how a chatbot generates a reply word by word with some randomness, and how pretraining and human-feedback training set its billions of weights.
+- [[../../video_transcripts/3blue1brown-large-language-models-explained-briefly|Large Language Models Explained Briefly]]: what an LLM computes (a probability for every possible next word), how a chatbot generates a reply word by word with some randomness, and how pretraining and human-feedback training set its billions of weights.
 - [How I use LLMs (Andrej Karpathy, YouTube)](https://www.youtube.com/watch?v=EWvNQjAaOHw): watch 2:54–18:03. Tokens, the context window as the model's working memory, the chat format, pretraining as a lossy compression of the internet, post-training into an assistant, and why a new chat starts from a blank context (February 2025).
 - [Large language models, explained with a minimum of math and jargon (Understanding AI)](https://www.understandingai.org/p/large-language-models-explained-with): read only the last two sections, "How language models are trained" and "The surprising performance of GPT-3". These cover how training on raw text needs no labels, and how scaling from GPT-1 to GPT-3 kept adding broad abilities (July 2023).
-- [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the Tech Behind LLMs]]: a visual walk through tokens, embeddings, attention and sampling inside a GPT-style model, including context size. (more advanced)
+- [[../../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the Tech Behind LLMs]]: a visual walk through tokens, embeddings, attention and sampling inside a GPT-style model, including context size. (more advanced)
 
 ## Tests
 

@@ -11,7 +11,7 @@ slug:: what-it-takes-to-build-ai
 ## LO: [[../_deprecated/Context Accelerator LOs/Models and weights]]
 ## LO: [[../Context Accelerator LOs/Training vs. inference]]
 ## LO: [[../Context Accelerator LOs/Compute]]
-## LO: [[../Context Accelerator LOs/Large language models]]
+## LO: [[../_deprecated/Context Accelerator LOs/Large language models]]
 
 # Submodule: How fast AI is moving
 slug:: how-fast-ai-is-moving

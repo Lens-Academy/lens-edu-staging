@@ -9,7 +9,7 @@ Explain what makes an AI company a frontier AI company, describe the main ways s
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Large language models]]
+- [[Large language models]]
 - [[../../Context Accelerator LOs/Compute]]
 
 ## Why it matters

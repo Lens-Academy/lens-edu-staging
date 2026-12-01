@@ -2,7 +2,7 @@
 id: 52964a4d-6603-4bd5-92b8-a874cfcb09e0
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain how training a model to predict the next token across huge amounts of text gives it broad knowledge and skills, and describe what a pretrained base model can and can't do before further training.
 
@@ -10,16 +10,16 @@ Explain how training a model to predict the next token across huge amounts of te
 - [[Large language models]]
 
 ## Helpful first
-- [[Training data]]
+- [[../../Context Accelerator LOs/Training data]]
 
 ## Why it matters
 Pretraining is where a model picks up most of its knowledge and many general skills, including ones its developers didn't directly choose. Understanding it helps you see why models know things nobody taught them explicitly, why they can state falsehoods fluently, and why later training, including safety training, builds on capabilities that are already there.
 
 ## Lenses
-- [[../video_transcripts/3blue1brown-large-language-models-explained-briefly|Large Language Models Explained Briefly]]: 3Blue1Brown's short video on how a model learns by predicting the next word of real text, tuning billions of parameters, and why pretraining is followed by further training.
+- [[../../video_transcripts/3blue1brown-large-language-models-explained-briefly|Large Language Models Explained Briefly]]: 3Blue1Brown's short video on how a model learns by predicting the next word of real text, tuning billions of parameters, and why pretraining is followed by further training.
 - [Intro to Large Language Models (Andrej Karpathy, YouTube)](https://www.youtube.com/watch?v=zjkBMFhNj_g): watch 4:17–17:52 for pretraining as lossy compression of internet text, why next-word prediction forces a model to learn about the world, base models "dreaming" plausible documents with made-up details, and how fine-tuning builds an assistant on that knowledge (November 2023; data sizes have since grown about tenfold).
-- [[../Lenses/IABIED - QA - Just Predicting Next Token|Aren't AIs Just Predicting the Next Token?]]: Yudkowsky and Soares on why predicting text well means modelling the world behind it, and how modern models go beyond pure prediction (September 2025).
-- [[../Lenses/nostalgebraist-the-void|What a Base Model Does]]: read sections 2–4 ("basics" to "the first sin") for how a base model continues any text by guessing at an unseen author, a live base-model completion, and why base models are hard to get to do what you want (June 2025).
+- [[../../Lenses/IABIED - QA - Just Predicting Next Token|Aren't AIs Just Predicting the Next Token?]]: Yudkowsky and Soares on why predicting text well means modelling the world behind it, and how modern models go beyond pure prediction (September 2025).
+- [[../../Lenses/nostalgebraist-the-void|What a Base Model Does]]: read sections 2–4 ("basics" to "the first sin") for how a base model continues any text by guessing at an unseen author, a live base-model completion, and why base models are hard to get to do what you want (June 2025).
 
 ## Tests
 
