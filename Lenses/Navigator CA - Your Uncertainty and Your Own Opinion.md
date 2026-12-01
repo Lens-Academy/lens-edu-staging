@@ -13,7 +13,7 @@ tags:
 #### Text
 content::
 \## Why this matters
-In this field you will often not know the answer, and that's normal. Problems start when a navigator makes up an answer to look competent, or uses their authority to settle an open question.
+In this field you will often not know the answer, and that's normal. Problems start when a facilitator makes up an answer to look competent, or uses their authority to settle an open question.
 
 \## When you don't know
 Saying you don't know is enough. You don't need to resolve the question on the spot. Ready-made lines:

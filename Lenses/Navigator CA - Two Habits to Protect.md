@@ -2,7 +2,7 @@
 id: '016dccee-93cf-4dcc-adeb-a1b5b7445484'
 title: "4.9 Two habits to protect"
 tldr: "Two habits protect a session: don't recap the reading at the top, and don't rush silence. Each comes as a short memo, followed by a two-minute reflection."
-summary_for_tutor: "Two short memos for navigators. Memo 1: do not recap the reading at the start of the meeting, because it teaches participants they can skip the reading and removes the generation effect. Memo 2: give 1 to 3 minutes of silent think-time before a big question. Ends with a short reflection on which habit will be harder."
+summary_for_tutor: "Two short memos for facilitators. Memo 1: do not recap the reading at the start of the meeting, because it teaches participants they can skip the reading and removes the generation effect. Memo 2: give 1 to 3 minutes of silent think-time before a big question. Ends with a short reflection on which habit will be harder."
 duration_minutes: 7
 authors:
   - Olga+Claude
