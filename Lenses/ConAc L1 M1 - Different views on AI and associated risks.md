@@ -325,7 +325,8 @@ The core logic of the **dominance doctrine**, taken from the paper’s subheadin
 - A decisive strategic advantage can be used to neutralize opponents
 
 </callout>
-
+{++{"author":"Ahmed","timestamp":1796156406491}@@
+**A question to consider:** Suppose several organisations develop similarly capable AI systems within a few months of each other. Would any one of them still be able to gain a decisive strategic advantage over the others? What would this depend on?++}
 #### Text
 content:: \## Extinction doctrine
 
