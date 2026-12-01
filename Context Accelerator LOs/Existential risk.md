@@ -39,7 +39,7 @@ Understand what people mean by existential risk, and why they treat it as a diff
 - "AI is an existential threat to jobs (or democracy, or the news industry)," using "existential" in its everyday sense.
 - "It's only an existential risk if it's likely to happen."
 
-%% Not covered here: whether attention to existential risk distracts from current harms (Present harms vs. x-risk); how likely an existential catastrophe from AI is ([[Probability of AI catastrophe]]); existential security as the goal ([[Endgames]]). %%
+%% Not covered here: whether attention to existential risk distracts from current harms (Present harms vs. x-risk); how likely an existential catastrophe from AI is ([[Probability of AI catastrophe]]); existential security as the goal (Endgames). %%
 
 ## Requires
 

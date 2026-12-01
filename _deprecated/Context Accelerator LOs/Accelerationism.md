@@ -9,7 +9,7 @@ Describe the main views that technology, including AI, should be sped up, from b
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Why AI gets built]]
+- [[Why AI gets built]]
 
 ## Why it matters
 Arguments for speeding up AI now influence government policy as well as debates in tech circles. If you know what they claim and assume, you can answer them fairly instead of attacking a caricature. It also stops you mistaking one online movement for all opposition to safety measures, much of which comes from commercial pressure and national rivalry.

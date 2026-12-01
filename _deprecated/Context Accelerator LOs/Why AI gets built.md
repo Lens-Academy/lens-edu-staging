@@ -2,23 +2,23 @@
 id: 2e5c1d61-65c4-47d3-a28c-315bef9950a1
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why companies and governments build advanced AI despite its risks, covering profit, competitive pressure, ideology and expected benefits, and how these motives reinforce each other.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI companies]]
+- [[AI companies]]
 
 ## Why it matters
 Efforts to slow or steer AI development work only if they change the incentives behind it. Knowing which motives drive companies and governments helps you judge which policies, agreements or arguments could change their behaviour, and why warnings about risk alone have not stopped the race.
 
 ## Lenses
 - [Chapter 6: The race for AGI (Keep The Future Human)](https://keepthefuturehuman.ai/chapter-6-the-race-for-agi/): Anthony Aguirre on why companies chase AGI (revenue from replacing workers), why countries feel they must race (military and economic advantage, the 2024 "Manhattan Project" proposal), and the idea that intelligence means power (February 2025).
-- [[../articles/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]]: Anthropic's CEO explains why he thinks stopping AI is untenable: if one company stops, others build it, authoritarian states keep going, and trillions of dollars are at stake. Read the final section, "Humanity's test" (January 2026).
-- [[../Lenses/IABIED - QA - Making Sense of the Death Race|Making Sense of the Death Race]]: Yudkowsky and Soares on why people who say AI could kill everyone still race to build it: "someone else will", money and status, normalised risk, and the kind of person who founds an AI company.
-- [[../Lenses/Machines Of Loving Grace|Machines of Loving Grace]]: the upside an AI company CEO says he is working towards, in health, poverty, peace and more, and why he expects AI to be built anyway (October 2024).
+- [[../../articles/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology]]: Anthropic's CEO explains why he thinks stopping AI is untenable: if one company stops, others build it, authoritarian states keep going, and trillions of dollars are at stake. Read the final section, "Humanity's test" (January 2026).
+- [[../../Lenses/IABIED - QA - Making Sense of the Death Race|Making Sense of the Death Race]]: Yudkowsky and Soares on why people who say AI could kill everyone still race to build it: "someone else will", money and status, normalised risk, and the kind of person who founds an AI company.
+- [[../../Lenses/Machines Of Loving Grace|Machines of Loving Grace]]: the upside an AI company CEO says he is working towards, in health, poverty, peace and more, and why he expects AI to be built anyway (October 2024).
 
 ## Tests
 

@@ -27,7 +27,7 @@ Understand what it means for an AI system to be aligned: that it is trying to do
 - "A misaligned AI would have to be evil or hate humans."
 - "Any bad behaviour is just a skill gap that more training will fix."
 
-%% Not covered here: the different senses of "alignment" ([[Definitions of AI alignment]]); whose goals AI should be aligned with (Alignment to whom); why an AI can understand what we want without caring about it (Understanding vs. caring). %%
+%% Not covered here: the different senses of "alignment" (Definitions of AI alignment); whose goals AI should be aligned with (Alignment to whom); why an AI can understand what we want without caring about it (Understanding vs. caring). %%
 
 ## Requires
 
