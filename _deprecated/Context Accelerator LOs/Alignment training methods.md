@@ -7,7 +7,7 @@ courses:
 Recognise the main alignment training methods by name (RLHF, RLAIF and constitutional AI, deliberative alignment, adversarial training, character training), say roughly how each works, and explain why none of them guarantees that a model has good goals.
 
 ## Requires
-- [[../../Context Accelerator LOs/RLHF]]
+- [[RLHF]]
 
 ## Helpful first
 

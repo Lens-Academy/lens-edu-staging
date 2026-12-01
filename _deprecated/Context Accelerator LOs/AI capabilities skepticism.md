@@ -7,7 +7,7 @@ courses:
 Describe the main views that current AI is overhyped, the arguments behind each, and the confusions in common versions such as "it just predicts the next token".
 
 ## Requires
-- [[../../Context Accelerator LOs/Pretraining]]
+- [[Pretraining]]
 
 ## Helpful first
 - [[../../Context Accelerator LOs/Current AI capabilities]]

@@ -2,7 +2,7 @@
 id: a12c5ac8-b536-431b-bb17-7169f2fd0f07
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why a danger that was successfully prevented can look as if it was never real, and judge when "the warnings were overblown" is a fair conclusion.
 
@@ -14,7 +14,7 @@ Explain why a danger that was successfully prevented can look as if it was never
 People often point to Y2K or the ozone hole to argue that warnings about AI are overblown. The prevention paradox (also called the preparedness paradox) helps you see that a quiet outcome may be what success looks like, and why work that prevents disasters tends to get little credit or support.
 
 ## Lenses
-- [[../Lenses/The World Keeps Getting Saved|The World Keeps Getting Saved]]: why prevented disasters like Y2K and the ozone hole get mistaken for exaggerated ones, and why people who do safety work get little credit.
+- [[../../Lenses/The World Keeps Getting Saved|The World Keeps Getting Saved]]: why prevented disasters like Y2K and the ozone hole get mistaken for exaggerated ones, and why people who do safety work get little credit.
 - [20 Years Later, the Y2K Bug Seems Like a Joke (TIME)](https://time.com/5752129/y2k-bug-history/): the history of the Y2K fixes, the failures that slipped through, and how the warnings became a punch line once nothing happened (December 2019).
 - [If you think the millennium bug was a hoax, here comes a history lesson (The Conversation)](https://theconversation.com/if-you-think-the-millennium-bug-was-a-hoax-here-comes-a-history-lesson-129042): a computer scientist's case that Y2K was averted rather than exaggerated, including what to make of countries that did little and were fine (December 2019).
 - [The World We Avoided by Protecting the Ozone Layer (NASA Earth Observatory)](https://science.nasa.gov/earth/earth-observatory/the-world-we-avoided-by-protecting-the-ozone-layer): a model of what would have happened to the ozone layer without the Montreal Protocol, which shows the counterfactual you compare against (May 2009, updated 2025).

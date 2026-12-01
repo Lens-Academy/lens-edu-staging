@@ -2,7 +2,7 @@
 id: 617962f1-0b8e-43c0-8ccd-caf4478efbf4
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain where the rationalist community came from, which AI risk ideas and terms it first developed or spread, and which habits of thought and criticisms shape how its writing is received.
 
@@ -15,8 +15,8 @@ Many arguments and terms in AI risk debates first spread through rationalist blo
 
 ## Lenses
 - [Rationalist community (Wikipedia)](https://en.wikipedia.org/wiki/Rationalist_community): the basic facts: Overcoming Bias, the Sequences (2006–09), LessWrong (2009), Slate Star Codex, MIRI and CFAR, the overlap with effective altruism, and the cult and insularity criticisms (accessed November 2026).
-- [[../Lenses/AICF - Ngo - A retrospective of AI alignment|Richard Ngo: A retrospective of AI alignment]]: a former DeepMind and OpenAI researcher on where the early rationalists came from, the AI ideas they reached years ahead of mainstream ML, their overconfidence in abstract arguments, and how courting Silicon Valley and effective altruist funders backfired; one insider's contested view. Read the sections "Conceptual Clarity and Scientific Progress" and "Orienting Towards Prestige" (August 2026).
-- [[../Lenses/Mistakes the AI safety movement has made|Mistakes the AI safety movement has made]]: 17 AI safety researchers on too much reliance on long abstract arguments from the Sequences and Superintelligence, insularity, and rationalist jargon that puts outsiders off. Read the sections "Too many galaxy-brained arguments & not enough empiricism" and "Too insular" (May 2024).
+- [[../../Lenses/AICF - Ngo - A retrospective of AI alignment|Richard Ngo: A retrospective of AI alignment]]: a former DeepMind and OpenAI researcher on where the early rationalists came from, the AI ideas they reached years ahead of mainstream ML, their overconfidence in abstract arguments, and how courting Silicon Valley and effective altruist funders backfired; one insider's contested view. Read the sections "Conceptual Clarity and Scientific Progress" and "Orienting Towards Prestige" (August 2026).
+- [[../../Lenses/Mistakes the AI safety movement has made|Mistakes the AI safety movement has made]]: 17 AI safety researchers on too much reliance on long abstract arguments from the Sequences and Superintelligence, insularity, and rationalist jargon that puts outsiders off. Read the sections "Too many galaxy-brained arguments & not enough empiricism" and "Too insular" (May 2024).
 - [Rat Traps (Asterisk)](https://asteriskmag.com/issues/08/rat-traps): a former reader's critique of the rationalist blogosphere's habits: its origins in Overcoming Bias and LessWrong, jargon like "epistemic status" and "updating", narrow reading, and a style that can keep its ideas from persuading anyone (November 2024).
 
 ## Tests

@@ -10,8 +10,8 @@ Explain how safety research and safety-motivated AI companies can also speed up 
 - [[Differential technological development]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Safety research agendas]]
-- [[../../Context Accelerator LOs/RLHF]]
+- [[Safety research agendas]]
+- [[RLHF]]
 
 ## Why it matters
 Choosing which safety work to do, fund or join means weighing its benefits against any speedup it gives to capabilities, which can shorten the time left for safety. Without this, you may back projects that mostly feed the race they aim to make safer, or reject useful work over small speedups that would have happened anyway.

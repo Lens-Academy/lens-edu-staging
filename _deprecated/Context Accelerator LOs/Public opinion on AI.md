@@ -2,7 +2,7 @@
 id: 90498302-f05a-4629-9fd6-49fab4657393
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe what polls show about how people in the US and other countries see AI, its risks and its regulation, and judge how much weight a given poll result can bear.
 
