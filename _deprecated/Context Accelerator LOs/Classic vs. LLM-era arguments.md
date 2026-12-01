@@ -9,7 +9,7 @@ Describe how classic AI risk arguments built on idealized goal-directed optimize
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Persona selection]]
+- [[Persona selection]]
 - [[Alignment difficulty arguments]]
 
 ## Why it matters

@@ -2,7 +2,7 @@
 id: 2c501ec9-2af3-44c9-a75a-474cde4273af
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain what makes a technology favor attackers or defenders in a given domain, and use this to judge how AI could change risks in areas such as cybersecurity and biology.
 
@@ -15,7 +15,7 @@ Explain what makes a technology favor attackers or defenders in a given domain, 
 Many arguments about who should get access to powerful AI rest on whether it helps attackers more than defenders. If you can tell when and why one side gains, you can judge proposals such as restricting model releases or speeding up defensive tools, instead of treating "AI helps both sides" as the end of the discussion.
 
 ## Lenses
-- [[../Lenses/AI Safety Atlas - Risks - Misuse Risks|Misuse Risks]]: why biology is offense-dominant (a new virus costs about $100k, a vaccine over $1bn) and why AI may tilt cyber toward attackers; read the Bio Risk and Cyber Risk sections.
+- [[../../Lenses/AI Safety Atlas - Risks - Misuse Risks|Misuse Risks]]: why biology is offense-dominant (a new virus costs about $100k, a vaccine over $1bn) and why AI may tilt cyber toward attackers; read the Bio Risk and Cyber Risk sections.
 - [With $1 Cyberattacks on the Rise, Durable Defenses Pay Off (IEEE Spectrum)](https://spectrum.ieee.org/ai-cyberattacks-memory-safe-code-2676831574): AI makes finding bugs nearly free but fixing them stays costly, and memory-safe code and formal verification could help defenders (April 2026).
 - [My techno-optimism (Vitalik Buterin)](https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html): the essay that launched d/acc, sorting technologies by whether they favor attack or defense across physical, bio, cyber and info; read the section "d/acc: Defensive (or decentralization, or differential) acceleration" (November 2023).
 - [The Vulnerable World Hypothesis (Nick Bostrom)](https://nickbostrom.com/papers/vulnerable.pdf): the "urn of inventions" argument that some technology may make mass destruction cheap and easy for many; read the sections from "Is there a black ball in the urn" through "Typology of vulnerabilities" (2019) (more advanced).

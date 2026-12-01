@@ -2,23 +2,23 @@
 id: 468b78b6-4534-4265-b45f-7e9aefc172f7
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Spot the main ways a well-intended AI safety project can do more harm than good, and judge when holding back is the better choice.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Capabilities externalities]]
-- [[../_deprecated/Context Accelerator LOs/Information hazards]]
+- [[Capabilities externalities]]
+- [[Information hazards]]
 
 ## Why it matters
 Well-meant AI safety work has sometimes backfired, for example by making AI more commercially useful or inspiring new labs. If you check a plan for side effects, including how others will react, you can catch harms early, without falling into the opposite mistake of never acting at all.
 
 ## Lenses
 - [Ways people trying to do good accidentally make things worse, and how to avoid them (80,000 Hours)](https://80000hours.org/articles/accidental-harm/): the standard overview of routes to accidental harm (reputational harm, using up resources, locking in poor choices, crowding out better projects, information hazards, the unilateralist's curse), how to guard against them, and the costs of too much caution (October 2018, updated March 2023).
-- [[../articles/schmied-a-brief-list-of-ways-ai-safety-efforts-could-be-net-negative|Ways AI safety efforts could be net negative]]: a short list of the downside risks of AI safety work itself, from activism that polarises people and safety-washing to capabilities spillovers such as RLHF and the AI-safety roots of DeepMind, OpenAI and Anthropic (June 2026).
-- [[../Lenses/aaron-scher-the-unilateralists-curse-an-explanation|The Unilateralist's Curse, An Explanation]]: why the most optimistic person tends to decide when anyone can act alone, with AI safety examples and practical ways to guard against it, plus the case against deferring too much (2022).
+- [[../../articles/schmied-a-brief-list-of-ways-ai-safety-efforts-could-be-net-negative|Ways AI safety efforts could be net negative]]: a short list of the downside risks of AI safety work itself, from activism that polarises people and safety-washing to capabilities spillovers such as RLHF and the AI-safety roots of DeepMind, OpenAI and Anthropic (June 2026).
+- [[../../Lenses/aaron-scher-the-unilateralists-curse-an-explanation|The Unilateralist's Curse, An Explanation]]: why the most optimistic person tends to decide when anyone can act alone, with AI safety examples and practical ways to guard against it, plus the case against deferring too much (2022).
 
 ## Tests
 

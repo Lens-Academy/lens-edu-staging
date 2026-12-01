@@ -2,7 +2,7 @@
 id: 8bdf4ad7-90a2-4ea8-bdd6-d6048e13afa6
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Explain why a risky action that any one of many well-meaning actors can take alone gets taken too often, and describe norms that reduce this, such as deciding jointly and treating others' restraint as evidence.
 
@@ -15,7 +15,7 @@ Explain why a risky action that any one of many well-meaning actors can take alo
 Many choices in AI risk, like publishing a dangerous finding or releasing model weights, can be made by any one of many people or labs. If each acts on their own judgment, the most optimistic one sets the outcome. Knowing this helps you weigh others' restraint and coordinate before acting alone.
 
 ## Lenses
-- [[../Lenses/aaron-scher-the-unilateralists-curse-an-explanation|The Unilateralist's Curse, An Explanation]]: when the curse arises, why well-meaning actors with noisy estimates are enough, AI safety examples, and practical responses: find out why others hold back, decide jointly, defer, and treat others' restraint as evidence (June 2022).
+- [[../../Lenses/aaron-scher-the-unilateralists-curse-an-explanation|The Unilateralist's Curse, An Explanation]]: when the curse arises, why well-meaning actors with noisy estimates are enough, AI safety examples, and practical responses: find out why others hold back, decide jointly, defer, and treat others' restraint as evidence (June 2022).
 - [Horsepox synthesis: A case of the unilateralist's curse? (Bulletin of the Atomic Scientists)](https://thebulletin.org/2018/02/horsepox-synthesis-a-case-of-the-unilateralists-curse/): a real case where one team went ahead with research most peers thought too risky, and norms like "no-undercut" consultation so one permissive funder, journal or regulator can't decide for all (February 2018).
 - [The Unilateralist's Curse and the Case for a Principle of Conformity (Bostrom, Douglas & Sandberg)](https://nickbostrom.com/papers/unilateralist.pdf): the original paper; read sections 1–3 for the model, the reversed "spoiler" case where one veto decides, and three fixes: collective deliberation, adjusting your own estimate for others' restraint, and deferring in action (2016) (more advanced).
 

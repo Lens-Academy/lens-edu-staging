@@ -2,7 +2,7 @@
 id: 67a61c7f-9602-413f-8586-5e6f38faf29a
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe the main kinds of proposed pause or slowdown on frontier AI development, what each would need in order to work, and the strongest arguments for and against them.
 
@@ -10,8 +10,8 @@ Describe the main kinds of proposed pause or slowdown on frontier AI development
 
 ## Helpful first
 - [[Risk argument structure]]
-- [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
-- [[../_deprecated/Context Accelerator LOs/AI governance]]
+- [[AI race dynamics]]
+- [[AI governance]]
 
 ## Why it matters
 https://www.youtube.com/shorts/rpi-Jey8oD4
@@ -19,14 +19,14 @@ https://www.youtube.com/shorts/rpi-Jey8oD4
 Calls to pause or slow frontier AI are central and much disputed; in 2026 even the head of a leading AI company called for slowing down. If you know each side's best case, you can judge a proposal on its details and discuss it with people on both sides, instead of backing or dismissing "a pause" as a slogan.
 
 ## Lenses
-- [[../Lenses/Shut It All Down - Pause For Thought|Pause For Thought]]: Scott Alexander sorts the 2023 debate into five camps (Simple, Surgical and Regulatory Pause, Total Stop, No Pause) and gives the main arguments for and against each, including compute overhang, rival countries and backfire effects (October 2023; "frontier" here means GPT-4).
+- [[../../Lenses/Shut It All Down - Pause For Thought|Pause For Thought]]: Scott Alexander sorts the 2023 debate into five camps (Simple, Surgical and Regulatory Pause, Total Stop, No Pause) and gives the main arguments for and against each, including compute overhang, rival countries and backfire effects (October 2023; "frontier" here means GPT-4).
 - [Pausing AI Developments Isn't Enough. We Need to Shut it All Down (TIME)](https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/): Yudkowsky's reply to the six-month pause letter, calling for an indefinite worldwide halt to large training runs, enforced by tracking GPUs and capping compute (March 2023).
-- [[../Lenses/The case for public AI safety advocacy|The Case for Pause Advocacy]]: Holly Elmore on why "Pause AI" is a good ask even if no pause is adopted: chip chokepoints, buying time, and moving the Overton window. Read the section "The case for advocating AI Pause" (September 2023).
+- [[../../Lenses/The case for public AI safety advocacy|The Case for Pause Advocacy]]: Holly Elmore on why "Pause AI" is a good ask even if no pause is adopted: chip chokepoints, buying time, and moving the Overton window. Read the section "The case for advocating AI Pause" (September 2023).
 - [PauseAI Proposal (PauseAI)](https://pauseai.info/proposal): a current pause design: a global treaty and an IAEA-like agency, enforced through chip tracking and limits on hardware and algorithm progress, lasting until AI can be built safely (April 2026).
 - [AI Pause Will Likely Backfire (LessWrong)](https://www.lesswrong.com/posts/3siLbdd4338gfTM7g/ai-pause-will-likely-backfire-guest-post): Nora Belrose's case against a pause: realistic pauses won't be international or cover hardware, so they cause overhang, illegal labs and brain drain. Read the section "Realistic AI pauses would be counterproductive" (October 2023).
-- [[../Lenses/belrose-ai-pause-will-likely-backfire-guest-post|AI Pause Will Likely Backfire]] (Noah's CG list 🟢)
-- [[../Lenses/barnett-technical-requirements-for-halting-dangerous-ai-activities|Technical Requirements for Halting Dangerous AI Activities]] (Noah's CG list 🟢)
-- [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On Restraining AI Development]] (Noah's CG list 🟢)
+- [[../../Lenses/belrose-ai-pause-will-likely-backfire-guest-post|AI Pause Will Likely Backfire]] (Noah's CG list 🟢)
+- [[../../Lenses/barnett-technical-requirements-for-halting-dangerous-ai-activities|Technical Requirements for Halting Dangerous AI Activities]] (Noah's CG list 🟢)
+- [[../../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On Restraining AI Development]] (Noah's CG list 🟢)
 
 ## Tests
 

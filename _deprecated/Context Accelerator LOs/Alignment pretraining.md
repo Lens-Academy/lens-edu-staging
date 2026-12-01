@@ -7,10 +7,10 @@ courses:
 Explain how developers can shape a model's values and knowledge during pretraining by filtering or adding training data, what early experiments found, and how this differs from safety training done after pretraining.
 
 ## Requires
-- [[../../Context Accelerator LOs/Pretraining]]
+- [[Pretraining]]
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Persona selection]]
+- [[Persona selection]]
 
 ## Why it matters
 A model learns much of its character from its pretraining data, including what that text says about AI itself. Knowing this approach lets you judge claims that online discussion of AI risk could make AI riskier, and see why removing dangerous knowledge before training can hold up better than teaching a model to refuse.

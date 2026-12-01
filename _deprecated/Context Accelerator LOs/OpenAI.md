@@ -2,14 +2,14 @@
 id: 23752e57-47f9-427b-b7e2-b6f8a4b85e89
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how OpenAI went from a nonprofit research lab to a leading AI company with a for-profit arm, who leads it, and what it says about AI risk and how to manage it.
 
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI companies]]
+- [[AI companies]]
 
 ## Why it matters
 OpenAI builds some of the most widely used AI systems, so its choices shape the pace of the whole field. Knowing how its structure, leadership fights and safety departures unfolded helps you judge its safety promises and the debate over whether a nonprofit mission can steer a commercial lab.

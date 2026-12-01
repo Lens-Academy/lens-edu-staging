@@ -9,23 +9,23 @@ tags:
 slug:: why-it-matters-deeper
 
 ## LO: [[../_deprecated/Context Accelerator LOs/Intelligence as optimization]]
-## LO: [[../Context Accelerator LOs/S-risks]]
+## LO: [[../_deprecated/Context Accelerator LOs/S-risks]]
 
 # Submodule: How chatbots are trained
 slug:: how-chatbots-are-trained
 
-## LO: [[../Context Accelerator LOs/Training data]]
-## LO: [[../Context Accelerator LOs/Pretraining]]
-## LO: [[../Context Accelerator LOs/Post-training]]
-## LO: [[../Context Accelerator LOs/Persona selection]]
+## LO: [[../_deprecated/Context Accelerator LOs/Training data]]
+## LO: [[../_deprecated/Context Accelerator LOs/Pretraining]]
+## LO: [[../_deprecated/Context Accelerator LOs/Post-training]]
+## LO: [[../_deprecated/Context Accelerator LOs/Persona selection]]
 ## LO: [[../_deprecated/Context Accelerator LOs/Distillation]]
 
 # Submodule: Reinforcement learning and reasoning
 slug:: reinforcement-learning-and-reasoning
 
-## LO: [[../Context Accelerator LOs/Reinforcement learning]]
-## LO: [[../Context Accelerator LOs/RLHF]]
-## LO: [[../Context Accelerator LOs/Reasoning models]]
+## LO: [[../_deprecated/Context Accelerator LOs/Reinforcement learning]]
+## LO: [[../_deprecated/Context Accelerator LOs/RLHF]]
+## LO: [[../_deprecated/Context Accelerator LOs/Reasoning models]]
 
 # Submodule: Measuring and using AI
 slug:: measuring-and-using-ai

@@ -2,7 +2,7 @@
 id: f15dc589-e960-4868-8c38-fafe2fa75573
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/in-development/Context Accelerator]]"
 ---
 Describe how nuclear weapons were built and then governed, from the Manhattan Project to arms control and nonproliferation, and explain which lessons carry over to AI and where the comparison breaks down.
 
@@ -17,9 +17,9 @@ Nuclear weapons are the comparison people reach for most often in AI governance,
 ## Lenses
 - [The Puzzle of Non-Proliferation (Asterisk)](https://asteriskmag.com/issues/03/the-puzzle-of-non-proliferation): Kennedy expected 15–25 nuclear states, yet far fewer got the bomb; how the NPT, IAEA safeguards, export controls and security guarantees did it, and what this suggests for AI and compute (June 2023).
 - [Lessons from the Baruch Plan (GovAI)](https://cdn.governance.ai/International-Control-of-Powerful-Technology-Lessons-from-the-Baruch-Plan-Zaidi-Dafoe-2021.pdf): the Manhattan Project, the scientists' push for international control, the Baruch Plan's failure and the arms race that followed, plus where nuclear is and isn't like AI; read "Nuclear Technology as an Analogy" and the Historical Overview summary, pp. 4–9 (March 2021).
-- [[../Lenses/wildeford-should-the-us-do-a-manhattan-project-for-agi|Should the US Do a Manhattan Project for AGI?]]: what a "Manhattan Project for AI" would mean in practice, and why it could start an arms race and concentrate power; read from "Less 'Manhattan Project', more 'Apollo Program'" to "The Security Benefits Don't Require Building AGI" (November 2025).
+- [[../../Lenses/wildeford-should-the-us-do-a-manhattan-project-for-agi|Should the US Do a Manhattan Project for AGI?]]: what a "Manhattan Project for AI" would mean in practice, and why it could start an arms race and concentrate power; read from "Less 'Manhattan Project', more 'Apollo Program'" to "The Security Benefits Don't Require Building AGI" (November 2025).
 - [AI and the A-bomb: What the Analogy Captures and Misses (Bulletin of the Atomic Scientists)](https://thebulletin.org/2024/09/ai-and-the-a-bomb-what-the-analogy-captures-and-misses/): why AI is "more different than alike" to nuclear weapons: no civil-military line, many private developers, models that copy easily; and what that means for an "IAEA for AI" (September 2024).
-- [[../articles/baker-nuclear-arms-control-verification-and-lessons-for-ai-treaties|Nuclear Arms Control Verification and Lessons for AI Treaties]]: how the NPT, US-Soviet arms treaties and test bans were verified (declarations, inspections, satellites, sensors), their track records, and why chip-based checks on AI training might be workable; read the Executive Summary (April 2023) (more advanced).
+- [[../../articles/baker-nuclear-arms-control-verification-and-lessons-for-ai-treaties|Nuclear Arms Control Verification and Lessons for AI Treaties]]: how the NPT, US-Soviet arms treaties and test bans were verified (declarations, inspections, satellites, sensors), their track records, and why chip-based checks on AI training might be workable; read the Executive Summary (April 2023) (more advanced).
 
 ## Tests
 

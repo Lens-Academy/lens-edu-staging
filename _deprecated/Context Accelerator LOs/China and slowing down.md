@@ -7,8 +7,8 @@ courses:
 Explain the argument that slowing AI development would hand the lead to China, the main replies to it, and the assumptions about China, verification and loss of control on which the two sides disagree.
 
 ## Requires
-- [[../../Context Accelerator LOs/Pause debate]]
-- [[../../Context Accelerator LOs/US–China AI competition]]
+- [[Pause debate]]
+- [[US–China AI competition]]
 
 ## Helpful first
 

@@ -9,7 +9,7 @@ Describe the main groups campaigning on AI risk, such as PauseAI, ControlAI and 
 ## Requires
 
 ## Helpful first
-- [[../../Context Accelerator LOs/Pause debate]]
+- [[Pause debate]]
 
 ## Why it matters
 If you're considering activism, knowing what each group asks for and how it works lets you choose one that fits your views and the tactics you're willing to use. It also helps you read news about AI protests accurately, instead of lumping together groups with very different demands and methods.
