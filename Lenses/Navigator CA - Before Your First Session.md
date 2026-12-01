@@ -13,6 +13,7 @@ tags:
 content::
 \## What Lens handles for you
 
+This section shows where the tools are and what to do with them, in the order you need them: before your first session, each week, during a session, after a session, and when something goes wrong.
 
 Your home on Lens is the [/navigate](https://lensacademy.org/navigate) page. It shows your next session, your runs, cover, and your setup. Top of the page: a short checklist called "Finish setting up". Do these four things:
 

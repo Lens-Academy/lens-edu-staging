@@ -15,7 +15,7 @@ Open [/navigate](https://lensacademy.org/navigate). The Next session card shows 
 
 \## Session doc
 
-Reminders reach you by Slack DM from the Tutor:
+The platform makes one shared Google Doc for each session of your group. You do not create it. Open it from the Session doc button on your session card. Read the Navigator Run-Sheet tab one day before, and plan about 30 minutes for it. If the doc is not linked three days before the session, tell the team. If you see empty slots like {{Question title}}, tell the team too.
 
 Reminders come from the Tutor as Slack DMs, from the prep message three days before to an RSVP digest 15 minutes before. The Tutor is one conversation, so you can also read and answer them in the Tutor chat on the Lens website. The last lesson of this module, Your Tutor as a facilitator, lists them all.
 
