@@ -2,7 +2,7 @@
 id: 880fbd19-c683-4165-bc2e-96961cd52d69
 summary_for_tutor: "The four perspectives held while running a session (self, individual, group, context), which one the trainee neglects, plus the Leadership Perspectives video. Text + video, ends with a quick self-test note. No chat."
 title: "4.3 The four perspectives a facilitator holds"
-tldr: "You're tracking four things at once — self, individual, group, context. The skill is widening the lens to all four. Rookies almost always drop one or two."
+tldr: "You're tracking four things at once: self, individual, group, context. The skill is widening the lens to all four. Rookies almost always drop one or two."
 authors:
   - Yatharth+Claude
 tags:
@@ -37,4 +37,4 @@ content::
 
 \## Self-test (1 min)
 
-> Which of the four do you think you'll naturally neglect? Most people know within five seconds. Note it — that's worth keeping an eye on in your first few sessions.
+> Which of the four do you think you'll naturally neglect? Most people know within five seconds. Note it. That's worth keeping an eye on in your first few sessions.
