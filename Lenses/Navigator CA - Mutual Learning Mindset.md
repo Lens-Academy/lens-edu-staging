@@ -1,6 +1,6 @@
 ---
 id: c5aa3b01-c2e5-465c-8266-87728c60fb75
-tldr: "Under pressure, most of us default to 'I know what should happen here, and my job is to make it happen.' Good facilitators work from the opposite posture. Meet Schwarz's Mutual Learning Mindset and its five values — then spot the trigger that quietly pulls you back into control mode."
+tldr: "Under pressure, most of us default to 'I know what should happen here, and my job is to make it happen.' Good facilitators work from the opposite posture. Meet Schwarz's Mutual Learning Mindset and its five {--{"author":"AI","timestamp":1796120843316}@@values —--}{++{"author":"AI","timestamp":1796120843316}@@values,++} then spot the trigger that quietly pulls you back into control mode."
 summary_for_tutor: "Teaches the Mutual Learning Mindset (Roger Schwarz, via the Curiosity Society's Facilitator's Handbook) and its five values: transparency, curiosity, informed choice, accountability, and compassion. Contrasts it with the unilateral-control posture people fall back on under pressure. Includes a 12-minute reading of the Handbook (pp. 4-13) followed by a short reflection chat in which the tutor helps the trainee name their own personal trigger for slipping into unilateral control."
 title: "2.2 The mutual learning mindset"
 tags:
@@ -17,23 +17,23 @@ It rests on five values:
 4. **Accountability** means the space is yours to hold, even when the participants make it hard. When tension creeps in, or energy drops, or someone pulls the conversation off track, it is your responsibility to still navigate the space. 
 5. **Compassion** is about listening with the intent to understand where someone is coming from, and giving them the space to be heard. Schwarz also extends this inward, because facilitation is a skill that develops through practice and treating yourself with the same understanding you'd offer a participant. You will mess this up sometimes.
 
-The opposing mindset that most people fall back on under pressure is unilateral control. It sounds like: "I know what should happen here; my job is to make it happen." Unilateral control has a place in facilitation. Cutting someone off, redirecting a conversation, making a call when the group is stuck, these all are important facilitator moves. The question is whether it is a tool you reach for occasionally, or the posture you're running the whole session with. When this type of control becomes your default, you are chairing a conversation and the people in the room can feel it, thus changing the way they participate.{>>{"author":"AI","timestamp":1796118679066}@@CGL > Keeping the timing on track during meetings often requires this.<<}
+The opposing mindset that most people fall back on under pressure is unilateral control. It sounds like: "I know what should happen here; my job is to make it happen." Unilateral control has a place in facilitation. Cutting someone off, redirecting a conversation, making a call when the group is stuck, these all are important facilitator moves. The question is whether it is a tool you reach for occasionally, or the posture you're running the whole session with. When this type of control becomes your default, you are chairing a conversation and the people in the room can feel it, thus changing the way they {--{"author":"AI","timestamp":1796120843316}@@participate.{>>{"author":"AI","timestamp":1796118679066}@@CGL--}{++{"author":"AI","timestamp":1796120843316}@@participate.{>>{"author":"AI","timestamp":1796120843316}@@CGL++} > Keeping the timing on track during meetings often requires this.<<}
 
 \## Read (12 min)
 
-Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society (12 min) — https://drive.google.com/file/d/1BmRWqSIP0mDLPjxoafnLNOvJAUmC-Fxg/view {>>{"author":"AI","timestamp":1796118679066}@@Took me 21 minutes (for thorough reading and taking some notes)<<}
+Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society (12 min) — https://drive.google.com/file/d/1BmRWqSIP0mDLPjxoafnLNOvJAUmC-Fxg/view {--{"author":"AI","timestamp":1796120843316}@@{>>{"author":"AI","timestamp":1796118679066}@@Took--}{++{"author":"AI","timestamp":1796120843316}@@{>>{"author":"AI","timestamp":1796120843316}@@Took++} me 21 minutes (for thorough reading and taking some notes)<<}
 
 Focus on:
 
 - The mutual learning mindset (pp. 4–5)
 - The five values and what they look like in practice (pp. 6–8)
-- The role of the facilitator (pp. 10–11){>>{"author":"AI","timestamp":1796118679066}@@These focus points don't seem to actually track with the reading. Hallucinated?<<}{>>{"author":"AI","timestamp":1796118679066}@@Agreed, they seem hallucinated. It seems that "The role of the facilitator" is in page 4, but the rest don't seem to be explicitly mentioned.<<}
+- The role of the facilitator (pp. {--{"author":"AI","timestamp":1796120843316}@@10–11){>>{"author":"AI","timestamp":1796118679066}@@These--}{++{"author":"AI","timestamp":1796120843316}@@10–11){>>{"author":"AI","timestamp":1796120843316}@@These++} focus points don't seem to actually track with the reading. {--{"author":"AI","timestamp":1796120843316}@@Hallucinated?<<}{>>{"author":"AI","timestamp":1796118679066}@@Agreed,--}{++{"author":"AI","timestamp":1796120843316}@@Hallucinated?<<}{>>{"author":"AI","timestamp":1796120843316}@@Agreed,++} they seem hallucinated. It seems that "The role of the facilitator" is in page 4, but the rest don't seem to be explicitly mentioned.<<}
 
-When you've finished the reading, mark it complete and continue to the reflection below.{>>{"author":"AI","timestamp":1796118679066}@@CGL > There's no prompt for the student here. What do you want them to talk to the tutor about?<<}{>>{"author":"AI","timestamp":1796118679066}@@I agree it's not clear for the student how to start this. I wrote "Help me reflect on this material" and the tutor correctly asked the first prompt.<<}
+When you've finished the reading, mark it complete and continue to the reflection {--{"author":"AI","timestamp":1796120843316}@@below.{>>{"author":"AI","timestamp":1796118679066}@@CGL--}{++{"author":"AI","timestamp":1796120843316}@@below.{>>{"author":"AI","timestamp":1796120843316}@@CGL++} > There's no prompt for the student here. What do you want them to talk to the tutor {--{"author":"AI","timestamp":1796120843316}@@about?<<}{>>{"author":"AI","timestamp":1796118679066}@@I--}{++{"author":"AI","timestamp":1796120843316}@@about?<<}{>>{"author":"AI","timestamp":1796120843316}@@I++} agree it's not clear for the student how to start this. I wrote "Help me reflect on this material" and the tutor correctly asked the first prompt.<<}
 
 #### Chat
 instructions::
-This is a short **reflection prompt**, not a quiz or an assessment. The trainee has just read about the mutual learning mindset (Schwarz's five values) and its opposite, unilateral control. Your job is to help them name their own trigger — the thing that pulls them from mutual learning into unilateral control under pressure.
+This is a short **reflection prompt**, not a quiz or an assessment. The trainee has just read about the mutual learning mindset (Schwarz's five values) and its opposite, unilateral control. Your job is to help them name their own{--{"author":"AI","timestamp":1796120843316}@@ trigger —--}{++{"author":"AI","timestamp":1796120843316}@@ trigger:++} the thing that pulls them from mutual learning into unilateral control under pressure.
 
 Open with this question, in your own warm phrasing:
 "Think about a time in the last month when you slipped into unilateral control mode — at work, with family, in a group project. What happened, and what triggered it?"
@@ -41,6 +41,6 @@ Open with this question, in your own warm phrasing:
 Then:
 - Help them get specific about the trigger (tiredness, time pressure, disagreement, a particular person, the feeling that the group isn't "getting it").
 - Reflect back the trigger you hear, and connect it forward: this is the same trigger most likely to pull them out of facilitator mode in their own sessions.
-- Keep it short — 2 to 4 exchanges. This is self-knowledge, not a test. Draw it out of them; don't lecture.
+- Keep it {--{"author":"AI","timestamp":1796120843316}@@short —--}{++{"author":"AI","timestamp":1796120843316}@@short:++} 2 to 4 exchanges. This is self-knowledge, not a test. Draw it out of {--{"author":"AI","timestamp":1796120843316}@@them; don't--}{++{"author":"AI","timestamp":1796120843316}@@them. Don't++} lecture.
 
 Close by affirming: that trigger is theirs, and naming it now is half the battle.

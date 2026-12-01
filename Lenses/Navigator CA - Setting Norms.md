@@ -1,6 +1,6 @@
 ---
 id: 6c8fdc6f-2712-440b-8b84-870c1c6f136b
-summary_for_tutor: "Norm-setting as co-creation run by the Week-1 template — the facilitator runs it, doesn't write it. Five candidate norms with what each one solves, plus the Establishing Norms video. Text + video, no chat."
+summary_for_tutor: "Norm-setting as co-creation run by the Week-1 template: the facilitator runs it, doesn't write it. Five candidate norms with what each one solves, plus the Establishing Norms video. Text + video, no chat."
 title: "4.2 Setting norms (in Week 1)"
 tldr: "The list that ends up on the doc, in the cohort's own language, is the one they'll use. The one you wrote in advance is not."
 authors:
@@ -10,9 +10,9 @@ tags:
 ---
 #### Text
 content::
-The cohort's norms decide whether the rest of the course works. The Week 1 meeting template walks the cohort through a norms-setting conversation — **you'll be running it, not writing your own.**
+The cohort's norms decide whether the rest of the course works. The Week 1 meeting template walks the cohort through a norms-setting conversation: **you'll be running it, not writing your own.**
 
-The key insight, in case you ever need to explain it: **norms imposed from outside don't get followed. Norms agreed to in conversation do.** This is why the template doesn't just list rules; it asks the cohort to surface their own.
+The key insight, in case you ever need to explain it: **norms imposed from outside don't get followed. Norms agreed to in conversation do.** This is why the template doesn't just list rules. It asks the cohort to surface their own.
 
 \## Five candidate norms worth considering
 
@@ -33,4 +33,4 @@ to:: 11:46
 
 #### Text
 content::
-Worth watching once. The video is about *why the conversation matters more than the list* — which is the part templates can't capture for you.
+Worth watching once. The video is about *why the conversation matters more than the list*, which is the part templates can't capture for you.
