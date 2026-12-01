@@ -15,4 +15,4 @@ Sign in to the shared navigator Zoom account first, then click Join session on y
 
 **filling in the doc.** The session doc is shared and live. Open it before the session and type your notes into it as the session goes. Do not delete it or replace it. The team can see what you wrote. The platform does not define the notes. The team asks for a few lines on what happened, who needs follow-up, and anything the next session should change. %% CA: may change %%
 
-If you are covering a session, the session card on /navigate shows "You are covering". Open the doc from its Session doc button.
+If you are covering a session, the session card on [/navigate](https://lensacademy.org/navigate) shows "You are covering". Open the doc from its Session doc button.
