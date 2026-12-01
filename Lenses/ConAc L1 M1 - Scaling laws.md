@@ -125,6 +125,7 @@ That's what scaling laws are: empirical mathematical relationships that tell us 
 
 ![An illustrative scaling law showing how prediction loss decreases as training compute increases, and how observed trends can be extrapolated beyond the range of existing experiments.](IMAGE_URL_HERE)![[attachments/ConAc L1 M1 - Scaling laws-scaling_law_illustration_v2.png]]
 
+
 <callout title="What Are Scaling Laws, Anyway?" collapse="closed">
 
 #### Article
