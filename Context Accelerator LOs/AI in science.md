@@ -4,125 +4,142 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Describe major ways AI is used in scientific research, such as protein structure prediction, weather forecasting and mathematics, what limits its impact, and how the same tools can help create dangerous capabilities.
+Know how AI is already changing scientific research. This matters because faster science is one of the main benefits people hope to get from AI, and it is also one of the routes to dangerous capabilities. Be aware of the main examples, from predicting the structure of proteins to proving results in mathematics. Be aware too of what still limits how much AI can change research, and of how the same tools can help people design toxins or pathogens.
+
+**What you'll be able to do:**
+- Given one of the **examples**, say in a sentence or two what AI did, in which field, and whether it came from a specialised scientific model or a general-purpose one.
+- Given one of the **dual-use cases**, say in a sentence or two what it showed AI could do, and what dangerous capability that points to.
+- Given one of the **limits**, or a claim that AI will soon make science many times faster, say how that limit could slow AI's impact on research.
+- When asked, give the two ways that AI's use in science matters for AI risk: it is a major benefit that gives people a reason to build advanced AI, and it is a route to dangerous capabilities.
+
+**Examples:**
+- AlphaFold's protein structure predictions (part of the 2024 Nobel Prize in Chemistry)
+- AI protein design
+- AI weather forecasting
+- general-purpose models as research assistants and agents (searching the literature, writing code, proposing hypotheses)
+- AI-proved results in mathematics, including the Lean-verified proof of the Riemann hypothesis announced in November 2026
+
+**Dual-use cases:**
+- a drug-discovery model turned to generating toxic molecules (2022)
+- AI-designed virus genomes (bacteriophages, 2025)
+- general-purpose models giving help with lab work
+
+**Limits:**
+- experiments in the physical world run at their own pace
+- checking AI's output takes time and expertise
+- little good data outside well-measured problems
+- results that are overstated or don't hold up
+
+%% Not covered here: AI speeding up AI research itself ([[Automated AI research]]); how AI could help make biological weapons, what evaluations found, and defenses ([[AI and biorisk]]); weighing AI's benefits against its risks ([[Benefits vs. risks]]). %%
 
 ## Requires
-- [[Machine learning]]
 
 ## Helpful first
+- [[Machine learning]]
 
 ## Why it matters
-Faster science is one of the main reasons people want advanced AI, so knowing real examples helps you weigh benefits against risks fairly. The same tools that help design medicines and proteins can help design toxins or pathogens, so progress in AI for science is also a signal of rising misuse risk.
+%% Why this node, and why these parts: We're including this node because faster science, especially medicine, is one of the main reasons people want advanced AI, and AI for biology is also one of the clearest routes to catastrophic misuse, so learners need concrete examples of both to follow either argument. The examples are there because they're the ones people cite, and we flag specialised vs. general-purpose because general models' gains spread across fields, which matters more for risk. The dual-use cases make the misuse route concrete without going into how; the detail and the policy side belong to AI and biorisk. The limits are there so learners can answer claims that AI will transform science overnight. We left out materials discovery and drug-pipeline figures as less widely known or harder to state reliably, and AI R&D, which is its own node. %%
+
+Faster science is one of the main reasons people want advanced AI, and some of the same tools could help people make dangerous weapons. If you know real examples, and what still holds AI back, you can follow both sides of that and judge the claims you hear.
 
 ## Lenses
-- [AlphaFold: a solution to a 50-year-old grand challenge in biology (Google DeepMind)](https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/): what the protein folding problem is, why lab methods for finding structures are slow and costly, and how AlphaFold, trained on about 170,000 known structures, predicted shapes from amino acid sequences (November 2020).
-- [GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)](https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/): how a model that learns from four decades of past weather data, rather than solving physics equations, beat the leading conventional forecast and runs in under a minute (November 2023).
-- [Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)](https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/): AI systems solving open problems in mathematics, how mathematicians checked which results were genuine and which were rediscoveries, and the worries about unread AI papers (August 2026).
-- [[../articles/Amodei-machines-of-loving-grace|Machines of Loving Grace]]: Anthropic's CEO on what limits how fast smarter AI can speed up science: slow experiments, missing data, complexity and human rules; read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health" (October 2024).
-- [[../Lenses/AI Safety Atlas - Risks - Misuse Risks|Misuse Risks]]: how the AI tools that help design medicines can also lower barriers to biological weapons, including a drug-discovery model turned to propose toxic molecules and gaps in DNA synthesis screening; read the introduction and the "Bio Risk" section only.
+- [They have revealed proteins' secrets through computing and artificial intelligence (Nobel Prize)](https://www.nobelprize.org/prizes/chemistry/2024/popular-information/): the plain story behind the 2024 chemistry prize, shared between AlphaFold's protein structure predictions (Hassabis, Jumper) and David Baker's computational design of new proteins, and why each matters for medicine and research (October 2024, 12 min).
+- [Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)](https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/): general-purpose models from OpenAI and Google DeepMind solving open problems in mathematics, how mathematicians checked which results were genuine and which were rediscoveries or overclaims, and the worry about long AI papers nobody has read (August 2026, 18 min).
+- [[../articles/Amodei-machines-of-loving-grace|Machines of Loving Grace]]: Anthropic's CEO on why faster science is a main hope for AI, and on what limits how fast even very smart AI can speed it up: slow experiments, missing data, complexity and human rules; the view of a leading optimist; read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health" (October 2024, 15 min).
+- [[../Lenses/AI Safety Atlas - Risks - Misuse Risks|Misuse Risks]]: how the AI tools that help design medicines can also lower barriers to biological weapons, including a drug-discovery model turned to propose 40,000 toxic molecules in six hours and chatbots helping non-experts; read the introduction and the "Bio Risk" section only (10 min).
+- [A claimed proof of the Riemann hypothesis (Quanta Magazine)](https://www.quantamagazine.org/update/168664/): the November 2026 announcement by an Anthropic mathematician working with Claude, the 17-million-line Lean proof that experts have checked, and why mathematicians still don't understand the argument (November 2026, 4 min).
+- [AI generated its first working genome: a tiny bacteria killer (Science News)](https://www.sciencenews.org/article/ai-genome-bacteria-phage): Arc Institute's Evo models designing whole virus genomes, 16 of which worked against E. coli, and why the team kept human viruses out of the training data (October 2025, 4 min).
+- [GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)](https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/): how a model that learns from four decades of past weather, rather than solving physics equations, beat the leading conventional forecast and runs in under a minute; the developer's own account (November 2023, 5 min).
+- [Accelerating scientific breakthroughs with an AI co-scientist (Google Research)](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/): a system of agents built on a general-purpose model (Gemini) that searches the literature, proposes and ranks hypotheses, and in one case reached a lab's unpublished finding on antibiotic resistance; the developer's own account (February 2025, 6 min).
 
 ## Tests
 
 #### Question: Choice
-id:: 1582fa22-c63f-460e-9b1d-5d1aac460ddc
-content:: What does AlphaFold, the AI system from Google DeepMind, predict?
+id:: 06ff3eac-e581-470f-96b4-af4011fc88de
+content:: Which of these advances in science came from a general-purpose AI model, of the kind people also use for chat and coding, rather than from a model built for one scientific task?
 options::
-- [x] A protein's 3D shape from its amino acid sequence
-- A protein's amino acid sequence from its DNA
-- Which genes in a genome cause a given disease
-- Whether a new drug will pass clinical trials
+- [x] The Lean-verified proof of the Riemann hypothesis announced in November 2026
+- AlphaFold's predictions of protein structures, recognised in the 2024 Nobel Prize
+- GraphCast's global weather forecasts, published by Google DeepMind in 2023
+- The working virus genomes designed by Arc Institute's Evo models in 2025
 shuffle:: true
 
 #### Question: Choice
-id:: ee61c33b-729d-41b9-876b-1741d2d41ec0
-content:: AlphaFold learned to predict protein structures from structures that scientists had measured by experiment over several decades. What does this suggest about where AI tends to speed up science most?
+id:: 79edf7a7-f4d0-4ed5-958e-cae75ea3775e
+content:: In 2023 Google DeepMind's GraphCast, which learns from decades of past weather data instead of solving physics equations, was compared with the leading conventional 10-day forecast. How did it do?
 options::
-- [x] In fields that already have large, reliable collections of measured data
-- In fields with few past measurements, where the most is left to discover
-- In fields where AI can replace lab experiments entirely
-- In fields whose knowledge is mostly written in papers rather than measured
+- [x] More accurate on most measures, and it ran in under a minute
+- Faster to run, but clearly less accurate on most measures
+- About as accurate, with the main gain being lower cost
+- More accurate for the first day, but worse beyond three days
 shuffle:: true
 
 #### Question: Choice
-id:: 2d9b4989-69d8-4445-bd5f-6c560e2b9429
-content:: How do machine learning weather models, such as Google DeepMind's GraphCast, differ from traditional weather forecasting?
+id:: bff985d9-cf6f-487a-b2ef-9365410dfe7a
+content:: An AI system produces a proof of a famous theorem, written in the proof assistant Lean, and experts confirm that the formal statement it proves matches the theorem. Assume the checker itself has no bugs. What does Lean accepting the proof establish?
 options::
-- [x] They learn from decades of past weather data rather than solving physics equations
-- They run the usual physics simulations on faster chips
-- They extend today's satellite images forward by a few hours
-- They average forecasts written by many human meteorologists
+- [x] The theorem is proved, whether or not anyone understands the argument
+- The theorem is proved, and mathematicians can follow its main idea
+- The code runs, but whether the theorem holds is left open
+- The AI's informal written sketch of the argument is correct
 shuffle:: true
-
-#### Question: Choice
-id:: 9aff4372-1a81-4f81-8572-11d5830cc4ca
-content:: Which of these most often limits how much AI speeds up research in biology and chemistry?
-options::
-- [x] AI predictions still need slow lab experiments to confirm them
-- AI models struggle to read and summarise scientific papers
-- Scientific journals reject results found with AI's help
-- AI systems handle numerical data poorly compared with text
-shuffle:: true
-
-#### Question: Choice
-id:: 2c79ee0f-41c7-464a-bd5b-efcb12a58ef7
-content:: In July 2025, how did AI systems from Google DeepMind and OpenAI perform at the International Mathematical Olympiad?
-options::
-- [x] They reached gold-medal level, writing proofs in natural language
-- They reached silver-medal level after humans translated problems into code
-- They reached bronze-medal level by checking many guesses numerically
-- They solved few problems because they could not write full proofs
-shuffle:: true
-
-#### Question: Choice
-id:: 97e163f7-4caf-4465-86b8-6a2f901c758d
-content:: Why has mathematics been an especially promising field for training AI systems to do research?
-options::
-- [x] Proofs can be checked automatically, giving a reliable training signal
-- Mathematical papers make up a large share of internet text
-- Mathematics rewards fast calculation more than new ideas
-- Mathematical problems need no background knowledge to solve
-shuffle:: true
-
-#### Question: Choice
-id:: 22fda78f-025b-47a3-a00c-b703f176be9e
-content:: As of November 2026, which best describes what AI systems have done on long-standing open problems in mathematics?
-options::
-- [x] Proved some significant new results that experts checked, such as a weaker form of the Riemann hypothesis
-- Found only forgotten solutions in old papers, with no genuinely new results so far
-- Solved problems only after humans first translated them into formal proof languages
-- Settled nearly all of the famous Erdős problems, leaving only a few still open
-shuffle:: true
-
-#### Question: Choice
-id:: c1570faf-ab80-41bf-8f25-8b40def9fe1e
-content:: In a 2022 experiment, researchers took an AI model built to find new drugs, which normally steered away from toxic molecules, and reversed that preference. What happened?
-options::
-- [x] It proposed thousands of likely toxic molecules within hours
-- It stopped working because of built-in safety filters
-- It mostly rediscovered existing approved medicines
-- Its proposals were mostly predicted to be harmless
-shuffle:: true
-
-#### Question: Choice
-id:: ad6f35ce-7e05-4a83-9d81-be4402153e0b
-content:: In a 2025 study, Microsoft researchers used openly available AI protein design tools to redesign known toxic proteins. What did they find about the screening that DNA synthesis companies use to block orders for dangerous sequences?
-options::
-- [x] Many redesigned sequences went unflagged until the screening software was updated
-- Redesigned sequences were flagged at the same rate as the originals
-- The AI tools refused to redesign sequences known to be toxic
-- Screening caught the redesigns because it compares protein shapes
-shuffle:: true
-
-#### Question: FillBlank
-id:: 6cea0c88-023c-4211-91b7-2132952db7bb
-content:: Technology that can be used for both helpful and harmful purposes, such as AI tools for designing proteins, is called {{dual-use|dual use}}.
 
 #### Question: Open
-id:: bd726312-8c3f-422b-a893-cba7eda9ecd7
-content:: Name two scientific fields where AI has made a widely recognised contribution, and say briefly what it did in each.
-assessment-instructions:: Score out of 100. 50 points per field with a correct contribution, for example: biology (predicting protein structures, as AlphaFold does, or designing new proteins); weather (fast, accurate forecasts learned from past data); mathematics (olympiad-level proofs, results on open problems); chemistry or materials (proposing candidate molecules or materials). Give 25 for a field named without a correct contribution.
+id:: 3dd294d6-1a44-4a87-946a-944c9a20d73d
+content:: AlphaFold was part of the reason for the 2024 Nobel Prize in Chemistry. What scientific task did it do, and was it a general-purpose AI model or one built for this task? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 60: Says it predicts the 3D structure (shape, folding) of proteins from their amino-acid sequence. Doesn't count if the answer says its main achievement was designing new proteins or drugs; protein design was the other half of the prize (David Baker). Mentioning drug discovery as a later use is fine.
+- 40: Says it was a specialised model built for protein structure, not a general-purpose model.
+
+The 2024 Nobel Prize in Chemistry was shared between Demis Hassabis and John Jumper (AlphaFold, structure prediction) and David Baker (computational protein design).
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It predicted the 3D shape of proteins from their sequence; it was a specialised model built for that task."
 
 #### Question: Open
-id:: 34a2e908-8a65-4a26-8e14-64874ff6e68f
-content:: Explain why progress in AI for biology counts as both a benefit and a risk. Give one example of each.
-assessment-instructions:: Score out of 100. 40 for a benefit (for example faster drug discovery, protein structure prediction, protein design for medicine). 40 for a risk (for example helping design toxins or pathogens, or evading DNA synthesis screening). 20 for saying it is the same capability that serves both. Partial credit for vague but correct examples.
+id:: 308e2f71-cd0a-45ba-a921-38ac550680e2
+content:: Some people who are very optimistic about AI argue that even an AI far better than human scientists at reading papers and proposing ideas couldn't make new medicines reach patients a hundred times faster within a few years. What is the usual reason they give? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Names a limit outside the AI's thinking speed and says how it slows things. Any one of: experiments and clinical trials happen in the physical world at their own pace (cells and organisms take time to grow and respond; trials take months or years to show effects and safety); approvals and other human rules take time; good data is missing and can only be gathered by running such experiments. Doesn't count if the only reason given is that the AI wouldn't really be smart enough, or that AI can't do science at all.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Ideas aren't the bottleneck: drugs have to be tested in cells, animals and people, and trials take years however fast the ideas come."
+
+#### Question: Open
+id:: 373ec4f6-7ff2-4fb1-b24c-b5dd1f9394e5
+content:: Suppose an AI lab announces that its model has solved a dozen long-open problems in mathematics. Name two different ways such a claim can turn out to be overstated, and say why checking claims like this limits how fast AI speeds up research. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: Names two different ways. Any two of: the problems had in fact already been solved in the published literature, so the AI found or rediscovered known results; the proofs contain errors or gaps; the AI solved an easier or misread version of the problem; humans did key parts of the work; only the successes were reported. 30 if only one way is given.
+- 40: Says checking needs scarce expert time (or formal verification work), so results can come faster than people can check them; unchecked results pile up or can't be relied on until checked.
+
+In October 2025 a claim that GPT-5 had solved ten open Erdős problems was withdrawn when the solutions turned out to be already in the literature. In 2025–26 general-purpose models also produced genuine new results on such problems.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The 'open' problems may already have been solved in papers the AI found, or the proofs may have gaps. Experts have to check each one, and their time is limited, so AI output can outrun verification."
+
+#### Question: Open
+id:: bc6176c6-7985-4a66-b706-626511a16abd
+content:: Two of AI's best-known early successes in science were predicting protein structures and forecasting the weather. What do these two fields have that many other fields lack, which made them good early targets for AI? And what does that suggest about which fields AI will speed up less? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 60: Says both had large, high-quality collections of past measurements to learn from (decades of experimentally solved protein structures in a public database; decades of global weather records), and, optionally, clear right answers to test against.
+- 40: Says fields without plentiful, well-measured data will gain less or more slowly, at least until the data is gathered, which itself takes slow experiments. Any example field is fine but not required.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Both had huge, carefully measured datasets built up over decades. Fields where data is scarce or messy will gain less until someone collects it."
+
+#### Question: Open
+id:: 8cc62b2e-e1c0-409d-854b-aea9c6e291b9
+content:: AI's use in science comes up in arguments about risk from advanced AI in two quite different roles. Name both, and for each say in a sentence how it bears on AI risk.
+assessment-instructions:: Score out of 100.
+- 50: As a benefit: faster science, especially in medicine, is one of the main reasons companies, governments and the public want advanced AI, so it motivates building it, and is cited against slowing down.
+- 50: As a route to danger: the same tools and abilities that speed up research can help people cause harm, for example by lowering barriers to making weapons. A general mention of misuse of scientific capabilities is enough.
+
+If the answer is correct by a route these elements don't list, give it full marks. Mentioning AI speeding up AI research as well is fine, but it doesn't replace either element.
+A passing answer could be: "It's a big promised benefit, like curing diseases, which is a main reason to build advanced AI; and the same capabilities can help bad actors toward dangerous weapons."
+
+#### Question: Open
+id:: a96130af-405b-42f2-8a45-1be0c983a580
+content:: Some advances in science come from models built for one task, like AlphaFold, and some from general-purpose models like Claude or GPT. Why does that difference matter for AI risk? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Any one of: a general-purpose model's research abilities apply across many fields at once, including dangerous ones, while a specialised model's are confined to its task; general-purpose models are used by very many people, so their abilities spread widely; research gains in general models are a sign of broad capability growth, including toward automating research in general. Doesn't count if the answer says only that general models are more powerful, without saying why that matters.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A specialised model only helps with its one problem, but a general model that can do research helps in every field, including dangerous ones, and anyone can use it."
