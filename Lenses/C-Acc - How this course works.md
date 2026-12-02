@@ -75,6 +75,8 @@ We recommend starting every learning session by going through the questions that
 
 One of the requirements to graduate from this course and get your certificate is to pass our context exam. This exam will consists of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
 
+If you didn't manag
+
 \### The topics
 
 You can find the topics for each week in the sidebar of this course.
