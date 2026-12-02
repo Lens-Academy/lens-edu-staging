@@ -48,6 +48,7 @@ This node is about the debate over how fast AI will go from roughly human-level 
 - "Takeoff speed is the same question as when AGI arrives."
 
 %% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); current evidence on AI speeding up AI research ([[Automated AI research]]); how fast an AI-run economy could grow ([[AI-driven economic growth]]). %%
+
 ## Self-check
 How well do you know the debate over how fast AI would go from human level to far beyond it?
 - Well. I could give the main arguments on both sides, and say which safety plans depend on a slow takeoff. → mastered
