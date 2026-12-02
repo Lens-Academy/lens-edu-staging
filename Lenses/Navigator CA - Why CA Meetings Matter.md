@@ -43,8 +43,8 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 **Before the break (60 min)**
 1. **Written start (~10 min).** Start about 10 seconds after the hour, and don't wait for anyone. Everyone writes in the meeting doc what they took from the week's reading: what they remember, what interests them, what's still unclear. Quick notes, no polishing. Latecomers just join in writing. People work their brains from the first minute.
 2. **Your introduction (~3 min).** Why are we here today, and what will we do? This part is yours: tell it in your own words and your own way, don't read out the goals from the meeting doc. This is where you set the tone.
-3. **Goals (~7 min).** {++{"author":"AI","timestamp":1796230701849}@@Participants read the session's intended results and write one or two personal learning goals for today.
-4. **The++} case {--{"author":"AI","timestamp":1796230701849}@@tied to this week's learning goal, for example: "Someone wants to--}{++{"author":"AI","timestamp":1796230701849}@@(~40 min).** The heart of the meeting. Participants choose a case and form teams, then++} work in {--{"author":"AI","timestamp":1796230701849}@@AI safety evals. Investigate two organizations and help them decide."--}{++{"author":"AI","timestamp":1796230701849}@@breakout rooms on a case tied to this week's goals.++} You visit the rooms and keep the time.
+3. **Goals (~7 min).** Participants read the session's intended results and write one or two personal learning goals for today.
+4. **The case (~40 min).** The heart of the meeting. Participants choose a case and form teams, then work in {--{"author":"AI","timestamp":1796230701849}@@AI safety evals. Investigate two organizations and help them decide."--}{++{"author":"AI","timestamp":1796230701849}@@breakout rooms on a case tied to this week's goals.++} You visit the rooms and keep the time.
 
 **Break (10 min).** Tea, stretch.
 
