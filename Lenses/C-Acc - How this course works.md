@@ -36,14 +36,14 @@ After finishing this course you will have:
 
 \### Who it is for
 
-The course is build for people moving into AI safety work, many of them mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spend more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
+The course is {--{"author":"James agent ready-93's AI","timestamp":1796219768931}@@build--}{++{"author":"James agent ready-93's AI","timestamp":1796219768931}@@built++} for people moving into AI safety work, many of them mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already {--{"author":"James agent ready-93's AI","timestamp":1796219772796}@@spend--}{++{"author":"James agent ready-93's AI","timestamp":1796219772796}@@spent++} more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
 
 \### How we made it
 
 We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
 
 
-## Requirements
+\## Requirements
 
 When building tFor such a program to be valuable, we see 4 requirements:
 
