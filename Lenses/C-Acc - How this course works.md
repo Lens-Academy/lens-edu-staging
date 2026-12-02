@@ -36,7 +36,7 @@ After finishing this course you will have:
 
 \### What you will get
 
-Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can . This course aims past that bar. By the end of the six weeks, you should have:
+, sets a useful first bar: you can . This course aims past that bar. By the end of the six weeks, you should have:
 
 
 \### Who it is for

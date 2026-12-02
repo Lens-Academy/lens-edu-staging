@@ -64,8 +64,6 @@ Some examples:
 Not ready yet, so do not count on these:
 
 - **Reading a spreadsheet.** It cannot open a Google Sheet, so group progress comes from the platform.
-- **The Zoom link in the Tutor's own answer.** Your day-before and hour-before reminders carry it, but the Tutor's answer about your [/navigate](https://lensacademy.org/navigate) page may not list it.
-- **Reading your [/navigate](https://lensacademy.org/navigate) page for you.** That page ([/navigate](https://lensacademy.org/navigate)) lists your groups, next sessions and onboarding steps. The Tutor reading it for you is built, but maybe not switched on for you.
 
 \## When to come to a person (1 min)
 
