@@ -50,6 +50,8 @@ Understand the idea that AI could rapidly improve itself once it can do AI resea
 These words come up all the time in talk about AI risk, often loosely. If you know what they mean, and know the argument that AI could quickly improve itself, it's easier to follow debates about how much time we might have to react.
 
 ## Lenses
+Read the second link for the terms, and the Takeoff reading from "Automating Research Argument" to the end for the basic argument. If you're unsure how takeoff differs from timelines, also read the Takeoff reading's opening, up to "Speed". If the senses of "the singularity" blur together, add the Yudkowsky post. The rest are optional.
+
 - [[../Lenses/AI Safety Atlas - Capabilities - Takeoff|Takeoff]]: what takeoff means and how it differs from timelines, fast and slow takeoff in outline, and the automating-research and intelligence-explosion arguments, with the machine advantages (copying, speed, editability) that could drive them. Read the opening, "Speed", and from "Automating Research Argument" to the end of the list of machine advantages (June 2026, 12 min).
 - [[../Lenses/What are the differences between a singularity, an intelligence explosion, and a hard takeoff|Singularity, Intelligence Explosion, Hard Takeoff]]: short definitions that keep the singularity, intelligence explosion, hard takeoff and FOOM apart, the versions of "the singularity", and why an intelligence explosion need not be sudden (5 min).
 - [[../Lenses/cotra-ais-accelerating-ai-research|AIs accelerating AI research (Planned Obsolescence)]]: Ajeya Cotra on the feedback loop as successive generations of AI helping to build the next, each round giving a bigger boost than the last, rather than one AI suddenly taking over research (April 2023, 5 min).
