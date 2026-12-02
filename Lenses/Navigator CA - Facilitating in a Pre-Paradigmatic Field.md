@@ -28,13 +28,13 @@ AI safety is a young field with no single settled theory. Experts openly disagre
     - **Whether coordination can work:** whether companies and countries can agree to slow down or constrain AI development.
 - **Know the camps** that form around the answers. Participants meet these in the Context Accelerator:
     - **Three doctrines** (Week 1): *dominance*, where the first actor to build superintelligence gains a decisive strategic advantage over everyone else; *extinction*, where superintelligence escapes human control, likely leading to human extinction or permanent disempowerment; and *replacement*, where AI changes the economy and society a lot but doesn't cause catastrophe.
-    - **Catastrophists and uniformitarians** (Week 2): one side expects sharp breaks with the past and reasons back from future superintelligent systems. The other expects AI to continue past trends, reasons forward from today's systems, and sees time to learn and adjust.
-    - **"Don't build superintelligence yet" and "make the transition go well":** stop or pause the race through binding rules and international agreement, or steer development that is happening anyway toward safety, from inside companies and governments.
+    - **Catastrophists and uniformitarians** (Week 2): catastrophists expect sharp breaks with the past and reason back from future superintelligent systems, while uniformitarians expect AI to continue past trends, reason forward from today's systems, and see time to learn and adjust.
+    - **"Don't build superintelligence yet" and "make the transition go well":** the first wants to stop or pause the race through binding rules and international agreement, and the second to steer development that is happening anyway toward safety, from inside companies and governments.
 - **Watch for three common confusions.** None of these follows: "If someone expects AGI soon, they must think catastrophe is likely." "Everyone worried about AI risk wants to pause AI." "People who disagree about AI risk must care about different things."
 - **No false balance.** "Contested" doesn't mean "anything goes". Some views have much stronger support than others. You can say so without taking a side on the open questions.
 
 \## When reasoning slips
-You follow the group's interest, and the outcome of a meeting won't always be concrete. That's fine. But watch for one thing: an emotion or a slogan taking the place of reasoning. It usually goes one of two ways.
+You follow the group's interest, and the outcome of a meeting won't always be concrete. That's fine, but watch for one thing: an emotion or a slogan taking the place of reasoning, which usually goes one of two ways.
 - **Hopelessness:** "We're all doomed, why bother?"
 - **Dismissal:** "It's just autocomplete." "The labs will handle it."
 
