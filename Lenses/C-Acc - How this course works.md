@@ -73,7 +73,7 @@ You stay with an outcome until you are certain that you pass it. In some cases, 
 
 \### Active recall
 
-Whenever you mark a Learning outcome as done it will move int
+Whenever you mark a Learning outcome as done it will move into your active recall.
 After you answer a question, choose when you want to see it again. It comes back on the Active recall page, so what you learn in week 1 is still there in week 6. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
 
 If you are sure you know an outcome, switch on "Exclude from active recall" on its page. You can switch it off again later.
