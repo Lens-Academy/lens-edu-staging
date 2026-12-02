@@ -42,8 +42,6 @@ Try three real asks with the Tutor below. They only read, so nothing changes and
 
 No group yet? The first two may come back empty, so spend the time on the third.
 
-Not for practice: asking it to find, withdraw or answer a cover, skip or move a session, pass a question to the team, send feedback, or send an email. Those change real things or message real people.
-
 #### Chat
 instructions::
 A short **practice run** (about 4 minutes), not a quiz. Help the facilitator try three read-only asks on their real data:

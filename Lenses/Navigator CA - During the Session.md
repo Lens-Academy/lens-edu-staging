@@ -19,6 +19,7 @@ content::
 That account makes you the host, and only that account lets Lens record your breakout rooms.
 
 \## The session doc
+
 *Session docs for the Context Accelerator are coming shortly.*
 - It's shared and live: participants write their answers in it during the session.
 - You don't have to write in it. You can when it helps, for example with an example answer for a team that's stuck.
