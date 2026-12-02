@@ -31,12 +31,7 @@ After finishing this course you will have:
 3. the ability to make strong decisions for which role to apply for or which project to start
 4. a plan for your own contribution
 5. a network of peers who share the same mission as you
-7. the ability to have have a longer conversation at an AI safety conference, with the other person noticing that you actually understand the core problems and the possible solutions [^cite-beard-2026]
 6. Significantly higher chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
-
-\### What you will get
-
-, sets a useful first bar: you can . This course aims past that bar. By the end of the six weeks, you should have:
 
 
 \### Who it is for
