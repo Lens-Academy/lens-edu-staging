@@ -120,6 +120,3 @@ Relay the arguments fairly: never make a position look weaker than the people wh
 \## When it goes wrong
 - **A heated argument** → turn it into finding the crux: "What would have to be true for you to change your mind?"
 - **The group is stuck in its thoughts** → restate a comment fairly, or steelman it (see "Steelmanning: a move you can choose").
-- **Silence** → a thought experiment. Have a few ready.
-
-%% "Have a few ready": the draft had "(link to the example)". Needs an example or a list of thought experiments (Slava or Alex G). %%
