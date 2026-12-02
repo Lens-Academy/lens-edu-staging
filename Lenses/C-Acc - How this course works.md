@@ -58,6 +58,10 @@ One of our main requirements when building this course was that this program doe
 
 
 
+\## How this course works
+
+People start this course knowing very different things, so not everyone reads the same pages. You get a list of things you should be able to do, material to learn each one, and questions to check yourself. 
+
 \### Units and levels
 
 The course has six units, one a week. Each unit has up to three levels:
