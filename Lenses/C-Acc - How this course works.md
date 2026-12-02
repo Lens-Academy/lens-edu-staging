@@ -70,7 +70,7 @@ Every week consists of three levels.
 Every Learning outcomes consists of
 - a short description of the outcome and why it matters
 - lenses that teach it
-- questions to test yourself
+- a set of questions to test yourself
 
 The stars show how much an outcome matters in this course. When time is short, do the three-star outcomes first.
 
