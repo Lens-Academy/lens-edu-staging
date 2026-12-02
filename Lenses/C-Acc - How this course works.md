@@ -81,7 +81,7 @@ Some of you might not be able to finish all of levels 2 and 3 every week because
 
 You can find the topics for each week in the sidebar of this course.
 
-![The course sidebar, with the Level 1 of each unit marked](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-sidebar-level-1.png)
+![The course sidebar, with Level 1 of each unit marked](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-sidebar-level-1.png)
 
 \### Your group
 
