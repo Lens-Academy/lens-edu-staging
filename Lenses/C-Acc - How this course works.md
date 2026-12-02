@@ -112,6 +112,7 @@ Besides the meetings, you can join optional activities with people from your coh
 
 [https\://safetyapprentice.com/hard-to-get-hired.html](https://safetyapprentice.com/hard-to-get-hired.html) 
 
+
 –
 
 https\://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling
