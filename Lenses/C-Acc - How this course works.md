@@ -37,10 +37,6 @@ What we will teach in this course will help you make stronger decisions in AI-sa
 
 Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can have a 30-minute conversation at an AI safety conference, and the other person comes away thinking you understand the core problems and a few possible solutions.[^cite-beard-2026] This course aims past that bar. By the end of the six weeks, you should have:
 
-- a map of the field: who is doing what, why, and what real roles require
-- your own view of which approaches could work
-- a plan for your own contribution
-- many chances to network 
 
 \### Who it is for
 
