@@ -4,7 +4,7 @@ title: "How this course works"
 tldr: "Why the course exists, your goals, how units, levels and learning outcomes work, and what a week looks like. Draft: sections 1 to 4 plus Slava's kick-off draft, to be rewritten into one text."
 summary_for_tutor: "Intro to the Context Accelerator: why it exists, the learner's goals (three ungraded reflection questions), how units, levels, learning outcomes and active recall work, the weekly group meeting and optional activities. Section 5 is a temporary draft by a course designer, not final learner text."
 reading_minutes: 18
-tutor_minutes: 9
+tutor_minutes: 0
 tags: [wip]
 ---
 
