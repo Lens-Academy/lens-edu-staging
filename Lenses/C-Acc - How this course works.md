@@ -54,7 +54,7 @@ This is the first run of the course, and some things will change while you take 
 content::
 \# How this course works:
 
-One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you read about things you already know. I We therefore built this course on 3 levels.
+One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you read about things you already know. Instead, you spend your time on what you cannot do yet. We therefore built this course on 3 levels.
 
 
 
