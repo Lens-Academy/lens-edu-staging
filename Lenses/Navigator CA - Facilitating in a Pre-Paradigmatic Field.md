@@ -23,6 +23,9 @@ Help the group, and yourself, notice which kind of claim is being made: "Most re
 
 \## The big disagreements
 When the group splits, that's normal: name the disagreement, and help the group see what each side rests on. The Context Accelerator names four questions behind most of them:
+- **Timelines:** how soon transformative AI arrives.
+- **Alignment difficulty:** how hard it is to give advanced AI the goals we intend.
+- **Takeoff speed:** how quickly AI goes from around human level to far beyond it.
 - **Coordination:** whether companies and countries can agree to slow down or constrain AI development.
 
 Participants also meet the camps that form around the answers:
@@ -30,6 +33,7 @@ Participants also meet the camps that form around the answers:
 - **Catastrophists and uniformitarians (Week 2):** sharp breaks with the past, versus AI continuing past trends with time to learn and adjust.
 - **"Don't build superintelligence yet" and "make the transition go well":** pause the race through binding rules, versus steer development that's happening anyway from inside companies and governments.
 
+None of these follows: "If someone expects AGI soon, they must think catastrophe is likely." "Everyone worried about AI risk wants to pause AI." "People who disagree about AI risk must care about different things."
 
 \## When reasoning slips
 You follow the group's interest, and the outcome of a meeting won't always be concrete. That's fine, but watch for one thing: an emotion or a slogan taking the place of reasoning, which usually shows up as hopelessness ("We're all doomed, why bother?") or dismissal ("It's just autocomplete", "The labs will handle it").
