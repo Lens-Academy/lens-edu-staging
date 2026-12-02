@@ -30,6 +30,7 @@ Understand the case that AGI could arrive within a few years, so that you can we
 - "The case for short timelines says AGI will definitely arrive within a few years."
 
 %% Not covered here: the counterarguments and replies ([[Arguments for long timelines]]); what current forecasts say ([[Timeline forecasts]]); the feedback-loop argument and its evidence in detail ([[Automated AI research]]). %%
+
 ## Self-check
 How well could you lay out the case that AGI could arrive within a few years, and what each part of it assumes?
 - Well. I could give the main arguments and what each assumes. → mastered

@@ -47,6 +47,7 @@ Understand a leading alternative to the superintelligence picture of AI's future
 - "A disappointing model release proves the normal-technology view right."
 
 %% Not covered here: AI 2027 itself and its criticisms ([[AI scenarios]]); slow adoption as an argument about AGI timelines ([[Arguments for long timelines]]); whether current AI is overhyped (AI capabilities skepticism). %%
+
 ## Self-check
 Could you sum up the "AI as normal technology" view in a way its authors would agree with?
 - Yes, and I could say where it parts ways with AI 2027 and where they agree. → mastered
