@@ -72,7 +72,7 @@ Read Burdensome Details for why a detailed story can be convincing without being
 - [[../Lenses/harms-thoughts-on-ai-2027|Thoughts on AI 2027 (MIRI)]]: Max Harms of MIRI, broadly sympathetic, argues the scenario is too smooth and fast and that its slowdown ending is "an exercise in hope", too optimistic about alignment and coordination; a critique from the more pessimistic side (April 2025, 30 min).
 - [[../Lenses/titotal-a-deep-critique-of-ai-2027s-bad-timeline-models|A Deep Critique of AI 2027's Bad Timeline Models (LessWrong)]]: the physicist titotal's critique of the timelines model behind AI 2027, arguing that its dates rest on weakly supported choices such as a faster-than-exponential trend curve; one side of a live debate, and the authors have replied; technical in places, so the introduction and conclusion are enough (June 2025, 60 min in full).
 - [[../Lenses/ai-2027 article lens|AI 2027]]: the scenario itself, month by month from mid-2025 to the October 2027 branch point; the two endings are on [ai-2027.com](https://ai-2027.com/) (April 2025, about 1 hr).
-- [[../Lenses/karnofsky-how-we-could-stumble-into-ai-catastrophe|How we could stumble into AI catastrophe]] (Noah's CG list 🟡)
+- [[../Lenses/karnofsky-how-we-could-stumble-into-ai-catastrophe|How we could stumble into AI catastrophe]] %% Noah's CG list 🟡 %%
 - [[../Lenses/The AI Book That's Freaking Out National Security Advisors|Video narrative of If Anyone Builds It, Everyone Dies]] (Noah's CG list 🟢)
 - [[../Lenses/steinhardt-gpt-2030-and-catastrophic-drives-four-vignettes|Catastrophic Drives: Four Vignettes]] (Noah's CG list 🟢)
 - [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common ground between AI 2027 and AI as normal technology]] (Noah's CG list 🔴)
