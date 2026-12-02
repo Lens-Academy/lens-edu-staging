@@ -50,10 +50,10 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 
 **After the break (50 min)**
 1. **Presentations and discussion (~30 min).** About 10 minutes per team: a 3-minute presentation, not read from the page, then 7 minutes of discussion. Questions come from curiosity, not to catch people out.
-2. **Reflection (~15 min).** The most important part of the meeting. What do people now think about the question, and how do they reason about it? And looking at their own goals: how far did this meeting move them, and what has changed for them?
+2. **Reflection (~20 min).** The most important part of the meeting. What do people now think about the question, and how do they reason about it? And looking at their own goals: how far did this meeting move them, and what has changed for them?
     - First everyone writes on their own in the meeting doc (~5 min), so each person forms their view before hearing others.
-    - Then aloud (~10 min): a few people speak, and you restate each argument fairly, in about 20 seconds.
-3. **Feedback form (~5 min).** Everyone fills it in at the meeting. It also records their attendance.
+    - Then aloud (~15 min): a few people speak, and you restate each argument fairly, in about 20 seconds.
+3. **Feedback form.** About a minute before the end, send the link. People fill it in after the meeting, not during it. It also records their attendance.
 
 The meeting doesn't try to cover the whole week's material. There's far too much of it. One meeting, one case.
 
@@ -72,7 +72,7 @@ There is no icebreaker: the written start does that job. And it's not a debate: 
 | Follow the run-sheet, don't replace it | Follow the meeting plan; if it doesn't work for your group, adapt it and tell the team afterwards |
 | Groups often aim to agree on one answer | The group aims to find where it disagrees and why (the crux); nobody has to agree |
 | Everyone has done the same reading | People arrive at different levels of the course; you aim at Level 1, the core (8.2) |
-| A quick "one thing I'm taking away" at the close | Personal goals at the start; a 15-minute reflection at the close, written first, then aloud; then the feedback form |
+| A quick "one thing I'm taking away" at the close | Personal goals at the start; a 20-minute reflection at the close, written first, then aloud; the feedback form goes out a minute before the end |
 
 \## Your role, in one line
 You help a group of capable people think well together.
