@@ -111,8 +111,6 @@ Besides the meetings, you can join optional activities with people from your coh
 
 
 
-Build your foundational knowledge and AI safety ‘context’ 
-
 There are a couple dozen hours of foundational reading/listening that I think everyone trying to enter the AI safety field should do - but it might be more approachable than you realize.  
 
 *[placeholder in the doc]*
