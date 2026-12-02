@@ -56,12 +56,6 @@ content::
 
 One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you read about things you already know, but rather spend your time on what you cannot do yet. We therefore built this course on 3 levels.
 
-
-
-\## How this course works
-
-People start this course knowing very different things, so not everyone reads the same pages. You get a list of things you should be able to do, material to learn each one, and questions to check yourself. 
-
 \### Units and levels
 
 The course has six units, one a week. Each unit has up to three levels:
