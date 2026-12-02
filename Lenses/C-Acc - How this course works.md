@@ -240,3 +240,59 @@ But if you’ve made it this far, kudos to you for trying to keep people safe an
 *[note] which results to aim for*
 
 
+%%
+
+\## Requirements
+
+To make this course as valuable as possible for you, we set ourselves the following 4 requirements:
+
+1. After finishing the program, you understand and remember the major things that someone joining AI safety should know (you have the context)
+2. The knowledge that we teach helps you make good strategic decisions, to help make AI go well and don't make things worse
+3. The program doesn't waste your time if you already built a part of your context elsewhere
+4. The program doesn't make you study things which are irrelevant for your future work
+    1. We want this program to be the foundation from which you can specialize. It should be valuable, whether you go on to work in research, ops, or governance.
+
+\## What you will do
+
+For the next 6 weeks you will spend between 10 and 40 hours per week, depending on your availability and prior knowledge. If for any reason you are not able to spend at least 10 hours per week, please reach out to us (Lens team), and we will try to find a solution for you.
+
+The Context Accelerator will consist of:
+
+1. A **core learning journey**, containing readings and exercises to help you (1) develop your strategic thinking in AI safety, (2) practice productive discussion, and (3) find where you can have the most impact.
+2. A **knowledge graph** with the core concepts, ideas, and elements of the AI-safety field. Each of its nodes contains a set of tests for you to estimate how well you understand it and resources to go deeper into those you are less familiar with.
+3. A set of **optional activities** (e.g. structured networking, expert talks, mastermind groups,...) to customize your experience and get the things that you want to take away.
+4. A **context exam**, testing whether you know the AI-safety field well enough for us to be confident to call you an alum.
+
+Each of those components is designed to address one or more of the requirements defined above.
+
+\### Core learning journey
+
+This part of the context accelerator is structured roughly like a standard online course. Every week, you will spend about ten hours going through a set of readings, exercises, and a facilitated group meeting. Importantly, this is not the place where we teach most of the object level knowledge about AI-safety. In this part we mainly focus on requirement 2: _"You use what we teach to make AI go well and don't make things worse"_. We break this down into three groups of skills and behaviors we want you to take away. After finishing the core learning journey:
+
+1. You approach AI-safety with a truth-seeking and epistemically rigorous attitude.
+    1. We try to convey this by having you practice discussion norms (e.g. cruxing, steelmanning) and conveying the pre-paradigmatic nature of the field throughout our readings
+2. You choose projects that robustly steer the future towards positive long-term outcomes
+    1. This might include concepts like: ToC thinking, Backchaining, ITN, counterfactual, assumptions, risks, tests, security mindset, backfire risks, red-teaming, preventing rationalization. Importantly, we put a large focus onto conveying to you how easy it is to accidentally make things worse. (e.g. working on a "safety" project that ends up increasing capabilities)
+3. You start contributing to AI-safety
+    1. This is partially just about making you excited to act. But we also help you find your place by telling you about the jobs/programs/opportunities that exist and having you research the requirements for the ones you might be a fit for. We additionally help you to "get the ball rolling" by having you produce a tangible output during the exercise sections of this part, which you can publish and thereby use as an initial contribution and work-sample for applications.
+
+\### Knowledge graph
+
+The knowledge graph is the place where we transmit most of the object level knowledge about AI-safety. It is built to achieve requirement 1: *After finishing the program, you know/understand the major things that someone joining AI safety should know/understand (you have the context)* while not breaking requirement 3: *The program doesn't waste your time if you already built a part of your context elsewhere*. 
+
+Every week you will be presented with 20-40 nodes, which define concepts, ideas, or skills we want you to be familiar with at the end of the course. If you are experienced with course creation, you could think of those nodes as individual learning outcomes. Each contains:
+1. A clear **description** of what it means to have achieved this outcome. It describes what exactly you should be able to do.
+2. The **reasoning** of why it matters to learn this.
+3. A set of **resources and exercises** that teach this outcome
+4. A set of about 10 **questions** that test for this outcome
+
+You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
+
+We created the set of outcomes in multiple steps: 
+1. We reached out to a set of experts, asking them what they think everybody joining AI-safety should know. 
+2. We then manually combined their answers into a big list of concepts, ideas, and skills 
+3. We defined each one and extracted the main concepts, ideas, and skills from it. 
+
+
+
+%%
