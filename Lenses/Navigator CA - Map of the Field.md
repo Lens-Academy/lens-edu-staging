@@ -58,7 +58,7 @@ If you ask an AI assistant, check its sources. It will answer every question con
 The Context Accelerator covers all this in more depth in Week 4 (*Research agendas and their theories of change*) and Week 5 (*AI Safety ecosystem*). We'll add more here as those weeks are finished.
 
 \## Practice
-In the chat below, describe one organisation's theory of change, then handle a participant's follow-up questions. Type "Let's practise" to start.
+In the chat below, describe one organisation's theory of change, then handle a participant's follow-up questions. Type "Let's practice" to start.
 
 #### Chat
 instructions::
