@@ -63,7 +63,7 @@ One of our main requirements when building this course was that this program doe
 
 \### Learning outcomes
 
-Every
+Every learning outcome consists of
 1. A clear **description** of what it means to have achieved this outcome. It describes what exactly you should be able to do.
 2. The **reasoning** of why it matters to learn this.
 3. A set of **resources and exercises** that teach this outcome
