@@ -85,7 +85,7 @@ You can find the topics for each week in the sidebar of this course.
 
 \### Your group
 
-Each week you meet your group for two hours. A navigator runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
+Each week you meet your group for two hours. A {==navigator==}{>>{"author":"Steven","timestamp":1796237724714}@@do people know what that is at this point<<} runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
 
 \### Optional activities
 
