@@ -23,7 +23,7 @@ content::
 2. Look at the group summary: who is at which level.
 3. Skim this week's Level 1 learning outcomes.
 4. Decide how you'll split the teams, and how cases get chosen: a one-minute timer, the chat, or you assign them.
-5. Plan your introduction: why we're here today.
+5. Plan your introduction: why we're here today, in your own words.
 6. Have the feedback form link ready: it goes out after the reflection.
 7. Sign in to the navigator Zoom account, check the breakout rooms, and join 5 minutes early.
 

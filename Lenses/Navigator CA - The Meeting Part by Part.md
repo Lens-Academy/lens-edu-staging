@@ -80,6 +80,7 @@ Next week, ask: "Last week you planned to… How did it go?"
 \## Following the plan
 Follow the meeting plan: the case template, the questions in the meeting doc, the order of steps. It's built so that every group gets a good meeting. If something doesn't work for your group, adapt it, and afterwards tell the team in #nav-team what you changed and what happened. That's how we improve the plan.
 
+Your introduction is different: those 3 minutes are yours. Tell the group what today is about in your own words and your own way. Don't read out the goals from the meeting doc.
 You lead the process, not the conclusions. You decide which question comes next, when to dig deeper, and when to move on. You don't decide what the group should think. Lead with questions, not answers.
 
 \## Cruxes and fair restating
