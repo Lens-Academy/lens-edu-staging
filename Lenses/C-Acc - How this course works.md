@@ -28,7 +28,7 @@ We noticed that truly impactful people have deep strategic context and understan
 After finishing this course you will have:
 1. a map of the field: who is doing what, why, and what real roles require
 2. your own view of which approaches could work
-3. the ability to make strong decision which role to apply for or which project to start
+3. the ability to make strong decisions for which role to apply for or which project to start
 4. a plan for your own contribution
 5. many chances to network 
 It will help you . It will also significantly increase your chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
