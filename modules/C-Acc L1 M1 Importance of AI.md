@@ -23,6 +23,8 @@ source:: [[../Lenses/C-Acc L1 M1 - Representative text for each doctrine]]
 # Submodule: 1.2 Scaling laws
 slug:: m1-2-scaling-laws
 
+## Learning Outcome:
+source:: [[../Learning Outcomes/Scope of scaling laws]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Scaling laws]]
 
