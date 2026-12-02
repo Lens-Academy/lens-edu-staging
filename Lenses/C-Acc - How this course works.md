@@ -52,7 +52,7 @@ This is the first run of the course, and some things will change while you take 
 
 #### Text
 content::
-\## 3. How this course works
+\## How this course works
 
 People start this course knowing very different things, so not everyone reads the same pages. You get a list of things you should be able to do, material to learn each one, and questions to check yourself. You spend your time on what you cannot do yet.
 
