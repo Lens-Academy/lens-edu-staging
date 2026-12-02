@@ -33,7 +33,7 @@ content::
 - Signpost: say how much time goes to what (M4).
 
 \## During the meeting
-- Use the meeting doc's questions as a resource, not a script, and keep to time (M3, M8).
+- Follow the meeting plan and keep to time. If something doesn't work for your group, adapt it and tell the team afterwards (M3, M8).
 - Give clear instructions: what, why, how (M4).
 - Ask questions that make people think (M4). Take a share with the seven moves (M4).
 - Before anyone argues against a point, make sure it was restated fairly (M4, M8).
@@ -44,7 +44,7 @@ content::
 - Every participant writes at least one meaningful line in the doc. You can add to it when it helps the group (M1). No AI-generated answers.
 
 \## At the close
-- Give the reflection its full time: aloud, then written, then the feedback form (M8).
+- Give the reflection its full time: written first, then aloud, then the feedback form (M8).
 - Help each person name one next step (M8).
 
 \## After the meeting
