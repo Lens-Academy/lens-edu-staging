@@ -12,9 +12,9 @@ tags:
 ---
 #### Text
 content::
-The Lens Tutor is the same AI tutor your participants use. It can help you prepare too. It can read every lesson of this training and of the course your group is taking, and it can see your group's next session doc and who has said they're coming. Lesson 3.1 asked for 20 to 30 minutes of prep. The Tutor helps you spend them on the parts that matter.
+The Lens Tutor is the same AI tutor your participants use, and it can help you prepare too. It can read every lesson of this training and of the course your group is taking, and it can see your group's next session doc and who has said they're coming. Lesson 3.1 asked for 20 to 30 minutes of prep, and the Tutor helps you spend them on the parts that matter.
 
-You don't need to know the course content before you start facilitating. You need to know how to find it fast. That's what this lesson is for.
+You don't need to know the course content before you start facilitating, but you do need to know how to find it fast, and that's what this lesson is for.
 
 Paste the prompts below into a direct message with the Lens Tutor bot on Slack, or into the chat page on lensacademy.org (sign in first). Fill in the parts in square brackets.
 
