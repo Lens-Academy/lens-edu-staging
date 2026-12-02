@@ -77,7 +77,7 @@ Whenever you mark a Learning outcome as done it will move into your active recal
 [Screenshot of active recall tab]
 Testing yourself with active recall is one of the most efficient ways to actually remember the things you learn.
 The best strategy for actually remembering the things you learn in this course is to Every day, before you start going into the higher levels,  
-It will come back after a few days on the Active recall page, so what you learn in week 1 is still there in week 6. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
+In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
 
 If you are sure you know an outcome, switch on "Exclude from active recall" on its page. You can switch it off again later.
 
