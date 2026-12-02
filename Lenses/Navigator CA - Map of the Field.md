@@ -50,7 +50,7 @@ When a participant asks about an organisation you don't know, you can work it ou
 1. **What is it worried about, and how is its work meant to help?** Look at its strategy or research agenda page, or its entry in the atlas.
 2. **What does it actually produce?** Look at recent papers, posts and projects. For what it's doing now, look at its current job ads.
 3. **Who funds it, and for what?** Many AI safety grants are published, for example on [AISafety.fund](https://aisafety.fund/grants), and they often say more than the organisation's own website.
-4. **Does its work get used?** {==Look at who cites it, builds on it or argues with it.==}{>>{"author":"Steven","timestamp":1796244649011}@@not sure how to make this actionable; web search or AI conversation I guess?<<}
+4. **Does its work get used?** {==Look at who cites it, builds on it or argues with it.==}{>>{"author":"Steven","timestamp":1796244649011}@@not sure how to make this actionable; web search or AI conversation I guess?<<}{>>{"author":"Steven","timestamp":1796244849842}@@so maybe "search for" instead of "look at"<<}
 
 If you ask an AI assistant, check its sources. It will answer every question confidently, even when the public evidence is thin. Leave a blank where you couldn't find out{++{"author":"Steven","timestamp":1796244734870}@@ if the AI's claims were accurate++}, and say so. And stay neutral (7.2): you're helping the group understand an organisation, not rating it.
 
