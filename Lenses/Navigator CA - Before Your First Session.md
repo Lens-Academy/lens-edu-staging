@@ -26,7 +26,7 @@ When you join the Lens Slack, you're added to the team channels, #nav-team and #
 
 To lead a course, the Lens team must approve you for it. You cannot approve yourself. When you sign up for a run you are not yet approved for, the request goes to the team automatically. Wait for their answer.
 
-When the team places you in a group, you get access to the group's private Slack channel. %% To confirm (Turner): the channel's name in Slack and where the facilitator finds it. The Discord version was "your group's name in lowercase with dashes, followed by -group". %%
+Your group gets a private Slack channel when groups are set up. Lens adds you and posts the welcome there. Find it on [/navigate](https://lensacademy.org/navigate) under "Your group's Slack channel".
 
 The Tutor, the Lens bot you talk to in Slack DM, posts a **welcome post** in that channel when it is created. The reminders and surveys below come from the same bot. It lists the course, the members and the meeting time, and it shows you as "(Facilitator)". You do not write it. The team also expects you to add your own short welcome in the channel before session 1, in your own words. %% CA: may change %%
 
