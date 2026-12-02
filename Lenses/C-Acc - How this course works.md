@@ -49,7 +49,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 For the next 6 weeks you will spend between 10 and 40 hours per week on this course. How much time you will spend depends on your availability and prior knowledge. If for any reason you are not able to reach 10 hours per week, please reach out to us, and we will try to find a solution for you.
 
-One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you read about things you already know, but rather spend your time on what you cannot do yet. We therefore built this course on 3 levels:
+One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you read about things you already know, but rather spend your time on what you cannot do yet. We therefore built every week of this course on 3 levels:
 
 - **Level 1** is a set of core readings and exercises. Everyone does those. Finishing them is the minimum requirement to stay in the course and join your weekly group meeting. Always do this first.
 - **Level 2 and 3** consist of 20 to 40 learning outcomes: concepts, ideas, or skills that we and the experts we asked believe everyone in AI-safety should know. Here we want you to skip everything you already know.
