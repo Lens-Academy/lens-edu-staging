@@ -63,7 +63,7 @@ One of our main requirements when building this course was that this program doe
 
 \### Learning outcomes
 
-Every week, levels 2 and 3 you will contain 20-40 learning outcomes, which define concepts, ideas, or skills we want you to be familiar with at the end of the course. Each contains:
+Every
 1. A clear **description** of what it means to have achieved this outcome. It describes what exactly you should be able to do.
 2. The **reasoning** of why it matters to learn this.
 3. A set of **resources and exercises** that teach this outcome
