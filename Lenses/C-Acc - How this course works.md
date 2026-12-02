@@ -55,6 +55,7 @@ content::
 \# How this course works:
 
 One of our main requirements when building this course was that this program doesn't waste your time if you already built a part of your context elsewhere. We don't want to make you spend your time reading think you already know. We therefore built this course on 3 levels
+
 \## How this course works
 
 People start this course knowing very different things, so not everyone reads the same pages. You get a list of things you should be able to do, material to learn each one, and questions to check yourself. You spend your time on what you cannot do yet.

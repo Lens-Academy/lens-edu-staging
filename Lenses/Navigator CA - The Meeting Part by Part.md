@@ -80,6 +80,7 @@ A theory of change is the chain from an action to the outcome it aims at. You do
 Don't judge whether their goal is the right one. Help them see their own chain. Keep it to one step, not a plan.
 
 Next week, ask: "Last week you planned to… How did it go?"
+
 \## Leading without a script
 The case template and the questions in the meeting doc are a resource, not a script. Use none of them, adapt them, or follow them as they are: whatever serves this group today.
 
@@ -132,21 +133,6 @@ Steelmanning is a rhetorical move, not a tool for finding the disagreement. Afte
 
 \## Staying neutral
 Relay the arguments fairly: never make a position look weaker than the people who hold it would put it. You can share your own view: do it late, and say it's yours (7.2).
-
-\## A next step
-Each CA week should leave people a little closer to acting. In the reflection, help each person name one next step and check that it leads somewhere.
-
-%% To check with Slava: this section may move to a later module, near the end of the course. %%
-
-A theory of change is the chain from an action to the outcome it aims at. You don't need to teach it, just walk the chain with them:
-- "What's one thing you'll do this week?"
-- "If that goes well, what happens next? And after that?"
-- "Which step are you least sure about?"
-- If they're stuck, work backward: "Where do you want to end up? What has to happen just before that?"
-
-Don't judge whether their goal is the right one. Help them see their own chain. Keep it to one step, not a plan.
-
-Next week, ask: "Last week you planned to… How did it go?"
 
 \## When it goes wrong
 - **A heated argument** → turn it into finding the crux: "What would have to be true for you to change your mind?"
