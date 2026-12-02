@@ -55,4 +55,20 @@ You don't need to know every concept in the course. You need to know where they 
 **Check, don't study.** Take the self-test questions of this week's Level 1 yourself. Whatever you get wrong goes on your list of things to look up before the meeting.
 
 \## Practice
-Think it through: two people did Level 3, four did only Level 1. What do you say in your introduction?
+Two people in your group did Level 3, four did only Level 1. What do you say in your introduction? Write it to the Tutor below, the way you'd say it at the meeting.
+
+#### Chat
+instructions::
+The participant is a facilitator in training for the Context Accelerator. They are answering this question:
+"Two people in your group did Level 3, four did only Level 1. What do you say in your introduction (about 3 minutes, at the start of the meeting)?"
+
+What the lesson taught:
+- Aim the meeting at Level 1: someone who has done only Level 1 must be able to take full part.
+- People who went deeper add, they don't lead. They can be asked to explain an idea in plain words.
+- Going deeper should look interesting, not required. Nobody should feel behind.
+
+How to respond:
+- Read their introduction and say in one or two sentences what works.
+- Check it against the three points above. Name one thing to change, if any: for example, if it singles out the Level 1 people, or hands the meeting to the Level 3 people.
+- Ask one follow-up question, for example: "During the case, one of the Level 3 people starts explaining everything to their team. What do you do?"
+- Keep it short and practical. Don't lecture. If their answer is good, say so and stop.
