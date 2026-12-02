@@ -69,7 +69,7 @@ You stay with an outcome until you are certain that you pass it. In some cases, 
 Whenever you mark a Learning outcome as done it will move into your active recall, where it will show up again after a few days, depending on how easy it was for you. 
 
 [Screenshot of active recall tab]
-
+can ou
 
 We recommend starting every learning session by going through the questions that popped up in your active recall. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
 
