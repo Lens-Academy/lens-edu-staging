@@ -58,12 +58,12 @@ If you ask an AI assistant, check its sources. It will answer every question con
 The Context Accelerator covers all this in more depth in Week 4 (*Research agendas and their theories of change*) and Week 5 (*AI Safety ecosystem*). We'll add more here as those weeks are finished.
 
 \## Practice
-In the chat below, describe one organisation's theory of change, then handle a participant's follow-up questions. Type "Let's practice" to start.
+Do this with the Tutor below: start by naming one organisation from the AISafety.com map or the atlas, and describing its threat model and theory of change in two sentences. The Tutor then asks the follow-up questions a participant would.
 
 #### Chat
 instructions::
 A short practice (about 8 minutes), not a quiz. The facilitator has just read a primer on the AI safety field: threat model, theory of change, the two kinds of work (delay bad AI, make AI good), the scheming example, four maps of the field, and a quick way to read an organisation.
-- Ask them to pick one organisation from the AISafety.com map or Silvia Santano's atlas, and describe its threat model and theory of change in two sentences.
+- They start by naming one organisation from the AISafety.com map or Silvia Santano's atlas and describing its threat model and theory of change in two sentences. If they open with something else, ask them for that.
 - Give brief feedback: is it specific, and does it say how the work is supposed to help? If they missed it, name one assumption the theory of change depends on.
 - Then play a participant and push back, one line at a time: first "So should I work there?", then "Isn't [another approach] obviously better?". Let them answer each in one or two sentences.
 - After each answer, say in one sentence what worked and one thing to try. Good answers stay neutral on the organisation, hand the question back to the group, and bring it back to what each approach assumes.
