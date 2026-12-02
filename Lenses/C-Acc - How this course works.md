@@ -46,7 +46,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 To make this course as valuable as possible for you, we set ourselves 5 requirements:
 
-1. After finishing the program, you understand and  the major things that someone joining AI safety should know/understand (you have the context)
+1. After finishing the program, you understand and remember the major things that someone joining AI safety should know (you have the context)
     1. This breaks into two parts:
 2. You use what we teach to make AI go well and don't make things worse
     1. You might think this is a given, but we see multiple risks how just teaching a set of concepts could backfire:
