@@ -19,7 +19,7 @@ In earlier courses everyone read the same thing before the meeting. In the Conte
 - **Level 1** is the core. The meeting is built on it.
 - **Levels 2 and 3** go deeper. They are optional, and we encourage people to do them.
 
-Each level is a list of **learning outcomes**: one thing a participant should be able to do, for example "Explain what scheming is". Each has its own page with a short description, readings and self-test questions. Participants read about this in the CA lesson *How this course works*.
+Each level is a list of **learning outcomes**: one thing a participant should be able to do, for example "Explain what scheming is". Each has its own page with a short description, readings and self-test questions. Participants read about this in the Context Accelerator lesson *How this course works*.
 
 %% Link "How this course works" (Lens Edu/Lenses/ConAc - How this course works) once we know the site link (Turner). %%
 

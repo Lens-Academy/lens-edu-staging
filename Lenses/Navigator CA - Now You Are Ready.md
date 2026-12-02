@@ -1,7 +1,7 @@
 ---
 id: 'ad42648f-75c9-41e5-b7fa-532c96141517'
 title: "8.4 Now you are ready"
-tldr: "A 5-minute checklist before each CA meeting, and how to tell us how it went afterwards."
+tldr: "A 5-minute checklist before each Context Accelerator meeting, and how to tell us how it went afterwards."
 summary_for_tutor: "Module 8 lens 4. A checklist for the day or two before (posting cases in the group chat, if cases are chosen there) and for the 5 minutes before the meeting: the meeting doc and its case, the group summary, this week's Level 1 terms, how to split teams and choose cases, the introduction, the extra activity, the feedback form link, the Zoom account and breakout rooms. Then: after each meeting, fill in the facilitator survey and post in #nav-team what worked and what didn't."
 duration_minutes: 5
 authors:

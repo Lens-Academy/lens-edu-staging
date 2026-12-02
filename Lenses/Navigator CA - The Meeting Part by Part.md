@@ -67,7 +67,7 @@ If you find it hard to cut people off in time, swap 1 and 2: writing first keeps
 This order gives the most feedback. And people who said out loud that the meeting was useful come to the next one more engaged.
 
 \## A next step
-Each CA week should leave people a little closer to acting. In the reflection, help each person name one next step and check that it leads somewhere.
+Each Context Accelerator week should leave people a little closer to acting. In the reflection, help each person name one next step and check that it leads somewhere.
 
 %% To check with Slava: this section may move to a later module, near the end of the course. %%
 
