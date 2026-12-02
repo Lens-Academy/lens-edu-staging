@@ -41,7 +41,7 @@ Open with this, in your own warm phrasing:
 
 Then:
 - Draw it out of them. If they can name the mechanism that was (or wasn't) at work, good. That's the recall-then-connect doing its job.
-- They may find none of the six match cleanly. That's fine. Say so. Kosslyn covers sixteen mechanisms and we only pulled six. The point is the recall-then-connect, not a tidy match. If nothing matches, the experience may have been driven by something other than these mechanics — motivation, identity, who they were with — and noticing *that* is itself useful.
+- They may find none of the six match cleanly. That's fine. Say so. Kosslyn covers sixteen mechanisms and we only pulled six. The point is the recall-then-connect, not a tidy match. If nothing matches, the experience may have been driven by something other than these mechanics (motivation, identity, who they were with), and noticing *that* is itself useful.
 - If they treat the mechanisms as abstract, nudge toward a concrete facilitator move: "generation effect" maps directly to "ask before tell."
 - Keep it short: 2 to 4 exchanges. Don't lecture or grade.
 

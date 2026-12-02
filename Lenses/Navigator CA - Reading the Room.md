@@ -16,7 +16,7 @@ Most of what a participant is communicating isn't in their words. Online, the si
 
 - Posture change (leaning in / pulling back)
 - Eye contact (with you, with each other, with the floor)
-- Silence after a question (5 seconds of silence in the right context is gold; in the wrong context is fear)
+- Silence after a question (5 seconds of silence in the right context is gold. In the wrong context it is fear.)
 
 \## Online signals to watch for
 
