@@ -50,13 +50,11 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 **Break (10 min).** Tea, stretch.
 
 **After the break (50 min)**
-1. **Presentations (~18 min).** Each team has 3 minutes: not read from the page, but "here's what I found out". Then 2–3 minutes of questions. Questions come from curiosity, not to catch people out.
-2. **Reflection (~17 min).** The most important part of the meeting. What do people now think about the question, and how do they reason about it? It's about the topic, not about how they feel.
-    - Aloud first: a few people speak, and you restate each argument fairly, in about 20 seconds.
-    - Then everyone writes in the shared doc.
-    - Then the feedback form, a 3-minute speedrun.
-
-%% To check with Slava: the last ~15 minutes after the reflection (18 + 17 = 35 of 50). %%
+1. **Presentations (~27 min).** Each team has 3 minutes: not read from the page, but "here's what I found out". Then questions. Questions come from curiosity, not to catch people out.
+2. **Reflection (~18 min).** The most important part of the meeting. What do people now think about the question, and how do they reason about it? It's about the topic, not about how they feel.
+    - First everyone writes on their own in the meeting doc (~3 min), so each person forms their view before hearing others.
+    - Then aloud (~15 min): a few people speak, and you restate each argument fairly, in about 20 seconds.
+3. **Feedback form (~5 min).** Everyone fills it in at the meeting.
 
 The meeting doesn't try to cover the whole week's material. There's far too much of it. One meeting, one case.
 
@@ -68,7 +66,7 @@ There is no icebreaker: the active recall does that job. And it's not a debate: 
 | Earlier Lens courses | Context Accelerator |
 |---|---|
 | 90 minutes | 120 minutes: 60 work, 10 break, 50 work |
-| Starts with an icebreaker | Starts with active recall, 30 seconds after the hour |
+| Starts with an icebreaker | Starts with written active recall, about 10 seconds after the hour |
 | Discussion of the week's reading | One case per meeting, tied to the week's learning goal |
 | Groups fill in tables in breakout rooms | Teams investigate a case in breakout rooms, then present it to the group |
 | You host: Zoom, breakouts, timer | You host, visit the rooms, and lead the thinking |
