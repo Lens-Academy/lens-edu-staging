@@ -42,7 +42,7 @@ The course is built for people moving into AI safety work, many of them mid-care
 
 We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
 
-\## How this course works:
+\# How this course works:
 
 \## Requirements
 
