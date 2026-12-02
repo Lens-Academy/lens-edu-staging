@@ -50,8 +50,8 @@ To make this course as valuable as possible for you, weFor such a program to be 
 1. After finishing the program, {--{"author":"James agent ready-93's AI","timestamp":1796219785880}@@alumni--}{++{"author":"James agent ready-93's AI","timestamp":1796219785880}@@you++} know/understand the major things that someone joining AI safety should know/understand {--{"author":"James agent ready-93's AI","timestamp":1796219785880}@@(they--}{++{"author":"James agent ready-93's AI","timestamp":1796219785880}@@(you++} have the context)
     1. This breaks into two parts:
         1. We teach the right things
-        2. Our students understand and remember the things we are trying to teach
-2. Our Alumni use what we teach to make AI go well and don't make things worse
+        2. {--{"author":"James agent ready-93's AI","timestamp":1796219791472}@@Our students--}{++{"author":"James agent ready-93's AI","timestamp":1796219791472}@@You++} understand and remember the things we are trying to teach
+2. {--{"author":"James agent ready-93's AI","timestamp":1796219795520}@@Our Alumni--}{++{"author":"James agent ready-93's AI","timestamp":1796219795520}@@You++} use what we teach to make AI go well and don't make things worse
     1. You might think this is a given, but we see multiple risks how just teaching a set of concepts could backfire:
         1. Participants could use their knowledge to rationalize working on whatever suits them best, instead of whats best for the field.
         2. Participants might take the knowledge and context we give them and use it to work on projects speeding up AI capabilities progress, narrowing the window we have to make AI safe.
