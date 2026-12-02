@@ -45,6 +45,8 @@ https://www.youtube.com/shorts/pO0onulviKc
 The belief that more compute will keep buying more capable AI drives much of the AI industry's spending, and many of the arguments that powerful AI could come soon. If you know what that belief rests on, you can weigh those arguments and make sense of news that scaling has slowed.
 
 ## Lenses
+Read Leveraging Scale for the key ideas. If you're unsure how labs now scale beyond pretraining, or whether pretraining has slowed, add Section I, parts 1 to 3, of the 80,000 Hours guide. The rest are optional; if compute-optimal training feels abstract, try the Chinchilla piece, though its numbers are from 2022.
+
 - [[../Lenses/AI Safety Atlas - Capabilities - Leveraging Scale|Leveraging Scale]]: Sutton's bitter lesson, what scaling laws measure and why they are observed patterns rather than laws of nature, Chinchilla's roughly 20 tokens per parameter, and the strong, weak and "scale plus tools" versions of the scaling hypothesis (20 min).
 - [[../Lenses/todd-the-case-for-agi-by-2030|When will AGI arrive? (80,000 Hours)]]: the three ways labs now scale (pretraining, reinforcement learning for reasoning, and letting models think longer), and the case that pretraining slowed because newer drivers took over rather than because it stopped working; read Section I, parts 1 to 3 (October 2026, 15 min).
 - [[../Lenses/incompleteideas-the-bitter-lesson|The Bitter Lesson (Rich Sutton)]]: the original essay arguing from 70 years of AI history that general methods using more computation beat built-in human knowledge (March 2019, 5 min).
