@@ -69,7 +69,6 @@ Every week consists of three levels.
 
 Every Learning outcomes conists of
 - a short description of the outcome and why it matters
-- a map of the outcomes it builds on and the outcomes that build on it
 - lenses that teach it
 - questions to test yourself
 
