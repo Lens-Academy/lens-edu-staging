@@ -79,8 +79,6 @@ Whenever you mark a Learning outcome as done it will move into your active recal
 
 We recommend starting every learning session by going through the questions that popped up in your active recall. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
 
-If you are sure you know an outcome, switch on "Exclude from active recall" on its page. You can switch it off again later.
-
 [^cite-roediger-2006]: Henry L. Roediger and Jeffrey D. Karpicke (2006), *Test-enhanced learning: Taking memory tests improves long-term retention*, [Psychological Science](https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x)
 
 #### Text
