@@ -110,12 +110,6 @@ Besides the meetings, you can join optional activities with people from your coh
 - mastermind groups, small groups that meet regularly to help each other with their goals
 
 
-[https\://safetyapprentice.com/hard-to-get-hired.html](https://safetyapprentice.com/hard-to-get-hired.html) 
-
-
-–
-
-https\://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling
 
 Build your foundational knowledge and AI safety ‘context’ 
 
