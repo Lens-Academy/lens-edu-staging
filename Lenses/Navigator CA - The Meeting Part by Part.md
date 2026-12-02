@@ -36,11 +36,10 @@ content::
     - put people who tend to lead a conversation into different teams;
     - make sure nobody is alone in a team with someone they clearly don't get on with.
 4. **New teams each week.** People get to work with different people.
-5. **Then cases.** The teams choose their cases (see "Choosing cases").
 
 %% A proposal, to check with Slava: the procedure as a whole; group size and what to do with a small group (for example 2 teams of 2); new teams each week. %%
 
-Once you know the group, it's fine to split them your own way. The meeting doc has a short reminder of this procedure.
+Once you know the group, it's fine to split them your own way.
 
 **Choosing cases.** You decide how it happens:
 - a one-minute timer at the meeting;
@@ -112,8 +111,6 @@ Questions you can ask:
 
 \### Steelmanning: a move you can choose
 Steelmanning is a rhetorical move, not a tool for finding the disagreement. After a view has been restated fairly, you can give the argument back in a stronger form than it was first put. Use it when you judge it will help the participants and the group: for example, when a point was dismissed too fast, or someone's idea came out half-formed. Say what you're doing, and check: "Let me put that more strongly. Is that still your point?" Don't use it to push the group towards a view.
-
-**In the reflection, it's the default:** restate every argument in its strongest form.
 
 *Learn more: the learning outcome Finding cruxes, in the C-Acc course.*
 
