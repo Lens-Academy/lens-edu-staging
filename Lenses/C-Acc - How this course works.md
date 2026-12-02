@@ -25,20 +25,20 @@ If you are reading {--{"author":"James's AI","timestamp":1796237008830}@@this--}
 
 We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context passively grows over years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year of working in the field.
 
-After finishing this course you will have:
+After finishing this course, you will have:
 1. a map of the field: who is doing what, why, and what real roles require
 2. your own view of which approaches could work
 3. the ability to make strong decisions for which role to apply for or which project to start
 4. a plan for your own contribution
 5. a network of peers who share the same mission as you
-6. significantly higher chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
+6. significantly higher chances of getting a job in {--{"author":"James's AI","timestamp":1796237016401}@@AI-safety.--}{++{"author":"James's AI","timestamp":1796237016401}@@AI safety.++} (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
 
 
 [^cite-gaspar-2025]: Gergő Gáspár (2025), *Why experienced professionals fail to land high-impact roles*, [EA Forum](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)
 
 \## Who it is for
 
-The course is built for people moving into AI safety work, many of you are mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
+The course is built for people moving into AI safety {--{"author":"James's AI","timestamp":1796237020234}@@work, many--}{++{"author":"James's AI","timestamp":1796237020234}@@work. Many++} of you are mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
 
 \## How this course works:
 
