@@ -75,7 +75,7 @@ You stay with an outcome until you are certain that you pass it. In some cases, 
 
 Whenever you mark a Learning outcome as done it will move into your active recall, where it will show up again after a few days, depending on how easy it was for you. 
 [Screenshot of active recall tab]
-The best strategy for actually remembering the things you learn in this course is to Every day, before you start going into the higher levels,  
+We recommend starThe best strategy for actually remembering the things you learn in this course is to Every day, before you start going into the higher levels,  
 In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
 
 If you are sure you know an outcome, switch on "Exclude from active recall" on its page. You can switch it off again later.
