@@ -1,6 +1,6 @@
 ---
 id: '307d8de9-a8b7-4026-8e5a-24ccec4bd0b9'
-slug: conac-l3-m5-ai-safety-ecosystem
+slug: c-acc-m5-lvl3
 title: "Level 3"
 tags:
   - wip

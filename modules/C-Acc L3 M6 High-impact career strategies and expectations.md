@@ -1,6 +1,6 @@
 ---
 id: '031a2f91-67a2-46ea-8910-77bdbf3bd43b'
-slug: conac-l3-m6-high-impact-career-strategies-and-expectations
+slug: c-acc-m6-lvl3
 title: "Level 3"
 tags:
   - wip
