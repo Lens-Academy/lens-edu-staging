@@ -53,7 +53,7 @@ Read Leveraging Scale for the key ideas. If you're unsure how labs now scale bey
 - [[../Lenses/intelligence-deep-dive-two-the-scaling-era|The Scaling Era (AI100)]]: a more sceptical view from Stanford's AI100 panel: scaling laws predict loss well but real-world abilities less reliably, and the scaling era may be ending; read the opening and the last section, "Scaling and the Future of AI" (5 min).
 - [[../Lenses/ord-how-well-does-rl-scale|How Well Does RL Scale? (Toby Ord)]]: the case that reinforcement learning turns compute into capability far less efficiently than pretraining did, leaving inference compute as the main lever, with rising costs per use (October 2025, 10 min).
 - [[../Lenses/AIF2 - Scaling Laws|Chinchilla's Wild Implications]]: nostalgebraist's walk through the Chinchilla scaling law, showing why 2022's largest models had too many parameters for their data, and whether we are running out of text; more technical, with 2022 numbers (15 min).
-- [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI scaling continue through 2030?]] (Noah's CG list 🟢)
+- [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI scaling continue through 2030?]] %% Noah's CG list 🟢 %%
 
 ## Tests
 #### Question: Open
