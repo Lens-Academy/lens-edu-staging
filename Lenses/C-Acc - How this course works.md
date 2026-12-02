@@ -72,9 +72,6 @@ Every learning outcome consists of
 
 You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
 
-\## This is a beta
-
-This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us. We use your feedback to fix the course during this run and after it.
 \### Active recall
 
 Whenever you mark a Learning outcome as done it will move into your active recall, where it will show up again after a few days, depending on how easy it was for you. 
