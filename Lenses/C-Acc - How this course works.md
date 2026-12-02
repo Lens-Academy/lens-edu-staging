@@ -60,7 +60,7 @@ One of our main requirements when building this course was that this program doe
 
 \### Levels
 
-The course has six units, one a week. Each unit has up to three levels:
+Every week (called The course has six units, one a week. Each unit has up to three levels:
 
 - **Level 1** is a set of core readings. Start each unit with it.
 - **Level 2** is a list of learning outcomes that go deeper into the unit's topic.
