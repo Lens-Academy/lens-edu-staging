@@ -45,7 +45,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 \## Requirements
 
-When building tFor such a program to be valuable, we see 4 requirements:
+When building this course, we set ourselvesFor such a program to be valuable, we see 4 requirements:
 
 1. After finishing the program, alumni know/understand the major things that someone joining AI safety should know/understand (they have the context)
     1. This breaks into two parts:
