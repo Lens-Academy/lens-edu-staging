@@ -16,7 +16,7 @@ You now have the baseline. The rest is practice.
 
 A few last things worth knowing:
 - **Your first meeting will not go like you planned.** That's normal. Run it anyway, and look back on it honestly afterwards.
-- **Keep a tiny journal.** After each meeting: one thing that worked, one thing to try differently next time. Five minutes. Over a course, this is worth more than re-reading this training.
+- **Keep a tiny journal.** After each meeting: one thing that worked, one thing to try differently next time. Five minutes. Over the six weeks, this is worth more than re-reading this training.
 - **Talk to other facilitators.** Compare notes in #nav-team. Most of the best facilitation moves are learned from other facilitators describing what they tried.
 - **Be kind to yourself.** This is a craft. You will be bad at it before you are good at it. So is everyone.
 
