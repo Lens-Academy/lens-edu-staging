@@ -35,7 +35,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 \## This is a beta
 
-This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us, for example through your navigator. We use your feedback to fix the course during this run and after it.
+This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us, for example through your facilitator. We use your feedback to fix the course during this run and after it.
 
 [^cite-gaspar-2025]: Gergő Gáspár (2025), *Why experienced professionals fail to land high-impact roles*, [EA Forum](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)
 

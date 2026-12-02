@@ -2,7 +2,7 @@
 id: 'ed9ff2fd-ed84-452c-b0a8-7d805c4a6fbd'
 title: "Your week"
 tldr: "Six units, one a week, with a two-hour group meeting each week. Optional activities help you meet more people in your cohort."
-summary_for_tutor: "Practical overview of the Context Accelerator: the six unit topics, start date and holiday break, the weekly 2-hour group meeting run by a navigator, and optional activities (1-on-1s, lightning talks, mastermind groups). No questions."
+summary_for_tutor: "Practical overview of the Context Accelerator: the six unit topics, start date and holiday break, the weekly 2-hour group meeting run by a facilitator, and optional activities (1-on-1s, lightning talks, mastermind groups). No questions."
 reading_minutes: 2
 tutor_minutes: 0
 tags: [wip]
@@ -24,7 +24,7 @@ The course starts on 7 December and pauses for two weeks over the holidays.
 
 \## Your group
 
-Each week you meet your group for two hours. A navigator runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
+Each week you meet your group for two hours. A facilitator runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
 
 \## Optional activities
 
