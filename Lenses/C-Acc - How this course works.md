@@ -47,6 +47,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 One of our main requirements wh
 
 
+
 \## Requirements
 
 To make this course as valuable as possible for you, we set ourselves the following 4 requirements:
