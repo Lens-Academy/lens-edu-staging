@@ -34,7 +34,7 @@ After finishing this course you will have:
 6. Significantly higher chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
 
 %%
-@james please make this an 
+@james please make this an embed
 https\://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling
 
 Build your foundational knowledge and AI safety ‘context’ 
