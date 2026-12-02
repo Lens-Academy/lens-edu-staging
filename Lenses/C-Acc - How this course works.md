@@ -43,6 +43,68 @@ The course is build for people moving into AI safety work, many of them mid-care
 We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
 
 
+## Requirements
+
+For such a program to be valuable, we see 4 requirements:
+
+1. After finishing the program, alumni know/understand the major things that someone joining AI safety should know/understand (they have the context)
+    1. This breaks into two parts:
+        1. We teach the right things
+        2. Our students understand and remember the things we are trying to teach
+2. Our Alumni use what we teach to make AI go well and don't make things worse
+    1. You might think this is a given, but we see multiple risks how just teaching a set of concepts could backfire:
+        1. Participants could use their knowledge to rationalize working on whatever suits them best, instead of whats best for the field.
+        2. Participants might take the knowledge and context we give them and use it to work on projects speeding up AI capabilities progress, narrowing the window we have to make AI safe.
+        3. Finally, we want our alumni to take action. If they don't use their knowledge, then we could have just as well not taught them.
+3. The program doesn't waste the time of people who already built a part of their context elsewhere
+    1. We expect to have participants with various levels of prior context. A failure would be if we made everyone go through exactly the same readings. People who already know and understand a certain concept should not be forced to read the same things as someone who has never heard about it.
+4. The program can be taken part-time and remotely
+    1. We believe that much of the value of this program will come from providing context to mid-career and senior professionals who want to contribute to AI safety. Those people tend to have jobs and families, and can't easily attend a multi-week full-time program away from home.
+5. The program doesn't make participant study things which are irrelevant for their future work
+    1. We want this program to be the foundation from which people can specialize. It should be valuable, whether alumni go on to work in research, ops, or governance.
+
+## Solution
+
+On the 7th of December we will launch a public beta of the Context Accelerator. It will run for 6 weeks with participants spending between 15 and 50 hours per week, depending on their availability and prior knowledge.
+
+The Context Accelerator will consist of:
+
+1. A **core learning journey**, containing readings and exercises to help participants (1) develop careful strategic thinking in AI safety, (2) practice productive discussion, and (3) find where they can have the most impact.
+2. A **knowledge graph** with the core concepts, ideas, and elements of the AI-safety field. Each of it's nodes containing a set of tests for participants to estimate how well they understand it and resources to go deeper into those they are less familiar with.
+3. A set of **optional activities** (e.g. structured networking, expert talks, mastermind groups,...) to further immerse participants into the field.
+4. A **context exam**, testing whether participants know the AI-safety field well enough for us to be confident to call them an alumni.
+
+Each of those components is designed to address one or more of the requirements defined above.
+
+### Core learning journey
+
+This part of the context accelerator is structured roughly like a standard online course. Every week, participants will spend about ten hours going through a set of readings, exercises, and a facilitated group meeting. Importantly, this is not the place where we teach most of the object level knowledge about AI-safety. In this part we mainly focus on requirement 2: _"Our Alumni use what we teach to make AI go well and don't make things worse"_. We break this down into three groups of skills and behaviors we want our participants to take away. After finishing the core learning journey:
+
+1. Participants approach AI-safety with a truth-seeking and epistemically rigorous attitude.
+    1. We try to convey this by having participants practice discussion norms (e.g. cruxing, steelmaning) and conveying the pre-paradigmatic nature of the field throughout our readings
+2. Participants choose projects that robustly steer the future towards positive long-term outcomes
+    1. This might include concepts like: ToC thinking, Backchaining, ITN, counterfactual, assumptions, risks, tests, security mindset, backfire risks, red-teaming, preventing rationalization. Importantly, we put a large focus onto conveying to students how easy it is to accidentally make things worse. (e.g. working on a "safety" project that ends up increasing capabilities)
+3. Participants start contributing to AI-safety
+    1. This is partially just about making participants excited to act. But we also help participants find their place by telling them about the jobs/programs/opportunities that exist and having them research the requirements for the ones they might be a fit for. We additionally help participants to "get the ball rolling" by having them produce a tangible output during the exercise sections of this part, which they can publish and thereby use as an initial contribution and work-sample for applications.
+
+### Knowledge graph
+
+The knowledge graph is the place where we transmit most of the object level knowledge about AI-safety. It is build to achieve requirement 1: *After finishing the program, alumni know/understand the major things that someone joining AI safety should know/understand (they have the context)* while not breaking requirement 3: *The program doesn't waste the time of people who already built a part of their context elsewhere*. 
+
+Every week students will be presented with 20-40 nodes, which define concepts, ideas, or skills we want them to be familiar with at the end of the course. For people more experienced with course creation, you could think of those nodes as individual learning outcomes. Each contains:
+1. A clear **description** of what it means to have achieved this outcome. It describes what exactly students should be be able to do.
+2. The **reasoning** of why it matters to learn this.
+3. A set of **resources and exercises** that teach this outcome
+4. A set of about 10 **questions** that test for this outcome
+
+Students stay with an outcome until they are certain that they pass it. In some cases, this means that they move on immediately after reading the description (not wasting their time studying things they already know). In most other cases, they can use the resources and exercises to build their knowledge, and the tests to assess how well they are doing.
+
+We create the set of outcomes in multiple steps: 
+1. We reached out to a set of experts, asking them what they think everybody joining AI-safety should know. 
+2. We then manually combined their answers into a big list of concepts, ideas, and skills 
+3. Web defined each one and extracted the main concepts, ideas, and skills from it. 
+
+
 
 
 \### This is a beta
