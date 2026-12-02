@@ -44,6 +44,8 @@ This node covers the main terms people use for advanced AI, and how loosely they
 People use words like "AGI" and "superintelligence" in very different senses. If you know the main senses, you can tell whether a forecast, announcement or argument is really saying something about what AI can do, or is just using a word differently.
 
 ## Lenses
+Read the Toner article for the different senses of AGI, and the AISafety.info article for the other terms in the summary. If more context would help, add the "Defining and Measuring AGI" lens. If you're unsure what the executive order does with the term "Super Intelligence", skim its section 3. The other links are optional.
+
 - [[../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]: why "human-level at what?" has no single answer, why consciousness is set aside, OpenAI's economic-work definition, and AGI, transformative AI and superintelligence placed on two axes, capability and generality (30 min).
 - [[../Lenses/toner-the-term-agi-is-almost-useless-at-this-point|The term "AGI" is almost useless at this point (Helen Toner, Rising Tide)]]: how today's uneven systems meet some definitions of AGI and miss others, so claims that AGI is "here" or "a decade away" can both be true, and what terms to use instead (April 2026, 10 min).
 - [[../Lenses/aisafety-what-are-the-differences-between-agi-transformative-ai-and-superintelligence|What are the differences between AGI, transformative AI, and superintelligence? (AISafety.info)]]: a short glossary of the main terms and their variants, including human-level AI and why it fits AI with uneven skills badly (2026, 8 min).
