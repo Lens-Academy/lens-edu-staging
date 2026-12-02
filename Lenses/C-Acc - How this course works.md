@@ -56,7 +56,7 @@ To make this course as valuable as possible for you, we set ourselves the follow
 
 \## What you will do
 
-For the next 6 weeks you will spend between 15 and 50 hours per week, depending on your availability and prior knowledge.
+For the next 6 weeks you will spend between 10 and 40 hours per week, depending on your availability and prior knowledge. If for any reason you are not able to spend at least 10 hours per week, please reach out to us (Lens team), and we can see if we can find a solution for you.
 
 The Context Accelerator will consist of:
 
