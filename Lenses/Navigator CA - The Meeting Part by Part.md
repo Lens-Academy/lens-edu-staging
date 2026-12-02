@@ -53,7 +53,7 @@ Two teams can take the same position or approach, since that can make the discus
 \## The reflection
 The most important part of the meeting. Give it its full time, and don't let the presentations eat into it.
 
-What do people now think about the question, and what has changed for them since the start of the meeting?
+What do people now think about the question, and how do they reason about it? Watch the reasoning: it matters more than the conclusion. People also look back at their own goals: how far did this meeting move them, and what has changed for them since the start?
 
 The order:
 1. **In writing (~3 min).** Everyone writes their view in the meeting doc on their own. Each person forms their own view before hearing the others.
