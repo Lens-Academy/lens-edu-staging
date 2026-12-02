@@ -66,6 +66,20 @@ If you find it hard to cut people off in time, swap 1 and 2: writing first keeps
 
 This order gives the most feedback. And people who said out loud that the meeting was useful come to the next one more engaged.
 
+\## A next step
+Each CA week should leave people a little closer to acting. In the reflection, help each person name one next step and check that it leads somewhere.
+
+%% To check with Slava: this section may move to a later module, near the end of the course. %%
+
+A theory of change is the chain from an action to the outcome it aims at. You don't need to teach it, just walk the chain with them:
+- "What's one thing you'll do this week?"
+- "If that goes well, what happens next? And after that?"
+- "Which step are you least sure about?"
+- If they're stuck, work backward: "Where do you want to end up? What has to happen just before that?"
+
+Don't judge whether their goal is the right one. Help them see their own chain. Keep it to one step, not a plan.
+
+Next week, ask: "Last week you planned to… How did it go?"
 \## Leading without a script
 The case template and the questions in the meeting doc are a resource, not a script. Use none of them, adapt them, or follow them as they are: whatever serves this group today.
 
