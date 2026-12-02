@@ -11,7 +11,7 @@ tags: [wip]
 #### Text
 content::
 
-Welcome to the {--{"author":"James agent ready-93's AI","timestamp":1796219764159}@@context accelerator.--}{++{"author":"James agent ready-93's AI","timestamp":1796219764159}@@Context Accelerator.++} We are very excited to have you here!
+Welcome to the Context Accelerator. We are very excited to have you here!
 
 My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this text I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
 
