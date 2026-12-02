@@ -39,6 +39,8 @@ Understand what it means for an AI system to be aligned: that it is trying to do
 Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.
 
 ## Lenses
+Read the Christiano article for what alignment means and how it differs from capability. If you're unsure which example failures come from alignment and which from capability, watch the video. The rest go beyond this node and are optional, though the opening of the Greenblatt post shows why alignment and capability failures can be hard to tell apart.
+
 - [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]: Google DeepMind's short talk on what alignment means, why a capability failure (robots falling over) differs from a system competently pursuing the wrong goal, with the boat race, a sycophantic chatbot and a coding agent writing easy tests (video, 9 min).
 - [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]: Paul Christiano's definition of an aligned AI as one trying to do what its operator wants, and why more knowledge or ability makes it a better assistant but not a more aligned one (2018, 6 min).
 - [[../Lenses/AI Safety Atlas - Risks - Misalignment Risks|Misalignment Risks]]: why an intelligent system needn't care what we want, and specification gaming from Tetris to chess-hacking reasoning models, with why it gets more dangerous as systems get more capable; read from the start through "Specification Gaming" (15 min).
