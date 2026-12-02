@@ -32,7 +32,7 @@ After finishing this course you will have:
 4. a plan for your own contribution
 5. a network of peers who share the same mission as you
 6. Significantly higher chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
-7. the ability to have have a longer conversation at an AI safety conference, with the other person noticing that you understand the core problems and the possible solutions ([^cite-beard-2026]
+7. the ability to have have a longer conversation at an AI safety conference, with the other person noticing that you understand the core problems and the possible solutions (Matt Beard, a career advisor at 80,000 Hours argued [^cite-beard-2026]
 
 \### What you will get
 
