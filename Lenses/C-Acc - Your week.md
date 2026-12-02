@@ -1,7 +1,7 @@
 ---
 id: 'ed9ff2fd-ed84-452c-b0a8-7d805c4a6fbd'
 title: "Your week"
-tldr: "Work through the unit's levels during the week, then meet your group for two hours to discuss it. Optional activities help you meet the people in your cohort."
+tldr: "Six units, one a week, with a two-hour group meeting each week. Optional activities help you meet more people in your cohort."
 summary_for_tutor: "Practical overview of a week in the Context Accelerator: the six unit topics, self-study, the weekly 2-hour group meeting, optional activities and the holiday break. No questions."
 reading_minutes: 2
 tutor_minutes: 0
