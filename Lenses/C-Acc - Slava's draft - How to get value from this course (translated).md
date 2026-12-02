@@ -7,7 +7,7 @@ reading_minutes: 10
 tutor_minutes: 0
 tags: [wip]
 ---
-%% Temporary review lens (Elias, 2 Dec 2026): Slava's "kick-off" draft from the Meetings Google Doc (https://docs.google.com/document/d/1g4nYwUh5dQuVxm6cLnWsgxpbhmWRk-KOAn9npb-Z86s/edit?tab=t.nwm4we3yiqq3). English parts are copied unchanged. Russian parts are translated by ready-93. Her notes to herself are marked "[note]". The two images and the empty placeholders were not copied. Several passages are copied from "How to speedrun your AI safety job search and upskilling" (EA Forum), so this text cannot ship as it is. Delete this lens before launch. %%
+%% Temporary review lens (Elias, 2 Dec 2026): Slava's "kick-off" draft from the Meetings Google Doc (https://docs.google.com/document/d/1g4nYwUh5dQuVxm6cLnWsgxpbhmWRk-KOAn9npb-Z86s/edit?tab=t.nwm4we3yiqq3). English parts are copied unchanged. Russian parts are translated by ready-93. Her notes to herself are marked "[note]". The two images are copied from the doc's export. The empty placeholders were not copied. Several passages are copied from "How to speedrun your AI safety job search and upskilling" (EA Forum), so this text cannot ship as it is. Delete this lens before launch. %%
 
 #### Text
 content::
@@ -22,7 +22,7 @@ But here are two interrelated questions that have to be considered in order for 
 
 They might feel a bit abstract at first but let’s follow the logic of their appearance to get a sense of what they ask and why.
 
-*[image 1 from the doc, not copied]*
+![Meme: I know you know what I wanna know, and I want you to know I know you know](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/C-Acc%20-%20Slava%20kickoff%20meme%20know.jpg)
 
 **What does it take to get an AI safety job**
 
@@ -118,7 +118,7 @@ Lastly, I want to acknowledge how stressful job searching can be, particularly i
 
 But if you’ve made it this far, kudos to you for trying to keep people safe and make AI go well. If we’re right about the risks AI might pose, this could be one of the most important moments in human history for thoughtful people to shape decisions about the technology. You should feel proud that you’re paying attention to these problems and looking for ways to contribute. From here, you need to get good and be known.
 
-*[image 2 from the doc, not copied]*
+![Meme: smiling at 'getting a job', crying at 'having to work'](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/C-Acc%20-%20Slava%20kickoff%20meme%20job.jpg)
 
 *[note] How the course helps with all this*
 
