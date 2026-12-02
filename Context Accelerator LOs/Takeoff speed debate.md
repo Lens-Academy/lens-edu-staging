@@ -61,6 +61,8 @@ This node is about the debate over how fast AI will go from roughly human-level 
 How fast AI improves once it reaches human level decides whether we get warning signs and time to fix problems before they become dangerous. If you know both sides of this debate, you can see which plans depend on having that time, and why people's views of AI risk differ.
 
 ## Lenses
+Read the "Speed" section of the Atlas, then Christiano from the start through "The basic argument" and his last section, "Why does this matter?" (written in 2018). If the arguments for a fast takeoff are new to you, add the Atlas's "Takeoff Arguments" section. If you doubt that a slow takeoff could still go badly, read the fourth link. The rest are optional.
+
 - [[../Lenses/AI Safety Atlas - Capabilities - Takeoff|Takeoff]]: an overview of the slow-versus-fast debate, speed versus continuity, hardware and data overhangs, the automating-research loop, and why takeoff speed decides whether safety problems can be fixed as they appear (AI Safety Atlas) (20 min).
 - [[../Lenses/paul-christiano-takeoff-speeds|Takeoff Speeds]]: the case for a slow, continuous takeoff, from its leading proponent: why "slow" means AI changes the world sooner, the four-year-doubling definition, his replies to the human–chimp, key-insight and self-improvement arguments, and what each view means for strategy (Paul Christiano, February 2018) (25 min).
 - [[../Lenses/yudkowsky-hard-takeoff|Hard Takeoff (LessWrong)]]: the case for a fast, discontinuous takeoff, from its leading proponent: self-improvement that either fizzles or goes "FOOM", the small human–chimp brain gap, hardware overhang, and AI doing AI theory (Eliezer Yudkowsky, December 2008, 15 min).
