@@ -17,20 +17,20 @@ In Weeks 4 and 5 your group explores who works on AI safety, what they do and wh
 
 \## Two words the course uses
 - **Threat model:** a specific story of how AI could cause harm. A good one shows where you could step in to stop it.
-- **Theory of change:** how a piece of work is supposed to lead to the result {++{"author":"Steven","timestamp":1796244995821}@@you++}{--{"author":"Steven","timestamp":1796244976066}@@it--} want{--{"author":"Steven","timestamp":1796245001738}@@s--}{>>{"author":"Steven","timestamp":1796245872614}@@unsure what "it" refers to<<}, and which assumptions that chain depends on.
+- **Theory of change:** how a piece of work is supposed to lead to the result you want{>>{"author":"Steven","timestamp":1796245872614}@@unsure what "it" refers to<<}, and which assumptions that chain depends on.
 
-Participants meet both{++{"author":"Steven","timestamp":1796243554024}@@ concepts++} in Week 2. Most questions about an organisation come down to these two: what is {++{"author":"Steven","timestamp":1796245036636}@@the organisation++}{--{"author":"Steven","timestamp":1796245035420}@@it--} worried about, and how is its work supposed to help?
+Participants meet both concepts in Week 2. Most questions about an organisation come down to these two: what is the organisation worried about, and how is its work supposed to help?
 
 \## Two kinds of work
-One simple way to {~~{"author":"Steven","timestamp":1796243708342}@@sort~>divide~~} the field:
-- **Delay bad AI:** change when, whether and under what conditions dangerous systems are built or released. For example: international agreements, ways to check that {++{"author":"Steven","timestamp":1796243783132}@@such agreements are++}{--{"author":"Steven","timestamp":1796243781156}@@they're--} kept, and tests of whether a system is too dangerous to deploy.
-- **Make AI good:** find ways to build and use AI without the outcomes we're worried about. For example: how {~~{"author":"Steven","timestamp":1796245048562}@@models acquire their~>to make models acquire the intended~~} goals, how to supervise systems that outperform us, and how to stop a misaligned system from causing harm.
+One simple way to divide the field:
+- **Delay bad AI:** change when, whether and under what conditions dangerous systems are built or released. For example: international agreements, ways to check that such agreements are kept, and tests of whether a system is too dangerous to deploy.
+- **Make AI good:** find ways to build and use AI without the outcomes we're worried about. For example: how to make models acquire the intended goals, how to supervise systems that outperform us, and how to stop a misaligned system from causing harm.
 
-Some work does both, and there are other ways to draw the line. {=={~~{"author":"Steven","timestamp":1796245090754}@@Either way==}~>In each case~~}{>>{"author":"Steven","timestamp":1796244010737}@@slightly unclear which two ways are meant<<}, the question to keep asking is: *how does this actually help us get to the future we want?* The answer isn't always obvious. A safety technique can also make systems more capable, and an agreement can be hard to enforce even when everyone wants it.
+Some work does both, and there are other ways to draw the line. {==In each case{>>{"author":"Steven","timestamp":1796244010737}@@slightly unclear which two ways are meant<<}, the question to keep asking is: *how does this actually help us get to the future we want?* The answer isn't always obvious. A safety technique can also make systems more capable, and an agreement can be hard to enforce even when everyone wants it.
 
 \## One problem, four answers
 Researchers who agree on a threat can still disagree on what to do about it. Take **scheming**: an AI system hiding that it's misaligned so that no one steps in.
-- **Alignment{--{"author":"Steven","timestamp":1796244109781}@@ techniques--}:** train systems so that scheming doesn't develop.
+- **Alignment:** train systems so that scheming doesn't develop.
 - **Interpretability:** look inside the model for the computations behind scheming.
 - **Evaluations:** bring scheming out under controlled conditions, and find out which systems are capable of it.
 - **AI control:** use a possibly scheming system in a way that stops it causing serious harm, even if it tries.
@@ -52,7 +52,7 @@ When a participant asks about an organisation you don't know, you can work it ou
 3. **Who funds it, and for what?** Many AI safety grants are published, for example on [AISafety.fund](https://aisafety.fund/grants), and they often say more than the organisation's own website.
 4. **Does its work get used?** {==Look at who cites it, builds on it or argues with it.==}{>>{"author":"Steven","timestamp":1796244649011}@@not sure how to make this actionable; web search or AI conversation I guess?<<}{>>{"author":"Steven","timestamp":1796244849842}@@so maybe "search for" instead of "look at"<<}
 
-If you ask an AI assistant, check its sources. It will answer every question confidently, even when the public evidence is thin. Leave a blank where you couldn't {~~{"author":"Steven","timestamp":1796245404983}@@find out~>verify the AI's claims~~}, and say so. And stay neutral (7.2): you're helping the group understand an organisation, not rating it.
+If you ask an AI assistant, check its sources. It will answer every question confidently, even when the public evidence is thin. Leave a blank where you couldn't verify the AI's claims, and say so. And stay neutral (7.2): you're helping the group understand an organisation, not rating it.
 
 \## More to come
 The Context Accelerator covers all this in more depth in Week 4 (*Research agendas and their theories of change*) and Week 5 (*AI Safety ecosystem*). We'll add more here as those weeks are finished.
