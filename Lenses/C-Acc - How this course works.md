@@ -34,7 +34,7 @@ Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can h
 - a map of the field: who is doing what, why, and what real roles require
 - your own view of which approaches could work
 - a plan for your own contribution
-- many chances 
+- many chances to network 
 
 \### Who it is for
 
