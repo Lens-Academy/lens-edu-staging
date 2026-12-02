@@ -10,7 +10,7 @@ tags:
 ---
 #### Text
 content::
-The course meeting templates you'll be running aren't arbitrary. The structures inside them — silent think-time before discussion, breakouts before main-room shares, the AI tutor conversations participants have before the meeting — are doing specific cognitive work. This section is about *why*, so you understand the templates well enough to follow them without flattening them, and to deviate intelligently when something goes off-plan.
+The course meeting templates you'll be running aren't arbitrary. The structures inside them (silent think-time before discussion, breakouts before main-room shares, the AI tutor conversations participants have before the meeting) are doing specific cognitive work. This section is about *why*, so you understand the templates well enough to follow them without flattening them, and to deviate intelligently when something goes off-plan.
 
 If you only memorise one structural pattern from this whole course, make it this one.
 

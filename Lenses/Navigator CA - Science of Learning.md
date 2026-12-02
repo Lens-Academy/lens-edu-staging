@@ -47,4 +47,4 @@ Then:
 
 If there's room, one good extension: "If a participant told you the session feels harder than just reading the chapter would be, what would you say back in two sentences?" (This is desirable difficulty: the discomfort is the mechanism, not a bug.)
 
-Close by connecting it forward: the test of whether they've internalised the science is whether they can use it to explain real learning experiences from their own life — and, soon, their participants'.
+Close by connecting it forward: the test of whether they've internalised the science is whether they can use it to explain real learning experiences from their own life (and, soon, their participants').
