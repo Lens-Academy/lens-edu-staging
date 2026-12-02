@@ -62,7 +62,7 @@ The Context Accelerator will consist of:
 
 1. A **core learning journey**, containing readings and exercises to help you (1) develop your strategic thinking in AI safety, (2) practice productive discussion, and (3) find where you can have the most impact.
 2. A **knowledge graph** with the core concepts, ideas, and elements of the AI-safety field. Each of its nodes contains a set of tests for you to estimate how well you understand it and resources to go deeper into those you are less familiar with.
-3. A set of **optional activities** (e.g. structured networking, expert talks, mastermind groups,...) to further immerse you in the field.
+3. A set of **optional activities** (e.g. structured networking, expert talks, mastermind groups,...) to further customize  immerse you in the field.
 4. A **context exam**, testing whether you know the AI-safety field well enough for us to be confident to call you an alum.
 
 Each of those components is designed to address one or more of the requirements defined above.
