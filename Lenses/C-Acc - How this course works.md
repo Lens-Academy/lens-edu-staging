@@ -56,7 +56,7 @@ To make this course as valuable as possible for you, we set ourselves the follow
 
 \## What you will do
 
-For the next 6 weeks you wil spending between 15 and 50 hours per week, depending on your availability and prior knowledge.
+For the next 6 weeks you will spend between 15 and 50 hours per week, depending on your availability and prior knowledge.
 
 The Context Accelerator will consist of:
 
