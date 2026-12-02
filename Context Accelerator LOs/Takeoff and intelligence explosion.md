@@ -38,6 +38,12 @@ Understand the idea that AI could rapidly improve itself once it can do AI resea
 - "'The singularity' always means the same thing."
 
 %% Not covered here: what AGI and superintelligence mean ([[AGI and superintelligence]]); how close AI is to automating AI research ([[Automated AI research]]); fast vs. slow takeoff and the objections to an intelligence explosion ([[Takeoff speed debate]]). %%
+## Self-check
+Could you explain why some people expect AI to improve very fast once it can do AI research, and what might slow that down?
+- Yes, and I have my own view on how fast it would go and why. → mastered
+- I know the basic argument, but not the strongest objections. → check
+- I've heard words like "the singularity" or "foom", but I couldn't explain the argument. → prime
+- It's new to me. → learn
 
 ## Requires
 - [[AGI and superintelligence]]

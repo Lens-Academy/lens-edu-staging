@@ -37,6 +37,11 @@ Understand how AI progress can be measured by how long the tasks are that AI age
 - "The line is straight, so the horizon grows by the same number of hours each year."
 
 %% Not covered here: what frontier systems can do now ([[Current AI capabilities]]); how benchmarks work and their general limits (Benchmarks); using the trend to argue AGI is near ([[Arguments for short timelines]]). %%
+## Self-check
+If someone showed you METR's graph of the length of tasks AI can do, could you say what it shows, what it doesn't, and roughly where the line is today?
+- Yes, all three. → mastered
+- I know roughly what it shows, but not its limits or today's numbers. → check
+- I haven't seen it, or I couldn't explain it. → learn
 
 ## Requires
 

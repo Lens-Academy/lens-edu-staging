@@ -28,6 +28,11 @@ Understand what it means for an AI system to be aligned: that it is trying to do
 - "Any bad behaviour is just a skill gap that more training will fix."
 
 %% Not covered here: the different senses of "alignment" (Definitions of AI alignment); whose goals AI should be aligned with (Alignment to whom); why an AI can understand what we want without caring about it (Understanding vs. caring). %%
+## Self-check
+When an AI does something its makers didn't want, how easily can you tell whether it's an alignment problem or a capability bug?
+- Easily, and I could explain why a smarter AI isn't automatically a safer one. → mastered
+- I know the difference in principle, but real cases would be hard to call. → check
+- I'm not sure what the difference is. → learn
 
 ## Requires
 
