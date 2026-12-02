@@ -5,7 +5,7 @@ title: "Level 2"
 tags:
   - wip
 ---
-# Submodule: 2.1 What is the worry about advanced AI, and who shares it?
+# Submodule: 2.1 The worry about AI
 slug:: 2-1-what-is-the-worry
 
 ## LO: [[../Context Accelerator LOs/AGI and superintelligence]]
