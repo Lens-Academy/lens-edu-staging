@@ -43,10 +43,8 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 120 minutes: **60 minutes of work, a 10-minute break, 50 minutes of work**. The same every week.
 
 **Before the break (60 min)**
-1. **Active recall (10 min).** Start 30 seconds after the hour, and don't wait for latecomers. Short written questions, answered fast. It's meant to be hard: people work their brains from the first minute.
-2. **Your introduction (~3 min).** Why are we here today, and what will we do? This is where you set the tone. %% To check with Slava: is there still an introduction after the recall? %%
-3. **A short extra activity (optional, 10 min).** If you skip it, its time goes to the case.
-4. **The case (~37 min).** The heart of the meeting. Teams work in breakout rooms on one case tied to this week's learning goal, for example: "Someone wants to work in AI safety evals. Investigate two organizations and help them decide." You visit the rooms and keep the time.
+1. **Active recall (~10 min).** Start about 10 seconds after the hour, and don't wait for anyone. Everyone writes in the meeting doc: short questions about the week's reading, answered fast. Latecomers just join in writing. It's meant to be hard: people work their brains from the first minute.
+3. **The case (~47 min).** The heart of the meeting. Teams work in breakout rooms on one case tied to this week's learning goal, for example: "Someone wants to work in AI safety evals. Investigate two organizations and help them decide." You visit the rooms and keep the time.
 
 **Break (10 min).** Tea, stretch.
 
