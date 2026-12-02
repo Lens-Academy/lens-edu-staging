@@ -21,7 +21,7 @@ If you prefer watching to reading, I also recorded a video version of it:
 
 \## The goal
 
-If you are reading {--{"author":"James's AI","timestamp":1796237008830}@@this--}{++{"author":"James's AI","timestamp":1796237008830}@@this,++} you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone can work on. We made it our mission to help individuals like you find their place in {--{"author":"James's AI","timestamp":1796237008830}@@AI-safety--}{++{"author":"James's AI","timestamp":1796237008830}@@AI safety++} and give you the knowledge you need to fight the risks from AI.
+If you are reading this, you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone can work on. We made it our mission to help individuals like you find their place in AI safety and give you the knowledge you need to fight the risks from AI.
 
 We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context passively grows over years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year of working in the field.
 
