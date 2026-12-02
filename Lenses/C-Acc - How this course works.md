@@ -105,6 +105,7 @@ Besides the meetings, you can join optional activities with people from your coh
 \## This is a beta
 
 This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us. We use your feedback to fix the course during this run and after it.
+[^cite-beard-2026]: Matt Beard (2026), *How to speedrun your AI safety job search and upskilling*, [EA Forum](https://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling)
 
 [^cite-roediger-2006]: Henry L. Roediger and Jeffrey D. Karpicke (2006), *Test-enhanced learning: Taking memory tests improves long-term retention*, [Psychological Science](https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x)
 
