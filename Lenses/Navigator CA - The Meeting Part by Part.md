@@ -55,14 +55,12 @@ The most important part of the meeting. Give it its full time, and don't let the
 
 It's about the topic, not about feelings: what do people now think about the question, and how do they reason about it?
 
-The default order:
-1. **Aloud.** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
-2. **In writing.** Everyone writes their view in the shared doc.
-3. **The feedback form.** A 3-minute speedrun, at the meeting.
+The order:
+1. **In writing (~3 min).** Everyone writes their view in the meeting doc on their own. Each person forms their own view before hearing the others.
+2. **Aloud (~15 min).** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
+3. **The feedback form (~5 min).** Everyone fills it in at the meeting.
 
-If you find it hard to cut people off in time, swap 1 and 2: writing first keeps it shorter.
-
-This order gives the most feedback. And people who said out loud that the meeting was useful come to the next one more engaged.
+People who said out loud that the meeting was useful come to the next one more engaged.
 
 \## A next step
 Each Context Accelerator week should leave people a little closer to acting. In the reflection, help each person name one next step and check that it leads somewhere.
@@ -79,8 +77,8 @@ Don't judge whether their goal is the right one. Help them see their own chain. 
 
 Next week, ask: "Last week you planned to… How did it go?"
 
-\## Leading without a script
-The case template and the questions in the meeting doc are a resource, not a script. Use none of them, adapt them, or follow them as they are: whatever serves this group today.
+\## Following the plan
+Follow the meeting plan: the case template, the questions in the meeting doc, the order of steps. It's built so that every group gets a good meeting. If something doesn't work for your group, adapt it, and afterwards tell the team in #nav-team what you changed and what happened. That's how we improve the plan.
 
 You lead the process, not the conclusions. You decide which question comes next, when to dig deeper, and when to move on. You don't decide what the group should think. Lead with questions, not answers.
 
