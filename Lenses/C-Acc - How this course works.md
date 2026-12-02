@@ -53,6 +53,8 @@ The course is built for people moving into AI safety work, many of you are mid-c
 content::
 \## How this course works:
 
+We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
+
 For the next 6 weeks you will spend between 10 and 40 hours per week on this course. How much time you will spend depends on your availability and prior knowledge. If for any reason you are not able to reach 10 hours per week, please reach out to us, and we will try to find a solution for you.
 
 One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you read about things you already know, but rather spend your time on what you cannot do yet. We therefore built this course on 3 levels:
