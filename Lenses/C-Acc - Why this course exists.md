@@ -1,7 +1,7 @@
 ---
 id: '8e64edca-fc83-4f2c-ba71-ddc6b59e379d'
 title: "Why this course exists"
-tldr: "This course aims to be the fastest way to build strategic context in AI safety: who does what and why, the agendas, arguments and people, and how to pick what to work on."
+tldr: "Elias on why the course exists: to build the strategic context that people with impact in AI safety have, much faster than years in the field would."
 summary_for_tutor: "Elias, who leads course creation, explains why the Context Accelerator exists, who it is for, how it was made and what learners will do. No questions."
 reading_minutes: 2
 tutor_minutes: 0
@@ -10,44 +10,30 @@ tags: [wip]
 
 #### Text
 content::
-Hi, I'm Elias. I lead course creation for the Context Accelerator at Lens.
+Hi, I'm Elias. I lead course creation at Lens Academy, and I built this course with the team.
 
-If you are reading this, you probably want to contribute to making AI safe. Maybe you already do.
+If you are reading this, you probably want to help make AI go well. Maybe you already work on it.
 
-What we noticed: the people who are truly impactful have deep strategic context and understanding of the field. Many people think this only grows passively over years. We don't believe that is the only way.
+In our experience, the people with the most impact in AI safety have deep strategic context. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people assume strategic context only builds up slowly, over years in the field. We think it can be learned much faster, and this course is our attempt to teach it.
 
-Small gaps are mostly fine. Sometimes it is embarrassing in a conversation when you don't know a basic concept. But gaps are a real problem when you have to make decisions, for example about your career, or when you want to get hired.
+A few gaps are normal. Not knowing a concept can be awkward in a conversation, but it rarely does much harm. Gaps start to matter when you make decisions: which role to apply for, which project to start, or how to show a hiring manager that you understand their work.
 
-\## What the course is for
+\## What you will get
 
-This course aims to be the fastest way for you to build strategic context in AI safety. Strategic context means:
+By the end of the six weeks, you should have:
 
-- who does what, and why
-- the agendas, the arguments and the history
-- the people
-- a deep understanding of the problem
-- the main ideas
-- knowing which projects are likely valuable, and how to pick what to work on yourself
+- a map of the field: who is doing what, why, and what real roles require
+- your own view of which approaches could work
+- a plan for your own contribution, with the first step already taken
 
 \## Who it is for
 
-It is built for people who only recently started in AI safety, for example after a BlueDot Impact course. It is also useful if you have been in the field for a while, for example if you finished MATS (a research programme for new AI safety researchers), but still feel you have gaps.
+The course is for people moving into AI safety work. Most participants have already done around 50 hours of AI safety learning, for example BlueDot's AGI Strategy course. It is also useful if you have been in the field for a while, for example after MATS (a research programme for new AI safety researchers), and still notice gaps.
 
 \## How we made it
 
-We asked people who have been in the field for a long time what they think everyone in AI safety should know. We turned their answers into a list of skills. You can test yourself on each skill, find your gaps and fill them.
-
-\## What you will do
-
-- Six weeks, one unit a week: why AI matters, what success looks like, the problem, theories of change, the AI safety ecosystem, and careers
-- Work on the skills you don't have yet
-- A 2-hour group meeting at the end of each unit
-- Optional activities, for example:
-    - Meet people in 1-on-1 conversations, like the ones at EA Global (EAG), the main conference of the effective altruism community
-    - Lightning talks
-    - Mastermind groups
-- Take a test that shows your skills
+We asked people who have worked in AI safety for a long time what everyone in the field should know. We turned their answers into a list of skills. For each skill there is material to learn it and questions to test yourself, so you can find your gaps and fill them.
 
 \## This is a beta
 
-The course is a beta. Expect some things to change, and please tell us what does not work for you.
+This is the first run of the course. Some things will change while you take it. When something does not work for you, tell us: that is how the next run gets better.
