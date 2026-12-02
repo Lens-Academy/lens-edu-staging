@@ -29,7 +29,7 @@ content::
 \## Running the case
 The meeting doc for each week has the case, the steps and the timings. Here is what stays the same every week.
 
-**Teams and cases.** Usually three teams. How to split them is your choice: split them yourself, let people agree among themselves, or assign them at random, whatever you think suits the group. If the teams come out uneven, balance them: for example, spread the people who went deeper (Levels 2–3) across the teams, and the people who tend to lead a conversation.
+**Teams and cases.** Three teams: 3–4 people each, or 2 each in a small group. Mix the teams from week to week, so people work with different people. Participants see the cases only at the meeting; you see them in advance in your preparation doc. How to split them is your choice: split them yourself, let people agree among themselves, or assign them at random, whatever you think suits the group. If the teams come out uneven, balance them: for example, spread the people who went deeper (Levels 2–3) across the teams, and the people who tend to lead a conversation.
 
 **Roles.** Each team chooses someone to write down their answers, someone to keep time, and someone to present.
 

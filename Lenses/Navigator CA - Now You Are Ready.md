@@ -16,10 +16,10 @@ content::
 
 \## Before the meeting
 **In 5 minutes, before you start**
-1. Open this week's meeting doc: read the cases, the session's intended results and the timings.
+1. Open your preparation doc and this week's meeting doc: read the cases, the session's intended results and the timings. Participants see the cases only at the meeting.
 2. Look at the group summary: who is at which level.
 3. Skim this week's Level 1 learning outcomes.
-4. Decide how you'll split the teams: yourself, by letting people agree, or at random.
+4. Decide how you'll split the teams: yourself, by letting people agree, or at random. Mix them up from last week.
 5. Plan your introduction: why we're here today, in your own words.
 6. Have the feedback form link ready: send it about a minute before the end. It records attendance.
 7. Sign in to the navigator Zoom account, check the breakout rooms, and join 5 minutes early.
