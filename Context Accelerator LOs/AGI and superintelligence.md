@@ -33,6 +33,7 @@ This node covers the main terms people use for advanced AI, and how loosely they
 - "The US government now calls AI 'Super Intelligence', so superintelligence has arrived."
 
 %% Not covered here: what intelligence is and how to frame it (Intelligence as optimization); when AGI might arrive ([[Timeline forecasts]]); how quickly AI could go from human-level to superintelligence ([[Takeoff and intelligence explosion]]). %%
+
 ## Self-check
 When someone says AGI is here, or decades away, how easily can you tell what they mean by it?
 - Easily. I know the main senses of AGI, transformative AI and superintelligence, and I can tell when two people just mean different things by the word. → mastered
