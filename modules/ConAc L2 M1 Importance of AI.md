@@ -23,7 +23,7 @@ slug:: 2-2-what-drives-ai-progress
 ## LO: [[../Context Accelerator LOs/Current AI capabilities]]
 ## LO: [[../Context Accelerator LOs/AI time horizons]]
 
-# Submodule: 2.3 How soon and how fast could AI transform the world?
+# Submodule: 2.3 How soon, how fast
 slug:: 2-3-how-soon-and-how-fast
 
 ## LO: [[../Context Accelerator LOs/AI in science]]
