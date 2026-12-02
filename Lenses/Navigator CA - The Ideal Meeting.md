@@ -21,7 +21,7 @@ content::
 
 \## Before every meeting
 - Open this week's meeting doc from the session card (M1).
-- Do the participants' Level 1 lessons for the unit, and take their self-test questions (M8).
+- Do the participants' Level 1 lessons for the week, and take their self-test questions (M8).
 - Prepare with the Tutor: reply to its prep message, ask what each part of the meeting is for (M3).
 - Check the group: who is coming, who is at which level (M8).
 - Can't come? Request cover as early as you can. Lens takes requests up to 2 hours before the meeting (M1).
