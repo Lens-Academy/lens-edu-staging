@@ -82,7 +82,7 @@ One of the requirements to graduate from this course and get your certificate is
 
 \### The topics
 
-The weeks are build around the following topics:
+You The weeks are build around the following topics:
 1. Importance of AI
 2. What success looks like
 3. Understanding the problem
