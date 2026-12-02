@@ -55,6 +55,8 @@ https://www.youtube.com/shorts/hYI3ikRbKGE
 Disagreements about AI risk often go in circles because people trade arguments that wouldn't change anyone's mind. If you can find the point a disagreement actually turns on, you can spend your effort, and other people's, on the questions that could change someone's view, including your own.
 
 ## Lenses
+Read the CFAR chapter up to "Further Resources", skipping the Good Faith interlude, and the Finding Cruxes post for the test of whether a reason is a crux. If it's unclear to you how a firmly held view can have no single crux, add the "How common are cruxes" section of Contra double crux. The rest are optional.
+
 - [[../Lenses/ARW - Double Crux|Double Crux (CFAR Handbook)]]: what a crux is, why arguing to win hides it, and the double crux method of looking together for a belief that would change both minds, with its five-step algorithm and its advice to make the disagreement concrete; read up to "Double Crux—Further Resources" (2022 edition of a 2017 method, 12 min).
 - [[../Lenses/riggs-finding-cruxes|Finding Cruxes (LessWrong)]]: a short practical guide to the core test, asking "why do you believe that?" and then "if that reason weren't true, would you still be as sure?", with worked examples of beliefs that rest on several reasons (September 2019, 6 min).
 - [[../Lenses/thrasymachus-contra-double-crux|Contra double crux (LessWrong)]]: a critic's case that shared cruxes are rare, because most views on contested questions rest on many considerations of moderate weight, none decisive alone; one side of a debate with CFAR staff in the comments (October 2017, 9 min).
