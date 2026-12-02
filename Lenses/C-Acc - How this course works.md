@@ -67,7 +67,7 @@ Every week consists of three levels.
 
 \### Learning outcomes
 
-Every week, levels  you will be presented with 20-40 nodes, which define concepts, ideas, or skills we want you to be familiar with at the end of the course. If you are experienced with course creation, you could think of those nodes as individual learning outcomes. Each contains:
+Every week, levels 2 and 3 you will  c with 20-40 nodes, which define concepts, ideas, or skills we want you to be familiar with at the end of the course. If you are experienced with course creation, you could think of those nodes as individual learning outcomes. Each contains:
 1. A clear **description** of what it means to have achieved this outcome. It describes what exactly you should be able to do.
 2. The **reasoning** of why it matters to learn this.
 3. A set of **resources and exercises** that teach this outcome
