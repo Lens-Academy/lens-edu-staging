@@ -59,7 +59,7 @@ Every learning outcome consists of:
 1. A clear **description** of what it means to have achieved this outcome. It describes what exactly you should be able to do.
 2. The **reasoning** of why it matters to learn this.
 3. A set of **resources and exercises** that teach this outcome
-4. A set of about 8 to 20 **questions** that test for this outcome
+4. A set of about 8 to 12 **questions** that test for this outcome
 
 You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
 
