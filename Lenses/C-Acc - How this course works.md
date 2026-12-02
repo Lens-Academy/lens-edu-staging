@@ -11,7 +11,7 @@ tags: [wip]
 #### Text
 content::
 
-Welcome to the context accelerator. We are very excited to have you here!
+Welcome to the {--{"author":"James agent ready-93's AI","timestamp":1796219764159}@@context accelerator.--}{++{"author":"James agent ready-93's AI","timestamp":1796219764159}@@Context Accelerator.++} We are very excited to have you here!
 
 My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this text I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
 
@@ -45,7 +45,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 ## Requirements
 
-For such a program to be valuable, we see 4 requirements:
+When building tFor such a program to be valuable, we see 4 requirements:
 
 1. After finishing the program, alumni know/understand the major things that someone joining AI safety should know/understand (they have the context)
     1. This breaks into two parts:
