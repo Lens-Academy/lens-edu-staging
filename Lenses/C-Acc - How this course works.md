@@ -47,7 +47,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 To make this course as valuable as possible for you, we set ourselves 5 requirements:
 
 1. After finishing the program, you understand and remember the major things that someone joining AI safety should know (you have the context)
-2. The knowledge that we teach helps you make good strategic decisions, to AI go well and don't make things worse
+2. The knowledge that we teach helps you make good strategic decisions, to help make AI go well and don't make things worse
 3. The program doesn't waste your time if you already built a part of your context elsewhere
     1. We expect you and the other participants to have various levels of prior context. A failure would be if we made everyone go through exactly the same readings. If you already know and understand a certain concept, you should not be forced to read the same things as someone who has never heard about it.
 4. The program can be taken part-time and remotely
