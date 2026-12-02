@@ -17,13 +17,13 @@ content::
 | Part | What you do | Be ready for |
 |---|---|---|
 | Before the meeting | Go through the 5-minute checklist (8.4). | A group at different levels (8.2). |
-| Active recall (10 min) | Start 30 seconds after the hour. Keep it moving. | Latecomers: the recall goes on without them. |
+| Active recall (~10 min) | Start about 10 seconds after the hour: everyone writes in the meeting doc. Keep it moving. | Latecomers: they just join in writing. |
 | Your introduction (~3 min) | Why we're here today, and what we'll do. Set the tone. | — |
-| Extra activity (optional, 10 min) | Decide whether to run it. | Skipped: its time goes to the case. |
-| The case (~37 min) | Split into teams, let them choose cases, open the rooms. Visit each room and keep the time. | A team that's stuck or off track; a team that finishes early. |
+| The case (~47 min) | Split into teams, let them choose cases, open the rooms. Visit each room and keep the time. | A team that's stuck or off track; a team that finishes early. |
 | Break (10 min) | Announce it, and end it on time. | — |
-| Presentations (~18 min) | 3 minutes per team, then questions. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
-| Reflection (~17 min) | Aloud, then written, then the feedback form. Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
+| Presentations (~27 min) | 3 minutes per team, then questions. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
+| Reflection (~18 min) | Written first, then aloud. Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
+| Feedback form (~5 min) | Share the link and give people time to fill it in. | — |
 
 \## Running the case
 **Teams first, then cases.** Split the group into teams, then let each team choose a case. How you split them is your call: watch the group's dynamics. If you're not sure, use the standard procedure below.
