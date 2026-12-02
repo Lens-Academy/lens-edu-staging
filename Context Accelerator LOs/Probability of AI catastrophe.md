@@ -49,6 +49,8 @@ Know roughly how likely different people think it is that AI will cause an exist
 Numbers for the chance of AI catastrophe get quoted everywhere, and they're easy to misread or misuse. If you know roughly who estimates what, and what a given figure actually claims, you can weigh these numbers fairly and talk about them accurately.
 
 ## Lenses
+Read the Atlas appendix and the Christiano post. If the surveys of AI researchers are new to you, add the AI Impacts post. If the forecasting tournament is new to you, add the Astral Codex Ten post up to the section "Breaking Down the AI Estimate". The other two links are optional.
+
 - [[../Lenses/AI Safety Atlas - Risks - Appendix Quantifying Existential Risks|Quantifying Existential Risks]]: what p(doom) means, why it can't be measured from data, a list of estimates from 0% to 99.9%, and why missing time frames and differing definitions of "doom" make them hard to compare (5 min).
 - [[../Lenses/paulfchristiano-my-views-on-doom|My views on "doom" (LessWrong)]]: Paul Christiano gives separate numbers for AI takeover, most humans dying and an irrecoverably ruined future, some within 10 years of powerful AI, showing why one person's "22%" and "46%" don't disagree (April 2023, 5 min).
 - [[../Lenses/IABIED - QA - AI Experts on Catastrophe|AI Experts on Catastrophe]]: Hinton, Bengio, Christiano, Kokotajlo, Hendrycks and others giving their estimates in their own words, mostly offhand remarks with no stated time frame, plus Yudkowsky and Soares's footnote on why a single p(doom) number misleads (8 min).
