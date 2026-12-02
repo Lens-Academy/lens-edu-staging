@@ -17,38 +17,25 @@ content::
 | Part | What you do | Be ready for |
 |---|---|---|
 | Before the meeting | Go through the 5-minute checklist (8.4). | A group at different levels (8.2). |
-| Active recall (~10 min) | Start about 10 seconds after the hour: everyone writes in the meeting doc. Keep it moving. | Latecomers: they just join in writing. |
+| Written start (~10 min) | Start about 10 seconds after the hour: everyone writes in the meeting doc about the week's reading. Keep it moving. | Latecomers: they just join in writing. |
 | Your introduction (~3 min) | Why we're here today, and what we'll do, in your own words, not read from the doc. Set the tone. | — |
-| The case (~47 min) | Split into teams, let them choose cases, open the rooms. Visit each room and keep the time. | A team that's stuck or off track; a team that finishes early. |
+| Goals (~7 min) | Participants read the session's intended results and write one or two personal goals. | Goals that are vague: ask "How will you know you got there?" |
+| The case (~40 min) | Participants choose a case and form teams; help if teams come out uneven. Open the rooms, visit each one, keep the time. | A team that's stuck or off track; a team that finishes early. |
 | Break (10 min) | Announce it, and end it on time. | — |
-| Presentations (~27 min) | 3 minutes per team, then questions. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
-| Reflection (~18 min) | Written first, then aloud. Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
-| Feedback form (~5 min) | Share the link and give people time to fill it in. | — |
+| Presentations and discussion (~30 min) | About 10 minutes per team: 3 to present, 7 to discuss. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
+| Reflection (~15 min) | Written first (~5), then aloud (~10). Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
+| Feedback form (~5 min) | Share the link and give people time to fill it in. It records attendance. | — |
 
 \## Running the case
-**Teams first, then cases.** Split the group into teams, then let each team choose a case. Use the standard procedure below. If it doesn't work for your group, split them another way, and tell the team afterwards.
+The meeting doc for each week has the case, the steps and the timings. Here is what stays the same every week.
 
-**Splitting into teams: the standard procedure**
-1. **Three teams**, one case each. That's the default.
-2. **Start at random.** Let Zoom assign people to rooms automatically.
-3. **Then adjust, if you need to:**
-    - spread the people who went deeper (Levels 2–3) across the teams, using the group summary;
-    - put people who tend to lead a conversation into different teams;
-    - make sure nobody is alone in a team with someone they clearly don't get on with.
-4. **New teams each week.** People get to work with different people.
+**Teams and cases.** Usually three teams. Participants choose a case and form teams themselves, in a few minutes at the meeting. If the teams come out uneven, help balance them: for example, spread the people who went deeper (Levels 2–3) across the teams, and the people who tend to lead a conversation.
 
-%% A proposal, to check with Slava: the procedure as a whole; group size and what to do with a small group (for example 2 teams of 2); new teams each week. %%
+**Roles.** Each team chooses someone to write down their answers, someone to keep time, and someone to present.
 
-**Choosing cases.** You decide how it happens:
-- a one-minute timer at the meeting;
-- in the group chat before the meeting, so people can think it over;
-- you assign the cases yourself.
+**In the rooms.** Teams work through the case in the meeting doc. Visit each room. Remind teams of the time and the next step: "Time for step 2", "Break in 3 minutes". If there are no breakout rooms, teams work in the chat.
 
-Two teams can take the same position or approach, since that can make the discussion more interesting. They can't take the same organisation. A case nobody picks is fine.
-
-**In the rooms.** Teams work through the case template: they investigate the organisations, and check what the AI tells them. Visit each room. Remind teams of the time and the next step: "Time for step 2", "Break in 3 minutes". If there are no breakout rooms, teams work in the chat.
-
-**Presentations.** After the break, each team has 3 minutes. They don't read from the page. They tell the group what they found out, and what they personally make of it. Then 2–3 minutes of questions. You set the tone: questions come from curiosity, not to catch people out. Your crux questions work well here too.
+**Presentations and discussion.** After the break, each team has about 10 minutes: 3 minutes to present, then 7 minutes of discussion. They don't read from the page. They tell the group what they found out, and what they personally make of it. You set the tone: questions come from curiosity, not to catch people out. Your crux questions work well here too.
 
 \## The reflection
 The most important part of the meeting. Give it its full time, and don't let the presentations eat into it.
