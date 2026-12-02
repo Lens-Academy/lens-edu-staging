@@ -99,7 +99,7 @@ Every week {--{"author":"James agent ready-93's AI","timestamp":1796219929838}@@
 We created the set of outcomes in multiple steps: 
 1. We reached out to a set of experts, asking them what they think everybody joining AI-safety should know. 
 2. We then manually combined their answers into a big list of concepts, ideas, and skills 
-3. Web defined each one and extracted the main concepts, ideas, and skills from it. 
+3. {--{"author":"James agent ready-93's AI","timestamp":1796219953928}@@Web--}{++{"author":"James agent ready-93's AI","timestamp":1796219953928}@@We++} defined each one and extracted the main concepts, ideas, and skills from it. 
 
 
 
