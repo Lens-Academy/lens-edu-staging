@@ -45,7 +45,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 \## Requirements
 
-To make this course as valuable as possible for you, we set ourselfel 5 requirements:
+To make this course as valuable as possible for you, we set ourselfs 5 requirements:
 
 1. After finishing the program, {--{"author":"James agent ready-93's AI","timestamp":1796219785880}@@alumni--}{++{"author":"James agent ready-93's AI","timestamp":1796219785880}@@you++} know/understand the major things that someone joining AI safety should know/understand {--{"author":"James agent ready-93's AI","timestamp":1796219785880}@@(they--}{++{"author":"James agent ready-93's AI","timestamp":1796219785880}@@(you++} have the context)
     1. This breaks into two parts:
