@@ -56,6 +56,8 @@ Some examples:
 - **Your group's progress.** "How is my group doing? Who has RSVPed?" It shows progress, RSVPs and attendance.
 - **Rehearsing a session.** "Read my session doc and walk me through the breakout." It reads the whole doc. Ask it to talk you through it or quiz you.
 - **Your own account.** "What are my deadlines?" or "Report a bug: my doc link is broken."
+- **Your next session's Zoom link.** "What's the Zoom link for Thursday?" It gives the join link for each session.
+- **Your [/navigate](https://lensacademy.org/navigate) page.** "What's on my /navigate page?" It reads your groups, next sessions and setup steps for you.
 
 \### Coming later
 

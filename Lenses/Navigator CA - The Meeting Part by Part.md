@@ -116,7 +116,7 @@ Steelmanning is a rhetorical move, not a tool for finding the disagreement. Afte
 
 **In the reflection, it's the default:** restate every argument in its strongest form.
 
-*Learn more: the learning outcome page Finding cruxes.*
+*Learn more: the learning outcome Finding cruxes, in the C-Acc course.*
 
 %% Draft also linked the learning outcomes Conversation norms, Theory of change and Backchaining: they are no longer in Context Accelerator LOs (1 Dec), so the links are dropped. Also dropped: Double Crux (CFAR Handbook), an article with no lens. How to link learning outcome pages from a lesson: Turner. %%
 
