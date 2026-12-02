@@ -37,6 +37,7 @@ This node covers the main terms people use for advanced AI, and how loosely they
 ## Requires
 
 ## Helpful first
+- [[../_deprecated/Context Accelerator LOs/Intelligence as optimization]]
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because these words are everywhere in forecasts, company announcements, policy and safety arguments, and they mean different things to different people, so learners need the vocabulary and the habit of asking which sense is meant before comparing claims. We include the kinds of definition because the yardstick (breadth, economic work, impact, levels, contract) is what makes two "AGI by 2030" claims comparable or not. The executive order is in because the scope note asks for it and it's a live source of confusion: it renames AI in government use and says nothing about capability. The confusions are the mistakes people actually make with these terms. We left out the dates and forecasts (Timeline forecasts), the dynamics of getting from AGI to superintelligence (Takeoff and intelligence explosion), and theories of what intelligence is (Intelligence as optimization). Transformative AI is kept brief, as one term and one kind of definition. %%
