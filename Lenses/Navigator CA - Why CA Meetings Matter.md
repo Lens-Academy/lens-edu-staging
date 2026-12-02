@@ -41,22 +41,23 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 120 minutes: **60 minutes of work, a 10-minute break, 50 minutes of work**. The same every week.
 
 **Before the break (60 min)**
-1. **Active recall (~10 min).** Start about 10 seconds after the hour, and don't wait for anyone. Everyone writes in the meeting doc: short questions about the week's reading, answered fast. Latecomers just join in writing. It's meant to be hard: people work their brains from the first minute.
+1. {--{"author":"AI","timestamp":1796230701849}@@**Active recall--}{++{"author":"AI","timestamp":1796230701849}@@**Written start++} (~10 min).** Start about 10 seconds after the hour, and don't wait for anyone. Everyone writes in the meeting {--{"author":"AI","timestamp":1796230701849}@@doc: short questions about --}{++{"author":"AI","timestamp":1796230701849}@@doc what they took from ++}the week's {--{"author":"AI","timestamp":1796230701849}@@reading, answered fast. --}{++{"author":"AI","timestamp":1796230701849}@@reading: what they remember, what interests them, what's still unclear. Quick notes, no polishing. ++}Latecomers just join in writing. {--{"author":"AI","timestamp":1796230701849}@@It's meant to be hard: people --}{++{"author":"AI","timestamp":1796230701849}@@People ++}work their brains from the first minute.
 2. **Your introduction (~3 min).** Why are we here today, and what will we do? This part is yours: tell it in your own words and your own way, don't read out the goals from the meeting doc. This is where you set the tone.
-3. **The case (~47 min).** The heart of the meeting. Teams work in breakout rooms on one case tied to this week's learning goal, for example: "Someone wants to work in AI safety evals. Investigate two organizations and help them decide." You visit the rooms and keep the time.
+3. {--{"author":"AI","timestamp":1796230701849}@@**The case (~47--}{++{"author":"AI","timestamp":1796230701849}@@**Goals (~7++} min).** {--{"author":"AI","timestamp":1796230701849}@@The heart of the meeting. Teams work in breakout rooms on one--}{++{"author":"AI","timestamp":1796230701849}@@Participants read the session's intended results and write one or two personal learning goals for today.
+4. **The++} case {--{"author":"AI","timestamp":1796230701849}@@tied to this week's learning goal, for example: "Someone wants to--}{++{"author":"AI","timestamp":1796230701849}@@(~40 min).** The heart of the meeting. Participants choose a case and form teams, then++} work in {--{"author":"AI","timestamp":1796230701849}@@AI safety evals. Investigate two organizations and help them decide."--}{++{"author":"AI","timestamp":1796230701849}@@breakout rooms on a case tied to this week's goals.++} You visit the rooms and keep the time.
 
 **Break (10 min).** Tea, stretch.
 
 **After the break (50 min)**
-1. **Presentations (~27 min).** Each team has 3 minutes: not read from the page, but "here's what I found out". Then questions. Questions come from curiosity, not to catch people out.
-2. **Reflection (~18 min).** The most important part of the meeting. What do people now think about the question, and how do they reason about it? And looking at their own goals: how far did this meeting move them, and what has changed for them?
-    - First everyone writes on their own in the meeting doc (~3 min), so each person forms their view before hearing others.
-    - Then aloud (~15 min): a few people speak, and you restate each argument fairly, in about 20 seconds.
-3. **Feedback form (~5 min).** Everyone fills it in at the meeting.
+1. **Presentations {--{"author":"AI","timestamp":1796230701849}@@(~27--}{++{"author":"AI","timestamp":1796230701849}@@and discussion (~30++} min).** {--{"author":"AI","timestamp":1796230701849}@@Each team has 3 minutes: --}{++{"author":"AI","timestamp":1796230701849}@@About 10 minutes per team: a 3-minute presentation, ++}not read from the page, {--{"author":"AI","timestamp":1796230701849}@@but "here's what I found out". Then questions.--}{++{"author":"AI","timestamp":1796230701849}@@then 7 minutes of discussion.++} Questions come from curiosity, not to catch people out.
+2. **Reflection {--{"author":"AI","timestamp":1796230701849}@@(~18--}{++{"author":"AI","timestamp":1796230701849}@@(~15++} min).** The most important part of the meeting. What do people now think about the question, and how do they reason about it? And looking at their own goals: how far did this meeting move them, and what has changed for them?
+    - First everyone writes on their own in the meeting doc {--{"author":"AI","timestamp":1796230701849}@@(~3--}{++{"author":"AI","timestamp":1796230701849}@@(~5++} min), so each person forms their view before hearing others.
+    - Then aloud {--{"author":"AI","timestamp":1796230701849}@@(~15--}{++{"author":"AI","timestamp":1796230701849}@@(~10++} min): a few people speak, and you restate each argument fairly, in about 20 seconds.
+3. **Feedback form (~5 min).** Everyone fills it in at the meeting.{++{"author":"AI","timestamp":1796230701849}@@ It also records their attendance.++}
 
 The meeting doesn't try to cover the whole week's material. There's far too much of it. One meeting, one case.
 
-There is no icebreaker: the active recall does that job. And it's not a debate: nobody wins, everyone updates.
+There is no icebreaker: the written start does that job. And it's not a debate: nobody wins, everyone updates.
 
 \## What is different from earlier Lens courses
 *New to Lens? Just read the right column: that's how a Context Accelerator meeting works.*
