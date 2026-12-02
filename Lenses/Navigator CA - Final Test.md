@@ -30,7 +30,7 @@ Go through the checklist one item at a time. For each, ask them to open it and s
 1. this week's meeting doc: linked from the session card on /navigate;
 2. Zoom with the navigator account: the login is pinned in #nav-team; signing in makes them host;
 3. this week's Level 1 learning outcomes: in this week's Level 1 module of the Context Accelerator;
-4. the participants' progress, including levels: ask you "How is my group doing?", or open the Group panel on /navigate;
+4. the participants' progress, including levels: ask you "How is my group doing?", or open the Group panel on /navigate. If you can't show levels, say so: the team will tell facilitators where to see them;
 5. the feedback form link: in the meeting doc; they send it about a minute before the end;
 6. "Need cover?": the Cover card on /navigate, with a Request cover button for each session;
 7. where to escalate: the team the same day for safety or wellbeing; the Tutor or #nav-team for the rest.

@@ -16,4 +16,13 @@ content::
 
 Two sentences in your own words:
 1. **What's my default failure mode under pressure (pufferfish or hermit crab), and what's one move I'll try the first time I notice it happening?** (6.1)
-2. **How do I want to close my meetings?** (6.5, and the reflection in 8.3)
+2. **What will I do in the reflection so that people leave with a view they've thought through?** (6.5, and the reflection in 8.3)
+
+Write them to the Tutor below.
+
+#### Chat
+instructions::
+A short final exercise (about 5 minutes), not a quiz. The facilitator writes two sentences:
+1. Their default failure mode under pressure (pufferfish: over-talking, taking over; or hermit crab: withdrawing, letting the loudest voice dominate) and one move they'll try the first time they notice it.
+2. What they will do in the reflection at the end of a Context Accelerator meeting so that people leave with a view they've thought through. The reflection is written first (about 5 minutes), then aloud (about 15): a few people speak, and the facilitator restates each argument fairly.
+For each sentence, reply in one or two lines: say what is concrete and usable in it. If the move is vague ("be more aware"), ask for one specific thing they'd do or say. Don't lecture. End by wishing them a good first meeting.
