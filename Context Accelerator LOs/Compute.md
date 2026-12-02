@@ -29,6 +29,7 @@ Understand compute, the raw computing power that AI systems are trained and run 
 - running experiments to find better methods
 
 %% Not covered here: how fast training compute has grown ([[Growth in training compute]]); how capability improves with compute ([[Scaling laws]]); why compute is a lever for governance (Compute governance). %%
+
 ## Self-check
 How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,000 H100-equivalents"?
 - Very. I know what each means and could compare two such figures. → mastered
