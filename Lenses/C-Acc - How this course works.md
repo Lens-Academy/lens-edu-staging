@@ -27,8 +27,6 @@ We noticed that truly impactful people have deep strategic context and understan
 
 What we will teach in this course will help you make stronger decisions, such as which role to apply for or which project to start. It is also necessary if you want to get a job in AI-safety. The post *[Why experienced professionals fail to land high-impact roles](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* argues that experienced professionals who are new to AI safety often fail hiring rounds because they have the skills but not yet enough context.[^cite-gaspar-2025]
 
-Many people think that this context passively grows over years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year of working in the field.
-
 \### What you will get
 
 Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can have a 30-minute conversation at an AI safety conference, and the other person comes away thinking you understand the core problems and a few possible solutions.[^cite-beard-2026] This course aims past that bar. By the end of the six weeks, you should have:
