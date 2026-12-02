@@ -42,6 +42,9 @@ The course is build for people moving into AI safety work, many of them mid-care
 
 We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
 
+
+
+
 \### This is a beta
 
 This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us, for example through your navigator. We use your feedback to fix the course during this run and after it.
