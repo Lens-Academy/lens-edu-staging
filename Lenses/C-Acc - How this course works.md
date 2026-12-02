@@ -26,7 +26,7 @@ If you are reading this you probably want to work on making AI go well. Maybe yo
 We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context passively grows over years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year of working in the field.
 
 After finishing this course you will:
-1. ave your own map of the field: who is doing what, why, and what real roles require
+1. have your own map of the field: who is doing what, why, and what real roles require
 2. your own view of which approaches could work
 3. a plan for your own contribution
 4. many chances to network 
