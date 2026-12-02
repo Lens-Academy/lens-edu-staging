@@ -14,7 +14,7 @@ content::
 
 Welcome to the context accelerator!
 
-Hi, I'm Elias. I lead course creation for the Context Accelerator at Lens.
+I'm Elias. I lead course creation for the Context Accelerator at Lens.
 
 If you are reading this, you probably want to work on making AI go well. Maybe you already do.
 
