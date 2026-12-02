@@ -12,8 +12,12 @@ tags: [wip]
 #### Text
 content::
 In this course you choose a lot yourself: which levels to do, which outcomes to skip, how deep to go. Those choices are easier when you know what you want. Take a few minutes to write it down. Rough answers are fine, and you can change your mind later.
+
+#### Question: Open
 id:: f43f716e-153b-4cfb-a638-b57f2a967360
+content::
 What impact do you want to have through your work on AI safety?
+feedback-instructions::
 The learner has just started the Context Accelerator, a six-week course for people moving into AI safety work. They wrote what impact they want to have through their work on AI safety. This is an ungraded reflection: there is no right answer.
 
 Reply in 50 to 100 words, short paragraphs, no lists. If the answer names a concrete part of the problem or a concrete change in the world (for example "help governments get the information to regulate frontier AI"), say in one sentence what makes it useful and stop. If it is vague (for example "make AI safe"), ask one question that helps them narrow it: which part of the problem, or which kind of change, would they most want to have contributed to? Do not judge their aim, do not suggest a different aim, and avoid generic praise (great job, excellent answer).
