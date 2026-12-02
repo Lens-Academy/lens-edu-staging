@@ -33,14 +33,15 @@ After finishing this course you will have:
 5. a network of peers who share the same mission as you
 6. Significantly higher chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
 
-%%
-@james please make this an embed
-https\://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling
+[^cite-gaspar-2025]: Gergő Gáspár (2025), *Why experienced professionals fail to land high-impact roles*, [EA Forum](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)
 
-Build your foundational knowledge and AI safety ‘context’ 
+#### Article
+source:: [[../articles/beard-how-to-speedrun-your-ai-safety-job-search-and-upskilling]]
+from:: "There are a couple dozen hours"
+to:: "more approachable than you realize."
 
-There are a couple dozen hours of foundational reading/listening that I think everyone trying to enter the AI safety field should do - but it might be more approachable than you realize.  
-%%
+#### Text
+content::
 
 \## Who it is for
 
