@@ -12,10 +12,10 @@ source:: [[../Lenses/C-Acc - Why this course exists]]
 source:: [[../Lenses/C-Acc - How this course works]]
 
 # Lens: Your week
-source:: [[../Lenses/C-Acc - Your week]]{--{"author":"James agent ready-93's AI","timestamp":1796210954476}@@
+source:: [[../Lenses/C-Acc - Your week]]
 
 # Lens: Your goals
-source:: [[../Lenses/C-Acc - Your goals]]--}
+source:: [[../Lenses/C-Acc - Your goals]]
 
 %% Temporary, for Elias to compare (2 Dec 2026). Delete before launch. %%--}
 {--{"author":"James agent ready-93's AI","timestamp":1796211358879}@@# Lens: Slava's draft (translated)
