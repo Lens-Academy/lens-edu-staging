@@ -24,9 +24,8 @@ content::
 3. Skim this week's Level 1 learning outcomes.
 4. Decide how you'll split the teams, and how cases get chosen: a one-minute timer, the chat, or you assign them.
 5. Plan your introduction: why we're here today.
-6. Decide on the extra activity: run it or skip it.
-7. Have the feedback form link ready: it goes out in the reflection.
-8. Sign in to the navigator Zoom account, check the breakout rooms, and join 5 minutes early.
+6. Have the feedback form link ready: it goes out after the reflection.
+7. Sign in to the navigator Zoom account, check the breakout rooms, and join 5 minutes early.
 
 %% Step 5: to check with Slava (is there still an introduction). Step 8: breakout rooms set up in the Zoom account? (Turner) %%
 

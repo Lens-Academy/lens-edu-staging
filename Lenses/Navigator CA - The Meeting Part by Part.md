@@ -2,7 +2,7 @@
 id: 'd0a22587-9cbb-4cd1-8e87-be6a1292bc06'
 title: "8.3 The meeting, part by part"
 tldr: "What you do in each part of the 120-minute meeting: running the case, the reflection, leading without a script, finding the crux, restating fairly, staying neutral, and what to do when it goes wrong."
-summary_for_tutor: "Module 8 lens 3. A part-by-part table of the meeting, then: splitting into teams and choosing cases, the rooms and the presentations, the reflection (aloud, written, feedback form), the meeting doc's questions as a resource, leading the process not the conclusions, finding the crux (with four practice cases by what someone's confidence rests on), restating a view fairly, steelmanning as an optional move, staying neutral, helping each person name a next step, and three quick fixes when it goes wrong."
+summary_for_tutor: "Module 8 lens 3. A part-by-part table of the meeting, then: splitting into teams and choosing cases, the rooms and the presentations, the reflection (written, then aloud, then the feedback form), following the meeting plan (adapt if it doesn't work, then tell the team), leading the process not the conclusions, finding the crux (with four practice cases by what someone's confidence rests on), restating a view fairly, steelmanning as an optional move, staying neutral, helping each person name a next step, and three quick fixes when it goes wrong."
 duration_minutes: 20
 authors:
   - Olga+Claude
