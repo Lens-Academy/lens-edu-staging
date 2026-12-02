@@ -36,7 +36,7 @@ After finishing this course you will have:
 
 \## Who it is for
 
-The course is built for people moving into AI safety work, many of them mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
+The course is built for people moving into AI safety work, many of you are mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
 
 \## How we made it
 
