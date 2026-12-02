@@ -45,9 +45,9 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 \## Requirements
 
-When building this course, we set ourselvesFor such a program to be valuable, we see 4 requirements:
+To make this course as valuable as possible for you, weFor such a program to be valuable, we see {--{"author":"James agent ready-93's AI","timestamp":1796219781884}@@4--}{++{"author":"James agent ready-93's AI","timestamp":1796219781884}@@5++} requirements:
 
-1. After finishing the program, alumni know/understand the major things that someone joining AI safety should know/understand (they have the context)
+1. After finishing the program, {--{"author":"James agent ready-93's AI","timestamp":1796219785880}@@alumni--}{++{"author":"James agent ready-93's AI","timestamp":1796219785880}@@you++} know/understand the major things that someone joining AI safety should know/understand {--{"author":"James agent ready-93's AI","timestamp":1796219785880}@@(they--}{++{"author":"James agent ready-93's AI","timestamp":1796219785880}@@(you++} have the context)
     1. This breaks into two parts:
         1. We teach the right things
         2. Our students understand and remember the things we are trying to teach
