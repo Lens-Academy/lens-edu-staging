@@ -28,6 +28,7 @@ Have a feel for how fast the compute used to train frontier AI models has been g
 - "Chips keep getting better, so compute growth will continue at this pace even if spending stops rising."
 
 %% Not covered here: what compute is and how it's measured ([[Compute]]); how more compute turns into capability, and whether scaling has stalled ([[Scaling laws]]); how better algorithms cut the compute needed ([[Algorithmic progress]]). %%
+
 ## Self-check
 Could you say roughly how fast the compute used to train frontier models has grown, and where that growth comes from?
 - Yes, the rough yearly rate and the main drivers. → mastered

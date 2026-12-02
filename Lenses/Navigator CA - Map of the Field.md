@@ -13,11 +13,11 @@ tags:
 #### Text
 content::
 \## Why this matters
-In Weeks 4 and 5 your group explores who works on AI safety, what they do and why. Participants will ask things like "What does this organisation actually do?" or "Is interpretability or governance the better bet?". You don't need to know every organisation, and you shouldn't settle the second question for them (7.2). You need enough of a map to keep the conversation grounded, and {==to know where to look==}{>>{"author":"Steven","timestamp":1796243511266}@@might be clearer with slightly expanded wording, e.g. "to know where to look up reliable information" or "to know where to look for specifics about organizations" or something<<}.
+In Weeks 4 and 5 your group explores who works on AI safety, what they do and why. Participants will ask things like "What does this organisation actually do?" or "Is interpretability or governance the better bet?". You don't need to know every organisation, and you shouldn't settle the second question for them (7.2). You need enough of a map to keep the conversation grounded, and to know where to look.
 
 \## Two words the course uses
 - **Threat model:** a specific story of how AI could cause harm. A good one shows where you could step in to stop it.
-- **Theory of change:** how a piece of work is supposed to lead to the result you want{--{"author":"Turner's AI","timestamp":1796245979301}@@{>>{"author":"Steven","timestamp":1796245872614}@@unsure what "it" refers to<<}--}, and which assumptions that chain depends on.
+- **Theory of change:** how a piece of work is supposed to lead to the result you want{--{"author":"Turner's AI","timestamp":1796245979301}@@--}, and which assumptions that chain depends on.
 
 Participants meet both concepts in Week 2. Most questions about an organisation come down to these two: what is the organisation worried about, and how is its work supposed to help?
 

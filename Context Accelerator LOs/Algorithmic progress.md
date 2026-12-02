@@ -45,6 +45,7 @@ Understand that AI progress comes not only from more compute but also from bette
 - "A model trained with little compute can't be near the frontier."
 
 %% Not covered here: how fast training compute has grown ([[Growth in training compute]]); compute thresholds and other weaknesses of governing through compute (Compute governance); AI speeding up its own algorithmic research ([[Automated AI research]]). %%
+
 ## Self-check
 How well could you explain how better algorithms, and not only more compute, drive AI progress?
 - Well. I could say roughly how fast the compute needed for a given level has fallen, and why the estimates are uncertain. → mastered
