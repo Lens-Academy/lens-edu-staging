@@ -40,6 +40,12 @@ Understand what people mean by existential risk, and why they treat it as a diff
 - "It's only an existential risk if it's likely to happen."
 
 %% Not covered here: whether attention to existential risk distracts from current harms (Present harms vs. x-risk); how likely an existential catastrophe from AI is ([[Probability of AI catastrophe]]); existential security as the goal (Endgames). %%
+## Self-check
+How much does the difference between a catastrophe and an existential catastrophe shape your thinking?
+- I think about it all the time. It shapes what I work on, and I notice it in other people's work. → mastered
+- I know the difference, and it sometimes comes up when I judge a project. → prime
+- I know the terms, but they don't really change what I do. → prime
+- I'm not sure what the difference is. → learn
 
 ## Requires
 

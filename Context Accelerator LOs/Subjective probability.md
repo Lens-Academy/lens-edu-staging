@@ -21,6 +21,12 @@ Understand probabilities as degrees of belief. Then you can read an estimate lik
 - "It didn't happen, so the person who said 10% was wrong."
 
 %% Not covered here: the actual estimates of AI risk and how far they spread ([[Probability of AI catastrophe]]); how to judge and score someone's estimates (Calibration); how degrees of belief should change with evidence (Bayesian updating). %%
+## Self-check
+When someone gives a number like "a 10% chance of AI catastrophe", how well do you understand what kind of number that is?
+- Well. I could explain it to a sceptic, and I put numbers like that on my own beliefs. → mastered
+- Well, but I don't put numbers on my own beliefs. → check
+- Roughly, but I couldn't explain it to a sceptic. → prime
+- Not really. → learn
 
 ## Requires
 

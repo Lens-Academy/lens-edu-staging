@@ -31,6 +31,11 @@ Understand why AI developers expect bigger training runs to give more capable AI
 - "Pretraining gains have slowed, so AI progress has stopped."
 
 %% Not covered here: how fast training compute is growing ([[Growth in training compute]]); how better algorithms cut the compute needed ([[Algorithmic progress]]); how reasoning models are trained with RL (Reasoning models). %%
+## Self-check
+If someone told you AI progress has hit a wall, how well could you judge that claim?
+- Well. I could explain what scaling laws show and what they don't, and say what evidence would settle it. → mastered
+- I know scaling matters, but I couldn't say what the claim would need to show. → check
+- I'm not sure what scaling laws are. → learn
 
 ## Requires
 - [[Compute]]

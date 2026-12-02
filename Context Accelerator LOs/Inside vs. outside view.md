@@ -38,6 +38,12 @@ Understand the two ways of forecasting how something will turn out. The inside v
 - "Taking the inside view means forming your own opinion instead of deferring." (mixing up the two senses)
 
 %% Not covered here: forming your own independent impression and when to defer (Forming inside views); what past efforts to govern dangerous technologies suggest for AI (Technology governance precedents); what current forecasts say about when AGI arrives ([[Timeline forecasts]]). %%
+## Self-check
+How well do you know the inside and the outside view?
+- I could explain both, say what each is good and bad at, and hold my ground if someone argued that one of them is always right. → mastered
+- I know roughly what they mean, but I'd struggle to say when each goes wrong. → check
+- I've heard the terms, but I couldn't explain them. → prime
+- They're new to me. → learn
 
 ## Requires
 
