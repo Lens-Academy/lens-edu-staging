@@ -13,7 +13,7 @@ tags: [wip]
 content::
 \## Six units
 
-1. Why AI matters
+1. Importance of AI
 2. What success looks like
 3. Understanding the problem
 4. Research agendas and their theories of change
@@ -22,9 +22,9 @@ content::
 
 The course starts on 7 December and pauses for two weeks over the holidays.
 
-\## During the week
+\## Your group
 
-Work through the unit at your own pace: Level 1 first, then as far as your time allows. Each unit ends with a 2-hour group meeting with your navigator, who runs the meeting, and the other people in your group. Finish at least Level 1 before the meeting, because the discussion builds on it.
+Each week you meet your group for two hours. A navigator runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
 
 \## Optional activities
 
