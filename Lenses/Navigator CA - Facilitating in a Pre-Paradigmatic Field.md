@@ -21,7 +21,16 @@ AI safety is a young field. There is no single settled theory. Experts openly di
     - "Most researchers agree…"
     - "This is contested…"
     - "My own view is…"
-- **Know the big disagreements**, so you recognise them when they come up: when transformative AI arrives, how hard alignment is, technical work or governance, open or closed models. When the group splits on one of these, that's normal. Name it, and help the group see what each side rests on.
+- **Know the big disagreements**, so you recognise them when they come up. When the group splits on one of these, that's normal. Name it, and help the group see what each side rests on. The C-Acc names four questions that drive most of them:
+    - **Timelines:** how soon transformative AI arrives.
+    - **Alignment difficulty:** how hard it is to give advanced AI the goals we intend.
+    - **Takeoff speed:** how quickly AI goes from around human level to far beyond it.
+    - **Whether coordination can work:** whether companies and countries can agree to slow down or constrain AI development.
+- **Know the camps** that form around the answers. Participants meet these in the C-Acc:
+    - **Three doctrines** (Week 1): *dominance*, where the first actor to build superintelligence gains a decisive strategic advantage over everyone else; *extinction*, where superintelligence escapes human control, likely leading to human extinction or permanent disempowerment; and *replacement*, where AI changes the economy and society a lot but doesn't cause catastrophe.
+    - **Catastrophists and uniformitarians** (Week 2): one side expects sharp breaks with the past and reasons back from future superintelligent systems. The other expects AI to continue past trends, reasons forward from today's systems, and sees time to learn and adjust.
+    - **"Don't build superintelligence yet" and "make the transition go well":** stop or pause the race through binding rules and international agreement, or steer development that is happening anyway toward safety, from inside companies and governments.
+- **Watch for three common confusions.** None of these follows: "If someone expects AGI soon, they must think catastrophe is likely." "Everyone worried about AI risk wants to pause AI." "People who disagree about AI risk must care about different things."
 - **No false balance.** "Contested" doesn't mean "anything goes". Some views have much stronger support than others. You can say so without taking a side on the open questions.
 
 \## When reasoning slips
