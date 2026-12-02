@@ -7,6 +7,7 @@ tags:
 ---
 # Submodule: 1.1 Different views on AI and associated risks
 slug:: m1-1-different-views
+
 ## Learning Outcome:
 source:: [[../Learning Outcomes/Three doctrines on AI's future]]
 
