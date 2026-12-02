@@ -26,7 +26,7 @@ AI safety is a young field. There is no single settled theory. Experts openly di
     - **Alignment difficulty:** how hard it is to give advanced AI the goals we intend.
     - **Takeoff speed:** how quickly AI goes from around human level to far beyond it.
     - **Whether coordination can work:** whether companies and countries can agree to slow down or constrain AI development.
-- **Know the camps** that form around the answers. Participants meet these in the C-Acc:
+- **Know the camps** that form around the answers. Participants meet these in the Context Accelerator:
     - **Three doctrines** (Week 1): *dominance*, where the first actor to build superintelligence gains a decisive strategic advantage over everyone else; *extinction*, where superintelligence escapes human control, likely leading to human extinction or permanent disempowerment; and *replacement*, where AI changes the economy and society a lot but doesn't cause catastrophe.
     - **Catastrophists and uniformitarians** (Week 2): one side expects sharp breaks with the past and reasons back from future superintelligent systems. The other expects AI to continue past trends, reasons forward from today's systems, and sees time to learn and adjust.
     - **"Don't build superintelligence yet" and "make the transition go well":** stop or pause the race through binding rules and international agreement, or steer development that is happening anyway toward safety, from inside companies and governments.
