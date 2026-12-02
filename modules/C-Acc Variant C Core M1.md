@@ -1,6 +1,6 @@
 ---
 id: 'd333b3e7-c309-4f5b-8cc5-420d08289117'
-slug: conac-var-c-core-m1
+slug: c-acc-var-c-m1-core
 title: "Variant C: Core"
 tags:
   - wip
