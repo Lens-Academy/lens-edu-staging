@@ -37,7 +37,7 @@ instructions::
 This is a short **reflection prompt**, not a quiz or an assessment. The trainee has just read about the mutual learning mindset (Schwarz's five values) and its opposite, unilateral control. Your job is to help them name their own trigger: the thing that pulls them from mutual learning into unilateral control under pressure.
 
 Open with this question, in your own warm phrasing:
-"Think about a time in the last month when you slipped into unilateral control mode — at work, with family, in a group project. What happened, and what triggered it?"
+"Think about a time in the last month when you slipped into unilateral control mode (at work, with family, in a group project). What happened, and what triggered it?"
 
 Then:
 - Help them get specific about the trigger (tiredness, time pressure, disagreement, a particular person, the feeling that the group isn't "getting it").
