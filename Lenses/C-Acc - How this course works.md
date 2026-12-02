@@ -71,12 +71,6 @@ Every learning outcome consists of
 
 You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
 
-We created the set of outcomes in multiple steps: 
-1. We reached out to a set of experts, asking them what they think everybody joining AI-safety should know. 
-2. We then manually combined their answers into a big list of concepts, ideas, and skills 
-3. We defined each one and extracted the main concepts, ideas, and skills from it. 
-
-
 Every Learning outcomes consists of
 - a short description of the outcome and why it matters
 - lenses that teach it
