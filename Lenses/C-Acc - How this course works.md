@@ -15,7 +15,9 @@ Welcome to the context accelerator. We are very excited to have you here!
 
 My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this text I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
 
-If you prefer watching to reading, I also recorded a video version
+If you prefer watching to reading, I also recorded a video version of it: 
+
+[Emb]
 
 \## 1. Why this course exists
 
