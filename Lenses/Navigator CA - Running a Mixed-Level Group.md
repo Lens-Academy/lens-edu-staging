@@ -1,8 +1,8 @@
 ---
 id: '55c53515-8415-4fe4-b846-873ace5cc2e3'
 title: "8.2 Running a mixed-level group"
-tldr: "Participants move through three levels at their own pace, so your group arrives at different points. Aim the meeting at Level 1, let the people who went deeper add without leading, and know this week's Level 1 concepts well enough to explain them."
-summary_for_tutor: "Module 8 lens 2. Explains the three levels of the Context Accelerator and learning outcomes, aiming the meeting at Level 1, ways to bring in Levels 2-3 without leaving anyone out, a pre-meeting check of the levels with a backup plan, and how much of this week's concepts the facilitator needs (must explain vs must recognise). Ends with a practice in chat with the Tutor: two people did Level 3, four did only Level 1; the facilitator writes their introduction and the Tutor gives feedback."
+tldr: "Participants move through three levels at their own pace, so your group arrives at different points. Aim the meeting at Level 1, let the people who went deeper add without leading, and be able to do this week's Level 1 learning outcomes yourself."
+summary_for_tutor: "Module 8 lens 2. Explains the three levels of the Context Accelerator and learning outcomes, aiming the meeting at Level 1, ways to bring in Levels 2-3 without leaving anyone out, a pre-meeting check of the levels with a backup plan, and how well the facilitator needs to know this week's Level 1 (must be able to do its learning outcomes; must recognise the key ideas from Levels 2-3; check by trying each outcome). Ends with a practice in chat with the Tutor: two people did Level 3, four did only Level 1; the facilitator writes their introduction and the Tutor gives feedback."
 duration_minutes: 25
 authors:
   - Olga+Claude
@@ -19,7 +19,7 @@ In earlier courses everyone read the same thing before the meeting. In the Conte
 - **Level 1** is the core. The meeting is built on it.
 - **Levels 2 and 3** go deeper. They are optional, and we encourage people to do them.
 
-Each level is a list of **learning outcomes**: one thing a participant should be able to do, for example "Explain what scheming is". Each has its own page with a short description, readings and self-test questions. Participants read about this in the Context Accelerator lesson *How this course works*.
+Each part of a level opens with its **learning outcomes**: one thing a participant should be able to do, for example "Explain what scaling laws predict and what they don't predict". The lessons that follow teach it. Participants read about this in the Context Accelerator lesson *How this course works*.
 
 %% Link "How this course works" (Lens Edu/Lenses/ConAc - How this course works) once we know the site link (Turner). %%
 
@@ -41,18 +41,15 @@ You may bring in Levels 2–3, as long as nobody who hasn't done them is left ou
 
 %% The backup plan for "most haven't done Level 1" is a proposal, not an agreed rule (Elias or Slava). %%
 
-\## Know this week's Level 1 concepts
-You don't need to know every concept in the course. You need to know where they are, and which ones matter for this week's meeting.
+You don't need to know everything in the course. You need to know where it is, and what matters for this week's meeting.
 
-**Where the concepts live**
-- **The learning outcome pages for each week.** Each has a one-sentence outcome, "Why it matters" and self-test questions. Before a meeting, read the outcomes of the week's Level 1.
-- **The concept map** shows which concepts build on which. %% Link: editor.lensacademy.org/concept-map. Can facilitators open it? (Turner) %%
+**Where to look.** This week's Level 1 module. Each part of it opens with its learning outcomes: one sentence each, saying what a participant should be able to do. For example: "Explain what scaling laws predict and what they don't predict." The fuller learning outcome pages, with key ideas, common confusions and a self-check, are for going deeper.
 
-**How well you need to know them**
-- **Must explain:** the core concepts of the week's Level 1. You can put each one into two sentences.
-- **Must recognise:** the rest. You know what it is and where to look it up.
+**How well you need to know it**
+- **Must be able to do:** this week's Level 1 learning outcomes, yourself.
+- **Must recognise:** the key ideas that people who went deeper bring in. You know what they are and where to look them up.
 
-**Check, don't study.** Take the self-test questions of this week's Level 1 yourself. Whatever you get wrong goes on your list of things to look up before the meeting.
+**Check, don't study.** Read each Level 1 learning outcome and try to do what it says: for example, explain in two sentences what scaling laws predict and what they don't. Whatever you can't do goes on your list of things to look up before the meeting.
 
 \## Practice
 Two people in your group did Level 3, four did only Level 1. What do you say in your introduction? Write it to the Tutor below, the way you'd say it at the meeting.
