@@ -1,6 +1,6 @@
 ---
 id: '4563e36c-5add-4f69-8c36-ec728dfcbfda'
-slug: conac-var-c-level-3-m1
+slug: c-acc-var-c-m1-lvl3
 title: "Variant C: Level 3 (optional)"
 tags:
   - wip

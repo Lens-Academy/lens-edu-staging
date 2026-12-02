@@ -1,6 +1,6 @@
 ---
 id: '3f1a7485-affc-4ce8-b678-e6fce9a342d2'
-slug: conac-var-d-block-1-m1
+slug: c-acc-var-d-m1-block1
 title: "Variant D: Block 1"
 tags:
   - wip
