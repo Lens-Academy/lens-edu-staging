@@ -38,6 +38,7 @@ Understand the argument that alignment research is pre-paradigmatic. On this vie
 - "So many papers are published that the field must have a paradigm."
 
 %% Not covered here: why work drifts toward problems whose progress is easy to measure ([[Legible vs. illegible problems]]); research on the mathematical foundations of agency (Agent foundations); whether AI can do alignment research where success is hard to check (AI-assisted alignment research). %%
+
 ## Self-check
 How well could you explain what it means that alignment research is "pre-paradigmatic", and why some people disagree?
 - Well, and I can see it in how researchers choose and judge their work. → mastered
