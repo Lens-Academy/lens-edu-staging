@@ -89,7 +89,7 @@ One of the requirements to graduate from this course and get your certificate is
 content::
 \### The units
 
-Eve
+Every week you will go throug
 1. Importance of AI
 2. What success looks like
 3. Understanding the problem
