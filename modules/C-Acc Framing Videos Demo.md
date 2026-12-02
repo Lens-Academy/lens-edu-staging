@@ -1,6 +1,6 @@
 ---
 id: 'f171226a-21b0-4d7e-ad8a-8b6ea1be3e4b'
-slug: conac-framing-videos-demo
+slug: c-acc-framing-videos-demo
 title: "Key ideas (framing video demo)"
 tags: [wip]
 ---

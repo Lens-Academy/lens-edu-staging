@@ -1,6 +1,6 @@
 ---
 id: '61483ebd-d7fc-46d3-9b91-cb963bed3eba'
-slug: conac-coming-soon
+slug: c-acc-coming-soon
 title: "Coming soon"
 ---
 

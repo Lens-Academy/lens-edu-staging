@@ -1,6 +1,6 @@
 ---
 id: '36cff6e6-6180-4ab1-9c24-dcd538c90fc6'
-slug: conac-l1-importance-of-ai
+slug: c-acc-m1-lvl1
 title: "Level 1: Importance of AI"
 tags:
   - wip

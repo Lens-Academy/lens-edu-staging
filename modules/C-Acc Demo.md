@@ -1,6 +1,6 @@
 ---
 id: '25996df6-01f6-4880-9489-0a26b6286191'
-slug: conac-demo
+slug: c-acc-demo
 title: "Demo: Level 1 and Level 2"
 tags: [wip]
 ---

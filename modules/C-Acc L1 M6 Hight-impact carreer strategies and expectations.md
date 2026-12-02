@@ -1,6 +1,6 @@
 ---
 id: 'fa6a33ae-339a-4702-bb08-544dc4590316'
-slug: conac-m6-ways-to-get-involved
+slug: c-acc-m6-lvl1
 title: "Level 1: Ways to get involved"
 tags:
   - wip

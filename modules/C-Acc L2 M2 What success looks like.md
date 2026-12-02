@@ -1,6 +1,6 @@
 ---
 id: '12ddfe3b-5588-4175-8791-1bdfc10d7eb4'
-slug: conac-l2-m2-what-success-looks-like
+slug: c-acc-m2-lvl2
 title: "Level 2"
 tags:
   - wip

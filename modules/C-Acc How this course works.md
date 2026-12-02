@@ -1,6 +1,6 @@
 ---
 id: 'b02922e8-a6cb-4da5-8715-cb9d915382fa'
-slug: conac-how-this-course-works
+slug: c-acc-how-this-course-works
 title: "How this course works"
 tags: [wip]
 ---
