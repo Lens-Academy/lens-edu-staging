@@ -27,6 +27,10 @@ We noticed that truly impactful people have deep strategic context and understan
 
 What we will teach in this course will help you make stronger decisions. It will help you decide:
 
+What is the impact you want to have?
+What kind of work would you be comfortable doing on a daily basis? 
+Both for maximizing your impact, but also to help decide which role to apply for or which project to start. It will also significantly increase your chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
+
 \### What you will get
 
 Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can have a 30-minute conversation at an AI safety conference, and the other person comes away thinking you understand the core problems and a few possible solutions.[^cite-beard-2026] This course aims past that bar. By the end of the six weeks, you should have:
