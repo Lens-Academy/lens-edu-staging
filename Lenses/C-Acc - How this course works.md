@@ -43,10 +43,6 @@ After finishing this course you will have:
 
 The course is built for people moving into AI safety work, many of you are mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
 
-[^cite-beard-2026]: Matt Beard (2026), *How to speedrun your AI safety job search and upskilling*, [EA Forum](https://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling)
-
-#### Text
-content::
 \## How this course works:
 
 We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
@@ -82,7 +78,7 @@ One of the requirements to graduate from this course and get your certificate is
 
 \### The topics
 
-You can see The weeks are build around the following topics:
+The weeks are build around the following topics:
 1. Importance of AI
 2. What success looks like
 3. Understanding the problem
