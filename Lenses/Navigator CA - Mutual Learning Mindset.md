@@ -17,20 +17,20 @@ It rests on five values:
 4. **Accountability** means the space is yours to hold, even when the participants make it hard. When tension creeps in, or energy drops, or someone pulls the conversation off track, it is your responsibility to still navigate the space. 
 5. **Compassion** is about listening with the intent to understand where someone is coming from, and giving them the space to be heard. Schwarz also extends this inward, because facilitation is a skill that develops through practice and treating yourself with the same understanding you'd offer a participant. You will mess this up sometimes.
 
-The opposing mindset that most people fall back on under pressure is unilateral control. It sounds like: "I know what should happen here; my job is to make it happen." Unilateral control has a place in facilitation. Cutting someone off, redirecting a conversation, keeping to time, making a call when the group is stuck: these are all important facilitator moves. The question is whether it is a tool you reach for occasionally, or the posture you're running the whole session with. When this type of control becomes your default, you are chairing a conversation and the people in the room can feel it, thus changing the way they {--{"author":"Turner's AI","timestamp":1796218985054}@@participate.{>>{"author":"AI","timestamp":1796120843316}@@CGL > Keeping the timing on track during meetings often requires this.<<}--}{++{"author":"Turner's AI","timestamp":1796218985054}@@participate.++}
+The opposing mindset that most people fall back on under pressure is unilateral control. It sounds like: "I know what should happen here; my job is to make it happen." Unilateral control has a place in facilitation. Cutting someone off, redirecting a conversation, keeping to time, making a call when the group is stuck: these are all important facilitator moves. The question is whether it is a tool you reach for occasionally, or the posture you're running the whole session with. When this type of control becomes your default, you are chairing a conversation and the people in the room can feel it, thus changing the way they participate.
 
 \## Read (20 min)
 
-Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society {--{"author":"Turner's AI","timestamp":1796218993151}@@(12--}{++{"author":"Turner's AI","timestamp":1796218993151}@@(20++} min) — https://drive.google.com/file/d/1BmRWqSIP0mDLPjxoafnLNOvJAUmC-Fxg/view{--{"author":"Turner's AI","timestamp":1796218993151}@@ {>>{"author":"AI","timestamp":1796118679066}@@Took me 21 minutes (for thorough reading and taking some notes)<<}--}
+Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society (20 min) — https://drive.google.com/file/d/1BmRWqSIP0mDLPjxoafnLNOvJAUmC-Fxg/view
 
 Focus on:
 
-- The {--{"author":"Turner's AI","timestamp":1796218995813}@@mutual learning mindset (pp. 4–5)--}{++{"author":"Turner's AI","timestamp":1796218995813}@@role of the facilitator (p. 4)++}
-- The {--{"author":"Turner's AI","timestamp":1796218995813}@@five values--}{++{"author":"Turner's AI","timestamp":1796218995813}@@facilitator's mindset++} and {--{"author":"Turner's AI","timestamp":1796218995813}@@what they look like in practice (pp. 6–8)--}{++{"author":"Turner's AI","timestamp":1796218995813}@@the five values (p. 5)++}
-- {--{"author":"Turner's AI","timestamp":1796218995813}@@The role of the facilitator (pp. 10–11){>>{"author":"AI","timestamp":1796120843316}@@These focus points don't seem to actually track with--}{++{"author":"Turner's AI","timestamp":1796218995813}@@Planning a session: purpose, place, people, structure and pace (pp. 6–8)
-- The welcome and++} the{--{"author":"Turner's AI","timestamp":1796218995813}@@ reading. Hallucinated?<<}{>>{"author":"AI","timestamp":1796118679066}@@Agreed, they seem hallucinated. It seems that "The role --}{++{"author":"Turner's AI","timestamp":1796218995813}@@ Diamond ++}of{--{"author":"Turner's AI","timestamp":1796218995813}@@ the facilitator" is in page 4, but the rest don't seem to be explicitly mentioned.<<}--}{++{"author":"Turner's AI","timestamp":1796218995813}@@ Participation (pp. 10–13)++}
+- The role of the facilitator (p. 4)
+- The facilitator's mindset and the five values (p. 5)
+- Planning a session: purpose, place, people, structure and pace (pp. 6–8)
+- The welcome and the Diamond of Participation (pp. 10–13)
 
-When you've finished the reading, mark it complete. Then start the reflection with the Tutor below: tell it about a time {--{"author":"Turner's AI","timestamp":1796218999132}@@and--}{++{"author":"Turner's AI","timestamp":1796218999132}@@in++} the last month when you slipped into unilateral control, at work, with family or in a group project, and what triggered it.
+When you've finished the reading, mark it complete. Then start the reflection with the Tutor below: tell it about a time in the last month when you slipped into unilateral control, at work, with family or in a group project, and what triggered it.
 
 #### Chat
 instructions::
