@@ -1,26 +1,25 @@
 ---
 id: '8e64edca-fc83-4f2c-ba71-ddc6b59e379d'
 title: "Why this course exists"
-tldr: "Elias on why the course exists: to build the strategic context that people with impact in AI safety have, much faster than years in the field would."
-summary_for_tutor: "Elias, who leads course creation, explains why the Context Accelerator exists, who it is for, how it was made and what learners will do. No questions."
-reading_minutes: 2
+tldr: "Elias on why we built a course that teaches in six weeks the strategic context people usually gain over years in AI safety."
+summary_for_tutor: "Elias, who leads course creation, explains why the Context Accelerator exists: strategic context usually takes years to build, gaps in it cost people in decisions and in hiring, and the course aims to teach it in six weeks. Also covers who the course is for, how it was made, and that it is a beta. No questions."
+reading_minutes: 3
 tutor_minutes: 0
 tags: [wip]
 ---
+%% Rewritten by Elias's AI (ready-93), 2 Dec 2026, from Elias's own draft. Sources checked: Gáspár (EA Forum 2025), Beard (EA Forum 2026). %%
 
 #### Text
 content::
-Hi, I'm Elias. I lead course creation at Lens Academy, and I built this course with the team.
+Hi, I'm Elias. I lead course creation for the Context Accelerator at Lens.
 
-If you are reading this, you probably want to help make AI go well. Maybe you already work on it.
+In our experience, the people with the most impact in AI safety have deep strategic context. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. This context usually builds up over years in the field. We think it can be learned in weeks, and this course is our attempt to teach it.
 
-In our experience, the people with the most impact in AI safety have deep strategic context. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people assume strategic context only builds up slowly, over years in the field. We think it can be learned much faster, and this course is our attempt to teach it.
-
-A few gaps are normal. Not knowing a concept can be awkward in a conversation, but it rarely does much harm. Gaps start to matter when you make decisions: which role to apply for, which project to start, or how to show a hiring manager that you understand their work.
+Gaps in your context cost you most when you make decisions, such as which role to apply for or which project to start. They also cost you in hiring. Gergő Gáspár argues that experienced professionals who are new to AI safety often fail hiring rounds because they have the skills but not yet enough context.[^cite-gaspar-2025]
 
 \## What you will get
 
-By the end of the six weeks, you should have:
+Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can have a 30-minute conversation at an AI safety conference, and the other person comes away thinking you understand the core problems and a few possible solutions.[^cite-beard-2026] This course aims past that bar. By the end of the six weeks, you should have:
 
 - a map of the field: who is doing what, why, and what real roles require
 - your own view of which approaches could work
@@ -28,12 +27,16 @@ By the end of the six weeks, you should have:
 
 \## Who it is for
 
-The course is for people moving into AI safety work. Most participants have already done around 50 hours of AI safety learning, for example BlueDot's AGI Strategy course. It is also useful if you have been in the field for a while, for example after MATS (a research programme for new AI safety researchers), and still notice gaps.
+The course is for people moving into AI safety work, many of them mid-career, from fields such as security, policy, law, research or engineering. Typically, participants have done 50 or more hours of AI safety learning, for example BlueDot's AGI Strategy course. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
 
 \## How we made it
 
-We asked people who have worked in AI safety for a long time what everyone in the field should know. We turned their answers into a list of skills. For each skill there is material to learn it and questions to test yourself, so you can find your gaps and fill them.
+We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
 
 \## This is a beta
 
-This is the first run of the course. Some things will change while you take it. When something does not work for you, tell us: that is how the next run gets better.
+This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us, for example through your navigator. We use your feedback to fix the course during this run and after it.
+
+[^cite-gaspar-2025]: Gergő Gáspár (2025), *Why experienced professionals fail to land high-impact roles*, [EA Forum](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)
+
+[^cite-beard-2026]: Matt Beard (2026), *How to speedrun your AI safety job search and upskilling*, [EA Forum](https://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling)
