@@ -52,7 +52,7 @@ When a participant asks about an organisation you don't know, you can work it ou
 3. **Who funds it, and for what?** Many AI safety grants are published, for example on [AISafety.fund](https://aisafety.fund/grants), and they often say more than the organisation's own website.
 4. **Does its work get used?** {==Look at who cites it, builds on it or argues with it.==}{>>{"author":"Steven","timestamp":1796244649011}@@not sure how to make this actionable; web search or AI conversation I guess?<<}{>>{"author":"Steven","timestamp":1796244849842}@@so maybe "search for" instead of "look at"<<}
 
-If you ask an AI assistant, check its sources. It will answer every question confidently, even when the public evidence is thin. Leave a blank where you couldn't find out, and say so. And stay neutral (7.2): you're helping the group understand an organisation, not rating it.
+If you ask an AI assistant, check its sources. It will answer every question confidently, even when the public evidence is thin. Leave a blank where you couldn't {~~{"author":"Steven","timestamp":1796245404983}@@find out~>verify the AI's claims~~}, and say so. And stay neutral (7.2): you're helping the group understand an organisation, not rating it.
 
 \## More to come
 The Context Accelerator covers all this in more depth in Week 4 (*Research agendas and their theories of change*) and Week 5 (*AI Safety ecosystem*). We'll add more here as those weeks are finished.
