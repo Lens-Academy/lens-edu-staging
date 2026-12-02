@@ -21,7 +21,7 @@ AI safety is a young field. There is no single settled theory. Experts openly di
     - "Most researchers agree…"
     - "This is contested…"
     - "My own view is…"
-- **Know the big disagreements**, so you recognise them when they come up. When the group splits on one of these, that's normal. Name it, and help the group see what each side rests on. The C-Acc names four questions that drive most of them:
+- **Know the big disagreements**, so you recognise them when they come up. When the group splits on one of these, that's normal. Name it, and help the group see what each side rests on. The Context Accelerator names four questions that drive most of them:
     - **Timelines:** how soon transformative AI arrives.
     - **Alignment difficulty:** how hard it is to give advanced AI the goals we intend.
     - **Takeoff speed:** how quickly AI goes from around human level to far beyond it.
