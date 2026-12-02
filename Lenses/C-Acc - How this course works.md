@@ -36,7 +36,7 @@ After finishing this course you will have:
 
 \### What you will get
 
-Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can have a 30-minute conversation at an AI safety conference, and the other person comes away thinking you understand the core problems and a few possible solutions.[^cite-beard-2026] This course aims past that bar. By the end of the six weeks, you should have:
+Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can have a 30-minute conversation at an AI safety conference, and the other person comes away thinking you understand the core problems and a few possible solutions. This course aims past that bar. By the end of the six weeks, you should have:
 
 
 \### Who it is for
