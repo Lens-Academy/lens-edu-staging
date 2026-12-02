@@ -43,9 +43,9 @@ The most important part of the meeting. Give it its full time, and don't let the
 What do people now think about the question, and how do they reason about it? Watch the reasoning: it matters more than the conclusion. People also look back at their own goals: how far did this meeting move them, and what has changed for them since the start?
 
 The order:
-1. **In writing (~3 min).** Everyone writes their view in the meeting doc on their own. Each person forms their own view before hearing the others.
-2. **Aloud (~15 min).** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
-3. **The feedback form (~5 min).** Everyone fills it in at the meeting.
+1. **In writing (~5 min).** Everyone writes in the meeting doc on their own: progress towards their goal, how their views changed, what was most valuable. Each person forms their own view before hearing the others.
+2. **Aloud (~10 min).** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
+3. **The feedback form (~5 min).** Everyone fills it in at the meeting. It also records their attendance.
 
 People who said out loud that the meeting was useful come to the next one more engaged.
 
