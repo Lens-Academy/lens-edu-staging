@@ -54,7 +54,7 @@ To make this course as valuable as possible for you, we set ourselves the follow
 4. The program doesn't make you study things which are irrelevant for your future work
     1. We want this program to be the foundation from which you can specialize. It should be valuable, whether you go on to work in research, ops, or governance.
 
-\### Solution
+\## What you will do
 
 On the 7th of December we will launch a public beta of the Context Accelerator. It will run for 6 weeks with you spending between 15 and 50 hours per week, depending on your availability and prior knowledge.
 
