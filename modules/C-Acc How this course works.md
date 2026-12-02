@@ -6,4 +6,4 @@ tags: [wip]
 ---
 
 # Lens: How this course works
-source:: [[../Lenses/C-Acc - Slava's draft - How to get value from this course (translated)]]
+source:: [[../Lenses/C-Acc - How this course works]]

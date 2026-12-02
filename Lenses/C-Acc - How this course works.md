@@ -7,7 +7,6 @@ reading_minutes: 18
 tutor_minutes: 9
 tags: [wip]
 ---
-%% Combined draft (Elias, 2 Dec 2026): sections 1-4 are the former lenses "C-Acc - Why this course exists", "C-Acc - Your goals", "C-Acc - How this course works" and "C-Acc - Your week" (by ready-93, reviewed and fact-checked). Section 5 is Slava's kick-off draft from the Meetings Google Doc (https://docs.google.com/document/d/1g4nYwUh5dQuVxm6cLnWsgxpbhmWRk-KOAn9npb-Z86s/edit?tab=t.nwm4we3yiqq3), Russian parts translated by ready-93, her notes to herself marked "[note]". Section 5 copies passages from Matt Beard's EA Forum post "How to speedrun your AI safety job search and upskilling", so it cannot ship as it is. Elias will rewrite the whole lens. %%
 
 #### Text
 content::
