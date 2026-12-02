@@ -62,8 +62,8 @@ One of our main requirements when building this course was that this program doe
 
 Every week consists of three levels.
 
-- **Level 1** is a set of core readings and exercises. Finishing this is required to join your weekly group meeting.  Start each unit with it.
-- **Level 2** is a list of learning outcomes that go deeper into the unit's topic.
+- **Level 1** is a set of core readings and exercises. Everyone does those. Finishing them is the minimum requirement to stay in the course and join your weekly group meeting. Always do this first.
+- **Level 2 and 3** is a list of learning outcomes that go deeper into the unit's topic.
 - **Level 3** is a list of further learning outcomes. It assumes Level 2.
 
 Skip any part you can already do. How far you get in a unit depends on the time you have that week. Plan for at least 10 to 15 hours a week. There is material for up to 40.
