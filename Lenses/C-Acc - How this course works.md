@@ -44,7 +44,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 \# How this course works:
 
-One of our main requirements wh
+One of our main requirements when building this course was that 
 
 
 
