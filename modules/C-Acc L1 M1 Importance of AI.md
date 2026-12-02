@@ -7,6 +7,11 @@ tags:
 ---
 # Submodule: 1.1 Different views on AI and associated risks
 slug:: m1-1-different-views
+## Learning Outcome:
+source:: [[../Learning Outcomes/Three doctrines on AI's future]]
+
+## Learning Outcome:
+source:: [[../Learning Outcomes/Disagreement in a pre-paradigmatic field]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Different views on AI and associated risks]]
