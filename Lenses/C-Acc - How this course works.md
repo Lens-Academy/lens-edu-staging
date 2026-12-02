@@ -44,7 +44,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 \# How this course works:
 
-One of our main requirements when building this course was that this program doesn't waste your time if you already built a part of your context elsewhere. We don't want to make you spend your time reading think you already know. We therefore built this course on
+One of our main requirements when building this course was that this program doesn't waste your time if you already built a part of your context elsewhere. We don't want to make you spend your time reading think you already know. We therefore built this course on 3 levels
 
 \## This is a beta
 
