@@ -28,7 +28,8 @@ content::
 
 \## At the start
 - Sign in to the navigator Zoom account, join 5 minutes early: camera, microphone, doc open (M1, M3).
-- Start the written active recall about 10 seconds after the hour, and don't wait for latecomers (M8).
+- Start the written part about 10 seconds after the hour, and don't wait for latecomers (M8).
+- Introduce the meeting in your own words, then give people time to write their personal goals (M8).
 - Call people by name (M3, M4).
 - Signpost: say how much time goes to what (M4).
 
