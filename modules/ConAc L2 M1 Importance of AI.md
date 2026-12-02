@@ -13,7 +13,7 @@ slug:: 2-1-what-is-the-worry
 ## LO: [[../Context Accelerator LOs/Existential risk]]
 ## LO: [[../Context Accelerator LOs/Expert opinion on AI]]
 
-# Submodule: 2.2 What drives AI progress, and what can AI do today?
+# Submodule: 2.2 AI progress so far
 slug:: 2-2-what-drives-ai-progress
 
 ## LO: [[../Context Accelerator LOs/Compute]]
