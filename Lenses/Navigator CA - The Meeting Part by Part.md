@@ -26,7 +26,7 @@ content::
 | Feedback form (~5 min) | Share the link and give people time to fill it in. | — |
 
 \## Running the case
-**Teams first, then cases.** Split the group into teams, then let each team choose a case. How you split them is your call: watch the group's dynamics. If you're not sure, use the standard procedure below.
+**Teams first, then cases.** Split the group into teams, then let each team choose a case. Use the standard procedure below. If it doesn't work for your group, split them another way, and tell the team afterwards.
 
 **Splitting into teams: the standard procedure**
 1. **Three teams**, one case each. That's the default.
