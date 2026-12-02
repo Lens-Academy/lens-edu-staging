@@ -112,9 +112,9 @@ Besides the meetings, you can join optional activities with people from your coh
 
 [https\://safetyapprentice.com/hard-to-get-hired.html](https://safetyapprentice.com/hard-to-get-hired.html) 
 
-Build your foundational knowledge and AI safety ‘context’ 
 
 –
+
 
 
 *[placeholder in the doc]*
