@@ -85,4 +85,4 @@ You help a group of capable people think well together.
 The Context Accelerator has more than the weekly meeting: lightning talks, mastermind groups, 1:1s. By default you are not part of them, and mastermind groups run without a facilitator. You can join lightning talks and 1:1s for your own experience. We may ask you to step in on some optional facilitated sessions.
 
 \## You have support
-If you hit a problem, tell the team: solving it is our job. If the activities don't fit the time, that's a problem for the organisers, not for you. Noticing it and telling us is what helps.
+If you hit a problem, tell the team: solving it is our job. If the activities don't fit the time, that's a problem for the organizers, not for you. Noticing it and telling us is what helps.
