@@ -22,7 +22,7 @@ In Weeks 4 and 5 your group explores who works on AI safety, what they do and wh
 Participants meet both{++{"author":"Steven","timestamp":1796243554024}@@ concepts++} in Week 2. Most questions about an organisation come down to these two: what is {~~{"author":"Steven","timestamp":1796243624260}@@it~>the organisation~~} worried about, and how is its work supposed to help?
 
 \## Two kinds of work
-One simple way to sort the field:
+One simple way to {~~{"author":"Steven","timestamp":1796243708342}@@sort~>divide~~} the field:
 - **Delay bad AI:** change when, whether and under what conditions dangerous systems are built or released. For example: international agreements, ways to check that they're kept, and tests of whether a system is too dangerous to deploy.
 - **Make AI good:** find ways to build and use AI without the outcomes we're worried about. For example: how models acquire their goals, how to supervise systems that outperform us, and how to stop a misaligned system from causing harm.
 
