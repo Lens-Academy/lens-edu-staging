@@ -1,6 +1,6 @@
 ---
 id: 'fc74419d-33ec-480c-80a8-f84dbca4cda3'
-slug: conac-l2-m3-understanding-the-problem
+slug: c-acc-m3-lvl2
 title: "Level 2"
 tags:
   - wip
