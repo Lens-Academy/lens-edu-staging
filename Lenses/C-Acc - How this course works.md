@@ -63,7 +63,7 @@ One of our main requirements when building this course was that this program doe
 Every week consists of three levels.
 
 - **Level 1** is a set of core readings and exercises. Everyone does those. Finishing them is the minimum requirement to stay in the course and join your weekly group meeting. Always do this first.
-- **Level 2 and 3** consist of lists of learning outcomes, things that we and the experts we asked believe everyone in AI-safety should know. Here we want you to skip everything you already know
+- **Level 2 and 3** consist of lists of learning outcomes, things that we and the experts we asked believe everyone in AI-safety should know. Here we want you to skip everything you already know. Learning outcomes 
 
 
 Skip any part you can already do. How far you get in a unit depends on the time you have that week. Plan for at least 10 to 15 hours a week. There is material for up to 40.
