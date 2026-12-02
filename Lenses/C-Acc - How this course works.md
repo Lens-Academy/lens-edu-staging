@@ -73,9 +73,9 @@ We recommend starting every learning session by going through the questions that
 
 \### Context exam
 
-One of the requirements to graduate from this course and get your certificate is to pass our context exam. This exam will consists of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
+One of the requirements to graduate from this course and get your certificate is to pass our context exam. This exam will {--{"author":"James's AI","timestamp":1796237042531}@@consists--}{++{"author":"James's AI","timestamp":1796237042531}@@consist++} of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
 
-Some of you might not be able to finish all of level 2 and 3 every week because of time constraints. While we hope you will find the time, we understand, and you can spend the weeks after the course to catch up until you feel confident that you know all of them and can pass the exam.
+Some of you might not be able to finish all of levels 2 and 3 every week because of time constraints. While we hope you will find the time, we understand, and you can spend the weeks after the course to catch up until you feel confident that you know all of them and can pass the exam.
 
 \### The topics
 
