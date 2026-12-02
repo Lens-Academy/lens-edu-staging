@@ -67,8 +67,7 @@ Every week consists of three levels.
 
 \### Learning outcomes
 
-A learning outcome is one thing you should be able to do, for example "Explain what compute is". Each one has its own page with:
-
+Every Learning ou
 - a short description of the outcome and why it matters
 - a map of the outcomes it builds on and the outcomes that build on it
 - lenses that teach it
