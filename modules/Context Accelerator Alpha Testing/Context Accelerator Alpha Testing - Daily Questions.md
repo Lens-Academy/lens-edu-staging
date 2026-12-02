@@ -99,3 +99,9 @@ shuffle:: true
 id:: d95f3c82-6e1b-4c2e-9a58-8f4d7b6e2a10
 content:: Suppose two nations sign a treaty capping frontier AI training runs at a fixed compute threshold. A negotiator says: "We don't need on-site inspections—we can verify compliance by tracking frontier chip sales and monitoring satellite-visible power consumption at large data centers." Even if nobody smuggles frontier chips, what is a major technical loophole in this verification plan?
 %% Grading off for alpha testing (Luc, 24 Nov). assessment-instructions:: Score out of 100. 100 for either: decentralized/distributed training across many small sites (splitting the power footprint below satellite detection), or algorithmic efficiency gains letting smaller training runs reach frontier capabilities without crossing the compute cap. 50 for mentioning older/non-frontier chips alone without addressing how they avoid the power signature. 0 for no concrete technical loophole. %%
+
+# Lens: Follow-up trial
+source:: [[../../Lenses/DEV - Follow-up trial]]
+
+# Learning Outcome
+source:: [[../../Learning Outcomes/DEV - Takeover motive]]
