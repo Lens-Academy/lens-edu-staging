@@ -75,7 +75,7 @@ Read Burdensome Details for why a detailed story can be convincing without being
 - [[../Lenses/karnofsky-how-we-could-stumble-into-ai-catastrophe|How we could stumble into AI catastrophe]] %% Noah's CG list 🟡 %%
 - [[../Lenses/The AI Book That's Freaking Out National Security Advisors|Video narrative of If Anyone Builds It, Everyone Dies]] %% Noah's CG list 🟢 %%
 - [[../Lenses/steinhardt-gpt-2030-and-catastrophic-drives-four-vignettes|Catastrophic Drives: Four Vignettes]] %% Noah's CG list 🟢 %%
-- [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common ground between AI 2027 and AI as normal technology]] (Noah's CG list 🔴)
+- [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common ground between AI 2027 and AI as normal technology]] %% Noah's CG list 🔴 %%
 
 ## Tests
 #### Question: Open
