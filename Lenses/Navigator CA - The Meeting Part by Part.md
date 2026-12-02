@@ -39,8 +39,6 @@ content::
 
 %% A proposal, to check with Slava: the procedure as a whole; group size and what to do with a small group (for example 2 teams of 2); new teams each week. %%
 
-Once you know the group, it's fine to split them your own way.
-
 **Choosing cases.** You decide how it happens:
 - a one-minute timer at the meeting;
 - in the group chat before the meeting, so people can think it over;
