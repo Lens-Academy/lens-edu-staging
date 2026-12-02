@@ -89,7 +89,7 @@ One of the requirements to graduate from this course and get your certificate is
 content::
 \### The units
 
-Every week is bui
+Every week is built around 
 1. Importance of AI
 2. What success looks like
 3. Understanding the problem
