@@ -48,6 +48,8 @@ Understand how AI progress can be measured by how long the tasks are that AI age
 METR's time-horizon graph comes up often in arguments about how soon AI could do long, independent work. If you know how to read the graph, and where it can mislead, you can weigh those arguments without either overclaiming what the trend shows or dismissing it.
 
 ## Lenses
+Read METR's note on the limits of time horizon, for the reasons for caution and the common misreadings. If time horizons are new to you, read the AI Digest article first. If you're unsure what a straight line on a log-scale graph means, add How Long A Task, though its figures date from March 2025. The last two links are optional.
+
 - [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]: AI Digest's short, chart-led explainer of what a time horizon is, the 7-month long-run doubling and the faster 4-month doubling since 2024, and where the line points if it holds; current to March 2026 (5 min).
 - [[../Lenses/AIF - How Long A Task|How Long A Task]]: guess first, then read METR's original write-up: how tasks are timed on skilled professionals, how the 50% horizon is fitted, and the same data on a linear and a log scale; its figures and doubling time date from March 2025 (15 min).
 - [[../Lenses/AIF - METR Time Horizons|METR's own note on the limits of time horizon]]: one of the paper's lead authors on what the metric does not show: not how long AI works alone, error bars of about 2x each way, mostly self-contained software tasks with much lower horizons in other domains, baseliners slower than top engineers, why a 50% horizon doesn't mean you can hand the work over, too few long tasks, and why extrapolating to months is fraught (January 2026, 10 min).
