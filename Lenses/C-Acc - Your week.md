@@ -2,12 +2,12 @@
 id: 'ed9ff2fd-ed84-452c-b0a8-7d805c4a6fbd'
 title: "Your week"
 tldr: "Six units, one a week, with a two-hour group meeting each week. Optional activities help you meet more people in your cohort."
-summary_for_tutor: "Practical overview of a week in the Context Accelerator: the six unit topics, self-study, the weekly 2-hour group meeting, optional activities and the holiday break. No questions."
+summary_for_tutor: "Practical overview of the Context Accelerator: the six unit topics, start date and holiday break, the weekly 2-hour group meeting run by a navigator, and optional activities (1-on-1s, lightning talks, mastermind groups). No questions."
 reading_minutes: 2
 tutor_minutes: 0
 tags: [wip]
 ---
-%% Draft by Elias's AI (ready-93), 2 Dec 2026. Unit names follow the draft course file. Check the optional activities and the break dates before launch. %%
+%% Draft by Elias's AI (ready-93), 2 Dec 2026. Unit names follow the Level 1 module titles (the course file calls unit 1 "What AI Safety is", the module says "Importance of AI": pick one). Meeting timing per week and the 1-on-1 booking are not confirmed yet, so the text says only "each week". %%
 
 #### Text
 content::
