@@ -29,8 +29,6 @@ Participants learn the content on their own, at their own pace, on the platform.
 - working out together what they actually think;
 - finding ways to take into account different agendas.
 
-%% Olga's comment on this list: "have fun somewhere" %%
-
 If something could be done alone, it doesn't belong in the meeting.
 
 \## What a good meeting looks like
