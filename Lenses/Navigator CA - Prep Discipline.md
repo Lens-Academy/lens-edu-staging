@@ -24,4 +24,4 @@ Here's how to prep efficiently for a session you're about to facilitate.
 - Scripting your opening word-for-word.
 - Re-reading the reading three times.
 - Writing out detailed answers to the template's discussion questions. (You shouldn't be answering them.)
-- Designing your own activities to replace what the template has. If something in the template doesn't work, flag it to the team. Don't quietly replace it. In the C-Acc, the meeting file's questions are a resource, not a script: use them, adapt them or skip them, whatever serves the group (see M8).
+- Designing your own activities to replace what the template has. If something in the template doesn't work, flag it to the team. Don't quietly replace it. In the Context Accelerator, the meeting file's questions are a resource, not a script: use them, adapt them or skip them, whatever serves the group (see M8).

@@ -55,7 +55,7 @@ When a participant asks about an organisation you don't know, you can work it ou
 If you ask an AI assistant, check its sources. It will answer every question confidently, even when the public evidence is thin. Leave a blank where you couldn't find out, and say so. And stay neutral (7.2): you're helping the group understand an organisation, not rating it.
 
 \## More to come
-The C-Acc covers all this in more depth in Week 4 (*Research agendas and their theories of change*) and Week 5 (*AI Safety ecosystem*). We'll add more here as those weeks are finished.
+The Context Accelerator covers all this in more depth in Week 4 (*Research agendas and their theories of change*) and Week 5 (*AI Safety ecosystem*). We'll add more here as those weeks are finished.
 
 \## Practice
 In the chat below, describe one organisation's theory of change, then handle a participant's follow-up questions. Type "Let's practise" to start.
