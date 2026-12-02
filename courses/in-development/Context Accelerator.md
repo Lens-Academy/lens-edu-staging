@@ -22,6 +22,7 @@ application-survey:: [[../../surveys/Application Form]]
 # Module: [[../../modules/C-Acc L2 M1 Importance of AI|Level 2]]
 # Module: [[../../modules/C-Acc L3 M1 Importance of AI|Level 3]]
 # Meeting: Week 1
+ьууешт
 
 # Module: [[../../modules/C-Acc L1 M2 What success looks like|Level 1: What success looks like]]
 # Module: [[../../modules/C-Acc L2 M2 What success looks like|Level 2]]
