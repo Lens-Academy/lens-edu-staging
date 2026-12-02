@@ -13,15 +13,15 @@ tags:
 #### Text
 content::
 \## Why this matters
-AI safety is a young field. There is no single settled theory. Experts openly disagree on basic questions, and the same term can mean different things in different sources. If you expect a field with an answer key, every open disagreement in your group will feel like a failure. It isn't. It is the real state of the field.
+AI safety is a young field with no single settled theory. Experts openly disagree on basic questions, and the same term can mean different things in different sources. If you expect a field with an answer key, every open disagreement in your group will feel like a failure. It isn't. It is the real state of the field.
 
 \## What this means for you
-- You don't need to master the field. Neither you nor one meeting can cover it all. Your job is to help the group reason well about what's in front of them.
+- You don't need to master the field, because neither you nor one meeting can cover it all. Your job is to help the group reason well about what's in front of them.
 - **Three kinds of claims.** Help the group, and yourself, mark what kind of claim is being made:
     - "Most researchers agree…"
     - "This is contested…"
     - "My own view is…"
-- **Know the big disagreements**, so you recognise them when they come up. When the group splits on one of these, that's normal. Name it, and help the group see what each side rests on. The Context Accelerator names four questions that drive most of them:
+- **Know the big disagreements**, so you recognise them when they come up. When the group splits on one of these disagreements, that's normal: name the disagreement, and help the group see what each side rests on. The Context Accelerator names four questions that drive most of them:
     - **Timelines:** how soon transformative AI arrives.
     - **Alignment difficulty:** how hard it is to give advanced AI the goals we intend.
     - **Takeoff speed:** how quickly AI goes from around human level to far beyond it.
