@@ -96,6 +96,10 @@ Besides the meetings, you can join optional activities with people from your coh
 - lightning talks
 - mastermind groups, small groups that meet regularly to help each other with their goals
 
+You can see which events are coming up under Events on your Dashboard. They are also announced in Slack.
+
+![The Events box on the Dashboard](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-dashboard-events.png)
+
 \## This is a beta
 
 This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us. We use your feedback to fix the course during this run and after it.
