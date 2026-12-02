@@ -18,7 +18,7 @@ content::
 |---|---|---|
 | Before the meeting | Go through the 5-minute checklist (8.4). | A group at different levels (8.2). |
 | Active recall (~10 min) | Start about 10 seconds after the hour: everyone writes in the meeting doc. Keep it moving. | Latecomers: they just join in writing. |
-| Your introduction (~3 min) | Why we're here today, and what we'll do. Set the tone. | — |
+| Your introduction (~3 min) | Why we're here today, and what we'll do, in your own words, not read from the doc. Set the tone. | — |
 | The case (~47 min) | Split into teams, let them choose cases, open the rooms. Visit each room and keep the time. | A team that's stuck or off track; a team that finishes early. |
 | Break (10 min) | Announce it, and end it on time. | — |
 | Presentations (~27 min) | 3 minutes per team, then questions. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
@@ -53,7 +53,7 @@ Two teams can take the same position or approach, since that can make the discus
 \## The reflection
 The most important part of the meeting. Give it its full time, and don't let the presentations eat into it.
 
-It's about the topic, not about feelings: what do people now think about the question, and how do they reason about it?
+What do people now think about the question, how do they reason about it, and what has changed for them since the start of the meeting?
 
 The order:
 1. **In writing (~3 min).** Everyone writes their view in the meeting doc on their own. Each person forms their own view before hearing the others.

@@ -51,7 +51,7 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 
 **After the break (50 min)**
 1. **Presentations (~27 min).** Each team has 3 minutes: not read from the page, but "here's what I found out". Then questions. Questions come from curiosity, not to catch people out.
-2. **Reflection (~18 min).** The most important part of the meeting. What do people now think about the question, and how do they reason about it? It's about the topic, not about how they feel.
+2. **Reflection (~18 min).** The most important part of the meeting. What do people now think about the question, how do they reason about it, and what has changed for them?
     - First everyone writes on their own in the meeting doc (~3 min), so each person forms their view before hearing others.
     - Then aloud (~15 min): a few people speak, and you restate each argument fairly, in about 20 seconds.
 3. **Feedback form (~5 min).** Everyone fills it in at the meeting.
