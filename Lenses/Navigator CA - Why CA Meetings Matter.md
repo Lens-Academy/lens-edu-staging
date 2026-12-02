@@ -37,7 +37,7 @@ If something could be done alone, it doesn't belong in the meeting.
 - **People leave with good thoughts.** In the reflection they give views they have thought through and can argue for. What counts is depth, not the "right" answer.
 - **People find it useful.** They say so themselves, in the reflection and in the feedback form.
 
-If either is missing, raise the alarm: tell the team. It's a problem we solve together.
+If either is missing, raise the alarm: tell the team in #nav-team. It's a problem we solve together.
 
 \## The shape of the meeting
 120 minutes: **60 minutes of work, a 10-minute break, 50 minutes of work**. The same every week.
@@ -53,11 +53,11 @@ If either is missing, raise the alarm: tell the team. It's a problem we solve to
 **After the break (50 min)**
 1. **Presentations (~18 min).** Each team has 3 minutes: not read from the page, but "here's what I found out". Then 2–3 minutes of questions. Questions come from curiosity, not to catch people out.
 2. **Reflection (~17 min).** The most important part of the meeting. What do people now think about the question, and how do they reason about it? It's about the topic, not about how they feel.
-    - Aloud first: a few people speak, and you restate each argument in its strongest form, in about 20 seconds.
+    - Aloud first: a few people speak, and you restate each argument fairly, in about 20 seconds.
     - Then everyone writes in the shared doc.
     - Then the feedback form, a 3-minute speedrun.
 
-%% To check with Slava: the last ~12 minutes after the reflection (18 + 17 = 35 of 50). %%
+%% To check with Slava: the last ~15 minutes after the reflection (18 + 17 = 35 of 50). %%
 
 The meeting doesn't try to cover the whole week's material. There's far too much of it. One meeting, one case.
 

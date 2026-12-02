@@ -23,13 +23,13 @@ content::
 | The case (~37 min) | Split into teams, let them choose cases, open the rooms. Visit each room and keep the time. | A team that's stuck or off track; a team that finishes early. |
 | Break (10 min) | Announce it, and end it on time. | — |
 | Presentations (~18 min) | 3 minutes per team, then questions. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
-| Reflection (~17 min) | Aloud, then written, then the feedback form. Restate each argument in its strongest form. | Presentations running over: they never take the reflection's time. |
+| Reflection (~17 min) | Aloud, then written, then the feedback form. Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
 
 \## Running the case
-**Teams first, then cases.** Split the group into teams, ideally three, one case each. How you split them is your call: watch the group's dynamics. If you're not sure, use the standard procedure below.
+**Teams first, then cases.** Split the group into teams, then let each team choose a case. How you split them is your call: watch the group's dynamics. If you're not sure, use the standard procedure below.
 
 **Splitting into teams: the standard procedure**
-1. **Three teams.** Three teams on three cases is the default.
+1. **Three teams**, one case each. That's the default.
 2. **Start at random.** Let Zoom assign people to rooms automatically.
 3. **Then adjust, if you need to:**
     - spread the people who went deeper (Levels 2–3) across the teams, using the group summary;
@@ -47,9 +47,9 @@ Once you know the group, it's fine to split them your own way. The meeting doc h
 - in the group chat before the meeting, so people can think it over;
 - you assign the cases yourself.
 
-Two teams can take the same agenda or theory of success, since that can make the discussion more interesting. They can't take the same organisation. A case nobody picks is fine.
+Two teams can take the same position or approach, since that can make the discussion more interesting. They can't take the same organisation. A case nobody picks is fine.
 
-**In the rooms.** Teams work through the case template: they investigate the organisations, and check what the LLM tells them. Visit each room. Remind teams of the time and the next step: "Time for step 2", "Break in 3 minutes". If there are no breakout rooms, teams work in the chat.
+**In the rooms.** Teams work through the case template: they investigate the organisations, and check what the AI tells them. Visit each room. Remind teams of the time and the next step: "Time for step 2", "Break in 3 minutes". If there are no breakout rooms, teams work in the chat.
 
 **Presentations.** After the break, each team has 3 minutes. They don't read from the page. They tell the group what they found out, and what they personally make of it. Then 2–3 minutes of questions. You set the tone: questions come from curiosity, not to catch people out. Your crux questions work well here too.
 
@@ -59,7 +59,7 @@ The most important part of the meeting. Give it its full time, and don't let the
 It's about the topic, not about feelings: what do people now think about the question, and how do they reason about it?
 
 The default order:
-1. **Aloud.** A few people say what they think. After each one, restate their argument in its strongest form, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
+1. **Aloud.** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
 2. **In writing.** Everyone writes their view in the shared doc.
 3. **The feedback form.** A 3-minute speedrun, at the meeting.
 
@@ -70,8 +70,7 @@ This order gives the most feedback. And people who said out loud that the meetin
 \## Leading without a script
 The case template and the questions in the meeting doc are a resource, not a script. Use none of them, adapt them, or follow them as they are: whatever serves this group today.
 
-\## You lead the process, not the conclusions
-You decide which question comes next, when to dig deeper, and when to move on. You don't decide what the group should think. Lead with questions, not answers.
+You lead the process, not the conclusions. You decide which question comes next, when to dig deeper, and when to move on. You don't decide what the group should think. Lead with questions, not answers.
 
 \## Cruxes and fair restating
 A CA group doesn't aim to agree. It aims to find where it really disagrees, and why. You have two tools for that. You'll use them most in the questions after the presentations and in the reflection said aloud.

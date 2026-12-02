@@ -45,11 +45,11 @@ You may bring in Levels 2–3, as long as nobody who hasn't done them is left ou
 You don't need to know every concept in the course. You need to know where they are, and which ones matter for this week's meeting.
 
 **Where the concepts live**
-- **The learning outcome pages for each unit.** Each has a one-sentence outcome, "Why it matters" and self-test questions. Before a meeting, read the outcomes of the unit's Level 1.
+- **The learning outcome pages for each week.** Each has a one-sentence outcome, "Why it matters" and self-test questions. Before a meeting, read the outcomes of the week's Level 1.
 - **The concept map** shows which concepts build on which. %% Link: editor.lensacademy.org/concept-map. Can facilitators open it? (Turner) %%
 
-**Two levels**
-- **Must explain:** the core concepts of the unit's Level 1. You can put each one into two sentences.
+**How well you need to know them**
+- **Must explain:** the core concepts of the week's Level 1. You can put each one into two sentences.
 - **Must recognise:** the rest. You know what it is and where to look it up.
 
 **Check, don't study.** Take the self-test questions of this week's Level 1 yourself. Whatever you get wrong goes on your list of things to look up before the meeting.
