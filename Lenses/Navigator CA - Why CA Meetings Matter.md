@@ -70,10 +70,10 @@ There is no icebreaker: the active recall does that job. And it's not a debate: 
 | Discussion of the week's reading | One case per meeting, tied to the week's learning goal |
 | Groups fill in tables in breakout rooms | Teams investigate a case in breakout rooms, then present it to the group |
 | You host: Zoom, breakouts, timer | You host, visit the rooms, and lead the thinking |
-| Follow the run-sheet, don't replace it | The questions are a resource: use them, adapt them, or skip them |
+| Follow the run-sheet, don't replace it | Follow the meeting plan; if it doesn't work for your group, adapt it and tell the team afterwards |
 | Groups often aim to agree on one answer | The group aims to find where it disagrees and why (the crux); nobody has to agree |
 | Everyone has done the same reading | People arrive at different levels of the course; you aim at Level 1, the core (8.2) |
-| A quick "one thing I'm taking away" at the close | A 17-minute reflection: aloud, then written, then the feedback form |
+| A quick "one thing I'm taking away" at the close | An 18-minute reflection: written first, then aloud; then the feedback form |
 
 \## Your role, in one line
 You help a group of capable people think well together.
