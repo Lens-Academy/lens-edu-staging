@@ -59,6 +59,8 @@ Know what the experts have actually said about AI risk, and how much weight that
 People often ask what the experts think about AI risk, and the answer is easy to overstate or wave away. If you know what experts have actually said, and how much weight it can bear, you can answer honestly and weigh the evidence for yourself.
 
 ## Lenses
+Read the first two links, but only sections 2 and 5 of the survey paper; be aware that the survey was run in 2023. If the Existential Risk Persuasion Tournament is new to you, add the Scott Alexander post. The rest are optional; the last two include sceptical views.
+
 - [[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety|What open letters have been written about AI safety? (AISafety.info)]]: what the 2023 pause letter, the 2023 Statement on AI Risk and the 2025 Statement on Superintelligence each called for, and who signed each one (updated Nov 2026, 4 min).
 - [[../Lenses/grace-thousands-of-ai-authors-on-the-future-of-ai|Thousands of AI Authors on the Future of AI]]: the 2023 AI Impacts survey of researchers from six top AI venues, in the authors' own words: how the questions were asked, and why the answers need care (wording effects, AI researchers aren't trained forecasters, a 15% response rate). Read sections 2 and 5 (10 min).
 - [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]: Scott Alexander on the 2022 tournament where superforecasters and domain experts exchanged written arguments and stayed far apart on AI risk, and the possible reasons why; it predates ChatGPT (July 2023, 15 min).
