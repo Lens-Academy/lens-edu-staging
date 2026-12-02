@@ -34,7 +34,7 @@ You may bring in Levels 2–3, as long as nobody who hasn't done them is left ou
 \## Before the meeting: check the levels
 1. **Look at the group summary.** It shows roughly where each participant is. %% Where facilitators find the group summary: Elias (Olga writes the spec). %%
 2. **Have a backup plan.** Think in advance what you'll do if:
-    - **most of the group hasn't finished Level 1:** the active recall and your introduction carry the key ideas, keep the main activity open to everyone;
+    - **most of the group hasn't finished Level 1:** the written start and your introduction carry the key ideas, keep the case open to everyone;
     - **most of the group has gone deep:** have one harder question ready that builds on Levels 2–3;
     - **one person knows much more than the rest:** use them as a resource, and don't let the meeting turn into their lecture.
 3. **Ask the Tutor** for help with anything you need to prepare (3.3).
