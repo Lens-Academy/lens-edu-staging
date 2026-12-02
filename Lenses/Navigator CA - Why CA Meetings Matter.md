@@ -2,7 +2,7 @@
 id: '3574b494-9a06-4c3e-8d45-8001ac28c117'
 title: "8.1 Why Context Accelerator meetings matter, and what's new for you"
 tldr: "Why the Context Accelerator needs facilitators, what the weekly meeting is for, its 120-minute shape, and what is different from earlier Lens courses."
-summary_for_tutor: "Module 8 lens 1. Opens with Elias's 5-minute video on the Context Accelerator. Explains why the meeting exists (what participants can't get alone), what a good meeting looks like, the 120-minute shape (60 work, 10 break, 50 work: written active recall, introduction, the case, presentations, reflection written then aloud, feedback form), a table of differences from earlier Lens courses, the facilitator's role in one line, what is not their job, and where support comes from."
+summary_for_tutor: "Module 8 lens 1. Opens with Elias's 5-minute video on the Context Accelerator. Explains why the meeting exists (what participants can't get alone), what a good meeting looks like, the 120-minute shape (60 work, 10 break, 50 work: written start on the reading, introduction, personal goals, the case, presentations and discussion, reflection written then aloud, feedback form), a table of differences from earlier Lens courses, the facilitator's role in one line, what is not their job, and where support comes from."
 duration_minutes: 15
 authors:
   - Olga+Claude
@@ -65,14 +65,14 @@ There is no icebreaker: the written start does that job. And it's not a debate: 
 | Earlier Lens courses | Context Accelerator |
 |---|---|
 | 90 minutes | 120 minutes: 60 work, 10 break, 50 work |
-| Starts with an icebreaker | Starts with written active recall, about 10 seconds after the hour |
+| Starts with an icebreaker | Starts with writing about the week's reading, about 10 seconds after the hour |
 | Discussion of the week's reading | One case per meeting, tied to the week's learning goal |
 | Groups fill in tables in breakout rooms | Teams investigate a case in breakout rooms, then present it to the group |
 | You host: Zoom, breakouts, timer | You host, visit the rooms, and lead the thinking |
 | Follow the run-sheet, don't replace it | Follow the meeting plan; if it doesn't work for your group, adapt it and tell the team afterwards |
 | Groups often aim to agree on one answer | The group aims to find where it disagrees and why (the crux); nobody has to agree |
 | Everyone has done the same reading | People arrive at different levels of the course; you aim at Level 1, the core (8.2) |
-| A quick "one thing I'm taking away" at the close | An 18-minute reflection: written first, then aloud; then the feedback form |
+| A quick "one thing I'm taking away" at the close | Personal goals at the start; a 15-minute reflection at the close, written first, then aloud; then the feedback form |
 
 \## Your role, in one line
 You help a group of capable people think well together.
