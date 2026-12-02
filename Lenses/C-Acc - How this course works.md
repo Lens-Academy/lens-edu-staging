@@ -110,6 +110,7 @@ Besides the meetings, you can join optional activities with people from your coh
 - lightning talks
 - mastermind groups, small groups that meet regularly to help each other with their goals
 
+[^cite-roediger-2006]: Henry L. Roediger and Jeffrey D. Karpicke (2006), *Test-enhanced learning: Taking memory tests improves long-term retention*, [Psychological Science](https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x)
 
 
 %%
