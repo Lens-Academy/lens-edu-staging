@@ -1,6 +1,6 @@
 ---
 id: 'ce372c9f-5bab-4d67-8655-9ad170be5364'
-slug: conac-var-a-l1-m1
+slug: c-acc-var-a-m1-lvl1
 title: "Variant A (current): Level 1"
 tags:
   - wip
