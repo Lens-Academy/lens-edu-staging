@@ -75,7 +75,7 @@ You stay with an outcome until you are certain that you pass it. In some cases, 
 
 Whenever you mark a Learning outcome as done it will move into your active recall, where it will show up again after a few days, depending on how easy it was for you. 
 [Screenshot of active recall tab]
-Active recall is one of the most efficient ways to actually remember the thin
+Active recall is one of the most efficient ways to actually remember the things you learn.
 The best strategy for actually remembering the things you learn in this course is to Every day, before you start going into the higher levels,  
 It will come back after a few days on the Active recall page, so what you learn in week 1 is still there in week 6. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
 
