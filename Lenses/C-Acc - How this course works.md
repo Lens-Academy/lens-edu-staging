@@ -27,7 +27,7 @@ We noticed that truly impactful people have deep strategic context and understan
 
 After finishing this course, you will have:
 1. a map of the field: who is doing what, why, and what real roles require
-2. your own view of which approaches could work{>>{"author":"Steven","timestamp":1796237399840}@@a little unclear<<}
+2. your own view of which approaches could work
 3. the ability to make strong decisions for which role to apply for or which project to start
 4. a plan for your own contribution
 5. a network of peers who share the same mission as you
