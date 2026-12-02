@@ -71,7 +71,6 @@ Every learning outcome consists of
 
 You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
 
-
 \### Active recall
 
 After you answer a question, choose when you want to see it again. It comes back on the Active recall page, so what you learn in week 1 is still there in week 6. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
