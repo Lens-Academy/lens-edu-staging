@@ -56,7 +56,7 @@ To make this course as valuable as possible for you, we set ourselves the follow
 
 \## What you will do
 
-On the 7th of December we will launch a public beta of the Context Accelerator. It will run for 6 weeks with you spending between 15 and 50 hours per week, depending on your availability and prior knowledge.
+For the next 6 weeks you wil spending between 15 and 50 hours per week, depending on your availability and prior knowledge.
 
 The Context Accelerator will consist of:
 
