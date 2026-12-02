@@ -55,7 +55,7 @@ One of our main requirements when building this course was that this program doe
 
 \### Learning outcomes
 
-Every learning outcome consists of
+Every learning outcome consists of:
 1. A clear **description** of what it means to have achieved this outcome. It describes what exactly you should be able to do.
 2. The **reasoning** of why it matters to learn this.
 3. A set of **resources and exercises** that teach this outcome
@@ -65,7 +65,7 @@ You stay with an outcome until you are certain that you pass it. In some cases, 
 
 \### Active recall
 
-Whenever you mark a Learning outcome as done it will move into your active recall, where it will show up again after a few days, depending on how easy it was for you. 
+Whenever you mark a {--{"author":"James's AI","timestamp":1796237037233}@@Learning--}{++{"author":"James's AI","timestamp":1796237037233}@@learning++} outcome as {--{"author":"James's AI","timestamp":1796237037233}@@done--}{++{"author":"James's AI","timestamp":1796237037233}@@done,++} it will move into your active recall, where it will show up again after a few days, depending on how easy it was for you. 
 
 ![The Active recall button at the top of the course sidebar](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-active-recall-button.png)
 
