@@ -158,7 +158,7 @@ content:: Where did you hear about this course? Please be specific, e.g. "Saw it
 
 #### Question: Choice
 id:: d241008d-013d-4b46-87e4-e3a9b3d87a9a
-content:: Would you be interested in becoming a navigator (a volunteer course facilitator) at some point, now or later in the course? Totally optional, and it won't affect your application! *(optional)*
+content:: Would you be interested in becoming a facilitator (a volunteer who runs a course group) at some point, now or later in the course? Totally optional, and it won't affect your application! *(optional)*
 options::
 - Yes, I would like to hear more
 - Maybe, ask me again later in the course
