@@ -36,6 +36,7 @@ Understand the debate over how far AI could go beyond human intelligence. The an
 - [[AGI and superintelligence]]
 
 ## Helpful first
+- [[../_deprecated/Context Accelerator LOs/Advantages of digital minds]]
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because "a superintelligence couldn't do much more than very smart humans" underlies many doubts about AI risk, and people often run together two questions: how much smarter than humans a mind could be, and how much smartness alone buys in the world. We list the main arguments on both sides so learners recognise them, and ask whether each limit would bind below the level needed to be dangerous, since that, not whether intelligence has any limits, is what matters for risk. The confusions about optimal solutions and experiments come from the Skeleton 3 review notes; we added the opposite confusion, that a superintelligence would be all-knowing, so the node doesn't only push one way. We left the narrow-range-of-human-minds argument to Intelligence as optimization and AI's speed and copying to Advantages of digital minds. %%

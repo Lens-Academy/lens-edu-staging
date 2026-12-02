@@ -41,6 +41,8 @@ Understand how AI progress can be measured by how long the tasks are that AI age
 ## Requires
 
 ## Helpful first
+- [[../_deprecated/Context Accelerator LOs/AI agents]]
+- [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because METR's time-horizon graph has become one of the most cited pieces of evidence in arguments about how soon AI agents could do long, autonomous work, including AI research, and it's often misread in both directions. We focus on reading the graph and its limits rather than current numbers, because the numbers date within months while the reading doesn't; the one ability on current figures is there so learners don't carry around an out-of-date "about an hour". The reasons for caution and the misreadings are what separate a fair use of the trend from overclaims and dismissals. We left out the timeline arguments built on the trend, which belong to the timelines and automated-research nodes, and general benchmark limits, which belong to Benchmarks. %%

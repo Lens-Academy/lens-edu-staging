@@ -40,6 +40,7 @@ Understand why the AI safety field can be busy and still leave the hardest probl
 ## Requires
 
 ## Helpful first
+- [[../_deprecated/Context Accelerator LOs/Goodhart's law]]
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because counting safety activity (papers, headcount, safety teams) is a common way to judge whether AI risk is being handled, and it misleads when the activity clusters on problems that are easy to see. The drift reasons are the core mechanism and make the idea usable when judging a field or a research plan. We include Wei Dai's deployment-gating argument and its objections because it's the source of the framing and has practical consequences for what to work on, but it's contested, so it's taught as positions rather than a conclusion. The examples let learners apply the distinction; we chose some where most people would agree on the direction, but legibility depends on the audience, so questions should ask "more or less legible, to whom". We left out Wei Dai's full list of philosophical problems and the general Goodhart dynamic, which has its own node. %%
