@@ -75,7 +75,7 @@ We recommend starting every learning session by going through the questions that
 
 One of the requirements to graduate from this course and get your certificate is to pass our context exam. This exam will consists of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
 
-If you didn't find enough time to finish all of level 2 and 3 of every week, you don't have to finish theyou will have the ability to catch up on them untill you  will likely not be able to pass the exam. But th
+If you didn't find enough time to finish all of level 2 and 3 of every week, you will have the ability to catch up on them untill you  will likely not be able to pass the exam. But th
 
 \### The topics
 
