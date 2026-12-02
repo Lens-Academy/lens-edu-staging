@@ -23,7 +23,7 @@ If you prefer watching to reading, I also recorded a video version of it:
 
 If you are reading this you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone can work on. We made it our mission to help individuals like you find their place in AI-safety and give you the knowledge you need to fight the risks from AI.
 
-We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context passively grows over years. We don't believe this is the only way, and if you use this course well, you will walk away from  in the next 6 weeks we will teach you as much of it as we can.
+We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context passively grows over years. We don't believe this is the only way, and if you use the next 6 wthis course well, you will walk away from  in the next 6 weeks we will teach you as much of it as we can.
 
 Gaps in your context cost you most when you make decisions, such as which role to apply for or which project to start. They also cost you in hiring. Gergő Gáspár argues that experienced professionals who are new to AI safety often fail hiring rounds because they have the skills but not yet enough context.[^cite-gaspar-2025]
 
