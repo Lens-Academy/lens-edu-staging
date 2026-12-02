@@ -55,8 +55,6 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us. We use your feedback to fix the course during this run and after it.
 
-[^cite-gaspar-2025]: Gergő Gáspár (2025), *Why experienced professionals fail to land high-impact roles*, [EA Forum](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)
-
 [^cite-beard-2026]: Matt Beard (2026), *How to speedrun your AI safety job search and upskilling*, [EA Forum](https://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling)
 
 #### Text
@@ -126,19 +124,6 @@ Besides the meetings, you can join optional activities with people from your coh
 
 
 
-*[placeholder in the doc]*
-
-Your goal should be to reach the point where you could have a 30-minute conversation at an AI safety conference where the other person comes away thinking that you understand the core problems and a few potential solutions. Research-heavy roles will require more specialized domain expertise, but most jobs will not require you to implement the [transformer architecture](https://www.youtube.com/watch?v=wjZofJX0v4M) - it will often suffice to know what the transformer is and why it’s significant.
-
-Specifically, you should have an answer for how fast you think AI progress might be over the next few years, which problems you think are most pressing based on this, and a few ideas for which organizations’ “[theories of change](https://forum.effectivealtruism.org/topics/theory-of-change)” you think make the most sense. Your views can evolve over time, but to ensure you’re efficient with your job search, you should know that [MIRI](https://intelligence.org/) and [CSET](https://cset.georgetown.edu/) might expect to hear different answers from competitive applicants.
-
-You might think: “Who am I to form opinions about this? I’m not an expert.” I’d respond that you don’t have to be confident, but you should have something to say.
-
-The way we propose to approach it is to demonstrate good reasoning and an understanding of existing views while placing much less emphasis on your own judgement.
-
-This doesn't mean you should keep your views to yourself or refrain from questioning existing perspectives. But more sort of form your questioning as actually questioning, not the “it is dumb” statement.
-
-Some people refer to this as developing your AI safety ‘context.’ The post “[Why experienced professionals fail to land high-impact roles](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)” explains why some otherwise promising candidates can get rejected from hiring rounds for not communicating that they understand AI safety issues and the organization’s approach to solving them - in other words, they haven’t developed sufficient context about the field.
 
 In other industries, this isn’t as necessary. But in most jobs tackling catastrophic risk from AI, organizations want to find candidates who share their mission and are willing to think rigorously about problems in a [scope-sensitive](https://forum.effectivealtruism.org/topics/scope-neglect) way, including non-research jobs. These organizations have ambitious goals to solve big problems that others haven’t necessarily grasped yet, so it’s important that you’d be obsessed with thinking about similar issues. That said, you don’t have to agree with everything a hiring manager thinks
 
