@@ -69,7 +69,7 @@ Not ready yet, so do not count on these:
 
 Write in #nav-team for help. Come to a person for these:
 
-- **Zoom host.** Signing in to the shared navigator Zoom account before you join makes you host. To get the login, open your session card on [/navigate](https://lensacademy.org/navigate) and click **Show login**: it shows the account's email and password, with a copy button. The button appears once you have a session in the next two weeks. If signing in doesn't make you host, ask in #nav-team for the host key.
+- **Zoom host.** Signing in to the shared navigator Zoom account before you join makes you host. To get the login, open your session card on [/navigate](https://lensacademy.org/navigate) and click **Show login**: it shows the account's email and password, with a copy button. The button appears once you have a session in the next two weeks.
 - **A cover emergency.** Inside 2 hours the Tutor can't run a cover search, so post your own call for help in #nav-cover-requests right away. Do the same if your session is further off and the Tutor's cover search hasn't found anyone yet.
 - **Access problems** you cannot fix, like a channel you can't open.
 - **Anything the Tutor says it cannot do.**
