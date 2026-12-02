@@ -36,6 +36,7 @@ Understand why the AI safety field can be busy and still leave the hardest probl
 - that a problem can be legible to researchers but not to policymakers ("legible to whom?")
 
 %% Not covered here: optimizing a proxy until it diverges from the goal (Goodhart's law); safety work directly speeding up capabilities (Capabilities externalities); why alignment lacks agreed methods ([[Pre-paradigmatic alignment]]). %%
+
 ## Self-check
 How much have you thought about which AI safety problems get worked on, and which get left alone?
 - A lot. I could name several important problems that get left alone and say why, and it shapes what I'd choose to work on. → mastered

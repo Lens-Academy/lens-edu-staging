@@ -26,6 +26,7 @@ Understand how advanced AI could let a small group seize or entrench more power 
 - "It would take a dramatic, violent coup."
 
 %% Not covered here: how control of AI could make values or power permanent (Value lock-in); influence eroding without anyone seizing it (Gradual disempowerment); end states with one dominant actor ([[Unipolar vs. multipolar]]). %%
+
 ## Self-check
 How much have you thought about AI letting a small group take power?
 - A lot. I've read the main work on it, and I could walk through several ways it could happen and why solving alignment doesn't prevent it. → mastered
