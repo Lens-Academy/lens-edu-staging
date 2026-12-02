@@ -14,6 +14,8 @@ content::
 
 Hi, I'm Elias. I lead course creation for the Context Accelerator at Lens.
 
+If you are reading this,
+
 In our experience, the people with the most impact in AI safety have deep strategic context. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. This context usually builds up over years in the field. We think it can be learned in weeks, and this course is our attempt to teach it.
 
 Gaps in your context cost you most when you make decisions, such as which role to apply for or which project to start. They also cost you in hiring. Gergő Gáspár argues that experienced professionals who are new to AI safety often fail hiring rounds because they have the skills but not yet enough context.[^cite-gaspar-2025]
