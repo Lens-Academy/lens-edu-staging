@@ -62,7 +62,7 @@ One of our main requirements when building this course was that this program doe
 
 Every week consists of three levels.
 
-- **Level 1** is a set of core readings. Start each unit with it.
+- **Level 1** is a set of core readings.  Start each unit with it.
 - **Level 2** is a list of learning outcomes that go deeper into the unit's topic.
 - **Level 3** is a list of further learning outcomes. It assumes Level 2.
 
