@@ -1,16 +1,152 @@
 ---
 id: 'abba99ab-ff0b-4221-b90a-ad15ff3a0ef3'
-title: "Slava's draft: How to get value from this course (translated)"
-tldr: "Temporary: Slava's kick-off draft, with the Russian parts translated into English, for Elias to read. Remove before launch."
-summary_for_tutor: "Temporary draft for course authors, not for learners. No questions."
-reading_minutes: 10
-tutor_minutes: 0
+title: "How this course works"
+tldr: "Why the course exists, your goals, how units, levels and learning outcomes work, and what a week looks like. Draft: sections 1 to 4 plus Slava's kick-off draft, to be rewritten into one text."
+summary_for_tutor: "Intro to the Context Accelerator: why it exists, the learner's goals (three ungraded reflection questions), how units, levels, learning outcomes and active recall work, the weekly group meeting and optional activities. Section 5 is a temporary draft by a course designer, not final learner text."
+reading_minutes: 18
+tutor_minutes: 9
 tags: [wip]
 ---
-%% Temporary review lens (Elias, 2 Dec 2026): Slava's "kick-off" draft from the Meetings Google Doc (https://docs.google.com/document/d/1g4nYwUh5dQuVxm6cLnWsgxpbhmWRk-KOAn9npb-Z86s/edit?tab=t.nwm4we3yiqq3). English parts are copied unchanged. Russian parts are translated by ready-93. Her notes to herself are marked "[note]". The two images are copied from the doc's export. The empty placeholders were not copied. Several passages are copied from "How to speedrun your AI safety job search and upskilling" (EA Forum), so this text cannot ship as it is. Delete this lens before launch. %%
+%% Combined draft (Elias, 2 Dec 2026): sections 1-4 are the former lenses "C-Acc - Why this course exists", "C-Acc - Your goals", "C-Acc - How this course works" and "C-Acc - Your week" (by ready-93, reviewed and fact-checked). Section 5 is Slava's kick-off draft from the Meetings Google Doc (https://docs.google.com/document/d/1g4nYwUh5dQuVxm6cLnWsgxpbhmWRk-KOAn9npb-Z86s/edit?tab=t.nwm4we3yiqq3), Russian parts translated by ready-93, her notes to herself marked "[note]". Section 5 copies passages from Matt Beard's EA Forum post "How to speedrun your AI safety job search and upskilling", so it cannot ship as it is. Elias will rewrite the whole lens. %%
 
 #### Text
 content::
+\## 1. Why this course exists
+
+Hi, I'm Elias. I lead course creation for the Context Accelerator at Lens.
+
+In our experience, the people with the most impact in AI safety have deep strategic context. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. This context usually builds up over years in the field. We think it can be learned in weeks, and this course is our attempt to teach it.
+
+Gaps in your context cost you most when you make decisions, such as which role to apply for or which project to start. They also cost you in hiring. Gergő Gáspár argues that experienced professionals who are new to AI safety often fail hiring rounds because they have the skills but not yet enough context.[^cite-gaspar-2025]
+
+\### What you will get
+
+Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can have a 30-minute conversation at an AI safety conference, and the other person comes away thinking you understand the core problems and a few possible solutions.[^cite-beard-2026] This course aims past that bar. By the end of the six weeks, you should have:
+
+- a map of the field: who is doing what, why, and what real roles require
+- your own view of which approaches could work
+- a plan for your own contribution, with the first step already taken
+
+\### Who it is for
+
+The course is for people moving into AI safety work, many of them mid-career, from fields such as security, policy, law, research or engineering. Typically, participants have done 50 or more hours of AI safety learning, for example BlueDot's AGI Strategy course. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
+
+\### How we made it
+
+We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
+
+\### This is a beta
+
+This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us, for example through your navigator. We use your feedback to fix the course during this run and after it.
+
+[^cite-gaspar-2025]: Gergő Gáspár (2025), *Why experienced professionals fail to land high-impact roles*, [EA Forum](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)
+
+[^cite-beard-2026]: Matt Beard (2026), *How to speedrun your AI safety job search and upskilling*, [EA Forum](https://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling)
+
+#### Text
+content::
+\## 2. Your goals
+
+In this course you choose a lot yourself: which levels to do, which outcomes to skip, how deep to go. Those choices are easier when you know what you want. Take a few minutes to write it down. Rough answers are fine, and you can change your mind later.
+
+#### Question: Open
+id:: f43f716e-153b-4cfb-a638-b57f2a967360
+content::
+What impact do you want to have through your work on AI safety?
+feedback-instructions::
+The learner has just started the Context Accelerator, a six-week course for people moving into AI safety work. They wrote what impact they want to have through their work on AI safety. This is an ungraded reflection: there is no right answer.
+
+Reply in 50 to 100 words, short paragraphs, no lists. If the answer names a concrete part of the problem or a concrete change in the world (for example "help governments get the information to regulate frontier AI"), say in one sentence what makes it useful and stop. If it is vague (for example "make AI safe"), ask one question that helps them narrow it: which part of the problem, or which kind of change, would they most want to have contributed to? Do not judge their aim, do not suggest a different aim, and avoid generic praise (great job, excellent answer).
+
+If the learner says they do not know yet, give one concrete foothold: ask which risk from AI worries them most, and what they would want to have changed about it in five years.
+
+#### Question: Open
+id:: 8783d091-f8d4-4296-b2bf-15eea9dcc217
+content::
+What do you want to be able to do at the end of these six weeks?
+feedback-instructions::
+The learner has just started the Context Accelerator, a six-week course for people moving into AI safety work. They wrote what they want to be able to do at the end of the course. This is an ungraded reflection: there is no right answer.
+
+Reply in 50 to 100 words, short paragraphs, no lists. If the goal is concrete and checkable (for example "explain to a hiring manager why I think control research matters"), say in one sentence what makes it useful and stop. If it is vague (for example "understand AI safety better"), ask one question that helps them make it concrete: what would they be able to do, say or decide that they cannot now? Do not judge their goal, do not suggest a different goal, and avoid generic praise (great job, excellent goal).
+
+If the learner says they do not know what to write, give one concrete foothold: ask them to think of a conversation, a decision or an application coming up in the next months, and what they would want to know for it.
+
+#### Question: Open
+id:: cc396ae6-181e-414a-904e-d35a56024f5a
+content::
+What are you working towards right now? For example a role you are applying for, a project, or a decision you have to make.
+feedback-instructions::
+The learner has just started the Context Accelerator, a six-week course for people moving into AI safety work. They wrote what they are working towards right now. This is an ungraded reflection: there is no right answer.
+
+Reply in 50 to 100 words, short paragraphs, no lists. Name one or two units of the course that fit what they wrote. The six units are: Importance of AI, What success looks like, Understanding the problem, Research agendas and their theories of change, The AI safety ecosystem, and Ways to get involved. If they have no concrete aim yet, tell them that the last unit, Ways to get involved, is about finding one. Do not give career advice beyond that, and avoid generic praise.
+
+#### Text
+content::
+\## 3. How this course works
+
+People start this course knowing very different things, so not everyone reads the same pages. You get a list of things you should be able to do, material to learn each one, and questions to check yourself. You spend your time on what you cannot do yet.
+
+\### Units and levels
+
+The course has six units, one a week. Each unit has up to three levels:
+
+- **Level 1** is a set of core readings. Start each unit with it.
+- **Level 2** is a list of learning outcomes that go deeper into the unit's topic.
+- **Level 3** is a list of further learning outcomes. It assumes Level 2.
+
+Skip any part you can already do. How far you get in a unit depends on the time you have that week. Plan for at least 10 to 15 hours a week. There is material for up to 40.
+
+\### Learning outcomes
+
+A learning outcome is one thing you should be able to do, for example "Explain what compute is". Each one has its own page with:
+
+- a short description of the outcome and why it matters
+- a map of the outcomes it builds on and the outcomes that build on it
+- lenses that teach it
+- questions to test yourself
+
+The stars show how much an outcome matters in this course. When time is short, do the three-star outcomes first.
+
+Start an outcome by trying its questions. If you can answer them, move on. The time shown on an outcome is a rough estimate. Reading every lens can take much longer, and if you already know the topic, it takes far less.
+
+\### Active recall
+
+After you answer a question, choose when you want to see it again. It comes back on the Active recall page, so what you learn in week 1 is still there in week 6. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
+
+If you are sure you know an outcome, switch on "Exclude from active recall" on its page. You can switch it off again later.
+
+[^cite-roediger-2006]: Henry L. Roediger and Jeffrey D. Karpicke (2006), *Test-enhanced learning: Taking memory tests improves long-term retention*, [Psychological Science](https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x)
+
+#### Text
+content::
+\## 4. Your week
+
+\### Six units
+
+1. Importance of AI
+2. What success looks like
+3. Understanding the problem
+4. Research agendas and their theories of change
+5. The AI safety ecosystem
+6. Ways to get involved
+
+The course starts on 7 December and pauses for two weeks over the holidays.
+
+\### Your group
+
+Each week you meet your group for two hours. A navigator runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
+
+\### Optional activities
+
+Besides the meetings, you can join optional activities with people from your cohort:
+
+- 1-on-1 conversations
+- lightning talks
+- mastermind groups, small groups that meet regularly to help each other with their goals
+
+#### Text
+content::
+\## 5. Slava's draft (translated)
 *[note] module: how to get value from this course, submodule: no idea yet, lens: no idea yet*
 
 You are here to get a job in AI Safety.   
