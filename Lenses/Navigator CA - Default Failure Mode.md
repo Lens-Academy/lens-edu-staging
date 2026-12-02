@@ -10,7 +10,7 @@ tags:
 ---
 #### Text
 content::
-When a session goes hard — someone pushes back on you, a topic gets heated, the room goes silent in a bad way — you may tend to default to one of two failure modes. Knowing which one is yours, before it happens, makes it half as bad when it does.
+When a session goes hard (someone pushes back on you, a topic gets heated, the room goes silent in a bad way), you may tend to default to one of two failure modes. Knowing which one is yours, before it happens, makes it half as bad when it does.
 
 \## The pufferfish and the hermit crab
 
@@ -35,6 +35,6 @@ content::
 
 \## Self-assessment (2 min)
 
-> Honestly: which one are you? In the last group conflict you were part of (not as facilitator — anywhere), did you get bigger or smaller?
+> Honestly: which one are you? In the last group conflict you were part of (not as facilitator, anywhere), did you get bigger or smaller?
 
 *Whichever it is, the next section is for you.*
