@@ -20,7 +20,7 @@ content::
 This is a demo of the Context Accelerator, so you can get familiar with how it works. It has one lens from Level 1 and four learning outcomes from Level 2. The first one explains how a learning outcome page works. The full course opens when the cohort starts.
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - Different views on AI and associated risks]]
+source:: [[../Lenses/C-Acc L1 M1 - Different views on AI and associated risks]]
 
 # Submodule: Level 2
 slug:: demo-level-2

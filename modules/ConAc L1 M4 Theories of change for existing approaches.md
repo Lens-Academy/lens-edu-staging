@@ -9,46 +9,46 @@ tags:
 slug:: m4-1-what-is-a-research-agenda
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - Two broad kinds of interventions]]
+source:: [[../Lenses/C-Acc L1 M4 - Two broad kinds of interventions]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - How scientific knowledge accumulates]]
+source:: [[../Lenses/C-Acc L1 M4 - How scientific knowledge accumulates]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - Example 2. Emergent Misalignment]]
+source:: [[../Lenses/C-Acc L1 M4 - Example 2. Emergent Misalignment]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - Are all these things research agendas]]
+source:: [[../Lenses/C-Acc L1 M4 - Are all these things research agendas]]
 
 # Submodule: 4.2 Where do different agendas come from?
 slug:: m4-2-where-agendas-come-from
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - Two notes on history]]
+source:: [[../Lenses/C-Acc L1 M4 - Two notes on history]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - Different ideas about what constitutes progress]]
+source:: [[../Lenses/C-Acc L1 M4 - Different ideas about what constitutes progress]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - Different expectations lead to different research priorities]]
+source:: [[../Lenses/C-Acc L1 M4 - Different expectations lead to different research priorities]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - Different responses to the same problem]]
+source:: [[../Lenses/C-Acc L1 M4 - Different responses to the same problem]]
 
 # Submodule: 4.3 Maps of the AI Safety Research Landscape
 slug:: m4-3-maps-of-the-landscape
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - The difficulties of classifying agendas]]
+source:: [[../Lenses/C-Acc L1 M4 - The difficulties of classifying agendas]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - Existing maps of the field]]
+source:: [[../Lenses/C-Acc L1 M4 - Existing maps of the field]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - The limitations of maps]]
+source:: [[../Lenses/C-Acc L1 M4 - The limitations of maps]]
 
 # Submodule: 4.4 Thinking About Research Agendas
 slug:: m4-4-thinking-about-research-agendas
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M4 - Thinking About Research Agendas]]
+source:: [[../Lenses/C-Acc L1 M4 - Thinking About Research Agendas]]

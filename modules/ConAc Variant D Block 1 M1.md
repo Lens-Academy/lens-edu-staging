@@ -9,10 +9,10 @@ tags:
 slug:: different-views-on-ai
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - Different views on AI and associated risks]]
+source:: [[../Lenses/C-Acc L1 M1 - Different views on AI and associated risks]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - Representative text for each doctrine]]
+source:: [[../Lenses/C-Acc L1 M1 - Representative text for each doctrine]]
 
 
 # Submodule: Why this matters

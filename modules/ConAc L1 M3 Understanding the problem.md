@@ -9,46 +9,46 @@ tags:
 slug:: m3-1-cognitive-superpowers
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Sources of advantage for digital agents over biological agents]]
+source:: [[../Lenses/C-Acc L1 M3 - Sources of advantage for digital agents over biological agents]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - To AI, we'll be like plants]]
+source:: [[../Lenses/C-Acc L1 M3 - To AI, we'll be like plants]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Slow motion videos as AI risk intuition pumps]]
+source:: [[../Lenses/C-Acc L1 M3 - Slow motion videos as AI risk intuition pumps]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Asymmetric risks]]
+source:: [[../Lenses/C-Acc L1 M3 - Asymmetric risks]]
 
 # Submodule: 3.2 Why alignment is hard: Fundamental difficulties
 slug:: m3-2-fundamental-difficulties
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI]]
+source:: [[../Lenses/C-Acc L1 M3 - Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Orthogonality thesis]]
+source:: [[../Lenses/C-Acc L1 M3 - Orthogonality thesis]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Instrumental goals]]
+source:: [[../Lenses/C-Acc L1 M3 - Instrumental goals]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Goodhart's Curse]]
+source:: [[../Lenses/C-Acc L1 M3 - Goodhart's Curse]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Categorizing variants of Goodhart's law]]
+source:: [[../Lenses/C-Acc L1 M3 - Categorizing variants of Goodhart's law]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Sharp left turn]]
+source:: [[../Lenses/C-Acc L1 M3 - Sharp left turn]]
 
 # Submodule: 3.3 Why alignment is hard: Challenges we face
 slug:: m3-3-challenges-we-face
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Alignment faking]]
+source:: [[../Lenses/C-Acc L1 M3 - Alignment faking]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Emergent misalignment]]
+source:: [[../Lenses/C-Acc L1 M3 - Emergent misalignment]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M3 - Goal misgeneralisation]]
+source:: [[../Lenses/C-Acc L1 M3 - Goal misgeneralisation]]

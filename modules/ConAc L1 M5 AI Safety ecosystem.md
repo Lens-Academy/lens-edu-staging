@@ -9,57 +9,57 @@ tags:
 slug:: m5-1-organisational-landscape
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - The size and growth of the field]]
+source:: [[../Lenses/C-Acc L1 M5 - The size and growth of the field]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - Mapping the AI safety ecosystem]]
+source:: [[../Lenses/C-Acc L1 M5 - Mapping the AI safety ecosystem]]
 
 # Submodule: 5.2 Understanding and evaluating organisations
 slug:: m5-2-understanding-and-evaluating-organisations
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - Understanding and evaluating AI safety organisations]]
+source:: [[../Lenses/C-Acc L1 M5 - Understanding and evaluating AI safety organisations]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - How to establish what an organisation actually does]]
+source:: [[../Lenses/C-Acc L1 M5 - How to establish what an organisation actually does]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - A few useful habits]]
+source:: [[../Lenses/C-Acc L1 M5 - A few useful habits]]
 
 # Submodule: 5.3 Funding and resource allocation
 slug:: m5-3-funding-and-resource-allocation
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - Funding and resource allocation]]
+source:: [[../Lenses/C-Acc L1 M5 - Funding and resource allocation]]
 optional:: true
 
 # Submodule: 5.4 Events and networking culture
 slug:: m5-4-events-and-networking-culture
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - The role of networking in AI safety]]
+source:: [[../Lenses/C-Acc L1 M5 - The role of networking in AI safety]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - Major events in AI safety]]
+source:: [[../Lenses/C-Acc L1 M5 - Major events in AI safety]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - Less obvious norms and practices of the AI safety community]]
+source:: [[../Lenses/C-Acc L1 M5 - Less obvious norms and practices of the AI safety community]]
 optional:: true
 
 # Submodule: 5.5 Staying informed about AI safety
 slug:: m5-5-staying-informed
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - Online forums - LessWrong, the EA Forum and the Alignment Forum]]
+source:: [[../Lenses/C-Acc L1 M5 - Online forums - LessWrong, the EA Forum and the Alignment Forum]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - Metaculus and forecasting culture]]
+source:: [[../Lenses/C-Acc L1 M5 - Metaculus and forecasting culture]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - Prize competitions and hackathons]]
+source:: [[../Lenses/C-Acc L1 M5 - Prize competitions and hackathons]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - What to read, watch and listen to]]
+source:: [[../Lenses/C-Acc L1 M5 - What to read, watch and listen to]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M5 - Twitter-X as a research information source]]
+source:: [[../Lenses/C-Acc L1 M5 - Twitter-X as a research information source]]
