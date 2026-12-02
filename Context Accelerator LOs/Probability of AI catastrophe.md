@@ -35,6 +35,7 @@ Know roughly how likely different people think it is that AI will cause an exist
 - "One expert says 3% and another 46%, so they flatly disagree." (said of figures for different outcomes or time frames)
 
 %% Not covered here: what it means for a probability to be a degree of belief ([[Subjective probability]]); whether a small probability is enough to act on (Small probabilities, huge stakes); why people's estimates differ ([[Schools of thought]]). %%
+
 ## Self-check
 When you see a "p(doom)" figure, how well can you tell what it claims and how it compares with others?
 - Well. I know roughly where the main groups sit, and I check which outcome, date and conditions a number is about. → mastered
