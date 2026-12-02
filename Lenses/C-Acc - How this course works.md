@@ -84,6 +84,9 @@ We recommend starting every learning session by going through the questions that
 
 One of the requirements to graduate from this course and get your certificate is to pass our context exam. This exam will consists of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
 
+\## This is a beta
+
+This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us. We use your feedback to fix the course during this run and after it.
 [^cite-roediger-2006]: Henry L. Roediger and Jeffrey D. Karpicke (2006), *Test-enhanced learning: Taking memory tests improves long-term retention*, [Psychological Science](https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x)
 
 #### Text
