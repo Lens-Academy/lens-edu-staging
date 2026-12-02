@@ -70,6 +70,7 @@ Whenever you mark a Learning outcome as done it will move into your active recal
 
 [Screenshot of active recall tab]
 
+
 We recommend starting every learning session by going through the questions that popped up in your active recall. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
 
 \### Context exam
