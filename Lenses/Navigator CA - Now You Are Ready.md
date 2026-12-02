@@ -15,16 +15,13 @@ content::
 %% The meeting docs, one per week: Week 1 is drafted (Lens/03-Product/Navigator-Training/CA-meetings/Week-1). Where facilitators find them on the platform, and whether each gets a short page here: Slava and Turner. %%
 
 \## Before the meeting
-**A day or two before** *(if you choose cases in the chat)*
-- Post the cases in the group chat and ask each team to pick one. Then people can think the case over before the meeting.
-
 **In 5 minutes, before you start**
-1. Open this week's meeting doc and read the case.
+1. Open this week's meeting doc: read the cases, the session's intended results and the timings.
 2. Look at the group summary: who is at which level.
 3. Skim this week's Level 1 learning outcomes.
-4. Decide how you'll split the teams, and how cases get chosen: a one-minute timer, the chat, or you assign them.
+4. Think how you'll help balance the teams if they come out uneven.
 5. Plan your introduction: why we're here today, in your own words.
-6. Have the feedback form link ready: it goes out after the reflection.
+6. Have the feedback form link ready: it goes out after the reflection, and it records attendance.
 7. Sign in to the navigator Zoom account, check the breakout rooms, and join 5 minutes early.
 
 %% Step 7: breakout rooms set up in the Zoom account? (Turner) %%
