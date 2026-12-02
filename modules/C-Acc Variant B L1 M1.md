@@ -1,6 +1,6 @@
 ---
 id: '314dbdb7-7d32-4823-9f05-207471a28795'
-slug: conac-var-b-l1-m1
+slug: c-acc-var-b-m1-lvl1
 title: "Variant B: Level 1"
 tags:
   - wip

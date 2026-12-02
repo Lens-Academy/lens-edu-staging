@@ -1,6 +1,6 @@
 ---
 id: '7388ca55-9f13-4a2b-a8ad-52f2b1fa1404'
-slug: conac-var-b-l2-m1
+slug: c-acc-var-b-m1-lvl2
 title: "Variant B: Level 2 in sub-modules"
 tags:
   - wip
