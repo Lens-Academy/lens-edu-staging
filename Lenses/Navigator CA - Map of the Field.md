@@ -24,7 +24,7 @@ Participants meet both{++{"author":"Steven","timestamp":1796243554024}@@ concept
 \## Two kinds of work
 One simple way to {~~{"author":"Steven","timestamp":1796243708342}@@sort~>divide~~} the field:
 - **Delay bad AI:** change when, whether and under what conditions dangerous systems are built or released. For example: international agreements, ways to check that {++{"author":"Steven","timestamp":1796243783132}@@such agreements are++}{--{"author":"Steven","timestamp":1796243781156}@@they're--} kept, and tests of whether a system is too dangerous to deploy.
-- **Make AI good:** find ways to build and use AI without the outcomes we're worried about. For example: how {~~{"author":"Steven","timestamp":1796245048562}@@models acquire their~>to make models acquire ~~} goals, how to supervise systems that outperform us, and how to stop a misaligned system from causing harm.
+- **Make AI good:** find ways to build and use AI without the outcomes we're worried about. For example: how {~~{"author":"Steven","timestamp":1796245048562}@@models acquire their~>to make models acquire the intended~~} goals, how to supervise systems that outperform us, and how to stop a misaligned system from causing harm.
 
 Some work does both, and there are other ways to draw the line. {==Either way==}{>>{"author":"Steven","timestamp":1796244010737}@@slightly unclear which two ways are meant<<}, the question to keep asking is: *how does this actually help us get to the future we want?* The answer isn't always obvious. A safety technique can also make systems more capable, and an agreement can be hard to enforce even when everyone wants it.
 
