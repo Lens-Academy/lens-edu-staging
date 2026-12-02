@@ -61,9 +61,9 @@ To make this course as valuable as possible for you, we set ourselves 5 requirem
 4. The program can be taken part-time and remotely
     1. We believe that much of the value of this program will come from providing context to mid-career and senior professionals {++{"author":"James agent ready-93's AI","timestamp":1796219831417}@@like you ++}who want to contribute to AI safety. {--{"author":"James agent ready-93's AI","timestamp":1796219831417}@@Those people tend to--}{++{"author":"James agent ready-93's AI","timestamp":1796219831417}@@Many of you++} have jobs and families, and can't easily attend a multi-week full-time program away from home.
 5. The program doesn't make {--{"author":"James agent ready-93's AI","timestamp":1796219835769}@@participant--}{++{"author":"James agent ready-93's AI","timestamp":1796219835769}@@you++} study things which are irrelevant for {--{"author":"James agent ready-93's AI","timestamp":1796219835769}@@their--}{++{"author":"James agent ready-93's AI","timestamp":1796219835769}@@your++} future work
-    1. We want this program to be the foundation from which people can specialize. It should be valuable, whether alumni go on to work in research, ops, or governance.
+    1. We want this program to be the foundation from which {--{"author":"James agent ready-93's AI","timestamp":1796219840670}@@people--}{++{"author":"James agent ready-93's AI","timestamp":1796219840670}@@you++} can specialize. It should be valuable, whether {--{"author":"James agent ready-93's AI","timestamp":1796219840670}@@alumni--}{++{"author":"James agent ready-93's AI","timestamp":1796219840670}@@you++} go on to work in research, ops, or governance.
 
-## Solution
+\## Solution
 
 On the 7th of December we will launch a public beta of the Context Accelerator. It will run for 6 weeks with participants spending between 15 and 50 hours per week, depending on their availability and prior knowledge.
 
