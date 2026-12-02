@@ -38,7 +38,7 @@ After finishing this course you will have:
 
 The course is built for people moving into AI safety work, many of them mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
 
-\### How we made it
+\## How we made it
 
 We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
 
@@ -47,7 +47,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 To make this course as valuable as possible for you, we set ourselves 5 requirements:
 
 1. After finishing the program, you understand and remember the major things that someone joining AI safety should know (you have the context)
-2. You  use what we teach to make AI go well and don't make things worse
+2. You use what we teach to make AI go well and don't make things worse
     1. You might think this is a given, but we see multiple risks how just teaching a set of concepts could backfire:
         1. You could use your knowledge to rationalize working on whatever suits you best, instead of what's best for the field.
         2. You might take the knowledge and context we give you and use it to work on projects speeding up AI capabilities progress, narrowing the window we have to make AI safe.
@@ -103,7 +103,7 @@ We created the set of outcomes in multiple steps:
 
 
 
-\### This is a beta
+\## This is a beta
 
 This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us, for example through your navigator. We use your feedback to fix the course during this run and after it.
 
