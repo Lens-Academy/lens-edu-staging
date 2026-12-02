@@ -5,7 +5,7 @@ title: "Level 3"
 tags:
   - wip
 ---
-# Submodule: 3.1 How do you weigh forecasts and disagreements about AI?
+# Submodule: 3.1 Weighing forecasts
 slug:: 3-1-weighing-forecasts-and-disagreements
 
 ## LO: [[../Context Accelerator LOs/Subjective probability]]
