@@ -57,7 +57,7 @@ Read the second link for the terms, and the Takeoff reading from "Automating Res
 - [[../Lenses/cotra-ais-accelerating-ai-research|AIs accelerating AI research (Planned Obsolescence)]]: Ajeya Cotra on the feedback loop as successive generations of AI helping to build the next, each round giving a bigger boost than the last, rather than one AI suddenly taking over research (April 2023, 5 min).
 - [[../Lenses/yudkowsky-three-major-singularity-schools|Three Major Singularity Schools (MIRI)]]: Eliezer Yudkowsky separates the accelerating change, event horizon and intelligence explosion senses of "the singularity", with who holds each (September 2007, 4 min).
 - [[../Lenses/ahead-ii-from-agi-to-superintelligence-the-intelligence-explosion|From AGI to Superintelligence: the Intelligence Explosion]]: the case for a fast intelligence explosion, from a leading proponent: millions of copies of automated AI researchers compressing a decade of algorithmic progress into a year. Read from the opening to the end of "Automating AI research", stopping before "Possible bottlenecks" (May 2024, 15 min).
-- [[../Lenses/davidson-how-quick-and-big-would-a-software-intelligence-explosion-be|Software Intelligence Explosion]] (Noah's CG list 🟢)
+- [[../Lenses/davidson-how-quick-and-big-would-a-software-intelligence-explosion-be|Software Intelligence Explosion]] %% Noah's CG list 🟢 %%
 - [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion]] (Noah's CG list)
 
 ## Tests
