@@ -24,7 +24,7 @@ If you prefer watching to reading, I also recorded a video version of it:
 If you are reading this you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone can work on. We made it our mission to help individuals like you find their place in AI-safety and give you the knowledge you need to fight the risks from AI.
 
 We noticed that truly impactful people have deep strategic context and understanding of the field. 
-
+What do we mean by 
 They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. 
 
 Not having this context will lead to .
