@@ -30,7 +30,7 @@ Some work does both, and there are other ways to draw the line. {==Either way==}
 
 \## One problem, four answers
 Researchers who agree on a threat can still disagree on what to do about it. Take **scheming**: an AI system hiding that it's misaligned so that no one steps in.
-- **Alignment techniques:** train systems so that scheming doesn't develop.
+- **Alignment{--{"author":"Steven","timestamp":1796244109781}@@ techniques--}:** train systems so that scheming doesn't develop.
 - **Interpretability:** look inside the model for the computations behind scheming.
 - **Evaluations:** bring scheming out under controlled conditions, and find out which systems are capable of it.
 - **AI control:** use a possibly scheming system in a way that stops it causing serious harm, even if it tries.
