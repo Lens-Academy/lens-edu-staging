@@ -7,7 +7,7 @@ tags: [wip]
 ---
 %%
 Comparison course, not for learners. Why and what: [[../../../Lens/03-Product/C-Acc/Module 1 structure variants]]
-Each variant is one unit. Same lenses and learning outcomes as the draft [[Context Accelerator]], only grouped differently.
+Each variant is one unit. Same lenses and learning outcomes as the draft [[../in-development/Context Accelerator]], only grouped differently.
 %%
 
 # Module: [[../../modules/ConAc Variant A L1 M1|Variant A (current): Level 1]]
