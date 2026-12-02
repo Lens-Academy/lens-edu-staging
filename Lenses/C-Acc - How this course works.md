@@ -49,8 +49,7 @@ To make this course as valuable as possible for you, we set ourselves 5 requirem
 1. After finishing the program, you understand and remember the major things that someone joining AI safety should know (you have the context)
 2. The knowledge that we teach helps you make good strategic decisions, to help make AI go well and don't make things worse
 3. The program doesn't waste your time if you already built a part of your context elsewhere
-
-5. The program doesn't make you study things which are irrelevant for your future work
+4. The program doesn't make you study things which are irrelevant for your future work
     1. We want this program to be the foundation from which you can specialize. It should be valuable, whether you go on to work in research, ops, or governance.
 
 \## Solution
