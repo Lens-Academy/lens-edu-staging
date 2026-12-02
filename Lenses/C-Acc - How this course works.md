@@ -40,6 +40,7 @@ https\://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-you
 Build your foundational knowledge and AI safety ‘context’ 
 
 There are a couple dozen hours of foundational reading/listening that I think everyone trying to enter the AI safety field should do - but it might be more approachable than you realize.  
+%%
 
 \## Who it is for
 
