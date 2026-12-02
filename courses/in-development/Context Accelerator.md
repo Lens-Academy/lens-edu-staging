@@ -15,40 +15,40 @@ The earlier strategy-and-ToC version is archived as [[../archived/ToC Accelerato
 
 application-survey:: [[../../surveys/Application Form]]
 
-# Module: [[../../modules/ConAc How this course works]]
+# Module: [[../../modules/C-Acc How this course works]]
 
 
-# Module: [[../../modules/ConAc L1 M1 Importance of AI|Level 1: What AI Safety is]]
-# Module: [[../../modules/ConAc L2 M1 Importance of AI|Level 2]]
-# Module: [[../../modules/ConAc L3 M1 Importance of AI|Level 3]]
+# Module: [[../../modules/C-Acc L1 M1 Importance of AI|Level 1: What AI Safety is]]
+# Module: [[../../modules/C-Acc L2 M1 Importance of AI|Level 2]]
+# Module: [[../../modules/C-Acc L3 M1 Importance of AI|Level 3]]
 # Meeting: Week 1
 
-# Module: [[../../modules/ConAc L1 M2 What success looks like|Level 1: What success looks like]]
-# Module: [[../../modules/ConAc L2 M2 What success looks like|Level 2]]
-# Module: [[../../modules/ConAc L3 M2 What success looks like|Level 3]]
+# Module: [[../../modules/C-Acc L1 M2 What success looks like|Level 1: What success looks like]]
+# Module: [[../../modules/C-Acc L2 M2 What success looks like|Level 2]]
+# Module: [[../../modules/C-Acc L3 M2 What success looks like|Level 3]]
 # Meeting: Week 2
 
-# Module: [[../../modules/ConAc L1 M3 Understanding the problem|Level 1: Understanding the problem]]
-# Module: [[../../modules/ConAc L2 M3 Understanding the problem|Level 2]]
-# Module: [[../../modules/ConAc L3 M3 Understanding the problem|Level 3]]
+# Module: [[../../modules/C-Acc L1 M3 Understanding the problem|Level 1: Understanding the problem]]
+# Module: [[../../modules/C-Acc L2 M3 Understanding the problem|Level 2]]
+# Module: [[../../modules/C-Acc L3 M3 Understanding the problem|Level 3]]
 # Meeting: Week 3
 
-# Module: [[../../modules/ConAc L1 M4 Theories of change for existing approaches|Level 1: Research agendas and their theories of change]]
-# Module: [[../../modules/ConAc L2 M4 Theories of change for existing approaches|Level 2]]
-# Module: [[../../modules/ConAc L3 M4 Theories of change for existing approaches|Level 3]]
+# Module: [[../../modules/C-Acc L1 M4 Theories of change for existing approaches|Level 1: Research agendas and their theories of change]]
+# Module: [[../../modules/C-Acc L2 M4 Theories of change for existing approaches|Level 2]]
+# Module: [[../../modules/C-Acc L3 M4 Theories of change for existing approaches|Level 3]]
 # Meeting: Week 4
 
-# Module: [[../../modules/ConAc L1 M5 AI Safety ecosystem|Level 1: AI Safety ecosystem]]
-# Module: [[../../modules/ConAc L2 M5 AI Safety ecosystem|Level 2]]
-# Module: [[../../modules/ConAc L3 M5 AI Safety ecosystem|Level 3]]
+# Module: [[../../modules/C-Acc L1 M5 AI Safety ecosystem|Level 1: AI Safety ecosystem]]
+# Module: [[../../modules/C-Acc L2 M5 AI Safety ecosystem|Level 2]]
+# Module: [[../../modules/C-Acc L3 M5 AI Safety ecosystem|Level 3]]
 # Meeting: Week 5
 
-# Module: [[../../modules/ConAc L1 M6 Hight-impact carreer strategies and expectations|Level 1: Ways to get involved]]
-# Module: [[../../modules/ConAc L2 M6 High-impact career strategies and expectations|Level 2]]
-# Module: [[../../modules/ConAc L3 M6 High-impact career strategies and expectations|Level 3]]
+# Module: [[../../modules/C-Acc L1 M6 Hight-impact carreer strategies and expectations|Level 1: Ways to get involved]]
+# Module: [[../../modules/C-Acc L2 M6 High-impact career strategies and expectations|Level 2]]
+# Module: [[../../modules/C-Acc L3 M6 High-impact career strategies and expectations|Level 3]]
 
 
-# Module: [[../../modules/ConAc AI Safety Term Groups]]
+# Module: [[../../modules/C-Acc AI Safety Term Groups]]
 optional:: true
 
 # Meeting: Week 6

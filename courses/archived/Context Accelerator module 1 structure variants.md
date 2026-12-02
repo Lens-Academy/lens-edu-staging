@@ -10,29 +10,29 @@ Comparison course, not for learners. Why and what: [[../../../Lens/03-Product/C-
 Each variant is one unit. Same lenses and learning outcomes as the draft [[../in-development/Context Accelerator]], only grouped differently.
 %%
 
-# Module: [[../../modules/ConAc Variant A L1 M1|Variant A (current): Level 1]]
-# Module: [[../../modules/ConAc Variant A L2 M1|Variant A (current): Level 2]]
-# Module: [[../../modules/ConAc Variant A L3 M1|Variant A (current): Level 3]]
+# Module: [[../../modules/C-Acc Variant A L1 M1|Variant A (current): Level 1]]
+# Module: [[../../modules/C-Acc Variant A L2 M1|Variant A (current): Level 2]]
+# Module: [[../../modules/C-Acc Variant A L3 M1|Variant A (current): Level 3]]
 # Meeting: Variant A
 
-# Module: [[../../modules/ConAc Variant B L1 M1|Variant B: Level 1]]
-# Module: [[../../modules/ConAc Variant B L2 M1|Variant B: Level 2 in sub-modules]]
-# Module: [[../../modules/ConAc Variant B L3 M1|Variant B: Level 3 in sub-modules]]
+# Module: [[../../modules/C-Acc Variant B L1 M1|Variant B: Level 1]]
+# Module: [[../../modules/C-Acc Variant B L2 M1|Variant B: Level 2 in sub-modules]]
+# Module: [[../../modules/C-Acc Variant B L3 M1|Variant B: Level 3 in sub-modules]]
 # Meeting: Variant B
 
-# Module: [[../../modules/ConAc Variant C Core M1|Variant C: Core]]
-# Module: [[../../modules/ConAc Variant C Level 1 M1|Variant C: Level 1]]
-# Module: [[../../modules/ConAc Variant C Level 2 M1|Variant C: Level 2 (optional)]]
+# Module: [[../../modules/C-Acc Variant C Core M1|Variant C: Core]]
+# Module: [[../../modules/C-Acc Variant C Level 1 M1|Variant C: Level 1]]
+# Module: [[../../modules/C-Acc Variant C Level 2 M1|Variant C: Level 2 (optional)]]
 optional:: true
 
-# Module: [[../../modules/ConAc Variant C Level 3 M1|Variant C: Level 3 (optional)]]
+# Module: [[../../modules/C-Acc Variant C Level 3 M1|Variant C: Level 3 (optional)]]
 optional:: true
 
 # Meeting: Variant C
 
-# Module: [[../../modules/ConAc Variant D Block 1 M1|Variant D: Block 1 (early in the week)]]
-# Module: [[../../modules/ConAc Variant D Block 2 M1|Variant D: Block 2 (before the meeting)]]
-# Module: [[../../modules/ConAc Variant D Go deeper M1|Variant D: Go deeper (optional)]]
+# Module: [[../../modules/C-Acc Variant D Block 1 M1|Variant D: Block 1 (early in the week)]]
+# Module: [[../../modules/C-Acc Variant D Block 2 M1|Variant D: Block 2 (before the meeting)]]
+# Module: [[../../modules/C-Acc Variant D Go deeper M1|Variant D: Go deeper (optional)]]
 optional:: true
 
 # Meeting: Variant D

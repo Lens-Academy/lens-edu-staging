@@ -7,4 +7,4 @@ tags: [wip]
 ---
 %% Staging-only demo. The public placeholder course is context-accelerator. %%
 
-# Module: [[../../modules/ConAc Demo]]
+# Module: [[../../modules/C-Acc Demo]]
