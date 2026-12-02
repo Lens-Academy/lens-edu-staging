@@ -14,7 +14,7 @@ content::
 
 Welcome to the context accelerator. We are very excited to have you here!
 
-If you are reading this, you you probably want to work on making AI go well. Maybe you already do.
+If you are reading this, you have passed our selection procedure  you probably want to work on making AI go well. Maybe you already do.
 If you are reading 
 
 I'm Elias. I lead course creation for the Context Accelerator at Lens.
