@@ -15,7 +15,7 @@ People start this course knowing very different things, so not everyone reads th
 
 \## Units and levels
 
-The course has six units, one a week. Each unit has up to three levels on the same topic:
+The course has six units, one a week. Each unit has up to three levels:
 
 - **Level 1** is a set of core readings. Start each unit with it.
 - **Level 2** is a list of learning outcomes that go deeper into the unit's topic.
@@ -28,6 +28,7 @@ Skip any part you can already do. How far you get in a unit depends on the time 
 A learning outcome is one thing you should be able to do, for example "Explain what compute is". Each one has its own page with:
 
 - a short description of the outcome and why it matters
+- a map of the outcomes it builds on and the outcomes that build on it
 - lenses that teach it
 - questions to test yourself
 

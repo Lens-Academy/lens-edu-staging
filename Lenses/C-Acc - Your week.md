@@ -30,6 +30,6 @@ Each week you meet your group for two hours. A navigator runs the meeting. The o
 
 Besides the meetings, you can join optional activities with people from your cohort:
 
-- 1-on-1 conversations, like the ones at EA Global (EAG), the main conference of the effective altruism community
+- 1-on-1 conversations
 - lightning talks
 - mastermind groups, small groups that meet regularly to help each other with their goals
