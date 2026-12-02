@@ -17,7 +17,7 @@ In Weeks 4 and 5 your group explores who works on AI safety, what they do and wh
 
 \## Two words the course uses
 - **Threat model:** a specific story of how AI could cause harm. A good one shows where you could step in to stop it.
-- **Theory of change:** how a piece of work is supposed to lead to the result it wants, and which assumptions that chain depends on.
+- **Theory of change:** how a piece of work is supposed to lead to the result {++{"author":"Steven","timestamp":1796244977237}@@someone++}{--{"author":"Steven","timestamp":1796244976066}@@it--} wants, and which assumptions that chain depends on.
 
 Participants meet both{++{"author":"Steven","timestamp":1796243554024}@@ concepts++} in Week 2. Most questions about an organisation come down to these two: what is {~~{"author":"Steven","timestamp":1796243624260}@@it~>the organisation~~} worried about, and how is its work supposed to help?
 
