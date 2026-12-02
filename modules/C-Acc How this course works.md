@@ -4,7 +4,7 @@ slug: c-acc-how-this-course-works
 title: "How this course works"
 tags: [wip]
 ---
-
+Where are you at? I still see exactly the same two lenses, not four
 # Lens: Why this course exists
 source:: [[../Lenses/C-Acc - Why this course exists]]
 
