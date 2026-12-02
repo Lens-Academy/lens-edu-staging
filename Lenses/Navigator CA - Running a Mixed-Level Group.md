@@ -41,6 +41,7 @@ You may bring in Levels 2–3, as long as nobody who hasn't done them is left ou
 
 %% The backup plan for "most haven't done Level 1" is a proposal, not an agreed rule (Elias or Slava). %%
 
+\## Know this week's Level 1
 You don't need to know everything in the course. You need to know where it is, and what matters for this week's meeting.
 
 **Where to look.** This week's Level 1 module. Each part of it opens with its learning outcomes: one sentence each, saying what a participant should be able to do. For example: "Explain what scaling laws predict and what they don't predict." The fuller learning outcome pages, with key ideas, common confusions and a self-check, are for going deeper.
