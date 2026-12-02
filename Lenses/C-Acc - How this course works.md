@@ -48,10 +48,6 @@ To make this course as valuable as possible for you, we set ourselves 5 requirem
 
 1. After finishing the program, you understand and remember the major things that someone joining AI safety should know (you have the context)
 2. The knowledge that we teach helps you make good strategic decisions, to AI go well and don't make things worse
-    1. You might think this is a given, but we see multiple risks how just teaching a set of concepts could backfire:
-        1. You could use your knowledge to rationalize working on whatever suits you best, instead of what's best for the field.
-        2. You might take the knowledge and context we give you and use it to work on projects speeding up AI capabilities progress, narrowing the window we have to make AI safe.
-        3. Finally, we want you to take action. If you don't use your knowledge, then we could just as well not have taught you.
 3. The program doesn't waste your time if you already built a part of your context elsewhere
     1. We expect you and the other participants to have various levels of prior context. A failure would be if we made everyone go through exactly the same readings. If you already know and understand a certain concept, you should not be forced to read the same things as someone who has never heard about it.
 4. The program can be taken part-time and remotely
