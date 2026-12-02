@@ -109,12 +109,6 @@ Besides the meetings, you can join optional activities with people from your coh
 - lightning talks
 - mastermind groups, small groups that meet regularly to help each other with their goals
 
-But here are two interrelated questions that have to be considered in order for you to actually reach that goal in a way you will not regret.
-
-- *What is the impact you want to have?*  
-- *What kind of work would you be comfortable doing on a daily basis?* 
-
-They might feel a bit abstract at first but let’s follow the logic of their appearance to get a sense of what they ask and why.
 
 ![Meme: I know you know what I wanna know, and I want you to know I know you know](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/C-Acc%20-%20Slava%20kickoff%20meme%20know.jpg)
 
