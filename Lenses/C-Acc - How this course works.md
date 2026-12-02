@@ -12,7 +12,7 @@ tags: [wip]
 content::
 \## 1. Why this course exists
 
-Welcome to the context 
+Welcome to the context accelerator!
 
 Hi, I'm Elias. I lead course creation for the Context Accelerator at Lens.
 
