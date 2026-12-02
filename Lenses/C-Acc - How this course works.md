@@ -81,7 +81,7 @@ We recommend starting every learning session by going through the questions that
 
 \### Context exam
 
-Finally, the course will close with a context exam which is required for graduation.
+To graduate from the course you  Finally, the course will close with a context exam which is required for graduation.
 
 [^cite-roediger-2006]: Henry L. Roediger and Jeffrey D. Karpicke (2006), *Test-enhanced learning: Taking memory tests improves long-term retention*, [Psychological Science](https://journals.sagepub.com/doi/10.1111/j.1467-9280.2006.01693.x)
 
