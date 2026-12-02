@@ -48,6 +48,7 @@ Know the detailed stories people have written about how advanced AI could unfold
 - "The slowdown ending is what the authors recommend."
 
 %% Not covered here: the slow-loss-of-control argument itself (Gradual disempowerment); current forecasts of when AGI arrives ([[Timeline forecasts]]); the common ground between AI 2027 and its slow-adoption critics ([[AI as normal technology]]). %%
+
 ## Self-check
 How well do you know AI 2027, and what stories like it are and aren't good for?
 - Well. I could tell its turning points, its main criticisms, and how its predictions have held up. → mastered

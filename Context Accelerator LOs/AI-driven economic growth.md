@@ -35,6 +35,7 @@ Understand the case that, once AI can do most work, the economy and its physical
 - "If the economy grows that fast, people will be better off."
 
 %% Not covered here: an intelligence explosion through AI improving AI software ([[Takeoff and intelligence explosion]]); what robots can do today (Robotics); whether AI will replace human jobs (AI and jobs). %%
+
 ## Self-check
 How well could you explain why some people expect AI to make the economy grow far faster than ever before?
 - Well. I could give the main arguments, the bottlenecks, and why the speed matters for risk. → mastered
