@@ -21,7 +21,7 @@ content::
 **In 5 minutes, before you start**
 1. Open this week's meeting doc and read the case.
 2. Look at the group summary: who is at which level.
-3. Skim this week's Level 1 terms.
+3. Skim this week's Level 1 learning outcomes.
 4. Decide how you'll split the teams, and how cases get chosen: a one-minute timer, the chat, or you assign them.
 5. Plan your introduction: why we're here today.
 6. Decide on the extra activity: run it or skip it.
