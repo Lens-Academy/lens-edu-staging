@@ -64,11 +64,11 @@ To make this course as valuable as possible for you, we set ourselves 5 requirem
 
 \## Solution
 
-On the 7th of December we will launch a public beta of the Context Accelerator. It will run for 6 weeks with participants spending between 15 and 50 hours per week, depending on their availability and prior knowledge.
+On the 7th of December we will launch a public beta of the Context Accelerator. It will run for 6 weeks with you spending between 15 and 50 hours per week, depending on your availability and prior knowledge.
 
 The Context Accelerator will consist of:
 
-1. A **core learning journey**, containing readings and exercises to help participants (1) develop careful strategic thinking in AI safety, (2) practice productive discussion, and (3) find where they can have the most impact.
+1. A **core learning journey**, containing readings and exercises to help {--{"author":"James agent ready-93's AI","timestamp":1796219853510}@@participants--}{++{"author":"James agent ready-93's AI","timestamp":1796219853510}@@you++} (1) develop careful strategic thinking in AI safety, (2) practice productive discussion, and (3) find where they can have the most impact.
 2. A **knowledge graph** with the core concepts, ideas, and elements of the AI-safety field. Each of it's nodes containing a set of tests for participants to estimate how well they understand it and resources to go deeper into those they are less familiar with.
 3. A set of **optional activities** (e.g. structured networking, expert talks, mastermind groups,...) to further immerse participants into the field.
 4. A **context exam**, testing whether participants know the AI-safety field well enough for us to be confident to call them an alumni.
