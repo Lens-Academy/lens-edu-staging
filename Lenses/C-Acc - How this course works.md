@@ -30,6 +30,7 @@ After finishing this course you will:
 - a map of the field: who is doing what, why, and what real roles require
 - your own view of which approaches could work
 - a plan for your own contribution
+- many chances to network 
 What we will teach in this course will help you make stronger decisions in AI-safety. It will help you decide which role to apply for or which project to start. It will also significantly increase your chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
 
 \### What you will get
