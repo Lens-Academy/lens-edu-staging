@@ -6,7 +6,7 @@ tags: [wip]
 ---
 
 # Lens: Why this course exists
-source:: [[../Lenses/ConAc - Why this course exists]]
+source:: [[../Lenses/C-Acc - Why this course exists]]
 
 # Lens: How this course works
-source:: [[../Lenses/ConAc - How this course works]]
+source:: [[../Lenses/C-Acc - How this course works]]
