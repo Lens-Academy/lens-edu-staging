@@ -71,14 +71,6 @@ Every learning outcome consists of
 
 You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
 
-Every Learning outcomes consists of
-- a short description of the outcome and why it matters
-- lenses that teach it
-- a set of questions to test yourself
-
-The stars show how much an outcome matters in this course. When time is short, do the three-star outcomes first.
-
-Start an outcome by trying its questions. If you can answer them, move on. The time shown on an outcome is a rough estimate. Reading every lens can take much longer, and if you already know the topic, it takes far less.
 
 \### Active recall
 
