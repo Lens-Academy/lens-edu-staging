@@ -25,10 +25,7 @@ If you are reading this you probably want to work on making AI go well. Maybe yo
 
 We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context passively grows over years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year of working in the field.
 
-What we will teach in this course will help you make stronger decisions in AI-safety. It will help you decide:
-- What is the impact you want to have?
-- What kind of work would you be comfortable doing on a daily basis? 
-Both for maximizing your impact, but also to help decide which role to apply for or which project to start. It will also significantly increase your chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
+What we will teach in this course will help you make stronger decisions in AI-safety. It will help you decide which role to apply for or which project to start. It will also significantly increase your chances of getting a job in AI-safety. (See *[this post](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* where the co-director of the European Network for AI Safety argues that experienced professionals new to AI safety don't fail hiring rounds because they lack the skills but because they don't have enough context.[^cite-gaspar-2025])
 
 \### What you will get
 
