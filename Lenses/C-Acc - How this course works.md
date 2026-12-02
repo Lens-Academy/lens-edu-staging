@@ -110,12 +110,6 @@ Besides the meetings, you can join optional activities with people from your coh
 - mastermind groups, small groups that meet regularly to help each other with their goals
 
 
-![Meme: I know you know what I wanna know, and I want you to know I know you know](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/C-Acc%20-%20Slava%20kickoff%20meme%20know.jpg)
-
-**What does it take to get an AI safety job**
-
-If it feels like it's hard to get a job in AI safety right now, that's because it is. 
-
 [https\://safetyapprentice.com/hard-to-get-hired.html](https://safetyapprentice.com/hard-to-get-hired.html) 
 
 –
