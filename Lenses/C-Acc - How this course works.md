@@ -67,6 +67,22 @@ Every week consists of three levels.
 
 \### Learning outcomes
 
+The knowledge graph is the place where we transmit most of the object level knowledge about AI-safety. It is built to achieve requirement 1: *After finishing the program, you know/understand the major things that someone joining AI safety should know/understand (you have the context)* while not breaking requirement 3: *The program doesn't waste your time if you already built a part of your context elsewhere*. 
+
+Every week you will be presented with 20-40 nodes, which define concepts, ideas, or skills we want you to be familiar with at the end of the course. If you are experienced with course creation, you could think of those nodes as individual learning outcomes. Each contains:
+1. A clear **description** of what it means to have achieved this outcome. It describes what exactly you should be able to do.
+2. The **reasoning** of why it matters to learn this.
+3. A set of **resources and exercises** that teach this outcome
+4. A set of about 10 **questions** that test for this outcome
+
+You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
+
+We created the set of outcomes in multiple steps: 
+1. We reached out to a set of experts, asking them what they think everybody joining AI-safety should know. 
+2. We then manually combined their answers into a big list of concepts, ideas, and skills 
+3. We defined each one and extracted the main concepts, ideas, and skills from it. 
+
+
 Every Learning outcomes consists of
 - a short description of the outcome and why it matters
 - lenses that teach it
