@@ -78,14 +78,9 @@ One of the requirements to graduate from this course and get your certificate is
 
 \### The topics
 
-You can find the top
-The weeks are build around the following topics:
-1. Importance of AI
-2. What success looks like
-3. Understanding the problem
-4. Research agendas and their theories of change
-5. The AI safety ecosystem
-6. Ways to get involved
+You can find the topics for each week in the sidebar
+
+[]
 
 \### Your group
 
