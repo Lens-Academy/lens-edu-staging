@@ -21,7 +21,7 @@ If you prefer watching to reading, I also recorded a video version of it:
 
 \## 1. Why this course exists
 
-If you are reading this you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone c
+If you are reading this you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone can work on, so we made it our m
 
 In our experience, the people with the most impact in AI safety have deep strategic context. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. This context usually builds up over years in the field. We think it can be learned in weeks, and this course is our attempt to teach it.
 
