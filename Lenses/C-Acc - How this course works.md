@@ -25,7 +25,7 @@ If you are reading this you probably want to work on making AI go well. Maybe yo
 
 We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. 
 
-
+Not having this context will cost you more that
 But why are people with context gaps less effective?Missing Not having the context
 Gaps in your context cost you most when you make decisions, such as which role to apply for or which project to start. They also cost you in hiring. The post *[Why experienced professionals fail to land high-impact roles](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* argues that experienced professionals who are new to AI safety often fail hiring rounds because they have the skills but not yet enough context.[^cite-gaspar-2025]
 
