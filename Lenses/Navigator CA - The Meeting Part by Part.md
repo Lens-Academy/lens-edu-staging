@@ -118,7 +118,7 @@ Steelmanning is a rhetorical move, not a tool for finding the disagreement. Afte
 
 *Learn more: the learning outcome Finding cruxes, in the C-Acc course.*
 
-%% Draft also linked the learning outcomes Conversation norms, Theory of change and Backchaining: they are no longer in Context Accelerator LOs (1 Dec), so the links are dropped. Also dropped: Double Crux (CFAR Handbook), an article with no lens. How to link learning outcome pages from a lesson: Turner. %%
+%% Draft also linked the learning outcomes Conversation norms, Theory of change and Backchaining: they are no longer in Context Accelerator LOs (1 Dec), so the links are dropped. Also dropped: Double Crux (CFAR Handbook), an article with no lens. Learning outcomes can't be linked from a lesson's text, only from a module (Turner and Claude, 2 Dec). %%
 
 \## Staying neutral
 Relay the arguments fairly: never make a position look weaker than the people who hold it would put it. You can share your own view: do it late, and say it's yours (7.2).
