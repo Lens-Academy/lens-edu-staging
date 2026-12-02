@@ -54,6 +54,7 @@ One of our main requirements when building this course was that this program doe
 - **Level 2 and 3** consist of 20 to 40 **learning outcomes**: concepts, ideas, or skills that we and the experts we asked believe everyone in AI-safety should know. Here we want you to skip everything you already know.
 
 If you don't have 
+
 \### Learning outcomes
 
 Every learning outcome consists of
@@ -75,8 +76,6 @@ We recommend starting every learning session by going through the questions that
 \### Context exam
 
 One of the requirements to graduate from this course and get your certificate is to pass our context exam. This exam will consists of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
-
-
 
 \### The topics
 
