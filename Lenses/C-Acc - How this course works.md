@@ -78,9 +78,9 @@ One of the requirements to graduate from this course and get your certificate is
 
 \### The topics
 
-You can find the topics for each week in the sidebar
+You can find the topics for each week in the sidebar of this course.
 
-[]
+[Screenshot of sidebar]
 
 \### Your group
 
