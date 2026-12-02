@@ -17,7 +17,7 @@ My name is Elias, and I am leading the creation of the Context Accelerator at Le
 
 If you prefer watching to reading, I also recorded a video version of it: 
 
-[Emb]
+[Embedded video]
 
 \## 1. Why this course exists
 
