@@ -54,7 +54,7 @@ This is the first run of the course, and some things will change while you take 
 content::
 \# How this course works:
 
-For the next 6 weeks you will spend between 10 and 40 hours per week studying, , depending on your availability and prior knowledge. If for any reason you are not able to spend at least 10 hours per week, please reach out to us (Lens team), and we will try to find a solution for you.
+For the next 6 weeks you will spend between 10 and 40 hours per week, depending on your availability and prior knowledge. If for any reason you are not able to spend at least 10 hours per week, please reach out to us (Lens team), and we will try to find a solution for you.
 
 One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you read about things you already know, but rather spend your time on what you cannot do yet. We therefore built this course on 3 levels.
 
