@@ -68,8 +68,7 @@ You stay with an outcome until you are certain that you pass it. In some cases, 
 
 Whenever you mark a Learning outcome as done it will move into your active recall, where it will show up again after a few days, depending on how easy it was for you. 
 
-[Screenshot of active recall tab]
-can ou
+![The Active recall button at the top of the course sidebar](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-active-recall-button.png)
 
 We recommend starting every learning session by going through the questions that popped up in your active recall. In experiments, students who tested themselves on a text remembered more of it a week later than students who read it again.[^cite-roediger-2006]
 
@@ -81,7 +80,7 @@ One of the requirements to graduate from this course and get your certificate is
 
 You can find the topics for each week in the sidebar of this course.
 
-[Screenshot of sidebar]
+![The course sidebar, with the Level 1 of each unit marked](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-sidebar-level-1.png)
 
 \### Your group
 
