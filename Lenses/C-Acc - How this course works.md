@@ -109,10 +109,6 @@ Besides the meetings, you can join optional activities with people from your coh
 - lightning talks
 - mastermind groups, small groups that meet regularly to help each other with their goals
 
-#### Text
-content::
-\## Slava's draft (translated)
-
 *[note] module: how to get value from this course, submodule: no idea yet, lens: no idea yet*
 
 You are here to get a job in AI Safety.   
