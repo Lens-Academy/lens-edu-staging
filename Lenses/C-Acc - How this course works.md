@@ -97,8 +97,6 @@ The weeks are build around the following topics:
 5. The AI safety ecosystem
 6. Ways to get involved
 
-The course starts on 7 December and pauses for two weeks over the holidays.
-
 \### Your group
 
 Each week you meet your group for two hours. A navigator runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
