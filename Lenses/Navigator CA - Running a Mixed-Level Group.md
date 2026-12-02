@@ -2,7 +2,7 @@
 id: '55c53515-8415-4fe4-b846-873ace5cc2e3'
 title: "8.2 Running a mixed-level group"
 tldr: "Participants move through three levels at their own pace, so your group arrives at different points. Aim the meeting at Level 1, let the people who went deeper add without leading, and know this week's Level 1 concepts well enough to explain them."
-summary_for_tutor: "Module 8 lens 2. Explains the three levels of the Context Accelerator and learning outcomes, aiming the meeting at Level 1, ways to bring in Levels 2-3 without leaving anyone out, a pre-meeting check of the levels with a backup plan, and how much of this week's concepts the facilitator needs (must explain vs must recognise). Ends with a think-it-through practice: two people did Level 3, four did only Level 1; what do you say in your introduction?"
+summary_for_tutor: "Module 8 lens 2. Explains the three levels of the Context Accelerator and learning outcomes, aiming the meeting at Level 1, ways to bring in Levels 2-3 without leaving anyone out, a pre-meeting check of the levels with a backup plan, and how much of this week's concepts the facilitator needs (must explain vs must recognise). Ends with a practice in chat with the Tutor: two people did Level 3, four did only Level 1; the facilitator writes their introduction and the Tutor gives feedback."
 duration_minutes: 25
 authors:
   - Olga+Claude
