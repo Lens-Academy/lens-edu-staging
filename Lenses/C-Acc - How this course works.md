@@ -46,7 +46,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 For the next 6 weeks you will spend between 10 and 40 hours per week on this course. How much time you will spend depends on your availability and prior knowledge. If for any reason you are not able to reach 10 hours per week, please reach out to us, and we will try to find a solution for you.
 
-One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you read about things you already know, but rather spend your time on what you cannot do yet. We therefore built every week of this course on 3 levels:
+{++{"author":"Steven","timestamp":1796246850003}@@We designed this course to avoid wasting your time++}{--{"author":"Steven","timestamp":1796246849284}@@One of our main requirements when building this course was that this program doesn't waste your time--}. {~~{"author":"Steven","timestamp":1796246995126}@@We don't want to make you read about things you already know, but rather spend your time on what you cannot do yet.~>We wanted to enable you to skip what you already know, and focus on what is new to you.~~} We therefore built every week of this course on 3 levels:
 
 ![The three levels of Unit 1 in the course sidebar](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-three-levels.png)
 
@@ -58,10 +58,10 @@ One of our main requirements when building this course was that this program doe
 Every learning outcome consists of:
 1. A clear **description** of what it means to have achieved this outcome. It describes what exactly you should be able to do.
 2. The **reasoning** of why it matters to learn this.
-3. A set of **resources and exercises** that teach this outcome
-4. A set of about 8 to 12 **questions** that test for this outcome
+3. A set of **resources and exercises** that teach this outcome{++{"author":"Steven","timestamp":1796247164572}@@.++}
+4. A set of about 8 to 12 **questions** that test for this outcome{++{"author":"Steven","timestamp":1796247165360}@@.++}
 
-You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
+You stay with an outcome until you {~~{"author":"Steven","timestamp":1796247220214}@@are certain~>know~~} that you {++{"author":"Steven","timestamp":1796247223836}@@can ++}pass it. In some cases, this means that you move on immediately after reading the description{--{"author":"Steven","timestamp":1796247242534}@@ (not wasting your time studying things you already know)--}. In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
 
 \### Active recall
 
