@@ -12,6 +12,8 @@ tags: [wip]
 content::
 \## 1. Why this course exists
 
+Welcome to the context 
+
 Hi, I'm Elias. I lead course creation for the Context Accelerator at Lens.
 
 If you are reading this, you probably want to work on making AI go well. Maybe you already do.
