@@ -116,8 +116,6 @@ Before you look for the crux, find out what the person's confidence rests on: ev
 \### State the other view fairly
 You know this from 4.6 Taking shares. In CA it matters even more: the group is looking for where it really disagrees, and that only works if everyone argues with the view as its holder means it.
 
-%% Olga's comment on this heading: "ToC" %%
-
 Before someone argues against a view, ask them to state it so that people who hold it would accept it as their own. Then check with the person who holds it: "Is that how you'd put it?"
 
 Questions you can ask:
