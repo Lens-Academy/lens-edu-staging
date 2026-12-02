@@ -13,7 +13,7 @@ tags:
 #### Text
 content::
 \## Why this matters
-In Weeks 4 and 5 your group explores who works on AI safety, what they do and why. Participants will ask things like "What does this organisation actually do?" or "Is interpretability or governance the better bet?". You don't need to know every organisation, and you shouldn't settle the second question for them (7.2). You need enough of a map to keep the conversation grounded, and to know where to look.
+In Weeks 4 and 5 your group explores who works on AI safety, what they do and why. Participants will ask things like "What does this organisation actually do?" or "Is interpretability or governance the better bet?". You don't need to know every organisation, and you shouldn't settle the second question for them (7.2). You need enough of a map to keep the conversation grounded, and {==to know where to look==}{>>{"author":"Steven","timestamp":1796243511266}@@might be clearer with slightly expanded wording, e.g. "to know where to look up reliable information" or "to know where to look for specifics about organizations" or something<<}.
 
 \## Two words the course uses
 - **Threat model:** a specific story of how AI could cause harm. A good one shows where you could step in to stop it.
