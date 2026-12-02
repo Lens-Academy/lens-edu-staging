@@ -34,6 +34,7 @@ slug:: m1-3-rsi-in-theory-and-practice
 
 ## Learning Outcome:
 source:: [[../Learning Outcomes/Recursive self-improvement risks]]
+
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Recursive Self-Improvement in Theory and Practice]]
 
