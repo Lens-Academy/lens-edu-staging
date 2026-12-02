@@ -10,3 +10,14 @@ source:: [[../Lenses/C-Acc - Why this course exists]]
 
 # Lens: How this course works
 source:: [[../Lenses/C-Acc - How this course works]]
+
+# Lens: Your week
+source:: [[../Lenses/C-Acc - Your week]]
+
+# Lens: Your goals
+source:: [[../Lenses/C-Acc - Your goals]]
+
+%% Temporary, for Elias to compare (2 Dec 2026). Delete before launch. %%
+# Lens: Slava's draft (translated)
+source:: [[../Lenses/C-Acc - Slava's draft - How to get value from this course (translated)]]
+optional:: true
