@@ -35,7 +35,9 @@ Understand why well-informed people reach very different conclusions about how r
 ## Requires
 
 ## Helpful first
+- [[../_deprecated/Context Accelerator LOs/Risk argument structure]]
 - [[Finding cruxes]]
+- [[../_deprecated/Context Accelerator LOs/Alignment difficulty debate]]
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because informed people's estimates of AI risk differ by orders of magnitude, and their strategies differ just as much, which confuses newcomers and makes debates hard to follow. The four cruxes are the ones the scope note names and the ones most often given as the source of the spread; learners only need to know what each asks and which way each answer pushes, since the arguments live in the debate nodes. The schools of thought are included because people talk in terms of camps, and knowing them lets learners place a claim or proposal and see what it assumes; we kept to two pairs (how the transition goes, and the main strategic split in the safety community) rather than a taxonomy of every faction. The confusions are the ones that come from treating the field as one view or collapsing separate cruxes into one. We left out the actual probability estimates (Probability of AI catastrophe), the method of finding cruxes (Finding cruxes) and accelerationism, which is outside the safety community's own camps. %%
