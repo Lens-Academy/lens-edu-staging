@@ -31,6 +31,7 @@ Know how AI is already changing scientific research. This matters because faster
 - results that are overstated or don't hold up
 
 %% Not covered here: AI speeding up AI research itself ([[Automated AI research]]); how AI could help make biological weapons, what evaluations found, and defenses (AI and biorisk); weighing AI's benefits against its risks (Benefits vs. risks). %%
+
 ## Self-check
 How well could you describe what AI is already doing in science, and where that could become dangerous?
 - Well. I could give several examples across fields, what still limits them, and the dual-use risks. → mastered

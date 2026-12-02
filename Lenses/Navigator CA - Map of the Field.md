@@ -26,7 +26,7 @@ One simple way to divide the field:
 - **Delay bad AI:** change when, whether and under what conditions dangerous systems are built or released. For example: international agreements, ways to check that such agreements are kept, and tests of whether a system is too dangerous to deploy.
 - **Make AI good:** find ways to build and use AI without the outcomes we're worried about. For example: how to make models acquire the intended goals, how to supervise systems that outperform us, and how to stop a misaligned system from causing harm.
 
-Some work does both, and there are other ways to draw the line. {==In each case{>>{"author":"Steven","timestamp":1796244010737}@@slightly unclear which two ways are meant<<}, the question to keep asking is: *how does this actually help us get to the future we want?* The answer isn't always obvious. A safety technique can also make systems more capable, and an agreement can be hard to enforce even when everyone wants it.
+Some work does both, and there are other ways to draw the line. {==In each case, the question to keep asking is: *how does this actually help us get to the future we want?* The answer isn't always obvious. A safety technique can also make systems more capable, and an agreement can be hard to enforce even when everyone wants it.
 
 \## One problem, four answers
 Researchers who agree on a threat can still disagree on what to do about it. Take **scheming**: an AI system hiding that it's misaligned so that no one steps in.
