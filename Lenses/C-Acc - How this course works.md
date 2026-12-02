@@ -51,7 +51,7 @@ One of our main requirements when building this course was that this program doe
 ![The three levels of Unit 1 in the course sidebar](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-three-levels.png)
 
 - **Level 1** is a set of core readings and exercises. Everyone does those. Finishing them is the minimum requirement to stay in the course and join your weekly group meeting. Always do this first.
-- {--{"author":"James's AI","timestamp":1796237027610}@@**Level--}{++{"author":"James's AI","timestamp":1796237027610}@@**Levels++} 2 and 3** consist of 20 to 40 **learning outcomes**: concepts, ideas, or skills that we and the experts we asked believe everyone in {--{"author":"James's AI","timestamp":1796237027610}@@AI-safety--}{++{"author":"James's AI","timestamp":1796237027610}@@AI safety++} should know. Here we want you to skip everything you already know.
+- **Levels 2 and 3** consist of 20 to 40 **learning outcomes**: concepts, ideas, or skills that we and the experts we asked believe everyone in AI safety should know. Here we want you to skip everything you already know.
 
 \### Learning outcomes
 
