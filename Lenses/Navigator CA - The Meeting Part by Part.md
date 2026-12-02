@@ -23,13 +23,13 @@ content::
 | The case (~40 min) | Split into teams the way that suits the group. Open the rooms, visit each one, keep the time. | A team that's stuck or off track; a team that finishes early. |
 | Break (10 min) | Announce it, and end it on time. | — |
 | Presentations and discussion (~30 min) | About 10 minutes per team: 3 to present, 7 to discuss. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
-| Reflection (~15 min) | Written first (~5), then aloud (~10). Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
-| Feedback form (~5 min) | Share the link and give people time to fill it in. It records attendance. | — |
+| Reflection (~20 min) | Written first (~5), then aloud (~15). Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
+| Feedback form (last minute) | Send the link about a minute before the end. People fill it in after the meeting; it records attendance. | — |
 
 \## Running the case
 The meeting doc for each week has the case, the steps and the timings. Here is what stays the same every week.
 
-**Teams and cases.** Usually three teams. Participants choose a case and form teams themselves, in a few minutes at the meeting. If the teams come out uneven, help balance them: for example, spread the people who went deeper (Levels 2–3) across the teams, and the people who tend to lead a conversation.
+**Teams and cases.** Usually three teams. How to split them is your choice: split them yourself, let people agree among themselves, or assign them at random, whatever you think suits the group. If the teams come out uneven, balance them: for example, spread the people who went deeper (Levels 2–3) across the teams, and the people who tend to lead a conversation.
 
 **Roles.** Each team chooses someone to write down their answers, someone to keep time, and someone to present.
 
@@ -44,8 +44,8 @@ What do people now think about the question, and how do they reason about it? Wa
 
 The order:
 1. **In writing (~5 min).** Everyone writes in the meeting doc on their own: progress towards their goal, how their views changed, what was most valuable. Each person forms their own view before hearing the others.
-2. **Aloud (~10 min).** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
-3. **The feedback form (~5 min).** Everyone fills it in at the meeting. It also records their attendance.
+2. **Aloud (~15 min).** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
+3. **The feedback form.** About a minute before the end, send the link. People fill it in after the meeting. It also records their attendance.
 
 People who said out loud that the meeting was useful come to the next one more engaged.
 
