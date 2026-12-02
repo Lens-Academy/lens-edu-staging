@@ -9,30 +9,30 @@ tags:
 slug:: 1-1-different-views-on-ai-and-associated-risks
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - Different views on AI and associated risks]]
+source:: [[../Lenses/C-Acc L1 M1 - Different views on AI and associated risks]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - Representative text for each doctrine]]
+source:: [[../Lenses/C-Acc L1 M1 - Representative text for each doctrine]]
 
 
 # Submodule: 1.2 Scaling laws
 slug:: 1-2-scaling-laws
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - Scaling laws]]
+source:: [[../Lenses/C-Acc L1 M1 - Scaling laws]]
 
 
 # Submodule: 1.3 Recursive Self-Improvement in Theory and Practice
 slug:: 1-3-recursive-self-improvement-in-theory-and-practice
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - Recursive Self-Improvement in Theory and Practice]]
+source:: [[../Lenses/C-Acc L1 M1 - Recursive Self-Improvement in Theory and Practice]]
 
 
 # Submodule: 1.4 AI timelines
 slug:: 1-4-ai-timelines
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - AI timelines]]
+source:: [[../Lenses/C-Acc L1 M1 - AI timelines]]
 
 

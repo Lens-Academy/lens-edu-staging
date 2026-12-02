@@ -17,12 +17,12 @@ slug:: what-it-takes-to-build-ai
 slug:: how-fast-ai-is-moving
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - Scaling laws]]
+source:: [[../Lenses/C-Acc L1 M1 - Scaling laws]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - Recursive Self-Improvement in Theory and Practice]]
+source:: [[../Lenses/C-Acc L1 M1 - Recursive Self-Improvement in Theory and Practice]]
 
 ## Lens:
-source:: [[../Lenses/ConAc L1 M1 - AI timelines]]
+source:: [[../Lenses/C-Acc L1 M1 - AI timelines]]
 
 

@@ -6,4 +6,4 @@ tags: [wip]
 ---
 
 # Lens: AI Safety Term Groups
-source:: [[../Lenses/ConAc - AI Safety Term Groups]]
+source:: [[../Lenses/C-Acc - AI Safety Term Groups]]
