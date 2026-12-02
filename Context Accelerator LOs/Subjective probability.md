@@ -32,6 +32,8 @@ Understand probabilities as degrees of belief. Then you can read an estimate lik
 Most numbers you'll see about AI risk are people's degrees of belief, not measurements. Once you understand that, you can follow what the numbers actually claim, without either treating them as hard fact or dismissing them as meaningless.
 
 ## Lenses
+Read the short AISafety.info piece to see how degrees of belief apply to AI-risk numbers, then the ACX essay, which answers most of the misreadings in the summary. If you're unsure why two well-informed people can give different numbers for the same event, add the LessWrong post. The Kent essay is optional.
+
 - [[../Lenses/alexander-in-continued-defense-of-non-frequentist-probabilities|In Continued Defense Of Non-Frequentist Probabilities (Astral Codex Ten)]]: why it makes sense to put a probability on a one-off event like AI destroying humanity, why 50% isn't the default for "it either happens or it doesn't", why a number says more than "unlikely", and why forecasters' numbers are still useful (March 2024, 12 min).
 - [[../Lenses/aisafety-what-is-p-doom|What is "p(doom)"? (AISafety.info)]]: a short primer on reading an AI-risk number as a degree of belief, not a past frequency or the output of a formal model, with a sports example of a game never played before and why people state numbers instead of words like "optimistic" (February 2025, 3 min).
 - [[../Lenses/yudkowsky-probability-is-in-the-mind|Probability is in the Mind (LessWrong)]]: probability as a description of what you know, not a property of the world; a biased coin and simple puzzles show why people with different information rightly give different numbers (March 2008, 7 min).
