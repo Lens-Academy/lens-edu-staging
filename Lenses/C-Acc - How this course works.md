@@ -23,7 +23,7 @@ If you prefer watching to reading, I also recorded a video version of it:
 
 If you are reading this you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone can work on. We made it our mission to help individuals like you find their place in AI-safety and give you the knowledge you need to fight the risks from AI.
 
-We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. 
+We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context passively grows over years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year of working in the field.
 
 What we will teach in this course will help you make stronger decisions, such as which role to apply for or which project to start. It is also necessary if you want to get a job in AI-safety. The post *[Why experienced professionals fail to land high-impact roles](https://forum.effectivealtruism.org/posts/b82SLXwEHRCs3TFJA/why-experienced-professionals-fail-to-land-high-impact-roles)* argues that experienced professionals who are new to AI safety often fail hiring rounds because they have the skills but not yet enough context.[^cite-gaspar-2025]
 
