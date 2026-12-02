@@ -44,7 +44,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 \## Requirements
 
-To make this course as valuable as possible for you, we set ourselves 5 requirements:
+To make this course as valuable as possible for you, we set ourselves the following 4 requirements:
 
 1. After finishing the program, you understand and remember the major things that someone joining AI safety should know (you have the context)
 2. The knowledge that we teach helps you make good strategic decisions, to help make AI go well and don't make things worse
