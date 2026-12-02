@@ -147,6 +147,7 @@ Besides the meetings, you can join optional activities with people from your coh
 #### Text
 content::
 \## 5. Slava's draft (translated)
+
 *[note] module: how to get value from this course, submodule: no idea yet, lens: no idea yet*
 
 You are here to get a job in AI Safety.   
