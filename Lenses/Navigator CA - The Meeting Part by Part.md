@@ -87,7 +87,7 @@ The case template and the questions in the meeting doc are a resource, not a scr
 You lead the process, not the conclusions. You decide which question comes next, when to dig deeper, and when to move on. You don't decide what the group should think. Lead with questions, not answers.
 
 \## Cruxes and fair restating
-A CA group doesn't aim to agree. It aims to find where it really disagrees, and why. You have two tools for that. You'll use them most in the questions after the presentations and in the reflection said aloud.
+A Context Accelerator group doesn't aim to agree. It aims to find where it really disagrees, and why. You have two tools for that. You'll use them most in the questions after the presentations and in the reflection said aloud.
 
 \### Find the crux
 A crux is a belief that would change someone's conclusion if it changed. Most arguments in a group aren't cruxes: people trade reasons that wouldn't move anyone. Your job is to steer the talk to the ones that would.
@@ -114,7 +114,7 @@ Before you look for the crux, find out what the person's confidence rests on: ev
     *One way to ask:* "If the next models stopped making those mistakes, would you still not worry?"
 
 \### State the other view fairly
-You know this from 4.6 Taking shares. In CA it matters even more: the group is looking for where it really disagrees, and that only works if everyone argues with the view as its holder means it.
+You know this from 4.6 Taking shares. In the Context Accelerator it matters even more: the group is looking for where it really disagrees, and that only works if everyone argues with the view as its holder means it.
 
 Before someone argues against a view, ask them to state it so that people who hold it would accept it as their own. Then check with the person who holds it: "Is that how you'd put it?"
 
