@@ -54,7 +54,9 @@ This is the first run of the course, and some things will change while you take 
 content::
 \# How this course works:
 
-One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you spend your time reading about  you already know. We therefore built this course on 3 levels
+One of our main requirements when building this course was that this program doesn't waste your time. We don't want to make you spend your time reading about things you already know. We therefore built this course on 3 levels
+
+
 
 \## How this course works
 
