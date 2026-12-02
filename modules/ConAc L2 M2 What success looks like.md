@@ -12,8 +12,8 @@ slug:: 2-1-what-agi-means
 ## LO: [[../_deprecated/Context Accelerator LOs/AI safety terminology]]
 ## LO: [[../Context Accelerator LOs/Expert opinion on AI]]
 
---}{++{"author":"James's AI","timestamp":1796156793329}@@
-++}# Submodule: 2.2 What AI can do today
+--}
+# Submodule: 2.2 What AI can do today
 slug:: 2-2-what-ai-can-do-today{--{"author":"James's AI","timestamp":1796156793329}@@
 
 ## LO: [[../_deprecated/Context Accelerator LOs/AI agents]]
@@ -31,20 +31,20 @@ slug:: 2-3-how-fast-it-could-go
 ## LO: [[../Context Accelerator LOs/Timeline forecasts]]
 ## LO: [[../Context Accelerator LOs/AI as normal technology]]
 
---}{++{"author":"James's AI","timestamp":1796156793329}@@
+--}
 
 
-++}# Submodule: 2.4 Agents and goals
+# Submodule: 2.4 Agents and goals
 slug:: 2-4-agents-and-goals{--{"author":"James's AI","timestamp":1796156793329}@@
 
 ## LO: [[../_deprecated/Context Accelerator LOs/Agents and goals]]
 ## LO: [[../_deprecated/Context Accelerator LOs/Terminal and instrumental goals]]
 ## LO: [[../_deprecated/Context Accelerator LOs/Utility functions]]
 
---}{++{"author":"James's AI","timestamp":1796156793329}@@
+--}
 
 
-++}# Submodule: 2.5 What alignment means
+# Submodule: 2.5 What alignment means
 slug:: 2-5-what-alignment-means
 
 {--{"author":"James's AI","timestamp":1796156793329}@@## LO: [[../_deprecated/Context Accelerator LOs/Alignment to whom]]
