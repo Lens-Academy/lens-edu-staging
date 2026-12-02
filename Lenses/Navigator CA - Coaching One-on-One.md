@@ -32,7 +32,7 @@ The most useful single technique from the book: **stay curious longer**. Most co
 
 \## The GROW framework (when coaching feels heavier)
 
-If a participant is wrestling with a bigger decision — picking a project, choosing a direction — the **GROW** framework gives you a structure:
+If a participant is wrestling with a bigger decision (picking a project, choosing a direction), the **GROW** framework gives you a structure:
 
 - **G — Goal.** What do you actually want? (Often the missing piece. People are so deep in the problem they haven't articulated the goal.)
 - **R — Reality.** What's the situation right now? Constraints, facts, what's been tried.
