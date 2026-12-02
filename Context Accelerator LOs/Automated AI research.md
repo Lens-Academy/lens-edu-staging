@@ -38,6 +38,7 @@ Understand the argument that AI could take over the work of AI research and so s
 %% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); how fast takeoff would be ([[Takeoff speed debate]]); using AI to do alignment research (AI-assisted alignment research). %%
 
 ## Requires
+- [[../_deprecated/Context Accelerator LOs/AI agents]]
 - [[Takeoff and intelligence explosion]]
 
 ## Helpful first
