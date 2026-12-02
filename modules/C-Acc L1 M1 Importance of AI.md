@@ -29,7 +29,7 @@ source:: [[../Learning Outcomes/Scope of scaling laws]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Scaling laws]]
 
-# Submodule: 1.3 Recursive Self-Improvement in Theory and Practice
+# Submodule: 1.3 Recursive {--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796233600117}@@Self-Improvement in Theory and Practice--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796233600117}@@self-improvement and intelligence explosion++}
 slug:: m1-3-rsi-in-theory-and-practice
 
 ## Learning Outcome:
