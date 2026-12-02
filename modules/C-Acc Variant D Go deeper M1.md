@@ -1,6 +1,6 @@
 ---
 id: 'a9d6f60b-5476-4555-a638-c545168616b3'
-slug: conac-var-d-go-deeper-m1
+slug: c-acc-var-d-m1-go-deeper
 title: "Variant D: Go deeper (optional)"
 tags:
   - wip
