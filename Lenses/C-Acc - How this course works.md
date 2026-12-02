@@ -40,7 +40,7 @@ After finishing this course, you will have:
 
 The course is built for people moving into AI safety {--{"author":"James's AI","timestamp":1796237020234}@@work, many--}{++{"author":"James's AI","timestamp":1796237020234}@@work. Many++} of you are mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
 
-\## How this course works:
+\## How this course {--{"author":"James's AI","timestamp":1796237024049}@@works:--}{++{"author":"James's AI","timestamp":1796237024049}@@works++}
 
 We asked people working in AI safety, many of them for years, what everyone in the field should know. The course is built from their answers.
 
@@ -51,7 +51,7 @@ One of our main requirements when building this course was that this program doe
 ![The three levels of Unit 1 in the course sidebar](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-three-levels.png)
 
 - **Level 1** is a set of core readings and exercises. Everyone does those. Finishing them is the minimum requirement to stay in the course and join your weekly group meeting. Always do this first.
-- **Level 2 and 3** consist of 20 to 40 **learning outcomes**: concepts, ideas, or skills that we and the experts we asked believe everyone in AI-safety should know. Here we want you to skip everything you already know.
+- {--{"author":"James's AI","timestamp":1796237027610}@@**Level--}{++{"author":"James's AI","timestamp":1796237027610}@@**Levels++} 2 and 3** consist of 20 to 40 **learning outcomes**: concepts, ideas, or skills that we and the experts we asked believe everyone in {--{"author":"James's AI","timestamp":1796237027610}@@AI-safety--}{++{"author":"James's AI","timestamp":1796237027610}@@AI safety++} should know. Here we want you to skip everything you already know.
 
 \### Learning outcomes
 
