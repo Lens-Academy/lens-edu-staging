@@ -33,8 +33,19 @@ Where to take the question afterwards: the AI Tutor, the learning outcome page f
 - Some participants work at labs or hold strong views about specific labs and people. Don't take sides and don't pass on gossip. Keep the talk on ideas.
 
 \## Practice
-In a chat with the AI Tutor, react to each line in one or two sentences:
+In the chat below, the Tutor plays a participant and gives you these lines one at a time. React to each in one or two sentences:
 - "Alignment is already solved."
 - "We're all doomed, why bother?"
 - "Which lab is the worst?"
 - A question you can't answer.
+
+Type "Let's practice" to start.
+
+#### Chat
+instructions::
+A short practice (about 5 minutes), not a quiz. Play a participant. Give the facilitator these four lines one at a time and let them answer each in one or two sentences:
+1. "Alignment is already solved."
+2. "We're all doomed, why bother?"
+3. "Which lab is the worst?"
+4. A question about this week's topic that has no settled answer.
+After each answer, say in one sentence what worked and one thing to try (for example: ask the group, mark a view as their own, bring it back to reasoning, stay neutral on labs and people). Keep the whole practice to 4 or 5 exchanges.

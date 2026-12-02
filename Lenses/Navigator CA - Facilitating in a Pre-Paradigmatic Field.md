@@ -37,4 +37,12 @@ Don't argue the content. Bring the group back to reasoning with a question:
 If someone is really distressed rather than just pessimistic, step out of the discussion role. Check in with them after the meeting, and tell the team in #nav-team. For yourself, or to share with a participant: *Another way to be okay* and *Pain is not the unit of effort*, two optional readings at the end of module 6.
 
 \## Practice
-Label three statements from your last reading as "agreed", "contested" or "a view". Then compare your labels with the AI Tutor's.
+Label three statements from your last reading as "agreed", "contested" or "a view". Then compare your labels with the AI Tutor's in the chat below. Type "Let's practice" to start.
+
+#### Chat
+instructions::
+A short practice (about 5 minutes), not a quiz. The facilitator brings three statements from a reading and labels each one "agreed", "contested" or "a view".
+- Ask for the three statements and their labels.
+- For each, say whether you would label it the same way and why, in one or two sentences. If a label differs, explain what kind of evidence or disagreement puts it there. Don't settle open questions yourself.
+- End by asking which label was hardest to choose.
+Keep it to 3 or 4 exchanges.
