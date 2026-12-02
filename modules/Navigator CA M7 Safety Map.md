@@ -12,3 +12,6 @@ source:: [[../Lenses/Navigator CA - Facilitating in a Pre-Paradigmatic Field]]
 
 # Lens: 7.2 Your uncertainty and your own opinion
 source:: [[../Lenses/Navigator CA - Your Uncertainty and Your Own Opinion]]
+
+# Lens: 7.3 Map of the field
+source:: [[../Lenses/Navigator CA - Map of the Field]]
