@@ -46,3 +46,9 @@ source:: [[../Learning Outcomes/Preparing for short timelines]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - AI timelines]]
+
+# Submodule: 1.5 Exercises
+slug:: m1-5-exercises
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Engaging with AI safety discussions]]
