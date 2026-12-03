@@ -66,9 +66,7 @@ In Week 5, you will revisit your questions, add any answers or insights you have
 
 \### Track 3. You have an idea. Time to explain it.
 
-*Develop and communicate your idea for an AI safety intervention.*
-
-<callout title="About this track" collapse="closed">
+<callout title="Develop and communicate your idea for an AI safety intervention." collapse="closed">
 If you already have an idea for a research project, governance initiative, educational programme, or another intervention, you can use this course to examine it from several perspectives.
 
 Each week, you will analyse your idea through the lens of that week's material. You will examine the assumptions behind it, the problem it addresses, how it could contribute to safety, and under what conditions it might succeed or fail.
