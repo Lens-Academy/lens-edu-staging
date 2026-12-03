@@ -13,8 +13,14 @@ tags:
 #### Text
 content::
 \## Why your role matters
-Start with this 5-minute video, where Elias walks through the Context Accelerator as a participant sees it: why it exists, how the levels work, and what a week looks like. [Watch the video](https://cap.so/s/12c4etnfd1whp7w)
+Here is Elias's 5-minute overview of the Context Accelerator again, from 1.0 Welcome. Now that you know more about the meetings, you can look at it with a facilitator's eye: what will your participants go through each week?
 
+#### Embed
+source:: [[../articles/cap-launching-the-context-accelerator-fast-track-ai-safety-strategic-knowledge]]
+inline:: true
+
+#### Text
+content::
 The Context Accelerator exists because the field needs more people who understand AI safety well enough to act: to choose good work, to judge plans, to help. Our participants are capable, mid-career people who are giving their evenings to this. The content they can read on their own. What turns it into real understanding is a good conversation with other people, and you are the person who makes that conversation happen.
 
 That's why this course needs facilitators. A group with a great facilitator leaves thinking more clearly, and wanting to take action.
@@ -25,9 +31,9 @@ Most of you have run Lens meetings before. A Context Accelerator meeting looks s
 
 \## Why we meet at all
 Participants learn the content on their own, at their own pace, on the platform. The meeting is for what they can't get alone:
-- hearing views that differ from their own;
-- working out together what they actually think;
-- finding ways to take into account different agendas.
+- practising a skill on a hard case with others, not just reading about it;
+- seeing how other people reason, and taking useful approaches with them;
+- hearing views that differ from their own, and noticing where their own views change.
 
 If something could be done alone, it doesn't belong in the meeting.
 
