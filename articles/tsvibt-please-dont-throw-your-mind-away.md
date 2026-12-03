@@ -1,7 +1,7 @@
 ---
 title: "Please don't throw your mind away"
 author:
-  - "TsviBT"
+  - "[TsviBT](https://www.lesswrong.com/users/tsvibt)"
 author_url:
   - "https://www.lesswrong.com/users/tsvibt"
 source_url: "https://www.lesswrong.com/posts/RryyWNmJNnLowbhfC/please-don-t-throw-your-mind-away"
