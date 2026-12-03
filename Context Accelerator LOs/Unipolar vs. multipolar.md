@@ -8,6 +8,7 @@ courses:
 
 A lot of strategic thinking about making the future well depends on this distinction. Plans that assume one kind of world may not work in the other.
 
+++}Understand the difference between two kinds of future: ones in which a single AI or actor ends up dominant, and ones in which power stays split among many competing AIs or actors. Much thinking about AI strategy depends on which kind you expect. Know what a singleton and a decisive strategic advantage are, what is thought to push the world toward one kind of outcome or the other, and the main risks and hopes people associate with each.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, or a remark that uses it, say in a sentence what it means.
