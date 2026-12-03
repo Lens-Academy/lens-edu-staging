@@ -33,4 +33,4 @@ Worksheet: [[Elevator Public Comm Skills Training]]
 3. **Which survey goes out after the meeting, and who sends it:** the platform or the facilitator? **To:** Mark (he mentioned there is a standard one).
 4. **What happens if someone doesn't want to be recorded?** Their pair isn't recorded, they join as a listener, or something else? Depends on question 1. **To:** Lyosha (activity owner).
 5. **Where does the worksheet live, and how is it set up as a meeting doc on staging?** Template, folder, linking to the Context Accelerator schedule. **To:** Elias.
-6. **Review by the activity owner:** timings, the lift roles, and the title. **To:** Lyosha.
+6. **Review by the activity owner:** timings, the lift roles, and the title. **To:** Lyosha{==.==}{>>{"author":"Alex Gorbachev","timestamp":1796307065024}@@I like it. One thing - "What is this AI safety thing you are working on?" is the prompt for the 1st and the last weeks. For other weeks I'll generate other prompts<<}
