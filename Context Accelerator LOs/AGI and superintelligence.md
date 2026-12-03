@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796275218342}@@This node covers terms for different notions of advanced AI++}This node covers the main terms people use for advanced AI, and how loosely they use them. If you know these terms, you can tell when two people really disagree about the future and when they only mean different things by a word. You'll learn what AGI, human-level AI, transformative AI and superintelligence usually mean, and the different yardsticks people use to define them. You'll also see how far apart the definitions in actual use can be, from capability scales to business contracts to a US government order that calls all AI "Super Intelligence".
+{++{"author":"Steven","timestamp":1796275218342}@@This node covers terms for different leve of advanced AI++}This node covers the main terms people use for advanced AI, and how loosely they use them. If you know these terms, you can tell when two people really disagree about the future and when they only mean different things by a word. You'll learn what AGI, human-level AI, transformative AI and superintelligence usually mean, and the different yardsticks people use to define them. You'll also see how far apart the definitions in actual use can be, from capability scales to business contracts to a US government order that calls all AI "Super Intelligence".
 
 **What you'll be able to do:**
 - Given one of the **terms**, say in a sentence what it usually means and how it differs from the others.
