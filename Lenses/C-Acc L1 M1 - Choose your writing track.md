@@ -82,9 +82,7 @@ By the end of the course, you will have a structured description of your propose
 
 \### Track 4. I tried explaining AI safety
 
-*Reflect on your experience of communicating AI safety ideas to other people.*
-
-<callout title="About this track" collapse="closed">
+<callout title="Reflect on your experience of communicating AI safety ideas to other people." collapse="closed">
 Over the first four weeks, you will have opportunities to explain AI safety concepts to other people as part of your required weekly assignments.
 
 This track builds on that experience. If your weekly assignment already involves documenting these conversations, you can reuse that material. The additional writing assignments will help you connect your observations across weeks and develop a coherent narrative.
