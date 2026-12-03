@@ -113,13 +113,14 @@ options::
 
 #### Question: Choice
 id:: f35ff06e-438d-4ae0-bb4f-764f2dfa789a
-content:: **2. Which track would you like to follow?**
+content:: **2. Which of the tracks appeal to you, regardless of whether you plan to pursue them during this course?**
 options::
 - Track 1. My learning journey
 - Track 2. List of things I do not know
 - Track 3. You have an idea. Time to explain it.
 - Track 4. I tried explaining AI safety
 - None
+multi:: true
 
 #### Text
 content::
