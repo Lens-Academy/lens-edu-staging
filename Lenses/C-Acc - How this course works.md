@@ -82,7 +82,7 @@ Some of you might not be able to finish all of levels 2 and 3 every week because
 The 10 to 40 hours per week break down in the following ways:
 - 3h Level 1 reading
 - 2h core level 1 exercise
-- 3h extra level 11 
+- 3h extra level 1 exercise (optional but highly recommended)
 - 2h group meeting
 
 \### The topics
