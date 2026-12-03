@@ -2,7 +2,7 @@
 title: "We Need A ‘Science of Evals’"
 source_url: "https://www.apolloresearch.ai/blog/we-need-a-science-of-evals/"
 author:
-  - "Chris"
+  - "[Chris](https://www.apolloresearch.ai/)"
 author_url:
   - "https://www.apolloresearch.ai/"
 published: 2024-01-22
