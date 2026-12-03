@@ -67,13 +67,22 @@ Could you sum up the "AI as normal technology" view in a way its authors would a
 The normal-technology view is one of the best-known alternatives to the idea that AI could soon become superintelligent, and it shapes a lot of policy thinking. If you know it well, you can see where you really disagree with the people who hold it, and where you could work with them.
 
 ## Lenses
-Read the first four sections of the Narayanan guide for the core claim and the common misreadings, and the common-ground essay for where the two sides agree and disagree. If you couldn't yet explain one of the arguments, read its section of the original essay (the entry lists them). The last two links are optional debates with the superintelligence side.
+Arvind Narayanan and Sayash Kapoor argue that AI is a normal technology: its impact comes with deployment, not development, so its effects are gradual even if capabilities race ahead. Start with the next lens: their guide to the idea. Read the first four sections. They state the core claim and correct the common misreadings: "normal" doesn't mean mundane or skeptical.
 
-- [[../Lenses/narayanan-a-guide-to-understanding-ai-as-normal-technology|A Guide to AI as Normal Technology]]: the authors restate their thesis in plain terms (impact comes with deployment, not development, so effects are gradual even if capabilities race ahead), correct the common misreadings ("normal" doesn't mean mundane or skeptical, and a disappointing release like GPT-5 isn't evidence for the view), and say where they part ways with AI 2027, including on recursive self-improvement and forecasting (Sep 2025, 20 min).
-- [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common Ground between AI 2027 and AI as Normal Technology]]: both sets of authors list eleven points they agree on, from "before strong AGI, AI is a normal technology" to transparency, auditing and keeping AI out of critical systems, and say under each where they still differ (Nov 2025, 12 min).
-- [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]: the original essay, for the arguments in the authors' own words. Read "AI diffusion in safety-critical areas is slow", "Diffusion is limited by the speed of human, organizational, and institutional change", "Benchmarks do not measure real-world utility", "Human ability is not constrained by biology", "Games provide misleading intuitions about the possibility of superintelligence", "Control comes in many flavors", "Catastrophic misalignment is a speculative risk", "The case for resilience" and "Nonproliferation is infeasible to enforce and leads to single points of failure" (Apr 2025, 45 min for these sections).
-- [[../Lenses/alexander-ai-as-profoundly-abnormal-technology|AI as Profoundly Abnormal Technology (AI Futures Project)]]: Scott Alexander, one of the AI 2027 authors, replies to six of the essay's theses one by one (slow diffusion, speed limits, limits to superhuman ability, control without alignment, "speculative" risk, timing); the superintelligence side of the debate, which the normal-technology authors say partly talks past them (Jul 2025, 30 min).
-- [[../Lenses/cotra-does-ai-progress-have-a-speed-limit|Does AI Progress Have a Speed Limit? (Asterisk)]]: Ajeya Cotra and Arvind Narayanan debate whether adoption limits how fast AI changes the world, how far to trust benchmarks, and which near-term developments would change each of their minds (Apr 2025, 25 min).
+- [[../Lenses/narayanan-a-guide-to-understanding-ai-as-normal-technology|A Guide to AI as Normal Technology]]
+
+The guide also says where its authors part ways with the authors of AI 2027. In the next lens, both sets of authors list eleven points they agree on, from "before strong AGI, AI is a normal technology" to keeping AI out of critical systems. Under each point, they say where they still differ.
+
+- [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common Ground between AI 2027 and AI as Normal Technology]]
+
+The next lens is the original essay, with the arguments in the authors' own words. If you couldn't yet explain one of the arguments, read its section: "AI diffusion in safety-critical areas is slow", "Diffusion is limited by the speed of human, organizational, and institutional change", "Benchmarks do not measure real-world utility", "Human ability is not constrained by biology", "Games provide misleading intuitions about the possibility of superintelligence", "Control comes in many flavors", "Catastrophic misalignment is a speculative risk", "The case for resilience" or "Nonproliferation is infeasible to enforce and leads to single points of failure".
+
+- Optional: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]
+
+Both sides agree on many points, and still differ on how fast AI will change the world. The two lenses below are debates with the superintelligence side.
+
+- Going further: [[../Lenses/alexander-ai-as-profoundly-abnormal-technology|AI as Profoundly Abnormal Technology (AI Futures Project)]]: Scott Alexander, one of the AI 2027 authors, replies one by one to six of the essay's theses, from slow diffusion to timing. The normal-technology authors say this reply partly talks past them.
+- Going further: [[../Lenses/cotra-does-ai-progress-have-a-speed-limit|Does AI Progress Have a Speed Limit? (Asterisk)]]: Ajeya Cotra and Arvind Narayanan debate whether adoption limits how fast AI changes the world, how far to trust benchmarks, and which near-term developments would change each of their minds.
 
 ## Tests
 #### Question: Open
