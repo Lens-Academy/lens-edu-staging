@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-This node covers the main terms people use for advanced AI, and how loosely they use them. If you know these terms, you can tell when two people really disagree about the future and when they only mean different things by a word. You'll learn what AGI, human-level AI, transformative AI and superintelligence usually mean, and the different yardsticks people use to define them. You'll also see that some uses of the terms are labels rather than claims about what a system can do, such as the US government's order that calls AI "Super Intelligence".
+This node covers the main terms people use for advanced AI, and how loosely they use them. If you know these terms, you can tell when two people really disagree about the future and when they only mean different things by a word. You'll learn what AGI, human-level AI, transformative AI and superintelligence usually mean, and the different yardsticks people use to define them. You'll also see {--{"author":"Steven's AI","timestamp":1796274314257}@@that some uses of--}{++{"author":"Steven's AI","timestamp":1796274314257}@@how far apart++} the {--{"author":"Steven's AI","timestamp":1796274314257}@@terms are labels rather than claims about what a system can do, such as the--}{++{"author":"Steven's AI","timestamp":1796274314257}@@definitions in actual use can be, from capability scales to business contracts to a++} US {--{"author":"Steven's AI","timestamp":1796274314257}@@government's--}{++{"author":"Steven's AI","timestamp":1796274314257}@@government++} order that calls {++{"author":"Steven's AI","timestamp":1796274314257}@@all ++}AI "Super Intelligence".
 
 **What you'll be able to do:**
 - Given one of the **terms**, say in a sentence what it usually means and how it differs from the others.
@@ -29,8 +29,8 @@ This node covers the main terms people use for advanced AI, and how loosely they
 **Common confusions:**
 - "AGI means an AI that is conscious or has a human-like mind."
 - "Two forecasts give different dates for AGI, so they must disagree about how fast AI is improving."
-- "A company has announced it has (or hasn't) reached AGI, so that settles it."
-- "The US government now calls AI 'Super Intelligence', so superintelligence has arrived."
+- "A company has announced it has (or hasn't) reached AGI, so that settles it."{--{"author":"Steven's AI","timestamp":1796274317155}@@
+- "The US government now calls AI 'Super Intelligence', so superintelligence has arrived."--}
 
 %% Not covered here: what intelligence is and how to frame it (Intelligence as optimization); when AGI might arrive ([[Timeline forecasts]]); how quickly AI could go from human-level to superintelligence ([[Takeoff and intelligence explosion]]). %%
 
