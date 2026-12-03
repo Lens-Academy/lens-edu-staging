@@ -2,7 +2,7 @@
 title: "AI for AI safety"
 source_url: "https://www.alignmentforum.org/posts/F3j4xqpxjxgQD3xXh/ai-for-ai-safety"
 author:
-  - "Joe Carlsmith"
+  - "[Joe Carlsmith](https://joecarlsmith.com/)"
 author_url:
   - "https://joecarlsmith.com/"
 published: 2025-03-14
