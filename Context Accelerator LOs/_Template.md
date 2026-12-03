@@ -15,7 +15,7 @@ How this file works
 - Tests: about 3 to 20 questions, each "#### Question: Open" (or Choice, FillBlank, Ranking) with its own id. A flashcard shows a random one of them.
 - Files whose name starts with _ are left out of the concept map.
 %%
-Clear description (sentence, paragraph, or bullet list) of what the student can do after learning this.
+Clear description {--{"author":"Luc's AI","timestamp":1796333899073}@@(sentence, paragraph, or bullet list) --}of what the student can do after learning {--{"author":"Luc's AI","timestamp":1796333899073}@@this.--}{++{"author":"Luc's AI","timestamp":1796333899073}@@this, why it matters (e.g. what goes wrong if someone cannot do this), and how well they should know it.++}
 - Start with a verb (explain, distinguish, predict, apply).
 - Follows best practices of how learning outcomes should be written.
 
