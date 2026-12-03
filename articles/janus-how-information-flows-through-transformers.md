@@ -1,7 +1,7 @@
 ---
 title: "How Information Flows Through Transformers"
 author:
-  - "j⧉nus"
+  - "[j⧉nus](https://x.com/repligate)"
 author_url:
   - "https://x.com/repligate"
 source_url: "https://animalabs.ai/field-notes/transformers/"
