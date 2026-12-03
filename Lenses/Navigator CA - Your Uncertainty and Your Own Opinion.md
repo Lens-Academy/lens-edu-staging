@@ -35,6 +35,13 @@ Where to take the question afterwards: the AI Tutor, the learning outcome page f
 \## Practice
 This isn't a test of what you know about AI safety. It's practice of facilitation moves from this lesson and 7.1: say you don't know, turn the question to the group, mark your view as yours, bring a slogan back to reasoning, and stay neutral on labs and people.
 
+Lines you can use or adapt:
+- Bring it back to reasoning: "What would have to be true for that to hold?" or "What's the strongest argument against it?"
+- Turn it to the group: "Who sees it differently?"
+- Say you don't know: "I don't know. Let's note it and come back to it."
+- Mark your view: "My own view, and it's just mine: … What do you all think?"
+- Stay neutral: "Let's keep it on the ideas, not on any one lab. What would we need to know to judge that?"
+
 Riley, a participant in your group, will say four things to you, one at a time. Answer each in one or two sentences, the way you would in a meeting. You can type or talk.
 
 #### Roleplay
