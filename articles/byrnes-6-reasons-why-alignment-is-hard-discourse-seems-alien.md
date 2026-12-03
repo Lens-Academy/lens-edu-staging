@@ -2,7 +2,7 @@
 title: "6 reasons why “alignment-is-hard” discourse seems alien to human intuitions, and vice-versa"
 source_url: "https://www.lesswrong.com/posts/d4HNRdw6z7Xqbnu5E/6-reasons-why-alignment-is-hard-discourse-seems-alien-to"
 author:
-  - "Steven Byrnes"
+  - "[Steven Byrnes](https://sjbyrnes.com/)"
 author_url:
   - "https://sjbyrnes.com/"
 published: 2025-12-03
