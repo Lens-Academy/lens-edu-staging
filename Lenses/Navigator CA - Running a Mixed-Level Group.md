@@ -19,7 +19,9 @@ In earlier courses everyone read the same thing before the meeting. In the Conte
 - **Level 1** is the core. The meeting is built on it.
 - **Levels 2 and 3** go deeper. They are optional, and we encourage people to do them.
 
-Each part of a level opens with its **learning outcomes**: one thing a participant should be able to do, for example "Explain what scaling laws predict and what they don't predict". The lessons that follow teach it. Participants read about this in the Context Accelerator lesson *How this course works*.
+The aim isn't to finish a level, it's to close gaps. Someone who has been in the field for a while may skip what they already know, and never "finish" Level 1. That's fine.
+
+Each part of a level opens with its **learning outcomes**: what a participant should be able to do. The lessons that follow teach it. Participants read about this in the Context Accelerator lesson *How this course works*.
 
 %% Link "How this course works" (Lens Edu/Lenses/ConAc - How this course works) once we know the site link (Turner). %%
 
@@ -39,7 +41,7 @@ You may bring in Levels 2–3, as long as nobody who hasn't done them is left ou
     - **one person knows much more than the rest:** use them as a resource, and don't let the meeting turn into their lecture.
 3. **Ask the Tutor** for help with anything you need to prepare (3.3).
 
-%% The backup plan for "most haven't done Level 1" is a proposal, not an agreed rule (Elias or Slava). %%
+Whatever the levels, follow the meeting doc.
 
 \## Know this week's Level 1
 You don't need to know everything in the course. You need to know where it is, and what matters for this week's meeting.
