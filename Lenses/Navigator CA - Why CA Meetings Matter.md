@@ -44,7 +44,7 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 1. **Written start (~10 min).** Start about 10 seconds after the hour, and don't wait for anyone. Everyone writes in the meeting doc what they took from the week's reading: what they remember, what interests them, what's still unclear. Quick notes, no polishing. Latecomers just join in writing. People work their brains from the first minute.
 2. **Your introduction (~3 min).** Why are we here today, what will we do, and the discussion norms (4.2)? This part is yours: tell it in your own words and your own way, don't read out the goals from the meeting doc. This is where you set the tone.
 3. **Goals (~7 min).** Participants read the session's intended results and write one or two personal learning goals for today.
-4. **The case (~40 min).** The heart of the meeting. Teams work in breakout rooms on a case tied to this week's goals. You visit the rooms and keep the time. How to split into teams is your choice: split them yourself, let people agree among themselves, or assign them at random, whatever you think suits the group.
+4. **The case (~40 min).** The heart of the meeting. Teams work in breakout rooms on a case tied to this week's goals. You visit the rooms and keep the time. How to split into teams and cases is your choice: assign them yourself, let people pick a case and form teams around it, or assign them at random, whatever suits your style and the group. Whichever way, keep it to about a minute.
 
 **Break (10 min).** Tea, stretch.
 
@@ -56,6 +56,7 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 3. **Feedback form (~5 min).** Everyone fills it in at the meeting. Their feedback is how we improve the course.
 
 The meeting doesn't try to cover the whole week's material. There's far too much of it. One meeting, one case.
+In Week 1 the start is different: your introduction is longer, because you explain the discussion norms for the first time. Your Week 1 meeting doc has the exact timings.
 
 There is no icebreaker: the written start does that job. And it's not a debate: nobody wins, everyone updates.
 
