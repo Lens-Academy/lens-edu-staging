@@ -45,7 +45,6 @@ Not necessarily. We've measured one thing: how well the model predicts text. Wha
 
 #### Text
 content::
-[[attachments/ConAc L1 M1 - Scaling laws-scaling_law_illustration_v2.png]]
 The research by Kaplan and Hoffmann (which started it all) has established scaling laws as an almost must-use tool in modern AI development. They have enabled the planning of costly experiments, the prediction of loss in large models based on experiments with smaller ones, and the optimization of the balance between parameters, data, and compute.
 
 Interestingly, scaling laws turn out to be both more pervasive and less universal than we might expect. We propose that you reflect on 4 claims:
