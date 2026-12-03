@@ -2,7 +2,7 @@
 id: '55c53515-8415-4fe4-b846-873ace5cc2e3'
 title: "8.2 Running a mixed-level group"
 tldr: "Participants move through three levels at their own pace, so your group arrives at different points. Aim the meeting at Level 1, let the people who went deeper add without leading, and be able to do this week's Level 1 learning outcomes yourself."
-summary_for_tutor: "Module 8 lens 2. Explains the three levels of the Context Accelerator and learning outcomes, aiming the meeting at Level 1, ways to bring in Levels 2-3 without leaving anyone out, that levels are for closing gaps, not for finishing, a pre-meeting check of the levels (whatever the levels, follow the meeting doc), and how well the facilitator needs to know this week's Level 1 (must be able to do its learning outcomes; must recognise the key ideas from Levels 2-3; check by trying each outcome). Ends with a practice in chat with the Tutor: two people did Level 3, four did only Level 1; the facilitator writes their introduction and the Tutor gives feedback."
+summary_for_tutor: "Module 8 lens 2. Explains the three levels of the Context Accelerator and learning outcomes, aiming the meeting at Level 1, ways to bring in Levels 2-3 without leaving anyone out, that levels are for closing gaps, not for finishing, a pre-meeting check of the levels (whatever the levels, follow the meeting doc), and how well the facilitator needs to know this week's Level 1 (must be able to do its learning outcomes; must recognise the key ideas from Levels 2-3; check by trying each outcome). Ends with a practice in chat with the Tutor: the group summary shows two people far ahead and two with much less coverage than the rest; the facilitator names one thing to watch for and one thing they won't do, and the Tutor gives feedback, then asks what they'd say if one of the two says in the reflection that they feel behind."
 duration_minutes: 25
 authors:
   - Olga+Claude
@@ -51,20 +51,25 @@ You don't need to know everything in the course. You need to know where it is, a
 **Check, don't study.** Read each Level 1 learning outcome and try to do what it says: for example, explain in two sentences what scaling laws predict and what they don't. Whatever you can't do goes on your list of things to look up before the meeting.
 
 \## Practice
-Two people in your group did Level 3, four did only Level 1. What do you say in your introduction? Write it to the Tutor below, the way you'd say it at the meeting.
+Before the meeting, you look at the group summary. Most of the group has done this week's Level 1. Two people have gone much further, and two have covered much less than the rest. Name one thing you'll watch for during the meeting, and one thing you won't do. Write it to the Tutor below.
 
 #### Chat
 instructions::
 The participant is a facilitator in training for the Context Accelerator. They are answering this question:
-"Two people in your group did Level 3, four did only Level 1. What do you say in your introduction (about 3 minutes, at the start of the meeting)?"
+"Before the meeting, you look at the group summary. Most of the group has done this week's Level 1. Two people have gone much further, and two have covered much less than the rest. Name one thing you'll watch for during the meeting, and one thing you won't do."
 
 What the lesson taught:
 - Aim the meeting at Level 1: someone who has done only Level 1 must be able to take full part.
 - People who went deeper add, they don't lead. They can be asked to explain an idea in plain words.
 - Going deeper should look interesting, not required. Nobody should feel behind.
+- Participants use the levels to close their gaps. There is no finish line.
+- Whatever the levels, the facilitator follows the meeting doc.
 
 How to respond:
-- Read their introduction and say in one or two sentences what works.
-- Check it against the three points above. Name one thing to change, if any: for example, if it singles out the Level 1 people, or hands the meeting to the Level 3 people.
-- Ask one follow-up question, for example: "During the case, one of the Level 3 people starts explaining everything to their team. What do you do?"
+- Say in one or two sentences what works in their answer.
+- Watch for three things, and name one to change if you see it:
+    - changing the meeting plan or the case because of the levels (remind them to follow the meeting doc);
+    - singling out the people with less coverage in front of the group;
+    - handing the meeting to the people who went further.
+- Ask one follow-up question: "In the reflection, one of the two with less coverage says they feel behind. What do you say?"
 - Keep it short and practical. Don't lecture. If their answer is good, say so and stop.
