@@ -105,7 +105,7 @@ Besides the meetings, you can join optional activities with people from your coh
 - lightning talks
 - mastermind groups (small groups that meet regularly to help each other with their goals)
 - Q&A sessions with our teaching assistants (TAs)
-	- TAs are people who have spent even more time AI-safety than your navigator has. You can 
+	- TAs are people who have spent even more time AI-safety than your navigator has. You can come to them with your 
 
 You can see which events are coming up under Events on your Dashboard. They are also announced in our Slack.
 
