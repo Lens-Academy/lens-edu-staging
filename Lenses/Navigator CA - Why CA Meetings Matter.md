@@ -61,7 +61,7 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
     - Then aloud (~10 min): a few people speak, and you restate each argument fairly, in about 20 seconds.
 3. **Feedback form (~5 min).** Everyone fills it in at the meeting. Their feedback is how we improve the course.
 
-The meeting doesn't try to cover the whole week's material. There's far too much of it. One meeting, one case.
+The meeting doesn't try to cover the whole week's material. There's far too much of it. One meeting, one task: each team works on its own case.
 
 Week 1 runs a little differently: some timings change to make room for the discussion norms and other first-week things. Your Week 1 meeting doc has the exact timings.
 
@@ -74,7 +74,7 @@ There is no icebreaker: the written start does that job. And it's not a debate: 
 |---|---|
 | 90 minutes | 120 minutes: 60 work, 10 break, 50 work |
 | Starts with an icebreaker | Starts with writing about the week's reading, about 10 seconds after the hour |
-| Discussion of the week's reading | One case per meeting, tied to the week's learning goal |
+| Discussion of the week's reading | One task per meeting, tied to the week's learning goal; each team takes its own case |
 | Groups fill in tables in breakout rooms | Teams investigate a case in breakout rooms, then present it to the group |
 | You host: Zoom, breakouts, timer | You host, visit the rooms, and lead the thinking |
 | Follow the run-sheet, don't replace it | Follow the meeting plan; if it doesn't work for your group, adapt it and tell the team afterwards |
