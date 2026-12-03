@@ -52,3 +52,10 @@ slug:: m1-5-exercises
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Engaging with AI safety discussions]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Choose your writing track]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Writing sample week 1]]
+optional:: true
