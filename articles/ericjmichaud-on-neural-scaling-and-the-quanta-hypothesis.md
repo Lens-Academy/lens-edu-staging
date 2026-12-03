@@ -1,7 +1,7 @@
 ---
 title: "On neural scaling and the quanta hypothesis"
 author:
-  - "Eric J. Michaud"
+  - "[Eric J. Michaud](https://ericjmichaud.com/)"
 author_url:
   - "https://ericjmichaud.com/"
 source_url: "https://ericjmichaud.com/quanta/"
