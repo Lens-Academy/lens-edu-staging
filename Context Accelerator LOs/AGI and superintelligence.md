@@ -151,7 +151,7 @@ assessment-instructions:: Score out of 100.
 
 Facts: the Microsoft–OpenAI clause reportedly used a profits threshold of about $100 billion, later replaced by an expert panel, and was made moot in April 2026. US Executive Order 14434 (29 September 2026) defines "Super Intelligence" as the technologies already covered by "artificial intelligence" in US law.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: {--{"author":"Steven's AI","timestamp":1796274322676}@@"It covers everything the law already called AI, so it's a renaming. Superintelligence in the usual sense means far exceeding the best humans in nearly every domain."--}{++{"author":"Steven's AI","timestamp":1796274322676}@@"Google DeepMind's 'Levels of AGI' defines it by performance and generality across tasks. The Microsoft–OpenAI deal defined AGI by a profits threshold, a business milestone rather than a capability."++}
+A passing answer could be: "Google DeepMind's 'Levels of AGI' defines it by performance and generality across tasks. The Microsoft–OpenAI deal defined AGI by a profits threshold, a business milestone rather than a capability."
 
 #### Question: Open
 id:: 6e18c72b-fcda-4345-ae2d-54e75c3c4121
