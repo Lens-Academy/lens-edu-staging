@@ -19,6 +19,8 @@ application-survey:: [[../../surveys/Application Form]]
 
 
 # Module: [[../../modules/C-Acc L1 M1 Views on AI and its risks|Level 1: Views on AI and its risks]]
+# Module: [[../../modules/C-Acc L2 M1 Views on AI and its risks|Level 2]]
+# Module: [[../../modules/C-Acc L3 M1 Views on AI and its risks|Level 3]]
 # Meeting: Week 1
 
 # Module: [[../../modules/C-Acc L1 M2 What success looks like|Level 1: What success looks like]]
