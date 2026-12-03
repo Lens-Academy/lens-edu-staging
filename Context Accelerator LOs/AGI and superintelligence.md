@@ -29,8 +29,7 @@ This node covers the main terms people use for advanced AI, and how loosely they
 **Common confusions:**
 - "AGI means an AI that is conscious or has a human-like mind."
 - "Two forecasts give different dates for AGI, so they must disagree about how fast AI is improving."
-- "A company has announced it has (or hasn't) reached AGI, so that settles it."{--{"author":"Steven's AI","timestamp":1796274317155}@@
-- "The US government now calls AI 'Super Intelligence', so superintelligence has arrived."--}
+- "A company has announced it has (or hasn't) reached AGI, so that settles it."
 
 %% Not covered here: what intelligence is and how to frame it (Intelligence as optimization); when AGI might arrive ([[Timeline forecasts]]); how quickly AI could go from human-level to superintelligence ([[Takeoff and intelligence explosion]]). %%
 
