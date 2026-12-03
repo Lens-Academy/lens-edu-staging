@@ -57,7 +57,7 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 
 The meeting doesn't try to cover the whole week's material. There's far too much of it. One meeting, one case.
 
-In Week 1 the start is different: your introduction is longer, because you explain the discussion norms for the first time. Your Week 1 meeting doc has the exact timings.
+Week 1 runs a little differently: some timings change to make room for the discussion norms and other first-week things. Your Week 1 meeting doc has the exact timings.
 
 There is no icebreaker: the written start does that job. And it's not a debate: nobody wins, everyone updates.
 
