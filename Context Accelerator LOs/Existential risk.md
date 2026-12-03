@@ -58,13 +58,25 @@ How much does the difference between a catastrophe and an existential catastroph
 If you know what makes a risk existential, and how that differs from severe but recoverable disasters and from other AI harms, you can see why some people give these risks special priority. You can also talk about them without talking past others.
 
 ## Lenses
-Read section 1 of Bostrom, stopping after Parfit's comparison of three outcomes, and the AISafety.info article for how the idea applies to AI. If it's new to you that an existential catastrophe can leave people alive, as in an unrecoverable collapse or a permanent dictatorship, read the Ord talk or watch the video. The exercise is optional.
+Nick Bostrom gave the classic definition of an existential risk. Start with the next lens: section 1 of his paper (pp. 15–19). It sorts risks on a grid by scope and severity, compares three outcomes from Derek Parfit, and names four classes of existential risk. Stop after Parfit's comparison of three outcomes.
 
-- [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|Existential Risk and the Future of Humanity (Toby Ord, EA Global talk)]]: Toby Ord's talk on what counts as an existential catastrophe (extinction, a "world in ruins", a "world in chains"), five reasons it would be uniquely bad, and why human-made risks far outweigh natural ones (EA Global London 2019, posted March 2020, 17 min).
-- [[../Lenses/bostrom-existential-risk-prevention-as-global-priority|Existential Risk Prevention as Global Priority (Nick Bostrom)]]: the classic definition, the scope-by-severity grid (personal to pan-generational, imperceptible to crushing), Parfit's peace / 99% / 100% comparison, and Bostrom's four classes of existential risk; read section 1 (pp. 15–19) (2013, 20 min).
-- [[../Lenses/aisafety-9-defeat-may-be-irreversibly-catastrophic|Defeat may be irreversibly catastrophic (AISafety.info)]]: why an AI takeover, unlike a pandemic or nuclear war, would be permanent, and why a future run by misaligned AI loses humanity's potential even if humans survive (April 2025, 3 min).
-- [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]: an "unrecoverable dystopia" as an existential catastrophe that people survive, and how AI surveillance and censorship could make one possible (about 20 min).
-- [[../Lenses/ai-risk-scope-severity|AI risk scope and severity exercise]]: place 15 AI concerns, from job loss and privacy to takeover and value lock-in, on Bostrom's grid and see which land in the existential zone (interactive, 15 min).
+- [[../Lenses/bostrom-existential-risk-prevention-as-global-priority|Existential Risk Prevention as Global Priority (Nick Bostrom)]]
+
+In the next lens, AISafety.info applies the idea to AI. It explains why an AI takeover, unlike a pandemic or nuclear war, would be permanent, and why a future run by misaligned AI loses humanity's potential even if humans survive.
+
+- [[../Lenses/aisafety-9-defeat-may-be-irreversibly-catastrophic|Defeat may be irreversibly catastrophic (AISafety.info)]]
+
+An existential catastrophe can also leave people alive, as in an unrecoverable collapse or a permanent dictatorship. In the next lens, Toby Ord calls these a "world in ruins" and a "world in chains". He also gives five reasons such a catastrophe would be uniquely bad, and argues that human-made risks far outweigh natural ones. If this idea is new to you, watch his talk, or watch the video after it instead.
+
+- Optional: [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|Existential Risk and the Future of Humanity (Toby Ord, EA Global talk)]]
+
+The video in the next lens makes the same point with one case: an unrecoverable dystopia that people survive, and how AI surveillance and censorship could make one possible.
+
+- Optional: [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]
+
+So an existential catastrophe is about the whole future: extinction counts, and so do a world in ruins and a world in chains.
+
+- Going further: [[../Lenses/ai-risk-scope-severity|AI risk scope and severity exercise]]: an interactive exercise. Place 15 AI concerns, from job loss and privacy to takeover and value lock-in, on Bostrom's grid, and see which land in the existential zone.
 
 ## Tests
 #### Question: Open
