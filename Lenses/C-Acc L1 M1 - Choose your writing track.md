@@ -48,9 +48,7 @@ By the end of the course, you will have a post that captures what you have learn
 
 \### Track 2. List of things I do not know
 
-*Turn your confusion into well-formulated questions.*
-
-<callout title="About this track" collapse="closed">
+<callout title="Turn your confusion into well-formulated questions." collapse="closed">
 This track is inspired by Richard Feynman's approach to learning. While preparing for his doctoral qualifying examination at Princeton, Feynman started a notebook titled *"Notebook of Things I Don't Know About"*. He used it to systematically identify gaps in his understanding and turn them into directions for further study.
 
 Each week, you will identify an idea or concept that you feel you have not fully understood. You will examine what exactly is unclear to you and formulate questions that could help you make progress.
