@@ -23,18 +23,19 @@ source:: [[../articles/qureshi-3-reasons-agi-might-still-be-decades-away]]
 content::
 In August 2026, Rob Wiblin of the 80,000 Hours Podcast went through the year's evidence. Most of it moved him towards AGI coming sooner. Two parts of the episode are about what didn't. The first is about AI trying, and so far failing, to run a business:
 
-#### Article
-source:: [[../articles/wiblin-what-the-hell-happened-with-agi-timelines-in-2026]]
-from:: ### Exhibit 5: AI still struggles to run a business \[00:23:02\]
-to:: parts of them, and we’re closing in on full AGI.
+#### Video
+source:: [[../video_transcripts/80-000-hours-what-the-hell-happened-with-agi-timelines-in-2026]]
+from:: 23:02.0
+to:: 33:48.5
 
 #### Text
 content::
 Later in the episode, he sums up why long timelines are still possible:
 
-#### Article
-from:: ### Four reasons long timelines are still possible \[00:44:25\]
-to:: superintelligence if we haven’t managed to do it by then.
+#### Video
+source:: [[../video_transcripts/80-000-hours-what-the-hell-happened-with-agi-timelines-in-2026]]
+from:: 44:26.0
+to:: 48:01.0
 
 <callout title="Haven't met the argument that AI can't learn on the job?" collapse="closed">
 #### Text
