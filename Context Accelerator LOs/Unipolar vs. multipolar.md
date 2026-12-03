@@ -61,12 +61,21 @@ How easily could you tell whether a story about AI's future is unipolar or multi
 Whether one actor or many end up with the most powerful AI changes which risks matter most and which strategies make sense. If you know the terms and the trade-offs, you can follow strategy discussions and notice when a plan quietly assumes one kind of world.
 
 ## Lenses
-Read the Polarity section of the Atlas appendix for the two kinds of outcome and what pushes toward each, and the Bostrom piece for what a singleton is and why some people would welcome one. If "decisive strategic advantage" is new to you, add the Superintelligence 7 post (the named parts only). The Critch stories are optional.
+Once AI outclasses humans, power could end up in one place or in many. In a unipolar world, one actor, which could be a company, a government or an AI, gets so far ahead that nobody can check it. In a multipolar world, several powerful actors go on competing. Start with the next lens: the "Polarity" section of the AI Safety Atlas appendix on takeoff, which sets out both outcomes and what pushes the world toward each.
 
-- [[../Lenses/AI Safety Atlas - Capabilities - Appendix Takeoff|Appendix: Takeoff]]: what unipolar and multipolar takeoffs are, the factors that push toward each (takeoff speed, openness versus secrecy, regulation), and the main risks of each; read the "Polarity" section only (5 min).
-- [[../Lenses/bostrom-what-is-a-singleton-a-world-order-with-a-single-decision-making-agency|What is a Singleton? (Nick Bostrom)]]: the original definition of a singleton, the many forms it could take (world government, a superintelligence, shared values, a self-enforcing moral code), and its advantages and dangers (2006, 6 min).
-- [[../Lenses/katjagrace-superintelligence-7-decisive-strategic-advantage|Superintelligence 7: Decisive strategic advantage (LessWrong)]]: summary of Bostrom's chapter on whether one AI project could get far enough ahead to take control, how takeoff speed and secrecy affect this, and why holding the advantage needn't lead to a singleton, plus Paul Christiano's view that technology usually spreads too fast for one group to pull ahead; read the summary and "Another view" (October 2014, 5 min).
-- [[../Lenses/critch-what-multipolar-failure-looks-like-and-robust-agent-agnostic-processes-raaps|What Multipolar Failure Looks Like (LessWrong)]]: Andrew Critch's stories of catastrophe among many AI-empowered actors with no single villain, where competition squeezes out human control or deterrence tips into war; more advanced, read the "Production Web" and "Flash War" stories (March 2021, 15 min).
+- [[../Lenses/AI Safety Atlas - Capabilities - Appendix Takeoff|Appendix: Takeoff]]
+
+The Atlas called the single actor of a unipolar world a singleton. In the next lens, Nick Bostrom, who coined the word, defines it and lists the forms it could take, from a world government to one superintelligence. He also says why some people would welcome one: a singleton could stop races and wars that a world of competitors cannot.
+
+- [[../Lenses/bostrom-what-is-a-singleton-a-world-order-with-a-single-decision-making-agency|What is a Singleton? (Nick Bostrom)]]
+
+Whether one project could get that far ahead depends on how fast it pulls away and how well it keeps its lead to itself. Bostrom calls such a lead a decisive strategic advantage. The next lens summarises his chapter on it, with Paul Christiano's reply that technology usually spreads too fast for one group to pull ahead. Read the summary and "Another view".
+
+- [[../Lenses/katjagrace-superintelligence-7-decisive-strategic-advantage|Superintelligence 7: Decisive strategic advantage (LessWrong)]]
+
+A unipolar world puts everything on one actor's goals. A multipolar world avoids that, but it brings risks of its own: races that wear away safety, and conflict between powers armed with AI.
+
+- Optional: [[../Lenses/critch-what-multipolar-failure-looks-like-and-robust-agent-agnostic-processes-raaps|What Multipolar Failure Looks Like (LessWrong)]]: Andrew Critch's stories of catastrophe among many actors with AI and no single villain, where competition squeezes out human control or deterrence tips into war. More advanced; read the "Production Web" and "Flash War" stories.
 
 ## Tests
 #### Question: Choice
