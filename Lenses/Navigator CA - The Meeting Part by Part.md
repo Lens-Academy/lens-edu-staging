@@ -24,7 +24,7 @@ content::
 | Break (10 min) | Announce it, and end it on time. | — |
 | Presentations and discussion (~30 min) | About 10 minutes per team: 3 to present, 7 to discuss. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
 | Reflection (~15 min) | Remind the group of the norms. Written first (~5), then aloud (~10). Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
-| Feedback form (~5 min) | Share the link and give people time to fill it in. It records attendance. | Running late: the form's 5 minutes stay. |
+| Feedback form (~5 min) | Share the link and give people time to fill it in. | Running late: the form's 5 minutes stay. |
 
 \## Running the case
 The meeting doc for each week has the case, the steps and the timings. Here is what stays the same every week.
@@ -47,7 +47,7 @@ Before it starts, remind the group of the discussion norms (4.2).
 The order:
 1. **In writing (~5 min).** Everyone writes in the meeting doc on their own: progress towards their goal, how their views changed, what was most valuable. Each person forms their own view before hearing the others.
 2. **Aloud (~10 min).** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
-3. **The feedback form (~5 min).** Everyone fills it in at the meeting. It also records their attendance. Keep these 5 minutes even if the meeting runs late.
+3. **The feedback form (~5 min).** Everyone fills it in at the meeting. Keep these 5 minutes even if the meeting runs late.
 
 People who said out loud that the meeting was useful come to the next one more engaged.
 
