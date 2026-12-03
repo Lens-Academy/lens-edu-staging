@@ -7,7 +7,7 @@ courses:
 This node covers common terms for levels of advanced AI. You'll learn what AGI, human-level AI, transformative AI and superintelligence mean, and the different yardsticks people use to define them. You'll also see how far apart the definitions in actual use can be, from capability scales to business contracts to a US government order that calls all AI "Super Intelligence".
 
 **What you'll be able to do:**
-- Given one of the **terms**, say in a sentence what it usually means and how it differs from the others.
+- Given one of the **terms**, say what it usually means and how it differs from the others.
 - Given one of the **kinds of definition**, say what it measures progress by, and why two people who use different kinds of definition could disagree about whether AGI has arrived.
 - Given a claim that a system is or isn't AGI, or that AGI will arrive by some date, say which kind of definition the claim seems to rely on, and whether it would still hold under a different kind.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
