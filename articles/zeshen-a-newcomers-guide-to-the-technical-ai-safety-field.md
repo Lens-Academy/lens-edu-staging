@@ -1,7 +1,7 @@
 ---
 title: "A newcomer’s guide to the technical AI safety field"
 author:
-  - "zeshen"
+  - "[zeshen](https://www.lesswrong.com/users/zeshen)"
 author_url:
   - "https://www.lesswrong.com/users/zeshen"
 source_url: "https://www.alignmentforum.org/posts/5rsa37pBjo4Cf9fkE/a-newcomer-s-guide-to-the-technical-ai-safety-field"
