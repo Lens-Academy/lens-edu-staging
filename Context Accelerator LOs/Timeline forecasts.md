@@ -61,15 +61,24 @@ When you hear a claim about when AGI will arrive, how well can you place it amon
 How soon AGI might arrive shapes which work and plans make sense, and you'll hear confident claims about it all the time. If you know who forecasts what, and why their numbers differ, you can put a claim in context instead of anchoring on a single voice.
 
 ## Lenses
-Read the 80,000 Hours review, but be aware that most of its figures are from early 2025. Glance at the LessWrong visualization to see how forecasts have moved since. If you're unsure what a median forecast tells you, read the named sections of Ord. The rest are optional; for where the shortest forecasts stood in late 2026, read the opening of the AI Futures Project update.
+Forecasts of when AGI will arrive range from a few years to decades. Start with the next lens: a review from 80,000 Hours of who forecasts what, from AI company leaders to surveyed researchers, Metaculus and superforecasters, and why each group's dates need caution. Most of its figures are from early 2025.
 
-- [[../Lenses/todd-when-do-experts-expect-agi-to-arrive|Shrinking AGI timelines: a review of expert forecasts (80,000 Hours)]]: the best single map of who forecasts what (AI company leaders, surveyed researchers, Metaculus, superforecasters), with why each group's dates need caution: definitions, question wording, incentives and selection (March 2025, updated February 2026, 7 min).
-- [[../Lenses/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all|Q3.5 timelines update: looks like the intelligence explosion will happen in 2027 after all (AI Futures Project)]]: the short end of serious views, from the authors of AI 2027, who now all expect a superhuman AI researcher in 2027; read the opening, the "Timelines/Takeoff Update Summary" and the appendix "How our views have changed over time" (November 2026, 15 min).
-- [[../Lenses/forecasting-research-institute-experts-and-superforecasters-update-their-ai-timelines|Experts and superforecasters update their AI timelines (Forecasting Research Institute)]]: a panel of AI experts and superforecasters puts a demanding definition of AGI around 2047 to 2050, a useful contrast showing how much the milestone and its wording move the date (June 2026, 6 min).
-- [[../Lenses/AIF - Broad Timelines|Toby Ord: Broad timelines]]: why a median is not a deadline, with examples of how wide forecasters' own ranges are and how Metaculus has moved; read "AI Timelines", "Short vs Long Timelines" and "Broad Timelines" (March 2026, 15 min).
-- [[../Lenses/dschwarz-a-visualization-of-changing-agi-timelines-2023-2026|A visualization of changing AGI timelines, 2023-2026 (LessWrong)]]: a chart of how individual forecasters, lab leaders and Metaculus updated: sooner in 2023-24, later in 2025, sooner again in 2026, with caveats on differing definitions (April 2026, 5 min).
-- [[../Lenses/AIF - AI Futures Model Dec 2025|AI Futures Project: How AGI timelines are forecast]]: the AI 2027 team compares the main methods (trusting experts, argued intuition, revenue and compute extrapolation, benchmark trends) and what each predicts; read only the section "AGI timelines forecasting methods"; its own forecasts are superseded by the Q3.5 update (December 2025, 10 min).
-- [[../Lenses/ord-broad-timelines|Broad Timelines]] %% Noah's CG list 🟡 %%
+- [[../Lenses/todd-when-do-experts-expect-agi-to-arrive|Shrinking AGI timelines: a review of expert forecasts (80,000 Hours)]]
+
+Forecasts have moved since most of that review's figures. The next lens is a chart of how forecasters, lab leaders and Metaculus updated: sooner in 2023 and 2024, later in 2025, and sooner again in 2026. A glance is enough.
+
+- [[../Lenses/dschwarz-a-visualization-of-changing-agi-timelines-2023-2026|A visualization of changing AGI timelines, 2023-2026 (LessWrong)]]
+
+A forecast is often given as one median date. In the next lens, Toby Ord explains why a median is not a deadline, and shows how wide forecasters' own ranges are. Read it if you're unsure what a median forecast tells you. Read "AI Timelines", "Short vs Long Timelines" and "Broad Timelines".
+
+- Optional: [[../Lenses/AIF - Broad Timelines|Toby Ord: Broad timelines]]
+
+So a date depends on who forecasts it, which milestone they mean, and when they made the forecast.
+
+- Going further: [[../Lenses/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all|Q3.5 timelines update: looks like the intelligence explosion will happen in 2027 after all (AI Futures Project)]]: the short end of serious views, from the authors of AI 2027, who now all expect a superhuman AI researcher in 2027. For where the shortest forecasts stood in late 2026, read the opening. For more, read the "Timelines/Takeoff Update Summary" and the appendix "How our views have changed over time".
+- Going further: [[../Lenses/forecasting-research-institute-experts-and-superforecasters-update-their-ai-timelines|Experts and superforecasters update their AI timelines (Forecasting Research Institute)]]: a panel of AI experts and superforecasters puts a demanding definition of AGI around 2047 to 2050. It shows how much the milestone and its wording move the date.
+- Going further: [[../Lenses/AIF - AI Futures Model Dec 2025|AI Futures Project: How AGI timelines are forecast]]: the AI 2027 team compares the main methods (trusting experts, argued intuition, revenue and compute extrapolation, benchmark trends) and what each predicts. Read only the section "AGI timelines forecasting methods"; its own forecasts are superseded by the Q3.5 update.
+- Going further: [[../Lenses/ord-broad-timelines|Broad Timelines]] %% Noah's CG list 🟡 %%
 
 ## Tests
 #### Question: Open
