@@ -13,9 +13,9 @@ content::
 
 Welcome to the Context Accelerator. We are very excited to have you here!
 
-My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this introduction I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
+My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this {++{"author":"Steven","timestamp":1796246658757}@@introduction++}{--{"author":"Steven","timestamp":1796246656482}@@text--} I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
 
-If you prefer watching to reading, I also recorded a video version: 
+If you prefer watching to reading, I also recorded a video version{--{"author":"Steven","timestamp":1796246642151}@@ of it--}: 
 
 [Embedded video]
 
@@ -23,7 +23,7 @@ If you prefer watching to reading, I also recorded a video version:
 
 If you are reading this, you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone can work on. We made it our mission to help individuals like you find their place in AI safety and give you the knowledge you need to fight the risks from AI.
 
-We noticed that to be truly impactful, people need deep strategic context and understanding of the field. They {++{"author":"Steven","timestamp":1796246720157}@@need to ++}know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context {++{"author":"Steven","timestamp":1796246729944}@@has to ++}passively grow{--{"author":"Steven","timestamp":1796246734039}@@s--} over years. We {++{"author":"Steven","timestamp":1796246743422}@@believe it can be actively learned much faster++}{--{"author":"Steven","timestamp":1796246740518}@@don't believe this is the only way--}, and if you use the next 6 weeks well, you will walk away from this course with more context than most people {++{"author":"Steven","timestamp":1796246761242}@@acquire++}{--{"author":"Steven","timestamp":1796246759733}@@build--} in a year of working in the field.
+We noticed that {++{"author":"Steven","timestamp":1796246701640}@@to be++}{++{"author":"Steven","timestamp":1796246707512}@@ ++}truly impactful{++{"author":"Steven","timestamp":1796246709537}@@,++} people {++{"author":"Steven","timestamp":1796246713364}@@need++}{--{"author":"Steven","timestamp":1796246712169}@@have--} deep strategic context and understanding of the field. They {++{"author":"Steven","timestamp":1796246720157}@@need to ++}know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this context {++{"author":"Steven","timestamp":1796246729944}@@has to ++}passively grow{--{"author":"Steven","timestamp":1796246734039}@@s--} over years. We {++{"author":"Steven","timestamp":1796246743422}@@believe it can be actively learned much faster++}{--{"author":"Steven","timestamp":1796246740518}@@don't believe this is the only way--}, and if you use the next 6 weeks well, you will walk away from this course with more context than most people {++{"author":"Steven","timestamp":1796246761242}@@acquire++}{--{"author":"Steven","timestamp":1796246759733}@@build--} in a year of working in the field.
 
 After finishing this course, you will have:
 1. a map of the field: who is doing what, why, and which skills you need in real roles
