@@ -95,7 +95,7 @@ You can find the topics for each week in the sidebar of this course.
 
 \### People you will interact with
 
-During the course,  you will talk to a bunch of different people
+During the course, you will get in contact with a bunch of different people.
 
 \### Your group
 
