@@ -36,7 +36,7 @@ Participants also meet the camps that form around the answers:
 None of these follows: "If someone expects AGI soon, they must think catastrophe is likely." "Everyone worried about AI risk wants to pause AI." "People who disagree about AI risk must care about different things."
 
 \## When reasoning slips
-You follow the group's interest, and the outcome of a meeting won't always be concrete. That's fine, but watch for one thing: an emotion or a slogan taking the place of reasoning, which usually shows up as hopelessness ("We're all doomed, why bother?") or dismissal ("It's just autocomplete", "The labs will handle it").
+You follow the group's interest, and the outcome of a meeting won't always be concrete. That's fine, but watch for one thing: an emotion or a slogan taking the place of reasoning, which usually shows up as hopelessness ("If the big labs are racing anyway, what difference can people like us make?") or dismissal ("It's just autocomplete", "The labs will handle it").
 
 Don't argue the content. Bring the group back to reasoning with a question:
 - "What would have to be true for that to hold?"
