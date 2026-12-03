@@ -28,4 +28,4 @@ to:: 11:46
 
 #### Text
 content::
-Worth watching once. The video is about *why the conversation matters more than the list*, which is the part templates can't capture for you.
+Worth watching once: it shows why norms only work when people understand them.
