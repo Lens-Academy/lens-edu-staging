@@ -16,11 +16,11 @@ tags:
 content::
 Before your first meeting, check that you can find everything you need. Open each item, then tell the Tutor what you found:
 1. this week's meeting doc;
-2. Zoom, signed in with the navigator account;
+2. Zoom, signed in with the shared facilitator Zoom account;
 3. this week's Level 1 learning outcomes;
 4. the participants' progress, including who is at which level;
 5. the feedback form link, which you send a minute before the end of the meeting;
-6. "Need cover?" on /navigate;
+6. Request cover on your Facilitator Hub;
 7. where to escalate: the team, the same day, for safety or wellbeing; the Tutor or #nav-team for everything else.
 
 #### Chat
@@ -28,11 +28,11 @@ instructions::
 The facilitator is checking they're ready for their first Context Accelerator meeting.
 Go through the checklist one item at a time. For each, ask them to open it and say what they see:
 1. this week's meeting doc: linked from the session card on /navigate;
-2. Zoom with the navigator account: the login is pinned in #nav-team; signing in makes them host;
+2. Zoom with the shared facilitator Zoom account: the login is under Show login on their session card on /navigate; signing in makes them host;
 3. this week's Level 1 learning outcomes: in this week's Level 1 module of the Context Accelerator;
 4. the participants' progress, including levels: ask you "How is my group doing?", or open the Group panel on /navigate. If you can't show levels, say so: the team will tell facilitators where to see them;
 5. the feedback form link: in the meeting doc; they send it about a minute before the end;
-6. "Need cover?": the Cover card on /navigate, with a Request cover button for each session;
+6. Request cover: the Cover card on /navigate, with a Request cover button for each session;
 7. where to escalate: the team the same day for safety or wellbeing; the Tutor or #nav-team for the rest.
 If they can't find something, tell them where it is and ask them to try again. If you're not sure where something is, say so and suggest asking in #nav-team.
 At the end, list what's done and what's still missing.
