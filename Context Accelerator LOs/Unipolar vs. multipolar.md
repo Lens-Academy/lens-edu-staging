@@ -4,7 +4,7 @@ priority: low
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796335407300}@@Understand the difference between unipolar and multipolar futures. In a unipolar future, a single AI or other actor ends up dominant++}Understand the difference between two kinds of future: ones in which a single AI or actor ends up dominant, and ones in which power stays split among many competing AIs or actors. Much thinking about AI strategy depends on which kind you expect. Know what a singleton and a decisive strategic advantage are, what is thought to push the world toward one kind of outcome or the other, and the main risks and hopes people associate with each.
+{++{"author":"Steven","timestamp":1796335407300}@@Understand the difference between unipolar and multipolar futures. In a unipolar future, a single AI or other actor ends up dominant. In a ++}Understand the difference between two kinds of future: ones in which a single AI or actor ends up dominant, and ones in which power stays split among many competing AIs or actors. Much thinking about AI strategy depends on which kind you expect. Know what a singleton and a decisive strategic advantage are, what is thought to push the world toward one kind of outcome or the other, and the main risks and hopes people associate with each.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, or a remark that uses it, say in a sentence what it means.
