@@ -34,10 +34,10 @@ to:: to name just a few applications that are for the greatest benefit of humank
 <callout title="Forecasting the weather (GraphCast)" collapse="closed">
 #### Text
 content::
-GraphCast learned from four decades of past weather, instead of solving the physics equations that ordinary forecasts use. Here its developers at Google DeepMind describe it, in 2023:
+GraphCast learned from four decades of past weather, instead of solving the physics equations that ordinary forecasts use. In this two-minute video, its developers at Google DeepMind explain it:
 
-#### Article
-source:: [[../articles/remi-lam-on-behalf-of-the-graphcast-team-graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting]]
+#### Video
+source:: [[../video_transcripts/google-deepmind-why-ai-creates-better-weather-forecasts]]
 
 </callout>
 <callout title="AI as a research assistant (Google's AI co-scientist)" collapse="closed">
