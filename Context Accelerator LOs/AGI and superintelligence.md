@@ -51,14 +51,23 @@ When someone says AGI is here, or decades away, how easily can you tell what the
 Words like "AGI" and "superintelligence" are used constantly in discussions of AI safety, so you'll need to understand what they mean. Being aware of the very different senses in which these words are used lets you avoid people talking past each other. For example, sometimes, what looks like a disagreement about timelines is just a difference in what people mean by "AGI". 
 
 ## Lenses
-Read the Toner article for the different senses of AGI, and the AISafety.info article for the other terms in the summary. If more context would help, add the "Defining and Measuring AGI" lens. The other links are optional; skim them for examples of how differently the terms get defined in practice.
+People use "AGI" in many senses. Start with the next lens: Helen Toner on why the term is almost useless now. Today's uneven systems meet some definitions of AGI and miss others, so claims that AGI is "here" or "a decade away" can both be true. She also says what terms to use instead.
 
-- [[../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]: why "human-level at what?" has no single answer, why consciousness is set aside, OpenAI's economic-work definition, and AGI, transformative AI and superintelligence placed on two axes, capability and generality (30 min).
-- [[../Lenses/toner-the-term-agi-is-almost-useless-at-this-point|The term "AGI" is almost useless at this point (Helen Toner, Rising Tide)]]: how today's uneven systems meet some definitions of AGI and miss others, so claims that AGI is "here" or "a decade away" can both be true, and what terms to use instead (April 2026, 10 min).
-- [[../Lenses/aisafety-what-are-the-differences-between-agi-transformative-ai-and-superintelligence|What are the differences between AGI, transformative AI, and superintelligence? (AISafety.info)]]: a short glossary of the main terms and their variants, including human-level AI and why it fits AI with uneven skills badly (2026, 8 min).
-- [[../Lenses/orders-inaugurating-the-era-of-super-intelligence|Executive Order 14434: Inaugurating the Era of Super Intelligence (White House)]]: the order itself; section 3 gives "Super Intelligence" the existing legal meaning of "artificial intelligence", so the order renames AI rather than describing a new capability (September 2026, 4 min).
-- [[../Lenses/willison-tracking-the-history-of-the-now-deceased-openai-microsoft-agi-clause|Tracking the history of the now-deceased OpenAI Microsoft AGI clause (Simon Willison)]]: how the Microsoft–OpenAI deal defined AGI by contract, from a profits threshold to an expert panel, and how the April 2026 agreement made the clause moot (April 2026, 4 min).
-- [[../Lenses/morris-levels-of-agi-for-operationalizing-progress-on-the-path-to-agi|Levels of AGI for Operationalizing Progress on the Path to AGI (Morris et al., Google DeepMind)]]: technical paper; section 2 reviews nine earlier definitions of AGI and section 4 (Table 1) sets out the levels of performance and generality (2023, revised 2025; 20 min for sections 2 and 4).
+- [[../Lenses/toner-the-term-agi-is-almost-useless-at-this-point|The term "AGI" is almost useless at this point (Helen Toner, Rising Tide)]]
+
+The next lens is a short glossary from AISafety.info. It gives the main terms and their variants: AGI, transformative AI, superintelligence and human-level AI. It also says why "human-level" fits AI with uneven skills badly.
+
+- [[../Lenses/aisafety-what-are-the-differences-between-agi-transformative-ai-and-superintelligence|What are the differences between AGI, transformative AI, and superintelligence? (AISafety.info)]]
+
+In the next lens, the AI Safety Atlas explains why "human-level at what?" has no single answer. It places AGI, transformative AI and superintelligence on two axes: capability and generality. Read it if more context would help.
+
+- Optional: [[../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]
+
+So when someone says AGI is near or far, first ask which sense of the term they use. The lenses below show how differently the terms get defined in practice.
+
+- Going further: [[../Lenses/orders-inaugurating-the-era-of-super-intelligence|Executive Order 14434: Inaugurating the Era of Super Intelligence (White House)]]: the order itself. Section 3 gives "Super Intelligence" the existing legal meaning of "artificial intelligence", so the order renames AI rather than describing a new capability.
+- Going further: [[../Lenses/willison-tracking-the-history-of-the-now-deceased-openai-microsoft-agi-clause|Tracking the history of the now-deceased OpenAI Microsoft AGI clause (Simon Willison)]]: how the Microsoft–OpenAI deal defined AGI by contract, from a profits threshold to an expert panel, and how the April 2026 agreement made the clause moot.
+- Going further: [[../Lenses/morris-levels-of-agi-for-operationalizing-progress-on-the-path-to-agi|Levels of AGI for Operationalizing Progress on the Path to AGI (Morris et al., Google DeepMind)]]: a technical paper. Section 2 reviews nine earlier definitions of AGI, and section 4 (Table 1) sets out levels of performance and generality.
 
 ## Tests
 #### Question: Open
