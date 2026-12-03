@@ -46,7 +46,7 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 For the next 6 weeks you will spend between 10 and 40 hours per week on this course. How much time you will spend depends on your availability and prior knowledge. If for any reason you are not able to reach 10 hours per week, please reach out to us, and we will try to find a solution for you.
 
-{++{"author":"Steven","timestamp":1796246850003}@@We designed this course to avoid wasting your time++}{--{"author":"Steven","timestamp":1796246849284}@@One of our main requirements when building this course was that this program doesn't waste your time--}. So you can to enable you to skip what you already know, and focus on what is new to you. We therefore built every week of this course on 3 levels:
+{++{"author":"Steven","timestamp":1796246850003}@@We designed this course to avoid wasting your time++}{--{"author":"Steven","timestamp":1796246849284}@@One of our main requirements when building this course was that this program doesn't waste your time--}. {~~{"author":"Steven","timestamp":1796246995126}@@We don't want to make you read about things you already know, but rather spend your time on what you cannot do yet.~>So we wanted to enable you to skip what you already know, and focus on what is new to you.~~} We therefore built every week of this course on 3 levels:
 
 ![The three levels of Unit 1 in the course sidebar](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-three-levels.png)
 
