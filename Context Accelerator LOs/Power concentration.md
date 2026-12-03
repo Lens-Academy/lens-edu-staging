@@ -54,11 +54,11 @@ That summary described the three routes in general terms. In the next lens, the 
 
 - [[../Lenses/AIF - CEO Takeover Scenario|How an AI company CEO could quietly take over the world]]
 
-Each route in the report is a coup, in which a small group sets out to seize power. Rulers could also stop needing people without anyone planning a coup. Luke Drago and Rudolf Laine call this the intelligence curse. Countries that live off oil rather than their citizens' work tend to treat those citizens badly, because the state's income no longer depends on them. Drago and Laine ask what happens when AI makes a state's income independent of its citizens in the same way. If you haven't met this idea, their two opening sections explain it.
+Each route in the Forethought report was a coup, in which a small group sets out to seize power. Rulers could also stop needing people without anyone planning a coup. Luke Drago and Rudolf Laine call this the intelligence curse. Countries that live off oil rather than their citizens' work tend to treat those citizens badly, because the state's income no longer depends on them. Drago and Laine ask what happens when AI makes a state's income independent of its citizens in the same way. The next lens is the two opening sections of their essay. Read it if you haven't met this idea.
 
 - [[../Lenses/C-Acc L3 M1 - The intelligence curse (optional, card draft)|The intelligence curse]]
 
-The coups and the intelligence curse both depend on AI doing work that people used to do. Rulers who no longer need that work no longer need people to go along with them. If you want the whole picture, Rose Hadshar's profile for 80,000 Hours puts the power grabs, the economic forces and a third route, interference with what people know and believe, side by side. Read it up to the end of "Epistemic interference".
+The coups and the intelligence curse both depend on AI doing work that people used to do. Rulers who no longer need that work no longer need people to go along with them. The last lens, Rose Hadshar's profile for 80,000 Hours, puts the power grabs, the economic forces and a third route, interference with what people know and believe, side by side. If you want the whole picture, read it up to the end of "Epistemic interference".
 
 - [[../Lenses/hadshar-extreme-power-concentration|Extreme power concentration]]
 
