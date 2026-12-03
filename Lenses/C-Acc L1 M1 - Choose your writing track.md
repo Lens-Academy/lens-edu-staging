@@ -13,6 +13,8 @@ Over the course of six weeks, you will develop a piece of writing that you can p
 
 <callout tone="amber">
 This exercise is optional during the beta launch of the Context Accelerator. We plan to make it a required part of the programme next year.
+
+For this cohort, the only requirement is to answer the two questions at the bottom of this page.
 </callout>
 
 \## Why this is useful
@@ -32,9 +34,7 @@ Even an excellent idea cannot receive recognition if nobody encounters it. This 
 
 \### Track 1. My learning journey
 
-*Consolidate your understanding of the course and practise explaining AI safety ideas.*
-
-<callout title="About this track" collapse="closed">
+<callout title="Consolidate your understanding of the course and practise explaining AI safety ideas." collapse="closed">
 Each week, you will select an aspect of AI safety covered in the course and explain your understanding of it.
 
 By the end of the course, you will have a post that captures what you have learnt. Writing it will give you practice in explaining AI safety ideas and provide a concrete demonstration of aspects of AI safety you understand and to what depth. [This](https://www.lesswrong.com/posts/prak4LtzAoLFPwcMy/summary-of-ml-safety-course) is a [common](https://www.lesswrong.com/w/cs-2881r) [practice](https://forum.effectivealtruism.org/posts/ALSvmbmvmoubLvH2L/null) in the AI safety [community](https://www.lesswrong.com/posts/qovWG7EmYBzcea9Mh/ml4good-ai-safety-bootcamp-experience-report), and it may be worth developing the habit of writing such posts after every course, internship or fellowship you complete.
