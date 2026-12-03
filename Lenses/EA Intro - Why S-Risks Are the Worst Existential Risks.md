@@ -6,5 +6,5 @@ tags:
   - work-in-progress
 ---
 
-#### {--{"author":"Luc's AI","timestamp":1796302191097}@@Article--}{++{"author":"Luc's AI","timestamp":1796302191097}@@Video++}
-source:: {--{"author":"Luc's AI","timestamp":1796302191097}@@[[../articles/daniel-why-s-risks-are-worst]]--}{++{"author":"Luc's AI","timestamp":1796302191097}@@[[../video_transcripts/effective-altruism-s-risks-why-they-are-the-worst-existential-risks-and-how-to-prevent-them-max-daniel]]++}
+#### Video
+source:: [[../video_transcripts/effective-altruism-s-risks-why-they-are-the-worst-existential-risks-and-how-to-prevent-them-max-daniel]]
