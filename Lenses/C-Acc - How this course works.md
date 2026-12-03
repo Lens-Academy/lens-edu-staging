@@ -84,7 +84,7 @@ The 10 to 40 hours per week break down in the following ways:
 - 2h core level 1 exercise
 - 3h extra level 1 exercise (optional but highly recommended)
 - 2h group meeting
-- 1-20h level 2 (depends on how much context you br)
+- 1-20h level 2 (depends on how much context you bring into this course)
 - 1-20h level 3
 
 \### The topics
