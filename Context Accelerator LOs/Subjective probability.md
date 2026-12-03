@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796339413560}@@Understand the idea of probabilities as degrees of belief. Be able to interpret what people mean by "a 10% risk of AI catastrophe", and be aware of ways such a claim could be misread.
 
-Probabilities are a 
+Probabilities are a mathematical structure that can
 
 ++}Understand probabilities as degrees of belief. Then you can read an estimate like "a 10% risk of AI catastrophe" for what it is: a statement of someone's uncertainty, not a frequency that someone has measured. Be able to say what such a number claims and what it doesn't, and to correct the common ways people misread it.
 
