@@ -51,6 +51,7 @@ An AI system can fail because it cannot do a task, or because it competently pur
 - [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
 The next lens is a short Google DeepMind talk with examples of both kinds. Robots falling over are a capability failure. The boat race, a sycophantic chatbot and a coding agent that writes easy tests show a system competently pursuing the wrong goal. Watch it if you're unsure which failures come from alignment and which from capability.
+
 - Optional: [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]
 
 Capability is about what a system can do. Alignment is about what it tries to do. In practice, the two kinds of failure can be hard to tell apart.
