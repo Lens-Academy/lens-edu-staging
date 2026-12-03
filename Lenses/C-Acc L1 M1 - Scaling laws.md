@@ -29,6 +29,8 @@ When you're training an AI model, you give it some data, let it learn, and then 
 
 You could run the experiments and find out. And when researchers did, they discovered the models' prediction errors often decreased in remarkably regular ways. Regular enough that you could fit a simple mathematical equation to the results. And once you had that equation, you could make predictions about models you hadn't even built yet.
 
+
+
 That's what scaling laws are: empirical mathematical relationships that tell us how a model's property such as loss changes as we change the resources used to build or run it. They don't tell us everything a future model will be capable of (they just can’t by the very nature of these laws), and they don't guarantee that the same patterns will continue forever. But they give us something quite handy: a way to make quantitative predictions about the effects of scaling up AI.
 
 If you're not familiar with the concept, this [short article](https://aisafety.info/questions/7750/What-are-scaling-laws) is a good place to start. For a more detailed explanation, see the [chapter on scaling laws](https://www.aisafetybook.com/textbook/scaling-laws) from Dan Hendrycks' textbook *Introduction to AI Safety, Ethics, and Society* or this [video from the Welch Lab](https://www.youtube.com/watch?v=5eqRuVp65eY).
