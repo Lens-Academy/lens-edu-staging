@@ -2,7 +2,7 @@
 id: '55c53515-8415-4fe4-b846-873ace5cc2e3'
 title: "8.2 Running a mixed-level group"
 tldr: "Participants move through three levels at their own pace, so your group arrives at different points. Aim the meeting at Level 1, let the people who went deeper add without leading, and be able to do this week's Level 1 learning outcomes yourself."
-summary_for_tutor: "Module 8 lens 2. Explains the three levels of the Context Accelerator and learning outcomes, aiming the meeting at Level 1, ways to bring in Levels 2-3 without leaving anyone out, a pre-meeting check of the levels with a backup plan, and how well the facilitator needs to know this week's Level 1 (must be able to do its learning outcomes; must recognise the key ideas from Levels 2-3; check by trying each outcome). Ends with a practice in chat with the Tutor: two people did Level 3, four did only Level 1; the facilitator writes their introduction and the Tutor gives feedback."
+summary_for_tutor: "Module 8 lens 2. Explains the three levels of the Context Accelerator and learning outcomes, aiming the meeting at Level 1, ways to bring in Levels 2-3 without leaving anyone out, that levels are for closing gaps, not for finishing, a pre-meeting check of the levels (whatever the levels, follow the meeting doc), and how well the facilitator needs to know this week's Level 1 (must be able to do its learning outcomes; must recognise the key ideas from Levels 2-3; check by trying each outcome). Ends with a practice in chat with the Tutor: two people did Level 3, four did only Level 1; the facilitator writes their introduction and the Tutor gives feedback."
 duration_minutes: 25
 authors:
   - Olga+Claude
@@ -19,7 +19,7 @@ In earlier courses everyone read the same thing before the meeting. In the Conte
 - **Level 1** is the core. The meeting is built on it.
 - **Levels 2 and 3** go deeper. They are optional, and we encourage people to do them.
 
-The aim isn't to finish a level, it's to close gaps. Someone who has been in the field for a while may skip what they already know, and never "finish" Level 1. That's fine.
+Participants use the levels to close their gaps. Someone who has been in the field for a while may skip what they already know, and never "finish" Level 1. That's fine.
 
 Each part of a level opens with its **learning outcomes**: what a participant should be able to do. The lessons that follow teach it. Participants read about this in the Context Accelerator lesson *How this course works*.
 
