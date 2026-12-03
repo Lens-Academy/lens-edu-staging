@@ -18,13 +18,13 @@ content::
 |---|---|---|
 | Before the meeting | Go through the 5-minute checklist (8.4). | A group at different levels (8.2). |
 | Written start (~10 min) | Start about 10 seconds after the hour: everyone writes in the meeting doc about the week's reading. Keep it moving. | Latecomers: they just join in writing. |
-| Your introduction (~3 min) | Why we're here today, and what we'll do, in your own words, not read from the doc. Set the tone. | — |
+| Your introduction (~3 min) | Why we're here today, what we'll do, and the discussion norms (4.2), in your own words, not read from the doc. Set the tone. | — |
 | Goals (~7 min) | Participants read the session's intended results and write one or two personal goals. | Goals that are vague: ask "How will you know you got there?" |
 | The case (~40 min) | Split into teams the way that suits the group. Open the rooms, visit each one, keep the time. | A team that's stuck or off track; a team that finishes early. |
 | Break (10 min) | Announce it, and end it on time. | — |
 | Presentations and discussion (~30 min) | About 10 minutes per team: 3 to present, 7 to discuss. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
-| Reflection (~20 min) | Written first (~5), then aloud (~15). Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
-| Feedback form (last minute) | Send the link about a minute before the end. People fill it in after the meeting; it records attendance. | — |
+| Reflection (~15 min) | Remind the group of the norms. Written first (~5), then aloud (~10). Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
+| Feedback form (~5 min) | Share the link and give people time to fill it in. It records attendance. | Running late: the form's 5 minutes stay. |
 
 \## Running the case
 The meeting doc for each week has the case, the steps and the timings. Here is what stays the same every week.
@@ -41,6 +41,7 @@ The meeting doc for each week has the case, the steps and the timings. Here is w
 The most important part of the meeting. Give it its full time, and don't let the presentations eat into it.
 
 What do people now think about the question, and how do they reason about it? Watch the reasoning: it matters more than the conclusion. People also look back at their own goals: how far did this meeting move them, and what has changed for them since the start?
+Before it starts, remind the group of the discussion norms (4.2).
 
 The order:
 1. **In writing (~5 min).** Everyone writes in the meeting doc on their own: progress towards their goal, how their views changed, what was most valuable. Each person forms their own view before hearing the others.
