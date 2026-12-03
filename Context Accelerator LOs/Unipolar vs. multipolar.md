@@ -75,7 +75,7 @@ Whether one project could get that far ahead depends on how fast it pulls away a
 
 A unipolar world puts everything on one actor's goals. A multipolar world avoids that, but it brings risks of its own: races that wear away safety, and conflict between powers armed with AI.
 
-- Optional: [[../Lenses/critch-what-multipolar-failure-looks-like-and-robust-agent-agnostic-processes-raaps|What Multipolar Failure Looks Like (LessWrong)]]: Andrew Critch's stories of catastrophe among many actors with AI and no single villain, where competition squeezes out human control or deterrence tips into war. More advanced; read the "Production Web" and "Flash War" stories.
+- Going further: [[../Lenses/critch-what-multipolar-failure-looks-like-and-robust-agent-agnostic-processes-raaps|What Multipolar Failure Looks Like (LessWrong)]]: Andrew Critch's stories of catastrophe among many actors with AI and no single villain, where competition squeezes out human control or deterrence tips into war. More advanced; read the "Production Web" and "Flash War" stories.
 
 ## Tests
 #### Question: Choice

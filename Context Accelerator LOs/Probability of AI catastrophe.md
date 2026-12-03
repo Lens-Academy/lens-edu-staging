@@ -64,9 +64,9 @@ One way out is to ask more exact questions. In the next lens, Paul Christiano gi
 
 - [[../Lenses/paulfchristiano-my-views-on-doom|My views on "doom" (LessWrong)]]
 
-One person's numbers say little about what the field thinks. Surveys ask many AI researchers the same question. The next lens reports the latest large survey of published AI researchers, whose answers for human extinction or permanent loss of power averaged 18%.
+One person's numbers say little about what the field thinks. Surveys ask many AI researchers the same question. The next lens reports the latest large survey of published AI researchers, whose answers for human extinction or permanent loss of power averaged 18%. Read it if these surveys are new to you.
 
-- [[../Lenses/impacts-what-did-ai-researchers-think-at-the-end-of-2024|What did AI researchers think at the end of 2024? (AI Impacts)]]
+- Optional: [[../Lenses/impacts-what-did-ai-researchers-think-at-the-end-of-2024|What did AI researchers think at the end of 2024? (AI Impacts)]]
 
 AI researchers are not the only people who forecast. In a 2022 tournament, superforecasters, people with a record of accurate predictions, put the chance of AI causing extinction by 2100 at about 0.4%; experts in the field put it at about 3%. In the next lens, Scott Alexander describes the tournament and why months of debate didn't close the gap. Read it up to "Breaking Down the AI Estimate".
 
