@@ -54,15 +54,21 @@ https://www.youtube.com/shorts/pO0onulviKc
 The belief that more compute will keep buying more capable AI drives much of the AI industry's spending, and many of the arguments that powerful AI could come soon. If you know what that belief rests on, you can weigh those arguments and make sense of news that scaling has slowed.
 
 ## Lenses
-Read Leveraging Scale for the key ideas. If you're unsure how labs now scale beyond pretraining, or whether pretraining has slowed, add Section I, parts 1 to 3, of the 80,000 Hours guide. The rest are optional; if compute-optimal training feels abstract, try the Chinchilla piece, though its numbers are from 2022.
+AI models have become more capable mostly by growing: more compute, more data and more parameters. Scaling laws describe how a model's performance improves as these grow. Start with the next lens: a chapter of the AI Safety Atlas on Sutton's bitter lesson, what scaling laws measure, and the versions of the scaling hypothesis. It also explains why scaling laws are observed patterns rather than laws of nature.
 
-- [[../Lenses/AI Safety Atlas - Capabilities - Leveraging Scale|Leveraging Scale]]: Sutton's bitter lesson, what scaling laws measure and why they are observed patterns rather than laws of nature, Chinchilla's roughly 20 tokens per parameter, and the strong, weak and "scale plus tools" versions of the scaling hypothesis (20 min).
-- [[../Lenses/todd-the-case-for-agi-by-2030|When will AGI arrive? (80,000 Hours)]]: the three ways labs now scale (pretraining, reinforcement learning for reasoning, and letting models think longer), and the case that pretraining slowed because newer drivers took over rather than because it stopped working; read Section I, parts 1 to 3 (October 2026, 15 min).
-- [[../Lenses/incompleteideas-the-bitter-lesson|The Bitter Lesson (Rich Sutton)]]: the original essay arguing from 70 years of AI history that general methods using more computation beat built-in human knowledge (March 2019, 5 min).
-- [[../Lenses/intelligence-deep-dive-two-the-scaling-era|The Scaling Era (AI100)]]: a more sceptical view from Stanford's AI100 panel: scaling laws predict loss well but real-world abilities less reliably, and the scaling era may be ending; read the opening and the last section, "Scaling and the Future of AI" (5 min).
-- [[../Lenses/ord-how-well-does-rl-scale|How Well Does RL Scale? (Toby Ord)]]: the case that reinforcement learning turns compute into capability far less efficiently than pretraining did, leaving inference compute as the main lever, with rising costs per use (October 2025, 10 min).
-- [[../Lenses/AIF2 - Scaling Laws|Chinchilla's Wild Implications]]: nostalgebraist's walk through the Chinchilla scaling law, showing why 2022's largest models had too many parameters for their data, and whether we are running out of text; more technical, with 2022 numbers (15 min).
-- [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI scaling continue through 2030?]] %% Noah's CG list 🟢 %%
+- [[../Lenses/AI Safety Atlas - Capabilities - Leveraging Scale|Leveraging Scale]]
+
+That chapter was mostly about scaling up pretraining. Labs now scale in three ways: pretraining, reinforcement learning for reasoning, and letting models think longer. In the next lens, a guide from 80,000 Hours describes all three. It argues that pretraining slowed because newer drivers took over, not because it stopped working. Read it if you're unsure how labs now scale beyond pretraining, or whether pretraining has slowed. Read Section I, parts 1 to 3.
+
+- Optional: [[../Lenses/todd-the-case-for-agi-by-2030|When will AGI arrive? (80,000 Hours)]]
+
+So scaling laws are patterns people have observed, not guarantees, and labs now scale in more than one way.
+
+- Going further: [[../Lenses/incompleteideas-the-bitter-lesson|The Bitter Lesson (Rich Sutton)]]: the original essay. It argues from 70 years of AI history that general methods that use more computation beat built-in human knowledge.
+- Going further: [[../Lenses/intelligence-deep-dive-two-the-scaling-era|The Scaling Era (AI100)]]: a more sceptical view from Stanford's AI100 panel. Scaling laws predict loss well but real-world abilities less reliably, and the scaling era may be ending. Read the opening and the last section, "Scaling and the Future of AI".
+- Going further: [[../Lenses/ord-how-well-does-rl-scale|How Well Does RL Scale? (Toby Ord)]]: the case that reinforcement learning turns compute into capability far less efficiently than pretraining did. That leaves inference compute as the main lever, with rising costs per use.
+- Going further: [[../Lenses/AIF2 - Scaling Laws|Chinchilla's Wild Implications]]: if compute-optimal training feels abstract, nostalgebraist walks through the Chinchilla scaling law. He shows why 2022's largest models had too many parameters for their data, and asks whether we are running out of text. More technical, and its numbers are from 2022.
+- Going further: [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI scaling continue through 2030?]] %% Noah's CG list 🟢 %%
 
 ## Tests
 #### Question: Open
