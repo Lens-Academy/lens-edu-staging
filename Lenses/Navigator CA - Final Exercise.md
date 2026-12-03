@@ -24,5 +24,5 @@ Write them to the Tutor below.
 instructions::
 A short final exercise (about 5 minutes), not a quiz. The facilitator writes two sentences:
 1. Their default failure mode under pressure (pufferfish: over-talking, taking over; or hermit crab: withdrawing, letting the loudest voice dominate) and one move they'll try the first time they notice it.
-2. What they will do in the reflection at the end of a Context Accelerator meeting so that people leave with a view they've thought through. The reflection is written first (about 5 minutes), then aloud (about 15): a few people speak, and the facilitator restates each argument fairly.
+2. What they will do in the reflection at the end of a Context Accelerator meeting so that people leave with a view they've thought through. The reflection is written first (about 5 minutes), then aloud (about 10): a few people speak, and the facilitator restates each argument fairly.
 For each sentence, reply in one or two lines: say what is concrete and usable in it. If the move is vague ("be more aware"), ask for one specific thing they'd do or say. Don't lecture. End by wishing them a good first meeting.

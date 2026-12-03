@@ -50,7 +50,7 @@ content::
 
 \## After the meeting
 - Fill in the facilitator survey the Tutor sends about 90 minutes after the start (M1).
-- Check attendance on the Group panel and fix what Zoom missed (M1).
+- If someone says their attendance is wrong, point them to the Tutor (M1).
 - Post in #nav-team what worked and what didn't (M8).
 - After a hard session, look after yourself (M6).
 
