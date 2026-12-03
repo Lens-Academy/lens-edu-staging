@@ -13,7 +13,7 @@ tags: [wip]
 content::
 \## Six units
 
-1. Importance of AI
+1. Views on AI and its risks
 2. What success looks like
 3. Understanding the problem
 4. Research agendas and their theories of change

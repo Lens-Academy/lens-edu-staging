@@ -1,6 +1,6 @@
 ---
 id: '1984a053-77c5-45ef-a311-7b450b09f462'
-title: "Different views on AI and associated risks"
+title: "Perspectives and disagreements"
 reading_minutes: 27
 tutor_minutes: 0
 tags:
