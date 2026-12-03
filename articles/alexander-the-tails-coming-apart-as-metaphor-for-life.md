@@ -1,7 +1,7 @@
 ---
 title: "The Tails Coming Apart As Metaphor For Life"
 author:
-  - "Scott Alexander"
+  - "[Scott Alexander](https://www.astralcodexten.com/)"
 author_url:
   - "https://www.astralcodexten.com/"
 source_url: "https://www.lesswrong.com/posts/asmZvCPHcB4SkSCMW/the-tails-coming-apart-as-metaphor-for-life"
