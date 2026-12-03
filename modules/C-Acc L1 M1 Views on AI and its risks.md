@@ -1,11 +1,11 @@
 ---
 id: '36cff6e6-6180-4ab1-9c24-dcd538c90fc6'
 slug: c-acc-m1-lvl1
-title: "Level 1: Importance of AI"
+title: "Level 1: Views on AI and its risks"
 tags:
   - wip
 ---
-# Submodule: 1.1 Different views on AI and associated risks
+# Submodule: 1.1 Perspectives and disagreements
 slug:: m1-1-different-views
 
 ## Learning Outcome:
@@ -29,7 +29,7 @@ source:: [[../Learning Outcomes/Scope of scaling laws]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Scaling laws]]
 
-# Submodule: 1.3 Recursive {--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796233600117}@@Self-Improvement in Theory and Practice--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796233600117}@@self-improvement and intelligence explosion++}
+# Submodule: 1.3 {--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796298181455}@@Recursive Self-Improvement in Theory and Practice--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796298181455}@@RSI and intelligence explosion++}
 slug:: m1-3-rsi-in-theory-and-practice
 
 ## Learning Outcome:
