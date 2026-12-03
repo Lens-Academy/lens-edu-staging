@@ -61,7 +61,7 @@ Every learning outcome consists of:
 3. A set of **resources and exercises** that teach this outcome{++{"author":"Steven","timestamp":1796247164572}@@.++}
 4. A set of about 8 to 12 **questions** that test for this outcome{++{"author":"Steven","timestamp":1796247165360}@@.++}
 
-You stay with an outcome until you are certain that you {++{"author":"Steven","timestamp":1796247223836}@@can ++}pass it. In some cases, this means that you move on immediately after reading the description{--{"author":"Steven","timestamp":1796247242534}@@ (not wasting your time studying things you already know)--}. In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
+You stay with an outcome until you are certain that you pass it. In some cases, this means that you move on immediately after reading the description (not wasting your time studying things you already know). In most other cases, you can use the resources and exercises to build your knowledge, and the tests to assess how well you are doing.
 
 \### Active recall
 
