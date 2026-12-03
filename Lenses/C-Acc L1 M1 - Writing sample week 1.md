@@ -17,6 +17,18 @@ Aim for two to four paragraphs (approximately 150–500 words). Your response sh
 Please do not use LLMs to generate, rewrite, or develop your response. You may use them to translate your own writing from another language.
 
 **Tip:** If you find it easier to articulate your thoughts aloud than in writing, try recording or dictating your response first.
+
+<callout title="How much time should you spend on this exercise?">
+There is no precise time estimate for a writing exercise like this. It depends on the topic you choose, your background, how much additional research you need to do to produce an answer you are satisfied with, and how interested you are in the question. Some days, writing simply comes more easily than others.
+
+However, here are two guidelines to help you plan your time:
+
+- **1–3 hours:** this is how much time people typically spend on exercises of this kind.
+- **Under 30 minutes:** if you spend less than 30 minutes from reading the assignment to submitting your answer, you are unlikely to produce material you can reuse in your final post.
+
+And one rule we strongly encourage you to follow:
+
+**If you have spent three hours on the exercise and are still unhappy with the result, stop and submit what you have.** You can include a note explaining what you are still dissatisfied with, if you wish.
 </callout>
 
 **Your track:** <answer id="f35ff06e-438d-4ae0-bb4f-764f2dfa789a">not chosen yet. You can choose one in "Prepare a writing sample".</answer>
