@@ -11,7 +11,7 @@ Worksheet: [[Elevator Public Comm Skills Training]]
 - **What:** a 60-minute optional activity for Context Accelerator participants, run by our facilitators. 2 to 20 participants.
 - **The question:** "What is this AI safety thing you are working on?" Participants not yet in the field talk about what they want to work on.
 - **Learning outcomes:**
-    - Explain your AI safety work to someone unfamiliar with the field.
+    {>>{"author":"Olga Mo","timestamp":1796323867462}@@like a neighbour<<}- Explain your AI safety work to someone unfamiliar with the field.
     - Adapt the level of detail to the time available.
     - Identify which parts of your explanation are essential and which can be omitted.
 - **Shape:**
