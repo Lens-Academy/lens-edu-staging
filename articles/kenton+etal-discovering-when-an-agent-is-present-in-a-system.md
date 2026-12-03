@@ -2,12 +2,12 @@
 title: "Discovering when an agent is present in a system"
 source_url: "https://deepmind.google/blog/discovering-when-an-agent-is-present-in-a-system/"
 author:
-  - "Zachary Kenton"
-  - "Ramana Kumar"
-  - "Sebastian Farquhar"
-  - "Jonathan Richens"
-  - "Matt MacDermott"
-  - "Tom Everitt"
+  - "[Zachary Kenton](https://www.lesswrong.com/users/zac-kenton)"
+  - "[Ramana Kumar](https://www.lesswrong.com/users/ramana-kumar)"
+  - "[Sebastian Farquhar](https://sebastianfarquhar.com)"
+  - "[Jonathan Richens](https://www.lesswrong.com/users/jonathan-richens)"
+  - "[Matt MacDermott](https://mattmacdermott.com/)"
+  - "[Tom Everitt](https://www.tomeveritt.se/)"
 author_url:
   - "https://www.lesswrong.com/users/zac-kenton"
   - "https://www.lesswrong.com/users/ramana-kumar"
