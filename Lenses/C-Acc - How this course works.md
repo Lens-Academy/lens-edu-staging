@@ -73,9 +73,9 @@ We recommend starting every learning session by going through the questions that
 
 \### Context exam
 
-Once you have the context, we want to help you show it to the world. For this signal to mean something we will give you the opportunity to do our context exam once you finished the course. This exam will consist of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
+Once you have the context, we want to help you show it to the world. For this signal to mean something we will give you the opportunity to do our context exam once you finished the course. This exam will consist of a bunch of the questions you already encountered when studying the learning outcomes and did your active recall.
 
-Some of you might not be able to finish all of levels 2 and 3 every week because of time constraints. While we hope you will find the time, we understand, and you can spend the weeks after the course to catch up until you feel confident that you know all of them and can pass the exam.
+Some of you might not be able to finish all of levels 2 and 3 every week because of time constraints. While we hope you will find the time, we understand, and you can spend the weeks after the course going through them to improve your grade on the exam.
 
 \### Time allocation
 
@@ -104,6 +104,7 @@ Besides the meetings, you can join optional activities with people from your coh
 
 - 1-on-1 conversations
 - lightning talks
+- workshopts
 - mastermind groups (small groups that meet regularly to help each other with their goals)
 - Q&A sessions with our teaching assistants (TAs)
 	- TAs are people who have spent even more time AI-safety than your navigator has. You can come to them with your most difficult questions or to get additional advice.
