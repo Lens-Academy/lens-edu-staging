@@ -104,7 +104,8 @@ Besides the meetings, you can join optional activities with people from your coh
 
 - 1-on-1 conversations
 - lightning talks
-- workshopts
+- workshop
+- elevator pitch training
 - mastermind groups (small groups that meet regularly to help each other with their goals)
 - Q&A sessions with our teaching assistants (TAs)
 	- TAs are people who have spent even more time AI-safety than your navigator has. You can come to them with your most difficult questions or to get additional advice.
