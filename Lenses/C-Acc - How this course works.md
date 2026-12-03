@@ -95,7 +95,7 @@ You can find the topics for each week in the sidebar of this course.
 
 \### Your group
 
-Each week you meet your group for two hours. A facilitator runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
+You will be matched into a group of 6 to 12 other learners. Each week you meet your group for two hours. A facilitator (someone who already has AI-safety context and was trained by us to lead groups) runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
 
 \### Optional activities
 
