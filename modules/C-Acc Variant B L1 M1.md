@@ -9,7 +9,7 @@ tags:
 slug:: 1-1-different-views-on-ai-and-associated-risks
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Different views on AI and associated risks]]
+source:: [[../Lenses/C-Acc L1 M1 - Perspectives and disagreements]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Representative text for each doctrine]]
@@ -26,7 +26,7 @@ source:: [[../Lenses/C-Acc L1 M1 - Scaling laws]]
 slug:: 1-3-recursive-self-improvement-in-theory-and-practice
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Recursive Self-Improvement in Theory and Practice]]
+source:: [[../Lenses/C-Acc L1 M1 - RSI and intelligence explosion]]
 
 
 # Submodule: 1.4 AI timelines

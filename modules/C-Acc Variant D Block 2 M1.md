@@ -20,7 +20,7 @@ slug:: how-fast-ai-is-moving
 source:: [[../Lenses/C-Acc L1 M1 - Scaling laws]]
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Recursive Self-Improvement in Theory and Practice]]
+source:: [[../Lenses/C-Acc L1 M1 - RSI and intelligence explosion]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - AI timelines]]

@@ -15,7 +15,7 @@ source:: [[../Learning Outcomes/Three doctrines on AI's future]]
 source:: [[../Learning Outcomes/Disagreement in a pre-paradigmatic field]]
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Different views on AI and associated risks]]
+source:: [[../Lenses/C-Acc L1 M1 - Perspectives and disagreements]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Representative text for each doctrine]]
@@ -36,7 +36,7 @@ slug:: m1-3-rsi-in-theory-and-practice
 source:: [[../Learning Outcomes/Recursive self-improvement risks]]
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Recursive Self-Improvement in Theory and Practice]]
+source:: [[../Lenses/C-Acc L1 M1 - RSI and intelligence explosion]]
 
 # Submodule: 1.4 AI timelines
 slug:: m1-4-ai-timelines
