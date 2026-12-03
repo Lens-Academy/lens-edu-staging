@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796339413560}@@Understand that probabilities can express degrees of belief. Be able to interpret what people mean by "a 10% risk of AI catastrophe"++}Understand probabilities as degrees of belief. Then you can read an estimate like "a 10% risk of AI catastrophe" for what it is: a statement of someone's uncertainty, not a frequency that someone has measured. Be able to say what such a number claims and what it doesn't, and to correct the common ways people misread it.
+{++{"author":"Steven","timestamp":1796339413560}@@Understand that probabilities can express degrees of belief. Be able to interpret what people mean by "a 10% risk of AI catastrophe", and ++}Understand probabilities as degrees of belief. Then you can read an estimate like "a 10% risk of AI catastrophe" for what it is: a statement of someone's uncertainty, not a frequency that someone has measured. Be able to say what such a number claims and what it doesn't, and to correct the common ways people misread it.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what it means to treat a probability as a degree of belief, and how that differs from a frequency measured over many repeated cases.
