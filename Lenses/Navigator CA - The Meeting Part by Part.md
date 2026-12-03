@@ -46,8 +46,8 @@ Before it starts, remind the group of the discussion norms (4.2).
 
 The order:
 1. **In writing (~5 min).** Everyone writes in the meeting doc on their own: progress towards their goal, how their views changed, what was most valuable. Each person forms their own view before hearing the others.
-2. **Aloud (~15 min).** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
-3. **The feedback form.** About a minute before the end, send the link. People fill it in after the meeting. It also records their attendance.
+2. **Aloud (~10 min).** A few people say what they think. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
+3. **The feedback form (~5 min).** Everyone fills it in at the meeting. It also records their attendance. Keep these 5 minutes even if the meeting runs late.
 
 People who said out loud that the meeting was useful come to the next one more engaged.
 
