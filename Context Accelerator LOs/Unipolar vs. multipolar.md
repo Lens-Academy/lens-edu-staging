@@ -69,9 +69,9 @@ The Atlas called the single actor of a unipolar world a singleton. In the next l
 
 - [[../Lenses/bostrom-what-is-a-singleton-a-world-order-with-a-single-decision-making-agency|What is a Singleton? (Nick Bostrom)]]
 
-Whether one project could get that far ahead depends on how fast it pulls away and how well it keeps its lead to itself. Bostrom calls such a lead a decisive strategic advantage. The next lens summarises his chapter on it, with Paul Christiano's reply that technology usually spreads too fast for one group to pull ahead. Read the summary and "Another view".
+Whether one project could get that far ahead depends on how fast it pulls away and how well it keeps its lead to itself. Bostrom calls such a lead a decisive strategic advantage. The next lens summarises his chapter on it, with Paul Christiano's reply that technology usually spreads too fast for one group to pull ahead. If the term is new to you, read the summary and "Another view".
 
-- [[../Lenses/katjagrace-superintelligence-7-decisive-strategic-advantage|Superintelligence 7: Decisive strategic advantage (LessWrong)]]
+- Optional: [[../Lenses/katjagrace-superintelligence-7-decisive-strategic-advantage|Superintelligence 7: Decisive strategic advantage (LessWrong)]]
 
 A unipolar world puts everything on one actor's goals. A multipolar world avoids that, but it brings risks of its own: races that wear away safety, and conflict between powers armed with AI.
 
