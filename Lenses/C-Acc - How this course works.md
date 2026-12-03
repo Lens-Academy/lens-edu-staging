@@ -73,7 +73,7 @@ We recommend starting every learning session by going through the questions that
 
 \### Context exam
 
-Once you have the context, we want to help you show it to the world. For this signal to mean something we are currenThe problem is that just finishing the course This exam will consist of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
+Once you have the context, we want to help you show it to the world. For this signal to mean something we The problem is that just finishing the course This exam will consist of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
 
 Some of you might not be able to finish all of levels 2 and 3 every week because of time constraints. While we hope you will find the time, we understand, and you can spend the weeks after the course to catch up until you feel confident that you know all of them and can pass the exam.
 
