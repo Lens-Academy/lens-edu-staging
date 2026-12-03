@@ -2,7 +2,7 @@
 title: "How it feels to have your mind hacked by an AI"
 source_url: https://www.lesswrong.com/posts/9kQFure4hdDmRBNdH/how-it-feels-to-have-your-mind-hacked-by-an-ai
 author:
-  - "blaked"
+  - "[blaked](https://www.lesswrong.com/users/blaked)"
 author_url:
   - "https://www.lesswrong.com/users/blaked"
 published: 2023-01-12
