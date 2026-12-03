@@ -75,7 +75,7 @@ AI researchers are not the only people who forecast. In a 2022 tournament, super
 So a figure depends on who you ask, what exactly you ask, and by when. Before you compare two numbers, check that they answer the same question.
 
 - Going further: [[../Lenses/IABIED - QA - AI Experts on Catastrophe|AI Experts on Catastrophe]]: Hinton, Bengio, Christiano, Kokotajlo, Hendrycks and others give their estimates in their own words, mostly offhand and with no time frame. Yudkowsky and Soares add why a single p(doom) number misleads.
-- Optional: [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: two prominent critics, Arvind Narayanan and Sayash Kapoor, argue that these numbers are too unreliable to guide policy at all. They look at both the tournament and the researcher surveys.
+- Going further: [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: two prominent critics, Arvind Narayanan and Sayash Kapoor, argue that these numbers are too unreliable to guide policy at all. They look at both the tournament and the researcher surveys.
 
 ## Tests
 #### Question: Choice
