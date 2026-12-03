@@ -7,7 +7,7 @@ reading_minutes: 2
 tutor_minutes: 0
 tags: [wip]
 ---
-%% Draft by Elias's AI (ready-93), 2 Dec 2026. Unit names follow the Level 1 module titles (the course file calls unit 1 "What AI Safety is", the module says "Importance of AI": pick one). Meeting timing per week and the 1-on-1 booking are not confirmed yet, so the text says only "each week". %%
+%% Draft by Elias's AI (ready-93), 2 Dec 2026. Unit names follow the Level 1 module titles. Meeting timing per week and the 1-on-1 booking are not confirmed yet, so the text says only "each week". %%
 
 #### Text
 content::

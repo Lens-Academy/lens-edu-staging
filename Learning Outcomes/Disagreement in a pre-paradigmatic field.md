@@ -7,4 +7,4 @@ tags: [wip]
 
 # Suggested Lenses:
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Different views on AI and associated risks]]
+source:: [[../Lenses/C-Acc L1 M1 - Perspectives and disagreements]]
