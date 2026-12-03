@@ -32,8 +32,6 @@ The only rule you need to follow:
 **If you have spent three hours on the exercise and are still unhappy with the result, stop and submit what you have.** You can include a note explaining what you are still dissatisfied with, if you wish.
 </callout>
 
-**Your track:** <answer id="f35ff06e-438d-4ae0-bb4f-764f2dfa789a">not chosen yet. You can choose one in "Prepare a writing sample".</answer>
-
 Open the box for your track below.
 
 <callout title="Track 1. My learning journey" tone="blue" collapse="closed">
