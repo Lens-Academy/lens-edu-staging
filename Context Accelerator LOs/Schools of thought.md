@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796340691950}@@Understand what clusters of views exist among those who have thought seriously about AI safety. Well-informed people disagree about AI timelines, takeoff speed, the difficulty of alignment, and the feasibility of coordination. Some have identified schools of thought, like the distinction between "uniformitarians" and "catastrophists".
+{++{"author":"Steven","timestamp":1796340691950}@@Understand what clusters of views exist among those who have thought seriously about AI safety. Well-informed people disagree about AI timelines, takeoff speed, the difficulty of alignment, and the feasibility of coordination. Some have identified different schools of thought, like the distinction between "uniformitarians" and "catastrophists".
 
 Being aware of the main divisions and traditions, what they disagree on, and why, helps you ++}Understand why well-informed people reach very different conclusions about how risky AI is and what to do about it. Be aware of the few questions on which their estimates mostly diverge: timelines, alignment difficulty, takeoff speed, and whether coordination can work. Be aware, too, of the schools of thought that form around different answers to these questions. They range from views on how the AI transition will go (catastrophist and uniformitarian) to the main strategic camps.
 
