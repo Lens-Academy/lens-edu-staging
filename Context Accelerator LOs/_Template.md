@@ -6,7 +6,8 @@ courses:
 ---
 %%
 How this file works
-- The file name is the idea's name. The first paragraph is the learning outcome.
+- The file name is the idea's name. Everything above the first ## heading is the learning outcome, as one text: what it is, why it matters, and how well to know it. Learners see all its paragraphs; from the paragraph that leads into the first list (e.g. "**Terms:**"), the rest folds behind "Show the full outcome". Text in %% %% is for authors only.
+- Framing video: a YouTube link alone on a line in the outcome text.
 - priority: high, medium or low. courses: the courses this idea belongs to.
 - Requires: ideas in this folder that must come first, one link per line. Leave the heading and no lines when there are none.
 - Helpful first: optional. Ideas that help but are not needed.
