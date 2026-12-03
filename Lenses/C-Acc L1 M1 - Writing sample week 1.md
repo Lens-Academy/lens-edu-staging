@@ -5,7 +5,7 @@ duration_minutes: 40
 tags:
   - wip
 ---
-%% Time estimate is provisional. A text about expected time (30 minutes to 3 hours) is still to be added. %%
+%% Time estimate is provisional. %%
 
 #### Text
 content::
@@ -17,6 +17,7 @@ Aim for two to four paragraphs (approximately 150–500 words). Your response sh
 Please do not use LLMs to generate, rewrite, or develop your response. You may use them to translate your own writing from another language.
 
 **Tip:** If you find it easier to articulate your thoughts aloud than in writing, try recording or dictating your response first.
+</callout>
 
 <callout title="How much time should you spend on this exercise?">
 There is no precise time estimate for a writing exercise like this. It depends on the topic you choose, your background, how much additional research you need to do to produce an answer you are satisfied with, and how interested you are in the question. Some days, writing simply comes more easily than others.
