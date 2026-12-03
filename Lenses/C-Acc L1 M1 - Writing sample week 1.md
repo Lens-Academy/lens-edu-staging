@@ -27,7 +27,7 @@ However, here are two guidelines to help you plan your time:
 - **1–3 hours:** this is how much time people typically spend on exercises of this kind.
 - **Under 30 minutes:** if you spend less than 30 minutes from reading the assignment to submitting your answer, you are unlikely to produce material you can reuse in your final post.
 
-And one rule we strongly encourage you to follow:
+The only rule you need to follow:
 
 **If you have spent three hours on the exercise and are still unhappy with the result, stop and submit what you have.** You can include a note explaining what you are still dissatisfied with, if you wish.
 </callout>
