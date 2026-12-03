@@ -86,6 +86,7 @@ The 10 to 40 hours per week break down in the following ways:
 - 2h group meeting
 - 1-20h level 2 (depends on how much context you bring into this course)
 - 1-20h level 3 (same as level 2)
+We 
 
 \### The topics
 
