@@ -66,15 +66,24 @@ If someone said "most AI experts think AI could cause human extinction", how wel
 People often ask what the experts think about AI risk, and the answer is easy to overstate or wave away. If you know what experts have actually said, and how much weight it can bear, you can answer honestly and weigh the evidence for yourself.
 
 ## Lenses
-Read the first two links, but only sections 2 and 5 of the survey paper; be aware that the survey was run in 2023. If the Existential Risk Persuasion Tournament is new to you, add the Scott Alexander post. The rest are optional; the last two include sceptical views.
+Since 2023, researchers and public figures have signed several open letters about AI risk. Start with the next lens: what the 2023 pause letter, the 2023 Statement on AI Risk and the 2025 Statement on Superintelligence each called for, and who signed each one.
 
-- [[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety|What open letters have been written about AI safety? (AISafety.info)]]: what the 2023 pause letter, the 2023 Statement on AI Risk and the 2025 Statement on Superintelligence each called for, and who signed each one (updated Nov 2026, 4 min).
-- [[../Lenses/grace-thousands-of-ai-authors-on-the-future-of-ai|Thousands of AI Authors on the Future of AI]]: the 2023 AI Impacts survey of researchers from six top AI venues, in the authors' own words: how the questions were asked, and why the answers need care (wording effects, AI researchers aren't trained forecasters, a 15% response rate). Read sections 2 and 5 (10 min).
-- [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]: Scott Alexander on the 2022 tournament where superforecasters and domain experts exchanged written arguments and stayed far apart on AI risk, and the possible reasons why; it predates ChatGPT (July 2023, 15 min).
-- [[../Lenses/heide-international-dialogues-on-ai-safety|International Dialogues on AI Safety (IDAIS)]]: the official summary of each dialogue between leading Western and Chinese scientists since 2023, from the Beijing "red lines" to the 2026 London statement, with links to the full statements (Apr 2026, 5 min).
-- [[../Lenses/international-ai-safety-report-2026-report-executive-summary|International AI Safety Report 2026: Executive Summary]]: the three-page summary of the government-backed expert assessment chaired by Yoshua Bengio, including its uncertainty about the pace of progress and its "evidence dilemma" for policymakers (Feb 2026, 5 min).
-- [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: two leading sceptics, Narayanan and Kapoor, argue that surveys, forecasts and personal estimates of AI extinction risk can't carry much weight, including why experts and superforecasters in the XPT stayed far apart (July 2024, 20 min).
-- [[../Lenses/Wikipedia Existential Risk|Existential risk from AI (Wikipedia)]]: who has endorsed the concern and the main sceptical arguments, from Ng, LeCun, and Gebru, Bender and Mitchell. Read only the Perspectives section, Endorsement and Skepticism (8 min).
+- [[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety|What open letters have been written about AI safety? (AISafety.info)]]
+
+A letter shows who agreed to sign it. A survey asks researchers directly. The next lens is the 2023 AI Impacts survey of researchers from six top AI venues, in the authors' own words. It shows how the questions were asked, and why the answers need care: wording changes them, AI researchers aren't trained forecasters, and only 15% replied. Read sections 2 and 5, and keep in mind that the survey was run in 2023.
+
+- [[../Lenses/grace-thousands-of-ai-authors-on-the-future-of-ai|Thousands of AI Authors on the Future of AI]]
+
+In a 2022 tournament, superforecasters and domain experts exchanged written arguments about AI risk and still stayed far apart. In the next lens, Scott Alexander describes the tournament and the possible reasons for the gap. It was written before ChatGPT. Read it if the Existential Risk Persuasion Tournament is new to you.
+
+- Optional: [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]
+
+So letters, surveys and forecasts each show a different part of what experts think, and they don't all agree.
+
+- Going further: [[../Lenses/heide-international-dialogues-on-ai-safety|International Dialogues on AI Safety (IDAIS)]]: the official summary of each dialogue between leading Western and Chinese scientists since 2023, from the Beijing "red lines" to the 2026 London statement, with links to the full statements.
+- Going further: [[../Lenses/international-ai-safety-report-2026-report-executive-summary|International AI Safety Report 2026: Executive Summary]]: the three-page summary of the government-backed expert assessment chaired by Yoshua Bengio, with its uncertainty about the pace of progress and its "evidence dilemma" for policymakers.
+- Going further: [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: a sceptical view. Narayanan and Kapoor argue that surveys, forecasts and personal estimates of AI extinction risk can't carry much weight.
+- Going further: [[../Lenses/Wikipedia Existential Risk|Existential risk from AI (Wikipedia)]]: who has endorsed the concern, and the main sceptical arguments, from Ng, LeCun, and Gebru, Bender and Mitchell. Read only the Perspectives section: Endorsement and Skepticism.
 
 ## Tests
 #### Question: Choice
