@@ -58,9 +58,9 @@ Each route in the Forethought report was a coup, in which a small group sets out
 
 - If you haven't met this idea: [[../Lenses/C-Acc L3 M1 - The intelligence curse (optional, card draft)|The intelligence curse]]
 
-The coups and the intelligence curse both depend on AI doing work that people used to do. Rulers who no longer need that work no longer need people to go along with them. The last lens, Rose Hadshar's profile for 80,000 Hours, puts the power grabs, the economic forces and a third route, interference with what people know and believe, side by side. If you want the whole picture, read it up to the end of "Epistemic interference".
+The coups and the intelligence curse both depend on AI doing work that people used to do. Rulers who no longer need that work no longer need people to go along with them.
 
-- [[../Lenses/hadshar-extreme-power-concentration|Extreme power concentration]]
+- Optional: [[../Lenses/hadshar-extreme-power-concentration|Extreme power concentration]]: Rose Hadshar's profile for 80,000 Hours puts the power grabs, the economic forces and a third route, interference with what people know and believe, side by side. For the whole picture, read it up to the end of "Epistemic interference".
 
 ## Tests
 #### Question: Open
