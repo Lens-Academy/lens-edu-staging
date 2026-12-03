@@ -53,7 +53,7 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 2. **Reflection (~15 min).** The most important part of the meeting. Remind the group of the discussion norms first. What do people now think about the question, and how do they reason about it? And looking at their own goals: how far did this meeting move them, and what has changed for them?
     - First everyone writes on their own in the meeting doc (~5 min), so each person forms their view before hearing others.
     - Then aloud (~10 min): a few people speak, and you restate each argument fairly, in about 20 seconds.
-3. **Feedback form (~5 min).** Everyone fills it in at the meeting. It also records their attendance.
+3. **Feedback form (~5 min).** Everyone fills it in at the meeting. Their feedback is how we improve the course.
 
 The meeting doesn't try to cover the whole week's material. There's far too much of it. One meeting, one case.
 
