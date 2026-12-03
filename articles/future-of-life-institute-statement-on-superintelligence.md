@@ -1,7 +1,7 @@
 ---
 title: "Statement on Superintelligence"
 author:
-  - "Future of Life Institute"
+  - "[Future of Life Institute](https://futureoflife.org/)"
 author_url:
   - "https://futureoflife.org/"
 source_url: "https://superintelligence-statement.org/"
