@@ -12,11 +12,11 @@ slug:: power-concentration
 source:: [[../Lenses/C-Acc L3 M1 - Power concentration (card draft)]]
 
 ## Lens:
-source:: [[../Lenses/C-Acc L3 M1 - The intelligence curse (optional, card draft)]]
+source:: [[../Lenses/kastner-how-an-ai-company-ceo-could-quietly-take-over-the-world]]
 optional:: true
 
 ## Lens:
-source:: [[../Lenses/kastner-how-an-ai-company-ceo-could-quietly-take-over-the-world]]
+source:: [[../Lenses/C-Acc L3 M1 - The intelligence curse (optional, card draft)]]
 optional:: true
 
 # Submodule: Arguments for long timelines

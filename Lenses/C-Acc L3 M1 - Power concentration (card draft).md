@@ -19,6 +19,10 @@ to:: if fully autonomous AI systems are deployed in the military.
 
 #### Text
 content::
+The summary describes the three routes in general terms. The AI Futures Project wrote out one of them as a short story. The CEO of an AI company has his models secretly made loyal to him, then takes control step by step, and nobody storms anything. If the three routes still feel far-fetched to you, read the story before you go on. It takes about 20 minutes.
+
+<card>[[kastner-how-an-ai-company-ceo-could-quietly-take-over-the-world]]</card>
+
 All three routes work with AI that obeys its owners. In its introduction, the report says why solving alignment would not remove the risk:
 
 #### Article
@@ -27,10 +31,8 @@ to:: less likely someone would use them to stage a coup.)
 
 #### Text
 content::
-**New to the idea that rulers might stop needing people at all?** A coup is one route. Luke Drago and Rudolf Laine describe a quieter one, which they call the intelligence curse.
+Each route so far is a coup, in which a small group sets out to seize power. Rulers could also stop needing people without anyone planning a coup. Luke Drago and Rudolf Laine call this the intelligence curse. Countries that live off oil rather than their citizens' work tend to treat those citizens badly, because the state's income no longer depends on them. Drago and Laine ask what happens when AI makes a state's income independent of its citizens in the same way. If you haven't met this idea, their two opening sections explain it in about ten minutes.
 
 <card>[[C-Acc L3 M1 - The intelligence curse (optional, card draft)]]</card>
 
-**Hard to picture someone taking power without a violent coup?** This short scenario from the AI Futures Project follows the CEO of an AI company who uses AI that is loyal to him, and not to anyone else, to take control step by step.
-
-<card>[[kastner-how-an-ai-company-ceo-could-quietly-take-over-the-world]]</card>
+The coups and the intelligence curse both depend on AI doing work that people used to do. Rulers who no longer need that work no longer need people to go along with them.
