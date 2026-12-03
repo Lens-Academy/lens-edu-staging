@@ -40,12 +40,21 @@ When someone gives a number like "a 10% chance of AI catastrophe", how well do y
 Most numbers you'll see about AI risk are people's degrees of belief, not measurements. Once you understand that, you can follow what the numbers actually claim, without either treating them as hard fact or dismissing them as meaningless.
 
 ## Lenses
-Read the short AISafety.info piece to see how degrees of belief apply to AI-risk numbers, then the ACX essay, which answers most of the misreadings in the summary. If you're unsure why two well-informed people can give different numbers for the same event, add the LessWrong post. The Kent essay is optional.
+People put numbers on events that have never happened, such as AI destroying humanity. Such a number is a degree of belief: how strongly someone expects the event, given what they know. Start with the next lens: a short primer from AISafety.info on reading an AI-risk number this way, not as a past frequency or the output of a formal model.
 
-- [[../Lenses/alexander-in-continued-defense-of-non-frequentist-probabilities|In Continued Defense Of Non-Frequentist Probabilities (Astral Codex Ten)]]: why it makes sense to put a probability on a one-off event like AI destroying humanity, why 50% isn't the default for "it either happens or it doesn't", why a number says more than "unlikely", and why forecasters' numbers are still useful (March 2024, 12 min).
-- [[../Lenses/aisafety-what-is-p-doom|What is "p(doom)"? (AISafety.info)]]: a short primer on reading an AI-risk number as a degree of belief, not a past frequency or the output of a formal model, with a sports example of a game never played before and why people state numbers instead of words like "optimistic" (February 2025, 3 min).
-- [[../Lenses/yudkowsky-probability-is-in-the-mind|Probability is in the Mind (LessWrong)]]: probability as a description of what you know, not a property of the world; a biased coin and simple puzzles show why people with different information rightly give different numbers (March 2008, 7 min).
-- [[../Lenses/cia-words-of-estimative-probability|Words of Estimative Probability (CIA, Sherman Kent)]]: a classic intelligence-analysis essay on how the phrase "serious possibility" was read as anything from 20% to 80%, and a proposal to tie estimative words to numbers (1964, 15 min).
+- [[../Lenses/aisafety-what-is-p-doom|What is "p(doom)"? (AISafety.info)]]
+
+That primer said what such a number is. In the next lens, Scott Alexander answers the common objections: why a one-off event can have a probability, why 50% isn't the default for "it either happens or it doesn't", and why a number says more than "unlikely".
+
+- [[../Lenses/alexander-in-continued-defense-of-non-frequentist-probabilities|In Continued Defense Of Non-Frequentist Probabilities (Astral Codex Ten)]]
+
+Two well-informed people can give different numbers for the same event. In the next lens, Eliezer Yudkowsky describes probability as what you know, not a property of the world, and uses a biased coin and simple puzzles to show why. Read it if you're unsure why their numbers can differ.
+
+- Optional: [[../Lenses/yudkowsky-probability-is-in-the-mind|Probability is in the Mind (LessWrong)]]
+
+So a number for AI risk states one person's uncertainty. It is not a measurement, and it is not meaningless either.
+
+- Going further: [[../Lenses/cia-words-of-estimative-probability|Words of Estimative Probability (CIA, Sherman Kent)]]: a classic intelligence-analysis essay. Readers took the phrase "serious possibility" to mean anything from 20% to 80%, so Kent proposes tying such words to numbers.
 
 ## Tests
 #### Question: Open
