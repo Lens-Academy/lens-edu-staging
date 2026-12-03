@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796339413560}@@Understand the idea of probabilities as degrees of belief. Be able to explain what people mean by "a 10% risk of AI catastrophe", and be aware of ways such a claim could be misread.
+Understand the idea of probabilities as degrees of belief. Be able to explain what people mean by "a 10% risk of AI catastrophe", and be aware of ways such a claim could be misread.
 
 Probabilities are a mathematical structure that can be interpreted in different ways. In the culture around AI safety, forecasting, and the rationalist community, probabilities often express degrees of belief. Understanding probability claims that way, instead of as hard facts about frequencies or model outputs, or as totally meaningless, avoids common confusions.{--{"author":"Steven","timestamp":1796340605392}@@
 
