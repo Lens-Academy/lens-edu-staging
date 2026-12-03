@@ -95,7 +95,7 @@ You can find the topics for each week in the sidebar of this course.
 
 \### Your group
 
-You will be matched into a group of 6 to 12 learners. Each week you meet your group for two hours. A facilitator (someone who already has AI-safety context and was trained by us to lead groups) runs the meeting. The others in your group are also moving into the field, and they are a good first network.
+You will be matched into a group of 6 to 12 learners. Each week you meet your group for two hours. A facilitator (someone who already has AI-safety context and was trained by us to lead groups) runs the meeting. The others in your group are also moving into the field, so this is the place where you can start expanding your network. 
 
 \### Optional activities
 
@@ -104,6 +104,7 @@ Besides the meetings, you can join optional activities with people from your coh
 - 1-on-1 conversations
 - lightning talks
 - mastermind groups (small groups that meet regularly to help each other with their goals)
+- Q&
 
 You can see which events are coming up under Events on your Dashboard. They are also announced in our Slack.
 
