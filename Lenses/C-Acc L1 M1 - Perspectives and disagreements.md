@@ -258,6 +258,7 @@ We suggest reading excerpts from this paper with three questions in mind:
 - What kind of future does each doctrine expect, and why?
 
 - What do experts have in mind when they talk about ASI?
+  
 - What assumptions about AI lead them to such different conclusions?
 
 - Where do these views overlap, and where do they differ?
