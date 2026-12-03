@@ -1,7 +1,7 @@
 ---
 title: "Statement on AI Extinction Risk | CAIS"
 author:
-  - "Center for AI Safety"
+  - "[Center for AI Safety](https://safe.ai)"
 author_url:
   - "https://safe.ai"
 source_url: "https://aistatement.com/work/statement-on-ai-extinction-risk"
