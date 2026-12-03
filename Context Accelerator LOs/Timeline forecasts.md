@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796336612430}@@Know what current forecasts, as of late 2026, say about when advanced AI will arrive. Be aware of who's making these predictions, and conscious of which different milestones they're p. ++}Know roughly what current forecasts say about when AGI might arrive, so that whenever you hear a claim about timelines, you can place it within the range of serious views. Be aware of who makes these forecasts, roughly where each group's forecasts fall as of late 2026, and why the forecasts differ so much. Often they differ because the forecasters are predicting different milestones.
+{++{"author":"Steven","timestamp":1796336612430}@@Know what current forecasts, as of late 2026, say about when advanced AI will arrive. Be aware of who's making these predictions, and conscious of which different milestones they're framing their predictions in terms . ++}Know roughly what current forecasts say about when AGI might arrive, so that whenever you hear a claim about timelines, you can place it within the range of serious views. Be aware of who makes these forecasts, roughly where each group's forecasts fall as of late 2026, and why the forecasts differ so much. Often they differ because the forecasters are predicting different milestones.
 
 **What you'll be able to do:**
 - When asked, say in a sentence what people mean by "timelines", using the **key terms**.
