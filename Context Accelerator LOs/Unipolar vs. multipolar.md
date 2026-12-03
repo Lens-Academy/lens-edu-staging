@@ -6,7 +6,7 @@ courses:
 ---
 Understand the difference between unipolar and multipolar futures. In a unipolar future, a single AI or other actor ends up dominant; in a multipolar future, power remains in the hands of many competing actors.
 
-A lot of strategic thinking about AI depends on this distinction. Plans that assume one kind of world may not work in the other. You should understand the distinct risks and advantages of unipolar and multipolar worlds, and what dynamics might push the future one way or the other. You should also know the terms "singleton" and "decisive strategic advantage" mean.
+A lot of strategic thinking about AI depends on this distinction. Plans that assume one kind of world may not work in the other. You should understand the distinct risks and advantages of unipolar and multipolar worlds, and what dynamics might push the future one way or the other. You should also know the terms "singleton" and "decisive strategic advantage".
 
 **What you'll be able to do:**
 - Given one of the **key terms**, or a remark that uses it, say in a sentence what it means.
