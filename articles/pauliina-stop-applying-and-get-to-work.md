@@ -1,8 +1,8 @@
 ---
 title: "Stop Applying And Get To Work"
 author:
-  - "Pauliina"
-  - "plex"
+  - "[Pauliina"
+  - "[plex"
 author_url:
   - "https://www.lesswrong.com/users/pauliina"
   - "https://www.lesswrong.com/users/ete"
