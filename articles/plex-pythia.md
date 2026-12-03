@@ -2,7 +2,7 @@
 title: "Pythia"
 source_url: "https://www.lesswrong.com/posts/qqEndN5Cuzbat9fyx/pythia"
 author:
-  - "plex"
+  - "[plex](https://www.lesswrong.com/users/ete)"
 author_url:
   - "https://www.lesswrong.com/users/ete"
 published: 2025-11-07
