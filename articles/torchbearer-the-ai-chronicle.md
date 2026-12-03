@@ -1,7 +1,7 @@
 ---
 title: "The AI Chronicle"
 author:
-  - "[Torchbearer Community"
+  - "[Torchbearer Community](https://www.torchbearer.community/)"
 author_url:
   - "https://www.torchbearer.community/"
 source_url: "https://chronicle.torchbearer.community/"
