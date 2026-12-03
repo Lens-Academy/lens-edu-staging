@@ -19,7 +19,7 @@ content::
 1. Open your preparation doc and this week's meeting doc: read the cases, the session's intended results and the timings. Participants see the cases only at the meeting.
 2. Look at the group summary: who is at which level.
 3. Skim this week's Level 1 learning outcomes.
-4. Decide how you'll split the teams: yourself, by letting people agree, or at random. Mix them up from last week.
+4. Decide how you'll split teams and cases: yourself, by letting people pick a case, or at random. It should take about a minute. Mix the teams up from last week.
 5. Plan your introduction: why we're here today and the discussion norms, in your own words.
 6. Have the feedback form link ready: people fill it in during the last 5 minutes. Their feedback is how we improve the course.
 7. Sign in to the navigator Zoom account, check the breakout rooms, and join 5 minutes early.
