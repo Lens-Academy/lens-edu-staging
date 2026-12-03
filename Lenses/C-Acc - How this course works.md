@@ -73,7 +73,7 @@ We recommend starting every learning session by going through the questions that
 
 \### Context exam
 
-One of our goals it to show the world One thing we want to do in this program is to . This exam will consist of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
+One of our goals it to show the world that you are great.. This exam will consist of a bunch of the questions you already encountered when studying the learning outcomes and should be no problem to pass if you did your active recall.
 
 Some of you might not be able to finish all of levels 2 and 3 every week because of time constraints. While we hope you will find the time, we understand, and you can spend the weeks after the course to catch up until you feel confident that you know all of them and can pass the exam.
 
