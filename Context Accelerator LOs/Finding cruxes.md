@@ -62,15 +62,24 @@ https://www.youtube.com/shorts/hYI3ikRbKGE
 Disagreements about AI risk often go in circles because people trade arguments that wouldn't change anyone's mind. If you can find the point a disagreement actually turns on, you can spend your effort, and other people's, on the questions that could change someone's view, including your own.
 
 ## Lenses
-Read the CFAR chapter up to "Further Resources", skipping the Good Faith interlude, and the Finding Cruxes post for the test of whether a reason is a crux. If it's unclear to you how a firmly held view can have no single crux, add the "How common are cruxes" section of Contra double crux. The rest are optional.
+A crux is a belief that, if it changed, would change your view. Arguing to win tends to hide it. Start with the next lens: the CFAR Handbook's chapter on double crux, a method of looking together for a belief that would change both minds. It gives a five-step algorithm and advice on making the disagreement concrete. Read up to "Double Crux—Further Resources", and skip the Good Faith interlude.
 
-- [[../Lenses/ARW - Double Crux|Double Crux (CFAR Handbook)]]: what a crux is, why arguing to win hides it, and the double crux method of looking together for a belief that would change both minds, with its five-step algorithm and its advice to make the disagreement concrete; read up to "Double Crux—Further Resources" (2022 edition of a 2017 method, 12 min).
-- [[../Lenses/riggs-finding-cruxes|Finding Cruxes (LessWrong)]]: a short practical guide to the core test, asking "why do you believe that?" and then "if that reason weren't true, would you still be as sure?", with worked examples of beliefs that rest on several reasons (September 2019, 6 min).
-- [[../Lenses/thrasymachus-contra-double-crux|Contra double crux (LessWrong)]]: a critic's case that shared cruxes are rare, because most views on contested questions rest on many considerations of moderate weight, none decisive alone; one side of a debate with CFAR staff in the comments (October 2017, 9 min).
-- [[../Lenses/tyre-the-basic-double-crux-pattern|The Basic Double Crux pattern (LessWrong)]]: a CFAR instructor's step-by-step pattern for one move: check you understood a point, ask whether it is a crux for the person who made it, then whether it is a crux for the other person too (July 2020, 5 min).
-- [[../Lenses/HftS - Is That Your True Rejection|Is That Your True Rejection?]]: why the reason someone gives for rejecting an idea, including ideas about AI, is often not the one that decided it, and why to ask yourself the same question (6 min).
-- [[../Lenses/tyre-a-taxonomy-of-cruxes|A taxonomy of cruxes (LessWrong)]]: kinds of crux, including several beliefs that are each needed for a view, observable signs of a crux versus the crux itself, cruxes that only work in one direction, and things that only look like cruxes (May 2020, 9 min, more advanced).
-- [[../Lenses/cotra-the-art-of-the-epistemic-deal|The art of the epistemic deal]] %% BlueDot Deep Field pre-reading %%
+- [[../Lenses/ARW - Double Crux|Double Crux (CFAR Handbook)]]
+
+That chapter set out the method. The next lens is a short practical guide to its core test: ask "why do you believe that?", then "if that reason weren't true, would you still be as sure?". Its worked examples show beliefs that rest on several reasons.
+
+- [[../Lenses/riggs-finding-cruxes|Finding Cruxes (LessWrong)]]
+
+In the next lens, a critic argues that shared cruxes are rare. Most views on contested questions rest on many considerations of moderate weight, and none of them is decisive alone. If it's unclear to you how a firmly held view can have no single crux, read its section "How common are cruxes".
+
+- Optional: [[../Lenses/thrasymachus-contra-double-crux|Contra double crux (LessWrong)]]
+
+So to find a crux, ask what would change a mind. Sometimes the answer is one belief, and sometimes it is many reasons together.
+
+- Going further: [[../Lenses/tyre-the-basic-double-crux-pattern|The Basic Double Crux pattern (LessWrong)]]: a CFAR instructor's step-by-step pattern for one move: check that you understood a point, ask whether it is a crux for the person who made it, then whether it is a crux for the other person too.
+- Going further: [[../Lenses/HftS - Is That Your True Rejection|Is That Your True Rejection?]]: why the reason someone gives for rejecting an idea, including ideas about AI, is often not the one that decided it, and why to ask yourself the same question.
+- Going further: [[../Lenses/tyre-a-taxonomy-of-cruxes|A taxonomy of cruxes (LessWrong)]]: kinds of crux, such as several beliefs that are each needed for a view, cruxes that work in one direction only, and things that only look like cruxes. More advanced.
+- Going further: [[../Lenses/cotra-the-art-of-the-epistemic-deal|The art of the epistemic deal]] %% BlueDot Deep Field pre-reading %%
 
 ## Tests
 #### Question: Choice

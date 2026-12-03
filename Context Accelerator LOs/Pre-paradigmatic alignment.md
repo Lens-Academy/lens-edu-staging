@@ -59,13 +59,25 @@ How well could you explain what it means that alignment research is "pre-paradig
 Alignment researchers often disagree about what the problems even are, and this can be confusing to people outside the field. If you know why they disagree, and whether that is changing, you can make sense of the field and think about which work to do, fund or trust.
 
 ## Lenses
-Read the Cotra article, then the introduction of Shimi, which explains what a paradigm is; skip that part if you already know Kuhn's idea. If deconfusion is new to you, read the two named subsections of Soares. For the argument that interpretability already has a paradigm, read the "Preamble" and "Claim" sections of Sharkey. The rest is optional.
+People often call AI alignment pre-paradigmatic. Start with the next lens: Ajeya Cotra on why she uses the word. Researchers disagree on what alignment is, how serious the problem is, which work matters and whether progress has been made, so there is little shared foundation to build on.
 
-- [[../Lenses/cotra-alignment-researchers-disagree-a-lot|Alignment Researchers Disagree a Lot (Planned Obsolescence)]]: Ajeya Cotra on why she calls the field pre-paradigmatic. Researchers disagree on what alignment is, how serious the problem is, which work matters and whether progress has been made, so there is little shared foundation to build on (March 2023, 4 min).
-- [[../Lenses/shimi-epistemological-framing-for-ai-alignment-research|Epistemological Framing for AI Alignment Research (Alignment Forum)]]: Adam Shimi explains Kuhn's paradigms and "normal science", contrasts alignment with a paradigmatic field like complexity theory, and proposes a way to place and judge work when there is no shared paradigm. Read the introduction and "The Framing" (March 2021, 10 min).
-- [[../Lenses/AFSRA - 2018 Update, Our New Research Directions|Why Deconfusion Matters]]: Nate Soares explains what MIRI means by deconfusion and why it thinks AI can be built without clear concepts of "optimization" and "aiming" but not safely aimed without them. Read only the subsections "What we mean by deconfusion" and "Why deconfusion is highly relevant to AI accident risk" in section 2 (2018, 10 min).
-- [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)]]: John Wentworth says his hope that the field would become paradigmatic is "basically dead", and argues that selection by funders and recruiters rewards tangible outputs over the hard problems, with proposals for training researchers who can tackle them. One side of a live debate (December 2024, 12 min).
-- [[../Lenses/sharkey-mech-interp-is-not-pre-paradigmatic|Mech Interp Is Not Pre-paradigmatic (Alignment Forum)]]: Lee Sharkey argues against the label for one subfield, saying interpretability inherited its concepts, methods and standards from computational neuroscience. Read the "Preamble" and "Claim" sections (June 2025, 6 min).
+- [[../Lenses/cotra-alignment-researchers-disagree-a-lot|Alignment Researchers Disagree a Lot (Planned Obsolescence)]]
+
+The word comes from Kuhn's idea of a paradigm. In the next lens, Adam Shimi explains paradigms and "normal science", and compares alignment with a paradigmatic field, complexity theory. Read its introduction, which explains what a paradigm is; skip it if you already know Kuhn's idea.
+
+- [[../Lenses/shimi-epistemological-framing-for-ai-alignment-research|Epistemological Framing for AI Alignment Research (Alignment Forum)]]
+
+MIRI's answer to a field without clear foundations is what it calls deconfusion. In the next lens, Nate Soares explains what MIRI means by it, and why MIRI thinks AI can be built without clear concepts of "optimization" and "aiming" but not safely aimed without them. Read it if deconfusion is new to you, and read only the subsections "What we mean by deconfusion" and "Why deconfusion is highly relevant to AI accident risk" in section 2.
+
+- Optional: [[../Lenses/AFSRA - 2018 Update, Our New Research Directions|Why Deconfusion Matters]]
+
+Not everyone thinks the label fits every part of the field. In the next lens, Lee Sharkey argues that interpretability already has a paradigm: it inherited its concepts, methods and standards from computational neuroscience. Read the "Preamble" and "Claim" sections if you want that argument.
+
+- Optional: [[../Lenses/sharkey-mech-interp-is-not-pre-paradigmatic|Mech Interp Is Not Pre-paradigmatic (Alignment Forum)]]
+
+So researchers widely see alignment as a field without a shared foundation, though some argue that parts of it already have one.
+
+- Going further: [[../Lenses/johnswentworth-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it|The Field of AI Alignment: A Postmortem, and What To Do About It (LessWrong)]]: John Wentworth says his hope that the field would become paradigmatic is "basically dead". He argues that funders and recruiters reward tangible outputs over the hard problems, and proposes how to train researchers who can tackle them. One side of a live debate.
 
 ## Tests
 #### Question: Choice
