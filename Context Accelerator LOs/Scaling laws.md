@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796341979182}@@Understand relationships between the capability of AI models relates to their size and how long they were trained.++}Understand why AI developers expect bigger training runs to give more capable AI models. That expectation lies behind much of the spending on AI, and behind many forecasts that AI will progress fast. Know what scaling laws measure and what they don't promise, and know two broader ideas: the scaling hypothesis and the bitter lesson. Also know the debate over whether scaling up pretraining has slowed, with labs turning instead to scaling up reinforcement learning and inference.
+{++{"author":"Steven","timestamp":1796341979182}@@Understand relationships between the capability of AI models and their size and how long they were trained.++}Understand why AI developers expect bigger training runs to give more capable AI models. That expectation lies behind much of the spending on AI, and behind many forecasts that AI will progress fast. Know what scaling laws measure and what they don't promise, and know two broader ideas: the scaling hypothesis and the bitter lesson. Also know the debate over whether scaling up pretraining has slowed, with labs turning instead to scaling up reinforcement learning and inference.
 
 **What you'll be able to do:**
 - Given one of the **key ideas**, or a remark that alludes to it, say in a sentence or two what it claims.
