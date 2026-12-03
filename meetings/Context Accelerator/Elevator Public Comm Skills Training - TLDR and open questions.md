@@ -28,7 +28,7 @@ Worksheet: [[Elevator Public Comm Skills Training]]
 
 ## Open questions
 
-1. **Can breakout rooms be recorded at all?** As far as we know, Zoom cloud recording follows the main room only, and a local recording only captures the room the recorder is in. If so, the pairs aren't recorded, and the transcript promise doesn't hold. Options: record only the main room (the lift and the discussion), or ask each pair to record locally. **To:** Turner or Elias.
+1. **Can breakout rooms be {==recorded at all?==}{>>{"author":"Olga Mo","timestamp":1796311638949}@@facilitator joins as a host and can do that<<}** As far as we know, Zoom cloud recording follows the main room only, and a local recording only captures the room the recorder is in. If so, the pairs aren't recorded, and the transcript promise doesn't hold. Options: record only the main room (the lift and the discussion), or ask each pair to record locally. **To:** Turner or Elias.
 2. **Who makes the transcript with key points, and how does it reach the participant?** Automatically (for example the Lens Recorder) or by the facilitator by hand? When? **To:** Elias.
 3. **Which survey goes out after the meeting, and who sends it:** the platform or the facilitator? **To:** Mark (he mentioned there is a standard one).
 4. **What happens if someone doesn't want to be recorded?** Their pair isn't recorded, they join as a listener, or something else? Depends on question 1. **To:** Lyosha (activity owner{==).==}{>>{"author":"Alex Gorbachev","timestamp":1796307263338}@@Personally I would prefer not to record people at all (the info we need is how many people attended, what they think about the activity. Both of those are solved by survey).<<}
