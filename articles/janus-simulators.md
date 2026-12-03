@@ -1,7 +1,7 @@
 ---
 title: "Simulators"
 source_url: https://www.lesswrong.com/s/N7nDePaNabJdnbXeE/p/vJFdjigzmcXMhNTsx
-author: "janus"
+author: "[janus](https://x.com/repligate)"
 author_url: "https://x.com/repligate"
 published: 2022-09-02
 created: 2026-02-04
