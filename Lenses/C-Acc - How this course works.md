@@ -13,9 +13,9 @@ content::
 
 Welcome to the Context Accelerator. We are very excited to have you here!
 
-My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this {++{"author":"Steven","timestamp":1796246658757}@@introduction++}{--{"author":"Steven","timestamp":1796246656482}@@text--} I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
+My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this introduction I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
 
-If you prefer watching to reading, I also recorded a video version{--{"author":"Steven","timestamp":1796246642151}@@ of it--}: 
+If you prefer watching to reading, I also recorded a video version: 
 
 [Embedded video]
 
