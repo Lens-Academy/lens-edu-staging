@@ -68,13 +68,13 @@ One person's numbers say little about what the field thinks. Surveys ask many AI
 
 - Optional: [[../Lenses/impacts-what-did-ai-researchers-think-at-the-end-of-2024|What did AI researchers think at the end of 2024? (AI Impacts)]]
 
-AI researchers are not the only people who forecast. In a 2022 tournament, superforecasters, people with a record of accurate predictions, put the chance of AI causing extinction by 2100 at about 0.4%; experts in the field put it at about 3%. In the next lens, Scott Alexander describes the tournament and why months of debate didn't close the gap. Read it up to "Breaking Down the AI Estimate".
+AI researchers are not the only people who forecast. In a 2022 tournament, superforecasters, people with a record of accurate predictions, put the chance of AI causing extinction by 2100 at about 0.4%; experts in the field put it at about 3%. In the next lens, Scott Alexander describes the tournament and why months of debate didn't close the gap. If the tournament is new to you, read it up to "Breaking Down the AI Estimate".
 
-- [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]
+- Optional: [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]
 
 So a figure depends on who you ask, what exactly you ask, and by when. Before you compare two numbers, check that they answer the same question.
 
-- Optional: [[../Lenses/IABIED - QA - AI Experts on Catastrophe|AI Experts on Catastrophe]]: Hinton, Bengio, Christiano, Kokotajlo, Hendrycks and others give their estimates in their own words, mostly offhand and with no time frame. Yudkowsky and Soares add why a single p(doom) number misleads.
+- Going further: [[../Lenses/IABIED - QA - AI Experts on Catastrophe|AI Experts on Catastrophe]]: Hinton, Bengio, Christiano, Kokotajlo, Hendrycks and others give their estimates in their own words, mostly offhand and with no time frame. Yudkowsky and Soares add why a single p(doom) number misleads.
 - Optional: [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: two prominent critics, Arvind Narayanan and Sayash Kapoor, argue that these numbers are too unreliable to guide policy at all. They look at both the tournament and the researcher surveys.
 
 ## Tests
