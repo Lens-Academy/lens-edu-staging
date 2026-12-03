@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796338663665}@@When AI can do AI research, that could lead to extremely rapid progress. ++}Understand the idea that AI could rapidly improve itself once it can do AI research. Much of the talk about how suddenly advanced AI could arrive rests on this idea. Know the words people use for it (takeoff, intelligence explosion, recursive self-improvement, the singularity), and be able to lay out, step by step, the basic argument for an intelligence explosion.
+{++{"author":"Steven","timestamp":1796338663665}@@When AI can do AI research, that could lead to extremely rapid progress. Understand what this idea implies ++}Understand the idea that AI could rapidly improve itself once it can do AI research. Much of the talk about how suddenly advanced AI could arrive rests on this idea. Know the words people use for it (takeoff, intelligence explosion, recursive self-improvement, the singularity), and be able to lay out, step by step, the basic argument for an intelligence explosion.
 
 **What you'll be able to do:**
 - Given one of the **terms**, or a remark that uses one, say in a sentence what it means.
