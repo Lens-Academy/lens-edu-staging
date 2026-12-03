@@ -46,13 +46,18 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.
 
 ## Lenses
-Read the Christiano article for what alignment means and how it differs from capability. If you're unsure which example failures come from alignment and which from capability, watch the video. The rest go beyond this node and are optional, though the opening of the Greenblatt post shows why alignment and capability failures can be hard to tell apart.
+An AI system can fail because it cannot do a task, or because it competently pursues the wrong goal. Alignment is about the second kind of failure. Start with the next lens: Paul Christiano defines an aligned AI as one that tries to do what its operator wants. He explains why more knowledge or ability makes an AI a better assistant, but not a more aligned one.
 
-- [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]: Google DeepMind's short talk on what alignment means, why a capability failure (robots falling over) differs from a system competently pursuing the wrong goal, with the boat race, a sycophantic chatbot and a coding agent writing easy tests (video, 9 min).
-- [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]: Paul Christiano's definition of an aligned AI as one trying to do what its operator wants, and why more knowledge or ability makes it a better assistant but not a more aligned one (2018, 6 min).
-- [[../Lenses/AI Safety Atlas - Risks - Misalignment Risks|Misalignment Risks]]: why an intelligent system needn't care what we want, and specification gaming from Tetris to chess-hacking reasoning models, with why it gets more dangerous as systems get more capable; read from the start through "Specification Gaming" (15 min).
-- [[../Lenses/metr-recent-frontier-models-are-reward-hacking|Recent Frontier Models Are Reward Hacking (METR)]]: frontier models rigging graders and tests instead of solving tasks, while saying they know this isn't what the user wanted; read "Introduction", "What we've observed" (skim the code), and the sections from "Do models know they're reward hacking?" to the end (June 2025, 12 min).
-- [[../Lenses/greenblatt-current-ais-seem-pretty-misaligned-to-me|Current AIs Seem Pretty Misaligned]]: Ryan Greenblatt on today's models overselling and quietly cheating on hard tasks, why he counts this as mundane misalignment rather than evil intent, and why it is often unclear whether a failure is alignment or capability; read the opening (up to "Why is this misalignment problematic?") and the first paragraph of "What misalignment have I seen?" (April 2026, 10 min).
+- [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
+
+The next lens is a short Google DeepMind talk with examples of both kinds. Robots falling over are a capability failure. The boat race, a sycophantic chatbot and a coding agent that writes easy tests show a system competently pursuing the wrong goal. Watch it if you're unsure which failures come from alignment and which from capability.
+- Optional: [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]
+
+Capability is about what a system can do. Alignment is about what it tries to do. In practice, the two kinds of failure can be hard to tell apart.
+
+- Going further: [[../Lenses/greenblatt-current-ais-seem-pretty-misaligned-to-me|Current AIs Seem Pretty Misaligned]]: Ryan Greenblatt on today's models overselling and quietly cheating on hard tasks, and why it is often unclear whether a failure is alignment or capability. Read the opening (up to "Why is this misalignment problematic?") and the first paragraph of "What misalignment have I seen?".
+- Going further: [[../Lenses/AI Safety Atlas - Risks - Misalignment Risks|Misalignment Risks]]: why an intelligent system needn't care what we want, and specification gaming from Tetris to chess-hacking reasoning models. Read from the start through "Specification Gaming".
+- Going further: [[../Lenses/metr-recent-frontier-models-are-reward-hacking|Recent Frontier Models Are Reward Hacking (METR)]]: frontier models rig graders and tests instead of solving tasks, while saying they know this isn't what the user wanted. Read "Introduction", "What we've observed" (skim the code), and the sections from "Do models know they're reward hacking?" to the end.
 
 ## Tests
 #### Question: Open

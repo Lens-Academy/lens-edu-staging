@@ -56,13 +56,22 @@ If someone showed you METR's graph of the length of tasks AI can do, could you s
 METR's time-horizon graph comes up often in arguments about how soon AI could do long, independent work. If you know how to read the graph, and where it can mislead, you can weigh those arguments without either overclaiming what the trend shows or dismissing it.
 
 ## Lenses
-Read METR's note on the limits of time horizon, for the reasons for caution and the common misreadings. If time horizons are new to you, read the AI Digest article first. If you're unsure what a straight line on a log-scale graph means, add How Long A Task, though its figures date from March 2025. The last two links are optional.
+One way to measure AI progress is by how long the tasks are that AI agents can complete: their time horizon. METR's time-horizon graph is the main example. If time horizons are new to you, start with the next lens: AI Digest's short, chart-led explainer of what a time horizon is and how fast it has been doubling.
 
-- [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]: AI Digest's short, chart-led explainer of what a time horizon is, the 7-month long-run doubling and the faster 4-month doubling since 2024, and where the line points if it holds; current to March 2026 (5 min).
-- [[../Lenses/AIF - How Long A Task|How Long A Task]]: guess first, then read METR's original write-up: how tasks are timed on skilled professionals, how the 50% horizon is fitted, and the same data on a linear and a log scale; its figures and doubling time date from March 2025 (15 min).
-- [[../Lenses/AIF - METR Time Horizons|METR's own note on the limits of time horizon]]: one of the paper's lead authors on what the metric does not show: not how long AI works alone, error bars of about 2x each way, mostly self-contained software tasks with much lower horizons in other domains, baseliners slower than top engineers, why a 50% horizon doesn't mean you can hand the work over, too few long tasks, and why extrapolating to months is fraught (January 2026, 10 min).
-- [[../Lenses/metr-task-completion-time-horizons-of-frontier-ai-models|METR's time-horizon FAQ]]: METR's method in brief (50% and 80% horizons, the task suite, who the human baseliners were) and its answers to the usual misreadings: why a 2-hour horizon isn't 2 hours of autonomy or any 2-hour job, why not 99%, and why an exponential fit; read from "Methodological Details" to the end of the FAQ (12 min).
-- [[../Lenses/lawrencec-were-actually-running-out-of-benchmarks-to-upper-bound-ai-capabilities|We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)]]: a METR researcher, writing personally, on how frontier models now pass nearly every task in the suite, so the top estimates have huge upper error bars and longer tasks are very costly to add (April 2026, 7 min).
+- Optional: [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]
+
+On METR's graph, the trend is a straight line on a log scale. In the next lens, METR's original write-up shows how tasks are timed on skilled professionals, how the 50% horizon is fitted, and the same data on a linear and a log scale. Read it if you're unsure what a straight line on a log-scale graph means. Guess first, then read. Its figures date from March 2025.
+
+- Optional: [[../Lenses/AIF - How Long A Task|How Long A Task]]
+
+The graph is easy to misread. In the next lens, one of the METR paper's lead authors sets out what the metric does not show. It is not how long AI works alone, and its error bars are about 2x each way. The tasks are mostly self-contained software tasks, and a 50% horizon doesn't mean you can hand the work over.
+
+- [[../Lenses/AIF - METR Time Horizons|METR's own note on the limits of time horizon]]
+
+So a time horizon tells you how long a task an AI agent can complete half the time, on mostly software tasks. Be careful before you read more into it.
+
+- Going further: [[../Lenses/metr-task-completion-time-horizons-of-frontier-ai-models|METR's time-horizon FAQ]]: METR's method in brief and its answers to the usual misreadings, such as why a 2-hour horizon isn't 2 hours of autonomy or any 2-hour job. Read from "Methodological Details" to the end of the FAQ.
+- Going further: [[../Lenses/lawrencec-were-actually-running-out-of-benchmarks-to-upper-bound-ai-capabilities|We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)]]: a METR researcher, writing personally, on how frontier models now pass nearly every task in the suite, so the top estimates have huge upper error bars.
 
 ## Tests
 #### Question: Choice
