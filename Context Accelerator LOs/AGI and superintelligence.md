@@ -11,7 +11,7 @@ This node covers the main terms people use for advanced AI, and how loosely they
 - Given one of the **kinds of definition**, say what it measures progress by, and why two people who use different kinds of definition could disagree about whether AGI has arrived.
 - Given a claim that a system is or isn't AGI, or that AGI will arrive by some date, say which kind of definition the claim seems to rely on, and whether it would still hold under a different kind.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
-- When asked, say what US Executive Order 14434 (29 September 2026) does with the term "Super Intelligence", and why the order is not a statement that superintelligence exists.
+- {==When asked, say what US Executive Order 14434 (29 September 2026) does with the term "Super Intelligence", and why the order is not a statement that superintelligence exists.==}{>>{"author":"Steven","timestamp":1796274120033}@@change to something more like knowing that there are these very different definitions in play<<}
 
 **Terms:**
 - artificial general intelligence (AGI)
