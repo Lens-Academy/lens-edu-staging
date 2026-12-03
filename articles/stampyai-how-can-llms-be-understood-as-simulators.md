@@ -1,7 +1,7 @@
 ---
 title: How can LLMs be understood as “simulators”?
 source_url: https://aisafety.info/questions/9FQK/How-can-LLMs-be-understood-as-%E2%80%9Csimulators%E2%80%9D
-author: "[AISafety.info
+author: "[AISafety.info](https://aisafety.info/)"
 author_url: "https://aisafety.info/"
 published: 2025-11-01
 created: 2026-02-04
