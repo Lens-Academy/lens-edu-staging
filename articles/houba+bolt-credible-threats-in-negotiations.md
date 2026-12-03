@@ -1,8 +1,8 @@
 ---
 title: "Credible Threats in Negotiations: Commitment and Endogenous Threats"
 author:
-  - "Harold Houba"
-  - "Wilko Bolt"
+  - "[Harold Houba](https://personal.vu.nl/h.e.d.houba/)"
+  - "[Wilko Bolt](https://www.dnb.nl/en/research/personal-pages/wilko-bolt/)"
 author_url:
   - "https://personal.vu.nl/h.e.d.houba/"
   - "https://www.dnb.nl/en/research/personal-pages/wilko-bolt/"
