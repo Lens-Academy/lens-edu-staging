@@ -96,6 +96,7 @@ You can find the topics for each week in the sidebar of this course.
 \### People you will interact with
 
 We set this course up so you will have touchepoints During the course, you will talk to a bunch of different people
+
 \### Your group
 
 Each week you meet your group for two hours. A facilitator runs the meeting. The others in your group are also moving into AI safety work, and they are a good first network in the field.
