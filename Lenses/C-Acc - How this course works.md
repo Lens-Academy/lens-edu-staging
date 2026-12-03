@@ -17,11 +17,11 @@ My name is Elias, and I am leading the creation of the Context Accelerator at Le
 
 If you prefer watching to reading, I also recorded a video version: 
 
-{--{"author":"Mark's AI","timestamp":1796304853021}@@[Embedded video]--}{++{"author":"Mark's AI","timestamp":1796304853021}@@#### Video
+#### Video
 source:: [[../video_transcripts/lens-academy-how-ai-safety-context-accelerator-works]]
 
 #### Text
-content::++}
+content::
 
 \## The goal
 
