@@ -19,7 +19,7 @@ Before your first meeting, check that you can find everything you need. Open eac
 2. Zoom, signed in with the shared facilitator Zoom account;
 3. this week's Level 1 learning outcomes;
 4. the participants' progress, including who is at which level;
-5. the feedback form link, which you send a minute before the end of the meeting;
+5. the feedback form link, which people fill in during the last 5 minutes of the meeting;
 6. Request cover on your Facilitator Hub;
 7. where to escalate: the team, the same day, for safety or wellbeing; the Tutor or #nav-team for everything else.
 
@@ -31,7 +31,7 @@ Go through the checklist one item at a time. For each, ask them to open it and s
 2. Zoom with the shared facilitator Zoom account: the login is under Show login on their session card on /navigate; signing in makes them host;
 3. this week's Level 1 learning outcomes: in this week's Level 1 module of the Context Accelerator;
 4. the participants' progress, including levels: ask you "How is my group doing?", or open the Group panel on /navigate. If you can't show levels, say so: the team will tell facilitators where to see them;
-5. the feedback form link: in the meeting doc; they send it about a minute before the end;
+5. the feedback form link: in the meeting doc; people fill it in during the last 5 minutes of the meeting;
 6. Request cover: the Cover card on /navigate, with a Request cover button for each session;
 7. where to escalate: the team the same day for safety or wellbeing; the Tutor or #nav-team for the rest.
 If they can't find something, tell them where it is and ask them to try again. If you're not sure where something is, say so and suggest asking in #nav-team.
