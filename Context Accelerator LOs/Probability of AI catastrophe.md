@@ -56,14 +56,26 @@ When you see a "p(doom)" figure, how well can you tell what it claims and how it
 Numbers for the chance of AI catastrophe get quoted everywhere, and they're easy to misread or misuse. If you know roughly who estimates what, and what a given figure actually claims, you can weigh these numbers fairly and talk about them accurately.
 
 ## Lenses
-Read the Atlas appendix and the Christiano post. If the surveys of AI researchers are new to you, add the AI Impacts post. If the forecasting tournament is new to you, add the Astral Codex Ten post up to the section "Breaking Down the AI Estimate". The other two links are optional.
+People often sum up how worried they are about AI with one number, p(doom): their chance that AI ends in catastrophe. The numbers run from almost 0% to 99.9%, and they are hard to compare. Start with the next lens, a short appendix of the AI Safety Atlas. It explains what p(doom) means, why no data can measure it, and why estimates without a time frame or a shared meaning of "doom" don't line up.
 
-- [[../Lenses/AI Safety Atlas - Risks - Appendix Quantifying Existential Risks|Quantifying Existential Risks]]: what p(doom) means, why it can't be measured from data, a list of estimates from 0% to 99.9%, and why missing time frames and differing definitions of "doom" make them hard to compare (5 min).
-- [[../Lenses/paulfchristiano-my-views-on-doom|My views on "doom" (LessWrong)]]: Paul Christiano gives separate numbers for AI takeover, most humans dying and an irrecoverably ruined future, some within 10 years of powerful AI, showing why one person's "22%" and "46%" don't disagree (April 2023, 5 min).
-- [[../Lenses/IABIED - QA - AI Experts on Catastrophe|AI Experts on Catastrophe]]: Hinton, Bengio, Christiano, Kokotajlo, Hendrycks and others giving their estimates in their own words, mostly offhand remarks with no stated time frame, plus Yudkowsky and Soares's footnote on why a single p(doom) number misleads (8 min).
-- [[../Lenses/impacts-what-did-ai-researchers-think-at-the-end-of-2024|What did AI researchers think at the end of 2024? (AI Impacts)]]: the latest large survey of published AI researchers, with the exact outcome asked about and an average of 18% for extinction or permanent disempowerment (September 2026, 5 min).
-- [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]: Scott Alexander on the forecasting tournament where superforecasters put AI extinction by 2100 at about 0.4% and domain experts at about 3%, and why months of debate didn't close the gap (July 2023, 20 min).
-- [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: the case against relying on these numbers at all, from two prominent critics, Arvind Narayanan and Sayash Kapoor; covers the tournament and the AI researcher surveys (July 2024, 20 min).
+- [[../Lenses/AI Safety Atlas - Risks - Appendix Quantifying Existential Risks|Quantifying Existential Risks]]
+
+One way out is to ask more exact questions. In the next lens, Paul Christiano gives separate numbers for AI takeover, for most humans dying, and for a future ruined beyond repair, some of them within ten years of powerful AI. His 22% and 46% don't contradict each other: they answer different questions.
+
+- [[../Lenses/paulfchristiano-my-views-on-doom|My views on "doom" (LessWrong)]]
+
+One person's numbers say little about what the field thinks. Surveys ask many AI researchers the same question. The next lens reports the latest large survey of published AI researchers, whose answers for human extinction or permanent loss of power averaged 18%.
+
+- [[../Lenses/impacts-what-did-ai-researchers-think-at-the-end-of-2024|What did AI researchers think at the end of 2024? (AI Impacts)]]
+
+AI researchers are not the only people who forecast. In a 2022 tournament, superforecasters, people with a record of accurate predictions, put the chance of AI causing extinction by 2100 at about 0.4%; experts in the field put it at about 3%. In the next lens, Scott Alexander describes the tournament and why months of debate didn't close the gap. Read it up to "Breaking Down the AI Estimate".
+
+- [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]
+
+So a figure depends on who you ask, what exactly you ask, and by when. Before you compare two numbers, check that they answer the same question.
+
+- Optional: [[../Lenses/IABIED - QA - AI Experts on Catastrophe|AI Experts on Catastrophe]]: Hinton, Bengio, Christiano, Kokotajlo, Hendrycks and others give their estimates in their own words, mostly offhand and with no time frame. Yudkowsky and Soares add why a single p(doom) number misleads.
+- Optional: [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: two prominent critics, Arvind Narayanan and Sayash Kapoor, argue that these numbers are too unreliable to guide policy at all. They look at both the tournament and the researcher surveys.
 
 ## Tests
 #### Question: Choice
