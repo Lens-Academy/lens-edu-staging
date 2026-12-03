@@ -57,15 +57,24 @@ Could you explain why some people expect AI to improve very fast once it can do 
 These words come up all the time in talk about AI risk, often loosely. If you know what they mean, and know the argument that AI could quickly improve itself, it's easier to follow debates about how much time we might have to react.
 
 ## Lenses
-Read the second link for the terms, and the Takeoff reading from "Automating Research Argument" to the end for the basic argument. If you're unsure how takeoff differs from timelines, also read the Takeoff reading's opening, up to "Speed". If the senses of "the singularity" blur together, add the Yudkowsky post. The rest are optional.
+Some people expect AI to improve itself very fast once it can do AI research. Several words for this get mixed up: the singularity, intelligence explosion, hard takeoff and FOOM. Start with the next lens: short definitions that keep them apart, and explain why an intelligence explosion need not be sudden.
 
-- [[../Lenses/AI Safety Atlas - Capabilities - Takeoff|Takeoff]]: what takeoff means and how it differs from timelines, fast and slow takeoff in outline, and the automating-research and intelligence-explosion arguments, with the machine advantages (copying, speed, editability) that could drive them. Read the opening, "Speed", and from "Automating Research Argument" to the end of the list of machine advantages (June 2026, 12 min).
-- [[../Lenses/What are the differences between a singularity, an intelligence explosion, and a hard takeoff|Singularity, Intelligence Explosion, Hard Takeoff]]: short definitions that keep the singularity, intelligence explosion, hard takeoff and FOOM apart, the versions of "the singularity", and why an intelligence explosion need not be sudden (5 min).
-- [[../Lenses/cotra-ais-accelerating-ai-research|AIs accelerating AI research (Planned Obsolescence)]]: Ajeya Cotra on the feedback loop as successive generations of AI helping to build the next, each round giving a bigger boost than the last, rather than one AI suddenly taking over research (April 2023, 5 min).
-- [[../Lenses/yudkowsky-three-major-singularity-schools|Three Major Singularity Schools (MIRI)]]: Eliezer Yudkowsky separates the accelerating change, event horizon and intelligence explosion senses of "the singularity", with who holds each (September 2007, 4 min).
-- [[../Lenses/ahead-ii-from-agi-to-superintelligence-the-intelligence-explosion|From AGI to Superintelligence: the Intelligence Explosion]]: the case for a fast intelligence explosion, from a leading proponent: millions of copies of automated AI researchers compressing a decade of algorithmic progress into a year. Read from the opening to the end of "Automating AI research", stopping before "Possible bottlenecks" (May 2024, 15 min).
-- [[../Lenses/davidson-how-quick-and-big-would-a-software-intelligence-explosion-be|Software Intelligence Explosion]] %% Noah's CG list 🟢 %%
-- [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion]] %% Noah's CG list %%
+- [[../Lenses/What are the differences between a singularity, an intelligence explosion, and a hard takeoff|Singularity, Intelligence Explosion, Hard Takeoff]]
+
+The next lens, from the AI Safety Atlas, sets out the basic argument. Once AI can automate research, machine advantages such as copying, speed and editability could drive a feedback loop. Read from "Automating Research Argument" to the end of the list of machine advantages. If you're unsure how takeoff differs from timelines, also read its opening, up to "Speed".
+
+- [[../Lenses/AI Safety Atlas - Capabilities - Takeoff|Takeoff]]
+
+The first lens named several senses of "the singularity". In the next lens, Eliezer Yudkowsky separates three of them, accelerating change, event horizon and intelligence explosion, and says who holds each. Read it if these senses blur together for you.
+
+- Optional: [[../Lenses/yudkowsky-three-major-singularity-schools|Three Major Singularity Schools (MIRI)]]
+
+So an intelligence explosion is a claim about a feedback loop: better AI makes better AI research, which makes better AI.
+
+- Going further: [[../Lenses/cotra-ais-accelerating-ai-research|AIs accelerating AI research (Planned Obsolescence)]]: Ajeya Cotra describes the feedback loop as successive generations of AI each helping to build the next, with a bigger boost each round, rather than one AI suddenly taking over research.
+- Going further: [[../Lenses/ahead-ii-from-agi-to-superintelligence-the-intelligence-explosion|From AGI to Superintelligence: the Intelligence Explosion]]: the case for a fast intelligence explosion, from a leading proponent: millions of copies of automated AI researchers compress a decade of algorithmic progress into a year. Read from the opening to the end of "Automating AI research", stopping before "Possible bottlenecks".
+- Going further: [[../Lenses/davidson-how-quick-and-big-would-a-software-intelligence-explosion-be|Software Intelligence Explosion]] %% Noah's CG list 🟢 %%
+- Going further: [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion]] %% Noah's CG list %%
 
 ## Tests
 #### Question: Choice
