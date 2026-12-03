@@ -2,7 +2,7 @@
 title: "Introduction to Mechanistic Interpretability"
 source_url: "https://blog.bluedot.org/p/introduction-to-mechanistic-interpretability"
 author:
-  - "Sarah"
+  - "[Sarah](https://bluedot.org/)"
 author_url:
   - "https://bluedot.org/"
 published: 2024-08-19

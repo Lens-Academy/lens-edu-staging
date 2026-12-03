@@ -2,7 +2,7 @@
 title: "\"Carefully Bootstrapped Alignment\" is organizationally hard"
 source_url: "https://www.lesswrong.com/posts/thkAtqoQwN6DtaiGT/carefully-bootstrapped-alignment-is-organizationally-hard"
 author:
-  - "Raemon"
+  - "[Raemon"
 author_url:
   - "https://www.lesswrong.com/users/raemon"
 published: 2023-03-17
