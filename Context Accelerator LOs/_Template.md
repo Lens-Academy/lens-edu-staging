@@ -25,10 +25,10 @@ Clear description (sentence, paragraph, or bullet list) of what the student can 
 ## Helpful first
 - [[Name of an idea that helps but is not needed]]
 
-## Why it matters
+{--{"author":"Luc's AI","timestamp":1796333880877}@@## Why it matters
 Paragraph answering "Why should I know this?" (e.g. what goes wrong if someone cannot do this.)
 
-## Lenses
+--}## Lenses
 - Start with [[../Lenses/Name of a lens|the words you want shown]].
 - [[../Lenses/Name of another lens]]
 - https://lesswrong.com/
