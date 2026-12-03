@@ -6,7 +6,7 @@ courses:
 ---
 Understand the debate about how fast AI will go from roughly human-level to far beyond. Both "fast", "hard", or "discontinous" takeoff, and "slow", "soft", or "continuous" takeoff have informed advocates whose arguments you should understand. (Be aware that what gets called "slow" in this context can still be fast by ordinary standards.)
 
-The takeoff speed debate is crucial for AI safety strategy, because plans that work if people have time to react at each step may not work if superintelligence catches our institutions off-guard. With a more informed view on takeoff speed, you can evaluate strategies more accurately.
+The takeoff speed debate is crucial for AI safety strategy, because plans that work if people have time to react at each step may not work if superintelligence catches our institutions off-guard. With a more informed view on takeoff speed, you can evaluate safety plans{--{"author":"Steven","timestamp":1796338510620}@@trategies--} more accurately.
 
 **What you'll be able to do:**
 - Given one of the **positions**, or a remark that alludes to it, say in a sentence or two what it claims.
