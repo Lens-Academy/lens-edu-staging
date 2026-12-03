@@ -6,7 +6,7 @@ courses:
 ---
 When AI can do AI research, that may lead to extremely rapid AI progress. Understand the basic argument for this idea, what assumptions it relies on, and why it would make dangers from AI harder to address. Know relevant terms like takeoff, intelligence explosion, recursive self-improvement, and the singularity.
 
-These concepts come up all the time in discussions of AI risk. {~~{"author":"Steven","timestamp":1796339306485}@@You should understand them to~>Knowing them allows ~~} make sense of threat models and follow debates about whether our plans can rely on having time to react.
+These concepts come up all the time in discussions of AI risk. Knowing them allows you to make sense of threat models and follow debates about whether our plans can rely on having time to react.
 
 **What you'll be able to do:**
 - Given one of the **terms**, or a remark that uses one, say in a sentence what it means.
