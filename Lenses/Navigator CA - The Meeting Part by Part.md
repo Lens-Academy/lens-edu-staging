@@ -41,6 +41,7 @@ The meeting doc for each week has the case, the steps and the timings. Here is w
 The most important part of the meeting. Give it its full time, and don't let the presentations eat into it.
 
 What do people now think about the question, and how do they reason about it? Watch the reasoning: it matters more than the conclusion. People also look back at their own goals: how far did this meeting move them, and what has changed for them since the start?
+
 Before it starts, remind the group of the discussion norms (4.2).
 
 The order:
