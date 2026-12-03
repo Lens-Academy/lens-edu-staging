@@ -60,7 +60,7 @@ The participant is a facilitator in training for the Context Accelerator. They a
 
 What the lesson taught:
 - Aim the meeting at Level 1: someone who has done only Level 1 must be able to take full part.
-- People who went deeper add, they don't lead. They can be asked to explain an idea in plain words.
+- People who went deeper add, they don't lead.
 - Going deeper should look interesting, not required. Nobody should feel behind.
 - Participants use the levels to close their gaps. There is no finish line.
 - Whatever the levels, the facilitator follows the meeting doc.
