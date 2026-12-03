@@ -27,7 +27,7 @@ content::
 - Can't come? Request cover as early as you can. Lens takes requests up to 2 hours before the meeting (M1).
 
 \## At the start
-- Sign in to the navigator Zoom account, join 5 minutes early: camera, microphone, doc open (M1, M3).
+- Sign in to the shared facilitator Zoom account, join 5 minutes early: camera, microphone, doc open (M1, M3).
 - Start the written part about 10 seconds after the hour, and don't wait for latecomers (M8).
 - Introduce the meeting in your own words, then give people time to write their personal goals (M8).
 - Call people by name (M3, M4).
@@ -64,7 +64,7 @@ content::
 2. **Mutual learning mindset.** You learn with the group, not above it (M2).
 3. **The four perspectives.** Keep track of them during the session (M4).
 4. **The shape of a discussion.** Open, explore wide, close. Recognise it, and bring a group that drifts or skips ahead back to where it is (M4).
-5. **Norms in week 1.** Set them with the group (M4).
+5. **Discussion norms.** Explain the four norms in week 1, and remind the group of them before each reflection (M4, M8).
 6. **Questions.** PPPB, ABC, EEAA (M4).
 7. **Taking a share.** At least three of the seven moves (M4).
 8. **Quiet participants and silence.** Draw people in, and leave time to think (M4).
