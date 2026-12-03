@@ -18,9 +18,7 @@ application-survey:: [[../../surveys/Application Form]]
 # Module: [[../../modules/C-Acc How this course works]]
 
 
-# Module: [[../../modules/C-Acc L1 M1 Importance of AI|Level 1: What AI Safety is]]
-# Module: [[../../modules/C-Acc L2 M1 Importance of AI|Level 2]]
-# Module: [[../../modules/C-Acc L3 M1 Importance of AI|Level 3]]
+# Module: [[../../modules/C-Acc L1 M1 Views on AI and its risks|Level 1: Views on AI and its risks]]
 # Meeting: Week 1
 
 # Module: [[../../modules/C-Acc L1 M2 What success looks like|Level 1: What success looks like]]
