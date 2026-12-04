@@ -15,7 +15,7 @@ content::
 \## Picture the ideal meeting
 Everyone joins on time, cameras on. From the first minute, people are writing in the meeting doc. In the case, teams get stuck, push through, and come up with more ideas than there's time for. The presentations spark questions nobody had at the start. Everyone gets a chance to speak. In the reflection, people notice what changed for them, and they fill in the feedback form with things worth reading. The meeting ends on time, and people leave inspired to work on AI safety.
 
-You can't make every meeting like this. But everything below makes it more likely.
+Not every meeting will go like this. The list below makes it more likely.
 
 *A recap of the course as action items. Each line points to the module that teaches it.*
 
