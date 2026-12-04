@@ -6,7 +6,7 @@ courses:
 ---
 Understand that AI could take over the work of AI research, speeding up its own progress. Understand the arguments about how close that is to happening, and what could slow the feedback loop down. AI already does a lot of the coding in AI companies, and coding is part of AI research, but AI research also requires judgment about which approaches to try, and compute to experiment with them.
 
-In November 2026, a report came out about Anthropic's research being sped up by AI. Many in the AI safety community now believe it's likely that we'll see highly advanced AI in a few years. If you understand the arguments around that claim{--{"author":"Steven","timestamp":1796361822323}@@this--}, you'll be better able to evaluate whether timelines are short, what it would look like for companies to automate their research further, and what strategies might help. 
+In November 2026, a report came out about Anthropic's research being sped up by AI. Many in the AI safety community now believe it's likely that we'll see highly advanced AI in a few years. If you understand the arguments around that claim, you'll be better able to evaluate whether timelines are short, what it would look like for companies to automate their research further, and what strategies might help. 
 
 **What you'll be able to do:**
 - When asked, explain in a few sentences the argument that AI could automate AI research and why that could make AI progress speed itself up.
