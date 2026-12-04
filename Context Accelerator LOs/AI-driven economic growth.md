@@ -53,9 +53,6 @@ How well could you explain why some people expect AI to make the economy grow fa
 - [[AGI and superintelligence]]
 - [[../_deprecated/Context Accelerator LOs/Robotics]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because how fast AI could turn intelligence into physical industry decides how much time people would have to notice problems and respond, both in a misaligned takeover and in a power grab or fast transformation led by people; it's also the strongest reason to think AI's effects won't stay in software. We include the arguments for explosive growth because they're the core of the claim and come up in forecasting and strategy conversations, and the objections because the bottlenecks are real and the debate turns on how much they slow things down, not on whether they exist. The rough numbers (today's growth rate and the usual explosive-growth threshold) are there so learners can tell how big a claim "explosive growth" is. The confusions guard against both overstatements: that AI makes physical change instant, and that faster growth automatically means people are better off. The implication for takeover speed is the reason the node sits in this cluster. We left out growth-model mathematics and specific doubling-time estimates, which date and go beyond what most people working on AI safety need, and the software-only intelligence explosion, which belongs to the takeoff nodes. %%
-
 ## Lenses
 For most of history, economic growth sped up. Some people argue that AI could make it speed up again. Start with the next lens: Tom Davidson's plain-language summary of the case for explosive growth. AI that can replace workers could restore the loop that made growth speed up. That loop broke when richer families had fewer children. He also gives the main reasons for doubt.
 
