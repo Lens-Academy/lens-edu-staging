@@ -59,9 +59,6 @@ When you hear a claim about when AGI will arrive, how well can you place it amon
 ## Helpful first
 - [[AI time horizons]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because when AGI might arrive shapes almost every strategic choice in AI safety, and learners will hear confident timeline claims all the time; they need a rough map of who says what, so they can place a claim rather than anchor on one voice. We include the forecast sources because the main gap is between groups (people close to the labs vs. academic surveys), and the reasons forecasts differ because much apparent disagreement is really different milestones, question wording or incentives, which is the most useful thing to see through. The misreadings are the mistakes we see most in conversation. We test rough placement ("a few years", "around 2030", "decades") rather than exact dates because the numbers move every few months. We left the arguments to the two timeline-arguments nodes, definitions of AGI to AGI and superintelligence, and how much weight expert surveys can bear to Expert opinion on AI; METR's time-horizon trend is in AI time horizons. %%
-
 ## Lenses
 Forecasts of when AGI will arrive range from a few years to decades. Start with the next lens: a review from 80,000 Hours of who forecasts what, from AI company leaders to surveyed researchers, Metaculus and superforecasters, and why each group's dates need caution. Most of its figures are from early 2025.
 

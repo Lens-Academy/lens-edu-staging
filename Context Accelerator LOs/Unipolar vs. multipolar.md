@@ -45,6 +45,7 @@ You should understand the distinct risks and advantages of unipolar and multipol
 - "One of the two outcomes is safe; all the risk is in the other."
 
 %% Not covered here: coordination failures and Moloch among many competing actors (AI race dynamics); how a small group could seize power using AI ([[Power concentration]]); pivotal acts and other plans for reaching a safe end state (Endgames). %%
+
 %% Why this node, and why these parts: We're including this node because whether one actor or many end up with the most powerful AI changes which risks dominate and which strategies help, and "singleton" and "decisive strategic advantage" come up constantly in classic arguments and strategy discussions. We include the factors because they are the main reasons people expect one outcome or the other, and they tie the node to the takeoff debate without reteaching it. We include the risks and hopes of each outcome because each has its own failure modes and its own defenders, and we want learners to set both out neutrally rather than assume one is safe; the confusions target the common shortcuts (singleton = one AI, advantage = takeover, today's many labs = multipolar end state). We left out the game theory of competition, which is AI race dynamics, the mechanics of seizing power, which is Power concentration, and pivotal acts, which are in Endgames. %%
 
 ## Self-check
