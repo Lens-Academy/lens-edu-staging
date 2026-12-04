@@ -8,7 +8,7 @@ courses:
 
 In the form of "P(doom)", this is a common point of AI risk discussion. The number can contain a lot of strategically-relevant information about someone's worldview, and knowing others' estimates can inform your own, and prevent you from taking any one estimate you heard as too authoritative.
 
-On the other hand, the number leaves a lot out, and ++}Know roughly how likely different people think it is that AI will cause an existential catastrophe, and be able to read any such "p(doom)" figure carefully. Be aware that estimates run from near zero to above 90%, depending on who you ask, and know roughly where the main groups of people sit in that range. Before you compare or quote a number, check what it actually claims: which outcome it counts, by when, and under what conditions.
+On the other hand, the number leaves a lot out, and can be misleading. Learning about ++}Know roughly how likely different people think it is that AI will cause an existential catastrophe, and be able to read any such "p(doom)" figure carefully. Be aware that estimates run from near zero to above 90%, depending on who you ask, and know roughly where the main groups of people sit in that range. Before you compare or quote a number, check what it actually claims: which outcome it counts, by when, and under what conditions.
 
 **What you'll be able to do:**
 - When asked, give the rough range of published estimates and say which of the **sources of estimates** tend to sit at the low end and which at the high end.
