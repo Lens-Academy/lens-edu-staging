@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796352467081}@@Understand what a crux is: a point that a disagreement turns on, so that convincing someone of the crux would also change their mind about the whole disagreement. Learn how to find cruxes in conversations. Know the concept of "double crux", a crux for both participants.
 
-Conversations that focus on cruxes are more informative to their participants, and more likely to result in one of them changing their mind.  ++}Find the point a disagreement actually turns on, so that you can spend your effort on what would change someone's mind rather than trading arguments that wouldn't. You'll understand what a crux is and be able to find both your own cruxes and other people's. You'll also know double crux, a method two people can use to look for a crux they share, and the method's limits.
+Conversations that focus on cruxes are more informative to their participants, and more likely to result in one of them changing their mind.  Being able to find them ++}Find the point a disagreement actually turns on, so that you can spend your effort on what would change someone's mind rather than trading arguments that wouldn't. You'll understand what a crux is and be able to find both your own cruxes and other people's. You'll also know double crux, a method two people can use to look for a crux they share, and the method's limits.
 
 **What you'll be able to do:**
 - Given one of the **key ideas**, say in a sentence what it means.
@@ -59,7 +59,7 @@ How much do cruxes come into how you disagree with people?
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because disagreements about AI risk, between researchers, funders and members of the public, often stall on arguments that wouldn't move anyone, and the course wants learners to be able to find where a disagreement actually turns, in their own views and in others'. The definition and the test ("would the conclusion change?") are the core, because the most common mistake is calling any reason a crux. Double crux is included because it is the named method people in the field refer to, and its steps give questions something concrete to test; we include its main limits (often no shared crux, views resting on many weak reasons) because a widely cited critique ("Contra double crux") makes them, and learners shouldn't treat the method as guaranteed. The object-level AI risk cruxes are left to Schools of thought, and broader conversational norms to Conversation norms; practising double crux belongs to course activities, not questions. %%
 
-https://www.youtube.com/shorts/hYI3ikRbKGE
+{--{"author":"Steven","timestamp":1796352834232}@@https://www.youtube.com/shorts/hYI3ikRbKGE--}
 {--{"author":"Steven","timestamp":1796352829057}@@
 Disagreements about AI risk often go in circles because people trade arguments that wouldn't change anyone's mind. If you can find the point a disagreement actually turns on, you can spend your effort, and other people's, on the questions that could change someone's view, including your own.--}
 
