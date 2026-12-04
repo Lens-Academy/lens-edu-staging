@@ -60,9 +60,6 @@ How up to date is your picture of what the most capable AI systems can do?
 - [[../_deprecated/Context Accelerator LOs/AI agents]]
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because judgments about risk, timelines and policy rest on a picture of what AI can do now, and that picture changes within months, so people, including many in AI safety, reason from one that's a year old. The four areas are the scope note's, and they're where progress bears most on risk: coding and long autonomous work feed automated AI research and loss-of-control worries, and new maths shows reasoning beyond recall. The outdated pictures are there because they're what people still say in conversation and they're clearly out of date, as distinct from the contested skeptical views, which belong to AI capabilities skepticism. The point about restricted and internal models is there because the strongest systems are now often held back, so "what I can use" understates "what exists". Following the scope note, questions test kinds of task, not scores. We left out failures and hallucinations (Jagged capabilities), METR's method (AI time horizons), benchmark scores (Benchmarks), and hacking and bio abilities, which belong to the cyber and biorisk nodes. %%
-
 ## Lenses
 This outcome is about what AI can do now. Start with the next lens: an episode of the 80,000 Hours video podcast in which Rob Wiblin goes through the evidence of 2026, from coding agents that work alone for many hours to where agents still struggle to run a business. Watch from 1:17 to 23:02. It was recorded in July 2026, so some of its figures are already out of date.
 
