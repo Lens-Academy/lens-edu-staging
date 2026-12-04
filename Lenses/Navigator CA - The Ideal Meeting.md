@@ -30,12 +30,15 @@ content::
 \## At the start
 - Sign in to the shared facilitator Zoom account, join 5 minutes early: camera, microphone, doc open (M1, M3).
 - Start the written part about 10 seconds after the hour, and don't wait for latecomers (M8).
-- Introduce the meeting in your own words, then give people time to write their personal goals (M8).
+- Introduce the meeting and the discussion norms in your own words, then give people time to write their personal goals (M8).
 - Call people by name (M3, M4).
 - Signpost: say how much time goes to what (M4).
 
 \## During the meeting
 - Follow the meeting plan and keep to time. If something doesn't work for your group, adapt it and tell the team afterwards (M3, M8).
+- Aim at Level 1. People who went deeper add, they don't lead (M8).
+- During the case, visit the rooms and keep the time (M8).
+- After the presentations, steer the discussion to the logic of the solution and approaches people can take away (M8).
 - Give clear instructions: what, why, how (M4).
 - Ask questions that make people think (M4). Take a share with the seven moves (M4).
 - Before anyone argues against a point, make sure it was restated fairly (M4, M8).
