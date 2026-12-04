@@ -6,7 +6,7 @@ courses:
 ---
 Understand what people mean by existential risk, how it's different from major or even catastrophic risks in general, and why some people treat it as an important category. An existential disaster is one that permanently ruins humanity's long-term potential, without the possibility of recovery. Understand that existential risk isn't synonymous with human extinction, and be able to name non-extinction existential disasters. Understand how existential risks from AI fit in with other AI concerns.
 
-The concept of existential risk comes up all the time discussions of long-term strategy and prioritization. If you think existential risks deserve special attention, you can seek out projects that most help reduce them; if not, understanding the concept will still help you understand the choices of those who do prioritize them.
+The concept of existential risk comes up all the time in discussions of long-term strategy and prioritization. If you think existential risks deserve special attention, you can seek out projects that most help reduce them; if not, understanding the concept will still help you understand the choices of those who do prioritize them.
 
 **What you'll be able to do:**
 - When asked, say in a sentence what existential risk is, and what makes a catastrophe existential rather than a global catastrophe that humanity can recover from.
