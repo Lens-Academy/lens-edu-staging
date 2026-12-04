@@ -8,7 +8,7 @@ courses:
 
 Alignment is a concept that comes up everywhere in AI safety. You'll need to understand it to follow conversations and to build toward more advanced learning outcomes.  ++}Understand what it means for an AI system to be aligned: that it is trying to do what its developers intend. Be able to keep alignment apart from how capable the system is. That lets you see why a more capable AI isn't automatically a safer one. It also lets you tell whether a given failure comes from the AI's goals or from its abilities.
 
-Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.
+Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a {--{"author":"Steven","timestamp":1796409964257}@@smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.--}
 
 **What you'll be able to do:**
 - When asked, say in a sentence what it means for an AI system to be aligned, and what it means for one to be misaligned.
