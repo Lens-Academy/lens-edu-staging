@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the case that, once AI can do most work, the economy and its physical industry could grow far faster than ever before. Understand too why that matters: the speed of that growth affects how quickly a takeover or a transformation of the world could unfold. Be aware of the main arguments for explosive growth, including robot factories that build more robot factories, and of the bottlenecks that could slow that growth down.
+{++{"author":"Steven","timestamp":1796359911347}@@Have a picture ++}Understand the case that, once AI can do most work, the economy and its physical industry could grow far faster than ever before. Understand too why that matters: the speed of that growth affects how quickly a takeover or a transformation of the world could unfold. Be aware of the main arguments for explosive growth, including robot factories that build more robot factories, and of the bottlenecks that could slow that growth down.
 
 **What you'll be able to do:**
 - When asked, say roughly how fast the world economy grows today, and what growth rate people usually mean by "explosive growth".
