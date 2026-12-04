@@ -35,7 +35,7 @@ The meeting doc for each week has the case, the steps and the timings. Here is w
 
 **In the rooms.** Teams work through the case in the meeting doc. Visit each room. Remind teams of the time and the next step: "Time for step 2", "Break in 3 minutes". If there are no breakout rooms, teams work in the chat.
 
-**Presentations and discussion.** After the break, each team has about 10 minutes: 3 minutes to present, then 7 minutes of discussion. They don't read from the page. They tell the group what they found out, and what they personally make of it. You set the tone: questions come from curiosity, not to catch people out. Your crux questions work well here too.
+**Presentations and discussion.** After the break, each team has about 10 minutes: 3 minutes to present, then 7 minutes of discussion. They don't read from the page. They tell the group what they found out, and what they personally make of it. The discussion has two aims: understand the logic behind the team's solution, and spot approaches people can take to their own work. You set the tone: questions come from curiosity, not to catch people out. Your crux questions work well here too.
 
 \## The reflection
 The most important part of the meeting. Give it its full time, and don't let the presentations eat into it.
