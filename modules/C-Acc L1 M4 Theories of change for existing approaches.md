@@ -1,7 +1,7 @@
 ---
 id: 'ef8238d6-c0c9-413d-bb09-3afaf4bf0dc6'
 slug: c-acc-m4-lvl1
-title: "Level 1: Research agendas and their theories of change"
+title: "Level 1: Research agendas"
 tags:
   - wip
 ---
