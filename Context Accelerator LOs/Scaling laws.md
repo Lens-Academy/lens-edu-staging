@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796341979182}@@Understand how the capability of an AI model relates to variables like its size and how long it was trained. Scaling laws underlie spending on AI, and many predictions of fast AI advancement. Know what can and can't be predicted from scaling laws, and two broader ideas: the scaling hypothesis and the bitter lesson. ++}Understand why AI developers expect bigger training runs to give more capable AI models. That expectation lies behind much of the spending on AI, and behind many forecasts that AI will progress fast. Know what scaling laws measure and what they don't promise, and know two broader ideas: the scaling hypothesis and the bitter lesson. Also know the debate over whether scaling up pretraining has slowed, with labs turning instead to scaling up reinforcement learning and inference.
+{++{"author":"Steven","timestamp":1796341979182}@@Understand how the capability of an AI model relates to variables like its size and how long it was trained. Scaling laws underlie spending on AI, and many predictions of fast AI advancement. Know what can and can't be predicted from scaling laws, and two broader ideas: the scaling hypothesis and the bitter lesson. ++}{--{"author":"Steven","timestamp":1796342515734}@@Understand why AI developers expect bigger training runs to give more capable AI models. That expectation lies behind much of the spending on AI, and behind many forecasts that AI will progress fast. Know what scaling laws measure and what they don't promise, and know two broader ideas: the scaling hypothesis and the bitter lesson. Also know the debate over whether scaling up pretraining has slowed, with labs turning instead to scaling up reinforcement learning and inference.
 
-**What you'll be able to do:**
+*--}*What you'll be able to do:**
 - Given one of the **key ideas**, or a remark that alludes to it, say in a sentence or two what it claims.
 - Given a claim about where AI is heading that relies on scaling, say whether it follows from the trends that scaling laws describe or goes beyond them.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
