@@ -68,7 +68,7 @@ The first lens named several senses of "the singularity". In the next lens, Elie
 
 - Optional: [[../Lenses/yudkowsky-three-major-singularity-schools|Three Major Singularity Schools (MIRI)]]
 
-So an intelligence explosion is a claim about a feedback loop: better AI makes better AI research, which makes better AI.
+So an intelligence explosion is a {--{"author":"Steven","timestamp":1796423363642}@@claim about a --}feedback loop: better AI makes better AI research, which makes better AI.
 
 - Going further: [[../Lenses/cotra-ais-accelerating-ai-research|AIs accelerating AI research (Planned Obsolescence)]]: Ajeya Cotra describes the feedback loop as successive generations of AI each helping to build the next, with a bigger boost each round, rather than one AI suddenly taking over research.
 - Going further: [[../Lenses/ahead-ii-from-agi-to-superintelligence-the-intelligence-explosion|From AGI to Superintelligence: the Intelligence Explosion]]: the case for a fast intelligence explosion, from a leading proponent: millions of copies of automated AI researchers compress a decade of algorithmic progress into a year. Read from the opening to the end of "Automating AI research", stopping before "Possible bottlenecks".
