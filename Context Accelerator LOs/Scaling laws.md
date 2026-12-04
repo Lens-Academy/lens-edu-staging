@@ -4,8 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796341979182}@@Understand how the capability of an AI model relates to variables like its size and how long it was trained. Scaling laws underlie spending on AI and many predictions of fast AI advancement. Know what can and can't be predicted from scaling laws, and two broader ideas: the scaling hypothesis and the bitter lesson.
+Understand how the capability of an AI model relates to variables like its size and how long it was trained. Scaling laws underlie spending on AI and many predictions of fast AI advancement. Understand what can and can't be predicted from scaling laws, and know about two broader ideas: the scaling hypothesis and the bitter lesson.
 
+Knowing about scaling laws helps you understand where AI capabilities come from and how fast we can expect them to keep increasing. For example, it will help you evaluate claims that scaling up pretraining has slowed, with AI developers focusing instead on scaling up reinforcement learning and inference. {--{"author":"Steven","timestamp":1796342528827}@@Understand why AI developers expect bigger training runs to give more capable AI models. That expectation lies behind much of the spending on AI, and behind many forecasts that AI will progress fast. Know what scaling laws measure and what they don't promise, and know two broader ideas: the scaling hypothesis and the bitter lesson. Also know the debate over whether scaling up pretraining has slowed, with labs turning instead to scaling up reinforcement learning and inference.--}{++{"author":"Steven","timestamp":1796343055369}@@
 https://www.youtube.com/shorts/pO0onulviKc++}
 
 **What you'll be able to do:**
@@ -51,7 +52,7 @@ If someone told you AI progress has hit a wall, how well could you judge that cl
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because the expectation that more compute keeps buying more capability drives AI companies' spending and sits underneath most short-timeline arguments, so people in AI safety need to know what that expectation rests on. The scaling laws themselves and compute-optimal training are the empirical core; the scaling hypothesis and the bitter lesson are the broader claims people actually cite in arguments, and learners should be able to tell the measured trend from the extrapolation. The stall debate is kept to one line in the scope note, so it appears as one key idea and the "ways to scale" list, which is what learners need to read news about a slowdown without over- or under-reacting. The confusions are the ones that come up when people either treat scaling as guaranteed or treat a pretraining slowdown as the end of progress. We left out the maths of power laws and fitted exponents (the scope note asks for light technical detail), compute growth figures and algorithmic progress (their own nodes), and the full timelines debate (the two timeline-arguments nodes). %%
 
-https://www.youtube.com/shorts/pO0onulviKc
+{--{"author":"Steven","timestamp":1796343047496}@@https://www.youtube.com/shorts/pO0onulviKc--}
 
 The belief that more compute will keep buying more capable AI drives much of the AI industry's spending, and many of the arguments that powerful AI could come soon. If you know what that belief rests on, you can weigh those arguments and make sense of news that scaling has slowed.
 
