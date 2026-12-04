@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796409380772}@@Be able to apply the basic concept of "AI alignment" and the distinction between alignment and capability.
 
-Ali++}Understand what it means for an AI system to be aligned: that it is trying to do what its developers intend. Be able to keep alignment apart from how capable the system is. That lets you see why a more capable AI isn't automatically a safer one. It also lets you tell whether a given failure comes from the AI's goals or from its abilities.
+Alignment means ++}Understand what it means for an AI system to be aligned: that it is trying to do what its developers intend. Be able to keep alignment apart from how capable the system is. That lets you see why a more capable AI isn't automatically a safer one. It also lets you tell whether a given failure comes from the AI's goals or from its abilities.
 
 Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.
 
