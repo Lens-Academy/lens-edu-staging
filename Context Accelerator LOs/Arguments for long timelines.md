@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796358680678}@@Understand why ++}Understand the main reasons some people think AGI is further off than the few years that many forecasters close to the AI labs now expect, so that you can weigh these reasons fairly against the case for short timelines. The reasons point to abilities that current AI still lacks, to limits on training data and computing power, and to how slowly new technology spreads through the economy. People who expect shorter timelines have a reply to each of these arguments.
+{++{"author":"Steven","timestamp":1796358680678}@@Understand why some people think ++}Understand the main reasons some people think AGI is further off than the few years that many forecasters close to the AI labs now expect, so that you can weigh these reasons fairly against the case for short timelines. The reasons point to abilities that current AI still lacks, to limits on training data and computing power, and to how slowly new technology spreads through the economy. People who expect shorter timelines have a reply to each of these arguments.
 
 **What you'll be able to do:**
 - Given one of the **arguments for long timelines**, or a remark that alludes to one, say in a sentence or two what it claims.
