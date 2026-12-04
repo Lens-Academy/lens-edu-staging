@@ -5,5 +5,5 @@ title: "AI Safety term groups"
 tags: [wip]
 ---
 
-# Lens: AI Safety Term Groups
+# Lens: AI Safety term groups
 source:: [[../Lenses/C-Acc - AI Safety Term Groups]]
