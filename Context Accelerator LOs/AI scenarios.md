@@ -51,6 +51,8 @@ AI 2027 and stories like it shape how many people picture AI risk, and they come
 
 %% Not covered here: the slow-loss-of-control argument itself (Gradual disempowerment); current forecasts of when AGI arrives ([[Timeline forecasts]]); the common ground between AI 2027 and its slow-adoption critics ([[AI as normal technology]]). %%
 
+%% Why this node, and why these parts: We're including this node because AI 2027 is the single most widely read picture of how AI risk could play out, among the public, journalists and policymakers, and people in the field refer to it constantly. Its storyline and turning points are included so learners can follow those conversations, and the other scenarios so they see that stories differ in kind (a forecast, a recommendation, a slow failure). The uses and limits are the real lesson: scenarios help find decision points and assumptions, but vivid detail invites taking them as predictions. We include criticisms from both directions, too fast and too hopeful, so the node stays neutral, and the track record because "AI 2027 has already been proven wrong (or right)" is a common claim. We left out the mechanics of takeoff and automated research, the forecast numbers, and the normal-technology debate, which have their own nodes. %%
+
 ## Self-check
 How well do you know AI 2027, and what stories like it are and aren't good for?
 - Well. I could tell its turning points, its main criticisms, and how its predictions have held up. → mastered
