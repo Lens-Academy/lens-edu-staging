@@ -12,11 +12,11 @@ tags:
 ---
 #### Text
 content::
-%% The meeting docs, one per week: Week 1 is drafted (Lens/03-Product/Navigator-Training/CA-meetings/Week-1). Where facilitators find them on the platform, and whether each gets a short page here: Slava and Turner. %%
+%% Facilitator notes, one per week: Week 1 is drafted (Lens/03-Product/Navigator Training/CA meetings/Week 1 - Facilitator notes (draft)). Where facilitators find them and the meeting docs on the platform: Slava and Turner. %%
 
 \## Before the meeting
 **In 5 minutes, before you start**
-1. Open your preparation doc and this week's meeting doc: read the cases, the session's intended results and the timings. Participants see the cases only at the meeting.
+1. Open your facilitator notes for the week and this week's meeting doc: read the cases, the session's intended results and the timings. Participants see the cases only at the meeting.
 2. Look at the group summary: who is at which level.
 3. Skim this week's Level 1 learning outcomes.
 4. Decide how you'll split teams and cases: yourself, by letting people pick a case, or at random. It should take about a minute. Mix the teams up from last week.
