@@ -6,7 +6,8 @@ courses:
 ---
 Understand how the capability of an AI model relates to variables like its size and how long it was trained. Scaling laws underlie spending on AI and many predictions of fast AI advancement. Understand what can and can't be predicted from scaling laws, and know about two broader ideas: the scaling hypothesis and the bitter lesson.
 
-Knowing about scaling laws helps you understand where AI capabilities come from and how fast we can expect them to keep increasing. For example, it will help you evaluate claims that scaling up pretraining has slowed, with AI developers focusing instead on scaling up reinforcement learning and inference. {--{"author":"Steven","timestamp":1796342528827}@@Understand why AI developers expect bigger training runs to give more capable AI models. That expectation lies behind much of the spending on AI, and behind many forecasts that AI will progress fast. Know what scaling laws measure and what they don't promise, and know two broader ideas: the scaling hypothesis and the bitter lesson. Also know the debate over whether scaling up pretraining has slowed, with labs turning instead to scaling up reinforcement learning and inference.--}{++{"author":"Steven","timestamp":1796343055369}@@
+Knowing about scaling laws helps you understand where AI capabilities come from and how fast we can expect them to keep increasing. For example, it will help you evaluate claims that scaling up pretraining has slowed, with AI developers focusing instead on scaling up reinforcement learning and inference. {++{"author":"Steven","timestamp":1796343206229}@@
+++}
 https://www.youtube.com/shorts/pO0onulviKc++}
 
 **What you'll be able to do:**
