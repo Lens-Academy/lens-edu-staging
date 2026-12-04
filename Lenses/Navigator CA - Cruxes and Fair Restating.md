@@ -2,8 +2,8 @@
 id: '20c96a89-a7b5-4ed9-943c-83a5076c8d34'
 title: "8.4 Cruxes and fair restating"
 tldr: "A Context Accelerator group looks for where it really disagrees, and why. This lens covers finding the crux, what someone's confidence rests on, restating a view fairly, steelmanning as an optional move, staying neutral, and two quick fixes when a discussion goes wrong."
-summary_for_tutor: "Module 8 lens 4. Split out of 8.3 on 4 Dec. Finding the crux (a belief that would change someone's conclusion if it changed), with questions to ask; what someone's confidence rests on (evidence, values, a trusted source, an analogy, own experience), with four practice cases; restating a view fairly (from 4.6 Taking shares); steelmanning as an optional move; staying neutral (7.2); and two quick fixes when it goes wrong (a heated argument, a silence that drags on). Used most in the discussion after the presentations and in the reflection said aloud."
-duration_minutes: 10
+summary_for_tutor: "Module 8 lens 4. Split out of 8.3 on 4 Dec. Finding the crux (a belief that would change someone's conclusion if it changed), with questions to ask; what someone's confidence rests on (evidence, values, a trusted source, an analogy, own experience), with four practice cases; restating a view fairly (from 4.6 Taking shares); steelmanning as an optional move; staying neutral (7.2); and two quick fixes when it goes wrong (a heated argument, a silence that drags on). Ends with a Tutor chat practice on Week 1, Level 1 examples: the facilitator writes a question to find the crux in an exchange about scaling and timelines, then steelmans a brushed-aside point about past AGI forecasts; the Tutor gives feedback only and doesn't play the participants. Used most in the discussion after the presentations and in the reflection said aloud."
+duration_minutes: 20
 authors:
   - Olga+Claude
 tags:
@@ -68,3 +68,26 @@ Relay the arguments fairly: never make a position look weaker than the people wh
 \## When it goes wrong
 - **A heated argument** → turn it into finding the crux: "What would have to be true for you to change your mind?"
 - **A silence drags on where people should be talking**, for example after a presentation → restate one of the comments fairly, or steelman it, so people have something to respond to (see "Steelmanning: a move you can choose").
+
+\## Practice
+Practise both moves with the Tutor below. Tell it "ready", and it will show you a short exchange between two participants: write the one question you'd ask to find the crux. Then it will give you a half-formed point to steelman.
+
+#### Chat
+instructions::
+A short practice (about 10 minutes), not a quiz. The facilitator practises two moves from this lesson: finding a crux, and steelmanning. The examples come from Week 1, Level 1 of the Context Accelerator (scaling laws, AI timelines). Don't play the participants: the point is for the facilitator to practise asking.
+
+Part 1: find the crux.
+- Show this exchange between two participants:
+    A: "Pretraining gains have slowed down, so we have more time than people think."
+    B: "Labs are finding other ways to scale, like more compute when the model runs. If anything, timelines are getting shorter."
+- Ask the facilitator for the one question they'd ask to find the crux.
+- Say in one or two sentences whether the question leads to the crux (likely: whether progress depends on pretraining scale alone) or to more trading of reasons. If it doesn't, ask them to rephrase and give them a second try. Don't hand them a ready question.
+
+Part 2: steelman.
+- Show this point, which the group brushed aside: "I don't know… every few years someone says AGI is close, and it never comes."
+- Ask the facilitator to restate it in a stronger form, and to write the question they'd use to check it with its author.
+- Say in one or two sentences whether the restatement kept the author's point (for example: past forecasts of near-term AGI were badly wrong, so short timelines need something new behind them) or turned it into a different view, whether it pushed the group towards a side, and whether they checked with the author.
+
+At the end, ask which of the two moves was harder.
+If the facilitator has already done later weeks and asks for another example, you may use one from another Level 1 week.
+Keep each reply short. Don't lecture. Don't settle the questions about AI yourself.
