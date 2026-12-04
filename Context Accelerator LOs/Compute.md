@@ -46,9 +46,6 @@ How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,0
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because much of the talk about AI progress and policy is in terms of compute (how many chips a company has, how much compute a model took, compute thresholds in regulation), and learners can't follow it without the basic terms; several later nodes (Growth in training compute, Compute governance, AI chip supply chain, Data centers and energy) assume them. The key terms are a bag of vocabulary, as the scope note allows, at the level of saying what each means. The FLOP vs. FLOP/s and powers-of-ten ability is there because mixing up amounts and rates, and misreading orders of magnitude, are common ways people misread compute figures. H100-equivalents get an ability of their own because chip counts are quoted constantly and aren't comparable across chip generations. The uses of compute give the "why it's a key input" part without going into scaling, which belongs to Scaling laws. We left out current figures (they date fast and belong to Growth in training compute), the supply chain and energy (their own nodes), and why compute is easy to govern (Compute governance). %%
-
 ## Lenses
 Compute is the calculation that AI runs on. Lennart Heim separates compute, a quantity of operations, from computing power, a rate. Start with the next lens: Heim's article on what compute is, the chips that supply it, and how it drives AI progress together with data and algorithms. Read sections 1 and 2.1, and skip the trend figures.
 
