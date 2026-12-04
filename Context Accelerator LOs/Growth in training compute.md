@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796351957598}@@Have an idea of the speed at which the compute used to train frontier AI models has been growing. Be able to convert different measures of growth, like doubling time and orders of magnitude per year. Know a few rough numbers, and how recent trends compare to the past: much of the recent growth has been driven by spending being scaled up, and less by hardware trends such as Moore's Law.
+Have an idea of the speed at which the compute used to train frontier AI models has been growing. Be able to convert different measures of growth, like doubling time and orders of magnitude per year. Know a few rough numbers, and how recent trends compare to the past: much of the recent growth has been driven by spending being scaled up, and less by hardware trends such as Moore's Law.
 
-An understanding of these trends helps you predict how compute growth might develop and evaluate governance proposals that limit compute.++}{--{"author":"Steven","timestamp":1796352393619}@@Have a feel for how fast the compute used to train frontier AI models has been growing. This growth is one of the clearest measurable trends behind recent AI progress. Know the rough rate of growth and how it compares with older computing trends such as Moore's law. Be able to make the point that the growth comes mostly from spending far more on training, not only from better chips.--}
+An understanding of these trends helps you predict how compute growth might develop and evaluate governance proposals that limit compute.
 
 **What you'll be able to do:**
 - When asked, give roughly how much frontier training compute has grown each year since 2010 (as of late 2026), and say how that compares with the trend before 2010.
@@ -43,8 +43,7 @@ Could you say roughly how fast the compute used to train frontier models has gro
 ## Helpful first
 
 ## Why it matters
-%% Why this node, and why these parts: We're including this node because training compute is the most-cited measurable input to AI progress, and its rate of growth sits under many forecasts, timeline arguments and governance proposals, so learners need the rough number and a sense of what it means. The ways of stating the rate are included because people quote the same trend as multiples, doubling times or OOMs, and learners should be able to follow and check such claims. The drivers are included because the key fact is that most of the growth comes from spending (more chips, longer runs) rather than better hardware, which is what tells you the trend depends on continued investment; the two confusions are the usual ways people miss this. We left out what could slow the trend (power, chip supply, data, money), which the scope note doesn't name and which belongs to Arguments for long timelines, Data centers and energy and Scaling laws. %%{--{"author":"Steven","timestamp":1796352402620}@@
---}
+%% Why this node, and why these parts: We're including this node because training compute is the most-cited measurable input to AI progress, and its rate of growth sits under many forecasts, timeline arguments and governance proposals, so learners need the rough number and a sense of what it means. The ways of stating the rate are included because people quote the same trend as multiples, doubling times or OOMs, and learners should be able to follow and check such claims. The drivers are included because the key fact is that most of the growth comes from spending (more chips, longer runs) rather than better hardware, which is what tells you the trend depends on continued investment; the two confusions are the usual ways people miss this. We left out what could slow the trend (power, chip supply, data, money), which the scope note doesn't name and which belongs to Arguments for long timelines, Data centers and energy and Scaling laws. %%
 
 ## Lenses
 The compute used to train the largest AI models has grown very fast. Before 2010 it doubled about every two years; since then, about every six months. Start with the next lens: an Our World in Data article that shows this growth in charts. Read its section on compute.
