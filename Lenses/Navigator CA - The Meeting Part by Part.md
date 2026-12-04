@@ -2,7 +2,7 @@
 id: 'd0a22587-9cbb-4cd1-8e87-be6a1292bc06'
 title: "8.3 The meeting, part by part"
 tldr: "What you do in each part of the 120-minute meeting: running the case, the reflection, leading without a script, finding the crux, restating fairly, staying neutral, and what to do when it goes wrong."
-summary_for_tutor: "Module 8 lens 3. A part-by-part table of the meeting (written start, introduction, personal goals, the case, break, presentations and discussion, reflection, feedback form), then: teams, roles and cases (the facilitator chooses how to split: themselves, by agreement, or at random), the rooms and the presentations, the reflection (written, then aloud, then the feedback form), following the meeting plan (adapt if it doesn't work, then tell the team), leading the process not the conclusions, finding the crux (with four practice cases by what someone's confidence rests on), restating a view fairly, steelmanning as an optional move, staying neutral, helping each person name a next step, and three quick fixes when it goes wrong."
+summary_for_tutor: "Module 8 lens 3. A part-by-part table of the meeting (written start, introduction, personal goals, the case, break, presentations and discussion, reflection, feedback form), then: teams, roles and cases (the facilitator chooses how to split: themselves, by agreement, or at random), the rooms and the presentations, the reflection (written, then aloud, then the feedback form), following the meeting plan (adapt if it doesn't work, then tell the team), leading the process not the conclusions, finding the crux (with four practice cases by what someone's confidence rests on), restating a view fairly, steelmanning as an optional move, staying neutral, helping each person name a next step, and two quick fixes when it goes wrong (a heated argument, a silence that drags on)."
 duration_minutes: 20
 authors:
   - Olga+Claude
@@ -20,7 +20,7 @@ content::
 | Written start (~10 min) | Start about 10 seconds after the hour: everyone writes in the meeting doc about the week's reading. Keep it moving. | Latecomers: they just join in writing. |
 | Your introduction (~3 min) | Why we're here today, what we'll do, and the discussion norms (4.2), in your own words, not read from the doc. Set the tone. | — |
 | Goals (~7 min) | Participants read the session's intended results and write one or two personal goals. | Goals that are vague: ask "How will you know you got there?" |
-| The case (~40 min) | Split into teams the way that suits the group. Open the rooms, visit each one, keep the time. | A team that's stuck or off track; a team that finishes early. |
+| The case (~40 min) | Split into teams and cases the way that suits the group, in about a minute. Open the rooms, visit each one, keep the time. | A team that's stuck or off track; a team that finishes early. |
 | Break (10 min) | Announce it, and end it on time. | — |
 | Presentations and discussion (~30 min) | About 10 minutes per team: 3 to present, 7 to discuss. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
 | Reflection (~15 min) | Remind the group of the norms. Written first (~5), then aloud (~10). Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
@@ -121,4 +121,4 @@ Relay the arguments fairly: never make a position look weaker than the people wh
 
 \## When it goes wrong
 - **A heated argument** → turn it into finding the crux: "What would have to be true for you to change your mind?"
-- **The group is stuck in its thoughts** → restate a comment fairly, or steelman it (see "Steelmanning: a move you can choose").
+- **A silence drags on where people should be talking**, for example after a presentation → restate one of the comments fairly, or steelman it, so people have something to respond to (see "Steelmanning: a move you can choose").
