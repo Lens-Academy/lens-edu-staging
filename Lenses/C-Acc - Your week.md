@@ -16,8 +16,7 @@ content::
 1. Views on AI and its risks
 2. What success looks like
 3. Understanding the problem
-4. Research agendas and their theories of change
-5. The AI safety ecosystem
+5. AI Safety ecosystem
 6. Ways to get involved
 
 The course starts on 7 December and pauses for two weeks over the holidays.
