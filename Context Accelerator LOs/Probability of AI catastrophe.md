@@ -40,6 +40,8 @@ On the other hand, P(doom) leaves a lot out, and can be misleading. Learning abo
 
 %% Not covered here: what it means for a probability to be a degree of belief ([[Subjective probability]]); whether a small probability is enough to act on (Small probabilities, huge stakes); why people's estimates differ ([[Schools of thought]]). %%
 
+%% Why this node, and why these parts: p(doom) figures come up constantly in conversation, headlines and policy debate, and people misuse them in both directions, so learners need both a rough map of who estimates what and the habit of checking what a figure claims. The sources list covers the groups learners will meet quoted, at the level of "low end vs. high end" rather than exact numbers, because individual figures change and get re-quoted out of context. The questions to ask are the core of "how to interpret them" in the scope note; they are what lets someone compare a superforecaster's 0.38% extinction-by-2100 with a researcher's 46% irrecoverable-catastrophe figure without talking past each other. The misreadings are the clear-cut mistakes, including the timeline confusion the scope note warns about. Left out: the general theory of subjective probability, the limits of surveys as evidence, and the reasons estimates diverge, which belong to neighbouring nodes. %%
+
 ## Self-check
 When you see a "p(doom)" figure, how well can you tell what it claims and how it compares with others?
 - Well. I know roughly where the main groups sit, and I check which outcome, date and conditions a number is about. → mastered
