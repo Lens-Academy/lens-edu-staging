@@ -57,8 +57,6 @@ How much does the difference between a catastrophe and an existential catastroph
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because "existential risk" is the term the whole course is organized around, and people use it loosely, either to mean only extinction or in the everyday sense of "a big threat to something". The definition and the forms of catastrophe are there so learners know it covers permanent dystopia and permanent disempowerment as well as extinction, which matters for AI because many takeover stories aren't extinction stories. Bostrom's scope and severity scales and Parfit's 99% vs. 100% comparison are the standard tools for saying why an unrecoverable catastrophe is in a different class from a recoverable one, which is the core of why people prioritize these risks. The AI concerns list is the scope note's "briefly": enough to place familiar worries without restaging the present-harms debate. We left out the moral argument for prioritizing the long-term future (Longtermism), probability estimates (Probability of AI catastrophe) and s-risks (their own node). %%
 
-If you know what makes a risk existential, and how that differs from severe but recoverable disasters and from other AI harms, you can see why some people give these risks special priority. You can also talk about them without talking past others.
-
 ## Lenses
 Nick Bostrom gave the classic definition of an existential risk. Start with the next lens: section 1 of his paper (pp. 15–19). It sorts risks on a grid by scope and severity, compares three outcomes from Derek Parfit, and names four classes of existential risk. Stop after Parfit's comparison of three outcomes.
 
