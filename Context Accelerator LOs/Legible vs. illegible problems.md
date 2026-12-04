@@ -7,8 +7,7 @@ courses:
 Understand what it means for problems to be "legible" or "illegible" in the AI safety context. Some problems are easy for leaders, funders and researchers to see, and it's easy to recognize when progress is made on them. Other problems matter just as much, but are hard to see or measure. Be able to explain why research tends to drift toward legible problems. 
 
 Wei Dai has argued that solving legible problems with AI systems just speeds up deployment and brings the illegible problems about sooner. Understanding this argument, and the responses, lets you reason better about the net effects of working on different kinds of AI safety problems.
-{--{"author":"Steven","timestamp":1796351282806}@@
---}
+
 
 **What you'll be able to do:**
 - Given one of the **example problems**, or a new safety problem, say whether it is more legible or more illegible, to whom, and why.
