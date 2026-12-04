@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796353147902}@@Know what experts have said about AI risk: for example, in the main surveys, open letters, and statements. Be aware of where experts agree and disagree. Be able to reason about how much weight to give to expert opinion.
 
-Experts aren't always right, and it's not totally clear what makes someone an expert on how soon we'll have superintelligence or whether humanity would survive. Still, expert opinion is one useful signal, and one that comes up all the time in ++}Know what the experts have actually said about AI risk, and how much weight that evidence can bear. Be aware of the main expert surveys and the best-known open letters and statements, and of where experts disagree. Also understand why a survey result or a list of people who signed a statement is a useful signal, but not a settled answer.
+Experts aren't always right, and it's not totally clear what makes someone an expert on how soon we'll have superintelligence or whether humanity would survive. Still, expert opinion is one useful signal, and one that comes up all the time in AI risk discussions. ++}Know what the experts have actually said about AI risk, and how much weight that evidence can bear. Be aware of the main expert surveys and the best-known open letters and statements, and of where experts disagree. Also understand why a survey result or a list of people who signed a statement is a useful signal, but not a settled answer.
 
 **What you'll be able to do:**
 - Given one of the **surveys and studies**, say who was asked, roughly when, and what kind of question it put to them.
