@@ -6,7 +6,7 @@ courses:
 ---
 Have a picture of what economic growth might look like in a world with advanced AI, and understand the case that such growth could be explosive. Human economic growth has been limited by population, but when AI and robots do the work, they can run more AIs and build more robots. These physical processes take time, but growth can be exponential with fast doubling. On the other hand, some argue that factors like regulation and hard-to-automate jobs would become bottlenecks.
 
-Explosive economic growth would change a lot of things. One important implication is an AI economy could outgrow the human economy in a short time, e.g. as part of a misaligned AI takeover. All of this is relevant to threat modeling and planning.
+Explosive economic growth would change a lot of things. One important implication is that an AI economy could outgrow the human economy in a short time, e.g. as part of a misaligned AI takeover. All of this is relevant to threat modeling and planning.
 
 **What you'll be able to do:**
 - When asked, say roughly how fast the world economy grows today, and what growth rate people usually mean by "explosive growth".
