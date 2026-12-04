@@ -10,7 +10,7 @@ Conversations that focus on cruxes are more informative to their participants, a
 
 https://www.youtube.com/shorts/hYI3ikRbKGE
 
-++}Find the point {--{"author":"Steven","timestamp":1796353000032}@@a disagreement actually turns on, so that you can spend your effort on what would change someone's mind rather than trading arguments that wouldn't. You'll understand what a crux is and be able to find both your own cruxes and other people's. You'll also know double crux, a method two people can use to look for a crux they share, and the method's limits.--}
+{--{"author":"Steven","timestamp":1796353000032}@@Find the point a disagreement actually turns on, so that you can spend your effort on what would change someone's mind rather than trading arguments that wouldn't. You'll understand what a crux is and be able to find both your own cruxes and other people's. You'll also know double crux, a method two people can use to look for a crux they share, and the method's limits.--}
 
 **What you'll be able to do:**
 - Given one of the **key ideas**, say in a sentence what it means.
