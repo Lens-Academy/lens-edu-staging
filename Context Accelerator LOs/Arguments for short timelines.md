@@ -51,8 +51,6 @@ How well could you lay out the case that AGI could arrive within a few years, an
 
 ## Why it matters
 %% Why this node, and why these parts: We're including this node because short timelines now drive a lot of thinking in AI safety, from forecasts close to the labs to career and policy choices, and learners should know what that view actually rests on rather than only its dates. We include the trend and input arguments because they are the classic core of the case, the "soon or much later" argument because it explains why forecasts bunch up before about 2030, and automated AI research and measured speedups because, as of late 2026, they are what moved forecasts most. "Forecasts have been too slow" is included because it's often cited and easy to test. Abilities stop at what each argument claims and assumes, and which evidence bears on it; the case against, and the numbers, belong to the long-timelines and forecasts nodes, so this node doesn't ask learners to judge who is right. The confusions are ones people on both sides would call mistakes. %%
-{--{"author":"Steven","timestamp":1796357407664}@@
-Many people in AI safety now plan around AGI arriving within a few years. If you know what that view rests on and what it assumes, you can weigh it for yourself instead of just accepting or dismissing the dates.--}
 
 ## Lenses
 Some forecasters think AGI is plausible by 2030. Start with the next lens: Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II, which extrapolates benchmark and time-horizon trends and AI speeding up AI research, and "Bottlenecks around 2030" in section III, on why the next few years are pivotal. If you're not sure what has driven recent AI progress, read section I too.
