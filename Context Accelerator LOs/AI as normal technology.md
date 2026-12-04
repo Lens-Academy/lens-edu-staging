@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796408489444}@@Understand the view called "AI as normal technology", an influential alternative to the superintelligence picture. Its originators, Arvind Narayanan and Sayash Kapoor, see AI as a powerful general-purpose technology similar to electricity or the internet. On this view, AI's effects will come gradually with increasing adoption, and we can handle them in the same ways we've handled other powerful technology.
+{++{"author":"Steven","timestamp":1796408489444}@@Understand the view called "AI as normal technology", an influential alternative to the superintelligence picture. Its originators, Arvind Narayanan and Sayash Kapoor, see AI as a powerful general-purpose technology similar to electricity or the internet. On this view, AI's effects will come gradually with increasing adoption, and we can handle them with the same tools we've used to handle other powerful technology.
 
 Being able to state fairly what the view says, how it differs from views like AI 2027, and what arguments people make for and against it, ++}Understand a leading alternative to the superintelligence picture of AI's future: Arvind Narayanan and Sayash Kapoor's view of AI as a normal technology. On this view, AI is a powerful general-purpose technology, like electricity or the internet. Its effects will arrive gradually, as it is adopted, and people can keep it under control with familiar tools. Be able to state the view's main arguments fairly, say where it parts ways with the view behind AI 2027, and also say where the two sides agree.
 
