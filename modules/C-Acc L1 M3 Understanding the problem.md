@@ -20,7 +20,7 @@ source:: [[../Lenses/C-Acc L1 M3 - Slow motion videos as AI risk intuition pumps
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Asymmetric risks]]
 
-# Submodule: 3.2 Why alignment is hard: Fundamental difficulties
+# Submodule: 3.2 Fundamental difficulties
 slug:: m3-2-fundamental-difficulties
 
 ## Lens:
