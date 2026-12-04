@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the two ways of forecasting how something will turn out. The inside view reasons from the details of the case itself. The outside view reasons from how comparable cases turned out. Be aware of the comparisons people draw for AI, such as past predictions of doom, earlier technologies or the arrival of humans. Be able to point out that much of the disagreement about AI is itself a disagreement over which of these comparisons fits. Here "inside view" means reasoning from the details of the case, not your own independent impression.
+{++{"author":"Steven","timestamp":1796351331947}@@Understand two approaches to forecasting++}Understand the two ways of forecasting how something will turn out. The inside view reasons from the details of the case itself. The outside view reasons from how comparable cases turned out. Be aware of the comparisons people draw for AI, such as past predictions of doom, earlier technologies or the arrival of humans. Be able to point out that much of the disagreement about AI is itself a disagreement over which of these comparisons fits. Here "inside view" means reasoning from the details of the case, not your own independent impression.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, say in a sentence what it means.
