@@ -6,7 +6,7 @@ courses:
 ---
 Have an idea of the speed at which the compute used to train frontier AI models has been growing. Be able to convert different measures of growth, like doubling time and orders of magnitude per year. Know a few rough numbers, and how recent trends compare to the past: much of the recent growth has been driven by spending being scaled up, and less by hardware trends such as Moore's Law.
 
-An understanding of these trends helps you predict how compute growth might develop and evaluate governance proposals that limit compute.
+An understanding of these trends helps you predict how compute growth might develop and evaluate policy proposals that limit compute.
 
 **What you'll be able to do:**
 - When asked, give roughly how much frontier training compute has grown each year since 2010 (as of late 2026), and say how that compares with the trend before 2010.
