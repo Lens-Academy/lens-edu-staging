@@ -4,7 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796350829011}@@Understand what it means for problems to be "legible" or "illegible" in the AI safety context. Some problems are easy for leaders, funders and researchers to see, and it's easy to recognize when progress is made on them. Other problems matter just as much, but are hard to see or measure. Be able to explain why research tends to drift toward legible problems. Understand the disagreement around Wei Dai's argument that solving legible problems with AI systems just speeds up deployment and brings the illegible problems about sooner.
+{++{"author":"Steven","timestamp":1796350829011}@@Understand what it means for problems to be "legible" or "illegible" in the AI safety context. Some problems are easy for leaders, funders and researchers to see, and it's easy to recognize when progress is made on them. Other problems matter just as much, but are hard to see or measure. Be able to explain why research tends to drift toward legible problems. 
+
+Wei Dai has argued that solving legible problems with AI systems just speeds up deployment and brings the illegible problems about sooner. Understanding thi
 
 ++}Understand why the AI safety field can be busy and still leave the hardest problems largely untouched. Some safety problems are legible: they are easy for leaders, funders and researchers to see, and progress on them is easy to show and reward. Others are illegible: they matter just as much but are hard to see or measure. Be able to explain why research tends to drift toward the legible problems. Also know Wei Dai's argument that solving only the legible problems may mainly bring forward the deployment of AI systems, and know the main objections to that argument.
 
