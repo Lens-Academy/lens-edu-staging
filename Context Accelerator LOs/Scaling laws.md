@@ -8,7 +8,7 @@ Understand how the capability of an AI model relates to variables like its size 
 
 Knowing about scaling laws helps you understand where AI capabilities come from and how fast we can expect them to keep increasing. For example, it will help you evaluate claims that scaling up pretraining has slowed, with AI developers focusing instead on scaling up reinforcement learning and inference. 
 
-https://www.youtube.com/shorts/pO0onulviKc++}
+https://www.youtube.com/shorts/pO0onulviKc{--{"author":"Steven","timestamp":1796361609815}@@++}--}
 
 **What you'll be able to do:**
 - Given one of the **key ideas**, or a remark that alludes to it, say in a sentence or two what it claims.
