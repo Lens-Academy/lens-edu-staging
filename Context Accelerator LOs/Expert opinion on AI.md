@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796353147902}@@Know what experts have said about AI risk: for example, in the main surveys, open letters, and statements. Be aware of where experts agree and disagree. ++}Know what the experts have actually said about AI risk, and how much weight that evidence can bear. Be aware of the main expert surveys and the best-known open letters and statements, and of where experts disagree. Also understand why a survey result or a list of people who signed a statement is a useful signal, but not a settled answer.
+{++{"author":"Steven","timestamp":1796353147902}@@Know what experts have said about AI risk: for example, in the main surveys, open letters, and statements. Be aware of where experts agree and disagree. Be able to reason about how much ++}Know what the experts have actually said about AI risk, and how much weight that evidence can bear. Be aware of the main expert surveys and the best-known open letters and statements, and of where experts disagree. Also understand why a survey result or a list of people who signed a statement is a useful signal, but not a settled answer.
 
 **What you'll be able to do:**
 - Given one of the **surveys and studies**, say who was asked, roughly when, and what kind of question it put to them.
