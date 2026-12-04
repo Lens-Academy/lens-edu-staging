@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796405868155}@@Be familiar with the detailed scenarios people have written about how advanced AI could play out. Understand why such scenarios are useful, but also what their limitations are. The most influential is AI 2027. You should know its general storyline, how it compares with other scenarios, and how it's been criticised and defended.
 
-Scenarios like this shape how people picture AI risk++}Know the detailed stories people have written about how advanced AI could unfold, and what such stories are and aren't good for. In particular, know the storyline of AI 2027, the most influential of these stories, and how it compares with a few other scenarios. Also know the main criticisms of AI 2027, and how its predictions have held up so far.
+Scenarios like this shape how people picture AI risk and come up all the t++}Know the detailed stories people have written about how advanced AI could unfold, and what such stories are and aren't good for. In particular, know the storyline of AI 2027, the most influential of these stories, and how it compares with a few other scenarios. Also know the main criticisms of AI 2027, and how its predictions have held up so far.
 
 AI 2027 and stories like it shape how many people picture AI risk, and they come up in conversation all the time. If you know what they say, and what a story can and can't tell you, you can use them well, without taking their dates on trust or dismissing them.
 
