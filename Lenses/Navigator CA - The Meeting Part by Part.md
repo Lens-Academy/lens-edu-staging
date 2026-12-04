@@ -28,7 +28,7 @@ content::
 \## Running the case
 The meeting doc for each week has the case, the steps and the timings. Here is what stays the same every week.
 
-**Teams and cases.** Three teams: 3–4 people each, or 2 each in a small group. Mix the teams from week to week, so people work with different people. Participants see the cases only at the meeting; you see them in advance in your preparation doc. How to split teams and cases is your choice: assign them yourself, let people pick a case and form teams around it, or assign them at random (Zoom can do this for you), whatever suits your style and the group. Whichever way, keep it to about a minute.
+**Teams and cases.** Three teams: 3–4 people each, or 2 each in a small group. Mix the teams from week to week, so people work with different people. Participants see the cases only at the meeting; you see them in advance in your facilitator notes for the week. How to split teams and cases is your choice: assign them yourself, let people pick a case and form teams around it, or assign them at random (Zoom can do this for you), whatever suits your style and the group. Whichever way, keep it to about a minute.
 
 **Roles.** Each team chooses someone to write down their answers, someone to keep time, and someone to present.
 

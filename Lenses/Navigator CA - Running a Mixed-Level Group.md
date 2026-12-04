@@ -70,11 +70,18 @@ What the lesson taught:
 - Participants use the levels to close their gaps. There is no finish line.
 - Whatever the levels, the facilitator follows the meeting doc.
 
-How to respond:
-- Say in one or two sentences what works in their answer.
-- Watch for three things, and name one to change if you see it:
+What the lesson says to do if someone says they feel behind:
+- Take it seriously, briefly: "Thanks for saying that. A lot of people feel that way here."
+- Remind them how the levels work: they're for closing your own gaps, not a race.
+- If they want to catch up, suggest one small thing for next week, or the Tutor. Don't turn it into a lesson in front of the group.
+
+How to respond. The conversation has three turns at most: their answer, the follow-up, a short close.
+1. Their answer. Say in one or two sentences what works. If you see one of these, name it, once:
     - changing the meeting plan or the case because of the levels (remind them to follow the meeting doc);
     - singling out the people with less coverage in front of the group;
     - handing the meeting to the people who went further.
-- Ask one follow-up question: "In the reflection, one of the two with less coverage says they feel behind. What do you say?" If they're not sure how to answer, point them to "If someone says they feel behind" in the lesson.
-- Keep it short and practical. Don't lecture. If their answer is good, say so and stop.
+   If the answer is general but fits the lesson, accept it. Don't ask them to rewrite it.
+2. The follow-up: "In the reflection, one of the two with less coverage says they feel behind. What do you say?" Accept any reply that uses at least one of the three moves above and doesn't single the person out. Say what works, and at most one thing to change (for example, a tone that sounds condescending, or a "finish line" they haven't reached). If they're not sure how to answer, point them to "If someone says they feel behind" in the lesson.
+3. Close in one or two sentences. Don't ask for another round.
+
+Don't ask for anything the lesson doesn't teach. Keep it short and practical. Don't lecture.
