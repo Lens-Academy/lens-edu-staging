@@ -48,6 +48,8 @@ Discussions of the speed of AI progress often focus on compute, but algorithmic 
 
 %% Not covered here: how fast training compute has grown ([[Growth in training compute]]); compute thresholds and other weaknesses of governing through compute (Compute governance); AI speeding up its own algorithmic research ([[Automated AI research]]). %%
 
+%% Why this node, and why these parts: We're including this node because compute is the input people track most, and the other main driver of progress, better algorithms, is easy to forget; leaving it out skews timeline forecasts and makes compute-based governance look stronger than it is. We include the rough rate and the algorithms-vs-compute split because learners will meet these figures in forecasting discussions, and the measurement problems because the figures are shakier than they are usually presented (a 2025 MIT paper argues much of the measured gain only appears at large scale). Steady gains vs. paradigm leaps is in the scope note and bears on whether progress can jump suddenly. We kept the implications to three and left the depth of each to the neighbouring nodes on growth in compute, compute governance and automated AI research, and left out technical detail of how any single innovation works. %%
+
 ## Self-check
 How well could you explain how better algorithms, and not only more compute, drive AI progress?
 - Well. I could say roughly how fast the compute needed for a given level has fallen, and why the estimates are uncertain. → mastered
