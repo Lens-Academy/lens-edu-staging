@@ -70,4 +70,4 @@ Follow the meeting plan: the case template, the questions in the meeting doc, th
 
 Your introduction is different: those 3 minutes are yours. Tell the group what today is about in your own words and your own way. Don't read out the goals from the meeting doc.
 
-You lead the process, not the conclusions. You decide which question comes next, when to dig deeper, and when to move on. You don't decide what the group should think. Lead with questions, not answers.
+You lead the process and decide which question comes next, when to dig deeper, and when to move on. Create a space where participants feel comfortable thinking about hard things.
