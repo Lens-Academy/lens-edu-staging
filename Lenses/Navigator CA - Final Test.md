@@ -1,8 +1,8 @@
 ---
 id: '7446d014-71e6-443f-81c7-0b23ff97aba3'
 title: "9.2 Final test: get ready for a meeting"
-tldr: "Check with the Tutor that you can find everything you need for your first Context Accelerator meeting: the meeting doc, Zoom, this week's Level 1 learning outcomes, the participants' progress, the feedback form, cover and where to escalate."
-summary_for_tutor: "Module 9 lens 2. A readiness self-check. The facilitator opens seven things one at a time and tells the Tutor what they found. The Tutor can't see the screen, so this is a self-check, not a recorded pass."
+tldr: "Check with the Tutor that you can find everything you need for your first Context Accelerator meeting: the meeting doc and your facilitator notes, Zoom, this week's Level 1 learning outcomes, the participants' progress, the feedback form, cover and where to escalate."
+summary_for_tutor: "Module 9 lens 2. A readiness self-check. The facilitator opens seven things one at a time and tells the Tutor what they found. The Tutor can't see the screen, so this is a self-check, not a recorded pass. If the facilitator has no group yet, the Tutor says where each item will appear and counts it as done."
 duration_minutes: 10
 authors:
   - Olga+Claude
