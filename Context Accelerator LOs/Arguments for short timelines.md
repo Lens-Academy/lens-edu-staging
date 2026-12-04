@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796356790549}@@Understand the case for AGI arriving in the next couple of years. People with short timelines cite a few lines of evidence: trends in AI capabilities and the inputs that go into them, the idea that AI could speed up its own progress, and data about AI companies that suggests it's already starting to do so. Understand these arguments and what assumptions they rely on to work.
 
-Timelines are uncertain and highly relevant to which strategies will be useful. If advanced AI will exist in years, then knowing that allows you to adapt your plans. Not everyone should work on AI safety plans that could pay off soon, but if timelines are short, those become relatively more valuable. Whether timelines are short or long, understanding the arguments lets you fo.
+Timelines are uncertain and highly relevant to which strategies will be useful. If advanced AI will exist in years, then knowing that allows you to adapt your plans. Not everyone should work on AI safety plans that could pay off soon, but if timelines are short, those become relatively more valuable. Whether timelines are short or long, understanding the arguments lets you follow conversations and form a more accurate view.
 
 ++}Understand the case that AGI could arrive within a few years, so that you can weigh it for yourself instead of taking it on trust or dismissing it. The case rests on a few arguments: trends in what AI can do and the growing inputs behind them, the idea that AI doing AI research could speed progress up, and evidence that this is already starting to happen. For each argument, be able to say what it assumes.
 
