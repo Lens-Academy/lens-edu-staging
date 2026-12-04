@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796352467081}@@Understand what a crux is and how to find cruxes in conversations. Know the conce ++}Find the point a disagreement actually turns on, so that you can spend your effort on what would change someone's mind rather than trading arguments that wouldn't. You'll understand what a crux is and be able to find both your own cruxes and other people's. You'll also know double crux, a method two people can use to look for a crux they share, and the method's limits.
+{++{"author":"Steven","timestamp":1796352467081}@@Understand what a crux is and how to find cruxes in conversations. Know the concept of "double crux",  ++}Find the point a disagreement actually turns on, so that you can spend your effort on what would change someone's mind rather than trading arguments that wouldn't. You'll understand what a crux is and be able to find both your own cruxes and other people's. You'll also know double crux, a method two people can use to look for a crux they share, and the method's limits.
 
 **What you'll be able to do:**
 - Given one of the **key ideas**, say in a sentence what it means.
