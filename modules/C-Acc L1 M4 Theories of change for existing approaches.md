@@ -35,7 +35,7 @@ source:: [[../Lenses/C-Acc L1 M4 - Different expectations lead to different rese
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Different responses to the same problem]]
 
-# Submodule: 4.3 Maps of the AI Safety Research Landscape
+# Submodule: 4.3 Maps of the AI Safety research landscape
 slug:: m4-3-maps-of-the-landscape
 
 ## Lens:
