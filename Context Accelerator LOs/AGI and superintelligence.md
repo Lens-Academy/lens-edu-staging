@@ -34,6 +34,7 @@ Words like "AGI" and "superintelligence" are used constantly in discussions of A
 - "A company has announced it has (or hasn't) reached AGI, so that settles it."
 
 %% Not covered here: what intelligence is and how to frame it (Intelligence as optimization); when AGI might arrive ([[Timeline forecasts]]); how quickly AI could go from human-level to superintelligence ([[Takeoff and intelligence explosion]]). %%
+
 %% Why this node, and why these parts: We're including this node because these words are everywhere in forecasts, company announcements, policy and safety arguments, and they mean different things to different people, so learners need the vocabulary and the habit of asking which sense is meant before comparing claims. We include the kinds of definition because the yardstick (breadth, economic work, impact, levels, contract) is what makes two "AGI by 2030" claims comparable or not. The executive order is in as one striking example of how far apart the definitions in use are: it renames all AI in government use and says nothing about capability. The confusions are the mistakes people actually make with these terms. We left out the dates and forecasts (Timeline forecasts), the dynamics of getting from AGI to superintelligence (Takeoff and intelligence explosion), and theories of what intelligence is (Intelligence as optimization). Transformative AI is kept brief, as one term and one kind of definition. %%
 
 ## Self-check
