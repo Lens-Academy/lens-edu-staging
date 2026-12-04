@@ -1,7 +1,7 @@
 ---
 id: 'b938681b-979b-4091-8f59-5fd226c88c8a'
 title: "9.3 Final exercise"
-tldr: "Name your default failure mode under pressure and one move to try when you notice it, then decide what you will do in the reflection at the end of a meeting. The Tutor gives short feedback."
+tldr: "Name your default failure mode under pressure and one move to try when you notice it, then decide what you will do in the reflection so that each person notices what changed for them. The Tutor gives short feedback."
 summary_for_tutor: "Module 9 lens 3. The facilitator writes two sentences: their default failure mode under pressure (pufferfish, over-talking, or hermit crab, withdrawing) and one corrective move; and what they will do in the reflection so that each person notices what changed for them (progress towards their goal, changed views, what was most valuable). Ends with a Tutor chat that gives short feedback on both. Builds on M6 (Default failure mode, Closing well) and the reflection in M8. 9.2 checks that they can find everything; this checks that they know themselves as a facilitator."
 duration_minutes: 5
 authors:
