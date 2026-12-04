@@ -6,6 +6,8 @@ courses:
 ---
 Understand how AI progress can be measured by how long the tasks are that AI agents can complete. This measure is now widely used in arguments about how soon AI could do long, independent work. Know METR's time-horizon graph as the main example of it: be able to read what the graph shows, and know the main reasons to be careful about what it does and doesn't show.
 
+METR's time-horizon graph comes up often in arguments about how soon AI could do long, independent work. If you know how to read the graph, and where it can mislead, you can weigh those arguments without either overclaiming what the trend shows or dismissing it.
+
 **What you'll be able to do:**
 - When asked, say in a sentence or two what a model's time horizon measures.
 - Given one of the **parts of the graph**, say what it means, and use it to read the graph: to find a model's horizon, or to say roughly where the trend would be in a year or two if it continued.
@@ -37,6 +39,8 @@ Understand how AI progress can be measured by how long the tasks are that AI age
 - "The line is straight, so the horizon grows by the same number of hours each year."
 
 %% Not covered here: what frontier systems can do now ([[Current AI capabilities]]); how benchmarks work and their general limits (Benchmarks); using the trend to argue AGI is near ([[Arguments for short timelines]]). %%
+
+%% Why this node, and why these parts: We're including this node because METR's time-horizon graph has become one of the most cited pieces of evidence in arguments about how soon AI agents could do long, autonomous work, including AI research, and it's often misread in both directions. We focus on reading the graph and its limits rather than current numbers, because the numbers date within months while the reading doesn't; the one ability on current figures is there so learners don't carry around an out-of-date "about an hour". The reasons for caution and the misreadings are what separate a fair use of the trend from overclaims and dismissals. We left out the timeline arguments built on the trend, which belong to the timelines and automated-research nodes, and general benchmark limits, which belong to Benchmarks. %%
 
 ## Self-check
 If someone showed you METR's graph of the length of tasks AI can do, could you say what it shows, what it doesn't, and roughly where the line is today?
