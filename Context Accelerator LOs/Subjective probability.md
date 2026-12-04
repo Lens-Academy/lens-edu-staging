@@ -24,6 +24,8 @@ Probabilities are a mathematical structure that can be interpreted in different 
 
 %% Not covered here: the actual estimates of AI risk and how far they spread ([[Probability of AI catastrophe]]); how to judge and score someone's estimates (Calibration); how degrees of belief should change with evidence (Bayesian updating). %%
 
+%% Why this node, and why these parts: We're including this node because almost every number learners will meet about AI risk and timelines is a personal estimate, and people both over-read these numbers as measurements and dismiss them as meaningless. The core contrast between degree of belief and measured frequency is what makes both mistakes visible, so it comes first, with a classification ability to make it concrete. The abilities on what a single estimate claims and on why two people can reasonably differ prepare learners to follow disagreements over p(doom) without concluding that someone must be lying or that the numbers are worthless. Words vs. numbers is included because it's the main practical reason people state probabilities at all. The misreadings are the ones that come up in conversations about AI risk and that people on all sides would accept are mistakes. We left out the philosophy of interpretations of probability and the formal theory, which don't change what learners do, and the actual estimates, which belong to Probability of AI catastrophe. %%
+
 ## Self-check
 When someone gives a number like "a 10% chance of AI catastrophe", how well do you understand what kind of number that is?
 - Well. I could explain it to a sceptic, and I put numbers like that on my own beliefs. → mastered
