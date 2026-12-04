@@ -48,11 +48,6 @@ How well could you describe what AI is already doing in science, and where that 
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Machine learning]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because faster science, especially medicine, is one of the main reasons people want advanced AI, and AI for biology is also one of the clearest routes to catastrophic misuse, so learners need concrete examples of both to follow either argument. The examples are there because they're the ones people cite, and we flag specialised vs. general-purpose because general models' gains spread across fields, which matters more for risk. The dual-use cases make the misuse route concrete without going into how; the detail and the policy side belong to AI and biorisk. The limits are there so learners can answer claims that AI will transform science overnight. We left out materials discovery and drug-pipeline figures as less widely known or harder to state reliably, and AI R&D, which is its own node. %%
-
-Faster science is one of the main reasons people want advanced AI, and some of the same tools could help people make dangerous weapons. If you know real examples, and what still holds AI back, you can follow both sides of that and judge the claims you hear.
-
 ## Lenses
 AI is already changing how science is done, and faster science is one of the main hopes for AI. Start with the next lens: Machines of Loving Grace, in which Anthropic's CEO, a leading optimist, says why faster science is a main hope for AI. He also says what limits how fast even very smart AI can speed it up: slow experiments, missing data, complexity and human rules. Read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health".
 
