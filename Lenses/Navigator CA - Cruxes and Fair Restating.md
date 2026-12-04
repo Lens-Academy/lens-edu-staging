@@ -17,6 +17,7 @@ A Context Accelerator group doesn't aim to agree. It aims to find where it reall
 
 \## Find the crux
 A crux is a belief that would change someone's conclusion if it changed. Most arguments in a group aren't cruxes: people trade reasons that wouldn't move anyone. Your job is to steer the talk to the ones that would.
+*New to cruxes? Watch this [short video](https://www.youtube.com/shorts/hYI3ikRbKGE), or read [Finding Cruxes](https://www.lesswrong.com/posts/THj3Q6p9NsDvmsMAF/finding-cruxes) on LessWrong (a short practical guide). To go deeper: [Double Crux](https://www.lesswrong.com/posts/WLQspe83ZkiwBc2SR/double-crux) from the CFAR Handbook.*
 
 Questions you can ask:
 - "What would you need to see to change your mind?"
