@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796355491475}@@Understand what compute is and how it's a key input to AI progress. Know the basic vocabulary of computing hardware, chips, and data centers. Know how computing power is quantified, what the units mean, and the difference between total amounts and rates of computation.
 
-All this lets you interpret news reports and governance proposals++}Understand compute, the raw computing power that AI systems are trained and run on, and why it is one of the main inputs to AI progress. Learn the basic vocabulary of chips, data centers and the units compute is measured in. You should know it well enough to follow claims about how much compute a model took or how much a company has, and to compare those claims.
+All t interpret news reports,  and governance proposals++}Understand compute, the raw computing power that AI systems are trained and run on, and why it is one of the main inputs to AI progress. Learn the basic vocabulary of chips, data centers and the units compute is measured in. You should know it well enough to follow claims about how much compute a model took or how much a company has, and to compare those claims.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, or a sentence that uses it, say in a sentence what it means.
