@@ -1,8 +1,8 @@
 ---
 id: '72bff290-ae02-407f-a179-b64625019aea'
 title: "9.4 You're done"
-tldr: "The rest of facilitation is practice. Four habits to take with you: run the messy first meeting anyway, keep a tiny journal, compare notes with other facilitators, and be kind to yourself."
-summary_for_tutor: "Closing lens of the facilitator training for the Context Accelerator. Further skill comes from practice rather than study. Four habits: expect and run an imperfect first meeting, keep a brief journal after each meeting (one thing that worked, one to change), compare notes with other facilitators in #nav-team, and treat facilitation as a craft that takes time. Asks for feedback on the training itself in #nav-team (first run)."
+tldr: "We're building the Context Accelerator together, and we want to hear how it's going for you. We trust you to run your meeting your way, and fixing what doesn't work is on us."
+summary_for_tutor: "Closing lens of the facilitator training for the Context Accelerator. Echoes 1.0 Welcome: we're building the course together, and facilitators see first what works. Asks for feedback as it happens (what helped, what got in the way, what they tried, what they'd change, small things too). We trust you: how you run the meeting is up to you; if something goes wrong, use your facilitation skills and tell us; what's hard or doesn't work is the team's to fix. A few last things: the first meeting won't go as planned, talk to other facilitators in #nav-team, optional activities they may want to run."
 duration_minutes: 2
 authors:
   - Olga+Claude
@@ -12,13 +12,19 @@ tags:
 ---
 #### Text
 content::
-You now have the baseline. The rest is practice.
+\## We're building this together
+At the start of this training we said we're building the Context Accelerator together. That starts now. You'll see what works and what doesn't before anyone else does: in your group, every week.
 
-A few last things worth knowing:
-- **Your first meeting will not go like you planned.** That's normal. Run it anyway, and look back on it honestly afterwards.
-- **Keep a tiny journal.** After each meeting: one thing that worked, one thing to try differently next time. Five minutes. Over the six weeks, this is worth more than re-reading this training.
-- **Talk to other facilitators.** Compare notes in #nav-team. Most of the best facilitation moves are learned from other facilitators describing what they tried.
-- **Be kind to yourself.** This is a craft. You will be bad at it before you are good at it. Everyone is, at first.
-- **Tell us about this training.** This is its first run. Post in #nav-team what helped you and what was missing.
+We want to know how it's going for you, as it happens. What helped, what got in the way, what you tried and what happened, what you'd change. Small things too. The more we hear from you, the better the next meeting, the next week and the next run will be.
 
-Good luck.
+\## We trust you
+We've done our best to give you everything you need. How you run the meeting is up to you. If something goes wrong, use your facilitation skills, and tell us afterwards. If something is hard or doesn't work, it's on us to fix it, not on you.
+
+\## A few last things
+- **Your first meeting won't go as planned.** That's normal. Run it anyway.
+- **Talk to other facilitators** in #nav-team. Many of the best moves come from someone describing what they tried.
+- **Want to do more?** The Context Accelerator has optional activities beyond the weekly meeting, and you may want to run some of them.
+
+%% Add the link to the optional activities to "Want to do more?" (Olga). %%
+
+Thank you for being part of this. We're in this together. Good luck!
