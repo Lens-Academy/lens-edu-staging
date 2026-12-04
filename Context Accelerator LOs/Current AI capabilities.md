@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796354865959}@@Have a picture of what the most++}Have an up-to-date picture of what the most capable AI systems can actually do, so that when you judge risks and timelines, you start from where AI is now rather than from an outdated impression. Know, as of November 2026, what kinds of task the most advanced ("frontier") AI systems can do in writing, coding, maths and science, and long autonomous work. Also know why the AI products the public can use may lag behind the systems the labs have.
+{++{"author":"Steven","timestamp":1796354865959}@@Have a picture of what the most capable AI systems can do as of late 2026.++}Have an up-to-date picture of what the most capable AI systems can actually do, so that when you judge risks and timelines, you start from where AI is now rather than from an outdated impression. Know, as of November 2026, what kinds of task the most advanced ("frontier") AI systems can do in writing, coding, maths and science, and long autonomous work. Also know why the AI products the public can use may lag behind the systems the labs have.
 
 **What you'll be able to do:**
 - Given one of the **areas**, name from memory two or three of the **kinds of task** frontier systems could do in it as of November 2026.
