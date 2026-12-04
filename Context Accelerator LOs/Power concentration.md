@@ -28,6 +28,7 @@ An accurate understanding of power concentration risk helps you evaluate AI safe
 - "It would take a dramatic, violent coup."
 
 %% Not covered here: how control of AI could make values or power permanent (Value lock-in); influence eroding without anyone seizing it (Gradual disempowerment); end states with one dominant actor ([[Unipolar vs. multipolar]]). %%
+%% Why this node, and why these parts: We're including this node because power concentration is one of the main risk pathways that doesn't depend on misalignment, and it shows that solving alignment isn't enough: AI that obeys its controllers could serve a few people against everyone else. The core mechanism, AI removing the need for human cooperation, is the whole of the scope note and is what makes the risk new, so it gets its own ability. The routes make it concrete and give questions something to test; the comparison with AI takeover and gradual disempowerment, and the confusions, are there because people often merge these risks or assume alignment solves this one. We left out safeguards, which the scope note doesn't name, and the permanence of the outcome, which belongs to Value lock-in. %%
 
 ## Self-check
 How much have you thought about AI letting a small group take power?
