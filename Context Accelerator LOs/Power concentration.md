@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the risk of a small group using advanced AI to concentrate power in themselves. This power could be more extreme than anyone has held before: historically, power has always depended on the cooperation of many people, but advanced AI could make that cooperation unnecessary. Be able to nam{--{"author":"Steven","timestamp":1796349719434}@@e--} routes and scenarios by which power concentration could happen, and distinguish power concentration risks from AI takeover.
+Understand the risk of a small group using advanced AI to concentrate power in themselves. This power could be more extreme than anyone has held before: historically, power has always depended on the cooperation of many people, but advanced AI could make that cooperation unnecessary. Be able to describe routes and scenarios by which power concentration could happen, and distinguish power concentration risks from AI takeover.
 
 An accurate understanding of power concentration risk helps you evaluate AI safety strategies and political proposals by taking into account how they increase or decrease the risk. 
 
