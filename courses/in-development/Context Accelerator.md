@@ -39,7 +39,7 @@ meeting-doc-template:: https://docs.google.com/document/d/1DmDhzn4KUf30VGGRB9DjD
 # Module: [[../../modules/C-Acc L3 M3 Understanding the problem|Level 3]]
 # Meeting: Week 3
 
-# Module: [[../../modules/C-Acc L1 M4 Theories of change for existing approaches|Level 1: Research agendas and their theories of change]]
+# Module: [[../../modules/C-Acc L1 M4 Theories of change for existing approaches|Level 1: Research agendas]]
 # Module: [[../../modules/C-Acc L2 M4 Theories of change for existing approaches|Level 2]]
 # Module: [[../../modules/C-Acc L3 M4 Theories of change for existing approaches|Level 3]]
 # Meeting: Week 4
