@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796359341900}@@Understand that AI progress comes from better algorithms and not just more compute. Algorithmic progress reduces the amount of compute needed to reach a given level of capability. ++}Understand that AI progress comes not only from more compute but also from better algorithms, which keep reducing the amount of compute needed to reach a given level of capability. Be aware of roughly how fast this reduction has happened and why the estimates of it are uncertain. Be able to tell a steady stream of small improvements apart from rare leaps such as the transformer, and to say what algorithmic progress means for AI forecasts and for who can build capable AI.
+{++{"author":"Steven","timestamp":1796359341900}@@Understand that AI progress comes from better algorithms and not just more compute. Algorithmic progress reduces the amount of compute needed to reach a given level of capability. You should have a rough idea of how ++}Understand that AI progress comes not only from more compute but also from better algorithms, which keep reducing the amount of compute needed to reach a given level of capability. Be aware of roughly how fast this reduction has happened and why the estimates of it are uncertain. Be able to tell a steady stream of small improvements apart from rare leaps such as the transformer, and to say what algorithmic progress means for AI forecasts and for who can build capable AI.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, say in a sentence what it means.
