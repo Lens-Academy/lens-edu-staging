@@ -6,6 +6,8 @@ courses:
 ---
 Know the detailed stories people have written about how advanced AI could unfold, and what such stories are and aren't good for. In particular, know the storyline of AI 2027, the most influential of these stories, and how it compares with a few other scenarios. Also know the main criticisms of AI 2027, and how its predictions have held up so far.
 
+AI 2027 and stories like it shape how many people picture AI risk, and they come up in conversation all the time. If you know what they say, and what a story can and can't tell you, you can use them well, without taking their dates on trust or dismissing them.
+
 **What you'll be able to do:**
 - Given one of the **scenarios**, or a remark that alludes to one, say in a sentence or two what that scenario depicts, and whether its authors meant it as a forecast or a recommendation.
 - When asked, tell the main **turning points of AI 2027** in order, including how the story splits into its two endings.
