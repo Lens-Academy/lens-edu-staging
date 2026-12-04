@@ -51,6 +51,8 @@ The takeoff speed debate is crucial for AI safety strategy, because plans that w
 
 %% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); current evidence on AI speeding up AI research ([[Automated AI research]]); how fast an AI-run economy could grow ([[AI-driven economic growth]]). %%
 
+%% Why this node, and why these parts: Takeoff speed is one of the main cruxes behind different views of AI risk and different strategies, because it decides whether we get warning shots, time to iterate on weaker systems, and time for governance to act. We include the fast/slow and discontinuous/continuous positions because people use both framings and mix them up, and Christiano's GDP-doubling definition because it is the standard operational version of "slow". The two argument lists are the core of a contested debate, set out neutrally. "Things takeoff speed affects" and the plan ability are there because the point of the node is reacting well: many safety plans quietly assume a slow takeoff. The confusions are the ones that come up most, especially that slow means decades or means safe. We left the terms and the basic intelligence-explosion argument to the neighbouring node, and current evidence (lab speedups, forecasts) to Automated AI research, since it dates fast. %%
+
 ## Self-check
 How well do you know the debate over how fast AI would go from human level to far beyond it?
 - Well. I could give the main arguments on both sides, and say which safety plans depend on a slow takeoff. → mastered
