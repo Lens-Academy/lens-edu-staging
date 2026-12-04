@@ -41,7 +41,7 @@ source:: [[../Lenses/C-Acc L1 M3 - Categorizing variants of Goodhart's law]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Sharp left turn]]
 
-# Submodule: 3.3 Why alignment is hard: Challenges we face
+# Submodule: 3.3 Challenges we face
 slug:: m3-3-challenges-we-face
 
 ## Lens:
