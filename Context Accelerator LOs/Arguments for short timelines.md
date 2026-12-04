@@ -33,6 +33,7 @@ Timelines are uncertain and highly relevant to which strategies will be useful. 
 - "The case for short timelines says AGI will definitely arrive within a few years."
 
 %% Not covered here: the counterarguments and replies ([[Arguments for long timelines]]); what current forecasts say ([[Timeline forecasts]]); the feedback-loop argument and its evidence in detail ([[Automated AI research]]). %%
+%% Why this node, and why these parts: We're including this node because short timelines now drive a lot of thinking in AI safety, from forecasts close to the labs to career and policy choices, and learners should know what that view actually rests on rather than only its dates. We include the trend and input arguments because they are the classic core of the case, the "soon or much later" argument because it explains why forecasts bunch up before about 2030, and automated AI research and measured speedups because, as of late 2026, they are what moved forecasts most. "Forecasts have been too slow" is included because it's often cited and easy to test. Abilities stop at what each argument claims and assumes, and which evidence bears on it; the case against, and the numbers, belong to the long-timelines and forecasts nodes, so this node doesn't ask learners to judge who is right. The confusions are ones people on both sides would call mistakes. %%
 
 ## Self-check
 How well could you lay out the case that AGI could arrive within a few years, and what each part of it assumes?
