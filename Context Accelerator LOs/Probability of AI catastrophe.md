@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796343428482}@@Know what estimates are out there of the probability that AI will cause an existential catastrophe. Be aware of who the various estimates come from, how widely they vary, and how they depend on the way the question is specified.
 
-In the form of "P(doom)", this is a common point of AI risk discussion, and estimates get q. The number can contain a lot of strategically-relevant information about someone's worldview, and knowing others' estimates can inform your own, and prevent you from taking any one estimate you heard as too authoritative.
+In the form of "P(doom)", this is a common point of AI risk discussion, and estimates get quoted everywhere. The number can contain a lot of strategically-relevant information about someone's worldview, and knowing others' estimates can inform your own, and prevent you from taking any one estimate you heard as too authoritative.
 
 On the other hand, the number leaves a lot out, and can be misleading. Learning about the ambiguities and possible misinterpretations lets you avoid misusing the numbers.++}{--{"author":"Steven","timestamp":1796344503970}@@Know roughly how likely different people think it is that AI will cause an existential catastrophe, and be able to read any such "p(doom)" figure carefully. Be aware that estimates run from near zero to above 90%, depending on who you ask, and know roughly where the main groups of people sit in that range. Before you compare or quote a number, check what it actually claims: which outcome it counts, by when, and under what conditions.--}
 
