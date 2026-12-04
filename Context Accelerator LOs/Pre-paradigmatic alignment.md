@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796344763056}@@Understand what it means for a field to be "pre-paradigmatic", and the argument that AI alignment is a pre-paradigmatic field. On this view, AI alignment has not yet settled on its core concepts, problems and methods. Researchers disagree not only about the answers, but about what would even count as progress.
+Understand what it means for a field to be "pre-paradigmatic", and the argument that AI alignment is a pre-paradigmatic field. On this view, AI alignment has not yet settled on its core concepts, problems and methods. Researchers disagree not only about the answers, but about what would even count as progress.
 
-Thinking about where and whether this concept applies helps you make sense of the field, and decide which alignment approaches are valuable to support or work on. ++}{--{"author":"Steven","timestamp":1796345361975}@@Understand the argument that alignment research is pre-paradigmatic. On this view, the field has not yet settled on its core concepts, problems and methods. So researchers disagree not only about the answers, but about what would even count as progress. Be able to say what that would mean for how people choose which alignment work to do and how they judge it. Also be able to say why some think the description no longer fits, or fits only parts of the field.--}
+Thinking about where and whether this concept applies helps you make sense of the field, and decide which alignment approaches are valuable to support or work on. 
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what it means for a field to be pre-paradigmatic, and how that differs from a field with a paradigm.
@@ -56,9 +56,7 @@ How well could you explain what it means that alignment research is "pre-paradig
 %% Steven's prerequisite (no page yet): Definitions of AI alignment %%
 
 ## Why it matters
-%% Why this node, and why these parts: We're including this node because "alignment is pre-paradigmatic" is a claim people in the field make often, and it explains a lot that otherwise looks strange to newcomers: why researchers talk past each other, why agendas multiply, and why it's hard to say who is making progress. The signs make the abstract idea recognisable in alignment specifically; the arguments for and against are there because the description is contested, especially now that empirical work on current models has shared methods; the implications are the reason the node is useful at all, since they bear on what work to do, fund and trust. The confusions are the ways the label gets misread in conversation. We left out Kuhn's wider philosophy of science beyond the basic idea, the drift toward measurable problems (its own node), and agent foundations as a research programme. %%{--{"author":"Steven","timestamp":1796345373135}@@
-
-Alignment researchers often disagree about what the problems even are, and this can be confusing to people outside the field. If you know why they disagree, and whether that is changing, you can make sense of the field and think about which work to do, fund or trust.--}
+%% Why this node, and why these parts: We're including this node because "alignment is pre-paradigmatic" is a claim people in the field make often, and it explains a lot that otherwise looks strange to newcomers: why researchers talk past each other, why agendas multiply, and why it's hard to say who is making progress. The signs make the abstract idea recognisable in alignment specifically; the arguments for and against are there because the description is contested, especially now that empirical work on current models has shared methods; the implications are the reason the node is useful at all, since they bear on what work to do, fund and trust. The confusions are the ways the label gets misread in conversation. We left out Kuhn's wider philosophy of science beyond the basic idea, the drift toward measurable problems (its own node), and agent foundations as a research programme. %%
 
 ## Lenses
 People often call AI alignment pre-paradigmatic. Start with the next lens: Ajeya Cotra on why she uses the word. Researchers disagree on what alignment is, how serious the problem is, which work matters and whether progress has been made, so there is little shared foundation to build on.
