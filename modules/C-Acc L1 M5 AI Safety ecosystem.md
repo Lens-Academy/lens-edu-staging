@@ -46,7 +46,7 @@ source:: [[../Lenses/C-Acc L1 M5 - Major events in AI safety]]
 source:: [[../Lenses/C-Acc L1 M5 - Less obvious norms and practices of the AI safety community]]
 optional:: true
 
-# Submodule: 5.5 Staying informed about AI safety
+# Submodule: 5.5 Staying informed about AI Safety
 slug:: m5-5-staying-informed
 
 ## Lens:
