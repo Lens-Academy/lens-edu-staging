@@ -5,7 +5,7 @@ title: "Level 1: Understanding the problem"
 tags:
   - wip
 ---
-# Submodule: 3.1 Foundations for intuitions: Cognitive superpowers
+# Submodule: 3.1 Cognitive superpowers
 slug:: m3-1-cognitive-superpowers
 
 ## Lens:
