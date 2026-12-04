@@ -1,9 +1,9 @@
 ---
 id: 'd0a22587-9cbb-4cd1-8e87-be6a1292bc06'
 title: "8.3 The meeting, part by part"
-tldr: "What you do in each part of the 120-minute meeting: running the case, the reflection, leading without a script, finding the crux, restating fairly, staying neutral, and what to do when it goes wrong."
-summary_for_tutor: "Module 8 lens 3. A part-by-part table of the meeting (written start, introduction, personal goals, the case, break, presentations and discussion, reflection, feedback form), then: teams, roles and cases (the facilitator chooses how to split: themselves, by agreement, or at random), the rooms and the presentations, the reflection (written, then aloud, then the feedback form), following the meeting plan (adapt if it doesn't work, then tell the team), leading the process not the conclusions, finding the crux (with four practice cases by what someone's confidence rests on), restating a view fairly, steelmanning as an optional move, staying neutral, helping each person name a next step, and two quick fixes when it goes wrong (a heated argument, a silence that drags on)."
-duration_minutes: 20
+tldr: "Each part of the 120-minute meeting, what it's for and what you do: running the case, the presentations, the reflection, a next step, and following the meeting plan."
+summary_for_tutor: "Module 8 lens 3. A table of the meeting's parts with what each is for and what the facilitator does (written start, introduction, personal goals, the case, break, presentations and discussion, reflection, feedback form), then: teams and cases (split in about a minute, the facilitator's choice of method), roles, the rooms, the presentations (understand the logic of the solution, spot approaches to take away), the reflection (written, then aloud, then the feedback form), helping each person name a next step, and following the meeting plan (adapt if it doesn't work, then tell the team; the introduction is the facilitator's own words; lead the process, not the conclusions). Cruxes, fair restating, steelmanning, neutrality and quick fixes moved to 8.4 on 4 Dec."
+duration_minutes: 12
 authors:
   - Olga+Claude
 tags:
@@ -12,19 +12,18 @@ tags:
 ---
 #### Text
 content::
-\## What you do, and what to be ready for
+\## Each part, and what it's for
 
-| Part | What you do | Be ready for |
+| Part | What it's for | What you do |
 |---|---|---|
-| Before the meeting | Go through the 5-minute checklist (8.4). | A group at different levels (8.2). |
-| Written start (~10 min) | Start about 10 seconds after the hour: everyone writes in the meeting doc about the week's reading. Keep it moving. | Latecomers: they just join in writing. |
-| Your introduction (~3 min) | Why we're here today, what we'll do, and the discussion norms (4.2), in your own words, not read from the doc. Set the tone. | — |
-| Goals (~7 min) | Participants read the session's intended results and write one or two personal goals. | Goals that are vague: ask "How will you know you got there?" |
-| The case (~40 min) | Split into teams and cases the way that suits the group, in about a minute. Open the rooms, visit each one, keep the time. | A team that's stuck or off track; a team that runs out of time: remind them of the time left, and that a half-finished solution is fine to present. |
-| Break (10 min) | Announce it, and end it on time. | — |
-| Presentations and discussion (~30 min) | About 10 minutes per team: 3 to present, 7 to discuss. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
-| Reflection (~15 min) | People reflect on the meeting and on their goals: in writing first, then aloud. Just before, remind the group of the norms. | Presentations running over: they never take the reflection's time. |
-| Feedback form (~5 min) | Share the link and give people time to fill it in. | Running late: the form's 5 minutes stay. |
+| Written start (~10 min) | Everyone starts thinking from the first minute | Start about 10 seconds after the hour, and don't wait for latecomers. |
+| Your introduction (~3 min) | Set the tone, and the norms for the discussion | Say why we're here today and what we'll do, and go over the norms (4.2), in your own words. |
+| Goals (~7 min) | Each person knows what they want from today | If a goal is vague, ask: "How will you know you got there?" |
+| The case (~40 min) | Practise the week's skill in a team | Split into teams and cases in about a minute. Visit the rooms, and keep the time. |
+| Break (10 min) | Rest | End it on time. |
+| Presentations and discussion (~30 min) | Learn from each other's approaches | Keep to 3 + 7 minutes per team. Set the tone: questions come from curiosity. |
+| Reflection (~15 min) | Notice what changed for each person | Remind the group of the norms first. Protect its time. |
+| Feedback form (~5 min) | Help us improve the course | Keep the 5 minutes, even if you run late. |
 
 \## Running the case
 The meeting doc for each week has the case, the steps and the timings. Here is what stays the same every week.
@@ -35,7 +34,7 @@ The meeting doc for each week has the case, the steps and the timings. Here is w
 
 **In the rooms.** Teams work through the case in the meeting doc. Visit each room. Remind teams of the time and the next step: "Time for step 2", "Break in 3 minutes". If there are no breakout rooms, teams work in the chat.
 
-**Presentations and discussion.** After the break, each team has about 10 minutes: 3 minutes to present, then 7 minutes of discussion. They don't read from the page. They tell the group what they found out, and what they personally make of it. The discussion has two aims: understand the logic behind the team's solution, and spot approaches people can take to their own work. You set the tone: questions come from curiosity, not to catch people out. Your crux questions work well here too.
+**Presentations and discussion.** After the break, each team has about 10 minutes: 3 minutes to present, then 7 minutes of discussion. They don't read from the page. They tell the group what they found out, and what they personally make of it. The discussion has two aims: understand the logic behind the team's solution, and spot approaches people can take to their own work. You set the tone: questions come from curiosity, not to catch people out. Crux questions (8.4) work well here too.
 
 \## The reflection
 The most important part of the meeting. Give it its full time, and don't let the presentations eat into it.

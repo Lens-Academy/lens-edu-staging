@@ -16,5 +16,8 @@ source:: [[../Lenses/Navigator CA - Running a Mixed-Level Group]]
 # Lens: 8.3 The meeting, part by part
 source:: [[../Lenses/Navigator CA - The Meeting Part by Part]]
 
-# Lens: 8.4 Now you are ready
+# Lens: 8.4 Cruxes and fair restating
+source:: [[../Lenses/Navigator CA - Cruxes and Fair Restating]]
+
+# Lens: 8.5 Now you are ready
 source:: [[../Lenses/Navigator CA - Now You Are Ready]]
