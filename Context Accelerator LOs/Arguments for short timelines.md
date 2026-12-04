@@ -9,7 +9,6 @@ Understand the case for AGI arriving in the next couple of years. People with sh
 Timelines are uncertain and highly relevant to which strategies will be useful. If advanced AI will exist in years, then knowing that allows you to adapt your plans. Not everyone should work on AI safety plans intended to pay off soon, but if timelines are short, those become relatively more valuable. Whether timelines are short or long, understanding the arguments lets you follow conversations and form a more accurate view.
 
 
-
 **What you'll be able to do:**
 - Given one of the **arguments**, or a remark that alludes to one, say in a sentence or two what it claims.
 - Given one of the **arguments**, say in a sentence what it assumes, such as that a trend keeps going or that a bottleneck won't start holding progress back.
