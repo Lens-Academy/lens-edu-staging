@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796407853781}@@Understand how AI is changing scientific research, and what still limits it. Know about the main examples, ++}Know how AI is already changing scientific research. This matters because faster science is one of the main benefits people hope to get from AI, and it is also one of the routes to dangerous capabilities. Be aware of the main examples, from predicting the structure of proteins to proving results in mathematics. Be aware too of what still limits how much AI can change research, and of how the same tools can help people design toxins or pathogens.
+{++{"author":"Steven","timestamp":1796407853781}@@Understand how AI is changing scientific research, and what still limits it. Know about the main examples of what AI has done, from predicting the structure of proteins to solving ++}Know how AI is already changing scientific research. This matters because faster science is one of the main benefits people hope to get from AI, and it is also one of the routes to dangerous capabilities. Be aware of the main examples, from predicting the structure of proteins to proving results in mathematics. Be aware too of what still limits how much AI can change research, and of how the same tools can help people design toxins or pathogens.
 
 Faster science is one of the main reasons people want advanced AI, and some of the same tools could help people make dangerous weapons. If you know real examples, and what still holds AI back, you can follow both sides of that and judge the claims you hear.
 
