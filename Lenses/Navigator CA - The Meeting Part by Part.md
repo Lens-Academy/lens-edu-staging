@@ -23,7 +23,7 @@ content::
 | The case (~40 min) | Split into teams and cases the way that suits the group, in about a minute. Open the rooms, visit each one, keep the time. | A team that's stuck or off track; a team that runs out of time: remind them of the time left, and that a half-finished solution is fine to present. |
 | Break (10 min) | Announce it, and end it on time. | — |
 | Presentations and discussion (~30 min) | About 10 minutes per team: 3 to present, 7 to discuss. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
-| Reflection (~15 min) | Remind the group of the norms. Written first, then aloud. Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
+| Reflection (~15 min) | Remind the group of the norms. People reflect in writing first, then aloud. | Presentations running over: they never take the reflection's time. |
 | Feedback form (~5 min) | Share the link and give people time to fill it in. | Running late: the form's 5 minutes stay. |
 
 \## Running the case
