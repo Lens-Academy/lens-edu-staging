@@ -40,6 +40,8 @@ Wei Dai has argued that solving legible problems with AI systems just speeds up 
 
 %% Not covered here: optimizing a proxy until it diverges from the goal (Goodhart's law); safety work directly speeding up capabilities (Capabilities externalities); why alignment lacks agreed methods ([[Pre-paradigmatic alignment]]). %%
 
+%% Why this node, and why these parts: We're including this node because counting safety activity (papers, headcount, safety teams) is a common way to judge whether AI risk is being handled, and it misleads when the activity clusters on problems that are easy to see. The drift reasons are the core mechanism and make the idea usable when judging a field or a research plan. We include Wei Dai's deployment-gating argument and its objections because it's the source of the framing and has practical consequences for what to work on, but it's contested, so it's taught as positions rather than a conclusion. The examples let learners apply the distinction; we chose some where most people would agree on the direction, but legibility depends on the audience, so questions should ask "more or less legible, to whom". We left out Wei Dai's full list of philosophical problems and the general Goodhart dynamic, which has its own node. %%
+
 ## Self-check
 How much have you thought about which important AI safety problems few people work on, and why?
 - A lot. I could name several important problems that are neglected and say why few people work on them, and it shapes what I'd choose to work on. → mastered
