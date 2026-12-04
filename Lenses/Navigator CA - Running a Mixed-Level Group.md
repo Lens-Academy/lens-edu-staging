@@ -33,6 +33,12 @@ You may bring in Levels 2–3, as long as nobody who hasn't done them is left ou
 - **Ask them to explain.** Explaining a Level 2 idea in plain words helps the person who explains and the people who listen.
 - **Make going deeper look interesting, not required.** The aim is that people want to do more levels, not that they feel behind.
 
+**If someone says they feel behind**
+- Take it seriously, briefly: "Thanks for saying that. A lot of people feel that way here."
+- Remind them how the levels work: they're for closing your own gaps, not a race. People come with very different backgrounds.
+- Point to what they brought today: a question, a point in the case, a good restatement.
+- If they want to catch up, suggest one small thing for next week, or the Tutor. Don't turn it into a lesson in front of the group.
+
 \## Before the meeting: check the levels
 1. **Look at the group summary.** It shows roughly where each participant is. %% Where facilitators find the group summary: Elias (Olga writes the spec). %%
 2. **Ask the Tutor** for help with anything you need to prepare (3.3).
