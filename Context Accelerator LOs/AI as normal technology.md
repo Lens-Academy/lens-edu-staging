@@ -50,6 +50,8 @@ The normal-technology view is one of the best-known alternatives to the idea tha
 
 %% Not covered here: AI 2027 itself and its criticisms ([[AI scenarios]]); slow adoption as an argument about AGI timelines ([[Arguments for long timelines]]); whether current AI is overhyped (AI capabilities skepticism). %%
 
+%% Why this node, and why these parts: We're including this node because the normal-technology view is a leading, well-developed mainstream alternative to the superintelligence picture, it shapes a lot of policy thinking, and learners will meet it in conversations and policy work. We include its arguments so learners can state it fairly rather than as a strawman, and the disagreements to show that the cruxes are mostly about speed and whether strong AGI is near, not about values. We include the common ground because the joint essay by both groups shows that many safety-relevant policies (transparency, not relying on alignment alone, keeping AI out of critical systems) are shared, which matters for anyone building coalitions. We include the misreadings because the name invites them, and getting them wrong leads people to dismiss or misuse the view. We left out the view's treatment of systemic harms and its open-weights stance beyond the resilience-vs-nonproliferation line, and adoption data, which belongs to Economics of frontier AI. %%
+
 ## Self-check
 Could you sum up the "AI as normal technology" view in a way its authors would agree with?
 - Yes, and I could say where it parts ways with AI 2027 and where they agree. → mastered
