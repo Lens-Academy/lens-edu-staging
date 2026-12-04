@@ -8,7 +8,7 @@ courses:
 
 Wei Dai has argued that solving legible problems with AI systems just speeds up deployment and brings the illegible problems about sooner. Understanding this argument, and the responses, lets you reason better about the net effects of working on different kinds of AI safety problems.
 
-++}Und{--{"author":"Steven","timestamp":1796351213507}@@erstand why the AI safety field can be busy and still leave the hardest problems largely untouched. Some safety problems are legible: they are easy for leaders, funders and researchers to see, and progress on them is easy to show and reward. Others are illegible: they matter just as much but are hard to see or measure. Be able to explain why research tends to drift toward the legible problems. Also know Wei Dai's argument that solving only the legible problems may mainly bring forward the deployment of AI systems, and know the main objections to that argument.--}
+++}{--{"author":"Steven","timestamp":1796351213507}@@Understand why the AI safety field can be busy and still leave the hardest problems largely untouched. Some safety problems are legible: they are easy for leaders, funders and researchers to see, and progress on them is easy to show and reward. Others are illegible: they matter just as much but are hard to see or measure. Be able to explain why research tends to drift toward the legible problems. Also know Wei Dai's argument that solving only the legible problems may mainly bring forward the deployment of AI systems, and know the main objections to that argument.--}
 
 **What you'll be able to do:**
 - Given one of the **example problems**, or a new safety problem, say whether it is more legible or more illegible, to whom, and why.
