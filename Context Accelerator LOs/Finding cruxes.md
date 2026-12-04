@@ -47,6 +47,8 @@ https://www.youtube.com/shorts/hYI3ikRbKGE
 
 %% Not covered here: the usual object-level cruxes about AI risk ([[Schools of thought]]); the ideological Turing test, asking what a belief rests on and separating facts from values as conversational norms (Conversation norms); updating on the evidence once a crux is found (Bayesian updating). %%
 
+%% Why this node, and why these parts: We're including this node because disagreements about AI risk, between researchers, funders and members of the public, often stall on arguments that wouldn't move anyone, and the course wants learners to be able to find where a disagreement actually turns, in their own views and in others'. The definition and the test ("would the conclusion change?") are the core, because the most common mistake is calling any reason a crux. Double crux is included because it is the named method people in the field refer to, and its steps give questions something concrete to test; we include its main limits (often no shared crux, views resting on many weak reasons) because a widely cited critique ("Contra double crux") makes them, and learners shouldn't treat the method as guaranteed. The object-level AI risk cruxes are left to Schools of thought, and broader conversational norms to Conversation norms; practising double crux belongs to course activities, not questions. %%
+
 ## Self-check
 How much do cruxes come into how you disagree with people?
 - A lot. In a disagreement I look for what would change my mind or theirs, and I'm glad when someone else does it. → mastered
