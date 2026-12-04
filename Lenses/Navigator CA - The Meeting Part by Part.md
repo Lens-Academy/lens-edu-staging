@@ -20,7 +20,7 @@ content::
 | Written start (~10 min) | Start about 10 seconds after the hour: everyone writes in the meeting doc about the week's reading. Keep it moving. | Latecomers: they just join in writing. |
 | Your introduction (~3 min) | Why we're here today, what we'll do, and the discussion norms (4.2), in your own words, not read from the doc. Set the tone. | — |
 | Goals (~7 min) | Participants read the session's intended results and write one or two personal goals. | Goals that are vague: ask "How will you know you got there?" |
-| The case (~40 min) | Split into teams and cases the way that suits the group, in about a minute. Open the rooms, visit each one, keep the time. | A team that's stuck or off track; a team that finishes early. |
+| The case (~40 min) | Split into teams and cases the way that suits the group, in about a minute. Open the rooms, visit each one, keep the time. | A team that's stuck or off track; a team that runs out of time: remind them of the time left, and that a half-finished solution is fine to present. |
 | Break (10 min) | Announce it, and end it on time. | — |
 | Presentations and discussion (~30 min) | About 10 minutes per team: 3 to present, 7 to discuss. Set the tone for questions. | A team reading from the page; questions that try to catch people out. |
 | Reflection (~15 min) | Remind the group of the norms. Written first (~5), then aloud (~10). Restate each argument fairly. | Presentations running over: they never take the reflection's time. |
