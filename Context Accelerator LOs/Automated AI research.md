@@ -38,6 +38,7 @@ In November 2026, a report came out about Anthropic's research being sped up by 
 - "AI can't yet do a whole research project on its own, so it isn't speeding up AI research."
 
 %% Not covered here: the terms and the basic intelligence-explosion argument ([[Takeoff and intelligence explosion]]); how fast takeoff would be ([[Takeoff speed debate]]); using AI to do alignment research (AI-assisted alignment research). %%
+
 %% Why this node, and why these parts: We're including this node because automated AI research is the hinge of most current short-timeline and fast-takeoff views, and as of late 2026 it is no longer hypothetical: companies say AI writes most of their code and an independent assessor has measured a speedup. The argument and the coding link are here so learners see why this milestone, rather than AGI in general, is what forecasters watch. The bottlenecks are here because the node is contested and they are where skeptics push back; the evidence kinds and confusions because the public figures (share of code, self-reported uplift) are easy to over-read, and judging them is the practical skill. We kept METR's assessment as the one named finding because it's the measurement the scope note asks for and the one people cite. We left the terms and general intelligence-explosion argument to Takeoff and intelligence explosion, the size of the speed-up after automation to Takeoff speed debate, and forecast dates to Timeline forecasts. %%
 
 ## Self-check
