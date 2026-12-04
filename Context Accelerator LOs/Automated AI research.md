@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796355969662}@@Understand that AI could take over ++}Understand the argument that AI could take over the work of AI research and so speed up its own progress, and learn how to judge claims about how close that is. Be aware of why AI's coding ability is the first step, what could slow this feedback loop down, and what the evidence from inside AI companies shows so far. That evidence includes the first independent measurement of how much faster research has become inside an AI company.
+{++{"author":"Steven","timestamp":1796355969662}@@Understand that AI could take over the work of AI research, speeding up its own prorgess. ++}Understand the argument that AI could take over the work of AI research and so speed up its own progress, and learn how to judge claims about how close that is. Be aware of why AI's coding ability is the first step, what could slow this feedback loop down, and what the evidence from inside AI companies shows so far. That evidence includes the first independent measurement of how much faster research has become inside an AI company.
 
 **What you'll be able to do:**
 - When asked, explain in a few sentences the argument that AI could automate AI research and why that could make AI progress speed itself up.
