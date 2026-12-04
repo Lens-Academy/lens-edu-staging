@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796351331947}@@Understand two approaches to forecasting: the inside view, which reasons from the details of the case itself, and the outside view, which reasons from how comparable cases turned out. Be aware that the outside view reaches different conclusions depending on your choice of reference class. Know about some reference classes people use for AI risk, such as earlier technological revolutions, and humans meeting less intelligent species. Also distinguish this sense of "inside view" from the sense of "having your own model as opposed to deferring to others".
+Understand two approaches to forecasting: the inside view, which reasons from the details of the case itself, and the outside view, which reasons from how comparable cases turned out. Be aware that the outside view reaches different conclusions depending on your choice of reference class. Know about some reference classes people use for AI risk, such as earlier technological revolutions, and humans meeting less intelligent species. Also distinguish this sense of "inside view" from the sense of "having your own model as opposed to deferring to others".
 
-These concepts help you reason more accurately about the likely consequences of advanced AI, instead of focusing on a single reference class that may not have advanced AI as a typical member.++}{--{"author":"Steven","timestamp":1796351895003}@@Understand the two ways of forecasting how something will turn out. The inside view reasons from the details of the case itself. The outside view reasons from how comparable cases turned out. Be aware of the comparisons people draw for AI, such as past predictions of doom, earlier technologies or the arrival of humans. Be able to point out that much of the disagreement about AI is itself a disagreement over which of these comparisons fits. Here "inside view" means reasoning from the details of the case, not your own independent impression.--}
+These concepts help you reason more accurately about the likely consequences of advanced AI, instead of focusing on a single reference class that may not have advanced AI as a typical member.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, say in a sentence what it means.
