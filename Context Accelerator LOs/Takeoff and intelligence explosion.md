@@ -41,6 +41,8 @@ These concepts come up all the time in discussions of AI risk. Knowing them allo
 
 %% Not covered here: what AGI and superintelligence mean ([[AGI and superintelligence]]); how close AI is to automating AI research ([[Automated AI research]]); fast vs. slow takeoff and the objections to an intelligence explosion ([[Takeoff speed debate]]). %%
 
+%% Why this node, and why these parts: "Intelligence explosion", "takeoff", "RSI" and "the singularity" come up constantly in AI safety conversations and forecasts, and people use them loosely, so learners need the shared vocabulary before the takeoff speed and automated research nodes make sense. The basic argument is here because it's the core reason many people think the step from human-level to superintelligent AI could be short, which drives how much time there is to notice and fix problems; we teach it as steps so learners can see where disagreements attach. The senses of "the singularity" are listed because the word causes real talking past each other. We left out the objections and the fast-vs-slow debate, which are the Takeoff speed debate node, and current evidence on AI speeding up research, which dates fast and belongs to Automated AI research. %%
+
 ## Self-check
 Could you explain why some people expect AI to improve very fast once it can do AI research, and what might slow that down?
 - Yes, and I have my own view on how fast it would go and why. → mastered
