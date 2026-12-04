@@ -36,7 +36,6 @@ You may bring in Levels 2–3, as long as nobody who hasn't done them is left ou
 **If someone says they feel behind**
 - Take it seriously, briefly: "Thanks for saying that. A lot of people feel that way here."
 - Remind them how the levels work: they're for closing your own gaps, not a race. People come with very different backgrounds.
-- Point to what they brought today: a question, a point in the case, a good restatement.
 - If they want to catch up, suggest one small thing for next week, or the Tutor. Don't turn it into a lesson in front of the group.
 
 \## Before the meeting: check the levels
