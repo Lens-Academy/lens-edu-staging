@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796356790549}@@Understand the case for AGI arriving in the next couple of years. People with short timelines cite a few lines of evidence: trends in AI capabilities and the inputs that go into them, the idea that AI could speed up its own progress, and evidence that it's already starting to do so. Understand these arguments and what assumptions they rely on to work.
+{++{"author":"Steven","timestamp":1796356790549}@@Understand the case for AGI arriving in the next couple of years. People with short timelines cite a few lines of evidence: trends in AI capabilities and the inputs that go into them, the idea that AI could speed up its own progress, and ev it's already starting to do so. Understand these arguments and what assumptions they rely on to work.
 
 Timelines are uncertain and highly relevant to which strategies will be useful. If advanced AI will exist in years, then knowing that allows you to adapt your plans. Not everyone should work on AI safety plans that could pay off soon, but if timelines are short, those become relatively more valuable. Whether timelines are short or long, understanding the arguments lets you form a more accurate view.
 
