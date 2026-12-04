@@ -27,7 +27,7 @@ source:: [[../Lenses/C-Acc L1 M6 - Pathways into AI safety]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - When the standard pathway does not work]]
 
-# Submodule: 6.3 Making the most of AI safety programmes
+# Submodule: 6.3 Making the most of AI Safety programmes
 slug:: m6-3-making-the-most-of-programmes
 
 ## Lens:

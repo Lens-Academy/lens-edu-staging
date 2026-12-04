@@ -49,7 +49,7 @@ meeting-doc-template:: https://docs.google.com/document/d/1DmDhzn4KUf30VGGRB9DjD
 # Module: [[../../modules/C-Acc L3 M5 AI Safety ecosystem|Level 3]]
 # Meeting: Week 5
 
-# Module: [[../../modules/C-Acc L1 M6 Hight-impact carreer strategies and expectations|Level 1: Ways to get involved]]
+# Module: [[../../modules/C-Acc L1 M6 High-impact career strategies and expectations|Level 1: Ways to get involved]]
 # Module: [[../../modules/C-Acc L2 M6 High-impact career strategies and expectations|Level 2]]
 # Module: [[../../modules/C-Acc L3 M6 High-impact career strategies and expectations|Level 3]]
 
