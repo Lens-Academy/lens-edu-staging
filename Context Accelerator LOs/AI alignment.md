@@ -6,6 +6,8 @@ courses:
 ---
 Understand what it means for an AI system to be aligned: that it is trying to do what its developers intend. Be able to keep alignment apart from how capable the system is. That lets you see why a more capable AI isn't automatically a safer one. It also lets you tell whether a given failure comes from the AI's goals or from its abilities.
 
+Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.
+
 **What you'll be able to do:**
 - When asked, say in a sentence what it means for an AI system to be aligned, and what it means for one to be misaligned.
 - When asked, say in a sentence or two how alignment differs from capability, and why a system can be highly capable and still misaligned.
@@ -28,6 +30,7 @@ Understand what it means for an AI system to be aligned: that it is trying to do
 - "Any bad behaviour is just a skill gap that more training will fix."
 
 %% Not covered here: the different senses of "alignment" (Definitions of AI alignment); whose goals AI should be aligned with (Alignment to whom); why an AI can understand what we want without caring about it (Understanding vs. caring). %%
+%% Why this node, and why these parts: We're including this node because alignment is the basic term in nearly every argument about existential risk from AI, and many newcomers either equate it with competence or with "not being evil". The alignment-vs-capability distinction is the core of the node, because it is what lets learners see why more capable systems aren't automatically safer and why misbehaviour isn't always a skill gap; classifying example failures is the most direct way to test that they can apply it. The confusions are the common ways people collapse the two. We added the point that the line is blurry in practice so learners don't overlearn a clean split. We left the various senses of alignment, intent alignment's subtleties and the question of whose goals to Definitions of AI alignment and Alignment to whom, and the reasons understanding doesn't imply caring to Understanding vs. caring. %%
 
 ## Self-check
 When an AI does something its makers didn't want, how easily can you tell whether it's an alignment problem or a capability bug?
