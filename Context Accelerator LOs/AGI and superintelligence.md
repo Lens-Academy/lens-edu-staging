@@ -49,12 +49,7 @@ When someone says AGI is here, or decades away, how easily can you tell what the
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Intelligence as optimization]]
 
-{--{"author":"Luc's AI","timestamp":1796404439337}@@## Why it matters
-%% Why this node, and why these parts: We're including this node because these words are everywhere in forecasts, company announcements, policy and safety arguments, and they mean different things to different people, so learners need the vocabulary and the habit of asking which sense is meant before comparing claims. We include the kinds of definition because the yardstick (breadth, economic work, impact, levels, contract) is what makes two "AGI by 2030" claims comparable or not. The executive order is in as one striking example of how far apart the definitions in use are: it renames all AI in government use and says nothing about capability. The confusions are the mistakes people actually make with these terms. We left out the dates and forecasts (Timeline forecasts), the dynamics of getting from AGI to superintelligence (Takeoff and intelligence explosion), and theories of what intelligence is (Intelligence as optimization). Transformative AI is kept brief, as one term and one kind of definition. %%
-
-Words like "AGI" and "superintelligence" are used constantly in discussions of AI safety, so you'll need to understand what they mean. Being aware of the very different senses in which these words are used lets you avoid people talking past each other. For example, sometimes, what looks like a disagreement about timelines is just a difference in what people mean by "AGI". 
-
---}## Lenses
+## Lenses
 People use "AGI" in many senses. Start with the next lens: Helen Toner on why the term is almost useless now. Today's uneven systems meet some definitions of AGI and miss others, so claims that AGI is "here" or "a decade away" can both be true. She also says what terms to use instead.
 
 - [[../Lenses/toner-the-term-agi-is-almost-useless-at-this-point|The term "AGI" is almost useless at this point (Helen Toner, Rising Tide)]]
