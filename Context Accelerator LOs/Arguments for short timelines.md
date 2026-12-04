@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796356790549}@@Understand the case for ++}Understand the case that AGI could arrive within a few years, so that you can weigh it for yourself instead of taking it on trust or dismissing it. The case rests on a few arguments: trends in what AI can do and the growing inputs behind them, the idea that AI doing AI research could speed progress up, and evidence that this is already starting to happen. For each argument, be able to say what it assumes.
+{++{"author":"Steven","timestamp":1796356790549}@@Understand the case for AGI arriving in years. ++}Understand the case that AGI could arrive within a few years, so that you can weigh it for yourself instead of taking it on trust or dismissing it. The case rests on a few arguments: trends in what AI can do and the growing inputs behind them, the idea that AI doing AI research could speed progress up, and evidence that this is already starting to happen. For each argument, be able to say what it assumes.
 
 **What you'll be able to do:**
 - Given one of the **arguments**, or a remark that alludes to one, say in a sentence or two what it claims.
