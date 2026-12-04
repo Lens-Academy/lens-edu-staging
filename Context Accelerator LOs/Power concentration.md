@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796345455440}@@Understand the risk of a small group using advanced AI to concentrate power in themselves. This power could be more extreme than anyone has held before: historically, power has always depended on the cooperation of many people, but advanced AI could make that cooperation unnecessary. Be able to name routes and scenarios by which power concentration could happen, and distinguish power concentration risks from AI takeover.
 
-An accurate understanding of power concentration risk helps you evaluate AI safety strategies and political proposals by taking into account how they increase or decrease the risk. ++}{--{"author":"Steven","timestamp":1796349587362}@@Understand how advanced AI could let a small group seize or entrench more power than anyone has held before. This is because power has always depended on the cooperation of many people, and advanced AI could make that cooperation unnecessary. Be aware of the main routes by which this could happen, and be able to tell this risk apart from an AI taking over.--}
+An accurate understanding of power concentration risk helps you evaluate AI safety strategies and political proposals by taking into account how they increase or decrease the risk. ++}
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences why seizing or holding power has needed many people to cooperate, and how advanced AI could remove that check.
@@ -43,8 +43,7 @@ How much have you thought about AI letting a small group take power?
 - [[../_deprecated/Context Accelerator LOs/AI takeover]]
 
 ## Why it matters
-%% Why this node, and why these parts: We're including this node because power concentration is one of the main risk pathways that doesn't depend on misalignment, and it shows that solving alignment isn't enough: AI that obeys its controllers could serve a few people against everyone else. The core mechanism, AI removing the need for human cooperation, is the whole of the scope note and is what makes the risk new, so it gets its own ability. The routes make it concrete and give questions something to test; the comparison with AI takeover and gradual disempowerment, and the confusions, are there because people often merge these risks or assume alignment solves this one. We left out safeguards, which the scope note doesn't name, and the permanence of the outcome, which belongs to Value lock-in. %%{--{"author":"Steven","timestamp":1796349685730}@@
---}
+%% Why this node, and why these parts: We're including this node because power concentration is one of the main risk pathways that doesn't depend on misalignment, and it shows that solving alignment isn't enough: AI that obeys its controllers could serve a few people against everyone else. The core mechanism, AI removing the need for human cooperation, is the whole of the scope note and is what makes the risk new, so it gets its own ability. The routes make it concrete and give questions something to test; the comparison with AI takeover and gradual disempowerment, and the confusions, are there because people often merge these risks or assume alignment solves this one. We left out safeguards, which the scope note doesn't name, and the permanence of the outcome, which belongs to Value lock-in. %%
 
 ## Lenses
 Anyone who has wanted to rule has needed other people to go along: soldiers to follow orders, officials to run the state, workers to keep the economy going. When enough of them refuse, even a dictator falls. Advanced AI could make those people unnecessary. Start with the next lens: the summary of a 2025 report from Forethought, which names three new ways AI could help a small group seize power.
