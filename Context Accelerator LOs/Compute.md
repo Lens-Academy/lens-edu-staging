@@ -32,6 +32,8 @@ You need all this to interpret news reports, timelines arguments, and governance
 
 %% Not covered here: how fast training compute has grown ([[Growth in training compute]]); how capability improves with compute ([[Scaling laws]]); why compute is a lever for governance (Compute governance). %%
 
+%% Why this node, and why these parts: We're including this node because much of the talk about AI progress and policy is in terms of compute (how many chips a company has, how much compute a model took, compute thresholds in regulation), and learners can't follow it without the basic terms; several later nodes (Growth in training compute, Compute governance, AI chip supply chain, Data centers and energy) assume them. The key terms are a bag of vocabulary, as the scope note allows, at the level of saying what each means. The FLOP vs. FLOP/s and powers-of-ten ability is there because mixing up amounts and rates, and misreading orders of magnitude, are common ways people misread compute figures. H100-equivalents get an ability of their own because chip counts are quoted constantly and aren't comparable across chip generations. The uses of compute give the "why it's a key input" part without going into scaling, which belongs to Scaling laws. We left out current figures (they date fast and belong to Growth in training compute), the supply chain and energy (their own nodes), and why compute is easy to govern (Compute governance). %%
+
 ## Self-check
 How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,000 H100-equivalents"?
 - Very. I know what each means and could compare two such figures. → mastered
