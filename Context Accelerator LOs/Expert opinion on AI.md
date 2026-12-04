@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know what experts have said about AI risk: for example, in the main surveys, open letters, and statements. Be aware of where experts agree and disagree. Be able to reason about how much weight to give to expert opinion.
+Know what experts have said about AI risk: for example, in the main surveys, open letters, and statements. Be aware of where experts agree and disagree. Be able to reason about how much weight to give to different kinds of expert opinion.
 
 Experts aren't always right, and it's not totally clear what makes someone an expert on how soon we'll have superintelligence or whether humanity would survive. Still, expert opinion is one useful signal, and one that comes up all the time in AI risk discussions. Knowing more about expert opinion helps you take it into account without over- or under-weighting, and talk about it when it comes up.
 
