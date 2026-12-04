@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the debate over how far beyond human intelligence it's possible for an AI to go, and how much that helps it achieve real-world goals. Intelligence has limits, but that doesn't mean those limits are anywhere near the human range.
+Understand the debate over how far beyond human intelligence it's possible for an AI to go, and how much that helps it achieve real-world goals. Intelligence has limits, but by itself, that doesn't mean those limits are anywhere near the human range.
 
 If a superintelligence can be vastly more powerful than humans, that means it can bring enormous benefits and dangers. It means we can't rely on the same strategies we use to deal with ordinary technologies and conflicts. So having a better idea where the limits are is strategically important. 
 
