@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand that AI could take over the work of AI research, speeding up its own progress. Understand the arguments about how close that is to happening, and what could slow the feedback loop down. AI already does a lot of the coding in AI companies, but research also requires judgment about which approaches to try, and compute to experiment with them.
+Understand that AI could take over the work of AI research, speeding up its own progress. Understand the arguments about how close that is to happening, and what could slow the feedback loop down. AI already does a lot of the coding in AI companies, {++{"author":"Steven","timestamp":1796356756634}@@and coding is ++}but AI research also requires judgment about which approaches to try, and compute to experiment with them.
 
 In November 2026, a report came out about Anthropic's research being sped up by AI. Many in the AI safety community now believe it's likely that we'll see highly advanced AI in years. If you understand the arguments around this, you'll be better able to evaluate whether timelines are short, what it would look like for companies to automate their research further, and what strategies might help. 
 
