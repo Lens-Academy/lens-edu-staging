@@ -44,11 +44,6 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 ## Helpful first
 - [[../_deprecated/Context Accelerator LOs/Agents and goals]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because alignment is the basic term in nearly every argument about existential risk from AI, and many newcomers either equate it with competence or with "not being evil". The alignment-vs-capability distinction is the core of the node, because it is what lets learners see why more capable systems aren't automatically safer and why misbehaviour isn't always a skill gap; classifying example failures is the most direct way to test that they can apply it. The confusions are the common ways people collapse the two. We added the point that the line is blurry in practice so learners don't overlearn a clean split. We left the various senses of alignment, intent alignment's subtleties and the question of whose goals to Definitions of AI alignment and Alignment to whom, and the reasons understanding doesn't imply caring to Understanding vs. caring. %%
-
-Alignment comes up in almost every conversation about AI risk. If you keep alignment apart from capability, you can see why a smarter AI isn't automatically a safer one, and why some failures won't go away with more skill.
-
 ## Lenses
 An AI system can fail because it cannot do a task, or because it competently pursues the wrong goal. Alignment is about the second kind of failure. Start with the next lens: Paul Christiano defines an aligned AI as one that tries to do what its operator wants. He explains why more knowledge or ability makes an AI a better assistant, but not a more aligned one.
 
