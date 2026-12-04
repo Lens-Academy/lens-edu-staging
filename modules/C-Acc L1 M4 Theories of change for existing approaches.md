@@ -47,7 +47,7 @@ source:: [[../Lenses/C-Acc L1 M4 - Existing maps of the field]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - The limitations of maps]]
 
-# Submodule: 4.4 Thinking About Research Agendas
+# Submodule: 4.4 Thinking about research agendas
 slug:: m4-4-thinking-about-research-agendas
 
 ## Lens:
