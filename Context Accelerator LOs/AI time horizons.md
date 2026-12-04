@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796404927060}@@Understand the idea of AI systems having time horizons, measured by the length of tasks they can do. Task length is defined in terms of how long the task takes human experts.
+{++{"author":"Steven","timestamp":1796404927060}@@Understand the idea of AI systems having time horizons, measured by the length of tasks they can do. Task length is defined in terms of how much time the task takes for human experts.
 
 Time horizons have become an important part of how people talk about progress in AI capabilities, most prominently in the form of METR's time-horizon graph. Knowing how to read this graph, and how not to misread it, enables you to judge claims people make about AI's increasing ability to work on complicated tasks without human input. As a result, you'll have a better idea of how AI will affect the world. ++}{--{"author":"Steven","timestamp":1796405729083}@@Understand how AI progress can be measured by how long the tasks are that AI agents can complete. This measure is now widely used in arguments about how soon AI could do long, independent work. Know METR's time-horizon graph as the main example of it: be able to read what the graph shows, and know the main reasons to be careful about what it does and doesn't show.
 
