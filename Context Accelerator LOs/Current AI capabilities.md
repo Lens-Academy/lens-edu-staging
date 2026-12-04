@@ -6,7 +6,7 @@ courses:
 ---
 {++{"author":"Steven","timestamp":1796354865959}@@Have a picture of what the most capable AI systems can do as of late 2026. Be able to describe their performance in coding, writing, mathematics, science, and long autonomous tasks.
 
-Because AI is moving at a fast pace, it's common for people who talk about AI to base their claims on what they've seen from older systems no w++}Have an up-to-date picture of what the most capable AI systems can actually do, so that when you judge risks and timelines, you start from where AI is now rather than from an outdated impression. Know, as of November 2026, what kinds of task the most advanced ("frontier") AI systems can do in writing, coding, maths and science, and long autonomous work. Also know why the AI products the public can use may lag behind the systems the labs have.
+Because AI is moving at a fast pace, it's common for people who talk about AI to base their claims on what they've seen from older systems that are now far behind++}Have an up-to-date picture of what the most capable AI systems can actually do, so that when you judge risks and timelines, you start from where AI is now rather than from an outdated impression. Know, as of November 2026, what kinds of task the most advanced ("frontier") AI systems can do in writing, coding, maths and science, and long autonomous work. Also know why the AI products the public can use may lag behind the systems the labs have.
 
 **What you'll be able to do:**
 - Given one of the **areas**, name from memory two or three of the **kinds of task** frontier systems could do in it as of November 2026.
