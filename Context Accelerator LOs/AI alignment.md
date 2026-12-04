@@ -6,7 +6,7 @@ courses:
 ---
 Be able to apply the basic concept of "AI alignment" and the distinction between alignment and capability. An aligned AI is one that is trying to do what its developers intend, even if it's causing harm by making mistakes. A misaligned AI is one that has unintended goals or values. Making such an AI more capable doesn't necessarily make it safer, because it may competently pursue the wrong goal.
 
-Alignment is a concept that comes up everywhere in AI safety. You'll need to understand it to follow conversations and to build toward more advanced learning outcomes.  
+Alignment is a concept that comes up everywhere in AI safety. You'll need to understand it to follow conversations and to build toward more advanced learning outcomes.
 
 **What you'll be able to do:**
 - When asked, say in a sentence what it means for an AI system to be aligned, and what it means for one to be misaligned.
