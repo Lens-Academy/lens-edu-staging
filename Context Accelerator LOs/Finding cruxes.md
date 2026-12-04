@@ -60,11 +60,6 @@ How much do cruxes come into how you disagree with people?
 
 ## Helpful first
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because disagreements about AI risk, between researchers, funders and members of the public, often stall on arguments that wouldn't move anyone, and the course wants learners to be able to find where a disagreement actually turns, in their own views and in others'. The definition and the test ("would the conclusion change?") are the core, because the most common mistake is calling any reason a crux. Double crux is included because it is the named method people in the field refer to, and its steps give questions something concrete to test; we include its main limits (often no shared crux, views resting on many weak reasons) because a widely cited critique ("Contra double crux") makes them, and learners shouldn't treat the method as guaranteed. The object-level AI risk cruxes are left to Schools of thought, and broader conversational norms to Conversation norms; practising double crux belongs to course activities, not questions. %%
-
-
-
 ## Lenses
 A crux is a belief that, if it changed, would change your view. Arguing to win tends to hide it. Start with the next lens: the CFAR Handbook's chapter on double crux, a method of looking together for a belief that would change both minds. It gives a five-step algorithm and advice on making the disagreement concrete. Read up to "Double Crux—Further Resources", and skip the Good Faith interlude.
 

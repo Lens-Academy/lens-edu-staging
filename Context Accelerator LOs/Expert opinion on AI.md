@@ -64,9 +64,6 @@ If someone said "most AI experts think AI could cause human extinction", how wel
 - [[Existential risk]]
 - [[AGI and superintelligence]]
 
-## Why it matters
-%% Why this node, and why these parts: We're including this node because "what do experts think?" is one of the first things people ask about AI risk, and it gets both overstated ("experts say we're doomed") and dismissed ("no serious researcher believes this"). The surveys and statements are the evidence people actually cite, so learners should recognise them; the limits of surveys are there so learners can weigh that evidence instead of treating a median as a verdict; the lines of disagreement show that expert concern is real but not uniform, and on what. We left the actual numbers to the timelines and p(doom) nodes, and individual people's views to the key-figures nodes, to avoid teaching them twice. We kept the statements to five that are widely referenced, and left out older ones such as the Asilomar principles. %%
-
 ## Lenses
 Since 2023, researchers and public figures have signed several open letters about AI risk. Start with the next lens: what the 2023 pause letter, the 2023 Statement on AI Risk and the 2025 Statement on Superintelligence each called for, and who signed each one.
 
