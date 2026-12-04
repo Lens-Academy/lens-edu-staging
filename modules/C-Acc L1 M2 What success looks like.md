@@ -5,7 +5,7 @@ title: "Level 1: What success looks like"
 tags:
   - wip
 ---
-# Submodule: 2.1 Our fundamental views on the underlying process
+# Submodule: 2.1 What do we mean by intelligence?
 slug:: m2-1-underlying-process
 
 ## Lens:
