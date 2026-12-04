@@ -21,12 +21,11 @@ content::
 3. Check you can do this week's Level 1 learning outcomes (8.2).
 4. Decide how you'll split teams and cases: yourself, by letting people pick a case, or at random. It should take about a minute. Mix the teams up from last week.
 5. Plan your introduction: why we're here today and the discussion norms, in your own words.
-6. Have the feedback form link ready: people fill it in during the last 5 minutes. Their feedback is how we improve the course.
-7. Sign in to the shared facilitator Zoom account, check the breakout rooms, and join 5 minutes early.
 
 **5 minutes before**
 1. Have the feedback form link ready: people fill it in during the last 5 minutes. Their feedback is how we improve the course.
 2. Sign in to the shared facilitator Zoom account, check the breakout rooms, and join 5 minutes early.
+
 %% "5 minutes before", step 2: breakout rooms set up in the Zoom account? (Turner) %%
 
 \## After the meeting, tell us how it went
