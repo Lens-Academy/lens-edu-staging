@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796343428482}@@Know what estimates are out there of the probability that AI will cause an existential catastrophe, or "p(doom)". Be aware of who the various estimates come from, how widely they vary, how they're affected by difference++}Know roughly how likely different people think it is that AI will cause an existential catastrophe, and be able to read any such "p(doom)" figure carefully. Be aware that estimates run from near zero to above 90%, depending on who you ask, and know roughly where the main groups of people sit in that range. Before you compare or quote a number, check what it actually claims: which outcome it counts, by when, and under what conditions.
+{++{"author":"Steven","timestamp":1796343428482}@@Know what estimates are out there of the probability that AI will cause an existential catastrophe. Be aware of who the various estimates come from, how widely they vary, how they're affected by difference++}Know roughly how likely different people think it is that AI will cause an existential catastrophe, and be able to read any such "p(doom)" figure carefully. Be aware that estimates run from near zero to above 90%, depending on who you ask, and know roughly where the main groups of people sit in that range. Before you compare or quote a number, check what it actually claims: which outcome it counts, by when, and under what conditions.
 
 **What you'll be able to do:**
 - When asked, give the rough range of published estimates and say which of the **sources of estimates** tend to sit at the low end and which at the high end.
