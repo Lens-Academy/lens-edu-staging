@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-{++{"author":"Steven","timestamp":1796344763056}@@Understand what it means for a field to be "pre-paradigmatic", and the argument that AI alignment is a pre-paradigmatic field. On this view, the field has not yet settled on its core concepts, problems and methods. Researchers disagree not only about the answers, but about what would even count as progress.
+{++{"author":"Steven","timestamp":1796344763056}@@Understand what it means for a field to be "pre-paradigmatic", and the argument that AI alignment is a pre-paradigmatic field. On this view, AI alignment has not yet settled on its core concepts, problems and methods. Researchers disagree not only about the answers, but about what would even count as progress.
 
 Thinking about where and whether this concept applies helps you make sense of the field, and decide which alignment approaches are valuable to support or work on. ++}Understand the argument that alignment research is pre-paradigmatic. On this view, the field has not yet settled on its core concepts, problems and methods. So researchers disagree not only about the answers, but about what would even count as progress. Be able to say what that would mean for how people choose which alignment work to do and how they judge it. Also be able to say why some think the description no longer fits, or fits only parts of the field.
 
