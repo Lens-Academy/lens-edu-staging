@@ -17,6 +17,7 @@ A Context Accelerator group doesn't aim to agree. It aims to find where it reall
 
 \## Find the crux
 A crux is a belief that would change someone's conclusion if it changed. Most arguments in a group aren't cruxes: people trade reasons that wouldn't move anyone. Your job is to steer the talk to the ones that would.
+
 *New to cruxes? Watch this [short video](https://www.youtube.com/shorts/hYI3ikRbKGE), or read [Finding Cruxes](https://www.lesswrong.com/posts/THj3Q6p9NsDvmsMAF/finding-cruxes) on LessWrong (a short practical guide). To go deeper: [Double Crux](https://www.lesswrong.com/posts/WLQspe83ZkiwBc2SR/double-crux) from the CFAR Handbook.*
 
 Questions you can ask:
@@ -51,8 +52,6 @@ Questions you can ask:
 
 \### Steelmanning: a move you can choose
 Steelmanning is a rhetorical move, not a tool for finding the disagreement. After a view has been restated fairly, you can give the argument back in a stronger form than it was first put. Use it when you judge it will help the participants and the group: for example, when a point was dismissed too fast, or someone's idea came out half-formed. Say what you're doing, and check: "Let me put that more strongly. Is that still your point?" Don't use it to push the group towards a view.
-
-*Learn more: the learning outcome Finding cruxes, in the Context Accelerator.*
 
 %% Draft also linked the learning outcomes Conversation norms, Theory of change and Backchaining: they are no longer in Context Accelerator LOs (1 Dec), so the links are dropped. Also dropped: Double Crux (CFAR Handbook), an article with no lens. Learning outcomes can't be linked from a lesson's text, only from a module (Turner and Claude, 2 Dec). %%
 
