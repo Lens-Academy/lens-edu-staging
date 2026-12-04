@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have an idea of the speed at which the compute used to train frontier AI models has been growing. Be able to convert{++{"author":"Steven","timestamp":1796352429395}@@ between++} different measures of growth, like doubling time and orders of magnitude per year. Know a few rough numbers, and how recent trends compare to the past: much of the recent growth has been driven by spending being scaled up, and less by hardware trends such as Moore's Law.
+Have an idea of the speed at which the compute used to train frontier AI models has been growing. Be able to convert roughly between different measures of growth, like doubling time and orders of magnitude per year. Know a few rough numbers, and how recent trends compare to the past: much of the recent growth has been driven by spending being scaled up, and less by hardware trends such as Moore's Law.
 
 An understanding of these trends helps you predict how compute growth might develop and evaluate policy proposals that limit compute.
 
