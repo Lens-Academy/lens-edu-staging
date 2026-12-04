@@ -16,6 +16,7 @@ content::
 1. Views on AI and its risks
 2. What success looks like
 3. Understanding the problem
+4. Research agendas
 5. AI Safety ecosystem
 6. Ways to get involved
 
