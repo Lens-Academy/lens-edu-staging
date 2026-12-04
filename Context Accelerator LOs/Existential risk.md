@@ -42,6 +42,7 @@ The concept of existential risk comes up all the time in discussions of long-ter
 - "It's only an existential risk if it's likely to happen."
 
 %% Not covered here: whether attention to existential risk distracts from current harms (Present harms vs. x-risk); how likely an existential catastrophe from AI is ([[Probability of AI catastrophe]]); existential security as the goal (Endgames). %%
+%% Why this node, and why these parts: We're including this node because "existential risk" is the term the whole course is organized around, and people use it loosely, either to mean only extinction or in the everyday sense of "a big threat to something". The definition and the forms of catastrophe are there so learners know it covers permanent dystopia and permanent disempowerment as well as extinction, which matters for AI because many takeover stories aren't extinction stories. Bostrom's scope and severity scales and Parfit's 99% vs. 100% comparison are the standard tools for saying why an unrecoverable catastrophe is in a different class from a recoverable one, which is the core of why people prioritize these risks. The AI concerns list is the scope note's "briefly": enough to place familiar worries without restaging the present-harms debate. We left out the moral argument for prioritizing the long-term future (Longtermism), probability estimates (Probability of AI catastrophe) and s-risks (their own node). %%
 
 ## Self-check
 How much does the difference between a catastrophe and an existential catastrophe shape your thinking?
