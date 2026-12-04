@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a feel for how fast the compute used to train frontier AI models has been growing. This growth is one of the clearest measurable trends behind recent AI progress. Know the rough rate of growth and how it compares with older computing trends such as Moore's law. Be able to make the point that the growth comes mostly from spending far more on training, not only from better chips.
+{++{"author":"Steven","timestamp":1796351957598}@@Have an idea of ++}Have a feel for how fast the compute used to train frontier AI models has been growing. This growth is one of the clearest measurable trends behind recent AI progress. Know the rough rate of growth and how it compares with older computing trends such as Moore's law. Be able to make the point that the growth comes mostly from spending far more on training, not only from better chips.
 
 **What you'll be able to do:**
 - When asked, give roughly how much frontier training compute has grown each year since 2010 (as of late 2026), and say how that compares with the trend before 2010.
