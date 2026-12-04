@@ -9,8 +9,7 @@ Understand what a crux is: a point that a disagreement turns on, so that convinc
 Conversations that focus on cruxes are more informative to their participants, and more likely to result in one of them changing their mind. Putting the concept into practice lets you disagree more usefully. But you should understand the method's limits, as well.
 
 https://www.youtube.com/shorts/hYI3ikRbKGE
-{--{"author":"Steven","timestamp":1796353029956}@@
---}
+
 **What you'll be able to do:**
 - Given one of the **key ideas**, say in a sentence what it means.
 - Given a conclusion and a reason someone offers for it, say whether that reason is a crux for them. To decide, ask whether their conclusion would change if the reason turned out to be false.
