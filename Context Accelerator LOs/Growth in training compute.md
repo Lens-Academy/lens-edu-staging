@@ -31,6 +31,8 @@ An understanding of these trends helps you predict how compute growth might deve
 
 %% Not covered here: what compute is and how it's measured ([[Compute]]); how more compute turns into capability, and whether scaling has stalled ([[Scaling laws]]); how better algorithms cut the compute needed ([[Algorithmic progress]]). %%
 
+%% Why this node, and why these parts: We're including this node because training compute is the most-cited measurable input to AI progress, and its rate of growth sits under many forecasts, timeline arguments and governance proposals, so learners need the rough number and a sense of what it means. The ways of stating the rate are included because people quote the same trend as multiples, doubling times or OOMs, and learners should be able to follow and check such claims. The drivers are included because the key fact is that most of the growth comes from spending (more chips, longer runs) rather than better hardware, which is what tells you the trend depends on continued investment; the two confusions are the usual ways people miss this. We left out what could slow the trend (power, chip supply, data, money), which the scope note doesn't name and which belongs to Arguments for long timelines, Data centers and energy and Scaling laws. %%
+
 ## Self-check
 Could you say roughly how fast the compute used to train frontier models has grown, and where that growth comes from?
 - Yes, the rough yearly rate and the main drivers. → mastered
