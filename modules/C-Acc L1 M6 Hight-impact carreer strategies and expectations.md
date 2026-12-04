@@ -5,7 +5,7 @@ title: "Level 1: Ways to get involved"
 tags:
   - wip
 ---
-# Submodule: 6.1 Career Options and Talent Needs
+# Submodule: 6.1 Career options and talent needs
 slug:: m6-1-career-options-and-talent-needs
 
 ## Lens:
