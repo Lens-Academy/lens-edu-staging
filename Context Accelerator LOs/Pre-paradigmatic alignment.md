@@ -40,6 +40,7 @@ Thinking about where and whether this concept applies helps you make sense of th
 - "So many papers are published that the field must have a paradigm."
 
 %% Not covered here: why work drifts toward problems whose progress is easy to measure ([[Legible vs. illegible problems]]); research on the mathematical foundations of agency (Agent foundations); whether AI can do alignment research where success is hard to check (AI-assisted alignment research). %%
+
 %% Why this node, and why these parts: We're including this node because "alignment is pre-paradigmatic" is a claim people in the field make often, and it explains a lot that otherwise looks strange to newcomers: why researchers talk past each other, why agendas multiply, and why it's hard to say who is making progress. The signs make the abstract idea recognisable in alignment specifically; the arguments for and against are there because the description is contested, especially now that empirical work on current models has shared methods; the implications are the reason the node is useful at all, since they bear on what work to do, fund and trust. The confusions are the ways the label gets misread in conversation. We left out Kuhn's wider philosophy of science beyond the basic idea, the drift toward measurable problems (its own node), and agent foundations as a research programme. %%
 
 ## Self-check
