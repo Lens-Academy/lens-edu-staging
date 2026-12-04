@@ -20,7 +20,7 @@ source:: [[../Lenses/C-Acc L1 M2 - The Three AI Pills]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - The Two Cultures of AI Safety]]
 
-# Submodule: 2.3 Our fundamental views on the main goals
+# Submodule: 2.3 What makes the world safe?
 slug:: m2-3-main-goals
 
 ## Lens:
