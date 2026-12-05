@@ -35,7 +35,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 |---|---|---|
 | 5 | Intro: the goal, this week's prompt, the listener, the three rounds | Main room |
 | 10 | Round 1: each person answers the prompt in 3 minutes, one after another | Breakout rooms |
-| 7 | Reflection from round 1 | Main room |
+| 7 | Reflection on round 1 | Main room |
 | 4 | Round 2: the same, in 1 minute | Breakout rooms |
 | 6 | Impressions from round 2 | Main room |
 | 15 | Round 3: whoever wants to answers the prompt in 30 seconds, one after another | Main room |
