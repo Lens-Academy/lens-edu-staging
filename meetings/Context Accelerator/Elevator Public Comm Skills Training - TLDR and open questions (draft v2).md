@@ -11,8 +11,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 
 **Why it matters for participants:** 
 - improve their talking skills
-	- write better posts
-	- talk about AI Sa
+- write better posts
 - understand their level
 
 **The teoretical listener of the speach:** for example, a colleague or a fellow student: someone with a similar background, who doesn't know what AI safety is or why there is a problem at all. Every pitch is addressed to the listener.
