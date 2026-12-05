@@ -22,7 +22,7 @@ practice speaking in a way that is engaging, concise, and to the point, and that
 | Week | Prompt |
 |---|---|
 | 1 |So, what’s this AI safety thing you work on? |
-| 2 | TBD |
+| 2 |So, what’s [concept] people keep talking about? |
 | 3 |Why is it difficult to make advanced AI safe? |
 | 4 |So, what’s [the agenda you chose] all about? |
 | 5 | TBD |
