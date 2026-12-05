@@ -25,7 +25,7 @@ practice speaking in a way that is engaging, concise, and to the point, and that
 | 2 |So, what’s [concept] AI safety people keep talking about? |
 | 3 |Why is it difficult to make advanced AI safe? |
 | 4 |So, what’s [agenda] all about? |
-| 5 |*So, what’s a fun fact about the AI safety ecosystem that most people don’t know?** |
+| 5 |So, what’s a fun fact about the AI safety ecosystem that most people don’t know? |
 | 6 | So, what’s this AI safety thing you work on? |
 
 ### How the meeting runs
