@@ -26,7 +26,7 @@ practice speaking in a way that is engaging, concise, and to the point, and that
 | 3 | TBD |
 | 4 | TBD |
 | 5 | TBD |
-| 6 | What is this AI Safety thing? |
+| 6 | So, what’s this AI safety thing you work on? |
 
 ### How the meeting runs
 
