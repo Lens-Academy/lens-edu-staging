@@ -23,8 +23,8 @@ We've done our best to give you everything you need. How you run the meeting is 
 \## A few last things
 - **Your first meeting won't go as planned.** That's normal. Run it anyway.
 - **Talk to other facilitators** in #nav-team. Many of the best moves come from someone describing what they tried.
-- **Want to do more?** The Context Accelerator has optional activities beyond the weekly meeting, and you may want to run some of them.
+- **Want to do more?** The Context Accelerator has optional activities beyond the weekly meeting, and you may want to run some of them. The first one is the [Elevator Public Comm Skills Training](https://editor.lensacademy.org/42205342/Lens-Edu/meetings/Context-Accelerator/Elevator-Public-Comm-Skills-Training-doc.md).
 
-%% Add the link to the optional activities to "Want to do more?" (Olga). %%
+%% Change the link to the facilitator tools page once it lists the optional activities (Olga, 5 Dec). %%
 
 Thank you for being part of this. We're in this together. Good luck!
