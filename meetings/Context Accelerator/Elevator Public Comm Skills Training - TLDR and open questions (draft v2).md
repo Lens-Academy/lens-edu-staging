@@ -5,8 +5,6 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 # Tab: Session Doc
 ## Elevator Public Comm Skills Training
 
-### Facilitator:
-
 ### Meeting link:
 
 Today you explain this week's prompt to the listener three times, each time shorter.
