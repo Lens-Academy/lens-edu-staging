@@ -9,6 +9,8 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 
 **Goal:** participants practise explaining an AI safety question to the listener, and keeping the point as the time gets shorter.
 
+**Your role:** Run the reflections and give honest feedback on the speaches. Keep time and mak breakrooms. You don't need to answer the prompt.
+
 **Why it matters for participants:** 
 - improve their talking skills (also to write better posts)
 - understand their skill level
