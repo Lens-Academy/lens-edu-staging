@@ -40,5 +40,5 @@ practice speaking in a way that is engaging, concise, and to the point, and that
 | 15 | Round 3: whoever wants to answers the prompt in 30 sec, one after another (okay to say "pass") | Main room |
 | 10 | Overall reflections and takeaways. Survey: TBD | Main room |
 
-**Breakout rooms:** pairs; with an odd number of people: one trio. 
+**Breakout rooms:** pairs with an odd number of people: one trio. 
 With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one person after another. 
