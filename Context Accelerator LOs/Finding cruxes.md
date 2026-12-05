@@ -12,7 +12,7 @@ https://www.youtube.com/shorts/hYI3ikRbKGE
 
 **What you'll be able to do:**
 - Given one of the **key ideas**, say in a sentence what it means.
-- Given a conclusion and a reason someone offers for it, say whether that reason is a crux for them. To decide, ask whether their conclusion would change if the reason turned out to be false.
+- Given a conclusion and a reason someone offers for it, say whether that reason is a crux for them.{--{"author":"Steven","timestamp":1796431653341}@@ To decide, ask whether their conclusion would change if the reason turned out to be false.--}
 - Given a short exchange between two people who disagree, name a likely crux for each person, or say that no single crux is visible. Then suggest one of the **ways to find cruxes** that would help you find out.
 - Given a disagreement, name a claim that could be a double crux for both sides, and say how it could be made concrete enough for evidence to bear on it.
 - Given a disagreement and the **steps of double crux**, say which step it is stuck at.
