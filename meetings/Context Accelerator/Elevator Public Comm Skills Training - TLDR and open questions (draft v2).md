@@ -11,7 +11,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 
 **Why it matters for participants:** people around them will ask what AI safety is and why it matters. A clear, calm answer helps them talk about the field with colleagues and friends. Explaining a topic out loud also shows them where their own understanding has gaps.
 
-**The listener:** for exa colleague or a fellow student: someone with a similar background, who doesn't know what AI safety is or why there is a problem at all. Every pitch is addressed to the listener.
+**The listener:** for example, a colleague or a fellow student: someone with a similar background, who doesn't know what AI safety is or why there is a problem at all. Every pitch is addressed to the listener.
 
 **Format:** 60 minutes online, 2 to 20 participants. Three rounds on the same prompt: 3 minutes, 1 minute, 30 seconds. No writing: everything is spoken.
 
