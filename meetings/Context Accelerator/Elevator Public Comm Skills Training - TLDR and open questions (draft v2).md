@@ -36,7 +36,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 
 | Min | What happens | Where |
 |---|---|---|
-| 5 | Intro: the goal & this week's prompt. Warm up | Main room |
+| 5 | Intro: the goal & this week's prompt. Warm up? | Main room |
 | 10 | Round 1: each person answers the prompt in 3 min, then 1 min feedback, one after another. | Breakout rooms |
 | 7 | Reflection on round 1 | Main room |
 | 4 | Round 2: each person answers the prompt in 1 min, then 1 min feedback, one after another | Breakout rooms |
