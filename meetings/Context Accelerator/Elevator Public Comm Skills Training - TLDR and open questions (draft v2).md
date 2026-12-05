@@ -13,7 +13,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 - improve their talking skills (also to write better posts)
 - understand their skill level
 - find spots in their reasoning
-- listen others reasonings and 
+- know others reasonings and 
 
 **The teoretical listener of the speach:** for example, a colleague or a fellow student: someone with a similar background, who doesn't know what AI safety is or why there is a problem at all. Every pitch is addressed to the listener.
 
