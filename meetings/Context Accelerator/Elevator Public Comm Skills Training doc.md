@@ -21,12 +21,12 @@ practice to speak in a way that is engaging, concise, to the point, and leaves p
 
 | Week | Prompt |
 |---|---|
-| 1 | What is this AI safety thing? |
+| 1 | What is this AI Safety thing? |
 | 2 | TBD |
 | 3 | TBD |
 | 4 | TBD |
 | 5 | TBD |
-| 6 | What is this AI safety thing? |
+| 6 | What is this AI Safety thing? |
 
 ### How the meeting runs
 
