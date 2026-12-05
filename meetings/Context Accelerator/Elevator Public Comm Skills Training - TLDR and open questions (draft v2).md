@@ -17,8 +17,6 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 - find spots in their reasoning
 - know others reasonings and steal good frases
 
-**The teoretical listener of the speach:** for example, a colleague or a fellow student: someone with a similar background, who doesn't know what AI safety is or why there is a problem at all. Every pitch is addressed to the listener.
-
 **Format:** 
 - 60 minutes online
 - 2 to 20 participants
