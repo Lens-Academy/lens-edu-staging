@@ -58,7 +58,7 @@ A facilitator can dream. The list below makes it more likely.
 - Help each person name one next step (M8).
 
 \## After the meeting
-- Fill in the facilitator survey the Tutor sends about 90 minutes after the start (M1).
+- Fill in the facilitator survey the Tutor sends after the meeting (M1).
 - If someone says their attendance is wrong, point them to the Tutor (M1).
 - Post in #nav-team what worked and what didn't (M8).
 - After a hard session, look after yourself (M6).
