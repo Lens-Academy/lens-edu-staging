@@ -14,7 +14,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 - improve their talking skills (also to write better posts)
 - understand their skill level
 - find spots in their reasoning
-- know others reasonings and steal good frases
+- Know others' reasonings and steal good phrases.
 
 **Format:** 
 - 60 minutes online
