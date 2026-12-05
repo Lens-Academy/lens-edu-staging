@@ -2,7 +2,7 @@
 title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 ---
 
-# Tab: Session Doc
+# Tab: descript
 ## Elevator Public Comm Skills Training
 
 ### Meeting link:
