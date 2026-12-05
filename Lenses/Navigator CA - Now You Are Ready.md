@@ -19,7 +19,7 @@ content::
 1. Open your facilitator notes for the week and this week's meeting doc: read the cases, the session's intended results and the timings. Participants see the cases only at the meeting.
 2. Look at the group summary: who is at which level.
 3. Check you can do this week's Level 1 learning outcomes (8.2).
-4. Decide how you'll split teams and cases: yourself, by letting people pick a case, or at random. It should take about a minute. Mix the teams up from last week.
+4. Decide how you'll split into teams: yourself, by agreement, or at random. Then each team chooses its case. It should take about a minute. Mix the teams up from last week.
 5. Plan your introduction: why we're here today and the discussion norms, in your own words.
 
 **5 minutes before**
