@@ -5,7 +5,9 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 # Tab: Session Doc
 ## Elevator Public Comm Skills Training
 
-{--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@### Meeting link:--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@**Goal:** participants practise explaining an AI safety question to the listener, and keeping the point as the time gets shorter.
+{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481337027}@@### Meeting link:
+
+++}{--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@### Meeting link:--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@**Goal:** participants practise explaining an AI safety question to the listener, and keeping the point as the time gets shorter.
 
 **Why it matters for participants:** people around them will ask what AI safety is and why it matters. A clear, calm answer helps them talk about the field with colleagues and friends. Explaining a topic out loud also shows them where their own understanding has gaps.++}
 
