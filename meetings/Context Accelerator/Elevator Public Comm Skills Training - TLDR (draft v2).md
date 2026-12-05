@@ -42,14 +42,3 @@ practice to speak in a way that is engaging, concise, to the point, and leaves p
 
 **Breakout rooms:** pairs; with an odd number of people: one trio. 
 With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one person after another.
-
-### Meetings and facilitators
-
-| Week | Date | Facilitator |
-|---|---|---|
-| 1 | TBD | TBD |
-| 2 | TBD | TBD |
-| 3 | TBD | TBD |
-| 4 | TBD | TBD |
-| 5 | TBD | TBD |
-| 6 | TBD | TBD |
