@@ -50,8 +50,6 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 **Breakout rooms:** pairs; with an odd number of people: one trio. 
 With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one person after another.
 
-
-
 ### Meetings and facilitators
 
 | Week | Date | Facilitator |
