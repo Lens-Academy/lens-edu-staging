@@ -10,8 +10,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 **Goal:** participants practise explaining an AI safety question to the listener, and keeping the point as the time gets shorter.
 
 **Why it matters for participants:** 
-- improve their talking skills
-- write better posts
+- improve their talking skills (also to write better posts)
 - understand their level
 
 **The teoretical listener of the speach:** for example, a colleague or a fellow student: someone with a similar background, who doesn't know what AI safety is or why there is a problem at all. Every pitch is addressed to the listener.
