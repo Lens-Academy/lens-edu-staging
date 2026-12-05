@@ -50,7 +50,7 @@ If either is missing, raise the alarm: tell the team in #nav-team. It's a proble
 1. **Written start (~10 min).** Start about 10 seconds after the hour, and don't wait for anyone. Everyone writes in the meeting doc what they took from the week's reading: what they remember, what interests them, what's still unclear. Quick notes, no polishing. Latecomers just join in writing. People work their brains from the first minute.
 2. **Your introduction (~3 min).** Why we're here today, what we'll do, and the discussion norms (4.2). This part is yours: tell it in your own words and your own way, don't read out the goals from the meeting doc. This is where you set the tone.
 3. **Goals (~7 min).** Participants read the session's intended results and write one or two personal learning goals for today.
-4. **The case (~40 min).** The heart of the meeting. Teams work in breakout rooms on a case tied to this week's goals. You visit the rooms and keep the time. How to split into teams and cases is your choice: assign them yourself, let people pick a case and form teams around it, or assign them at random, whatever suits your style and the group. Whichever way, keep it to about a minute.
+4. **The case (~40 min).** The heart of the meeting. Teams work in breakout rooms on a case tied to this week's goals. You visit the rooms and keep the time. Split into teams the way that suits your style and the group: yourself, by agreement, or at random. Then each team chooses its case. Keep it to about a minute.
 
 **Break (10 min).** Tea, stretch.
 
