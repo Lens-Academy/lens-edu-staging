@@ -50,8 +50,6 @@ With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one 
 
 
 
-**Your role:** Run the reflections and give honest feedback on the speaches. Keep time and mak breakrooms. You don't need to answer the prompt.
-
 ### Meetings and facilitators
 
 | Week | Date | Facilitator |
