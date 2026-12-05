@@ -39,7 +39,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 | 4 | Round 2: the same, in 1 minute | Breakout rooms |
 | 6 | Reflection on round 2 | Main room |
 | 15 | Round 3: whoever wants to answers the prompt in 30 seconds, one after another | Main room |
-| 13 | Overall impressions and takeaways. Survey: TBD | Main room |
+| 13 | Overall reflections and takeaways. Survey: TBD | Main room |
 
 **Breakout rooms:** pairs; with an odd number of people, one trio. With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one person after another.
 
