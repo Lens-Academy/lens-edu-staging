@@ -41,4 +41,4 @@ practice speaking in a way that is engaging, concise, and to the point, and that
 | 10 | Overall reflections and takeaways. Survey: TBD | Main room |
 
 **Breakout rooms:** pairs, or one trio if the number of people is odd. 
-With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one person after another. 
+With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one person after another.
