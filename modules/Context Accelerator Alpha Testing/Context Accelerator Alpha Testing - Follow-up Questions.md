@@ -85,5 +85,5 @@ tldr:: One optional question: how the follow-up questions felt.
 summary_for_tutor:: Optional feedback question for the alpha testers about the AI follow-up questions they just answered.
 #### Question: Open
 id:: ba0eec3c-fdc7-49a8-b8a5-ca37d69dbd85
-content:: How did the follow-up questions feel? Did any help you think, or get in the way? Was any of them confusing, unfair or pointless? Tell us which question, if you remember.
+content:: Did the follow-up questions help you think, or get in the way? Was one confusing, unfair or pointless? If you remember which, say so.
 optional:: true
