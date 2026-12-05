@@ -42,6 +42,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 | 13 | Overall reflections and takeaways. Survey: TBD | Main room |
 
 **Breakout rooms:** pairs; with an odd number of people: one trio. 
+With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one person after another.
 
 **Questions for the impressions** (if the conversation needs a start):
 - After round 1: What was hard? What did your partner remember from your answer?
