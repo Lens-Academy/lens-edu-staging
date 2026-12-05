@@ -6,7 +6,7 @@ courses:
 ---
 Understand what a crux is: a point that a disagreement turns on, so that convincing someone of the crux would also change their mind about the whole topic. Learn how to find cruxes in conversations. Know the concept of "double crux", a crux for both participants.
 
-Conversations that focus on cruxes are more informative to their participants, and more likely to {~~{"author":"Steven","timestamp":1796431608072}@@result in one of them changing their mind~>change their minds~~}. Putting the concept into practice lets you disagree more usefully. But you should also understand the method's limits.
+Conversations that focus on cruxes are more informative to their participants, and more likely to {~~{"author":"Steven","timestamp":1796431608072}@@result in one of them changing their mind~>change their minds~~}. Putting the {--{"author":"Steven","timestamp":1796431623708}@@concept--} into practice lets you disagree more usefully. But you should also understand the method's limits.
 
 https://www.youtube.com/shorts/hYI3ikRbKGE
 
