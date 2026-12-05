@@ -21,7 +21,7 @@ practice speaking in a way that is engaging, concise, and to the point, and that
 
 | Week | Prompt |
 |---|---|
-| 1 | What is this AI Safety thing? |
+| 1 |So, what’s this AI safety thing you work on? |
 | 2 | TBD |
 | 3 | TBD |
 | 4 | TBD |
