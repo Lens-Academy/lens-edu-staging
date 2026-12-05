@@ -44,7 +44,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 **Breakout rooms:** pairs; with an odd number of people: one trio. 
 With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one person after another.
 
-**Questions for the impressions** (if the conversation needs a start):
+**Questions for the reflection** (if the conversation needs a start):
 - After round 1: What was hard? What did your partner remember from your answer?
 - After round 2: What did you cut, and what did you keep?
 - At the end: What turned out to be essential? What will you take away from this? In week 6: how has your answer changed since week 1?
