@@ -27,7 +27,7 @@ A facilitator can dream. The list below makes it more likely.
 \## Before every meeting
 - The day before, read your facilitator notes for the week and this week's meeting doc (M1, M8).
 - Check you can do this week's Level 1 learning outcomes (M8).
-- Decide how you'll split teams and cases: it should take about a minute (M8).
+- Decide how you'll split into teams; each team then chooses its case. It should take about a minute (M8).
 - Prepare with the Tutor: reply to its prep message, ask what each part of the meeting is for (M3).
 - Check the group: who is coming, who is at which level (M8).
 - Can't come? Request cover as early as you can. Lens takes requests up to 2 hours before the meeting (M1).
