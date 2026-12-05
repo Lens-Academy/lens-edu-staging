@@ -2,6 +2,7 @@
 title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 ---
 
+# Tab: Session Doc
 # Elevator Public Comm Skills Training: TLDR and open questions (draft v2)
 
 Worksheet: [[Elevator Public Comm Skills Training]] (not yet updated to this draft)
