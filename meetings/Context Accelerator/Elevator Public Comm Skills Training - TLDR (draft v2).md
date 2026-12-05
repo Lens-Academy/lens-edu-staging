@@ -34,7 +34,7 @@ practice to speak in a way that is engaging, concise, to the point, and leaves p
 |---|---|---|
 |7 | Intro: the goal & this week's prompt & warm up | Main room |
 | 10 | Round 1: each person answers the prompt in 3 min, then 1 min feedback, one after another. | Breakout rooms |
-| 7 | Reflection on round 1 | Main room |
+|6 | Reflection on round 1 | Main room |
 |6 | Round 2: each person answers the prompt in 1 min, then 1 min feedback, one after another | Breakout rooms |
 | 6 | Reflection on round 2 | Main room |
 | 15 | Round 3: whoever wants to answers the prompt in 30 sec, one after another (okay to say "pass") | Main room |
