@@ -11,7 +11,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 **Your role:** Run the reflections and give your feedback on the speeches. Keep time and make breakout rooms. You don't need to answer the prompt.
 
 **Why it matters for participants:** 
-- 
+to learn to speak in a way that is engaging, concise, to the point, and leaves people with the understanding we intended.
 
 **Format:** 
 - 60 minutes online
