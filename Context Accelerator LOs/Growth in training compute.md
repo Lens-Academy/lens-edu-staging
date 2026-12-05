@@ -9,7 +9,7 @@ Have an idea of the speed at which the compute used to train frontier AI models 
 An understanding of these trends helps you predict how compute growth might develop and evaluate policy proposals that limit compute.
 
 **What you'll be able to do:**
-- When asked, {~~{"author":"Steven","timestamp":1796431440586}@@give~>say~~} roughly how much frontier training compute has grown each year since 2010 (as of late 2026), and say how that compares with the trend before 2010.
+- When asked, {~~{"author":"Steven","timestamp":1796431440586}@@give~>say~~} roughly how much frontier training compute has grown each year since 2010 (as of late 2026), and {--{"author":"Steven","timestamp":1796431447964}@@say --}how that compares with the trend before 2010.
 - Given a growth rate stated in one of the **ways of stating the rate**, roughly convert it into the others and say whether it fits the trend.
 - Given one of the **drivers of growth**, say in a sentence how it increases the compute used for training. When asked, say which drivers account for most of the growth.
 - Given one of the **common confusions**, or a remark that makes the same mistake, say in a sentence or two what is wrong with it.
