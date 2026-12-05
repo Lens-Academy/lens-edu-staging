@@ -49,7 +49,7 @@ With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one 
 - After round 2: What did you cut, and what did you keep?
 - At the end: What turned out to be essential? What will you take away from this? In week 6: how has your answer changed since week 1?
 
-**Your role:** keep time and run the reflection. Don't explain the prompt or its topic, and don't correct what people say: the point is the practice of explaining. Nobody has to speak in round 3: "pass" is fine.
+**Your role:** keep time and run the reflections. Don't explain the prompt or its topic, and don't correct what people say: the point is the practice of explaining. Nobody has to speak in round 3: "pass" is fine.
 
 ### Meetings and facilitators
 
