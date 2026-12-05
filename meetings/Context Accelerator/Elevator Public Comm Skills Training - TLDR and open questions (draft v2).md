@@ -14,7 +14,8 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 **The listener:** for example, a colleague or a fellow student: someone with a similar background, who doesn't know what AI safety is or why there is a problem at all. Every pitch is addressed to the listener.
 
 **Format:** 
-- 60 minutes online, 2 to 20 participants. Three rounds on the same prompt: 3 minutes, 1 minute, 30 seconds. No writing: everything is spoken.
+- 2 to 20 participants
+- 3 rounds on the same prompt: 3 minutes, 1 minute, 30 seconds. No writing: everything is spoken.
 
 ### Prompts
 
