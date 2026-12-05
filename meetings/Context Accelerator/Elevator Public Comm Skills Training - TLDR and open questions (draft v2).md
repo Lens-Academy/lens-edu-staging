@@ -7,9 +7,9 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 
 {++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481337027}@@### Meeting link:
 
-++}{--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@### Meeting link:--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@**Goal:** participants practise explaining an AI safety question to the listener, and keeping the point as the time gets shorter.
+++}**Goal:** participants practise explaining an AI safety question to the listener, and keeping the point as the time gets shorter.
 
-**Why it matters for participants:** people around them will ask what AI safety is and why it matters. A clear, calm answer helps them talk about the field with colleagues and friends. Explaining a topic out loud also shows them where their own understanding has gaps.++}
+**Why it matters for participants:** people around them will ask what AI safety is and why it matters. A clear, calm answer helps them talk about the field with colleagues and friends. Explaining a topic out loud also shows them where their own understanding has gaps.
 
 {--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@You need--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@**The listener:** a colleague or a fellow student: someone with a similar background, who doesn't know what AI safety is or why there is a problem at all. Every pitch is addressed++} to {--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@explain this week's prompt--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@the listener.
 
