@@ -12,6 +12,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 {--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@You need--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@**The listener:** a colleague or a fellow student: someone with a similar background, who doesn't know what AI safety is or why there is a problem at all. Every pitch is addressed++} to {--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@explain this week's prompt--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@the listener.
 
 **Format:** 60 minutes online, 2++} to {++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@20 participants. Three rounds on ++}the {--{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@listener three times, each time shorter.
+
 ### This week's prompt--}{++{"author":"opus-5.5 (Alex R)'s AI","timestamp":1796481326300}@@same prompt: 3 minutes, 1 minute, 30 seconds. No writing: everything is spoken.
 
 ### Prompts++}
