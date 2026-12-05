@@ -3,30 +3,28 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 ---
 
 # Tab: Session Doc
-# Elevator Public Comm Skills Training: TLDR and open questions (draft v2)
+## Elevator Public Comm Skills Training
 
-Worksheet: [[Elevator Public Comm Skills Training]] (not yet updated to this draft)
+### Facilitator:
 
-## Key definitions
+### Meeting link:
 
-The rest of this doc refers to these terms. To change the context of the activity, change it here.
+Today you explain this week's prompt to the listener three times, each time shorter.
 
-### The listener
-
-A colleague or a fellow student: someone with a similar background to the speaker, who doesn't know what AI safety is or why there is a problem at all.
-
-### The week's prompt
-
-The question participants explain to the listener. It changes every week. Prompts for weeks 2 to 5 are narrower and tied to part of that week's materials. They should be interesting and important for the field, without pulling the conversation into doom.
+### This week's prompt
 
 | Week | Prompt |
 |---|---|
 | 1 | What is this AI safety thing? |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
+| 2 | TBD |
+| 3 | TBD |
+| 4 | TBD |
+| 5 | TBD |
 | 6 | Same as week 1 |
+
+### The listener
+
+A colleague or a fellow student: someone with a similar background to yours, who doesn't know what AI safety is or why there is a problem at all.
 
 ### The three pitches
 
@@ -34,33 +32,127 @@ The question participants explain to the listener. It changes every week. Prompt
 - **Short pitch:** 1 minute.
 - **30-second pitch:** 30 seconds.
 
-## TLDR
+By the end of this session, you should be able to:
+- Explain this week's prompt to the listener.
+- Adapt the level of detail to the time available.
+- Identify which parts of your explanation are essential and which can be omitted.
 
-- **What:** a 60-minute optional weekly activity for Context Accelerator participants, run by our facilitators. 2 to 20 participants.
-- **The task:** explain the week's prompt to the listener three times, each time shorter.
-- **Learning outcomes:**
-    - Explain the week's prompt to the listener.
-    - Adapt the level of detail to the time available.
-    - Identify which parts of your explanation are essential and which can be omitted.
-- **Shape:**
-    - Warm-up, whole group (7 min): have you tried explaining AI safety to someone like the listener? Did they understand you?
-    - Explaining the task (3 min).
-    - Pairs in breakout rooms (10 min): the long pitch, then 1 minute of feedback from the partner, who listens as the listener (what I remember, where I got lost, my question), then the short pitch. Swap.
-    - 30-second pitches, whole group (up to 15 min): each person gives the 30-second pitch. Format to be decided: see open question 7.
-    - Discussion (10 min): what turned out to be essential, what was cut.
-    - Wrap-up (2 to 4 min).
-    - Unallocated: about 11 minutes. See open question 8.
-- **No writing:** the breakout rooms are recorded, and each participant gets a transcript of their pitches with key points.
-- **Platform:** attendance is tracked automatically. A standard survey goes out after the meeting.
-- **Format:** built like a standard meeting doc (Session Doc, Participant FAQ, Facilitator Run-Sheet tabs).
+No writing today: everything is spoken. Recording and transcript: TBD.
 
-## Open questions
+\pagebreak
+### Warm-up: whole group
 
-1. **Can breakout rooms be recorded at all?** As far as we know, Zoom cloud recording follows the main room only, and a local recording only captures the room the recorder is in. Olga: the facilitator joins as a host and can do that. Options: record only the main room (the 30-second pitches and the discussion), or ask each pair to record locally. **To:** Turner or Elias.
-2. **Who makes the transcript with key points, and how does it reach the participant?** Automatically (for example the Lens Recorder) or by the facilitator by hand? When? **To:** Elias.
-3. **Which survey goes out after the meeting, and who sends it:** the platform or the facilitator? **To:** Mark (he mentioned there is a standard one).
-4. **What happens if someone doesn't want to be recorded?** Their pair isn't recorded, they join as a listener, or something else? Depends on question 1. Alex G would prefer not to record people at all: the information we need (how many people attended, what they think of the activity) comes from the survey. **To:** Lyosha (activity owner).
-5. **Where does the worksheet live, and how is it set up as a meeting doc on staging?** Template, folder, linking to the Context Accelerator schedule. **To:** Elias.
-6. **Review of this draft by the activity owner:** timings, the 30-second round, and the title. **To:** Lyosha.
-7. **What format do the 30-second pitches take?** The earlier draft used a lift: the speaker picks an important person in AI safety (head of a lab, funder, government official, researcher). That doesn't fit the listener. Options: keep the lift, with the listener in it; or drop the lift and give plain 30-second pitches in front of the group. If the lift goes, the title changes too. **To:** Lyosha.
-8. **What to do with the freed time?** Pairs now take 10 minutes instead of 21, which leaves about 11 minutes. Options: a second pair round with a new partner, a longer discussion, or a 50-minute meeting. **To:** Lyosha.
+Have you ever tried to explain AI safety to someone like the listener? How did it go? Did they understand you?
+
+\pagebreak
+### Pairs
+
+**Before you start, take a moment to think:**
+- What does the listener already know, and what don't they know?
+- What is the point, in one sentence?
+- Which three things matter most?
+- One example or story.
+
+**Round A**
+1. **A gives the long pitch.** B listens as the listener.
+2. **B gives 1 minute of feedback:**
+    - what I remember;
+    - where I got lost;
+    - the question the listener would ask.
+3. **A gives the short pitch.** Keep what B remembered. Cut the rest.
+
+**Round B:** swap.
+
+Each of you keeps time for the other.
+
+\pagebreak
+### 30-second pitches: whole group
+
+TBD
+
+\pagebreak
+### What did you keep? Whole group
+
+- What turned out to be essential in your pitch?
+- What did you cut between the long pitch and the 30-second pitch, and was it a loss?
+- Which 30-second pitch worked, and why?
+
+### Wrap-up
+
+Transcript: TBD. Survey: TBD. The meeting stays open if you'd like to keep talking.
+
+# Tab: Participant FAQ
+style:: faq
+
+## Participant FAQ
+
+### Before you arrive
+- **Do I need to prepare?** No. Look at this week's prompt and think for a minute about what you'd say. That's enough.
+
+### In your pair
+- **Do I have to talk for the full long pitch?** Try to. If you run out, your partner can ask the questions the listener would ask. That's useful too.
+- **What if my partner knows the topic well?** Still listen as the listener: what would they not understand?
+- **Getting help:** click **"••• More" > "Ask for Help"** and your facilitator joins your room.
+
+### 30-second pitches
+- **Can I pass?** Yes. "Pass" is a complete answer.
+
+### Recording
+TBD
+
+# Tab: Facilitator Run-Sheet
+
+## Elevator Public Comm Skills Training: Facilitator Run-Sheet
+
+### Timeline (60 min, for 20 people)
+
+| Duration | Block |
+|---|---|
+| 7 min | Warm-up (whole group) |
+| 3 min | Explain the task (whole group) |
+| 10 min | Pairs: long pitch, 1 min feedback, short pitch, then swap (breakout rooms) |
+| up to 15 min | 30-second pitches (whole group) |
+| 10 min | Discussion: what was essential, what was cut (whole group) |
+| 4 min | Wrap-up (whole group) |
+| 11 min | TBD |
+
+With fewer people the 30-second round is shorter: about 45 seconds per person. Give the time saved to the discussion.
+
+### Before the session
+- Recording setup: TBD.
+- Have a timer ready for the 30-second pitches.
+
+### Warm-up
+1. Welcome people. Ask for cameras on.
+2. Ask: "Have you ever tried to explain AI safety to someone like the listener? How did it go?" Take a few answers. Listen for what made people understand, or not: you'll come back to it in the discussion.
+
+### Explain the task
+1. Read out this week's prompt and the description of the listener from the Session Doc.
+2. Today: three versions of the same explanation: the long and the short pitch in pairs, the 30-second pitch in front of everyone.
+3. In pairs, the partner listens as the listener. After the long pitch, 1 minute of feedback: what I remember, where I got lost, the question the listener would ask.
+4. Recording: TBD.
+5. Open the rooms.
+
+**Group size:**
+- **2–4 people:** no breakout rooms. Do the pairs in the main room, one after another. With 2 people, you are the listener too.
+- **Odd number:** one trio. Timings: TBD.
+
+### Pairs
+- Announce the times in all rooms: "Round A: long pitch now", "Feedback", "Short pitch", "Swap".
+- Visit rooms briefly with your camera off. Don't coach the pitch: that's the partner's job.
+
+### 30-second pitches
+1. Format: TBD.
+2. Time each pitch: 30 seconds.
+3. Up to 20 people, everyone goes. Nobody is made to speak: "pass" is fine.
+
+### Discussion
+- "What turned out to be essential in your pitch?"
+- "What did you cut between the long pitch and the 30-second pitch? Was it a loss?"
+- "Which 30-second pitch worked, and why?"
+- Bring back what people said in the warm-up: "Does this explain why some people understood you and some didn't?"
+
+### Wrap-up
+1. Transcript: TBD.
+2. Survey: TBD.
+3. End on time. The meeting stays open.
