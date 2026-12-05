@@ -7,7 +7,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 
 **Short description:** how would you explain this question to a colleague or a fellow student who has never heard of AI safety? Each week, participants get a prompt about AI safety and answer it three times: in 3 minutes, 1 minute, and 30 seconds. The first and last weeks share the same prompt, so participants can see how their reasoning and communication skills have changed.
 
-**Your role:** Run the reflections and give your feedback on the speeches. Keep time and set up breakout rooms (send messages when participants need to switch in breakout rooms). You don't need to answer the prompt.
+**Your role:** run the reflections and give your feedback on the speeches. Keep time and set up breakout rooms (send messages when participants need to switch in breakout rooms). You don't need to answer the prompt.
 
 **Why it matters for participants:** 
 practice to speak in a way that is engaging, concise, to the point, and leaves people with the understanding we intended.
