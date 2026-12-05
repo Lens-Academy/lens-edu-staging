@@ -13,7 +13,7 @@ tags:
 content::
 \## Joining
 
-1. Sign in to Zoom with the shared navigator account (**Show login** on your session card).
+1. Sign in to Zoom with the shared facilitator account (**Show login** on your session card).
 2. Click **Join session** on your session card, or use the Zoom link from your reminder or calendar invite.
 
 That account makes you the host, and only that account lets Lens record your breakout rooms.
