@@ -16,7 +16,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 **Format:** 
 - 60 minutes online
 - 2 to 20 participants
-- 3 rounds on the same prompt: 3 minutes, 1 minute, 30 seconds. No writing: everything is spoken.
+- 3 rounds on the same prompt: 3 minutes, 1 minute, 30 seconds
 
 ### Prompts
 
