@@ -7,7 +7,7 @@ title: Elevator Public Comm Skills Training - TLDR and open questions (draft v2)
 
 ### Meeting link:
 
-You neexplain this week's prompt to the listener three times, each time shorter.
+You need to explain this week's prompt to the listener three times, each time shorter.
 
 ### This week's prompt
 
