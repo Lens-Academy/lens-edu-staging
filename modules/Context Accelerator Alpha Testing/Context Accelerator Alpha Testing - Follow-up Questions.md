@@ -13,7 +13,7 @@ summary_for_tutor:: Alpha test of AI follow-up questions: five open questions fr
 content::
 Here are five questions from week 1 of the Context Accelerator. This time we are testing something new: after you submit an answer, an AI may ask you one or two short follow-up questions about it. Answer those the same way, in your own words. "I don't know" is a fine answer, and you can skip a follow-up.
 
-When the AI has no more questions, it shows a short note on your answer.
+When the AI has no more questions, it shows a one-word verdict and a short note on your answer. On the next page, one optional question asks how the follow-ups felt to you.
 
 #### Question Set
 minimum-questions-answered:: 5
@@ -79,6 +79,10 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Every idea has to be tested with experiments that need compute, so with the same chips the extra AI researchers just queue for the same experiments. Optimists reply that AI researchers would use compute far more efficiently, running smaller experiments and picking better which ones to run."
 followups-and-label-grading:: true
 
+# Lens: How were the follow-ups?
+id:: 6f3e1a52-9b7d-4c18-a0e4-2d85c7b9f361
+tldr:: One optional question: how the follow-up questions felt.
+summary_for_tutor:: Optional feedback question for the alpha testers about the AI follow-up questions they just answered.
 #### Question: Open
 id:: ba0eec3c-fdc7-49a8-b8a5-ca37d69dbd85
 content:: How did the follow-up questions feel? Did any help you think, or get in the way? Was any of them confusing, unfair or pointless? Tell us which question, if you remember.
