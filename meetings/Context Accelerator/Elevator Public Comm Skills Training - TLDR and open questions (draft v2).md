@@ -20,7 +20,7 @@ Today you explain this week's prompt to the listener three times, each time shor
 | 3 | TBD |
 | 4 | TBD |
 | 5 | TBD |
-| 6 | Same as week 1 |
+| 6 | What is this AI safety thing? |
 
 ### The listener
 
