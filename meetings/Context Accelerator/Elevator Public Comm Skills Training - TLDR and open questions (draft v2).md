@@ -49,7 +49,7 @@ With 2 to 4 people, skip the rooms and run rounds 1 and 2 in the main room, one 
 - After round 2: What did you cut, and what did you keep?
 - At the end: What turned out to be essential? What will you take away from this? In week 6: how has your answer changed since week 1?
 
-**Your role:** Run the reflections and give honest feedback on the speaches. 
+**Your role:** Run the reflections and give honest feedback on the speaches. Keep time and 
 
 ### Meetings and facilitators
 
