@@ -23,7 +23,7 @@ Answer from the assigned readings. Treat every qualifier as part of the question
 
 #### Widget
 source:: [[../widgets/cloud-evidence-drill]]
-required:: false
+required:: true
 
 #### Question: Open
 id:: 476ba00c-21b3-455d-be70-a978bd1640bc
