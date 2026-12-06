@@ -283,9 +283,9 @@ When there are sharply divided views on an issue, an indicators or signposts lis
 
 #### VALUE ADDED ^value-added-3
 
-By providing an objective baseline for tracking events or targets, indicators instill rigor into the analytic process and enhance the credibility of analytic judgments. An indicators list included
+By providing an objective baseline for tracking events or targets, indicators instill rigor into the analytic process and enhance the credibility of analytic judgments. An indicators list included{--{"author":"Lens EA's AI","timestamp":1796574239374}@@
 
-in a finished product also allows the policymaker to track developments and builds a more concrete case for the analytic judgments. By laying out a list of critical variables, analysts also will be generating hypotheses regarding why they expect to see the presence of such factors. In so doing, analysts make the analytic line much more transparent and available for scrutiny by others.
+--}{++{"author":"Lens EA's AI","timestamp":1796574239374}@@ ++}in a finished product also allows the policymaker to track developments and builds a more concrete case for the analytic judgments. By laying out a list of critical variables, analysts also will be generating hypotheses regarding why they expect to see the presence of such factors. In so doing, analysts make the analytic line much more transparent and available for scrutiny by others.
 
 #### THE METHOD ^the-method-3
 
