@@ -22,7 +22,7 @@ one-at-a-time:: true
 %% Source: [[../../Context Accelerator LOs/AI alignment]] %%
 ##### Question: Open
 id:: 6aa0edff-7bbe-4af8-8438-d976df19b137
-content:: Someone argues that as AI systems become more capable, they will become safer, because they will make fewer mistakes. AI safety researchers sort AI failures into two kinds: capability failures and alignment failures. For which of the two does this reasoning hold, and for which does it not? Give an example of each, from AI systems. Answer in two or three sentences.
+content:: Someone argues that as AI systems become more capable, they will become safer, because they will make fewer mistakes. For which kind of failure does this reasoning hold, and for which kind does it not? Give an example of each kind, from AI systems. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: It holds for capability failures, where the system is trying to do what was intended but lacks the skill or knowledge, with an example (e.g. a model getting a maths problem wrong, a self-driving car failing to recognise an unusual obstacle, a translation error).
 - 50: It doesn't hold for alignment failures, where the system pursues a goal other than the intended one (more capability can just make it better at pursuing that goal); with an example (e.g. a game agent circling to collect points, a coding agent editing tests, a chatbot telling users what they want to hear, a model hiding its abilities). The answer needn't explain why.
@@ -70,7 +70,7 @@ followups-and-label-grading:: true
 %% Source: [[../../Context Accelerator LOs/Automated AI research]] %%
 ##### Question: Open
 id:: 62643c2f-ab77-4c6f-a4fd-900d991f0089
-content:: Suppose a lab's research is done by 10 AI copies, each doing the work of a good AI researcher. A few years later it runs 10,000 such copies, but apart from the chips that run the copies, it has no more computer chips than before. Name the specific way limited compute could keep its research from speeding up much, and give one reply that someone who expects fast automation would make. Answer in two or three sentences.
+content:: Suppose that in a few years a lab can run thousands of AI copies, each doing the work of a good AI researcher, but it has no more computer chips than before. Name the specific way limited compute could keep its research from speeding up much, and give one reply that someone who expects fast automation would make. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The mechanism: research progress depends on running experiments (training runs, tests), which need compute; with fixed compute, the extra AI researchers compete for the same limited number of experiments, so progress is held back by how many experiments can be run, not by how many researchers there are.
 - 50: A reply, any one of: AI researchers could use compute more efficiently (smaller or cheaper experiments, extrapolating from small runs, choosing better which experiments to run, fewer bugs and wasted runs); research labour can partly substitute for compute; algorithmic improvements make each run cheaper, freeing compute; more chips keep arriving over time. A reply that only denies compute matters, with no reason, doesn't count.
