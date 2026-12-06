@@ -17,7 +17,7 @@ content::
 | Part | What it's for | What you do |
 |---|---|---|
 | Written start (~10 min) | Everyone starts thinking from the first minute | Start about 10 seconds after the hour, and don't wait for latecomers. |
-| Your introduction (~3 min) | Set the tone, and the norms for the discussion | Say why we're here today and what we'll do, and go over the norms (4.2), in your own words. |
+| Your introduction (~3 min) | Set the tone, and the norms for the discussion | Say why we're here today and what we'll do, and go over the norms (4.2) in your own words: in full in Week 1, a short reminder after that. |
 | Goals (~7 min) | Each person knows what they want from today | If a goal is vague, ask: "How will you know you got there?" |
 | The case (~40 min) | Get first-hand experience you can learn from: there's no single right answer | Split into teams, and let each team choose its case, in about a minute. Visit the rooms, and keep the time. |
 | Break (10 min) | Rest | End it on time. |

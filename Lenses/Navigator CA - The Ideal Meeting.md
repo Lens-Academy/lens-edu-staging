@@ -29,7 +29,7 @@ A facilitator can dream. The list below makes it more likely.
 - Check you can do this week's Level 1 learning outcomes (M8).
 - Decide how you'll split into teams; each team then chooses its case. It should take about a minute (M8).
 - Prepare with the Tutor: reply to its prep message, ask what each part of the meeting is for (M3).
-- Check the group: who is coming, who is at which level (M8).
+- Check the group in the Group panel: who is coming, who has done which level (M8).
 - Can't come? Request cover as early as you can. Lens takes requests up to 2 hours before the meeting (M1).
 
 \## At the start
@@ -73,7 +73,7 @@ A facilitator can dream. The list below makes it more likely.
 2. **Mutual learning mindset.** You learn with the group, not above it (M2).
 3. **The four perspectives.** Keep track of them during the session (M4).
 4. **The shape of a discussion.** Open, explore wide, close. Recognise it, and bring a group that drifts or skips ahead back to where it is (M4).
-5. **Discussion norms.** Explain the four norms in week 1, and remind the group of them before each reflection (M4, M8).
+5. **Discussion norms.** Explain the four norms in Week 1, give a short reminder in each later introduction, and remind the group of them before each reflection (M4, M8).
 6. **Questions.** PPPB, ABC, EEAA (M4).
 7. **Taking a share.** At least three of the seven moves (M4).
 8. **Quiet participants and silence.** Draw people in, and leave time to think (M4).
