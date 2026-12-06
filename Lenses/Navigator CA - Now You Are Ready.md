@@ -17,10 +17,10 @@ content::
 \## Before the meeting
 **The day before**
 1. Open your facilitator notes for the week and this week's meeting doc: read the cases, the session's intended results and the timings. Participants see the cases only at the meeting.
-2. Look at the group summary: who is at which level.
+2. Open the Group panel from your Facilitator Hub: who has done which level.
 3. Check you can do this week's Level 1 learning outcomes (8.2).
 4. Decide how you'll split into teams: yourself, by agreement, or at random. Then each team chooses its case. It should take about a minute. Mix the teams up from last week.
-5. Plan your introduction: why we're here today and the discussion norms, in your own words.
+5. Plan your introduction: why we're here today and the discussion norms (in full in Week 1, a short reminder after that), in your own words.
 
 **5 minutes before**
 1. Have the feedback form link ready: people fill it in during the last 5 minutes. Their feedback is how we improve the course.

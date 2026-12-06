@@ -32,7 +32,7 @@ Go through the checklist one item at a time. For each, ask them to open it and s
 3. this week's Level 1 learning outcomes: in this week's Level 1 module of the Context Accelerator;
 4. the participants' progress, including levels: the Group panel button on their next session's card on the Facilitator Hub opens each participant's progress through this week's Level 1, 2 and 3 modules. They can also ask you "How is my group doing?";
 5. the feedback form link: in the meeting doc; people fill it in during the last 5 minutes of the meeting;
-6. Request cover: the Cover card on /navigate, with a Request cover button for each session;
+6. Request cover: the Cover card on the Facilitator Hub, with a Request cover button for each session;
 7. where to escalate: the team the same day for safety or wellbeing; the Tutor or #nav-team for the rest.
 If they don't have a group yet, tell them where each item will appear once they do, and count it as done. Don't send them to look for something that doesn't exist yet.
 If they can't find something, tell them where it is and ask them to try again. If you're not sure where something is, say so and suggest asking in #nav-team.
