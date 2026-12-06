@@ -2,7 +2,7 @@
 id: '3181d107-ea93-4456-a9dd-c11b79abdfd5'
 title: "1.1 Before your first session"
 tldr: "Your home on Lens is the Navigating page at /navigate. This lens covers its setup checklist, your group's Slack channel, and what we ask of you: attend every session and do the course too."
-summary_for_tutor: "Using Lens 1.1. The Navigating page at /navigate and its Finish setting up checklist (incl. Show login for the shared facilitator Zoom account), joining the Lens Slack and #nav-team, the group's private Slack channel and the Tutor's welcome post, and what is asked: attend every session of the six weeks, do each week's Level 1 before the group meets, join one facilitator welcome call and one all-hands kickoff before the beta starts (invites come by email), and finish this training by the end of Wed 9 Dec."
+summary_for_tutor: "Using Lens 1.1. The Navigating page at /navigate and its Finish setting up checklist (incl. Show login for the shared facilitator Zoom account), joining the Lens Slack and #nav-team, the group's private Slack channel and Lens's welcome post in it, and what is asked: attend every session of the six weeks, do each week's Level 1 before the group meets, join one facilitator welcome call and one all-hands kickoff before the beta starts (invites come by email), and finish this training by the end of Wed 9 Dec."
 authors:
   - Turner+Claude
 tags:
@@ -19,7 +19,7 @@ If you haven't yet, join the [Lens Slack](https://lensacademy.org/slack) with th
 
 \## Your group's channel
 
-- When groups are set up, your group gets a private Slack channel. Lens adds you, and the Tutor posts a welcome with the course, the members and the meeting time.
+- When groups are set up, your group gets a private Slack channel. Lens adds you, and posts a welcome with the meeting time, the Zoom link and a line about each member.
 - Before your first session, add a short welcome of your own. %% CA: may change %%
 - Find the channel on [/navigate](https://lensacademy.org/navigate) under "Your group's Slack channel".
 
