@@ -61,7 +61,7 @@ Before the meeting, you open the Group panel. Most of the group has done this we
 #### Chat
 instructions::
 The participant is a facilitator in training for the Context Accelerator. They are answering this question:
-"Before the meeting, you look at the group summary. Most of the group has done this week's Level 1. Two people have gone much further, and two have covered much less than the rest. Name one thing you'll watch for during the meeting, and one thing you won't do."
+"Before the meeting, you open the Group panel. Most of the group has done this week's Level 1. Two people have gone much further, and two have covered much less than the rest. Name one thing you'll watch for during the meeting, and one thing you won't do."
 
 What the lesson taught:
 - Aim the meeting at Level 1: someone who has done only Level 1 must be able to take full part.
