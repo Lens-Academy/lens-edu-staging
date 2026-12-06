@@ -216,9 +216,9 @@ Most discussion of existential risk to date has focused exclusively on the first
 
 ### Permanent stagnation ^permanent-stagnation
 
-Permanent stagnation is instantiated if humanity survives but never reaches technological maturity—that is, the attainment of capabilities affording a level of economic productivity and control over nature that is close to the maximum that could feasibly be achieved (in the fullness of time and in the absence of catastrophic defeaters). For instance, a technologically mature civilisation could (presumably) engage in large-scale space colonisation through the use of automated self-replicating 'von Neumann probes' (Freitas, 1980; Moravec, 1988; Tipler, 1980). It would also be able to modify and enhance human biology—say, through the use of advanced biotechnology or molecular nanotechnology (Freitas,
+Permanent stagnation is instantiated if humanity survives but never reaches technological maturity—that is, the attainment of capabilities affording a level of economic productivity and control over nature that is close to the maximum that could feasibly be achieved (in the fullness of time and in the absence of catastrophic defeaters). For instance, a technologically mature civilisation could (presumably) engage in large-scale space colonisation through the use of automated self-replicating 'von Neumann probes' (Freitas, 1980; Moravec, 1988; Tipler, 1980). It would also be able to modify and enhance human biology—say, through the use of advanced biotechnology or molecular nanotechnology (Freitas,{--{"author":"James's AI","timestamp":1796593491440}@@
 
-1999, 2003). Further, it could construct extremely powerful computational hardware and use it to create whole-brain emulations and entirely artificial types of sentient, superintelligent minds (Sandberg and Bostrom, 2008). It might have many additional capabilities, some of which may not be fully imaginable from our current vantage point.[^note-available-technologies]
+--}{++{"author":"James's AI","timestamp":1796593491440}@@ ++}1999, 2003). Further, it could construct extremely powerful computational hardware and use it to create whole-brain emulations and entirely artificial types of sentient, superintelligent minds (Sandberg and Bostrom, 2008). It might have many additional capabilities, some of which may not be fully imaginable from our current vantage point.[^note-available-technologies]
 
 The permanent destruction of humanity's opportunity to attain technological maturity is a *prima facie* enormous loss, because the capabilities of a technologically mature civilisation could be used to produce outcomes that would plausibly be of great value, such as astronomical numbers of extremely long and fulfilling lives. More specifically, mature technology would enable a far more efficient use of basic natural resources (such as matter, energy, space, time, and negentropy) for the creation of value than is possible with less advanced technology. And mature technology would allow the harvesting (through space colonisation) of far more of these resources than is possible with technology whose reach is limited to Earth and its immediate neighbourhood.
 
@@ -360,7 +360,7 @@ We have seen that reducing existential risk emerges as a dominant priority in ma
 
 ### Barriers to thought and action ^barriers-to-thought-and
 
-In light of this result, which suggests that there may be a very high value in studying existential risks and in analysing potential mitigation strategies, it is striking how little academic attention these issues have received
+In light of this result, which suggests that there may be a very high value in studying existential risks and in analysing potential mitigation strategies, it is striking how little academic attention these issues have received{++{"author":"James's AI","timestamp":1796593487335}@@ compared to other topics that are less important (Figure 6).[^note-scholarly-treatments]++}
 
 **Figure 6.** Academic prioritisation.
 
@@ -381,9 +381,9 @@ Bar chart: Bar chart of counts for four different terms.
 
 *Source: Author.*
 
-*Note: Number of academic papers on various topics (listed in* *Scopus*, *August 2012).*
+*Note: Number of academic papers on various topics (listed in* *Scopus*, *August 2012).*{--{"author":"James's AI","timestamp":1796593487335}@@
 
-compared to other topics that are less important (Figure 6).[^note-scholarly-treatments]
+compared to other topics that are less important (Figure 6).[^note-scholarly-treatments]--}
 
 Many factors conspire against the study and mitigation of existential risks. Research is perhaps inhibited by the multidisciplinary nature of the problem, but also by deeper epistemological issues. The biggest existential risks are not amenable to plug-and-play scientific research methodologies. Furthermore, there are unresolved foundational issues, particularly concerning observation selection theory and population ethics, which are crucial to the assessment of existential risk; and these theoretical difficulties are compounded by psychological factors that make it difficult to think clearly about issues such as the end of humanity.[^note-related-issues]
 
