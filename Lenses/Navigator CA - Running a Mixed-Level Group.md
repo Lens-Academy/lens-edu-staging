@@ -39,7 +39,7 @@ You may bring in Levels 2–3, as long as nobody who hasn't done them is left ou
 - If they want to catch up, suggest one small thing for next week, or the Tutor. Don't turn it into a lesson in front of the group.
 
 \## Before the meeting: check the levels
-1. **Look at the group summary.** It shows roughly where each participant is. %% Where facilitators find the group summary: Elias (Olga writes the spec). %%
+1. **Open the Group panel.** It's a button on your next session on the Facilitator Hub. It shows which of this week's Level 1, 2 and 3 lessons each participant has done. You can also ask the Tutor "How is my group doing?" %% 6 Dec (Turner): points at the Group panel (/facilitator), which shows progress per Level module. Update if the group summary spec (Elias, Olga) ships. %%
 2. **Ask the Tutor** for help with anything you need to prepare (3.3).
 
 Whatever the levels, follow the meeting doc.
@@ -56,7 +56,7 @@ You don't need to know everything in the course. You need to know where it is, a
 **Check, don't study.** Read each Level 1 learning outcome and try to do what it says: for example, explain in two sentences what scaling laws predict and what they don't. Whatever you can't do goes on your list of things to look up before the meeting.
 
 \## Practice
-Before the meeting, you look at the group summary. Most of the group has done this week's Level 1. Two people have gone much further, and two have covered much less than the rest. Name one thing you'll watch for during the meeting, and one thing you won't do. Write it to the Tutor below.
+Before the meeting, you open the Group panel. Most of the group has done this week's Level 1. Two people have gone much further, and two have covered much less than the rest. Name one thing you'll watch for during the meeting, and one thing you won't do. Write it to the Tutor below.
 
 #### Chat
 instructions::
