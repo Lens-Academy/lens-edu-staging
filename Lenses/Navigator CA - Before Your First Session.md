@@ -13,7 +13,7 @@ tags:
 content::
 \## Your home on Lens
 
-Your home on Lens is the Navigating page at [/navigate](https://lensacademy.org/navigate). It shows your next session, your runs, cover and your setup. At the top, a checklist called "Finish setting up" lists what's left to do before your session, such as signing in to the shared facilitator Zoom account (**Show login** gives you the login) and introducing yourself in your group's channel.
+Your home on Lens is the Facilitator Hub at [/facilitate](https://lensacademy.org/facilitate). It shows your next session, your runs, cover and your setup. At the top, a checklist called "Finish setting up" lists what's left to do before your session, such as signing in to the shared facilitator Zoom account (**Show login** gives you the login) and introducing yourself in your group's channel.
 
 If you haven't yet, join the [Lens Slack](https://lensacademy.org/slack) with the same email you use for Lens. You're added to #nav-team, where the team posts updates and answers questions.
 
