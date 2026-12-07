@@ -149,7 +149,7 @@ short:: true
 
 #### Question
 key:: nominee
-content:: Who's the most exceptional person you'd nominate to navigate with Lens? Include their name and email.
+content:: Who's the most exceptional person you'd nominate to facilitate with Lens? Include their name and email.
 description:: You can nominate more than one. If we think they'd be a great fit, we may reach out to them.
 max-chars:: 500
 
