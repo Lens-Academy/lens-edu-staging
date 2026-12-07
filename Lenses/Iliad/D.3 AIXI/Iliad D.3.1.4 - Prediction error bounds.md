@@ -7,7 +7,7 @@ authors:
   - David Quarel (ARENA)
   - Leon Lang (Iliad)
 source_url: https://iliad-intensive.org/agency/solomonoff-induction/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "solomonoff-induction#4-cumulative-prediction-error-bound-main-result"
 upstream_fingerprint: "4FykwOgaJjQ0tt8ikB/1028/1/0G2G0HCP0Jj30LnH0OMq0oCx1AJw1Eip1OTZ1ha51rol1uUt1v6X1ywb25GM2Si12Z9U2tYR2ufd31xT34lB3VGh3W7B3Xcj3wmV4Kr34Lb44POQ4QiO4Qs14WjH4fAd"
 synced_from:
@@ -45,6 +45,7 @@ Write $$S_{\infty}(\nu \parallel \rho) := \lim_{n \to \infty}S_{n}(\nu \parallel
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.1 (Cumulative prediction bound) [15].** Show that
 
 $$
@@ -56,6 +57,7 @@ $$
 You need Theorem 4.1, Exercise 2.1 and Exercise 3.1.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -81,11 +83,13 @@ Multiplying by $$\mu(x_{<t}) \geq 0$$ and summing over $$x_{<t}$$ gives $$s_{t}(
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.2 (Explicit complexity bound) [05].** Specialize Section 4 to the **Solomonoff prior** $$w_{\nu} = 2^{-K(\nu)}$$ (where $$K(\nu)$$ is the length of the shortest program computing $$\nu$$) to show
 
 $$
 S_{\infty}^{\mu}\leq K(\mu) \ln 2.
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -99,6 +103,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.3 (Per-step error) [05].** Hence prove that the per-step expected prediction error
 
 $$
@@ -106,6 +111,7 @@ s_{t} := \sum_{x_{<t} \in \mathbb{B}^{t-1}}\mu(x_{<t}) \sum_{x_t \in \mathbb{B}}
 $$
 
 converges to zero as $$t \to \infty$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -127,6 +133,7 @@ $$
 We say the mixture makes a **mistake** at time $$t$$ if $$\hat{x}_{t} \neq x_{t}^{*}$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.1 (Bounded prediction mistakes) [15].** Show that the number of mistakes made by the threshold predictor on the $$\mu$$-trajectory is at most
 
 $$
@@ -138,6 +145,7 @@ $$
 At a mistake step, $$\xi(x_{t}^{*} \mid x_{<t}) \leq \tfrac{1}{2}$$ (why?). The per-step squared error along the deterministic $$\mu$$-trajectory simplifies dramatically; bound it from below, then sum.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

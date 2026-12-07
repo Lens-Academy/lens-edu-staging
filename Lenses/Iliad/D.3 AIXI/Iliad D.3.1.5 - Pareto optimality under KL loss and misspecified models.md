@@ -7,7 +7,7 @@ authors:
   - David Quarel (ARENA)
   - Leon Lang (Iliad)
 source_url: https://iliad-intensive.org/agency/solomonoff-induction/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "solomonoff-induction#6-pareto-optimality-under-kl-loss"
 upstream_fingerprint: "aFwD3VmEfavzH3A/807/1/0SNn0UVy11KF16Jm19d11C601Xw41h1x1mZv1uUt1uyv20cJ29v12ALv2BZq2O8X2bBO2q6J2r4e30PP3Dpa3FGN3GxA3L4r3fXB3h9w4Cly4Gnk4VIz4Yto4cfx4i5z"
 synced_from:
@@ -36,6 +36,7 @@ We specialize $$\mathcal{F}$$ to $$D_{n}(\nu \parallel \rho)$$ in Section 6 and 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.1 (KL Pythagorean identity) [10].** For *any* predictor $$\rho$$ with $$\rho(x_{1:n}) > 0$$ on every $$x_{1:n}\in \mathbb{B}^{n}$$, show that
 
 $$
@@ -47,6 +48,7 @@ $$
 Take the difference between the two summation terms.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -68,6 +70,7 @@ Rearranging gives the claimed identity.
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.2 (KL Pareto-optimality) [05].** Show that $$\xi$$ is Pareto-optimal under $$D_{n}(\nu \parallel \rho)$$ in the sense of Definition 6.1: if $$\rho$$ is any predictor with
 
 $$
@@ -81,6 +84,7 @@ then $$\rho = \xi$$.
 Multiply the assumed inequality by $$w_{\nu} \geq 0$$ and sum over $$\nu \in {\mathcal{M}}$$; then apply the KL Pythagorean identity to recognize the extra non-negative term, which must vanish.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -108,6 +112,7 @@ The cumulative bound Section 4 assumed the true environment $$\mu$$ lives in the
 Throughout this section, we no longer assume $$\mu \in {\mathcal{M}}$$. We will state the bound in terms of an arbitrary $$\hat\mu \in {\mathcal{M}}$$, so taking the infimum over $$\hat\mu$$ on the right-hand side gives the tightest version by using the "closest" approximation of $$\hat{\mu}\in {\mathcal{M}}$$ to $$\mu$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.1 (Misspecified KL bound) [10].** Show that for all $$\hat\mu \in {\mathcal{M}}$$,
 
 $$
@@ -119,6 +124,7 @@ $$
 Use Exercise 3.1.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

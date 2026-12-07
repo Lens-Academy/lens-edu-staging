@@ -6,7 +6,7 @@ summary_for_tutor: "Section 9 of worksheet D.3.2 (start of the advanced Sections
 authors:
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/aixi/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "aixi#sections-911-self-optimizing-policy-finite-model-class"
 upstream_fingerprint: "2CZ78SEOxs6ymPo/870/1/00OY08u30Ajg0i4Z0lgV0oSZ0r4e1Fr01Khi1VKB1f6p1pWz22Gi2bLg2tYR2ueB2uli305d30PP3Xcj3vCM3y1Q3zCQ4F1F4GE14SQd4VIz4fyO4i5z4pKZ58vq5AGC"
 synced_from:
@@ -71,6 +71,7 @@ $$
 $$X_{\nu,t}$$ is a *function* of the history $${\text{\ae}}_{1:t}$$, not a number: different histories give different values. Throughout this section and the next, any unqualified statement of the form "$$X_{\nu,t}\geq c$$" or "$$X_{\nu,t}\to X_{\nu,\infty}$$" is shorthand for "$$X_{\nu,t}({\text{\ae}}_{1:t}) \geq c$$" or "$$X_{\nu,t}({\text{\ae}}_{1:t}) \to X_{\nu,\infty}({\text{\ae}}_{1:\infty})$$" holding $$\mu^{\pi}$$-almost surely, i.e. on every infinite history outside a set of $$\mu^{\pi}$$-measure zero. We will not track these null sets explicitly; their countable union over all claims is still a $$\mu^{\pi}$$-null set.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 9.1 [15].** Show that $$X_{\nu,t}$$ is a $$\mu^{\pi}$$-martingale: $${\mathbb{E}}_{\mu^\pi}[X_{\nu,t}\mid {\text{\ae}}_{<t}] = X_{\nu,t-1}$$.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -78,6 +79,7 @@ $$X_{\nu,t}$$ is a *function* of the history $${\text{\ae}}_{1:t}$$, not a numbe
 Write $$X_{\nu,t}({\text{\ae}}_{1:t}) = X_{\nu,t-1}({\text{\ae}}_{<t}) \cdot \nu(e_{t} \mid {\text{\ae}}_{<t}a_{t})/\mu(e_{t} \mid {\text{\ae}}_{<t}a_{t})$$. Sum over $$a_{t}, e_{t}$$; $$\mu$$ cancels, leaving $$\sum_{e_t}\nu(e_{t} \mid {\text{\ae}}_{<t}a_{t}) = 1$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -105,7 +107,9 @@ Since $$X_{\nu,t}\geq 0$$ (a ratio of non-negative quantities), $$(X_{\nu,t})_{t
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 9.2 [05].** Apply Fact 9.4 to conclude $$X_{\nu,t}\to X_{\nu,\infty}< \infty$$ $$\mu^{\pi}$$-a.s.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -115,7 +119,9 @@ $$X_{\nu,t}$$ is a non-negative $$\mu^{\pi}$$-supermartingale by Exercise 9.1. B
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 9.3 [10].** Define $$X_{\xi,t}:= \xi({\text{\ae}}_{1:t})/\mu({\text{\ae}}_{1:t})$$. Show $$X_{\xi,t}= \sum_{\nu} w_{\nu} X_{\nu,t}$$ and $$X_{\xi,t}\geq w_{\mu} > 0$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

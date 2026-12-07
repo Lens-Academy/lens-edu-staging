@@ -6,7 +6,7 @@ summary_for_tutor: "Section 0 of worksheet D.3.2: Properties of measures, plus t
 authors:
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/aixi/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "aixi#0-properties-of-measures"
 upstream_fingerprint: "K6hUUzigZOvSedJtF580H/1107/1/0Jj30OCV0QMw0VrP0rDA105b1QK41ff1214425Ua27De28HF2Rpe2fdt2nXY2tYR2uli30PP353e35w43Jru3MH83Ouk3PWZ3dGT3nEH3o3a3wmV41Nl424e47Qy49Mz"
 synced_from:
@@ -19,7 +19,9 @@ content::
 \## 0. Properties of Measures
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 0.1 (Factorization) [05].** Show that $$\nu^{\pi}({\text{\ae}}_{1:t}) = \pi({\text{\ae}}_{1:t}) \cdot \nu({\text{\ae}}_{1:t})$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -31,7 +33,9 @@ Key observation: $$\pi({\text{\ae}}_{1:t})$$ is the same regardless of the envir
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 0.2 (Chain rule) [05].** Show that $$\nu({\text{\ae}}_{1:t}) = \nu({\text{\ae}}_{<t}) \cdot \nu(e_{t} \mid {\text{\ae}}_{<t}a_{t})$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -45,7 +49,9 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 0.3 (∗) (Marginalizing percepts) [03].** Show that $$\sum_{e_t}\nu^{\pi}(a_{t} e_{t} \mid {\text{\ae}}_{<t}) = \pi(a_{t} \mid {\text{\ae}}_{<t})$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -61,6 +67,7 @@ Interpretation: after summing out the environment's response, only the agent's a
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 0.4 (∗) (Deterministic interaction measure) [05].** Let $$\pi$$ be a deterministic policy, i.e. at each history $${\text{\ae}}_{<k}$$ there is a unique action $$a^{*}_{k}$$ with $$\pi(a^{*}_{k} \mid {\text{\ae}}_{<k}) = 1$$. Show that, provided $${\text{\ae}}_{i:j}$$ is consistent with $$\pi$$ (i.e. $$a_{k} = a^{*}_{k}$$ for every $$k \in \{i, \ldots, j\}$$):
 
 $$
@@ -68,6 +75,7 @@ $$
 $$
 
 i.e. on $$\pi$$-consistent futures the interaction measure reduces to the environment measure: every policy factor is $$1$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -83,11 +91,13 @@ where the last equality is the natural segment extension of $$\nu({\text{\ae}}_{
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 0.5 [05].** (General chain rule for $$\nu^{\pi}$$) Show that for any $$p \leq q \leq r$$:
 
 $$
 \nu^{\pi}({\text{\ae}}_{p:r}\mid {\text{\ae}}_{<p}) ~=~ \nu^{\pi}({\text{\ae}}_{p:q}\mid {\text{\ae}}_{<p}) \cdot \nu^{\pi}({\text{\ae}}_{q+1:r}\mid {\text{\ae}}_{<p}\, {\text{\ae}}_{p:q}).
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

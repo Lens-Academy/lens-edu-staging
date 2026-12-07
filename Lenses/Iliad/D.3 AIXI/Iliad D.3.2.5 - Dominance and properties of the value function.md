@@ -6,7 +6,7 @@ summary_for_tutor: "Sections 3 and 4 of worksheet D.3.2: Dominance of the Bayesi
 authors:
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/aixi/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "aixi#3-dominance-of-the-bayesian-mixture"
 upstream_fingerprint: "mLSvnzUEa6j38qLs9mM6tlfy/718/1/0Inr0Ne30OxA0f2I0oSZ0zG61QXz27De2T4k2kRH2sX237ui3OrN3wqG43Ki44Aj4Of24RNW4h6d4hKX4whN5DR35Jck5RoC5sE36EZm6Gvb6RTV6i7r6smd7KUG7lgt"
 synced_from:
@@ -19,7 +19,9 @@ content::
 \## 3. Dominance of the Bayesian Mixture
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1 [03].** Show that $$\xi({\text{\ae}}_{<t}) \geq w_{\nu} \cdot \nu({\text{\ae}}_{<t})$$ for every $$\nu \in {\mathcal{M}}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -29,7 +31,9 @@ $$\xi({\text{\ae}}_{<t}) = \sum_{\nu' \in {\mathcal{M}}}w_{\nu'}\nu'({\text{\ae}
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.2 [10].** Conclude that $$\xi^{\pi}({\text{\ae}}_{1:m}) \geq w_{\nu} \cdot \nu^{\pi}({\text{\ae}}_{1:m})$$ for any $$\nu \in {\mathcal{M}}$$ and any policy $$\pi$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -41,6 +45,7 @@ By Exercise 0.1: $$\xi^{\pi}({\text{\ae}}_{1:m}) = \pi({\text{\ae}}_{1:m}) \cdot
 \## 4. Properties of $$V_{\xi}$$
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.1 [15].** Show that for finite $$m$$:
 
 $$
@@ -52,6 +57,7 @@ $$
 Use the multi-step posterior linearity of $$\xi^{\pi}$$ (Exercise 1.4).
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -77,6 +83,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.2 (∗) (Infinite-horizon linearity) [17].** Show that the result extends to $$m = \infty$$:
 
 $$
@@ -88,6 +95,7 @@ $$
 Take $$m \to \infty$$ in the finite-horizon result. You will need Fact 4.1 to exchange limit and sum for countably infinite $${\mathcal{M}}$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -111,6 +119,7 @@ $$
 Exercise 4.1 shows $$V_{\xi}^{\pi}$$ is linear in $$\nu$$. The optimal value $$V_{\xi}^{*}$$ is only convex: a single policy must perform well across all $$\nu \in {\mathcal{M}}$$ simultaneously, rather than being tailored to each $$\nu$$ individually.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.3 (∗) [10].** (Convexity of $$V_{\xi}^{*}$$) Using Exercise 4.1, show that for finite $$m$$:
 
 $$
@@ -122,6 +131,7 @@ $$
 Apply Exercise 4.1 with $$\pi = \pi_{\xi}^{*}$$, the Bayes-optimal policy for $$\xi$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -141,6 +151,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.4 (∗) [15].** (Non-linearity of $$V_{\xi}^{*}$$) Show by example that the inequality in Exercise 4.3 can be strict, i.e. $$V_{\xi}^{*,m}$$ is *not* linear in $$\nu$$.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -148,6 +159,7 @@ $$
 Consider $${\mathcal{M}} = \{\nu_{0}, \nu_{1}\}$$: predicting a two-headed coin vs. a two-tailed coin.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

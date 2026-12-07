@@ -6,7 +6,7 @@ summary_for_tutor: "Section 8 of worksheet D.3.2: AIXI cannot be fooled in deter
 authors:
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/aixi/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "aixi#8-aixi-cannot-be-fooled-in-deterministic-environments"
 upstream_fingerprint: "ZwDaXLYWl/338/1/0MdE0oSZ1xPh2iQi49Mz4wv75P9n5sE36lJB7m9X7prA7u1P9EL09qONAKJYAohVBIwABULiBW7VCTvDCUWLCXl1CdsgClHtDUcUEeCEFCxcFLzvFr9KGcjzGh3bI8Ti"
 synced_from:
@@ -25,6 +25,7 @@ content::
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.1 [10].** Show that $$V_{\xi}^{*}({\text{\ae}}_{<t}) \geq w(\mu \mid {\text{\ae}}_{<t}) \cdot V_{\mu}^{*}({\text{\ae}}_{<t})$$.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -32,6 +33,7 @@ content::
 Use linearity of $$V^{\pi}$$ (Exercise 4.2).
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -57,7 +59,9 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.2 [15].** Show $$w(\mu \mid {\text{\ae}}_{<t}) \geq w_{\mu}$$ when $$\mu$$ is deterministic, and combine with Exercise 8.1 to prove Theorem 8.1.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

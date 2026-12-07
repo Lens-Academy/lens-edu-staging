@@ -7,7 +7,7 @@ authors:
   - David Quarel (ARENA)
   - Leon Lang (Iliad)
 source_url: https://iliad-intensive.org/agency/solomonoff-induction/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "solomonoff-induction#8-pareto-optimality-under-squared-loss"
 upstream_fingerprint: "6raiatWdd/835/1/089Y0ADg0WUp0nP00rDA17sh1Dr11QXz20c524ZH2GNx2KPz2YC53SL73W7B3mqB3w743wmV4AE84AJU4PbR4Rnr4fQt4pE54uIc5WZS5acb6KpB6Q4h6kQW6rgI6ul0"
 synced_from:
@@ -22,6 +22,7 @@ content::
 The squared specialization $$\mathcal{F}(\nu, \rho) = S_{n}(\nu \parallel \rho)$$ (Definition 4.2) lives one level down from KL: at the conditional distributions $$\nu(\cdot \mid x_{<t})$$. The natural Pythagorean decomposition at a fixed history uses *posterior* weights $$w(\nu \mid x_{<t})$$: those are the weights that make $$\xi(x_{t} \mid x_{<t})$$ the mean of the $$\nu(x_{t} \mid x_{<t})$$'s (via the posterior-predictive form, Definition 1.2). The Pareto-optimality aggregation, however, uses prior weights $$w_{\nu}$$. Bridging the two takes one extra Bayes-rule step.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.1 (Squared Pythagorean identity) [10].** Fix any $$t \in \{1, \dots, n\}$$ and any history $$x_{<t}\in \mathbb{B}^{t-1}$$: *the history is arbitrary, not sampled from any environment*. For any $$x_{t} \in \mathbb{B}$$ and any predictor $$\rho$$, show
 
 $$
@@ -33,6 +34,7 @@ $$
 Add and subtract $$\xi(x_{t} \mid x_{<t})$$ inside the squared term, then expand. Use $$\sum_{\nu} w(\nu \mid x_{<t}) = 1$$ and the posterior-predictive form of $$\xi$$ (Definition 1.2), $$\sum_{\nu} w(\nu \mid x_{<t})\,\nu(x_{t} \mid x_{<t}) = \xi(x_{t} \mid x_{<t})$$, to kill the cross-term. The weighting must be *posterior* weights $$w(\nu \mid x_{<t})$$ (not prior weights $$w_{\nu}$$), because $$\xi(x_{t} \mid x_{<t})$$ is the posterior-weighted mean of the $$\nu(x_{t} \mid x_{<t})$$'s, not the prior one.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -66,6 +68,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.2 (Squared Pareto-optimality) [05].** Show that $$\xi$$ is Pareto-optimal under $$S_{n}(\nu \parallel \rho)$$ in the sense of Definition 6.1: if $$\rho$$ is any predictor with
 
 $$
@@ -79,6 +82,7 @@ then $$\rho(x_{t} \mid x_{<t}) = \xi(x_{t} \mid x_{<t})$$ at every history $$x_{
 Multiply the assumed inequality by $$w_{\nu} \geq 0$$ and sum over $$\nu$$; then for each fixed history $$x_{<t}$$, multiply the per-history Pythagorean identity from above by $$\xi(x_{<t})$$ and use the Bayes identity $$w(\nu \mid x_{<t})\,\xi(x_{<t}) = w_{\nu} \,\nu(x_{<t})$$ to bridge from posterior weights (inside the identity) to prior weights (in the aggregated Pareto inequality).
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

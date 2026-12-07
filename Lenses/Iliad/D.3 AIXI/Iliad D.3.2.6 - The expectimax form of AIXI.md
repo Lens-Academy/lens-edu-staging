@@ -6,7 +6,7 @@ summary_for_tutor: "Section 5 of worksheet D.3.2: The expectimax form of AIXI. E
 authors:
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/aixi/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "aixi#5-the-expectimax-form-of-aixi"
 upstream_fingerprint: "uXaWUb/583/1/0Ixb0WUp0oSZ1Ga61QXz1ha51mty1snA205q2pGe2uH42vLB2x193L4r3Yjt3mtd3o7o3wmV4Lb44QiO4RnE4lIC4pP14tNo5CeC5Kr95acb629R6MGT6wMk77SR7BPy"
 synced_from:
@@ -21,6 +21,7 @@ content::
 We have specified AIXI only implicitly, as the Bayes-optimal policy $$\pi_{\xi}^{*}$$ (Definition 0.4). We now unroll this definition into the explicit **expectimax** expression: an alternating sequence of maximizations over actions and $$\xi$$-expectations over percepts.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.1 (Expectimax form of AIXI) [20].** By iterating the finite-horizon Bellman optimality equation (Exercise 2.4), show that
 
 $$
@@ -38,6 +39,7 @@ $$
 Prove the first display by backward induction on $$t$$ from $$m$$ down to $$1$$, using the finite-horizon Bellman optimality equation (Exercise 2.4) and the return recursion $$G_{t-1:m}= r_{t} + \gamma\, G_{t:m}$$ (Definition 0.3). At each step the leftover reward term $$(1-\gamma)\, r_{t}$$ is constant in the deeper variables; carry it inward using $$\sum_{e_k}\xi(e_{k} \mid {\text{\ae}}_{<k}a_{k}) = 1$$ and $$c + \max(\cdot) = \max(c + \cdot)$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

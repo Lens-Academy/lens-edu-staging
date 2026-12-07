@@ -6,7 +6,7 @@ summary_for_tutor: "Sections 6 and 7 of worksheet D.3.2: Bounding expectation di
 authors:
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/aixi/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "aixi#on-policy-value-convergence"
 upstream_fingerprint: "vl26HIkj3EzOCKx4euvIKArP/1901/1/00MG03N608u30IFQ0OCV0TqP0Yu30eSG0hqR0lQO0qqP0rSl0ruL12Yk140a1QXz1UaA1f6i1ff11ha51jxF1veh22Jk231V26PS28I82Azx2CZo2E5V2FpP2HTN2Joe"
 synced_from:
@@ -37,6 +37,7 @@ The following problems prove the first two main results: on-policy value converg
 The following technical lemma is needed for the on-policy value convergence proof.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.1 (∗) [15].** Let $$f : \Omega \to [0, c]$$. Show that $$\big|{\mathbb{E}}_{P}[f] - {\mathbb{E}}_{Q}[f]\big| \leq c \cdot {\mathrm{TV}}[\Omega](P, Q)$$.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -44,6 +45,7 @@ The following technical lemma is needed for the on-policy value convergence proo
 Define $$A^{+} = \{\omega \in \Omega : P(\omega) \geq Q(\omega)\}$$ and decompose the expectation difference as a sum over $$A^{+}$$ and its complement $$A^{-} = \Omega \setminus A^{+}$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -184,6 +186,7 @@ The proof reduces to a finite-horizon TV bound (Exercise 7.1), a covering argume
 [^5]: If the true environment is $$\mu$$ then we don't care about the behaviour of the Bayesian agent on histories that have $$\mu^{\pi}$$-probability zero: such histories will never be observed anyway.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.1 (Finite-horizon TV bound on value difference) [10].** Using Section 6, show that for finite $$m$$:
 
 $$
@@ -191,6 +194,7 @@ $$
 $$
 
 where $${\mathcal{H}}^{m-t+1}:= ({\mathcal{A}} \times {\mathcal{E}})^{m-t+1}$$ is the set of all future history segments $${\text{\ae}}_{t:m}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -210,6 +214,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.2 (Covering) [05].** Show that $$\xi^{\pi}$$ covers $$\mu^{\pi}$$ (Definition 7.3).
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -217,6 +222,7 @@ $$
 Use Section 3.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -236,7 +242,9 @@ To complete the proof, we need the TV distance on finite segments to vanish $$\m
 The proof of Blackwell–Dubins requires the Radon–Nikodym derivative and Levy's martingale convergence theorem: tools from measure theory that are beyond the scope of this sheet. See (Hutter et al. 2024, Chapter 3.9) for discussion.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.3 (On-policy convergence) [15].** Using Fact 7.7, Exercise 7.1 and Exercise 7.2, prove Theorem 7.6.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -264,6 +272,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.4 (∗) [40].** Prove Fact 7.7.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -271,4 +280,5 @@ $$
 See (Blackwell & Dubins 1962). The proof uses the Radon–Nikodym derivative $$dP/dQ$$, Levy's martingale convergence theorem, and the Lebesgue decomposition. No elementary proof is known that avoids graduate-level measure theory.
 
 </callout>
+
 </callout>
