@@ -1,4 +1,4 @@
-## Navigator Pro-Tips:
+## Facilitator Pro-Tips:
 
 **1. Skeptic Unlock:** when a room stalls on **“AI won’t ever get that smart”**
 
