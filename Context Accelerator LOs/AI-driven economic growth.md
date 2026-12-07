@@ -54,7 +54,7 @@ How well could you explain why some people expect AI to make the economy grow fa
 - [[../_deprecated/Context Accelerator LOs/Robotics]]
 
 ## Lenses
-For most of history, economic growth sped up. Some people argue that AI could make it speed up again. Start with {--{"author":"Steven","timestamp":1796683743847}@@the next lens: --}Tom Davidson's plain-language summary of the case for explosive growth. {++{"author":"Steven","timestamp":1796683776854}@@He argues that when AI replaces workers, it could restore the feedback loop ++}{++{"author":"Steven","timestamp":1796683784842}@@ ++}AI that can replace workers could restore the loop that made growth speed up. That loop broke when richer families had fewer children. He also gives the main reasons for doubt.
+For most of history, economic growth sped up. Some people argue that AI could make it speed up again. Start with {--{"author":"Steven","timestamp":1796683743847}@@the next lens: --}Tom Davidson's plain-language summary of the case for explosive growth. {++{"author":"Steven","timestamp":1796683776854}@@He argues that when AI replaces workers, it could restore the feedback loop +{--{"author":"Steven","timestamp":1796683836602}@@}--}{++{"author":"Steven","timestamp":1796683784842}@@ ++}AI that can replace workers could restore the loop that made growth speed up. That loop broke when richer families had fewer children. He also gives the main reasons for doubt.
 
 - [[../Lenses/giving-report-on-whether-ai-could-drive-explosive-economic-growth|Report on whether AI could drive explosive economic growth (Open Philanthropy)]]
 
