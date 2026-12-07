@@ -6,7 +6,7 @@ style:: faq
 
 ### 🆘 Getting help during a breakout
 
-Your navigator isn't in every room, so:
+Your facilitator isn't in every room, so:
 
 - **Confused about the task, or want a human?** Click **"••• More” > “Ask for Help"** > Your navigator gets pinged and pops into your room.
 - **Don't get the question, or something in the reading?** Ask [Lens Tutor](https://lensacademy.org/tutor). It's for understanding, not for handing you the answer.
