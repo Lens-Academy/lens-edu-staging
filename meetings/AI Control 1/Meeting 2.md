@@ -61,7 +61,7 @@ Your group is the committee that decides what the lab actually deploys. The pape
 3\. What would have to be true for you to ship the first option, not using the strong model at all?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | What you ship + its price + your fallback |
