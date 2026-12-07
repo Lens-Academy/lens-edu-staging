@@ -63,7 +63,7 @@ How well could you explain how better algorithms, and not only more compute, dri
 ## Helpful first
 
 ## Lenses
-AI gets better not only from more compute but also from better methods, which reach the same performance with less compute. This {++{"author":"Steven","timestamp":1796685014340}@@improvement in methods ++}is algorithmic progress. Start with the next lens: Anthropic's CEO, Dario Amodei, on {~~{"author":"Steven","timestamp":1796685387768}@@how fast~>where~~} these efficiency gains come and what labs do with them. Read "Three Dynamics of AI Development" and "DeepSeek's Models"; the rest argues for export controls.
+AI gets better not only from more compute but also from better methods, which reach the same performance with less compute. This {++{"author":"Steven","timestamp":1796685014340}@@improvement in methods ++}is algorithmic progress. Start with the next lens: Anthropic's CEO, Dario Amodei, on {~~{"author":"Steven","timestamp":1796685387768}@@how fast~>where~~} these efficiency gains come {++{"author":"Steven","timestamp":1796685393663}@@from and how fast they accumulate++}{--{"author":"Steven","timestamp":1796685398252}@@and what labs do with them--}. Read "Three Dynamics of AI Development" and "DeepSeek's Models"; the rest argues for export controls.
 
 - [[../Lenses/darioamodei-dario-amodei-on-deepseek-and-export-controls|On DeepSeek and Export Controls (Dario Amodei)]]
 
