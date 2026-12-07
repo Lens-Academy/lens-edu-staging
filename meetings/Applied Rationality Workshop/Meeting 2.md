@@ -93,7 +93,7 @@ A resolve cycle: a five-minute timer in which you try to actually solve a proble
 3. Anyone still stuck lists next steps of five minutes or less, out loud. The others may add one each, as offers. The owner chooses one.
 4. If you still have time: the owner starts that step before the room ends.
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your problem + what you actually did in five minutes |
