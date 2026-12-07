@@ -129,7 +129,7 @@ The group gives one person at a time its full attention. About 3 minutes each. W
 \pagebreak
 ### Wrap-up  [1:27–1:30]
 
-Your navigator talks through these:
+Your facilitator talks through these:
 - The course has an optional Library module with more of the CFAR Handbook: its short flash classes, its jargon dictionary, and a guide to running a full Hamming circle with friends.
 - Your monthly review: a short, fixed time each month to reread your bugs list and check your practice. The last page of this unit asked you to set its date.
 - If your accountability buddies want to keep going, agree on a date to check in a month from now.
