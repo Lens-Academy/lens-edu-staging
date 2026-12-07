@@ -6,7 +6,7 @@ summary_for_tutor: "The result section of Iliad worksheet D.6 Instrumental Conve
 authors:
   - Leon Lang (ILIAD), based on work by Alex Turner et al.
 source_url: https://iliad-intensive.org/agency/power-seeking/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "power-seeking#the-result"
 upstream_fingerprint: "DvjBiS8uR/862/1/0MLJ0Q0e0QpV0kKv0ze31Rlu1YWs1Ycq1afK1wEy20m923Bb24Eq24ZH2IcU2rSH2skn2tYR2wrn37NB3BQz3Fop3VAQ3W7B3ar03fYM3iiT3sIG3wmV3xzv40Xs4A1F"
 synced_from:
@@ -25,6 +25,7 @@ A(r) := p\bigl({\mathcal{F}}(s\mid a)\mid s,r\bigr), \qquad A'(r) := p\bigl({\ma
 $$
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.2.** Let $$p$$ be a score rule, and let $$\phi$$ be an involution that
 
 **1.** embeds $$a'$$ into $$a$$: $$\ \phi\cdot{\mathcal{F}}(s\mid a') \subseteq {\mathcal{F}}(s\mid a)$$; and
@@ -44,6 +45,7 @@ $$
 </callout>
 
 That is: for $${\mathcal{D}}$$-most reward functions, $$p$$ is at least as likely to act through the option-richer action $$a$$ as through $$a'$$.
+
 </callout>
 
 <callout title="Hint" tone="neutral" collapse="closed">

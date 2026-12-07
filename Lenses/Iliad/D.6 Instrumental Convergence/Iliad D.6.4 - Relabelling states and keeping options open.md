@@ -6,7 +6,7 @@ summary_for_tutor: "Final part of section 2 and section 3 of Iliad worksheet D.6
 authors:
   - Leon Lang (ILIAD), based on work by Alex Turner et al.
 source_url: https://iliad-intensive.org/agency/power-seeking/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "power-seeking#relabelling-states"
 upstream_fingerprint: "0BCaR8vI76OD/847/1/02k30BUv0E9M0lWg0oSZ1SLT1hb72FRh2Iwv2Jjc2SwD2VDU2W9V2iEx2tYR3Bdg3HNh3W7B3rcq3rkg40fx47Xl498k4OJL4edo4g5s4yJ55CeC5RN75Wvo5ed65o3M"
 synced_from:
@@ -37,6 +37,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.3.** Show that the permutation action preserves inner products: for every permutation $$\phi$$ and all $$x, y \in {\mathbb{R}}^{d}$$,
 
 $$
@@ -44,6 +45,7 @@ $$
 $$
 
 In particular, relabelling a reward and an option together leaves the quality unchanged: $$(\phi \cdot f)^{\top} (\phi \cdot r) = f^{\top} r$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -90,7 +92,9 @@ The containment quantifies over all policies, so it is awkward to check directly
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1.** Show that if $$\phi$$ embeds $$a'$$ into $$a$$ at $$s$$, then $$\phi \cdot {\mathcal{F}}(s\mid a') \subseteq {\mathcal{F}}(s\mid a)$$ — so $$a$$ keeps at least as many options open as $$a'$$ at $$s$$.
+
 </callout>
 
 <callout title="Hint" tone="neutral" collapse="closed">

@@ -6,7 +6,7 @@ summary_for_tutor: "Sections 10 and 11 of Iliad worksheet E.1: Definition 10.1 (
 authors:
   - Stephan Wäldchen (Iliad)
 source_url: https://iliad-intensive.org/safety/debate/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "debate#10-debate-as-a-complexity-class"
 upstream_fingerprint: "b00qBEI9NH2tLtewnJCUZDD9/1519/1/05dZ0DeE0GkS0I7y0Nfu0U6n0UUb0V0u0Xhg0baP0cEF0ckB0eHc0i4Z0jH90qXj0zG6105b10xQ11KF13Fv16Vn1GOY1NLr1Seb1WaH1Wgb1Z2j1ahq1h1M1iGR1m8r"
 synced_from:
@@ -196,6 +196,7 @@ This challenge-defence recursion gives a good intuition how we expect a debate t
 \### 11.1 Debate Exercises
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.1.** Let
 
 $$
@@ -203,9 +204,11 @@ x \in L \iff \exists a_{1} \forall b_{1} \exists a_{2} \forall b_{2} \;:\; J(x,a
 $$
 
 Explain in plain English what this statement means. In particular, describe what it means for Alice to have a winning strategy in this debate, and how Bob's role is reflected by the universal quantifiers.
+
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.2.** Consider the quantified Boolean formula
 
 $$
@@ -213,9 +216,11 @@ $$
 $$
 
 Interpret this formula as a debate game: Alice chooses the existentially quantified variables, Bob chooses the universally quantified variables. Determine whether Alice has a winning strategy. If she does, describe it explicitly.
+
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.3.** Recall the recursive reachability predicate
 
 $$
@@ -223,9 +228,11 @@ $$
 $$
 
 Turn this recursive definition into a debate protocol. Describe precisely\:what Alice claims, what message Alice sends in each round, what Bob sends in response, how the debate proceeds recursively, and what the verifier checks in the base case.
+
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.4.** Prove by induction on $$t$$ that Alice has a winning strategy in the reachability debate for
 
 $$
@@ -233,9 +240,11 @@ $$
 $$
 
 if and only if there is a path from $$C_{\mathrm{left}}$$ to $$C_{\mathrm{right}}$$ of length at most $$2^{t}$$.
+
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.5.** Suppose a deterministic Turing machine $$M$$ uses at most $$s(n)$$ space on inputs of length $$n$$, and therefore has at most $$2^{q(n)}$$ configurations for some polynomial $$q$$. Analyse the complexity of the reachability debate protocol:
 
 **(a)** How many rounds are needed?
@@ -245,4 +254,5 @@ if and only if there is a path from $$C_{\mathrm{left}}$$ to $$C_{\mathrm{right}
 **(c)** How long is Bob's message in each round?
 
 **(d)** Why does this show that the protocol fits the definition of the class $$\mathsf{Debate}$$?
+
 </callout>

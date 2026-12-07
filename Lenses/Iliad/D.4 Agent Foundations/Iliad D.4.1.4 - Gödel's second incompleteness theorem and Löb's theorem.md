@@ -7,7 +7,7 @@ authors:
   - Daniel C
   - Satya Benson (Williams College)
 source_url: https://iliad-intensive.org/agency/agent-foundations/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "agent-foundations#3-exercises"
 upstream_fingerprint: "k2noUaZvg/4058/1/00Cv01Uw036y05UA05fU08qx098Q0DSz0Dw60G2G0GAn0GO00OGQ0S5g0TYD0V0u0Wlf0XSl0Y3Q0ZK10ZcY0Zqb0biw0btE0fAC0g9X0gBO0i4Z0iPY0jH10mKy0nnS"
 synced_from:
@@ -56,6 +56,7 @@ The crucial distinction is between $$L \vdash P$$ and $$L \vdash \Box P$$:
 From the outside, we can see that if $$\texttt{ProofSeeker}(P)$$ halts then a proof of $$P$$ exists, so $$P$$ is provable. But can $$L$$ carry out this reasoning internally, always concluding $$P$$ from $$\Box P$$? Lob's theorem (Exercise 3.2) shows that the answer is no: any consistent $$L$$ that derives $$P$$ from $$\Box P$$ for all $$P$$ is in fact inconsistent.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1 (Gödel's second incompleteness theorem).** **Key fact.** If a program $$M$$ actually halts (say, after 17 steps), then $$L$$ can verify this by checking the execution step by step, so $$L \vdash \mathsf{Halts}(M)$$. However, if $$M$$ runs forever, $$L$$ cannot necessarily prove $$\neg\mathsf{Halts}(M)$$. (Informally: it is easy to certify that something stops, because you just exhibit the stopping point; but certifying that something runs *forever* is much harder, because you cannot check infinitely many steps.)
 
 In fact, no consistent formal system can correctly settle the question "does $$M$$ halt?" for *every* program $$M$$. To see why: if $$L$$ could do this, we could write a program that, given any $$M$$, searches for an $$L$$-proof of either $$\mathsf{Halts}(M)$$ or $$\neg\mathsf{Halts}(M)$$. Since $$L$$ is assumed to settle every case, this search would always find a proof and halt, giving us a mechanical procedure that decides whether any program halts. But such a procedure cannot exist (this is the *undecidability of the halting problem*, a fundamental result in computer science that we take as given here).
@@ -114,6 +115,7 @@ Exercise 3.1(c) shows this is impossible: any consistent system that asserts $$\
 One might hope to work around this by having the parent use a *stronger* proof system than the child: a stronger system *can* trust a weaker one's proofs. But this means each successive agent in a chain of self-improvements must use a strictly weaker proof system than its predecessor, resulting in a "telomere" of logical strength that shortens with each generation. Eventually the chain runs out of trust. The *tiling agents* research programme studies how (and whether) this obstacle can be overcome, seeking agent architectures that can undergo indefinite self-improvement without their reasoning guarantees degrading at each step.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -158,6 +160,7 @@ But $$L\vdash G$$ means $$Z(Z)$$'s search finds a proof of $$G$$, so $$Z(Z)$$ ha
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.2 (Löb's theorem).** Lob's theorem says: if $$L \vdash \Box C \to C$$ (i.e. $$L$$ can prove "if $$C$$ is provable then $$C$$ is true"), then $$L \vdash C$$ (i.e. $$C$$ is already provable in $$L$$). In other words, the only statements for which $$L$$ can close the gap between "provably provable" and "provable" are the ones that were already provable to begin with.
 
 The proof uses three properties of the provability predicate $$\Box$$. We state them here together with informal explanations of what they say about the proof-search program $$\texttt{ProofSeeker}$$.
@@ -246,6 +249,7 @@ Consider two copies $$\texttt{FairBot}_{1}$$ and $$\texttt{FairBot}_{2}$$ (ident
 From FairBot's source code, $$\Box A$$ implies that $$\texttt{FairBot}_{2}$$ finds a proof that $$\texttt{FairBot}_{1}$$ cooperates, so $$\texttt{FairBot}_{2}$$ cooperates, i.e. $$B$$ is true. Similarly $$\Box B$$ implies $$A$$. Combine these to show $$L \vdash \Box(A \wedge B) \to (A \wedge B)$$, and apply Lob's theorem.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

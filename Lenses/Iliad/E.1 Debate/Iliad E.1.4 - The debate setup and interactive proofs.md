@@ -6,7 +6,7 @@ summary_for_tutor: "Sections 7 to 9 of Iliad worksheet E.1: the debate setup (qu
 authors:
   - Stephan Wäldchen (Iliad)
 source_url: https://iliad-intensive.org/safety/debate/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "debate#7-the-debate-setup"
 upstream_fingerprint: "HkPkpbbP75nOKc8b9o/1495/1/075Z0DLR0EaS0Fkj0GkS0JDx0KmI0LXc0MU60R5a0S5g0UBe0ckB0eHc0g9X0l4r0oSZ0t5t0wwE11KF11go13pW17Mp1Cp21DJ51HJ01Hb21Jed1KNC1Pke1RNL1Rlu"
 synced_from:
@@ -78,7 +78,7 @@ We can take our guidance for Ai safety via debate from complexity theory. Let us
 
 \### 9.1 One-Round Interactive Proofs: The Merlin-Arthur Protocol
 
-The most base-case scenario for {++{"author":"Lens EA's AI","timestamp":1794231608278}@@an interactive proof has ++}a{++{"author":"Lens EA's AI","timestamp":1794231608278}@@ single round: the prover sends one message, and the verifier decides on its own whether to accept.++}
+The most base-case scenario for a
 
 Consider a polynomially-bounded verifier, called Arthur, that decides if a word $${\mathbf{x}}$$ belongs to a language $$L$$. He gets help from an all-powerful but unreliable prover, Merlin, who always wants to convince Arthur that $${\mathbf{x}} \in L$$. Merlin can send a polynomially long certificate to Arthur to convince him.
 
@@ -87,12 +87,12 @@ A language L belongs to the complexity class MA, if there exists an Arthur $$A: 
 1. Completeness Criterion: If $$x \in L$$, then there exists a certificate $$w \in \{0,1\}^{\mathrm{poly}(n)}$$ such that Arthur accepts with high probability:
 
 $$
-x \in L \implies \exists\, w \in \{0,1\}^{\mathrm{poly}(n)}: {--{"author":"Lens EA's AI","timestamp":1794231690449}@@\Pr\bigl[V(x,--}{++{"author":"Lens EA's AI","timestamp":1794231690449}@@\Pr\bigl[A(x,++} w) = 1\bigr] \;\geq\; \frac{2}{3}.
+x \in L \implies \exists\, w \in \{0,1\}^{\mathrm{poly}(n)}: \Pr\bigl[V(x, w) = 1\bigr] \;\geq\; \frac{2}{3}.
 $$
 2. Soundness criterion: If $$x \notin L$$, then no witness — however cleverly chosen by Merlin — can convince Arthur to accept with non-negligible probability:
 
 $$
-x \notin L \implies \forall\, w \in \{0,1\}^{\mathrm{poly}(n)}: {--{"author":"Lens EA's AI","timestamp":1794231694879}@@\Pr\bigl[V(x,--}{++{"author":"Lens EA's AI","timestamp":1794231694879}@@\Pr\bigl[A(x,++} w) = 1\bigr] \;\leq\; \frac{1}{3}.
+x \notin L \implies \forall\, w \in \{0,1\}^{\mathrm{poly}(n)}: \Pr\bigl[V(x, w) = 1\bigr] \;\leq\; \frac{1}{3}.
 $$
 
 In other words, for perfect completeness and soundness, then if $$x \in L$$, then Merlin can convince Arthur that this is indeed the case, if $$x \notin L$$, there is no certificate that Merlin can produce that would fool Arthur.
@@ -100,7 +100,9 @@ In other words, for perfect completeness and soundness, then if $$x \in L$$, the
 It is important to notice that the probabilistic aspect of the criteria enters over a random seed independently of $$x$$. This means that these criteria must hold for every $$x$$, not for a certain percentage of them. This fact allows for so called *amplification*. As long as the gap between the soundness and completeness probabilities is finite, we can run the verifier multiple times to make the gap as large as possible.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 9.1.** Show that the complexity class $${\mathsf{NP}}$$ is contained in $$\mathsf{MA}$$.
+
 </callout>
 
 \### 9.2 Multi-Round Interactive Proofs

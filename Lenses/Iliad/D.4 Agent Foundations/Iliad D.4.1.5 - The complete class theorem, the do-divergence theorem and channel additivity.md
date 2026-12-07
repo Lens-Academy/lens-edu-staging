@@ -7,7 +7,7 @@ authors:
   - Daniel C
   - Satya Benson (Williams College)
 source_url: https://iliad-intensive.org/agency/agent-foundations/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "agent-foundations#ex-complete-class"
 upstream_fingerprint: "jar1l7Tlt/2914/1/06NR07KK07vU0ADg0Afe0CaR0Gy30Hzw0Iok0QMw0R0E0R0Q0S5g0bVa0brS0f2I0g9X0lQO0ohS0omS0pSO0rWq0skm0tgu0ylH0zG6105b12lv1BZs1CmW1DUF1Ej6"
 synced_from:
@@ -18,6 +18,7 @@ synced_from:
 #### Text
 content::
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.3 (The Complete Class Theorem).** **The setup: decision-making under uncertainty.** Imagine you must choose an action, but you don't know which *environment* you are in. There are finitely many actions $$\mathcal{A}= \{a_{1}, \ldots, a_{k}\}$$ and finitely many possible environments $$\Omega = \{\omega_{1}, \ldots, \omega_{n}\}$$. If you take action $$a$$ and the true environment turns out to be $$\omega$$, you receive a reward $$u(a, \omega) \in \mathbb{R}$$.
 
 <callout title="Tip" tone="green">
@@ -105,6 +106,7 @@ for some subset of Pareto-optimal pure actions $$\{a_{i_1}, \ldots, a_{i_p}\}$$.
 **(ii)** Every rule on the face $$F$$ is Bayes-optimal under $$\pi$$.
 
 Conclude the Complete Class Theorem: every admissible rule lies on some face of $$\mathcal{F}$$, and the prior $$\pi$$ constructed from that face makes it Bayes-optimal.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -158,6 +160,7 @@ Since this holds for every $$\delta'$$, each rule with $${r(\delta)}\in\mathcal{
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.4 (The Do-Divergence Theorem).** **Motivation: optimization as steering.** A useful way to think about what it means for an agent to be *optimizing* is that it reliably steers the world into a narrow set of outcomes — outcomes that would be extremely unlikely to arise out of any random process . A thermostat keeps a room at 20 ∘ C despite varying weather; a chess player steers toward checkmate despite the opponent's moves. In each case, the actual outcome is concentrated in a small region of possibility space, whereas without the agent's intervention, outcomes would be spread broadly.
 
 This exercise makes that intuition precise in an information-theoretic setting. We will show that an agent's ability to concentrate outcomes ("steer") is bounded by the amount of information the agent extracts from its observations.
@@ -219,6 +222,7 @@ Compute $$D_{\mathrm{KL}}(P[X, A, O] \,\|\, P[X, A, O \mid do(A)])$$ by expandin
 Under the blind baseline (opening the door at random), molecules are roughly equally likely to be on either side, so $$P[X \mid do(A)]$$ is spread broadly. If the demon perfectly sorts all $$n$$ molecules to the right, $$P[X]$$ is concentrated on a single configuration, and the KL divergence between these distributions is $$n \log 2$$ (i.e. $$n$$ bits). The theorem therefore says that perfectly sorting $$n$$ molecules requires $$\mathrm{MI}(A; O) \geq n$$ bits: the demon must gather at least $$n$$ bits of information about the molecules to reduce the gas's entropy by $$n$$ bits. This illustrates the idea that any agent that steers a system into a narrow, unlikely region of outcome space (low entropy) must pay for this steering with mutual information.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -248,6 +252,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.5 (Channel Additivity).** Consider two independent channels $$X_{1} \to Y_{1}$$ and $$X_{2} \to Y_{2}$$ with a fixed joint channel
 
 $$
@@ -289,6 +294,7 @@ Under $$Q$$, the inputs are independent. What happens to $$\mathrm{MI}(Y_{1};\, 
 **Remark.** This result has a natural interpretation in terms of optimization and agency. Think of $$X$$ as the actions of an agent and $$Y$$ as the outcomes it cares about. The channel $$P[Y \mid X]$$ — how actions influence outcomes — is fixed by the environment and outside the agent's control; the agent only gets to choose its policy $$P[X]$$. The factorization condition on $$P[Y \mid X]$$ says that the environment is *modular*: the two groups of outcomes $$Y_{1}$$ and $$Y_{2}$$ are each influenced only by their respective actions $$X_{1}$$ and $$X_{2}$$. Our theorem says that if the environment is modular in this sense, then the agent can always find an optimal policy that is modular in a corresponding sense — specifically, the two groups of actions need not be coordinated at all and can be chosen independently.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

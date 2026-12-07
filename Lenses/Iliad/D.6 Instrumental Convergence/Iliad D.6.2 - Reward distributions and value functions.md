@@ -6,7 +6,7 @@ summary_for_tutor: "Sections 1 and the start of 2 of Iliad worksheet D.6 Instrum
 authors:
   - Leon Lang (ILIAD), based on work by Alex Turner et al.
 source_url: https://iliad-intensive.org/agency/power-seeking/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "power-seeking#1-for-the-majority-of-reward-functions"
 upstream_fingerprint: "hXlj9qZJWdCMYeAict/974/1/00pm0Hdx0QMw0QVS0UfY0niY0oSZ1IhF1YMm1bmR1evK1kJk1rzF26kW27De2Bad2Jxl2MLi2N5Y2ZCd2cBM2moE2tYR388g3ASX3C363GeH3S2h3Vyx3Xq43c483dfa"
 synced_from:
@@ -104,6 +104,7 @@ the set of all state-visitation distributions the agent can realize from $$s$$. 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.1.** Show that the value is the inner product of the visitation distribution with the reward:
 <callout title="Note" tone="blue">
 
@@ -115,6 +116,7 @@ $$
 
 </callout>
 Deduce that finding an optimal policy is a linear optimization over the option set: $$V^{\ast}_{r}(s) = \max_{f \in {\mathcal{F}}(s)}f^{\top} r$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

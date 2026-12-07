@@ -6,7 +6,7 @@ summary_for_tutor: "Section 10 of worksheet D.3.2: Change of measure. Exercise 1
 authors:
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/aixi/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "aixi#10-change-of-measure"
 upstream_fingerprint: "IxWhd65qUstU/487/1/08u30oCx16W717wp1NRx1ha527g52cdW2rkX2tYR2waB31zQ3Twx3d373vsp3wmV3zwc4dpn4fYH4yRT5Z3T5aGb6iRh6xEd7vX28NBg8wno96EQ96iF98IA9EL09c1D"
 synced_from:
@@ -19,6 +19,7 @@ content::
 \## 10. Change of Measure
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 10.1 [15].** Let $$A$$ be a set of finite histories of length $$m$$. Show:
 
 $$
@@ -30,6 +31,7 @@ $$
 Use Exercise 0.1 to show $$\nu^{\pi}/\mu^{\pi} = \nu/\mu = X_{\nu,m}$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -51,6 +53,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 10.2.** (Given.) The identity extends to infinite histories: for any event $$A \subseteq ({\mathcal{A}} \times {\mathcal{E}})^{\infty}$$,
 
 $$
@@ -63,9 +66,11 @@ This says that $$X_{\nu,\infty}$$ plays the role of the Radon–Nikodym derivati
 - **Uniqueness of measure extension** (Caratheodory / $$\pi$$–$$\lambda$$ theorem): both sides of the identity are finite measures on $$({\mathcal{A}}\times{\mathcal{E}})^{\infty}$$; the finite-history identity (Exercise 10.1) shows they agree on all cylinder events $$A = A_{0} \times ({\mathcal{A}}\times{\mathcal{E}})^{\infty}$$, and cylinders generate the full event $$\sigma$$-algebra, so agreement extends uniquely to every event.
 
 We omit the proof and use this identity freely below.
+
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 10.3 (Markov inequality for change of measure) [15].** Let $$E$$ be an event of infinite histories. For any $$\varepsilon > 0$$, show that
 
 $$
@@ -77,6 +82,7 @@ $$
 On $$E \cap \{X_{\nu,\infty}\geq \varepsilon\}$$, $$X_{\nu,\infty}\geq \varepsilon$$ pointwise. Take $$\mu^{\pi}$$-expectations and apply Exercise 10.2.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

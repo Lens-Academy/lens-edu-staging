@@ -6,7 +6,7 @@ summary_for_tutor: "Section 11 of worksheet D.3.2: Proving the self-optimizing p
 authors:
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/aixi/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "aixi#11-proving-the-self-optimizing-property"
 upstream_fingerprint: "MPk0fAdhgq5VE3bLJH/1014/1/0BvF0CgC0I7y0OqP0lqy0oCx0ruL12wM14Zn1f6p1ha51vAJ22Gi23BI27De2fdt31zQ35cU36pG3J9M3MJj3PIv3Rbh3W7B3asd3bU83d373eD93hlu3qin3ryq3wmV"
 synced_from:
@@ -27,6 +27,7 @@ $$
 As with $$X_{\nu,t}$$, we write $$\delta_{\nu,t}$$ without its argument when convenient: "$$\delta_{\nu,t}\to 0$$ $$\mu^{\pi}$$-a.s." means $$\delta_{\nu,t}({\text{\ae}}_{<t}) \to 0$$ on every infinite history outside a $$\mu^{\pi}$$-null set, and similarly for "$$\delta_{\nu,t}\leq 1$$" etc.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.1 (Chain of inequalities) [20].** Show:
 
 $$
@@ -38,6 +39,7 @@ $$
 Use $$V_{\xi}^{\pi_\xi^*}\geq V_{\xi}^{\tilde\pi}$$ and Exercise 4.2.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -67,6 +69,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.2 (Vanishing posterior) [10].** Show: if $$X_{\nu,\infty}= 0$$ then $$w(\nu \mid {\text{\ae}}_{<t}) \to 0$$ $$\mu^{\pi}$$-a.s.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -74,6 +77,7 @@ $$
 Show $$w(\nu \mid {\text{\ae}}_{<t}) = w_{\nu} X_{\nu,t-1}/X_{\xi,t-1}$$ and use Exercise 9.3.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -91,6 +95,7 @@ If $$X_{\nu,\infty}= 0$$, then $$X_{\nu,t-1}\to 0$$ $$\mu^{\pi}$$-a.s. (Exercise
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.3 (Transferring convergence) [20].** Let $$F := \{{\text{\ae}}_{1:\infty}: \delta_{\nu,t}({\text{\ae}}_{<t}) \not\to 0\}$$, the set of infinite histories on which the suboptimality gap fails to vanish. Show that $$\mu^{\pi}\big[F \cap \{X_{\nu,\infty}> 0\}\big] = 0$$.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -98,6 +103,7 @@ If $$X_{\nu,\infty}= 0$$, then $$X_{\nu,t-1}\to 0$$ $$\mu^{\pi}$$-a.s. (Exercise
 Self-optimizing (Definition 9.1) gives $$\nu^{\pi}[F] = 0$$. Apply Exercise 10.3 with $$E = F$$ and $$\varepsilon = 1/n$$ to conclude $$\mu^{\pi}[F \cap \{X_{\nu,\infty}\geq 1/n\}] = 0$$ for each $$n \geq 1$$. Then note $$\{X_{\nu,\infty}> 0\} = \bigcup_{n \geq 1}\{X_{\nu,\infty}\geq 1/n\}$$ and take the countable union (Definition 7.1).
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -121,7 +127,9 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.4 (Single-term convergence) [10].** Combine Exercise 11.2 and Exercise 11.3 to show $$w(\nu \mid {\text{\ae}}_{<t}) \delta_{\nu,t}\to 0$$ $$\mu^{\pi}$$-a.s.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -137,6 +145,7 @@ These two cases cover all infinite histories ($$\mu^{\pi}$$-a.s.), so $$w(\nu \m
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 11.5 (Self-Optimizing Theorem) [15].** Combine Exercise 11.4, Exercise 11.1, Exercise 9.3 to finally prove the main result of Theorem 9.2.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -144,6 +153,7 @@ These two cases cover all infinite histories ($$\mu^{\pi}$$-a.s.), so $$w(\nu \m
 $$w(\mu \mid {\text{\ae}}_{<t}) = w_{\mu}/X_{\xi,t-1}$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
