@@ -1,6 +1,6 @@
 ---
 id: eacfda23-c9eb-49f7-acaa-c05d2b926b25
-title: "Your Tutor as a navigator"
+title: "Your Tutor as a facilitator"
 tldr: "The Tutor is your assistant for running a group. This lens covers what it sends you and when, what you can ask it, and when to go to a person instead."
 summary_for_tutor: "Navigator training lens about the Tutor itself. Covers what the Tutor is for a navigator, the messages a navigator gets across the course (training week, before, during and after each session, covers), example asks by category, what is coming later, when to go to the Lens team, and a short read-only practice run with the Tutor. Text + practice chat + text."
 tags:
@@ -17,7 +17,7 @@ For you, the Tutor is a prep assistant and a second pair of eyes on your group.
 
 \## What the Tutor is for you (1 min)
 
-It is the same Tutor your learners use. Because you lead a group, it also gives you navigator tools. It helps in two ways:
+It is the same Tutor your learners use. Because you lead a group, it also gives you facilitator tools. It helps in two ways:
 
 - **It sends you things.** Reminders and updates arrive around each session, mostly as Discord DMs.
 - **It answers when you ask.** Chat with it on the web or in your Discord DMs.
@@ -30,7 +30,7 @@ The training nudge comes before your first session. After that, the same rhythm 
 
 **Before each session.**
 
-- **The prep DM.** Weekly groups get it 3 days before. Intensive and twice-weekly groups get it 23 hours before. It has run-sheet highlights, the session doc link and the Zoom steps, starting with signing in to the shared navigator Zoom account. That account should make you the host and bring in the note-takers.
+- **The prep DM.** Weekly groups get it 3 days before. Intensive and twice-weekly groups get it 23 hours before. It has run-sheet highlights, the session doc link and the Zoom steps, starting with signing in to the shared facilitator Zoom account. That account should make you the host and bring in the note-takers.
 - **About a day before.** A reminder with the Join Zoom link. Intensive groups do not get this one.
 - **The attendance forecast.** A separate DM about a day before, like "we expect about 5 of your 7 learners". Intensive groups get this one too.
 - **One hour before.** A reminder with the Join Zoom link and the session doc link, also shown in your group channel.
