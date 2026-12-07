@@ -71,7 +71,7 @@ Amodei guessed that these gains come at about 4x a year. Such estimates are hard
 
 - Optional: [[../Lenses/ho-the-least-understood-driver-of-ai-progress|The Least Understood Driver of AI Progress (Epoch AI)]]
 
-Some performance gains don't require new training at all. In the next lens, Epoch AI measures improvements such as tool use, prompting and scaffolding as a "compute-equivalent gain". That is: the factor by which you'd have to increase the pretraining compute {++{"author":"Steven","timestamp":1796685987884}@@to buy++}{--{"author":"Steven","timestamp":1796685985382}@@would have bought--} the same improvement. Read it if you're not sure what a compute-equivalent gain is.
+Some performance gains don't require new training at all. In the next lens, Epoch AI measures improvements such as tool use, prompting and scaffolding as a "compute-equivalent gain". That is: the factor by which you'd have to increase the pretraining compute to buy the same improvement. Read it if you're not sure what a compute-equivalent gain is.
 
 - Optional: [[../Lenses/davidson-ai-capabilities-can-be-significantly-improved-without-expensive-retraining|AI Capabilities Can Be Significantly Improved Without Expensive Retraining (Epoch AI)]]
 
