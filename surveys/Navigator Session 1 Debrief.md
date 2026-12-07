@@ -1,6 +1,6 @@
 ---
 id: '9bbfe035-b5eb-436d-8dcf-057061803bcb'
-title: Navigator Session 1 Debrief
+title: Facilitator Session 1 Debrief
 ---
 
 #### Text
