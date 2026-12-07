@@ -136,7 +136,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 
 ⌛5:00
 
-| Name | How much progress have you made towards today's intended results? | How have your views changed as a result of the session? | What was most valuable to you from today's session? What's one important thing you learnt? | New ideas (optional) *You can suggest how to improve group experience in the next session or share an idea relevant to your own learning* |
+| {fill=#f3f3f3} **Name** | {fill=#f3f3f3} **How much progress have you made towards today's intended results?** | {fill=#f3f3f3} **How have your views changed as a result of the session?** | {fill=#f3f3f3} **What was most valuable to you from today's session? What's one important thing you learnt?** | {fill=#f3f3f3} **New ideas (optional)** *You can suggest how to improve group experience in the next session or share an idea relevant to your own learning* |
 |---|---|---|---|---|
 | | | | | |
 | | | | | |
@@ -161,23 +161,10 @@ Share what you found meaningful, and help others explore what they found valuabl
 \pagebreak
 ### AI awareness case ★☆☆☆☆
 
-**Why this case:** This relatively straightforward excerpt is a nice starting point for exploring how the analysis framework itself works. The text contains few non-obvious logical transitions, and readers familiar with different perspectives on AI development and risks should generally be able to follow the author's reasoning without a structured analysis.
-
-Applying the framework to this case allows you to:
-- Identify gaps in understanding that might otherwise go unnoticed, even when the text seems clear.
-- Reflect on which elements of the framework help you understand the text better and which questions provide the most explanatory value.
-
-> There are good reasons to care about all of these timelines.
->
-> Sof 𓋹:: to some extent intelligence is being able to patch the ways in which you are not intelligent
->
-> RSI is not technically one singular moment, in the sense that there is not one fixed time at 8:52am on a Tuesday when it happens or starts. It is still highly useful to think of there being a point where RSI has clearly begun in earnest, with humans increasingly out of the loop and the pace of progress accelerating such that we should expect further progress to rapidly continue to accelerate, where progress begets more progress faster, and this is expected to continue for at least what previously would have been many years of progress.
->
-> Similarly, even though there is unlikely to be that one particular moment when you press 'Y/N' on SkyNet, and instead our loss of ability to change course will be more gradual, we can still usefully speak of a Point of No Return, or a point of takeover.
->
-> Dead, on the other hand, is dead.
-
-*Quickly, There's No Time | Don't Worry About the Vase*
+| {fill=#d3d5a6} **Why this case:** This relatively straightforward excerpt is a nice starting point for exploring how the analysis framework itself works. The text contains few non-obvious logical transitions, and readers familiar with different perspectives on AI development and risks should generally be able to follow the author's reasoning without a structured analysis.<br><br>Applying the framework to this case allows you to:<br>- Identify gaps in understanding that might otherwise go unnoticed, even when the text seems clear.<br>- Reflect on which elements of the framework help you understand the text better and which questions provide the most explanatory value. |
+|---|
+| {fill=#dbdcc8} There are good reasons to care about all of these timelines.<br><br>Sof 𓋹:: to some extent intelligence is being able to patch the ways in which you are not intelligent<br><br>RSI is not technically one singular moment, in the sense that there is not one fixed time at 8:52am on a Tuesday when it happens or starts. It is still highly useful to think of there being a point where RSI has clearly begun in earnest, with humans increasingly out of the loop and the pace of progress accelerating such that we should expect further progress to rapidly continue to accelerate, where progress begets more progress faster, and this is expected to continue for at least what previously would have been many years of progress.<br><br>Similarly, even though there is unlikely to be that one particular moment when you press 'Y/N' on SkyNet, and instead our loss of ability to change course will be more gradual, we can still usefully speak of a Point of No Return, or a point of takeover.<br><br>Dead, on the other hand, is dead. |
+| {fill=#dbdcc8} <span style="color: #1155cc">*Quickly, There's No Time \| Don't Worry About the Vase*</span> |
 
 \pagebreak
 ### Conceptual AI safety case ★★☆☆☆
