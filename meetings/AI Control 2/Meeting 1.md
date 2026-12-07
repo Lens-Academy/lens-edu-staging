@@ -132,7 +132,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Sandbagging and capability elicitation. Why a misaligned model might underperform on purpose and which of those cases training can fix; a long guided walkthrough of password-locked models, where a capability is hidden behind a secret phrase so elicitation methods can be graded against a known ceiling; and the paper on whether models can be built to resist reinforcement learning. About 4.25 hours.
 - Message your accountability buddy today, so you both know the message reaches you, and send them the plan you made in Room 4.
