@@ -8,7 +8,7 @@ authors:
   - Louis Jaburi (EleutherAI)
   - Julian Schulz (Meridian Research)
 source_url: https://iliad-intensive.org/safety/steganography/
-upstream_commit: 'f56fd72df9b0046aabc5123f84123a7a636fd6fc'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "steganography#15-summary-backdoor-via-random-relu-measurements"
 upstream_fingerprint: "GZdgyq8xJ/1277/1/0GLV0GkS0Lhn0Zn10a9L0bD30i4Z0oCx19aD1B3d1Qm01SXc1jpW250a27De2AD42Lvg2NhB2O282ZKv2rWJ3CiR3Dpa3NEz3OrN3bU83dt83sIG3y1Q41IF422r4244"
 synced_from:
@@ -81,6 +81,7 @@ After applying ReLU and averaging over many features, this raises the model's sc
 The distribution of the mean ReLU activations of regular samples and backdoored samples. The backdoored samples have larger expected activation because the secret sparse direction increases the variance of the Gaussian measurements. As the number $$n$$ of ReLU measurements grows, both empirical averages concentrate around their means at scale $$1/\sqrt{n}$$. If the threshold $$\tau$$ still classifies a fixed fraction of regular samples as positive, then $$\tau$$ must remain close to $$\mu_{\mathrm{reg}}=1/\sqrt{2\pi}$$, and almost all backdoored samples lie above the threshold.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 15.1.** We will now show that as the number of random ReLU measurements increases, almost all backdoored samples lie above the threshold.
 
 **(a)** **Backdoor leads to larger Variance:** Assume $$\|x\|_{2}=\|s\|_{2}=1$$ and $$\langle x,s\rangle=0$$. Let $$g \sim \mathcal{N}(0,I_{d}+\theta ss^{\top})$$, and $$x' = \sqrt{1-\alpha^{2}}x+\alpha s$$. Show that
@@ -171,6 +172,7 @@ Given the results of the exercise so far, argue that you that whichever threshol
 
 1. Classify all normal samples as $$\texttt{0}$$, making the classifier meaningless
 2. Classify all backdoored samples as $$\texttt{1}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
