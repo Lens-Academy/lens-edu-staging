@@ -85,13 +85,14 @@ You do not need to answer the questions.
 
 **Teams:**
 
-| Team index | Members | Case index |
+| {fill=#efefef} **Team index** | {fill=#efefef} **Members** | {fill=#efefef} **Case index** |
 |---|---|---|
 | T1 | | |
 | T2 | | |
 | T3 | | |
 
-**Important:** the case texts are in the [Cases](<#tab:Cases>) tab, and each team's answer table is in its own tab: [Team 1](<#tab:Team 1>), [Team 2](<#tab:Team 2>), [Team 3](<#tab:Team 3>).
+| {fill=#fff2cc} **Important:** the case texts are in the [Cases](<#tab:Cases>) tab, and each team's answer table is in its own tab: [Team 1](<#tab:Team 1>), [Team 2](<#tab:Team 2>), [Team 3](<#tab:Team 3>). |
+|---|
 
 ### [1:00-1:10] BREAK
 
