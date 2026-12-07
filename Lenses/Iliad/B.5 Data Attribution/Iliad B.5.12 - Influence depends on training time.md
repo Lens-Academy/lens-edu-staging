@@ -4,7 +4,7 @@ title: "B.5.12 Influence depends on training time"
 tldr: "Exercise 4.3 on a two-layer deep linear network: how a training example's influence changes over training time, when it peaks, and when its sign flips. Ends with an unfinished practical considerations section."
 summary_for_tutor: "Sections 4.4 and 5 of Iliad worksheet B.5 Data Attribution: the stagewise dynamics of a two-layer linear network, analytic influence of perturbing example z_p, Exercise 4.3 (a)-(c) with collapsed solution (three sources of influence, when influence peaks near each mode's transition time, sign flips with d = 2 and s_1 much larger than s_2), remarks on the general singular basis and the developmental view of Lee et al. 2025. Section 5 Practical Considerations and Open Problems reads only 'Under construction'. Let the student attempt each exercise before revealing or paraphrasing a solution."
 source_url: https://iliad-intensive.org/learning/data-attribution/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 authors:
   - Louis Jaburi
 upstream_key: "data-attribution#44-exercise-influence-depends-on-training-time"
@@ -21,6 +21,7 @@ content::
 The previous sections analyzed unrolling's asymptotics in the converged limit. But the whole point of unrolling is that the training *path* matters. The following exercise makes this concrete in a setting where the influence function admits a closed form at every point during training: a two-layer deep linear network (DLN), the same class of models from the SLT lecture day. The setup and analytic formula follow Lee et al. 2025.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.3 (Stagewise influence in a deep linear network).** A two-layer linear network $$f_{W}(x) = W_{2} W_{1} x$$ with $$W_{1}, W_{2} \in {\mathbb{R}}^{d\times d}$$ is trained on $$\{(x_{i},y_{i})\}_{i=1}^{n}$$ with squared loss. Assume whitened inputs ($$\tfrac{1}{n}\sum_{i} x_{i} x_{i}^{\top} = I$$) and, for simplicity, that the input–output cross-covariance $$\Sigma_{xy}= \tfrac{1}{n}\sum_{i} x_{i} y_{i}^{\top}$$ is already diagonal with entries $$s_{1} > s_{2} > \cdots > s_{d} > 0$$.[^5]
 
 **Dynamics.**  Under gradient flow with small balanced initialization, the network's modes evolve independently. The effective weight matrix at time $$t$$ is $$W(t) = \mathrm{diag}(\mathcal{G}_{1}(t),\dots,\mathcal{G}_{d}(t))$$, where each mode strength follows
@@ -63,6 +64,7 @@ $$
 *Hint:* Consider the limits $$t \ll t_{k}^{*}$$ (mode not yet learning, $$\mathcal{G}_{k} \approx \mathcal{G}_{k}(0)$$) and $$t \gg t_{k}^{*}$$ (mode saturated, $$\mathcal{G}_{k} \approx s_{k}$$). In both cases, how sensitive is $$\mathcal{G}_{k}$$ to a small change in $$s_{k}$$?
 
 **(c)** **(Sign flips.)** Consider $$d = 2$$ with $$s_{1} \gg s_{2}$$: mode 1 captures a coarse distinction ("animal vs. plant") and mode 2 a fine distinction ("dog vs. cat" within animals). A dog example $$z_{\mathrm{dog}}$$ and a cat example $$z_{\mathrm{cat}}$$ share the same mode-1 coordinate but have opposite mode-2 coordinates: $$(x_{\mathrm{dog}})_{2} = +(x_{\mathrm{cat}})_{2}$$. Using (40), argue that the influence of $$z_{\mathrm{dog}}$$ on a cat test loss can change sign during training: positive while mode 1 is being learned (shared structure), negative after mode 2 is learned (competing structure). At what time is the sign flip sharpest?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

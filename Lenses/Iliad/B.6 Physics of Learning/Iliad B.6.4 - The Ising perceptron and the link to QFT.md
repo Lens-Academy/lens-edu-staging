@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#26-the-ising-perceptron-a-first-order-transition-in-learning"
 upstream_fingerprint: "HTmLeTc7X/2486/1/014T01rC03IX04Pm04VA06ri09sX0B7b0DlY0Hae0JHZ0Qnu0RW40T980TGm0TpS0XOM0awn0blM0dJ00eEt0eJ60f3H0fJF0h5L0iuf0jFZ0m180mBn0mQK0nXf0o96"
 synced_from:
@@ -44,6 +44,7 @@ $$
 the number of examples per parameter, is the control parameter of the problem.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.3 (★) (The Ising perceptron).** **(a)** *The order parameter is a magnetization.* Define the *overlap* $$R(\theta) = \frac{1}{N}\theta\cdot\theta^{*}\in[-1,1]$$ and the alignment variables $$s_{i} := \theta_{i}\theta_{i}^{*}\in\{\pm1\}$$. Show that $$R = \frac{1}{N}\sum_{i} s_{i}$$: the overlap *is* the magnetization of the spins $$s_{i}$$. Learning the teacher means magnetizing them to $$R=1$$.
 
 **(b)** *Generalization error.* Show that a student at overlap $$R$$ misclassifies a fresh Gaussian input with probability
@@ -95,6 +96,7 @@ This is the exact analogue of the magnet's (2.25): an entropy term counting stat
 | jump in $${\mathbb{E}}(m)$$ as a function of $$B$$ | ? |
 
 Also articulate one structural *difference*: in the magnet the two competing minima are symmetry partners; what are they here, and which ingredient of (c) made a sharp transition possible at all? (What would change for spherical weights $$\theta\in{\mathbb{R}}^{N}$$, $$|\theta|^{2} = N$$, where the slice at overlap $$R$$ has volume $$\propto(1-R^{2})^{N/2}$$? Appendix A.3 works this case out.)
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

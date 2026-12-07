@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#24-a-physics-example-the-ising-model"
 upstream_fingerprint: "rrrXZ0lUL/3145/1/05TP0BIn0BoY0Exd0G2G0GkS0LOc0LYs0MXu0S4C0TfJ0VHi0XRh0ZYg0dHa0dh90fle0g9X0kaI0t5t0uZe0uo40wRJ0wVK0xaQ0zQM105b11cl14fx1Fr01Gpb1QHM"
 synced_from:
@@ -150,6 +150,7 @@ The second-order transition of the mean-field Ising model at $$B=0$$. Left: the 
 *Back to learning.* In the Bayesian model of Section 2.1, the natural control parameter is $$n\beta$$, the amount of data or training. The Ising analogue is sweeping $$\beta$$ at fixed $$B=0$$, which sees the second-order transition. First-order transitions in learning arise when two qualitatively different families of solutions compete, one entropically favored and one favored by the data; the Ising perceptron of Section 2.6 is the cleanest example. Before turning to it, the following exercise establishes what *every* first-order transition looks like at finite $$N$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.2 (★) (Anatomy of a first-order transition).** Consider any system whose partition function has the form $$Z(B) = \int d\theta\, e^{-N E(\theta,B)}$$, depending on *some* hyperparameter $$B$$. Here $$B$$ could be the inverse temperature, an external field, or the load $$\alpha$$ of Section 2.6; we have absorbed $$\beta$$ into $$E$$ to keep the setup general. Suppose that $$E(\theta,B)$$ has exactly two isolated minima, at $$\theta_{1}$$ and $$\theta_{2}$$. Then at large $$N$$ the integral is dominated by two competing phases. Letting $$U_{1},U_{2}$$ be small neighborhoods of $$\theta_{1},\theta_{2}$$,
 
 $$
@@ -189,6 +190,7 @@ $$
 Sketch this curve. Near $$B_{c}$$, where $$p_{1}p_{2}\approx\frac{1}{4}$$, the first term is a peak of height $$\sim N(\Delta\varphi')^{2}/4$$ and width $$\sim 1/(N\Delta\varphi')$$, which converges to a delta function as $$N\to\infty$$. Show also that when $${{\mathcal O}}(\theta) = \partial_{B}E(\theta,B)$$ does not depend on $$B$$, $$-\partial_{B}^{2}\varphi = N\,\mathrm{Var}({{\mathcal O}})\geq 0$$. (For $$B=\beta$$ this is the heat capacity; for the Ising field it is the susceptibility.)
 
 **(d)** *Plot it.* Take the minimal model $$\varphi_{1}(B) = a\,(B-B_{c})$$, $$\varphi_{2} = 0$$ and plot $$\varphi$$, $$\partial_{B}\varphi$$, and $$-\partial_{B}^{2}\varphi$$ for a few values of $$N$$. (Use a numerically stable $$\log(e^{x}+e^{y})$$.) Watching the peak grow with $$N$$ rather than saturate is the standard diagnostic separating a true transition from a smooth crossover.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

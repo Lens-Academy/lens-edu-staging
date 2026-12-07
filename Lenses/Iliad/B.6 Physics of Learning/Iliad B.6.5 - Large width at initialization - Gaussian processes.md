@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#3-large-width-at-initialization-the-gaussian-process-limit"
 upstream_fingerprint: "ei7OS9CWgciYHde/1805/1/08Bt0D3s0DVL0DxQ0JcY0Lps0Pco0XyW0anu0d7r0fl10g9X0lss0mBn0vWb11KF14T416aU17bN18mq1Ab41GQK1Gzb1IB11S0q1SWU1UVl1XtY1Xw41bh41e671fIk"
 synced_from:
@@ -138,7 +138,9 @@ $$
 The sum is over partitions of $$\{1,...,p\}$$ into pairs, and vanishes if $$p$$ is odd. Eqn. (3.14) is called Wick's Theorem in QFT, Isserlis's Theorem in probability (and it's correct, despite the non-rigorous derivation here).
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1 (Wick's theorem).** If you haven't seen this before, derive (3.12) by completing the square in (3.11), and then derive (3.14) by differentiating. Check the first two cases explicitly: $${\mathbb{E}}[f(x^{1})f(x^{2})] = K(x^{1},x^{2})$$, and $${\mathbb{E}}[f(x^{1})f(x^{2})f(x^{3})f(x^{4})] = K^{12}K^{34}+K^{13}K^{24}+K^{14}K^{23}$$ (with $$K^{ij}=K(x^{i},x^{j})$$). How many terms appear at $$p=6$$?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

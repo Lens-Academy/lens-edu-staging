@@ -4,7 +4,7 @@ title: "B.5.11 From unrolling to influence functions"
 tldr: "Long Exercise 4.2: show that unrolling with an interpolated loss converges to the influence function, first for full-batch gradient descent and then for SGD, including the null-space behaviour."
 summary_for_tutor: "Section 4.3 of Iliad worksheet B.5 Data Attribution: Exercise 4.2 (a)-(c) with collapsed solution. (a) the response recursion with J_t, (b) the full-batch GD warm-up, (c) SGD with decaying learning rate, where part i shows the equilibrium is r_IF = H^+ grad L(w*, z_k) and part ii shows the null-space component grows linearly. Let the student attempt each exercise before revealing or paraphrasing a solution."
 source_url: https://iliad-intensive.org/learning/data-attribution/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 authors:
   - Louis Jaburi
 upstream_key: "data-attribution#43-long-exercise-from-unrolling-to-influence-functions"
@@ -21,6 +21,7 @@ content::
 The unrolling formula (20) and the influence function (6) appear to be very different objects: one is a sum over training steps of Jacobian-propagated gradients, the other is a single inverse-Hessian-times-gradient computation at the endpoint. The following exercise shows that, in the right limit, unrolling converges to the classical influence function. The key observation, due to Mlodozeniec et al. 2025, is that the joint process $$(w_{t}, r_{t})$$, where $$r_{t} := \partial w_{t}/\partial\varepsilon\big|_{\varepsilon=0}$$ is the unrolling response, forms a *Markov chain*, and its limiting behavior can be analyzed with standard stochastic-approximation tools. This yields a convergence result that requires only that SGD reaches a local minimum, *not* that the loss is convex.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.2 (Convergence of unrolling to influence functions).** Consider the SGD update with an interpolated loss that downweights example $$z_{k}$$ by $$\varepsilon$$:
 
 $$
@@ -58,6 +59,7 @@ $$
 **ii.** Show that the component of $$r(t)$$ in the *null space* of $$H$$ grows linearly: if $$P_{0}$$ is the projector onto $$\ker(H)$$, then $$P_{0}\,r(t) = P_{0}\,r(0) + t\,P_{0}\nabla_{w} L(w^{*},z_{k})$$. Why does this component not converge? Under what condition on $$\nabla_{w} L(w^{*},z_{k})$$ does this runaway term vanish?
 
 The full result (Mlodozeniec et al. 2025, Theorem 2) is: on the set of SGD trajectories that converge to a local minimum, $$r_{t} \to r_{\mathrm{IF}}+ r_{\mathrm{NS}}$$ almost surely, where $$r_{\mathrm{NS}}\in \ker(H)$$. The influence function is the limiting response, up to a component in the flat directions of the loss.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

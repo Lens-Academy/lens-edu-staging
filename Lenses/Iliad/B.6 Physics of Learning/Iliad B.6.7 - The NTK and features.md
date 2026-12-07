@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#4-the-ntk-and-large-width-during-training"
 upstream_fingerprint: "OW1Lxjbvtvjz3d4/1346/1/08hP0HOZ0Hnb0RgQ0ezw0g9X0gAr0o5i0oUs0qn30udb0yzi0zvY13mW16C31C3x1Dk31F8w1VS21hHa1iss1s941tEl22cW24ZH29Cd29Sz2Umq2ZPf2q6J2tYR383I"
 synced_from:
@@ -118,7 +118,9 @@ $$
 $$
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.1 (The NTK from the chain rule).** Derive the flow equation (4.10) for the function values $$f^{\mu}$$ directly, using only the chain rule — no geometry required. (The geometric derivation explains *why* an object like $$\Theta^{\mu\nu}$$ had to appear; the chain rule shows it appears in three lines.)
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -134,6 +136,7 @@ using in the middle step that $${{\mathcal L}}$$ depends on $$\theta$$ only thro
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.2 (How fast does the kernel move?).** Show that the time derivative of the NTK satisfies
 
 $$
@@ -141,6 +144,7 @@ $$
 $$
 
 where $$\nabla_{\theta}^{2} f^{\nu} = \nabla_{\theta}^{2} f_{\theta}(x^{\nu})$$ is the Hessian. Bounding the Hessian ultimately leads to the constant-NTK theorem in Section 4.3 below.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

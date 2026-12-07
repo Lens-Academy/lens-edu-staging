@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#44-lazy-learning"
 upstream_fingerprint: "4JVMMPC2uj4U/971/1/03l507Xo0Q5u0TfJ0XoC0zw018mq1Thc1qpW1ywb23tv288L29v12BGc2Cv52Nap2ZPf2iQi2p1s2p8d318431LA32vm3C3w3Rc13UOI3W7B3gnb3iG540fx4Gly4MwW"
 synced_from:
@@ -36,6 +36,7 @@ $$
 Each feature is learned at a characteristic timescale $$t_{\mu} \approx 1/(\eta\, s_{\mu}^{2})$$ .
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.3 (Lazy predictions on test points).** Derive that on an arbitrary test point $$x$$, not necessarily part of the training data,
 
 $$
@@ -43,6 +44,7 @@ f_{\theta(t)}(x) = f_{\theta_0}(x) - \Theta(x,x^{\mu}) \Theta^{-1}_{\mu\nu}(1\!\
 $$
 
 where $$\Theta(x,x^{\mu}) = \nabla_{\theta} f(x)\cdot \nabla_{\theta} f(x^{\mu})$$ is the NTK for a test-train pair (which remains constant during training, just like the train-train NTK $$\Theta^{\mu\nu}$$).
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -90,6 +92,7 @@ All this breaks down if
 Both $$L$$ and $$n$$ large are interesting cases for modern neural networks!
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.4 (★) (Numerics: the lazy network (lab)).** This lab, and its continuation in Exercise 5.3, trains one small network in both the fan-in and the mean-field normalization and tests the claims of Sections 4 and 5 numerically. The setup runs in seconds, in about sixty lines of NumPy; reproduce it, then modify it.
 
 *The starter model.* Inputs are one-dimensional: $$n=30$$ equispaced training points $$x^{\mu}\in[-2,2]$$, with targets from a two-neuron teacher, $$y(x) = 2\tanh(3x) - \frac{3}{2}\tanh(x)$$. The student is a one-hidden-layer $$\tanh$$ network
@@ -113,6 +116,7 @@ $$
 **(d)** *Mode by mode.* Diagonalize $$\Theta_{0}$$ and plot $$|(U^{T}\Delta)_{k}(t)|$$ on a semilog axis for a few $$k$$: straight lines with slopes $$-\eta s_{k}^{2}$$, the features being learned at $$t_{k} = 1/(\eta s_{k}^{2})$$, largest eigenvalue first, as in (4.35). Compare with the Bayesian version, Exercise 4.5(b).
 
 **(e)** *Prediction.* Compare the trained function on fresh test points with the frozen-kernel prediction (4.36).
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

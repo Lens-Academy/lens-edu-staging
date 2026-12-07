@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#34-the-nngp-correspondence"
 upstream_fingerprint: "dStaMnowtNAHT6t1aq/2435/1/01Zl02oT04bG07qI08M50Ajg0C3q0HAK0J5q0LOc0MsV0NPZ0NvJ0T980Tqf0Y2A0af50g4V0g9X0iBI0k4X0lQO0sHR0t5t0txr0xut1Exc1GEZ1J6Y1Ot41SWU1UK5"
 synced_from:
@@ -102,6 +102,7 @@ Iterating either formula through the layers gives the exact infinite-width kerne
 [^2]: For transformers, the limit analogous to "large width" that leads to a Gaussian process is a large number of attention heads.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.2 (The NNGP correspondence, empirically (lab)).** Fix two unit-norm inputs $$x, x'\in{\mathbb{R}}^{d}$$ with, say, $$d=8$$ and $$x\cdot x' = 0.5$$. For widths $$N \in \{3, 30, 300\}$$, sample $$M = 10^{4}$$ independent initializations of the one-hidden-layer erf network $$f(x) = \frac{1}{\sqrt{N}}\sum_{i=1}^{N} c_{i}\, \mathrm{erf}\big(a_{i}\cdot x/\sqrt{d}\big)$$ with $$c_{i}, a_{ij}\sim{{\mathcal N}}(0,1)$$ (that is, $$\sigma_{w} = 1$$).
 
 **(a)** Make a histogram of the values $$f(x)$$ across the ensemble, and overlay the Gaussian density with the variance $$\bar K^{(2)}(x,x)$$ predicted by (3.32); watch the visibly non-Gaussian $$N=3$$ histogram converge.
@@ -109,6 +110,7 @@ Iterating either formula through the layers gives the exact infinite-width kerne
 **(b)** Make a scatter plot of the pairs $$\big(f(x), f(x')\big)$$ and compare the sample $$2\times2$$ covariance with the predicted kernel matrix.
 
 **(c)** For each initialization, record the stochastic kernel $$K^{(2)}$$ of (3.26), and verify that its variance across initializations decays like $$1/N$$ (that's the mechanism by which the kernel becomes deterministic).
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -230,7 +232,9 @@ The lesson once again is
 - $$N,L\to\infty$$, $$L/N$$ large: chaotic and untrainable.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.3 (★) (Depth-to-width ratios in the wild).** Look up the depth $$L$$ (number of transformer blocks) and the width $$N$$ (model/embedding dimension) for a few families of open-weight language models — *e.g.* GPT-2, the Llama family, the Qwen family — and compute $$L/N$$ for each. How much does the ratio vary across families, across sizes within a family, and across the years? Is everyone training in the "controlled correlations" window?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

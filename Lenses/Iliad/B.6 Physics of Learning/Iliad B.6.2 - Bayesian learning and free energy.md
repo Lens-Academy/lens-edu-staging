@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#2-statistical-mechanics-of-learning"
 upstream_fingerprint: "BujtHkdcH5WNfhy/2608/1/01LK04jg06ri0Aga0DUX0DcB0FzV0G2G0LRE0NRJ0QvX0SHk0SfS0Xf10dJ00eJ60f2I0fcC0fdM0g9X0itK0iuf0kDw0lJU0p2p0qn30uZe0udb0wbV0zQM156Z15JJ"
 synced_from:
@@ -175,6 +175,7 @@ We will meet these derivatives again shortly: discontinuities in them are how ph
 [^1]: A physicist's free energy is $$-\beta^{-1}\log Z$$; we absorb the factor of $$\beta$$ throughout, so that $$F$$ is dimensionless.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.1 (★) (Partition functions, sources, and cumulants).** Take a Boltzmann distribution $$p_{\beta}(\theta)\propto e^{-\beta E(\theta)}$$, an observable $${{\mathcal O}}(\theta)$$, and the sourced partition function $$Z(\beta,J) = \int d\theta\, e^{-\beta E(\theta)+J{{\mathcal O}}(\theta)}$$, with $$F = -\log Z$$. All expectations are in $$p_{\beta}$$, that is, at $$J=0$$.
 
 **(a)** Show that $${\mathbb{E}}({{\mathcal O}}) = -\partial_{J}F|_{J=0}$$ and $$\mathrm{Var}({{\mathcal O}}) = -\partial_{J}^{2}F|_{J=0}$$.
@@ -184,6 +185,7 @@ We will meet these derivatives again shortly: discontinuities in them are how ph
 **(c)** Show that for a Gaussian $${{\mathcal O}}$$, $$\log Z(J)$$ is exactly quadratic in $$J$$, so that all cumulants with $$p\geq 3$$ vanish. Compute $$\kappa_{4}$$ in terms of centered moments and check that it is *not* the fourth centered moment. (Moral: cumulants measure the failure of higher moments to be determined by lower ones in the Gaussian pattern.)
 
 **(d)** Verify (2.16).
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
