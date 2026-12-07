@@ -70,7 +70,7 @@ Could you sum up the "AI as normal technology" view in a way its authors would a
 
 - [[../Lenses/narayanan-a-guide-to-understanding-ai-as-normal-technology|A Guide to AI as Normal Technology]]
 
-{++{"author":"Steven","timestamp":1796676799032}@@The guide describes some points on which the authors disagree with the authors of AI 2027. ++}The guide also says where its authors part ways with the authors of AI 2027. In the next lens, both sets of authors list eleven points they agree on, from "before strong AGI, AI is a normal technology" to keeping AI out of critical systems. Under each point, they say where they still differ.
+{++{"author":"Steven","timestamp":1796676799032}@@The guide describes some points on which the authors disagree with the authors of AI 2027. But they also agree on many points++}The guide also says where its authors part ways with the authors of AI 2027. In the next lens, both sets of authors list eleven points they agree on, from "before strong AGI, AI is a normal technology" to keeping AI out of critical systems. Under each point, they say where they still differ.
 
 - [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common Ground between AI 2027 and AI as Normal Technology]]
 
