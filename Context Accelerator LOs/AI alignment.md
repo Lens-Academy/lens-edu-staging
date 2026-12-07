@@ -45,7 +45,7 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 - [[../_deprecated/Context Accelerator LOs/Agents and goals]]
 
 ## Lenses
-{++{"author":"Steven","timestamp":1796674358716}@@When an AI system fails to do the intended task, it can be because it lacks competence, or because it competently pursues the wrong goal. Alignmen++}An AI system can fail because it cannot do a task, or because it competently pursues the wrong goal. Alignment is about the second kind of failure. Start with the next lens: Paul Christiano defines an aligned AI as one that tries to do what its operator wants. He explains why more knowledge or ability makes an AI a better assistant, but not a more aligned one.
+{++{"author":"Steven","timestamp":1796674358716}@@When an AI system fails to do the intended task, it can be because it lacks competence, or because it competently pursues the wrong goal. Misalignment is the second kind of failure.++}An AI system can fail because it cannot do a task, or because it competently pursues the wrong goal. Alignment is about the second kind of failure. Start with the next lens: Paul Christiano defines an aligned AI as one that tries to do what its operator wants. He explains why more knowledge or ability makes an AI a better assistant, but not a more aligned one.
 
 - [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
