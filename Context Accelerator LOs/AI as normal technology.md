@@ -66,11 +66,11 @@ Could you sum up the "AI as normal technology" view in a way its authors would a
 - [[Takeoff and intelligence explosion]]
 
 ## Lenses
-{++{"author":"Steven","timestamp":1796676171491}@@Start with the first four sections of the guide below, written by Arvind Narayanan and Sayash Kapoor, the main advocates of the AI as normal technology view. They make the core argument that AI's impacts come from AI being gradually deployed.  ++}Arvind Narayanan and Sayash Kapoor argue that AI is a normal technology: its impact comes with deployment, not development, so its effects are gradual even if capabilities race ahead. Start with the next lens: their guide to the idea. Read the first four sections. They state the core claim and correct the common misreadings: "normal" doesn't mean mundane or skeptical.
+{++{"author":"Steven","timestamp":1796676171491}@@Start with the first four sections of the guide below, written by Arvind Narayanan and Sayash Kapoor, the main advocates of the AI as normal technology view. They make the core argument that AI's impacts come from AI being gradually deployed, and clarify that they don't mean AI is unimportant or predictable. ++}{--{"author":"Steven","timestamp":1796676740352}@@Arvind Narayanan and Sayash Kapoor argue that AI is a normal technology: its impact comes with deployment, not development, so its effects are gradual even if capabilities race ahead. Start with the next lens: their guide to the idea. Read the first four sections. They state the core claim and correct the common misreadings: "normal" doesn't mean mundane or skeptical.--}
 
 - [[../Lenses/narayanan-a-guide-to-understanding-ai-as-normal-technology|A Guide to AI as Normal Technology]]
 
-The guide also says where its authors part ways with the authors of AI 2027. In the next lens, both sets of authors list eleven points they agree on, from "before strong AGI, AI is a normal technology" to keeping AI out of critical systems. Under each point, they say where they still differ.
+{++{"author":"Steven","timestamp":1796676799032}@@The guide describes same++}The guide also says where its authors part ways with the authors of AI 2027. In the next lens, both sets of authors list eleven points they agree on, from "before strong AGI, AI is a normal technology" to keeping AI out of critical systems. Under each point, they say where they still differ.
 
 - [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common Ground between AI 2027 and AI as Normal Technology]]
 
