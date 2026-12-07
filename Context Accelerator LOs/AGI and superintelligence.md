@@ -58,7 +58,7 @@ The next lens is a short glossary from AISafety.info. It gives the main terms an
 
 - [[../Lenses/aisafety-what-are-the-differences-between-agi-transformative-ai-and-superintelligence|What are the differences between AGI, transformative AI, and superintelligence? (AISafety.info)]]
 
-In the next lens, the AI Safety Atlas explains why "human-level at what?" has no single answer. It places AGI, transformative AI and superintelligence on two axes: capability and generality. Read it if more context would help.
+In the next lens, the AI Safety Atlas{++{"author":"Steven","timestamp":1796606714435}@@, an online textbook on AI safety, ++} explains why "human-level at what?" has no single answer. It places AGI, transformative AI and superintelligence on two axes: capability and generality. Read it if more context would help.
 
 - Optional: [[../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]
 
