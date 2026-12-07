@@ -58,7 +58,7 @@ For most of history, economic growth sped up. Some people argue that AI could ma
 
 - [[../Lenses/giving-report-on-whether-ai-could-drive-explosive-economic-growth|Report on whether AI could drive explosive economic growth (Open Philanthropy)]]
 
-In the next lens, economist Tyler Cowen makes the case against in nine short points: Baumol's cost disease, weakest-link bottlenecks, slow diffusion and a century of steady growth. He ends with a guess of about half a point of extra growth a year.
+In the next lens, economist Tyler Cowen makes the case against{++{"author":"Steven","timestamp":1796684218301}@@ explosive growth++} in nine short points: Baumol's cost disease, weakest-link bottlenecks, slow diffusion and a century of steady growth. He ends with a guess of about half a point of extra growth a year.
 
 - [[../Lenses/cowen-why-i-think-ai-take-off-is-relatively-slow|Why I think AI take-off is relatively slow (Marginal Revolution)]]
 
