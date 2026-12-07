@@ -154,7 +154,7 @@ Before you leave (your facilitator will talk through these):
 
 - This is the last meeting of Compute Verification 2, so there is no next unit to read.
 - The Compute Verification Capstone is a separate course that follows this one: one taught unit on judging any verification mechanism's feasibility, then four units on one piece of real technical AI governance work. Watch Discord for details on joining.
-- After the meeting there is a short survey. Your navigator will point you at it.
+- After the meeting there is a short survey. Your facilitator will point you at it.
 - Found something unclear, wrong, or missing? Tell us on the Unit 10 and course feedback page.
 
 
