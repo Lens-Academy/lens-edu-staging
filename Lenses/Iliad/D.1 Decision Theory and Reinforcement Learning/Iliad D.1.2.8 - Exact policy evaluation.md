@@ -7,7 +7,7 @@ authors:
   - Leon Lang (Iliad)
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/reinforcement-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "reinforcement-learning#7-exact-policy-evaluation"
 upstream_fingerprint: "MXu3wdARF8aX/584/1/0WIO0ZVq0ijq0txr105b15hC1DUF1cYU1dms24ZH2Skw2VkY2lg52lyc2yYc38jT3UPI3nEH3p5e3wmV47wx4MrG4QiO4jgI5g4K5jqh66zG6Gtl6Gvb6Wki6dM46dad"
 synced_from:
@@ -49,6 +49,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.1.** Starting from the Bellman equation (Exercise 1.1) applied to a deterministic policy $$\pi$$, show that
 <callout title="Note" tone="blue">
 
@@ -66,6 +67,7 @@ assuming $$\mathbf{I}- \gamma\, \mathbf{P}^{\pi}$$ is invertible (which we prove
 Specialize the Bellman equation to a deterministic policy and write the resulting system of $$|{\mathcal{S}}|$$ equations in matrix-vector form.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -93,6 +95,7 @@ Assuming $$\mathbf{I}- \gamma\, \mathbf{P}^{\pi}$$ is invertible, left-multiplyi
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.2.** Prove that $$\mathbf{I}- \gamma\, \mathbf{P}^{\pi}$$ is invertible for any deterministic policy $$\pi$$ and any $$\gamma \in (0, 1)$$.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -100,6 +103,7 @@ Assuming $$\mathbf{I}- \gamma\, \mathbf{P}^{\pi}$$ is invertible, left-multiplyi
 Apply Fact 7.2.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

@@ -7,7 +7,7 @@ authors:
   - David Quarel (ARENA)
   - Leon Lang (Iliad)
 source_url: https://iliad-intensive.org/agency/solomonoff-induction/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "solomonoff-induction#1-the-mixture-is-a-predictor"
 upstream_fingerprint: "QhU0gvK79aFeLPE/969/1/0ESb0QX80VI20rDA10d11Ewn1HJi1QXz1Rr11bMU1bTX2kkb2tYR34lB3Dpa3OrN3jQv3wmV40fx4bCZ58Lt5FzY5P9n5QvD5SBv5T0y5TY45dpc5u8W61sB6EZm6EnC"
 synced_from:
@@ -64,11 +64,13 @@ Here $$w(\nu \mid x_{<t})$$ is the *posterior* belief in $$\nu$$ after observing
 The mixture $$\xi$$ is defined as a sum of *joint* probabilities. To use it as a predictor we need its one-step conditional $$\xi(x_{t} \mid x_{<t})$$, and we need to know it is a genuine probability distribution (so that, later, Pinsker's inequality applies to it).
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.1 (Generalized chain rule) [05].** The two-term chain rule baked into Definition 1.1 extends to arbitrary contiguous blocks. Show that for any $$1 \leq p \leq q \leq r$$ and any history $$x_{<p}$$ with $$\nu(x_{<p}) > 0$$,
 
 $$
 \nu(x_{p:r}\mid x_{<p}) ~=~ \nu(x_{p:q}\mid x_{<p}) \cdot \nu(x_{q+1:r}\mid x_{<p}\, x_{p:q}).
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -88,6 +90,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.2 (Mixture is a predictor) [10].** Starting from $$\xi(x_{1:t}) = \sum_{\nu \in {\mathcal{M}}}w_{\nu}\, \nu(x_{1:t})$$, show that
 
 $$
@@ -101,6 +104,7 @@ and conclude that $$\sum_{x_t \in \mathbb{B}}\xi(x_{t} \mid x_{<t}) = 1$$, i.e. 
 Write $$\xi(x_{t} \mid x_{<t}) = \xi(x_{1:t}) / \xi(x_{<t})$$, expand the numerator, and use the chain rule $$\nu(x_{1:t}) = \nu(x_{<t})\, \nu(x_{t} \mid x_{<t})$$ (Definition 1.1). For the last part, note that the posterior weights sum to $$1$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -126,6 +130,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.3 (Posterior update) [10].** Show that the posterior weight $$w(\cdot \mid \cdot)$$ updates *multiplicatively* as new symbols arrive. For every $$x_{1:t}\in \mathbb{B}^{*}$$ with $$\xi(x_{1:t}) > 0$$,
 
 $$
@@ -133,6 +138,7 @@ w(\nu \mid x_{1:t}) ~=~ w(\nu \mid x_{<t}) \cdot \frac{\nu(x_{t} \mid x_{<t})}{\
 $$
 
 That is: the new posterior equals the old posterior, scaled by the **likelihood ratio** of how well $$\nu$$ predicted the just-observed symbol relative to the mixture's own prediction.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -154,6 +160,7 @@ Rearranging gives the claim.
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.4 (Multi-step posterior linearity) [10].** Exercise 1.2 showed that $$\xi$$'s one-step prediction $$\xi(x_{t} \mid x_{<t})$$ is the posterior-weighted average of the per-model one-step predictions. The same identity extends to predictions over a *whole future segment* $$x_{t:m}$$: for any $$t \leq m$$,
 
 $$
@@ -167,6 +174,7 @@ That is: the *same* posterior $$w(\nu \mid x_{<t})$$ governs $$\xi$$'s predictio
 Write $$\xi(x_{t:m}\mid x_{<t}) = \xi(x_{1:m}) / \xi(x_{<t})$$, expand the numerator using the mixture definition, and apply the generalized chain rule (Exercise 1.1 with $$p=1$$, $$q=t-1$$, $$r=m$$) to factor each $$\nu(x_{1:m}) = \nu(x_{<t})\,\nu(x_{t:m}\mid x_{<t})$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

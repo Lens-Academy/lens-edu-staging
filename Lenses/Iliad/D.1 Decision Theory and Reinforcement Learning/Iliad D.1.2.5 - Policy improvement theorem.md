@@ -7,7 +7,7 @@ authors:
   - Leon Lang (Iliad)
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/reinforcement-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "reinforcement-learning#4-policy-improvement-theorem"
 upstream_fingerprint: "Cru7hyEnRKFU/422/1/00pm0LUi0QMw0oCx0oSZ1tGO2QyX2RCt3QGX3mtd3sIG498k4B3y4jgI5Acx5Wvo5Z3T6EZm6Mu46OS36dlz7Dbp7oF38RZa8aT68upS9GuW9dYQ9hF89o2WADfeBPlO"
 synced_from:
@@ -32,7 +32,9 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.1.** In proving Exercise 3.7, we already saw that for all $$s \in {\mathcal{S}}$$, we have $$(\mathcal{B}V_{\pi})(s) \ge V_{\pi}(s)$$. When does equality hold for all states?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -48,6 +50,7 @@ where we used the Bellman equation in the last step. If equality holds at every 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.2.** Show that $$V_{\pi'}(s) \ge V_{\pi}(s)$$ for all $$s \in {\mathcal{S}}$$.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -55,6 +58,7 @@ where we used the Bellman equation in the last step. If equality holds at every 
 Show that $$\mathcal{B}_{\pi'}V_{\pi} \ge V_{\pi}$$ pointwise using Exercise 3.5, then iterate $$\mathcal{B}_{\pi'}$$ and take the limit.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -70,6 +74,7 @@ By Exercise 3.4, $$\mathcal{B}_{\pi'}^{n} V_{\pi} \to V_{\pi'}$$ as $$n \to \inf
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.3.** The **policy iteration** algorithm generates a sequence of policies $$\pi_{0}, \pi_{1}, \pi_{2}, \ldots$$ where each $$\pi_{k+1}$$ is the greedy policy with respect to $$V_{\pi_k}$$. Show that this sequence converges to an optimal policy $$\pi^{*}$$ in a finite number of steps.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -77,6 +82,7 @@ By Exercise 3.4, $$\mathcal{B}_{\pi'}^{n} V_{\pi} \to V_{\pi'}$$ as $$n \to \inf
 How many deterministic policies are there?
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

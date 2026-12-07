@@ -7,7 +7,7 @@ authors:
   - Leon Lang (Iliad)
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/reinforcement-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "reinforcement-learning#3-bellman-operators-and-the-existence-of-optimal-policies"
 upstream_fingerprint: "4s8SvJ7CP4B4yaTuFBRtP6LfKwvBMR/1173/1/00fJ06Lr0I7y0Inr0LnH0Osh0QMw0hyZ0oCx0oSZ11TE12wM1T8U1Z8D1ha5205q27aw29v12XrN2tYR2xwV3JbG3NNa3OrN3QBR3Z1L3hgj3mXi3o3a3pBP3wmV3zCQ"
 synced_from:
@@ -50,11 +50,13 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1.** Let $$f, g : {\mathcal{A}} \to \mathbb{R}$$ be real-valued functions on a finite set $${\mathcal{A}}$$. Prove that
 
 $$
 \left|\max_{a \in {\mathcal{A}}}f(a) - \max_{a \in {\mathcal{A}}}g(a)\right| \le \max_{a \in {\mathcal{A}}}|f(a) - g(a)|.
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -68,11 +70,13 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.2.** Using Exercise 3.1, prove that $$\mathcal{B}$$ is a **contraction mapping** with contraction factor $$\gamma$$, i.e. for all $$V, W \in \mathcal{V}$$,
 
 $$
 \|\mathcal{B}V - \mathcal{B}W\|_{\infty} \le \gamma\, \|V - W\|_{\infty}.
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -94,7 +98,9 @@ where the last step uses $$\sum_{s'}T(s' \mid s, a) = 1$$. Since this holds for 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.3.** Using Theorem 3.1, conclude that there exists a unique $$V^{*} \in \mathcal{V}$$ satisfying $$\mathcal{B}V^{*} = V^{*}$$, and that for any initial $$V_{0} \in \mathcal{V}$$, the iterates $$\mathcal{B}^{n} V_{0} \to V^{*}$$ as $$n \to \infty$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -104,6 +110,7 @@ The space $$(\mathcal{V}, \|\cdot\|_{\infty})$$ is a finite-dimensional normed v
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.4.** Show that for any policy $$\pi$$, the operator $$\mathcal{B}_{\pi} : \mathcal{V}\to \mathcal{V}$$ defined by
 <callout title="Note" tone="blue">
 
@@ -121,6 +128,7 @@ is also a contraction with factor $$\gamma$$. Conclude that $$V_{\pi}$$ is its u
 **Remark.** This shows that the numerical policy evaluation algorithm from the ARENA materials converges to the correct solution.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -138,6 +146,7 @@ By Theorem 3.1, $$\mathcal{B}_{\pi}$$ has a unique fixed point. By the Bellman e
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.5.** Let $$V \in \mathcal{V}$$ be any value function, and let $$\pi_{V}$$ be a greedy policy with respect to $$V$$, i.e.
 
 $$
@@ -145,6 +154,7 @@ $$
 $$
 
 Show that $$\mathcal{B}_{\pi_V}V = \mathcal{B}V$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -160,6 +170,7 @@ where the second equality holds because $$\pi_{V}(s)$$ selects a maximizing acti
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.6.** Define the **greedy policy** with respect to $$V^{*}$$ by $$\pi^{*} = \pi_{V^*}$$ as in the previous part. Show that $$V_{\pi^*}= V^{*}$$, i.e. the value function of $$\pi^{*}$$ equals the fixed point of $$\mathcal{B}$$.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -167,6 +178,7 @@ where the second equality holds because $$\pi_{V}(s)$$ selects a maximizing acti
 Show that $$V^{*}$$ satisfies the same fixed-point equation as $$V_{\pi^*}$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -176,6 +188,7 @@ We have $$\mathcal{B}_{\pi^*}V^{*} = \mathcal{B}V^{*} = V^{*}$$ by Exercise 3.5 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.7.** Conclude that $$\pi^{*}$$ is an **optimal policy**: for every policy $$\pi$$ and every state $$s \in {\mathcal{S}}$$,
 
 $$
@@ -187,6 +200,7 @@ $$
 Show that $$\mathcal{B}V_{\pi} \ge V_{\pi}$$ pointwise, then iterate and take the limit.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

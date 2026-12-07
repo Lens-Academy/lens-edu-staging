@@ -7,7 +7,7 @@ authors:
   - Leon Lang (Iliad)
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/reinforcement-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "reinforcement-learning#1-the-bellman-equation"
 upstream_fingerprint: "LlrHrTboy/658/1/0ckm0txr11TE1hgT1m6j1vVO2vLB38Hc3FD83wmV47Qy47wx4JYR4LVF4MrG4YTy4jgI6ECU6Gvb6opA6tEA79E37rDY80DS8NnR8kRA8mMX9KXlAKw2AQJoAuSxBeO7"
 synced_from:
@@ -48,6 +48,7 @@ The expectation averages the return over all future trajectories $$(a_{t}, s_{t+
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.1.** Prove the **Bellman equation**: for all $$s \in {\mathcal{S}}$$,
 <callout title="Note" tone="blue">
 
@@ -64,6 +65,7 @@ $$
 Condition on the first action and the first transition, then separate the immediate reward from the remaining return.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -105,11 +107,13 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.2.** **(a)** Express $$V_{\pi}(s)$$ in terms of $$Q_{\pi}$$.
 
 **(b)** Express $$Q_{\pi}(s,a)$$ in terms of $$V_{\pi}$$.
 
 **(c)** Using these relations, derive a recursive equation for $$Q_{\pi}$$ analogous to the Bellman equation above.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

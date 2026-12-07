@@ -7,7 +7,7 @@ authors:
   - Leon Lang (Iliad)
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/reinforcement-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "reinforcement-learning#2-an-example-mdp"
 upstream_fingerprint: "FHiZFPrcX/370/1/0mfI12Ww19a61CV31J6Y1MHV1Rlu1UD31hgT2Lh63UHc3wmV45ex4HOk4MrG4RNW4X1P4XvZ4jgI59EB5t3G6YlA7LLK7TpY87Zl8ghb8jHg8mMX8seC9GWJ9eToBVkZ"
 synced_from:
@@ -28,11 +28,13 @@ From $$s_{0}$$, action $$a_{L}$$ leads deterministically to $$s_{L}$$ with rewar
 Let $$\pi_{L}$$ denote the policy that always selects $$a_{L}$$, and $$\pi_{R}$$ the policy that always selects $$a_{R}$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.1.** Using the Bellman equation from Exercise 1.1, verify that
 
 $$
 V_{\pi_L}(s_{0}) = \frac{1}{1-\gamma^{2}}, \qquad V_{\pi_R}(s_{0}) = \frac{2\gamma}{1-\gamma^{2}}.
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -64,7 +66,9 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.2.** Determine the best action from state $$s_{0}$$ as a function of the discount factor $$\gamma \in (0, 1)$$. Show that the breakeven point is $$\gamma = \tfrac{1}{2}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

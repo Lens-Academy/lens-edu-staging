@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 8 'Conclusion' of worksheet D.1.1 (preferenc
 authors:
   - Fernando E. Rosas
 source_url: https://iliad-intensive.org/agency/preferences-to-rewards/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "preferences-to-rewards#open-ended-questions"
 upstream_fingerprint: "6GL5xROxS95T8aX/863/1/02QC03rZ05fU05fy0TPW0Xan0Zcb0bi00wHE0xsr14dM1AQz1CCm1Qj61UFJ1XLz1jO31mgh1xjy21N524ZH27b32CBN2GXV2I4a2Iu52Jkp2Kei2O1Z2Vqm2Y1G2aMt"
 synced_from:
@@ -19,7 +19,9 @@ content::
 \## Open-ended questions
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.1.** Do the results have any prescriptive or descriptive implications? What kinds of agents, with what kinds of preferences should we design? By default, what kind of agents should we expect to obtain via typical training processes?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -29,7 +31,9 @@ Discussion notes, not a unique answer. Prescriptively, the money-pump and domina
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.2.** Let's assume a superintelligence has preferences over trajectories. Are there weaker versions of the axioms that make it more plausible that these preferences are "safe for us" compared to preferences that lead to utilities or even rewards?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -39,7 +43,9 @@ Discussion notes. The natural candidates weaken one axiom at a time. Dropping *c
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.3.** More generally, are there interesting examples of preferences over trajectories that the students could analyse, that do or do not satisfy some of the axioms?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

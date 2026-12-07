@@ -7,7 +7,7 @@ authors:
   - Leon Lang (Iliad)
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/reinforcement-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "reinforcement-learning#5-bellman-convergence-rate"
 upstream_fingerprint: "IrALAgnFA7fKUh7ekjvcM/1032/1/0Opw0bQv0oSZ1VKB1bZ01ha5205q24ZH250B2VpN31xT33cY3AZU3VKJ3Wlz3hAd3jpq3khL3w743wmV40fx49Vd4B3y4Bww4de65Bnm5RZR5bNe5bpf5sE35uta60Zk"
 synced_from:
@@ -22,6 +22,7 @@ content::
 Exercise 3.3 showed that the iterates $$V_{n} := \mathcal{B}^{n} V_{0}$$ converge to $$V^{*}$$ for any starting $$V_{0} \in \mathcal{V}$$, but it did not tell us *how fast*, nor how to decide when to stop iterating. We derive some convergence rate bounds (Puterman 1994, Chapter 6).
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.1.** Show that for any initial $$V_{0} \in \mathcal{V}$$, the iterates $$V_{n} := \mathcal{B}^{n} V_{0}$$ satisfy
 
 $$
@@ -33,6 +34,7 @@ $$
 **Remark.** This bound is not useful as a stopping criterion in practice as it depends on the unknown $$V^{*}$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -48,6 +50,7 @@ Iterating $$n$$ times gives $$\|V_{n} - V^{*}\|_{\infty} \le \gamma^{n} \|V_{0} 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.2.** Show the **a priori bound**:
 
 $$
@@ -61,6 +64,7 @@ This bound uses only $$\|V_{1} - V_{0}\|_{\infty}$$ — a quantity computable af
 Write $$V^{*} - V_{n} = \sum_{k=n}^{\infty}(V_{k+1}- V_{k})$$ (valid since $$V_{k} \to V^{*}$$), and bound each term using the contraction of $$\mathcal{B}$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -80,6 +84,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.3.** Show the **a posteriori bound**: for $$n \ge 1$$,
 
 $$
@@ -91,6 +96,7 @@ $$
 Telescope from $$n$$ as in Exercise 5.2, but bound $$\|V_{k+1}- V_{k}\|_{\infty}$$ in terms of $$\|V_{n} - V_{n-1}\|_{\infty}$$ instead.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -128,6 +134,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.4.** Show that the a posteriori bound of Exercise 5.3 is always at least as tight as the a priori bound of Exercise 5.2: for all $$n \ge 1$$,
 
 $$
@@ -139,6 +146,7 @@ $$
 Bound $$\|V_{n} - V_{n-1}\|_{\infty}$$ by repeated application of the contraction.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -166,6 +174,7 @@ Both bounds from Exercise 5.3 and Exercise 5.2 upper-bound $$\|V_{n} - V^{*}\|_{
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.5.** Assume $$|R(s,a,s')| \le R_{\max}$$ for all $$s,a,s'$$. Show that if we initialize with $$V_{0} \equiv 0$$, then
 
 $$
@@ -173,6 +182,7 @@ $$
 $$
 
 This bound depends only on $$n$$, $$\gamma$$, and $$R_{\max}$$, so it can be evaluated before running a single iteration.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -192,7 +202,9 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.6.** Show that the bound of Exercise 5.5 is **tight**: exhibit an MDP in which $$\|V_{n} - V^{*}\|_{\infty} = \frac{\gamma^{n}}{1-\gamma}\, R_{\max}$$ for every $$n \ge 0$$ (with $$V_{0} \equiv 0$$).
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

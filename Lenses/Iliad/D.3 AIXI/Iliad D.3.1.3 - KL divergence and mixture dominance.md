@@ -7,7 +7,7 @@ authors:
   - David Quarel (ARENA)
   - Leon Lang (Iliad)
 source_url: https://iliad-intensive.org/agency/solomonoff-induction/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "solomonoff-induction#2-kl-divergence"
 upstream_fingerprint: "LCuzBB2b3byA/685/1/03TP0MdE0PTG0pfG0txr1Yij1mS62BZq2Jjc2NA52XGb2wWo30PP3Hyt4IR94WjH58vq5AGC5BBy5CeC5JRN5nbt5oBc61sB65yJ6EZm6Gvb6O0T6Zt86xRo6xhV7NAb"
 synced_from:
@@ -50,6 +50,7 @@ Proof in Appendix B.
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.1 (Telescoping KL) [10].** Show by induction on $$n$$ that for all environments $$\nu, \rho$$,
 
 $$
@@ -63,6 +64,7 @@ where on the right-hand side, the $$t=1$$ summand uses the conventions $$\nu(x_{
 For the induction step, factor $$\nu(x_{1:n}) = \nu(x_{<n})\,\nu(x_{n} \mid x_{<n})$$ (and likewise for $$\rho$$) inside the log; the log splits additively into two pieces matching $$D_{n-1}(\nu \parallel \rho)$$ and $$d_{n}(\nu \parallel \rho)$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -90,11 +92,13 @@ $$
 The mixture $$\xi$$ never assigns much less probability than any single environment weighted by its prior. This single inequality is the engine behind the cumulative bound of Section 4 below: dividing through gives $$\mu(x)/\xi(x) \leq 1/w_{\mu}$$, which is then fed into Pinsker and the chain rule in the proof of the main cumulative bound.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1 (Mixture dominance) [05].** Show that for every $$\nu \in {\mathcal{M}}$$ and every $$x \in \mathbb{B}^{*}$$,
 
 $$
 \xi(x) ~\geq~ w_{\nu} \cdot \nu(x).
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

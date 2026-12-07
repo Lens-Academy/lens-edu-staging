@@ -7,7 +7,7 @@ authors:
   - Leon Lang (Iliad)
   - David Quarel (ARENA)
 source_url: https://iliad-intensive.org/agency/reinforcement-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "reinforcement-learning#6-convergence-of-q-learning"
 upstream_fingerprint: "GhdQMZ7CPcEjXdEkb6yWDSrZuf5/2165/1/01Ur04gx04t30By00I7y0JWS0QMw0S5g0V0u0VrE0WDS0cVS0lU00lpL0mip0oSZ0rrK141L15iR15mw1ABO1B341MM91PSq1Tul1bZ01f6i1ha51xh5205q24ZH26NV"
 synced_from:
@@ -102,6 +102,7 @@ with $$Q_{t+1}(s,a) = Q_{t}(s,a)$$ for all $$(s,a) \neq (s_{t}, a_{t})$$. We wil
 Let $$\mathcal{Q}= \{Q : {\mathcal{S}} \times {\mathcal{A}} \to \mathbb{R}\}$$ denote the space of action-value functions, equipped with the sup-norm $$\|Q\|_{\infty} = \max_{s,a}|Q(s,a)|$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.1.** Overloading the notation from Definition 3.2, define the **Bellman optimality operator** on action-value functions, $$\mathcal{B}: \mathcal{Q}\to \mathcal{Q}$$, by
 <callout title="Note" tone="blue">
 
@@ -119,6 +120,7 @@ $$
 This is similar to the proof of Exercise 3.2.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -134,6 +136,7 @@ Taking the maximum over $$(s,a)$$ gives $$\|\mathcal{B}Q - \mathcal{B}Q'\|_{\inf
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.2.** Define $$Q^{*} \coloneqq Q_{\pi^*}$$, the action-value function of the optimal policy $$\pi^{*}$$ from Section 3. We now show Bellman optimality equations and their consequences.
 
 **(a)** Show that $$Q^{*}(s,a) = \sum_{s' \in {\mathcal{S}}}T(s' \mid s, a)\bigl[R(s,a,s') + \gamma\, V^{*}(s')\bigr]$$.
@@ -141,6 +144,7 @@ Taking the maximum over $$(s,a)$$ gives $$\|\mathcal{B}Q - \mathcal{B}Q'\|_{\inf
 **(b)** Show that $$V^{*}(s) = \max_{a \in {\mathcal{A}}}Q^{*}(s,a)$$.
 
 **(c)** Conclude that $$Q^{*}$$ is the unique fixed point of $$\mathcal{B}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -166,6 +170,7 @@ So $$Q^{*}$$ is a fixed point of $$\mathcal{B}$$. Uniqueness follows from Exerci
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.3.** Rewrite the Q-learning update in the form of Theorem 6.1:
 
 $$
@@ -173,6 +178,7 @@ x_{t+1}(i) = (1 - \alpha_{t}(i))\, x_{t}(i) + \alpha_{t}(i)\bigl[F(x_{t})(i) + w
 $$
 
 Specifically, identify the index set $$I$$, the mapping $$F$$, the iterates $$x_{t}$$, and the learning rates $$\alpha_{t}(i)$$. Then give an explicit expression for the noise $$w_{t}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -201,6 +207,7 @@ i.e. the difference between the sampled target (using the single transition $$s_
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.4.** Show that the noise satisfies $$\mathbb{E}[w_{t}(s,a) \mid \mathcal{F}_{t}] = 0$$ for all $$(s,a) \in {\mathcal{S}} \times {\mathcal{A}}$$, where $$\mathcal{F}_{t}$$ denotes the history up to time $$t$$ as in Theorem 6.1.
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -208,6 +215,7 @@ i.e. the difference between the sampled target (using the single transition $$s_
 Conditioned on $$\mathcal{F}_{t}$$, the quantities $$Q_{t}$$, $$s_{t}$$, and $$a_{t}$$ are all determined. What is the only remaining source of randomness?
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -223,6 +231,7 @@ For $$(s,a) \neq (s_{t}, a_{t})$$, we have $$w_{t}(s,a) = 0$$ by definition, so 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.5.** Assume $$|R(s,a,s')| \le R_{\max}$$ for all $$s, a, s'$$. Show that there exists a constant $$C > 0$$ (depending only on $$R_{\max}$$ and $$\gamma$$) such that
 
 $$
@@ -234,6 +243,7 @@ $$
 First show that $$|w_{t}(s_{t}, a_{t})| \le 2(R_{\max}+ \gamma\, \|Q_{t}\|_{\infty})$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -287,12 +297,14 @@ So $$C = 8\max(R_{\max}^{2}, \gamma^{2})$$ works. For $$(s,a) \neq (s_{t}, a_{t}
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.6.** Conclude: state the conditions on the learning rate schedule and the exploration policy under which Q-learning converges, i.e. $$Q_{t} \to Q^{*}$$ with probability $$1$$.
 <callout title="Note" tone="blue">
 
 **Remark.** The ARENA implementation uses a constant learning rate $$\alpha$$, which does not satisfy $$\sum_{t} \alpha_{t}(s,a)^{2} < \infty$$. In practice, constant-rate Q-learning does not converge exactly but oscillates in a neighbourhood of $$Q^{*}$$ whose size shrinks with $$\alpha$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
