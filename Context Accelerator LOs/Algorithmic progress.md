@@ -71,7 +71,7 @@ Amodei guessed that these gains come at about 4x a year. Such estimates are hard
 
 - Optional: [[../Lenses/ho-the-least-understood-driver-of-ai-progress|The Least Understood Driver of AI Progress (Epoch AI)]]
 
-Some {++{"author":"Steven","timestamp":1796685886227}@@performance ++}gains {++{"author":"Steven","timestamp":1796685897882}@@don't require++}{--{"author":"Steven","timestamp":1796685896104}@@need no--} new training at all. In the next lens, Epoch AI measures improvements such as tool use, prompting and scaffolding as a "compute-equivalent gain": how much more pretraining compute would have bought the same improvement. Read it if you're not sure what a compute-equivalent gain is.
+Some {++{"author":"Steven","timestamp":1796685886227}@@performance ++}gains {++{"author":"Steven","timestamp":1796685897882}@@don't require++}{--{"author":"Steven","timestamp":1796685896104}@@need no--} new training at all. In the next lens, Epoch AI measures improvements such as tool use, prompting and scaffolding as a "compute-equivalent gain": {++{"author":"Steven","timestamp":1796685978229}@@the amou++}{--{"author":"Steven","timestamp":1796685976180}@@how much more--} pretraining compute would have bought the same improvement. Read it if you're not sure what a compute-equivalent gain is.
 
 - Optional: [[../Lenses/davidson-ai-capabilities-can-be-significantly-improved-without-expensive-retraining|AI Capabilities Can Be Significantly Improved Without Expensive Retraining (Epoch AI)]]
 
