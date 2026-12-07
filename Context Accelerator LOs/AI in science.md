@@ -53,7 +53,7 @@ Start with Machines of Loving Grace, in which Anthropic's CEO, Dario Amodei, pre
 
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]
 
-{++{"author":"Steven","timestamp":1796678042124}@@If you haven't followed AI's recent results in mathematics, also read the next lens, an article from Quanta Magazine. It reports on general-purpose models from OpenAI and Google DeepMind solving open problems, and on how mathematicians checked which results were genuine{>>{"author":"Steven","timestamp":1796678663338}@@not much in there about this; at any rate, maybe should be replaced with a newer article<<}.++}{--{"author":"Steven","timestamp":1796678626438}@@General-purpose models now solve open problems in mathematics. In the next lens, Quanta Magazine reports on models from OpenAI and Google DeepMind doing this, and on how mathematicians checked which results were genuine and which were rediscoveries or overclaims. Read it if you haven't followed AI's recent results in mathematics, or how claims about them get checked.--}
+If you haven't followed AI's recent results in mathematics, also read the next lens, an article from Quanta Magazine. It reports on general-purpose models from OpenAI and Google DeepMind solving open problems, and on how mathematicians checked which results were genuine{>>{"author":"Steven","timestamp":1796678663338}@@not much in there about this; at any rate, maybe should be replaced with a newer article<<}.
 
 - Optional: [[../Lenses/kakaes-why-the-legendary-erd-s-problems-are-falling-to-ai|Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)]]
 
