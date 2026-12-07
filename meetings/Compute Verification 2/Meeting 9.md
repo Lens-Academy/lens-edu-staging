@@ -101,7 +101,7 @@ Your group runs the checked side's data center and wants to train secretly while
 4. If you still have time: a record fails to match its hash. How could the checker tell cheating from a random hardware error?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your route + the check most likely to catch you + your design change |
