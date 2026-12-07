@@ -145,7 +145,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Research sabotage and exploration hacking in practice. A benchmark of nine real ML codebases with rigged twins, and what happened when frontier models and expert humans were asked to tell them apart; then the long guided walkthrough of exploration hacking, the strategy of never trying the move you would rather not have trained into you, from its definition through the test models built to do it, the countermeasures that catch them, and an audit of whether today's frontier models would. About 3.8 hours core, plus an optional 60 minutes holding the full paper behind this unit's hidden-capability experiment.
 - Message your accountability buddy the plan you made in Room 4, and check in with them before the next meeting.
