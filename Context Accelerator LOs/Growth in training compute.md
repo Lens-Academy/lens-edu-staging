@@ -63,6 +63,7 @@ So most of the growth comes from spending more, on more chips and longer runs, a
 - Going further: [[../Lenses/sevilla-training-compute-of-frontier-ai-models-grows-by-4-5x-per-year|Training compute of frontier AI models grows by 4-5x per year (Epoch AI)]]: the fuller analysis behind the 4–5x figure, checked against GPT-4 and Gemini. The opening summary gives the main figures; the rest is for those who want the method.
 
 ## Tests
+#### Question: Open
 id:: 54e8ee5f-b3b7-4e1b-bae1-bbd267925b0f
 level:: basic
 content:: Training compute for frontier AI models has grown rapidly since 2010. Roughly how fast has it grown, and has most of that growth come from increased spending or from better hardware?
