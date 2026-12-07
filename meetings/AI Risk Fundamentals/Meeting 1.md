@@ -90,7 +90,7 @@ Example questions, in case you want a starting point:
 \- "Wanting is an effective strategy for doing." Can you find a task an AI nails with zero want-like behaviour? Where does the claim hold, where does it break?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your questions + where the discussion landed |
