@@ -58,7 +58,7 @@ A lab is suspected of secretly running a training run bigger than a treaty allow
 4. If you still have time: all six corroborate the same account. Why might they still be wrong?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your top source + what they couldn't see + the record that checks them |
