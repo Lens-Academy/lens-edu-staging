@@ -185,67 +185,26 @@ Share what you found meaningful, and help others explore what they found valuabl
 \pagebreak
 ### Deconfusion case ★★★☆☆
 
-**Why this case:** This excerpt presents a counterintuitive claim whose justification relies on distinctions between training objectives, preferences and the evaluation of actions. Understanding the argument requires reconstructing several causal links that the author leaves implicit. In the retrospective review of Simulators, the authors (Janus) explicitly discuss how readers misinterpreted the post's claims. Ryan Greenblatt also identifies recurring misconceptions associated with the simulator framing.
-
-Applying the framework to this case allows you to:
-- Identify missing steps in an apparently coherent explanation.
-- Recognise dependencies between questions and prioritise those that unlock further understanding.
-- Formulate questions that clarify the conditions under which an argument holds.
-
-> Say you're told that an agent values predicting text correctly. Shouldn't you expect that:
->
-> • It wants text to be easier to predict, and given the opportunity will influence the prediction task to make it easier (e.g. by generating more predictable text or otherwise influencing the environment so that it receives easier prompts);
->
-> • It wants to become better at predicting text, and given the opportunity will self-improve;
->
-> • It doesn't want to be prevented from predicting text, and will prevent itself from being shut down if it can?
->
-> In short, all the same types of instrumental convergence that we expect from agents who want almost anything at all.
->
-> But this behavior would be very unexpected in GPT, whose training doesn't incentivize instrumental behavior that optimizes prediction accuracy! GPT does not generate rollouts during training. Its output is never sampled to yield "actions" whose consequences are evaluated, so there is no reason to expect that GPT will form preferences over the consequences of its output related to the text prediction objective.
-
-*Janus – Simulators (LessWrong)*
+| {fill=#d5a6bd} **Why this case:** This excerpt presents a counterintuitive claim whose justification relies on distinctions between training objectives, preferences and the evaluation of actions. Understanding the argument requires reconstructing several causal links that the author leaves implicit. In the retrospective review of Simulators, the authors (Janus) explicitly discuss how readers misinterpreted the post's claims. Ryan Greenblatt also identifies recurring misconceptions associated with the simulator framing.<br><br>Applying the framework to this case allows you to:<br>- Identify missing steps in an apparently coherent explanation.<br>- Recognise dependencies between questions and prioritise those that unlock further understanding.<br>- Formulate questions that clarify the conditions under which an argument holds. |
+|---|
+| {fill=#ead1dc} Say you're told that an agent values predicting text correctly. Shouldn't you expect that:<br><br>• It wants text to be easier to predict, and given the opportunity will influence the prediction task to make it easier (e.g. by generating more predictable text or otherwise influencing the environment so that it receives easier prompts);<br><br>• It wants to become better at predicting text, and given the opportunity will self-improve;<br><br>• It doesn't want to be prevented from predicting text, and will prevent itself from being shut down if it can?<br><br>In short, all the same types of instrumental convergence that we expect from agents who want almost anything at all.<br><br>But this behavior would be very unexpected in GPT, whose training doesn't incentivize instrumental behavior that optimizes prediction accuracy! GPT does not generate rollouts during training. Its output is never sampled to yield "actions" whose consequences are evaluated, so there is no reason to expect that GPT will form preferences over the consequences of its output related to the text prediction objective. |
+| {fill=#ead1dc} <span style="color: #1155cc">*Janus – Simulators (LessWrong)*</span> |
 
 \pagebreak
 ### AI governance & policy case ★★★★☆
 
-**Why this case:** This excerpt introduces a different kind of difficulty in understanding texts. Understanding a policy document requires distinguishing between the meaning of its provisions, their practical implications and the assumptions behind them. SB 1047 is a particularly useful example: Brookings documents several widespread misinterpretations of the bill, while Anthropic identifies remaining ambiguities even after multiple revisions.
-
-Applying the framework to this case allows you to:
-- Recognise when familiar words carry domain-specific meanings.
-- Identify which questions require different sources of knowledge: the document itself, legal context or technical expertise.
-- Distinguish questions about what a text means from questions about whether its underlying assumptions are justified.
-
-> (b) Before using a covered model or covered model derivative for a purpose not exclusively related to the training or reasonable evaluation of the covered model or compliance with state or federal law or before making a covered model or covered model derivative available for commercial or public, or foreseeably public, use, the developer of a covered model shall do all of the following:
->
-> (1) Assess whether the covered model is reasonably capable of causing or materially enabling a critical harm.
->
-> (2) Record, as and when reasonably possible, and retain for as long as the covered model is made available for commercial, public, or foreseeably public use plus five years information on the specific tests and test results used in the assessment pursuant to paragraph (1) that provides sufficient detail for third parties to replicate the testing procedure.
->
-> (3) Take reasonable care to implement appropriate safeguards to prevent the covered model and covered model derivatives from causing or materially enabling a critical harm.
->
-> (4) Take reasonable care to ensure, to the extent reasonably possible, that the covered model's actions and the actions of covered model derivatives, as well as critical harms resulting from their actions, can be accurately and reliably attributed to them.
-
-*Bill Text: CA SB1047 | 2023-2024 | Regular Session | Enrolled | LegiScan*
+| {fill=#b4a7d6} **Why this case:** This excerpt introduces a different kind of difficulty in understanding texts. Understanding a policy document requires distinguishing between the meaning of its provisions, their practical implications and the assumptions behind them. SB 1047 is a particularly useful example: Brookings documents several widespread misinterpretations of the bill, while Anthropic identifies remaining ambiguities even after multiple revisions.<br><br>Applying the framework to this case allows you to:<br>- Recognise when familiar words carry domain-specific meanings.<br>- Identify which questions require different sources of knowledge: the document itself, legal context or technical expertise.<br>- Distinguish questions about what a text means from questions about whether its underlying assumptions are justified. |
+|---|
+| {fill=#d9d2e9} (b) Before using a covered model or covered model derivative for a purpose not exclusively related to the training or reasonable evaluation of the covered model or compliance with state or federal law or before making a covered model or covered model derivative available for commercial or public, or foreseeably public, use, the developer of a covered model shall do all of the following:<br><br>(1) Assess whether the covered model is reasonably capable of causing or materially enabling a critical harm.<br><br>(2) Record, as and when reasonably possible, and retain for as long as the covered model is made available for commercial, public, or foreseeably public use plus five years information on the specific tests and test results used in the assessment pursuant to paragraph (1) that provides sufficient detail for third parties to replicate the testing procedure.<br><br>(3) Take reasonable care to implement appropriate safeguards to prevent the covered model and covered model derivatives from causing or materially enabling a critical harm.<br><br>(4) Take reasonable care to ensure, to the extent reasonably possible, that the covered model's actions and the actions of covered model derivatives, as well as critical harms resulting from their actions, can be accurately and reliably attributed to them. |
+| {fill=#d9d2e9} <span style="color: #1155cc">*Bill Text: CA SB1047 \| 2023-2024 \| Regular Session \| Enrolled \| LegiScan*</span> |
 
 \pagebreak
 ### Conceptual AI safety case ★★★★★
 
-**Why this case:** The Sharp Left Turn is an example of an AI safety concept whose difficulty is widely acknowledged within the research community. Mikhail Samin describes recurring misunderstandings, and the DeepMind alignment team devoted a series of posts to unpacking its claims and mechanisms. The author describes a pattern of learning and optimisation that is expected to occur across very different systems and underlie several alignment failure modes. Understanding this pattern requires working with unfamiliar abstractions and reasoning about their interdependencies.
-
-What you will gain from this case:
-- An experience of working with a genuinely difficult conceptual text. You should not expect to fully understand the proposed mechanism by the end of the exercise.
-- Recognise when you can follow an argument without understanding the mechanism it describes.
-- Formulate questions about highly abstract concepts for which you may lack intuitive models.
-- Discover what you would need to learn, and in what order, to develop an understanding of the argument.
-
-> Why does alignment fail while capabilities generalize, at least by default and in predictable practice? In large part, because good capabilities form something like an attractor well. (That's one of the reasons to expect intelligent systems to eventually make that sharp left turn if you push them far enough, and it's why natural selection managed to stumble into general intelligence with no understanding, foresight, or steering.)
->
-> Many different training scenarios are teaching your AI the same instrumental lessons, about how to think in accurate and useful ways. Furthermore, those lessons are underwritten by a simple logical structure, much like the simple laws of arithmetic that abstractly underwrite a wide variety of empirical arithmetical facts about what happens when you add four people's bags of apples together on a table and then divide the contents among two people.
->
-> But that attractor well? It's got a free parameter. And that parameter is what the AGI is optimizing for. And there's no analogously-strong attractor well pulling the AGI's objectives towards your preferred objectives.
-
-*Nate Soares – A central AI alignment problem: capabilities generalization, and the sharp left turn (LessWrong)*
+| {fill=#d9ead3} **Why this case:** The Sharp Left Turn is an example of an AI safety concept whose difficulty is widely acknowledged within the research community. Mikhail Samin describes recurring misunderstandings, and the DeepMind alignment team devoted a series of posts to unpacking its claims and mechanisms. The author describes a pattern of learning and optimisation that is expected to occur across very different systems and underlie several alignment failure modes. Understanding this pattern requires working with unfamiliar abstractions and reasoning about their interdependencies.<br><br>What you will gain from this case:<br>- An experience of working with a genuinely difficult conceptual text. You should not expect to fully understand the proposed mechanism by the end of the exercise.<br>- Recognise when you can follow an argument without understanding the mechanism it describes.<br>- Formulate questions about highly abstract concepts for which you may lack intuitive models.<br>- Discover what you would need to learn, and in what order, to develop an understanding of the argument. |
+|---|
+| {fill=#e6edce} Why does alignment fail while capabilities generalize, at least by default and in predictable practice? In large part, because good capabilities form something like an attractor well. (That's one of the reasons to expect intelligent systems to eventually make that sharp left turn if you push them far enough, and it's why natural selection managed to stumble into general intelligence with no understanding, foresight, or steering.)<br><br>Many different training scenarios are teaching your AI the same instrumental lessons, about how to think in accurate and useful ways. Furthermore, those lessons are underwritten by a simple logical structure, much like the simple laws of arithmetic that abstractly underwrite a wide variety of empirical arithmetical facts about what happens when you add four people's bags of apples together on a table and then divide the contents among two people.<br><br>But that attractor well? It's got a free parameter. And that parameter is what the AGI is optimizing for. And there's no analogously-strong attractor well pulling the AGI's objectives towards your preferred objectives. |
+| {fill=#e6edce} <span style="color: #1155cc">*Nate Soares – A central AI alignment problem: capabilities generalization, and the sharp left turn (LessWrong)*</span> |
 
 # Tab: Team 1
 
