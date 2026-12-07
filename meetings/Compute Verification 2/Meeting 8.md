@@ -96,7 +96,7 @@ In the nuclear regime, inspectors find the facts, the IAEA Board judges them, an
 4. If you still have time: what rule lets your judge tell a slip the lab just fixes from a violation to rule on?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your judge + who won the roleplay + what would make Washington accept |
