@@ -90,7 +90,7 @@ This unit's trade-off: build verification tough enough for a full halt and every
 
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Which approach you'd sign this year + why |
