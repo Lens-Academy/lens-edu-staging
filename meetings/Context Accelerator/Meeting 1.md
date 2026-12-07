@@ -23,7 +23,7 @@ Fill in the table below. Then we'll go round: 30 seconds each, say whatever you 
 
 ⌛3:00 to write, then 30 seconds each
 
-| Your name | What would you like people to know about you? | What kind of value would you like to have from this course? | What was the most interesting thing in the first week? |
+| {fill=#f3f3f3} **Your name** | {fill=#f3f3f3} **What would you like people to know about you?** | {fill=#f3f3f3} **What kind of value would you like to have from this course?** | {fill=#f3f3f3} **What was the most interesting thing in the first week?** |
 |---|---|---|---|
 | | | | |
 | | | | |
@@ -43,24 +43,13 @@ Fill in the table below. Then we'll go round: 30 seconds each, say whatever you 
 
 ### [0:15-0:17] Goals
 
-The goal of this session is to train the skills needed to make sense of difficult AI safety texts and use them to better understand the reasoning and assumptions behind different perspectives on AI safety and AI risks.
-
-**Intended results**
-
-In this session, you'll practise:
-- formulating and prioritising questions that help develop a deeper understanding of the text and the reasoning behind it;
-- recognising common failure modes in reading difficult AI safety texts, and using systematic questioning to overcome them;
-- recognising useful questioning strategies in other people's work, and incorporating them into your own approach to reading difficult texts.
+| {fill=#f3f3f3} The goal of this session is <span style="background-color: #c9daf8">to train the skills needed to make sense of difficult AI safety texts and use them to better understand the reasoning and assumptions behind different perspectives on AI safety and AI risks</span>.<br><br>**Intended results**<br>In this session, you'll practise:<br>- formulating and prioritising questions that help develop a deeper understanding of the text and the reasoning behind it;<br>- recognising common failure modes in reading difficult AI safety texts, and using systematic questioning to overcome them;<br>- recognising useful questioning strategies in other people's work, and incorporating them into your own approach to reading difficult texts. |
+|---|
 
 ### [0:17-0:20] Discussion norms
 
-**Understand before disagreeing.** Before challenging someone's view, make sure you can restate it in a way they would recognise. This keeps the discussion focused on actual disagreements.
-
-**Be willing to change your mind.** Revising your position in response to a good argument is a sign of good reasoning. Feel free to acknowledge when your views change.
-
-**Respect confidentiality.** Ideas can be shared outside the group, but do not attribute them to specific participants without their permission. This allows everyone to speak openly.
-
-**Share airtime.** If you have spoken several times, give others a chance to contribute. If you tend to stay quiet, challenge yourself to participate more actively.
+| {fill=#f3f3f3} - **Understand before disagreeing.** Before challenging someone's view, make sure you can restate it in a way they would recognise. This keeps the discussion focused on actual disagreements.<br>- **Be willing to change your mind.** Revising your position in response to a good argument is a sign of good reasoning. Feel free to acknowledge when your views change.<br>- **Respect confidentiality.** Ideas can be shared outside the group, but do not attribute them to specific participants without their permission. This allows everyone to speak openly.<br>- **Share airtime.** If you have spoken several times, give others a chance to contribute. If you tend to stay quiet, challenge yourself to participate more actively. |
+|---|
 
 \pagebreak
 ### [0:20-1:00] Case. Part 1
