@@ -19,4 +19,4 @@ A few last things worth knowing:
 
 Good luck.
 
-*Navigating the Context Accelerator? Continue with M9.*
+*Facilitating the Context Accelerator? Continue with M9.*

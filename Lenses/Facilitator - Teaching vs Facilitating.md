@@ -24,7 +24,7 @@ This shift changes many of the moves you make:
 | You have a view | Give it as the answer | Share it later in the discussion, as one view among others |
 | At the end | "Today we covered…" | "What did each of you take from this?" |
 
-This doesn't mean you never answer a question or share what you think. Participants often value hearing their navigator's view. What matters is timing: let the group think first, then add yours, and say it's your own view, not the course's.
+This doesn't mean you never answer a question or share what you think. Participants often value hearing their facilitator's view. What matters is timing: let the group think first, then add yours, and say it's your own view, not the course's.
 
 \## Watch (5 min)
 
