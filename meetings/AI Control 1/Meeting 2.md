@@ -100,7 +100,7 @@ Who is right, and why?
 3\. If you still have time: what would put the humans back?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | The evidence you would demand + your answer to the colleague |
