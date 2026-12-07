@@ -127,7 +127,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Hardware verification. What a signed attestation proves and what it does not; identity, location, topology and the negative claim of completeness; measuring and classifying compute use; offline licensing and who holds the key; and where trust should live: in the chip, on the network, on the power line, or across all three. About 155 minutes core plus an optional 30.
 - Found something unclear, wrong, or missing? The course is still in development: send it through [XLab's feedback form](https://forms.gle/KkWcHkKh87pygDzw9).
