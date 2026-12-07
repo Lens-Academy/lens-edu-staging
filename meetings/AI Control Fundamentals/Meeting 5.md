@@ -75,7 +75,7 @@ One or two people share what their group landed on.
 2\. Take the two most different answers (if you all agree, the two most different levels of confidence). Together, find the crux: a claim about the world that, if it turned out false, would change one of their minds.
 3\. If you still have time: each of you, if you had to spend next year on AI control work, which project would do the most good by your own view, even if you think control is net negative? Compare your picks.
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your verdict + how sure + the crux + your project |
