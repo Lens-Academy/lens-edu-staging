@@ -59,7 +59,7 @@ One way to measure AI progress is by how long the tasks are that AI agents can c
 
 - Optional: [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]
 
-On METR's graph, the trend is a straight line on a log scale. If you're unsure what a straight line on a log-scale graph means, guess first, then read METR's original write-up to check. The write-up shows the same data on a linear and a log scale, and also explains how tasks are timed based on skilled professionals and how the 50% horizon is estimated{--{"author":"Steven","timestamp":1796681698935}@@, and {++{"author":"Steven","timestamp":1796681479498}@@shows ++}the same data on a linear and a log scale--}. {--{"author":"Steven","timestamp":1796681491554}@@Read it if you're unsure what a straight line on a log-scale graph means. Guess first, then read. --}Its figures date from March 2025.
+On METR's graph, the trend is a straight line on a log scale. If you're unsure what a straight line on a log-scale graph means, guess first, then read METR's original write-up to check. The write-up shows the same data on a linear and a log scale, and also explains how tasks are timed based on skilled professionals and how the 50% horizon is estimated. Its figures date from March 2025.
 
 - Optional: [[../Lenses/AIF - How Long A Task|How Long A Task]]
 
