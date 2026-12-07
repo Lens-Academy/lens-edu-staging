@@ -90,7 +90,7 @@ Pick a shared example, not your own:
 3\. If one side gave in: was its worry addressed (answered), or did it just lose (overruled)?
 4\. If you still have time: swap roles, other side first. Same winner?
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your example + answered or overruled? |
