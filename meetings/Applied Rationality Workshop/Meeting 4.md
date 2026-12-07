@@ -53,7 +53,7 @@ Turbocharging, from this unit, in one line: you get good at what you actually re
 3\. Each of the others suggests one change. The person picks one, or none, and says why.
 4\. Swap until everyone has had a turn, about 4 minutes each.
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your skill + the change you picked |
