@@ -134,7 +134,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Beyond scheming: reward seekers. It catalogues the misaligned AI systems that chase the score rather than a long-term goal, and says what each one is dangerous for. Then three responses: pay the AI the cheap things it wants, choose its wants yourself before training, and measure how far a model's behaviour tracks what it believes its grader rewards, first in a talk and then in the paper behind it. About 5 hours across five lessons, the longest unit of the course.
 - Message your accountability buddy the plan you made in Room 4, and check in with them before the next meeting.
