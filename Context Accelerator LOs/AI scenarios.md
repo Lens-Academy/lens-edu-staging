@@ -81,7 +81,7 @@ AI 2027 has its critics. In the next lens, Zvi Mowshowitz rounds up the reaction
 
 So a scenario can make an argument concrete, but its dates are not firm predictions, and one story can't show the spread of outcomes. Skim the openings of the other scenarios below if they're new to you.
 
-- Going further: [[../Lenses/lifland-q2-5-2026-timelines-update-uplift-and-revenue|AI Futures Project: Q2.5 2026 Update]]: the AI 2027 authors grade their own scenario, with reality running at roughly 70–90% of its pace. Read the section "Update to the grading of AI 2027's predictions".
+- Going further: [[../Lenses/lifland-q2-5-2026-timelines-update-uplift-and-revenue|AI Futures Project: Q2.5 2026 Update]]: the AI 2027 authors grade their own scenario, {~~{"author":"Steven","timestamp":1796680897899}@@with reality running~>and find that reality is running~~} at roughly 70–90% of its pace. Read the section "Update to the grading of AI 2027's predictions".
 - Going further: [[../Lenses/AIF - What Failure Looks Like|What Failure Looks Like]]: Paul Christiano's two quieter failure stories, with gradual change and many AIs across the economy rather than one lab's takeover.
 - Going further: [[../Lenses/U2 - AI 2040 First Three Years|AI 2040: First Three Years]]: the opening of the AI Futures Project's AI 2040: Plan A, an optimistic scenario its authors put forward as a plan to aim for rather than a forecast.
 - Going further: [[../Lenses/kokotajlo-what-2026-looks-like|What 2026 Looks Like (Alignment Forum)]]: Daniel Kokotajlo's year-by-year story written in 2021, now the usual example of a detailed scenario whose predictions largely held up.
