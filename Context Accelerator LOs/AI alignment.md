@@ -49,7 +49,7 @@ When an AI system fails to do the intended task, it can be because it lacks comp
 
 - [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
-If you'd like to see more examples of failures of capability and alignment, this short Google DeepMind talk gives both kinds. It talks about robots falling over as a failure of capability, and about a boat race, a sycophantic chatbot, and a coding agent that writes easy tests as failures of alignment. {--{"author":"Steven","timestamp":1796687139080}@@ --}
+If you'd like to see more examples of failures of capability and alignment, this short Google DeepMind talk gives both kinds. It talks about robots falling over as a failure of capability, and about a boat race, a sycophantic chatbot, and a coding agent that writes easy tests as failures of alignment.
 
 - Optional: [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]
 
