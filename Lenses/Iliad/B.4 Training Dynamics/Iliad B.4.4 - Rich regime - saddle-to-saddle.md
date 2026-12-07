@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 5 'Rich regime: saddle-to-saddle' of workshe
 authors:
   - Guillaume Corlouer (Stormglass)
 source_url: https://iliad-intensive.org/learning/training-dynamics/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "training-dynamics#5-rich-regime-saddle-to-saddle"
 upstream_fingerprint: "nEe0mAQl9RX59zP/1077/1/06Ll0Hnb0S6A0S8C0U5o0U7V0bbq0f2I0i4Z0jco0lQO1FRE1ILy1PEX1a7q1j7J1lWY1yCw2Eyd2LFY2MIb2MQj2MfE2Rj02UXI2UtM2WEs2hWv2jWL2qQS3Be43H8k"
 synced_from:
@@ -35,6 +35,7 @@ $$
 where $$U, V$$ are the left/right singular vectors of $$M$$, and $$w_{\alpha}(t) \geq 0$$ are the evolving singular values of $$W$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.1 (Aligned NTK).** Under this alignment assumption, show that the NTK operator is aligned to the task, i.e. $$K[F]$$ preserves the SVD basis. In particular, show that:
 
 $$
@@ -44,6 +45,7 @@ $$
 and that the residual is $$M - W = U\,\text{diag}(s_{1} - w_{1}, \ldots, s_{d} - w_{d})\,V^{\top}$$.
 
 *Hint*: Recall that for $$A = U\,\text{diag}(\sigma_{i})\,V^{\top}$$, we have $$AA^{\top} = U\,\text{diag}(\sigma_{i}^{2})\,U^{\top}$$, and therefore $$(AA^{\top})^{1/2}= U\,\text{diag}(|\sigma_{i}|)\,U^{\top}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -83,6 +85,7 @@ So $$K[F]$$ stays in the SVD basis of $$M$$ — the NTK is aligned to the task. 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.2 (Decoupled scalar ODEs).** Substitute into the self-consistent equation. Show that the matrix equation decouples into $$d$$ independent scalar ODEs:
 
 $$
@@ -90,6 +93,7 @@ $$
 $$
 
 *Hint*: Compute the product $$(WW^{\top})^{1/2}(M - W)$$ in the SVD basis. It is diagonal with entries $$w_{\alpha}(s_{\alpha} - w_{\alpha})$$. The second term contributes identically, giving the factor of 2.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -125,6 +129,7 @@ The NTK perspective makes the structure transparent: the factor $$2w_{\alpha}$$ 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.3 (Timescale of learning).** The ODE $$\dot{w}= 2w(s - w)$$ is a logistic equation whose solution is:
 
 $$
@@ -138,6 +143,7 @@ t_{\alpha} = \frac{1}{2 s_{\alpha}}\ln\left(\frac{w_{f}\,(s_{\alpha} - w_{0})}{w
 $$
 
 Deduce that modes with larger singular values $$s_{\alpha}$$ are learned faster. This is a **separation of timescales**: the network learns features in decreasing order of their singular value strength.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -171,6 +177,7 @@ For a fixed ratio $$w_{f}/s_{\alpha}$$ and fixed $$w_{0}$$, the learning time sc
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.4 (Incremental learning).** Consider a teacher with $$r$$ nonzero singular values and a small uniform initialization $$w_{\alpha}(0) = w_{0} \ll s_{r}$$ for all $$\alpha$$. Qualitatively, discuss:
 
 - What is the approximate distribution of singular values of $$W(t)$$ at early times?
@@ -178,6 +185,7 @@ For a fixed ratio $$w_{f}/s_{\alpha}$$ and fixed $$w_{0}$$, the learning time sc
 - What happens in the limit $$t \to \infty$$?
 
 What does this analysis tell us about the sequence of critical points visited by the gradient flow?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

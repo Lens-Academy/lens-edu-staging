@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#23-localised-degeneracy"
 upstream_fingerprint: "gMVMD11EmWnI/2801/1/00Ko01xx05jg0DsK0FxS0RFJ0RV90VxG0XWR0f2I0g9X0lQO0rSl0wHP14oN15ur1B3d1OTZ1Rco1Viw1XWG1aKZ1pWi1uMJ1wMi1xjy24ZH2CAc2CAw2F7y2LQy2LWG"
 synced_from:
@@ -27,6 +27,7 @@ Within certain subsets of parameter space, many neural network architectures (in
 We begin with some examples of transformations that are only continuous symmetries within certain subsets of parameter space.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.8 (Localised symmetry example).** Recall the parameter–function map from Exercise 2.3, with $${\mathcal{W}} = {\mathbb{R}}^{2}$$ and with $$(a, b) \in {\mathcal{W}}$$ mapping to the constant function $$f_{a,b}= a \cdot b$$. Consider the two families of transformations $$T^{(a)}_{t}, T^{(b)}_{t} : {\mathcal{W}} \to {\mathcal{W}}$$ for $$t \in {\mathbb{R}}$$ such that
 
 $$
@@ -38,6 +39,7 @@ $$
 **(b)** In which subset of parameter space does each family of transformations constitute a symmetry for all $$t\in{\mathbb{R}}$$?
 
 **(c)** Compare your results to your answer to Exercise 2.3(d).
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -55,6 +57,7 @@ Similarly, $$\{T^{(b)}_{t}\}$$ is a symmetry when restricted to the $$b$$-axis $
 The above example is technically a two-layer DLN with $$m=h=1$$. Let us now explore localised degeneracy in a general two-layer DLN and then in a non-trivial MLP.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.9 (Degeneracy in the two-layer DLN).** Consider the two-layer DLN from Example 1.3, with $$h=m$$. The parameter space encodes two matrices $$A, B \in {\mathbb{R}}^{m \times m}$$, and the parameter–function map sends $$(A, B)$$ to the function $$\Phi(A,B) = f_{A,B}: {\mathbb{R}}^{m} \to {\mathbb{R}}^{m}$$ such that $$f_{A,B}(x) = BAx$$ for $$x \in {\mathbb{R}}^{m}$$.
 
 **(a)** Let $$(\delta\!A, \delta\!B)$$ be a unit perturbation in parameter space (a unit vector in the underlying parameter space $${\mathbb{R}}^{2m^2}$$, decoded into a pair of matrices). Show that the directional derivative of the parameter–function map at $$(A, B)$$ in direction $$(\delta\!A, \delta\!B)$$ is the linear map
@@ -93,6 +96,7 @@ The following is a guide to one possible approach.
 Alternatively: substitute singular value decompositions $$A = U_{1} \Sigma_{1} V_{1}^{\top}$$ and $$B = U_{2} \Sigma_{2} V_{2}^{\top}$$ into the degeneracy condition $$B\,\delta\!A + \delta\!B\, A = 0$$, and change variables to absorb the orthogonal factors. The condition becomes an equation between two diagonally-scaled matrices, whose solutions can be counted entry by entry.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -169,6 +173,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.10 (Redundant units in an MLP).** Consider a single-hidden-layer MLP with scalar inputs and outputs, $$h$$ hidden units with activation function $$\sigma : {\mathbb{R}} \to {\mathbb{R}}$$, and an output bias. The parameter space is $${\mathcal{W}} = {\mathbb{R}}^{3h+1}$$ with parameters $$w = (a_{1}, b_{1}, c_{1}, \ldots, a_{h}, b_{h}, c_{h}, d)$$, and the parameter–function map is
 
 $$
@@ -182,6 +187,7 @@ Here, for each hidden unit $$i$$, $$a_{i}$$ is the outgoing weight, $$b_{i}$$ is
 **(b)** Suppose $$b_{i} = 0$$ (unit $$i$$ has zero incoming weight). Show that the direction $$(\delta a_{i}, \delta d) = (1, -\sigma(c_{i}))$$ (with all other components zero) is degenerate at $$w$$.
 
 **(c)** Suppose $$h \geq 2$$ and $$(b_{i}, c_{i}) = (b_{j}, c_{j})$$ for some $$i \neq j$$ (units $$i$$ and $$j$$ have the same incoming weights and biases). Show that the direction $$(\delta a_{i}, \delta a_{j}) = (1, -1)$$ (with all other components zero) is degenerate at $$w$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

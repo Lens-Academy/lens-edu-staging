@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#24-degeneracy-and-information-singularities"
 upstream_fingerprint: "z8VHyrWk5/1612/1/0CgC0FfH0Sgx0TGm0Wlf0f2I0oSZ0tRP0u9I1B3d1C601QmU1ha51wMi24Eq2Ir52Rh42aQC2iJb2tYR34bd3I4V3Ni43OrN3QKO3XYJ3Zxm3o3a3rm33utR3vCM3vEh"
 synced_from:
@@ -53,6 +53,7 @@ The directional score measures how sensitive the log-density is to perturbations
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.11 (Basic properties of the score function).** Let $$\Psi : {\mathcal{W}} \to {\mathcal{D}}$$ be a parameter–distribution map with positive densities $$p(y \mid x, w)$$, differentiable in $$w$$. Assume that for each $$x$$ and $$w$$, the operations $$\nabla_{w}$$ and $$\int_{{\mathcal{Y}}} \cdot\, dy$$ may be exchanged.
 
 **(a)** Show that the score function satisfies the following identity: for each $$x \in {\mathcal{X}}$$, $$y \in {\mathcal{Y}}$$, and $$w \in {\mathcal{W}}$$,
@@ -76,6 +77,7 @@ Differentiate the identity $$\int_{{\mathcal{Y}}} p(y \mid x, w) \, dy = 1$$.
 **(c)** Show that if $$\Psi$$ is degenerate at $$w$$ in direction $$v$$, then the directional score vanishes identically: $$s_{v}(x, y, w) = 0$$ for all $$x \in {\mathcal{X}}$$ and $$y \in {\mathcal{Y}}$$.
 
 **(d)** Show the converse: if the directional score $$s_{v}(x, y, w)$$ vanishes for all $$x \in {\mathcal{X}}$$ and $$y \in {\mathcal{Y}}$$ at $$w$$, then $$\Psi$$ is degenerate at $$w$$ in direction $$v$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -127,6 +129,7 @@ The Fisher information matrix is symmetric and positive semidefinite at every $$
 The following exercise shows that singularity of the Fisher information matrix is equivalent to degeneracy of the parameter–distribution map under mild regularity conditions.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.12 (Fisher information and degeneracy).** Let $$\Psi : {\mathcal{W}} \to {\mathcal{D}}$$ be a parameter–distribution map with densities $$p(y \mid x, w)$$. Assume that $$p(y \mid x, w) > 0$$ for all $$y \in {\mathcal{Y}}$$, $$x \in {\mathcal{X}}$$, $$w \in {\mathcal{W}}$$, that $$w \mapsto p(y \mid x, w)$$ is differentiable, and that $$q(x) > 0$$ for all $$x \in {\mathcal{X}}$$.
 
 **(a)** Show that for any unit vector $$v \in {\mathbb{R}}^{d}$$,
@@ -156,6 +159,7 @@ $$
 $$
 
 That is, the null space of the Fisher information matrix is exactly the space of degenerate directions of the parameter–distribution map.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

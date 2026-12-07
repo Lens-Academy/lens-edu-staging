@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 3 'Loss landscape geometry' of worksheet B.4
 authors:
   - Guillaume Corlouer (Stormglass)
 source_url: https://iliad-intensive.org/learning/training-dynamics/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "training-dynamics#3-loss-landscape-geometry"
 upstream_fingerprint: "wvl2LqQkS8VIZ4e/850/1/0BH00Lne0UhF0f2I1J6Y1Me61Vam1szb1yak20TG21f22BPi2LFY2MfE2m2I2qsi2zlc33iH39Oo3FxV3GNV3T433W7B3lVY3wmV4Ep64MrG4PTg4kVd4mkT4sL655Qs"
 synced_from:
@@ -21,11 +21,13 @@ content::
 This problem explores the critical point structure of deep linear networks, following (Achour et al. 2024).
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1 (Diagonal decomposition).** Consider the **diagonal** case: $$d_{0} = d_{1} = \cdots = d_{L} = d$$, and the teacher is diagonal, $$M = \text{diag}(s_{1}, \ldots, s_{d})$$, with $$s_{1} > s_{2} > \cdots > s_{d} > 0$$. Restrict attention to diagonal weight matrices $$W_{l} = \text{diag}(w_{l}^{(1)}, \ldots, w_{l}^{(d)})$$. Show that the loss decomposes into $$d$$ independent scalar problems:
 
 $$
 \mathcal{L}= \frac{1}{2}\sum_{\alpha=1}^{d} \left(s_{\alpha} - \prod_{l=1}^{L} w_{l}^{(\alpha)}\right)^{2}
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -41,6 +43,7 @@ Since the different modes $$\alpha$$ share no parameters, the loss decomposes in
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.2 (Scalar critical points).** For a single scalar mode with target $$s > 0$$, find all first-order critical points of $$\ell(w_{1}, w_{2}) = \frac{1}{2}(s - w_{1} w_{2})^{2}$$ at depth $$L = 2$$. Show that the critical points are:
 
 - The global minimum manifold: $$w_{1} w_{2} = s$$
@@ -49,6 +52,7 @@ Since the different modes $$\alpha$$ share no parameters, the loss decomposes in
 Classify the origin as a saddle point by computing the Hessian $$H$$ of $$\ell$$ at $$(0,0)$$ and showing it has both positive and negative eigenvalues.
 
 *Hint*: Write the gradient equations.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -80,6 +84,7 @@ The eigenvalues are $$\pm s$$. Since $$s > 0$$, $$H$$ has one positive and one n
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.3 (Critical-point structure).** Achour et al. (Achour et al. 2024) show that every first-order critical point $$\theta = (W_{1}, \ldots, W_{L})$$ satisfies: there exists a subset $$S \subseteq \{1, \ldots, d\}$$ such that
 
 $$
@@ -87,6 +92,7 @@ W = W_{L} \cdots W_{1} = P_{S}\, M
 $$
 
 where $$P_{S} = U_{S} U_{S}^{\top}$$ is the orthogonal projector onto the span of the left singular vectors $$\{u_{\alpha}\}_{\alpha \in S}$$ of $$M$$. For the diagonal case $$M = \text{diag}(s_{1}, \ldots, s_{d})$$, write the value of the loss at the critical point corresponding to $$S = \{1, \ldots, r\}$$ with $$r < d$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -102,6 +108,7 @@ This is strictly positive whenever $$r < d$$ (since all $$s_{\alpha} > 0$$), so 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.4 (Symmetry of the global minima).** The group $$GL_{h} := GL_{d_1}\times \cdots \times GL_{d_{L-1}}$$ acts on the weights by:
 
 $$
@@ -109,6 +116,7 @@ $$
 $$
 
 Verify that the student map $$\mu(\theta) = W_{L} \cdots W_{1}$$ is invariant under this action: $$\mu(g \cdot \theta) = \mu(\theta)$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

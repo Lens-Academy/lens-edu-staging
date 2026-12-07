@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#3-the-degeneracy-hierarchy"
 upstream_fingerprint: "0gw6wYvQOjXim16OngKLe9WJP9q/3206/1/09cu0GkS0I9h0N4d0R760V0u0VW10bNE0c420cbe0e4H0i4Z0jm00oCx0vn60zZZ0zfN0zgO139J141L1CFf1DS61EfD1F1I1HiU1INa1QXz1Rlu1S6c1Viw1YWs1baB"
 synced_from:
@@ -41,6 +41,7 @@ $$
 We will look at how this volume scales as $$\epsilon \to 0$$. It will be instructive for us to first calculate this scaling in the non-degenerate case.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1 (Volume scaling in the regular case).** Let $$w^{*} \in {\mathcal{W}}$$ be a local minimum of $$L$$, and suppose that the Hessian $$\nabla^{2} L(w^{*})$$ is positive definite. Show that
 
 $$
@@ -54,6 +55,7 @@ for some constant $$c>0$$ where $$d = \dim({\mathcal{W}})$$. You may assume that
 The volume of the ellipsoid $$\{\boldsymbol{x}\in {\mathbb{R}}^{d} \mid \boldsymbol{x}^{\top} A \boldsymbol{x}< 1\}$$ is proportional to $$(\det A)^{-1/2}$$.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -97,6 +99,7 @@ $$
 The key takeaway from this exercise is that the dimension of the model controls the leading order asymptotics of the volume scaling. We can investigate this further by calculating the volume scaling in an example where the Hessian is not positive definite.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.2 (Quadratic Valley Volume Scaling).** Let $${\mathcal{W}} = [-R,R]^{d}$$ for some (large) $$R\in{\mathbb{R}}$$ and let $$L(x_{1},\dots,x_{d}) = \sum\limits_{i=1}^{d'}x_{i}^{2}$$.
 
 **(a)** Sketch the loss landscape when $$d=2, \,d'=1$$.
@@ -112,6 +115,7 @@ The key takeaway from this exercise is that the dimension of the model controls 
 Use the volume of the ellipsoid from Exercise 3.1.
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -159,6 +163,7 @@ We call $$\lambda(w^{*})$$ the **local learning coefficient (LLC)** at $$w^{*}$$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.3 (Two equations for $$\lambda$$).** **(a)** Prove that for $$a>1$$
 
 $$
@@ -228,6 +233,7 @@ Note that from equation (36) we already have that the LLC and local multiplicity
 When $$\mu(w^{*}) = 1$$, the formula simplifies to $$V(\epsilon) = c\epsilon^{\lambda(w^*)}+ o(\epsilon^{\lambda(w^*)})$$ which allows us to interpret $$\lambda(w^{*})$$ as the *volume scaling exponent*: increasing the error tolerance by a factor of $$a$$ increases the volume of near-optimal parameters by a factor of $$a^{\lambda(w^*)}$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.4 (Calculating the LLC).** Calculate the LLC and the rank of the Hessian at the global minimum in the following cases:
 
 **(a)** $$L(x)=x^{2}$$
@@ -237,6 +243,7 @@ When $$\mu(w^{*}) = 1$$, the formula simplifies to $$V(\epsilon) = c\epsilon^{\l
 **(c)** $$L(x,y) = x^{4} + y^{4}$$
 
 **(d)** $$L(x,y) = x^{2}+y^{4}$$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -264,6 +271,7 @@ so $$\lambda = 3/4$$. The Hessian is $$\nabla^{2}L(0,0) = \operatorname{diag}(2,
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.5 (Upper bound on the LLC).** In Exercise 3.1, we saw that $$\lambda = d/2$$ for regular models. In this exercise, you will prove directly from the volume scaling definition that for any local minimum $$w^{*}$$ of the population loss, the local learning coefficient satisfies $$\lambda(w^{*}) \leq d/2$$.
 
 **(a)** Let $$\Lambda>0$$ be an upper bound on the eigenvalues of the Hessian $$\nabla^{2} L(w)$$ for all $$w \in B(w^{*})$$. Using the Lagrange remainder form of Taylor's theorem, show that for all $$w \in B(w^{*})$$,
@@ -291,6 +299,7 @@ C \epsilon^{d/2}\leq V(\epsilon).
 $$
 
 **(d)** Conclude that $$\lambda(w^{*}) \leq d/2$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -348,9 +357,11 @@ $$
 We have now shown that the LLC satisfies $$\lambda(w^{*}) \leq d/2$$, with equality precisely in the regular (non-degenerate) case. It is also possible (although quite fiddly) to prove that $$\frac{r}{2}\leq \lambda(w^{*})$$ where $$r= {\mathrm{rank}} \nabla^{2}L(w^{*})$$ and as we will see in the next exercise, the LLC captures more information about the geometry than just the Hessian rank.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.6 (LLC vs Hessian Rank).** In this exercise we will show that the LLC can detect differences in the local geometry that are not reflected in the rank of the Hessian.
 
 Construct two loss functions $$L_{1}$$ and $$L_{2}$$ with minima $$w_{1}$$ and $$w_{2}$$ respectively such that $${\mathrm{rank}} \, \nabla^{2}L_{1}(w_{1}) = {\mathrm{rank}} \, \nabla^{2}L_{2}(w_{2})$$ but $$\lambda(w_{1}) \neq \lambda(w_{2})$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -364,6 +375,7 @@ Both Hessians have rank $$1$$, but $$\lambda(w_{1}) = \frac{3}{4}\neq \frac{1}{2
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.7 (The cubically-parameterised loss).** We can make a quadratic loss degenerate by changing the parameterisation. Let the *cubically-parameterised loss* be
 
 $$
@@ -383,6 +395,7 @@ obtained from the ordinary quadratic loss $$\ell(\theta) = \frac{1}{2}(\theta - 
 **(e)** Instead of taking $$\epsilon \to 0$$ to get the learning coefficient, fix a small but nonzero value for $$\epsilon$$, such as $$\epsilon = 0.01$$. Plot $$V(\epsilon)$$ as a function of $$\mu_{0}$$. As we saw from (d), the learning coefficient changes discontinuously when $$\mu_{0} = 0$$—what happens with $$V(\epsilon)$$ as $$\mu_{0}$$ gets close to zero? What changes if you make $$\epsilon$$ smaller or larger?
 
 Even though the asymptotic *learning coefficient* ($$\epsilon \to 0$$) only changes when $$\mu_{0} = 0$$ exactly, note how the non-asymptotic *volume* ($$\epsilon$$ finite) is affected in a larger neighbourhood.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

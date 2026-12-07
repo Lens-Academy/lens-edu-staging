@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'e39a3037322688d586e550365dddfafbf3f444be'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#4-degeneracy-and-bayesian-deep-learning"
 upstream_fingerprint: "X7WvjyPMATVgpOiXR7/2563/1/06ri0GkS0Nwx0Ut10cAu0g9X0gSZ0iuf0jcc0nBf0qn30rWq0t5t10vS18uA1Gpb1Isf1JjZ1Rlu1Tcy1Viw1Vp11YWs1h1x1jO31n2D1pc51rNE1sVI1vAJ1xtV1ywb"
 synced_from:
@@ -67,6 +67,7 @@ This is an example of **internal model selection** where there are two equally g
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.1 (Numerical demonstration of the free energy formula).** Consider the statistical model underlying the cubically-parameterised loss from Exercise 3.7. The parameter $$\mu \in {\mathbb{R}}$$ indexes the family of normal distributions
 
 $$
@@ -92,6 +93,7 @@ $$
 **(b)** Repeat part (a) with $$\mu_{0} = 5$$.
 
 **(c)** Repeat part (a) with $$\mu_{0} = 0.1$$. Note that $$\mu_{0} = 0.1 \neq 0$$, so asymptotically $$\lambda = 1/2$$, as in part (b). However, observe how for moderate $$n$$ the free energy behaves more like part (a) than part (b). This is another manifestation of the phenomenon from Exercise 3.7(e): the effects of the singularity at $$\mu = 0$$ extend into a neighbourhood around it.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -123,6 +125,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.2 (Estimating the learning coefficient from the Gibbs posterior).** This exercise turns the free energy expansion of Theorem 4.1, with an inverse temperature $$\beta$$ (writing $$t = n\beta$$), into two estimators of the learning coefficient. [*Note:* Contributed by Miguel Donaire Arcas-Sariot (Iliad Intensive, September 2026).]
 
 Consider the tempered free energy associated with a prior density $$\varphi \colon {\mathcal{W}} \to [0,\infty)$$, a loss $$L \colon {\mathcal{W}} \to {\mathbb{R}}$$, a sample size $$n \in {\mathbb{N}}$$ and an inverse temperature $$\beta > 0$$:
@@ -186,6 +189,7 @@ $$
 $$
 
 **(d)** Use Equation 55 to construct an asymptotically consistent estimator of $$\lambda^{\star}$$ that does not require knowledge of $$L^{\star}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -315,6 +319,7 @@ $$
 At $$n = n^{*}$$, the posterior undergoes a **Bayesian phase transition**: the region that dominates the posterior changes abruptly.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.3 (Exploring phase transitions).** We show how *phase transitions* can occur when different local free energies change at different rates.
 
 **(a)** Suppose we partition the overall parameter space into a disjoint union $${\mathcal{W}} = {\mathcal{U}} \sqcup {\mathcal{V}}$$. Denote the overall free energy by $$F_{n}$$ and the local free energies by $$F_{n}({\mathcal{U}})$$ and $$F_{n}({\mathcal{V}})$$, respectively. Show that the relationship
@@ -330,6 +335,7 @@ holds.
 **(c)** In statistical physics, a phase transition is traditionally defined as a discontinuity (or rapid change, for finite-size systems) in the derivatives of the free energy. Plot $$\frac{d}{dn}F_{n}$$ and explain why this justifies calling the phenomenon from b) a phase transition.
 
 **(d)** Change the coefficients of the terms in b). How does this change when a phase transition occurs? Does a phase transition always occur?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

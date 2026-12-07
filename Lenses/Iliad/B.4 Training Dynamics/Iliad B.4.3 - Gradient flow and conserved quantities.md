@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 4 'Gradient flow and conserved quantities' o
 authors:
   - Guillaume Corlouer (Stormglass)
 source_url: https://iliad-intensive.org/learning/training-dynamics/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "training-dynamics#4-gradient-flow-and-conserved-quantities"
 upstream_fingerprint: "WY7jIQEsiNPWnDdhralf3JXL/858/1/0S5g0i4Z0izI0oSZ0udb0zLd11TD1HBp1J6Y1eNT2gEs2r5G2xwV31xT35rj3VRa3Vc63kag3lHQ40fx4M4X4Prg4eyz56YX58vq5CeC5IQN5RBz6Gvb6KFJ6f206jKU"
 synced_from:
@@ -21,6 +21,7 @@ content::
 We now study gradient flow: $$\dot{\theta}(t) = -\nabla_{\theta} \mathcal{L}(\theta(t))$$, the continuous-time limit of gradient descent with infinitesimal learning rate.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.1 (Gradient-flow equations).** For a two-layer DLN ($$L=2$$), the loss is given by $$\mathcal{L}= \frac{1}{2}\|M - W_{2} W_{1}\|_{F}^{2}$$. Assume that each weight matrix $$W_{i}$$ is diagonal. Derive the gradient flow equations for each layer. In particular, show that:
 
 $$
@@ -28,6 +29,7 @@ $$
 $$
 
 *Note*: these equations also hold for general (non-diagonal) $$W_{1}$$ and $$W_{2}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -55,6 +57,7 @@ Similarly, $$\nabla_{W_2}\mathcal{L}= -(M - W_{2} W_{1})W_{1}^{\top}$$, giving $
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.2 (Balancedness is conserved).** Define the **balancedness matrix**:
 
 $$
@@ -68,6 +71,7 @@ $$
 $$
 
 *Hint*: Compute $$\dot{G}$$, substitute the gradient flow equations and verify that the terms cancel pairwise.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -109,11 +113,13 @@ The terms cancel pairwise. $$G$$ is conserved. $$\square$$
 From now on, assume **balanced initialization**: $$G(0) = 0$$, which by Exercise 4.2 means $$W_{2}^{\top} W_{2} = W_{1} W_{1}^{\top}$$ for all time. We want to derive the gradient flow in function space (the ODE for the student $$W = W_{2} W_{1}$$). This requires several steps.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.3 (Function-space velocity).** Compute $$\dot{W}:= \frac{d}{dt}(W_{2} W_{1})$$ using the gradient flow equations from Exercise 4.1. Show that:
 
 $$
 \dot{W}= (M - W)\, W_{1}^{\top} W_{1} + W_{2} W_{2}^{\top}\, (M - W)
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -133,11 +139,13 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.4 ($$W_{1}^{\top}W_{1}$$ in terms of $$W$$).** We now need to express $$W_{1}^{\top} W_{1}$$ and $$W_{2} W_{2}^{\top}$$ in terms of $$W = W_{2} W_{1}$$. Show that:
 
 $$
 W_{1}^{\top} W_{1} = (W^{\top} W)^{1/2}
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -157,7 +165,9 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.5 ($$W_{2}W_{2}^{\top}$$ in terms of $$W$$).** Similarly, show that $$W_{2} W_{2}^{\top} = (W W^{\top})^{1/2}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -167,11 +177,13 @@ Analogous to Exercise 4.4.
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.6 (The balanced function-space ODE).** Substitute the results of Exercises 4.4 and 4.5 into Exercise 4.3 to obtain:
 
 $$
 \dot{W}= (W W^{\top})^{1/2}(M - W) + (M - W)(W^{\top} W)^{1/2}
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -185,6 +197,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.7 (The NTK operator).** Define the NTK operator for $$L = 2$$ as:
 
 $$
@@ -200,6 +213,7 @@ $$
 $$
 
 This is the NTK equation in the case of DLNs. The NTK equation is a gradient flow in function space with NTK being a preconditioning operator for the gradient.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

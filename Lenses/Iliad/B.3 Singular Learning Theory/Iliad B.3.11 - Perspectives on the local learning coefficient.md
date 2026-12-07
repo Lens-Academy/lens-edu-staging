@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#32-perspectives-on-the-local-learning-coefficient"
 upstream_fingerprint: "POGwd5nCuielPw2/1815/1/00ur0BVs0Hzw0Iix0P3n0PPl0SNO0Ut10lQO0nBU0sHR0zAv11eR1Cxx1Nmk1VS21Vam1eNT1j7J1rJt1y0R21lN23Jt24ZH24aX2E5V2HTN2Hqf2Ngd2O8X2Osz2WEs"
 synced_from:
@@ -67,11 +67,13 @@ In the algebraic geometry literature, $$\lambda(w^{*})$$ is called the **real lo
 3. In Section 4 we will state Watanabe's free energy formula connecting the Bayesian free energy to the LLC. The proof of this result makes repeated use of the monomialisation of the loss.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.8 (Computing the LLC via the RLCT).** Suppose that $$L(w) = w_{1}^{2k_1}\cdots w_{d}^{2k_d}$$ near $$w^{*} = 0$$, where $$k_{j} \geq 0$$ are integers with at least one $$k_{j} > 0$$. Show that
 
 $$
 \lambda(0) = \min_{j:\, k_j > 0}\frac{1}{2k_{j}}\,.
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -131,11 +133,13 @@ $$
 so $$V(\epsilon) = \nu(B(w^{*}, \epsilon))$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.9 (Holder exponent and learning coefficient).** Let $$\alpha(w^{*})$$ be the Hölder exponent of the Lebesgue measure on $${\mathcal{W}}$$ at $$w^{*}$$ under the loss pseudo-metric. Show that
 
 $$
 \lambda(w^{*}) = \alpha(w^{*}).
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -192,6 +196,7 @@ where $$q(x)$$ has full-rank covariance. The set of minima of this loss function
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.10 (Learning coefficients of two-layer DLNs).** Consider the constant-width two-layer DLN from Exercise 2.9: $$y = BAx$$, where $$x \in {\mathbb{R}}^{m}$$ are the inputs, $$y \in {\mathbb{R}}^{m}$$ are the outputs, and $$A, B \in {\mathbb{R}}^{m \times m}$$ are linear transformations. The parameter space is $${\mathcal{W}} = {\mathbb{R}}^{2m^2}$$ and the parameters are the pair $$(A, B) \in {\mathcal{W}}$$.
 
 **(a)** Aoyagi & Watanabe do not assume the network is constant-width, like we do. Simplify their formula for $$\lambda$$ using this assumption.
@@ -199,6 +204,7 @@ where $$q(x)$$ has full-rank covariance. The set of minima of this loss function
 **(b)** How does the learning coefficient $$\lambda$$ depend on $$r$$, the rank of $$B_{0} A_{0}$$? Compare with the results of Exercise 2.9(d).
 
 **(c)** How does $$\lambda$$ compare with the effective parameter count $$d/2$$ of a regular model? What does this tell us about the role of singularities in the two-layer DLN?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
