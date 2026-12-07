@@ -62,6 +62,7 @@ The coups and the intelligence curse both depend on AI doing work that people us
 - Going further: [[../Lenses/hadshar-extreme-power-concentration|Extreme power concentration]]: Rose Hadshar's profile for 80,000 Hours puts the power grabs, the economic forces and a third route, interference with what people know and believe, side by side. For the whole picture, read it up to the end of "Epistemic interference".
 
 ## Tests
+#### Question: Open
 id:: 2c21cc57-ee29-47b7-afc3-6978e454b503
 level:: basic
 content:: Advanced AI could let a small group concentrate far more power than even past dictators. What historically limited a ruler's power, and how could AI remove those limits?
