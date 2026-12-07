@@ -33,7 +33,7 @@ First meeting, so start by getting to know each other. Go around:
 
 ### Back together: 5 min  [0:19–0:24]
 
-One or two people share what their group landed on. Then your navigator introduces Rooms 2 and 3.
+One or two people share what their group landed on. Then your facilitator introduces Rooms 2 and 3.
 
 ---
 
