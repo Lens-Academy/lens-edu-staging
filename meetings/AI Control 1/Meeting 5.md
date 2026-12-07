@@ -89,7 +89,7 @@ One or two people share what their group landed on.
 3\. If you still have time: one rule you would add to these three machines tomorrow.
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Where you put it + what it sees + what catches the route around |
@@ -133,10 +133,10 @@ This is the last meeting of Part 1. Part 2 is a separate five-day course that pi
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: the ongoing action you picked in Room 4, and when it starts.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - This is the last meeting of AI Control Part 1, so there is no next unit to read. Part 2 is a separate five-day course that picks up where this one stops, opening with two guided exercises, on collusion between two copies of a model and on making a model's work easier to check, then turning to the slow, spread-out failures this course only framed. Watch Discord for how and when to join.
-- There is a final survey for this course; your navigator will point you at it.
+- There is a final survey for this course; your facilitator will point you at it.
 - Found something unclear, wrong, or missing? The course is still in development: send it through [XLab's feedback form](https://forms.gle/KkWcHkKh87pygDzw9).
 
 
@@ -151,7 +151,7 @@ source:: [[../shared/Participant FAQ]]
 
 # Tab: Navigator Run-Sheet
 
-## Unit 5 Navigator Run-Sheet
+## Unit 5 Facilitator Run-Sheet
 
 source:: [[../shared/Navigator Run-Sheet - Before anyone joins]]
 
