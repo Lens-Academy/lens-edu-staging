@@ -63,7 +63,7 @@ On METR's graph, the trend is a straight line on a log scale. {++{"author":"Stev
 
 - Optional: [[../Lenses/AIF - How Long A Task|How Long A Task]]
 
-The graph is easy to misread. In the next lens, one of the METR paper's lead authors {~~{"author":"Steven","timestamp":1796681740942}@@sets out what the metric does not show~>warns against some misreadings~~}. {~~{"author":"Steven","timestamp":1796681756265}@@It~>A time horizon~~} is not how long AI works alone, and {++{"author":"Steven","timestamp":1796681767357}@@the++}{--{"author":"Steven","timestamp":1796681766141}@@its--} error bars {++{"author":"Steven","timestamp":1796681792084}@@show uncertainty of a factor of 2 in both directions++}{--{"author":"Steven","timestamp":1796681787044}@@are about 2x--} each way. The tasks are mostly self-contained software tasks, and a 50% horizon doesn't mean you can hand the work over.
+The graph is easy to misread. In the next lens, one of the METR paper's lead authors {~~{"author":"Steven","timestamp":1796681740942}@@sets out what the metric does not show~>warns against some misreadings~~}. {~~{"author":"Steven","timestamp":1796681756265}@@It~>A time horizon~~} is not how long AI works alone, and {++{"author":"Steven","timestamp":1796681767357}@@the++}{--{"author":"Steven","timestamp":1796681766141}@@its--} error bars {++{"author":"Steven","timestamp":1796681792084}@@show uncertainty of a factor of 2 in both directions++}{--{"author":"Steven","timestamp":1796681787044}@@are about 2x--}{--{"author":"Steven","timestamp":1796682481499}@@ each way--}. The tasks are mostly self-contained software tasks, and a 50% horizon doesn't mean you can hand the work over.
 
 - [[../Lenses/AIF - METR Time Horizons|METR's own note on the limits of time horizon]]
 
