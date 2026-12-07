@@ -118,7 +118,7 @@ Before you leave (your facilitator will talk through these):
 
 - This is the last meeting of AI Control Fundamentals, so there is no next unit to read.
 - Want more depth? [Advanced AI Control 1](https://lensacademy.org/courses/ai-control-1), [Advanced AI Control 2](https://lensacademy.org/courses/ai-control-2) and [Advanced AI Control 3](https://lensacademy.org/courses/ai-control-3), built on XLab's AI Control track, cover the founding paper, control protocols, monitoring, collusion and more. They are open for self-study.
-- After the meeting there is a short survey. Your navigator will point you at it.
+- After the meeting there is a short survey. Your facilitator will point you at it.
 - Found something unclear, wrong, or missing? Tell us on the Unit 5 feedback page in the course.
 
 
