@@ -156,7 +156,7 @@ options::
 key:: growth_interest
 content:: Beyond running your group, what would you be interested in growing into?
 options::
-- Mentoring new navigators
+- Mentoring new facilitators
 - Writing or improving course content
 - Running an intensive
 - Community or events
