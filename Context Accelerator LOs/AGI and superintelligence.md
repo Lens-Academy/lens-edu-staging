@@ -58,7 +58,7 @@ How well do you know the terms AGI, transformative AI and superintelligence, and
 
 - [[../Lenses/aisafety-what-are-the-differences-between-agi-transformative-ai-and-superintelligence|What are the differences between AGI, transformative AI, and superintelligence? (AISafety.info)]]
 
-{++{"author":"Steven","timestamp":1796673373177}@@If you're interested in more detail, read the next lens, an article from the AI ++}In the next lens, the AI Safety Atlas, an online textbook on AI safety,  explains why "human-level at what?" has no single answer. It places AGI, transformative AI and superintelligence on two axes: capability and generality. Read it if more context would help.
+{++{"author":"Steven","timestamp":1796673373177}@@If you're interested in more detail, read the next lens, an article from the AI Safety Atlas, an ++}In the next lens, the AI Safety Atlas, an online textbook on AI safety,  explains why "human-level at what?" has no single answer. It places AGI, transformative AI and superintelligence on two axes: capability and generality. Read it if more context would help.
 
 - Optional: [[../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]
 
