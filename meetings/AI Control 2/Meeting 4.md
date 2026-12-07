@@ -137,7 +137,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Deals with AIs and next steps, the last unit of the course. A short page framing the idea, then whether a lab could strike a bargain with a misaligned AI while it is still too weak to take over, what it would buy and how it could credibly pay; then the taxonomy of everything that could stop such a deal working; and a closing page of programmes, organisations and job boards for anyone who wants to continue in this field. Four lessons, about 4.7 hours.
 - Message your accountability buddy the plan you made in Room 4, and check in with them before the next meeting.
