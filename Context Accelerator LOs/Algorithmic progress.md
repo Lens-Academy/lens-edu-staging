@@ -67,7 +67,7 @@ AI gets better not only from more compute but also from better methods, which re
 
 - [[../Lenses/darioamodei-dario-amodei-on-deepseek-and-export-controls|On DeepSeek and Export Controls (Dario Amodei)]]
 
-Amodei guessed that these gains come at about 4x a year. Such estimates are hard to make. In the next lens, an Epoch AI researcher explains why estimates range so widely and {++{"author":"Steven","timestamp":1796687725446}@@cite++}some factors they mostly leave out, such as post-training and better data. His best guess is about 10x a year, with very wide uncertainty. Read sections I to III if these measurement problems are new to you.
+Amodei guessed that these gains come at about 4x a year. Such estimates are hard to make. In the next lens, an Epoch AI researcher explains why estimates range so widely and cites some factors they mostly leave out, such as post-training and better data. His best guess is about 10x a year, with very wide uncertainty. Read sections I to III if these measurement problems are new to you.
 
 - Optional: [[../Lenses/ho-the-least-understood-driver-of-ai-progress|The Least Understood Driver of AI Progress (Epoch AI)]]
 
