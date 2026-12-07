@@ -169,42 +169,18 @@ Share what you found meaningful, and help others explore what they found valuabl
 \pagebreak
 ### Conceptual AI safety case ★★☆☆☆
 
-**Why this case:** This excerpt illustrates how familiarity with a general concept (Goodhart's law) can create an illusion of understanding. The authors explicitly identify ambiguous terminology and the failure to distinguish between different mechanisms as reasons why Goodhart effects are often poorly understood. (Source: Categorizing Variants of Goodhart's Law.)
-
-Applying the framework to this case allows you to:
-- Recognise when understanding individual terms is insufficient to understand a mechanism.
-- Identify which distinctions between seemingly similar mechanisms are essential to understanding the authors' reasoning.
-
-> The discussion of causal relationships is important for a different class of situations where there are multiple actors. There are numerous such dynamics, but they can be classified as happening in one of two cases. First, the actor may have goals which the regulator is unaware of (or insufficiently wary about) and the agent can act independently of the regulator in a way that adversely affects the regulator's goal. We refer to such cases as adversarial misalignment. Second, the regulator can use incentives to align the agent's goals and use their actions as a way to optimize, while not acting themself. We refer to these as "Cobra effects." In all of these cases, which were called "adversarial Goodhart" in the previous work, other agents react in different ways to create Goodhart-like effects following any of the earlier paradigms. We introduce and formulate several specific cases of each.
->
-> **Adversarial Misalignment Goodhart**
->
-> • The agent applies selection pressure knowing the regulator will apply different selection pressure on the basis of the metric.
->
-> The adversarial misalignment failure can occur due to the agent creating extremal Goodhart effects, or by exacerbating always-present regressional Goodhart, or due to causal intervention by the agent which changes the effect of the regulator optimization.
->
-> **Campbell's Law**
->
-> • Agents select a metric knowing the choice of regulator metric. Agents can correlate their metric with the regulator's metric, and select on their metric. This further reduces the usefulness of selection using the metric for achieving the original goal.
-
-*David Manheim, Scott Garrabrant – Categorizing Variants of Goodhart's Law*
+| {fill=#ffe599} **Why this case:** This excerpt illustrates how familiarity with a general concept (Goodhart's law) can create an illusion of understanding. The authors explicitly identify ambiguous terminology and the failure to distinguish between different mechanisms as reasons why Goodhart effects are often poorly understood. (Source: Categorizing Variants of Goodhart's Law.)<br><br>Applying the framework to this case allows you to:<br>- Recognise when understanding individual terms is insufficient to understand a mechanism.<br>- Identify which distinctions between seemingly similar mechanisms are essential to understanding the authors' reasoning. |
+|---|
+| {fill=#fff2cc} The discussion of causal relationships is important for a different class of situations where there are multiple actors. There are numerous such dynamics, but they can be classified as happening in one of two cases. First, the actor may have goals which the regulator is unaware of (or insufficiently wary about) and the agent can act independently of the regulator in a way that adversely affects the regulator's goal. We refer to such cases as adversarial misalignment. Second, the regulator can use incentives to align the agent's goals and use their actions as a way to optimize, while not acting themself. We refer to these as "Cobra effects." In all of these cases, which were called "adversarial Goodhart" in the previous work, other agents react in different ways to create Goodhart-like effects following any of the earlier paradigms. We introduce and formulate several specific cases of each.<br><br>**Adversarial Misalignment Goodhart**<br><br>• The agent applies selection pressure knowing the regulator will apply different selection pressure on the basis of the metric.<br><br>The adversarial misalignment failure can occur due to the agent creating extremal Goodhart effects, or by exacerbating always-present regressional Goodhart, or due to causal intervention by the agent which changes the effect of the regulator optimization.<br><br>**Campbell's Law**<br><br>• Agents select a metric knowing the choice of regulator metric. Agents can correlate their metric with the regulator's metric, and select on their metric. This further reduces the usefulness of selection using the metric for achieving the original goal. |
+| {fill=#fff2cc} <span style="color: #1155cc">*David Manheim, Scott Garrabrant – Categorizing Variants of Goodhart's Law*</span> |
 
 \pagebreak
 ### Technical alignment case ★★★☆☆
 
-**Why this case:** Eliciting Latent Knowledge (ELK) is recognised as a difficult problem to understand within the AI safety community. One source of difficulty is that readers may understand the illustrative examples of ontology mismatch without understanding why they constitute an alignment problem. This difficulty is reflected in Zach Stein-Perlman's discussion with Ajeya Cotra. Richard Ngo also describes ELK as "pretty confusing" and offers an alternative conceptual framing.
-
-Applying the framework to this case allows you to:
-- Recognise the gap between understanding an example and understanding the problem it illustrates.
-- Identify and prioritise gaps in background knowledge that prevent you from reconstructing the authors' reasoning.
-
-> The paradigmatic example of an ontology mismatch is a deep change in our understanding of the physical world. For example, you might imagine humans who think about the world in terms of rigid bodies and Newtonian fluids and "complicated stuff we don't quite understand," while an AI thinks of the world in terms of atoms and the void. Or we might imagine humans who think in terms of the standard model of physics, while an AI understands reality as vibrations of strings. We think that this kind of deep physical mismatch is a useful mental picture, and it can be a fruitful source of simplified examples, but we don't think it's very likely.
->
-> We can also imagine a mismatch where AI systems use higher-level abstractions that humans lack, and are able to make predictions about observables without ever thinking about lower-level abstractions that are important to humans. For example we might imagine an AI making long-term predictions based on alien principles about memes and sociology that don't even reference the preferences or beliefs of individual humans. Of course it is possible to translate those principles into predictions about individual humans, and indeed this AI ought to make good predictions about what individual humans say, but if the underlying ontology is very different we are at risk of learning the human simulator instead of the "real" mapping.
->
-> Overall we are by far most worried about deeply "messy" mismatches that can't be cleanly described as higher- or lower-level abstractions, or even what a human would recognize as "abstractions" at all.
-
-*Eliciting latent knowledge: How to tell if your eyes deceive you*
+| {fill=#9fc5e8} **Why this case:** Eliciting Latent Knowledge (ELK) is recognised as a difficult problem to understand within the AI safety community. One source of difficulty is that readers may understand the illustrative examples of ontology mismatch without understanding why they constitute an alignment problem. This difficulty is reflected in Zach Stein-Perlman's discussion with Ajeya Cotra. Richard Ngo also describes ELK as "pretty confusing" and offers an alternative conceptual framing.<br><br>Applying the framework to this case allows you to:<br>- Recognise the gap between understanding an example and understanding the problem it illustrates.<br>- Identify and prioritise gaps in background knowledge that prevent you from reconstructing the authors' reasoning. |
+|---|
+| {fill=#cfe2f3} The paradigmatic example of an ontology mismatch is a deep change in our understanding of the physical world. For example, you might imagine humans who think about the world in terms of rigid bodies and Newtonian fluids and "complicated stuff we don't quite understand," while an AI thinks of the world in terms of atoms and the void. Or we might imagine humans who think in terms of the standard model of physics, while an AI understands reality as vibrations of strings. We think that this kind of deep physical mismatch is a useful mental picture, and it can be a fruitful source of simplified examples, but we don't think it's very likely.<br><br>We can also imagine a mismatch where AI systems use higher-level abstractions that humans lack, and are able to make predictions about observables without ever thinking about lower-level abstractions that are important to humans. For example we might imagine an AI making long-term predictions based on alien principles about memes and sociology that don't even reference the preferences or beliefs of individual humans. Of course it is possible to translate those principles into predictions about individual humans, and indeed this AI ought to make good predictions about what individual humans say, but if the underlying ontology is very different we are at risk of learning the human simulator instead of the "real" mapping.<br><br>Overall we are by far most worried about deeply "messy" mismatches that can't be cleanly described as higher- or lower-level abstractions, or even what a human would recognize as "abstractions" at all. |
+| {fill=#cfe2f3} <span style="color: #1155cc">*Eliciting latent knowledge: How to tell if your eyes deceive you*</span> |
 
 \pagebreak
 ### Deconfusion case ★★★☆☆
