@@ -148,7 +148,7 @@ source:: [[../shared/Participant FAQ]]
 
 # Tab: Navigator Run-Sheet
 
-## Unit 4 Navigator Run-Sheet
+## Unit 4 Facilitator Run-Sheet
 
 ### Before anyone joins
 
