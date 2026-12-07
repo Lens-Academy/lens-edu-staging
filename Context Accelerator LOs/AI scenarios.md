@@ -95,6 +95,12 @@ So a scenario can make an argument concrete, but its dates are not firm predicti
 - Going further: [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common ground between AI 2027 and AI as normal technology]] %% Noah's CG list 🔴 %%
 
 ## Tests
+id:: 4273e985-e4f7-4e44-a316-781e5a002e40
+level:: basic
+content:: What happens in the AI 2027 scenario, and how is it meant to be read (for example, compared to AI 2040: Plan A)?
+example-answer:: AI 2027 depicts a fast-progress trajectory in which AI agents automate coding and then AI research, triggering an intelligence explosion inside a leading lab alongside an escalating US–China race after model weights are stolen, evidence of model misalignment, and a final branch between a "race" ending and a "slowdown" ending. It is meant to be read as a concrete forecast and exploratory story of one way events could unfold (not a firm prediction of exact dates), whereas a scenario like AI 2040: Plan A is written as a recommendation or proposal for what society should aim to do.
+assessment-instructions:: Target mental model: AI 2027 is an influential concrete scenario depicting one way fast AI progress could unfold: AI agents automate coding and then AI research, triggering an intelligence explosion inside a leading lab, an intensifying US–China race after model weights are stolen, evidence that the leading model is misaligned, and a branch point between a 'race' ending and a 'slowdown' ending. Scenarios differ in purpose—AI 2027 is written as a concrete forecast/story of what could happen (not a firm prediction of exact dates), whereas AI 2040: Plan A is written as a proposal/recommendation.
+
 #### Question: Open
 id:: a8fdd9a3-3076-43b2-97d3-11b4e578c8ef
 content:: Tell the main storyline of AI 2027 in order, from AI agents in 2025 up to the point where the story splits. Then say what decision splits it into two endings, and how each ending turns out. A few sentences is enough.

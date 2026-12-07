@@ -70,6 +70,15 @@ So AI can speed up research, but{++{"author":"Steven","timestamp":1796679200339}
 - Going further: [[../Lenses/gottweis-accelerating-scientific-breakthroughs-with-an-ai-co-scientist|Accelerating scientific breakthroughs with an AI co-scientist (Google Research)]]: agents built on Gemini that search the literature and propose and rank hypotheses; in one case they {==reached==}{>>{"author":"Steven","timestamp":1796679546593}@@?<<} a lab's unpublished finding on antibiotic resistance. The developer's own account.
 
 ## Tests
+#### Question: Open
+id:: 1ba44463-e5c5-41ec-8f67-8b4b38e128ff
+level:: basic
+content:: Scientific research today uses both specialised scientific AI models and general-purpose AI models. How do they differ, and what is an example of each?
+example-answer:: Specialised scientific AI models are built for one specific scientific problem—for example, AlphaFold predicting 3D protein structures or specialized AI weather-forecasting models. General-purpose AI models are built to handle a wide range of tasks across many domains, so improvements carry over across fields—for example, frontier models used as research assistants to search literature, write code, or produce Lean-verified proofs in mathematics.
+assessment-instructions:: Target mental model: A specialised scientific AI model is built for a single specific scientific task, such as AlphaFold predicting protein structures, AI protein design, AI weather forecasting, or AI-designed virus genomes. A general-purpose AI model is built to handle a wide range of tasks across many domains rather than one narrow problem, so improvements in these models spread across fields. In science, general-purpose models are used for broad research work such as searching the literature, writing code, proposing hypotheses, helping with lab work, and proving results in mathematics (including the November 2026 Lean-verified proof of the Riemann hypothesis).
+
+Facts: Recent examples taught in the live LO that are valid answers: (1) Specialised scientific AI: AlphaFold's protein structure predictions (part of the 2024 Nobel Prize in Chemistry), AI protein design, AI weather forecasting, a drug-discovery model turned to generating toxic molecules (2022), and AI-designed virus genomes (bacteriophages, 2025). (2) General-purpose AI in science: general-purpose models acting as research assistants and agents (searching the literature, writing code, proposing hypotheses), helping with lab work, and AI-proved results in mathematics, including the Lean-verified proof of the Riemann hypothesis announced in November 2026.
+
 #### Question: Choice
 id:: 06ff3eac-e581-470f-96b4-af4011fc88de
 content:: Which of these advances in science came from a general-purpose AI model, of the kind people also use for chat and coding, rather than from a model built for one scientific task?

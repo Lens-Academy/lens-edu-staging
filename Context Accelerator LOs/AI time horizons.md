@@ -73,6 +73,13 @@ So a time horizon tells you how long a task an AI agent can complete half the ti
 - Going further: [[../Lenses/lawrencec-were-actually-running-out-of-benchmarks-to-upper-bound-ai-capabilities|We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)]]: a METR researcher, writing personally, on how frontier models now pass nearly every task in the suite, so the top estimates have huge upper error bars.
 
 ## Tests
+#### Question: Open
+id:: 4c04aca7-cabd-4257-9665-e135e83faee9
+level:: basic
+content:: To track progress in AI capabilities, METR reports a "50% time horizon" for each model it tests. What does this time horizon measure? Explain what both "time" and "50%" refer to.
+example-answer:: A model's 50% time horizon measures the length of tasks that the model can complete successfully half the time. "Time" refers to how long a skilled human takes to complete the task (not how long the AI runs), and "50%" refers to the model's success rate on tasks of that human duration.
+assessment-instructions:: Target mental model: An AI model's 50% time horizon measures the length of tasks the model can complete half the time. Task length is defined by how long a skilled human or expert takes to finish the task, rather than how long the AI itself spends running. The 50% refers to the model's success rate on tasks of that length.
+
 #### Question: Choice
 id:: 1027708e-19e6-4807-8c7f-4da51397a7d0
 content:: As of November 2026, roughly what is the highest 50% time horizon METR has published for an AI model on its task suite?
