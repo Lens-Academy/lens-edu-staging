@@ -187,7 +187,7 @@ Your facilitator isn't in every room, so:
 
 # Tab: Navigator Run-Sheet
 
-## Unit 1 Navigator Run-Sheet
+## Unit 1 Facilitator Run-Sheet
 
 source:: [[../shared/Navigator Run-Sheet - Before anyone joins]]
 
