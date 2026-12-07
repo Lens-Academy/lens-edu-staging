@@ -56,7 +56,7 @@ d. What can they not see at all?
 
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your system: what it sees and misses + what works for AI, what breaks |
