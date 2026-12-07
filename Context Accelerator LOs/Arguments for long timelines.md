@@ -45,7 +45,7 @@ How well could you lay out the case that AGI is further off, and how the other s
 - [[Arguments for short timelines]]
 
 ## Lenses
-Some people think AGI could still be decades away. Their reasons include {++{"author":"Steven","timestamp":1796686149815}@@that AI still lacks certain++}{++{"author":"Steven","timestamp":1796686164706}@@ ++}abilities{++{"author":"Steven","timestamp":1796686187296}@@;++}{--{"author":"Steven","timestamp":1796686154513}@@ AI still lacks,--} limits on investment, chips and data around 2030{++{"author":"Steven","timestamp":1796686192268}@@;++}{--{"author":"Steven","timestamp":1796686192087}@@,--} and doubts that AI automating its own research brings fast breakthroughs. If these arguments are new to you, start with the next lens: a short overview from 80,000 Hours. Skim it.
+Some people think AGI could still be decades away. Their reasons include {++{"author":"Steven","timestamp":1796686149815}@@that AI still lacks certain++}{++{"author":"Steven","timestamp":1796686164706}@@ ++}abilities{++{"author":"Steven","timestamp":1796686187296}@@;++}{--{"author":"Steven","timestamp":1796686154513}@@ AI still lacks,--} {++{"author":"Steven","timestamp":1796686256915}@@that we'll hit++}limits on investment, chips and data around 2030{++{"author":"Steven","timestamp":1796686192268}@@;++}{--{"author":"Steven","timestamp":1796686192087}@@,--} and doubts that AI automating its own research brings fast breakthroughs. If these arguments are new to you, start with the next lens: a short overview from 80,000 Hours. Skim it.
 
 - Optional: [[../Lenses/qureshi-3-reasons-agi-might-still-be-decades-away|3 reasons AGI might still be decades away (80,000 Hours)]]
 
