@@ -59,7 +59,7 @@ Nothing yet proves theft or prohibited training. Your group checks compliance wi
 4. If you still have time: suppose all you had was the intelligence report, with no cloud records or model demo. Would your response change?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Sable's best innocent story + the evidence that weakens it + your response |
