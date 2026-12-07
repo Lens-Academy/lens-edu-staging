@@ -52,7 +52,7 @@ Sam's first blog post gets one comment: "The second section is confusing." Sam s
 3\. What could a friend say that would help Sam look at the comment again?
 4\. If you still have time: share a small example of your own if you like. Made-up is fine.
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Sam's hidden link + his separate questions |
