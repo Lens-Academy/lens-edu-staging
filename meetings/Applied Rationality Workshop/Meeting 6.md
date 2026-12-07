@@ -183,7 +183,7 @@ Put the first step and your monthly review in your calendar now.
 
 # Tab: Navigator Run-Sheet
 
-## Unit 6 Navigator Run-Sheet
+## Unit 6 Facilitator Run-Sheet
 
 source:: [[../shared/Navigator Run-Sheet - Before anyone joins]]
 
