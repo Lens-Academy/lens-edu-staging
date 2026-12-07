@@ -34,7 +34,7 @@ content:: Which of these would most likely have kept you coming?
 options::
 - A short catch-up summary so I could join without doing all the reading
 - A different time slot, or an easy way to switch to another group
-- A different group or navigator
+- A different group or facilitator
 - A group matched to my level of experience
 - An easier or more advanced version of the course
 - A self-paced option with an occasional check-in
