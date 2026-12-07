@@ -58,7 +58,7 @@ For most of history, economic growth sped up. Some people argue that AI could ma
 
 - [[../Lenses/giving-report-on-whether-ai-could-drive-explosive-economic-growth|Report on whether AI could drive explosive economic growth (Open Philanthropy)]]
 
-In the next lens, economist Tyler Cowen makes the case against{++{"author":"Steven","timestamp":1796684218301}@@ expecting explosive growth++} in nine short points{++{"author":"Steven","timestamp":1796684230764}@@. These include++}{--{"author":"Steven","timestamp":1796684230673}@@:--} Baumol's cost disease, weakest-link bottlenecks, slow diffusion and a century of {++{"author":"Steven","timestamp":1796684237581}@@past ++}steady growth. He ends with a guess {++{"author":"Steven","timestamp":1796684383762}@@that AI will cause++}{--{"author":"Steven","timestamp":1796684382434}@@of--} about half a point of extra growth a year.
+In the next lens, economist Tyler Cowen makes the case against expecting explosive growth in nine short points. These include Baumol's cost disease, weakest-link bottlenecks, slow diffusion and a century of {++{"author":"Steven","timestamp":1796684237581}@@past ++}steady growth. He ends with a guess {++{"author":"Steven","timestamp":1796684383762}@@that AI will cause++}{--{"author":"Steven","timestamp":1796684382434}@@of--} about half a point of extra growth a year.
 
 - [[../Lenses/cowen-why-i-think-ai-take-off-is-relatively-slow|Why I think AI take-off is relatively slow (Marginal Revolution)]]
 
