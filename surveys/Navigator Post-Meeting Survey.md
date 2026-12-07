@@ -113,11 +113,11 @@ content:: — Anything else —
 
 #### Question
 key:: worked_well
-content:: What is one thing that worked well that another navigator should copy?
+content:: What is one thing that worked well that another facilitator should copy?
 
 #### Question
 key:: dashboard_improvement
-content:: What would make the navigator dashboard more useful?
+content:: What would make the facilitator dashboard more useful?
 
 #### Question
 key:: anything_else
