@@ -53,7 +53,7 @@ Chapter 2 ends on the claim the rest of the book leans on: an AI trained to beha
 Put the claim to work: an AI company hands your group its newest model and says "test it however you like, then tell us whether it's actually aligned." Design the best test your group can come up with. Then attack your own test: how could a model that is merely acting aligned still pass it? Write your verdict in the table: does any test survive, or do the authors win this round?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your best test + does it survive? |
