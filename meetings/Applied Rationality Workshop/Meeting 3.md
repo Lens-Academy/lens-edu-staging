@@ -97,7 +97,7 @@ Aversion factoring splits something you avoid into parts. You may mind only one 
 4. Take the most popular option. What would it cost in money, time or attention?
 5. If you still have time: would that person pay this price? If not, what would they do instead?
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | The activity + the worst part + the group's vote |
@@ -154,7 +154,7 @@ style:: faq
 
 ### 🆘 Getting help during a breakout
 
-Your navigator isn't in every room, so:
+Your facilitator isn't in every room, so:
 
 - **Confused about the task, or want a human?** Click **"••• More” > “Ask for Help"** > Your navigator gets pinged and pops into your room.
 - **Don't get the question, or something in the reading?** Ask [Lens Tutor](https://lensacademy.org/tutor). It's for understanding, not for handing you the answer.
