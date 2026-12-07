@@ -92,7 +92,7 @@ How do you use it?
 4. If you still have time: what could make the race less of a problem?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your choice + do you keep it under pressure + what would make you switch |
