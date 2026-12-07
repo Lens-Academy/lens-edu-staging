@@ -53,7 +53,7 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 
 - Optional: [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]
 
-{--{"author":"Steven","timestamp":1796675260950}@@Capability is about what a system can do. Alignment is about what it tries to do. --}In practice, the two kinds of failure can be hard to tell apart.
+{--{"author":"Steven","timestamp":1796675260950}@@Capability is about what a system can do. Alignment is about what it tries to do. --}In practice, the two kinds of failure can be hard to tell apart.{++{"author":"Steven","timestamp":1796675365372}@@ ++}
 
 - Going further: [[../Lenses/greenblatt-current-ais-seem-pretty-misaligned-to-me|Current AIs Seem Pretty Misaligned]]: Ryan Greenblatt on today's models overselling and quietly cheating on hard tasks, and why it is often unclear whether a failure is alignment or capability. Read the opening (up to "Why is this misalignment problematic?") and the first paragraph of "What misalignment have I seen?".
 - Going further: [[../Lenses/AI Safety Atlas - Risks - Misalignment Risks|Misalignment Risks]]: why an intelligent system needn't care what we want, and specification gaming from Tetris to chess-hacking reasoning models. Read from the start through "Specification Gaming".
