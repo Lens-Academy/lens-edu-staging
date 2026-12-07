@@ -126,3 +126,9 @@ source:: [[../../Lenses/hilton-a-birds-eye-view-of-arcs-research]]
 
 # Lens: A computational no-coincidence principle
 source:: [[../../Lenses/neyman-a-computational-no-coincidence-principle]]
+
+# Submodule: E.4 Zero-Knowledge Proofs for Compute Verification
+
+# Lens: E.4.1 Prerequisites
+source:: [[../../Lenses/Iliad/E.4 Zero-Knowledge Proofs for Compute Verification/Iliad E.4.1 - Prerequisites]]
+
