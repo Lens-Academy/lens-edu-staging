@@ -40,7 +40,7 @@ labels::
 
 #### Question: Rating
 id:: 7442a610-ad74-4c63-8ecc-209ed3128e66
-content:: How would you rate the navigator's work in this meeting?
+content:: How would you rate the facilitator's work in this meeting?
 scale:: 10
 labels::
 - Very poor
