@@ -4,7 +4,7 @@ tags:
 ---
 # Writing Meeting Docs (AI Guide)
 
-A meeting doc is the Google Doc a cohort group works through during a 90-minute video meeting. You write it in Markdown, in `meetings/<Course>/Meeting N.md`. The course file links it with `meeting-doc::`. The platform renders the Markdown into a Google Doc, and copies that doc for each group.
+A meeting doc is the Google Doc a cohort group works through during its video meeting, usually 90 minutes long (some courses have their own length and shape: see "Courses with their own format" below). You write it in Markdown, in `meetings/<Course>/Meeting N.md`. The course file links it with `meeting-doc::`. The platform renders the Markdown into a Google Doc, and copies that doc for each group.
 
 ## The Markdown format
 
@@ -18,7 +18,12 @@ This Markdown differs from the Markdown of modules and lenses: every line is a p
 - `[FAQ Tab](<#tab:Participant FAQ>)` links to another tab of the same doc. `<br>` makes a second line inside a table cell.
 - Indent a nested list item by 4 spaces. A numbered list that starts at `3.` continues the numbered list above it when only paragraphs stand between them (not another list or a table). `<!-- -->` between two lists keeps them apart.
 - A `>` quote sets its paragraphs in from both margins. A list item's later lines and paragraphs, indented under it, stay in the item without a bullet.
-- Code blocks, strikethrough, footnotes and HTML other than `<br>` and `<!-- -->` are not supported. The validator reports them.
+- Code blocks, strikethrough, footnotes and HTML other than `<br>`, `<!-- -->` and the colour `<span>` below are not supported. The validator reports them.
+- Colour, cell fill, merged cells and lists inside table cells (full rules and examples: `docs/meeting-doc-markdown.md` in the lens-platform repo; a real example: [[meetings/Context Accelerator/Meeting 1]]):
+	- Text colour and highlight: `<span style="color: #cc0000">red</span>`, `<span style="background-color: #fff2cc">highlighted</span>`, or both with a `;` between them. Colours are always `#` and six hex digits; colour names are errors. The span ends on the line where it starts.
+	- Cell fill: start the cell with `{fill=#rrggbb}`, e.g. `| {fill=#f3f3f3} **Question** |`. To fill a header row, give every header cell a fill. A one-cell table with a fill makes a coloured box.
+	- Merged cells: a cell holding only `<` joins the cell to its left, a cell holding only `^` joins the cell above. Text and fill go in the top-left cell. `| {fill=#cfe2f3} **1. Map the excerpt** | < |` is one row two columns wide.
+	- Lists in a cell: after a `<br>`, a line starting `- ` is a bullet and `1. ` a numbered item; two spaces before the marker make a sub-item. A `|` inside a cell is written `\|`.
 - `[Group]`, `Navigator:` and `Meeting link:` are filled in for each group. Keep them as they are in the master template.
 - `source:: [[../shared/<name>]]` on a line of its own includes a whole file from `meetings/shared/` at that point, the way a lens includes an article. After `# Tab: <title>` it can supply the whole tab, `style::` line included. Sections that many docs repeat (the "How today works" intro, the Participant FAQ, the run-sheet's breakout-room steps and pro-tips) live there: edit the shared file once, and every doc that includes it changes. To make one doc differ, replace its `source::` line with the text itself.
 
@@ -29,8 +34,19 @@ This Markdown differs from the Markdown of modules and lenses: every line is a p
 3. The validation instructions below describe what makes a good meeting doc. Take some time to think hard (and/or brainstorm with the user) what prompts would make this meeting most valuable. - Be creative and critical. It's about creating the best possible education, not just creating cheap adaptations of the examples below.
 4. Spawn all validation sub-agents described below with their exact instruction text, a link to the doc, a link to the course file, and links to the unit's module(s) with their lenses, learning outcomes, and readings (the content checks need them)
 5. If every check passes, you are done. If not, fix the errors and spawn fresh versions of the agents that failed. Repeat that cycle until every agent passed
-6. Link the Markdown file in the course file, under the meeting's `# Meeting:` line: `meeting-doc:: [[../meetings/<Course>/Meeting N]]` (see [[Writing Course Files]]). The validator reports a broken link or a malformed doc. To see the rendered Google Doc, call the Lens admin MCP tool `meeting_doc_preview` with the course slug and the meeting number, after the content refresh has picked up your edit.
+6. Link the Markdown file in the course file, under the meeting's `# Meeting:` line: `meeting-doc:: [[../meetings/<Course>/Meeting N]]` (see [[Writing Course Files]]). The validator reports a broken link or a malformed doc. To see the rendered Google Doc, call the Lens admin MCP tool `meeting_doc_preview` with the course slug and the meeting number, after the content refresh has picked up your edit. That is the doc every group's copy is made from, so it is exactly what facilitators and participants get. Without admin access, ask an agent or an admin to run it and send you the link.
 7. Report to the user how many iterations you had to do for each agent and where they didn't pass
+## Courses with their own format
+
+Most courses follow the 90-minute master template: four breakout rooms with share-backs between them. A course may use another length and shape, such as the Context Accelerator's 120-minute meetings: introductions or a written recap, goals, discussion norms, one case worked on in teams, presentations, reflection. Such a course has its own template: the first meeting doc that the course's authors approved, named in the list below. For its meetings:
+- Copy the course's own template, not the master template.
+- Agent 1 checks the doc against the course's own template instead of the master template. Items 4 and 5 still apply where the template has the same parts.
+- Agent 2 skips the room-by-room checks (1 to 4) and the 120-word limit, and judges each part of the meeting by the general checks 5 to 9 where they fit (open prompts, clear at first read, self-contained, true to the source).
+- Every timed heading (`[0:20-1:00]`) starts where the one before ends, and the last one ends at the meeting's length. The facilitator notes' timeline gives the same times.
+- Agent 3 reads the parts participants work on alone or in teams, instead of rooms.
+
+Courses with their own format:
+- Context Accelerator: 120 minutes, template [[meetings/Context Accelerator/Meeting 1]].
 
 ## Validation instructions
 
