@@ -53,7 +53,7 @@ In the next lens, a podcast, Rob Wiblin asks which of these arguments still stan
 
 - [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]
 
-One of the {--{"author":"Steven","timestamp":1796686468407}@@missing --}abilities {++{"author":"Steven","timestamp":1796686475022}@@AI is missing is the ability to learn++}is learning on the job. In the next lens, Dwarkesh Patel argues that models can't learn from experience the way a new employee does. Read it if you haven't met this continual-learning argument.
+One of the {--{"author":"Steven","timestamp":1796686468407}@@missing --}abilities {++{"author":"Steven","timestamp":1796686475022}@@AI is missing is the ability to learn++}{--{"author":"Steven","timestamp":1796686485912}@@is learning --}on the job. In the next lens, Dwarkesh Patel argues that models can't learn from experience the way a new employee does. Read it if you haven't met this continual-learning argument.
 
 - Optional: [[../Lenses/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]
 
