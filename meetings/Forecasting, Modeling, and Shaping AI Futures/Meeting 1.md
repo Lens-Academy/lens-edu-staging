@@ -46,7 +46,7 @@ One or two people share what their group landed on.
 3\. Each person, one line: holds or bends, and what would you see in the next two years that would switch you?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Holds or bends + what would switch you |
