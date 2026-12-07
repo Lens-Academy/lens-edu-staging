@@ -83,6 +83,7 @@ So the products you can try yourself show less than the labs' best models can do
 - Going further: [[../Lenses/AIF - Massive Easy-to-Verify SWE Tasks|Massive Easy-to-Verify SWE Tasks]]: Ryan Greenblatt on why AIs can build software that would take people months when success is cheap to check with tests, and why that doesn't carry over to every task. Read the first two sections.
 
 ## Tests
+#### Question: Open
 id:: 760a44d6-3bd7-4e17-aeac-387998658654
 level:: basic
 content:: Compared to one or two years ago, what difficult things can the most capable AI systems do now (as of late 2026) that they couldn't do before?
