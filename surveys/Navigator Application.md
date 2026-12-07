@@ -83,7 +83,7 @@ required:: true
 
 #### Question
 key:: why_navigate
-content:: Why do you want to navigate for Lens, and join the Lens team, specifically?
+content:: Why do you want to facilitate for Lens, and join the Lens team, specifically?
 max-chars:: 1500
 required:: true
 
