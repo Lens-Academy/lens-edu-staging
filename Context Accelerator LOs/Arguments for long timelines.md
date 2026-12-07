@@ -49,7 +49,7 @@ Some people think AGI could still be decades away. Their reasons include that AI
 
 - Optional: [[../Lenses/qureshi-3-reasons-agi-might-still-be-decades-away|3 reasons AGI might still be decades away (80,000 Hours)]]
 
-In the next lens, a podcast, Rob Wiblin asks which of these arguments still stand after 2026's progress. AI still struggles with open-ended, messy work such as running a business, and {--{"author":"Steven","timestamp":1796686425432}@@limits on compute may slow the speed-up from AI doing AI research--}{++{"author":"Steven","timestamp":1796686398592}@@ the speed-up from AI doing AI research may be limited by the availability of compute++}. Watch "Exhibit 5: AI still struggles to run a business" (23:02–33:48) and "Four reasons long timelines are still possible" (44:25–48:00).
+In the next lens, a podcast, Rob Wiblin asks which of these arguments still stand after 2026's progress. AI still struggles with open-ended, messy work such as running a business, and {--{"author":"Steven","timestamp":1796687801674}@@ --}the speed-up from AI doing AI research may be limited by the availability of compute. Watch "Exhibit 5: AI still struggles to run a business" (23:02–33:48) and "Four reasons long timelines are still possible" (44:25–48:00).
 
 - [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]
 
