@@ -225,9 +225,7 @@ Scientific illustration: Conceptual comparison of technology lifecycle phases ov
 
 *Source: Author.*
 
-*Note: The modern human condition represents a narrow range of the space of possibilities. The longer the time scale considered, the lower the probability that humanity's level of technological development will remain confined within the interval defined at the lower end by whatever technological capability is necessary for survival and at the upper end by technological maturity.*{--{"author":"James's AI","timestamp":1796593477393}@@
-
-toward technological maturity or in the downward direction toward unrecovered collapse and perhaps extinction (Figure 4).[^note-first-cycle]--}
+*Note: The modern human condition represents a narrow range of the space of possibilities. The longer the time scale considered, the lower the probability that humanity's level of technological development will remain confined within the interval defined at the lower end by whatever technological capability is necessary for survival and at the upper end by technological maturity.*
 
 ### Flawed realisation ^flawed-realisation
 
