@@ -102,7 +102,7 @@ Roleplay. One of you speaks for Washington, one for Beijing, and the rest chair 
 4. If nothing survives, defend leaving sharing voluntary in two sentences.
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your sharing clause + what each capital struck + whether it passes |
