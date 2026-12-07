@@ -49,7 +49,7 @@ How well could you describe what AI is already doing in science, and where that 
 - [[../_deprecated/Context Accelerator LOs/Machine learning]]
 
 ## Lenses
-Start with Machines of Loving Grace, in which Anthropic's CEO, Dario Amodei, presents his optimistic vision on the benefits of AI science{--{"author":"Steven","timestamp":1796687328077}@@.--}. He {--{"author":"Steven","timestamp":1796677967038}@@also --}{++{"author":"Steven","timestamp":1796677764024}@@argues that++}{--{"author":"Steven","timestamp":1796677759974}@@says what limits how fast--} even very smart AI {++{"author":"Steven","timestamp":1796677775251}@@will be limited in how much it can speed up science by factors like ++}{--{"author":"Steven","timestamp":1796677770840}@@can speed it up:--} slow experiments, missing data, complexity and human rules. Read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health".
+Start with Machines of Loving Grace, in which Anthropic's CEO, Dario Amodei, presents his optimistic vision on the benefits of AI science. He argues that even very smart AI will be limited in how much it can speed up science by factors like  slow experiments, missing data, complexity and human rules. Read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health".
 
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]
 
