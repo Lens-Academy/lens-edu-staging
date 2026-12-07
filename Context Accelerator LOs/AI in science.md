@@ -49,7 +49,7 @@ How well could you describe what AI is already doing in science, and where that 
 - [[../_deprecated/Context Accelerator LOs/Machine learning]]
 
 ## Lenses
-AI is already changing how science is done, and faster science is one of the main hopes for AI. Start with the next lens: Machines of Loving Grace, in which Anthropic's CEO, a leading optimist, says why faster science is a main hope for AI. He also says what limits how fast even very smart AI can speed it up: slow experiments, missing data, complexity and human rules. Read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health".
+AI is already changing how science is done, and faster science is one of the main hopes for AI. Start with {--{"author":"Steven","timestamp":1796677492631}@@the next lens: --}Machines of Loving Grace, in which Anthropic's CEO, a leading optimist, says why faster science is a main hope for AI. He also says what limits how fast even very smart AI can speed it up: slow experiments, missing data, complexity and human rules. Read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health".
 
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]
 
