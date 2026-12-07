@@ -98,7 +98,7 @@ content:: **Commitment and capacity**
 
 #### Choice
 key:: ca_commitments
-content:: If you're applying for the Context Accelerator: you'll take the course alongside your group, and you'll help us shape the process by trying new parts of navigator training and selection with us and telling us what works. Can you commit to both?
+content:: If you're applying for the Context Accelerator: you'll take the course alongside your group, and you'll help us shape the process by trying new parts of facilitator training and selection with us and telling us what works. Can you commit to both?
 options::
 - Yes
 - Not sure, I'd like to talk about it
