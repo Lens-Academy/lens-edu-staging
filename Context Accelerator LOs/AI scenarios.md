@@ -67,7 +67,7 @@ How well do you know AI 2027, and what stories like it are and aren't good for?
 - [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
 
 ## Lenses
-People have written detailed stories of how advanced AI could unfold. {~~{"author":"Steven","timestamp":1796679605380}@@A detailed story can be convincing without being likely~>But detail can make stories feel more plausible while actually making them less probable. Start with Eliezer Yudkowsky's short essay making this point.~~}. Start with the next lens: Eliezer Yudkowsky{--{"author":"Steven","timestamp":1796679666916}@@'s short essay on why every added detail makes a story feel more plausible but less probable, with futurists' scenarios as a main example.--}
+People have written detailed stories of how advanced AI could unfold. {~~{"author":"Steven","timestamp":1796679605380}@@A detailed story can be convincing without being likely~>But detail can make stories feel more plausible while actually making them less probable. Start with Eliezer Yudkowsky's short essay making this point.~~}.{--{"author":"Steven","timestamp":1796679666916}@@ Start with the next lens: Eliezer Yudkowsky's short essay on why every added detail makes a story feel more plausible but less probable, with futurists' scenarios as a main example.--}
 
 - [[../Lenses/yudkowsky-burdensome-details|Burdensome Details (LessWrong)]]
 
