@@ -77,7 +77,7 @@ content:: **Why you want to facilitate**
 
 #### Question
 key:: why_navigate_ai_safety
-content:: Why do you want to navigate AI safety group discussions? A few sentences is plenty.
+content:: Why do you want to facilitate AI safety group discussions? A few sentences is plenty.
 max-chars:: 1500
 required:: true
 
