@@ -55,7 +55,7 @@ Double Crux in one line: instead of trading conclusions, two people look togethe
 3. Each gives their reasons. After each one, the others ask: "If that turned out false, would you change your mind?" The reasons that get a yes are your cruxes.
 4. Look for one statement that would change both minds. Write it as an if-then you both accept.
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your disagreement + the if-then you both accept |
@@ -88,7 +88,7 @@ Everyone teaches one technique from the course in about 5 minutes (4 if you are 
 3. Teacher: before you correct anything, ask what the listener is thinking.
 4. After each turn, the teacher names one thing a listener understood differently than expected.
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Technique you taught + what a listener understood differently |
