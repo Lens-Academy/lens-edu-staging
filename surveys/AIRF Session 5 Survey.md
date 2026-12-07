@@ -74,7 +74,7 @@ required:: true
 
 #### Question
 key:: navigator_feedback
-content:: What did your navigator do well, and what could they do differently? This goes to us, not straight to them.
+content:: What did your facilitator do well, and what could they do differently? This goes to us, not straight to them.
 
 #### Rating
 key:: recommend
