@@ -122,7 +122,7 @@ The last room of the whole course. Some possibilities for what to do next:{>>{"a
 2. **Feedback:** this was our last session. **What should the next cohort get more of, and less of?** What almost made you drop, and what kept you coming?
 3. Two things you can keep doing with Lens, both in the Meeting 5 Survey and beyond:
     - Keep learning: **we are running an advanced course, Advanced Strategy in AI Safety as well as two intermediate courses, Compute Verification 1 and AI Control 1**. These courses run part-time or as a one-week intensive.
-    - **Become a Navigator!** Guiding others is one of the highest value things we think you can do today. If you would consider it, [let us know!](https://lensacademy.org/navigators)
+    - **Become a Facilitator!** Guiding others is one of the highest value things we think you can do today. If you would consider it, [let us know!](https://lensacademy.org/navigators)
 
 
 | Names | Ongoing action + first step | Feedback for us |
