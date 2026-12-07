@@ -50,7 +50,7 @@ How well do you know the terms AGI, transformative AI and superintelligence, and
 - [[../_deprecated/Context Accelerator LOs/Intelligence as optimization]]
 
 ## Lenses
-{++{"author":"Steven","timestamp":1796672609764}@@Different people mean different things by "AGI". The next lens, an article by Helen Toner, argues that the term is almost useless now. ++}People use "AGI" in many senses. Start with the next lens: Helen Toner on why the term is almost useless now. Today's uneven systems meet some definitions of AGI and miss others, so claims that AGI is "here" or "a decade away" can both be true. She also says what terms to use instead.
+{++{"author":"Steven","timestamp":1796672609764}@@Different people mean different things by "AGI". The next lens, an article by Helen Toner, argues that the term is almost useless now. Today's syst. ++}People use "AGI" in many senses. Start with the next lens: Helen Toner on why the term is almost useless now. Today's uneven systems meet some definitions of AGI and miss others, so claims that AGI is "here" or "a decade away" can both be true. She also says what terms to use instead.
 
 - [[../Lenses/toner-the-term-agi-is-almost-useless-at-this-point|The term "AGI" is almost useless at this point (Helen Toner, Rising Tide)]]
 
