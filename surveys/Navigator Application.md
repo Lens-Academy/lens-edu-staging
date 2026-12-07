@@ -37,7 +37,7 @@ slot:: lens_history
 #### Choice
 key:: facilitation_experience
 content:: Have you led group discussions or taught before?
-description:: No experience yet is fine: we train every navigator.
+description:: No experience yet is fine: we train every facilitator.
 options::
 - Yes, regularly
 - A few times
