@@ -84,6 +84,12 @@ Could you sum up the "AI as normal technology" view in a way its authors would a
 - Going further: [[../Lenses/cotra-does-ai-progress-have-a-speed-limit|Does AI Progress Have a Speed Limit? (Asterisk)]]: Ajeya Cotra and Arvind Narayanan debate whether adoption {++{"author":"Steven","timestamp":1796677430939}@@sets ++}limits how {++{"author":"Steven","timestamp":1796677436966}@@on ++}fast AI {++{"author":"Steven","timestamp":1796677441017}@@will ++}change{--{"author":"Steven","timestamp":1796677445179}@@s--} the world, how {++{"author":"Steven","timestamp":1796677455102}@@much to++}{--{"author":"Steven","timestamp":1796677447968}@@far to--} trust benchmarks, and which near-term developments would change {--{"author":"Steven","timestamp":1796677418696}@@each of --}their minds.
 
 ## Tests
+id:: 4f13d9d9-1bae-46e7-9b8e-f23e55e830c4
+level:: basic
+content:: What does the "AI as normal technology" view claim?
+example-answer:: The "AI as normal technology" view treats AI as a major general-purpose technology—like electricity or the internet—rather than as an impending superintelligence that breaks with historical patterns. It argues that AI's real-world impact will unfold gradually at the pace of societal adoption rather than lab breakthroughs, giving institutions time to manage risks using familiar tools like auditing, monitoring, regulation, and fail-safes rather than relying on alignment alone.
+assessment-instructions:: Target mental model: On the "AI as normal technology" view, AI is a major general-purpose technology—comparable to electricity or the internet—rather than something minor or harmless, offered as an alternative to the superintelligence picture. Its societal effects unfold gradually at the speed of real-world adoption rather than invention in the lab. Because those changes arrive gradually, society can manage AI's effects and risks with the same kinds of tools used for other powerful technologies—such as auditing, monitoring, and fail-safes—rather than relying on alignment alone.
+
 #### Question: Open
 id:: 00c68384-a6d7-4709-87aa-6a9138ee9105
 content:: In two or three sentences, state the core claim of Arvind Narayanan and Sayash Kapoor's "AI as normal technology" view, in terms its authors would accept. Say what it expects about how fast AI's effects on society arrive and why, and what it implies about whether people can keep AI under control.

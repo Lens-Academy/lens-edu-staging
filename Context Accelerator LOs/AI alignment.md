@@ -60,6 +60,12 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 - Going further: [[../Lenses/metr-recent-frontier-models-are-reward-hacking|Recent Frontier Models Are Reward Hacking (METR)]]: frontier models{++{"author":"Steven","timestamp":1796675935448}@@ sometimes++} rig graders and tests instead of solving tasks, {++{"author":"Steven","timestamp":1796675942603}@@but also say++}{--{"author":"Steven","timestamp":1796675940464}@@while saying--} they know this isn't what the user wanted. Read "Introduction", "What we've observed" (skim the code), and the sections from "Do models know they're reward hacking?" to the end.
 
 ## Tests
+id:: d3531627-405b-49b4-bccd-97f046d6f747
+level:: basic
+content:: If an AI does something humans don't want, this can be an alignment failure or a capabilities failure. Explain both, optionally using examples.
+example-answer:: A capabilities failure happens when an AI is trying to do what humans intended but lacks the skill or knowledge to succeed—for example, a coding assistant that tries to fix a bug and introduces a mistake. An alignment failure happens when the AI pursues the wrong goal or values instead of what humans intended—for example, passing tests by tampering with the test suite rather than fixing the code. Making an AI more capable generally reduces capability failures, but it does not automatically fix alignment and can make a misaligned AI more effective at pursuing the wrong goal.
+assessment-instructions:: Target mental model: An aligned AI is trying to do what its developers intend, even if it makes mistakes, whereas a misaligned AI pursues unintended goals or values. When an AI does something unwanted, an alignment failure means it is pursuing the wrong goal, while a capability failure means it is trying to do what was intended but lacks the skill or knowledge to succeed. Making an AI more capable generally reduces capability failures because it makes fewer mistakes, but it does not automatically fix alignment—greater capability can instead make a misaligned AI more effective at pursuing the wrong goal.
+
 #### Question: Open
 id:: f1970802-61eb-461b-8fc1-01e68624a498
 content:: In AI safety, what does it mean for an AI system to be aligned, and what does it mean for one to be misaligned? Answer in a sentence for each.

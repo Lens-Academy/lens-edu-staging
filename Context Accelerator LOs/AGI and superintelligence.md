@@ -69,6 +69,12 @@ How well do you know the terms AGI, transformative AI and superintelligence, and
 - Going further: [[../Lenses/morris-levels-of-agi-for-operationalizing-progress-on-the-path-to-agi|Levels of AGI for Operationalizing Progress on the Path to AGI (Morris et al., Google DeepMind)]]: a technical paper. Section 2 reviews nine earlier definitions of AGI, and section 4 (Table 1) sets out levels of performance and generality.
 
 ## Tests
+id:: 5d2041c5-832b-4cd8-9951-6f1bc66ddfe7
+level:: basic
+content:: What are AGI, TAI, and ASI, and how do they differ?
+example-answer:: AGI (artificial general intelligence) refers to AI that matches humans across most cognitive tasks or economically valuable work, while ASI (artificial superintelligence) means AI that vastly surpasses the best humans across virtually all cognitive domains. Transformative AI (TAI) is defined by impact rather than human comparison—AI that transforms society on the scale of the agricultural or industrial revolution. In practice, these terms (especially AGI) are defined in different ways, so people often mean slightly different things by them.
+assessment-instructions:: Target mental model: AGI (artificial general intelligence) and ASI (artificial superintelligence) are usually defined by broad capability relative to humans: AGI means matching humans across most cognitive tasks (or outperforming them at most economically valuable work), whereas ASI means greatly surpassing the best humans across virtually all cognitive domains. Transformative AI (TAI) is defined by real-world impact rather than a direct comparison to human capability, referring to AI that changes the world as much as the agricultural or industrial revolution. In practice, these terms—especially AGI—have no single settled definition and are defined using different yardsticks (such as cognitive breadth, economic work, societal impact, graded levels, or business contracts), which is why people using the same word often talk past each other.
+
 #### Question: Open
 id:: 50112c3f-55c5-434a-acdb-adc80f7bcdcc
 content:: In their usual senses, what is the difference between artificial general intelligence (AGI) and superintelligence? And would an AI that beats every human at chess and Go, but can do little else, count as superintelligence? Answer both in a sentence or two.
