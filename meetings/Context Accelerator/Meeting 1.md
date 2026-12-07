@@ -199,12 +199,14 @@ Applying the framework to this case allows you to:
 > The discussion of causal relationships is important for a different class of situations where there are multiple actors. There are numerous such dynamics, but they can be classified as happening in one of two cases. First, the actor may have goals which the regulator is unaware of (or insufficiently wary about) and the agent can act independently of the regulator in a way that adversely affects the regulator's goal. We refer to such cases as adversarial misalignment. Second, the regulator can use incentives to align the agent's goals and use their actions as a way to optimize, while not acting themself. We refer to these as "Cobra effects." In all of these cases, which were called "adversarial Goodhart" in the previous work, other agents react in different ways to create Goodhart-like effects following any of the earlier paradigms. We introduce and formulate several specific cases of each.
 >
 > **Adversarial Misalignment Goodhart**
-> - The agent applies selection pressure knowing the regulator will apply different selection pressure on the basis of the metric.
+>
+> • The agent applies selection pressure knowing the regulator will apply different selection pressure on the basis of the metric.
 >
 > The adversarial misalignment failure can occur due to the agent creating extremal Goodhart effects, or by exacerbating always-present regressional Goodhart, or due to causal intervention by the agent which changes the effect of the regulator optimization.
 >
 > **Campbell's Law**
-> - Agents select a metric knowing the choice of regulator metric. Agents can correlate their metric with the regulator's metric, and select on their metric. This further reduces the usefulness of selection using the metric for achieving the original goal.
+>
+> • Agents select a metric knowing the choice of regulator metric. Agents can correlate their metric with the regulator's metric, and select on their metric. This further reduces the usefulness of selection using the metric for achieving the original goal.
 
 *David Manheim, Scott Garrabrant – Categorizing Variants of Goodhart's Law*
 
@@ -236,9 +238,12 @@ Applying the framework to this case allows you to:
 - Formulate questions that clarify the conditions under which an argument holds.
 
 > Say you're told that an agent values predicting text correctly. Shouldn't you expect that:
-> - It wants text to be easier to predict, and given the opportunity will influence the prediction task to make it easier (e.g. by generating more predictable text or otherwise influencing the environment so that it receives easier prompts);
-> - It wants to become better at predicting text, and given the opportunity will self-improve;
-> - It doesn't want to be prevented from predicting text, and will prevent itself from being shut down if it can?
+>
+> • It wants text to be easier to predict, and given the opportunity will influence the prediction task to make it easier (e.g. by generating more predictable text or otherwise influencing the environment so that it receives easier prompts);
+>
+> • It wants to become better at predicting text, and given the opportunity will self-improve;
+>
+> • It doesn't want to be prevented from predicting text, and will prevent itself from being shut down if it can?
 >
 > In short, all the same types of instrumental convergence that we expect from agents who want almost anything at all.
 >
