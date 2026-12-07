@@ -55,7 +55,7 @@ If someone showed you METR's graph of the length of tasks AI can do, could you s
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
 ## Lenses
-One way to measure AI progress is by how long the tasks are that AI agents can complete: their time horizon. METR's time-horizon graph is the main example. If time horizons are new to you, start with the next lens: AI Digest's short, chart-led explainer of what a time horizon is and how fast {++{"author":"Steven","timestamp":1796681155678}@@AI time horizons++}{--{"author":"Steven","timestamp":1796681154576}@@it--} has been doubling.
+One way to measure AI progress is by how long the tasks are that AI agents can complete: their time horizon. METR's time-horizon graph is the main example. If time horizons are new to you, start with the next lens: AI Digest's short, chart-led explainer of what a time horizon is and how fast {++{"author":"Steven","timestamp":1796681155678}@@AI time horizons++}{--{"author":"Steven","timestamp":1796681154576}@@it--} ha{++{"author":"Steven","timestamp":1796681165129}@@ve++}{--{"author":"Steven","timestamp":1796681164723}@@s--} been doubling.
 
 - Optional: [[../Lenses/A new Moores Law for AI agents|A new Moore's Law for AI agents]]
 
