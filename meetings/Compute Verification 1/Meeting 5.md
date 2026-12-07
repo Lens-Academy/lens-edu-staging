@@ -123,7 +123,7 @@ Part 1 ends today, but your action plan doesn't have to.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know when this course started.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - This is the last meeting of Part 1 of the Compute Verification Track. The second course, [Compute Verification 2](https://lensacademy.org/courses/compute-verification-2), continues through the remaining evidence streams (cloud, intelligence, human and institutional) and looks at how a determined adversary evades them. After both courses is a guided capstone to design and defend a verification regime for a three-month emergency pause. Watch Discord for details on joining or sign up on the above link to get notified when Part 2 of the Compute Verification Track goes live.
 - Keep your Unit 1 essays, including the success scenario if you wrote it: XLab's curriculum will revisit it in a future course down the track.
