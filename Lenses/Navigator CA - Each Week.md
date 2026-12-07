@@ -21,6 +21,7 @@ You don't need to open /facilitate each week: the links come to you in Slack and
 
 \## The session doc
 
+*The Context Accelerator is in beta: the doc may arrive only a day or two before your meeting, and empty slots like {{…}} don't need reporting.*
 - Lens makes one shared Google Doc for each session, so you don't create it.
 - Open it from the prep message or from **Session doc** on your session card.
 - Read the facilitator notes (the Facilitator Run-Sheet tab) the day before, and plan about 30 minutes for them.
