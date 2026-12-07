@@ -62,7 +62,7 @@ Three routes from the unit's map of evasion routes:
 4. If you still have time: say your route is used to break a cap on training compute. Would it still count as cheating under a rule that only requires declaring large runs?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your route + the layers it beats + the layer that still catches it |
