@@ -40,7 +40,7 @@ The segment's `id::` is the stable identifier an answer is stored under, and wha
 Two survey answers drive platform behavior beyond storage, and the platform finds them by a snake_case `key::`, which only the legacy survey segments carry (`#### Choice` with `key::`, no `id::`, `required::` instead of `optional::`). Until the platform reads these keys off `id::`-based segments, write these two questions in the legacy form and nothing else:
 
 - **`buddy_texted`** — the answer is parsed as yes/no and feeds scoring (the accountability-buddy credit in the survey score). Use it on the "did you message your buddy" question, as a Yes/No Choice.
-- **`facilitation_interest`** — an affirmative answer ("Yes, tell me more") registers the learner's interest in facilitating a future group (feeds the navigator pipeline). A negative answer ("Not right now") records nothing.
+- **`facilitation_interest`** — an affirmative answer ("Yes, tell me more") registers the learner's interest in facilitating a future group (feeds the facilitator pipeline). A negative answer ("Not right now") records nothing.
 
 ```markdown
 #### Choice

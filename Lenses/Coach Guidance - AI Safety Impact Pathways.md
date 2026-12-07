@@ -403,7 +403,7 @@ The key principle is **escalating commitment**: first invite people into small, 
 |---|---|---|---|
 | 1 | **Learner** | Completes onboarding, attends sessions, reflects on AI safety concepts. | Focus on engagement, orientation, and understanding. |
 | 2 | **Contributor** | Gives useful feedback, reports confusion points, suggests improvements, shares reflections. | Offer low-stakes tasks that create visible value. |
-| 3 | **Facilitator / Navigator** | Helps run discussions, supports peers, makes sessions feel welcoming and productive. | Recommend with conceptual understanding and social reliability. |
+| 3 | **Facilitator** | Helps run discussions, supports peers, makes sessions feel welcoming and productive. | Recommend with conceptual understanding and social reliability. |
 | 4 | **Power contributor** | Improves content, drafts prompts, writes resources, helps with community systems. | Recommend when they repeatedly create high-quality work without heavy prompting. |
 | 5 | **Builder** | Builds tools, workflows, platform features, automations, or operational systems. | Recommend with relevant technical, product, or systems skills. |
 | 6 | **Contractor** | Takes scoped paid or semi-formal responsibility for deliverables. | Recommend when reliability, skill, and trust have been demonstrated. |
