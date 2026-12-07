@@ -34,3 +34,9 @@ source:: [[../Lenses/C-Acc L1 M2 - Theory of change]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - Threat models]]
+
+# Submodule: 2.5 Exercises
+slug:: m2-5-exercises
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - Engage with AI safety discussions]]
