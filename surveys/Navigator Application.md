@@ -1,6 +1,6 @@
 ---
 id: 'cae62088-b7ab-46e4-abe9-e76bb9f73889'
-title: Navigator Application
+title: Facilitator Application
 ---
 
 #### Text
