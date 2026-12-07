@@ -140,7 +140,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: High-stakes monitoring and mitigation, the last unit of this course. How an unmonitored copy of a model ends up running inside or outside the lab, what monitoring costs once a deployment is real, and what to do with a flagged action besides letting it through. About 4.75 hours, plus one optional 20-minute lesson.
 - Found something unclear, wrong, or missing? The course is still in development: send it through [XLab's feedback form](https://forms.gle/KkWcHkKh87pygDzw9).
@@ -157,7 +157,7 @@ source:: [[../shared/Participant FAQ]]
 
 # Tab: Navigator Run-Sheet
 
-## Unit 4 Navigator Run-Sheet
+## Unit 4 Facilitator Run-Sheet
 
 source:: [[../shared/Navigator Run-Sheet - Before anyone joins]]
 

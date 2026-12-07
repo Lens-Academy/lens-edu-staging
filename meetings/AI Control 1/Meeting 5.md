@@ -52,7 +52,7 @@ A monitor flags a command. Rather than running it, or going straight to a weaker
 3\. If you still have time: which number would you defend to a manager who wants more from the model?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your two numbers and their price + the one-step attack |
