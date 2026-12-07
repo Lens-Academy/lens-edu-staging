@@ -45,7 +45,7 @@ One or two people share what their group landed on.
 3\. Whose lines differ most? What makes your views so different?
 4\. If you still have time: who should decide where this line is (the lab, a government, the public), and who will decide it in practice? What would bring the two closer?
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Rewind or not + your line + why your lines differ |
