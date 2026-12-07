@@ -26,7 +26,7 @@ short:: true
 #### Question
 key:: location
 content:: Where will you live while facilitating (City, Country)?
-description:: We need this for paid navigator contracts.
+description:: We need this for paid facilitator contracts.
 max-chars:: 100
 short:: true
 
