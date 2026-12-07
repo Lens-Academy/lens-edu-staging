@@ -81,7 +81,7 @@ Could you sum up the "AI as normal technology" view in a way its authors would a
 {--{"author":"Steven","timestamp":1796677353267}@@Both sides agree on many points, and still differ on how fast AI will change the world. --}The two lenses below are debates {++{"author":"Steven","timestamp":1796677365013}@@between the normal technology side and the superintelligence side.++}{--{"author":"Steven","timestamp":1796677362110}@@with the superintelligence side--}.
 
 - Going further: [[../Lenses/alexander-ai-as-profoundly-abnormal-technology|AI as Profoundly Abnormal Technology (AI Futures Project)]]: Scott Alexander, one of the AI 2027 authors, replies one by one to six of the essay's theses, from slow diffusion to timing. The normal-technology authors say this reply partly talks past them.
-- Going further: [[../Lenses/cotra-does-ai-progress-have-a-speed-limit|Does AI Progress Have a Speed Limit? (Asterisk)]]: Ajeya Cotra and Arvind Narayanan debate whether adoption limits how fast AI changes the world, how far to trust benchmarks, and which near-term developments would change {--{"author":"Steven","timestamp":1796677418696}@@each of --}their minds.
+- Going further: [[../Lenses/cotra-does-ai-progress-have-a-speed-limit|Does AI Progress Have a Speed Limit? (Asterisk)]]: Ajeya Cotra and Arvind Narayanan debate whether adoption {++{"author":"Steven","timestamp":1796677430939}@@sets ++}limits how fast AI changes the world, how far to trust benchmarks, and which near-term developments would change {--{"author":"Steven","timestamp":1796677418696}@@each of --}their minds.
 
 ## Tests
 #### Question: Open
