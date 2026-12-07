@@ -63,7 +63,7 @@ required:: true
 
 #### Question
 key:: material_background_detail
-content:: Apart from Lens, have you taken or navigated any other AI safety courses, fellowships or programs? Which ones?
+content:: Apart from Lens, have you taken or facilitated any other AI safety courses, fellowships or programs? Which ones?
 max-chars:: 1000
 
 #### Question
