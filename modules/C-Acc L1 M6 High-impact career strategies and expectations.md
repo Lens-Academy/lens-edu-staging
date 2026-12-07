@@ -44,3 +44,9 @@ source:: [[../Lenses/C-Acc L1 M6 - Career decisions under uncertainty]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - Choosing a realistic next step]]
+
+# Submodule: 6.5 Exercises
+slug:: m6-5-exercises
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M6 - Engage with AI safety discussions]]
