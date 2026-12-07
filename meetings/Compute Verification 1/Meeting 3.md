@@ -62,7 +62,7 @@ Your group is a country that signed and now wants to cheat.
 
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | How you'd cheat + your fix + its problems |
