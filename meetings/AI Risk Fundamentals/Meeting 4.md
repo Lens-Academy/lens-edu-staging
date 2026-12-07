@@ -55,7 +55,7 @@ Then, as a group, discuss this question and **write your shared response** in th
 > How would the authors answer it with the five curses? Write your verdict: does your counterargument survive?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your best counterargument | Does it survive the five curses? |
