@@ -51,7 +51,7 @@ content:: What's the one thing you'll keep doing after this course, and when's t
 
 #### Choice
 key:: next_action
-content:: What would you like to do next? You can register for a course or as a navigator at https://lensacademy.org/c/paics
+content:: What would you like to do next? You can register for a course or as a facilitator at https://lensacademy.org/c/paics
 options::
 - Take another Lens course as a participant
 - Come back as a navigator
