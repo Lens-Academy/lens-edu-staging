@@ -53,7 +53,7 @@ How well could you describe what AI is already doing in science, and where that 
 
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]
 
-General-purpose models now solve open problems in mathematics. In the next lens, Quanta Magazine reports on models from OpenAI and Google DeepMind doing this, and on how mathematicians checked which results were genuine and which were rediscoveries or overclaims. Read it if you haven't followed AI's recent results in mathematics, or how claims about them get checked.
+{++{"author":"Steven","timestamp":1796678042124}@@If you haven't followed ++}General-purpose models now solve open problems in mathematics. In the next lens, Quanta Magazine reports on models from OpenAI and Google DeepMind doing this, and on how mathematicians checked which results were genuine and which were rediscoveries or overclaims. Read it if you haven't followed AI's recent results in mathematics, or how claims about them get checked.
 
 - Optional: [[../Lenses/kakaes-why-the-legendary-erd-s-problems-are-falling-to-ai|Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)]]
 
