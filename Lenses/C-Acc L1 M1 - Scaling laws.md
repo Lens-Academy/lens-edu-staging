@@ -6,8 +6,8 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-{++{"author":"Ahmed","timestamp":1796158874634}@@
-++}#### Article
+
+#### Article
 source:: [[../articles/intelligence-deep-dive-two-the-scaling-era]]
 from:: The last decade of artificial intelligence developments
 to:: and training data size.
