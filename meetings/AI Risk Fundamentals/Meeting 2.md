@@ -52,7 +52,7 @@ Then, as a group, discuss this question and **write your shared response** in th
 > **Klurl vs Trapaucius.** Trapaucius argues that any being smart enough will grasp its "purpose" and pursue only that. Klurl replies: "they'd know, but would they care?" Who's right about *humans* — and what does that predict for AI?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 
