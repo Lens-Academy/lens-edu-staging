@@ -275,7 +275,7 @@ Share what you found meaningful, and help others explore what they found valuabl
 | {fill=#d9ead3} **Peer review from Team 1** *(3 min)* |  |
 | {fill=#d9ead3} **Peer review from Team 2** *(3 min)* |  |
 
-# Tab: Facilitator Notes
+# Tab: Facilitator Run-Sheet
 
 ## Week 1 Facilitator Notes
 
