@@ -60,7 +60,7 @@ What counts as a catch here:
 3\. What has to be true before the catch, not after, for it to actually stop the deployment?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your catch + the hardest objection + what you need in advance |
@@ -98,7 +98,7 @@ Plenty of people think this whole agenda is a poor bet. The unit's four objectio
 3\. Verdict: does the objection survive your answer?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | The objection you built up + your answer + your verdict |
@@ -135,7 +135,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Plans, the control toolkit, and high-stakes framing. Four plans sorted by how much political backing exists, an exercise where you spend a research team across seven agendas, then the catalogue of detection, prevention and response measures, how control evaluations and their environments are built, a map of the field's work areas, a 45-minute talk on the high-stakes control roadmap, and the framing for the failures that take only a few actions. About 5 hours, the longest unit of the course.
 - Found something unclear, wrong, or missing? The course is still in development: send it through [XLab's feedback form](https://forms.gle/KkWcHkKh87pygDzw9).
@@ -152,7 +152,7 @@ source:: [[../shared/Participant FAQ]]
 
 # Tab: Navigator Run-Sheet
 
-## Unit 3 Navigator Run-Sheet
+## Unit 3 Facilitator Run-Sheet
 
 source:: [[../shared/Navigator Run-Sheet - Before anyone joins]]
 

@@ -137,7 +137,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Catching schemers, prioritising threats, and the case against control. Why a caught model is treated as a win and what you can do with one example, Greenblatt's ranking of the threats, the difference between harm done in one action and harm spread over thousands, and then the case against control, the safety-usefulness tradeoff, and five caricatured worlds to price it in. About 4.5 hours.
 - Found something unclear, wrong, or missing? The course is still in development: send it through [XLab's feedback form](https://forms.gle/KkWcHkKh87pygDzw9).
@@ -154,7 +154,7 @@ source:: [[../shared/Participant FAQ]]
 
 # Tab: Navigator Run-Sheet
 
-## Unit 2 Navigator Run-Sheet
+## Unit 2 Facilitator Run-Sheet
 
 source:: [[../shared/Navigator Run-Sheet - Before anyone joins]]
 

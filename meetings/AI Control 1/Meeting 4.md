@@ -64,7 +64,7 @@ The longest reading of this unit maps the work the field could be doing:
 3\. What would you have to see to believe it?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your area + the link you least believe + what would convince you |
@@ -103,7 +103,7 @@ Four failures:
 3\. If you still have time: which of the four would you rather your lab faced, and why?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | How many actions + how incriminating + what a 2% check protects |
