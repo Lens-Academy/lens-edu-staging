@@ -45,7 +45,7 @@ One or two people share what their group landed on.
 2\. The lowest number makes the case for control. The highest finds the holes in it, then makes the case against. Go back and forth: each answers the other's last point. Use anything from the unit. The others jump in to help whoever is struggling.
 3\. Say your number again. Did anyone move? What moved them?
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your number before → after + the hardest argument |
