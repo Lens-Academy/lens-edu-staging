@@ -60,7 +60,7 @@ As a group, discuss this question and **write your shared response** in the tabl
 > **And if your group rejects the halt, what do you endorse instead?** Anything can be a valid answer (even keep going), but you have to defend it.
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your {--{"author":"James agents's AI","timestamp":1796657020940}@@navigator--}{++{"author":"James agents's AI","timestamp":1796657020940}@@facilitator++} or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Weakest link in the proposal | Your group's verdict |
