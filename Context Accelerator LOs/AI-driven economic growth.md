@@ -66,7 +66,7 @@ Growth could also come from robot factories that build more robot factories. In 
 
 - Optional: [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion]]
 
-The two sides disagree mainly about {++{"author":"Steven","timestamp":1796684437492}@@whether there are bottle++}{--{"author":"Steven","timestamp":1796684434684}@@bottlenecks: whether they--} would hold back an economy in which AI can do the work. To see both sides argue it out, start with the Asterisk debate below.
+The two sides disagree mainly about {++{"author":"Steven","timestamp":1796684437492}@@whether there are bottlenecks that++}{--{"author":"Steven","timestamp":1796684434684}@@bottlenecks: whether they--} would hold back an economy in which AI can do the work. To see both sides argue it out, start with the Asterisk debate below.
 
 - Going further: [[../Lenses/clancy-the-great-inflection-a-debate-about-ai-and-explosive-growth|The Great Inflection? A Debate About AI and Explosive Growth (Asterisk)]]: Epoch's Tamay Besiroglu and economist Matt Clancy argue it out, from what "explosive growth" means against a century of steady 2% growth to the bottlenecks.
 - Going further: [[../Lenses/AIF - The Industrial Explosion|The Industrial Explosion]]: Forethought's rough research note on robot factories building robot factories, in three stages, and why speed matters for a decisive national lead or an AI takeover. Read up to the appendices.
