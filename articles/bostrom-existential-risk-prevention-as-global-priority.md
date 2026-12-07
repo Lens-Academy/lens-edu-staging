@@ -356,9 +356,7 @@ Multidisciplinary and epistemological challenges, academic distractions and dive
 
 A formidable array of obstacles thus clouds the prospect of a clear-headed and effective response to existential risks confronting humanity. Lest the cause be deemed hopeless, we should also take note of some encouraging considerations.
 
-We may note, first, that many of the key concepts and ideas are quite new.[^cite-bostrom-2002] Before the conceptual and theoretical foundations were in place, support for efforts to{--{"author":"Lens EA's AI","timestamp":1796592247861}@@
-
---}{++{"author":"Lens EA's AI","timestamp":1796592247861}@@ ++}research and mitigate existential risk could not build. In many instances, the underlying scientific, technological, and methodological ideas needed for studying existential risks in a meaningful way have also only recently become available. The delayed start helps explain the still primitive state of the art.
+We may note, first, that many of the key concepts and ideas are quite new.[^cite-bostrom-2002] Before the conceptual and theoretical foundations were in place, support for efforts to research and mitigate existential risk could not build. In many instances, the underlying scientific, technological, and methodological ideas needed for studying existential risks in a meaningful way have also only recently become available. The delayed start helps explain the still primitive state of the art.
 
 It is arguably only since the detonation of the first atomic bomb in 1945, and the subsequent nuclear buildup during the Cold War, that any significant naturalistic (i.e., non-supernatural) existential risks have arisen—at least if we count only risks over which human beings have some influence.[^note-early-risks] Most of the really big existential risks still seem to lie many years into the future. Until recently, therefore, there may have been relatively little need to think about existential risk in general and few opportunities for mitigation even if such thinking had taken place.
 
