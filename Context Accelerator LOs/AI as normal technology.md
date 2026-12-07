@@ -6,7 +6,7 @@ courses:
 ---
 Understand the view called "AI as normal technology", an influential alternative to the superintelligence picture. Its originators, Arvind Narayanan and Sayash Kapoor, see AI as a general-purpose technology similar to electricity or the internet. On this view, AI's effects will come gradually with increasing adoption, and we can handle them with the same tools we've used to handle other powerful technology.
 
-You should be able to state fairly what the view says, how it differs from views like AI 2027, and what major arguments people make for and against it. That way, you can build an informed opinion on what the view gets right, and argue against what it gets wrong. 
+You should be able to state fairly what the view says, how it differs from views like AI 2027, and what major arguments people make for and against it. That way, you can {~~{"author":"Steven","timestamp":1796676081314}@@build~>form~~} an informed opinion on what the view gets right, and argue against what it gets wrong. 
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what the normal-technology view claims, in terms its authors would accept.
