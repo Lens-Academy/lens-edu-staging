@@ -54,7 +54,7 @@ Different people mean different things by "AGI". The next lens, an article by He
 
 - [[../Lenses/toner-the-term-agi-is-almost-useless-at-this-point|The term "AGI" is almost useless at this point (Helen Toner, Rising Tide)]]
 
-{++{"author":"Steven","timestamp":1796673116433}@@The next lens, a short glossary from AISafety.info, lists the main terms for key AI capability levels and their meanings: AGI, transformative AI, superintelligence and human-level AI.++}{--{"author":"Steven","timestamp":1796673240518}@@The next lens is a short glossary from AISafety.info. It gives the main terms and their variants: AGI, transformative AI, superintelligence and human-level AI. It also says why "human-level" fits AI with uneven skills badly.--}
+The next lens, a short glossary from AISafety.info, lists the main terms for key AI capability levels and their meanings: AGI, transformative AI, superintelligence and human-level AI.
 
 - [[../Lenses/aisafety-what-are-the-differences-between-agi-transformative-ai-and-superintelligence|What are the differences between AGI, transformative AI, and superintelligence? (AISafety.info)]]
 
