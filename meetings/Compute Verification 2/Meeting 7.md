@@ -60,7 +60,7 @@ Sort through an analyst's inbox. A country that signed an AI treaty with inspect
 4. If you still have time: suppose the run is rented from a cloud provider instead, split across accounts that are each too small to report. Which signals would still show it?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Hardest signal to explain away + how far it got + your next step |
