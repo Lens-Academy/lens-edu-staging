@@ -6,9 +6,9 @@ summary_for_tutor: "Opening part of Iliad worksheet B.2 Mysteries of Deep Learni
 authors:
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/mysteries-of-deep-learning/
-upstream_commit: '132fcda2ba3a2d81fbf5c901e6b3b47b94d02bab'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "mysteries-of-deep-learning#prerequisites"
-upstream_fingerprint: "uUNIbS7kn2L9/541/1/09kF0DnR0IPd0T4Z0TYD0grY0uk71AsK1Ylm1bL51fyn1vsd2E0G2IaZ2L7f2NoF2OWl2Zz52skn35EO3Ni43PeW40Q840fx4Fpu4Mc24b8L4u4F574t57Eo5Cgd5Mt8"
+upstream_fingerprint: "uUNIbS7kn2L9/541/1/09kF0DnR0IPd0T4Z0TYD0grY0uk71AsK1Ylm1bL51fyn1vsd2E0G2IaZ2L7f2NoF2OWl2Zz52eCk2skn35EO3Ni43PeW40Q840fx4Fpu4Mc24b8L4u4F574t57Eo5Cgd"
 synced_from:
   source: "iliad"
   url: "https://iliad-intensive.org/learning/mysteries-of-deep-learning/#prerequisites"
@@ -63,7 +63,7 @@ From an AI safety perspective, why is it worth trying to scientifically figure o
 
 </callout>
 
-%% :::callout {title="Solution" tone="neutral" collapse="closed"}
+%% <callout title="Solution" tone="neutral" collapse="closed">
 
 Answer: many answers are acceptable here. A few points one might mention:
 
@@ -71,7 +71,7 @@ Answer: many answers are acceptable here. A few points one might mention:
 * Safety is intrinsically hard to hill-climb in the way that capabilities benchmarks are. Failures can be rare and have heavy-tail costs
 * Historical comparisons (steam engine safety, aviation safety, etc)
 
-::: %%
+</callout> %%
 
 <callout title="Exercise" tone="amber">
 
@@ -79,8 +79,8 @@ What distinguishes the three classical mysteries discussed in the talk from each
 
 </callout>
 
-%% :::callout {title="Solution" tone="neutral" collapse="closed"}
+%% <callout title="Solution" tone="neutral" collapse="closed">
 
 Answer: TODO
 
-::: %%
+</callout> %%

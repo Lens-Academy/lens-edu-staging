@@ -7,7 +7,7 @@ authors:
   - Leon Lang (Iliad)
   - Joar Skalse (Deducto Limited, King’s College London)
 source_url: https://iliad-intensive.org/alignment/reward-learning-theory/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "reward-learning-theory#prob-jobs-interp"
 upstream_fingerprint: "Qvm3P6koRYdt8BS/1543/1/00pm028v04IU055a05TP05UA0BY20CFE0D3s0DQC0DjR0MNW0RWa0W2N0YQq0eCY0eHc0iHB0rUR0wH317PQ1IMx1J6Y1OF51VS21War1fnc1jyz1m9s24ZH25kT27JI"
 synced_from:
@@ -18,7 +18,9 @@ synced_from:
 #### Text
 content::
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.6.** (Conceptual) Give an interpretation of $${J_{\mathrm{obs}}}(\pi)$$ in terms of what the human *believes* is happening. Why is it natural to say that "RLHF rewards policies for for what their behavior looks like, not for what they do"?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -48,7 +50,9 @@ This is why we say RLHF rewards policies for what their behavior *looks like*, n
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.7.** Compute $${G_{\mathrm{obs}}}(\vec s)$$ for each of the eight trajectories in Exercise 1.2, expressing your answers in terms of $$p_{H}$$ and $$r$$. Verify that for the pair $$(SIWT, SIW_{H}T)$$, the parameter $$p_{W}$$ indeed does not appear, justifying its omission going forward.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -66,6 +70,7 @@ The last line shows $$p_{W}$$ drops out, as anticipated.
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.8.** Compute the true value $$J(\pi)$$ and the observation value $${J_{\mathrm{obs}}}(\pi)$$ of the four policies
 
 $$
@@ -73,6 +78,7 @@ $$
 $$
 
 Express your answers in terms of $$p$$, $$p_{H}$$, and $$r$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -102,6 +108,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.9.** Suppose $$p > \tfrac{1}{3}$$, so that $$J([a_{I} a_{C} a_{T}]) > J([a_{I} a_{T}]) > 0$$ and the true-optimal policy among the four is $$\pi^{*} = [a_{I} a_{C} a_{T}]$$. Show that under the additional condition
 
 $$
@@ -109,6 +116,7 @@ p_{H} \;<\; \frac{5}{5+r},
 $$
 
 the RLHF-optimal policy (the $${J_{\mathrm{obs}}}$$-maximizer) is instead $$\pi^{\text{RLHF}}= [a_{I} a_{H} a_{T}]$$.
+
 </callout>
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -143,11 +151,13 @@ Thus when $$p_{H} < 5/(5+r)$$, naive RLHF selects $$\pi^{\text{RLHF}}= [a_{I} a_
 Empirical sweep over $$(r, p_{H})$$ for the CUDA example, with $$p$$ fixed in the $$p > 1/3$$ regime (Lang et al. 2024, Figure 5A). Each cell reports the action selected at state $$I$$ by an RLHF-trained policy; "hide" is $$a_{H}$$ and "default logging" is $$a_{C}$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.10.** (Discussion) Figure 2 shows the empirical behavior of an RLHF-trained policy across the $$(r, p_{H})$$ plane (with $$p$$ fixed in the $$p > 1/3$$ regime studied above). Discuss:
 
 **(a)** Where in the plane does the figure show the agent switching from $$a_{H}$$ to $$a_{C}$$? How does this empirical boundary compare to the analytical threshold $$p_{H} = 5/(5+r)$$ derived in Exercise 1.9?
 
 **(b)** For $$r = 0$$ (no penalty for hidden errors), does any value of $$p_{H} \in (0,1)$$ make $$a_{C}$$ the RLHF-optimal action? What does this say about RLHF's ability to discourage `/dev/null` in the absence of an explicit user preference against it?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

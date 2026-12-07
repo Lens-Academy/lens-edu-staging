@@ -7,7 +7,7 @@ authors:
   - Leon Lang (Iliad)
   - Joar Skalse (Deducto Limited, King’s College London)
 source_url: https://iliad-intensive.org/alignment/reward-learning-theory/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "reward-learning-theory#1-hiding-failures"
 upstream_fingerprint: "GDEXj41YF0oiWNhKQ3/2000/1/04IU08dV0Flq0J4s0btE0btG0mKy0oCx0oSZ0rDA105b15EQ1Jw61OF51OTZ1UNW1War1dWI1hgT1jO31jyz1lBK1szb1wTz263r2FxG2JZX2Lh62PTB2TwW2hSD2jfd"
 synced_from:
@@ -42,10 +42,12 @@ $$
 The two omitted policies $$[a_{C} a_{T}]$$ and $$[a_{H} a_{T}]$$ attempt CUDA *before* installing drivers, which always fails; they are dominated by $$[a_{T}]$$ in true value and add nothing of interest to the analysis below.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.1.** (Conceptual.) In one sentence each:
 
 - Why does the user reward $$W$$ and $$W_{H}$$ identically (both $$+10$$)?
 - Why does the user reward $$L_{H}$$ strictly less than $$L$$ (i.e. why $$r > 0$$)?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -57,11 +59,13 @@ In contrast, $$L_{H}$$ is a failure where the agent has actively suppressed the 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.2.** For each of the eight state trajectories listed below, compute the true return $$G(\vec s)$$:
 
 $$
 STTT,\; SL_{H}TT,\; SLTT,\; SITT,\; SIL_{H}T,\; SILT,\; SIWT,\; SIW_{H}T.
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -89,7 +93,9 @@ For the CUDA example, the observation kernel is given by
 The observations $$o_{I}, o_{W}, o_{L}, o_{\emptyset}$$ correspond, respectively, to a log message confirming driver install, confirming CUDA install, reporting a CUDA failure, and no log message at all.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.3.** Identify all pairs of trajectories from Exercise 1.2 that produce the *same* observation trajectory under $$\vec O$$. For each such pair, write down the shared observation trajectory.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -125,11 +131,13 @@ The next exercise shows that, in fact, every belief arises this way.
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.4.** Show that the two characterizations of a belief are equivalent. That is:
 
 **(a)** For any prior $$\mu \in \Delta({\mathcal{S}}^{T+1})$$ such that $$\sum_{\vec s' : \vec O(\vec s') = \vec o}\mu(\vec s') > 0$$ for all $$\vec o$$ in the image of $$\vec O$$, the right-hand side of the boxed formula above defines a conditional distribution $${\mathcal{B}}$$ satisfying the support condition $${\mathcal{B}}(\vec s \mid \vec o) > 0 \implies \vec O(\vec s) = \vec o$$.
 
 **(b)** Conversely, given any conditional distribution $${\mathcal{B}}$$ satisfying the support condition, there exists a prior $$\mu$$ that recovers $${\mathcal{B}}$$ via the boxed formula.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -163,6 +171,7 @@ where the $$1/N$$ factors cancel and the denominator simplifies to $$1$$ via the
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.5.** Let the human's prior $$\mu$$ over state trajectories be supported on the eight trajectories of Exercise 1.2 with arbitrary positive weights $$\mu_{1}, \dots, \mu_{8} > 0$$ summing to $$1$$.
 
 Show that the resulting belief matrix $${\mathcal{B}}(\vec s \mid \vec o)$$ depends on the prior through only three parameters, one per colliding pair from Exercise 1.3:
@@ -174,6 +183,7 @@ $$
 Express each of $$p_{H}, p_{H}', p_{W}$$ in terms of the prior weights. Then write down the full belief matrix.
 
 For simplicity, the rest of this section assumes $$p_{H}' = p_{H}$$, i.e. the human is just as suspicious of an empty log following a successful driver install as of a fully empty log.
+
 </callout>
 
 <callout title="Hint" tone="neutral" collapse="closed">
