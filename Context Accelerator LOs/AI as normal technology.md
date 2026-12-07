@@ -84,6 +84,7 @@ Could you sum up the "AI as normal technology" view in a way its authors would a
 - Going further: [[../Lenses/cotra-does-ai-progress-have-a-speed-limit|Does AI Progress Have a Speed Limit? (Asterisk)]]: Ajeya Cotra and Arvind Narayanan debate whether adoption {++{"author":"Steven","timestamp":1796677430939}@@sets ++}limits how {++{"author":"Steven","timestamp":1796677436966}@@on ++}fast AI {++{"author":"Steven","timestamp":1796677441017}@@will ++}change{--{"author":"Steven","timestamp":1796677445179}@@s--} the world, how {++{"author":"Steven","timestamp":1796677455102}@@much to++}{--{"author":"Steven","timestamp":1796677447968}@@far to--} trust benchmarks, and which near-term developments would change {--{"author":"Steven","timestamp":1796677418696}@@each of --}their minds.
 
 ## Tests
+#### Question: Open
 id:: 4f13d9d9-1bae-46e7-9b8e-f23e55e830c4
 level:: basic
 content:: What does the "AI as normal technology" view claim?

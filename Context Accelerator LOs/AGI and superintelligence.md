@@ -69,6 +69,7 @@ How well do you know the terms AGI, transformative AI and superintelligence, and
 - Going further: [[../Lenses/morris-levels-of-agi-for-operationalizing-progress-on-the-path-to-agi|Levels of AGI for Operationalizing Progress on the Path to AGI (Morris et al., Google DeepMind)]]: a technical paper. Section 2 reviews nine earlier definitions of AGI, and section 4 (Table 1) sets out levels of performance and generality.
 
 ## Tests
+#### Question: Open
 id:: 5d2041c5-832b-4cd8-9951-6f1bc66ddfe7
 level:: basic
 content:: What are AGI, TAI, and ASI, and how do they differ?

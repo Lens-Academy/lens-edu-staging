@@ -60,6 +60,7 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 - Going further: [[../Lenses/metr-recent-frontier-models-are-reward-hacking|Recent Frontier Models Are Reward Hacking (METR)]]: frontier models{++{"author":"Steven","timestamp":1796675935448}@@ sometimes++} rig graders and tests instead of solving tasks, {++{"author":"Steven","timestamp":1796675942603}@@but also say++}{--{"author":"Steven","timestamp":1796675940464}@@while saying--} they know this isn't what the user wanted. Read "Introduction", "What we've observed" (skim the code), and the sections from "Do models know they're reward hacking?" to the end.
 
 ## Tests
+#### Question: Open
 id:: d3531627-405b-49b4-bccd-97f046d6f747
 level:: basic
 content:: If an AI does something humans don't want, this can be an alignment failure or a capabilities failure. Explain both, optionally using examples.
