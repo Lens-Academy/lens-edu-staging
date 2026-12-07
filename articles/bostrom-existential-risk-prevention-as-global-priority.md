@@ -337,7 +337,7 @@ We have seen that reducing existential risk emerges as a dominant priority in ma
 
 ### Barriers to thought and action ^barriers-to-thought-and
 
-In light of this result, which suggests that there may be a very high value in studying existential risks and in analysing potential mitigation strategies, it is striking how little academic attention these issues have received{++{"author":"James's AI","timestamp":1796593487335}@@ compared to other topics that are less important (Figure 6).[^note-scholarly-treatments]++}
+In light of this result, which suggests that there may be a very high value in studying existential risks and in analysing potential mitigation strategies, it is striking how little academic attention these issues have received compared to other topics that are less important (Figure 6).[^note-scholarly-treatments]
 
 **Figure 6.** Academic prioritisation.
 
@@ -358,9 +358,7 @@ Bar chart: Bar chart of counts for four different terms.
 
 *Source: Author.*
 
-*Note: Number of academic papers on various topics (listed in* *Scopus*, *August 2012).*{--{"author":"James's AI","timestamp":1796593487335}@@
-
-compared to other topics that are less important (Figure 6).[^note-scholarly-treatments]--}
+*Note: Number of academic papers on various topics (listed in* *Scopus*, *August 2012).*
 
 Many factors conspire against the study and mitigation of existential risks. Research is perhaps inhibited by the multidisciplinary nature of the problem, but also by deeper epistemological issues. The biggest existential risks are not amenable to plug-and-play scientific research methodologies. Furthermore, there are unresolved foundational issues, particularly concerning observation selection theory and population ethics, which are crucial to the assessment of existential risk; and these theoretical difficulties are compounded by psychological factors that make it difficult to think clearly about issues such as the end of humanity.[^note-related-issues]
 
