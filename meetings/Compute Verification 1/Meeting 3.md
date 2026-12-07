@@ -132,7 +132,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Evidence and its readers. Where a verification report's claims come from and who acts on them. You pick one real report (a system card, the UK AISI trends report, an IAEA report on Iran, or the BIS Seagate order) and pull it apart. About 170 minutes, no optional lenses.
 - Bring the report you picked: Room 1 of the next meeting opens on it.
