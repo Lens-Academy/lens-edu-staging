@@ -175,7 +175,7 @@ Put your experiment in your calendar with a day and a time. Set a reminder for t
 
 # Tab: Navigator Run-Sheet
 
-## Unit 4 Navigator Run-Sheet
+## Unit 4 Facilitator Run-Sheet
 
 source:: [[../shared/Navigator Run-Sheet - Before anyone joins]]
 
