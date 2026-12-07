@@ -80,6 +80,7 @@ So a date depends on who forecasts it, which milestone they mean, and when they 
 - Going further: [[../Lenses/ord-broad-timelines|Broad Timelines]] %% Noah's CG list 🟡 %%
 
 ## Tests
+#### Question: Open
 id:: ce2f4d1d-61d1-4cb0-b5e0-f88419b222c8
 level:: basic
 content:: Roughly how soon do AI company leaders and surveyed AI researchers expect AGI—or AI that outperforms top human experts across tasks—to arrive?

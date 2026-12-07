@@ -86,6 +86,7 @@ So takeoff speed matters because it decides whether safety problems can be fixed
 - Going further: [[../Lenses/AIF - Software Intelligence Explosion|Software Intelligence Explosion]]: a recent model from Forethought of whether AI that fully automates AI research would set off runaway progress on fixed hardware. More advanced; read the Summary and the section "You might need fast growing computing power to discover better algorithms".
 
 ## Tests
+#### Question: Open
 id:: 2876b2a4-7af2-4f16-8415-d35b46407c42
 level:: basic
 content:: What are fast and slow takeoff, and why does that matter for AI safety?
