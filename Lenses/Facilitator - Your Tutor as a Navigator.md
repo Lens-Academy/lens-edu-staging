@@ -34,10 +34,10 @@ The training nudge comes before your first session. After that, the same rhythm 
 - **About a day before.** A reminder with the Join Zoom link. Intensive groups do not get this one.
 - **The attendance forecast.** A separate DM about a day before, like "we expect about 5 of your 7 learners". Intensive groups get this one too.
 - **One hour before.** A reminder with the Join Zoom link and the session doc link, also shown in your group channel.
-- **Before you click Join,** sign in to Zoom as the shared navigator account, not your own (the prep DM has the steps).
+- **Before you click Join,** sign in to Zoom as the shared facilitator account, not your own (the prep DM has the steps).
 - **15 minutes before.** An RSVP digest of who is coming, skipping or late. Later RSVP changes reach you as an update.
 
-**During each session.** If your breakout rooms are not being recorded, you get a DM 20 to 45 minutes in. It tells you to open Breakout Control from the navigator account.
+**During each session.** If your breakout rooms are not being recorded, you get a DM 20 to 45 minutes in. It tells you to open Breakout Control from the facilitator account.
 
 **After each session.** About 90 minutes after the start, you get the facilitator survey link by email and DM.
 
@@ -90,7 +90,7 @@ Not for practice: asking it to find, withdraw or answer a cover, skip or move a 
 
 #### Chat
 instructions::
-A short **practice run** (about 4 minutes), not a quiz. Help the navigator try three read-only asks on their real data:
+A short **practice run** (about 4 minutes), not a quiz. Help the facilitator try three read-only asks on their real data:
 
 - **Session doc:** read the doc for their next meeting and give its link.
 - **Group progress:** show their group's progress, RSVPs and attendance.

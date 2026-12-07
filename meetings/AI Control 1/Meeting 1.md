@@ -56,7 +56,7 @@ The course opens on an analogy. Banks and hospitals do not assume every insider 
 4\. If you still have time: you cannot test whether this insider means well. What could you test instead?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your organisation's mechanisms + what carries over, what breaks |
@@ -90,7 +90,7 @@ You are a model writing code for a lab. Your work ships if the tests pass.
 3\. The lab now has a weaker model score everything you write for suspicion, and a human checks the 2% it scores most suspicious. Which step does that hit, and where does your attack go instead?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your routes + the steps your best one needs + where the monitor bites |
@@ -127,7 +127,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: The founding paper and passing the buck. The 2023 paper that turned control into something you can measure, read in full with exercises and interactive models built into it, then an hour of straight reading: Josh Clymer on when handing the safety work to AI agents is the safer choice. About 4 hours.
 - Message your accountability buddy today, so you both know the channel works before the next meeting.
