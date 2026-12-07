@@ -73,7 +73,7 @@ On a one-week project, or with an audience that is hard to reach (policymakers, 
 
 Whichever you use, **label it** in your notes and your report card ("stand-in", "public posts", "sign-ups", "my own experience"), and keep the assumption marked as only partly tested in your proposal. If you later reach a real audience member, ask them about it.
 
-Stuck for a contact? Ask your group or your navigator in Meeting 2 for an introduction.
+Stuck for a contact? Ask your group or your facilitator in Meeting 2 for an introduction.
 
 \## Notes template
 
