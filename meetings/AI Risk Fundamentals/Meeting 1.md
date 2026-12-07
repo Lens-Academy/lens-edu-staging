@@ -136,7 +136,7 @@ Three things before the rooms close:
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
 
 
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - **Fill in the Meeting 1 Survey on the Lens platform (it counts for your certificate). It unlocks right after this meeting and pops up the next time you open the course.**
 - Next unit's reading: Chapter 4: You Don't Get What You Train For + Chapter 5: Its Favorite Things + Chapter 6: We’d Lose
