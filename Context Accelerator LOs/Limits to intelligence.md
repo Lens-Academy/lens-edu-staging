@@ -70,6 +70,7 @@ So intelligence has limits, but people disagree on how far above human level the
 - Going further: [[../Lenses/titotal-could-a-superintelligence-deduce-general-relativity-from-a-falling-apple-an-investigation|Could a superintelligence deduce general relativity from a falling apple? (LessWrong)]]: a physicist, titotal, tests the claim that a superintelligence could infer physics from a few webcam frames. He argues that reasoning can get far more from data but can't replace the observations the data lacks. One side of a live debate.
 
 ## Tests
+#### Question: Open
 id:: dd9e5453-f0a5-4581-86b6-0ff9a67acce3
 level:: basic
 content:: Why do many researchers think AI could become vastly more intelligent than humans rather than capping out near human level?

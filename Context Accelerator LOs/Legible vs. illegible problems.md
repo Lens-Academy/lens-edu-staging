@@ -71,6 +71,7 @@ So whether a problem is legible can decide both what gets fixed before deploymen
 - Going further: [[../Lenses/dai-problems-ive-tried-to-legibilize|Problems I've Tried to Legibilize (LessWrong)]]: Wei Dai's follow-up lists problems he considers illegible, such as AI philosophical competence, value conflicts between humans, AI manipulation of humans and concentration of power. Skim it for what illegible problems look like.
 
 ## Tests
+#### Question: Open
 id:: f7a1a8a3-e647-4dcd-bb78-88f0e0286adf
 level:: basic
 content:: What makes an AI safety problem legible or illegible, and why does work drift toward legible ones?
