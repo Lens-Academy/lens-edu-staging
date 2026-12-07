@@ -112,7 +112,7 @@ Your group is a well-funded lab that fits a high-risk profile, such as having st
 4. Price your change: what does it cost honest customers or the providers?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your route + the record that could catch you + your rule change and its price |
@@ -164,7 +164,7 @@ source:: [[../shared/Participant FAQ]]
 
 # Tab: Navigator Run-Sheet
 
-## Unit 6 Navigator Run-Sheet
+## Unit 6 Facilitator Run-Sheet
 
 source:: [[../shared/Navigator Run-Sheet - Before anyone joins]]
 
