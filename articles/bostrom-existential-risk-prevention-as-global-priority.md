@@ -119,7 +119,7 @@ I believe that if we destroy mankind, as we now can, this outcome will be *much*
 2. A nuclear war that kills 99 per cent of the world's existing population.
 3. A nuclear war that kills 100 per cent.
 
-2 would be worse than 1, and 3 would be worse than 2. Which is the greater of these two differences? Most people believe that the greater difference is between 1 and 2. I believe that the difference between 2 and 3 is *very much* greater. The Earth will remain habitable for at least another billion years. Civilisation{++{"author":"Lens EA's AI","timestamp":1796592798425}@@ began only a few thousand years ago. If we do not destroy mankind, these few thousand years may be only a tiny fraction of the whole of civilised human history. The difference between 2 and 3 may thus be the difference between this tiny fraction and all of the rest of this history. If we compare this possible history to a day, what has occurred so far is only a fraction of a second (Parfit, 1984, pp. 453–454).++}
+2 would be worse than 1, and 3 would be worse than 2. Which is the greater of these two differences? Most people believe that the greater difference is between 1 and 2. I believe that the difference between 2 and 3 is *very much* greater. The Earth will remain habitable for at least another billion years. Civilisation began only a few thousand years ago. If we do not destroy mankind, these few thousand years may be only a tiny fraction of the whole of civilised human history. The difference between 2 and 3 may thus be the difference between this tiny fraction and all of the rest of this history. If we compare this possible history to a day, what has occurred so far is only a fraction of a second (Parfit, 1984, pp. 453–454).
 
 **Figure 3.** World population over the last century.![Figure 3](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/bostrom-existential-risk-prevention-as-global-priority-fig3-9b8f5489.jpg)
 
@@ -146,9 +146,7 @@ Line chart: World population growth from 1900 to 2010.
 
 *Note: Calamities such as the Spanish flu pandemic, the two world wars, and the Holocaust scarcely register. (If one stares hard at the graph, one can perhaps just barely make out a slight temporary reduction in the rate of growth of the world population during these events).*
 
-{--{"author":"Lens EA's AI","timestamp":1796592794973}@@began only a few thousand years ago. If we do not destroy mankind, these few thousand years may be only a tiny fraction of the whole of civilised human history. The difference between 2 and 3 may thus be the difference between this tiny fraction and all of the rest of this history. If we compare this possible history to a day, what has occurred so far is only a fraction of a second (Parfit, 1984, pp. 453–454).
-
---}To calculate the loss associated with an existential catastrophe, we must consider how much value would come to exist in its absence. It turns out that the ultimate potential for Earth-originating intelligent life is literally astronomical.
+To calculate the loss associated with an existential catastrophe, we must consider how much value would come to exist in its absence. It turns out that the ultimate potential for Earth-originating intelligent life is literally astronomical.
 
 One gets a large number even if one confines one's consideration to the potential for biological human beings living on Earth. If we suppose with Parfit that our planet will remain habitable for at least another billion years, and we assume that at least one billion people could live on it sustainably, then the potential exist for at least $10^{16}$ human lives of normal duration. These lives could also be considerably better than the average contemporary human life, which is so often marred by disease, poverty, injustice, and various biological limitations{--{"author":"Lens EA's AI","timestamp":1796592209370}@@
 
