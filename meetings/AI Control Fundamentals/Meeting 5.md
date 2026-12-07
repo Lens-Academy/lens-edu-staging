@@ -114,7 +114,7 @@ The course ends today.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: where you landed in Room 3, in one sentence, or where you could do the most good, from Room 4.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - This is the last meeting of AI Control Fundamentals, so there is no next unit to read.
 - Want more depth? [Advanced AI Control 1](https://lensacademy.org/courses/ai-control-1), [Advanced AI Control 2](https://lensacademy.org/courses/ai-control-2) and [Advanced AI Control 3](https://lensacademy.org/courses/ai-control-3), built on XLab's AI Control track, cover the founding paper, control protocols, monitoring, collusion and more. They are open for self-study.
