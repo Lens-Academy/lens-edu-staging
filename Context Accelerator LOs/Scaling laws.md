@@ -70,6 +70,7 @@ So scaling laws are patterns people have observed, not guarantees, and labs now 
 - Going further: [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI scaling continue through 2030?]] %% Noah's CG list 🟢 %%
 
 ## Tests
+#### Question: Open
 id:: 871f1da9-96d3-4254-80ae-7e99bdd7f13a
 level:: basic
 content:: In AI, what are scaling laws, and what can't they tell us?

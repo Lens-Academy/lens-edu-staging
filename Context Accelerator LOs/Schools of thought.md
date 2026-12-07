@@ -69,6 +69,7 @@ So the schools of thought split on a few cruxes, and on the plans that follow fr
 - Going further: [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, the leading gradualist, lists where he and Yudkowsky agree and differ: takeoff speed, learning from weaker systems before the first critical try, and how hard alignment is. More advanced; skim the list of disagreements.
 
 ## Tests
+#### Question: Open
 id:: a0010305-dbd5-4aa7-a52b-12d82ac1a207
 level:: basic
 content:: In AI safety, what is the difference between catastrophist and uniformitarian views?
