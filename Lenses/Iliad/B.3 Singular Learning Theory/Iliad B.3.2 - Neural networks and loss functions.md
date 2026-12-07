@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#1-preliminaries"
 upstream_fingerprint: "A5fFBrLYkdWMjMz/2090/1/0BJc0Hwx0IuF0MNP0NVa0R760WUG0X5a0ZuH0b7X0fZq0qn30rb20udG0up11Cxx1D4m1Dr11EBS1Ix91JTa1OuX1Rlu1T3O1Y2i1Ylm1aea1cI61df01vAJ1xjy24ZH"
 synced_from:
@@ -116,7 +116,9 @@ This kind of architecture is called a **multi-layer perceptron (MLP).** Note tha
 The expressivity of these architectures is limited, however, by the omission of a basic detail—the inclusion of a bias parameter for each neuron. We invite the reader to correct this omission as our first exercise, which serves as a chance to familiarise oneself with the concept of a parameter–function map.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.1 (Biased neurons).** A biased neuron is a neuron with an additional parameter that is added to the weighted sum of its inputs before it produces its output. Bias parameters allow each layer to represent an *affine* transform, rather than just a linear transform. For each of Examples 1.1, 1.2, 1.3 and 1.4, extend the example to use biased neurons. Precisely define the parameter space and the parameter–function map in each case.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -188,6 +190,7 @@ L_{n}(w) = \frac{1}{n}\sum_{i=1}^{n} \left\| f_{w}(x^{(i)}) - y^{(i)}\right\|^{2
 $$
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.2 (Empirical loss and population loss).** Fix $$w \in {\mathcal{W}}$$. Prove the following properties of the relationship between the empirical loss $$L_{n}(w)$$ and the population loss $$L(w)$$.
 
 **(a)** For any $$n$$, the empirical loss is an unbiased estimator of the population loss. That is,
@@ -197,6 +200,7 @@ $$
 $$
 
 **(b)** As $$n \to \infty$$, the empirical loss converges almost surely to the population loss.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

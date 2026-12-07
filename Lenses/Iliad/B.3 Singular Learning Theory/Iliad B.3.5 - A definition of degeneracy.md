@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#2-what-is-degeneracy"
 upstream_fingerprint: "4C1Jivacpd7AlFiieT/1436/1/01EO0Hnb0MJf0S7f0YcP0bN90g9X0n0n0oCx0tal0vWb18Mv1B2M1LsD1Pgi1Rxh1SVV1YdF1aKZ1uMJ1wMi2Mrm2Mrs2X8V2ayR2ttr30ul31UN3C9K3UOI3Zxm3dt8"
 synced_from:
@@ -50,6 +50,7 @@ By convention, if we say that the parameter–function map is simply **degenerat
 The following exercises explore this definition in some toy parametrisations of a simple function class (constants), displaying in the simplest possible setting some basic forms of degeneracy that will arise repeatedly throughout the tutorial.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.1 (Parametrising the space of constants).** Let $${\mathcal{X}} = \{\ast\}$$ and $${\mathcal{Y}} = {\mathbb{R}}$$, so that we have a hypothesis class of constants. Consider the scalar parameter space $${\mathcal{W}} = {\mathbb{R}}$$ and the parameter–function map that maps $$w$$ to $$f_{w} = w$$ (the output is just the parameter itself).
 
 **(a)** What is the directional derivative of the parameter–function map in direction $$v = 1$$?
@@ -60,6 +61,7 @@ What kind of derivative does this reduce to?
 </callout>
 
 **(b)** At which points in the parameter space is this parameter–function map degenerate, if any?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -75,6 +77,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.2 (Degeneracy from raising a parameter to a power).** Again, consider a hypothesis class of constants and the scalar parameter space $${\mathcal{W}} = {\mathbb{R}}$$. This time, define a parameter–function map that maps $$w$$ to $$f_{w} = w^{3}$$.
 
 **(a)** Show that this architecture indexes exactly the same hypothesis class as the architecture described in Exercise 2.1.
@@ -87,6 +90,7 @@ What kind of derivative does this reduce to?
 </callout>
 
 **(c)** At which points in the parameter space is the parameter–function map degenerate, if any?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -104,6 +108,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.3 (Degeneracy from multiplying two parameters together).** Again, consider a hypothesis class of constants. Consider this time the two-dimensional parameter space $${\mathcal{W}} = {\mathbb{R}}^{2}$$. Define a parameter–function map that maps $$w = (a, b)$$ to $$f_{w} = a \cdot b$$.
 
 **(a)** Show that this architecture indexes exactly the same hypothesis class as the architecture described in Exercise 2.1.
@@ -125,6 +130,7 @@ What kind of derivative does this reduce to?
 **(d)** At which points in the parameter space is the parameter–function map degenerate *in these directions,* if any?
 
 **(e)** At which points in the parameter space is the parameter–function map degenerate, if any?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -161,6 +167,7 @@ Therefore, the parameter–function map is degenerate *everywhere*. Note that th
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.4 (Degeneracy from adding two parameters together).** Again, consider a hypothesis class of constants. Consider this time the two-dimensional parameter space $${\mathcal{W}} = {\mathbb{R}}^{2}$$. Define a parameter–function map that maps $$w = (a, b)$$ to $$f_{w} = a + b$$.
 
 **(a)** Show that this architecture indexes exactly the same hypothesis class as the architecture described in Exercise 2.1.
@@ -168,6 +175,7 @@ Therefore, the parameter–function map is degenerate *everywhere*. Note that th
 **(b)** What is the directional derivative of the parameter–function map in direction $$v = (1, -1)$$?
 
 **(c)** At which points in the parameter space is the parameter–function map degenerate, if any?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

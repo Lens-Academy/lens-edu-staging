@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#13-statistical-models-and-parameterdistribution-maps"
 upstream_fingerprint: "sRFVEwjdBKqy/1476/1/000J0A0q0Lne0Myz0S5g0af00b7X0i4Z0jbV0lQO0mnN0oCx0qn30u9I105b184H1C9v1CNe1Cxx1MAL1VID1Vmw1YUk1YdF1abg1hHa1ha522Gi268t26WZ27mC2Gln"
 synced_from:
@@ -39,6 +39,7 @@ The above **Gaussian noise model** amounts to modelling each output $$y$$ as dra
 As the following exercises explore, performing statistical inference according to the principle of maximum likelihood aligns with the loss-minimisation perspective (given an appropriate choice of loss function).
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.3 (Maximum likelihood as MSE minimisation).** Consider a regression problem with $${\mathcal{X}} = {\mathcal{Y}} = {\mathbb{R}}^{m}$$. Assume we have a neural network architecture with a parameter space $${\mathcal{W}}$$. Form a corresponding statistical model using the Gaussian noise model of (11). Let $$(x^{(1)}, y^{(1)}),$$ $$\ldots,$$ $$(x^{(n)}, y^{(n)}) \in {\mathcal{X}} \times {\mathcal{Y}}$$ be a data set of $$n$$ regression examples.
 
 **(a)** Write an expression for the conditional probability of observing the labels $$Y_{n} = (y^{(1)}, \ldots, y^{(n)})$$ given the inputs $$X_{n} = (x^{(1)}, \ldots, x^{(n)})$$ and some fixed parameter $$w \in W$$, assuming the labels are sampled independently.
@@ -50,6 +51,7 @@ As the following exercises explore, performing statistical inference according t
 $$
 \operatorname*{arg\,max}_{w \in {\mathcal{W}}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w \in {\mathcal{W}}}L_{n}(w) .
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -81,6 +83,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.4 (Maximum likelihood as cross entropy minimisation).** Consider a classification problem with $${\mathcal{Y}} = \Delta^{m-1}$$. Assume we have a neural network architecture with a parameter space $${\mathcal{W}}$$. As discussed, the parameter–function map in this case corresponds to a parameter–distribution map to conditional distributions over the underlying discrete class space $${\mathcal{C}} = \{1, \ldots, m\}$$. Let $$(x^{(1)}, c^{(1)}),$$ $$\ldots,$$ $$(x^{(n)}, c^{(n)}) \in {\mathcal{X}} \times {\mathcal{C}}$$ be a data set of $$n$$ labelled classification examples. For each $$c^{(i)}\in {\mathcal{C}}$$ define
 
 $$
@@ -102,6 +105,7 @@ $$
 $$
 \operatorname*{arg\,max}_{w \in {\mathcal{W}}}p(C_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w \in {\mathcal{W}}}L_{n}(w) .
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -139,6 +143,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.5 (Maximum likelihood as loss minimisation, in general).** Consider a neural network architecture with a parameter space $${\mathcal{W}}$$, parameter–function map $$\Phi$$, and output space $${\mathcal{Y}} = {\mathbb{R}}^{m}$$. Let $$L_{x,y}: {\mathcal{W}} \to {\mathbb{R}}$$ be a per-example loss function. Assume that for each $$x \in {\mathcal{X}}$$ and $$w \in {\mathcal{W}}$$, the function $$y \mapsto \exp(-L_{x,y}(w))$$ is integrable over $${\mathcal{Y}}$$. Define a corresponding statistical model with parameter–distribution map $$\Psi$$ mapping $$w \in {\mathcal{W}}$$ to $$p_{w} : {\mathcal{X}} \to \Delta({\mathcal{Y}})$$ such that for all $$y \in {\mathcal{Y}}$$, $$x \in {\mathcal{X}}$$, and $$w \in {\mathcal{W}}$$, we have
 
 $$
@@ -158,6 +163,7 @@ $$
 $$
 \operatorname*{arg\,max}_{w \in {\mathcal{W}}}p(Y_{n} \mid X_{n}, w) = \operatorname*{arg\,min}_{w \in {\mathcal{W}}}L_{n}(w) .
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

@@ -6,9 +6,9 @@ summary_for_tutor: "Approximation section of Iliad worksheet B.2 Mysteries of De
 authors:
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/mysteries-of-deep-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "mysteries-of-deep-learning#approximation"
-upstream_fingerprint: "7HK/261/1/00EM01hc0CMH12D21AGi1YIn1dBf1j9u2dyL2fXK32pC3Ljs3aow3xG24HPx4Oq64SJ74tve5dp05eMY5gBl6gTQ74kE7Lja7M0i7Z147nbF7oaZ7zaP8Cdf8HpW8O6h"
+upstream_fingerprint: "7HK/261/1/00EM01hc0CMH12D21YIn1dBf1j9u2dyL2fXK32pC3Ljs3aow3xG24HPx4Oq64SJ74tve5dp05gBl6gTQ74kE7Lja7M0i7Z147nbF7oaZ7zaP8Cdf8HpW8O6h8wTM9BNo"
 synced_from:
   source: "iliad"
   url: "https://iliad-intensive.org/learning/mysteries-of-deep-learning/#approximation"
@@ -34,11 +34,11 @@ The Universal Approximation Theorem says a one-hidden-layer network can approxim
 
 </callout>
 
-%% :::callout {title="Solution" tone="neutral" collapse="closed"}
+%% <callout title="Solution" tone="neutral" collapse="closed">
 
 Answer: because the number of neurons required is exponential, for generic smooth functions. The UAT is essentially a proof that *with exponential resources you can build a continuous lookup table.* This would require more parameters than are atoms in the universe just to e.g. approximate MNIST
 
-::: %%
+</callout> %%
 
 <callout title="Exercise" tone="amber">
 
@@ -46,8 +46,8 @@ If approximating *arbitrary* smooth functions provably requires exponentially ma
 
 </callout>
 
-%% :::callout {title="Solution" tone="neutral" collapse="closed"}
+%% <callout title="Solution" tone="neutral" collapse="closed">
 
 Answer: real target functions *provably* must have some non-generic structure beyond that of generic Lipschitz functions, if realistic-size deep neural networks are to be capable of representing them at all. Depth separation results are theoretical results showing that there exist target functions that require exponentially many more parameters for a shallow network to approximate compared to a deep network. They hint that the non-generic target structure neural networks are exploiting may be *compositional* structure, as deep but not shallow networks can exploit this structure. Bonus points for relating this to program structure discussed in the "program synthesis" post
 
-::: %%
+</callout> %%

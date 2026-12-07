@@ -6,9 +6,9 @@ summary_for_tutor: "Optimization section of Iliad worksheet B.2 Mysteries of Dee
 authors:
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/mysteries-of-deep-learning/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "mysteries-of-deep-learning#optimization"
-upstream_fingerprint: "jTJ/498/1/00nk02Lf02on0XOM0cLD0iuf0rTF14vP1J3x1LEC1PuJ1iUW20mU22Gi2F5w2MpD2sX22yM130oD3ULO3XFo3jE53khL3q1c3zTT3zkG496d49Gj4JYR4KKp4WP84f4N"
+upstream_fingerprint: "jTJ/498/1/00nk02Lf02on0XOM0cLD0iuf0rTF14vP1J3x1LEC1PuJ1iUW20mU22Gi29oe2F5w2MpD2sX22yM130oD3ULO3XFo3jE53khL3q1c3zTT3zkG496d49Gj4JYR4KKp4WP8"
 synced_from:
   source: "iliad"
   url: "https://iliad-intensive.org/learning/mysteries-of-deep-learning/#optimization"
@@ -28,11 +28,11 @@ These cryptographic hardness arguments apply to neural networks, since neural ne
 
 </callout>
 
-%% :::callout {title="Solution" tone="neutral" collapse="closed"}
+%% <callout title="Solution" tone="neutral" collapse="closed">
 
 Answer: the hardness argument means that (under cryptographic assumptions) SGD can't learn hard targets in polynomial time. Bayes, meanwhile, will rapidly concentrate posterior mass on the target because it's realizable and gets zero train loss. Bayes doesn't run in polynomial time, so hardness arguments are vacuously true here and don't force poor performance. In this way, Bayesian learning gives an algorithm with good approximation and generalization, but terrible optimization efficiency, because it can't run in polynomial time.
 
-::: %%
+</callout> %%
 
 <callout title="Exercise" tone="amber">
 
@@ -40,7 +40,7 @@ Despite the fact that neural networks can realize worst-case targets, neural net
 
 </callout>
 
-%% :::callout {title="Solution" tone="neutral" collapse="closed"}
+%% <callout title="Solution" tone="neutral" collapse="closed">
 
 Answer: one can make a few points here.
 
@@ -49,4 +49,4 @@ Answer: one can make a few points here.
   * As a kicker, it's not obvious at all how such worst-case functions can easily be separated from the typical ones. They're realizable, they lie inside your hypothesis class. They show up *automatically* and *inevitably* in any model which can perform sufficiently general computation (because then you can implement one-way functions.) In fact, you can't even distinguish worst-case functions from typical ones *by any black box (purely input/output) procedure whatsoever*, since that would break the cryptographic hardness assumption as well. So the explanation for the typical/worst-case gap must really be sophisticated.
   * Re: the program synthesis hypothesis, note also that the explanation here can't be "optimization succeeds because real-world targets have compositional/program structure and generic functions don't," because the worst-case targets obviously have program structure, and they're rather short and simple programs at that. One must distinguish between different types of programs.
 
-::: %%
+</callout> %%

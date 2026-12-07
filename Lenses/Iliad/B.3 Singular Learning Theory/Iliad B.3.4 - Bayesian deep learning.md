@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#14-bayesian-deep-learning"
 upstream_fingerprint: "7ku3QaWg7zN9/1081/1/07Yp09PU0JS80P3n0UVy0XyW0iuf16JC1C9v1ECL1GDq1Gpb1ON61T1J1bUg1ji81kFk1tEl20OB20Qq24ZH2AZr2BV32GDw2O8X2cpd2tYR31LA31xT35cU3Ni43ScJ"
 synced_from:
@@ -51,6 +51,7 @@ The posterior re-weights the prior by the likelihood of the observed data: param
 The partition function $$Z_{n}$$ is the marginal probability of observing the data set, averaged over all parameters weighted by the prior. It quantifies how well the statistical model *as a whole* predicts the observed data. The free energy is an inverted measure of how well the model fits the data.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.6 (Bayesian posterior as a Gibbs distribution).** To interpret Bayesian inference in terms more similar to function approximation, we introduce a loss function based on the **negative log-likelihood**,
 
 $$
@@ -68,6 +69,7 @@ and
 $$
 Z_{n} = \int_{{\mathcal{W}}}\varphi(w) \exp\!\big({-}n L_{n}(w)\big)\, dw.
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -107,6 +109,7 @@ $$
 The local partition function (free energy) measures how well (poorly) parameters within a given neighbourhood collectively explain the data. Note, $$Z_{n}({\mathcal{W}}) = Z_{n}$$ and $$F_{n}({\mathcal{W}}) = F_{n}$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.7 (Local posterior mass and local free energy).** Let $${\mathcal{U}}, {\mathcal{V}} \subseteq {\mathcal{W}}$$ be two neighbourhoods of parameter space. Let $$\pi_{n}({\mathcal{U}}) = \int_{{\mathcal{U}}}\pi_{n}(w) \,dw$$ denote the posterior mass of a neighbourhood. Show the following.
 
 **(a)** $$\displaystyle \pi_{n}({\mathcal{U}}) = \frac{Z_{n}({\mathcal{U}})}{Z_{n}}$$ (the same holds for $${\mathcal{V}}$$).
@@ -114,6 +117,7 @@ The local partition function (free energy) measures how well (poorly) parameters
 **(b)** $$\displaystyle \log \frac{\pi_{n}({\mathcal{U}})}{\pi_{n}({\mathcal{V}})}= F_{n}({\mathcal{V}}) - F_{n}({\mathcal{U}})$$.
 
 In conclusion, the posterior odds ratio of the two regions $$\pi_{n}({\mathcal{U}}) / \pi_{n}({\mathcal{V}})$$ depends exponentially on the difference between their local free energies.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -133,6 +137,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 1.8 (Partition function of partitioned parameter space).** Let $${\mathcal{U}}_{1}, \ldots, {\mathcal{U}}_{k} \subseteq {\mathcal{W}}$$ be disjoint subsets with $${\mathcal{W}} = {\mathcal{U}}_{1} \sqcup \cdots \sqcup {\mathcal{U}}_{k}$$.
 
 **(a)** Show that the partition function decomposes as $$Z_{n} = \sum_{j=1}^{k} Z_{n}({\mathcal{U}}_{j})$$, and hence
@@ -148,6 +153,7 @@ F_{n}({\mathcal{U}}_{1}) - \log k < F_{n} < F_{n}({\mathcal{U}}_{1}).
 $$
 
 In conclusion, the overall free energy is dominated by the region(s) with the lowest local free energy.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

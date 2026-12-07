@@ -8,7 +8,7 @@ authors:
   - Matthew Farrugia-Roberts (University of Oxford)
   - Zach Furman (The University of Melbourne)
 source_url: https://iliad-intensive.org/learning/singular-learning-theory/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "singular-learning-theory#22-degeneracy-and-continuous-symmetries"
 upstream_fingerprint: "3olwF33M8zpK/1584/1/02Hr0P3n0S4C184H1NE21Q2F1ULg1aKZ1dJg1evK25IG2Kgm2LWG2SwD2cpd2nQa2o0X2skn33iH35W83Hz93JGF3W7B3WB23ar03wmV40Q849ee4AQz4Awy4Bpb4EM0"
 synced_from:
@@ -33,6 +33,7 @@ A **continuous symmetry** of a parameter–function map $$\Phi$$ is a family of 
 The continuous symmetry is **trivial at $$w$$** if $$\left.\frac{d}{dt}\right|_{t=0}T_{t}(w) = 0$$, or else **non-trivial at $$w$$**.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.5 (Continuous symmetry example).** Recall the parameter–function map from Exercise 2.4, with $${\mathcal{W}} = {\mathbb{R}}^{2}$$ and with $$(a, b) \in {\mathcal{W}}$$ mapping to the constant function $$f_{a,b}= a + b$$. Consider the family of transformations $$T_{t} : {\mathcal{W}} \to {\mathcal{W}}$$ for $$t \in {\mathbb{R}}$$ such that
 
 $$
@@ -44,6 +45,7 @@ $$
 **(b)** Show that this family of transformations is a continuous symmetry.
 
 **(c)** Show that this continuous symmetry is non-trivial everywhere.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -88,6 +90,7 @@ In particular, at $$t=0$$, we have $$0 = D_{\gamma'(0)}\Phi(\gamma(0)) = D_{\gam
 The following exercises exhibit some continuous symmetries in two neural network architectures, a small ReLU MLP and a toy autoencoder. Similar architectures are studied in more detail from an SLT perspective by Carroll 2021 and Chen et al. 2023 respectively.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.6 (ReLU scaling symmetry).** Consider a two-layer MLP (Example 1.4) with $$\sigma = {\mathrm{relu}}$$, scalar inputs and outputs ($$m = 1$$), and a single hidden unit ($$h = 1$$). The parameter space is $${\mathcal{W}} = {\mathbb{R}}^{2}$$ with parameters $$(a, b)$$, and the parameter–function map is $$f_{a,b}(x) = b \cdot {\mathrm{relu}}(ax)$$.
 
 **(a)** Show that $${\mathrm{relu}}$$ is *positively homogeneous*: $${\mathrm{relu}}(\alpha z) = \alpha \, {\mathrm{relu}}(z)$$ for all $$\alpha > 0$$ and $$z \in {\mathbb{R}}$$.
@@ -97,6 +100,7 @@ The following exercises exhibit some continuous symmetries in two neural network
 **(c)** For a fixed parameter $$(a, b) \neq (0, 0)$$, compute the degenerate direction arising from this symmetry at $$(a, b)$$.
 
 **(d)** Show that the symmetry is trivial at the origin. Is this parameter–function map degenerate at the origin?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -133,6 +137,7 @@ Since $$\nabla \Phi(0,0) = 0$$, every direction is degenerate at the origin. Thi
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.7 (Rotation symmetry in a linear autoencoder).** Consider a *linear autoencoder* with bottleneck dimension $$h$$ and ambient dimension $$m \geq h$$. The parameter space encodes a single matrix $$W \in {\mathbb{R}}^{h \times m}$$ and the parameter–function map sends $$W$$ to the function $$\Phi(W) = f_{W} : {\mathbb{R}}^{m} \to {\mathbb{R}}^{m}$$ where
 
 $$
@@ -159,6 +164,7 @@ show that $$T_{\theta}(W) = R(\theta) W$$ defines a continuous symmetry.
 What is the dimension of $$O(h)$$?
 
 </callout>
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
