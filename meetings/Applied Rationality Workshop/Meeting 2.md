@@ -57,7 +57,7 @@ Take turns as bug owner, about 5 minutes each. A bug is something that keeps goi
     - you noticed it but skipped the step
     - you did the step and still didn't do what you wanted
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Each owner's trigger-action plan, in one line |
