@@ -96,7 +96,7 @@ The others try to change the official's mind, in plain words (no acting needed, 
 
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Best line that moved the official + the objection that was hardest to answer |
