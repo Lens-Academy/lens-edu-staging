@@ -67,11 +67,11 @@ How well do you know AI 2027, and what stories like it are and aren't good for?
 - [[../_deprecated/Context Accelerator LOs/AI race dynamics]]
 
 ## Lenses
-People have written detailed stories of how advanced AI could unfold. But detail can make stories feel more plausible while actually making them less probable. Start with Eliezer Yudkowsky's short essay making this point..
+People have written detailed stories of how advanced AI could unfold. But detail can make stories feel more plausible while actually making them less probable. Start with Eliezer Yudkowsky's short essay making this point.
 
 - [[../Lenses/yudkowsky-burdensome-details|Burdensome Details (LessWrong)]]
 
-The most influential of these stories is AI 2027. {~~{"author":"Steven","timestamp":1796679740694}@@In the next lens~>Unless you can already summarize the storyline, watch this video by AI In Context up to the narrator's takeaways. It walks through the main events:~~}{--{"author":"Steven","timestamp":1796679961370}@@, AI In Context walks through it: --}AI automating AI research, China stealing the model weights, the committee's vote to race or slow down, and both endings.{--{"author":"Steven","timestamp":1796680185422}@@ Unless you can already tell AI 2027's story through both endings, watch it up to the narrator's takeaways.--}
+The most influential of these stories is AI 2027. Unless you can already summarize the storyline, watch this video by AI In Context up to the narrator's takeaways. It walks through the main events:{--{"author":"Steven","timestamp":1796679961370}@@, AI In Context walks through it: --}AI automating AI research, China stealing the model weights, the committee's vote to race or slow down, and both endings.{--{"author":"Steven","timestamp":1796680185422}@@ Unless you can already tell AI 2027's story through both endings, watch it up to the narrator's takeaways.--}
 
 - Optional: [[../Lenses/aiincontext-were-not-ready-for-superintelligence|We're Not Ready for Superintelligence]]
 
