@@ -15,7 +15,7 @@ duration_minutes:: 5
 content::
 \## This unit prepares you for Meeting 2
 
-In Meeting 2 you show your rough first version, the real thing rather than an update about it, and say in one sentence what testing your assumption taught you. The group asks: Who acts on this? What would make you switch? At the end, your navigator pairs you with a review partner. Bring your rough version open and ready to show, and your report card, filled in before the meeting.
+In Meeting 2 you show your rough first version, the real thing rather than an update about it, and say in one sentence what testing your assumption taught you. The group asks: Who acts on this? What would make you switch? At the end, your facilitator pairs you with a review partner. Bring your rough version open and ready to show, and your report card, filled in before the meeting.
 
 \## In this unit
 
