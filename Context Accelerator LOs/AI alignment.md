@@ -89,7 +89,7 @@ A passing answer could be: "Alignment is about what it's aiming for, capability 
 
 #### Question: Open
 id:: ea4445f7-f299-4bf5-9c85-a0bb52553844
-content:: Someone argues that as AI systems become more capable, they will become safer, because they will make fewer mistakes. For which kind of failure does this reasoning hold, and for which kind does it not? Give an example of {--{"author":"Luc's AI","timestamp":1796567174399}@@each kind,--}{++{"author":"Luc's AI","timestamp":1796567174399}@@each kind,++} from AI {--{"author":"Luc's AI","timestamp":1796567187478}@@systems.--}{++{"author":"Luc's AI","timestamp":1796567187478}@@systems.++} Answer in two or three sentences.
+content:: Someone argues that as AI systems become more capable, they will become safer, because they will make fewer mistakes. For which kind of failure does this reasoning hold, and for which kind does it not? Give an example of each kind, from AI systems. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: It holds for capability failures, where the system is trying to do what was intended but lacks the skill or knowledge, with an example (e.g. a model getting a maths problem wrong, a self-driving car failing to recognise an unusual obstacle, a translation error).
 - 50: It doesn't hold for alignment failures, where the system pursues a goal other than the intended one (more capability can just make it better at pursuing that goal); with an example (e.g. a game agent circling to collect points, a coding agent editing tests, a chatbot telling users what they want to hear, a model hiding its abilities). The answer needn't explain why.
