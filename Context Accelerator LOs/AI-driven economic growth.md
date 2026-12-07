@@ -74,6 +74,13 @@ The two sides disagree mainly about {++{"author":"Steven","timestamp":1796684437
 - Going further: [[../Lenses/erdil-explosive-growth-from-ai-automation-a-review-of-the-arguments-abs|Explosive Growth: A Review of the Arguments]]: Epoch's Ege Erdil and Tamay Besiroglu define explosive growth as 30% a year or more, and weigh three drivers{++{"author":"Steven","timestamp":1796684776743}@@ of growth++} against nine objections. {~~{"author":"Steven","timestamp":1796684797555}@@M~>This is a m~~}ore advanced{++{"author":"Steven","timestamp":1796684803427}@@ text++}{++{"author":"Steven","timestamp":1796684810020}@@, but you can++}{--{"author":"Steven","timestamp":1796684809884}@@:--} read {++{"author":"Steven","timestamp":1796684818817}@@only ++}the introduction and its four themes.
 
 ## Tests
+#### Question: Open
+id:: 1c898d64-e93e-4dfe-8755-51154432f2dc
+level:: basic
+content:: How could advanced AI and robots cause explosive economic growth when past machines didn't?
+example-answer:: Past machines acted as tools for human workers, so economic growth stayed bottlenecked by how fast the human population grows. Advanced AI and robots could remove that bottleneck by doing the work themselves, letting economic output be reinvested into running more AI workers and building more robots—creating a self-reinforcing cycle of much faster growth.
+assessment-instructions:: Target mental model: Past machines still relied on human workers, so economic growth remained limited by how fast the human population grows. Advanced AI and robots could remove that labor bottleneck by doing the work themselves, allowing economic output to be reinvested into expanding the workforce of AIs and robots rather than just building tools for humans. Those additional AI and robot workers then produce more output to run still more AIs and build more robots, creating a self-reinforcing cycle that can drive much faster, exponential growth.
+
 #### Question: Choice
 id:: 52e8e812-730c-456d-95de-cd6e3fd1792b
 content:: In debates about AI and the economy, "explosive growth" usually means the world economy growing by at least about how much per year?
