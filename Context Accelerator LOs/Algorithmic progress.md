@@ -82,6 +82,13 @@ So the compute needed for a given performance keeps falling, and labs spend the 
 - Going further: [[../Lenses/cottier-llm-inference-prices-have-fallen-rapidly-but-unequally-across-tasks|LLM Inference Prices Have Fallen Rapidly but Unequally Across Tasks (Epoch AI)]]: the price of matching a fixed level of performance fell by about 9x to 900x a year, depending on the task.
 
 ## Tests
+#### Question: Open
+id:: f438f66d-8c40-407a-8ffb-e5d0f373bd7c
+level:: basic
+content:: What is algorithmic progress in AI? Mention both training and inference.
+example-answer:: Algorithmic progress in AI means improving the methods used to build, train, and run models so that the same capability requires less compute (or the same compute achieves higher capability). During training, this includes better architectures (like the transformer), optimizers, data curation, and training recipes; during inference, it includes techniques like quantization, distillation, sparsity, and better test-time methods that make running a model at a given capability cheaper and faster.
+assessment-instructions:: Target mental model: Algorithmic progress in AI means improving the methods used to build, train, or run models so that reaching a given level of capability requires less compute (or the same compute produces higher capability). During training, this includes better architectures (like the transformer), optimizers, training recipes, data curation, or compute-optimal scaling; during inference, this includes methods that reduce the compute needed to run a model at a given capability (such as distillation, quantization, sparsity/MoE, or better decoding/test-time methods). Unlike simply spending more compute, algorithmic progress gets more capability out of each unit of compute.
+
 #### Question: Choice
 id:: e64b7056-f2c9-48c3-8f82-37abcdbd965f
 content:: Over the past decade of language-model pretraining, how fast has the compute needed to reach a fixed level of performance fallen? Estimates differ; which range covers most of them?
