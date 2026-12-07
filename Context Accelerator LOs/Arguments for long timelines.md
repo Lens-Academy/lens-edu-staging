@@ -67,6 +67,7 @@ So the case for long timelines rests on missing abilities, on limits to compute 
 - Going further: [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI Scaling Continue Through 2030?]]: Epoch's analysis of power, chips, data and latency as limits on training compute. Read the introduction, up to "Bottom line".
 
 ## Tests
+#### Question: Open
 id:: fecc51a9-6585-453a-8713-5dd9b339c8e2
 level:: basic
 content:: What are the main arguments for expecting long AI timelines?
