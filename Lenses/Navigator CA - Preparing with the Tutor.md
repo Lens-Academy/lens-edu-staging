@@ -42,7 +42,7 @@ You won't remember every lesson here, and you don't have to. The Tutor can searc
 
 Ask it to name the lesson, then read the lesson yourself. It takes five minutes and it sticks better than a summary. On the website, the Tutor can open the lesson for you. On Slack, it tells you the lesson name, and you open it on the site.
 
-\## What it can't do
+\## Its limits
 
 - **It can't open outside links.** If a reading lives on another website, read it yourself, or paste in the part you want to talk through.
 - **It only sees groups you lead.** Before you're placed in a group, it can still search the training and the courses, but it can't see a session doc or RSVPs.
