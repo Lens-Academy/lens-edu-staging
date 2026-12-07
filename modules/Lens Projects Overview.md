@@ -69,7 +69,7 @@ Your project work is not graded. A few short knowledge checks give instant right
 # Lens: Introduction Form
 id:: b076af07-009b-424f-8934-de7a4b3649c2
 tldr:: A short form about you and the project you are about to take on. Five minutes. Your facilitator uses it to pair review partners.
-summary_for_tutor:: A project-intake form, not teaching material. If the learner asks about a question, explain what it asks for and why the navigator needs it; do not answer it for them, and do not speculate about how answers affect pairing or anything else.
+summary_for_tutor:: A project-intake form, not teaching material. If the learner asks about a question, explain what it asks for and why the facilitator needs it; do not answer it for them, and do not speculate about how answers affect pairing or anything else.
 duration_minutes:: 5
 #### Text
 content::
