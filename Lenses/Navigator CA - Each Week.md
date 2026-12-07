@@ -25,11 +25,11 @@ You don't need to open /facilitate each week: the links come to you in Slack and
 - Lens makes one shared Google Doc for each session, so you don't create it.
 - Open it from the prep message or from **Session doc** on your session card.
 - Read the facilitator notes (the Navigator Run-Sheet tab) the day before, and plan about 30 minutes for them.
-- If the doc is missing three days before, or has empty slots like {{Question title}}, tell the team in #nav-team.
+- If the doc is missing three days before, or has empty slots like {{Question title}}, tell the team in #facilitator-team.
 
 \## If you can't make a session
 
-- On [/navigate](https://lensacademy.org/navigate), find the session on the Cover card and click **Request cover**.
+- On [/facilitate](https://lensacademy.org/facilitate), find the session on the Cover card and click **Request cover**.
 - Lens asks other facilitators, and the first to say yes takes it. Your card then says "Cover arranged for this session".
-- The button works until 2 hours before the session. After that, post in #nav-team.
+- The button works until 2 hours before the session. After that, post in #facilitator-team.
 - If nobody has said yes in time, you run the session yourself.
