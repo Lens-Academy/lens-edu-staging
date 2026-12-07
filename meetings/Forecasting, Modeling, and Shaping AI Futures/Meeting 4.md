@@ -46,7 +46,7 @@ Two readings in this unit quietly disagree about where the danger inside a lab l
 Split the room: half of you argue the ten should keep watching the models, half argue they should be watching the org chart. Argue it properly, then drop the roles and write the group's verdict: if the ten people took both threats seriously, what would they actually do differently?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | If the ten took both threats seriously, what would they do differently? |
