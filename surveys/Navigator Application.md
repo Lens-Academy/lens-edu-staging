@@ -4,7 +4,7 @@ title: Facilitator Application
 ---
 
 #### Text
-content:: Thanks for wanting to navigate with Lens! These questions help us get to know you. It takes about 15 minutes, and questions without a red star are optional. **Please answer without AI assistance: we're interested in your own thinking and voice, and bullet points are welcome.**
+content:: Thanks for wanting to facilitate with Lens! These questions help us get to know you. It takes about 15 minutes, and questions without a red star are optional. **Please answer without AI assistance: we're interested in your own thinking and voice, and bullet points are welcome.**
 
 #### Text
 content:: **About you**
@@ -25,7 +25,7 @@ short:: true
 
 #### Question
 key:: location
-content:: Where will you live while navigating (City, Country)?
+content:: Where will you live while facilitating (City, Country)?
 description:: We need this for paid navigator contracts.
 max-chars:: 100
 short:: true
