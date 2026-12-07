@@ -134,7 +134,7 @@ One or two people share what their group landed on.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Precedents and policy scope. IAEA safeguards, Shavit's compute-monitoring proposal and why Iraq was missed; the goal, legal rule, verification claim ladder; compute versus capability thresholds; eleven anti-ASI policies sorted by effectiveness and feasibility, closing with a stakeholder map. About 170 minutes core, plus an optional 80-minute strategic-foundations reading list.
 - Message your accountability buddy today so you have each other's contact details.
