@@ -81,7 +81,7 @@ Ways the unit says control could backfire:
 2\. Compare your rankings. Where do you disagree and why?
 3\. If you still have time: imagine AIs ten times more capable than today's. Does your ranking change? Which item moves most?
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your top worry + where you disagreed + what moves with ten times more capable AIs |
