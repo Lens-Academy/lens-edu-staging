@@ -148,7 +148,7 @@ The track ends today, but your action plan doesn't.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: the action and the date you just committed to, so the rest of the group knows what you are doing next.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - This is the last meeting of the track. The course's last lesson lists where to go next, with links: nine research programmes and fellowships, seven organisations doing this work, and two job boards that collect the rest. Deadlines move, so those pages are the authority on dates.
 - Tell your accountability buddy the action and the date you chose in Room 4, and ask them to check in on it.
