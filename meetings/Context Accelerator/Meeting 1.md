@@ -101,7 +101,8 @@ The session is long and intense. Do take a break.
 \pagebreak
 ### [1:10-1:40] Case. Part 2
 
-**Goal:** Learn from each other's approaches. Try to recognise transferable heuristics and ideas that can be applied to your future AI safety projects.
+| {fill=#f3f3f3} **Goal:** Learn from each other's approaches. Try to recognise transferable heuristics and ideas that can be applied to your future AI safety projects. |
+|---|
 
 **Presentations and discussion (10 min per group)**
 
@@ -118,8 +119,8 @@ Ask the presenting group questions, share your interpretations and build on each
 \pagebreak
 ### [1:40-2:00] Reflection + Closing
 
-*"We do not learn from experience. We learn from reflecting on experience."*
-*not-John Dewey*
+| {fill=#f3f3f3} *"We do not learn from experience. We learn from reflecting on experience."*<br><span style="color: #1155cc">*not-John Dewey*</span> |
+|---|
 
 **What to do:**
 
