@@ -103,7 +103,7 @@ content:: — Where you are coming from —
 
 #### Question
 key:: safety_journey
-content:: How did you come to navigate for Lens, and what has your AI safety path been so far? Prior courses, programs, other orgs, facilitation experience, anything.
+content:: How did you come to facilitate for Lens, and what has your AI safety path been so far? Prior courses, programs, other orgs, facilitation experience, anything.
 
 #### Rating
 key:: risk_seriousness
@@ -134,7 +134,7 @@ low-label:: Not at all
 high-label:: A lot
 
 #### Text
-content:: — As a navigator —
+content:: — As a facilitator —
 
 #### Rating
 key:: facilitation_confidence
