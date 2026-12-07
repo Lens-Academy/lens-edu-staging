@@ -208,7 +208,7 @@ options::
 
 #### Choice
 key:: facilitation_interest
-content:: Would you like to apply to navigate a future Lens course?
+content:: Would you like to apply to facilitate a future Lens course?
 options::
 - Yes, tell me more
 - Not right now
