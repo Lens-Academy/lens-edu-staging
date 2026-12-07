@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#a-the-replica-method"
 upstream_fingerprint: "fFvohcizeOT71McQzb/2862/1/076G0Irn0JNS0S4C0WMq0WUp0XbR0aEj0blM0fl10g6b0jm00omS0sUa105b13pQ15JJ1A821AVK1B3d1Gpb1RM61USc1VKB1YWs1Yds1aje1evK1f7c1h1x1ha51pb8"
 synced_from:
@@ -76,6 +76,7 @@ Compare the annealed approximation, which is $$\min_{R} s_{1}(R)$$: the annealed
 *The result.* For the Ising perceptron, the replica-symmetric calculation (Gy"orgyi 1990) reproduces the two-basin structure found in Exercise 2.3: an interior solution with $$R^{*}(\alpha)<1$$ that drifts toward the teacher as data accumulate, and the teacher solution $$R=1$$, which exchange dominance in a first-order transition. Only the number moves, from $$\alpha_{c}^{\rm ann}\approx1.45$$ to $$\alpha_{c}\approx1.245$$. A guided walk through the calculation follows.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise A.1 (The quenched calculation, via replicas).** Work through the following program for the Ising perceptron, in as much detail as your appetite allows; full details are in (Engel & Van den Broeck 2001, chs. 2 and 7).
 
 **(a)** *Replicate.* For integer $$Q$$, write $${\mathbb{E}} Z^{Q}$$ as in (A.2): a $$Q$$-fold copy of the system, coupled only through the shared data.
@@ -89,6 +90,7 @@ Compare the annealed approximation, which is $$\min_{R} s_{1}(R)$$: the annealed
 **(e)** *Use the symmetry of Gibbs learning.* A student drawn uniformly from the consistent set is statistically indistinguishable from the teacher, since the teacher is itself a uniformly random binary vector consistent with the data. Argue that this forces $$q = R$$ at the saddle: the overlap between two Gibbs students equals their overlap with the teacher. One scalar remains, with one conjugate.
 
 **(f)** *Solve.* The saddle-point equations for $$R(\alpha)$$ are transcendental. Solve them numerically and show that there are two competing solutions, an interior one and $$R=1$$, whose free energies cross at $$\alpha_{c}\approx1.245$$. Compare with the annealed $$\alpha_{c}^{\rm ann}\approx1.45$$ of Exercise 2.3(g), and explain the direction of the shift using Appendix A.1.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -150,6 +152,7 @@ $$
 the same exponent, with a different constant. As in Appendix A.1, the annealed average overweights poorly aligned students and overestimates the error, $$1/\alpha>0.625/\alpha$$; and since the model is realizable, the exponent survives the approximation even though the constant does not.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise A.2 (The annealed learning curve of the spherical perceptron).** **(a)** Derive the slice entropy (A.7), and assemble the annealed action (A.8) by repeating the steps of Exercise 2.3(d).
 
 **(b)** Derive the saddle-point condition for (A.9), and show that $$R=1$$ is never a minimum, in contrast with Exercise 2.3(f).
@@ -157,6 +160,7 @@ the same exponent, with a different constant. As in Appendix A.1, the annealed a
 **(c)** Verify the large-$$\alpha$$ learning curve (A.11), and show that at small $$\alpha$$ the annealed theory predicts $$R\propto\alpha$$. Sketch the full learning curve $$\varepsilon(\alpha)$$.
 
 **(d)** Which steps of Exercise A.1 change when the count of binary students is replaced by the volume (A.7), and which do not?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#b3-kernel-regression"
 upstream_fingerprint: "lD8oC8tlD5GZ3ZkIqw6JvI26/3864/1/01hc01r003BV03TP03VX04Qv08X3092y0Cp60G2G0GQ40HCP0Hnb0JCY0LnH0MJf0Mwj0QOJ0R760TNs0Uld0WXV0XAY0ZVq0f2I0g9X0gnr0ijq0iuf0m1k0o1i0oCx"
 synced_from:
@@ -60,6 +60,7 @@ constant in time. Moreover, gradient flow finds the minimum-norm solution: $$\do
 **The kernel trick.**  There are two readings of (B.14). Read from the feature side, it rewrites a $$P\times P$$ problem as an $$n\times n$$ one. Read from the kernel side, it says the feature map is dispensable: any function $$K(x,x')$$ that arises as an inner product of features will do, whether or not one can write the features down. For $$x,z\in{\mathbb{R}}^{2}$$ and $$\psi(x) = (x_{1}^{2},\,\sqrt{2}\,x_{1}x_{2},\,x_{2}^{2})$$, one checks that $$\psi(x)\cdot\psi(z) = (x\cdot z)^{2}$$: a single dot product, squared, stands in for three features. In $$d$$ dimensions, $$K(x,z) = (x\cdot z)^{m}$$ costs $$O(d)$$ to evaluate and stands in for all $$\binom{d+m-1}{m}$$ monomials of degree $$m$$. The Gaussian kernel $$K(x,z) = e^{-|x-z|^2/2\sigma^2}$$ corresponds to an infinite-dimensional feature map that no one ever writes down. Conversely, any symmetric $$K$$ all of whose Gram matrices are positive semidefinite arises from some feature map (Mercer's theorem): the eigenfunctions of $$K$$, weighted by the square roots of its eigenvalues, furnish one (*cf.* Sections 3.3 and 4.6). This is a trade, not a free lunch. The feature route scales with $$P$$ and the kernel route with $$n$$; with many examples and few features, the explicit route is the cheap one.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise B.3 (Minimum-norm interpolation and the kernel).** **(a)** Carry out the Lagrange-multiplier computation leading to (B.12)–(B.14). Alternatively, use the singular value decomposition $$\Psi = USV^{T}$$ of Section 4.2 to show that the minimum-norm interpolant is $$\theta_{*} = \Psi^{T}(\Psi\Psi^{T})^{-1}Y$$, and write it in terms of $$U,S,V$$.
 
 **(b)** Show that $$c^{T}\hat Kc = |\Psi^{T}c|^{2}\geq 0$$ for all $$c\in{\mathbb{R}}^{n}$$. Interpret a zero eigenvalue of $$\hat K$$ as a linear combination of training examples that vanishes in feature space. What does it take for $$\hat K$$ to be invertible?
@@ -67,6 +68,7 @@ constant in time. Moreover, gradient flow finds the minimum-norm solution: $$\do
 **(c)** Show that under gradient flow $$\dot\theta = -\eta\,\Psi^{T}(\Psi\theta - Y)$$ the displacement $$\theta(t)-\theta_{0}$$ stays in the row space of $$\Psi$$ for all $$t$$; derive $$\Delta(t) = e^{-\eta t\hat K}\Delta(0)$$; and conclude that, for invertible $$\hat K$$, the flow converges to the interpolant closest to $$\theta_{0}$$. Derive (4.36) for this model, with $$\Theta = \hat K$$.
 
 **(d)** Verify that $$\psi(x)\cdot\psi(z) = (x\cdot z)^{2}$$ for $$\psi(x) = (x_{1}^{2},\sqrt{2}\,x_{1}x_{2},x_{2}^{2})$$, and explain why the $$\sqrt{2}$$ is not decoration. Which feature map on $${\mathbb{R}}$$ produces the kernel $$(1+xz)^{2}$$ of Exercise B.2(d)? How many features does $$(x\cdot z)^{m}$$ on $${\mathbb{R}}^{d}$$ stand in for?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -144,6 +146,7 @@ This is also a spectral filter, with $$1/\eta t$$ playing the role of $$\lambda$
 Ridge regression and early-stopped gradient flow as spectral filters: the fraction of a data mode $$u_{a}\cdot Y$$ that is fit, as a function of the mode's kernel eigenvalue $$s_{a}^{2}$$. The two are tuned to agree on the mode with $$s^{2}=1$$, and disagree elsewhere; the dots mark the two-mode example of Exercise B.5.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise B.4 (Ridge regression, two ways).** **(a)** Derive (B.17) and (B.18), and prove that $$\Psi^{T}\Psi+\lambda I_{P}$$ is invertible even when $$\Psi$$ is rank deficient.
 
 **(b)** Prove the push-through identity (B.20) and deduce (B.21). Explain why "cancelling $$\Psi^{T}$$" is not a valid step, and why the identity is nevertheless true. (It is a special case of $$A(BA+I)^{-1}= (AB+I)^{-1}A$$.)
@@ -159,6 +162,7 @@ $$
 and predict at $$z=2$$ using only kernel evaluations. Compare with the interpolant of Exercise B.2(a), which predicts $$z^{2}=4$$ there, and explain the direction of the discrepancy.
 
 **(e)** The feature route solves a $$P\times P$$ system and the kernel route an $$n\times n$$ one. When is each attractive?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -176,6 +180,7 @@ and predict at $$z=2$$ using only kernel evaluations. Compare with the interpola
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise B.5 (Early stopping vs. ridge, on two data points).** Take $$n=2$$ training points with Gram matrix and labels
 
 $$
@@ -191,6 +196,7 @@ and initial predictions $$f(0) = 0$$.
 **(c)** Using (B.22), find the ridge predictions for $$\lambda = 1$$. The two filters agree on the mode with $$s^{2} = 1$$; show that the ridge parameter matching gradient flow at time $$t$$ on a mode with eigenvalue $$s^{2}$$ is $$\lambda_{\rm eff}(s^{2},t) = s^{2}/(e^{\eta t s^2}-1)$$, which depends on the mode — so early stopping is not ridge regression.
 
 **(d)** State precisely what "spectral bias" means for this finite, fixed-kernel calculation. What additional structure would be needed to turn it into a claim about Fourier frequencies, about robustness to label noise, or about test error?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -242,6 +248,7 @@ At $$\lambda\to 0$$ this is the $$t\to\infty$$ limit of (4.36), the minimum-norm
 Two remarks on what is and is not being claimed. First, for the linearized model $$f^{\rm lin}$$ everything above is exact, and its kernel is constant by construction. For the actual network, (B.24) is an ansatz. Section 4.3 shows that it becomes exact in the large-width limit at fixed depth and data; whether and when it is a good approximation otherwise — and what happens when the tangent features move — is the subject of Sections 5–6, not of this appendix. Second, the initialization $$\theta_{0}$$ is random, so $$f_{\theta_0}$$, the tangent features, and the kernel $$\Theta_{0}$$ are all random too, and (B.28) is the trained function for one draw. Averaging over draws, at large width where $$\Theta_{0}$$ becomes deterministic, gives the Gaussian process (4.38).
 
 <callout title="Exercise" tone="amber">
+
 **Exercise B.6 (Tangent features of a one-hidden-layer network).** Consider $$f_{\theta}(x) = \sum_{i=1}^{N} c_{i}\,\phi(a_{i}\cdot x)$$ with $$\theta = (c_{i}, a_{i})_{i=1}^{N}$$, so that $$P = N(d+1)$$.
 
 **(a)** Compute the tangent features $$\nabla_{\theta} f_{\theta_0}(x)$$, and show that the tangent kernel is
@@ -255,6 +262,7 @@ $$
 **(c)** Show that gradient flow with weight decay toward the initialization, $$\dot\theta = -\eta\big[\nabla_{\theta} {{\mathcal L}} + \lambda(\theta-\theta_{0})\big]$$, applied to the linearized model $$f^{\rm lin}$$, converges to the ridge solution (B.28) for every $$\lambda>0$$ and from any starting point.
 
 **(d)** Check that (B.28) at $$\lambda\to 0$$ coincides with (4.36) at $$t\to\infty$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

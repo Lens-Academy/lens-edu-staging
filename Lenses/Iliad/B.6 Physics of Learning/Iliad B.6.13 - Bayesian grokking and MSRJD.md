@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#57-bayesian-grokking-a-first-order-transition-alternative-reading"
 upstream_fingerprint: "J9ZutvmoTyKLdLw/2986/1/005Z00a802BA02l903Bq06ri06s807vU09Gr0FzV0HCP0Imv0Ohj0PQP0Rhl0T4Z0WUp0YPf0YPn0ZKP0Zcb0dyg0gf40itO0j900kcD0o9T0oFv0p2p0sgW0tnw0ug5"
 synced_from:
@@ -39,6 +39,7 @@ Some translations from the paper's language into that of these notes:
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.6 (Grokking as a first-order phase transition).** Read (Rubin et al. 2024) as assigned above, and answer the following, citing where in the paper each answer lives. (Parts (a)–(e) have exact counterparts in Exercise 5.5, the other walkthrough; its part (f) is the shared comparison question.)
 
 **(a)** *What scaling limit is taken?* Look for where the output-layer weight decay is fixed, and for the phrase "mean-field scaling." How does the paper's scaling relate to the parametrization (5.7) and to the $$\gamma$$-dial of Section 5.4? Careful — this is subtler than it looks: in an *equilibrium* (Bayesian) framework there is no learning rate, so which part of Section 5.2's scaling prescription survives, and in what combination?
@@ -50,6 +51,7 @@ Some translations from the paper's language into that of these notes:
 **(d)** *What parameter is tuned* to cross the phase transition in the paper's phase diagrams?
 
 **(e)** *Where did the time go?* Grokking is a statement about training *time*, yet the paper computes a static equilibrium ensemble. How does a first-order transition in an equilibrium free energy produce *delayed, abrupt* generalization in a training run? Compare, line by line, with the metastability discussion for the Ising perceptron in Section 2.6.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -144,6 +146,7 @@ Correlators of $$\tilde x$$ compute responses to kicks. Causality is built in: $
 [^3]: As a point of notation, $$\eta$$ and $$\zeta$$ are also commonly used for noise, and we will distinguish between discrete and continuum delta functions as $$\delta_{ij}$$ and $$\delta(t-t')$$ respectively.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.1 (The Ornstein–Uhlenbeck process and the FDT).** **(a)** Fill in the noise average leading to (6.7).
 
 **(b)** For the linear drift $$f(x) = -k x$$ (the Ornstein–Uhlenbeck process), compute the stationary correlation and response functions, either by Fourier transforming the quadratic action or by solving the SDE directly: $$C(\tau) = \frac{D}{2k}e^{-k|\tau|}$$ and $$R(\tau) = \theta(\tau)\, e^{-k\tau}$$.
@@ -151,6 +154,7 @@ Correlators of $$\tilde x$$ compute responses to kicks. Causality is built in: $
 **(c)** Verify the fluctuation–dissipation theorem $$T R(\tau) = -\partial_{\tau} C(\tau)$$ for $$\tau>0$$, with $$T = D/2$$.
 
 **(d)** Explain, from the discrete-time construction, why $$\left\langle \tilde x(t) \tilde x(t') \right\rangle= 0$$ and why $$R$$ is causal.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#46-bayesian-learning-at-large-width-kernel-learning"
 upstream_fingerprint: "2fCeKl1aZajOCKfS0cj5n/2272/1/047s06ri07Xo09D10HdS0Hnb0MkJ0RSB0VrP0ZVq0a3J0aJw0cQW0eYE0fKt0far0fl10g9X0ikx0iuf10G1139J146c16ca1AmC1B3d1IMi1Loi1N0f1VEl1VKB1d2T"
 synced_from:
@@ -46,6 +46,7 @@ $$
 Note that the action here is quadratic in function values, so this is still a Gaussian process!
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.5 (★) (Bayesian lazy learning: kernel ridge regression from the Gaussian posterior).** Lazy gradient flow at large width solved itself in Section 4.3: the NTK froze, and the $$k$$-th kernel eigenmode of the residual decayed as $$e^{-\eta s_k^2t}$$, so that it is learned at the characteristic time $$t_{k} = 1/(\eta s_{k}^{2})$$. Here you derive the Bayesian-learning version of the same statement, with $$\beta$$ in the role of training time. Restricted to the training values $$\mathbf{f} = (f(x^{1}),\ldots,f(x^{n}))$$, the prior is Gaussian with covariance the kernel matrix $$\hat K^{\mu\nu}:= K(x^{\mu},x^{\nu})$$, so the posterior on training values is
 
 $$
@@ -77,6 +78,7 @@ $$
 $$
 
 The posterior mean is *kernel ridge regression* with ridge $$\beta^{-1}$$ (Appendix B.4), and $$\beta\to\infty$$ interpolates the data exactly. [*Hint:* the exponent is quadratic in $$f$$; complete the square, and use the Woodbury identity to relate the two natural forms of the answer.]
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -144,7 +146,9 @@ The reason mean-field theory is exact here is worth stating in a form that carri
 For a finite-dimensional lattice, where each spin has a few strongly coupled neighbors, steps 1–2 are approximations. For the $$1/N$$ all-to-all model they become exact as $$N\to\infty$$: the mean field is an average of $$N$$ weakly correlated terms, and the law of large numbers kills its fluctuations. Networks in mean-field scaling will turn out to be models of exactly this kind.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.1 (Curie–Weiss by fixed-point iteration).** Solve (5.2) numerically by the fixed-point iteration $$m^{(k+1)}= \tanh\big(\beta(m^{(k)}+B)\big)$$, for $$\beta$$ below and above $$1$$ and for a few values of $$B$$, and watch the iteration converge. Which fixed points are stable? Keep this iteration in mind: we will meet its infinite-dimensional cousin below.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

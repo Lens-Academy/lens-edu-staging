@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#53-the-ntk-is-no-longer-constant-feature-learning"
 upstream_fingerprint: "V6wZrJxykewCRdLN7E/2989/1/00a806Ll06rd06s807Xo08Ey0C4t0Ela0G2G0G2Z0GkS0HYS0Hnb0Imv0L8c0Nfu0O4l0Osb0P5u0QLo0R440RWa0SvW0TSc0Xaq0XbY0Z5w0Zd50far0g9X0iiN0ivh"
 synced_from:
@@ -62,6 +62,7 @@ where $$c_{i}, a_{ij}\sim {{\mathcal N}}(0,1)$$. For each $$\gamma$$, as $$N\to\
 Notably, every intermediate $$\gamma$$ collapses onto the kernel limit: the initialization GP is scaled away, but the neurons still move vanishingly little, so training is again linear in an (appropriately rescaled) frozen kernel (Chizat et al. 2019; Mei et al. 2018). Mean-field, $$\gamma=1$$, is the *unique* scaling in this family with both a well-defined limit and order-one feature movement; it's the "maximal update" that one can take without blowing up. This uniqueness can be generalized from one hidden layer to arbitrary depth (where consistency forces *layer-dependent* learning-rate and initialization scalings), and is known as the Maximal Update Parametrization, $$\mu$$P, in Yang and Hu's line of work on tensor programs (Yang & Hu 2021). In particular, mean-field scaling is $$\mu$$P for $$L=1$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.4 (Lazy vs. rich along the dial).** For the family (5.27):
 
 **(a)** show $$\Theta = O(N^{1-2\gamma})$$ and hence that $$\eta = N^{2\gamma-1}\tilde\eta$$ is the right co-scaling;
@@ -71,6 +72,7 @@ Notably, every intermediate $$\gamma$$ collapses onto the kernel limit: the init
 **(c)** conclude that the (normalized) kernel drift over any fixed training horizon is $$O(N^{\gamma-1})$$, vanishing for every $$\gamma<1$$;
 
 **(d)** reconcile $$\gamma=\frac{1}{2}$$ with the bounds of Section 4.3. Optional: relate $$\gamma$$ to the output-scale parameter $$\alpha$$ of (Chizat et al. 2019), where multiplying any model by $$\alpha\to\infty$$ produces lazy training.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -117,6 +119,7 @@ A few translations of terminology from (Kumar et al. 2024):
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.5 (Grokking as a lazy-to-rich transition).** Read (Kumar et al. 2024) as assigned above, and answer the following, citing where in the paper each answer lives. (Parts (a)–(e) have exact counterparts in Exercise 5.6, the other walkthrough; part (f) is the shared comparison question.)
 
 **(a)** *What regime is the analysis set in, and what dial controls it?* There is no thermodynamic limit and no equilibrium ensemble here, so what plays the role that a "scaling limit" plays elsewhere in this section? How is the laziness parameter $$\alpha$$ implemented, and how does it relate to the $$\gamma$$-dial of Section 5.4? Section 5.2's scaling prescription had two halves, an output scale and a learning-rate scale. Which half is doing the work here? (The other walkthrough meets the opposite half: see Exercise 5.6(a).)
@@ -130,6 +133,7 @@ A few translations of terminology from (Kumar et al. 2024):
 **(e)** *Where does the delay come from?* Both theories must explain the gap between the train-loss drop and the test-loss jump. Here there is no metastability and no noise — so what produces two well-separated timescales in a single deterministic flow? What does each theory *require* to produce a delay (noise? weight decay? neither?), and how do the paper's zero-weight-decay, growing-norm experiments bear on earlier explanations of grokking?
 
 **(f)** *Synthesis.* Are the equilibrium mechanism of Section 5.7 and the dynamical mechanism of this section incompatible, or two corners of one phenomenon? Design at least one experiment whose outcome would favor one over the other — consider, e.g., how the grokking delay should depend on training noise at fixed hyperparameters, or how the delay should fluctuate from seed to seed, under each mechanism.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

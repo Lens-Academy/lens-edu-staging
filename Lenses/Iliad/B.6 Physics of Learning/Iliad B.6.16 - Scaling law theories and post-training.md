@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#75-the-quantization-model-exponents-from-the-statistics-of-skills"
 upstream_fingerprint: "jOOGwlSIFJP67wdEDDaQev8e84sFotxDY/3532/1/00Ko07aX07v308tV0CBh0CGk0Cp60DTG0E0Q0G2G0GdL0KE40LAp0MX40NH20OxQ0PhR0W2D0W8v0Z3C0ars0hWV0ihc0lPu0lVd0lgx0mGZ0nCa0oCx0pYW0rb20sHR"
 synced_from:
@@ -48,6 +48,7 @@ That is the entire model. Everything else is asking how $$m$$ is limited by each
 [^4]: Michaud's blog post [ericjmichaud.com/quanta](https://ericjmichaud.com/quanta/) is an excellent companion to the paper and can substitute for it in this exercise. But attempt Exercise 7.1 *before* reading either; the derivations are short, and they are more instructive to find than to follow.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.1 (★) (Three scaling laws from three assumptions).** **(a)** Estimate the tail sum in (7.8) to show $$L_{m} - L_{\infty} \propto m^{-\alpha}$$.
 
 **(b)** *Parameter-limited (data and training unlimited).* Suppose each quantum costs a constant capacity of $$c$$ parameters to learn. Derive $$\alpha_{P}$$ in terms of $$\alpha$$.
@@ -57,6 +58,7 @@ That is the entire model. Everything else is asking how $$m$$ is limited by each
 **(d)** *Training-limited, single epoch.* Suppose instead that learning quantum $$k$$ requires $$\tau$$ gradient updates on batches containing it. After $$S$$ steps of online training (fresh batches), derive $$\alpha_{S}$$.
 
 **(e)** *Falsifiability.* Parts (b)–(c) predict a parameter-free relation between $$\alpha_{P}$$ and $$\alpha_{n}$$: write it down, and note which of the two exponents must be larger. Compare with the measured values quoted after (7.1). Something is wrong — what? List the assumptions you used and discuss which are most suspect. (This is a discussion question with no settled answer; see the solution for candidates.)
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -98,6 +100,7 @@ $$
 Exponents are small because data manifolds are high-dimensional. The formula is testable, since $$d$$ can be measured with intrinsic-dimension estimators, which is exactly what (Sharma & Kaplan 2020) do.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.2 (Exponents from the data manifold).** **(a)** Fill in the derivation of (7.9), stating precisely where smoothness of the target is used.
 
 **(b)** How does the answer change for mean-absolute-error loss?
@@ -105,6 +108,7 @@ Exponents are small because data manifolds are high-dimensional. The formula is 
 **(c)** Taking the measured $$\alpha_{P}\approx0.076$$ for language models at face value, estimate the effective dimension of the "manifold of text." Discuss whether the input dimension, the embedding dimension, or something else is being measured.
 
 **(d)** What does this mechanism predict for the *data* exponent $$\alpha_{n}$$, if $$n$$ samples are what limits the resolution of the tiling?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -136,11 +140,13 @@ $$
 giving $$L(n) \sim n^{-(b-1)/a}$$: *the scaling exponent is a ratio of spectral decay rates*. Everything about the data and the architecture enters through two measurable power laws. This is the starting point of the "eigenlearning" analyses (Bordelon et al. 2020; Canatar et al. 2021; Simon et al. 2023), which sharpen (7.11) into precise learning curves (including the overfitting factor whose divergence produces the double-descent peak of Section 6). Bahri et al. (Bahri et al. 2024) organize the possibilities into a clean $$2\times2$$ taxonomy: *resolution-limited* regimes (exponents from spectra or geometry, as here and in (7.9)) versus *variance-limited* regimes (universal exponent $$1$$), in each of $$P$$ and $$n$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.3 (Spectral scaling laws, and quanta as eigenmodes).** **(a)** Derive (7.11) from the mode-filtering formula of Section 4.6, and check that the crossover modes $$k\sim k_{*}$$ do not change the exponent.
 
 **(b)** Show that the quantization model's data-scaling law is the special case $$b=a$$ of (7.11) under the dictionary: quanta $$=$$ eigenmodes, Zipf law $$=$$ spectrum, $$a = \alpha+1$$. (Hint: in the quanta model, $$p_{k}$$ plays *both* roles, setting the learning threshold *and* the contribution $$\Delta\,p_{k}$$ to the loss, so the two power laws coincide.)
 
 **(c)** In the quanta model, what would it mean for $$b \neq a$$? Invent a modification of QH3 that realizes it.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

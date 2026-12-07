@@ -9,7 +9,7 @@ authors:
   - Brianna Grado-White
   - Charles Renshaw-Whitman
 source_url: https://iliad-intensive.org/learning/qft/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "qft#62-double-descent-as-a-dynamical-phase-transition"
 upstream_fingerprint: "WjlGgb3j0IekoHNSXWwyR1C4/3414/1/00Ks01u603TP04tF06CS06GV06Oc082w0GEW0GFL0GnF0LOc0Ngo0Qnu0RSB0Zcb0dCg0dza0fa50g9X0gNW0huO0iDa0iuf0lPu0lQO0mMY0nXC0o9T0oGF0sJl0sgv"
 synced_from:
@@ -128,6 +128,7 @@ $$
 where they introduce a new critical exponent $$\phi$$ and write the universal scaling function $$F(z)$$, and $$\gamma$$ is still the probability of samples being included. They make two observations about the form of $$F$$ near and at the critical point. First, near the point, $$\nu \to 1^{\pm}$$ corresponds to $$z\to 0$$, they argue the singularity in front must be absorbed into $$F$$ and it takes the asymptotic form $$F(z) \sim z^{\sigma/\phi}$$. Second, at $$\nu = 1$$, since the generalization error grows in time instead of saturating, $$\epsilon_{g} (t) \sim (\gamma t )^{\sigma / \phi}$$. The exponent $$\phi$$ therefore characterizes this growth in training time. Notably, the form of Eq. (6.21) implies a characteristic time scale, which they denote $$\tau(\nu) = (\gamma |1-\nu|^{\phi})^{-1}$$ to describe convergence in the scaling of the error. Since the error grows, we would expect this to diverge as $$\nu \to 1$$, which it does, and is an iconic signature of a phase transition, called **critical slowing down**. In MC calculations for lattice systems for example, this shows up in the autocorrelation time increasing, and requiring more time to get uncorrelated samples as we approach the critical point. A great deal of energy goes into designing methods to circumvent this slowing down when attempting to measure precise values of critical exponents using MC techniques, and motivates the choice of entirely different paradigms like RG flow or conformal bootstrap where applicable (Goldenfeld 2018).
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.2 (Double descent in the lab).** Simulate the model of this subsection: teacher $$w^{*} \sim {{\mathcal N}}(0, r\, I_{P})$$, inputs $$x^{\mu} \sim {{\mathcal N}}(0, I_{P})$$, labels $$y^{\mu} = w^{*}\cdot x^{\mu}/\sqrt{P}+ \epsilon^{\mu}$$ with noise variance $$D$$; student $$\hat w$$ trained by the update (6.11) with ridge $$\lambda = 0$$ and full batches ($$\gamma = 1$$), from $$\hat w(0)\sim{{\mathcal N}}(0,\sigma_{0}^{2} I_{P})$$. Take $$P = 200$$ and $$\nu = P/n \in \{0.5,\, 0.9,\, 1.1,\, 2\}$$.
 
 **(a)** Plot training and generalization error against time, and verify the asymptotics (6.18) and (6.19) — including the divergence of *both* branches as $$\nu\to1$$: double descent, resolved in time.
@@ -135,6 +136,7 @@ where they introduce a new critical exponent $$\phi$$ and write the universal sc
 **(b)** Probe ergodicity breaking: run two clones from initializations differing by a small random $$\delta\hat w(0)$$, and track the normalized separation $$|\Delta \hat w(t)|^{2}/|\Delta\hat w(0)|^{2}$$. Verify that it decays to zero for $$\nu<1$$ but saturates for $$\nu>1$$ — at the predicted plateau $$(\nu-1)/\nu$$, the paper's ergodicity-breaking degree, measured in twenty lines of code.
 
 **(c)** Near $$\nu=1$$, extract the relaxation time of $$\varepsilon_{g}(t)$$ and check for the critical slowing down $$\tau \sim |1-\nu|^{-\phi}$$ of Eq. (6.21).
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -168,11 +170,13 @@ $$
 which is *inconsistent* with the value $$x_{0}$$ assumed for the mean when constructing the approximation: the noise, filtered through the curvature of $$f$$, shifts the very point we expanded around.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.3 (Self-consistency in the smallest possible example).** **(a)** Derive the stationary variance $$\left\langle \delta x^2 \right\rangle= D/(-2f'(x_{0}))$$ of the linearized dynamics (compare Exercise 6.1(b)).
 
 **(b)** Carrying the Taylor expansion of $$f$$ to second order, derive the quoted correction to the mean.
 
 **(c)** Propose the self-consistent repair: expand instead around a point $$x_{*}$$, chosen so that the *effective* drift vanishes, $$f(x_{*}) + \tfrac{1}{2}f''(x_{*})\left\langle \delta x^2 \right\rangle_{*} = 0$$, with $$\left\langle \delta x^2 \right\rangle_{*} = D/(-2f'(x_{*}))$$ determined simultaneously. Note the structure: two coupled equations, each an input to the other — a miniature of the Curie–Weiss condition of Section 5.1, and of the DMFT equations to come.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

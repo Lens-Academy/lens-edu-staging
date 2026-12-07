@@ -8,7 +8,7 @@ authors:
   - Adam Shai (Simplex)
   - Paul Riechers (Simplex)
 source_url: https://iliad-intensive.org/interpretability/computational-mechanics/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "computational-mechanics#3-predicting-the-future"
 upstream_fingerprint: "HVUlCH4sc/1179/1/0BvF0ePD0uqz105b1CxI1INN1OTZ1PUG1R5x1XOM1XOf1d3q1f4c1hCR1uXW24ZH2EEQ2H9s2VxY2f5Z2sLy2skn2tYR2zJr30ul3DwO3IKS3JGm3M3o3OrN3Yzr3Zs4"
 synced_from:
@@ -37,6 +37,7 @@ These notes reproduce each exercise before its solution. Equivalent arguments an
 %% iliad:solutionsonly:end %%
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1 (From statistics to partitions).** Let $$u_{1},\ldots,u_{6}\in\mathcal{X}_{+}^{*}$$ be six possible histories. Suppose that they induce the following conditional distributions over the entire future:
 
 $$
@@ -70,6 +71,7 @@ $$
 $$
 
 Show that $$\Pi_{A}$$ and $$\Pi_{D}$$ are both sufficient but that neither refines the other. How can both nevertheless refine the same minimal sufficient partition?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -99,6 +101,7 @@ The cell $$\{u_{1},u_{2}\}$$ of $$\Pi_{A}$$ is split between $$\{u_{1}\}$$ and $
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.2 (Causal states are minimal sufficient statistics).** For $$x,x'\in\mathcal{X}_{+}^{*}$$, define the relation $$\sim$$ by
 
 $$
@@ -137,6 +140,7 @@ $$
 $$
 
 satisfying $$T=\psi\circ\epsilon$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
