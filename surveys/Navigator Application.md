@@ -73,7 +73,7 @@ max-chars:: 500
 short:: true
 
 #### Text
-content:: **Why you want to navigate**
+content:: **Why you want to facilitate**
 
 #### Question
 key:: why_navigate_ai_safety
