@@ -56,6 +56,7 @@ So a number for AI risk states one person's uncertainty. It is not a measurement
 - Going further: [[../Lenses/cia-words-of-estimative-probability|Words of Estimative Probability (CIA, Sherman Kent)]]: a classic intelligence-analysis essay. Readers took the phrase "serious possibility" to mean anything from 20% to 80%, so Kent proposes tying such words to numbers.
 
 ## Tests
+#### Question: Open
 id:: 87e3c7c8-fcc9-4851-aa51-5429df739c38
 level:: basic
 content:: What does it mean to treat a probability as a degree of belief rather than a measured frequency?
