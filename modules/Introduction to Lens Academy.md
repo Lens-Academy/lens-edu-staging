@@ -56,7 +56,7 @@ optional:: true
 
 # Lens: How our Courses Work
 id:: 047b8740-7a31-495e-919c-269a56d0522d
-tldr:: What does a Lens Academy course actually involve? Groups matched to your schedule, an AI tutor, and live discussions led by experienced navigators, at about five hours per unit.
+tldr:: What does a Lens Academy course actually involve? Groups matched to your schedule, an AI tutor, and live discussions led by experienced facilitators, at about five hours per unit.
 summary_for_tutor:: Practical lens explaining course logistics. Text only: learners are placed in schedule-matched groups, study each unit with the AI tutor, and meet online for navigator-led group discussions. Each unit takes roughly five hours, split into about 1.5h group meeting, 1.5h reading, 0.5h video, and 1.5h AI tutoring.
 #### Text
 content::
