@@ -95,6 +95,7 @@ So a scenario can make an argument concrete, but its dates are not firm predicti
 - Going further: [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common ground between AI 2027 and AI as normal technology]] %% Noah's CG list 🔴 %%
 
 ## Tests
+#### Question: Open
 id:: 4273e985-e4f7-4e44-a316-781e5a002e40
 level:: basic
 content:: What happens in the AI 2027 scenario, and how is it meant to be read (for example, compared to AI 2040: Plan A)?
