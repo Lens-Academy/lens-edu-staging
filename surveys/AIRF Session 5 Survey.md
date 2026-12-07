@@ -55,7 +55,7 @@ content:: What would you like to do next? You can register for a course or as a 
 options::
 - Take another Lens course as a participant
 - Come back as a facilitator
-- Both, course and navigator
+- Both, course and facilitator
 - Keep learning on my own for now
 - Nothing right now
 required:: true
@@ -66,7 +66,7 @@ content:: Since starting this course, have you applied to or started anything el
 
 #### Rating
 key:: navigator_rating
-content:: How well did your navigator facilitate the sessions?
+content:: How well did your facilitator facilitate the sessions?
 scale:: 5
 low-label:: Not well
 high-label:: Extremely well
