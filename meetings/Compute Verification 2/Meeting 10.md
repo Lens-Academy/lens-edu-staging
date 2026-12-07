@@ -105,7 +105,7 @@ Your group is the expert panel. Cankaya's system from Unit 9 records what runs o
     - reject
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Best-carried article + least-carried article and what carries it + your verdict |
@@ -150,7 +150,7 @@ The course ends today, but your action plan doesn't have to.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know when you started Compute Verification 1.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - This is the last meeting of Compute Verification 2, so there is no next unit to read.
 - The Compute Verification Capstone is a separate course that follows this one: one taught unit on judging any verification mechanism's feasibility, then four units on one piece of real technical AI governance work. Watch Discord for details on joining.
