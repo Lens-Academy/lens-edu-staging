@@ -33,8 +33,8 @@ slug:: m6-3-making-the-most-of-programmes
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - Making the most of AI safety programmes]]
 
-# Submodule: 6.5 Making difficult career decisions
-slug:: m6-5-difficult-career-decisions
+# Submodule: 6.4 Making difficult career decisions
+slug:: m6-4-difficult-career-decisions
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - When AI safety work can do harm]]
