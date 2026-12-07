@@ -57,7 +57,7 @@ One of the abilities AI is missing is the ability to learn on the job. In the ne
 
 - Optional: [[../Lenses/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]
 
-Even capable AI may change the world slowly. In the next lens, Arvind Narayanan and Sayash Kapoor, critics of AI safety arguments, distinguish between progress in AI methods and the increase in its use. Theytake the decades-long spread of electricity as a guiding example. If you haven't seen the argument that new technology spreads slowly through the economy, read Part I, "The Speed of Progress".
+Even capable AI may change the world slowly. In the next lens, Arvind Narayanan and Sayash Kapoor, critics of AI safety arguments, distinguish between progress in AI methods and the increase in {++{"author":"Steven","timestamp":1796687851246}@@AI++}{--{"author":"Steven","timestamp":1796687850454}@@it--}s use. They take the decades-long spread of electricity as a guiding example. If you haven't seen the argument that new technology spreads slowly through the economy, read Part I, "The Speed of Progress".
 
 - Optional: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]
 
