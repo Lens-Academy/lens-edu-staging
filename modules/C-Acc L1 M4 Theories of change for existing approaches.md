@@ -52,3 +52,9 @@ slug:: m4-4-thinking-about-research-agendas
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Thinking About Research Agendas]]
+
+# Submodule: 4.5 Exercises
+slug:: m4-5-exercises
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - Engage with AI safety discussions]]

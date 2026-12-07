@@ -52,3 +52,9 @@ source:: [[../Lenses/C-Acc L1 M3 - Emergent misalignment]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Goal misgeneralisation]]
+
+# Submodule: 3.4 Exercises
+slug:: m3-4-exercises
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Engage with AI safety discussions]]

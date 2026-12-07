@@ -63,3 +63,9 @@ source:: [[../Lenses/C-Acc L1 M5 - What to read, watch and listen to]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - Twitter-X as a research information source]]
+
+# Submodule: 5.6 Exercises
+slug:: m5-6-exercises
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Engage with AI safety discussions]]
