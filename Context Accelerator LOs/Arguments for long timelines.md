@@ -61,7 +61,7 @@ Even capable AI may change the world slowly. In the next lens, Arvind Narayanan 
 
 - Optional: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]
 
-So the case for long timelines rests on missing abilities, on limits to compute and data, and on slow adoption.{++{"author":"Steven","timestamp":1796686839789}@@ The remaining ++}
+So the case for long timelines rests on missing abilities, on limits to compute and data, and on slow adoption.{++{"author":"Steven","timestamp":1796686839789}@@ The remaining lenses ++}
 
 - Going further: [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|The Case for Multi-Decade AI Timelines]]: Epoch's Ege Erdil, a leading proponent of a multi-decade view, argues for about 20 years to full automation of remote work.
 - Going further: [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI Scaling Continue Through 2030?]]: Epoch's analysis of power, chips, data and latency as limits on training compute. Read the introduction, up to "Bottom line".
