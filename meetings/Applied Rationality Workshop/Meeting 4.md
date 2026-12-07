@@ -91,7 +91,7 @@ Share only what you want to. A made-up example works too.
     - What will you pay attention to while you do it?
 3\. Each person says whether and how they will change their plan. Making it smaller counts.
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your experiment + what you changed after the checks |
