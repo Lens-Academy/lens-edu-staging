@@ -89,7 +89,7 @@ required:: true
 
 #### Question
 key:: navigator_skills
-content:: What do you think makes a high-quality navigator or facilitator?
+content:: What do you think makes a high-quality facilitator?
 max-chars:: 1500
 required:: true
 
