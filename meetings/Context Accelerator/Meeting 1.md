@@ -15,7 +15,8 @@ title: Context Accelerator Week 1 Meeting Doc
 \pagebreak
 ### [0:00-0:15] Introductions
 
-**Welcome to your first Context Accelerator meeting! Today you'll work together in teams, so let's get to know each other.**
+| {fill=#f3f3f3} **Welcome to your first Context Accelerator meeting! Today you'll work together in teams, so let's get to know each other.** |
+|---|
 
 **What to do:**
 Fill in the table below. Then we'll go round: 30 seconds each, say whatever you like.
