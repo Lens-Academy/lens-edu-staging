@@ -145,7 +145,7 @@ high-label:: Very confident
 
 #### Choice
 key:: navigating_horizon
-content:: How long do you see yourself navigating?
+content:: How long do you see yourself facilitating?
 options::
 - This cohort only
 - A few more cohorts
