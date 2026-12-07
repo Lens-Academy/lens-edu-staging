@@ -66,7 +66,7 @@ Could you sum up the "AI as normal technology" view in a way its authors would a
 - [[Takeoff and intelligence explosion]]
 
 ## Lenses
-{++{"author":"Steven","timestamp":1796676171491}@@Start with the guide ++}Arvind Narayanan and Sayash Kapoor argue that AI is a normal technology: its impact comes with deployment, not development, so its effects are gradual even if capabilities race ahead. Start with the next lens: their guide to the idea. Read the first four sections. They state the core claim and correct the common misreadings: "normal" doesn't mean mundane or skeptical.
+{++{"author":"Steven","timestamp":1796676171491}@@Start with the guide below, written by Arvind Narayanan and S++}Arvind Narayanan and Sayash Kapoor argue that AI is a normal technology: its impact comes with deployment, not development, so its effects are gradual even if capabilities race ahead. Start with the next lens: their guide to the idea. Read the first four sections. They state the core claim and correct the common misreadings: "normal" doesn't mean mundane or skeptical.
 
 - [[../Lenses/narayanan-a-guide-to-understanding-ai-as-normal-technology|A Guide to AI as Normal Technology]]
 
