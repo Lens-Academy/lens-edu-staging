@@ -78,6 +78,7 @@ So an existential catastrophe is about the whole future: extinction counts, and 
 - Going further: [[../Lenses/ai-risk-scope-severity|AI risk scope and severity exercise]]: an interactive exercise. Place 15 AI concerns, from job loss and privacy to takeover and value lock-in, on Bostrom's grid, and see which land in the existential zone.
 
 ## Tests
+#### Question: Open
 id:: 52b2f5d5-90e5-415a-8485-e3433c83ceb6
 level:: basic
 content:: What is the difference between existential risk and catastrophic risk?
