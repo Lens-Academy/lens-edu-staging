@@ -71,7 +71,7 @@ People have written detailed stories of how advanced AI could unfold. {~~{"autho
 
 - [[../Lenses/yudkowsky-burdensome-details|Burdensome Details (LessWrong)]]
 
-The most influential of these stories is AI 2027. In the next lens, AI In Context walks through it: AI automating AI research, China stealing the model weights, the committee's vote to race or slow down, and both endings. Unless you can already tell AI 2027's story through both endings, watch it up to the narrator's takeaways.
+The most influential of these stories is AI 2027. {~~{"author":"Steven","timestamp":1796679740694}@@In the next lens~>Unless you can tell ~~}, AI In Context walks through it: AI automating AI research, China stealing the model weights, the committee's vote to race or slow down, and both endings. Unless you can already tell AI 2027's story through both endings, watch it up to the narrator's takeaways.
 
 - Optional: [[../Lenses/aiincontext-were-not-ready-for-superintelligence|We're Not Ready for Superintelligence]]
 
