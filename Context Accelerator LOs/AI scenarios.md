@@ -71,11 +71,11 @@ People have written detailed stories of how advanced AI could unfold. But detail
 
 - [[../Lenses/yudkowsky-burdensome-details|Burdensome Details (LessWrong)]]
 
-The most influential of these stories is AI 2027. Unless you can already summarize the storyline, watch this video by AI In Context up to the narrator's takeaways. It walks through the main events: AI automating AI research, China stealing the model weights, the committee's vote to race or slow down, and both endings.{--{"author":"Steven","timestamp":1796680185422}@@ Unless you can already tell AI 2027's story through both endings, watch it up to the narrator's takeaways.--}
+The most influential of these stories is AI 2027. Unless you can already summarize the storyline, watch this video by AI In Context up to the narrator's takeaways. It walks through the main events: AI automating AI research, China stealing the model weights, the committee's vote to race or slow down, and both endings.
 
 - Optional: [[../Lenses/aiincontext-were-not-ready-for-superintelligence|We're Not Ready for Superintelligence]]
 
-AI 2027 has its critics. In the next lens, Zvi Mowshowitz rounds up the reactions: {++{"author":"Steven","timestamp":1796680470315}@@doubts about ++}what scenarios are good for, the worry that the race story could become self-fulfilling, {~~{"author":"Steven","timestamp":1796680637555}@@the bottleneck objection, ~>objections about bottlenecks that may appear,~~}and the authors' replies. Read it if AI 2027's critics are new to you: the sections from "Having a Concrete Scenario is Helpful" through "Phi{--{"author":"Steven","timestamp":1796680659969}@@l--}lip Tetlock Calibrates His Skepticism", plus "Timothy Lee Remains Skeptical".
+AI 2027 has its critics. In the next lens, Zvi Mowshowitz rounds up the reactions: doubts about what scenarios are good for, the worry that the race story could become self-fulfilling, objections about bottlenecks that may appear,and the authors' replies. Read it if AI 2027's critics are new to you: the sections from "Having a Concrete Scenario is Helpful" through "Phi{--{"author":"Steven","timestamp":1796680659969}@@l--}lip Tetlock Calibrates His Skepticism", plus "Timothy Lee Remains Skeptical".
 
 - Optional: [[../Lenses/zvi-ai-2027-responses|AI 2027: Responses (LessWrong)]]
 
