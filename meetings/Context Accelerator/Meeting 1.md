@@ -284,14 +284,14 @@ Share what you found meaningful, and help others explore what they found valuabl
 ### Before the meeting
 
 **The day before**
-- Open the facilitator tools page: {{Turner: link}}. This week's meeting doc and these notes are there.
+- Open the facilitator tools page: {{Turner: link to the facilitator tools page}}. This week's meeting doc and these notes are there.
 - Do Week 1, Level 1 of the Context Accelerator yourself, and check you can do its learning outcomes.
 - Read all six cases in the [Cases](<#tab:Cases>) tab, so you know roughly what each is about and how hard it is. The cases are difficult. You don't need to solve them yourself, though trying one or two helps if you have time.
 - Decide how you'll split into teams (see "Teams and cases" below); each team then chooses its case. It should take about a minute at the meeting.
 - Plan your welcome, the meeting's goals in your own words, and how you'll present the four discussion norms.
 
 **5 minutes before**
-- Have the feedback form link ready: {{Turner: link}}.
+- Have the feedback form link ready: {{Turner: link to the participants' feedback form}}.
 - Sign in to Zoom with the shared facilitator account, check the breakout rooms, and join 5 minutes early.
 
 ### Timeline (120 min)
@@ -384,5 +384,5 @@ The cases are chosen to be hard. None of them has an obvious answer, and finding
 
 ### After the meeting
 
-- Fill in the facilitator survey: {{Turner: link, or remove this line if there's none}}.
+- Fill in the facilitator survey: {{Turner: link to the facilitator survey, or remove this line if there's none}}.
 - Post in #nav-team what worked and what didn't, especially anything about the timings or the cases.
