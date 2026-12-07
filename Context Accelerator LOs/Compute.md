@@ -64,6 +64,7 @@ So compute is an amount of work, done by specialized chips. Together with data a
 - Going further: [[../Lenses/cottier-topic-overview-ai-data-centers|What You Need to Know About AI Data Centers (Epoch AI)]]: what a frontier AI data center is, why power is the key number, and why racks of tightly networked chips need liquid cooling. Its site and gigawatt figures are as of late 2025.
 
 ## Tests
+#### Question: Open
 id:: e51f436f-13ab-4d8a-b00c-29626f601191
 level:: basic
 content:: What are FLOP and FLOP/s, and when are they used?

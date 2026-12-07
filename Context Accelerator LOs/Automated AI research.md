@@ -79,6 +79,7 @@ So AI already speeds up AI research. How much, and whether the speed-up will fee
 - Going further: [[../Lenses/davidson-how-quick-and-big-would-a-software-intelligence-explosion-be|Software Intelligence Explosion]] %% Noah's CG list 🟢 %%
 
 ## Tests
+#### Question: Open
 id:: 6cf5873b-452d-4f42-bbd1-ba3c63546fd2
 level:: basic
 content:: When AI automates most jobs—like accounting or manufacturing—it usually gives a fixed boost, such as making the work twice as fast from then on. If AI automated most AI research, would that work the same way, or differently? Explain why.
