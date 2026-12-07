@@ -28,7 +28,7 @@ Your facilitator isn't in every room, so:
 ### Between rooms
 
 - **What happens between rooms?** Everyone comes back to the main room for five minutes. Your facilitator asks who wants to share what their group landed on, and waits. A sentence or two is plenty.
-- **Do I have to share?** No. Nobody is made to speak, and a silent pause is a normal outcome. If your navigator invites you by name and you would rather not, “pass” is a complete answer.
+- **Do I have to share?** No. Nobody is made to speak, and a silent pause is a normal outcome. If your facilitator invites you by name and you would rather not, “pass” is a complete answer.
 - **I cannot remember what we decided.** Read the last line your scribe wrote in your room’s table.
 
 ### The reading and the questions
