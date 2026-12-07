@@ -49,7 +49,7 @@ When an AI does something its makers didn't want, how easily can you tell whethe
 
 - [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
-{++{"author":"Steven","timestamp":1796674606276}@@If you'd like to see more examples of failu short Google DeepMind talk, gives both kinds of example. It talks about robots falling over as a failure of capability, and a boat race, a sycophantic chatbot, and a coding agent that writes easy tests as failures of alignment.  ++}The next lens is a short Google DeepMind talk with examples of both kinds. Robots falling over are a capability failure. The boat race, a sycophantic chatbot and a coding agent that writes easy tests show a system competently pursuing the wrong goal. Watch it if you're unsure which failures come from alignment and which from capability.
+{++{"author":"Steven","timestamp":1796674606276}@@If you'd like to see more examples of failures of capability and alignment, short Google DeepMind talk, gives both kinds of example. It talks about robots falling over as a failure of capability, and a boat race, a sycophantic chatbot, and a coding agent that writes easy tests as failures of alignment.  ++}The next lens is a short Google DeepMind talk with examples of both kinds. Robots falling over are a capability failure. The boat race, a sycophantic chatbot and a coding agent that writes easy tests show a system competently pursuing the wrong goal. Watch it if you're unsure which failures come from alignment and which from capability.
 
 - Optional: [[../Lenses/google-deepmind-safety-research-part-1-4-where-can-misaligned-goals-come-from|Where Can Misaligned Goals Come From?]]
 
