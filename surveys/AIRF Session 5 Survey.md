@@ -54,7 +54,7 @@ key:: next_action
 content:: What would you like to do next? You can register for a course or as a facilitator at https://lensacademy.org/c/paics
 options::
 - Take another Lens course as a participant
-- Come back as a navigator
+- Come back as a facilitator
 - Both, course and navigator
 - Keep learning on my own for now
 - Nothing right now
