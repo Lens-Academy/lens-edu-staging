@@ -206,7 +206,7 @@ content::
 - Proposal draft 2
 - Your report card, with at least one entry
 
-In the meeting, the group will ask: Who acts on this? What would make you switch? Your navigator pairs review partners at the end.
+In the meeting, the group will ask: Who acts on this? What would make you switch? Your facilitator pairs review partners at the end.
 
 # Lens: Your report card
 id:: ecf5ad63-7cb2-4007-b5bb-62c08cab6cb4
