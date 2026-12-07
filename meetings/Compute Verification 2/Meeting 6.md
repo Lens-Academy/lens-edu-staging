@@ -63,7 +63,7 @@ Roleplay. Designate one of you as the chip vendor. The others are a delegation w
 4. What evidence outside the chip would cover it?
 
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your one job for chips + its blind spot + what covers it |
