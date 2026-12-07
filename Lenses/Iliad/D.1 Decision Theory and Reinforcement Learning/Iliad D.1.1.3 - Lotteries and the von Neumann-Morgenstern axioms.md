@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 5 of worksheet D.1.1 (preferences to rewards
 authors:
   - Fernando E. Rosas
 source_url: https://iliad-intensive.org/agency/preferences-to-rewards/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "preferences-to-rewards#5-lotteries-and-the-von-neumannmorgenstern-axioms"
 upstream_fingerprint: "fvPqbU8Ry/1946/1/06DL0D3s0HCP0Obr0Qxn0SCM0Xtz0f2I0lXh0ldx0oCx0qzg0t0R0txr0zLF0zx612wS17tq1B3d1Dqk1EhF1IhF1MM91OTZ1Qin1RR61VNv1XZT1fQ01nrd1qyh21CF"
 synced_from:
@@ -217,6 +217,7 @@ So $$u'$$ is a positive affine transformation of $$u$$.
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.1 (Guided proof of the von Neumann–Morgenstern theorem).** Assume $$X\subseteq {\mathcal{H}}^{*}$$ is finite and that $$\succcurlyeq$$ on $$\Delta(X)$$ satisfies completeness, transitivity, continuity, and independence.
 
 **(a)** Show that there exist trajectories $$b,w\in X$$ such that $$b\succcurlyeq h \succcurlyeq w$$ for every $$h\in X$$.
@@ -268,6 +269,7 @@ This gives the expected-utility representation.
 **(g)** Prove affine uniqueness: if $$u'$$ also represents the same preference relation in expected-utility form, then $$u'=a+bu$$ for some $$a\in{\mathbb{R}}$$ and $$b>0$$.
 
 **(h)** Prove the converse direction: if preferences admit an expected-utility representation, then they satisfy completeness, transitivity, continuity, and independence.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -323,6 +325,7 @@ Unlike ordinal utility, $$u_{\mathrm{vNM}}$$ is unique only up to positive affin
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.2 (Ordinal versus vNM utility).** Let $$x,y,z\in{\mathcal{H}}^{*}$$ satisfy $$x\succ y\succ z$$.
 
 **(a)** Give two different ordinal utility functions $$u_{1},u_{2}\colon{\mathcal{H}}^{*}\to{\mathbb{R}}$$ that represent the same ranking of $$x,y,z$$.
@@ -336,6 +339,7 @@ y \sim \tfrac{1}{2}x + \tfrac{1}{2}z.
 $$
 
 Show that not every strictly increasing transformation of a vNM utility can preserve this indifference.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

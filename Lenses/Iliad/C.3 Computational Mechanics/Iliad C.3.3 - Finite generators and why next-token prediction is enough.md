@@ -8,7 +8,7 @@ authors:
   - Adam Shai (Simplex)
   - Paul Riechers (Simplex)
 source_url: https://iliad-intensive.org/interpretability/computational-mechanics/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "computational-mechanics#ex-p2-3"
 upstream_fingerprint: "BwDeVY/1638/1/0BVQ0RXO0U790VI20Xel0XyW0cja0g9X0mxh0oCx0xDt0yqx105b15mw1Bxb1NoL1OTZ1PUG1VKB1ekq1fXg1m8X1vy0265S2PYM2TLO2VxY2gdm2tYR2vl334AG35Wb"
 synced_from:
@@ -19,6 +19,7 @@ synced_from:
 #### Text
 content::
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.3 (From finite generators to causal states).** In this exercise, $$S_{t}$$ denotes the hidden state immediately before the transition that emits $$X_{t+1}$$. All parameters lie strictly between $$0$$ and $$1$$.
 
 **(a)** **The Zero–One–Random Process.** Let $$S_{0}$$ be uniformly distributed over $$\{s_{0},s_{1},s_{R}\}$$. The process has transitions
@@ -78,6 +79,7 @@ $$
 $$
 
 belong to distinct causal states and that the process has infinitely many causal states.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -150,6 +152,7 @@ this probability is strictly increasing with $$n$$. Hence every pair of historie
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.4 (Why next-token prediction is enough).** Recall that
 
 $$
@@ -221,6 +224,7 @@ $$
 $$
 
 Hence $$R(x_{1:n})=(h_{n-1},x_{n})$$ is a sufficient statistic for predicting the entire future.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

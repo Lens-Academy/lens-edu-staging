@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 2.2 (Two conditions on a latent model) of Il
 authors:
   - Satya Benson
 source_url: https://iliad-intensive.org/interpretability/condensation/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "condensation#22-two-conditions-on-a-latent-model"
 upstream_fingerprint: "9tM7NAQnjKbreZEJgv/1744/1/01hc05UA0DhL0G2G0II40LOc0LXc0SIK0ViX0YoT0f2I0oCx0pi90qzg0v6G0vIQ0vnR0ztG102k18ZG1CV31IoL1WwX1dvp1gTM1h1x1jO31t4u1td31uOj1v8p1zN9"
 synced_from:
@@ -68,6 +68,7 @@ This is a graphical-model condition for the inclusion order. The equivalent loca
 This is equivalent to Eisenstat's definition by optimal conditioned scores (Eisenstat 2025, Theorem 5.10). Section 2.6 explains that connection. The overlapping-bit model in Example 2.1 is a perfect condensation. All nonconstant latents are mutually independent, so disjoint subfamilies are independent, including after conditioning on the remaining common subfamily. Reconstruction follows from coordinate projections.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.2 (★) (Two failed models; 20 minutes).** Keep the observables of Example 2.1. Consider two alternative models.
 
 **(a)** Set $$Y_{\{i\}}=X_{i}$$ for $$i=1,2,3$$ and every other latent constant. Check LVM and reconstruction. Take $$\mathcal{F}={\mathord{\supseteq}}\{1\}$$ and $$\mathcal{G}={\mathord{\supseteq}}\{2\}$$. Calculate the conditional mutual information in Definition 2.4. Which information is duplicated across singleton latents?
@@ -75,6 +76,7 @@ This is equivalent to Eisenstat's definition by optimal conditioned scores (Eise
 **(b)** Instead set $$Y_{\{1,2,3\}}=(S,P,Q)$$ and every other latent constant. Check LVM and the Markov condition. Compute $$H(Y_{\{1,2,3\}}\mid X_{1})$$. Which condition fails?
 
 **(c)** Explain why LVM, reconstruction, and the Markov condition have different roles.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -142,11 +144,13 @@ where $$h_{2}(q)=-q\log q-(1-q)\log(1-q)$$ is the binary entropy function. Depen
 That bound pins one end of a trade-off: exact reconstruction forces a Markov defect of at least $$1-h_{2}(q)$$, and tolerating some reconstruction error buys part of it back. When no perfect condensation exists, which is the usual situation (Exercise 2.3), the latent models of a given observable law trace out a Pareto frontier between reconstruction defect and Markov defect. The useful question is then whether some point on that frontier has both low *enough* for the correspondence bound of Section 2.3 to say something.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.3 (Full support; optional, 10 minutes).** The argument for the noisy pair used only two facts: every combination of values has positive probability, and the observables are dependent. Generalize it. Suppose every combination of values that $$X_{1},\ldots,X_{n}$$ can individually take has positive probability.
 
 **(a)** Show that in any perfect condensation, every latent at an address with at least two elements is constant.
 
 **(b)** For disjoint nonempty blocks $$B,C$$, apply the Markov condition to $$\mathcal{J}_{B}$$ and $$\mathcal{J}_{C}$$ to show that $$X_{B}$$ and $$X_{C}$$ are independent. Conclude that a perfect condensation exists exactly when the observables are mutually independent.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -160,6 +164,7 @@ In particular, a perfect condensation of any full-support law with dependent obs
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.4 (★) (Families, not individual latents; 15 minutes).** For this exercise let $$I=\{1,2\}$$, take independent fair bits $$C,R,T$$, and set $$X_{1}=(C,R)$$, $$X_{2}=(C,T)$$. Compare
 
 $$
@@ -171,6 +176,7 @@ $$
 **(b)** Compute $$H(Z_{\{1\}}\mid Y_{\{1\}})$$.
 
 **(c)** Show that $$Y_{{\mathord{\supseteq}}\{1\}}$$ and $$Z_{{\mathord{\supseteq}}\{1\}}$$ determine one another. Explain why correspondence between these tuples is a different claim from correspondence between the singleton latents.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

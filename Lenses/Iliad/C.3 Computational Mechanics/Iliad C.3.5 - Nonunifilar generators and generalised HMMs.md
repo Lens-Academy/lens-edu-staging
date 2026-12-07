@@ -8,7 +8,7 @@ authors:
   - Adam Shai (Simplex)
   - Paul Riechers (Simplex)
 source_url: https://iliad-intensive.org/interpretability/computational-mechanics/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "computational-mechanics#ex-p3-3"
 upstream_fingerprint: "wkVnrs/1796/1/0G2G0JMr0OnE0Phf0Psd0RXO0XyW0Zhp0eEt0f2I0g9X0oGP0pvQ0rTF0txr11KF13yP14Sq17wp1B3d1Gdp1J6Y1JGz1NOw1OTZ1UxE1aM41aWH1baB1bnL1xoq21x0"
 synced_from:
@@ -19,6 +19,7 @@ synced_from:
 #### Text
 content::
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.3 (Nonunifilar generators and large belief-state automata).** For a belief $$\eta$$ and a symbol $$a$$ satisfying $$\eta T^{(a)}\mathbf{1}>0$$, write
 
 $$
@@ -74,6 +75,7 @@ $$
 
 Record the number of distinct beliefs at each depth. Visualise $$\mathcal{B}_{7}$$ on the hidden-state $$2$$-simplex, colouring each point by its final symbol. Also visualise the associated next-token vectors on the symbol $$2$$-simplex. Describe the geometric structure that emerges and how the three maps $$F_{0},F_{1},F_{2}$$ generate the outgoing transitions of the belief-state automaton.
 5. Explain why the belief-state automata constructed in this exercise are unifilar even though their generators are not. Compare the ladder-with-resets structure of the Simple Nonunifilar Source with the branching structure of Mess3. Finally, explain why the set of beliefs reached by finite histories is countable even though its closure can have a much richer fractal geometry.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -149,6 +151,7 @@ At a point $$\eta$$, the three outgoing edges are obtained by applying $$F_{0},F
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.4 (Generalised hidden Markov models and predictive vectors).** A $$d$$-dimensional generalised hidden Markov model (GHMM) consists of a finite alphabet $$\mathcal{X}$$, real $$d\times d$$ matrices $$(T^{(a)})_{a\in\mathcal{X}}$$, an initial row vector $$\eta^{(\emptyset)}$$, and a column vector $$\phi$$. Writing
 
 $$
@@ -250,6 +253,7 @@ $$
 
 for every $$d$$-dimensional GHMM realisation.
 2. For the process in part (c), take $$\mathcal{U}=\mathcal{V}=\{\emptyset,0,1\}$$. Compute $$\mathsf{P}_{\mathcal{U},\mathcal{V}}$$ and use an SVD to find its singular values. Deduce that the two-dimensional GHMM is minimal-dimensional.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 3 (A hierarchical clustering example) of Ili
 authors:
   - Satya Benson
 source_url: https://iliad-intensive.org/interpretability/condensation/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "condensation#3-a-hierarchical-clustering-example"
 upstream_fingerprint: "2PNSmiJlKydsQ40NV8kE9/1088/1/03k808ga0IRE0JTx0SIK0diw0vnR0yfN16K117PQ1App1CNe1FJW1cS61fYe1nYy1rH81td31zN921ci29Le2Neb2Wrv2jmL2m3e2mnC2pcC2qO92skn2tYR2wrn2xZQ"
 synced_from:
@@ -99,11 +99,13 @@ $$
 This expression avoids charging for unrelated observations. It need not be smaller than the other scores for every block. In particular, for $$B=I$$ it exceeds $$H(X_{I})$$ by the remaining parameter uncertainty, whereas both baseline constructions attain $$H(X_{I})$$. Fitting the observable law does not by itself settle which organization is preferable across queries.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1 (The three organizations and the conditions; optional, 10 minutes).** **(a)** Show that the global and chain models satisfy the Markov condition. Why is it automatic for the chain?
 
 **(b)** For a single point $$X_{i}$$, describe the reconstruction error $$H(Z_{{\mathord{\supseteq}}\{i\}}\mid X_{i})$$ in each of the three models. How does it depend on $$i$$ in the chain, and on the number of observations in each model?
 
 **(c)** None of the three models is a perfect condensation. Which comes closest to satisfying the conditions with a small tolerance?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

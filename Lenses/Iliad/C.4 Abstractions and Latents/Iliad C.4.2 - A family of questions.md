@@ -6,7 +6,7 @@ summary_for_tutor: "This is the start of Section 2 of Iliad worksheet C.4 Conden
 authors:
   - Satya Benson
 source_url: https://iliad-intensive.org/interpretability/condensation/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "condensation#2-condensation"
 upstream_fingerprint: "ebyoPcmmHyj0/867/1/0FiZ0oPU0v6G0z6C1CV31INa1Xv21dwv24ZH2AtN2Oax2TKx2VX52cIM2dcL2fGE2rBf2skn2tYR2xZQ2y7v33ih39dr3Cgf3Cul3Oj43Y9D3lw43pNK3rWJ3wmV447Z"
 synced_from:
@@ -93,6 +93,7 @@ The tuple $$Y_{{\mathord{\supseteq}} A}$$ is the *tower above $$A$$*. The tuple 
 **Witness** A variable from which a target is recoverable (Section 2.3).
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.1 (★) (Overlapping bits; 15 minutes).** Use Example 2.1, with all unmentioned latents constant.
 
 **(a)** Compute $$H(X_{1})$$, $$H(X_{1},X_{2},X_{3})$$, and $$I(X_{1};X_{2})$$.
@@ -102,6 +103,7 @@ The tuple $$Y_{{\mathord{\supseteq}} A}$$ is the *tower above $$A$$*. The tuple 
 **(c)** Give explicit functions recovering $$X_{1}$$ from its contributing latents and recovering $$Y_{\{1,2\}}$$ from $$X_{1}$$.
 
 **(d)** Does the address structure have to be a tree? Identify two overlapping addresses in this example neither of which contains the other.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

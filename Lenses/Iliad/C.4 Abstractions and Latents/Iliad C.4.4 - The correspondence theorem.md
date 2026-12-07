@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 2.3 (The correspondence theorem) of Iliad wo
 authors:
   - Satya Benson
 source_url: https://iliad-intensive.org/interpretability/condensation/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "condensation#23-the-correspondence-theorem"
 upstream_fingerprint: "Wo2dGfxaz7BIg3BftUsfc/1497/1/046j09ci0HOZ0MDA0Taj0nKo0oCx0txr0v6G0yJo105b125t15TZ188d1CV31DdK1GOY1JA41JTH1Kwb1Oee1fjr1ha51jGD1jO31mH31oqH1t4u21Yf2Clq2FDu2Jjc"
 synced_from:
@@ -67,11 +67,13 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.5 (★) (Prove the two-witness lemma; 20 minutes).** **(a)** Prove Lemma 2.8 by expanding conditional entropies using the chain rule. Find an expression for the difference between the right and left sides that is a sum of nonnegative quantities.
 
 **(b)** Deduce the exact statement when the three terms on the right are zero.
 
 **(c)** Explain the three error terms. Which measure failures of reconstruction, and which measures dependence that remains after revealing $$M$$?
+
 </callout>
 
 <callout title="Hint" tone="neutral" collapse="closed">
@@ -103,7 +105,9 @@ The first two terms measure what each witness, together with $$M$$, still fails 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.6 (★) (The dependence term is needed; 5 minutes).** Let $$U=P=Q$$ be a fair bit and let $$M$$ be constant. Evaluate every term in (3). What would go wrong if the mutual-information term were omitted? How does this example resemble the singleton-copy model in Exercise 2.2?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -119,6 +123,7 @@ The inequality is the equality $$1\le0+0+1$$. Without its mutual-information ter
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.7 (★) (Transfer through an observable; 10 minutes).** Let $$U$$ be any finite-valued target and suppose $$X_{i}$$ is determined by $$Z_{{\mathord{\supseteq}}\{i\}}$$. Prove
 
 $$
@@ -126,6 +131,7 @@ H(U\mid Z_{{\mathord{\supseteq}}\{i\}})\le H(U\mid X_{i}).
 $$
 
 State the equality obtained by adding $$X_{i}$$ to the conditioning tuple, then apply the conditioning inequality. Does this argument assume that $$U$$ and $$Z_{{\mathord{\supseteq}}\{i\}}$$ are conditionally independent given $$X_{i}$$?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -141,6 +147,7 @@ The inequality is conditioning monotonicity. It does not assume that $$U$$ and $
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.8 (★) (Intersect the address families; 15 minutes).** **(a)** For $$I=\{1,2,3\}$$, list $${\mathord{\supseteq}}\{1\}$$, $${\mathord{\supseteq}}\{2\}$$, and $${\mathord{\supseteq}}\{3\}$$. Compute $${\mathord{\supseteq}}\{1\}\cap{\mathord{\supseteq}}\{2\}$$ and then its intersection with $${\mathord{\supseteq}}\{3\}$$.
 
 **(b)** Show that an intersection of upward-closed families is upward closed.
@@ -148,6 +155,7 @@ The inequality is conditioning monotonicity. It does not assume that $$U$$ and $
 **(c)** For general nonempty $$A\subseteq I$$, prove $$\bigcap_{i\in A}{\mathord{\supseteq}}\{i\}={\mathord{\supseteq}} A$$ by checking membership of an address $$C$$ on both sides.
 
 **(d)** If $$\mathcal{F},\mathcal{G}$$ are upward closed, apply the two-witness lemma with $$M=Z_{\mathcal{F}\cap\mathcal{G}}$$, $$P=Z_{\mathcal{F}}$$, and $$Q=Z_{\mathcal{G}}$$. Why can the extra conditioning on $$M$$ be dropped from each reconstruction term? Write the resulting bound using $$\eta_{Z}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -179,6 +187,7 @@ Upward closure is needed to invoke the bound $$\eta_{Z}$$.
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.9 (★) (Complete the correspondence proof; 25 minutes).** Fix $$A=\{i_{1},\ldots,i_{k}\}$$ and set $$\mathcal{G}_{j}=\bigcap_{\ell=1}^{j}{\mathord{\supseteq}}\{i_{\ell}\}$$. We prove, for $$1\le j\le k$$,
 
 $$
@@ -198,6 +207,7 @@ $$
 **(d)** Deduce Corollary 2.7, including the reverse direction. Name the assumption used at each step of the proof.
 
 **(e)** Suppose instead that $$H(Y_{C}\mid X_{i})\le\varepsilon$$ separately for all relevant addresses $$C$$. Why does this not by itself supply the tower error budget $$H(Y_{{\mathord{\supseteq}} A}\mid X_{i})\le\varepsilon$$?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

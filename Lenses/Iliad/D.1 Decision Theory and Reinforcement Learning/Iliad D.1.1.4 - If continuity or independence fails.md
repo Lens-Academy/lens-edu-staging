@@ -6,7 +6,7 @@ summary_for_tutor: "This is the second part of Section 5 of worksheet D.1.1 (pre
 authors:
   - Fernando E. Rosas
 source_url: https://iliad-intensive.org/agency/preferences-to-rewards/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "preferences-to-rewards#if-continuity-or-independence-fails"
 upstream_fingerprint: "aRadiu/1182/1/06KA06cy0FzV0JwH0SCM0Tai0bfu0g9X0gsQ0t5t0tWb10ww1B3d1DdB1QFr1Rlu1SlF1nrd1q5h1t8s22Gi28EZ2EZc2N4D2RFE2Xwo2btV2gPg2ihF2kMh2kkb2pzZ"
 synced_from:
@@ -78,6 +78,7 @@ From the perspective of sequential choice, independence also matters because it 
 So the two failures have different meanings. Failure of continuity says that some priorities are infinitely sharp, leading naturally to lexicographic or infinitesimal utility scales. Failure of independence says that uncertainty is evaluated holistically rather than by linear averaging, leading to models in which background risk, certainty, or reference dependence affect choice.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 5.3 (Failures of the vNM axioms).** Here we will study the consequences of different axioms.
 
 **(a)** Construct a simple incomplete preference relation on three trajectories. Why can it not be represented by a single real-valued ordinal utility?
@@ -87,6 +88,7 @@ So the two failures have different meanings. Failure of continuity says that som
 **(c)** Give an example of a lexicographic preference over three outcomes and show that it violates continuity.
 
 **(d)** Write down the Allais pattern from Section 5 and explain which axiom it violates.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

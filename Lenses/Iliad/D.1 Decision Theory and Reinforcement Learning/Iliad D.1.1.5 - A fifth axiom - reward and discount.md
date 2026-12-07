@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 6 of worksheet D.1.1 (preferences to rewards
 authors:
   - Fernando E. Rosas
 source_url: https://iliad-intensive.org/agency/preferences-to-rewards/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "preferences-to-rewards#6-a-fifth-axiom-reward-and-discount"
 upstream_fingerprint: "0ODs8A/1356/1/01hc0D3s0IyO0SCM0Vi80ahn0g9X0ohS0pNU0q610xDt16xP1AmW1B3d1RIo1RR61Rxh1b331d1w1oLR24ZH26NV29v12C1Q2Ju82Rnw2SFi2UuS2aec2cfO2gsc2hiq"
 synced_from:
@@ -141,6 +141,7 @@ So reward is a way of *decomposing* utility over complete trajectories into step
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.1 (Guided proof of the Markov reward representation theorem).** Assume the hypotheses of Exercise 5.1 together with temporal $$\gamma$$-indifference, and let $$u$$ be a vNM utility representation over trajectories.
 
 **(a)** Apply expected utility to temporal $$\gamma$$-indifference and show that for all lotteries $$\mu,\nu\in\Delta({\mathcal{H}}^{*})$$ and all transitions $$t\in T$$,
@@ -198,6 +199,7 @@ r'(t)=br(t)+(1-\gamma(t))a.
 $$
 
 Interpret this as a source of reward non-uniqueness.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

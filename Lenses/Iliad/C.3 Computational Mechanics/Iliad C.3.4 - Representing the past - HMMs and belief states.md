@@ -8,7 +8,7 @@ authors:
   - Adam Shai (Simplex)
   - Paul Riechers (Simplex)
 source_url: https://iliad-intensive.org/interpretability/computational-mechanics/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "computational-mechanics#4-representing-the-past"
 upstream_fingerprint: "qzYpvb27P/1752/1/014T072f0APH0BVs0Iwt0J4F0Lb20OnE0Ra70SSX0U3Q0XyW0YbM0Yd00YlL0ZbU0biw0cf00f2I0g9X0i4Z0mbM0pvQ0t5t10bw13yf15mw19D01IuR1J6Y1OTZ1PUG"
 synced_from:
@@ -37,6 +37,7 @@ These notes reproduce each exercise before its solution. Equivalent arguments, d
 %% iliad:solutionsonly:end %%
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.1 (Translating between HMM diagrams and matrices).** For an edge-emitting hidden Markov model, use the convention
 
 $$
@@ -83,6 +84,7 @@ with no other edges. Take the state order to be $$(A,B)$$ and let $$\eta^{(\empt
 $$
 \sum_{w\in\mathcal{X^n}}\Pr(X_{1:n}=w) =\eta^{(\emptyset)}T^{n}\mathbf{1} =1.
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -191,6 +193,7 @@ Since $$T$$ is row-stochastic, $$T\mathbf{1}=\mathbf{1}$$ and hence $$T^{n}\math
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.2 (Belief states and a lossy next-token readout).** Continue with the Zero–One–Random HMM from Exercise 4.1, using state order $$(0,1,R)$$. For an allowable history $$x_{1:n}=x_{1}\cdots x_{n}$$, compute its belief from scratch as
 
 $$
@@ -241,6 +244,7 @@ $$
 $$
 
 Interpret these two statements in terms of one-step and longer-horizon prediction.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

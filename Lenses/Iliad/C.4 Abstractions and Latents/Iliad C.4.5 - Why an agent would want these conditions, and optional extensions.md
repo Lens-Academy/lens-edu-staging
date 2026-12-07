@@ -6,7 +6,7 @@ summary_for_tutor: "This is Sections 2.4-2.6 of Iliad worksheet C.4 Condensation
 authors:
   - Satya Benson
 source_url: https://iliad-intensive.org/interpretability/condensation/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "condensation#24-why-an-agent-would-want-these-conditions"
 upstream_fingerprint: "bpuHk4vcl3oy6sAnED/1969/1/060M06Dj08mh0BvF0I7y0QVA0RNy0S3b0Su10VR30dOu0efD0f2I0gWk0i4Z0oCx0v6G0xJk0xTt0zG614xL17UO17rm1AgT1OuX1PFJ1Pzm1QOJ1Wj91gMq1h1x1ngv"
 synced_from:
@@ -47,6 +47,7 @@ $$
 Then when the agent learns or revises something about the concept at $$A$$, it never has to revise its beliefs about observations outside $$A$$, except through $$A$$'s more general context. Given LVM and reconstruction, (6) holds for every address exactly when the Markov condition does.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.10 (★) (Local inference; 15 minutes).** **(a)** In the singleton-copy model of Exercise 2.2, compute the left side of (6) for $$A=\{1\}$$.
 
 **(b)** Let $$I=\{1,2,3\}$$, let $$U$$ be a fair bit, and set $$X_{1}=X_{2}=X_{3}=U$$. File $$U$$ at every pair address, $$Y_{\{1,2\}}=Y_{\{1,3\}}=Y_{\{2,3\}}=U$$, with every other latent constant. Check LVM and reconstruction. Compute the left side of (6) for $$A=\{1,2\}$$, and find upward-closed families violating the Markov condition. Where should $$U$$ be filed instead?
@@ -54,6 +55,7 @@ Then when the agent learns or revises something about the concept at $$A$$, it n
 **(c)** Prove that the Markov condition implies (6). Apply Definition 2.4 to $$\mathcal{F}={\mathord{\supseteq}} A$$ and $$\mathcal{G}=\mathcal{J}_{I\setminus A}$$, and identify their intersection.
 
 **(d)** Assume reconstruction. Show that $$Y_{\mathcal{J}_{I\setminus A}}$$ and $$X_{I\setminus A}$$ determine one another. Conclude that (6) for every $$A$$ is the local version of the Markov condition stated after Definition 2.4.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -79,6 +81,7 @@ The tuple $$Y_{A}$$ is part of $$Y_{{\mathord{\supseteq}} A}$$, and by LVM $$X_{
 A shared parameter need not be recoverable from a single observation. For example, take $$n\ge2$$, let $$L$$ be a fair bit, and set $$X_{i}=L\mathbin{\oplus}N_{i}$$, where the $$N_{i}$$ are independent Bernoulli$$(q)$$ noises with $$0<q<1/2$$, independent of $$L$$. The model $$Y_{I}=L$$, $$Y_{\{i\}}=X_{i}$$ satisfies LVM and the Markov condition exactly, but $$H(L\mid X_{i})=h_{2}(q)>0$$, where $$h_{2}$$ is the binary entropy function of Section 2.2.1. Larger observation blocks can reveal more about $$L$$. To use them in the proof, replace $${\mathord{\supseteq}}\{i\}$$ by $$\mathcal{J}_{B}$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.11 (Block witnesses; optional, 25 minutes).** **(a)** Let $$I=\{1,2,3\}$$ and suppose a target $$U$$ has conditional entropy at most $$\delta$$ given each of $$X_{\{1,2\}}$$, $$X_{\{1,3\}}$$, and $$X_{\{2,3\}}$$. Which addresses survive the intersection $$\mathcal{J}_{\{1,2\}}\cap\mathcal{J}_{\{1,3\}}\cap\mathcal{J}_{\{2,3\}}$$? Prove a bound on the entropy of $$U$$ given the surviving $$Z$$-latents.
 
 **(b)** More generally, let $$\mathcal{W}$$ be a nonempty finite family of nonempty observation blocks. Adapt Exercise 2.9 to show
@@ -88,6 +91,7 @@ H(U\mid Z_{\mathcal{R}})\le \sum_{B\in\mathcal{W}}H(U\mid X_{B})+(|\mathcal{W}|-
 $$
 
 **(c)** Fix an integer $$0\le r<|A|$$ and take every $$(r+1)$$-element subset of $$A$$ as a witness. Show that $$C\in\mathcal{R}$$ exactly when $$|A\setminus C|\le r$$. What does this give for $$r=0$$? Why is $$\mathcal{R}$$ generally larger for $$r>0$$?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -133,6 +137,7 @@ $$
 This is a normalized distribution: sample larger addresses before smaller ones. Conditional kernels on probability-zero parent configurations can be chosen arbitrarily. Direct expansion gives $$V_{B}=D_{\mathrm{KL}}(p_{Y_{\mathcal{J}_B}}\Vert q_{B})$$. Thus (5) separates two nonnegative defects.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.12 (The two charges; optional, 25 minutes).** **(a)** Order $$\mathcal{J}_{B}$$ so strict supersets appear first. Use the chain rule and conditioning inequality to prove $$\chi(B)\ge H(Y_{\mathcal{J}_B})$$.
 
 **(b)** Use LVM to prove $$H(Y_{\mathcal{J}_B})-H(X_{B})=H(Y_{\mathcal{J}_B}\mid X_{B})$$, hence (5).
@@ -142,6 +147,7 @@ This is a normalized distribution: sample larger addresses before smaller ones. 
 **(d)** If $$A\cap B\ne\varnothing$$, show that $$H(Y_{{\mathord{\supseteq}} A}\mid X_{B})\le\chi(B)-H(X_{B})$$.
 
 **(e)** Prove that a latent model is a perfect condensation exactly when $$\chi(B)=H(X_{B})$$ for every nonempty block $$B$$, which is Eisenstat's definition.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

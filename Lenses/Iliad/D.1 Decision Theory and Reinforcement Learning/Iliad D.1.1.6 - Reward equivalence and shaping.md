@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 7 of worksheet D.1.1 (preferences to rewards
 authors:
   - Fernando E. Rosas
 source_url: https://iliad-intensive.org/agency/preferences-to-rewards/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "preferences-to-rewards#7-reward-equivalence-and-shaping"
 upstream_fingerprint: "faFc2fjzk/1060/1/00Ko09Gu0Pwn0bJa0bMG0ekz0f2x0rRe0wKN11KF1NUn1QXz1VNv1Yxm1aDK1kGb1kPP1pYc1qBV1yq326qY26uI2CQl2E982LFr2OFb2QAH2RFE2TLO2VGu2YkZ2ZPz"
 synced_from:
@@ -86,6 +86,7 @@ The previous result shows that shaping $$r$$ into $$r_{\Phi}$$ changes utility o
 The general lesson is that the same preferences admit many different reward functions, so no single one of them is canonical. Some transformations, such as positive scaling, merely change the numerical units. Others, such as potential-based shaping, redistribute value along the trajectory while leaving the overall preference over complete trajectories unchanged. This is why reward design is often underdetermined: what matters behaviorally is not a raw reward function in isolation, but the utility and preference structure it induces.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.1 (Reward shaping).** Assume additive reward with $$\gamma\equiv 1$$ and define
 
 $$
@@ -97,6 +98,7 @@ $$
 **(b)** Under what condition on the admissible trajectories does this shaping leave utility exactly unchanged?
 
 **(c)** Under what weaker condition does it leave only the induced preference ordering unchanged?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
