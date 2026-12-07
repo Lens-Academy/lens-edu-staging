@@ -96,7 +96,7 @@ content:: If you hit friction, tell us what broke.
 
 #### Question
 key:: dashboard_improvement
-content:: You have the navigator dashboard now. What would make it more useful?
+content:: You have the facilitator dashboard now. What would make it more useful?
 
 #### Text
 content:: — Where you are coming from —
