@@ -69,6 +69,12 @@ So the schools of thought split on a few cruxes, and on the plans that follow fr
 - Going further: [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, the leading gradualist, lists where he and Yudkowsky agree and differ: takeoff speed, learning from weaker systems before the first critical try, and how hard alignment is. More advanced; skim the list of disagreements.
 
 ## Tests
+id:: a0010305-dbd5-4aa7-a52b-12d82ac1a207
+level:: basic
+content:: In AI safety, what is the difference between catastrophist and uniformitarian views?
+example-answer:: Catastrophist views expect the transition to advanced AI to involve sharp breaks with past technological trends, leaving little time for people and institutions to learn and adapt as AI develops. Uniformitarian (gradualist) views expect the transition to continue past trends more smoothly, leaving time to observe problems, learn, and adjust along the way.
+assessment-instructions:: Target mental model: Catastrophist views expect the transition to advanced AI to bring sharp breaks with past trends in AI and technology, leaving little time for people to learn and adjust as AI develops. Uniformitarian (gradualist) views expect the transition to continue past trends in AI and technology, leaving time for people to learn and adjust as AI develops.
+
 #### Question: Open
 id:: cb4ed764-0c55-45a4-acf4-bee39adc51b5
 content:: In debates about AI risk, what question does the "timelines" crux ask? And give one reason why expecting a shorter timeline tends to raise someone's estimate of the risk, even if they think alignment can be solved in principle. Answer in a sentence or two.
