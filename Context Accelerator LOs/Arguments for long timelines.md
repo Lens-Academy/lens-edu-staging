@@ -57,7 +57,7 @@ One of the {--{"author":"Steven","timestamp":1796686468407}@@missing --}abilitie
 
 - Optional: [[../Lenses/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]
 
-Even capable AI may change the world slowly. In the next lens, Arvind Narayanan and Sayash Kapoor, critics of AI safety arguments, separate progress in AI methods from its use, and take electricity's decades-long spread as a guide. If you haven't met the argument that new technology spreads slowly through the economy, read Part I, "The Speed of Progress".
+Even capable AI may change the world slowly. In the next lens, Arvind Narayanan and Sayash Kapoor, critics of AI safety arguments, {~~{"author":"Steven","timestamp":1796686590604}@@separate progress in AI methods from its use~>distinguish between ~~}, and take electricity's decades-long spread as a guide. If you haven't met the argument that new technology spreads slowly through the economy, read Part I, "The Speed of Progress".
 
 - Optional: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology]]
 
