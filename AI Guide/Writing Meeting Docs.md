@@ -36,6 +36,7 @@ This Markdown differs from the Markdown of modules and lenses: every line is a p
 5. If every check passes, you are done. If not, fix the errors and spawn fresh versions of the agents that failed. Repeat that cycle until every agent passed
 6. Link the Markdown file in the course file, under the meeting's `# Meeting:` line: `meeting-doc:: [[../meetings/<Course>/Meeting N]]` (see [[Writing Course Files]]). The validator reports a broken link or a malformed doc. To see the rendered Google Doc, call the Lens admin MCP tool `meeting_doc_preview` with the course slug and the meeting number, after the content refresh has picked up your edit. That is the doc every group's copy is made from, so it is exactly what facilitators and participants get. Without admin access, ask an agent or an admin to run it and send you the link.
 7. Report to the user how many iterations you had to do for each agent and where they didn't pass
+
 ## Courses with their own format
 
 Most courses follow the 90-minute master template: four breakout rooms with share-backs between them. A course may use another length and shape, such as the Context Accelerator's 120-minute meetings: introductions or a written recap, goals, discussion norms, one case worked on in teams, presentations, reflection. Such a course has its own template: the first meeting doc that the course's authors approved, named in the list below. For its meetings:
