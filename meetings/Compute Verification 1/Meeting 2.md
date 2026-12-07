@@ -130,7 +130,7 @@ Next unit is Treaty anatomy and actors.
 ### Wrap-up  [1:27–1:30]
 
 Back in the main room, share if you feel like it: one thing you're glad you know now that you didn't know 90 minutes ago.
-Before you leave (your navigator will talk through these):
+Before you leave (your facilitator will talk through these):
 
 - Next unit: Treaty anatomy and actors. How a treaty text is built (you read parts of MIRI's draft ASI agreement and answer three of four questions on it), then who a pause actually binds: you place seventeen actors on a map and draw who can prove what about whom. About 210 minutes core; the full MIRI draft adds an optional 75.
 - Found something unclear, wrong, or missing? The course is still in development: send it through [XLab's feedback form](https://forms.gle/KkWcHkKh87pygDzw9).
