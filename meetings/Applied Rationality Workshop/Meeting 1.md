@@ -91,7 +91,7 @@ Same format, new job for the group. About 5 minutes each (4 if you are four). Sa
 
 Scribe: names only, plus kept threads if people want them noted.
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | The thread you keep (only if you want it written down) |
@@ -144,7 +144,7 @@ source:: [[../shared/Participant FAQ]]
 
 # Tab: Navigator Run-Sheet
 
-## Unit 1 Navigator Run-Sheet
+## Unit 1 Facilitator Run-Sheet
 
 source:: [[../shared/Navigator Run-Sheet - Before anyone joins]]
 
