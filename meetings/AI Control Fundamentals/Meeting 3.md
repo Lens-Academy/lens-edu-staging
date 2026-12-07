@@ -92,7 +92,7 @@ A rival company's arguments:
 3\. How many catches like this would it take before you'd want every company to pause? One, ten, a hundred? Why?
 4\. If you still have time: would your answer change if the AI had got out and caused real harm?
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Would they slow down + the argument that would convince you + how many catches it takes |
