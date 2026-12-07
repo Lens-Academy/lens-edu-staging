@@ -180,7 +180,7 @@ By 'humanity' we here mean Earth-originating intelligent life and by 'technologi
 
 ### Human extinction ^human-extinction
 
-Although it is conceivable that, in the billion or so years during which Earth might remain habitable before being overheated by the expanding sun, a new intelligent species would evolve on our planet to fill the niche vacated by an extinct humanity, this is very far from certain to happen. The probability of a recrudescence of intelligent life is reduced if the catastrophe causing the extinction of the human species also exterminated the great apes{--{"author":"James's AI","timestamp":1796593473523}@@
+Although it is conceivable that, in the billion or so years during which Earth might remain habitable before being overheated by the expanding sun, a new intelligent species would evolve on our planet to fill the niche vacated by an extinct humanity, this is very far from certain to happen. The probability of a recrudescence of intelligent life is reduced if the catastrophe causing the extinction of the human species also exterminated the great apes and our other close relatives, as would occur in many (though not all) human-extinction scenarios. Furthermore, even if another intelligent species were to evolve to take our place, there is no guarantee that the successor species would sufficiently instantiate qualities that we have reason to value. Intelligence may be necessary for the realisation of our future potential for desirable development, but it is not sufficient. All scenarios involving the premature extinction of humanity will be counted as existential catastrophes, even though some such scenarios may, according to some theories of value, be relatively benign. It is not part of the *definition* of existential catastrophe that it is all-things-considered bad, although that will probably be a reasonable supposition in most cases.
 
 **Table 1.** Classes of existential risk
 
@@ -192,19 +192,6 @@ Although it is conceivable that, in the billion or so years during which Earth m
 | Subsequent ruination | Humanity reaches technological maturity in a way that gives good future prospects, yet subsequent developments cause the permanent ruination of those prospects.      |
 
 *Source: Author.*
-
---}{++{"author":"James's AI","timestamp":1796593473523}@@ ++}and our other close relatives, as would occur in many (though not all) human-extinction scenarios. Furthermore, even if another intelligent species were to evolve to take our place, there is no guarantee that the successor species would sufficiently instantiate qualities that we have reason to value. Intelligence may be necessary for the realisation of our future potential for desirable development, but it is not sufficient. All scenarios involving the premature extinction of humanity will be counted as existential catastrophes, even though some such scenarios may, according to some theories of value, be relatively benign. It is not part of the *definition* of existential catastrophe that it is all-things-considered bad, although that will probably be a reasonable supposition in most cases.{++{"author":"James's AI","timestamp":1796593473523}@@
-
-**Table 1.** Classes of existential risk
-
-|                      |                                                                                                                                                                       |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Human extinction     | Humanity goes extinct prematurely, i.e., before reaching technological maturity. [^note-premature-extinction]                                                                        |
-| Permanent stagnation | Humanity survives but never reaches technological maturity.<br>Subclasses: *unrecovered collapse, plateauing, recurrent collapse*                                |
-| Flawed realisation   | Humanity reaches technological maturity but in a way that is dismally and irremediably flawed.<br>Subclasses: *unconsummated realisation, ephemeral realisation* |
-| Subsequent ruination | Humanity reaches technological maturity in a way that gives good future prospects, yet subsequent developments cause the permanent ruination of those prospects.      |
-
-*Source: Author.*++}
 
 Above, we defined 'humanity' as Earth-originating intelligent life rather than as the particular biologically defined species *Homo sapiens*.[^note-intelligent-defined] The reason for focusing the notion of existential risk on this broader concept is that there is no reason to suppose that the biological species concept tracks what we have reason to value. If our species were to evolve, or use technology to self-modify, to such an extent that it no longer satisfied the biological criteria for species identity (such as interbreedability) with contemporary *Homo sapiens*, this need not be in any sense a catastrophe. Depending on what we changed into, such a transformation might well be very desirable. Indeed, the permanent foreclosure of any possibility of this kind of transformative change of human biological nature may itself constitute an existential catastrophe.
 
