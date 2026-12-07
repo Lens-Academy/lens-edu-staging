@@ -4,7 +4,7 @@ title: "B.5.5 Translation to modern neural networks"
 tldr: "Explains why classical influence functions break for neural networks (singular Hessian, negative curvature, non-converged checkpoints), the proximal Bregman fix, and Exercise 2.3 on a degenerate two-parameter model."
 summary_for_tutor: "Section 2.2 of Iliad worksheet B.5 Data Attribution: assumptions (i) unique global minimum and (ii) positive definite Hessian, three failure modes, the proximal Bregman objective (PBRF) of Bae et al. 2022 giving the damped Gauss-Newton form with (G + lambda I) inverse, remarks on the SLT day and on scaling with EK-FAC, and Exercise 2.3 (a)-(c) on the toy model with observable phi(w) = ab, using the pseudoinverse and the damped inverse, with collapsed solution. Let the student attempt each exercise before revealing or paraphrasing a solution."
 source_url: https://iliad-intensive.org/learning/data-attribution/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 authors:
   - Louis Jaburi
 upstream_key: "data-attribution#22-translation-to-modern-neural-networks"
@@ -69,6 +69,7 @@ the same expression that the modern literature uses. This is effectively the cou
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.3 (Failure of the first-order approximation in a degenerate model).** Consider the toy two-parameter model from the SLT lecture day in which $$w = (a,b)$$ enters the loss only through the product $$u = ab$$, with squared loss $$L(w,z) = \tfrac{1}{2}(z - ab)^{2}$$ on training data $$\{z_{1},\dots,z_{n}\}\subset\mathbb{R}$$.
 
 **(a)** Write down the Hessian of the training loss at any minimizer $$(a^{*},b^{*})$$ with $$a^{*} b^{*} = \bar z := \tfrac{1}{n}\sum_{i} z_{i}$$. Show that it has rank one, and identify the one-dimensional null space geometrically.
@@ -76,6 +77,7 @@ the same expression that the modern literature uses. This is effectively the cou
 **(b)** Compute the influence function $$\mathcal{I}(z_{i},\phi)$$ for the observable $$\phi(w) = ab$$, treating $$H^{-1}$$ as a Moore–Penrose pseudoinverse[^3]. How does it compare with the exact LOO change in $$\phi$$?
 
 **(c)** Repeat (b) using the damped inverse $$(H + \lambda I)^{-1}$$ for a small $$\lambda > 0$$. Discuss how the answer depends on $$\lambda$$, on the choice of minimizer $$(a^{*},b^{*})$$ along the singular set, and on $$n$$. What does this say about the proximity gap?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

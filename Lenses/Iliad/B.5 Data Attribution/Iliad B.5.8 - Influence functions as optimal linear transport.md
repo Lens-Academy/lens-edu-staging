@@ -4,7 +4,7 @@ title: "B.5.8 Influence functions as optimal linear transport"
 tldr: "A long exercise showing influence functions are the optimal linear parameter shifts under a KL cost, including the degenerate case and a linear regression check."
 summary_for_tutor: "Section 3.3 of Iliad worksheet B.5 Data Attribution: the setup with total loss and the KL-based cost of a parameter shift, then Exercise 3.3 (a)-(f) with collapsed solutions: KL in terms of energies, Taylor expansion at w*, IFs are optimal (Mahalanobis cost in the Hessian metric), the degenerate case with a singular Hessian, a linear regression check, and a comparison with Exercise 3.2. Ends with a remark on optimal transport maps. Let the student attempt each exercise before revealing or paraphrasing a solution."
 source_url: https://iliad-intensive.org/learning/data-attribution/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 authors:
   - Louis Jaburi
 upstream_key: "data-attribution#33-long-exercise-influence-functions-as-optimal-linear-transport"
@@ -53,6 +53,7 @@ The $$1/\beta$$ normalization kills the determinant term (which is $$O(1)$$) and
 [^4]: For small $$\varepsilon$$ the map $$w\mapsto w+\varepsilon r(w)$$ is a diffeomorphism, so the inverse is well-defined. The exact formula requires evaluating $$r$$ at the pre-image; the expression above is correct to the order we need.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.3 (Influence functions as optimal parameter shifts).** Let $$w^{*}$$ be a non-degenerate minimum of $$L$$ with positive-definite Hessian $$H = \nabla^{2} L(w^{*})$$. In this exercise we work at the unique minimum, so the $$\beta\to\infty$$ limit simply evaluates everything at $$w^{*}$$.
 
 **(a)** **(KL in terms of energies.)** Starting from (13), substitute $$p_{0}^{\beta}(w) = e^{-\beta L(w)}/Z(\beta,0)$$ and $$p_{\varepsilon}^{\beta}(w) = e^{-\beta(L(w)-\varepsilon L_k(w))}/Z(\beta,\varepsilon)$$, and show that
@@ -101,6 +102,7 @@ which is minimized at $$r = b = \mathrm{BIF}(z_{k},w) = (A + \lambda I)^{-1}x_{k
 - This exercise is an *optimality result*: the IF shift minimizes the KL divergence between the shifted and true perturbed distributions. The $$\beta\to\infty$$ result (parts a–d) needs only mild regularity of $$\mathcal{L}$$ and works even for singular $$H$$ (via the pseudoinverse).
 
 Summarize: the Laplace expansion tells you *what* the IF is (the leading Gaussian term of the BIF). The optimality perspective tells you *why* it works (it is the best first-order correction to the parameter distribution). The second viewpoint does not require the posterior to be Gaussian, which is why Mlodozeniec et al. 2025 argue that it provides a better explanation for the empirical success of IFs in deep learning.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

@@ -4,7 +4,7 @@ title: "B.5.9 The unrolling formula"
 tldr: "Introduces unrolling, which attributes through the training dynamics, states the unrolling formula for SGD, and has Exercise 4.1 deriving it, followed by a remark on TracIn."
 summary_for_tutor: "Section 4, 4.1 and the first part of 4.2 of Iliad worksheet B.5 Data Attribution: the training-dynamics approach, the counterfactual over the training run, the unrolling formula (20) as a sum over steps with Jacobian products J_(t+1):T, a remark on which questions unrolling answers, Exercise 4.1 (a)-(c) (derive the recursion, unroll it, preconditioned SGD) with collapsed solution, and a TracIn remark. Keep J_t, eta_t, T. Let the student attempt each exercise before revealing or paraphrasing a solution."
 source_url: https://iliad-intensive.org/learning/data-attribution/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 authors:
   - Louis Jaburi
 upstream_key: "data-attribution#4-unrolling"
@@ -104,6 +104,7 @@ $$
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 4.1 (Derivation of the unrolling formula).** **(a)** Starting from the SGD update (16), apply the chain rule to write $$\tfrac{\partial w_{t+1}}{\partial \beta_i}\big|_{\beta=\mathbf{1}}$$ as a sum of two terms: one from the explicit dependence on $$\beta_{i}$$ (the direct effect) and one from the dependence of $$w_{t}$$ on $$\beta_{i}$$ (the indirect effect). Show that the result is the recursion
 
 $$
@@ -127,6 +128,7 @@ $$
 $$
 
 where $$J_{(t+1):T}^{(P)}= \prod_{s=t+1}^{T-1}(I - \eta_{s} P_{s}\widehat{H}_{s})$$. The only change is that each gradient is premultiplied by the preconditioner at the step where it appears. What does this say about the effect of using Adam vs. SGD on the attribution of a data point that appears early in training?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

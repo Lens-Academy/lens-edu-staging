@@ -4,7 +4,7 @@ title: "B.5.7 Connecting Bayesian and classical influence functions"
 tldr: "Exercise 3.2: expand the Bayesian influence function around a minimum with a Laplace approximation and show the classical (damped) influence function is its leading term."
 summary_for_tutor: "Section 3.2 of Iliad worksheet B.5 Data Attribution: Exercise 3.2 (a)-(e) with collapsed solutions: Laplace approximation of the posterior, Taylor expansion of the covariance, the leading (1,1) term giving the classical IF, the (2,2) correction via Isserlis' theorem, and the localized version giving the damped IF with gamma as lambda. Ends with a remark that the classical IF is the leading term of the local BIF. Keep Delta w, H, g_phi, g_i. Let the student attempt each exercise before revealing or paraphrasing a solution."
 source_url: https://iliad-intensive.org/learning/data-attribution/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 authors:
   - Louis Jaburi
 upstream_key: "data-attribution#32-exercise-connecting-bayesian-and-classical-influence-functions"
@@ -21,6 +21,7 @@ content::
 As we have seen in the SLT day, tools involving the Hessian are usually a low-order approximation of an expansion. This is also true for influence functions: In the non-degenerate case the classical IF is the leading-order term of the BIF under a Laplace approximation. The following exercise makes this precise by computing a power series expansion of the BIF covariance and identifying the classical IF as the leading-order term. The argument follows Kreer et al. 2026, Appendix A.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.2 (Power series expansion of Bayesian influence functions).** Let $$w^{*}$$ be a local minimum of the training loss $$L(w) = \sum_{i=1}^{n} L(w,z_{i})$$ with positive-definite Hessian $$H = \nabla_{w}^{2} L(w^{*})$$. Write $$\Delta w = w - w^{*}$$, and abbreviate $$g_{\phi} = \nabla_{w}\phi(w^{*})$$, $$H_{\phi} = \nabla_{w}^{2}\phi(w^{*})$$ for the gradient and Hessian of the observable, and $$g_{i} = \nabla_{w} L(w^{*},z_{i})$$, $$H_{i} = \nabla_{w}^{2} L(w^{*},z_{i})$$ for the per-sample loss.
 
 **(a)** **(Laplace approximation.)** Consider the posterior $$p(w\mid\mathcal{D}) \propto e^{-L(w)}\,\varphi(w)$$. Taylor-expand $$L(w)$$ to second order around $$w^{*}$$, using the fact that $$\nabla L(w^{*}) = 0$$ at a minimum. Argue that for large $$n$$ the quadratic term in $$L$$ dominates the prior $$\varphi$$, and conclude that
@@ -68,6 +69,7 @@ $$
 $$
 
 This is precisely the damped influence function of Equation 6, with the localization strength $$\gamma$$ playing the role of the damping parameter $$\lambda$$. The local BIF is thus a natural, higher-order generalization of the damped IF: it agrees at leading order and includes all the corrections from parts (b)–(d) with $$H^{-1}$$ replaced by $$(H + \gamma I)^{-1}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

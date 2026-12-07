@@ -4,7 +4,7 @@ title: "B.5.4 Exercise: linear regression and leverage"
 tldr: "Works Exercise 2.2 on linear regression: closed-form influence, the exact deletion update with leverage, and a comparison of the influence approximation against true leave-one-out."
 summary_for_tutor: "Exercise 2.2 (a)-(e) of Iliad worksheet B.5 Data Attribution, with collapsed solutions: linear regression minimizer, parameter influence, the exact reweighting formula in beta_j, its Taylor series, and the closed-form deletion update at beta_j = 0. Followed by a remark on leverage h_j, a figure comparing influence with leave-one-out ground truth, and a footnote on the matrix inversion identity. Keep h_j, r_j, A. Let the student attempt each exercise before revealing or paraphrasing a solution."
 source_url: https://iliad-intensive.org/learning/data-attribution/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 authors:
   - Louis Jaburi
 upstream_key: "data-attribution#ex-ols-if"
@@ -17,6 +17,7 @@ synced_from:
 #### Text
 content::
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.2 (Linear regression).** Consider linear regression with training data $$\{(x_{i},y_{i})\}_{i=1}^{n}$$, $$x_{i}\in\mathbb{R}^{p}$$, and squared loss $$L(w,(x_{i},y_{i})) = \tfrac{1}{2}(y_{i} - w^{\top} x_{i})^{2}$$. Write $$A := \sum_{i} x_{i} x_{i}^{\top}$$. In this case the minimizer, the influence function, and the exact LOO update all have closed-form solutions. We will see that in general the influence functions can diverge in extreme cases.
 
 **(a)** Derive the minimizer $$w^{*}$$ by setting $$\nabla_{w} L(w) = 0$$. Show that $$w^{*} = A^{-1}\sum_{i} x_{i} y_{i}$$.
@@ -46,6 +47,7 @@ w^{*}_{(-j)}- w^{*} \;=\; -\,A^{-1}x_{j}\,r_{j}\,\bigl(1 + h_{j} + h_{j}^{2}+ h_
 $$
 
 The IF prediction is the $$h_{j}^{0}$$ leading term. Discuss the two regimes $$h_{j} \to 0$$ and $$h_{j} \to 1$$: when does keeping only the linear term suffice, and when do all the higher-order corrections matter?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

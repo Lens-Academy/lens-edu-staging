@@ -6,7 +6,7 @@ summary_for_tutor: "This covers Sections 6 'Lazy regime' and 7 'Mixed dynamics' 
 authors:
   - Guillaume Corlouer (Stormglass)
 source_url: https://iliad-intensive.org/learning/training-dynamics/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "training-dynamics#6-lazy-regime"
 upstream_fingerprint: "vx6KCr6mOz9ECapVeCGzINza/1603/1/03GL0D4w0LAE0RRc0Yu30n9E0oSZ105b12wM13FA14vP1J5U1J6Y1Jed1JuV1Li81Rnc1a7q1djL1j7J1m9m1oPk1owc1pz41v9C21pY24ZH24uS25Ua26we2Eyd2KTb"
 synced_from:
@@ -29,11 +29,13 @@ $$
 The factor $$2w$$ is the (scalar) NTK — it is **state-dependent**: the effective learning rate depends on the current value of $$w$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.1 (Linearizing the NTK).** Now initialize at a **large** value $$w_{0} \gg s > 0$$. Assume that in the early phase of training, while $$w$$ has not changed much from $$w_{0}$$, the ODE becomes approximately:
 
 $$
 \dot{w}\approx 2w_{0}(s - w)
 $$
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -55,6 +57,7 @@ This is a **linear** ODE — the NTK factor $$2w$$ has been frozen at its initia
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.2 (Frozen-NTK solution).** Solve the linearized ODE from Exercise 6.1. Show that:
 
 $$
@@ -62,6 +65,7 @@ w(t) = s + (w_{0} - s)\,e^{-2w_0 t}
 $$
 
 What is the learning timescale?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -85,7 +89,9 @@ It depends on the **initialization scale** $$w_{0}$$ but **not on the target** $
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 6.3 (No timescale separation).** Now restore the mode index $$\alpha$$. In the lazy regime, each mode satisfies $$\dot{w}_{\alpha} \approx 2w_{0}(s_{\alpha} - w_{\alpha})$$ with the **same** rate $$2w_{0}$$ for all $$\alpha$$. Compare the lazy learning time $$t_{\alpha}^{\text{lazy}}$$ with the rich-regime timescale from Exercise 5.3: $$t_{\alpha}^{\text{rich}}\propto 1/s_{\alpha}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -123,6 +129,7 @@ In the lazy regime, all components of $$M$$ are learned simultaneously: signal a
 In practice, networks are neither purely lazy nor purely rich. Tu, Aranguri & Jacot (2024) provide a unified description. We develop the key ideas using the diagonal scalar model.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.1 (The interpolating ODE).** In Sections 5 and 6, we studied the same ODE $$\dot{w}_{\alpha} = 2w_{\alpha}(s_{\alpha} - w_{\alpha})$$ in two limits: small $$w_{0}$$ (rich) and large $$w_{0}$$ (lazy). A more general model for a depth-2 DLN with balanced initialization at scale $$\sigma$$ and width $$n$$ replaces the scalar NTK $$2w_{\alpha}$$ by:
 
 $$
@@ -135,6 +142,7 @@ Verify that this ODE reproduces the two known regimes:
 
 - **Rich limit** ($$\tau \to 0$$): recover $$\dot{w}_{\alpha} = 2|w_{\alpha}|(s_{\alpha} - w_{\alpha})$$.
 - **Lazy limit** ($$\tau \to \infty$$ with $$w_{\alpha}$$ bounded): recover $$\dot{w}_{\alpha} \approx 2\tau(s_{\alpha} - w_{\alpha})$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -160,12 +168,14 @@ This is a linear ODE with rate $$2\tau$$, independent of $$s_{\alpha}$$ — the 
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.2 (Two-phase dynamics).** At initialization, all modes start at $$w_{\alpha}(0) \sim \sigma^{2} \ll \tau$$ (since $$\sqrt{n}\gg 1$$). Observe that:
 
 - When $$|w_{\alpha}| \ll \tau$$, the effective learning rate is $$\approx 2\tau$$, the same for all modes (lazy behavior).
 - When $$|w_{\alpha}| \gg \tau$$, the effective learning rate is $$\approx 2|w_{\alpha}|$$, which is mode-dependent (rich behavior).
 
 Describe the resulting two-phase dynamics in words: what happens first, and what happens later?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -187,7 +197,9 @@ In summary: the network starts in a lazy phase where all modes grow uniformly (a
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 7.3 (Mode-by-mode transition).** Not all modes cross the threshold $$\tau$$ at the same time: which modes cross it first? Explain why this means that a single network can simultaneously have some modes in the rich regime and others still in the lazy regime.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

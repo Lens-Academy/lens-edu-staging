@@ -4,7 +4,7 @@ title: "B.5.6 Bayesian influence functions"
 tldr: "Introduces susceptibilities and the Bayesian influence function as a covariance under the tempered posterior, with Exercise 3.1 proving it, then localization, SGLD estimation and a Bayesian linear regression example."
 summary_for_tutor: "Section 3 intro and 3.1 of Iliad worksheet B.5 Data Attribution: susceptibilities (Baker et al. 2026), the tempered posterior, Definition 3.1 (Bayesian influence function), Exercise 3.1 (the BIF is a covariance, with collapsed solution), a statistical-physics remark on fluctuation-response, localization with strength gamma, practical computation by SGLD, and Example 3.2 (Bayesian linear regression). Keep Cov(L_i, phi) and the sign convention. Let the student attempt each exercise before revealing or paraphrasing a solution."
 source_url: https://iliad-intensive.org/learning/data-attribution/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 authors:
   - Louis Jaburi
 upstream_key: "data-attribution#3-bayesian-influence-functions"
@@ -59,6 +59,7 @@ $$
 When $$X$$ and $$Y$$ are functions of the random parameter $$w\sim p$$, we write $$\mathrm{Cov}_{w\sim p}(X(w),Y(w))$$ to indicate that the expectation is taken over the posterior $$p$$. If $$\phi$$ is vector-valued ($$\phi:W\to{\mathbb{R}}^{d}$$), the covariance $$\mathrm{Cov}(X,\phi)$$ is the vector whose $$j$$-th entry is $$\mathrm{Cov}(X,\phi_{j})$$.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 3.1 (The BIF is a covariance).** Let $$p_{\beta}(w\mid\mathcal{D})$$ be the tempered posterior of Equation 8 and write $$p = p_{\mathbf{1}}$$ for the unperturbed posterior. By differentiating $${\mathbb{E}}_{p_\beta}[\phi(w)] = \int \phi(w)\,p_{\beta}(w\mid\mathcal{D})\,dw$$ with respect to $$\beta_{i}$$, show that
 
 $$
@@ -66,6 +67,7 @@ $$
 $$
 
 *Hint:* Write $$p_{\beta} \propto e^{-\sum_j \beta_j L(w,z_j)}\varphi(w)$$ and differentiate the ratio $$\int \phi\, p_{\beta}\,dw \,/\, \int p_{\beta}\,dw$$ using the quotient rule. The key identity is $$\partial_{\beta_i}\log Z(\beta) = -{\mathbb{E}}_{p_\beta}[L(w,z_{i})]$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

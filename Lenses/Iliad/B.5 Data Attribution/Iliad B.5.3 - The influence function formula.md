@@ -4,7 +4,7 @@ title: "B.5.3 The influence function formula"
 tldr: "Introduces influence functions from robust statistics, defines the parameter influence with the inverse Hessian, relates it to leave-one-out, and has Exercise 2.1 deriving the formula with the implicit function theorem."
 summary_for_tutor: "Start of Section 2 of Iliad worksheet B.5 Data Attribution: Example 2.1 (influence on the mean), Definition 2.2 (influence function, inverse Hessian times gradient, at the minimum w*), the link to leave-one-out through beta = 1 minus e_i, and Exercise 2.1 (a)-(c) deriving the formula via the implicit function theorem and chain rule, with a collapsed solution. Keep the notation w*(beta), H, I(z_i, phi). Let the student attempt each exercise before revealing or paraphrasing a solution."
 source_url: https://iliad-intensive.org/learning/data-attribution/
-upstream_commit: 'bc031bbf73bb87bf1e81b2fdb8f20f053bd11da1'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 authors:
   - Louis Jaburi
 upstream_key: "data-attribution#2-influence-functions"
@@ -85,6 +85,7 @@ $$
 i.e. the parameter influence is, to first order, the change in $$w^{*}$$ that would result from removing $$z_{i}$$ from the training set entirely.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 2.1 (Derivation of the influence function).** Let $$w^{*}(\beta) = \operatorname*{arg\,min}_{w\in W}\,L(w;\beta)$$ as above and assume the Hessian $$H = \nabla_{w}^{2} L(w^{*})$$ is invertible. Recall that the *implicit function theorem* states: if $$F:W\times B\to\mathbb{R}^{\dim W}$$ is $$C^{1}$$, $$F(w^{*},\mathbf{1})=0$$, and the Jacobian $$\partial F/\partial w$$ at $$(w^{*},\mathbf{1})$$ is invertible, then there is a unique $$C^{1}$$ map $$\beta\mapsto w^{*}(\beta)$$ on a neighborhood of $$\mathbf{1}$$ with $$F(w^{*}(\beta),\beta)\equiv 0$$, whose derivative is obtained by implicit differentiation of $$F$$.
 
 **(a)** Apply the implicit function theorem to $$F(w,\beta) := \nabla_{w} L(w;\beta)$$ to conclude that $$\beta\mapsto w^{*}(\beta)$$ is well-defined and $$C^{1}$$ near $$\mathbf{1}$$. Which hypothesis of the theorem uses the invertibility of $$H$$? Where do we use that $$w^{*}$$ is the unique global minimum (rather than merely a critical point)?
@@ -96,6 +97,7 @@ $$
 $$
 
 **(c)** Use the chain rule to obtain the formula for $$\mathcal{I}(z_{i},\phi)$$ in Definition 2.2. Make sure to keep track of the evaluation at $$\beta = \mathbf{1}$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">

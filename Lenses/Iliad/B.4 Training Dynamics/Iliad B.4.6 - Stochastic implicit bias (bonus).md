@@ -6,7 +6,7 @@ summary_for_tutor: "This is Section 8 'Stochastic implicit bias (bonus)' of work
 authors:
   - Guillaume Corlouer (Stormglass)
 source_url: https://iliad-intensive.org/learning/training-dynamics/
-upstream_commit: 'd5fec17706ceed1fa028ca949b97b92dcc2f5f7e'
+upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
 upstream_key: "training-dynamics#8-stochastic-implicit-bias-bonus"
 upstream_fingerprint: "yy2i1blvoAeq/665/1/05Ex0DcB0Hbo0NRJ0RWa0X6N0f2I15D716vo18Dj1A151FJw1IhF1Pfu1h1x1j7J21BR21gG24ZH27Zj2axA2k2O2q6J2qf72r5G2zgE35IJ3MKJ3MuO3gwK3ouZ4YKz"
 synced_from:
@@ -27,6 +27,7 @@ $$
 where $$\Sigma(\theta)$$ is the covariance of the stochastic gradient noise and $$\eta$$ is the learning rate.
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.1 (Boltzmann equilibrium).** The probability density $$p(\theta, t)$$ of the parameters evolves according to the Fokker–Planck equation:
 
 $$
@@ -40,6 +41,7 @@ p^{*}(\theta) \propto \exp\left(-\frac{2}{\eta \sigma^{2}}\mathcal{L}(\theta)\ri
 $$
 
 *Hint*: Setting $$\mathbf{j}= 0$$ with $$\Sigma = \sigma^{2} I$$ gives $$\nabla \mathcal{L}\, p + \frac{\eta\sigma^{2}}{2}\nabla p = 0$$. This is a first-order ODE for $$p$$ in terms of $$\mathcal{L}$$. Try the ansatz $$p \propto e^{-\beta \mathcal{L}}$$ and solve for $$\beta$$.
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -77,12 +79,14 @@ This is the Boltzmann distribution with inverse temperature $$\beta = 2/(\eta\si
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.2 (Temperature and flatness).** The ratio $$\frac{2}{\eta \sigma^{2}}$$ plays the role of an inverse temperature $$\beta$$. Interpret what happens to the equilibrium distribution when:
 
 - $$\eta$$ is very small (low temperature)
 - $$\eta$$ is very large (high temperature)
 
 Which regime favors flatter minima, and why might this be beneficial for generalization?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
@@ -98,7 +102,9 @@ The effective temperature is $$T = \eta\sigma^{2}/2$$.
 </callout>
 
 <callout title="Exercise" tone="amber">
+
 **Exercise 8.3 (Anisotropic noise).** In practice, SGD noise is **not** isotropic: $$\Sigma(\theta)$$ depends on both the loss landscape and the data. Without solving anything, explain qualitatively why anisotropic noise can introduce an implicit bias that goes beyond what the loss function $$\mathcal{L}$$ alone would select. Specifically, why might SGD preferentially escape sharp directions of the loss while remaining stable along flat directions?
+
 </callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
