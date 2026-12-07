@@ -140,7 +140,7 @@ Your facilitator isn't in every room, so:
 ### Between rooms
 
 - **What happens between rooms?** Everyone comes back to the main room for five minutes. Your facilitator asks who wants to share what their group landed on, and waits. A sentence or two is plenty.
-- **Do I have to share?** No. Nobody is made to speak, and a silent pause is a normal outcome. If your navigator invites you by name and you would rather not, “pass” is a complete answer.
+- **Do I have to share?** No. Nobody is made to speak, and a silent pause is a normal outcome. If your facilitator invites you by name and you would rather not, “pass” is a complete answer.
 - **I cannot remember what we decided.** Read the last line your scribe wrote in your room’s table.
 
 ### The reading and the questions
@@ -156,7 +156,7 @@ Your facilitator isn't in every room, so:
 ### After we wrap
 
 - **What happens at 1:30?** We close on time. The meeting then stays open; hang around and keep talking if you'd like, no pressure.
-- **{{KEEP ONLY IF this course uses accountability buddies, otherwise delete this bullet. How do accountability buddies work?** Buddy groups are formed in the first meeting as trios or pairs. For the rest of the course, you check in with each other before each meeting. Swap whatever the last room asked you to take away: a plan, a next step, or simply what changed your mind. If your accountability buddies are no longer taking the course, ask your navigator to place you with a new group.}}
+- **{{KEEP ONLY IF this course uses accountability buddies, otherwise delete this bullet. How do accountability buddies work?** Buddy groups are formed in the first meeting as trios or pairs. For the rest of the course, you check in with each other before each meeting. Swap whatever the last room asked you to take away: a plan, a next step, or simply what changed your mind. If your accountability buddies are no longer taking the course, ask your facilitator to place you with a new group.}}
 
 # Tab: Navigator Run-Sheet
 
