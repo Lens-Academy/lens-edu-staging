@@ -52,7 +52,7 @@ Working on control leans on a few bets. Three of them:
 2\. One person defends it as well as they can. The others attack it. Does it hold?
 3\. If you still have time, do the same with the other bets. Which of them hold up under scrutiny?
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | The bet you trust least + whether it held + what would change your mind |
