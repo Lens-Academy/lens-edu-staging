@@ -55,7 +55,7 @@ Goal factoring takes one action apart into the goals it serves, then looks for a
 3. Button test: "Would you press a button that gave you all of these without doing the thing?" Hesitation points to a missing goal. Add it.
 4. Brainstorm wild alternatives one goal at a time, then combine them into one plan. Keeping the original action is a valid result.
 
-If a question is unclear, ask your navigator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | The action + the goal that surprised you + the plan |
