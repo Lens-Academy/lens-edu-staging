@@ -25,11 +25,11 @@ to:: "followed by [an international agreement](https://ai-2040.com/)."
 
 #### Article
 from:: "#### Paul Christiano Sees Takeover Risk Within a Year"
-to:: "(now called CAISSI)"
+to:: {--{"author":"Lens EA's AI","timestamp":1796747042919}@@"(now called CAISSI)"
 
 #### Article
 from:: "This, as Janus notices, is a strange use of the word"
-to:: "Whoops. Face plant. Also death."
+to:: --}"Whoops. Face plant. Also death."
 
 #### Article
 from:: "#### Dwarkesh Patel Now Expects Superintelligence by 2030"
