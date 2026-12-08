@@ -57,7 +57,7 @@ How well could you judge a claim that AI is starting to speed up AI research?
 - [[Current AI capabilities]]
 
 ## Lenses
-AI companies now use AI to help build the next AI, speeding up progress. Start with METR's independent assessment at Anthropic. After weeks with Anthropic's internal data, METR estimates that capability progress is about twice as fast as in 2024–25, and puts about 80% of that down to AI, mostly as assistance rather than autonomous work. Read the Executive summary and Key findings.
+AI companies now use AI to help build the next AI, speeding up progress. Start with METR's independent assessment at Anthropic. After weeks with Anthropic's internal data, METR estimates that capability progress is about twice as fast as in 2024–25, and puts about 80% of that down to AI, {++{"author":"Steven","timestamp":1796692351370}@@with AI ++}mostly as assistance rather than autonomous work. Read the Executive summary and Key findings.
 
 - [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|METR's independent assessment of AI R&D acceleration at Anthropic]]
 
