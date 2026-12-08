@@ -75,7 +75,7 @@ The most influential of these stories is AI 2027. Unless you can already summari
 
 - Optional: [[../Lenses/aiincontext-were-not-ready-for-superintelligence|We're Not Ready for Superintelligence]]
 
-AI 2027 has its critics. In the next lens, Zvi Mowshowitz rounds up the reactions: doubts about what scenarios are good for, the worry that the race story could become self-fulfilling, objections about bottlenecks that may appear,and the authors' replies. Read it if AI 2027's critics are new to you: the sections from "Having a Concrete Scenario is Helpful" through "Philip Tetlock Calibrates His Skepticism", plus "Timothy Lee Remains Skeptical".
+AI 2027 has its critics. In the next lens, Zvi Mowshowitz rounds up the reactions: doubts about what scenarios are good for, the worry that the race story could become self-fulfilling, objections about bottlenecks that may appear, and the authors' replies. Read it if AI 2027's critics are new to you: the sections from "Having a Concrete Scenario is Helpful" through "Philip Tetlock Calibrates His Skepticism", plus "Timothy Lee Remains Skeptical".
 
 - Optional: [[../Lenses/zvi-ai-2027-responses|AI 2027: Responses (LessWrong)]]
 
