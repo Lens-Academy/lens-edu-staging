@@ -50,3 +50,7 @@ slug:: m6-5-exercises
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - Engage with AI safety discussions]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M6 - Writing sample week 6]]
+optional:: true

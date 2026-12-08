@@ -58,3 +58,7 @@ slug:: m4-5-exercises
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Engage with AI safety discussions]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - Writing sample week 4]]
+optional:: true
