@@ -55,7 +55,7 @@ Many forecasters now think AGI is plausible by 2030. Start by reading Benjamin T
 
 - [[../Lenses/todd-the-case-for-agi-by-2030|The case for AGI by 2030 (80,000 Hours)]]
 
-Part of the case for short timelines is that AI is starting to speed up AI research. In the next lens, METR estimates that Anthropic's models are improving about twice as fast as in 2024–25, and mostly attributes that to AI. If you haven't read it yet, read the Executive summary and Key findings.
+Part of the case for short timelines is that AI is starting to speed up AI research. In the next lens, METR estimates that Anthropic's models are improving about twice as fast as in 2024–25, and mostly attributes that to AI. Read the Executive summary and Key findings.
 
 - Optional: [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|Independent assessment of AI R&D acceleration at Anthropic (METR)]]
 
