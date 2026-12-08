@@ -116,27 +116,27 @@ optional:: true
 
 #### Text
 content::
-After your fourth conversation, look back at your expectations. Compare what you expected at the beginning with what you learned from the conversations.
+*After your fourth conversation, look back at your expectations. Compare what you expected at the beginning with what you learned from the conversations.*
 
-Use the following questions as prompts. If you do not have an answer to a particular question, feel free to skip it.
+*Use the following questions as prompts. If you do not have an answer to a particular question, feel free to skip it.*
 
 **What patterns did you notice?**
 
-- Did you tend to choose similar ideas or audiences, or did these vary?
-- Were there parts of AI safety that you found easier or harder to explain?
-- Did the other people’s questions or reactions reveal any recurring gaps or misunderstandings?
+- *Did you tend to choose similar ideas or audiences, or did these vary?*
+- *Were there parts of AI safety that you found easier or harder to explain?*
+- *Did the other people’s questions or reactions reveal any recurring gaps or misunderstandings?*
 
 **What changed for you?**
 
-- Did your approach to explaining ideas change over the four conversations? If so, how?
-- Did you learn anything new about your own understanding of AI safety?
-- Which conversation or moment taught you the most, and why?
+- *Did your approach to explaining ideas change over the four conversations? If so, how?*
+- *Did you learn anything new about your own understanding of AI safety?*
+- *Which conversation or moment taught you the most, and why?*
 
 **What will you take forward?**
 
-- Is there an approach or habit from this exercise that you want to keep using?
-- What would you like to practise next?
-- How, if at all, have your expectations from the first week changed?
+- *Is there an approach or habit from this exercise that you want to keep using?*
+- *What would you like to practise next?*
+- *How, if at all, have your expectations from the first week changed?*
 
 *You do not need to show that you improved in a particular way. Focus on what you noticed, what you learned, and what you want to carry into future conversations.*
 
