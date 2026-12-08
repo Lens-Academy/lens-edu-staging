@@ -55,7 +55,7 @@ How well could you lay out the case that AGI could arrive within a few years, an
 
 - [[../Lenses/todd-the-case-for-agi-by-2030|The case for AGI by 2030 (80,000 Hours)]]
 
-Part of that case is {~~{"author":"Steven","timestamp":1796691093140}@@AI speeding~>that AI is starting to s~~} up AI research. In the next lens, METR estimates that Anthropic's models are improving about twice as fast as in 2024–25, and puts most of that down to AI. If you haven't read it yet, read the Executive summary and Key findings.
+Part of th{~~{"author":"Steven","timestamp":1796691104704}@@at case~>e case ~~} is {~~{"author":"Steven","timestamp":1796691093140}@@AI speeding~>that AI is starting to speed~~} up AI research. In the next lens, METR estimates that Anthropic's models are improving about twice as fast as in 2024–25, and puts most of that down to AI. If you haven't read it yet, read the Executive summary and Key findings.
 
 - Optional: [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|Independent assessment of AI R&D acceleration at Anthropic (METR)]]
 
