@@ -56,7 +56,7 @@ Could you explain why some people expect AI to improve very fast once it can do 
 ## Helpful first
 
 ## Lenses
-Some people expect AI to improve itself very fast once it can do AI research. Several words for this get mixed up: the singularity, intelligence explosion, hard takeoff and FOOM. Start with the next lens: short definitions that keep them apart, and explain why an intelligence explosion need not be sudden.
+Some people expect AI to improve itself very fast once it can do AI research. Several words for this get mixed up: the singularity, intelligence explosion, hard takeoff and FOOM. Start with the next lens: short definitions that keep them apart{--{"author":"Steven","timestamp":1796689522139}@@, and explain why an intelligence explosion need not be sudden--}.
 
 - [[../Lenses/What are the differences between a singularity, an intelligence explosion, and a hard takeoff|Singularity, Intelligence Explosion, Hard Takeoff]]
 
