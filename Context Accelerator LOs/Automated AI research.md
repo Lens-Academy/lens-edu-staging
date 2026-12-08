@@ -59,7 +59,7 @@ How well could you judge a claim that AI is starting to speed up AI research?
 ## Lenses
 AI companies now use AI to help build the next AI. If AI did most of the research itself, progress could speed itself up. Start with the next lens: METR's independent assessment at Anthropic. After weeks with Anthropic's internal data, METR estimates that capability progress is about twice as fast as in 2024–25, and puts about 80% of that down to AI, mostly as assistance rather than autonomous work. Read the Executive summary and Key findings.
 
-- [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|METR's independent assessment of AI R&D acceleration at Anthropic (METR)]]
+- [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|METR's independent assessment of AI R&D acceleration at Anthropic{--{"author":"Steven","timestamp":1796689667983}@@ (METR)--}]]
 
 Could this speed-up feed on itself? In the next lens, Forethought argues that AI doing AI research could speed itself up on existing chips alone. It also names the two main brakes: limited compute for experiments and the months each training run takes. If this feedback-loop argument, or why it might fizzle out, is new to you, read the Summary.
 
