@@ -69,7 +69,7 @@ Since 2023, researchers and public figures have signed several open letters abou
 
 - [[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety|What open letters have been written about AI safety? (AISafety.info)]]
 
-An open letter tells you who agreed to sign it. A survey asks researchers directly. The next lens is the 2023 AI Impacts survey of researchers from six top AI venues, in the authors' own words. It shows how the questions were asked, and why the answers need care: wording changes them, AI researchers aren't trained forecasters, and only 15% replied. Read sections 2 and 5, and keep in mind that the survey was run in 2023.
+An open letter tells you who agreed to sign it. A survey asks researchers directly. The next lens is the 2023 AI Impacts survey of researchers from six top AI venues, in the authors' own words. It describes how the questions were asked, and why the answers need care: wording changes them, AI researchers aren't trained forecasters, and only 15% replied. Read sections 2 and 5, and keep in mind that the survey was run in 2023.
 
 - [[../Lenses/grace-thousands-of-ai-authors-on-the-future-of-ai|Thousands of AI Authors on the Future of AI]]
 
