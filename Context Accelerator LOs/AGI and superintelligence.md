@@ -62,7 +62,7 @@ If you're interested in more detail, also read this article from the AI Safety A
 
 - Optional: [[../Lenses/AI Safety Atlas - Capabilities - Defining and Measuring AGI|Defining and Measuring AGI]]
 
-The lenses below give some more examples of the very different ways in which these terms are used in practice. So when someone says AGI or superintelligence is near or far, first ask what exactly they mean. which sense of the term they use.
+The lenses below give some more examples of the very different ways in which these terms are used in practice. So when someone says AGI or superintelligence is near or far, first ask what exactly they mean.
 
 - Going further: [[../Lenses/orders-inaugurating-the-era-of-super-intelligence|Executive Order 14434: Inaugurating the Era of Super Intelligence (White House)]]: Section 3 gives "Super Intelligence" the existing legal meaning of "artificial intelligence", so the order renames AI rather than describing intelligence far above the human level.
 - Going further: [[../Lenses/willison-tracking-the-history-of-the-now-deceased-openai-microsoft-agi-clause|Tracking the history of the now-deceased OpenAI Microsoft AGI clause (Simon Willison)]]: how the Microsoft–OpenAI deal defined AGI by contract, based on a profit threshold and then an expert panel, until a later agreement made the clause moot.
