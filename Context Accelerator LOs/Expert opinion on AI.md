@@ -77,7 +77,7 @@ In a 2022 tournament, superforecasters and domain experts exchanged written argu
 
 - Optional: [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]
 
-So letters, surveys and forecasts each tell you a different part of what experts think, and the{++{"author":"Steven","timestamp":1796702266357}@@se sources++}{--{"author":"Steven","timestamp":1796702266064}@@y--} don't all agree. The further sources below talk about some more expert statements and what they mean. 
+So letters, surveys and forecasts each tell you a different part of what experts think, and these sources don't all agree. The further sources below talk about some more expert statements and what they mean. 
 
 - Going further: [[../Lenses/heide-international-dialogues-on-ai-safety|International Dialogues on AI Safety (IDAIS)]]: the official summary of each dialogue between leading Western and Chinese scientists since 2023, from the Beijing "red lines" to the 2026 London statement, with links to the full statements.
 - Going further: [[../Lenses/international-ai-safety-report-2026-report-executive-summary|International AI Safety Report 2026: Executive Summary]]: the three-page summary of the government-backed expert assessment chaired by Yoshua Bengio, with its uncertainty about the pace of progress and its "evidence dilemma" for policymakers.
