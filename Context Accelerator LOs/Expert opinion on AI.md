@@ -73,7 +73,7 @@ A letter shows who agreed to sign it. A survey asks researchers directly. The ne
 
 - [[../Lenses/grace-thousands-of-ai-authors-on-the-future-of-ai|Thousands of AI Authors on the Future of AI]]
 
-In a 2022 tournament, superforecasters and domain experts exchanged written arguments about AI risk and still stayed far apart. In the next lens, Scott Alexander describes the tournament and the possible reasons for the gap. It was written before ChatGPT. Read it if the Existential Risk Persuasion Tournament is new to you.
+In a 2022 tournament, superforecasters and domain experts exchanged written arguments about AI risk and still stayed far apart. In the next lens, Scott Alexander describes the tournament and the possible reasons for the gap. {~~{"author":"Steven","timestamp":1796689374137}@@It was written~>The tournament was held~~} before ChatGPT. Read it if the Existential Risk Persuasion Tournament is new to you.
 
 - Optional: [[../Lenses/alexander-the-extinction-tournament|The Extinction Tournament (Astral Codex Ten)]]
 
