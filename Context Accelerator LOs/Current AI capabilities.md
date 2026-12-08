@@ -69,7 +69,7 @@ Wiblin talked mostly about what the labs' models do. In the next lens, Ethan Mol
 
 - Optional: [[../Lenses/mollick-an-opinionated-guide-to-which-ai-to-use-to-do-stuff|An opinionated guide to which AI to use to do stuff (One Useful Thing)]]
 
-AI has also produced new mathematics. The next lens, from Quanta Magazine, talks about how number theorists received an AI-produced proof of a weaker form of the Riemann hypothesis. One version of the proof was checked in Lean. Read it if you doubt that AI can prove new mathematical results.
+AI has also produced new mathematics. The next lens, from Quanta Magazine, talks about how number theorists received an AI-produced proof of a weaker form of the Riemann hypothesis. One version of the proof was checked in Lean{++{"author":"Steven","timestamp":1796695294315}@@, an automated proof assistant++}. Read it if you doubt that AI can prove new mathematical results.
 
 - Optional: [[../Lenses/kakaes-ai-proved-the-quasi-riemann-hypothesis-what-happens-now|AI Proved the Quasi-Riemann Hypothesis. What Happens Now? (Quanta Magazine)]]
 
