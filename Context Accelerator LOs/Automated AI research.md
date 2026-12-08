@@ -61,7 +61,7 @@ AI companies now use AI to help build the next AI, speeding up progress. Start w
 
 - [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|METR's independent assessment of AI R&D acceleration at Anthropic]]
 
-Could this speed-up feed on itself? In the next lens, Forethought argues that AI doing AI research could speed itself up on existing chips alone. It also names {~~{"author":"Steven","timestamp":1796692596846}@@the two main brakes~>two limiting factors~~}: {--{"author":"Steven","timestamp":1796692605752}@@limited --}compute for experiments and the months each training run takes. If this feedback-loop argument, or why it might fizzle out, is new to you, read the Summary.
+Could this speed-up feed on itself? In the next lens, Forethought argues that AI doing AI research could speed itself up on existing chips alone. It also names two limiting factors: {--{"author":"Steven","timestamp":1796692605752}@@limited --}compute for experiments and the months each training run takes. If this feedback-loop argument, or why it might fizzle out, is new to you, read the Summary.
 
 - Optional: [[../Lenses/forethought-will-ai-rd-automation-cause-a-software-intelligence-explosion|Will AI R&D Automation Cause a Software Intelligence Explosion?]]
 
