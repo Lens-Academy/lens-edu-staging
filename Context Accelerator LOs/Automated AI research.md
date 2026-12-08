@@ -65,7 +65,7 @@ Could this speed-up feed on itself? In the next lens, Forethought argues that AI
 
 - Optional: [[../Lenses/forethought-will-ai-rd-automation-cause-a-software-intelligence-explosion|Will AI R&D Automation Cause a Software Intelligence Explosion?]]
 
-METR called staff reports of uplift very loose evidence. In the next lens, Anthropic gives its own account: Claude writes over 80% of merged code, and staff report about 4x more output, which the authors think overstates the real gain. If you're unsure what figures like the share of code written by AI can show, read the section "Evidence from within Anthropic".
+{--{"author":"Steven","timestamp":1796692712783}@@METR called staff reports of uplift very loose evidence. --}In the next lens, Anthropic gives its own account: Claude writes over 80% of merged code, and staff report about 4x more output, which the authors think overstates the real gain. If you're unsure what figures like the share of code written by AI can show, read the section "Evidence from within Anthropic".
 
 - Optional: [[../Lenses/anthropic-when-ai-builds-itself|When AI builds itself (Anthropic)]]
 
