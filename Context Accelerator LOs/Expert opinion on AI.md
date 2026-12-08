@@ -65,7 +65,7 @@ If someone said "most AI experts think AI could cause human extinction", how wel
 - [[AGI and superintelligence]]
 
 ## Lenses
-Since 2023, researchers and public figures have signed several open letters about AI risk. Start with {~~{"author":"Steven","timestamp":1796701105169}@@the next lens~>this AISafety.info article, which explains~~}: what the 2023 pause letter, the 2023 Statement on AI Risk and the 2025 Statement on Superintelligence each called for, and who signed each one.
+Since 2023, researchers and public figures have signed several open letters about AI risk. Start with this AISafety.info article, which lists what the 2023 pause letter, the 2023 Statement on AI Risk and the 2025 Statement on Superintelligence each called for, and who signed each one.
 
 - [[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety|What open letters have been written about AI safety? (AISafety.info)]]
 
