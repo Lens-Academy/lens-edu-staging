@@ -61,7 +61,7 @@ How up to date is your picture of what the most capable AI systems can do?
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
 ## Lenses
-This outcome is about what AI can do now. Start with the next lens: an episode of the 80,000 Hours video podcast in which Rob Wiblin goes through the evidence of 2026, from coding agents that work alone for many hours to where agents still struggle to run a business. Watch from 1:17 to 23:02. It was recorded in July 2026, so some of its figures are already out of date.
+{~~{"author":"Steven","timestamp":1796694926040}@@This outcome is about what AI can do now. ~>To get a sens~~}Start with the next lens: an episode of the 80,000 Hours video podcast in which Rob Wiblin goes through the evidence of 2026, from coding agents that work alone for many hours to where agents still struggle to run a business. Watch from 1:17 to 23:02. It was recorded in July 2026, so some of its figures are already out of date.
 
 - [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours)]]
 
