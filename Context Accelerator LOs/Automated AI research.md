@@ -69,7 +69,7 @@ In the next lens, Anthropic gives its own account: Claude writes over 80% of mer
 
 - Optional: [[../Lenses/anthropic-when-ai-builds-itself|When AI builds itself (Anthropic)]]
 
-So AI already speeds up AI research, but how much, and whether the speed-up will feed on itself, is still open.{++{"author":"Steven","timestamp":1796692854375}@@ If you're interested in diving ++}
+So AI already speeds up AI research, but how much, and whether the speed-up will feed on itself, is still open.{++{"author":"Steven","timestamp":1796692854375}@@ If you're interested in diving deeper into the arguments around this, ++}
 
 - Going further: [[../Lenses/AIF - The Case for Multi-Decade AI Timelines|The Case for Multi-Decade AI Timelines]]: the skeptic's side, from Epoch's Ege Erdil: why compute and data bottlenecks would make a software-only feedback loop fizzle. Read the section "A software singularity is unlikely".
 - Going further: [[../Lenses/metr-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity|Measuring the impact of early-2025 AI on experienced open-source developer productivity (METR)]]: experienced developers took 19% longer with AI tools while believing AI had sped them up by about 20%. Newer tools have overtaken these results, but the gap between felt and measured speed-up still matters.
