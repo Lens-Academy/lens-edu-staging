@@ -47,7 +47,7 @@ How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,0
 - [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
 
 ## Lenses
-Compute is the calculations that AI runs on. Start with Lennart Heim's article on {--{"author":"Steven","timestamp":1796693492399}@@what --}compute{--{"author":"Steven","timestamp":1796693495369}@@ is--}, the chips that supply it, and how it drives AI progress together with data and algorithms. He separates compute, a total quantity of operations, from computational power, a rate per time unit. Start with the next lens: Heim's article on what compute is, the chips that supply it, and how it drives AI progress together with data and algorithms. Read sections 1 and 2.1, and skip the trend figures.
+Compute is the calculations that AI runs on. Start with Lennart Heim's article on {--{"author":"Steven","timestamp":1796693492399}@@what --}compute{--{"author":"Steven","timestamp":1796693495369}@@ is--}, the chips that supply it, and how it drives AI progress together with data and algorithms. He separates compute, {++{"author":"Steven","timestamp":1796693508240}@@as ++}a total quantity of operations, from computational power, a rate per time unit. Start with the next lens: Heim's article on what compute is, the chips that supply it, and how it drives AI progress together with data and algorithms. Read sections 1 and 2.1, and skip the trend figures.
 
 - [[../Lenses/lennart-what-is-compute-transformative-ai-and-compute-14|What Is Compute? (LessWrong)]]
 
