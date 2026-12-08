@@ -51,11 +51,11 @@ How well could you lay out the case that AGI could arrive within a few years, an
 - [[Automated AI research]]
 
 ## Lenses
-{++{"author":"Steven","timestamp":1796690610813}@@Many forecasters now think AGI is plausible by 2030. Start by reading Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II (on benchmark and time-horizon trends, and AI speeding up AI research), section III (the "Bottlenecks around 2030" part, on why you'd single out the next few years), and section I if you're not sure what has driven recent AI progress.++}{--{"author":"Steven","timestamp":1796691032728}@@Some forecasters think AGI is plausible by 2030. Start with the next lens: Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II, which extrapolates benchmark and time-horizon trends and AI speeding up AI research, and "Bottlenecks around 2030" in section III, on why the next few years are pivotal. If you're not sure what has driven recent AI progress, read section I too.--}
+Many forecasters now think AGI is plausible by 2030. Start by reading Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II (on benchmark and time-horizon trends, and AI speeding up AI research), section III (the "Bottlenecks around 2030" part, on why you'd single out the next few years), and section I if you're not sure what has driven recent AI progress.
 
 - [[../Lenses/todd-the-case-for-agi-by-2030|The case for AGI by 2030 (80,000 Hours)]]
 
-Part of th{~~{"author":"Steven","timestamp":1796691104704}@@at case~>e case for short timelines~~} is {~~{"author":"Steven","timestamp":1796691093140}@@AI speeding~>that AI is starting to speed~~} up AI research. In the next lens, METR estimates that Anthropic's models are improving about twice as fast as in 2024–25, and puts most of that down to AI. If you haven't read it yet, read the Executive summary and Key findings.
+Part of the case for short timelines is {~~{"author":"Steven","timestamp":1796691093140}@@AI speeding~>that AI is starting to speed~~} up AI research. In the next lens, METR estimates that Anthropic's models are improving about twice as fast as in 2024–25, and puts most of that down to AI. If you haven't read it yet, read the Executive summary and Key findings.
 
 - Optional: [[../Lenses/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026|Independent assessment of AI R&D acceleration at Anthropic (METR)]]
 
