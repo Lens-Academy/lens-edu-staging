@@ -73,7 +73,7 @@ The video in the next lens makes the same point with a more specific case: an un
 
 - Optional: [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]
 
-So an existential catastrophe is about the whole future: extinction counts, and so do a world in ruins and a world in chains.
+So an existential catastrophe is about the whole future: extinction counts, and so do a world in ruins and a world in chains.{++{"author":"Steven","timestamp":1796701035105}@@ What follows is one further optiexercise.++}
 
 - Going further: [[../Lenses/ai-risk-scope-severity|AI risk scope and severity exercise]]: an interactive exercise. Place 15 AI concerns, from job loss and privacy to takeover and value lock-in, on Bostrom's grid, and see which land in the existential zone.
 
