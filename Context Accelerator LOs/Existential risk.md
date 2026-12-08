@@ -69,7 +69,7 @@ An existential catastrophe can also leave people alive, as in an unrecoverable c
 
 - Optional: [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|Existential Risk and the Future of Humanity (Toby Ord, EA Global talk)]]
 
-The video in the next lens makes the same point with a more specific case: an unrecoverable dystopia that people survive, and describes how AI surveillance and censorship could make one possible.
+The video in the next lens makes the same point with a more specific case: an unrecoverable dystopia that people survive. It describes how AI surveillance and censorship could make one possible.
 
 - Optional: [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever?]]
 
