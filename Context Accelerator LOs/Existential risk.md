@@ -65,7 +65,7 @@ In the next lens, AISafety.info applies the idea to AI. It explains why an AI ta
 
 - [[../Lenses/aisafety-9-defeat-may-be-irreversibly-catastrophic|Defeat may be irreversibly catastrophic (AISafety.info)]]
 
-An existential catastrophe can also leave people alive, as in an unrecoverable collapse or a permanent dictatorship. In the next lens, Toby Ord calls these a "world in ruins" and a "world in chains". He also gives five reasons {~~{"author":"Steven","timestamp":1796700899971}@@such a~>why an existential~~} catastrophe would be uniquely bad, and argues that human-made risks far outweigh natural ones. If this idea is new to you, watch his talk or watch the video after it instead.
+An existential catastrophe can also leave people alive, as in an unrecoverable collapse or a permanent dictatorship. In the next lens, Toby Ord calls these a "world in ruins" and a "world in chains". He also gives five reasons why an existential catastrophe would be uniquely bad, and argues that human-made risks far outweigh natural ones. If these ideas are new to you, watch his talk or watch the video after it instead.
 
 - Optional: [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|Existential Risk and the Future of Humanity (Toby Ord, EA Global talk)]]
 
