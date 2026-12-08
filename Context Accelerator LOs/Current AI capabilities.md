@@ -77,7 +77,7 @@ The models available to outsiders lag behind the best models used inside the lab
 
 - Optional: [[../Lenses/nardo-model-access-for-third-parties-its-a-big-deal|Model access for third-parties: it's a big deal! (LessWrong)]]
 
-So {++{"author":"Steven","timestamp":1796695862593}@@going by ++}the products you can try yourself{++{"author":"Steven","timestamp":1796695875101}@@, you might underestimate++}{--{"author":"Steven","timestamp":1796695872468}@@ show less than--} {++{"author":"Steven","timestamp":1796695885902}@@what ++}the labs' best models can do.
+So going by the products you can try yourself, you might underestimate what the labs' best models can do.
 
 - Going further: [[../Lenses/anthropic-when-ai-builds-itself|When AI builds itself (Anthropic)]]: Anthropic's own evidence on how much of its work Claude does, from writing over 80% of merged code to running experiments for many hours. Read "Evidence from the outside world" and "Evidence from within Anthropic".
 - Going further: [[../Lenses/AIF - Massive Easy-to-Verify SWE Tasks|Massive Easy-to-Verify SWE Tasks]]: Ryan Greenblatt on why AIs can build software that would take people months when success is cheap to check with tests, and why that doesn't carry over to every task. Read the first two sections.
