@@ -51,7 +51,7 @@ Compute is the calculations that AI runs on. Start with Lennart Heim's article o
 
 - [[../Lenses/lennart-what-is-compute-transformative-ai-and-compute-14|What Is Compute? (LessWrong)]]
 
-Compute is counted in FLOP, an amount of work, and computing power in FLOP/s, a speed. The two names are easy to confuse. The next lens is a short explainer of the difference, and of what figures like 10²⁴ and 10²⁶ mean. Read it if you're unsure how FLOP differs from FLOP/s. The US threshold of 10²⁶ that it mentions has since been revoked.
+Compute is counted in FLOP, an amount of work, and comput{--{"author":"Steven","timestamp":1796693558661}@@ing--} power in FLOP/s, a speed. The two names are easy to confuse. The next lens is a short explainer of the difference, and of what figures like 10²⁴ and 10²⁶ mean. Read it if you're unsure how FLOP differs from FLOP/s. The US threshold of 10²⁶ that it mentions has since been revoked.
 
 - Optional: [[../Lenses/user-ai-essentials-what-is-compute-and-how-is-it-measured|AI Essentials: What Is Compute and How Is It Measured? (Engine)]]
 
