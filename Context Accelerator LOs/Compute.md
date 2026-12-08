@@ -59,7 +59,7 @@ AI runs on GPUs and other specialized chips rather than on ordinary processors. 
 
 - Optional: [[../Lenses/khan-ai-chips-what-they-are-and-why-they-matter|AI Chips: What They Are and Why They Matter (CSET)]]
 
-So compute is an amount of work, done by specialized chips. Together with data and algorithms, it drives AI progress.{++{"author":"Steven","timestamp":1796694506533}@@ The remaining lens expands on how ++}
+So compute is an amount of work, done by specialized chips. Together with data and algorithms, it drives AI progress. The remaining lens expands on how data centers for frontier AI work.
 
 - Going further: [[../Lenses/cottier-topic-overview-ai-data-centers|What You Need to Know About AI Data Centers (Epoch AI)]]: what a frontier AI data center is, why power is the key number, and why racks of tightly networked chips need liquid cooling. Its site and gigawatt figures are as of late 2025.
 
