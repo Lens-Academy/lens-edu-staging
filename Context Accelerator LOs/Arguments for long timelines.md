@@ -6,7 +6,7 @@ courses:
 ---
 Understand why some people think AGI is still many years away, in contrast with the few years now predicted by many forecasters. They point to abilities that current AI still lacks, to limits on training data and computing power, and to the slow spread of new technology through the economy. Understand these arguments and the replies from advocates of short timelines.
 
-Timeline uncertainty is a major part of the AI safety conversation. If timelines are long, that changes which strategies we can expect to pay off. {~~{"author":"Steven","timestamp":1796751412676}@@It would make longer-term plans relatively more valuable compared to their value in the short-timelines future~>Plans that take time to pay off ~~}. Whether timelines are short or long, understanding the arguments lets you follow conversations and form a more accurate view. 
+Timeline uncertainty is a major part of the AI safety conversation. If timelines are long, that changes which strategies we can expect to pay off. {~~{"author":"Steven","timestamp":1796751412676}@@It would make longer-term plans relatively more valuable compared to their value in the short-timelines future~>Plans that take time to pay off are more valuable ~~}. Whether timelines are short or long, understanding the arguments lets you follow conversations and form a more accurate view. 
 
 **What you'll be able to do:**
 - Given one of the **arguments for long timelines**, or a remark that alludes to one, say in a sentence or two what it claims.
