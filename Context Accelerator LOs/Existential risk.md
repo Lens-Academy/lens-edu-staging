@@ -57,7 +57,7 @@ How much does the difference between a catastrophe and an existential catastroph
 ## Helpful first
 
 ## Lenses
-Nick Bostrom gave the classic definition of an existential risk. Start with section 1 of his paper below {--{"author":"Steven","timestamp":1796700597506}@@({++{"author":"Steven","timestamp":1796700538311}@@section 1, ++}pp. 15–19)--}. It sorts risks on a grid by scope and severity{++{"author":"Steven","timestamp":1796700550078}@@ and++}{--{"author":"Steven","timestamp":1796700549719}@@,--} compares three outcomes from Derek Parfit{--{"author":"Steven","timestamp":1796700608711}@@, and names four classes of existential risk. Stop after Parfit's comparison of three outcomes--}.{++{"author":"Steven","timestamp":1796700612019}@@ You can either stop there or read section 2 about the four classes of existential risk.++}
+Nick Bostrom gave the classic definition of an existential risk. Start with section 1 of his paper below. It sorts risks on a grid by scope and severity and{--{"author":"Steven","timestamp":1796700549719}@@,--} compares three outcomes from Derek Parfit{--{"author":"Steven","timestamp":1796700608711}@@, and names four classes of existential risk. Stop after Parfit's comparison of three outcomes--}.{++{"author":"Steven","timestamp":1796700612019}@@ You can either stop there or read section 2 about the four classes of existential risk.++}
 
 - [[../Lenses/bostrom-existential-risk-prevention-as-global-priority|Existential Risk Prevention as Global Priority (Nick Bostrom)]]
 
