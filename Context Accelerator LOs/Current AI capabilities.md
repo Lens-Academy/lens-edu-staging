@@ -73,7 +73,7 @@ AI has also produced new mathematics. The next lens, from Quanta Magazine, talks
 
 - Optional: [[../Lenses/kakaes-ai-proved-the-quasi-riemann-hypothesis-what-happens-now|AI Proved the Quasi-Riemann Hypothesis. What Happens Now? (Quanta Magazine)]]
 
-The models available to outsiders lag behind the best models used inside the labs. In the next lens, Cleo Nardo explains why: some models are never released, releases are delayed, and {++{"author":"Steven","timestamp":1796695654019}@@access is limited by++}safeguards and cost{--{"author":"Steven","timestamp":1796695660903}@@ limit access--}. Nardo writes to argue for wider access. Read it if you're unsure why public products fall behind the labs' best models, and read only "What kinds of model access gap should we worry about?".
+The models available to outsiders lag behind the best models used inside the labs. In the next lens, Cleo Nardo explains why: some models are never released, releases are delayed, and access is limited by safeguards and cost. Nardo writes to argue for wider access. Read it if you're unsure why public products fall behind the labs' best models, and read only "What kinds of model access gap should we worry about?".
 
 - Optional: [[../Lenses/nardo-model-access-for-third-parties-its-a-big-deal|Model access for third-parties: it's a big deal! (LessWrong)]]
 
