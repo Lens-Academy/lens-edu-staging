@@ -61,7 +61,7 @@ Part of the case for short timelines is that AI is starting to speed up AI resea
 
 The further readings go into more detail about these trends.
 
-- Going further: [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]: Rob Wiblin on the METR time-horizon graph, the 2026 capability jump, and why the {++{"author":"Steven","timestamp":1796692212277}@@research speed-up is less than you might think based on the share of code written by AI.++}share of code AI writes overstates the research speed-up. Watch 9:54–23:02.
+- Going further: [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]: Rob Wiblin on the METR time-horizon graph, the 2026 capability jump, and why the research speed-up is less than you might think based on the share of code written by AI. Watch 9:54–23:02.
 - Going further: [[../Lenses/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all|Intelligence explosion in 2027 after all?]]: the AI 2027 team's case that a superhuman AI researcher likely arrives in 2027. Read from the start to the end of "1.7x acceleration of overall progress is a much bigger deal than a 1.7x labor uplift".
 - Going further: [[../Lenses/AIF - AI Futures Model Dec 2025|AI Futures Model]]: the AI 2027 team's model of when coding and AI research get automated. More advanced; its forecasts have since been revised.
 
