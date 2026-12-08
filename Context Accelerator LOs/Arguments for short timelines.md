@@ -51,7 +51,7 @@ How well could you lay out the case that AGI could arrive within a few years, an
 - [[Automated AI research]]
 
 ## Lenses
-{++{"author":"Steven","timestamp":1796690610813}@@Many forecasters now think AGI is plausible by 2030. Start by reading Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II (on benchmark and time-horizon trends and AI speeding up AI research), section III (the "Bottlenecks around 2030" part, )++}Some forecasters think AGI is plausible by 2030. Start with the next lens: Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II, which extrapolates benchmark and time-horizon trends and AI speeding up AI research, and "Bottlenecks around 2030" in section III, on why the next few years are pivotal. If you're not sure what has driven recent AI progress, read section I too.
+{++{"author":"Steven","timestamp":1796690610813}@@Many forecasters now think AGI is plausible by 2030. Start by reading Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II (on benchmark and time-horizon trends and AI speeding up AI research), section III (the "Bottlenecks around 2030" part, on why you'd single out the n)++}Some forecasters think AGI is plausible by 2030. Start with the next lens: Benjamin Todd's case for AGI by 2030, from 80,000 Hours. Read section II, which extrapolates benchmark and time-horizon trends and AI speeding up AI research, and "Bottlenecks around 2030" in section III, on why the next few years are pivotal. If you're not sure what has driven recent AI progress, read section I too.
 
 - [[../Lenses/todd-the-case-for-agi-by-2030|The case for AGI by 2030 (80,000 Hours)]]
 
