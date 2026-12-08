@@ -53,7 +53,7 @@ Start with Machines of Loving Grace, in which Anthropic's CEO, Dario Amodei, pre
 
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]
 
-If you haven't followed AI's recent results in mathematics, also read the next lens, an article from Quanta Magazine. It reports on general-purpose models from OpenAI and Google DeepMind solving open problems, and on how mathematicians checked which results were genuine{>>{"author":"Steven","timestamp":1796678663338}@@not much in there about this; at any rate, maybe should be replaced with a newer article<<}.
+If you haven't followed AI's recent results in mathematics, also read the next lens, an article from Quanta Magazine. It reports on general-purpose models from OpenAI and Google DeepMind solving open problems, and on how mathematicians checked which results were genuine.
 
 - Optional: [[../Lenses/kakaes-why-the-legendary-erd-s-problems-are-falling-to-ai|Why the Legendary Erdős Problems Are Falling to AI (Quanta Magazine)]]
 
@@ -67,7 +67,7 @@ So AI can speed up research, but it's still limited by slow experiments, missing
 - Going further: [[../Lenses/quanta-magazine-transformation|A claimed proof of the Riemann hypothesis (Quanta Magazine)]]: the November 2026 announcement by an Anthropic mathematician working with Claude, and the 17-million-line Lean proof that experts have checked.
 - Going further: [[../Lenses/jes-s-ai-generated-its-first-working-genome-a-tiny-bacteria-killer|AI generated its first working genome: a tiny bacteria killer (Science News)]]: Arc Institute's Evo models designing whole virus genomes, 16 of which worked against E. coli, and why the team kept human viruses out of the training data.
 - Going further: [[../Lenses/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting|GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)]]: how a model that learns from four decades of past weather outperforms the leading conventional forecast and runs in under a minute. The developer's own account.
-- Going further: [[../Lenses/gottweis-accelerating-scientific-breakthroughs-with-an-ai-co-scientist|Accelerating scientific breakthroughs with an AI co-scientist (Google Research)]]: agents built on Gemini that search the literature and propose and rank hypotheses; in one case they {==reached==}{>>{"author":"Steven","timestamp":1796679546593}@@?<<} a lab's unpublished finding on antibiotic resistance. The developer's own account.
+- Going further: [[../Lenses/gottweis-accelerating-scientific-breakthroughs-with-an-ai-co-scientist|Accelerating scientific breakthroughs with an AI co-scientist (Google Research)]]: agents built on Gemini that search the literature and propose and rank hypotheses; in one case they reached a lab's unpublished finding on antibiotic resistance. The developer's own account.
 
 ## Tests
 #### Question: Open
