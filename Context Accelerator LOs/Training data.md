@@ -51,11 +51,11 @@ How well could you explain where a frontier model's training data comes from, an
 ## Helpful first
 
 ## Lenses
-Saying a model is "trained on the internet" hides a lot of choices about what goes in. Start with the opening chapter of Andrej Karpathy's deep dive into chatbots, "pretraining data (internet)" (1:00–7:47). Notice the steps between a raw web crawl and a finished dataset, and what each step removes.
+When people say a model is "trained on the internet", they skip over a lot of choices about what goes in. Start with the opening chapter of Andrej Karpathy's deep dive into chatbots, "pretraining data (internet)" (1:00–7:47). Notice the steps between a raw web crawl and a finished dataset, and what each step removes.
 
 - [Deep Dive into LLMs like ChatGPT (Andrej Karpathy)](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=60s)
 
-If you haven't seen how the data for turning a model into an assistant is made, watch the chapter "post-training data (conversations)" (1:01:06–1:20:32). Look for who writes the example conversations, what instructions they follow, and where language models now help write them.
+If you haven't seen how labs make the data that turns a model into an assistant, watch the chapter "post-training data (conversations)" (1:01:06–1:20:32). Look for who writes the example conversations, what instructions they follow, and where language models now help write them.
 
 - Optional: [Deep Dive into LLMs: post-training data (Andrej Karpathy)](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=3666s)
 
