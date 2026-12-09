@@ -122,7 +122,7 @@ A passing answer could be: "They would have locked in things like slavery and th
 id:: 0fdb023a-5846-4351-b034-bf4b71dc9904
 content:: Which of these proposals for the world after advanced AI would most close off future options?
 options::
-- [x] Letting whoever reaches other star systems first claim them for good
+- [x] Letting whoever reaches other star systems first claim them as their own
 - An international ban on building any weapon able to destroy humanity
 - Using advanced AI to cure most known diseases within a single decade
 - A ten-year international pause on training AI more capable than today's

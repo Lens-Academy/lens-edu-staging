@@ -12,7 +12,7 @@ Most of today's debates about what AI can do and how it could go wrong are reall
 - When asked, explain in a few sentences what an LLM is and how it produces text, using the **basic terms**.
 - Given one of the **basic terms**, or a remark that uses it, say in a sentence what it means.
 - Given an example of an LLM's output changing with its input (a different instruction, a pasted document, an earlier turn in the conversation), say how the prompt and context explain the change.
-- Given one of the **milestones**, say roughly when it happened and what it showed or changed.
+- Given one of the **milestones**, say in a few words what it showed or changed.
 - Given one of the **reasons LLMs took the lead**, say in a sentence or two how it helped make LLMs the main route by which companies are pursuing general AI.
 
 **Basic terms:**
