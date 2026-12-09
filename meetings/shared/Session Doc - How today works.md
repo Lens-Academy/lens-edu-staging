@@ -15,7 +15,7 @@ Between rooms everyone comes back to the main room for five minutes. Your facili
 
 **🆘 Need help during a breakout?**
 
-- Confused about the task, or want to talk to the {--{"author":"James agents's AI","timestamp":1796658653238}@@navigator?--}{++{"author":"James agents's AI","timestamp":1796658653238}@@facilitator?++} Click  **"••• More” > “Ask for Help"** > Your {--{"author":"James agents's AI","timestamp":1796658653238}@@navigator--}{++{"author":"James agents's AI","timestamp":1796658653238}@@facilitator++} gets pinged and pops into your room.
+- Confused about the task, or want to talk to the facilitator? Click  **"••• More” > “Ask for Help"** > Your facilitator gets pinged and pops into your room.
 - Don't get the question or the reading? Ask [Lens Tutor](https://lensacademy.org/tutor).
 - More questions? Check the [FAQ Tab](<#tab:Participant FAQ>)
 

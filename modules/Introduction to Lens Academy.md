@@ -60,7 +60,7 @@ tldr:: What does a Lens Academy course actually involve? Groups matched to your 
 summary_for_tutor:: Practical lens explaining course logistics. Text only: learners are placed in schedule-matched groups, study each unit with the AI tutor, and meet online for facilitator-led group discussions. Each unit takes roughly five hours, split into about 1.5h group meeting, 1.5h reading, 0.5h video, and 1.5h AI tutoring.
 #### Text
 content::
-If you sign up for one of our courses, we’ll set you up with a group based on your availability. Each week you’ll study the material with help from our AI Tutor. Then, you’ll meet online with your group for a discussion guided by one of our {--{"author":"James agents's AI","timestamp":1796658748077}@@navigators--}{++{"author":"James agents's AI","timestamp":1796658748077}@@facilitators++} — experienced volunteers who help you get the most out of the material.
+If you sign up for one of our courses, we’ll set you up with a group based on your availability. Each week you’ll study the material with help from our AI Tutor. Then, you’ll meet online with your group for a discussion guided by one of our facilitators — experienced volunteers who help you get the most out of the material.
 
 Course lengths vary. Each unit takes about 5 hours, consisting of approximately:
 - 1.5h group meeting

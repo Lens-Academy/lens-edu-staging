@@ -50,7 +50,7 @@ As a group, design the key protocol for a US-China pause:
 
 
 
-If a question is unclear, ask your {--{"author":"James agents's AI","timestamp":1796657821487}@@navigator--}{++{"author":"James agents's AI","timestamp":1796657821487}@@facilitator++} or copy it into [Lens Tutor](https://lensacademy.org/tutor).
+If a question is unclear, ask your facilitator or copy it into [Lens Tutor](https://lensacademy.org/tutor).
 
 
 | Names | Your key design + fail open or closed + would both sign? |

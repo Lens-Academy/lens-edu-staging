@@ -3,7 +3,7 @@ id: '1984a053-77c5-45ef-a311-7b450b09f462'
 title: "Perspectives and disagreements"
 reading_minutes: 26
 tutor_minutes: 0
-{++{"author":"James's AI","timestamp":1796827836538}@@glossary_terms:
+glossary_terms:
   - "[[../glossary/AI safety]]"
   - "[[../glossary/AI alignment]]"
   - "[[../glossary/Anthropic]]"
@@ -16,7 +16,7 @@ tutor_minutes: 0
   - "[[../glossary/Sam Altman]]"
   - "[[../glossary/Geoffrey Hinton]]"
   - "[[../glossary/Pre-paradigmatic]]"
-++}tags:
+tags:
   - wip
 ---
 #### Text
