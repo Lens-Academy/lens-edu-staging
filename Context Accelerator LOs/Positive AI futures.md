@@ -133,7 +133,7 @@ id:: c461ac58-ad9d-4fb5-bef8-f29ba1390042
 content:: An AI company proposes training its most capable AI to follow a detailed set of moral principles, chosen after wide public consultation, and giving that AI the final say on major decisions for the next hundred years. Would this keep humanity's options open or close them off? Name one argument that bears on your answer. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 40: Says it would largely close options off: it fixes one set of principles and hands lasting power to one system, so mistakes would be hard to correct for a century, and an AI with the final say might not be removable afterwards. An answer may add that the consultation makes the plan more legitimate, as long as it still concludes that it closes options off.
-- 60: Names an argument that bears on it, any one of: we may be wrong about what is good, and moral views can change a lot in a hundred years; people disagree, and consultation doesn't remove that, so many people's values would be overridden; irreversible choices can't be corrected, and a century of decisions by one system shapes everything after it; detailed visions of the good have a poor record.
+- 60: Names an argument that bears on it, any one of: we may be wrong about what is good, and moral views can change a lot in a hundred years; people disagree, and consultation doesn't remove that, so many people's values would be overridden; irreversible choices can't be corrected, and a century of decisions by one system shapes everything after it; detailed visions of the good have a poor record. An objection to keeping options open also counts if the answer says how it bears on this plan, for example that delay has costs, so a plan that settles things now might bring benefits sooner.
 
 Doesn't count if it concludes that the plan keeps options open because the public was consulted.
 If the answer is correct by a route these elements don't list, give it full marks.
@@ -157,7 +157,7 @@ assessment-instructions:: Score out of 100.
 - 30: Says the colleague is largely right: an open future isn't good by default. Adding that coordination or well-designed institutions could prevent it is fine.
 - 70: Names a competitive mechanism: actors who put everything into growth, power or grabbing resources, or who hand more decisions to AI agents built to win, outcompete those who stop to reflect or spend on what they value, so the world's resources and values drift towards whatever wins rather than what people would endorse. Concrete versions count, such as a race to claim resources in space, AI agents pursuing profit or influence on people's behalf, arms races, or AI persuasion that shapes people's values to whoever is best at it.
 
-Doesn't count if the only mechanism is one actor seizing power and imposing its vision: that is a different worry from drift through competition.
+Doesn't count if the only mechanism is one actor seizing power and imposing its vision, with no part played by competition: that is a different worry from drift through competition. An answer in which competition hands one actor that power does count.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Largely right. Whoever reinvests everything in expansion, or lets AI agents chase profit and influence for them, will outgrow those who pause to reflect, so the future ends up shaped by what wins the competition rather than by what people would choose."
 
