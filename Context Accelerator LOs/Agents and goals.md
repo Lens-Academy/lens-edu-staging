@@ -68,3 +68,107 @@ The cards below go deeper into three ideas from these readings: wanting judged b
 - Going further: [Ability to Solve Long-Horizon Tasks Correlates with Wanting Things in the Behaviorist Sense (Alignment Forum)](https://www.alignmentforum.org/posts/AWoZBzxdm4DoGgiSj/ability-to-solve-long-horizon-tasks-correlates-with-wanting): Nate Soares on why succeeding at long tasks in a messy world goes with "wanting" in a behavioural sense, steering towards a target despite obstacles, with no claim about feelings. Read the first part, up to where he turns to whether the AI wants the target it was trained on.
 - Going further: [Grokking the Intentional Stance (LessWrong)](https://www.lesswrong.com/posts/jHSi6BwDKTLt5dmsG/grokking-the-intentional-stance): a summary of Daniel Dennett's view that a system has beliefs and desires to the extent that treating it that way predicts its behaviour, with the thermostat as the edge case. Read "Summarizing Dennett's position", "Thermostats again (but, really, are they agents?)" and "Takeaways for deconfusing agency".
 - Going further: [[../Lenses/shah-coherence-arguments-do-not-entail-goal-directed-behavior|Coherence Arguments Do Not Entail Goal-Directed Behavior]]: Rohin Shah argues that any behaviour can be described as maximising some utility function, so calling a system an expected-utility maximiser says little about whether it pursues goals. Somewhat technical; read up to "There are no coherence arguments that say you must have preferences".
+
+## Tests
+#### Question: Open
+id:: e49dba45-e9ab-406f-80ea-d54cd95508a5
+level:: basic
+content:: People call AI systems "agents" in several different senses. What are the main ones, and what does each require of a system?
+example-answer:: In the decision-theoretic sense, an agent acts as if choosing whatever best achieves a consistent set of preferences. In the adapting-to-obstacles sense, it reaches the same end by different routes when circumstances change; in the planning-loop sense, it repeatedly plans, acts, observes the result and plans again; and in the product sense, it's an AI tool sold to carry out multi-step tasks for a user. None of these is the agreed definition, and a system can fit some and not others.
+assessment-instructions:: Target mental model: "Agent" has several senses in common use, and none of them is the agreed definition. In the decision-theoretic sense a system acts as if choosing the actions that best achieve consistent preferences; in the adapting-to-obstacles sense it reaches the same end by different routes when circumstances change; in the planning-loop sense it repeatedly plans, acts, observes the result and plans again; and in the product sense it is an "AI agent" sold as a tool that carries out multi-step tasks for a user. A system can fit some senses and not others, and fit them to different degrees.
+
+#### Question: Open
+id:: a80957a5-e25f-4cee-b233-f17845092ae2
+content:: Arguments about AI risk often say that a capable AI system "wants" some outcome, such as finishing a task it was given. In these arguments, what does it mean for the AI to want an outcome, and what are they not assuming about its inner life? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: What wanting means here: the AI reliably acts to bring the outcome about, steering towards it and finding other ways when something gets in its way. Any wording that defines wanting by how the system behaves counts (e.g. "it acts as if it's aiming at it", "it keeps pursuing it across different situations"). Doesn't count if it defines wanting only as having been told or given the goal.
+- 50: What they're not assuming, any one of: that the AI has feelings; that it is conscious; that it experiences desire; that it is like a human mind inside. Doesn't count if the answer says these arguments assume the AI is conscious or feels desire.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It means the AI behaves as if it's aiming at the outcome: it keeps acting to bring it about and works round obstacles. That doesn't assume it feels anything or is conscious."
+
+#### Question: Choice
+id:: b92d5b7b-26cb-41e6-8217-b47a045fb217
+content:: A system's choices meet all the consistency conditions of decision theory: for example, whenever it picks A over B and B over C, it picks A over C. To count as an agent in the decision-theoretic sense, what more does it need?
+options::
+- [x] Nothing more, since the sense is defined by how its choices fit together
+- A number it computes for each option, picking the option with the highest one
+- Awareness of what it prefers, so that its choices are deliberate
+- A model of the world that it uses to predict where each option leads
+shuffle:: true
+
+#### Question: Open
+id:: 36920afd-a7c2-42b4-80db-5b6aad34e93d
+content:: Someone says: "A language model just produces text in response to a prompt, so it can't be part of an agent." How far is this right? In your answer, say in which sense of "agent" a system built around a language model could count, and how. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100: It doesn't hold for systems built around a model: when a language model is run in a loop where its output is turned into actions (tool calls, code, commands, web searches), the results are fed back to it and it chooses the next step, the system plans, acts, observes the result and plans again, which makes it an agent in the planning-loop sense (and, when sold to carry out tasks, the product sense). Accept the adapting-to-obstacles sense too if the answer says such a system finds other routes when a step fails. The answer may add that a model answering a single prompt, with nothing done with its output, fits these senses weakly or not at all. Doesn't count if the answer agrees that a system built around a language model can't be an agent in any sense.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not far. A single reply isn't much of an agent, but put the model in a loop where its text calls tools and it sees the results before choosing its next step, and the whole system plans, acts and observes: an agent in the planning-loop sense."
+
+#### Question: Choice
+id:: d1a85769-e041-45f3-8942-6adffe099f94
+content:: A team builds a chess program to win a televised match against a world champion, hoping the publicity will bring their company new customers. In the sense of "agent" that means reaching the same end by different routes as circumstances change, what is the program's goal?
+options::
+- [x] Winning the game on the board, whatever moves its opponent makes
+- Bringing the company new customers through the publicity of a win
+- Playing the moves its designers would have chosen in each position
+- None: it carries out its program, so it has no goal of its own
+shuffle:: true
+
+#### Question: Open
+id:: 65cd928e-3198-4100-a1e5-8738f95d4365
+content:: Some argue that AI systems able to reliably complete long, many-step tasks in the real world will tend to behave as if they want things, even if no one set out to give them wants. What is the reasoning? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Long tasks in the real world keep running into problems no one foresaw, so a system that reliably completes them has to keep steering towards the end result and find new ways round obstacles; behaving that way is what "wanting" means in this behavioural sense. Any wording that links reliable success on long tasks to persistent, flexible pursuit of an outcome counts. Answers may add that training rewards whatever succeeds at such tasks, so it reinforces this behaviour. Doesn't count if the only reason given is that the systems pick up human desires from human text, or that they come to have feelings.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Long tasks keep throwing up surprises, so a system that reliably finishes them has to keep pushing towards the goal and find another route when blocked. That persistent steering is wanting in the behavioural sense."
+
+#### Question: Choice
+id:: d63b1f37-12fe-4c43-ad04-1fd8461db3eb
+content:: Which of these does a chess program do that a simple household thermostat does not?
+options::
+- [x] Search through possible moves for those leading to outcomes it prefers
+- Keep returning to its target when outside conditions push it away
+- Respond differently depending on what it senses around it
+- Act to reach and hold a particular target state
+shuffle:: true
+
+#### Question: Open
+id:: 6b66d357-9282-4117-988e-68a282ffd699
+content:: A critic says: "When companies call their products 'AI agents', they mean tools that carry out multi-step tasks for a user. The label doesn't show that a product pursues goals in the sense that arguments about AI risk rely on." How far is the critic right? And what could you observe in a product's behaviour that would show it does pursue a goal in that sense? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The critic is right, or mostly right: as a product label, "AI agent" says what the product is sold to do, not whether it keeps pursuing an end when things get in the way. Accept "mostly right" with a caveat, such as that products of this kind often run in loops and so are more likely to show some goal-directed behaviour. Doesn't count if the answer says the label shows the product has goals of its own.
+- 50: Evidence from behaviour: it keeps working towards the same end by different routes when something gets in the way, across many situations. Examples: when a tool fails it finds another way; it works round an obstacle no one told it about; it keeps at the task after setbacks instead of stopping. Doesn't count if the only evidence offered is what the company says, what the product was instructed to do, or what the product says about itself.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right: the label means it does multi-step tasks for you, not that it steers towards ends. You'd want to see it reach the same end by a new route when blocked, like switching to another approach when a tool fails."
+
+#### Question: Open
+id:: 43646511-f3ae-40e0-be98-3e2013fdc7e3
+content:: People often say a chatbot "wants" to be helpful or "is trying" to steer away from a topic, while unsure whether it has anything like desires. What could justify describing a system in terms of what it wants and believes, even without knowing what goes on inside it? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Describing it as wanting and believing things is justified to the extent that doing so predicts its behaviour well (often better or more simply than describing its inner workings would), whether or not it "really" has desires. This is the intentional stance, but the answer needn't name it. Accept "it's a useful way to predict or explain what it will do" and similar. Doesn't count if the only justification given is that the system says it wants things, that it was designed or trained to be helpful, or that it has feelings; or if the answer says such descriptions can't be justified.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's justified if treating it as wanting and believing things predicts what it does well, whether or not there's anything it's like to be it."
+
+#### Question: Open
+id:: a24dc815-6794-474f-8219-bf80cf792bc1
+content:: Someone argues: "AI agents that book travel or change code can take many actions before any person checks them, so one mistake can spread before anyone notices." Which sense of "agent" does this argument rely on? And would it still hold for a system that doesn't pursue goals in any deeper sense, for example one that gives up instead of finding another route when blocked? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: The planning-loop sense or the product sense (systems that act in a loop, or tools that carry out multi-step tasks for a user); either or both counts. Doesn't count if it names only the decision-theoretic or adapting-to-obstacles sense.
+- 50: Yes, it would still hold: the risk comes from many actions being taken without a check, which doesn't need the system to pursue goals persistently or have consistent preferences. Answers may add that a system that does pursue goals persistently could make things worse. Doesn't count if the answer says the argument needs the system to have goals of its own.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The planning-loop or product sense: it's about systems acting step after step. Yes, it still holds, since the danger is unchecked actions, not the system wanting anything."
+
+#### Question: Open
+id:: 33ddeef3-15fb-47c8-ba16-84ed5391ce62
+content:: A large company has no single mind, yet it can be described as an agent. Name one sense of "agent" in which a company fits well, and say what about the company makes it fit. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: One sense with a fitting reason, any one of: adapting to obstacles (it pursues ends such as profit or growth by different routes when circumstances change, e.g. new products, new markets or lobbying when a rule blocks an old route); decision-theoretic (it can be modelled as if choosing the actions that best serve consistent aims, as economists model firms maximising profit); planning loop (it makes plans, acts, reviews the results and plans again); or describing it in terms of goals and beliefs because that predicts what it does well. Doesn't count if it names only the product sense, or gives a sense with no reason tied to the company.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "In the adapting-to-obstacles sense: when regulation or a rival blocks one way of making money, a company finds another, steering towards profit by different routes."
