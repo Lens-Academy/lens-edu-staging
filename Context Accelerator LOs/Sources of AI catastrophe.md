@@ -48,7 +48,7 @@ When you hear a story of how AI could cause a catastrophe, how easily can you sa
 ## Helpful first
 
 ## Lenses
-People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's safety approach, whose four areas match this node's four sources closely. Look at what each definition turns on: who intends the harm, and whether the AI knows it is causing it. Notice too why the authors rate severe harm from mistakes as less likely than from misuse or misalignment.
+People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's safety approach, whose four areas match this node's four sources closely. Look at what each definition turns on: who intends the harm, and whether the AI knows it is causing it. Notice too why the authors think mistakes less likely to cause severe harm.
 
 - [An Approach to Technical AGI Safety and Security (Google DeepMind, Alignment Forum)](https://www.alignmentforum.org/posts/3ki4mt4BA6eTx56Tc/deepmind-an-approach-to-technical-agi-safety-and-security)
 
@@ -56,7 +56,7 @@ Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split int
 
 - [Thinking About Risks From AI: Accidents, Misuse and Structure (Lawfare)](https://www.lawfaremedia.org/article/thinking-about-risks-ai-accidents-misuse-and-structure)
 
-If you can't see how an AI that isn't good enough could feed into a catastrophe, read this short piece on AI in nuclear early warning. Notice why a system might misread a nuclear crisis, and why its human overseers might not catch the error.
+If you can't see how an AI that isn't good enough could feed into a catastrophe, read this short piece on AI in nuclear early warning. Notice why a system might misread a nuclear crisis, and why its overseers might miss the error.
 
 - Optional: [What happens if AI goes nuclear? (Chatham House)](https://www.chathamhouse.org/publications/the-world-today/2025-06/what-happens-if-ai-goes-nuclear)
 

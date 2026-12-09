@@ -62,3 +62,23 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 ## Requires
 
 ## Helpful first
+
+## Lenses
+"Pause" can mean anything from a six-month moratorium to a permanent ban, and much of the debate turns on which one is meant. Start with Scott Alexander's summary of a 2023 debate among people who all took AI risk seriously. He sorts their views into five camps. For each camp, notice when the pause would start and end, and which objections land on it and which miss it.
+
+- [[../Lenses/Shut It All Down - Pause For Thought|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
+
+The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. Look for why he thinks a pause made little sense in 2023 but slowing down does now, and why the four levels of global agreement he lists get harder towards a full pause.
+
+- [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
+
+Proponents of an international halt argue that it could be enforced through chips and datacenters. If you haven't seen how, read this short piece by Eliezer Yudkowsky and Nate Soares, and notice why they think the window for it is closing.
+
+- Optional: [[../Lenses/IABIED - QA - Shut Down Global AI Development|What Would It Take to Shut Down Global AI Development?]]
+
+The cards below go further: the full case against a pause, a campaign group's proposal for one, and closer looks at conditional pauses and at how restraint could backfire.
+
+- Going further: [[../Lenses/belrose-ai-pause-will-likely-backfire-guest-post|AI Pause Will Likely Backfire (Nora Belrose)]]: the 2023 case against a pause that Pause For Thought summarises, including why a realistic pause would not be international, and the hardware overhang in numbers. Read the opening, then from "Realistic AI pauses would be counterproductive" to the end.
+- Going further: [PauseAI Proposal (PauseAI)](https://pauseai.info/proposal): the main pause campaign group's proposal for a treaty that pauses training of the most powerful AI systems until they can be built safely, with an international agency to approve training runs and check compliance.
+- Going further: [[../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction (Carnegie)]]: Holden Karnofsky on the idea behind conditional pauses: if a model reaches a dangerous capability, development or deployment waits until safeguards are in place. Read "Introduction" and "Limitations and Common Concerns About If-Then Commitments".
+- Going further: [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]: forms of restraint from one company slowing down to international regimes, and how restraint could backfire by concentrating power or ceding ground to authoritarian countries. Read section 4, "Forms of capability restraint", and section 6.3, "Ways that capability restraint could end up net negative".
