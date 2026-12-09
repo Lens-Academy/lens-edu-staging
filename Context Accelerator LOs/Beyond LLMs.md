@@ -56,7 +56,7 @@ How well could you explain why some researchers expect future AI not to be built
 - [[AI capabilities skepticism]]
 
 ## Lenses
-Much AI safety and governance work quietly assumes that the AI that matters will be built mainly from LLMs. Steven Byrnes, who works on the safety of brain-like AI, expects a different kind of AI instead, and he knows this is a minority view. In this trimmed version of his post, look for what he expects, how little compute he thinks that AI will need, and what that means for slowing AI down, for regulating it and for getting warning.
+Much AI safety and governance work assumes that the AI that matters will be built mainly from LLMs. Steven Byrnes, who works on the safety of brain-like AI, expects a different kind of AI instead, and he knows this is a minority view. In this trimmed version of his post, look for what he expects, how little compute he thinks that AI will need, and what that means for slowing AI down, for regulating it and for getting warning.
 
 - [[../Lenses/Foom and Doom 1 - Brain in a Box in a Basement|Foom & Doom 1: Brain in a box in a basement (Steven Byrnes)]]
 
