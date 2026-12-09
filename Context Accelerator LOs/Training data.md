@@ -9,9 +9,9 @@ Have a picture of what frontier AI models learn from. Most of their training dat
 Data is one of the main inputs to AI progress, alongside compute and better algorithms. If you know where it comes from, you can judge claims that progress will soon stall for lack of data, and claims that synthetic data has made the problem go away.
 
 **What you'll be able to do:**
-- Given one of the **kinds of training data**, say in a sentence what it is, roughly where it comes from, and whether it mainly feeds pretraining or post-training.
-- Given a claim that AI will soon run out of training data, say in a sentence or two what such estimates compare and why their dates are uncertain.
-- Given one of the **proposed ways around a data shortage**, say in a sentence how it could let models keep improving and one reason it might fall short.
+- Given one of the **kinds of training data**, say in a sentence what it is, roughly where it comes from, and whether it is mainly used in pretraining or in post-training.
+- Given a claim that AI will soon run out of training data, say in a sentence or two what the estimates behind such claims compare, and why the dates they give are uncertain.
+- Given one of the **proposed ways around a data shortage**, say in a sentence how it could let AI models keep improving, and give one reason it might fall short.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Kinds of training data:**
