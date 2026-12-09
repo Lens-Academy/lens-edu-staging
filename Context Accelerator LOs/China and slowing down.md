@@ -73,14 +73,14 @@ In 2024 Max Tegmark of the Future of Life Institute replied to an earlier versio
 
 - [The Hopium Wars: the AGI Entente Delusion (LessWrong)](https://www.lesswrong.com/posts/oJQnRDbgSS8i6DwNu/the-hopium-wars-the-agi-entente-delusion)
 
-If you haven't followed how China reacted to this autumn's pacing proposals, this November 2026 survey covers officials, commentators and researchers. Notice how it separates objections to the messenger from objections to pacing, and how the gap between US and Chinese models enters the argument.
+If you haven't followed how China reacted to the autumn 2026 pacing proposals, this November 2026 survey covers officials, commentators and researchers. Notice how it separates objections to the messenger from objections to pacing, and how the gap between US and Chinese models enters the argument.
 
 - Optional: [What Does China Think About an AI Slowdown? (Carnegie)](https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown)
 
 Much of the disagreement comes down to the size and durability of the US lead, how hard control is, and whether China would go along. The cards give the fullest case for racing, a case that leads don't last, and a closer look at Chinese views on AI risk.
 
 - Going further: [[../Lenses/AIF - Situational Awareness|Situational Awareness (Leopold Aschenbrenner)]]: the 2024 essays that made the case for racing China to superintelligence. The lens points you to essays III–V on the author's site; for this node, read only IIId, "The Free World Must Prevail", on decisive military advantage, the authoritarian peril, and why a healthy lead would matter for safety.
-- Going further: [The AI Race Isn't Real (Lawfare)](https://www.lawfaremedia.org/article/the-ai-race-isn-t-real): Yonathan Arbel and Matthew Tokson argue that AI competition has no finish line, that leads leak away through shared ideas, open weights and distillation, and that the race framing rewards speed over caution and invites instability. Written in May 2026, before this autumn's reports of AI speeding up AI research, which it doubts.
+- Going further: [The AI Race Isn't Real (Lawfare)](https://www.lawfaremedia.org/article/the-ai-race-isn-t-real): Yonathan Arbel and Matthew Tokson argue that AI competition has no finish line, that leads leak away through shared ideas, open weights and distillation, and that the race framing rewards speed over caution and invites instability. Written in May 2026, before the autumn 2026 reports of AI speeding up AI research, which it doubts.
 - Going further: [[../Lenses/sheehan-how-china-views-ai-risks-and-what-to-do-about-them|How China Views AI Risks (Carnegie)]]: Matt Sheehan and Scott Singer on China's AI Safety Governance Framework 2.0 (September 2025), which adds loss of human control and weapons misuse to the party's long-standing focus on content control, and on how far development still outweighs safety in Beijing.
 
 ## Tests
