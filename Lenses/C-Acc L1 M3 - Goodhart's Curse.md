@@ -6,7 +6,7 @@ tutor_minutes: 0
 tags:
   - wip
 ---
-%% Copied on 2026-11-23 from the inline lens "Goodhart's Curse" (AI Extinction Risk Foundations, module Fundamental Difficulties) so ConAc can edit it without changing that course. Same excerpt: the article from its start to the end of "Goodhart's Curse in alignment theory". %%
+%% Copied on 2026-11-23 from the inline lens "Goodhart's Curse" (AI Extinction Risk Foundations, module Fundamental Difficulties) so C-Acc can edit it without changing that course. Same excerpt: the article from its start to the end of "Goodhart's Curse in alignment theory". %%
 
 #### Article
 source:: [[../articles/lesswrong-goodharts-curse]]

@@ -6,7 +6,7 @@ title: Slow motion videos as AI risk intuition pumps
 tags:
   - wip
 ---
-%% Copied on 2026-11-23 from "Speed advantage with slow motion videos" (AI Extinction Risk Foundations, module Cognitive Superpowers) so ConAc can edit it without changing that course. %%
+%% Copied on 2026-11-23 from "Speed advantage with slow motion videos" (AI Extinction Risk Foundations, module Cognitive Superpowers) so C-Acc can edit it without changing that course. %%
 
 #### Text
 content::

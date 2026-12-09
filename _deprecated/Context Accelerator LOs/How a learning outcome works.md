@@ -2,7 +2,7 @@
 id: c35a8606-c6fb-458b-8b90-2deac1dce0d6
 priority: medium
 ---
-%% Demo outcome for the ConAc demo (Elias, 28 Nov): each part explains itself. Inner and outer alignment is not linked as coming after, since that would need an edit to its own file. %%
+%% Demo outcome for the C-Acc demo (Elias, 28 Nov): each part explains itself. Inner and outer alignment is not linked as coming after, since that would need an edit to its own file. %%
 Use a learning outcome page like this one. This top part is the learning outcome itself: it tells you exactly what you should be able to do once you have learned the idea.
 
 ## Requires

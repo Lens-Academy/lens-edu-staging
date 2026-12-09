@@ -23,7 +23,7 @@ Participants use the levels to close their gaps. Someone who has been in the fie
 
 Each part of a level opens with its **learning outcomes**: what a participant should be able to do. The lessons that follow teach it. Participants read about this in the Context Accelerator lesson *How this course works*.
 
-%% Link "How this course works" (Lens Edu/Lenses/ConAc - How this course works) once we know the site link (Turner). %%
+%% Link "How this course works" (Lens Edu/Lenses/C-Acc - How this course works) once we know the site link (Turner). %%
 
 \## Aim at Level 1
 Build the meeting so that someone who has done only Level 1 can take full part. That's the bar.

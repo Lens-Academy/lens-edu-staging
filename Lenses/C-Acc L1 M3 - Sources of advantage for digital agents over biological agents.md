@@ -6,7 +6,7 @@ title: Sources of advantage for digital agents over biological agents
 tags:
   - wip
 ---
-%% Copied on 2026-11-23 from "More advantages for digital agents" (AI Extinction Risk Foundations, module Cognitive Superpowers) so ConAc can edit it without changing that course. The opening sentence still refers to lenses that precede it in the original module. %%
+%% Copied on 2026-11-23 from "More advantages for digital agents" (AI Extinction Risk Foundations, module Cognitive Superpowers) so C-Acc can edit it without changing that course. The opening sentence still refers to lenses that precede it in the original module. %%
 
 #### Text
 content::
