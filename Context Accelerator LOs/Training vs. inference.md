@@ -78,7 +78,7 @@ assessment-instructions:: Target mental model: Training is the process that prod
 
 #### Question: Open
 id:: 8b92e48b-f450-41b2-a340-87639f98fd11
-content:: When a lab finishes a months-long training run for a new model, the chips it trained on are freed up. Why could those same chips run a very large number of copies of the new model at once? Answer in two or three sentences.
+content:: When a lab finishes a months-long training run for a new model, the chips it trained on are freed up. Why could those same chips run a very large number of copies of the new model at once, and why does one copy need so little compute compared with the training run? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Says running one copy needs only a tiny fraction of the computing power the training run used (for example, a handful of chips rather than the whole cluster), so the cluster has room for very many copies working in parallel.
 - 50: Gives the reason one copy needs so little: training runs the model's calculations over an enormous amount of data (trillions of tokens, each also needing a backward pass to update the weights), while a running copy only does one pass through the model for each token it produces. Accept "training processes far more text than any one copy ever handles" or equivalent.
