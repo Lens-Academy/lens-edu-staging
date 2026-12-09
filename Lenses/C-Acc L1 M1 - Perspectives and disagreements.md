@@ -1,7 +1,7 @@
 ---
 id: '1984a053-77c5-45ef-a311-7b450b09f462'
 title: "Perspectives and disagreements"
-reading_minutes: 27
+reading_minutes: 26
 tutor_minutes: 0
 tags:
   - wip
