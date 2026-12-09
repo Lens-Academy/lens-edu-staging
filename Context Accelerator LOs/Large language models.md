@@ -68,7 +68,7 @@ Why did this approach become the main route to general AI? The next lens describ
 
 - [[../Lenses/AI Safety Atlas - Capabilities - Foundation Models|Foundation Models (AI Safety Atlas)]]
 
-If you're unsure when the main milestones happened, read Simon Willison's 2023 talk from the start through its brief timeline. Notice which steps he treats as turning points.
+If the milestones are new to you, read Simon Willison's 2023 talk from the start through its brief timeline. Notice which steps he treats as turning points.
 
 - Optional: [Catching up on the weird world of LLMs (Simon Willison)](https://simonwillison.net/2023/Aug/3/weird-world-of-llms/)
 
