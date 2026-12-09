@@ -118,26 +118,6 @@ The marking doesn't depend on the dates. For reference, Epoch AI's 2024 estimate
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They compare how much good human text exists with how much data ever-larger training runs will need. The date shifts a lot depending on how strictly you filter for quality and how often data can be reused."
 
-#### Question: Choice
-id:: 593fe85b-6085-41eb-bc18-d1bd9d24b665
-content:: Estimates of when developers will have used up the public human-written text rest on assumptions about how models are trained. Which of these practices, if it became widespread, would bring the estimated date earlier?
-options::
-- [x] Training models smaller than is compute-optimal for their budget
-- Training models on the same text for several passes
-- Using quality filters that keep more of each web crawl
-- Adding transcribed speech from video to the training text
-shuffle:: true
-
-#### Question: Choice
-id:: 4e1d6de3-815b-46ba-8d49-f3edea616128
-content:: In experiments where language models were trained on a limited stock of text, how much did repeating that text for up to four passes (epochs) help, compared with training on the same amount of new text?
-options::
-- [x] Nearly as much as the same amount of new text
-- Very little: after one pass the model had learned it
-- About half as much as the same amount of new text
-- It made the models worse, because they memorised the text
-shuffle:: true
-
 #### Question: Open
 id:: 6862eea7-3791-4396-bcee-bf6131602140
 content:: Since 2024, labs have made large gains by training models with reinforcement learning on tasks whose answers can be checked automatically, such as maths problems and coding tasks with tests. Where does the training data come from in this approach, and why does that ease a shortage of human-written text? Then name one kind of task where the approach is much harder to use, and say why. Answer in two or three sentences.
