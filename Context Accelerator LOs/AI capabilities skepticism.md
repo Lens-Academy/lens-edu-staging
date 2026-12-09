@@ -9,7 +9,7 @@ Understand the main reasons some people give for thinking current AI is overhype
 Many people's first reply, when they hear about AI risk, is that the technology is overhyped, and some of their points are good ones. If you can separate the fair point from the overreach, and see which points would leave the risk picture unchanged even if true, you can take such replies seriously without either waving them away or being thrown by them.
 
 **What you'll be able to do:**
-- Given one of the **skeptical views**, or a remark that alludes to it, say in a sentence or two what it claims, in terms its holders would accept.
+- Given one of the **skeptical views**, or a remark that alludes to it, say in a sentence or two what it claims, in terms that its holders would accept.
 - Given one of the **skeptical views**, say what is fair in it and where common versions go too far.
 - Given one of the **skeptical views**, say whether, if it were right, it would weaken the case for concern about risks from future AI, and why.
 - Given one of the **common confusions**, or a new remark that makes the same mistake, say in a sentence or two what is wrong with it.

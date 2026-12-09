@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why some researchers worry that humans could lose control of their future step by step, as AI takes over more of the work and decisions that run the economy, governments and culture, without any single takeover. Their core argument is that these systems have served people partly because they needed people: their work, their taxes, their votes. Know how AI could remove that need, why each step might look reasonable at the time, and the main objections.
+Understand why some researchers worry that humans could lose control of their future step by step, as AI takes over more of the work and decisions that run the economy, governments and culture, without any single takeover. Their core argument is that these systems have served people partly because the systems needed people: their work, their taxes, their votes. Know how AI could remove that need, why each step might look reasonable at the time, and what the main objections are.
 
-Most safety plans aim to stop one bad event, such as a misaligned AI seizing control or a small group grabbing power. This worry asks whether a world that avoids both could still drift out of human hands, which is worth checking when you judge whether a plan is enough.
+Most safety plans aim to stop one bad event, such as a misaligned AI seizing control or a small group grabbing power. This worry asks whether a world that avoids both could still drift out of human hands. That question is worth asking when you judge whether a plan is enough.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences why the economy, states and culture have tended to serve human interests, and how AI replacing human labor and decision-making could weaken that.

@@ -54,7 +54,7 @@ Most compute figures count the compute that trained a model. But training happen
 
 - [What will GPT-2030 look like? (Bounded Regret)](https://bounded-regret.ghost.io/what-will-gpt-2030-look-like/)
 
-Toby Ord wrote the next piece in early 2025, just after the first reasoning models. Read from the start to the end of "Reducing the number of simultaneously served copies of each new model", then "Scaling inference-during-training" up to the paragraph beginning "But there is a modification", then the appendix. Look for why more compute per answer means fewer copies, how a lab uses inference within training, and what decides whether running a model costs more than training it.
+Toby Ord wrote the next piece in early 2025, just after the first reasoning models came out. Read from the start of the piece to the end of "Reducing the number of simultaneously served copies of each new model". Then read "Scaling inference-during-training" up to the paragraph beginning "But there is a modification", and then the appendix. Look for why more compute per answer means fewer copies, how a lab uses inference within training, and what decides whether running a model costs more than training it.
 
 - [Inference Scaling Reshapes AI Governance (Toby Ord, Forethought)](https://www.forethought.org/research/inference-scaling-reshapes-ai-governance)
 

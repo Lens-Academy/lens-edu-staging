@@ -11,7 +11,7 @@ If lock-in is possible, decisions taken around the arrival of advanced AI could 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what value lock-in is, and why some people count it as an existential risk even though nobody need die.
 - Given one of the **ways AI could enable lock-in**, say in a sentence or two how it would help keep values or power fixed, and why that was hard before advanced AI.
-- Given one of the **reasons for doubt**, or a remark that makes it, say in a sentence or two why it suggests lock-in may be less likely or less complete than the argument for it says.
+- Given one of the **reasons for doubt**, or a remark that makes that point, say in a sentence or two why that reason suggests lock-in may be less likely or less complete than the argument for lock-in says.
 - Given a short scenario, say what, if anything, it locks in, choosing from **what could be locked in**.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 

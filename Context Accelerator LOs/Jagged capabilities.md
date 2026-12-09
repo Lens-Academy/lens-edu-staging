@@ -9,8 +9,8 @@ Understand why AI capabilities are often called "jagged": the same AI system can
 A single impressive result and a single silly mistake are both easy to over-read. If you know why AI abilities are uneven, you can judge what a particular success or failure tells you about a system. You won't take its weak spots as a sign that it's weak everywhere, or its strengths as a sign that it's strong everywhere.
 
 **What you'll be able to do:**
-- Given one of the **explanations for unevenness**, say in a sentence or two what it claims and name a kind of task it helps account for.
-- Given a task, say whether frontier systems are likely to be strong or weak at it as of December 2026, using the **explanations for unevenness** and the **remaining weak spots** as reference points.
+- Given one of the **explanations for unevenness**, say in a sentence or two what it claims and name a kind of task that it helps to explain.
+- Given a task, say whether frontier AI systems are likely to be strong or weak at it as of December 2026, using the **explanations for unevenness** and the **remaining weak spots** as reference points.
 - Given one of the **points about hallucinations**, say in a sentence or two what it amounts to.
 - Given one of the **mistaken inferences**, or a remark that makes the same mistake, say in a sentence what is wrong with it.
 

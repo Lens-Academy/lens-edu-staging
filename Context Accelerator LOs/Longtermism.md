@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand longtermism, the view that positively influencing the long-term future is a key moral priority, and the simple argument its supporters give for it: future people count, there could be vast numbers of them, and what we do now can shape their world. Know why longtermists see reducing existential risk as one of the best ways to do that, and what Holden Karnofsky means by calling this possibly "the most important century".
+Understand longtermism, the view that positively influencing the long-term future is a key moral priority, and the simple argument that its supporters give for it: future people count, there could be vast numbers of them, and what we do now can shape their world. Know why longtermists see reducing existential risk as one of the best ways to influence the long-term future, and what Holden Karnofsky means by saying ours could be "the most important century".
 
-Longtermist ideas shaped much of the early work and funding on existential risk from AI, and critics often treat the two as one. Knowing what the view claims, and what it doesn't, lets you tell whether an argument for working on AI risk depends on it or would stand without it.
+Longtermist ideas shaped much of the early work and funding on existential risk from AI, and critics often treat longtermism and AI risk as one. If you know what longtermism claims, and what it doesn't, you can tell whether an argument for working on AI risk depends on it or would stand without it.
 
 **What you'll be able to do:**
 - When asked, say in a sentence what longtermism claims, and give the three steps of **the basic argument**.

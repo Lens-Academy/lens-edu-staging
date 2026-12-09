@@ -60,7 +60,7 @@ In the next lens, a dialogue, Byrnes explains why he expects such AI to be more 
 
 - [[../Lenses/byrnes-why-we-should-expect-ruthless-sociopath-asi|Why we should expect ruthless sociopath ASI (Steven Byrnes)]]
 
-Byrnes speaks for one side. Richard Sutton, a pioneer of reinforcement learning, also thinks LLMs are a dead end, for reasons of his own. In the next piece, Dwarkesh Patel sets out Sutton's case and then argues back; notice which of Sutton's points he grants. Read it if you haven't met the reply that imitating human text and learning from experience can work together.
+Byrnes speaks for one side. Richard Sutton, a pioneer of reinforcement learning, also thinks LLMs are a dead end, for reasons of his own. In the next piece, Dwarkesh Patel sets out Sutton's case and then argues back. Notice which of Sutton's points Patel grants. Read it if you haven't yet come across the reply that imitating human text and learning from experience can work together.
 
 - Optional: [Some thoughts on the Sutton interview (Dwarkesh Patel)](https://www.dwarkesh.com/p/thoughts-on-sutton)
 
