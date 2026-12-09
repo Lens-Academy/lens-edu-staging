@@ -41,3 +41,21 @@ How well could you explain how a machine learning system learns, and what a mode
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Nobody writes down the rules a chatbot follows. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. Notice what the model is given, which numbers change, and what they are changed toward.
+
+- [Large Language Models explained briefly (3Blue1Brown)](https://www.youtube.com/watch?v=LPZh9BOjkQs)
+
+Machine learning took over from an older approach in which researchers wrote the rules themselves. If that contrast is new to you, read the first section of Richard Ngo's introduction, "Paradigms of artificial intelligence". Look for what he means by "free parameters".
+
+- Optional: [A short introduction to machine learning (Alignment Forum)](https://www.alignmentforum.org/posts/qE73pqxAZmeACsAdF/a-short-introduction-to-machine-learning)
+
+What does someone get when a company releases a model's weights? If you're unsure, read the first two sections of this article on OpenAI's open-weight models, up to "Open or no, GPT-OSS turns up the heat". Notice what it says the release leaves out.
+
+- Optional: [OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)](https://spectrum.ieee.org/open-ai-models)
+
+Since whoever holds the weights holds the model, who gets access to them is a central question for AI security. The cards below look at how developers control access, and at the threat of theft.
+
+- Going further: [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]: the range of ways to give access to a model, from internal use only, through an API, to fully open weights, and why stolen weights make controls on access irrelevant. Read from the start to the Ajeya Cotra quote, and the first paragraph of "Internal Access Controls".
+- Going further: [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights (RAND)]]: why weights are the "crown jewels" of an AI developer, the range of attackers from opportunistic criminals to nation states, and what labs should do first. Read "Summary" and "Recommendations".

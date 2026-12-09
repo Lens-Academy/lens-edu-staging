@@ -49,3 +49,22 @@ When someone says an AI system is an "agent" or "wants" something, how well can 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. Notice what each concept demands of a system, and which ones count a thermostat. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
+
+- [[../Lenses/okasha-the-concept-of-agent-in-biology-motivations-and-meanings|The Concept of Agent in Biology (Okasha)]]
+
+Many arguments for AI risk use a behavioural sense: reaching an outcome by whatever route works. In this online supplement to their book, Eliezer Yudkowsky and Nate Soares trace it from thermostats through wasps to beavers. Look for what separates a wasp that repeats its script from one that doesn't.
+
+- [[../Lenses/IABIED - QA - The Road to Wanting|The Road to Wanting (If Anyone Builds It, Everyone Dies)]]
+
+Companies now sell "AI agents", and engineers use the word for a language model running in a loop with tools. If you haven't seen how such systems are built, read "What are agents?" and "Agents" in this guide, and notice what its definition is about.
+
+- Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
+
+The cards below go deeper into three ideas from these readings: wanting judged by behaviour, the intentional stance, and the decision-theoretic sense.
+
+- Going further: [Ability to Solve Long-Horizon Tasks Correlates with Wanting Things in the Behaviorist Sense (Alignment Forum)](https://www.alignmentforum.org/posts/AWoZBzxdm4DoGgiSj/ability-to-solve-long-horizon-tasks-correlates-with-wanting): Nate Soares on why succeeding at long tasks in a messy world goes with "wanting" in a behavioural sense, steering towards a target despite obstacles, with no claim about feelings. Read the first part, up to where he turns to whether the AI wants the target it was trained on.
+- Going further: [Grokking the Intentional Stance (LessWrong)](https://www.lesswrong.com/posts/jHSi6BwDKTLt5dmsG/grokking-the-intentional-stance): a summary of Daniel Dennett's view that a system has beliefs and desires to the extent that treating it that way predicts its behaviour, with the thermostat as the edge case. Read "Summarizing Dennett's position", "Thermostats again (but, really, are they agents?)" and "Takeaways for deconfusing agency".
+- Going further: [[../Lenses/shah-coherence-arguments-do-not-entail-goal-directed-behavior|Coherence Arguments Do Not Entail Goal-Directed Behavior]]: Rohin Shah argues that any behaviour can be described as maximising some utility function, so calling a system an expected-utility maximiser says little about whether it pursues goals. Somewhat technical; read up to "There are no coherence arguments that say you must have preferences".
