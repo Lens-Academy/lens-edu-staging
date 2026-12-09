@@ -58,7 +58,7 @@ A threat model tells the story of how AI could lead to harm in enough detail tha
 
 - [[../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction (Carnegie Endowment)]]
 
-Next, members of Google DeepMind's AGI safety team write down a misalignment threat model they agree on. You can skim the table in "Categorization". Notice how they split their threat model into a development model and a risk model, and what question they were answering when they chose it.
+Next, members of DeepMind's AGI safety team write down a misalignment threat model they agree on. You can skim the table in "Categorization". Notice how they split their threat model into a development model and a risk model, and what question they were answering when they chose it.
 
 - [Clarifying AI X-risk (LessWrong)](https://www.lesswrong.com/posts/GctJD5oCDRxCspEaZ/clarifying-ai-x-risk)
 
