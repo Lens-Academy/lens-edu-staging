@@ -175,7 +175,7 @@ A passing answer could be: "I'd want to know who the thousand were: if they're a
 
 #### Question: Open
 id:: 933f255a-2adf-4ff0-a835-9ecd7fccdf07
-content:: Some researchers propose that the first very capable AI systems be built to be corrigible: to accept correction, modification and shutdown by their overseers, rather than to pursue good values of their own. How does aiming for this differ from aiming at good values, and what is one reason some researchers prefer it? Answer in two or three sentences.
+content:: Some researchers propose that the first very capable AI systems be built to be corrigible: to accept correction, modification and shutdown by their overseers. How does aiming for this differ from aiming for an AI with good values, and what is one reason some researchers prefer it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The difference: a corrigible AI defers to its overseers' control rather than acting on its own judgement of what is good, so how well things go depends on the overseers' aims; an AI aimed at good values acts on what it judges right, even against its overseers. Accept "corrigibility is about a relationship to particular people, not about what is good".
 - 50: A reason, any one of: if the attempt to give an AI values goes wrong, which is likely on the first try, people can still notice and fix it; it may be simpler to specify and train than good values, which no one can fully write down; it buys time to get values right later; mistakes can be undone before they become permanent.
