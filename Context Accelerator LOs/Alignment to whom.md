@@ -164,7 +164,10 @@ A passing answer could be: "We don't know the right values well enough to write 
 id:: 554c2def-41d6-45ba-9283-2dfe1ffa202f
 content:: A lab announces that the principles its AI follows were drafted by about a thousand members of the public, so the AI is now aligned with humanity rather than with the lab. Name two specific things you would want to know before accepting that claim, and say briefly why each matters. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50 each, for two of these (each with why it matters): who took part and how well they represent humanity (a sample from one country stands for that country at most); what choices the organisers made, such as which questions and starting statements to use, what to remove, which statements counted as agreed, and how they were reworded into principles; how disagreements and minorities were handled; whether participants were well informed or gave quick opinions; where the public's principles rank against the lab's own rules, and whether the lab can override or later change them; whether the trained AI actually follows the principles.
+- 50: One thing to know, with why it matters.
+- 50: A second, different thing, with why it matters.
+
+Any two of: who took part and how well they represent humanity (a sample from one country stands for that country at most); what choices the organisers made, such as which questions and starting statements to use, what to remove, which statements counted as agreed, and how they were reworded into principles; how disagreements and minorities were handled; whether participants were well informed or gave quick opinions; where the public's principles rank against the lab's own rules, and whether the lab can override or later change them; whether the trained AI actually follows the principles.
 
 Facts: in Collective Constitutional AI (Anthropic with the Collective Intelligence Project, 2023), about 1,000 US adults wrote and voted on statements on the Polis platform, and the organisers made many judgement calls in turning these into principles.
 If the answer is correct by a route these elements don't list, give it full marks.
