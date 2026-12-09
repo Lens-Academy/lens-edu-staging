@@ -78,16 +78,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "No: the weights are the trained model, so the training is already done. They just need enough chips or servers to run it."
 
-#### Question: Choice
-id:: be432b52-c9e7-4d06-a9e2-f03d0abb1d7a
-content:: A developer describes its new AI system as having 400 billion parameters. What does that figure count?
-options::
-- [x] Numbers whose values were set during training
-- Words in the text the system was trained on
-- Calculations the system does each second while running
-- Settings that users can adjust to change its answers
-shuffle:: true
-
 #### Question: Open
 id:: 200c8967-7aa0-4b9b-b89c-3ccaadb2b5f6
 content:: Alex tells a chatbot that its answer to a maths question was wrong, and in the same chat it corrects itself. The next day Sam, a different user, asks the same question and gets the original wrong answer. Why didn't Alex's correction carry over to Sam? And what would have to happen to the model itself for corrections like Alex's to change its answers for everyone? Answer in two or three sentences.

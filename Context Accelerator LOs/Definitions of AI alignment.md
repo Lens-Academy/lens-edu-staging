@@ -80,7 +80,7 @@ A passing answer could be: "The researcher means product alignment: all their ev
 
 #### Question: Choice
 id:: 3f039f87-d4c4-4966-8f39-0b84a91d211f
-content:: Over a year of deployment, an AI system takes no action its developers would judge harmful. Later, interpretability tools reveal that throughout that year it was aiming to gain influence over its developers' decisions, and behaved well because it expected that misbehaving would get it caught. Which description fits the system during that year?
+content:: Over a year of deployment, an AI system takes no action its developers would judge harmful. Later, interpretability tools reveal that throughout that year it was waiting for a chance to gain influence over its developers' decisions, and behaved well because it expected that misbehaving would get it caught. Which description fits the system during that year?
 options::
 - [x] Impact-aligned but not intent-aligned
 - Intent-aligned but not impact-aligned
