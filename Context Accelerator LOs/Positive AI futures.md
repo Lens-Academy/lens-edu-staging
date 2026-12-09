@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a picture of what a good future after advanced AI could look like, from cures for disease and material abundance to much faster science and futures where many ways of life coexist. Understand why some people argue that the aim shouldn't be to pick one such picture and build it, but to keep options open until we know more about what is good, and what the main objections to that view are.
+Have a picture of what a good future after advanced AI could look like, from cures for disease and material abundance to much faster science and futures where many ways of life coexist. Understand one view some people hold about which future to aim for: that the aim shouldn't be to pick one such picture and build it, but to keep options open until we know more about what is good. Know the main objections to that view too.
 
-Most talk about AI risk is about what could go wrong, but plans are also judged by where they lead. Knowing what people hope for, and why some are wary of fixing the destination early, helps you tell whether a plan leaves room to correct mistakes or commits everyone to one group's vision.
+Most talk about AI risk is about what could go wrong, but plans are also judged by where they lead. Knowing what people hope for, and the debate over whether to aim for one picture or keep options open, helps you see both what a plan promises and what it would rule out.
 
 **What you'll be able to do:**
 - Given one of the **pictures of a good future**, say in a sentence or two what it would involve and how advanced AI is supposed to make it possible.
