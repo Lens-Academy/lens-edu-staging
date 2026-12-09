@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the two ways AI uses compute: training, which builds a model once at great cost, and inference, which runs the finished model every time it's used. Know that running one copy takes only a tiny fraction of the compute that training took, so the compute that trained a model could run a great many copies of it, and that a growing share of AI compute goes to running models rather than training them.
+Understand the two ways AI uses compute: training, which builds a model once at great cost, and inference, which runs the finished model every time it's used. Know that running one copy of a model takes only a tiny fraction of the compute that training it took, so the compute that trained a model could run a great many copies of it. Know too that a growing share of AI compute goes to running models rather than training them.
 
 Debates about AI progress and policy usually count the compute it took to train a model. Knowing how running a model differs lets you see what that figure leaves out, such as how many copies of a model could be at work once it's trained.
 

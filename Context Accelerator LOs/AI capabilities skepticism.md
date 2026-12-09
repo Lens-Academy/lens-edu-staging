@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the main reasons some people give for thinking current AI is overhyped, such as "it just predicts the next token" or "it's a bubble", put the way their holders would put them. Know what is fair in each, where the common versions go too far, and how much each would weaken the case for concern about future AI if it were true.
+Understand the main reasons some people give for thinking current AI is overhyped, such as "it just predicts the next token" or "it's a bubble", as the people who hold them would put them. Know what is fair in each, where the common versions go too far, and how much each, if it were true, would weaken the case for concern about future AI.
 
-Many people's first answer to talk of AI risk is that the technology is overhyped, and some of their points are good ones. If you can separate the fair point from the overreach, and see which points would leave the risk picture unchanged even if true, you can take such replies seriously without either waving them away or being thrown by them.
+Many people's first reply, when they hear about AI risk, is that the technology is overhyped, and some of their points are good ones. If you can separate the fair point from the overreach, and see which points would leave the risk picture unchanged even if true, you can take such replies seriously without either waving them away or being thrown by them.
 
 **What you'll be able to do:**
 - Given one of the **skeptical views**, or a remark that alludes to it, say in a sentence or two what it claims, in terms its holders would accept.

@@ -59,11 +59,11 @@ If you haven't seen how labs make the data that turns a model into an assistant,
 
 - Optional: [Deep Dive into LLMs: post-training data (Andrej Karpathy)](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=3666s)
 
-Could good human-written text run out? The research group Epoch AI takes this up in the next lens. Read only "Data scarcity" (including "Multimodality" and "Synthetic data"), skipping the tables under Figure 5. Notice which two quantities the estimate compares, and which assumptions make its range so wide. In "Synthetic data", look for where the authors expect AI-generated data to help, and the obstacles they name. It dates from August 2024, so treat its figures as a snapshot.
+Could good human-written text run out? The research group Epoch AI takes this up in the next lens. Read only "Data scarcity" (including "Multimodality" and "Synthetic data"), skipping the tables under Figure 5. Notice which two quantities the estimate compares, and which assumptions make its range so wide. In "Synthetic data", look for where the authors expect AI-generated data to help, and the obstacles they name. The piece dates from August 2024, so treat its figures as a snapshot.
 
 - [[../Lenses/AIF - Can AI Scaling Continue Through 2030|Can AI Scaling Continue Through 2030? (Epoch AI)]]
 
-Since then, labs have put more effort into training on tasks whose answers can be checked. The cards cover the original data estimate, that shift, and the deals companies have struck for data.
+Since then, labs have put more effort into training on tasks whose answers can be checked. The cards below cover the original data estimate, that shift, and the deals that companies have struck to get data.
 
 - Going further: [Will we run out of data? (Epoch AI)](https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data): the June 2024 study behind the estimate above, including how training models on more data than is compute-optimal would bring the date forward. Read the introduction and "Results".
 - Going further: [An FAQ on reinforcement learning environments (Epoch AI)](https://epoch.ai/gradient-updates/state-of-rl-envs): what checkable training tasks look like, who builds them and what they cost, and why models gaming the graders is a top concern (January 2026). Read the first four questions and the last.

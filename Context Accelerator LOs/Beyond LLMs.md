@@ -10,9 +10,9 @@ Much current AI safety and governance work assumes that future AI will look like
 
 **What you'll be able to do:**
 - Given one of the **alternative routes**, or a remark that alludes to one, say in a sentence what it is.
-- Given one of the **points in the debate**, say in a sentence or two what it claims and whether it supports expecting LLMs to stay the main route.
+- Given one of the **points in the debate**, say in a sentence or two what it claims and whether it supports the view that LLMs will stay the main route.
 - Given one of the **route-dependent risk arguments**, say in a sentence or two how it could change if future AI weren't built mainly from LLMs.
-- When asked, say in two or three sentences what Steven Byrnes expects brain-like AGI to be like, and why on his view that makes the risk worse rather than better.
+- When asked, say in two or three sentences what Steven Byrnes expects brain-like AGI to be like, and why, in his view, this makes the risk worse rather than better.
 - Given the claim that LLMs are a dead end and so AI risk is overblown, or a remark that makes the same move, say in a sentence or two why it doesn't follow.
 
 **Alternative routes:**
