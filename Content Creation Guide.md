@@ -332,7 +332,8 @@ optional:: true
 Links to other files in the vault:
 
 - `[[filename]]` — link to a file
-- `![[filename]]` — embed (include) a file
+- `![[filename]]` — embed (include) a file{++{"author":"James's AI","timestamp":1796839325170}@@
+- `![[attachments/<file>|alt text]]` — an image from `attachments/` (drop or paste it into the Lens Editor to upload it)++}
 - `[[../folder/filename]]` — link with path
 
 ### Comments
