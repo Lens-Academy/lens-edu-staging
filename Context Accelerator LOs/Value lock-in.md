@@ -54,3 +54,22 @@ How well do you know the arguments about whether advanced AI could make values o
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Could advanced AI fix a set of values, or who holds power, so firmly that the future can no longer be corrected? Some researchers count this as an existential risk even if nobody dies. The main argument comes from a report by Lukas Finnveden, Jess Riedel and Carl Shulman. Read the Summary (sections 0.0 to 0.4), section 2.1, and section 3, "Past sources of instability". Notice the conditions the authors attach to their claim, and whether they call lock-in likely or only feasible. In section 3, look at what AGI changes about each way past regimes have ended.
+
+- [AGI and Lock-in (Forethought)](https://www.forethought.org/research/agi-and-lock-in)
+
+If a future locked in without anyone dying is new to you, watch this video up to "How Can We Make These Technologies Safer?" (10:09). Notice the two things it says a regime would need in order to last.
+
+- Optional: [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever? (Rational Animations)]]
+
+Section 2.1 only touches on whether lock-in would be bad. If you're unsure why permanence could be a loss even under well-meaning rulers, read "AI-enabled power concentration could cause enormous and lasting harm" in Rose Hadshar's profile.
+
+- Optional: [[../Lenses/hadshar-extreme-power-concentration|Extreme power concentration (80,000 Hours)]]
+
+The report is about what would be possible, not what will happen. The cards add a critic's objections, a rough estimate for one form of lock-in, and more mechanisms.
+
+- Going further: [MacAskill on Value Lock-In (Overcoming Bias)](https://www.overcomingbias.com/p/macaskill-on-value-lock-inhtml): economist Robin Hanson, a long-standing skeptic of fast AI takeoff, replies to William MacAskill's case for worrying about lock-in. He argues that institutions which never die still change their values, and that competition, not a single power, will shape values in the long run.
+- Going further: [Risks of stable totalitarianism (80,000 Hours)](https://80000hours.org/problem-profiles/risks-of-stable-totalitarianism/): Stephen Clare on how AI could help a regime overcome outside rivals, internal resistance and the death of its leader, and why it still seems unlikely. Read "Could a totalitarian regime last forever?" and "The chance of stable totalitarianism", which puts the risk at roughly 0.3% over the next century.
+- Going further: [[../Lenses/forethought-preparing-for-the-intelligence-explosion|Preparing for the Intelligence Explosion (Forethought)]]: a shorter list of lock-in mechanisms that adds binding commitments enforced by AI, technology for shaping people's preferences, and global government. Read "Value lock-in mechanisms" in section 4.

@@ -50,3 +50,22 @@ How well could you explain the worry that humans could lose control to AI gradua
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Most stories of AI catastrophe have a moment when control is lost: a misaligned AI seizes it, or a small group grabs it. Could control slip away with no such moment? Start with the 2025 paper that named this worry, and read the Executive Summary, Section 1 and Section 5 ("Mutual Reinforcement"). Notice what the authors call "implicit" alignment, and look in Section 5 for why the economy, states and culture might not keep each other in check. Sections 3.1 and 4.1 show what culture and states now get from people.
+
+- [[../Lenses/1-gradual-disempowerment-systemic-existential-risks-from-incremental-ai-development|Gradual Disempowerment (Kulveit et al.)]]
+
+The worry has an earlier form. If you haven't read Paul Christiano's "What failure looks like", or don't remember it, read Part I, "You get what you measure". Notice why he expects no moment when people agree that things have gone wrong.
+
+- Optional: [[../Lenses/greaterwrong-what-failure-looks-like|What failure looks like (Paul Christiano)]]
+
+The worry is contested. Tom Davidson, a Forethought researcher who studies AI-enabled power grabs, wrote up his doubts about the paper as rough notes. Read the "Summary" section, and ask of each doubt whether the paper's Section 5 already answers it.
+
+- [Thoughts on gradual disempowerment (Tom Davidson, LessWrong)](https://www.lesswrong.com/posts/ct6SMDuexe9uBwDoL/thoughts-on-gradual-disempowerment)
+
+Much of the disagreement is over whether people would keep real power through what they own, through the state, or through AIs acting for them. The cards take up those questions.
+
+- Going further: [Gradual disempowerment (80,000 Hours)](https://80000hours.org/problem-profiles/gradual-disempowerment/): Cody Fenwick's short profile, with a step-by-step story in which leaders who hand work to AI first gain from it and later lose control, and four reasons you might think the problem isn't pressing.
+- Going further: [Individual AI representatives don't solve Gradual Disempowerment (LessWrong)](https://www.lesswrong.com/posts/E96XcEPECbsipAvFi/individual-ai-representatives-don-t-solve-gradual): Jan Kulveit, the paper's first author, replies to the idea that each person's own AI would keep their interests represented: corporations and states get AIs too, run on AI more easily than people can, and coordinate better.
+- Going further: [Capital Ownership Will Not Prevent Human Disempowerment (LessWrong)](https://www.lesswrong.com/posts/bmmFLoBAWGnuhnqq5/capital-ownership-will-not-prevent-human-disempowerment): beren argues that owning capital won't keep people in charge, drawing on how the landowning aristocracy lost power in the Industrial Revolution. Read the opening and the first two numbered points.

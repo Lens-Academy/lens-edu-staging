@@ -53,3 +53,26 @@ How well could you explain longtermism, and how it bears on the case for working
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". Notice which step of the argument each objection presses on, and how strong longtermism goes further than the basic view.
+
+- [Introduction to Longtermism (EA Forum)](https://forum.effectivealtruism.org/posts/ySwarSKFzxKLhCyo8/introduction-to-longtermism)
+
+The introduction only sketches Holden Karnofsky's claim that this could be the most important century. Read his own summary if it's new to you, and look for what it assumes about AI. Its 2021 forecasting figures are out of date.
+
+- Optional: [[../Lenses/The most important century|The most important century (Cold Takes)]]
+
+William MacAskill argues that we are unlikely to live at the most influential time in history. This short summary of his paper gives his two arguments. Read it if this objection is new to you.
+
+- Optional: [Paper summary: Are we living at the hinge of history? (Global Priorities Institute)](https://forum.effectivealtruism.org/posts/kNeYA6hTrA3Cd9Q2d/paper-summary-are-we-living-at-the-hinge-of-history-william)
+
+You don't have to be a longtermist to work on AI risk. In the next piece, Scott Alexander argues that the risk is near enough to threaten people alive today. Notice what he thinks the longtermist framing costs.
+
+- [Long-Termism vs. Existential Risk (EA Forum)](https://forum.effectivealtruism.org/posts/KDjEogAqWNTdddF9g/long-termism-vs-existential-risk)
+
+The cards below add the full case for longtermism, and doubts about it from inside and outside effective altruism.
+
+- Going further: [[../Lenses/EA Intro - What We Owe the Future Chapter 1|What We Owe the Future, Chapter 1]]: William MacAskill's opening chapter makes the three-step case at book length, from "Future People Count" through the size and value of the future to "Our Moment in History".
+- Going further: [[../Lenses/EA Intro - Probably Not a Longtermist|Why I am probably not a longtermist]]: Denise Melchin, from within effective altruism, gives her doubts about the quality and length of the long-term future and about our ability to influence it, and says what would change her mind.
+- Going further: [Against longtermism (Aeon)](https://aeon.co/essays/why-longtermism-is-the-worlds-most-dangerous-secular-credo): Émile P. Torres, a prominent critic, argues that longtermism can be used to justify harming people now for the sake of a vast future. A long essay.
