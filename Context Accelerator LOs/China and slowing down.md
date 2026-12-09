@@ -65,19 +65,19 @@ If someone said "if we slow down, China will win", how well could you discuss it
 ## Helpful first
 
 ## Lenses
-"If we slow down, China will win" backs quite different plans. Start with Dario Amodei's September 2026 essay, reading only "Pacing Within Democracies" and "Global Pacing". Notice what he thinks limits how far the US can slow down, and which agreements with China he thinks are within reach.
+People use "If we slow down, China will win" to back quite different plans. Start with Dario Amodei's September 2026 essay, and read only the sections "Pacing Within Democracies" and "Global Pacing". Notice what he thinks limits how far the US can slow down, and which agreements with China he thinks are within reach.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
-In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of this view, the "entente" strategy. Look for how he tells an arms race from a "suicide race", and ask which of his claims would fail if control turned out to be easy. In his closing "tool AI" proposal, notice what each country does before any agreement.
+In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. Look for how he tells an arms race apart from a "suicide race", and ask which of his claims would fail if keeping AI under control turned out to be easy. In his closing "tool AI" proposal, notice what each country does before any agreement.
 
 - [The Hopium Wars: the AGI Entente Delusion (LessWrong)](https://www.lesswrong.com/posts/oJQnRDbgSS8i6DwNu/the-hopium-wars-the-agi-entente-delusion)
 
-If you haven't followed how China reacted to the autumn 2026 pacing proposals, this November 2026 survey covers officials, commentators and researchers. Notice how it separates objections to the messenger from objections to pacing, and how the gap between US and Chinese models enters the argument.
+If you haven't followed how China reacted to the pacing proposals of autumn 2026, this November 2026 survey covers the reactions of officials, commentators and researchers. Notice how it separates objections to the messenger from objections to pacing itself, and how the gap between US and Chinese AI models comes into the argument.
 
 - Optional: [What Does China Think About an AI Slowdown? (Carnegie)](https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown)
 
-Much of the disagreement comes down to the size and durability of the US lead, how hard control is, and whether China would go along. The cards give the fullest case for racing, a case that leads don't last, and a closer look at Chinese views on AI risk.
+Much of the disagreement comes down to three questions: how big and lasting the US lead is, how hard AI is to control, and whether China would go along. The cards give the fullest case for racing, a case that leads don't last, and a closer look at Chinese views on AI risk.
 
 - Going further: [[../Lenses/AIF - Situational Awareness|Situational Awareness (Leopold Aschenbrenner)]]: the 2024 essays that made the case for racing China to superintelligence. The lens points you to essays III–V on the author's site; for this node, read only IIId, "The Free World Must Prevail", on decisive military advantage, the authoritarian peril, and why a healthy lead would matter for safety.
 - Going further: [The AI Race Isn't Real (Lawfare)](https://www.lawfaremedia.org/article/the-ai-race-isn-t-real): Yonathan Arbel and Matthew Tokson argue that AI competition has no finish line, that leads leak away through shared ideas, open weights and distillation, and that the race framing rewards speed over caution and invites instability. Written in May 2026, before the autumn 2026 reports of AI speeding up AI research, which it doubts.

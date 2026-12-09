@@ -52,7 +52,7 @@ Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categ
 
 - [[../Lenses/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai|A Playbook for AI Risk Reduction (Holden Karnofsky)]]
 
-Ryan Greenblatt fits the plan to the political will available. For each plan, note who has to act and how much time it buys.
+Ryan Greenblatt picks a different plan depending on how much political will there is. For each plan, note who has to act and how much time it buys.
 
 - [[../Lenses/greenblatt-plans-a-b-c-and-d-for-misalignment-risk|Plans A, B, C, and D for misalignment risk (Redwood Research)]]
 
@@ -60,7 +60,7 @@ Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudko
 
 - Optional: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]
 
-Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the halt; notice what each scenario needs to go right.
+Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the halt; notice what has to go right in each scenario.
 
 - Optional: [[../Lenses/barnett-ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions|AI Governance to Avoid Extinction (MIRI)]]
 

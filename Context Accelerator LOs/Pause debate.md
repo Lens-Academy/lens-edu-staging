@@ -54,7 +54,7 @@ Proposals for a pause differ so much that an objection to one often misses anoth
 
 ## Self-check
 How well could you weigh up a proposal to pause or slow frontier AI development?
-- I could tell the main kinds of proposal apart, say which arguments on each side bear on which, and what it would take to verify one. → mastered
+- I could tell the main kinds of proposal apart, say which arguments on each side apply to which kind, and say what it would take to verify one. → mastered
 - I know the main arguments for and against, but I couldn't say which kinds of pause they apply to. → check
 - I've heard calls for a pause, but I couldn't give the arguments on each side. → prime
 - It's new to me. → learn
@@ -68,7 +68,7 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 
 - [[../Lenses/Shut It All Down - Pause For Thought|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
 
-The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. Look for why he thinks a pause made little sense in 2023 but slowing down does now, and why the four levels of global agreement he lists get harder towards a full pause.
+The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. Look for why he thinks a pause made little sense in 2023 but slowing down does now. He also lists four levels of global agreement; notice why they get harder to reach towards a full pause.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 

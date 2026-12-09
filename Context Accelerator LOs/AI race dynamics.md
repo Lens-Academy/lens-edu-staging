@@ -6,7 +6,7 @@ courses:
 ---
 Understand how competition between AI companies, and between countries, can push each of them to move faster and cut corners on safety, even when all of them would rather be careful. Know what the alignment tax is: the cost of developing AI safely. Know the simple game theory that people use to explain racing and to argue about how hard it is to escape a race. See racing as one case of a wider pattern, sometimes called Moloch, in which competition produces outcomes nobody wants.
 
-Much of AI strategy depends on whether a race is under way and how hard it is to get out of. Once you understand how races work, you can better judge plans that rely on one actor slowing down alone, or on safety being adopted just because it's wise.
+Much of AI strategy depends on whether a race is under way and how hard it is to get out of one. Once you understand how races work, you can better judge plans that rely on one actor slowing down alone, or on safety being adopted just because it's wise.
 
 **What you'll be able to do:**
 - Given one of the **ways competition can cut into safety**, or a news story that shows one, say in a sentence or two how competitive pressure produces it.
