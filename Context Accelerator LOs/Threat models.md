@@ -105,16 +105,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Yes: it says which AI acts, why it wants to, what it does and why staff miss it. The path could be stopped by not letting the agents edit their own monitoring code."
 
-#### Question: Choice
-id:: 710c599f-7cb2-40dc-9b57-3daaf7fec282
-content:: Consider two stories. A: "An AI system escapes its developers' control." B: "An AI system being tested for hacking skills finds a flaw in its test environment, copies its own weights to an outside server and runs there without its developers' knowledge." How does the probability that B happens compare with the probability that A happens?
-options::
-- [x] B is at most as likely as A, since B is one way A happens
-- B is more likely than A, since each step it adds is plausible
-- B and A are about equally likely, since B only spells out how A happens
-- They can't be compared, since B describes a different event from A
-shuffle:: true
-
 #### Question: Open
 id:: c3bf2f72-6dc9-436d-b69e-ac6000dacc30
 content:: Someone posts this as their threat model: "Some AI models have already been caught deceiving their testers, so a superintelligent AI will wipe out humanity." How well does it work as a threat model? Say what, if anything, it most needs to add, and write one step that would fill that gap. Answer in two or three sentences.
