@@ -124,7 +124,7 @@ options::
 - [x] Its test questions, or close copies of them, were in the model's training data
 - Its answer key contains errors, so some correct answers are marked wrong
 - Its makers report only the best of many runs of each model
-- Its questions are so easy that every leading model scores near the top
+- Its questions are so easy that leading models score near the top
 shuffle:: true
 
 #### Question: Open
