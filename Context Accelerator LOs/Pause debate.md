@@ -158,7 +158,7 @@ assessment-instructions:: Score out of 100.
 - 50: Still available, any one of: using, deploying and building products on existing models; applying them in medicine, science, coding and so on; specialised or smaller models (for example for protein structure or weather forecasting), which use far less compute than the limit; some gains from better algorithms within the limit. Doesn't count if it says the ban would stop people from using existing models.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It would delay whatever needs more capable models than today's, such as AI making new scientific discoveries on its own. Existing models could still be used and built into products, and smaller specialised models, like those for protein design, would carry on."
+A passing answer could be: "It would delay whatever needs much more capable models than today's, such as AI making new scientific discoveries on its own. Existing models could still be used and built into products, and smaller specialised models, like those for protein design, would carry on."
 
 #### Question: Choice
 id:: 882e09cf-1bd9-4035-8aef-0a164f399602
@@ -195,7 +195,7 @@ id:: f877efdb-fb05-470a-b177-352220284130
 content:: Pause supporters point out that in many polls a majority say AI is moving too fast and should slow down. What does this suggest about the objection that a pause isn't politically feasible, and what is the main reply from pause opponents? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it suggests: political feasibility isn't fixed; public support could give politicians a mandate or put pressure on them to act, so a pause may be more feasible than the objection assumes.
-- 50: The reply, any one of: the polls show support for slowing down in general, not for a particular pause, and most respondents prefer slowing to stopping, with answers shifting a lot with wording; the support may be shallow and not decide how people vote; feasibility depends mostly on other governments, such as rival countries, and on industry, which public opinion in one country doesn't settle.
+- 50: The reply, any one of: the polls show support for slowing down in general, not for a particular pause, and more respondents choose slowing than stopping, with answers shifting a lot with wording; the support may be shallow and not decide how people vote; feasibility depends mostly on other governments, such as rival countries, and on industry, which public opinion in one country doesn't settle.
 
 Polls from September 2026 (learners needn't cite them): Quinnipiac (24–27 September) found 77% of Americans saying companies should stop (30%) or slow down (47%) powerful AI development until safety can be evaluated; CBS/YouGov (16–18 September) found 55% saying stop (12%) or slow down (43%), and 37% keep the current pace.
 If the answer is correct by a route these elements don't list, give it full marks.
