@@ -35,7 +35,6 @@ Much of AI strategy depends on whether a race is under way and how hard it is to
 - races to the bottom
 - winner-takes-all prizes and first-mover advantage
 - coordination games (the stag hunt), where each would slow down if sure the others would
-- the "Racing to the precipice" model
 
 **Arguments about escaping the race:**
 - that slowing down alone just hands the lead to a less careful rival
