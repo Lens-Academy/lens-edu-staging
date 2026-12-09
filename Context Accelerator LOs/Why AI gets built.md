@@ -11,7 +11,7 @@ Any plan to make AI go well has to work with these motives or against them. If y
 **What you'll be able to do:**
 - Given one of the **motives for building advanced AI**, or a statement by a company, investor or government that appeals to one, say in a sentence what the motive is and whether it mainly drives companies, governments or both.
 - Given one of the **reasons builders give for going ahead**, say in a sentence or two what it claims and what it assumes about the risks or about other developers.
-- Given a proposal to slow down or change how advanced AI is developed, say which of the **motives for building advanced AI** it would have to overcome, and for which actors.
+- Given a proposal to slow down or change how advanced AI is developed, say which of the **motives for building advanced AI** it would have to overcome, and which actors those motives drive.
 
 **Motives for building advanced AI:**
 - revenue and profit from AI products

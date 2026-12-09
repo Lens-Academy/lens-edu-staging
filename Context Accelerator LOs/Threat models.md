@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what people in AI safety mean by a threat model: a concrete story of how AI could lead to harm, specific enough to show where it could be stopped. Know how a threat model differs from naming a broad kind of risk, such as "misuse" or "misalignment", and be able to tell a well-specified threat model from a vague one by breaking it into the steps it depends on.
+Understand what people in AI safety mean by a threat model: a concrete story of how AI could lead to harm, specific enough to show where the path to harm could be stopped. Know how a threat model differs from naming a broad kind of risk, such as "misuse" or "misalignment". Be able to tell a well-specified threat model from a vague one by breaking it into the steps that it depends on.
 
-Much of the work in AI safety is justified by pointing to a threat model. Being able to take one apart lets you judge whether a proposed safeguard or project would block a real path to harm, or only sounds relevant to it.
+Much of the work in AI safety is justified by pointing to a threat model. If you can take a threat model apart, you can judge whether a proposed safeguard or project would block a real path to harm, or only sounds relevant to it.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what a threat model is, and how it differs from naming a broad kind of risk such as "misuse" or "misalignment".

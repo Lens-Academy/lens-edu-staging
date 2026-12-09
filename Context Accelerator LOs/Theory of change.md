@@ -4,12 +4,12 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what a theory of change is: the chain of steps by which an action is supposed to lead to the outcome it aims at, with the assumption behind each step spelled out. Be able to read one critically, finding the links that are missing or that rest on an assumption nobody has checked. Know the usual way to build one, working backward from the goal, and when it's better to work forward from what you can do now.
+Understand what a theory of change is: the chain of steps that is supposed to lead from an action to the outcome it aims at, with the assumption behind each step spelled out. Be able to read one critically and find the links that are missing, or that rest on an assumption nobody has checked. Know the usual way to build one, which is to work backward from the goal, and when it's better to work forward from what you can do now.
 
-Many AI safety projects sound useful without anyone saying how they would reduce risk, which is why people in the field often ask "what's your theory of change?". Being able to lay out the chain lets you see which plans, your own included, depend on a step that may never happen.
+Many AI safety projects sound useful, but nobody has said how they would reduce risk. That's why people in the field often ask "What's your theory of change?" If you can lay out the chain, you can see which plans, your own included, depend on a step that may never happen.
 
 **What you'll be able to do:**
-- Given a remark that a project needs, or lacks, a "theory of change" or "theory of impact", say in a sentence what is being asked for.
+- Given someone saying that a project needs, or lacks, a "theory of change" or "theory of impact", say in a sentence what they're asking for.
 - Given a statement from a plan, say which of the **parts of a theory of change** it is.
 - Given a short description of a project, write its theory of change as a chain of a few steps from action to final outcome, stating the assumption behind each link.
 - Given a theory of change, say which of the **common weaknesses** it shows, if any, and at which link.

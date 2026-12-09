@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand how competition between AI companies, and between countries, can push each of them to move faster and cut corners on safety, even when all of them would rather be careful. Know the alignment tax, the cost of doing it safely, and the simple game theory people use to explain racing and to argue about how hard it is to escape. See racing as one case of a wider pattern, sometimes called Moloch, in which competition produces outcomes nobody wants.
+Understand how competition between AI companies, and between countries, can push each of them to move faster and cut corners on safety, even when all of them would rather be careful. Know what the alignment tax is: the cost of developing AI safely. Know the simple game theory that people use to explain racing and to argue about how hard it is to escape a race. See racing as one case of a wider pattern, sometimes called Moloch, in which competition produces outcomes nobody wants.
 
 Much of AI strategy depends on whether a race is under way and how hard it is to get out of. Understanding the dynamics helps you judge plans that rely on one actor slowing down alone, or on safety being adopted just because it's wise.
 
