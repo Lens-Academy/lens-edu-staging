@@ -59,7 +59,7 @@ Fill in the table below. Then we'll go round: 30 seconds each, say whatever you 
 2. Choose the case, form a team, and assign the team roles (3 min)
 3. Go to the break-out room
     - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
-    - Do choose one person in your team to keep track on time.
+    - Do choose one person in your team to keep track of time.
     - Choose one person from your team to present your solution.
 4. Team work on case solving (35 min): discuss and fill in your team's table. Add question rows if you need more.
 5. Break (10 min).
