@@ -109,7 +109,7 @@ id:: 4a974033-7448-4d41-9c40-ca763c047139
 content:: A company builds a customer-service chatbot on a general-purpose LLM, without training the model any further. The chatbot calls itself "Max" and politely declines to discuss anything but the company's products, though no user asked it to do either. Where do these behaviours most likely come from, and how do they reach the model? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 50: A system prompt: instructions written by the company (the developer or operator), not by the user. Accept "hidden instructions from the company".
-- 50: How they reach the model: the system prompt is text put into the model's context, usually before the user's messages, which the model takes in along with the conversation each time it replies; users usually don't see it. Doesn't count if the only source given is the model's training.
+- 50: How they reach the model: the system prompt is text put into the model's context, which the model takes in along with the conversation each time it replies. The answer needn't say where in the context it sits (usually before the user's messages) or that users usually don't see it. Doesn't count if the only source given is the model's training.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "From a system prompt: the company's own instructions, placed in the context ahead of the user's messages, which the model reads every time it replies."

@@ -73,7 +73,7 @@ id:: c11707d4-531d-413c-9290-c278563f0403
 content:: Criminals steal the weights of a frontier AI model that cost its developer a very large sum to train. Do they have to repeat that training, or anything like it, before they can use the model? Say why or why not, and name what they would need in order to run it. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 50: Says no: the weights are the result of the training (they are the trained model), so whoever has them can use the model without training it again. Accept "the expensive part is already done" or "the training is in the weights". Doesn't count if it says they would need the training data, or would have to retrain the model or redo a large part of the training.
-- 50: Names computing hardware to run the model: chips or GPUs, servers, a data center, or rented cloud computing. For a frontier model this is a substantial amount, but far less than training took. An answer may also name software or code to run the model; if it names only software and no hardware, give 25.
+- 50: Names computing hardware to run the model: chips or GPUs, servers, a data center, or rented cloud computing. For a frontier model this is a substantial amount, but far less than training took. Also accept software or code to run the model.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "No: the weights are the trained model, so the training is already done. They just need enough chips or servers to run it."
@@ -111,7 +111,7 @@ A passing answer could be: "The app gives the model hidden instructions (a syste
 
 #### Question: Choice
 id:: 06150cce-1cc6-492b-8dcb-301c1b154d57
-content:: Some companies, such as Meta with its Llama models and Alibaba with its Qwen models, release their models as open weights: anyone can download the weights and the code to run them. Which of these can a downloader do with such a release?
+content:: Some companies have released models as open weights, such as Meta's Llama models and Alibaba's Qwen models: anyone can download the weights and the code to run them. Which of these can a downloader do with such a release?
 options::
 - [x] Train it further on data of their own
 - See which documents it was trained on

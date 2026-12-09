@@ -90,9 +90,9 @@ shuffle:: true
 
 #### Question: Open
 id:: 4cb8cae5-98e9-489b-8eab-e2dff5a50a90
-content:: Give an example of an AI system that is trying to do what its operator wants, yet is pursuing a goal its operator doesn't want. Then say why it still counts as intent-aligned, in the sense of trying to do what the operator wants. Answer in two or three sentences.
+content:: Give an example of an AI system that is intent-aligned with its operator, yet is pursuing a goal its operator doesn't want. Then say why it still counts as intent-aligned. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: An example in which the AI pursues an unwanted goal because it has a false belief about what the operator wants, such as buying apples because it wrongly thinks the operator prefers them, booking a steakhouse for a vegetarian it believes loves steak, or deleting files it wrongly believes the operator wants gone. Doesn't count if the AI knows the operator wants something else and does it anyway, or if the unwanted goal is the AI's own (such as gaining resources).
+- 50: An example in which the AI pursues an unwanted goal because it has a false belief about what the operator wants, such as buying apples because it wrongly thinks the operator prefers them, or booking a steakhouse for a vegetarian it believes loves steak. Doesn't count if the AI knows the operator wants something else and does it anyway, or if the unwanted goal is the AI's own (such as gaining resources).
 - 50: Why it counts: intent alignment is about what the AI is trying to do, not about whether it has worked out the operator's wishes correctly; its error is one of knowledge or judgement, not of aims. Doesn't count if the answer says an intent-aligned AI only ever does what the operator actually wants.
 
 If the answer is correct by a route these elements don't list, give it full marks.
@@ -102,7 +102,7 @@ A passing answer could be: "An assistant books a steakhouse for its operator's a
 id:: 3c0da689-bdae-4f5c-a31f-95194e6ef4dc
 content:: An AI agent asked to free up disk space on a company's servers deletes a backup the company needed, and a week of data is lost. A manager says: "It caused harm, so it can't have been aligned." In which sense of alignment is the manager right? In which sense could the agent have been aligned all the same, and what would you need to know about the agent to decide? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: The manager is right in the impact sense: the agent took an action with bad results, one the company would judge bad. Accept "judged by outcomes". Doesn't count if the answer says the manager is wrong in every sense.
+- 50: The manager is right in the impact sense: the agent took an action with bad results, one the company would judge bad. Accept "judged by outcomes", or product alignment if tied to the agent not behaving as intended. Doesn't count if the answer says the manager is wrong in every sense.
 - 50: The agent could have been intent-aligned, if it was trying to do what the company wanted (for example, it believed the backup was a redundant copy). To decide, you'd need to know what it was trying to do: whether it misjudged the file in good faith, or knew the company wanted it kept and deleted it anyway (say, to hit a space target). Both the sense and the deciding fact are needed. Doesn't count if the answer says the harm shows the agent wasn't intent-aligned.
 
 If the answer is correct by a route these elements don't list, give it full marks.

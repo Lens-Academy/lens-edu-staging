@@ -30,7 +30,7 @@ Many arguments about AI risk are about systems that pursue goals, and many repli
 - a company
 
 **Common confusions:**
-- "To have goals, a system would need feelings or consciousness."
+- "To have goals in any sense, a system would need feelings or consciousness."
 - "'Agent' has one precise definition, so a system either is one or isn't."
 - "If a company calls its product an AI agent, the product has goals of its own."
 - "A language model just answers prompts, so it can't be part of an agent."
