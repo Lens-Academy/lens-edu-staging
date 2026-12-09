@@ -73,7 +73,7 @@ Both readings write the path out step by step. The cards add a third worked exam
 id:: 3584f88d-c99a-4d28-ac9a-91901258703c
 level:: basic
 content:: People in AI safety often ask, "What's your threat model?" What is a threat model, and how is it different from naming a broad kind of risk such as "misuse" or "misalignment"?
-example-answer:: A threat model is a concrete story of how AI could lead to harm: who or what acts and why, what the AI has to be able to do, and the steps from there to the harm, specific enough to show where the path could be stopped. Naming a broad kind of risk like "misuse" only says what sort of thing could go wrong; many different threat models fall under it, and the label alone doesn't say how the harm happens or where to step in.
+example-answer:: A threat model is a concrete story of how AI could lead to harm: who or what acts, what the AI has to be able to do, and the steps from there to the harm, specific enough to show where the path could be stopped. Naming a broad kind of risk like "misuse" only says what sort of thing could go wrong; many different threat models fall under it, and the label alone doesn't say how the harm happens or where to step in.
 assessment-instructions:: Target mental model: A threat model is a specific story of a path by which AI leads to harm, saying who or what acts, what the AI must be able to do and how that leads to the harm, in enough detail to show where the path could be stopped. A broad kind of risk such as "misuse" or "misalignment" is a category that covers many such paths; naming it doesn't say how the harm happens or where to intervene.
 
 #### Question: Open
