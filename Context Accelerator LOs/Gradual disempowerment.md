@@ -178,7 +178,7 @@ A passing answer could be: "It's a fair point: a slow change gives time to study
 id:: 391156ec-151d-42b6-905f-2a9adcd74a8d
 content:: Some critics argue that gradual disempowerment is a serious risk mainly when AI systems are misaligned or when a small group uses AI to concentrate power. If these critics are right, what follows for safety work?
 options::
-- [x] Preventing misalignment and power grabs would also deal with most of the risk
+- [x] Work on those two problems would also deal with most of this risk
 - Gradual disempowerment would need safeguards of its own beyond those two areas
 - Gradual loss of control would be impossible while AI systems obey their operators
 - The remaining risk would mostly concern jobs, so labour policy would be the main response

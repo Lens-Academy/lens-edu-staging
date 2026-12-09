@@ -95,7 +95,7 @@ A passing answer could be: "Rulers die and their successors want different thing
 
 #### Question: Choice
 id:: e5d71956-c291-4467-9d25-faed07bb7aa0
-content:: Suppose AI alignment is solved in the sense that AI systems reliably pursue the goals their developers give them. How does this affect whether a group could keep its values in place for millions of years?
+content:: Suppose AI alignment is solved in the sense that AI systems reliably pursue the goals their developers give them. How does this affect whether a group controlling such systems could keep its values in place for millions of years?
 options::
 - [x] It makes it easier, because the AI systems would go on pursuing the values they were given
 - It makes it harder, because aligned AI systems would refuse to entrench one group's values
@@ -160,7 +160,7 @@ options::
 - [x] Hardly at all: lasting until then would mean governing all the future there is
 - A great deal: the future could be corrected once the arrangement came to an end
 - Somewhat: it caps the harm at a fixed share of the future, as with past empires
-- A great deal: a harm that must eventually end can't be an existential catastrophe
+- Entirely: a harm that must eventually end can't be an existential catastrophe
 shuffle:: true
 
 #### Question: Open

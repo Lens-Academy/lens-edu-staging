@@ -129,7 +129,7 @@ assessment-instructions:: Score out of 100.
 - 50: Why it wouldn't settle the question, any one of: the theories of consciousness the indicators come from are disputed, and none is established; the approach assumes that the right kind of information processing is enough for consciousness whatever the system is made of, which some views reject; a system could meet indicators in a shallow way; nobody knows which indicators, or how many, would be enough.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The indicators are about the system's internal workings, like whether information is broadcast across it, not about its outputs, and the same answers can come from very different mechanisms. Even meeting many indicators wouldn't settle it, because the theories behind them are themselves disputed."
+A passing answer could be: "One might have feedback loops, so its processing is recurrent, while the other handles each input in a single pass. Even meeting many indicators wouldn't settle it, because the theories behind them are themselves disputed."
 
 #### Question: Choice
 id:: 699da97e-0beb-4a70-a488-1a23e60495b6
