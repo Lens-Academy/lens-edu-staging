@@ -11,7 +11,7 @@ Proposals for a pause differ so much that an objection to one often misses anoth
 **What you'll be able to do:**
 - Given a description of a proposal to pause or slow AI development, say which of the **forms of pause** it is closest to, and what it would stop, who would have to comply and when it would end.
 - Given one of the items in **What a pause would involve**, say in a sentence or two why a pause needs it and what makes it hard to achieve.
-- Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and the main reply from the other side.
+- Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and what the other side's main reply is.
 - Given one of the **arguments against a pause** and one of the **forms of pause**, say how strongly the argument bears on that form, and why.
 
 **Forms of pause:**

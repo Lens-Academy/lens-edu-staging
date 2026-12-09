@@ -78,7 +78,7 @@ Racing is also one case of a wider pattern, which Scott Alexander calls Moloch. 
 
 - Optional: [[../Lenses/Meditations on Moloch|Meditations on Moloch (Scott Alexander)]]
 
-The cards below go deeper into the game theory, into competition selecting among AI systems, and into one company's case for staying at the frontier while calling for slower progress.
+The cards below go deeper into the game theory, into how competition can select among AI systems, and into one company's case for staying at the frontier while calling for slower progress.
 
 - Going further: [Let's think about slowing down AI (Katja Grace)](https://www.alignmentforum.org/posts/uFNgRumrDTpBfQGrs/let-s-think-about-slowing-down-ai): simple payoff tables for an arms race, a "suicide race" and a "safety-or-suicide race", and why it is unclear whether racing pays. Read "The arms race model and its alternatives", up to "Being friends with risk-takers".
 - Going further: [Racing to the precipice (Armstrong, Bostrom and Shulman)](https://www.futureofhumanityinstitute.org/s/2013-1.pdf): the classic model of teams skimping on safety to finish first, which finds that more teams, more enmity and, less obviously, more information about capabilities can raise the risk. The abstract states the results; the rest is mathematical.

@@ -48,7 +48,7 @@ A safety evaluation or a new law lowers the risk for a while; an endgame strateg
 
 - [[../Lenses/convergenceanalysis-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory (Convergence Analysis)]]
 
-Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", and look for what remains once the first human-level AI is safe.
+Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", and look for what problems remain once the first human-level AI is safe.
 
 - [[../Lenses/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai|A Playbook for AI Risk Reduction (Holden Karnofsky)]]
 

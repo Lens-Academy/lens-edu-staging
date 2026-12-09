@@ -39,7 +39,7 @@ Many AI safety proposals address only one or two of these sources and leave the 
 ## Self-check
 When you hear a story of how AI could cause a catastrophe, how easily can you say where the harm comes from?
 - Easily, even for mixed cases, and I could say which kinds of safety work would and wouldn't help. → mastered
-- I know terms like misuse and misalignment, but I'm not sure how all the kinds fit together. → check
+- I know terms like misuse and misalignment, but I'm not sure how all the kinds of risk fit together. → check
 - I know AI could go wrong in different ways, but I couldn't sort them. → prime
 - I haven't really thought about it. → learn
 
@@ -48,7 +48,7 @@ When you hear a story of how AI could cause a catastrophe, how easily can you sa
 ## Helpful first
 
 ## Lenses
-People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's safety approach, whose four areas match this node's four sources closely. Look at what each definition turns on: who intends the harm, and whether the AI knows it is causing it. Notice too why the authors think mistakes less likely to cause severe harm.
+People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. Look at what each definition turns on: who intends the harm, and whether the AI knows it is causing it. Notice too why the authors think mistakes are less likely to cause severe harm.
 
 - [An Approach to Technical AGI Safety and Security (Google DeepMind, Alignment Forum)](https://www.alignmentforum.org/posts/3ki4mt4BA6eTx56Tc/deepmind-an-approach-to-technical-agi-safety-and-security)
 
