@@ -52,7 +52,7 @@ How well do you know the common arguments that current AI is overhyped?
 ## Lenses
 The Level 1 reading on the three AI pills was blunt about people who dismiss AI. This node looks more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". Notice which question each camp is answering.
 
-- [The phony comforts of AI skepticism (Platformer)](https://platformer.news/ai-skeptics-gary-marcus-curve-conference)
+- [[../Lenses/newton-the-phony-comforts-of-ai-skepticism|The phony comforts of AI skepticism (Platformer)]]
 
 Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. Notice which parts of Newton's description he rejects, what he still claims about language models, and what he says about whether AI could be dangerous.
 
