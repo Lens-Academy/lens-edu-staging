@@ -94,16 +94,6 @@ options::
 - Critics have overstated the risks of advanced AI
 shuffle:: true
 
-#### Question: Open
-id:: 57a17e9f-5207-4724-8ced-ac138ec88783
-content:: Some argue that democracies must build advanced AI before authoritarian states do. What does this argument assume about (a) what authoritarian states would do if democracies held back, and (b) what the country that gets there first would be able to do with very powerful AI? Answer in two sentences.
-assessment-instructions:: Score out of 100.
-- 50: (a) Any one of: authoritarian states would push ahead anyway, and wouldn't agree to or keep mutual limits; or they would use a lead in AI against democracies or their own people (for military dominance, surveillance or repression).
-- 50: (b) Any one of: the leader could keep the AI under its control and use it as intended, so the main danger is who has it rather than losing control of it; or a lead would give a decisive, lasting advantage that the rival couldn't overturn.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It assumes authoritarian states would race ahead regardless and wouldn't accept limits, and that whoever gets there first could control the AI and use it to stay ahead."
-
 #### Question: Choice
 id:: d731f208-fbca-402c-8a25-4853e4b8f660
 content:: AI companies have spent, or committed to spend, enormous sums on AI chips and data centers. How does this affect the pressure on them to keep building more capable models?
