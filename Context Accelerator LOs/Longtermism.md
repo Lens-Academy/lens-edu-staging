@@ -10,10 +10,10 @@ Longtermist ideas shaped much of the early work and funding on existential risk 
 
 **What you'll be able to do:**
 - When asked, say in a sentence what longtermism claims, and give the three steps of **the basic argument**.
-- When asked, say in a sentence or two why longtermists see reducing existential risk as one of the main ways to influence the long-term future, and give a reason someone who isn't a longtermist might still treat AI risk as a priority.
+- When asked, say in a sentence or two why longtermists see reducing existential risk as one of the main ways to influence the long-term future, and give a reason why someone who isn't a longtermist might still treat AI risk as a priority.
 - When asked, say in a sentence or two what the "most important century" hypothesis claims and what it assumes about AI.
 - Given one of the **related terms**, say in a sentence what it means.
-- Given one of the **objections**, or a remark that alludes to one, say in a sentence or two what it claims and which step of **the basic argument**, or which claim about the present century, it challenges.
+- Given one of the **objections**, or a remark that alludes to one, say in a sentence or two what the objection claims and what it challenges: which step of **the basic argument**, or which claim about the present century.
 - Given one of the **common confusions**, or a remark that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **The basic argument:**
@@ -55,11 +55,11 @@ How well could you explain longtermism, and how it bears on the case for working
 ## Helpful first
 
 ## Lenses
-Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". Notice which step of the argument each objection presses on, and how strong longtermism goes further than the basic view.
+Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then gives the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". Notice which step of the argument each objection presses on, and how strong longtermism goes further than the basic view.
 
 - [Introduction to Longtermism (EA Forum)](https://forum.effectivealtruism.org/posts/ySwarSKFzxKLhCyo8/introduction-to-longtermism)
 
-The introduction only sketches Holden Karnofsky's claim that this could be the most important century. Read his own summary if it's new to you, and look for what it assumes about AI. Its 2021 forecasting figures are out of date.
+The introduction only sketches Holden Karnofsky's claim that this could be the most important century. If the claim is new to you, read his own summary, and look for what he assumes about AI. The summary's 2021 forecasting figures are out of date.
 
 - Optional: [[../Lenses/The most important century|The most important century (Cold Takes)]]
 
@@ -67,7 +67,7 @@ William MacAskill argues that we are unlikely to live at the most influential ti
 
 - Optional: [Paper summary: Are we living at the hinge of history? (Global Priorities Institute)](https://forum.effectivealtruism.org/posts/kNeYA6hTrA3Cd9Q2d/paper-summary-are-we-living-at-the-hinge-of-history-william)
 
-You don't have to be a longtermist to work on AI risk. In the next piece, Scott Alexander argues that the risk is near enough to threaten people alive today. Notice what he thinks the longtermist framing costs.
+You don't have to be a longtermist to work on AI risk. In the next piece, Scott Alexander argues that the risk is near enough to threaten people alive today. Notice what, in his view, the longtermist framing costs.
 
 - [Long-Termism vs. Existential Risk (EA Forum)](https://forum.effectivealtruism.org/posts/KDjEogAqWNTdddF9g/long-termism-vs-existential-risk)
 

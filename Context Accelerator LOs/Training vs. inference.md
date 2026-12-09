@@ -58,11 +58,11 @@ Toby Ord wrote the next piece in early 2025, just after the first reasoning mode
 
 - [Inference Scaling Reshapes AI Governance (Toby Ord, Forethought)](https://www.forethought.org/research/inference-scaling-reshapes-ai-governance)
 
-If you're unsure why reasoning models make each use more expensive, read the opening of Ord's later post, up to "What happens as companies create more advanced reasoning models, using more RL?".
+If you're unsure why reasoning models make each use of a model more expensive, read the opening of Ord's later post, up to "What happens as companies create more advanced reasoning models, using more RL?".
 
 - Optional: [[../Lenses/ord-how-well-does-rl-scale|How Well Does RL Scale? (Toby Ord)]]
 
-The cards below add estimates of how labs split their compute between training and running models, and of how many copies a future model could run.
+The cards below add estimates of how labs split their compute between training and running models, and of how many copies of a future model could be run.
 
 - Going further: [Most of OpenAI's 2024 compute went to experiments (Epoch AI)](https://epoch.ai/data-insights/openai-compute-spend): an estimate that OpenAI spent about $5 billion on research and training compute in 2024, most of it on experiments rather than the final training runs of released models, and about $2 billion on running models.
 - Going further: [Counting AGIs (LessWrong)](https://www.lesswrong.com/posts/CH9mkk6BqASf3uztv/counting-agis): how to estimate the number of copies of the first AGI that could run, by dividing the compute available by the compute one copy needs. Read "Section III - Existing Estimates" for Tom Davidson's, Leopold Aschenbrenner's and Dario Amodei's figures.

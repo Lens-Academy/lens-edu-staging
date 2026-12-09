@@ -64,7 +64,7 @@ Byrnes speaks for one side. Richard Sutton, a pioneer of reinforcement learning,
 
 - Optional: [Some thoughts on the Sutton interview (Dwarkesh Patel)](https://www.dwarkesh.com/p/thoughts-on-sutton)
 
-The cards below each take one route-dependent risk argument, or one proposed alternative to LLMs, further.
+Each card below takes one route-dependent risk argument, or one proposed alternative to LLMs, further.
 
 - Going further: [[../Lenses/byrnes-sympathy-for-both-sides-of-the-egregious-misalignment-debate|Sympathy for both sides of the egregious misalignment debate (Steven Byrnes)]]: a short post on why good alignment results on today's LLMs may say little about superintelligence, if superintelligence comes from a different kind of AI.
 - Going further: [[../Lenses/korbak-chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety|Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety]]: researchers from many labs on reading a model's written reasoning, and what could take that chance away. Read the abstract and "Chain of Thought Monitorability May be Fragile"; its last part, "Novel architectures", is about models that could reason without words.

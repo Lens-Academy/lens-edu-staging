@@ -10,10 +10,10 @@ Many plans for AI treat making alignment work as the hard part, and assume the t
 
 **What you'll be able to do:**
 - Given one of the **possible principals**, say in a sentence what it would mean for an AI to be aligned with them, and give one way their goals could conflict with another principal's.
-- Given one of the **kinds of target**, say in a sentence what an AI aiming at it would try to satisfy, and give a case where it comes apart from another kind on the list.
+- Given one of the **kinds of target**, say in a sentence what an AI that aims at it would try to satisfy, and give a case where it and another kind on the list point the AI in different directions.
 - Given a description of an AI system or a plan for one, say which of the **possible principals** and which of the **kinds of target** it is aligned to, and what in the description points to them.
-- Given one of the **research proposals**, say in a sentence or two what it proposes the AI aim at, and the main difficulty people raise with it.
-- When asked, say in a sentence or two how aiming for a corrigible AI differs from aiming at good values, and one reason some researchers prefer it.
+- Given one of the **research proposals**, say in a sentence or two what it proposes the AI aim at, and name the main difficulty that people raise with it.
+- When asked, say in a sentence or two how aiming for a corrigible AI differs from aiming at good values, and give one reason why some researchers prefer it.
 
 **Possible principals:**
 - an individual user
@@ -40,7 +40,7 @@ Many plans for AI treat making alignment work as the hard part, and assume the t
 
 ## Self-check
 When someone says AI should be aligned "with human values", how well could you lay out the different things they might mean?
-- Easily: I could set out the main options and proposals, and argue which a given lab's plan should aim for. → mastered
+- Easily: I could set out the main options and proposals, and argue for which ones a given lab's plan should aim at. → mastered
 - I know it's an open question and could name some options, but not the research proposals. → check
 - I've noticed the question, but haven't thought much about the possible answers. → prime
 - It hasn't occurred to me to ask. → learn

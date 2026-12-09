@@ -13,7 +13,7 @@ Most work on AI risk aims to avoid extinction or loss of control. A smaller grou
 - Given a description of a bad future, say whether it would count as an s-risk, an existential catastrophe, both or neither, and why.
 - Given one of the **ways an s-risk could come about**, say in a sentence or two how it could lead to suffering on a vast scale, and whether it needs anyone to want suffering.
 - Given one of the **considerations about prioritizing s-risks**, say in a sentence or two what it claims and whether it counts for or against giving s-risks priority.
-- When asked, name the kind of ethical view and one of the **groups that focus on s-risks**, and say in a sentence what kind of work they do.
+- When asked, name the kind of ethical view that often lies behind a focus on s-risks. Also name one of the **groups that focus on s-risks**, and say in a sentence what kind of work it does.
 - Given one of the **common confusions**, or a remark that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Ways an s-risk could come about:**
@@ -49,7 +49,7 @@ Most work on AI risk aims to avoid extinction or loss of control. A smaller grou
 
 ## Self-check
 How well could you explain what s-risks are and why some people make reducing them their priority?
-- I could explain how AI could lead to one, argue both sides of prioritizing them, and say what research aims at them. → mastered
+- I could explain how AI could lead to one, argue both sides of prioritizing them, and say what research aims to reduce them. → mastered
 - I know roughly what the term means, but not how AI could lead to one or why people prioritize them. → check
 - I've seen the term, but I couldn't say exactly what counts as one. → prime
 - It's new to me. → learn
@@ -59,11 +59,11 @@ How well could you explain what s-risks are and why some people make reducing th
 ## Helpful first
 
 ## Lenses
-Extinction isn't the only outcome of AI that people fear. Some aim first at avoiding futures with suffering on a vast scale. Start with this short profile from 80,000 Hours, which defines s-risks, sorts them into three types and names the groups that focus on them. Look for what each type needs to happen, and the reasons given for and against thinking s-risks likely.
+Extinction isn't the only outcome of AI that people fear. Some people aim first at avoiding futures with suffering on a vast scale. Start with this short profile from 80,000 Hours, which defines s-risks, sorts them into three types and names the groups that focus on them. Look for what would have to happen for each type, and for the reasons the profile gives for and against thinking s-risks are likely.
 
 - [S-risks (80,000 Hours)](https://80000hours.org/problem-profiles/s-risks/)
 
-In the next lens, a 2017 talk, Max Daniel of the Foundational Research Institute (now the Center on Long-Term Risk) places s-risks on Bostrom's grid of scope and severity. Watch 1:10–10:00 on how s-risks relate to existential risks, then 20:15–25:30 on three ways one could come about. Notice which of them need anyone to want suffering, and compare his view of how likely s-risks are with the profile's.
+The next lens is a 2017 talk by Max Daniel of the Foundational Research Institute (now the Center on Long-Term Risk). He places s-risks on Bostrom's grid of scope and severity. Watch 1:10–10:00 on how s-risks relate to existential risks, then 20:15–25:30 on three ways an s-risk could come about. Notice which of the three need anyone to want suffering, and compare his view of how likely s-risks are with the profile's.
 
 - [[../Lenses/EA Intro - Why S-Risks Are the Worst Existential Risks|S-risks: why they are the worst existential risks (Max Daniel)]]
 
@@ -71,7 +71,7 @@ If you're unsure whether caring about s-risks requires a suffering-focused ethic
 
 - Optional: [S-Risks: Fates Worse Than Extinction (Rational Animations)](https://www.youtube.com/watch?v=fqnJcZiDMDo)
 
-People who agree AI is dangerous can still differ on whether to work first on extinction or on s-risks. The cards go deeper into the AI routes and the ethical case.
+People who agree that AI is dangerous can still differ on whether to work first on extinction or on s-risks. The cards below go deeper into how AI could lead to an s-risk, and into the ethical case for prioritizing s-risks.
 
 - Going further: [Beginner's guide to reducing s-risks (Center on Long-Term Risk)](https://longtermrisk.org/beginners-guide-to-reducing-s-risks/): Anthony DiGiovanni's longer overview from the group that focuses most on s-risks from AI. Read "2.2. Premise 2: Focus on preventing intense suffering" for the ethical case, including moral uncertainty, and "3. Classes of s-risks and their potential causes" for the routes, including conflict between AIs and alignment near misses.
 - Going further: [Astronomical suffering from slightly misaligned artificial intelligence (Brian Tomasik)](https://reducing-suffering.org/near-miss/): why an AI whose values are almost right could cause more suffering than one with unrelated goals, with toy examples of a flipped sign and misconfigured minds. Read from the "Summary" to the end of "Examples of near misses".
