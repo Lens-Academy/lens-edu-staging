@@ -74,7 +74,7 @@ If you're unsure whether caring about s-risks requires a suffering-focused ethic
 People who agree AI is dangerous can still differ on whether to work first on extinction or on s-risks. The cards go deeper into the AI routes and the ethical case.
 
 - Going further: [Beginner's guide to reducing s-risks (Center on Long-Term Risk)](https://longtermrisk.org/beginners-guide-to-reducing-s-risks/): Anthony DiGiovanni's longer overview from the group that focuses most on s-risks from AI. Read "2.2. Premise 2: Focus on preventing intense suffering" for the ethical case, including moral uncertainty, and "3. Classes of s-risks and their potential causes" for the routes, including conflict between AIs and alignment near misses.
-- Going further: [Astronomical suffering from slightly misaligned artificial intelligence (Brian Tomasik)](https://reducing-suffering.org/near-miss/): why an AI whose values are almost right could cause more suffering than one with unrelated goals, with toy examples of a flipped sign and misconfigured minds. Read the "Summary" and "Examples of near misses".
+- Going further: [Astronomical suffering from slightly misaligned artificial intelligence (Brian Tomasik)](https://reducing-suffering.org/near-miss/): why an AI whose values are almost right could cause more suffering than one with unrelated goals, with toy examples of a flipped sign and misconfigured minds. Read from the "Summary" to the end of "Examples of near misses".
 
 ## Tests
 #### Question: Open
@@ -120,7 +120,7 @@ content:: Two superintelligent AI systems, each acting for a different group, ar
 options::
 - [x] One side threatens to harm minds the other side cares about, and then carries out the threat
 - Racing to win, both sides cut back safety work, and one AI slips out of its owners' control
-- Talks break down into a war that kills most of the humans living on Earth
+- Talks break down into a long war in which billions of people suffer and die
 - Each side destroys the other's AI, ending both groups' hopes for a long-term future
 shuffle:: true
 
@@ -137,7 +137,7 @@ A passing answer could be: "Nature is full of animals being eaten, starving and 
 id:: e6ab69e6-cc20-476b-bf67-24071b9016b8
 content:: People who make s-risks their priority often hold suffering-focused ethical views, which give extra weight to preventing intense suffering. Suppose instead that your ethics counts happiness and suffering equally. Give one reason, based on how bad an s-risk would be, why you might still give reducing s-risks high priority. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 100: Any one of: (a) scale: an s-risk would contain many times more suffering than all past suffering, so even a small chance of one carries an enormous expected cost on any view that counts suffering at all; (b) moral uncertainty or robustness: almost every moral view, not only suffering-focused ones, counts extreme suffering on that scale as extremely bad, so preventing it is good across the views you might be unsure between, whereas how good other futures would be is more disputed; (c) an s-risk future would be worse than extinction or an empty future on almost any view, so it is the worst outcome to guard against. Doesn't count if the reason given depends on suffering mattering more than happiness.
+- 100: Any one of: (a) scale: an s-risk would contain many times more suffering than all past suffering, so even a small chance of one carries an enormous expected cost on any view that counts suffering at all; (b) moral uncertainty or robustness: almost every moral view, not only suffering-focused ones, counts extreme suffering on that scale as extremely bad, so preventing it is good across the views you might be unsure between, whereas how good other futures would be is more disputed; (c) an s-risk future in which suffering outweighs happiness would be worse than extinction or an empty future, even on a view that weighs them equally, so it is the worst outcome to guard against. Doesn't count if the reason given depends on suffering mattering more than happiness.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Almost any moral view says suffering on that scale is terrible, so even if I'm unsure which view is right, preventing it is clearly important."
