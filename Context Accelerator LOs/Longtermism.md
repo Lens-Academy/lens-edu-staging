@@ -45,7 +45,7 @@ Longtermist ideas shaped much of the early work and funding on existential risk 
 
 ## Self-check
 How well could you explain longtermism, and how it bears on the case for working on AI risk?
-- I could lay out the argument for it and the main objections, and say which arguments for AI safety work depend on it. → mastered
+- I could give the argument for it, the main objections and the "most important century" idea, and say which arguments for AI safety work depend on it. → mastered
 - I know what it claims and how it links to existential risk, but couldn't give the objections or the "most important century" idea. → check
 - I've heard the word and have a rough idea, but couldn't give the argument for it. → prime
 - It's new to me. → learn

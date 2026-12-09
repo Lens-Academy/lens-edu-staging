@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand that calling an AI "aligned" leaves two questions open: whose goals it should serve, and what about those goals it should aim at. The candidates range from a single user, through the company that makes it and a government, to humanity as a whole; the targets range from literal instructions to people's deeper interests and values. Know the main research proposals for aiming at what people would want on reflection, and corrigibility, which some researchers propose instead of aiming at values.
+Understand that calling an AI "aligned" leaves two questions open: whose goals it should serve, and what about those goals it should aim at. The candidates range from a single user, through the company that makes it and a government, to humanity as a whole; the targets range from literal instructions to people's deeper interests and values. Know the main research proposals for choosing what a powerful AI should aim at, and corrigibility, which some researchers propose instead of aiming at values.
 
 Many plans for AI treat getting alignment to work as the hard part and the target as settled. Knowing the options lets you ask of any such plan who the AI would end up serving, and what that would mean for everyone else.
 
