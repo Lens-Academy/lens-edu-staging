@@ -103,7 +103,7 @@ A passing answer could be: "It would strengthen the case for racing. The stronge
 
 #### Question: Choice
 id:: c28f3242-cadd-42cb-84c2-a6b305a33a22
-content:: Some argue that the US should first build a large advantage over China in AI, then use it to slow down or to bargain (the "entente" strategy). On this strategy, how far can US AI companies slow their frontier work without any agreement with China?
+content:: Some argue that the US and its allies should build a large lead over China in AI and protect it, rather than rely on China's goodwill (the "entente" strategy). On this strategy, how far can US AI companies slow their frontier work for safety without any agreement with China?
 options::
 - [x] By about as much as their lead over China's best labs
 - By about as much as China's labs slow down at the same time
