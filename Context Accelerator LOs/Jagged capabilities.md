@@ -13,7 +13,6 @@ A single impressive result and a single silly mistake are both easy to over-read
 - Given a task, say whether frontier systems are likely to be strong or weak at it as of December 2026, using the **explanations for unevenness** and the **remaining weak spots** as reference points.
 - Given one of the **points about hallucinations**, say in a sentence or two what it amounts to.
 - Given one of the **mistaken inferences**, or a remark that makes the same mistake, say in a sentence what is wrong with it.
-- When asked, say why a list of what AI can't do needs a date, and why a weak spot today isn't strong evidence that it will last.
 
 **Explanations for unevenness:**
 - how much of the task appears in the training data
