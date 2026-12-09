@@ -48,8 +48,10 @@ How well could you explain to a friend what a neural network is, and why it beca
 - It's new to me. → learn
 
 ## Requires
+- [[Machine learning]]
 
 ## Helpful first
+- [[Compute]]
 
 ## Lenses
 Nearly every frontier AI system is a neural network, but the name can mislead. Start with Grant Sanderson's illustrated lesson, which builds a small network that reads handwritten digits. Notice how little a single "neuron" does, and where the network's behaviour is actually stored. Read up to "More Compact Notation", and check the footnote on how far the comparison with the brain goes.
