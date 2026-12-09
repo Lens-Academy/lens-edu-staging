@@ -93,9 +93,9 @@ assessment-instructions:: Target mental model: Those who favour racing argue tha
 
 #### Question: Open
 id:: 4bec2b39-7760-467b-8d4d-6582913f5d12
-content:: Suppose that over the next year, research showed that keeping advanced AI under control is much easier than most people now fear. Would that strengthen the case for racing China or the case for slowing down? Explain why, naming the argument whose force changes most. Answer in two or three sentences.
+content:: Suppose that over the next year, research showed that keeping advanced AI under control is much easier than most people now fear. Would that shift the US–China debate toward racing, toward slowing down, or neither? Explain why, naming the argument whose force changes most. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: It strengthens the case for racing, or for building a lead over China first (equivalently, it weakens the case for slowing down). Doesn't count if it says it mainly strengthens the case for slowing down.
+- 50: It shifts the debate toward racing, or toward building a lead over China first (equivalently, it weakens the case for slowing down). Doesn't count if it says it mainly shifts the debate toward slowing down, or not at all.
 - 50: Why: the main argument against racing, that if nobody can control advanced AI then winning the race doesn't help the winner (a "suicide race"), loses most of its force; the worry about cutting corners on safety also matters less. What is left is mostly the question of who leads, where the arguments for racing (an authoritarian lead, a decisive military or economic advantage) are unaffected. Any one of these routes is enough.
 
 If the answer is correct by a route these elements don't list, give it full marks.
