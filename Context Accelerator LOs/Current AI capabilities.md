@@ -87,7 +87,7 @@ So going by the products you can try yourself, you might underestimate what the 
 id:: 760a44d6-3bd7-4e17-aeac-387998658654
 level:: basic
 content:: Compared to one or two years ago, what difficult things can the most capable AI systems do now (as of late 2026) that they couldn't do before?
-example-answer:: As of late 2026, the most capable AI systems (including frontier and internal lab models) can sustain autonomous coding and computer-use work for many hours—completing day-long software tasks roughly half the time and writing most of the code at leading AI labs—research the web to produce long, sourced reports, and generate new research-level mathematical proofs formally verified in Lean.
+example-answer:: They can build working software on their own over many hours, and they have proved new mathematical results.
 assessment-instructions:: Score out of 100. The answer needs two correct kinds, not all of them.
 - 50: one kind of task from the list below.
 - 50: a second, different kind.
