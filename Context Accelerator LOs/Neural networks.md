@@ -60,7 +60,7 @@ The idea is decades old, yet it only took over AI after 2012. In the next piece,
 
 - [Why the deep learning boom caught almost everyone by surprise (Understanding AI)](https://www.understandingai.org/p/why-the-deep-learning-boom-caught)
 
-The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture they use, up to 12:35 ("With all of that as foundation"). Notice what stays the same as in the first lens.
+The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture they use, up to 12:27 ("With all of that as foundation"). Notice what stays the same as in the first lens.
 
 - Optional: [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs (3Blue1Brown)]]
 
