@@ -6,7 +6,7 @@ courses:
 ---
 Have a picture of the main places an AI catastrophe could come from. An AI could competently pursue goals nobody intended; people could give an AI harmful goals; competition and other pressures could push many actors toward an outcome none of them wanted; or an AI could make a serious mistake because it isn't capable enough. Know how the familiar labels misalignment, misuse, structural risk and accident map onto these, and why mistakes count even for existential risk.
 
-Most safety proposals address one of these sources and leave the others open. Telling which source a worry or a plan is about helps you see what it covers and what it misses, and notice when two people who both say they're worried about AI are worried about different things.
+Many safety proposals address only one or two of these sources and leave the others open. Telling which source a worry or a plan is about helps you see what it covers and what it misses, and notice when two people who both say they're worried about AI are worried about different things.
 
 **What you'll be able to do:**
 - When asked, name the four **sources of catastrophe** and say in a sentence what each one is.

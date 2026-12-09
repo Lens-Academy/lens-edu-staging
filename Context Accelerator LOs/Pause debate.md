@@ -87,7 +87,7 @@ The cards below go further: the full case against a pause, a campaign group's pr
 #### Question: Open
 id:: 5198b51e-1b73-43eb-9b92-02e118babc2a
 level:: basic
-content:: Calls to pause frontier AI development cover very different proposals. What are the main ways they differ?
+content:: Calls to pause frontier AI development cover very different proposals. What are the main ways they differ, and why does that matter?
 example-answer:: They differ in what would stop (only the largest training runs, all frontier development, or building superintelligence), who has to comply (one company by choice, companies under a national law, or every major country under a treaty), and how compliance is checked and enforced. They also differ in when the pause starts and ends: now or only once models reach dangerous capabilities, and after a fixed time, once systems are shown to be safe, or never. Because of this, an argument for or against one kind of pause often doesn't apply to another.
 assessment-instructions:: Target mental model: Proposals to pause frontier AI development differ in what would stop (for example only training runs above a compute threshold, all frontier development, or building superintelligence), who has to comply (one company voluntarily, companies under national law, or every major country under an international agreement), and how compliance would be checked and enforced. They also differ in when the pause starts and ends: now or only once models reach dangerous capability levels, and after a fixed time, once developers show their systems are safe, or never; some proposals only slow development or build the ability to pause later. Because the proposals differ so much, an argument for or against one form often doesn't apply to another.
 
