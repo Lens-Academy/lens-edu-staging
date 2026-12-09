@@ -101,7 +101,7 @@ shuffle:: true
 
 #### Question: Open
 id:: fc338a04-83a5-4dca-b72d-25dc094f4335
-content:: A colleague says: "Keeping powerful AI models out of the hands of criminals and hostile states, for example by guarding the model weights against theft and vetting who gets access, is AI safety work, even though it isn't alignment research." How far is this right? Explain in a sentence or two.
+content:: A colleague says: "Keeping powerful AI models out of the hands of criminals and hostile states, for example by guarding the model weights (the learned numbers that make up the trained model) against theft and vetting who gets access, is AI safety work, even though it isn't alignment research." How far is this right? Explain in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 50: The claim is largely right: as people working on catastrophic risk and AI labs use the term, AI safety covers preventing misuse and theft of powerful models, not only alignment. Accept a note that this work is also, or more often, called AI security, and that the two terms overlap here.
 - 50: Why it isn't alignment: it doesn't concern whether the AI pursues the goals its developers intend. The danger comes from who controls the model, so even a model that does exactly what its holder wants could do great harm in the wrong hands.
