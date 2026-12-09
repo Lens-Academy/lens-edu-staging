@@ -137,7 +137,7 @@ A passing answer could be: "Not well: a disaster that size would cost far more t
 id:: 9ce0c9d0-fc7b-4d27-8113-e76e8c4aa7cf
 content:: The US restricts exports of the most advanced AI chips to China, and to data centres abroad that serve Chinese companies. What do these controls require of US companies about how they train their own frontier models?
 options::
-- [x] Nothing: they govern who abroad gets the chips, not how they're used
+- [x] Nothing: they limit who abroad can get or use the chips
 - Reporting each training run above a set size to the government
 - Testing each new model for dangerous abilities before release
 - Staying below a cap on the compute used to train any one model

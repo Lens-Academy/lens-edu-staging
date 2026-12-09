@@ -64,9 +64,9 @@ Next, members of Google DeepMind's AGI safety team write down a misalignment thr
 
 Both readings write the path out step by step. The cards add a third worked example, a method for drawing the steps, and the role of threat models in regulation.
 
-- Going further: [The Rogue Replication Threat Model (METR)](https://metr.org/blog/2024-11-12-rogue-replication-threat-model/): AI agents copying themselves beyond human control, broken into five steps, with the capability evaluations meant to rule it out. Read "Our Conclusions" and "The Rogue Replication Threat Model"; "Threshold Evaluations for Rogue Replication" shows how the steps become tests.
+- Going further: [The Rogue Replication Threat Model (METR)](https://metr.org/blog/2024-11-12-rogue-replication-threat-model/): AI agents copying themselves beyond human control, broken into five steps, with the capability evaluations meant to rule it out. Read "Our Conclusions" and "The Rogue Replication Threat Model"; "Threshold Evaluations for Rogue Replication" turns the capabilities the steps need into tests.
 - Going further: [[../Lenses/XLab Control - attack-trees|Attack Trees (XLab)]]: Bruce Schneier's method for breaking a goal into AND and OR steps, then an exercise in which you build a tree for an AI model slipping a backdoor into code and mark which steps each defence prevents, detects or deters.
-- Going further: [A Call for Better Risk Modelling (LessWrong)](https://www.lesswrong.com/posts/JrL2xpsPE6GbGWPbL/a-call-for-better-risk-modelling): why the EU's Code of Practice makes frontier AI companies model their risks step by step, and a call to turn vague threat models into formal risk models. Read up to the appendix.
+- Going further: [A Call for Better Risk Modelling (LessWrong)](https://www.lesswrong.com/posts/JrL2xpsPE6GbGWPbL/a-call-for-better-risk-modelling): why the EU's Code of Practice asks frontier AI companies to model their risks, and a call to turn vague threat models into formal risk models. Read up to the appendix.
 
 ## Tests
 #### Question: Open
@@ -130,10 +130,10 @@ A passing answer could be: "Poorly: it jumps from deception in tests to extincti
 id:: 3e9c39b9-339e-46e9-ab5d-b3af8d345251
 content:: A research team publishes the threat model they agree is the most likely route to an existential catastrophe from misaligned AI, if such a catastrophe occurs. What does publishing it tell you about how likely the team thinks such a catastrophe is?
 options::
-- [x] Nothing by itself, since it ranks routes assuming a catastrophe happens
-- That they think such a catastrophe is more likely than not
-- That they think this route is how AI development will most likely go
-- That they think a catastrophe is likely unless this route is blocked
+- [x] Nothing by itself, since the ranking assumes such a catastrophe happens
+- That it is more likely than not, since this is the route they think most likely
+- That it is likely unless this route is blocked, since it is the main route there
+- That it is likelier than catastrophe from misuse, since they chose misalignment
 shuffle:: true
 
 #### Question: Open
