@@ -40,7 +40,7 @@ Many AI safety projects sound useful without anyone saying how they would reduce
 
 ## Self-check
 If someone asked for the theory of change behind a project, how well could you lay one out and find its weak points?
-- Easily. I've done it for real projects, and I could show someone else where their chain is weak and how to rebuild it. → mastered
+- Easily. I could do it for a real project, and show someone else where their chain is weak and how to rebuild it. → mastered
 - I could sketch the chain, but I'm less sure how to tell where one breaks. → check
 - I've heard the phrase, but I couldn't lay one out. → prime
 - It's new to me. → learn
@@ -127,7 +127,7 @@ shuffle:: true
 id:: 4f788cba-d223-49ac-8e74-17ad5170952c
 content:: A team's theory of change depends on frontier AI labs adopting its new method for testing models before release. A critic says this is a weak link, because it relies on the labs choosing to act. The team replies that the labs have already committed publicly to running this kind of test, and that the method makes the test much cheaper. How far does the reply answer the critic, and why? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 100: Recognises that the reply answers the critic's concern to a large extent, because relying on others to act is a weakness when there is no reason to expect them to, and the reply gives such a reason: the labs have already committed to this kind of test, and a cheaper method makes adopting it in their interest. An answer may add what still needs checking (whether the labs keep voluntary commitments, whether the method suits their models, whether the test results change release decisions) and still get full marks. It doesn't count if the answer says that relying on others to act is a weak link whatever the reason, or that the reply doesn't address the concern because commitments can be broken.
+- 100: Recognises that the reply answers the critic's concern to a large extent, because relying on others to act is a weakness when there is no reason to expect them to, and the reply gives such a reason: the labs have already committed to this kind of test, and a cheaper method makes adopting it in their interest. An answer may add what still needs checking (whether the labs keep voluntary commitments, whether the method suits their models, whether the test results change release decisions) and still get full marks; an answer that says the reply answers the critic only "partly" also gets full marks if it credits the reply's reason. It doesn't count if the answer says that relying on others to act is a weak link whatever the reason, or that the reply doesn't address the concern because commitments can be broken.
 
 If the answer is correct by a route this element doesn't list, give it full marks.
 A passing answer could be: "Mostly: the problem with relying on others is having no reason to think they'll act, and here the labs already want to run the test and the method saves them money. It's still worth checking that they keep the commitment."
