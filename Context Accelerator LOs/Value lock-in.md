@@ -13,7 +13,6 @@ If lock-in is possible, decisions taken around the arrival of advanced AI, about
 - Given one of the **ways AI could enable lock-in**, say in a sentence or two how it would help keep values or power fixed, and why that was hard before advanced AI.
 - Given one of the **reasons for doubt**, or a remark that makes it, say in a sentence or two why it suggests lock-in may be less likely or less complete than the argument for it says.
 - Given a short scenario, say what, if anything, it locks in, choosing from **what could be locked in**.
-- When asked, say in a sentence or two why some people argue that locking in even values that look good today would be a loss, and why others see some kinds of permanence as desirable.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **What could be locked in:**
@@ -162,17 +161,6 @@ options::
 - Somewhat: it caps the harm at a fixed share of the future, as with past empires
 - Entirely: a harm that must eventually end can't be an existential catastrophe
 shuffle:: true
-
-#### Question: Open
-id:: 2a5186f3-96ea-418b-9247-046b25cd05ac
-content:: Suppose a group whose values most people today admire, such as tolerance and concern for everyone's welfare, used AI to make those values permanent worldwide. Give one reason some people would still count this as a great loss. Then give one example of something people do argue should be made permanent, and say why. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Why it could be a loss, any one of: moral views have changed a lot over history and may keep improving, so fixing today's best views would stop moral progress and make any mistakes in them permanent; people disagree, so it would override the values of many people now and of future generations who never chose it; nobody knows what the values should mean in situations no one has faced yet (such as new kinds of minds), and they could no longer be adjusted.
-- 50: Something some argue should be permanent, with a reason, any one of: protections for basic rights, so no later ruler can remove them; a ban on weapons or technologies that could destroy civilization, or other safeguards that keep existential risk low, since a single failure could be irreversible; checks that stop any one group seizing control, so power stays spread out; institutions that keep people free to debate and change course, so correction stays possible.
-
-The answer needn't say whether the lock-in in the scenario would be good or bad overall.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Past generations were confident in values we now think were badly wrong, so fixing today's values would make any of our mistakes permanent and stop moral progress. But many argue that protections for basic rights should be permanent, so that no future ruler can take them away."
 
 #### Question: Open
 id:: 1b67f025-ddd7-40a9-b7f1-6885dc4c7e15
