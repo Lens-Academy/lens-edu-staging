@@ -49,6 +49,8 @@ How well do you know what people hope a good future with advanced AI would look 
 ## Requires
 
 ## Helpful first
+- [[Existential risk]]
+- [[AI in science]]
 
 ## Lenses
 What could go right with advanced AI, and should we aim at one picture of it? Start with a sketch by Dario Amodei, Anthropic's CEO, of what powerful AI could do if things go well. Read the opening, up to "Basic assumptions and framework", then section 1, "Biology and health", from "But I think that pessimistic perspective" to the end of the section. Look for what he means by a "compressed 21st century". Section 3, "Economic development and poverty", is optional: read it if you want his picture of abundance.

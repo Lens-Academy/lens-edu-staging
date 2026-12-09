@@ -1,6 +1,6 @@
 ---
 id: b8b961b8-5bb4-4d5d-a928-e95cf664cbbc
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -47,8 +47,12 @@ If someone told you that AI's benefits outweigh its risks, how well could you wo
 - I haven't really thought about it. → learn
 
 ## Requires
+- [[Existential risk]]
 
 ## Helpful first
+- [[Probability of AI catastrophe]]
+- [[Finding cruxes]]
+- [[AI in science]]
 
 ## Lenses
 Claims that AI's benefits outweigh its risks, or the reverse, rest on several separate questions, some of fact and some of value. Start with Joe Carlsmith's look at when slowing AI down is worth what it costs. Read section 5, "Idealized capability restraint". Notice what, in his view, matters more than how high the risk is, and how his answer shifts with the weight given to future generations.
