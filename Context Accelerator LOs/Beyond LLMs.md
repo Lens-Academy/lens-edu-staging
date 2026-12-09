@@ -45,7 +45,7 @@ How well could you explain why some researchers expect future AI not to be built
 - I could argue both sides, say which risk arguments would change, and judge how far a given safety plan depends on LLMs. → mastered
 - I know some expect a different approach, but I couldn't say which risk arguments it would change. → check
 - I've heard that LLMs might not get us to general AI, but I couldn't name the alternatives. → prime
-- I've mostly assumed future AI will be bigger LLMs, or never thought about it. → learn
+- I haven't really thought about whether future AI might be built some other way. → learn
 
 ## Requires
 
@@ -120,7 +120,7 @@ A passing answer could be: "Imitating humans can't take AI far past human knowle
 
 #### Question: Open
 id:: a5bf5a8b-2b1b-49e3-a2ed-bac79753c8c4
-content:: Steven Byrnes guesses that brain-like AI could be trained from scratch to human level on about one consumer graphics card, or at most a handful of ordinary AI chips. Suppose he's right. What would that mean for how many groups could build it, and for plans to govern AI by tracking and controlling the computing hardware used to train it? Answer in two or three sentences.
+content:: Steven Byrnes guesses that brain-like AI could be trained from scratch to human level on about one consumer graphics card, the kind used for gaming. Suppose he's right. What would that mean for how many groups could build it, and for plans to govern AI by tracking and controlling the computing hardware used to train it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Many groups could build it: small teams, university labs, startups or even individuals, not just a few companies with giant data centres. Accept "anyone with modest resources" or similar.
 - 50: Compute-based governance would largely fail, because such plans rely on frontier training needing huge, expensive, visible amounts of hardware that can be tracked, licensed or restricted (for example compute thresholds, chip tracking, export controls); the hardware needed would be cheap, widespread and practically impossible to track. Accept "the hardware is too common to control" or similar.
@@ -131,7 +131,7 @@ A passing answer could be: "Almost anyone could build it, not just the big labs.
 
 #### Question: Choice
 id:: a413aec9-f561-4980-a354-50c3506548fa
-content:: Open-weight large language models (LLMs whose weights anyone can download) released in 2024–25 were pretrained on roughly 15 to 36 trillion tokens (words or pieces of words) of text. About how many times more language is that than a typical child hears or reads by age 13?
+content:: Open-weight large language models (LLMs whose weights anyone can download) released in 2024–25 were each pretrained on much more language than a typical child hears or reads by age 13. About how many times more?
 options::
 - [x] About 100,000 times
 - About 10 times
