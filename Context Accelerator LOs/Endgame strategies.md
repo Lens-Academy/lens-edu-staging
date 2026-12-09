@@ -139,7 +139,7 @@ options::
 - [x] Handing AI safety research over to AI systems quickly, under rough control measures until then
 - Pausing at the current capability level until alignment methods give strong guarantees
 - Helping the government secure a lasting lead over rival countries' AI projects
-- Gathering evidence of risk to win support, rather than handing any work to AI
+- Gathering evidence of risk to win support, rather than handing work to AI
 shuffle:: true
 
 #### Question: Open
