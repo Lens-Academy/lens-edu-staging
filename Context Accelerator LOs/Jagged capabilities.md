@@ -131,7 +131,7 @@ A passing answer could be: "Seeing and handling objects took evolution hundreds 
 
 #### Question: Choice
 id:: 70f51ea3-9d73-45d9-ace9-e278dc03a5dc
-content:: Code-writing models have often been much better at Python than at rarely used programming languages whose programs are just as easy to test automatically. Which explanation for uneven AI abilities best accounts for this?
+content:: Code-writing models have often been much better at Python than at rarely used programming languages whose programs are equally easy to test automatically. Which explanation for uneven AI abilities best accounts for this?
 options::
 - [x] How much of the task appears in the training data
 - Whether answers can be checked and used as a training signal
