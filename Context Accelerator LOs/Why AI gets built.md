@@ -88,7 +88,7 @@ A passing answer could be: "They may think someone less careful would build it a
 id:: 6679f99a-4c9a-450b-9630-eebac807dcfc
 content:: An AI company argues: "If we don't build advanced AI, someone less careful will." Which of these does the argument assume?
 options::
-- [x] Others would build it about as soon without this company
+- [x] Its own work barely speeds up advanced AI's arrival
 - Today's safety techniques can make advanced AI safe
 - AI's benefits outweigh its risks overall
 - Critics have overstated the risks of advanced AI
@@ -116,7 +116,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 5e3be65e-2310-4e1b-a692-635464ae0e57
-content:: Someone says that a deal among all the leading AI companies, in every country, to cap how capable their models become, checked by outside auditors, would ease the race between those companies but leave governments with their own reasons to push ahead. Name the motive the deal would ease, and one government motive it would leave in place. Answer in two or three sentences.
+content:: Someone says that a deal among all the leading AI companies, in every country, to cap how capable their models become, checked by outside auditors, would remove some of the pressure to build ever more capable AI, but not all of it. Name the motive the deal would most directly ease, and one motive it would leave in place, saying whose motive that is. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The deal eases competition between companies: each company's fear that a rival will pull ahead if it holds back (accept also the "if we don't build it, someone less careful will" reason). Doesn't count if it says the deal would end all pressure to build advanced AI.
 - 50: Names a government motive that stays, any one of: national security or military advantage; economic growth or competitiveness against other countries. Accept answers that add how it would act, such as governments building AI themselves or pressing companies to break the cap.
