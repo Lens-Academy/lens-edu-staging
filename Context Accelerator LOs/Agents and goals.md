@@ -129,7 +129,7 @@ A passing answer could be: "Long tasks keep throwing up surprises, so a system t
 id:: d63b1f37-12fe-4c43-ad04-1fd8461db3eb
 content:: Which of these does a chess program do that a simple household thermostat does not?
 options::
-- [x] Search through possible moves for those leading to outcomes it prefers
+- [x] Search through possible actions for those leading to outcomes it prefers
 - Keep returning to its target when outside conditions push it away
 - Respond differently depending on what it senses around it
 - Act to reach and hold a particular target state
@@ -137,7 +137,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 6b66d357-9282-4117-988e-68a282ffd699
-content:: A critic says: "When companies call their products 'AI agents', they mean tools that carry out multi-step tasks for a user. The label doesn't show that a product pursues goals in the sense that arguments about AI risk rely on." How far is the critic right? And what could you observe in a product's behaviour that would show it does pursue a goal in that sense? Answer in two or three sentences.
+content:: A critic says: "When companies call their products 'AI agents', they mean tools that carry out multi-step tasks for a user. The label doesn't show that a product pursues goals in the sense that arguments about AI risk rely on." How far is the critic right? And what could you observe in a product's behaviour that would be good evidence that it does pursue a goal in that sense? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The critic is right, or mostly right: as a product label, "AI agent" says what the product is sold to do, not whether it keeps pursuing an end when things get in the way. Accept "mostly right" with a caveat, such as that products of this kind often run in loops and so are more likely to show some goal-directed behaviour. Doesn't count if the answer says the label shows the product has goals of its own.
 - 50: Evidence from behaviour: it keeps working towards the same end by different routes when something gets in the way, across many situations. Examples: when a tool fails it finds another way; it works round an obstacle no one told it about; it keeps at the task after setbacks instead of stopping. Doesn't count if the only evidence offered is what the company says, what the product was instructed to do, or what the product says about itself.

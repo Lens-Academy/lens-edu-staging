@@ -143,9 +143,9 @@ A passing answer could be: "Mostly right: a closed model runs only on the lab's 
 id:: 5f82d297-7d7f-49d2-ab5b-d210d9e6bb13
 content:: In machine learning, the trained system is called a "model". What does "model" mean here?
 options::
-- [x] A function, with numbers set from data, that turns inputs into outputs
+- [x] A function, set by training, that turns inputs into outputs
 - A scaled-down simulation of how the human brain works
-- One version in a company's line of AI products
+- One release in a company's line of AI products and apps
 - A simplified description of the task, written by its developers
 shuffle:: true
 
