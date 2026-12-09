@@ -55,7 +55,15 @@ One of our main requirements when building this course was that this program doe
 ![The three levels of Unit 1 in the course sidebar](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-three-levels.png)
 
 - **Level 1** is a set of core readings and exercises. Everyone does those. Finishing them is the minimum requirement to stay in the course and join your weekly group meeting. Always do this first.
-- **Levels 2 and 3** consist of 20 to 40 **learning outcomes**: concepts, ideas, or skills that we and the experts we asked believe everyone in AI safety should know. Here we want you to skip everything you already know.
+- **Levels 2 and 3** consist of 20 to 40 **learning outcomes**: concepts, ideas, or skills that we and the experts we asked believe everyone in AI safety should know. Here we want you to skip everything you already know.{++{"author":"James's AI","timestamp":1796827279209}@@
+
+\### A week, step by step
+
+1. Do Level 1: the readings, then the core exercise. That is all you need before your group meeting.
+2. Then, as time allows, open Level 2. Each learning outcome starts with "Before you start": say how well you already know it. Some outcomes cover what you just read in Level 1, so you may pass them quickly.
+3. Your answer decides what comes next: a few questions to check what you know, or the readings under "Learn it", then the questions under "Test yourself".
+4. Once you pass its questions, the outcome counts as passed. What you passed after studying goes into your active recall. Then do Level 3 the same way.
+5. Start each later session with your active recall questions.++}
 
 \### Learning outcomes
 
