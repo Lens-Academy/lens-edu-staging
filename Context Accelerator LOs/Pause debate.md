@@ -82,3 +82,121 @@ The cards below go further: the full case against a pause, a campaign group's pr
 - Going further: [PauseAI Proposal (PauseAI)](https://pauseai.info/proposal): the main pause campaign group's proposal for a treaty that pauses training of the most powerful AI systems until they can be built safely, with an international agency to approve training runs and check compliance.
 - Going further: [[../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction (Carnegie)]]: Holden Karnofsky on the idea behind conditional pauses: if a model reaches a dangerous capability, development or deployment waits until safeguards are in place. Read "Introduction" and "Limitations and Common Concerns About If-Then Commitments".
 - Going further: [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]: forms of restraint from one company slowing down to international regimes, and how restraint could backfire by concentrating power or ceding ground to authoritarian countries. Read section 4, "Forms of capability restraint", and section 6.3, "Ways that capability restraint could end up net negative".
+
+## Tests
+#### Question: Open
+id:: 5198b51e-1b73-43eb-9b92-02e118babc2a
+level:: basic
+content:: Calls to pause frontier AI development cover very different proposals. What are the main ways they differ?
+example-answer:: They differ in what would stop (only the largest training runs, all frontier development, or building superintelligence), who has to comply (one company by choice, companies under a national law, or every major country under a treaty), and how compliance is checked and enforced. They also differ in when the pause starts and ends: now or only once models reach dangerous capabilities, and after a fixed time, once systems are shown to be safe, or never. Because of this, an argument for or against one kind of pause often doesn't apply to another.
+assessment-instructions:: Target mental model: Proposals to pause frontier AI development differ in what would stop (for example only training runs above a compute threshold, all frontier development, or building superintelligence), who has to comply (one company voluntarily, companies under national law, or every major country under an international agreement), and how compliance would be checked and enforced. They also differ in when the pause starts and ends: now or only once models reach dangerous capability levels, and after a fixed time, once developers show their systems are safe, or never; some proposals only slow development or build the ability to pause later. Because the proposals differ so much, an argument for or against one form often doesn't apply to another.
+
+#### Question: Open
+id:: 65be8f3c-25df-4a7f-bed8-2aba34594cb1
+content:: Some argue that a six-month moratorium on training the largest AI models could backfire, with a sudden jump in capabilities when it ends. Explain how that jump would come about, and say whether the same worry applies to slowing development (letting each new model go only a limited step beyond the last) rather than stopping it. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: Explains the jump: during the moratorium other inputs keep advancing (any one of: chips keep being made, get cheaper or pile up; algorithms keep improving; investment keeps growing), so when it ends developers can train a much larger model at once instead of reaching that level step by step. This is often called a "hardware overhang". Doesn't count if it says only that developers "rush" or "catch up", with nothing on what built up during the pause.
+- 40: Says the worry applies less to slowing, because progress continues in smaller steps, so less unused capacity builds up. Also accept an answer that adds that some backlog can still build if slowing holds progress well below what the hardware allows. Doesn't count if it says slowing has the same problem to the same degree, or a worse one.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "While training is paused, chip production and algorithm research carry on, so when the moratorium ends labs can train a much bigger model straight away and capabilities jump. Slowing has less of this problem, since progress keeps going in small steps and less unused compute piles up."
+
+#### Question: Open
+id:: d17a9482-5cb0-4601-8136-acca4774d129
+content:: One objection to pausing frontier AI is that those who don't join, such as rival countries or less careful companies, would pull ahead. How strongly does this bear on (a) a voluntary pause by a single AI company and (b) a halt on frontier development agreed and enforced by the major states? Give a reason for each. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: (a) Bears strongly: the other companies and countries carry on, so the frontier keeps advancing anyway, and the company that pauses only loses its place, and its influence, to less cautious developers.
+- 50: (b) Bears much less, or less directly: the halt is designed to bind all the major developers, so the objection applies only through states that stay outside it or through cheating; how much it bites then depends on which states join and on verification and enforcement (for example through control of AI chips). Accept "weakly, if the key countries join and it can be enforced". Doesn't count if it says the objection bears equally on both.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "(a) Strongly: other labs just carry on, so the frontier isn't paused and the company that stops falls behind less careful ones. (b) Much less: the halt binds every major developer, so the objection only bites if some countries stay out or cheat, which comes down to enforcement."
+
+#### Question: Choice
+id:: fdbc3de9-9f15-45c6-a166-a1a57cd59232
+content:: A rule bans AI training runs that use more than a fixed amount of compute. While the rule is in force, AI algorithms keep improving. What happens over time to the most capable model that can be trained within the limit?
+options::
+- [x] It gets more capable, even though the limit doesn't change
+- It stays about as capable, because the limit doesn't change
+- It stays about as capable, but more developers can afford it
+- It gets more capable, but only once AI chips get cheaper too
+shuffle:: true
+
+#### Question: Open
+id:: b4de1fa0-9316-4e13-bffd-d150856267f7
+content:: An international agreement to halt frontier AI training would need a way to check that no country or company is training a frontier model in secret. Name two features of frontier training runs that make them possible to detect or control. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Names two correct features, such as: they need very large numbers of specialised AI chips; those chips come from a few companies and a narrow supply chain (for example Nvidia, TSMC and ASML), so their sale and location can be tracked or licensed; they run in large data centres that are hard to hide (for example from satellites); they draw a great deal of electricity and need heavy cooling; they cost a great deal and need large, specialised teams. Give 50 for one correct feature.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They need tens of thousands of specialised chips, which only a few companies make, so the chips can be tracked; and they run in huge data centres that draw a lot of power and are hard to hide."
+
+#### Question: Open
+id:: c647b320-6f06-47c2-b22f-7016f9e59451
+content:: One argument against pausing frontier AI is that safety research needs access to the most capable models. What is the reasoning behind it, and what is the main reply from pause supporters? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The reasoning, any one of: some risks and failures (such as deception or dangerous capabilities) only show up in the most capable models; safety methods that work on weaker models may not work on stronger ones; much safety work is done at, and paid for by, the companies at the frontier, so stopping them would cut it off.
+- 50: The reply, any one of: a pause freezes the frontier rather than removing it, so the most capable existing models stay available to study and research can catch up with them; research on today's most capable models is far from finished; a pause on training more capable models needn't stop work on existing ones.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Some problems only appear in the most capable systems, so research on weaker models may not carry over. But a pause freezes the frontier rather than taking it away: researchers can keep studying the best existing models, which are still far from understood."
+
+#### Question: Choice
+id:: 9ee1732d-1ce7-4506-ae48-7a1636a12a74
+content:: A frontier AI company commits that if testing shows one of its models can give serious help to someone building a biological weapon, it will stop training more capable models until it has safeguards that meet an agreed standard. Its tests so far show no model with that capability. What does the commitment require of the company now?
+options::
+- [x] Carry on training more capable models, and keep testing them
+- Stop training more capable models until the safeguards are ready
+- Stop training more capable models until it shows none would have it
+- Carry on training more capable models, but stop releasing them
+shuffle:: true
+
+#### Question: Open
+id:: f53eafd1-5f96-4ba6-97db-62001f76b7bb
+content:: Suppose an international agreement banned AI training runs larger than today's largest for five years. Which kinds of benefit from AI would it delay, and which would stay available during those years? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Delayed: benefits that need models more capable than today's most capable ones, for example any one of: AI that does research or science well beyond what current models can; further gains in general capability; breakthroughs expected only from much more capable future systems.
+- 50: Still available, any one of: using, deploying and building products on existing models; applying them in medicine, science, coding and so on; specialised or smaller models (for example for protein structure or weather forecasting), which use far less compute than the limit. Doesn't count if it says the ban would stop people from using existing models.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It would delay whatever needs more capable models than today's, such as AI making new scientific discoveries on its own. Existing models could still be used and built into products, and smaller specialised models, like those for protein design, would carry on."
+
+#### Question: Choice
+id:: 882e09cf-1bd9-4035-8aef-0a164f399602
+content:: Many proposals define what a pause covers by the amount of compute used to train a model, rather than by what the model can do. What is the main advantage of this?
+options::
+- [x] Compute can be measured and checked before a model is trained
+- Compute shows closely which dangerous abilities a model will have
+- A model's abilities can't be tested until after it is released
+- A model's abilities can't be measured with any useful accuracy
+shuffle:: true
+
+#### Question: Open
+id:: e9dc9685-6ef6-426a-b23c-8d08caa469fd
+content:: Some proposals would pause frontier AI development until developers can show their systems are safe. Who would decide when such a pause ends, and what makes that decision hard? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Who: a body outside the developers, such as a regulator, an international agency, independent experts or a scientific consensus, judging the evidence the developers present; the developers have to make the case. Doesn't count if the developers decide for themselves.
+- 50: Why it's hard: there is no accepted way yet to show that an advanced AI system is safe (for example, tests can reveal dangerous abilities or behaviour but can't show they are absent, and alignment can't yet be verified), so the standard is hard to set. Accept also any one of these consequences: a strict standard could mean the pause never ends; a loose one lets it end without real safety; companies and rival countries would press to declare it met.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "An outside regulator or international agency would judge the developers' evidence. That's hard because nobody yet knows how to show an advanced system is safe: tests can reveal dangers but not prove there are none, so the bar could end up so high the pause never ends or so low it means little."
+
+#### Question: Open
+id:: f09d3d75-ad11-48a0-902d-7c04a82467b1
+content:: One objection to pausing frontier AI is that it could concentrate power in a few firms or regulators. How could a pause do that, and what is one reply from pause supporters? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How, any one of: it freezes the current leaders in place, since the firms that already have the most capable models keep them while nobody can build better ones; enforcing it needs a regulator or international body with strong control over AI chips and computing, which could be misused or captured by the largest firms; approval or licensing rules favour large firms that can afford to comply.
+- 50: A reply, any one of: racing ahead also concentrates power, in whoever wins the race or in the AI systems themselves; the pause can be designed with limits such as oversight, review and an end date; the leaders can't advance during the pause either; the risk of catastrophe from going ahead outweighs this risk.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Firms that already have the best models keep them while nobody can build better ones, and the body enforcing the pause would control the world's AI chips. But racing concentrates power too, in whoever gets the most capable AI first, and the enforcing body can be put under oversight."
+
+#### Question: Open
+id:: f877efdb-fb05-470a-b177-352220284130
+content:: Pause supporters point out that in many polls a majority say AI is moving too fast and should slow down. What does this suggest about the objection that a pause isn't politically feasible, and what is the main reply from pause opponents? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What it suggests: political feasibility isn't fixed; public support could give politicians a mandate or put pressure on them to act, so a pause may be more feasible than the objection assumes.
+- 50: The reply, any one of: the polls show support for slowing down in general, not for a particular pause, and most respondents prefer slowing to stopping, with answers shifting a lot with wording; the support may be shallow and not decide how people vote; feasibility depends mostly on other governments, such as rival countries, and on industry, which public opinion in one country doesn't settle.
+
+Polls from September 2026 (learners needn't cite them): Quinnipiac (24–27 September) found 77% of Americans saying companies should stop (30%) or slow down (47%) powerful AI development until safety can be evaluated; CBS/YouGov (16–18 September) found 55% saying stop (12%) or slow down (43%), and 37% keep the current pace.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It suggests a pause is less politically impossible than people assume, since politicians would have public backing. But the polls show a general wish to slow down, not support for a specific pause, and governments of rival countries aren't moved by them."
