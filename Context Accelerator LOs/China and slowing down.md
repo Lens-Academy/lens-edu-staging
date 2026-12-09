@@ -61,8 +61,12 @@ If someone said "if we slow down, China will win", how well could you discuss it
 - I haven't really thought about it. → learn
 
 ## Requires
+- [[AI race dynamics]]
 
 ## Helpful first
+- [[Finding cruxes]]
+- [[Unipolar vs. multipolar]]
+- [[Pause debate]]
 
 ## Lenses
 People use "If we slow down, China will win" to back quite different plans. Start with Dario Amodei's September 2026 essay, and read only the sections "Pacing Within Democracies" and "Global Pacing". Notice what he thinks limits how far the US can slow down, and which agreements with China he thinks are within reach.
