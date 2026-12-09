@@ -108,7 +108,7 @@ A passing answer could be: "Hardly at all: harm depends on what a system can do 
 id:: f1969b94-99a5-4bd3-873a-36aa2386bdd0
 content:: One view holds that AI "reasoning" models match patterns from their training data rather than reason. What kind of result do its holders often point to as evidence?
 options::
-- [x] Accuracy drops when familiar problems get small changes that shouldn't matter, like new names
+- [x] Accuracy drops when familiar problems get trivial changes, like new numbers
 - Models score below most adults on standard tests of logical reasoning
 - Models solve only problems that appear word for word in their training data
 - Models produce their reasoning one token at a time, like all their text

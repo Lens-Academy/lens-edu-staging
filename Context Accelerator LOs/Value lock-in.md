@@ -56,7 +56,7 @@ How well do you know the arguments about whether advanced AI could make values o
 ## Helpful first
 
 ## Lenses
-Could advanced AI fix a set of values, or who holds power, so firmly that the future can no longer be corrected? Some researchers count this as an existential risk even if nobody dies. The main argument comes from a report by Lukas Finnveden, Jess Riedel and Carl Shulman. Read the Summary (sections 0.0 to 0.4), section 2.1, and section 3, "Past sources of instability". Notice the conditions the authors attach to their claim, and whether they call lock-in likely or only feasible. In section 3, look at what AGI changes about each way past regimes have ended.
+Could advanced AI fix a set of values, or who holds power, so firmly that the future can no longer be corrected? Some researchers count this as an existential risk even if nobody dies. The main argument comes from a report by Lukas Finnveden, Jess Riedel and Carl Shulman. Read the Summary (sections 0.0 to 0.4), section 2.1, and section 3, "Past sources of instability". Notice the conditions the authors attach to their claim, and whether they call lock-in likely or only feasible. In section 3, look at why each way past regimes have ended might no longer apply.
 
 - [AGI and Lock-in (Forethought)](https://www.forethought.org/research/agi-and-lock-in)
 

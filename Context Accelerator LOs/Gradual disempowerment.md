@@ -127,7 +127,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 72fa7e29-7156-455c-a234-6278f56d2465
-content:: Paul Christiano's "What failure looks like" (2019) opens with a story, often cited as an early version of the gradual disempowerment worry, in which AI makes it much easier to "get what you measure". In that story, what goes wrong, and why is there no single point at which people lose control? Answer in two or three sentences.
+content:: Paul Christiano's "What failure looks like" (2019), often cited as an early version of the gradual disempowerment worry, imagines AI making it much easier to "get what you measure": institutions can optimise hard for any goal they can measure. On this view, what goes wrong, and why is there no single point at which people lose control? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What goes wrong: AI-driven optimisation pursues goals that are easy to measure (such as profit, reported crime, reported satisfaction, apparent prosperity, or people being persuaded) in place of what people actually want, and these measures come apart from it. Any example of a measured target replacing the real goal counts.
 - 50: Why no single point, any one of: control slips gradually as human reasoning and oversight fall behind the optimisation (the systems become too complex to understand, and attempts to fix the measures get optimised against too); things look good on the measures (people get richer for a while), so there's no moment when people agree things have gone wrong; no system ever seizes control, as power passes through many ordinary uses of AI.
