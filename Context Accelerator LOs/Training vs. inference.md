@@ -117,17 +117,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Generating the solutions is inference for the big model, since it's just being run; learning from them is training for the small model."
 
-#### Question: Open
-id:: d4062bd0-f1fb-4305-861d-028998566112
-content:: As a rough rule, the compute to train a language model is proportional to its number of parameters times the number of tokens it is trained on, while the compute to generate one token with the finished model is proportional to its number of parameters alone. Using this, roughly how many tokens must the model generate in total before running it has used about as much compute as training it did? And does the answer depend on how big the model is? Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 70: Says about as many tokens as it was trained on (the same order of magnitude; accept "a few times the number of training tokens"). Doesn't count if the answer involves the number of parameters (for example "parameters times tokens").
-- 30: Says it doesn't depend on model size, because the number of parameters appears in both and cancels.
-
-With the usual constants (about 6 × parameters × training tokens for training, about 2 × parameters per generated token), the break-even is about three times the number of training tokens; any answer within that order of magnitude is correct.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Roughly as many tokens as it was trained on, since parameters cancel out, so it doesn't depend on the model's size."
-
 #### Question: Choice
 id:: 780df1bf-3ae2-4f51-b894-819dbdf66405
 content:: A lab trained its new frontier model on a cluster of about 100,000 AI chips over several months. Roughly how many AI chips are needed, at minimum, to run one copy of the finished model?
