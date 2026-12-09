@@ -130,7 +130,7 @@ A passing answer could be: "AI would have to automate science and technology its
 id:: 611639b1-b119-49fa-883c-606926be256f
 content:: How does strong longtermism go further than longtermism?
 options::
-- [x] It makes the long-term future the top priority, not one of several
+- [x] It says shaping the far future matters most, not just a great deal
 - It gives each future person more moral weight than each person alive now
 - It applies the view to every choice, including small everyday ones
 - It adds the claim that the long-term future will very likely be good
