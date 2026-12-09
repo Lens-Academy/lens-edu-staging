@@ -113,7 +113,7 @@ A passing answer could be: "(a) Strongly: other labs just carry on, so the front
 
 #### Question: Choice
 id:: fdbc3de9-9f15-45c6-a166-a1a57cd59232
-content:: A rule bans AI training runs that use more than a fixed amount of compute. While the rule is in force, AI algorithms keep improving. What happens over time to the most capable model that can be trained within the limit?
+content:: A rule bans AI training runs that use more than a fixed amount of compute, and stays in force for several years. What is likely to happen over those years to the most capable model that can be trained within the limit?
 options::
 - [x] It gets more capable, even though the limit doesn't change
 - It stays about as capable, because the limit doesn't change
@@ -142,12 +142,12 @@ A passing answer could be: "Some problems only appear in the most capable system
 
 #### Question: Choice
 id:: 9ee1732d-1ce7-4506-ae48-7a1636a12a74
-content:: A frontier AI company commits that if testing shows one of its models can give serious help to someone building a biological weapon, it will stop training more capable models until it has safeguards that meet an agreed standard. Its tests so far show no model with that capability. What does the commitment require of the company now?
+content:: A frontier AI company commits that if testing shows one of its models can give serious help to someone building a biological weapon, it will stop training more capable models until it has safeguards that meet an agreed standard. Its tests so far show no model with that capability. What pause, if any, does the commitment require of the company now?
 options::
-- [x] Carry on training more capable models, and keep testing them
-- Stop training more capable models until the safeguards are ready
-- Stop training more capable models until it shows none would have it
-- Carry on training more capable models, but stop releasing them
+- [x] No pause yet, on either training or release
+- A pause on training until the safeguards are ready
+- A pause on training until it shows no model would have it
+- A pause on releasing models, but not on training them
 shuffle:: true
 
 #### Question: Open
