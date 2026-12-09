@@ -4,14 +4,14 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a working picture of what a large language model is: a neural network trained on vast amounts of text to predict what comes next, which writes by predicting one small chunk of text after another. What you give it, the prompt and everything else in its context, steers what it writes. Know, in outline, how these models went from autocomplete curiosities to the main route by which companies are trying to build general AI.
+Have a working picture of what a large language model is: a neural network trained on vast amounts of text to predict what comes next. It writes by predicting one small chunk of text after another. What it writes is steered by what you give it: the prompt and everything else in its context. Know, in outline, how these models went from autocomplete curiosities to the main route by which companies are trying to build general AI.
 
-Most of today's debates about what AI can do and how it could go wrong are really about LLMs and the systems built on them. Knowing what they are lets you follow those debates, and notice when a claim, whether hype or dismissal, rests on a wrong picture of how they work.
+Most of today's debates about what AI can do and how it could go wrong are really about LLMs and the systems built on them. If you know what LLMs are, you can follow those debates, and spot hype or dismissal that rests on a wrong picture of how LLMs work.
 
 **What you'll be able to do:**
 - When asked, explain in a few sentences what an LLM is and how it produces text, using the **basic terms**.
 - Given one of the **basic terms**, or a remark that uses it, say in a sentence what it means.
-- Given an example of an LLM's output changing with its input (a different instruction, a pasted document, an earlier turn in the conversation), say how the prompt and context explain the change.
+- Given an example where an LLM's output changes because its input did (a different instruction, a pasted document, an earlier turn in the conversation), say how the prompt and context explain the change.
 - Given one of the **milestones**, say in a few words what it showed or changed.
 - Given one of the **reasons LLMs took the lead**, say in a sentence or two how it helped make LLMs the main route by which companies are pursuing general AI.
 

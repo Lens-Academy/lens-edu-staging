@@ -54,7 +54,7 @@ Many arguments about AI risk rest on a particular picture of intelligence: not s
 
 - [[../Lenses/Optimization and the Singularity|Optimization and the Singularity]]
 
-In the next post, he turns this into a definition of intelligence. Look at what Deep Blue, the beaver and evolution each lack, and why he divides by the resources used.
+In the next post, Yudkowsky turns this idea into a definition of intelligence. Look at what Deep Blue, the beaver and evolution each lack, and at why he divides by the resources used.
 
 - [[../Lenses/Efficient Cross-Domain Optimization|Efficient Cross-Domain Optimization]]
 
@@ -69,7 +69,7 @@ If "intelligence" still suggests book smarts to you, read this short answer on w
 The cards below add the proponents' version of the chimpanzee argument, and a reply from two critics.
 
 - Going further: [[../Lenses/IABIED - QA - AI Critical Thresholds|Will AI cross critical thresholds and take off?]]: Yudkowsky and Soares argue that human and chimpanzee brains are much alike inside and differ mainly in size, yet small steps between them opened a vast gap in what each can do. Read up to "We don't know how far AIs are from the thresholds".
-- Going further: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology (Narayanan and Kapoor)]]: two critics of AI safety arguments reject the mouse-to-Einstein scale. They argue that intelligence can't be measured on one scale, that what matters is power over the environment, which humans gain mainly through technology, and that outside areas like chess AI will rarely far outdo humans. They predict it won't meaningfully outdo trained humans at forecasting geopolitical events or at persuading people to act against their own interests. Read "Human ability is not constrained by biology" and "Games provide misleading intuitions about the possibility of superintelligence".
+- Going further: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology (Narayanan and Kapoor)]]: two critics of AI safety arguments reject the mouse-to-Einstein scale. They argue that intelligence can't be measured on one scale, and that what matters is power over the environment, which humans gain mainly through technology. Outside areas like chess, they argue, AI will rarely far outdo humans. They predict AI won't meaningfully outdo trained humans at forecasting geopolitical events or at persuading people to act against their own interests. Read "Human ability is not constrained by biology" and "Games provide misleading intuitions about the possibility of superintelligence".
 
 ## Tests
 #### Question: Open

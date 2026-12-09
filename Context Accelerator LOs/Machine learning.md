@@ -55,7 +55,7 @@ What does someone get when a company releases a model's weights? Read this artic
 
 - [OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)](https://spectrum.ieee.org/open-ai-models)
 
-Since whoever holds the weights holds the model, who gets access to them is a central question for AI security. The cards below look at how developers control access, and at the threat of theft.
+Whoever holds the weights holds the model, so the question of who gets access to them is central to AI security. The cards below look at how developers control access, and at the threat of theft.
 
 - Going further: [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]: the range of ways to give access to a model, from internal use only, through an API, to fully open weights, and why stolen weights make controls on access irrelevant. Read from the start to the Ajeya Cotra quote, and the first paragraph of "Internal Access Controls".
 - Going further: [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights (RAND)]]: why weights are the "crown jewels" of an AI developer, the range of attackers from opportunistic criminals to nation states, and what labs should do first. Read "Summary" and "Recommendations".
