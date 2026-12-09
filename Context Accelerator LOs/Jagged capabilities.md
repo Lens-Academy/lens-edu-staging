@@ -95,16 +95,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Tests usually give a point for a right answer and nothing for 'I don't know', so guessing scores better on average, like guessing on a multiple-choice exam. Marking wrong answers down more than abstentions would reward admitting uncertainty instead."
 
-#### Question: Choice
-id:: 441d73a4-4928-4c14-80eb-dca40ce1742a
-content:: An AI agent carries out a task of 100 steps. At each step it has a 1% chance, independent of the other steps, of making an error that ruins the whole task. Roughly what is its chance of finishing without such an error?
-options::
-- [x] About 37%
-- About 99%
-- About 63%
-- Almost none
-shuffle:: true
-
 #### Question: Open
 id:: 63d3c8d8-a187-4dd3-ba6a-1799a08d11f1
 content:: Language models that could write working software have miscounted the letter "r" in "strawberry". How does the way a language model takes in text explain the miscount, and why does asking the model to first write the word out with a space between each letter often fix the miscount? Answer in a sentence or two.
