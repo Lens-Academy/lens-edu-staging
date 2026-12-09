@@ -147,7 +147,7 @@ id:: 688600d8-8aa5-43d3-8970-07d4ecd6a24f
 content:: Maya works on reducing the risk of extinction from AI. She takes s-risks seriously, but thinks her own work does more good than work on s-risks would. Give two different considerations that support her view. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A first consideration, and
-- 50: a second, different one, from any of: (a) s-risks are probably much less likely than extinction or permanent disempowerment (a judgment some, such as 80,000 Hours, make, though others disagree); (b) if flourishing counts as much as suffering, losing a good future through extinction is also astronomically bad, so securing a good future is at least as large a stake; (c) there is little evidence about which interventions reduce s-risks, so effort there may achieve less; (d) other sound considerations, such as Maya's personal fit for her current work.
+- 50: a second, different one, from any of: (a) s-risks are probably much less likely than extinction (a judgment some, such as 80,000 Hours, make, though others disagree); (b) if flourishing counts as much as suffering, losing a good future through extinction is also astronomically bad, so securing a good future is at least as large a stake; (c) there is little evidence about which interventions reduce s-risks, so effort there may achieve less; (d) other sound considerations, such as Maya's personal fit for her current work.
 
 Doesn't count, for either element, if the consideration is that preventing extinction also prevents s-risks, or that s-risks are impossible.
 If the answer is correct by a route these elements don't list, give it full marks.
