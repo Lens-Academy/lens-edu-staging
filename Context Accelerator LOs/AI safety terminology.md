@@ -57,7 +57,7 @@ These five labels are often treated as one, but each tends to come from a differ
 
 The Atlas uses "AI safety" in a broad sense. Next, in a March 2024 piece, Semafor's technology editor describes how the term spread from extinction risk to cover bias, privacy and chatbot guardrails. Look for which people want which sense of the term, and why.
 
-- [The risks of expanding the definition of 'AI safety' (Semafor)](https://www.semafor.com/article/03/08/2024/the-risks-of-expanding-the-definition-of-ai-safety)
+- [[../Lenses/albergotti-the-risks-of-expanding-the-definition-of-ai-safety|The risks of expanding the definition of 'AI safety' (Semafor)]]
 
 If "AI security" is unfamiliar, read the UK government's February 2025 announcement renaming its AI Safety Institute. Notice which risks the renamed institute covers and which it leaves aside.
 

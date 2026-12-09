@@ -66,7 +66,7 @@ How well could you explain the debate over whether AI systems could have experie
 ## Lenses
 Could an AI system be someone rather than something, and how would we tell? Start with this 2024 profile from 80,000 Hours. Read from "Humanity may soon grapple with many AI systems that could be conscious" to the end of "We don't know how to assess the moral status of AI systems". Notice how it separates consciousness, sentience and agency, and why it puts little weight on what models say about themselves.
 
-- [Moral status of digital minds (80,000 Hours)](https://80000hours.org/problem-profiles/moral-status-digital-minds/)
+- [[../Lenses/fenwick-moral-status-of-digital-minds|Moral status of digital minds (80,000 Hours)]]
 
 Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read his post if the argument is new to you, and look for why he thinks neither kind of mistake is the cautious one.
 

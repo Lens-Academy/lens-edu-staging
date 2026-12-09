@@ -66,13 +66,13 @@ In the next lens, a dialogue, Byrnes explains why he expects such AI to be more 
 
 Byrnes speaks for one side. Richard Sutton, a pioneer of reinforcement learning, also thinks LLMs are a dead end, for reasons of his own. In the next piece, Dwarkesh Patel sets out Sutton's case and then argues back. Notice which of Sutton's points Patel grants. Read it if you haven't yet come across the reply that imitating human text and learning from experience can work together.
 
-- Optional: [Some thoughts on the Sutton interview (Dwarkesh Patel)](https://www.dwarkesh.com/p/thoughts-on-sutton)
+- Optional: [[../Lenses/patel-some-thoughts-on-the-sutton-interview|Some thoughts on the Sutton interview (Dwarkesh Patel)]]
 
 Each card below takes one route-dependent risk argument, or one proposed alternative to LLMs, further.
 
 - Going further: [[../Lenses/byrnes-sympathy-for-both-sides-of-the-egregious-misalignment-debate|Sympathy for both sides of the egregious misalignment debate (Steven Byrnes)]]: a short post on why good alignment results on today's LLMs may say little about superintelligence, if superintelligence comes from a different kind of AI.
 - Going further: [[../Lenses/korbak-chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety|Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety]]: researchers from many labs on reading a model's written reasoning, and what could take that chance away. Read the abstract and "Chain of Thought Monitorability May be Fragile"; its last part, "Novel architectures", is about models that could reason without words.
-- Going further: ["The Era of Experience" has an unsolved technical alignment problem (LessWrong)](https://www.lesswrong.com/posts/TCGgiJAinGgcMEByt/the-era-of-experience-has-an-unsolved-technical-alignment): Byrnes on David Silver and Richard Sutton's proposal that future AI will learn mainly from its own experience, and why he thinks their plan for steering it would fail. Read the introduction and section 1, then section 2.2 for one of his main reasons.
+- Going further: [[../Lenses/byrnes-the-era-of-experience-has-an-unsolved-technical-alignment-problem|"The Era of Experience" has an unsolved technical alignment problem (LessWrong)]]: Byrnes on David Silver and Richard Sutton's proposal that future AI will learn mainly from its own experience, and why he thinks their plan for steering it would fail. Read the introduction and section 1, then section 2.2 for one of his main reasons.
 
 ## Tests
 #### Question: Open

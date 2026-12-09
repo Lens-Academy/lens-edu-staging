@@ -70,7 +70,7 @@ Many people building frontier AI say they would rather be careful. This node ask
 
 If the alignment tax (the cost of developing AI safely) is new to you, read Paul Christiano's talk from where he introduces the term until he turns to his own work on reducing it. He separates two ways of dealing with the tax: look for both.
 
-- Optional: [Current Work in AI Alignment (Paul Christiano, EA Global)](https://www.effectivealtruism.org/articles/paul-christiano-current-work-in-ai-alignment)
+- Optional: [[../Lenses/altruism-paul-christiano-current-work-in-ai-alignment|Current Work in AI Alignment (Paul Christiano, EA Global)]]
 
 Racing is often described as a prisoner's dilemma. Read section 3 of Joe Carlsmith's essay, "AI development isn't necessarily a prisoner's dilemma". Notice what changes when a catastrophe would hurt the winner too, and how expectations about the other side shape the outcome.
 
