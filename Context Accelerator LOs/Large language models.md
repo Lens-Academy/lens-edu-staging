@@ -47,7 +47,7 @@ Most of today's debates about what AI can do and how it could go wrong are reall
 ## Self-check
 How well could you explain to a newcomer what a large language model is, how it produces its answers, and how these models came to lead AI?
 - Easily. I could explain all three and handle a newcomer's follow-up questions. → mastered
-- I know roughly how they work and the usual terms, but I couldn't tell how they came to lead. → check
+- I know roughly how they work and the usual terms, but I couldn't say how they came to lead. → check
 - I use chatbots, but I couldn't explain what's going on inside one. → prime
 - I'm not sure what a language model is. → learn
 
@@ -56,7 +56,7 @@ How well could you explain to a newcomer what a large language model is, how it 
 ## Helpful first
 
 ## Lenses
-Underneath every chatbot reply, a model does one thing over and over: predicting what comes next. Start with the opening of 3Blue1Brown's chapter on transformers. Watch up to 6:43 (where he says "In this chapter…") and the short passage on context size (19:45–20:20). Notice how a model that only continues text is turned into a chatbot, and where the system prompt fits in. You can skip over the details of attention.
+Underneath every chatbot reply, a model does one thing over and over: predicting what comes next. Start with the opening of 3Blue1Brown's chapter on transformers. Watch up to 6:43 (where he says "In this chapter…"), then the short passage on context size (19:45–20:20). Notice how a model that only continues text is turned into a chatbot, and where the system prompt fits in. You can skip over the details of attention.
 
 - [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs (3Blue1Brown)]]
 

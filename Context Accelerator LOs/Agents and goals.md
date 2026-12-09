@@ -10,9 +10,9 @@ Many arguments about AI risk are about systems that pursue goals, and many repli
 
 **What you'll be able to do:**
 - Given one of the **senses of "agent"**, say in a sentence or two what it takes for a system to count as an agent in that sense.
-- Given one of the **example systems**, say which of the **senses of "agent"** it fits, and where it fits only weakly or not at all.
-- Given a claim about AI agents or AI goals, say which of the **senses of "agent"** it most likely relies on, and whether it would still hold in another sense.
-- When asked, say in a sentence or two what it means to take the "intentional stance" towards a system, and why describing a system as having goals can be useful even when it's unclear whether it "really" has them.
+- Given one of the **example systems**, say which of the **senses of "agent"** it fits, and which it fits only weakly or not at all.
+- Given a claim about AI agents or AI goals, say which of the **senses of "agent"** the claim most likely relies on, and whether it would still hold if another sense were meant.
+- When asked, say in a sentence or two what it means to take the "intentional stance" towards a system, and why it can be useful to describe a system as having goals even when it's unclear whether the system "really" has them.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Senses of "agent":**
@@ -43,7 +43,7 @@ Many arguments about AI risk are about systems that pursue goals, and many repli
 When someone says an AI system is an "agent" or "wants" something, how well can you tell what they mean?
 - Easily: I could say which sense of the word a claim relies on, how well a given system fits it, and what that means for arguments about AI risk. → mastered
 - I know the word is used in different ways, but I'd struggle to say which one a claim relies on. → check
-- I use the word myself, but loosely, without a clear sense of what makes something an agent. → prime
+- I use the word myself, but loosely, without a clear idea of what makes something an agent. → prime
 - I haven't really thought about what it means. → learn
 
 ## Requires
