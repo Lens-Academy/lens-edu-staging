@@ -93,7 +93,7 @@ A passing answer could be: "It means the AI behaves as if it's aiming at the out
 id:: b92d5b7b-26cb-41e6-8217-b47a045fb217
 content:: A system's choices meet all the consistency conditions of decision theory: for example, whenever it picks A over B and B over C, it picks A over C. To count as an agent in the decision-theoretic sense, what more does it need?
 options::
-- [x] Nothing more, since the sense is defined by how its choices fit together
+- [x] Nothing more: the sense is defined only by how its choices fit together
 - A number it computes for each option, picking the option with the highest one
 - Awareness of what it prefers, so that its choices are deliberate
 - A model of the world that it uses to predict where each option leads
