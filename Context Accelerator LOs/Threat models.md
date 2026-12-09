@@ -11,8 +11,8 @@ Much of the work in AI safety is justified by pointing to a threat model. If you
 **What you'll be able to do:**
 - When asked, say in a sentence or two what a threat model is, and how it differs from naming a broad kind of risk such as "misuse" or "misalignment".
 - Given a description of an AI risk, say whether it is a threat model or only a broad kind of risk, and which of the **signs of a vague threat model** it shows, if any.
-- Given a short threat model, break it down in one of the **ways to break a threat model down**, and say at which steps the path could be stopped.
-- Given a threat model and a proposed safeguard or intervention, say which step of the path it targets, or that it targets none.
+- Given a short threat model, break it down in one of the **ways to break a threat model down**, and say at which steps the path to harm could be stopped.
+- Given a threat model and a proposed safeguard or intervention, say which step of the path the safeguard targets, or that it targets none.
 - Given one of the **uses of threat models**, say in a sentence or two what a threat model contributes to it.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -53,7 +53,7 @@ How well could you take apart a threat model for AI risk and say where it could 
 ## Helpful first
 
 ## Lenses
-A threat model tells the story of how AI could lead to harm in enough detail that you can see where to stop it. Start with Holden Karnofsky's walkthrough of one: an AI that could stand in for an expert adviser on chemical and biological weapons. Read from "Walking Through a Potential If-Then Commitment in Detail" to the end of "Operationalizing the Tripwire", then open the Appendix at the end. Notice how he narrows a broad kind of risk down to one hypothesis, and look for who acts, what the AI must be able to do, and the points where the path could be cut. The piece is from 2024, so the company frameworks it compares have since changed.
+A threat model tells the story of how AI could lead to harm in enough detail that you can see where to stop it. Start with Holden Karnofsky's walkthrough of one: an AI that could stand in for an expert adviser on chemical and biological weapons. Read from "Walking Through a Potential If-Then Commitment in Detail" to the end of "Operationalizing the Tripwire", then open the Appendix at the end. Notice how he narrows a broad kind of risk down to one hypothesis, and look for who acts, what the AI must be able to do, and the points where the path could be cut. The piece is from 2024, and the company frameworks that he compares have changed since then.
 
 - [[../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction (Carnegie Endowment)]]
 

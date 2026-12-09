@@ -47,7 +47,7 @@ When you read about an AI policy proposal or a company's safety commitment, how 
 ## Helpful first
 
 ## Lenses
-AI governance is more than laws: companies set their own safety policies, governments regulate and test models, and countries make agreements. For each, ask who has to act and what it can reach. Start with this section of the AI Safety Atlas, which sorts governance into company, national and international levels. Read the opening, up to "Corporate Governance", then skip to "Limitations" and read on to "How does international technology governance typically evolve?". Notice what each level can do that the others can't, and where each breaks down. Its examples go up to 2025.
+AI governance is more than laws: companies set their own safety policies, governments regulate and test models, and countries make agreements. For each lever, ask who has to act and what it can reach. Start with this section of the AI Safety Atlas, which sorts governance into company, national and international levels. Read the opening, up to "Corporate Governance", then skip to "Limitations" and read on to "How does international technology governance typically evolve?". Notice what each level can do that the others can't, and where each breaks down. Its examples go up to 2025.
 
 - [[../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures (AI Safety Atlas)]]
 

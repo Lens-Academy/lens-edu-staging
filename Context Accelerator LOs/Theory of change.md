@@ -11,7 +11,7 @@ Many AI safety projects sound useful, but nobody has said how they would reduce 
 **What you'll be able to do:**
 - Given someone saying that a project needs, or lacks, a "theory of change" or "theory of impact", say in a sentence what they're asking for.
 - Given a statement from a plan, say which of the **parts of a theory of change** it is.
-- Given a short description of a project, write its theory of change as a chain of a few steps from action to final outcome, stating the assumption behind each link.
+- Given a short description of a project, write its theory of change as a chain of a few steps from what the project does to its final outcome, stating the assumption behind each link.
 - Given a theory of change, say which of the **common weaknesses** it shows, if any, and at which link.
 - Given a goal or situation, say which of the **ways to build one** fits it better, and name one limitation of each.
 
@@ -50,7 +50,7 @@ If someone asked for the theory of change behind a project, how well could you l
 ## Helpful first
 
 ## Lenses
-A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. Notice how each "Concretely, how does one achieve that?" adds a step, and what he calls the opposite way of planning.
+A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. Notice how each time he asks "Concretely, how does one achieve that?" he adds a step, and what he calls the opposite way of planning.
 
 - [[../Lenses/swartz-theory-of-change-aaron-swartzs-raw-thought|Theory of Change and Backchaining (Aaron Swartz)]]
 

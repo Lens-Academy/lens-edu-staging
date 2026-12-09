@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a picture of the end-to-end strategies people have proposed for getting humanity safely through the transition to advanced AI: stories that run from where we are now to a safe and stable end state. Some writers call such a strategy a "theory of victory": an endgame, the end state you're aiming for, plus a way of reaching it. Know the broad kinds of strategy, and what some published plans and proposals involve and assume.
+Have a picture of the end-to-end strategies people have proposed for getting humanity safely through the transition to advanced AI: stories that run from where we are now to a safe and stable end state. Some writers call such a strategy a "theory of victory": an endgame (the end state you're aiming for) plus a way of reaching it. Know the broad kinds of strategy, and what some published plans and proposals involve and assume.
 
 Most AI safety work, from a research agenda to a push for new rules, is one step in some larger story of how things go well. Seeing the whole stories lets you ask what a project is for, and whether it would still help if the world turns out differently from what its authors expect.
 

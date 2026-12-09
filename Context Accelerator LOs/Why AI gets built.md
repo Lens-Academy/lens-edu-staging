@@ -47,7 +47,7 @@ If someone asked why companies and governments keep building advanced AI despite
 ## Helpful first
 
 ## Lenses
-If many of the people building advanced AI say it could go catastrophically wrong, why do they keep building it? Anthropic's CEO Dario Amodei gives a builder's answer at the end of his essay on AI risk. Read only the last section, "Humanity’s test". Notice who he expects to keep going if one developer stops, and what he says makes even modest limits hard to agree on. He wrote it before proposing to "pace the frontier" in September 2026.
+If many of the people building advanced AI say it could go catastrophically wrong, why do they keep building it? Anthropic's CEO Dario Amodei gives a builder's answer at the end of his essay on AI risk. Read only the last section, "Humanity’s test". Notice who he expects to keep going if one developer stops, and what, in his view, makes even modest limits hard to agree on. He wrote it before proposing to "pace the frontier" in September 2026.
 
 - [[../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology (Dario Amodei)]]
 
@@ -55,7 +55,7 @@ Builders also say that safety research needs the most capable models. If this ar
 
 - Optional: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]
 
-Eliezer Yudkowsky and Nate Soares, who argue the race to superintelligence should stop, give a critic's account. As you read, sort their explanations into incentives, psychology, and beliefs about what the future should be. Look at the quotes from Elon Musk, Larry Page and Richard Sutton, and at how they treat the argument about China.
+Eliezer Yudkowsky and Nate Soares argue that the race to superintelligence should stop, and they give a critic's account of why it goes on. As you read, sort their explanations into incentives, psychology, and beliefs about what the future should be. Look at the quotes from Elon Musk, Larry Page and Richard Sutton, and at how Yudkowsky and Soares treat the argument about China.
 
 - [[../Lenses/IABIED - QA - Making Sense of the Death Race|Making Sense of the Death Race (Yudkowsky and Soares)]]
 

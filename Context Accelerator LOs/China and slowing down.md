@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the debate over whether slowing down AI development in the US would hand the lead to China. Some people argue that the US and its allies must stay ahead of an authoritarian rival; others argue that racing toward AI nobody can yet control is the greater danger, and that the two countries might slow down together. Know the main arguments on each side and the questions of fact and judgment they turn on.
+Understand the debate over whether slowing down AI development in the US would hand the lead to China. Some people argue that the US and its allies must stay ahead of an authoritarian rival. Others argue that the greater danger is racing to build AI that nobody can yet control, and that the two countries might slow down together. Know the main arguments on each side, and the questions of fact and judgment that the arguments turn on.
 
-"If we slow down, China will win" is the reply most proposals to slow AI down meet, from governments and companies alike. Knowing what it rests on lets you tell which version of it you're hearing, and see which plans for slowing down need China to go along and which don't.
+Most proposals to slow AI down get the same reply, from governments and companies alike: "If we slow down, China will win." If you know what that reply rests on, you can tell which version of it you're hearing, and see which plans for slowing down need China to go along.
 
 **What you'll be able to do:**
 - Given one of the **positions**, say in a sentence or two what it proposes and what it assumes about China.
