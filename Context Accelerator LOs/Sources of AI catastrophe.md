@@ -60,7 +60,7 @@ If you can't see how an AI that isn't good enough could feed into a catastrophe,
 
 - Optional: [What happens if AI goes nuclear? (Chatham House)](https://www.chathamhouse.org/publications/the-world-today/2025-06/what-happens-if-ai-goes-nuclear)
 
-Read the next post if you tend to look for one culprit in each story. Notice why the outcome in Katja Grace's example needs both the business owner and the AI.
+Read the next post if you tend to look for one culprit in each story. Notice why Katja Grace's example needs both the business owner and the AI.
 
 - Optional: [Misalignment and misuse: whose values are manifest? (AI Impacts)](https://aiimpacts.org/misalignment-and-misuse-whose-values-are-manifest/)
 
