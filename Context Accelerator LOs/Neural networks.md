@@ -50,3 +50,21 @@ How well could you explain to a friend what a neural network is, and why it beca
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Nearly every frontier AI system is a neural network, but the name can mislead. Start with Grant Sanderson's illustrated lesson, which builds a small network that reads handwritten digits. Notice how little a single "neuron" does, and where the network's behaviour is actually stored. Read up to "More Compact Notation", and check the footnote on how far the comparison with the brain goes.
+
+- [[../Lenses/sanderson-but-what-is-a-neural-network|But what is a Neural Network? (3Blue1Brown)]]
+
+The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people, each named in a section heading, came together in AlexNet's result. Look for what each one supplied, and why it had been missing before.
+
+- [Why the deep learning boom caught almost everyone by surprise (Understanding AI)](https://www.understandingai.org/p/why-the-deep-learning-boom-caught)
+
+The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture they use, up to 12:35 ("With all of that as foundation"). Notice what stays the same as in the first lens.
+
+- Optional: [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs (3Blue1Brown)]]
+
+The cards below go further into how the weights get their values, and into the longer history of the idea.
+
+- Going further: [[../Lenses/3blue1brown-gradient-descent-how-neural-networks-learn-deep-learning-chapter-2|Gradient descent, how neural networks learn (3Blue1Brown)]]: the sequel to the first lens, on how training sets the digit network's 13,000 weights and biases, and the finding that its hidden layers don't pick out the edges and loops the first lesson hoped for.
+- Going further: [Explained: Neural networks (MIT News)](https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414): a short account of neural networks going in and out of fashion for 70 years, from the first trainable network in 1957 to the revival driven by GPUs, and what the "deep" in deep learning refers to.

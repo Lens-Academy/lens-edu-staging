@@ -54,3 +54,25 @@ How well could you explain to a newcomer what a large language model is, how it 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Underneath every chatbot reply, a model does one thing over and over: predicting what comes next. Start with the opening of 3Blue1Brown's chapter on transformers. Watch up to 6:43 (where he says "In this chapter…") and the short passage on context size (19:45–20:20). Notice how a model that only continues text is turned into a chatbot, and where the system prompt fits in. You can skip over the details of attention.
+
+- [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs (3Blue1Brown)]]
+
+If the two phases of training are new to you, this shorter video by the same author covers them. Look for why a model trained to autocomplete internet text isn't yet a good assistant.
+
+- Optional: [Large Language Models explained briefly (3Blue1Brown)](https://www.youtube.com/watch?v=LPZh9BOjkQs)
+
+Why did this approach become the main route to general AI? The next lens describes the shift from one system per task to one model adapted to many. Look for which bottleneck learning from unlabelled text removed, and what few-shot learning lets a prompt alone do. The Level 1 reading on scaling laws covers the predictable gains from scale.
+
+- [[../Lenses/AI Safety Atlas - Capabilities - Foundation Models|Foundation Models (AI Safety Atlas)]]
+
+If you're unsure when the main milestones happened, read Simon Willison's 2023 talk from the start through its brief timeline. Notice which steps he treats as turning points.
+
+- Optional: [Catching up on the weird world of LLMs (Simon Willison)](https://simonwillison.net/2023/Aug/3/weird-world-of-llms/)
+
+That's the working picture. The cards go further: how a base model becomes an assistant, and why GPT-3 changed minds about scale.
+
+- Going further: [Intro to Large Language Models (Andrej Karpathy)](https://www.youtube.com/watch?v=zjkBMFhNj_g): a late-2023 talk by an OpenAI founding member on what a model is, how pretraining produces a base model that "dreams" web documents, and how fine-tuning turns it into an assistant. Watch 0:20 to 21:05 ("LLM Inference" up to the Appendix), and "Multimodality" (33:32–35:00).
+- Going further: [The Scaling Hypothesis (Gwern)](https://gwern.net/scaling-hypothesis): an influential essay written soon after GPT-3 appeared, by a leading proponent of the view that scale is the main route to general AI. Read the opening summary, up to "Meta-Learning", on what GPT-3's ability to learn new tasks from a few examples suggested.

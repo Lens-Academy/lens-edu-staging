@@ -41,3 +41,21 @@ When someone calls an AI "aligned", or says alignment is going well, how well ca
 ## Requires
 
 ## Helpful first
+
+## Lenses
+People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". Look for how it separates narrow from ambitious definitions, and what changes when alignment is defined by what an AI is trying to do rather than by what happens.
+
+- [AGI safety from first principles: Alignment (Alignment Forum)](https://www.alignmentforum.org/posts/PvA2gFMAaHCHfMXrw/agi-safety-from-first-principles-alignment)
+
+In the next lens, plex argues that the word has drifted from its original meaning, aligning minds far smarter than us, toward getting today's products to do roughly what users ask. Notice what would count as progress under each sense. The claim that the field has drifted toward the easier sense is contested.
+
+- [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]
+
+An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications".
+
+- Optional: [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
+
+Telling these senses apart is mostly a matter of practice. The cards below show the word in use, and argue that it names more problems than these pairs.
+
+- Going further: [[../Lenses/evhub-alignment-remains-a-hard-unsolved-problem|Alignment Remains a Hard, Unsolved Problem]]: Anthropic's Evan Hubinger finds current models "pretty well aligned" but remains worried about aligning future, smarter systems; plex's post is partly a reply to it. Read the opening and "What makes alignment hard?" through "Outer alignment".
+- Going further: [[../Lenses/peligrietzer-the-problem-with-the-word-alignment|The Problem With the Word 'Alignment' (AI Objectives Institute)]]: six different problems that each get called "the alignment problem", and why treating them as one causes miscommunication. Read up to the paragraph that introduces the "Berkeley Model of Alignment".

@@ -49,3 +49,22 @@ If someone told you that AI's benefits outweigh its risks, how well could you wo
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Claims that AI's benefits outweigh its risks, or the reverse, rest on several separate questions, some of fact and some of value. Start with Joe Carlsmith's look at when slowing AI down is worth what it costs. Read section 5, "Idealized capability restraint". Notice what he says matters more than how high the risk is, and how his answer shifts with the weight given to future generations.
+
+- [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]
+
+Carlsmith summarises Nick Bostrom's 2026 case made for people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and IV, and look for why the same paper gives different advice to someone who counts only people alive now.
+
+- Optional: [Astronomical Waste (Nick Bostrom)](https://nickbostrom.com/astronomical/waste)
+
+The most common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. Notice which of their replies rest on facts, such as what narrower AI could do, and which on values, such as who has agreed to the risk.
+
+- [[../Lenses/IABIED - QA - What About the Benefits of AI|What About the Benefits of AI? (Yudkowsky and Soares)]]
+
+The cards below go further on how large the benefits could be, how long people alive today should want to wait, and what narrower AI could deliver.
+
+- Going further: [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace (Dario Amodei)]]: Anthropic's CEO on how large the upside could be, including his guess that AI could compress 50–100 years of progress in biology and medicine into 5–10 years. Read the opening, up to "Basic assumptions and framework", and the part of "1. Biology and health" from "To summarize the above" to the end of that section.
+- Going further: [Optimal Timing for Superintelligence (Nick Bostrom)](https://nickbostrom.com/optimal.pdf): the 2026 working paper that Carlsmith summarises. It models the best time to build superintelligence from the standpoint of people alive today, argues that even a high risk can be worth taking, and favours moving quickly, then pausing briefly before full deployment. Read the introduction and "Conclusions"; the rest is technical.
+- Going further: [Keep the Future Human, chapter 9 (Anthony Aguirre)](https://keepthefuturehuman.ai/essay/docs/chapter-9): the Future of Life Institute's case that controllable "tool AI" could bring almost all the benefits people want from AI without building general AI, at the real cost of getting some of them later. Read the section "Tool AI can yield (almost) everything humanity wants, without AGI".
