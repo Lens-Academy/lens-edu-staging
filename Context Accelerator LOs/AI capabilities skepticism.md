@@ -1,6 +1,6 @@
 ---
 id: c4ff5102-e01b-4365-a59f-e8f746f6adf2
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -42,8 +42,12 @@ How well do you know the common arguments that current AI is overhyped?
 - I haven't paid much attention to them. → learn
 
 ## Requires
+- [[Large language models]]
+- [[Current AI capabilities]]
 
 ## Helpful first
+- [[Jagged capabilities]]
+- [[AI as normal technology]]
 
 ## Lenses
 The Level 1 reading on the three AI pills was blunt about people who dismiss AI. This node looks more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". Notice which question each camp is answering.

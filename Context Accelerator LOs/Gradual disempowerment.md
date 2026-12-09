@@ -1,6 +1,6 @@
 ---
 id: 73ed07c1-f1b1-4b05-a893-029392ff16bc
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -49,6 +49,10 @@ How well could you explain the worry that humans could lose control to AI gradua
 ## Requires
 
 ## Helpful first
+- [[Power concentration]]
+- [[Sources of AI catastrophe]]
+- [[AI race dynamics]]
+- [[AI scenarios]]
 
 ## Lenses
 Most stories of AI catastrophe have a moment when control is lost: a misaligned AI seizes it, or a small group grabs it. Could control slip away with no such moment? Start with the 2025 paper that named this worry, and read the Executive Summary, Section 1 and Section 5 ("Mutual Reinforcement"). Notice what the authors call "implicit" alignment, and look in Section 5 for why the economy, states and culture might not keep each other in check. Sections 3.1 and 4.1 show what culture and states now get from people.

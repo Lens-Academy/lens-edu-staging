@@ -51,8 +51,11 @@ How well could you explain longtermism, and how it bears on the case for working
 - It's new to me. → learn
 
 ## Requires
+- [[Existential risk]]
 
 ## Helpful first
+- [[Benefits vs. risks]]
+- [[AI-driven economic growth]]
 
 ## Lenses
 Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then gives the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". Notice which step of the argument each objection presses on, and how strong longtermism goes further than the basic view.

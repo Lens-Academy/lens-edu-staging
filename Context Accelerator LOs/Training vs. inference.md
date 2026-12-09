@@ -46,8 +46,12 @@ How well could you explain the difference between training an AI model and runni
 - It's new to me. → learn
 
 ## Requires
+- [[Machine learning]]
+- [[Compute]]
 
 ## Helpful first
+- [[Large language models]]
+- [[Growth in training compute]]
 
 ## Lenses
 Most compute figures count the compute that trained a model. But training happens once, while the finished model runs every time it's used. Start with Jacob Steinhardt's estimate of what a lab could do if it used its training compute to run the model instead. Read only "3. Throughput and Parallel Copies", and notice why the training budget gives a lower bound on how many copies could run. Its figures date from 2023.
