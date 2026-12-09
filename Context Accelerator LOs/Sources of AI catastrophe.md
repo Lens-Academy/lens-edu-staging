@@ -150,15 +150,6 @@ In the older "misuse vs. accidents" usage (for example the 2016 paper "Concrete 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They might mean an AI pursuing goals nobody intended, or an AI that's trying but isn't good enough; both are unintended, so both get called accidents. I'd ask whether a more capable version of the AI would solve their worry."
 
-#### Question: Choice
-id:: cb0add58-d215-45d8-8a18-48bc5080e9d5
-content:: A national grid operator uses an AI system to balance electricity supply and demand. During a heatwave far outside anything in its training data, the system badly misjudges demand and sets off cascading blackouts. Which source of catastrophe fits the AI's part in this best?
-options::
-- [x] An AI not capable enough for the job it was given
-- An AI competently pursuing a goal nobody intended
-- Competitive pressure that pushed the operator to automate
-shuffle:: true
-
 #### Question: Open
 id:: 41f89015-e3d7-4e8e-9944-22437874885d
 content:: How could an AI that has the intended goals, but isn't capable enough for its job, contribute to a catastrophe on the scale of existential risk? Name a setting where this could happen, and say why an error there could grow so large. Answer in two or three sentences.

@@ -34,7 +34,6 @@ Much of the work in AI safety is justified by pointing to a threat model. Being 
 - finding where people's pictures of AI risk differ
 
 **Common confusions:**
-- "The more detailed the story, the more likely it is."
 - "A threat model is a forecast of what will happen."
 - "This threat model doesn't hold up, so AI isn't dangerous."
 
