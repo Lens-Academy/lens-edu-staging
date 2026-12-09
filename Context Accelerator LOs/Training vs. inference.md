@@ -32,7 +32,7 @@ Debates about AI progress and policy usually count the compute it took to train 
 **Common confusions:**
 - "Once a model is trained, most of its compute cost is behind it."
 - "Running a model takes about as much computing power as training it."
-- "AI companies spend most of their compute training new models."
+- "Most of an AI company's compute goes into the final training runs of the models it releases."
 
 %% Not covered here: what running many copies would let an AI do (Advantages of digital minds); how letting a model think longer improves what it can do ([[Scaling laws]]); why the shift to inference weakens rules based on training compute (Compute governance). %%
 
