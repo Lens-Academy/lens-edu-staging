@@ -2,7 +2,6 @@
 id: '5c82a93a-aced-4e94-9bdd-771a85b6d962'
 title: "Prepare a writing sample"
 duration_minutes: 15
-tutor_minutes: 0
 tags:
   - wip
 ---
