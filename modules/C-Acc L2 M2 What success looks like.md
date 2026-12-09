@@ -32,6 +32,3 @@ slug:: 2-3-threats-plans-and-levers
 ## LO: [[../Context Accelerator LOs/Endgame strategies]]
 ## LO: [[../Context Accelerator LOs/AI governance]]
 
-# Submodule: 2.5 What alignment means
-slug:: 2-5-what-alignment-means
-
