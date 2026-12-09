@@ -385,4 +385,4 @@ The cases are chosen to be hard. None of them has an obvious answer, and finding
 ### After the meeting
 
 - Fill in the facilitator survey: {{Turner: link to the facilitator survey, or remove this line if there's none}}.
-- Post in #nav-team what worked and what didn't, especially anything about the timings or the cases.
+- Post in #facilitator-team what worked and what didn't, especially anything about the timings or the cases.
