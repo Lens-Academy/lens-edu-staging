@@ -65,7 +65,7 @@ If someone said "if we slow down, China will win", how well could you discuss it
 ## Helpful first
 
 ## Lenses
-"If we slow down, China will win" is used to back quite different plans. Start with Dario Amodei's September 2026 essay on pacing the frontier, and read "Pacing Within Democracies" and "Global Pacing". Notice what he thinks limits how far the US can slow down, and which agreements with China he thinks are within reach.
+"If we slow down, China will win" backs quite different plans. Start with Dario Amodei's September 2026 essay, reading only "Pacing Within Democracies" and "Global Pacing". Notice what he thinks limits how far the US can slow down, and which agreements with China he thinks are within reach.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 

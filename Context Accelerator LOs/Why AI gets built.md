@@ -45,3 +45,23 @@ If someone asked why companies and governments keep building advanced AI despite
 ## Requires
 
 ## Helpful first
+
+## Lenses
+If many of the people building advanced AI say it could go catastrophically wrong, why do they keep building it? Anthropic's CEO Dario Amodei gives a builder's answer at the end of his essay on AI risk. Read only the last section, "Humanity’s test". Notice who he expects to keep going if one developer stops, and what he says makes even modest limits hard to agree on. He wrote it before proposing to "pace the frontier" in September 2026.
+
+- [[../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology (Dario Amodei)]]
+
+Builders also say that safety research needs the most capable models. If this argument is new to you, read "The role of frontier models in empirical safety", and look for the trade-off Anthropic says it faces.
+
+- Optional: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]
+
+Eliezer Yudkowsky and Nate Soares, who argue the race to superintelligence should stop, give a critic's account. As you read, sort their explanations into incentives, psychology, and beliefs about what the future should be. Look at the quotes from Elon Musk, Larry Page and Richard Sutton, and at how they treat the argument about China.
+
+- [[../Lenses/IABIED - QA - Making Sense of the Death Race|Making Sense of the Death Race (Yudkowsky and Soares)]]
+
+Neither core reading says much about governments, expected benefits or the ideologies behind AI. The cards below take these up, mostly in the words of people who hold the views.
+
+- Going further: [The Free World Must Prevail (Situational Awareness)](https://situational-awareness.ai/the-free-world-must-prevail/): Leopold Aschenbrenner, a former OpenAI researcher, makes the national-security case: superintelligence will give a decisive military advantage, so the US must stay ahead of China. Written in 2024, so read it for the argument rather than for current facts about China.
+- Going further: [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace (Dario Amodei)]]: the benefits a lab leader expects from powerful AI, in health, the mind, poverty and peace. Read the opening, up to "Basic assumptions and framework", and skim "1. Biology and health".
+- Going further: [The Techno-Optimist Manifesto (Andreessen Horowitz)](https://a16z.com/the-techno-optimist-manifesto/): venture capitalist Marc Andreessen's statement that technological progress is good in itself, including the claim that "any deceleration of AI will cost lives". Read "Truth", "Technology" and "Intelligence".
+- Going further: [The Memetics of AI Successionism (LessWrong)](https://www.lesswrong.com/posts/XFDjzKXZqKdvZ2QKL/the-memetics-of-ai-successionism): Jan Kulveit on why ideas that justify building AI, including the view that AI could rightly replace humanity, spread among people close to AI development. Read up to "The Meme Pool", and into it for the ideas successionism draws on.
