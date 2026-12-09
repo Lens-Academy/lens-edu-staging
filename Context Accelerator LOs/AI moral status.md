@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the debate over whether AI systems could have experiences or interests that matter morally, and what would follow if they did. Know what "moral status", "consciousness" and "sentience" mean and why they shouldn't be swapped for one another, why what a model says about its own feelings settles little, and why many researchers think the question can't yet be answered either way.
+Understand the debate over whether AI systems could have experiences or interests that matter morally, and what would follow if they did. Know what "moral status", "consciousness" and "sentience" mean, and why they shouldn't be swapped for one another. Know also why a model's statements about its own feelings settle little, and why many researchers think the question can't yet be answered either way.
 
 Some AI companies have started taking steps for their models' welfare, while others argue that treating AI as conscious is a dangerous mistake. If you know the debate, you can judge such moves on their merits, and see where concern for AI welfare could clash with safety measures such as monitoring, retraining or shutting models down, and where it could fit with them.
 
