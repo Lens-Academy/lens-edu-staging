@@ -67,13 +67,13 @@ The language models behind today's chatbots are neural networks too. If you're u
 The cards below go further into how the weights get their values, and into the longer history of the idea.
 
 - Going further: [[../Lenses/3blue1brown-gradient-descent-how-neural-networks-learn-deep-learning-chapter-2|Gradient descent, how neural networks learn (3Blue1Brown)]]: the sequel to the first lens, on how training sets the digit network's 13,000 weights and biases, and the finding that its hidden layers don't pick out the edges and loops the first lesson hoped for.
-- Going further: [Explained: Neural networks (MIT News)](https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414): a short account of neural networks going in and out of fashion for 70 years, from the first trainable network in 1957 to the revival driven by GPUs, and what the "deep" in deep learning refers to.
+- Going further: [Explained: Neural networks (MIT News)](https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414): a short account of neural networks going in and out of fashion for more than 70 years, from their first proposal in 1944 and the first trainable network in 1957 to the revival driven by GPUs, and what the "deep" in deep learning refers to.
 
 ## Tests
 #### Question: Open
 id:: 3a4e7e8c-143d-4e28-8392-9eb045ba29a4
 level:: basic
-content:: What is a neural network, in plain terms, and what are its weights?
+content:: What is a neural network, in plain terms? What are its weights, and what sets them?
 example-answer:: A neural network is made of many simple units arranged in layers: each unit takes in numbers from the layer before, combines them and passes a number on to the next layer. Its weights are the strengths of the connections between units. They aren't written by hand but set during training, and they determine what the network does.
 assessment-instructions:: Target mental model: A neural network is made of many simple units (artificial neurons) arranged in layers, each passing numbers on to units in the next layer through connections. The weights are the strengths of those connections. They are numbers set by training rather than by hand, and they determine what the network computes.
 
@@ -129,7 +129,7 @@ shuffle:: true
 
 #### Question: Open
 id:: dcf5b909-94c5-4053-af5d-9d58cded1b42
-content:: The basic idea of a neural network dates from the late 1950s, and the method still used to train them was popularised in 1986. Yet neural networks only took over AI after a network called AlexNet won an image-recognition contest by a wide margin in 2012. What had been missing before? Name two things. Answer in a sentence or two.
+content:: The first trainable neural network was built in the late 1950s, and the method still used to train them was popularised in 1986. Yet neural networks only took over AI after a network called AlexNet won an image-recognition contest by a wide margin in 2012. What had been missing before? Name two things. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 50: Enough computing power to train large networks. Accept GPUs (graphics chips) doing many calculations in parallel, or simply much faster or cheaper computers.
 - 50: Much larger datasets to train on. Accept ImageNet's million-plus labelled images, the growth of the internet as a source of images and text, or "big data".
