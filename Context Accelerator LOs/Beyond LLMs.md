@@ -80,7 +80,7 @@ assessment-instructions:: Target mental model: Some arguments and plans in AI sa
 
 #### Question: Open
 id:: bebce4d8-74ea-483d-931e-c01cce57e26f
-content:: A commentator writes: "LLMs are a dead end. They'll never reach general intelligence, so fears of AI catastrophe are overblown." Suppose she's right about LLMs. Give two reasons the risk could remain: one about whether powerful AI would still get built, and one about how dangerous it might be. Answer in two or three sentences.
+content:: A commentator writes: "Large language models (LLMs) are a dead end. They'll never reach general intelligence, so fears of AI catastrophe are overblown." Suppose she's right about LLMs. Give two reasons the risk could remain: one about whether powerful AI would still get built, and one about how dangerous it might be. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Powerful AI could still be built by another route. Any one of: researchers and companies are already working on other approaches (brain-like learning, AI that learns from its own experience, world models, new architectures, far more efficient methods); the incentives to build general AI remain huge; human brains show that some learning algorithm can reach general intelligence; LLM-based AI could help invent the next approach. Doesn't count if the only reason is that LLMs might be more capable than she thinks, since the question asks the learner to accept that.
 - 50: AI built another way could be as dangerous or more so. Any one of: it may lack features that make LLMs somewhat easier to make safe (learning human concepts and norms from human text, reasoning in readable language, needing huge trackable compute, giving warning through steady scaling trends); it might need far less compute or come suddenly from a small group, so it would be harder to govern or see coming; AI that learns by pursuing goals (as in reinforcement learning) may pursue them ruthlessly by default; the general reasons to expect misaligned AI don't depend on its being an LLM.
@@ -131,7 +131,7 @@ A passing answer could be: "Almost anyone could build it, not just the big labs.
 
 #### Question: Choice
 id:: a413aec9-f561-4980-a354-50c3506548fa
-content:: Open-weight LLMs released in 2024–25 were pretrained on roughly 15 to 36 trillion tokens of text. About how many times more language is that than a typical child hears or reads by age 13?
+content:: Open-weight large language models (LLMs whose weights anyone can download) released in 2024–25 were pretrained on roughly 15 to 36 trillion tokens (words or pieces of words) of text. About how many times more language is that than a typical child hears or reads by age 13?
 options::
 - [x] About 100,000 times
 - About 10 times
@@ -152,7 +152,7 @@ A passing answer could be: "They work through hard problems by writing their rea
 
 #### Question: Open
 id:: 8839739c-307a-41da-967b-035496558d26
-content:: A researcher says: "For safety, it matters less whether future AI is called an LLM than which properties of today's LLMs it keeps." How far is this right? Give one property of today's LLMs that a safety argument relies on, and say how an AI that still counts as LLM-based could lose it. Answer in two or three sentences.
+content:: A researcher says: "For safety, it matters less whether future AI is called a large language model (LLM) than which properties of today's LLMs it keeps." How far is this right? Give one property of today's LLMs that a safety argument relies on, and say how an AI that still counts as LLM-based could lose it. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 40: Largely right: risk arguments rest on specific properties, not on the label, and systems built on LLMs can change in ways that keep or lose those properties (today's frontier systems already add reinforcement learning, tools and memory). An answer may add caveats, but doesn't count if it rejects the claim outright.
 - 60: A property and how it could be lost. Any one of: getting abilities mainly from imitating human text, and so picking up human concepts and norms, which heavy reinforcement learning on goals could replace; reasoning in readable language, which internal reasoning or training pressure could remove; stopping learning once training ends, so what was tested is what's deployed, which added continual learning or memory could change; needing huge amounts of compute, which much more efficient methods could reduce.
@@ -182,7 +182,7 @@ A passing answer could be: "It would let an AI get better at a job over months b
 
 #### Question: Open
 id:: f047ae03-1426-4d65-b7de-1a0c0cf357b7
-content:: A lab finds that its alignment methods make its current LLMs reliably honest in testing. A colleague concludes that this shows we're on track to align superintelligence. What would you have to assume about how superintelligence will be built for that conclusion to follow, and why does that assumption matter? Answer in a sentence or two.
+content:: A lab finds that its alignment methods make its current large language models (LLMs) reliably honest in testing. A colleague concludes that this shows we're on track to align superintelligence. What would you have to assume about how superintelligence will be built for that conclusion to follow, and why does that assumption matter? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: That superintelligence will be built from the same kind of AI as today's LLMs, getting its abilities and behaviour in a similar way (for example mainly from training on human text), so the methods and results carry over. It matters because if superintelligence came from a different kind of AI, such as a brain-like or reinforcement-learning agent, the methods might not apply, or the good behaviour might have depended on features that AI lacks. An answer may name other assumptions too (for example that the tests are reliable), as long as it gives this one.
 
