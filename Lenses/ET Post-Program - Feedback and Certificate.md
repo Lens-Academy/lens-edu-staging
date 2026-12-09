@@ -35,9 +35,9 @@ content::
 
 \# ✅ Before You Get Your Certificate
 
-To receive your Certificate of Participation, please complete the questions below. It only takes a few minutes, and it helps us see how far you've come! 💛{++{"author":"Lens EA's AI","timestamp":1796785877859}@@
+To receive your Certificate of Participation, please complete the questions below. It only takes a few minutes, and it helps us see how far you've come! 💛
 
-**Ticking "Yes" in question 1 is not enough.** Your certificate is issued only after you enter your code in question 2 and press Submit.++}
+**Ticking "Yes" in question 1 is not enough.** Your certificate is issued only after you enter your code in question 2 and press Submit.
 
 #### Question: Choice
 id:: ac7efb34-616f-45ff-a297-21e028a3d934

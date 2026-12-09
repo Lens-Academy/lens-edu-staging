@@ -34,4 +34,4 @@ A card can target a module instead of a lens; it then shows the learner's progre
 
 <card>[[../modules/demo-module-with-hidden-imports]]</card>
 
-Two footnotes: a card to a lens outside this module or course deep-links into whatever other module contains it, so import the target (hidden if you like) instead. And images are {--{"author":"James's AI","timestamp":1796839319053}@@not linked this way at all — use standard markdown `![alt](url)`; the `![[...]]` embed form is --}{++{"author":"James's AI","timestamp":1796839319053}@@embedded, ++}not {--{"author":"James's AI","timestamp":1796839319053}@@supported in lens or article text.--}{++{"author":"James's AI","timestamp":1796839319053}@@linked: `![[attachments/<file>|alt text]]`.++}
+Two footnotes: a card to a lens outside this module or course deep-links into whatever other module contains it, so import the target (hidden if you like) instead. And images are embedded, not linked: `![[attachments/<file>|alt text]]`.

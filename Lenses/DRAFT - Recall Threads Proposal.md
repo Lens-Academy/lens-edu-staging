@@ -27,10 +27,8 @@ content::
 
 %%
 IMAGE SLOT. Replace the line below with the exported "before" drawing once it is hosted.
-{--{"author":"James's AI","timestamp":1796840491117}@@Lenses take standard markdown images only, and--}{++{"author":"James's AI","timestamp":1796840491117}@@Export++} the {--{"author":"James's AI","timestamp":1796840491117}@@target has--}{++{"author":"James's AI","timestamp":1796840491117}@@Excalidraw canvas++} to {--{"author":"James's AI","timestamp":1796840491117}@@be a URL: the ![[...]]
-embed form is not supported. The pattern the XLab lenses use is
-  https://raw.githubusercontent.com/<org>/<repo>/main/public/<path>/<file>.png--}{++{"author":"James's AI","timestamp":1796840491117}@@PNG or SVG, drop it into the Lens Editor (it lands in++}
-{--{"author":"James's AI","timestamp":1796840491117}@@Export the Excalidraw canvas to PNG or SVG, commit it there, --}{++{"author":"James's AI","timestamp":1796840491117}@@attachments/) ++}and {--{"author":"James's AI","timestamp":1796840491117}@@paste the raw URL.--}{++{"author":"James's AI","timestamp":1796840491117}@@write ![[attachments/<file>|alt text]].++}
+Export the Excalidraw canvas to PNG or SVG, drop it into the Lens Editor (it lands in
+attachments/) and write ![[attachments/<file>|alt text]].
 Alt text should describe the ladder, not just say "diagram".
 %%
 
