@@ -105,7 +105,7 @@ assessment-instructions:: Score out of 100.
 
 Recent facts: in August 2026 an unreleased Claude model raised the proven share of zeta zeros on the critical line from 41.6% to 67.2%, with a Lean proof. In October 2026 OpenAI released AI-generated results including a proof of the "quasi-Riemann hypothesis", which mathematicians have called the most significant AI-for-maths result so far. Anthropic formalised Fermat's Last Theorem in 11 days in September 2026 and in 30 hours by 9 November. On 20 November 2026 an Anthropic mathematician working with an unreleased Claude model announced a Lean-verified proof of the Riemann hypothesis; the formal proof has been checked, but mathematicians have not yet understood the argument. Don't mark an answer up or down for whether it treats that proof as accepted. Competition or olympiad problem-solving doesn't count, since the question excludes it.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They proved new research results, like raising the share of zeta zeros known to lie on the critical line, and they turned known proofs into Lean-checked formal proofs, doing Fermat's Last Theorem in days."
+A passing answer could be: "They proved new results, like a weaker form of the Riemann hypothesis, and a computer program checked the proof."
 
 #### Question: Open
 id:: ef6b409e-5b77-441b-a8b7-326913c8c25b
