@@ -29,7 +29,7 @@ Most work on AI risk aims to avoid extinction or loss of control, but a smaller 
 - moral uncertainty: almost all moral views count extreme suffering as very bad
 - neglectedness: few people work on s-risks explicitly
 - work that lowers extinction risk doesn't necessarily lower s-risk
-- s-risks are probably much less likely than extinction or permanent disempowerment
+- the judgment, held by some, that s-risks are much less likely than extinction
 - views that weigh flourishing as heavily as suffering favor securing a good future
 - little evidence on which interventions reduce s-risks
 
