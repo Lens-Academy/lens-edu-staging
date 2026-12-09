@@ -32,6 +32,3 @@ slug:: 3-3-racing-and-slowing-down
 ## LO: [[../Context Accelerator LOs/Pause debate]]
 ## LO: [[../Context Accelerator LOs/China and slowing down]]
 
-# Submodule: 3.4 AI in society
-slug:: 3-4-ai-in-society
-
