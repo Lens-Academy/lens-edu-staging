@@ -47,8 +47,10 @@ How well could you explain where a frontier model's training data comes from, an
 - I haven't really thought about it. → learn
 
 ## Requires
+- [[Large language models]]
 
 ## Helpful first
+- [[Scaling laws]]
 
 ## Lenses
 When people say a model is "trained on the internet", they skip over a lot of choices about what goes in. Start with the opening chapter of Andrej Karpathy's deep dive into chatbots, "pretraining data (internet)" (1:00–7:47). Notice the steps between a raw web crawl and a finished dataset, and what each step removes.

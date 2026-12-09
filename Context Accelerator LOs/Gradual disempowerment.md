@@ -9,10 +9,10 @@ Understand why some researchers worry that humans could lose control of their fu
 Most safety plans aim to stop one bad event, such as a misaligned AI seizing control or a small group grabbing power. This worry asks whether a world that avoids both could still drift out of human hands. That question is worth asking when you judge whether a plan is enough.
 
 **What you'll be able to do:**
-- When asked, explain in two or three sentences why the economy, states and culture have tended to serve human interests, and how AI replacing human labor and decision-making could weaken that.
+- When asked, explain in two or three sentences why the economy, states and culture have tended to serve human interests, and how that could weaken if AI replaces human labor and decision-making.
 - Given one of the **areas where influence could erode**, say in a sentence or two how AI could reduce people's influence over it.
 - Given one of the **drivers of gradual disempowerment**, or a scenario that shows one, say in a sentence or two how it moves control from people toward AI systems.
-- Given a short scenario in which humans lose control, say whether it turns on a single takeover or seizure of power, or on many separate handoffs that nobody chose as a whole, and what that means for the safeguards that could stop it.
+- Given a short scenario in which humans lose control, say whether control passes in a single takeover or seizure of power, or in many separate handoffs whose overall result nobody chose. Then say what that means for the safeguards that could stop it.
 - Given one of the **objections**, say in a sentence or two what it claims and give one reply that people who hold the worry make.
 
 **Areas where influence could erode:**
@@ -42,7 +42,7 @@ Most safety plans aim to stop one bad event, such as a misaligned AI seizing con
 ## Self-check
 How well could you explain the worry that humans could lose control to AI gradually, without any single takeover?
 - I could explain how it could happen, give the main objections and replies, and judge whether a given safety plan addresses it. → mastered
-- I know the basic argument, but I couldn't give the main objections or how its holders reply. → check
+- I know the basic argument, but I couldn't give the main objections or how people who hold it reply. → check
 - I've heard the term, but I couldn't explain how it could happen. → prime
 - It's new to me. → learn
 
@@ -59,7 +59,7 @@ The worry has an earlier form. If you haven't read Paul Christiano's "What failu
 
 - Optional: [[../Lenses/greaterwrong-what-failure-looks-like|What failure looks like (Paul Christiano)]]
 
-The worry is contested. Tom Davidson, a Forethought researcher who studies AI-enabled power grabs, wrote up his doubts about the paper as rough notes. Read the "Summary" section, and ask of each doubt whether the paper's Section 5 already answers it.
+The worry is contested. Tom Davidson, a Forethought researcher who studies AI-enabled power grabs, wrote up his doubts about the paper as rough notes. Read the "Summary" section, and for each doubt, ask whether Section 5 of the paper already answers it.
 
 - [Thoughts on gradual disempowerment (Tom Davidson, LessWrong)](https://www.lesswrong.com/posts/ct6SMDuexe9uBwDoL/thoughts-on-gradual-disempowerment)
 

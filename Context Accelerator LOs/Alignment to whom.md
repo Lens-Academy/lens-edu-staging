@@ -50,7 +50,7 @@ When someone says AI should be aligned "with human values", how well could you l
 ## Helpful first
 
 ## Lenses
-Calling an AI "aligned with human values" leaves open whose goals it serves and what about those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". For each of its six targets, look for the case where it comes apart from the one before.
+Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". For each of its six targets, look for the case where it and the target before it point the AI in different directions.
 
 - [Artificial Intelligence, Values, and Alignment (Minds and Machines)](https://link.springer.com/article/10.1007/s11023-020-09539-2)
 
@@ -58,11 +58,11 @@ Next, Katja Grace summarises Nick Bostrom's chapter on aiming an AI at what we w
 
 - [Superintelligence 23: Coherent extrapolated volition (LessWrong)](https://www.lesswrong.com/posts/EQFfj5eC5mqBMxF2s/superintelligence-23-coherent-extrapolated-volition)
 
-Read the next one if you haven't seen a lab take its AI's principles from the public. Read up to "Training and Evaluating a Model Aligned with Public Input" and skim "Lessons Learned" for the judgment calls the organisers still made.
+Read the next one if you haven't seen a lab take its AI's principles from the public. Read up to "Training and Evaluating a Model Aligned with Public Input" and skim "Lessons Learned" for the judgment calls that the organisers still made.
 
 - Optional: [Collective Constitutional AI: Aligning a Language Model with Public Input (Anthropic)](https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input)
 
-To try the node's questions on a real plan, read "A brief summary of the new constitution". Ask which principals it names, and notice where it ranks human oversight against good values.
+To try these two questions on a real plan, read "A brief summary of the new constitution". Ask which principals it names, and notice where it ranks human oversight against good values.
 
 - Optional: [[../Lenses/anthropic-claudes-new-constitution|Claude's new constitution (Anthropic)]]
 
