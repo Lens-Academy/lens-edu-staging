@@ -53,7 +53,7 @@ Machine learning took over from an older approach in which researchers wrote the
 
 What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". Notice what it says the release leaves out.
 
-- Optional: [OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)](https://spectrum.ieee.org/open-ai-models)
+- [OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)](https://spectrum.ieee.org/open-ai-models)
 
 Since whoever holds the weights holds the model, who gets access to them is a central question for AI security. The cards below look at how developers control access, and at the threat of theft.
 
