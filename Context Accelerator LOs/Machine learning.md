@@ -59,3 +59,112 @@ Since whoever holds the weights holds the model, who gets access to them is a ce
 
 - Going further: [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]: the range of ways to give access to a model, from internal use only, through an API, to fully open weights, and why stolen weights make controls on access irrelevant. Read from the start to the Ajeya Cotra quote, and the first paragraph of "Internal Access Controls".
 - Going further: [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights (RAND)]]: why weights are the "crown jewels" of an AI developer, the range of attackers from opportunistic criminals to nation states, and what labs should do first. Read "Summary" and "Recommendations".
+
+## Tests
+#### Question: Open
+id:: 9c22ee65-4ffd-44fb-9bc2-acac4fe5b73f
+level:: basic
+content:: How does a machine learning system learn to do a task, and what are the resulting model's weights?
+example-answer:: Nobody writes rules for the task. The system is given training data, and a huge set of numbers inside it, its parameters, is adjusted over and over so that it does better on an objective, such as predicting the next word of a text. The weights are the values those parameters end up with: together they are the trained model, so a copy of the weights is a copy of the model.
+assessment-instructions:: Target mental model: In machine learning, nobody writes the rules for the task. The system is shown training data, and its parameters (numbers inside it) are adjusted again and again so that it does better on an objective, a target such as predicting the next word or labelling images correctly. The weights are the values the parameters end up with after training; they are the trained model itself, so whoever has a copy of the weights has the model.
+
+#### Question: Open
+id:: c11707d4-531d-413c-9290-c278563f0403
+content:: Criminals steal the weights of a frontier AI model that cost its developer a very large sum to train. Do they have to repeat that training, or anything like it, before they can use the model? Say why or why not, and name what they would need in order to run it. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Says no: the weights are the result of the training (they are the trained model), so whoever has them can use the model without training it again. Accept "the expensive part is already done" or "the training is in the weights". Doesn't count if it says they would need the training data, or would have to retrain the model or redo a large part of the training.
+- 50: Names computing hardware to run the model: chips or GPUs, servers, a data center, or rented cloud computing. For a frontier model this is a substantial amount, but far less than training took. An answer may also name software or code to run the model; if it names only software and no hardware, give 25.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "No: the weights are the trained model, so the training is already done. They just need enough chips or servers to run it."
+
+#### Question: Choice
+id:: be432b52-c9e7-4d06-a9e2-f03d0abb1d7a
+content:: A developer describes its new AI system as having 400 billion parameters. What does that figure count?
+options::
+- [x] Numbers whose values were set during training
+- Words in the text the system was trained on
+- Calculations the system does each second while running
+- Settings that users can adjust to change its answers
+shuffle:: true
+
+#### Question: Open
+id:: 200c8967-7aa0-4b9b-b89c-3ccaadb2b5f6
+content:: Alex tells a chatbot that its answer to a maths question was wrong, and in the same chat it corrects itself. The next day Sam, a different user, asks the same question and gets the original wrong answer. Why didn't Alex's correction carry over to Sam? And what would have to happen to the model itself for corrections like Alex's to change its answers for everyone? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says that chatting with a model doesn't change its weights: they stay fixed while it is being used, so Alex's correction existed only in that conversation (its context), which Sam's chat doesn't share. Accept "the model doesn't learn from conversations as they happen". Don't mark down an answer that also mentions memory features (kept outside the weights, usually per user) or that companies may later use conversations to train new models; both are true. Doesn't count if it says the model learned from Alex but the change hasn't reached Sam yet, or that Alex's correction is stored in the weights only for Alex.
+- 50: Says the model would have to be trained further, or a new version trained, so that its weights change: for example, with conversations or corrections like Alex's included in the training data. Accept "fine-tune it on such corrections" or "update the weights". Doesn't count if the only change named is adding the correction to a database or list the model looks up.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Using a model doesn't change its weights, so the correction only lived in Alex's conversation. The developer would have to train the model further on corrections like that, changing its weights."
+
+#### Question: Open
+id:: ae5669ec-4ead-4065-8080-ee0111f949e2
+content:: A company that runs a popular chatbot app publishes the weights of the model behind it. People who download the weights and run the model on their own computers find it doesn't behave quite like the app. Name two things the app adds, outside the model's weights, that could explain the difference. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Names one thing the app adds outside the weights. Any one of: hidden instructions given to the model with each conversation (a system prompt); filters or classifiers that check what goes in or comes out; memory of a user's earlier conversations; tools such as web search, running code or reading files; routing some requests to other models; settings for how answers are generated, such as how random they are or how long they can be.
+- 50: Names a second, different one from the same list.
+
+Doesn't count as one of the two: that the app's model has more training data, or that it keeps learning from its users.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The app gives the model hidden instructions (a system prompt) and tools like web search, and neither is part of the weights."
+
+#### Question: Choice
+id:: 06150cce-1cc6-492b-8dcb-301c1b154d57
+content:: Some companies, such as Meta with its Llama models and Alibaba with its Qwen models, release their models as open weights: anyone can download the weights and the code to run them. Which of these can a downloader do with such a release?
+options::
+- [x] Train it further on data of their own
+- See which documents it was trained on
+- Rerun the training that produced it
+- Read the rules that set its behavior
+shuffle:: true
+
+#### Question: Open
+id:: 9bf336fe-9acf-4af4-bf01-5dd73d24d162
+content:: A developer wants its model to give helpful, honest answers. Why can't the words "be helpful and honest" themselves serve as the training objective? Say what an objective has to be for training to work, and name one thing the developer could use as the objective instead. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says that an objective has to give a score that can be computed for each output or training example, because training works by adjusting the parameters to improve that score; a goal stated in words doesn't give a number by itself. Accept "it has to be measurable", "something the system can be scored against automatically" or "a number training can push up or down". Doesn't count if it says the model can simply be told the goal and training will follow it.
+- 50: Names a measurable stand-in. Any one of: ratings of answers by human judges (or a model trained to predict those ratings); scores from another AI model that grades answers against written principles; how closely answers match example answers written by people; predicting the next word of text, which is how models first learn language. Accept any other target that gives a computed score.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Training needs a score it can calculate for each answer, so it can adjust the numbers to raise it; 'be helpful' isn't a score. The developer could use people's ratings of how helpful answers are."
+
+#### Question: Choice
+id:: d4125fe2-b58a-44c7-a595-e7308d786488
+content:: A lab offers its model only through its own app and online service, running on its own servers. An attacker steals the model's weights and runs the model on their own servers. Which of these safety measures is in place when the attacker uses this copy?
+options::
+- [x] Refusals the model learned during training
+- Filters that screen requests before they reach the model
+- Monitoring that flags suspicious use to the lab
+- None of the lab's safety measures
+shuffle:: true
+
+#### Question: Open
+id:: 7845782a-1c22-49c8-a3c9-58333251933b
+content:: A researcher argues: "If a lab offers its model only through its own app and online service, it can fix a dangerous behavior after release, and the fix reaches every user. If it releases the weights openly, it can't." How far is that right? Explain why in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says the claim is right, or largely right. An answer may add caveats and still get full marks: the fix may be imperfect; the closed lab's control holds only while its weights aren't stolen or leaked; the open lab can publish a fixed version. Doesn't count if it says the claim is mostly wrong, for example that the lab can push updates to, or switch off, copies people have downloaded, or that a lab can't change a model it has already deployed.
+- 50: Gives the reason: with a closed model, the only running copies are the lab's own, so changing them (training further, adding filters, or withdrawing the model) changes it for every user; with open weights, copies already downloaded keep the old weights, and the lab can't change, recall or monitor them, only publish a fixed version that people may not use. Accept an answer that explains either side clearly.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right: a closed model runs only on the lab's servers, so changing it there changes it for everyone. Downloaded weights are copies the lab can't reach; it can only release a new version, which people may ignore."
+
+#### Question: Choice
+id:: 5f82d297-7d7f-49d2-ab5b-d210d9e6bb13
+content:: In machine learning, the trained system is called a "model". What does "model" mean here?
+options::
+- [x] A function, with numbers set from data, that turns inputs into outputs
+- A scaled-down simulation of how the human brain works
+- One version in a company's line of AI products
+- A simplified description of the task, written by its developers
+shuffle:: true
+
+#### Question: Open
+id:: 6d11847b-b4b5-4624-aa09-8149db239e99
+content:: A company's spam filter is a machine learning model. A new kind of spam starts getting through. How would the team get the model to catch it? Say what they would give the system, and what would change in the model as a result. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Says they would collect examples of the new spam, marked as spam (alongside ordinary email), and add them to the training data.
+- 50: Says they would then train the model again or further on that data, so that its parameters (weights) are adjusted until it does better at telling spam from other email, giving new weights. Doesn't count if the only change named is programmers writing or editing a rule for the new spam. An answer may also mention a hand-written rule as a stopgap, as long as it describes the retraining.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They'd add examples of the new spam, labelled as spam, to the training data and train the model further, which adjusts its weights until it flags that kind of email."

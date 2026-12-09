@@ -68,3 +68,100 @@ The cards below go further into how the weights get their values, and into the l
 
 - Going further: [[../Lenses/3blue1brown-gradient-descent-how-neural-networks-learn-deep-learning-chapter-2|Gradient descent, how neural networks learn (3Blue1Brown)]]: the sequel to the first lens, on how training sets the digit network's 13,000 weights and biases, and the finding that its hidden layers don't pick out the edges and loops the first lesson hoped for.
 - Going further: [Explained: Neural networks (MIT News)](https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414): a short account of neural networks going in and out of fashion for 70 years, from the first trainable network in 1957 to the revival driven by GPUs, and what the "deep" in deep learning refers to.
+
+## Tests
+#### Question: Open
+id:: 3a4e7e8c-143d-4e28-8392-9eb045ba29a4
+level:: basic
+content:: What is a neural network, in plain terms, and what are its weights?
+example-answer:: A neural network is made of many simple units arranged in layers: each unit takes in numbers from the layer before, combines them and passes a number on to the next layer. Its weights are the strengths of the connections between units. They aren't written by hand but set during training, and they determine what the network does.
+assessment-instructions:: Target mental model: A neural network is made of many simple units (artificial neurons) arranged in layers, each passing numbers on to units in the next layer through connections. The weights are the strengths of those connections. They are numbers set by training rather than by hand, and they determine what the network computes.
+
+#### Question: Open
+id:: e609b999-53db-488f-8472-579b5550c90f
+content:: Neural networks are often said to be "inspired by the brain". What idea did they take from the brain, and what is one important way a unit in a neural network differs from a neuron in a brain? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Names the borrowed idea: many simple units connected in a network, each passing signals on to others, with the strengths of the connections shaping what the whole does. Accept "neurons linked by connections of different strengths" or "learning by adjusting the strengths of connections".
+- 50: Names one real difference. Any one of: a unit is far simpler than a neuron (it combines the numbers coming in, using its weights, and passes on a single number, while a neuron is a complex living cell with chemical and electrical signalling and timing); networks are trained by a mathematical procedure on data, not the way brains learn; networks are arranged in neat layers and run as calculations on chips, unlike the brain's tangled, constantly active wiring. Doesn't count if the answer also says the network simulates or copies the brain.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They took the idea of lots of simple connected units whose connection strengths change with learning; but an artificial unit just adds up weighted numbers and passes one number on, far simpler than a real neuron."
+
+#### Question: Open
+id:: 516a03b4-9863-41de-9645-776df7c0a1eb
+content:: A colleague says: "The language models behind today's chatbots are basically the same kind of thing as a small network that reads handwritten digits: layers of simple units passing numbers through weighted connections. They're just vastly bigger." How far is that right? Say what the two have in common, and name one real difference apart from size. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Agrees the claim is largely right and says what they share: both are neural networks made of units in layers, passing numbers through connections whose weights were set by training. Doesn't count if the answer says language models aren't neural networks, or that they work by looking up stored answers or following hand-written rules.
+- 50: Names one real difference other than size. Any one of: the architecture (language models use the transformer, a different arrangement of layers that includes attention); what they're trained on and for (huge amounts of text, to predict what comes next, rather than labelled images of digits); what goes in and comes out (text broken into tokens rather than pixel brightnesses; a prediction of the next piece of text rather than a digit).
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right: both are neural networks, layers of units with weights set by training. But language models use a different architecture, the transformer, and are trained on text to predict the next word."
+
+#### Question: Choice
+id:: ac6f92ee-a61b-4279-a367-6b86dcd57da5
+content:: A company says its new product is built with "deep learning". What does that term tell you about the product?
+options::
+- [x] It uses a network with many layers of simple units.
+- It models what its inputs mean, not just surface patterns.
+- It was trained on an unusually large, varied dataset.
+- It keeps learning from its users after release.
+shuffle:: true
+
+#### Question: Choice
+id:: 6164a7fe-5d00-4d23-91c9-3fa91054c7c6
+content:: The transformer, introduced in 2017, underlies today's large language models. What kind of thing is it?
+options::
+- [x] A particular arrangement of a neural network's layers and connections
+- A training method that took the place of neural networks for language
+- A collection of text, gathered from the web, used to train chatbots
+- A type of computer chip built to run language models quickly
+shuffle:: true
+
+#### Question: Choice
+id:: f0167c8b-d89b-4a9b-8bcb-a5019a2d0382
+content:: Which of these AI systems did not use a neural network?
+options::
+- [x] IBM's Deep Blue, which beat the world chess champion in 1997
+- DeepMind's AlphaGo, which beat a top Go professional in 2016
+- the speech recognition in today's phone voice assistants
+- the face recognition used to unlock today's smartphones
+shuffle:: true
+
+#### Question: Open
+id:: dcf5b909-94c5-4053-af5d-9d58cded1b42
+content:: The basic idea of a neural network dates from the late 1950s, and the method still used to train them was popularised in 1986. Yet neural networks only took over AI after a network called AlexNet won an image-recognition contest by a wide margin in 2012. What had been missing before? Name two things. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Enough computing power to train large networks. Accept GPUs (graphics chips) doing many calculations in parallel, or simply much faster or cheaper computers.
+- 50: Much larger datasets to train on. Accept ImageNet's million-plus labelled images, the growth of the internet as a source of images and text, or "big data".
+
+Neither element counts if the only thing named is a new theory of intelligence or a better understanding of the brain. Don't take marks off for also naming improved training techniques.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Computers powerful enough to train big networks, mainly GPUs, and large labelled datasets like ImageNet."
+
+#### Question: Open
+id:: cab2c6c2-e6d2-48ca-ba76-1c29a19a7dfb
+content:: Before neural networks took over, systems for recognising speech, recognising objects in photos and translating text were mostly built separately, each relying on features or rules that experts in that task had designed by hand. How did neural networks change this, and why did that change speed up progress across AI? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Says one general method, a neural network trained on examples, came to be used for all these tasks, with the network learning what to pay attention to from data instead of experts designing it.
+- 50: Any one of: an improvement to the general method, the hardware or the scale helps every task at once; a new task needs data and compute rather than years of task-specific expert design; progress no longer depended on slow, separate hand-engineering in each field.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "One method, training a neural network on lots of examples, replaced the hand-built systems in every field, so better methods, more compute or more data helped all tasks at once."
+
+#### Question: Open
+id:: dd1317a4-2280-458e-8d1e-c1b5ba1e4889
+content:: Each unit in a neural network does something very simple: it combines the numbers coming in, using its weights, and passes a single number on. Yet frontier language models built from such units can write working computer code. What accounts for that? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Says the ability lies in the whole network, not in any one unit: very many simple units (billions of weights) combined across many layers can compute very complex things, and what they compute is set by the values training gave the weights. A short answer passes if it makes clear the complexity comes from how a huge number of simple parts are combined and tuned by training. Doesn't count if it says some other component, such as hand-written rules or a database of stored answers, does the complex work.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's the combination: billions of weights across many layers, tuned by training on huge amounts of text and code, add up to something far more capable than any single unit."
+
+#### Question: Open
+id:: 39741438-212f-4317-a936-82a1f1f1fef6
+content:: Through the 1990s and 2000s, many machine learning researchers preferred other methods to neural networks, because in head-to-head tests neural networks did no better. Looking back, why were those tests a poor guide to what neural networks could do? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Says the tests were run at a small scale (small networks, small datasets, limited computing power), and that neural networks keep improving as they are made larger and trained on more data, so their advantage only showed once compute and data grew. Accept, without requiring it, that the other methods gained less from extra scale. Doesn't count if the only reason given is that a new algorithm or insight was discovered later.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They were tested small, with little data and computing power; neural networks keep getting better as they grow and get more data, so their lead only appeared at scale."
