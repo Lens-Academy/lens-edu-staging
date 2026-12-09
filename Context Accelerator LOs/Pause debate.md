@@ -154,8 +154,8 @@ shuffle:: true
 id:: f53eafd1-5f96-4ba6-97db-62001f76b7bb
 content:: Suppose an international agreement banned AI training runs larger than today's largest for five years. Which kinds of benefit from AI would it delay, and which would stay available during those years? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Delayed: benefits that need models more capable than today's most capable ones, for example any one of: AI that does research or science well beyond what current models can; further gains in general capability; breakthroughs expected only from much more capable future systems.
-- 50: Still available, any one of: using, deploying and building products on existing models; applying them in medicine, science, coding and so on; specialised or smaller models (for example for protein structure or weather forecasting), which use far less compute than the limit. Doesn't count if it says the ban would stop people from using existing models.
+- 50: Delayed: benefits that need models far more capable than today's, beyond what better algorithms alone could reach within the limit, for example any one of: AI that does research or science well beyond what current models can; further gains in general capability; breakthroughs expected only from much more capable future systems.
+- 50: Still available, any one of: using, deploying and building products on existing models; applying them in medicine, science, coding and so on; specialised or smaller models (for example for protein structure or weather forecasting), which use far less compute than the limit; some gains from better algorithms within the limit. Doesn't count if it says the ban would stop people from using existing models.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It would delay whatever needs more capable models than today's, such as AI making new scientific discoveries on its own. Existing models could still be used and built into products, and smaller specialised models, like those for protein design, would carry on."
