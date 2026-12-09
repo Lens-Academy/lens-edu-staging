@@ -58,11 +58,11 @@ A threat model tells the story of how AI could lead to harm in enough detail tha
 
 - [[../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction (Carnegie Endowment)]]
 
-Next, members of Google DeepMind's AGI safety team write down a misalignment threat model they agree on. It's short; you can skim the table in "Categorization". Notice how they split their threat model into a development model and a risk model, and what question they were answering when they chose it.
+Next, members of Google DeepMind's AGI safety team write down a misalignment threat model they agree on. You can skim the table in "Categorization". Notice how they split their threat model into a development model and a risk model, and what question they were answering when they chose it.
 
 - [Clarifying AI X-risk (LessWrong)](https://www.lesswrong.com/posts/GctJD5oCDRxCspEaZ/clarifying-ai-x-risk)
 
-Both readings write the path out step by step and tie it to something that could be done about it. The cards below add a third worked example, a method for drawing the steps, and the role threat models now play in regulation.
+Both readings write the path out step by step. The cards add a third worked example, a method for drawing the steps, and the role of threat models in regulation.
 
 - Going further: [The Rogue Replication Threat Model (METR)](https://metr.org/blog/2024-11-12-rogue-replication-threat-model/): AI agents copying themselves beyond human control, broken into five steps, with the capability evaluations meant to rule it out. Read "Our Conclusions" and "The Rogue Replication Threat Model"; "Threshold Evaluations for Rogue Replication" shows how the steps become tests.
 - Going further: [[../Lenses/XLab Control - attack-trees|Attack Trees (XLab)]]: Bruce Schneier's method for breaking a goal into AND and OR steps, then an exercise in which you build a tree for an AI model slipping a backdoor into code and mark which steps each defence prevents, detects or deters.
