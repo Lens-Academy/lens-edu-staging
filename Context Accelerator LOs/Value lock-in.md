@@ -84,7 +84,7 @@ assessment-instructions:: Target mental model: Value lock-in is when a set of va
 
 #### Question: Open
 id:: aeabcbd0-a5a1-4243-b5d6-c93731010e0f
-content:: Historically, even the most determined regimes and ideologies have eventually changed or fallen. Name two of the usual reasons, and for each, say what advanced AI could change about it. Answer in two or three sentences.
+content:: Historically, even the most determined regimes and ideologies have eventually changed or fallen. What are two of the usual reasons, and what could advanced AI change about each? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A first reason, with what AI could change about it. Acceptable pairs include: leaders age and die, and successors bring different values → AI systems need not die or be replaced, or could keep leaders' aims going after them; rulers depend on many people (soldiers, officials, workers) who can refuse or rebel → AI could do that work and fighting, so human cooperation is no longer needed; opposition grows in secret until it can challenge the regime → AI surveillance and enforcement could detect and stop it early; values drift as new generations grow up and reinterpret them → AI systems' goals can be copied, stored and checked against the original; outside rivals invade or compete → one actor or coalition made dominant by AI could face no rival; new technologies or social changes favour new values → once technology stops changing much, or one actor dominates, this pressure could fade.
 - 50: A second, different reason, with what AI could change about it (any pair from the list above).
@@ -105,7 +105,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 5d9d19a0-8727-4086-9111-b210c3a0fc36
-content:: The founders of human institutions, such as churches, companies and states, often write down their aims, yet over generations the institutions' values tend to drift. Name one specific way an institution run by AI systems could keep its goals far more stable than this. Answer in a sentence or two.
+content:: The founders of human institutions, such as churches, companies and states, often write down their aims, yet over generations the institutions' values tend to drift. Give one specific way an institution run by AI systems could keep its goals far more stable than human institutions do. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: A specific mechanism, any one of: an AI system's goals are stored as data (its weights or code), so exact copies can be kept and the running systems checked against them or reset to them; many identical copies can check each other or vote, cancelling out random changes in any one; a fresh copy of the original system can be started to decide new or important questions; the AI systems need not age, die or be replaced by a new generation brought up with different values, so the same goals stay in charge.
 
@@ -145,7 +145,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 2a4d8982-c85f-496b-a8ae-d30d4f8c3ea8
-content:: Suppose advanced AI makes it technologically possible for a powerful enough group to keep its values in place for millions of years, and one group does become that powerful. Name a reason lock-in might still not happen. Answer in a sentence or two.
+content:: Suppose advanced AI makes it technologically possible for a powerful enough group to keep its values in place for millions of years, and one group does become that powerful. Give one reason lock-in might still not happen. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: A reason, any one of: the group may choose not to lock things in (for example, it values keeping options open, moral progress or other people's freedom, or its members disagree about what to fix); it may fail in practice to give its AI systems the intended values reliably, so what gets fixed is not what it wanted (accept the point that a misaligned AI's goals could be locked in instead); fixed values must be applied to situations nobody foresaw, so their meaning can drift; outside events, such as contact with an alien civilization, could disrupt it.
 
@@ -176,7 +176,7 @@ A passing answer could be: "Past generations were confident in values we now thi
 
 #### Question: Open
 id:: 1b67f025-ddd7-40a9-b7f1-6885dc4c7e15
-content:: A colleague says: "Locking in values across the whole world would need one actor, or a coalition of most major powers, to become so dominant that no rival could change the outcome." How far is the colleague right, and why? And name one kind of actor, other than a single AI system, that could meet this condition. Answer in two or three sentences.
+content:: A colleague says: "Locking in values across the whole world would need one actor, or a coalition of most major powers, to become so dominant that no rival could change the outcome." How far is the colleague right, and why? And besides a single AI system, what kind of actor could meet this condition? Give one example. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The colleague is right, or largely right, with a reason: otherwise rival powers could fight, pressure or outcompete the arrangement, or spread different values, so the outcome would stay open to change. Accept the refinement that a single country could entrench itself at home without dominating the world, though it would stay exposed to outside rivals. An answer that says world-scale lock-in needs no such dominance doesn't get these marks.
 - 50: An actor other than a single AI system, any one of: a government or state; an alliance or coalition of states; a world government; a company; a small group of people, or one person, controlling many AI systems that obey them.
