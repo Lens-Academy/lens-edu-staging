@@ -52,3 +52,18 @@ How well could you take apart a threat model for AI risk and say where it could 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+A threat model tells the story of how AI could lead to harm in enough detail that you can see where to stop it. Start with Holden Karnofsky's walkthrough of one: an AI that could stand in for an expert adviser on chemical and biological weapons. Read from "Walking Through a Potential If-Then Commitment in Detail" to the end of "Operationalizing the Tripwire", then open the Appendix at the end. Notice how he narrows a broad kind of risk down to one hypothesis, and look for who acts, what the AI must be able to do, and the points where the path could be cut. The piece is from 2024, so the company frameworks it compares have since changed.
+
+- [[../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction (Carnegie Endowment)]]
+
+Next, members of Google DeepMind's AGI safety team write down a misalignment threat model they agree on. It's short; you can skim the table in "Categorization". Notice how they split their threat model into a development model and a risk model, and what question they were answering when they chose it.
+
+- [Clarifying AI X-risk (LessWrong)](https://www.lesswrong.com/posts/GctJD5oCDRxCspEaZ/clarifying-ai-x-risk)
+
+Both readings write the path out step by step and tie it to something that could be done about it. The cards below add a third worked example, a method for drawing the steps, and the role threat models now play in regulation.
+
+- Going further: [The Rogue Replication Threat Model (METR)](https://metr.org/blog/2024-11-12-rogue-replication-threat-model/): AI agents copying themselves beyond human control, broken into five steps, with the capability evaluations meant to rule it out. Read "Our Conclusions" and "The Rogue Replication Threat Model"; "Threshold Evaluations for Rogue Replication" shows how the steps become tests.
+- Going further: [[../Lenses/XLab Control - attack-trees|Attack Trees (XLab)]]: Bruce Schneier's method for breaking a goal into AND and OR steps, then an exercise in which you build a tree for an AI model slipping a backdoor into code and mark which steps each defence prevents, detects or deters.
+- Going further: [A Call for Better Risk Modelling (LessWrong)](https://www.lesswrong.com/posts/JrL2xpsPE6GbGWPbL/a-call-for-better-risk-modelling): why the EU's Code of Practice makes frontier AI companies model their risks step by step, and a call to turn vague threat models into formal risk models. Read up to the appendix.

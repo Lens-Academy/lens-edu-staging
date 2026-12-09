@@ -63,7 +63,7 @@ How well could you explain why AI developers or countries might race even when t
 ## Helpful first
 
 ## Lenses
-Many people building frontier AI say they would rather be careful. This node asks why competition can push them faster anyway, and what it would take to get out. In the Atlas section below, read only "Race Dynamics" and "Collective Action Problems". Notice how one company's shortcut changes what its rivals do, and why promises to stay careful are hard to make credible.
+Many people building frontier AI say they would rather be careful. This node asks why competition can push them faster anyway, and what it would take to get out. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". Notice how one company's shortcut changes what its rivals do, and why promises to stay careful are hard to make credible.
 
 - [[../Lenses/AI Safety Atlas - Risks - Risk Amplifiers|Risk Amplifiers (AI Safety Atlas)]]
 
