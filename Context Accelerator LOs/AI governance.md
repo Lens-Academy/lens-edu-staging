@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know what people mean by AI governance: the norms, rules and institutions that shape how AI is developed and used, set not only by governments but also by companies and by agreements between countries. Have a rough map of the main levers, from a company's own safety policies to national law and international agreements, and be able to tell which reach the development of the most capable models, where most concern about existential risk lies.
+Know what people mean by AI governance: the norms, rules and institutions that shape how AI is developed and used. These are set not only by governments, but also by companies and by agreements between countries. Have a rough map of the main levers, from a company's own safety policies to national law and international agreements. Be able to tell which levers reach the development of the most capable models: that is where most concern about existential risk lies.
 
-Much of the debate about reducing AI risk is over who should act and how: whether a company's promise is enough, or whether it takes a law, or an agreement between countries. With a map of the levers, you can place a proposal or headline on it and see what it could and couldn't achieve.
+Much of the debate about reducing AI risk is about who should act and how: whether a company's promise is enough, or whether it takes a law, or an agreement between countries. With a map of the levers, you can place a proposal or headline on it and see what it could and couldn't achieve.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what AI governance means, including that it covers more than laws made by governments.

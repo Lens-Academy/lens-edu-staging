@@ -6,7 +6,7 @@ courses:
 ---
 Understand why companies and governments keep building advanced AI, even though many of the people doing it say it could go catastrophically wrong. Know the main forces behind it: profit and the money already invested, competition between companies, national power, the benefits people expect, and beliefs about progress and the future. Know, too, the reasons builders give for going ahead despite the risks, and what each one assumes.
 
-Any plan to make AI go well has to work with these motives or against them. Knowing what drives development helps you judge whether a proposal could win over the people who would have to adopt it, and read what companies and governments say about AI with a clearer sense of what lies behind it.
+Any plan to make AI go well has to work with these motives or against them. If you know what drives AI development, you can judge whether a proposal could win over the people who would have to adopt it. You can also read companies' and governments' statements about AI with a clearer sense of what lies behind them.
 
 **What you'll be able to do:**
 - Given one of the **motives for building advanced AI**, or a statement by a company, investor or government that appeals to one, say in a sentence what the motive is and whether it mainly drives companies, governments or both.
