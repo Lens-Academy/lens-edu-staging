@@ -6,11 +6,11 @@ courses:
 ---
 Understand the two ways AI uses compute: training, which builds a model once at great cost, and inference, which runs the finished model every time it's used. Know that running one copy of a model takes only a tiny fraction of the compute that training it took, so the compute that trained a model could run a great many copies of it. Know too that a growing share of AI compute goes to running models rather than training them.
 
-Debates about AI progress and policy usually count the compute it took to train a model. Knowing how running a model differs lets you see what that figure leaves out, such as how many copies of a model could be at work once it's trained.
+Debates about AI progress and policy usually count the compute that it took to train a model. If you know how running a model differs from training it, you can see what that figure leaves out, such as how many copies of the model could be at work once it's trained.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, or a sentence that uses it, say in a sentence what it means.
-- Given a description of something done with an AI model, such as answering a question, fine-tuning it or having it write training data for another model, say whether it is training or inference.
+- Given a description of something done with an AI model, such as answering a question, fine-tuning it or having it write training data for another model, say whether that use of the model is training or inference.
 - When asked, say in two or three sentences how training and inference differ in cost, and why the total compute spent running a widely used model can exceed what it took to train it.
 - When asked, explain in two or three sentences why the compute that trained a model could run very many copies of it at once.
 - Given one of the **reasons for the shift toward inference**, say in a sentence how it increases the compute spent running models.

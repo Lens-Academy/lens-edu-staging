@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why AI capabilities are often called "jagged": the same system can be superhuman at some tasks and fail at others that look much easier. Know the main explanations people give for this unevenness, how much hallucinations have improved, and the kinds of task frontier systems still struggle with as of December 2026.
+Understand why AI capabilities are often called "jagged": the same AI system can be superhuman at some tasks and fail at others that look much easier. Know the main explanations people give for this unevenness, how much progress has been made on hallucinations, and the kinds of task that frontier AI systems still struggle with as of December 2026.
 
-A single impressive result and a single silly mistake are both easy to over-read. Knowing why abilities are uneven helps you judge what a particular success or failure tells you about a system, without taking its weak spots as a sign that it's weak everywhere, or its strengths as a sign that it's strong everywhere.
+A single impressive result and a single silly mistake are both easy to over-read. If you know why AI abilities are uneven, you can judge what a particular success or failure tells you about a system. You won't take its weak spots as a sign that it's weak everywhere, or its strengths as a sign that it's strong everywhere.
 
 **What you'll be able to do:**
 - Given one of the **explanations for unevenness**, say in a sentence or two what it claims and name a kind of task it helps account for.

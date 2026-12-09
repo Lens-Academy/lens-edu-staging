@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know what people mean by s-risks, or risks of astronomical suffering: futures that contain far more suffering than there has ever been on Earth. Understand where they sit among the outcomes people worry about from AI: how they differ from extinction, how advanced AI could lead to one even if nobody wants suffering, and why some people make reducing them their priority.
+Know what people mean by s-risks, or risks of astronomical suffering: risks of futures that contain far more suffering than there has ever been on Earth. Understand how s-risks fit among the outcomes that people worry about from AI: how they differ from extinction, how advanced AI could bring one about even if nobody wants suffering, and why some people make reducing them their priority.
 
-Most work on AI risk aims to avoid extinction or loss of control, but a smaller group aims first at avoiding the worst possible futures, and the two goals don't always point to the same work. Knowing the idea lets you follow their arguments, and see why people who agree that AI is dangerous can still disagree about what to work on.
+Most work on AI risk aims to avoid extinction or loss of control. A smaller group of people aims first at avoiding the worst possible futures, and the two goals don't always point to the same work. If you know the idea, you can follow this group's arguments and see why people who agree that AI is dangerous can still disagree about what to work on.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what an s-risk is and what makes a bad outcome count as one.

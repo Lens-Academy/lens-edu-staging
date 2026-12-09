@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why some researchers argue that advanced AI could make a set of values, or a particular distribution of power, effectively permanent, so that the future stops being open to correction. Know how AI could remove the things that have always made such arrangements change, such as rulers dying and institutions depending on people's cooperation, and know the main reasons to doubt that lock-in would happen or be complete.
+Understand why some researchers argue that advanced AI could make a set of values, or a particular distribution of power, effectively permanent. The future would then no longer be open to correction. Know how AI could remove the things that have always made such arrangements change, such as rulers dying and institutions depending on people's cooperation. Also know the main reasons to doubt that lock-in would happen, or that it would be complete.
 
-If lock-in is possible, decisions taken around the arrival of advanced AI, about who controls it and what it is built to pursue, could last far longer than any past political settlement. Knowing the arguments helps you judge how much weight that deserves when you compare risks and plans.
+If lock-in is possible, decisions taken around the arrival of advanced AI could last far longer than any past political settlement: decisions about who controls advanced AI and what it is built to pursue. If you know the arguments, you can judge how much weight that deserves when you compare risks and plans.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what value lock-in is, and why some people count it as an existential risk even though nobody need die.

@@ -43,7 +43,7 @@ Much current AI safety and governance work assumes that future AI will look like
 ## Self-check
 How well could you explain why some researchers expect future AI not to be built mainly from LLMs, and what that would change for AI risk?
 - I could argue both sides, say which risk arguments would change, and judge how far a given safety plan depends on LLMs. → mastered
-- I know some expect a different approach, but I couldn't say which risk arguments it would change. → check
+- I know some researchers expect a different approach, but I couldn't say which risk arguments it would change. → check
 - I've heard that LLMs might not get us to general AI, but I couldn't name the alternatives. → prime
 - I haven't really thought about whether future AI might be built some other way. → learn
 
@@ -52,7 +52,7 @@ How well could you explain why some researchers expect future AI not to be built
 ## Helpful first
 
 ## Lenses
-Much safety and governance work quietly assumes that the AI that matters will be built mainly from LLMs. Steven Byrnes, who works on the safety of brain-like AI, expects a different kind of AI instead, and he knows this is a minority view. In this trimmed version of his post, look for what he expects, how little compute he thinks it will need, and what that means for slowing AI down, regulating it and getting warning.
+Much AI safety and governance work quietly assumes that the AI that matters will be built mainly from LLMs. Steven Byrnes, who works on the safety of brain-like AI, expects a different kind of AI instead, and he knows this is a minority view. In this trimmed version of his post, look for what he expects, how little compute he thinks that AI will need, and what that means for slowing AI down, for regulating it and for getting warning.
 
 - [[../Lenses/Foom and Doom 1 - Brain in a Box in a Basement|Foom & Doom 1: Brain in a box in a basement (Steven Byrnes)]]
 
