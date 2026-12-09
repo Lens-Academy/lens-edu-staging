@@ -42,9 +42,9 @@ Most safety plans aim to stop one bad event, such as a misaligned AI seizing con
 
 ## Self-check
 How well could you explain the worry that humans could lose control to AI gradually, without any single takeover?
-- I could explain how it would happen, give the main objections and replies, and judge whether a given safety plan addresses it. → mastered
+- I could explain how it could happen, give the main objections and replies, and judge whether a given safety plan addresses it. → mastered
 - I know the basic argument, but I couldn't give the main objections or how its holders reply. → check
-- I've heard the term, but I couldn't explain how it would happen. → prime
+- I've heard the term, but I couldn't explain how it could happen. → prime
 - It's new to me. → learn
 
 ## Requires
@@ -64,7 +64,7 @@ The worry is contested. Tom Davidson, a Forethought researcher who studies AI-en
 
 - [Thoughts on gradual disempowerment (Tom Davidson, LessWrong)](https://www.lesswrong.com/posts/ct6SMDuexe9uBwDoL/thoughts-on-gradual-disempowerment)
 
-Much of the disagreement is over whether people would keep real power through what they own, through the state, or through AIs acting for them. The cards take up those questions.
+Much of the disagreement is over whether people would keep real power through what they own, through the state, or through AIs acting for them. Section 5.2 of the paper takes up the state; the last two cards take up the other two.
 
 - Going further: [Gradual disempowerment (80,000 Hours)](https://80000hours.org/problem-profiles/gradual-disempowerment/): Cody Fenwick's short profile, with a step-by-step story in which leaders who hand work to AI first gain from it and later lose control, and four reasons you might think the problem isn't pressing.
 - Going further: [Individual AI representatives don't solve Gradual Disempowerment (LessWrong)](https://www.lesswrong.com/posts/E96XcEPECbsipAvFi/individual-ai-representatives-don-t-solve-gradual): Jan Kulveit, the paper's first author, replies to the idea that each person's own AI would keep their interests represented: corporations and states get AIs too, run on AI more easily than people can, and coordinate better.
