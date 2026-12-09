@@ -105,7 +105,7 @@ A passing answer could be: "While training is paused, chip production and algori
 id:: d17a9482-5cb0-4601-8136-acca4774d129
 content:: One objection to pausing frontier AI is that those who don't join, such as rival countries or less careful companies, would pull ahead. How strongly does this bear on (a) a voluntary pause by a single AI company and (b) a halt on frontier development agreed and enforced by the major states? Give a reason for each. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: (a) Bears strongly: the other companies and countries carry on, so the frontier keeps advancing anyway, and the company that pauses only loses its place, and its influence, to less cautious developers.
+- 50: (a) Bears strongly: the other companies and countries carry on, so the frontier keeps advancing anyway, and the company that pauses only loses its place, and its influence, to less cautious developers. Also accept "less strongly if the company has a lead big enough to spend on the pause", as long as it says the others carry on.
 - 50: (b) Bears much less, or less directly: the halt is designed to bind all the major developers, so the objection applies only through states that stay outside it or through cheating; how much it bites then depends on which states join and on verification and enforcement (for example through control of AI chips). Accept "weakly, if the key countries join and it can be enforced". Doesn't count if it says the objection bears equally on both.
 
 If the answer is correct by a route these elements don't list, give it full marks.
@@ -154,7 +154,7 @@ shuffle:: true
 id:: f53eafd1-5f96-4ba6-97db-62001f76b7bb
 content:: Suppose an international agreement banned AI training runs larger than today's largest for five years. Which kinds of benefit from AI would it delay, and which would stay available during those years? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Delayed: benefits that need models far more capable than today's, beyond what better algorithms alone could reach within the limit, for example any one of: AI that does research or science well beyond what current models can; further gains in general capability; breakthroughs expected only from much more capable future systems.
+- 50: Delayed: benefits that need models far more capable than today's, beyond what better algorithms alone could reach within the limit, for example any one of: AI that does research or science well beyond what current models can; large further gains in general capability; breakthroughs expected only from much more capable future systems.
 - 50: Still available, any one of: using, deploying and building products on existing models; applying them in medicine, science, coding and so on; specialised or smaller models (for example for protein structure or weather forecasting), which use far less compute than the limit; some gains from better algorithms within the limit. Doesn't count if it says the ban would stop people from using existing models.
 
 If the answer is correct by a route these elements don't list, give it full marks.
