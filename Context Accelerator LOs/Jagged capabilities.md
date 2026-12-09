@@ -33,7 +33,6 @@ A single impressive result and a single silly mistake are both easy to over-read
 - judgment tasks without quick, clear feedback
 - choosing which research questions to pursue, as opposed to doing the engineering
 - learning from experience on the job over weeks or months
-- some simple visual tasks, such as reading an analogue clock
 - common-sense reasoning about everyday physical situations
 - staying reliable through long tasks without a person checking the work
 
