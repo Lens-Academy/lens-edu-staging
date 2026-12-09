@@ -67,7 +67,7 @@ The cards below go further on how large the benefits could be, how long people a
 
 - Going further: [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace (Dario Amodei)]]: Anthropic's CEO on how large the upside could be, including his guess that AI could compress 50–100 years of progress in biology and medicine into 5–10 years. Read the opening, up to "Basic assumptions and framework", and the part of "1. Biology and health" from "To summarize the above" to the end of that section.
 - Going further: [Optimal Timing for Superintelligence (Nick Bostrom)](https://nickbostrom.com/optimal.pdf): the 2026 working paper that Carlsmith summarises. It models the best time to build superintelligence from the standpoint of people alive today, argues that even a high risk can be worth taking, and favours moving quickly, then pausing briefly before full deployment. Read the introduction and "Conclusions"; the rest is technical.
-- Going further: [Keep the Future Human, chapter 9 (Anthony Aguirre)](https://keepthefuturehuman.ai/essay/docs/chapter-9): the Future of Life Institute's case that controllable "tool AI" could bring almost all the benefits people want from AI without building general AI, at the real cost of getting some of them later. Read the section "Tool AI can yield (almost) everything humanity wants, without AGI".
+- Going further: [Keep the Future Human, chapter 9 (Anthony Aguirre)](https://keepthefuturehuman.ai/essay/docs/chapter-9): the case, by the Future of Life Institute's executive director, that controllable "tool AI" could bring almost all the benefits people want from AI without building AGI (which he takes to be AI that is highly autonomous, general and capable all at once), at the real cost of getting some of them later. Read the section "Tool AI can yield (almost) everything humanity wants, without AGI".
 
 ## Tests
 #### Question: Open
@@ -129,12 +129,12 @@ A passing answer could be: "Probably how much to weigh people alive now, many of
 
 #### Question: Choice
 id:: d5bee3ca-a183-4a84-a879-60b426baa715
-content:: The "tool AI" case holds that controllable AI systems built for particular purposes could bring most of the benefits people want from AI, without building general AI that matches or beats humans across the board. What cost of this route do its supporters accept?
+content:: Suppose that controllable AI systems, each built for particular purposes, could bring the benefits people most want from AI, such as new medicines, without anyone building general AI that matches or beats humans across the board. Compared with building general AI safely, what would taking this route cost?
 options::
 - [x] Some benefits would arrive later than general AI would bring them
-- Most of AI's medical and scientific benefits would be given up
+- All AI development would have to halt until alignment is solved
 - The risk of catastrophe would be higher than with careful general AI
-- None, since tool AI could do whatever general AI could do
+- Nothing, since narrow systems together could do whatever general AI could
 shuffle:: true
 
 #### Question: Open

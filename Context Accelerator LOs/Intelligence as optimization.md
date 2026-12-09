@@ -69,7 +69,7 @@ If "intelligence" still suggests book smarts to you, read this short answer on w
 The cards below add the proponents' version of the chimpanzee argument, and a reply from two critics.
 
 - Going further: [[../Lenses/IABIED - QA - AI Critical Thresholds|Will AI cross critical thresholds and take off?]]: Yudkowsky and Soares argue that human and chimpanzee brains are much alike inside and differ mainly in size, yet small steps between them opened a vast gap in what each can do. Read up to "We don't know how far AIs are from the thresholds".
-- Going further: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology (Narayanan and Kapoor)]]: two critics of AI safety arguments reject the mouse-to-Einstein scale. They argue that intelligence can't be measured on one scale, that what matters is power over the environment, which humans gain mainly through technology, and that outside areas like chess AI will rarely far outdo humans. They predict it won't beat trained humans at forecasting or at persuading people against their own interests. Read "Human ability is not constrained by biology" and "Games provide misleading intuitions about the possibility of superintelligence".
+- Going further: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology (Narayanan and Kapoor)]]: two critics of AI safety arguments reject the mouse-to-Einstein scale. They argue that intelligence can't be measured on one scale, that what matters is power over the environment, which humans gain mainly through technology, and that outside areas like chess AI will rarely far outdo humans. They predict it won't meaningfully outdo trained humans at forecasting geopolitical events or at persuading people to act against their own interests. Read "Human ability is not constrained by biology" and "Games provide misleading intuitions about the possibility of superintelligence".
 
 ## Tests
 #### Question: Open
@@ -109,13 +109,12 @@ options::
 shuffle:: true
 
 #### Question: Choice
-id:: 09696ae0-eac7-4b4d-b075-a8b56a68a8b9
-content:: Legg and Hutter define intelligence as an agent's ability to achieve goals in a wide range of environments. Which part of the optimization framing does their definition leave out?
+id:: ce871102-05dd-496b-ab5e-bdff203a5ada
+content:: Two AI systems achieve their goals equally well across the same wide range of environments, but one needs a thousand times more computing power to do it. On Legg and Hutter's definition of intelligence (an agent's ability to achieve goals in a wide range of environments), how do the two compare?
 options::
-- [x] The time and resources the agent uses
-- Success across many different environments
-- Whether the agent aims at goals at all
-- Whether the agent's goals are sensible
+- [x] They are equally intelligent
+- The frugal one is more intelligent
+- The costly one is more intelligent
 shuffle:: true
 
 #### Question: Choice
@@ -160,7 +159,7 @@ A passing answer could be: "It pictures a superintelligent AI as a very gifted p
 
 #### Question: Open
 id:: 7714b6ef-2a0e-4f9f-be49-41f218421357
-content:: Some argue that human and chimpanzee brains are built in much the same way and that the human brain differs mainly in being larger, about three times the size. Yet humans have vastly more power over the world than chimpanzees. What lesson about AI do proponents of the optimization framing draw from this, and what is one reason someone might doubt the lesson? Answer in a sentence or two for each.
+content:: Some argue that human and chimpanzee brains are built in much the same way and that the human brain differs mainly in being larger, about three or four times the size. Yet humans have vastly more power over the world than chimpanzees. What lesson about AI do proponents of the optimization framing draw from this, and what is one reason someone might doubt the lesson? Answer in a sentence or two for each.
 assessment-instructions:: Score out of 100.
 - 50: The lesson: modest differences in a mind (here mostly of scale) can produce vast differences in the ability to steer the world, so an AI modestly beyond human level could gain a vast advantage over humans, possibly through small steps that cross a threshold. Any wording that says small gains past human level could yield a very large gap in power counts.
 - 50: A reason to doubt it. Any one of: humans' power comes mainly from culture, language, cooperation and technology built up over many generations, not from individual brains, so the gap isn't a direct result of the brain difference; human and chimpanzee brains differ in more than size, so the comparison may not show what scaling alone does; the jump that happened between chimpanzees and humans doesn't show that further gains above human level would bring a similar jump, since there may be diminishing returns or limits.
