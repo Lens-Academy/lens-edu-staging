@@ -62,7 +62,7 @@ If you haven't met the argument that "it just predicts the next token" puts no l
 Several of the other views have debates of their own. The cards below take up four: next-token prediction and understanding, reasoning versus pattern matching, benchmarks, and the bubble.
 
 - Going further: [When "technically true" becomes "actually misleading" (The Argument)](https://www.theargumentmag.com/p/when-technically-true-becomes-actually): Kelsey Piper argues that calling chatbots next-word guessers or stochastic parrots fit early base models but misleads about today's assistants, which instruction tuning and reinforcement learning shape. She grants that they are not the same kind of entity as people.
-- Going further: [Is AI Reasoning Right for the Wrong Reasons? (Quanta)](https://quantamagazine.org/is-ai-reasoning-right-for-the-wrong-reasons-20260731): researchers including Melanie Mitchell, Subbarao Kambhampati and OpenAI's Sébastien Bubeck disagree about whether reasoning models reason or lean on learned patterns, with Apple's "Illusion of Thinking" paper among the evidence. The essay concludes that the results are real but the models' written reasoning says little about how they get them.
+- Going further: [Is AI Reasoning Right for the Wrong Reasons? (Quanta)](https://quantamagazine.org/is-ai-reasoning-right-for-the-wrong-reasons-20260731): researchers including Melanie Mitchell, Subbarao Kambhampati and OpenAI's Sébastien Bubeck disagree about whether reasoning models reason or lean on learned patterns, with Apple's "Illusion of Thinking" paper among the evidence. The essay concludes that the results are real but the models' written reasoning may say little about how they get them.
 - Going further: [[../Lenses/metr-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity|Measuring the Impact of Early-2025 AI on Developer Productivity (METR)]]: in a 2025 trial, experienced developers took longer with AI tools while believing they were faster, and METR discusses why benchmark scores and real-world use can come apart. The page itself says the results are out of date, so read it for the kind of gap, not the figure. Read "Motivation", "Core Result" and "Discussion".
 - Going further: [I Tried to Prove AI Was a Bubble (CFA Institute)](https://rpc.cfainstitute.org/blogs/enterprising-investor/2026/i-tried-to-prove-ai-was-a-bubble): an investment analyst tests the bubble view against past manias and finds rising financing risk but no broad bubble, noting that market excesses can coexist with a lasting technology. Read the opening, up to "1. AI Is Not Another Sector Trade", and the sections from "Where I Think AI Is Today" to the end.
 
@@ -86,7 +86,7 @@ A passing answer could be: "It describes the training task, not what the model l
 
 #### Question: Open
 id:: 2e51e14d-b122-4fea-8e67-c16139774584
-content:: The "stochastic parrots" critique of language models is often summed up as "they just repeat their training data". In terms its authors would accept, what does the critique claim about what language models do? Then name one concern it raised that still applies to today's chatbots. Answer in two or three sentences.
+content:: The "stochastic parrots" critique of language models is often summed up as "they just repeat their training data". In terms its authors would accept, what does the critique claim about what language models do? Then name one fair point in it that still applies to today's chatbots. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: Language models produce text by stitching together forms of language seen in their training data, following statistical patterns of how words go together, without any grasp of meaning or communicative intent: fluent output is not understanding. The claim is about lacking meaning, not about copying training text word for word. Doesn't count if the answer says the critique claims models only reproduce their training text verbatim.
 - 40: Any one of: people read meaning, understanding or authority into fluent text, so they over-trust it or are misled by it; models absorb and repeat biases and harmful views from huge, poorly documented training data; the financial and environmental costs of ever-larger models; those costs and harms falling on people who don't share the benefits.
@@ -169,7 +169,7 @@ A passing answer could be: "Companies would be slower to give AI autonomous, hig
 id:: f46207c2-ede7-4ced-8570-96e830756b02
 content:: Several well-known AI researchers hold that large language models are a dead end on the way to human-level AI. What do they generally expect about human-level AI itself?
 options::
-- [x] That other methods will reach it, and some of them are building those methods
+- [x] That other methods will reach it, which some of them are building
 - That it won't come this century, because no other approach is close
 - That machines can never reach it without a living body
 - That it will require copying a scanned human brain, neuron by neuron
