@@ -6,13 +6,13 @@ courses:
 ---
 Understand the debate over whether AI systems could have experiences or interests that matter morally, and what would follow if they did. Know what "moral status", "consciousness" and "sentience" mean, and why they shouldn't be swapped for one another. Know also why a model's statements about its own feelings settle little, and why many researchers think the question can't yet be answered either way.
 
-Some AI companies have started taking steps for their models' welfare, while others argue that treating AI as conscious is a dangerous mistake. If you know the debate, you can judge such moves on their merits, and see where concern for AI welfare could clash with safety measures such as monitoring, retraining or shutting models down, and where it could fit with them.
+Some AI companies have started taking steps for their models' welfare, while others argue that treating AI as conscious is a dangerous mistake. If you know the debate, you can judge such moves on their merits. You can also see where concern for AI welfare could clash with safety measures, such as monitoring, retraining or shutting models down, and where the two could fit together.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, or a claim that uses one, say in a sentence what it means and how it differs from the others.
 - Given one of the **kinds of evidence**, say what it could suggest about an AI system's moral status and why it falls short of settling the question.
 - Given one of the **views on AI moral status**, or a remark that alludes to one, say in a sentence or two what it claims and the main reason its holders give.
-- Given a proposal for how to treat AI systems, say which of the **risks of getting it wrong** it guards against and which it could make worse.
+- Given a proposal for how to treat AI systems, say which of the **risks of getting it wrong** the proposal guards against, and which it could make worse.
 - Given one of the **points of contact with AI safety**, say whether taking AI moral status seriously would pull with safety or against it in that case, and why.
 
 **Key terms:**
@@ -66,15 +66,15 @@ Could an AI system be someone rather than something, and how would we tell? Star
 
 - [Moral status of digital minds (80,000 Hours)](https://80000hours.org/problem-profiles/moral-status-digital-minds/)
 
-Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read it if the argument is new to you, and look for why he thinks neither kind of mistake is the cautious one.
+Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read his post if the argument is new to you, and look for why he thinks neither kind of mistake is the cautious one.
 
 - Optional: [We should take AI welfare seriously (Experience Machines)](https://experiencemachines.substack.com/p/we-should-take-ai-welfare-seriously)
 
-Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would, and notice whose wellbeing concerns him most.
+Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose it, and notice whose wellbeing concerns him most.
 
 - Optional: [We must build AI for people; not to be a person (Mustafa Suleyman)](https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming)
 
-Welfare concerns can also run into safety work. In the next lens, skip Joe Carlsmith's essay and read J Bostock's short one on requests a model made before its release. Look at what granting each would cost.
+Welfare concerns can also run into safety work. In the next lens, skip Joe Carlsmith's essay and read J Bostock's short one on the requests that a model made before its release. Look at what granting each request would cost.
 
 - [[../Lenses/U3 - Sympathy for the Model|Sympathy for the Model]]
 
