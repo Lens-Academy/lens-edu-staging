@@ -61,13 +61,13 @@ A threat model tells the story of how AI could lead to harm in enough detail tha
 
 Next, members of DeepMind's AGI safety team write down a misalignment threat model that they agree on. You can skim the table in "Categorization". Notice how they split their threat model into a development model and a risk model, and what question they were answering when they chose it.
 
-- [Clarifying AI X-risk (LessWrong)](https://www.lesswrong.com/posts/GctJD5oCDRxCspEaZ/clarifying-ai-x-risk)
+- [[../Lenses/kenton-clarifying-ai-x-risk|Clarifying AI X-risk (LessWrong)]]
 
 Both readings write out a path to harm step by step. The cards add a third worked example, a method for drawing the steps, and the role of threat models in regulation.
 
-- Going further: [The Rogue Replication Threat Model (METR)](https://metr.org/blog/2024-11-12-rogue-replication-threat-model/): AI agents copying themselves beyond human control, broken into five steps, with the capability evaluations meant to rule it out. Read "Our Conclusions" and "The Rogue Replication Threat Model"; "Threshold Evaluations for Rogue Replication" turns the capabilities that the steps need into tests.
+- Going further: [[../Lenses/metr-the-rogue-replication-threat-model|The Rogue Replication Threat Model (METR)]]: AI agents copying themselves beyond human control, broken into five steps, with the capability evaluations meant to rule it out. Read "Our Conclusions" and "The Rogue Replication Threat Model"; "Threshold Evaluations for Rogue Replication" turns the capabilities that the steps need into tests.
 - Going further: [[../Lenses/XLab Control - attack-trees|Attack Trees (XLab)]]: Bruce Schneier's method for breaking a goal into AND and OR steps, then an exercise: you build a tree for an AI model slipping a backdoor into code, and mark which steps each defence prevents, detects or deters.
-- Going further: [A Call for Better Risk Modelling (LessWrong)](https://www.lesswrong.com/posts/JrL2xpsPE6GbGWPbL/a-call-for-better-risk-modelling): why the EU's Code of Practice asks frontier AI companies to model their risks, and a call to turn vague threat models into formal risk models. Read up to the appendix.
+- Going further: [[../Lenses/wehner-a-call-for-better-risk-modelling|A Call for Better Risk Modelling (LessWrong)]]: why the EU's Code of Practice asks frontier AI companies to model their risks, and a call to turn vague threat models into formal risk models. Read up to the appendix.
 
 ## Tests
 #### Question: Open

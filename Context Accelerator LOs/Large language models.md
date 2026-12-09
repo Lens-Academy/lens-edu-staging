@@ -65,7 +65,7 @@ Underneath every chatbot reply, a model does one thing over and over: predicting
 
 If the two phases of training are new to you, this shorter video by the same author covers them. Look for why a model trained to autocomplete internet text isn't yet a good assistant.
 
-- Optional: [Large Language Models explained briefly (3Blue1Brown)](https://www.youtube.com/watch?v=LPZh9BOjkQs)
+- Optional: [[../Lenses/3blue1brown-large-language-models-explained-briefly|Large Language Models explained briefly (3Blue1Brown)]]
 
 Why did this approach become the main route by which companies are pursuing general AI? The next lens describes the shift from one system per task to one model adapted to many. Look for the bottleneck that went away once models learned from unlabelled text, and for what a prompt alone can do thanks to few-shot learning. The Level 1 reading on scaling laws covers the predictable gains from scale.
 
