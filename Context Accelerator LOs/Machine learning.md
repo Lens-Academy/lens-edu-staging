@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the basic idea of machine learning: instead of following rules someone wrote, a system is shown data, and its parameters are adjusted over and over until it does better on an objective. Know that the result is called a model, in the sense of a mathematical model rather than a product model, and that its learned parameters are its weights. Whoever has a copy of the weights has the model itself.
+Understand the basic idea of machine learning: instead of following rules that someone wrote, a system is shown data, and its parameters are adjusted over and over until it does better on an objective. Know that the result is called a model, in the mathematical sense rather than the product sense, and that the values its parameters end up with are called its weights. Whoever has a copy of the weights has the model itself.
 
-Because a model is its weights, anyone who gets hold of them, whether by open release or by theft, can run the model and change it. That's why so much discussion of AI security and openness comes down to who holds the weights.
+Because a model is its weights, anyone who gets hold of the weights can run the model and change it, whether they got them through an open release or by theft. That's why so much of the discussion about AI security and openness comes down to who holds the weights.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences how a machine learning system comes to do a task, using the **key terms**: what it's given, what gets adjusted, and toward what.
