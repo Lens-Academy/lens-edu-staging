@@ -1,6 +1,6 @@
 ---
 id: 832f8406-e37d-4535-b782-9b6505578cb9
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -60,6 +60,8 @@ How well could you explain why AI developers or countries might race even when t
 ## Requires
 
 ## Helpful first
+- [[Why AI gets built]]
+- [[Unipolar vs. multipolar]]
 
 ## Lenses
 Many people building frontier AI say they would rather be careful. This node asks why competition can push them to move faster anyway, and what it would take to get out of the race. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". Notice how one company's shortcut changes what its rivals do, and why promises to stay careful are hard to make credible.

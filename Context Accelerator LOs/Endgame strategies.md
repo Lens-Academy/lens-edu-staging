@@ -1,6 +1,6 @@
 ---
 id: b2201de3-5b30-497c-a729-98142d302e26
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -40,8 +40,13 @@ How well do you know the end-to-end plans people have proposed for getting safel
 - I haven't really thought about how it ends well. → learn
 
 ## Requires
+- [[Existential risk]]
+- [[AI alignment]]
 
 ## Helpful first
+- [[Unipolar vs. multipolar]]
+- [[Power concentration]]
+- [[Theory of change]]
 
 ## Lenses
 A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", and notice what they count as a finished end state and how they would judge a single intervention.
