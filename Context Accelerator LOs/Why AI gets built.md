@@ -45,6 +45,8 @@ If someone asked why companies and governments keep building advanced AI despite
 ## Requires
 
 ## Helpful first
+- [[Probability of AI catastrophe]]
+- [[AI-driven economic growth]]
 
 ## Lenses
 If many of the people building advanced AI say it could go catastrophically wrong, why do they keep building it? Anthropic's CEO Dario Amodei gives a builder's answer at the end of his essay on AI risk. Read only the last section, "Humanity’s test". Notice who he expects to keep going if one developer stops, and what, in his view, makes even modest limits hard to agree on. He wrote it before proposing to "pace the frontier" in September 2026.

@@ -49,8 +49,10 @@ How well could you take apart a threat model for AI risk and say where it could 
 - It's new to me. → learn
 
 ## Requires
+- [[Sources of AI catastrophe]]
 
 ## Helpful first
+- [[AI scenarios]]
 
 ## Lenses
 A threat model tells the story of how AI could lead to harm in enough detail that you can see where to stop it. Start with Holden Karnofsky's walkthrough of one: an AI that could stand in for an expert adviser on chemical and biological weapons. Read from "Walking Through a Potential If-Then Commitment in Detail" to the end of "Operationalizing the Tripwire", then open the Appendix at the end. Notice how he narrows a broad kind of risk down to one hypothesis, and look for who acts, what the AI must be able to do, and the points where the path could be cut. The piece is from 2024, and the company frameworks that he compares have changed since then.

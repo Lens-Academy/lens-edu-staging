@@ -1,6 +1,6 @@
 ---
 id: bb91e155-3265-48b1-b004-c9a4db484055
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -44,8 +44,10 @@ When you hear a story of how AI could cause a catastrophe, how easily can you sa
 - I haven't really thought about it. → learn
 
 ## Requires
+- [[AI alignment]]
 
 ## Helpful first
+- [[Existential risk]]
 
 ## Lenses
 People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. Look at what each definition turns on: who intends the harm, and whether the AI knows it is causing it. Notice too why the authors think mistakes are less likely to cause severe harm.

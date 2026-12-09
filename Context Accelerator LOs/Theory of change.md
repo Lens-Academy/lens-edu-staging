@@ -48,6 +48,8 @@ If someone asked for the theory of change behind a project, how well could you l
 ## Requires
 
 ## Helpful first
+- [[Threat models]]
+- [[Finding cruxes]]
 
 ## Lenses
 A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. Notice how each time he asks "Concretely, how does one achieve that?" he adds a step, and what he calls the opposite way of planning.

@@ -1,6 +1,6 @@
 ---
 id: 73511ab0-4b32-47bf-8d93-9f52a605cb60
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -60,8 +60,13 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 - It's new to me. → learn
 
 ## Requires
+- [[AI race dynamics]]
 
 ## Helpful first
+- [[AI governance]]
+- [[Compute]]
+- [[Algorithmic progress]]
+- [[Expert opinion on AI]]
 
 ## Lenses
 "Pause" can mean anything from a six-month moratorium to a permanent ban, and much of the debate turns on which one is meant. Start with Scott Alexander's summary of a 2023 debate among people who all took AI risk seriously. He sorts their views into five camps. For each camp, notice when the pause would start and end, and which objections land on it and which miss it.
