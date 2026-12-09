@@ -48,3 +48,22 @@ How well could you explain the difference between training an AI model and runni
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Most compute figures count the compute that trained a model. But training happens once, while the finished model runs every time it's used. Start with Jacob Steinhardt's estimate of what a lab could do if it used its training compute to run the model instead. Read only "3. Throughput and Parallel Copies", and notice why the training budget gives a lower bound on how many copies could run. Its figures date from 2023.
+
+- [What will GPT-2030 look like? (Bounded Regret)](https://bounded-regret.ghost.io/what-will-gpt-2030-look-like/)
+
+Toby Ord wrote the next piece in early 2025, just after the first reasoning models. Read from the start to the end of "Reducing the number of simultaneously served copies of each new model", then "Scaling inference-during-training" up to the paragraph beginning "But there is a modification", then the appendix. Look for why more compute per answer means fewer copies, how a lab uses inference within training, and what decides whether running a model costs more than training it.
+
+- [Inference Scaling Reshapes AI Governance (Toby Ord, Forethought)](https://www.forethought.org/research/inference-scaling-reshapes-ai-governance)
+
+If you're unsure why reasoning models make each use more expensive, read the opening of Ord's later post, up to "What happens as companies create more advanced reasoning models, using more RL?".
+
+- Optional: [[../Lenses/ord-how-well-does-rl-scale|How Well Does RL Scale? (Toby Ord)]]
+
+The cards below add estimates of how labs split their compute between training and running models, and of how many copies a future model could run.
+
+- Going further: [Most of OpenAI's 2024 compute went to experiments (Epoch AI)](https://epoch.ai/data-insights/openai-compute-spend): an estimate that OpenAI spent about $5 billion on research and training compute in 2024, most of it on experiments rather than the final training runs of released models, and about $2 billion on running models.
+- Going further: [Counting AGIs (LessWrong)](https://www.lesswrong.com/posts/CH9mkk6BqASf3uztv/counting-agis): how to estimate the number of copies of the first AGI that could run, by dividing the compute available by the compute one copy needs. Read "Section III - Existing Estimates" for Tom Davidson's, Leopold Aschenbrenner's and Dario Amodei's figures.
+- Going further: [Optimally allocating compute between inference and training (Epoch AI)](https://epoch.ai/blog/optimally-allocating-compute-between-inference-and-training): Ege Erdil argues that labs should spend about as much on running models as on training them, because extra compute on either side can partly stand in for the other. Moderately technical, with some maths.
