@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know how the main labels for work on AI's harms differ and overlap, and which communities tend to use each. AI safety, AI alignment, AI ethics, responsible AI and AI security come from different, overlapping groups with their own concerns, and "AI safety" itself can mean anything from preventing a global catastrophe to stopping a chatbot from giving harmful answers.
+Know how the main labels for work on harms from AI differ and overlap, and which communities tend to use each. AI safety, AI alignment, AI ethics, responsible AI and AI security come from different, overlapping groups, each with its own concerns. And "AI safety" itself can mean anything from preventing a global catastrophe to stopping a chatbot from giving harmful answers.
 
-A label on a job, a grant, a law or an organisation often doesn't tell you what the work is about. Knowing who uses which term lets you read past the label, and talk with people from other communities without talking past them.
+A label on a job, a grant, a law or an organisation often doesn't tell you what the work is about. If you know who uses which term, you can read past the label, and talk with people from other communities without talking past them.
 
 **What you'll be able to do:**
 - Given one of the **terms**, say in a sentence what it usually covers and which community mainly uses it.
@@ -53,15 +53,15 @@ These five labels are often treated as one, but each tends to come from a differ
 
 - [[../Lenses/AI Safety Atlas - Strategies - Definitions|Definitions (AI Safety Atlas)]]
 
-The Atlas uses "AI safety" in a broad sense. Next, in a March 2024 piece, Semafor's technology editor describes how the term spread from extinction risk to bias, privacy and chatbot guardrails. Look for who wants which sense, and why.
+The Atlas uses "AI safety" in a broad sense. Next, in a March 2024 piece, Semafor's technology editor describes how the term spread from extinction risk to cover bias, privacy and chatbot guardrails. Look for which people want which sense of the term, and why.
 
 - [The risks of expanding the definition of 'AI safety' (Semafor)](https://www.semafor.com/article/03/08/2024/the-risks-of-expanding-the-definition-of-ai-safety)
 
-If "AI security" is unfamiliar, read the UK government's February 2025 announcement renaming its AI Safety Institute. Notice which risks it covers and which it leaves aside.
+If "AI security" is unfamiliar, read the UK government's February 2025 announcement renaming its AI Safety Institute. Notice which risks the renamed institute covers and which it leaves aside.
 
 - Optional: [Tackling AI security risks (GOV.UK)](https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change)
 
-Companies and governments often prefer "responsible AI". In this short letter, Andrew Ng, an AI researcher who rejects the "AI safety" framing, argues for it. Read it if you're unsure how the terms differ; notice where he places responsibility for harm.
+Companies and governments often prefer "responsible AI". In this short letter, Andrew Ng, an AI researcher who rejects the "AI safety" framing, argues for that term. Read it if you're unsure how the terms differ. Notice where he places responsibility for harm.
 
 - Optional: [The Difference Between AI Safety and Responsible AI (The Batch)](https://www.deeplearning.ai/the-batch/the-difference-between-ai-safety-and-responsible-ai)
 

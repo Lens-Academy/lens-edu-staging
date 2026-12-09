@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the basic tradeoff between getting AI's benefits sooner and reducing its risks, and why people who look at the same tradeoff reach opposite conclusions. Faster development could bring things like new medicines earlier, so delay costs lives; slower development could leave more time to make AI safe. Much of the disagreement is about how likely a catastrophe is and how much caution would reduce it, but some is about values, such as how much future generations count.
+Understand the basic tradeoff between getting AI's benefits sooner and reducing its risks, and why people who look at the same tradeoff reach opposite conclusions. Faster AI development could bring things like new medicines earlier, so delay costs lives. Slower development could leave more time to make AI safe. Much of the disagreement is about how likely a catastrophe is and how much caution would reduce it, but some is about values, such as how much future generations count.
 
 People often say that AI's benefits outweigh its risks, or the reverse, as if the answer were obvious. If you can see what such a claim assumes, you can tell whether a disagreement is about facts or about values, and argue about the part that's actually in dispute.
 
 **What you'll be able to do:**
 - Given one of the **basic tradeoffs**, say in a sentence or two what each side gains and what it risks.
-- Given one of the **arguments about speed**, or a remark that alludes to one, say in a sentence or two what it claims and which of the **questions the weighing turns on** it depends on most.
+- Given one of the **arguments about speed**, or a remark that alludes to one, say in a sentence or two what the argument claims and which of the **questions the weighing turns on** matters most to the argument.
 - Given a claim that AI's benefits outweigh its risks, or the reverse, say what it assumes about two or three of the **questions the weighing turns on**.
-- Given two people who disagree about how fast advanced AI should be developed, say which of the **questions the weighing turns on** their disagreement most likely comes down to, and whether that question is mainly one of fact or of values.
+- Given two people who disagree about how fast advanced AI should be developed, say which of the **questions the weighing turns on** is most likely what their disagreement comes down to, and whether that question is mainly one of fact or of values.
 
 **Basic tradeoffs:**
 - benefits sooner vs. more time to make AI safe
@@ -51,11 +51,11 @@ If someone told you that AI's benefits outweigh its risks, how well could you wo
 ## Helpful first
 
 ## Lenses
-Claims that AI's benefits outweigh its risks, or the reverse, rest on several separate questions, some of fact and some of value. Start with Joe Carlsmith's look at when slowing AI down is worth what it costs. Read section 5, "Idealized capability restraint". Notice what he says matters more than how high the risk is, and how his answer shifts with the weight given to future generations.
+Claims that AI's benefits outweigh its risks, or the reverse, rest on several separate questions, some of fact and some of value. Start with Joe Carlsmith's look at when slowing AI down is worth what it costs. Read section 5, "Idealized capability restraint". Notice what, in his view, matters more than how high the risk is, and how his answer shifts with the weight given to future generations.
 
 - [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]
 
-Carlsmith summarises Nick Bostrom's 2026 case made for people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and IV, and look for why the same paper gives different advice to someone who counts only people alive now.
+Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and IV, and look for why the same paper gives different advice to someone who counts only people alive now.
 
 - Optional: [Astronomical Waste (Nick Bostrom)](https://nickbostrom.com/astronomical/waste)
 
@@ -63,11 +63,11 @@ The most common argument for speed is that delay costs lives. Eliezer Yudkowsky 
 
 - [[../Lenses/IABIED - QA - What About the Benefits of AI|What About the Benefits of AI? (Yudkowsky and Soares)]]
 
-The cards below go further on how large the benefits could be, how long people alive today should want to wait, and what narrower AI could deliver.
+The cards below go further on how long people alive today should want to wait, and on what narrower AI could deliver.
 
 - Going further: [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace (Dario Amodei)]]: Anthropic's CEO on how large the upside could be, including his guess that AI could compress 50–100 years of progress in biology and medicine into 5–10 years. Read the opening, up to "Basic assumptions and framework", and the part of "1. Biology and health" from "To summarize the above" to the end of that section.
 - Going further: [Optimal Timing for Superintelligence (Nick Bostrom)](https://nickbostrom.com/optimal.pdf): the 2026 working paper that Carlsmith summarises. It models the best time to build superintelligence from the standpoint of people alive today, argues that even a high risk can be worth taking, and favours moving quickly, then pausing briefly before full deployment. Read the introduction and "Conclusions"; the rest is technical.
-- Going further: [Keep the Future Human, chapter 9 (Anthony Aguirre)](https://keepthefuturehuman.ai/essay/docs/chapter-9): the case, by the Future of Life Institute's executive director, that controllable "tool AI" could bring almost all the benefits people want from AI without building AGI (which he takes to be AI that is highly autonomous, general and capable all at once), at the real cost of getting some of them later. Read the section "Tool AI can yield (almost) everything humanity wants, without AGI".
+- Going further: [Keep the Future Human, chapter 9 (Anthony Aguirre)](https://keepthefuturehuman.ai/essay/docs/chapter-9): Anthony Aguirre, the Future of Life Institute's executive director, argues that controllable "tool AI" could bring almost all the benefits people want from AI without building AGI (which he takes to be AI that is highly autonomous, general and capable all at once). He accepts a real cost: some of those benefits would come later. Read the section "Tool AI can yield (almost) everything humanity wants, without AGI".
 
 ## Tests
 #### Question: Open

@@ -1,6 +1,6 @@
 ---
 id: 95d58fee-6763-44e1-8418-a9a645e77ef3
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -41,6 +41,7 @@ How well could you explain how a machine learning system learns, and what a mode
 ## Requires
 
 ## Helpful first
+- [[Compute]]
 
 ## Lenses
 Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. Notice what the model is given, which numbers change, and what they are changed toward.

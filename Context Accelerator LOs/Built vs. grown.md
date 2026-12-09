@@ -1,6 +1,6 @@
 ---
 id: 409790be-2b4f-4a96-938f-091266922728
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -58,6 +58,7 @@ How well could you explain how a modern AI system's behavior comes about, and ho
 ## Requires
 
 ## Helpful first
+- [[Machine learning]]
 
 ## Lenses
 Ordinary software does what its programmers wrote. Modern AI is made differently: developers set up the conditions, and training produces the rest. Start with this essay by Eliezer Yudkowsky and Nate Soares. It's adapted from their book, which argues that superintelligence built with today's methods would kill everyone. Look for which parts of an AI they say engineers make and understand, and why they compare the numbers inside an AI to a person's DNA.

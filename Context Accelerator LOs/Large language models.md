@@ -1,6 +1,6 @@
 ---
 id: 27bf231d-359f-4f21-a31e-6a7ec81332fa
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -54,6 +54,9 @@ How well could you explain to a newcomer what a large language model is, how it 
 ## Requires
 
 ## Helpful first
+- [[Machine learning]]
+- [[Neural networks]]
+- [[Scaling laws]]
 
 ## Lenses
 Underneath every chatbot reply, a model does one thing over and over: predicting what comes next. Start with the opening of 3Blue1Brown's chapter on transformers. Watch up to 6:43 (where he says "In this chapter…"), then the short passage on context size (19:45–20:20). Notice how a model that only continues text is turned into a chatbot, and where the system prompt fits in. You can skip over the details of attention.
