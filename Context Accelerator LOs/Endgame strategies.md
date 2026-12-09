@@ -159,15 +159,14 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The default odds of avoiding catastrophe have to be decent, not near zero. Then every bit of progress on any play raises them; if we were almost certainly doomed by default, we'd need a plan where several specific things all go right."
 
 #### Question: Open
-id:: 18522701-6a62-4f21-8798-6c2037ddda2b
-content:: Eliezer Yudkowsky often gives "burn all GPUs" as his example of a "pivotal act". A commentator concludes that he wants an AI company to build an AI and use it to do this. How accurate is that conclusion, and what is the example meant to show? Answer in two or three sentences.
+id:: d02b0da6-107d-4e46-b3a6-f0f8046af38a
+content:: Eliezer Yudkowsky often gives "burn all GPUs" as his example of a "pivotal act". A commentator concludes that he wants an AI company to build an AI and use it to do this. How accurate is that conclusion, and why? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: The conclusion is inaccurate. Either point is enough: Yudkowsky says he doesn't actually advocate burning all GPUs (it's an illustration, deliberately a mild overestimate of what would be needed); or he says he doesn't currently recommend that any AI company attempt a pivotal act or "pivotal use", since advanced AI can't be safely controlled.
-- 50: What the example shows: roughly how powerful an AI would have to be to stop others from building unaligned AI. That sets the bar an alignment plan must clear: a method only matters if it can align an AI that capable, since a weak, passively safe AI can't do the job. Any wording that conveys this bar or the power level needed counts.
+- 100: The conclusion is inaccurate, with a reason. Any one of: Yudkowsky says he doesn't actually advocate burning all GPUs (it's an illustration, deliberately a mild overestimate of the power level needed); he says he doesn't currently recommend that any AI company attempt a pivotal act or "pivotal use", since advanced AI can't be safely controlled; the example is meant to mark how capable an AI an alignment plan would have to handle, not to propose an action.
 
 Facts: In "AGI Ruin: A List of Lethalities" (2022), Yudkowsky says "burn all GPUs" is not what he would actually want done, only a rough indicator of the power level needed. In posts on X in October 2026 he called this bar a "pivotal use" and said that, since AGI isn't safely controllable, he doesn't currently recommend that any AI company pursue one.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Not accurate: he says he doesn't actually advocate it and doesn't recommend any company try. It's a rough measure of how powerful an AI would need to be to stop others building unaligned AI, so it shows how capable a system an alignment plan would have to align."
+If the answer is correct by a route this element doesn't list, give it full marks.
+A passing answer could be: "Not accurate. He says he doesn't actually advocate burning all GPUs, and he doesn't recommend that any AI company attempt such an act; the example is an illustration, not a proposal."
 
 #### Question: Open
 id:: 074fab77-f392-4d7e-afb6-c429d24997d4
