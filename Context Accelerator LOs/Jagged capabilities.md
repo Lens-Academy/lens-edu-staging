@@ -108,7 +108,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 63d3c8d8-a187-4dd3-ba6a-1799a08d11f1
-content:: Language models that could write working software have miscounted the letter "r" in "strawberry". What about how they take in text explains this kind of mistake, and why does asking the model to first write the word out with a space between each letter often fix it? Answer in a sentence or two.
+content:: Language models that could write working software have miscounted the letter "r" in "strawberry". How does the way a language model takes in text explain the miscount, and why does asking the model to first write the word out with a space between each letter often fix the miscount? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 60: The model takes in text as tokens: chunks of characters, often whole words or parts of words, each turned into a number, not individual letters, so it doesn't directly see how many r's the word contains. Doesn't count if it explains the mistake only as the model being bad at counting, careless or unintelligent.
 - 40: Spaced out, each letter typically becomes its own token, so the individual letters are now in what the model sees and it can count them. Accept "now it can see the separate letters".
@@ -186,7 +186,7 @@ A passing answer could be: "The new hire will have learned the company's quirks 
 
 #### Question: Open
 id:: d652cf52-c98e-4f79-87ab-f1c9492bf01d
-content:: A manager says their team won't use AI for any serious work because "it still makes things up". As of December 2026, how far is that a good reason? In your answer, name two kinds of question on which frontier models are most likely to make things up. Answer in two or three sentences.
+content:: A manager says their team won't use AI for any serious work because "it still makes things up". As of December 2026, how far is that a good reason, and on which two kinds of question are frontier models most likely to make things up? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Partly: frontier models make things up less often than earlier models did but haven't stopped, so their output needs checking where errors matter; that calls for checking sources and output, not refusing to use AI, so "no use for serious work" doesn't follow. Also accept that work whose output can be checked (code with tests, references that can be looked up) suits AI despite hallucinations. Doesn't count if it says hallucinations are solved or no longer worth checking for, or that the manager is simply right.
 - 50: Two kinds of question, 25 each, from: obscure or little-known facts (minor people, small organisations, rare events); citations, references, quotes or links; questions with a false premise (asking about something that doesn't exist); precise details such as dates, figures or names; recent events, when the model has no search.
