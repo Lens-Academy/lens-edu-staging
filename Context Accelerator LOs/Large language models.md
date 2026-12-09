@@ -64,7 +64,7 @@ If the two phases of training are new to you, this shorter video by the same aut
 
 - Optional: [Large Language Models explained briefly (3Blue1Brown)](https://www.youtube.com/watch?v=LPZh9BOjkQs)
 
-Why did this approach become the main route by which companies are pursuing general AI? The next lens describes the shift from one system per task to one model adapted to many. Look for which bottleneck learning from unlabelled text removed, and what few-shot learning lets a prompt alone do. The Level 1 reading on scaling laws covers the predictable gains from scale.
+Why did this approach become the main route by which companies are pursuing general AI? The next lens describes the shift from one system per task to one model adapted to many. Look for the bottleneck that went away once models learned from unlabelled text, and for what a prompt alone can do thanks to few-shot learning. The Level 1 reading on scaling laws covers the predictable gains from scale.
 
 - [[../Lenses/AI Safety Atlas - Capabilities - Foundation Models|Foundation Models (AI Safety Atlas)]]
 

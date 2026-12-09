@@ -51,15 +51,15 @@ When someone says an AI system is an "agent" or "wants" something, how well can 
 ## Helpful first
 
 ## Lenses
-When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. Notice what each concept demands of a system, and which ones count a thermostat. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
+When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. Notice what each concept demands of a system, and which ones count a thermostat as an agent. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
 
 - [[../Lenses/okasha-the-concept-of-agent-in-biology-motivations-and-meanings|The Concept of Agent in Biology (Okasha)]]
 
-Many arguments for AI risk use a behavioural sense: reaching an outcome by whatever route works. In this online supplement to their book, Eliezer Yudkowsky and Nate Soares trace it from thermostats through wasps to beavers. Look for what separates a wasp that repeats its script from one that doesn't.
+Many arguments for AI risk use a behavioural sense of these words: reaching an outcome by whatever route works. In this online supplement to their book, Eliezer Yudkowsky and Nate Soares trace this sense from thermostats through wasps to beavers. Look for what separates a wasp that repeats its script from one that doesn't.
 
 - [[../Lenses/IABIED - QA - The Road to Wanting|The Road to Wanting (If Anyone Builds It, Everyone Dies)]]
 
-Companies now sell "AI agents", and engineers use the word for a language model running in a loop with tools. If you haven't seen how such systems are built, read "What are agents?" and "Agents" in this guide, and notice what its definition is about.
+Companies now sell "AI agents", and engineers use the word for a language model running in a loop with tools. If you haven't seen how such systems are built, read "What are agents?" and "Agents" in this guide, and notice what the guide's definition of an agent is about.
 
 - Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
 
