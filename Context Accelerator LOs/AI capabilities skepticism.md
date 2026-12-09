@@ -26,7 +26,6 @@ Many people's first answer to talk of AI risk is that the technology is overhype
 
 **Common confusions:**
 - "It was only trained to predict the next token, so it can't really be capable."
-- "It got this simple thing wrong, so it can't really be capable."
 - "The companies are hyping it, so the abilities must be fake."
 - "It's a bubble, so the technology won't matter."
 - "If it doesn't really understand anything, it can't be dangerous."
@@ -164,22 +163,3 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Companies would be slower to give AI autonomous, high-stakes jobs. But an attacker using AI can try many times and needs only one success, so unreliability doesn't stop misuse."
-
-#### Question: Choice
-id:: f46207c2-ede7-4ced-8570-96e830756b02
-content:: Several well-known AI researchers hold that large language models are a dead end on the way to human-level AI. What do they generally expect about human-level AI itself?
-options::
-- [x] That other methods will reach it, which some of them are building
-- That it won't come this century, because no other approach is close
-- That machines can never reach it without a living body
-- That it will require copying a scanned human brain, neuron by neuron
-shuffle:: true
-
-#### Question: Open
-id:: dccba107-7a2c-4461-a5df-63fadfa01c73
-content:: In the same month, a leading AI model reliably writes working software that would take a professional several days, and a screenshot goes viral of it failing a puzzle most ten-year-olds can solve. Which of the two results tells you more about whether the model could do valuable or harmful work, and why? Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: The software result: it shows directly what the model can do, while failing a task that is easy for humans shows that its abilities are uneven (what is hard for AI differs from what is hard for humans), not that it lacks an ability it has already shown. Also accept that the failure matters only for work that needs that particular skill. Doesn't count if the answer says the failure shows the success was a fluke or a trick, or that the two results cancel out.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The software: it shows what the model can actually do, while failing an easy puzzle only shows its abilities are uneven, not that the shown ability is fake."

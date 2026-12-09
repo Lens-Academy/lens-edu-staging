@@ -140,16 +140,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "CEV aims at what people would want if they knew more and had thought it through, not at what they'd say in a poll today. One difficulty is that nobody knows how to specify that extrapolation, and no one could check whether the AI got it right."
 
-#### Question: Choice
-id:: e30564e8-9dc3-4642-ae61-6de19d78fd1f
-content:: Under coherent extrapolated volition (CEV), as it is usually described, suppose that on some question people's extrapolated wishes still conflict. What does the proposal have the AI do on that question?
-options::
-- [x] Hold back, acting only where their wishes agree
-- Follow what most of the extrapolated wishes favour
-- Settle it in line with its designers' own wishes
-- Decide for itself which side is in the right
-shuffle:: true
-
 #### Question: Open
 id:: 76fa481e-6b5c-4d93-bbb5-cbb4a20de08e
 content:: Instead of writing out the values a superintelligent AI should pursue, some propose giving it a standard for finding them, such as "do what we would have asked of you if we had thought about it long and carefully". This is called indirect normativity. What is the main reason to take this approach rather than writing the values out directly? And what does it require people to trust? Answer in two or three sentences.

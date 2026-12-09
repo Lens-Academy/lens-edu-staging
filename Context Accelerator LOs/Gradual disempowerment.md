@@ -13,7 +13,6 @@ Most safety plans aim to stop one bad event, such as a misaligned AI seizing con
 - Given one of the **areas where influence could erode**, say in a sentence or two how AI could reduce people's influence over it.
 - Given one of the **drivers of gradual disempowerment**, or a scenario that shows one, say in a sentence or two how it moves control from people toward AI systems.
 - Given a short scenario in which humans lose control, say whether it turns on a single takeover or seizure of power, or on many separate handoffs that nobody chose as a whole, and what that means for the safeguards that could stop it.
-- When asked, say in a sentence or two how the first part of Paul Christiano's "What failure looks like" (2019), in which systems optimize measurable proxies while human understanding falls behind, is an early version of this worry.
 - Given one of the **objections**, say in a sentence or two what it claims and give one reply that people who hold the worry make.
 
 **Areas where influence could erode:**
@@ -88,15 +87,6 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Being rich isn't the same as being in charge. Most economic decisions would be made by AI systems, and people's income would come from returns and handouts rather than work, so they'd have lost the leverage to steer where the economy goes, even while it looks like it's thriving."
 
 #### Question: Open
-id:: 391ed8c5-ee06-49dc-964b-0025fb6eec2e
-content:: Imagine a country where AI systems have replaced most civil servants, police and soldiers, and most tax revenue comes from AI companies rather than from citizens' wages. Elections still take place. Name one way citizens' influence over the government could be weaker than today, and explain why. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: Names a way, with the reason, any one of: the state no longer depends on citizens' taxes, so, like states funded mainly by oil, it has less reason to respond to them; it no longer needs citizens to staff the police and army, so mass refusal, strikes, protest or revolution stop constraining it, and AI-run security could predict and stop unrest; laws and decisions are drafted and carried out by AI systems too complex for citizens or even politicians to understand or scrutinise, so elections and oversight lose their grip; politicians increasingly defer to AI advice, so votes change little; citizens living on state payments depend on the state rather than it on them. Doesn't count if it names a weakening with no reason (for example, "elections become meaningless" with nothing on why).
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The government no longer needs citizens' taxes or their service in the police and army, so it has little reason to listen to them, and refusing to cooperate or protesting stops being a threat."
-
-#### Question: Open
 id:: 2f777802-25d1-469c-87e2-d393c1d04506
 content:: Culture (the ideas, values, art and media people share) is one area where the gradual disempowerment worry says human influence could erode, even while people enjoy more culture than ever. Name one specific way AI could reduce people's influence over which ideas and values spread. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
@@ -124,16 +114,6 @@ options::
 - Regulators take it as a model and require human control, so the shift slows by law
 - Rivals later hire back the skilled staff it kept, and return some decisions to people
 shuffle:: true
-
-#### Question: Open
-id:: 72fa7e29-7156-455c-a234-6278f56d2465
-content:: Paul Christiano's "What failure looks like" (2019), often cited as an early version of the gradual disempowerment worry, imagines AI making it much easier to "get what you measure": institutions can optimise hard for any goal they can measure. On this view, what goes wrong, and why is there no single point at which people lose control? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: What goes wrong: AI-driven optimisation pursues goals that are easy to measure (such as profit, reported crime, reported satisfaction, apparent prosperity, or people being persuaded) in place of what people actually want, and these measures come apart from it. Any example of a measured target replacing the real goal counts.
-- 50: Why no single point, any one of: control slips gradually as human reasoning and oversight fall behind the optimisation (the systems become too complex to understand, and attempts to fix the measures get optimised against too); things look good on the measures (people get richer for a while), so there's no moment when people agree things have gone wrong; no system ever seizes control, as power passes through many ordinary uses of AI.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Institutions use AI to hit measurable targets like profit or reported crime, which drift away from what people really want. Because things look fine on those measures and the systems become too complex for people to follow, control slips away bit by bit with no moment when everyone agrees something's gone wrong."
 
 #### Question: Open
 id:: 02f59bf6-dd89-44f2-b123-b12fabf7e00f

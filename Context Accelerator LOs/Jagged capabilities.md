@@ -162,16 +162,6 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Over several weeks it takes thousands of steps, and small errors add up with nobody catching them. And maths answers can be checked automatically, which is how it was trained to be good at them, while purchasing decisions don't give quick, clear feedback."
 
 #### Question: Open
-id:: 458df3f8-210f-4141-8420-43b38155a147
-content:: A company uses a frontier AI agent as an assistant on one of its teams for three months. As of December 2026, how would the agent typically differ from a capable new human hire by the end of that time, and why? Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: The human will have got better at this particular job through experience (learning the company's ways, people and preferences, and from what went wrong), while the agent doesn't learn from experience on the job in that way: its underlying model isn't updated by its work, so it improves only through what is written into its instructions, notes or memory, or through a new model version, which helps only partly. Accept an answer that mentions memory features if it says they don't match how a person learns. Doesn't count if it says the agent will have learned from its months of work the way a person does.
-
-As of December 2026, learning from experience on the job over weeks or months (continual learning) is widely regarded as one of the main remaining weaknesses of frontier AI systems.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The new hire will have learned the company's quirks and got better at the job; the agent mostly won't have, because its model doesn't learn from its work, only from whatever notes or instructions it's given."
-
-#### Question: Open
 id:: d652cf52-c98e-4f79-87ab-f1c9492bf01d
 content:: A manager says their team won't use AI for any serious work because "it still makes things up". As of December 2026, how far is that a good reason, and on which two kinds of question are frontier models most likely to make things up? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
