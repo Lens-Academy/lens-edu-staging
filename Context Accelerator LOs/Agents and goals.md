@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what it means to describe an AI system as an agent pursuing goals, and that people use "agent" in several senses. It can mean a system that acts as if choosing whatever gets it the outcomes it prefers, one that finds a new route to the same end when the usual one is blocked, a program that plans and acts in a loop, or an AI product that carries out tasks for you. None of these is the agreed definition, and a system can fit some senses and not others.
+Understand what it means to describe an AI system as an agent pursuing goals, and that people use "agent" in several senses. The word can mean a system that acts as if it chooses whatever gets it the outcomes that it prefers, one that finds a new route to the same end when the usual one is blocked, a program that plans and acts in a loop, or an AI product that carries out tasks for you. None of these is the agreed definition, and a system can fit some senses and not others.
 
-Many arguments about AI risk are about systems that pursue goals, and many replies say today's AI doesn't. Knowing the senses lets you check which one an argument needs, and whether the systems being built or sold fit it.
+Many arguments about AI risk are about systems that pursue goals, and many replies say that today's AI doesn't. If you know the senses, you can check which one an argument needs, and whether the systems being built or sold fit it.
 
 **What you'll be able to do:**
 - Given one of the **senses of "agent"**, say in a sentence or two what it takes for a system to count as an agent in that sense.

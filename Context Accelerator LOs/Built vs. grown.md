@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why people say modern AI systems are grown rather than built. Developers choose a system's design, its data and what it's scored on, but the skills and behavior it ends up with come out of training rather than being written by anyone. Know which parts people set directly and which they don't, and why that leaves nobody able to say fully how or why a model does what it does.
+Understand why people say modern AI systems are grown rather than built. Developers choose a system's design, the data it learns from and what it's scored on. But its skills and behavior come out of training; nobody writes them. Know which parts developers set directly and which they don't, and why this means nobody can fully say how or why a model does what it does.
 
-When an AI system does something odd, it's tempting to assume someone programmed it that way, or that engineers can find the faulty line and fix it. Knowing how little of a model's behavior is written down helps you judge such claims, and see why getting AI to do what we intend is hard even for careful developers.
+When an AI system does something odd, it's tempting to assume someone programmed it that way, or that engineers can find the faulty line of code and fix it. If you know how little of a model's behavior is written down, you can judge such claims, and see why getting AI to do what we intend is hard even for careful developers.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how making a modern AI system differs from writing traditional software, and what people mean when they say it is "grown, not built".
@@ -60,7 +60,7 @@ How well could you explain how a modern AI system's behavior comes about, and ho
 ## Helpful first
 
 ## Lenses
-Ordinary software does what its programmers wrote. Modern AI is made differently: developers set up the conditions, and training produces the rest. Start with this essay by Eliezer Yudkowsky and Nate Soares, adapted from their book arguing that superintelligence built with today's methods would kill everyone. Look for which parts they say engineers make and understand, and why they compare the numbers inside an AI to a person's DNA.
+Ordinary software does what its programmers wrote. Modern AI is made differently: developers set up the conditions, and training produces the rest. Start with this essay by Eliezer Yudkowsky and Nate Soares. It's adapted from their book, which argues that superintelligence built with today's methods would kill everyone. Look for which parts of an AI they say engineers make and understand, and why they compare the numbers inside an AI to a person's DNA.
 
 - [[../Lenses/AI Is Grown, Not Built|AI Is Grown, Not Built (The Atlantic)]]
 

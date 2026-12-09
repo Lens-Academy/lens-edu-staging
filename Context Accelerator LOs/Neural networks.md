@@ -60,13 +60,13 @@ The idea is decades old, yet it only took over AI after 2012. In the next piece,
 
 - [Why the deep learning boom caught almost everyone by surprise (Understanding AI)](https://www.understandingai.org/p/why-the-deep-learning-boom-caught)
 
-The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture they use, up to 12:27 ("With all of that as foundation"). Notice what stays the same as in the first lens.
+The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture that language models use. Stop at 12:27 ("With all of that as foundation"). Notice what stays the same as in the first lens.
 
 - Optional: [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs (3Blue1Brown)]]
 
 The cards below go further into how the weights get their values, and into the longer history of the idea.
 
-- Going further: [[../Lenses/3blue1brown-gradient-descent-how-neural-networks-learn-deep-learning-chapter-2|Gradient descent, how neural networks learn (3Blue1Brown)]]: the sequel to the first lens, on how training sets the digit network's 13,000 weights and biases, and the finding that its hidden layers don't pick out the edges and loops the first lesson hoped for.
+- Going further: [[../Lenses/3blue1brown-gradient-descent-how-neural-networks-learn-deep-learning-chapter-2|Gradient descent, how neural networks learn (3Blue1Brown)]]: the sequel to the first lens, on how training sets the digit network's 13,000 weights and biases, and on the finding that its hidden layers don't pick out the edges and loops that the first lesson hoped for.
 - Going further: [Explained: Neural networks (MIT News)](https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414): a short account of neural networks going in and out of fashion for more than 70 years, from their first proposal in 1944 and the first trainable network in 1957 to the revival driven by GPUs, and what the "deep" in deep learning refers to.
 
 ## Tests

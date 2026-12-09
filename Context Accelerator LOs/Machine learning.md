@@ -9,9 +9,9 @@ Understand the basic idea of machine learning: instead of following rules that s
 Because a model is its weights, anyone who gets hold of the weights can run the model and change it, whether they got them through an open release or by theft. That's why so much of the discussion about AI security and openness comes down to who holds the weights.
 
 **What you'll be able to do:**
-- When asked, explain in two or three sentences how a machine learning system comes to do a task, using the **key terms**: what it's given, what gets adjusted, and toward what.
+- When asked, explain in two or three sentences how a machine learning system comes to do a task, using the **key terms** to say what the system is given, what gets adjusted, and what it's adjusted toward.
 - Given one of the **key terms**, or a sentence that uses one, say in a sentence what it means there.
-- Given a scenario in which a model's weights are released openly, stolen, copied or kept secret, say what whoever holds them can now do, and what they don't get from the weights alone.
+- Given a scenario in which a model's weights are released openly, stolen, copied or kept secret, say what the people who now hold the weights can do with them, and what the weights alone don't give them.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Key terms:**

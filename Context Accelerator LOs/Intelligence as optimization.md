@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand one influential way of thinking about intelligence, from Eliezer Yudkowsky and MIRI: intelligence as the ability to steer the world toward outcomes that would be very unlikely by chance, across many different domains, with limited resources. Know how it differs from other common definitions. Understand the implication its proponents draw: the whole span of human ability may be a small slice of what minds can do, so intuitions from comparing people may mislead us about AI.
+Understand one influential way of thinking about intelligence, from Eliezer Yudkowsky and the Machine Intelligence Research Institute: intelligence is the ability to steer the world toward outcomes that would be very unlikely by chance, across many different domains, using limited resources. Know how this differs from other common definitions. Understand what its proponents conclude from it: the whole span of human ability may be a small slice of what minds can do, so intuitions that come from comparing people may mislead us about AI.
 
-People often picture a smarter-than-human AI as a very gifted person. This framing helps you notice when an argument about AI rests on that picture, and when a disagreement about AI risk is partly a disagreement about what "intelligence" means.
+People often picture a smarter-than-human AI as a very gifted person. With the optimization framing in mind, you can notice when an argument about AI rests on that picture, and when a disagreement about AI risk is partly about what "intelligence" means.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what intelligence is on the optimization framing, covering each of the **parts of the framing**.
 - Given one of the **other definitions of intelligence**, say in a sentence what it emphasizes and how it differs from the optimization framing.
 - Given one of the **arguments about the human range**, or a remark that alludes to one, say in a sentence or two what it claims and what it would imply about AI if it were right.
-- Given a claim about advanced AI that reasons from differences between people, say what picture of intelligence it assumes and why, on the optimization framing, that picture may not carry over to AI.
+- Given a claim about advanced AI that reasons from differences between people, say what picture of intelligence the claim assumes, and why, on the optimization framing, that picture may not carry over to AI.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Parts of the framing:**
