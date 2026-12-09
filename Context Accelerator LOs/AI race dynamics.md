@@ -45,7 +45,7 @@ Much of AI strategy depends on whether a race is under way and how hard it is to
 
 **The wider pattern:**
 - multipolar traps, where competition among many actors produces outcomes none of them want ("Moloch")
-- selection pressure: competition favours the people, firms and AI systems that trade away safety or human control for advantage
+- selection pressure: the argument that competition favours the people, firms and AI systems that trade away safety or human control for advantage
 
 %% Not covered here: why companies and governments build AI at all ([[Why AI gets built]]); proposals to pause and the arguments over them ([[Pause debate]]); whether slowing down would hand the lead to China ([[China and slowing down]]). %%
 
@@ -137,10 +137,10 @@ shuffle:: true
 
 #### Question: Open
 id:: f162d007-b36f-4427-85a3-ea5a13b227ef
-content:: Anthropic describes its strategy as a "race to the top": it builds frontier AI itself rather than staying out of the race. What reasoning does it give for this, and what is the main criticism of the strategy? Answer in two or three sentences.
+content:: Anthropic calls its strategy a "race to the top": as a safety-focused company, it builds frontier AI itself rather than staying out of the race. What is the reasoning for this strategy, and what is one major criticism of it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The reasoning, any one of: a safety-focused developer at the frontier can set examples, such as safety practices and policies, that rivals come under pressure to match; it has more influence over norms, standards and regulation if it is a leading developer; it can do safety research on the most capable models; it can show that safety and commercial success go together. Doesn't count if it says only "to make money" or "to win".
-- 50: The criticism, any one of: by competing at the frontier it speeds up the race it says is dangerous (pushing rivals to move faster, drawing in investment, advancing capabilities); commercial and competitive pressure may wear down its own safety commitments; others can use the same reasoning to justify joining the race.
+- 50: A criticism, any one of: by competing at the frontier it speeds up the race it says is dangerous (pushing rivals to move faster, drawing in investment, advancing capabilities); commercial and competitive pressure may wear down its own safety commitments; others can use the same reasoning to justify joining the race.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "By being at the frontier, it hopes to set safety standards that rivals feel they must match and to have a say in regulation. Critics say that by competing it speeds up the very race it warns about."
