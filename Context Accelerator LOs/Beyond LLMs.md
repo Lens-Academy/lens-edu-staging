@@ -50,3 +50,22 @@ How well could you explain why some researchers expect future AI not to be built
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Most safety and governance work quietly assumes that the AI that matters will be built mainly from LLMs. Steven Byrnes, who works on the safety of brain-like AI, expects a different kind of AI instead, and he knows this is a minority view. In this trimmed version of his post, look for what he expects, how little compute he thinks it will need, and what that means for slowing AI down, regulating it and getting warning.
+
+- [[../Lenses/Foom and Doom 1 - Brain in a Box in a Basement|Foom & Doom 1: Brain in a box in a basement (Steven Byrnes)]]
+
+In the next lens, a dialogue, Byrnes explains why he expects such AI to be more dangerous than LLMs, not safer. Notice the contrast he draws between learning by imitating humans and learning by pursuing goals, and the either-or near the end.
+
+- [[../Lenses/byrnes-why-we-should-expect-ruthless-sociopath-asi|Why we should expect ruthless sociopath ASI (Steven Byrnes)]]
+
+Byrnes speaks for one side. Richard Sutton, a pioneer of reinforcement learning, also thinks LLMs are a dead end, for reasons of his own. In the next piece, Dwarkesh Patel sets out Sutton's case and then argues back; notice which of Sutton's points he grants. Read it if you haven't met the reply that imitating human text and learning from experience can work together.
+
+- Optional: [Some thoughts on the Sutton interview (Dwarkesh Patel)](https://www.dwarkesh.com/p/thoughts-on-sutton)
+
+The cards below each take one route-dependent risk argument, or one proposed alternative to LLMs, further.
+
+- Going further: [[../Lenses/byrnes-sympathy-for-both-sides-of-the-egregious-misalignment-debate|Sympathy for both sides of the egregious misalignment debate (Steven Byrnes)]]: a short post on why good alignment results on today's LLMs may say little about superintelligence, if superintelligence comes from a different kind of AI.
+- Going further: [[../Lenses/korbak-chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety|Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety]]: researchers from many labs on reading a model's written reasoning, and what could take that chance away. Read the abstract and "Chain of Thought Monitorability May be Fragile"; its last part, "Novel architectures", is about models that could reason without words.
+- Going further: ["The Era of Experience" has an unsolved technical alignment problem (LessWrong)](https://www.lesswrong.com/posts/TCGgiJAinGgcMEByt/the-era-of-experience-has-an-unsolved-technical-alignment): Byrnes on David Silver and Richard Sutton's proposal that future AI will learn mainly from its own experience, and why he thinks their plan for steering it would fail. Read the introduction, section 1 and section 2.2.
