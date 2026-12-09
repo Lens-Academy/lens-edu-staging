@@ -65,3 +65,119 @@ Neither core reading says much about governments, expected benefits or the ideol
 - Going further: [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace (Dario Amodei)]]: the benefits a lab leader expects from powerful AI, in health, the mind, poverty and peace. Read the opening, up to "Basic assumptions and framework", and skim "1. Biology and health".
 - Going further: [The Techno-Optimist Manifesto (Andreessen Horowitz)](https://a16z.com/the-techno-optimist-manifesto/): venture capitalist Marc Andreessen's statement that technological progress is good in itself, including the claim that "any deceleration of AI will cost lives". Read "Truth", "Technology" and "Intelligence".
 - Going further: [The Memetics of AI Successionism (LessWrong)](https://www.lesswrong.com/posts/XFDjzKXZqKdvZ2QKL/the-memetics-of-ai-successionism): Jan Kulveit on why ideas that justify building AI, including the view that AI could rightly replace humanity, spread among people close to AI development. Read up to "The Meme Pool", and into it for the ideas successionism draws on.
+
+## Tests
+#### Question: Open
+id:: 070f8d67-21ae-4a08-8b4e-3fc8cc163e02
+level:: basic
+content:: Many of the people building advanced AI say it could go catastrophically wrong. What keeps companies and governments building it?
+example-answer:: Companies want the profits AI products promise, have investors expecting returns on the huge sums spent on chips and data centers, and fear that a rival will get ahead if they hold back. Governments want AI for national security, military advantage and economic growth, and don't want rival countries to lead. Both are also drawn by the benefits they expect, such as cures and scientific progress, and some builders by a belief in progress, hopes for a very different future, or the curiosity and ambition of building it.
+assessment-instructions:: Target mental model: Advanced AI keeps being built because several different forces act at once, on different actors. Companies are driven mainly by expected revenue and profit, by investors' expectations and the money already committed to chips and data centers, and by competition with other companies and the fear of falling behind. Governments are driven mainly by national security and military advantage, and by economic growth and competitiveness against other countries. Both are also moved by expected benefits such as cures, scientific progress and abundance, and some builders by beliefs about progress and the future (for a few, including the view that AI could rightly succeed humanity) or by researchers' and founders' curiosity and ambition.
+
+#### Question: Open
+id:: 6e77fe60-d378-4714-ab88-518ac4baf1b3
+content:: Some heads of leading AI companies have put the chance that advanced AI goes catastrophically wrong at 10% or more, yet their companies keep building it. Apart from money, give one reason a leader could sincerely hold that view and still decide to build it. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Gives a reason that makes building consistent with believing the risk is real, any one of: others would build it anyway, so it is better that a more careful developer is at the frontier (to set norms, shape rules or make it safer); safety research needs the most capable models; it is better for a democracy, or their own country, to get there before an authoritarian state; slowing down has its own costs in lives and benefits lost; they think the risks can be handled as they arise, or that their own lab can make it safe; or a personal motive the leader judges worth the risk, such as a belief in progress, hopes for a radically better future, or the ambition to build it. Doesn't count if it says only that the leader doesn't believe their own warnings, or that the warnings are marketing.
+
+As of late 2026: Anthropic's Dario Amodei said in September 2025 there is "a 25% chance that things go really, really badly" (he has also given 10–25%); Elon Musk has repeatedly said 10–20%.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They may think someone less careful would build it anyway, so the world is safer if a lab that takes the risk seriously stays at the frontier."
+
+#### Question: Choice
+id:: 6679f99a-4c9a-450b-9630-eebac807dcfc
+content:: An AI company argues: "If we don't build advanced AI, someone less careful will." Which of these does the argument assume?
+options::
+- [x] Others would build it about as soon without this company
+- Today's safety techniques can make advanced AI safe
+- AI's benefits outweigh its risks overall
+- Critics have overstated the risks of advanced AI
+shuffle:: true
+
+#### Question: Open
+id:: 57a17e9f-5207-4724-8ced-ac138ec88783
+content:: Some argue that democracies must build advanced AI before authoritarian states do. What does this argument assume about (a) what authoritarian states would do if democracies held back, and (b) what the country that gets there first would be able to do with very powerful AI? Answer in two sentences.
+assessment-instructions:: Score out of 100.
+- 50: (a) Any one of: authoritarian states would push ahead anyway, and wouldn't agree to or keep mutual limits; or they would use a lead in AI against democracies or their own people (for military dominance, surveillance or repression).
+- 50: (b) Any one of: the leader could keep the AI under its control and use it as intended, so the main danger is who has it rather than losing control of it; or a lead would give a decisive, lasting advantage that the rival couldn't overturn.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It assumes authoritarian states would race ahead regardless and wouldn't accept limits, and that whoever gets there first could control the AI and use it to stay ahead."
+
+#### Question: Choice
+id:: d731f208-fbca-402c-8a25-4853e4b8f660
+content:: AI companies have spent, or committed to spend, enormous sums on AI chips and data centers. How does this affect the pressure on them to keep building more capable models?
+options::
+- [x] It adds pressure, since earning it back depends on better products
+- It adds little pressure, since money already spent is gone either way
+- It rules out slowing, since the companies would collapse without new models
+- It eases pressure, since the computing power they need is already in place
+shuffle:: true
+
+#### Question: Open
+id:: 5e3be65e-2310-4e1b-a692-635464ae0e57
+content:: Someone says that a deal among all the leading AI companies, in every country, to cap how capable their models become, checked by outside auditors, would ease the race between those companies but leave governments with their own reasons to push ahead. Name the motive the deal would ease, and one government motive it would leave in place. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The deal eases competition between companies: each company's fear that a rival will pull ahead if it holds back (accept also the "if we don't build it, someone less careful will" reason). Doesn't count if it says the deal would end all pressure to build advanced AI.
+- 50: Names a government motive that stays, any one of: national security or military advantage; economic growth or competitiveness against other countries. Accept answers that add how it would act, such as governments building AI themselves or pressing companies to break the cap.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's largely right: the deal removes each company's fear of being overtaken by its rivals, but governments would still want AI for military advantage over other countries and could build it themselves or push companies to."
+
+#### Question: Open
+id:: ed8a5ab3-32de-4b51-88a4-3991242da5c5
+content:: Some AI companies say they must build frontier models because safety research needs access to the most capable systems. What does this argument assume about the safety problems that matter most, and what cost does it accept in return? Answer in two sentences.
+assessment-instructions:: Score out of 100.
+- 50: Assumes some of the most important safety problems appear only in, or can only be studied on, the most capable models, so work on smaller or older models wouldn't find them or wouldn't carry over.
+- 50: The cost: building such models pushes the frontier forward, any one of: it adds to the race and the pressure on others to keep up; it speeds up the arrival of dangerous capabilities; it creates the risky systems the research is meant to make safe.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It assumes the key safety problems only show up in the most capable models, so you can't study them on weaker ones. The cost is that building those models advances the frontier and feeds the race."
+
+#### Question: Choice
+id:: 9448de89-a28f-45e0-b054-300508c64bed
+content:: Some people who work on or fund AI hold a view sometimes called successionism. What does it hold?
+options::
+- [x] AIs with value of their own could rightly replace humanity
+- Each generation of AI should be built mainly by the generation before it
+- Humans should merge with AI so that people are not left behind
+- AI should take over all paid work, freeing people from jobs
+shuffle:: true
+
+#### Question: Open
+id:: 0c205e30-08a8-419a-8182-b10b2ca75713
+content:: Some argue that slowing AI development costs lives, because AI-driven medicine and science would arrive later. Name two things this argument assumes: one about the benefits, and one about the risks that slowing down is meant to reduce. Answer in two sentences.
+assessment-instructions:: Score out of 100.
+- 50: About the benefits: they are large and would arrive meaningfully sooner if AI is developed faster, so time lost means lives lost (not that they would arrive just as surely a little later).
+- 50: About the risks: slowing down would not reduce the risk of catastrophe enough to outweigh the benefits delayed. Accept any one of: the risks are small; extra time wouldn't make AI much safer; a catastrophe isn't likely enough to put the larger, longer-term benefits at stake.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It assumes the benefits are big and come much sooner if we go fast. It also assumes slowing down wouldn't cut the risk of catastrophe by enough to be worth the delay."
+
+#### Question: Open
+id:: e5d6c82e-c667-433c-a3e3-a3153b41fb67
+content:: Some builders say AI's risks can be handled as they come up, the way aviation got safer by learning from crashes. What does this approach assume about how advanced AI would fail? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Assumes failures would show up early and be noticed, and be limited and recoverable, so there is time to learn and fix things before any failure is catastrophic or irreversible (there are warning shots; no single failure ends the chance to correct). Accept also that problems would be visible rather than hidden, for example by a system concealing them. Doesn't count if it says only that the approach assumes the risks are small, with nothing about being able to correct after a failure.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It assumes AI failures will come gradually and be small enough to notice and fix, so we get warnings before anything catastrophic or irreversible happens."
+
+#### Question: Open
+id:: 60f2c1b4-16a0-4981-af06-a2bb6e9154a3
+content:: An AI company's chief executive tells lawmakers that strict safety rules would let China win the AI race. Which motive for building advanced AI is this appealing to, and does that motive mainly drive companies, governments or both? Give one reason a company might appeal to it. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Names national security, military advantage or national power against rival states (accept economic competitiveness between countries), and says it mainly drives governments. Accept "both" only if the answer makes clear that this motive itself is mainly governments' and companies borrow it.
+- 50: A reason, any one of: it ties the company's commercial interests to the government's priorities, to win lighter regulation, subsidies, contracts or support; it turns the company's race with its rivals into a national cause; the executive may sincerely share the view.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It appeals to national security and competition with China, which mainly drives governments. A company might use it to win lighter regulation by tying its own interests to what the government already cares about."
+
+#### Question: Open
+id:: a4501d25-5de7-407e-a3ac-f5dc5b1fc083
+content:: Suppose a law made building more capable AI unprofitable for companies. Setting governments aside, name two motives that could still lead some researchers, founders or funders to build it. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Any two of: researchers' and founders' curiosity and ambition (the challenge, status, wanting to be the one who builds it); the belief that technological progress is good in itself; expected benefits such as cures, scientific progress and abundance (for example funded by philanthropists or nonprofits); hopes for a radically different future, including the view that AI could rightly succeed humanity; the belief that if they don't build it, someone less careful will, or that safety research needs it. Doesn't count: profit, investors' returns, or competition for market share, which the law removes.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Some researchers would keep going out of curiosity and the ambition to build it, and some funders because they believe it will bring cures and abundance."
