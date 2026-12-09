@@ -77,7 +77,7 @@ There is no icebreaker: the written start does that job. And it's not a debate: 
 | Discussion of the week's reading | One task per meeting, tied to the week's learning goal; each team takes its own case |
 | Groups fill in tables in breakout rooms | Teams investigate a case in breakout rooms, then present it to the group |
 | You host: Zoom, breakouts, timer | You host, visit the rooms, and lead the thinking |
-| {--{"author":"Lens EA's AI","timestamp":1796757260117}@@Follow--}{++{"author":"Lens EA's AI","timestamp":1796757260117}@@Facilitators followed++} the {--{"author":"Lens EA's AI","timestamp":1796757260117}@@run-sheet, don't replace it | Follow--}{++{"author":"Lens EA's AI","timestamp":1796757260117}@@run-sheet as written | You follow++} the meeting plan; if it doesn't work for your group, adapt it and tell the team afterwards |
+| Facilitators followed the run-sheet as written | Follow--}{++{"author":"Lens EA's AI","timestamp":1796757260117}@@run-sheet as written | You follow++} the meeting plan; if it doesn't work for your group, adapt it and tell the team afterwards |
 | Groups often aim to agree on one answer | The group aims to find where it disagrees and why (the crux); nobody has to agree |
 | Everyone has done the same reading | People arrive at different levels of the course; you aim at Level 1, the core (8.2) |
 | A quick "one thing I'm taking away" at the close | Personal goals at the start; a 15-minute reflection at the close, written first, then aloud; then 5 minutes for the feedback form |
