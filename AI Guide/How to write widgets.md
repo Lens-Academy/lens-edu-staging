@@ -148,7 +148,7 @@ Live example: `widgets/answers-reader-demo.html`, at the end of [[../Lenses/Resp
 - **One file, no build step.** Plain HTML, CSS and JavaScript. Libraries are fine when loaded from a CDN `<script src>`; there is no bundler and no npm.
 - **No Lens data, no cookies, no parent page.** The frame is sandboxed (`allow-scripts allow-popups allow-popups-to-escape-sandbox`, no same origin). The widget cannot read who the learner is, call the Lens API, or store anything the platform sees, except through the `window.Lens` calls above. Use `localStorage` inside the widget if it needs to remember something on that browser.
 - **Let the frame size itself.** In `auto` mode the platform forces `html, body { height: auto }` and hides overflow, then measures the content. Do not design around the viewport height (`100vh`, `height: 100%` layouts): the widget is a block in a reading column, as tall as its content. If the content changes (a panel opens), the frame follows.
-- **No assets from the content repo.** {--{"author":"James's AI","timestamp":1796839312406}@@Images in--}{++{"author":"James's AI","timestamp":1796839312406}@@A widget cannot load files from++} `widgets/` or `attachments/`{--{"author":"James's AI","timestamp":1796839312406}@@ are not served to learners.--}{++{"author":"James's AI","timestamp":1796839312406}@@ by path.++} Inline small data (SVG, data URIs) or link to an external URL you are allowed to use.
+- **No assets from the content repo.** A widget cannot load files from `widgets/` or `attachments/` by path. Inline small data (SVG, data URIs) or link to an external URL you are allowed to use.
 - **Size limit 400 KB** for the HTML body. Widgets are inlined into every module page that uses them.
 - **Links** open in a new tab (`target="_blank"`); the frame allows pop-ups so external references work.
 - **Width.** At desktop width the reading column gives a widget only about 640px. Lay it out for 640px and for 360px, not for the full screen.
@@ -198,7 +198,7 @@ button.is-active { border-color: var(--text); box-shadow: 0 0 0 1px var(--text);
 
 ## Writing one
 
-1. Decide what the learner does (click, drag, sort, adjust) and what they should notice. If nothing changes when they interact, it is a figure, not a widget: upload it with import_attachment (an .svg stays sharp and is sanitized on upload) and embed it as {--{"author":"James's AI","timestamp":1796839310248}@@`![alt](public_url)`--}{++{"author":"James's AI","timestamp":1796839310248}@@`![[attachments/<file>|alt text]]`++} in a `#### Text` segment instead.
+1. Decide what the learner does (click, drag, sort, adjust) and what they should notice. If nothing changes when they interact, it is a figure, not a widget: upload it with import_attachment (an .svg stays sharp and is sanitized on upload) and embed it as `![[attachments/<file>|alt text]]` in a `#### Text` segment instead.
 2. Put the data in the file as plain JavaScript objects; render with `document.createElement`, not string-built HTML, so quotes in the data cannot break the markup.
 3. Write `summary_for_tutor` last, from the finished widget.
 4. Run `validate_content`, then open the lens on staging and click through everything at desktop and phone width.

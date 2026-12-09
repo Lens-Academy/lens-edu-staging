@@ -88,7 +88,7 @@ M. C. Escher's [lithograph](https://en.wikipedia.org/wiki/Lithography "Lithograp
 ## External links ^external-links
 
 -   [An article about impossible triangle sculpture in Perth](https://im-possible.info/english/articles/real/real3.html)
--   [Escher for Real constructions](https://web.archive.org/web/20080120055138/http://www.cs.technion.ac.il/~gershon/EscherForReal/){++{"author":"James's AI","timestamp":1796841480618}@@
+-   [Escher for Real constructions](https://web.archive.org/web/20080120055138/http://www.cs.technion.ac.il/~gershon/EscherForReal/)
 
 ## zz James image test (scratch, removed after the test)
 
@@ -108,4 +108,4 @@ T4 unicode: ![[attachments/zz imgtest fig é (1).png|unicode]]
 
 T6 missing: ![[attachments/zz-imgtest-does-not-exist.png]]
 
-T7 bare: ![[projects-penrose-triangle-img1-9e5c46e3.png]]++}
+T7 bare: ![[projects-penrose-triangle-img1-9e5c46e3.png]]

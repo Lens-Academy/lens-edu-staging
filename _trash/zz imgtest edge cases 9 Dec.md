@@ -9,10 +9,10 @@ Scratch test by James (image format edge cases). Deleted after the test.
 | case | image |
 |---|---|
 | escaped bar | ![[attachments/zz imgtest renamed.png\|alt in table]] |
-| no alt | ![[attachments/zz imgtest renamed.png]] |{++{"author":"James's AI","timestamp":1796840373324}@@
+| no alt | ![[attachments/zz imgtest renamed.png]] |
 | old raw URL | ![old](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/zz-james-image-test-9-dec-3b349616.png) |
 
-4b old linked raw URL: [![old](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/zz-james-image-test-9-dec-3b349616.png)](https://example.com)++}
+4b old linked raw URL: [![old](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/zz-james-image-test-9-dec-3b349616.png)](https://example.com)
 
 4 link wrapping: [![[attachments/zz imgtest renamed.png|linked]]](https://example.com)
 
