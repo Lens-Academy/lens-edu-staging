@@ -156,12 +156,3 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It's the combination: billions of weights across many layers, tuned by training on huge amounts of text and code, add up to something far more capable than any single unit."
-
-#### Question: Open
-id:: 39741438-212f-4317-a936-82a1f1f1fef6
-content:: Through the 1990s and 2000s, many machine learning researchers preferred other methods to neural networks, because in head-to-head tests neural networks did no better. Looking back, why were those tests a poor guide to what neural networks could do? Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: Says the tests were run at a small scale (small networks, small datasets, limited computing power), and that neural networks keep improving as they are made larger and trained on more data, so their advantage only showed once compute and data grew. Accept, without requiring it, that the other methods gained less from extra scale. Doesn't count if the only reason given is that a new algorithm or insight was discovered later.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They were tested small, with little data and computing power; neural networks keep getting better as they grow and get more data, so their lead only appeared at scale."
