@@ -119,10 +119,10 @@ id:: 5e3be65e-2310-4e1b-a692-635464ae0e57
 content:: Someone says that a deal among all the leading AI companies, in every country, to cap how capable their models become, checked by outside auditors, would remove some of the pressure to build ever more capable AI, but not all of it. Name the motive the deal would most directly ease, and one motive it would leave in place, saying whose motive that is. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The deal eases competition between companies: each company's fear that a rival will pull ahead if it holds back (accept also the "if we don't build it, someone less careful will" reason). Doesn't count if it says the deal would end all pressure to build advanced AI.
-- 50: Names a government motive that stays, any one of: national security or military advantage; economic growth or competitiveness against other countries. Accept answers that add how it would act, such as governments building AI themselves or pressing companies to break the cap.
+- 50: Names a motive that stays and says it is governments', any one of: national security or military advantage; economic growth or competitiveness against other countries. Accept answers that add how it would act, such as governments building AI themselves or pressing companies to break the cap.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It's largely right: the deal removes each company's fear of being overtaken by its rivals, but governments would still want AI for military advantage over other countries and could build it themselves or push companies to."
+A passing answer could be: "The deal removes each company's fear of being overtaken by its rivals. But governments would still want AI for military advantage over other countries, and could build it themselves or push companies to."
 
 #### Question: Open
 id:: ed8a5ab3-32de-4b51-88a4-3991242da5c5
