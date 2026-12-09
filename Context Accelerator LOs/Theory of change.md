@@ -62,12 +62,12 @@ The next lens, from Charity Entrepreneurship, is about building a chain and chec
 
 Working backward needs a clear goal, and the goal for AI is distant and unclear. In this short post, Davis Kingsley uses chess to argue for a different approach. Look for when he thinks backchaining stops working, and what he suggests doing first.
 
-- [Backchaining in Strategy (LessWrong)](https://www.lesswrong.com/posts/DwoPGM8ytBCXrZpM7/backchaining-in-strategy)
+- [[../Lenses/kingsley-backchaining-in-strategy|Backchaining in Strategy (LessWrong)]]
 
 Those give you the two ways of building a chain and the usual places it breaks. The cards below apply them to AI safety work.
 
 - Going further: [[../Lenses/Theories of Change Need a Theory of Victory|Theories of Change Need a Theory of Victory]]: Jason Hausenloy argues that a chain ending in a "generically good" outcome isn't enough, and shows how to extend it to a win condition and stress-test it. Includes two writing exercises.
-- Going further: [Have an Unreasonably Specific Story About The Future (LessWrong)](https://www.lesswrong.com/posts/8t8jdTyq6X2B7D8St/have-an-unreasonably-specific-story-about-the-future): Jay Bailey works backward from avoiding unsafe superintelligence to two critical paths, then writes step-by-step stories for work in AI control, biorisk evaluations and advocacy.
+- Going further: [[../Lenses/bailey-have-an-unreasonably-specific-story-about-the-future|Have an Unreasonably Specific Story About The Future (LessWrong)]]: Jay Bailey works backward from avoiding unsafe superintelligence to two critical paths, then writes step-by-step stories for work in AI control, biorisk evaluations and advocacy.
 - Going further: [[../Lenses/nanda-a-longlist-of-theories-of-impact-for-interpretability|A Longlist of Theories of Impact for Interpretability]]: Neel Nanda lists twenty ways that interpretability research might reduce risk, one line each, from auditing models to enabling regulation. Pick two and write out the steps each one skips. Some items assume technical background.
 
 ## Tests

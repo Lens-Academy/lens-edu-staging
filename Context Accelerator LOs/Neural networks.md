@@ -60,7 +60,7 @@ Nearly every frontier AI system is a neural network, but the name can mislead. S
 
 The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people, each named in a section heading, came together in AlexNet's result. Look for what each one supplied, and why it had been missing before.
 
-- [Why the deep learning boom caught almost everyone by surprise (Understanding AI)](https://www.understandingai.org/p/why-the-deep-learning-boom-caught)
+- [[../Lenses/lee-why-the-deep-learning-boom-caught-almost-everyone-by-surprise|Why the deep learning boom caught almost everyone by surprise (Understanding AI)]]
 
 The language models behind today's chatbots are neural networks too. If you're unsure how they relate to the digit network, watch the opening of this video on the transformer, the architecture that language models use. Stop at 12:27 ("With all of that as foundation"). Notice what stays the same as in the first lens.
 
@@ -69,7 +69,7 @@ The language models behind today's chatbots are neural networks too. If you're u
 The cards below go further into how the weights get their values, and into the longer history of the idea.
 
 - Going further: [[../Lenses/3blue1brown-gradient-descent-how-neural-networks-learn-deep-learning-chapter-2|Gradient descent, how neural networks learn (3Blue1Brown)]]: the sequel to the first lens, on how training sets the digit network's 13,000 weights and biases, and on the finding that its hidden layers don't pick out the edges and loops that the first lesson hoped for.
-- Going further: [Explained: Neural networks (MIT News)](https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414): a short account of neural networks going in and out of fashion for more than 70 years, from their first proposal in 1944 and the first trainable network in 1957 to the revival driven by GPUs, and what the "deep" in deep learning refers to.
+- Going further: [[../Lenses/larry-hardesty-mit-news-office-explained-neural-networks|Explained: Neural networks (MIT News)]]: a short account of neural networks going in and out of fashion for more than 70 years, from their first proposal in 1944 and the first trainable network in 1957 to the revival driven by GPUs, and what the "deep" in deep learning refers to.
 
 ## Tests
 #### Question: Open
