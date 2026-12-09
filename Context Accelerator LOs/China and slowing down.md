@@ -127,7 +127,7 @@ A passing answer could be: "The US is at the frontier, where the dangerous syste
 
 #### Question: Choice
 id:: a873454c-0af4-4bd0-8a2d-5591fec3fd0c
-content:: One argument for racing is that China can't be trusted to keep an agreement to slow down AI development. Which of these questions does that argument turn on most?
+content:: One argument for racing is the claim that China can't be trusted to keep an agreement to slow down AI development. Which of these questions does that argument turn on most?
 options::
 - [x] Whether either side could check that the other is complying
 - How far ahead the US is, and how long that lead would last
