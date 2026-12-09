@@ -149,7 +149,7 @@ A passing answer could be: "Some problems only appear in the most capable system
 id:: 9ee1732d-1ce7-4506-ae48-7a1636a12a74
 content:: A frontier AI company commits that if testing shows one of its models can give serious help to someone building a biological weapon, it will stop training more capable models until it has safeguards that meet an agreed standard. Its tests so far show no model with that capability. What pause, if any, does the commitment require of the company now?
 options::
-- [x] No pause yet, on either training or release
+- [x] None for now, on either training or release
 - A pause on training until the safeguards are ready
 - A pause on training until it shows no model would have it
 - A pause on releasing models, but not on training them

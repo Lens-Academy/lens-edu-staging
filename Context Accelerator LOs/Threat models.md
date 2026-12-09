@@ -121,7 +121,7 @@ A passing answer could be: "Poorly: it jumps from deception in tests to extincti
 id:: 3e9c39b9-339e-46e9-ab5d-b3af8d345251
 content:: A research team publishes the threat model they agree is the most likely route to an existential catastrophe from misaligned AI, if such a catastrophe occurs. What does publishing it tell you about how likely the team thinks such a catastrophe is?
 options::
-- [x] Nothing by itself, since the ranking assumes such a catastrophe happens
+- [x] Nothing by itself: the ranking only applies if such a catastrophe happens
 - That it is more likely than not, since this is the route they think most likely
 - That it is likely unless this route is blocked, since it is the main route there
 - That it is likelier than catastrophe from misuse, since they chose misalignment

@@ -114,7 +114,7 @@ options::
 - [x] Accuracy drops when familiar problems get trivial changes, like new numbers
 - Models score below most adults on standard tests of logical reasoning
 - Models solve only problems that appear word for word in their training data
-- Models produce their reasoning one token at a time, like all their text
+- Models produce their reasoning one token at a time, like the rest of their text
 shuffle:: true
 
 #### Question: Choice
