@@ -155,7 +155,7 @@ A passing answer could be: "The people in power might decide not to: they might 
 
 #### Question: Choice
 id:: 6c506092-6df0-4e27-9a50-974167cfd8c1
-content:: Arguments that advanced AI could make a set of values effectively permanent accept that some limits remain. For example, the usable energy in the reachable universe will eventually run out, so no arrangement could last literally forever. How much does this limit weaken the case that lock-in could be an existential catastrophe?
+content:: Even with advanced AI, some limits on lock-in would remain. For example, the usable energy in the reachable universe will eventually run out, so no arrangement could last forever. How much does this limit weaken the case that lock-in could be an existential catastrophe?
 options::
 - [x] Hardly at all: lasting until then would mean governing all the future there is
 - A great deal: the future could be corrected once the arrangement came to an end
