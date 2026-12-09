@@ -48,6 +48,7 @@ How well could you explain the idea of intelligence as optimization, and why its
 ## Requires
 
 ## Helpful first
+- [[AGI and superintelligence]]
 
 ## Lenses
 Many arguments about AI risk rest on a particular picture of intelligence: not skill at tests, but a power to steer the world. Start with this short excerpt in which Eliezer Yudkowsky describes an optimization process. Notice in what sense the car is "improbable".
