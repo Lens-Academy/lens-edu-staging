@@ -43,7 +43,7 @@ How well could you explain how a machine learning system learns, and what a mode
 ## Helpful first
 
 ## Lenses
-Nobody writes down the rules a chatbot follows. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. Notice what the model is given, which numbers change, and what they are changed toward.
+Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. Notice what the model is given, which numbers change, and what they are changed toward.
 
 - [Large Language Models explained briefly (3Blue1Brown)](https://www.youtube.com/watch?v=LPZh9BOjkQs)
 
@@ -51,7 +51,7 @@ Machine learning took over from an older approach in which researchers wrote the
 
 - Optional: [A short introduction to machine learning (Alignment Forum)](https://www.alignmentforum.org/posts/qE73pqxAZmeACsAdF/a-short-introduction-to-machine-learning)
 
-What does someone get when a company releases a model's weights? If you're unsure, read the first two sections of this article on OpenAI's open-weight models, up to "Open or no, GPT-OSS turns up the heat". Notice what it says the release leaves out.
+What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". Notice what it says the release leaves out.
 
 - Optional: [OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)](https://spectrum.ieee.org/open-ai-models)
 

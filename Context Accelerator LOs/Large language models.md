@@ -64,7 +64,7 @@ If the two phases of training are new to you, this shorter video by the same aut
 
 - Optional: [Large Language Models explained briefly (3Blue1Brown)](https://www.youtube.com/watch?v=LPZh9BOjkQs)
 
-Why did this approach become the main route to general AI? The next lens describes the shift from one system per task to one model adapted to many. Look for which bottleneck learning from unlabelled text removed, and what few-shot learning lets a prompt alone do. The Level 1 reading on scaling laws covers the predictable gains from scale.
+Why did this approach become the main route by which companies are pursuing general AI? The next lens describes the shift from one system per task to one model adapted to many. Look for which bottleneck learning from unlabelled text removed, and what few-shot learning lets a prompt alone do. The Level 1 reading on scaling laws covers the predictable gains from scale.
 
 - [[../Lenses/AI Safety Atlas - Capabilities - Foundation Models|Foundation Models (AI Safety Atlas)]]
 
@@ -176,7 +176,7 @@ A passing answer could be: "The transformer (2017) gave the architecture LLMs ar
 
 #### Question: Choice
 id:: 9d67f1bc-c37e-489f-ad5d-4db9579706d2
-content:: When ChatGPT launched in November 2022, what was mainly new about it compared with the GPT-3 models available since 2020?
+content:: When ChatGPT launched in November 2022, what was mainly new about it compared with the original GPT-3 of 2020?
 options::
 - [x] A model trained further to follow instructions and converse, offered free as a chat app
 - A model trained on roughly a hundred times more text than GPT-3 had seen
