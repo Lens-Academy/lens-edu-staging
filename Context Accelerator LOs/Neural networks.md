@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a non-technical picture of what a neural network is: many simple units arranged in layers, each passing numbers to the next through connections whose strengths training sets. The design is loosely inspired by the brain, but it isn't a copy of one. Know that "deep learning" means using networks with many layers, and why this decades-old idea only took over AI once there was enough compute and data to train large networks.
+Have a non-technical picture of what a neural network is: many simple units arranged in layers, each passing numbers to the next through connections whose strengths are set by training. The design is loosely inspired by the brain, but it isn't a copy of one. Know that "deep learning" means using networks with many layers. And know why neural networks, a decades-old idea, only took over AI once there was enough compute and data to train large ones.
 
-Nearly every frontier AI system today, including the language models that most AI risk worries center on, is a large neural network. A rough picture of what that means lets you follow technical talk about AI, and later topics on how models are trained and studied, without leaning on the misleading image of an artificial brain.
+Nearly every frontier AI system today is a large neural network, including the language models that most worries about AI risk center on. With a rough picture of what that means, you can follow technical talk about AI, and later topics on how AI models are trained and studied, without leaning on the misleading image of an artificial brain.
 
 **What you'll be able to do:**
 - When asked, say in two or three plain sentences what a neural network is, using the **key terms**.
