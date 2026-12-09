@@ -75,7 +75,7 @@ The cards below add the proponents' version of the chimpanzee argument, and a re
 #### Question: Open
 id:: 43ebd5f3-7f28-49a3-9ec7-f62fd57ca92b
 level:: basic
-content:: What is intelligence on the optimization framing (from Eliezer Yudkowsky and MIRI)? Explain each part of the definition.
+content:: What is intelligence on the optimization framing (from Eliezer Yudkowsky and the Machine Intelligence Research Institute)? Explain each part of the definition.
 example-answer:: On this framing, intelligence is the ability to steer the world toward outcomes that would be very unlikely to happen by chance: to hit narrow targets. A system is more intelligent the more different domains it can do this in, rather than just one, and the less time, resources and information it needs to do it.
 assessment-instructions:: Target mental model: On the optimization framing, intelligence is the ability to steer the world toward outcomes that would be very unlikely by chance (hitting narrow targets). The ability is general: it works across many different domains, not just one. And it is efficient: it is judged relative to the time, resources and information used, so reaching the same outcomes with less shows more intelligence.
 
@@ -120,7 +120,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 0add0cfb-c410-4fa3-b05b-7375e1de4b74
-content:: Headlines sometimes say a future AI might have "an IQ of 1,000". What does an IQ score express?
+content:: Headlines sometimes say a future AI might have "an IQ of 1,000". What does an IQ (intelligence quotient) score express?
 options::
 - [x] Where a person's results fall among other people's
 - How fast a person's brain processes information
