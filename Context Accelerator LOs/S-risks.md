@@ -1,6 +1,6 @@
 ---
 id: cd118368-5e05-4abe-8d61-ff6d43a0cbc0
-priority: medium
+priority: low
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -55,11 +55,14 @@ How well could you explain what s-risks are and why some people make reducing th
 - It's new to me. → learn
 
 ## Requires
+- [[Existential risk]]
 
 ## Helpful first
+- [[Longtermism]]
+- [[AI moral status]]
 
 ## Lenses
-Extinction isn't the only outcome of AI that people fear. Some people aim first at avoiding futures with suffering on a vast scale. Start with this short profile from 80,000 Hours, which defines s-risks, sorts them into three types and names the groups that focus on them. Look for what would have to happen for each type, and for the reasons the profile gives for and against thinking s-risks are likely.
+Extinction isn't the only outcome of AI that people fear. Some people aim first at avoiding futures with suffering on a vast scale. Start with this short profile from 80,000 Hours, which defines s-risks, sorts them into three types and names the groups that focus on them. Look for what would have to happen for each type, and the reasons it gives for and against thinking s-risks are likely.
 
 - [S-risks (80,000 Hours)](https://80000hours.org/problem-profiles/s-risks/)
 
@@ -71,7 +74,7 @@ If you're unsure whether caring about s-risks requires a suffering-focused ethic
 
 - Optional: [S-Risks: Fates Worse Than Extinction (Rational Animations)](https://www.youtube.com/watch?v=fqnJcZiDMDo)
 
-People who agree that AI is dangerous can still differ on whether to work first on extinction or on s-risks. The cards below go deeper into how AI could lead to an s-risk, and into the ethical case for prioritizing s-risks.
+People who agree AI is dangerous can still differ on whether to work first on extinction or on s-risks. The cards below go deeper into how AI could lead to s-risks and into the ethical case.
 
 - Going further: [Beginner's guide to reducing s-risks (Center on Long-Term Risk)](https://longtermrisk.org/beginners-guide-to-reducing-s-risks/): Anthony DiGiovanni's longer overview from the group that focuses most on s-risks from AI. Read "2.2. Premise 2: Focus on preventing intense suffering" for the ethical case, including moral uncertainty, and "3. Classes of s-risks and their potential causes" for the routes, including conflict between AIs and alignment near misses.
 - Going further: [Astronomical suffering from slightly misaligned artificial intelligence (Brian Tomasik)](https://reducing-suffering.org/near-miss/): why an AI whose values are almost right could cause more suffering than one with unrelated goals, with toy examples of a flipped sign and misconfigured minds. Read from the "Summary" to the end of "Examples of near misses".

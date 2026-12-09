@@ -40,7 +40,7 @@ Many plans for AI treat making alignment work as the hard part, and assume the t
 
 ## Self-check
 When someone says AI should be aligned "with human values", how well could you lay out the different things they might mean?
-- Easily: I could set out the main options and proposals, and argue for which ones a given lab's plan should aim at. → mastered
+- Easily: I could set out the main options and proposals, and argue which of them a given lab's plan should aim for. → mastered
 - I know it's an open question and could name some options, but not the research proposals. → check
 - I've noticed the question, but haven't thought much about the possible answers. → prime
 - It hasn't occurred to me to ask. → learn
@@ -62,11 +62,11 @@ Read the next one if you haven't seen a lab take its AI's principles from the pu
 
 - Optional: [Collective Constitutional AI: Aligning a Language Model with Public Input (Anthropic)](https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input)
 
-To try these two questions on a real plan, read "A brief summary of the new constitution". Ask which principals it names, and notice where it ranks human oversight against good values.
+To try this node's two questions on a real plan, read "A brief summary of the new constitution". Ask which principals it names, and notice where it ranks human oversight against good values.
 
 - Optional: [[../Lenses/anthropic-claudes-new-constitution|Claude's new constitution (Anthropic)]]
 
-The cards below take positions: one argues for corrigibility as an AI's only goal, one maps the question onto many AIs and many people, and one argues it can wait.
+The cards below take positions: one argues for corrigibility as an AI's only goal, one asks how the question changes when many AIs serve many people, and one argues the question can wait.
 
 - Going further: [Max Harms on why teaching AI right from wrong could get everyone killed (80,000 Hours)](https://80000hours.org/podcast/episodes/max-harms-miri-superintelligence-corrigibility/): a MIRI researcher argues for making corrigibility an AI's only goal, and says why he still thinks it dangerous. Listen to "Max's best hope: corrigibility as stepping stone to alignment" and "Corrigibility is both uniquely valuable, and practical, to train" (1:27:53–1:45:06), and "Corrigibility is also terribly risky due to misuse risk" (1:51:38–1:58:57).
 - Going further: [[../Lenses/AI Safety Atlas - Strategies - Appendix Long-term Questions|Appendix: Long-term questions (AI Safety Atlas)]]: alternatives to CEV that aggregate or blend today's values instead of extrapolating them, and what changes when one or many AIs serve one or many people. Read "Alignment to what?" and "Alignment to whom?".

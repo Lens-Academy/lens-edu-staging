@@ -1,6 +1,6 @@
 ---
 id: 77b20cd7-b7dd-4d7f-b986-43862a04eff7
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -53,8 +53,12 @@ When an AI aces something hard but fumbles something that looks easy, how well c
 - I haven't really thought about it. → learn
 
 ## Requires
+- [[Current AI capabilities]]
 
 ## Helpful first
+- [[Large language models]]
+- [[Training data]]
+- [[AI time horizons]]
 
 ## Lenses
 The same AI system can solve olympiad maths and then fumble something a child could do. This node asks why, and what a single success or failure tells you. Start with this talk by Helen Toner, and read its sections "What is 'jaggedness'?" and "Why might AI keep being jagged?". Look for why some tasks give a clear training signal and others don't, and what else she thinks separates the strong areas from the weak ones.
