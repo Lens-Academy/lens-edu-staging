@@ -61,7 +61,7 @@ In the next post, Yudkowsky turns this idea into a definition of intelligence. L
 
 The Level 1 reading on what we mean by intelligence set this definition beside others, such as Legg and Hutter's and Chollet's. Proponents of the optimization framing draw a conclusion about the human range: on the scale of possible minds, the village idiot and Einstein sit close together. In the next post, Scott Alexander lays out this argument, then weighs it against how chess programs actually improved. Notice what each of his theories would imply for how quickly AI moves through the human range.
 
-- [Where The Falling Einstein Meets The Rising Mouse (Slate Star Codex)](https://slatestarcodex.com/2017/08/02/where-the-falling-einstein-meets-the-rising-mouse/)
+- [[../Lenses/alexander-where-the-falling-einstein-meets-the-rising-mouse|Where The Falling Einstein Meets The Rising Mouse (Slate Star Codex)]]
 
 If "intelligence" still suggests book smarts to you, read this short answer on what Yudkowsky and Nate Soares mean by the word.
 
