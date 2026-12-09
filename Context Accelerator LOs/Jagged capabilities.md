@@ -70,7 +70,7 @@ Some failures come from what a model is given to work with rather than from how 
 
 - Optional: [Seeing Through the Eyes of the Algorithm (LessWrong)](https://www.lesswrong.com/posts/onDd6mJyadDzM9CZC/seeing-through-the-eyes-of-the-algorithm)
 
-The cards below take up explanations these readings only touch on: evolution and Moravec's paradox, errors piling up over long tasks, and learning on the job. The last gives a different account of hallucinations.
+The cards below take up explanations these readings only touch on: evolution and Moravec's paradox, and errors piling up over long tasks. The last gives a different account of hallucinations.
 
 - Going further: [Moravec's Paradox (Ege Erdil, Epoch AI)](https://epoch.ai/gradient-updates/moravec-s-paradox): why skills that are old in evolutionary terms, like perception and movement, may be the hardest to automate, and which jobs this picture predicts will be automated first. The middle sections, on the brain's compute, are more technical; read the introduction and "Which tasks will be automated next according to this picture?".
 - Going further: [Is there a half-life for the success rates of AI agents? (Toby Ord)](https://www.tobyord.com/writing/half-life): if an agent has the same small chance of failing at every step, its chance of finishing falls off exponentially as tasks get longer. Read the opening summary, and the update at the end, which reports evidence that this simple model doesn't fully hold.
