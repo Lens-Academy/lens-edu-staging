@@ -68,3 +68,111 @@ The cards below go further on how large the benefits could be, how long people a
 - Going further: [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace (Dario Amodei)]]: Anthropic's CEO on how large the upside could be, including his guess that AI could compress 50–100 years of progress in biology and medicine into 5–10 years. Read the opening, up to "Basic assumptions and framework", and the part of "1. Biology and health" from "To summarize the above" to the end of that section.
 - Going further: [Optimal Timing for Superintelligence (Nick Bostrom)](https://nickbostrom.com/optimal.pdf): the 2026 working paper that Carlsmith summarises. It models the best time to build superintelligence from the standpoint of people alive today, argues that even a high risk can be worth taking, and favours moving quickly, then pausing briefly before full deployment. Read the introduction and "Conclusions"; the rest is technical.
 - Going further: [Keep the Future Human, chapter 9 (Anthony Aguirre)](https://keepthefuturehuman.ai/essay/docs/chapter-9): the Future of Life Institute's case that controllable "tool AI" could bring almost all the benefits people want from AI without building general AI, at the real cost of getting some of them later. Read the section "Tool AI can yield (almost) everything humanity wants, without AGI".
+
+## Tests
+#### Question: Open
+id:: c0c836e2-89ff-4a76-b59a-449abff3bcfc
+level:: basic
+content:: What is the basic tradeoff in deciding how fast to develop advanced AI, and what kinds of question does disagreement about it turn on?
+example-answer:: Going faster could bring AI's benefits, such as new medicines, sooner, so delay has a real cost in lives; going slower could leave more time to make AI safe and lower the chance of a catastrophe. People who disagree are partly disagreeing about facts, such as how likely a catastrophe is and how much going slower would reduce it, and partly about values, such as how much future generations count compared with people alive now.
+assessment-instructions:: Target mental model: Developing advanced AI faster could bring its benefits, such as medical advances, sooner, so delay has real costs, including lives; developing it more slowly could leave more time to make it safe and lower the chance of a catastrophe. Disagreement about which is better turns partly on questions of fact, such as how likely a catastrophe is, how much going slower would reduce that risk, and how large and how soon the benefits would be. It also turns on questions of value, such as how much weight future generations get compared with people alive now, or how much risk it's acceptable to impose on others.
+
+#### Question: Open
+id:: 9a406df2-a420-410e-8bc2-8b6bf32bc9af
+content:: Someone says: "Even a very high chance that advanced AI causes a catastrophe wouldn't, by itself, show that we should wait longer before building it." Suppose that safe advanced AI, once built, would greatly reduce deaths from disease and other dangers. Explain why this claim can be right, and say what else the case for waiting depends on. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says that waiting has its own ongoing cost, any one of: people keep dying of disease or ageing during the wait; other catastrophes, such as pandemics or nuclear war, can happen during the wait; the benefits arrive later.
+- 50: Says the case for waiting depends on how much the wait would lower the risk of catastrophe (how quickly safety improves), compared with that cost, so a high risk that waiting won't lower gives no reason to wait. Any equivalent counts, such as "what matters is how fast the risk falls, not how high it starts".
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Waiting isn't free: people keep dying of disease, and other disasters can happen, while we wait. So what matters is whether waiting lowers the risk by enough to outweigh those costs; if the risk stays high however long we wait, waiting only adds the costs."
+
+#### Question: Choice
+id:: 846ef3d6-c72d-4c09-a39e-e593584148aa
+content:: The "astronomical waste" argument starts from the enormous value lost for every year that humanity's settlement of space is delayed. For someone who gives equal weight to all future generations, what does it conclude should come first?
+options::
+- [x] Lowering the risk of existential catastrophe, even at the cost of long delays
+- Speeding up technological progress, since each year of delay wastes so much
+- Speeding up progress and lowering risk equally, since both add to the same total
+- Neither, since numbers this large can't guide practical decisions
+shuffle:: true
+
+#### Question: Open
+id:: ac868d18-fd51-4e71-9881-1efc29acebdc
+content:: Suppose that developing advanced AI 10 years later would delay the medical advances it could bring by 10 years, while developing it now carries some chance of an existential catastrophe (one that permanently ends humanity's long-term future). Some argue these two losses differ in kind, not just in size. What is the difference? And name a group of people for whom the loss from the delay is permanent too. Answer in two sentences.
+assessment-instructions:: Score out of 100.
+- 60: The delay is temporary: the benefits can still come later. An existential catastrophe can't be undone, and loses everything that would have come after it, including all future generations.
+- 40: Names people who die during the delay of something the earlier advances would have prevented, such as people who are sick or old now. Any equivalent counts.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The delay only postpones the benefits, which can still come later, whereas an existential catastrophe can't be undone and loses the whole future. But for people who die during those 10 years of diseases the advances would have cured, the loss is permanent."
+
+#### Question: Choice
+id:: 8adfd89f-e415-4746-b143-51b008546cc4
+content:: Suppose safe advanced AI would greatly extend healthy lifespans. One person judges how fast to develop it only by the interests of people alive today; another also gives weight to future generations. Compared with the second, which way does the first person's standpoint usually push?
+options::
+- [x] Towards developing it sooner, even at a higher risk of catastrophe
+- Towards developing it later, since a catastrophe would kill people alive today
+- Neither way, since a catastrophe would harm both groups' interests alike
+- Towards not developing it, since its benefits would mostly reach future generations
+shuffle:: true
+
+#### Question: Open
+id:: 0e60d2d8-5816-4749-a896-398a721acf82
+content:: Two policy analysts agree on all the factual estimates: building advanced AI within five years would carry about a 10% chance of human extinction, waiting 20 years would bring that down to about 2%, and safe advanced AI would end most deaths from disease, which kill tens of millions of people each year. One wants to build it now; the other wants to wait. What are they most likely disagreeing about, and is that mainly a question of fact or of values? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 70: Names a question of value, any one of: how much weight to give people alive now (many of whom would die during the 20-year wait) compared with future generations (who would be lost to extinction); how much risk of extinction it's acceptable to take, or to impose on others; how much less to count lives further in the future (discounting).
+- 30: Says it is mainly a question of values. Doesn't count if the answer says they must disagree about the facts after all.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Probably how much to weigh people alive now, many of whom would die during the 20-year wait, against future generations, who would be lost if humanity went extinct; that's a question of values, not fact."
+
+#### Question: Choice
+id:: d5bee3ca-a183-4a84-a879-60b426baa715
+content:: The "tool AI" case holds that controllable AI systems built for particular purposes could bring most of the benefits people want from AI, without building general AI that matches or beats humans across the board. What cost of this route do its supporters accept?
+options::
+- [x] Some benefits would arrive later than general AI would bring them
+- Most of AI's medical and scientific benefits would be given up
+- The risk of catastrophe would be higher than with careful general AI
+- None, since tool AI could do whatever general AI could do
+shuffle:: true
+
+#### Question: Open
+id:: 386e6720-8dfe-49c1-bf85-cc22ef73cb64
+content:: An AI company's chief executive argues that building advanced AI is justified because its expected benefits to humanity outweigh its expected harms. Suppose the estimates behind this are correct. What objection could someone still raise about who bears the risks, and is that objection mainly about facts or values? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 70: An objection about who bears the risks, any one of: the risk of catastrophe falls on everyone, including people who haven't agreed to it or had any say, and on future generations; the benefits, or the choice to take the risk, may go to some people while the risk falls on all; imposing a risk on people without their consent can be wrong even when the expected benefits are larger.
+- 30: Says the objection is mainly about values.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Everyone on Earth would bear the risk of a catastrophe, though almost none of them agreed to it, while much of the gain may go to the company and its customers; whether that's acceptable is a question of values."
+
+#### Question: Open
+id:: c261cdb3-f18f-4a48-ab27-9f45d9374db1
+content:: A campaigner says: "AI's risks clearly outweigh its benefits, so we should stop building advanced AI." Name one factual assumption and one assumption about values that this conclusion relies on. Answer in two sentences.
+assessment-instructions:: Score out of 100.
+- 50: A factual assumption, any one of: a catastrophe is fairly likely; stopping or slowing would substantially lower that risk; the benefits are not so large or urgent, or could largely come later or from narrower, safer systems; a catastrophe would be permanent rather than recoverable; other dangers wouldn't grow much during the stop.
+- 50: An assumption about values, any one of: future generations count heavily, so a permanent catastrophe outweighs the lives lost while waiting; it's wrong to impose a risk of catastrophe on people who haven't agreed to it; the lives of people who would die waiting for AI's benefits count for less than the risk avoided (any statement of how lives now are weighed against the risk).
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It assumes that stopping would really lower a fairly high risk of catastrophe. And it assumes that avoiding a permanent catastrophe matters more than the lives faster AI medicine might have saved, for instance because future generations count."
+
+#### Question: Open
+id:: 6397143c-0764-4e3c-87f4-dc77bbccfb0c
+content:: AI companies are trying to build ever more general and capable systems, not only tools for particular tasks. Name one benefit that greater generality could bring and narrow tools could not, and one way it adds risk. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: A benefit, any one of: one system can work across many fields, so progress spreads to all of them at once; it could automate research or most kinds of work, including AI research itself; it could take on open-ended problems or new tasks nobody built a tool for; it can combine skills from different fields.
+- 50: A risk, any one of: a general system can pursue goals across many domains, including gaining resources or resisting control, which makes losing control of it possible; it's harder to test and predict because it can do so many things; it can be misused for many kinds of harm, such as weapons or cyberattacks; it can have abilities nobody intended.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A general system could speed up research in every field at once, not just the one a tool was built for. But a system that can act in any domain could also pursue unwanted goals anywhere, which makes losing control of it possible."
+
+#### Question: Open
+id:: 94188c40-2640-4b3c-b88f-4f6a77ea57b1
+content:: Two researchers both think an AI catastrophe is fairly likely, and both give great weight to future generations. They disagree about a 10-year halt on building AI more capable than today's. The one against the halt says: "We'd just end up in the same place ten years later." Which question is their disagreement most likely about, and is it mainly one of fact or of values? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 70: How much the halt would lower the risk. Any one of: whether safety or alignment research would make enough progress during the 10 years (for instance, because researchers may need more capable systems to study); whether the risk would come back once building resumed; any equivalent about whether waiting buys safety.
+- 30: Says it is mainly a question of fact.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Whether ten years of halting would actually reduce the risk, for instance whether alignment research could make much progress without more capable models to study; that's a factual question."
