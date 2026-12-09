@@ -54,7 +54,7 @@ A theory of change is the chain from what you do to the outcome you want. To bui
 
 - [[../Lenses/swartz-theory-of-change-aaron-swartzs-raw-thought|Theory of Change and Backchaining (Aaron Swartz)]]
 
-The next lens, from Charity Entrepreneurship, is about building a chain and checking it. Its examples come from charities, not AI safety. Read up to "Theory of change for foundations". In "Common mistakes to watch out for", ask which ones a research paper or an awareness campaign could make.
+The next lens, from Charity Entrepreneurship, is about building a chain and checking it. Its examples come from charities, not AI safety. Read up to "Theory of change for foundations". In "Common mistakes to watch out for", ask yourself which of them a project such as a research paper or an awareness campaign could make.
 
 - [[../Lenses/alexander-nailing-the-basics-theories-of-change second half|How to build a theory of change (Charity Entrepreneurship)]]
 
@@ -66,7 +66,7 @@ Those give you the two ways of building a chain and the usual places it breaks. 
 
 - Going further: [[../Lenses/Theories of Change Need a Theory of Victory|Theories of Change Need a Theory of Victory]]: Jason Hausenloy argues that a chain ending in a "generically good" outcome isn't enough, and shows how to extend it to a win condition and stress-test it. Includes two writing exercises.
 - Going further: [Have an Unreasonably Specific Story About The Future (LessWrong)](https://www.lesswrong.com/posts/8t8jdTyq6X2B7D8St/have-an-unreasonably-specific-story-about-the-future): Jay Bailey works backward from avoiding unsafe superintelligence to two critical paths, then writes step-by-step stories for work in AI control, biorisk evaluations and advocacy.
-- Going further: [[../Lenses/nanda-a-longlist-of-theories-of-impact-for-interpretability|A Longlist of Theories of Impact for Interpretability]]: Neel Nanda lists twenty one-line ways that interpretability research might reduce risk, from auditing models to enabling regulation. Pick two and write out the steps each one skips. Some items assume technical background.
+- Going further: [[../Lenses/nanda-a-longlist-of-theories-of-impact-for-interpretability|A Longlist of Theories of Impact for Interpretability]]: Neel Nanda lists twenty ways that interpretability research might reduce risk, one line each, from auditing models to enabling regulation. Pick two and write out the steps each one skips. Some items assume technical background.
 
 ## Tests
 #### Question: Open

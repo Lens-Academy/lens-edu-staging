@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the main proposals to pause or stop frontier AI development, and why people disagree about them. The proposals range from a short moratorium on the largest training runs to an indefinite international halt, and from a company stopping voluntarily to binding law. Each has to answer the same practical questions: what stops, who has to comply, how anyone checks, and when it ends. Be able to set out the main arguments on both sides, from enforcement and rival countries to the benefits given up.
+Understand the main proposals to pause or stop frontier AI development, and why people disagree about them. The proposals range from a short moratorium on the largest training runs to an indefinite international halt, and from a company stopping voluntarily to binding law. Each has to answer the same practical questions: what stops, who has to comply, how anyone checks that it's kept, and when it ends. Be able to set out the main arguments on both sides, from enforcement and rival countries to the benefits given up.
 
-Pause proposals differ so much that an objection to one often misses another. Knowing what a proposal actually asks for, and which arguments bear on it, lets you judge calls to slow down on their merits rather than accepting or dismissing them whole.
+Proposals for a pause differ so much that an objection to one often misses another. If you know what a proposal actually asks for, and which arguments bear on it, you can judge a call to slow down on its merits instead of accepting or dismissing it whole.
 
 **What you'll be able to do:**
 - Given a description of a proposal to pause or slow AI development, say which of the **forms of pause** it is closest to, and what it would stop, who would have to comply and when it would end.

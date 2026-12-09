@@ -47,19 +47,19 @@ When you read about an AI policy proposal or a company's safety commitment, how 
 ## Helpful first
 
 ## Lenses
-AI governance is more than laws: companies set their own safety policies, governments regulate and test models, and countries make agreements. For each lever, ask who has to act and what it can reach. Start with this section of the AI Safety Atlas, which sorts governance into company, national and international levels. Read the opening, up to "Corporate Governance", then skip to "Limitations" and read on to "How does international technology governance typically evolve?". Notice what each level can do that the others can't, and where each breaks down. Its examples go up to 2025.
+AI governance is more than laws: companies set their own safety policies, governments regulate and test models, and countries make agreements. For each lever, ask who has to act and what it can reach. Start with this section of the AI Safety Atlas, which sorts governance into company, national and international levels. Read the opening, up to "Corporate Governance", then skip to "Limitations" and read on to "How does international technology governance typically evolve?". Notice what each level can do that the others can't, and where each breaks down. The section's examples go up to 2025.
 
 - [[../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures (AI Safety Atlas)]]
 
-Many rules govern how AI is used, not how the most capable models are built. If you're unsure why that matters, read the opening of the next section, up to "Unexpected Capabilities", and then "Governance Targets". Look at the three properties it asks of a good place to intervene.
+Many rules govern how AI is used, not how the most capable models are built. If you're unsure why that matters, read the opening of the next section, up to "Unexpected Capabilities", and then "Governance Targets". Look at the three properties it says a good place to intervene should have.
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Governance Problems|Governance Problems (AI Safety Atlas)]]
 
-A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. Notice which limits apply whoever sets the rule.
+A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. Notice which limits apply no matter who sets the rule.
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Implementation|Implementation (AI Safety Atlas)]]
 
-Three levers get little attention above: the courts, control of chips, and companies' own commitments. The cards look at each more closely.
+Three levers get little attention in these readings: the courts, control of chips, and companies' own commitments. The cards below look at each more closely.
 
 - Going further: [Tort Law Should Be the Centerpiece of AI Governance (Lawfare)](https://www.lawfaremedia.org/article/tort-law-should-be-the-centerpiece-of-ai-governance): Gabriel Weil, a leading proponent of liability as a tool against AI risk, on how lawsuits could make developers bear the cost of the risks they create, including punitive damages for near misses, and on the limits he concedes, such as a catastrophe too large for anyone to pay for.
 - Going further: [[../Lenses/AI Safety Atlas - Governance - Compute Governance|Compute Governance (AI Safety Atlas)]]: why the chip supply chain is a lever that reaches the training of frontier models, and where it breaks down, from more efficient algorithms to small specialised models. Read the opening and "Limitations".

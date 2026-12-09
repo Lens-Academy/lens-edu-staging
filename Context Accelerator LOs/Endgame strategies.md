@@ -6,14 +6,14 @@ courses:
 ---
 Have a picture of the end-to-end strategies people have proposed for getting humanity safely through the transition to advanced AI: stories that run from where we are now to a safe and stable end state. Some writers call such a strategy a "theory of victory": an endgame (the end state you're aiming for) plus a way of reaching it. Know the broad kinds of strategy, and what some published plans and proposals involve and assume.
 
-Most AI safety work, from a research agenda to a push for new rules, is one step in some larger story of how things go well. Seeing the whole stories lets you ask what a project is for, and whether it would still help if the world turns out differently from what its authors expect.
+Most AI safety work, from a research agenda to a push for new rules, is one step in some larger story of how things go well. If you can see the whole stories, you can ask what a project is for, and whether it would still help if the world turns out differently from what its authors expect.
 
 **What you'll be able to do:**
-- When asked, say what a full endgame strategy has to cover, and why a single intervention, such as better tests of dangerous capabilities, is a component of one rather than a strategy in itself.
+- When asked, say what a full endgame strategy has to cover, and why a single intervention, such as better tests for dangerous AI capabilities, is one part of a strategy rather than a strategy in itself.
 - Given one of the **broad strategies**, say in a sentence or two how it would keep the world safe; given a project or policy, say which broad strategy it mainly serves.
 - Given one of the **plans and proposals**, or a remark that alludes to one, say in a sentence or two what it proposes, what it assumes about the world, and one main objection people raise to it.
 - When asked, say in a sentence or two what existential security is and how it relates to the end state of an endgame strategy.
-- When asked, say what Yudkowsky means by a "pivotal use", and why he presents it as a bar an alignment plan must clear rather than as advice to attempt one.
+- When asked, say what Yudkowsky means by a "pivotal use", and why he presents it as a bar that an alignment plan must clear, rather than as advice to attempt such a use.
 
 **Broad strategies:**
 - safety by design
@@ -44,7 +44,7 @@ How well do you know the end-to-end plans people have proposed for getting safel
 ## Helpful first
 
 ## Lenses
-An eval or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis up to "Nuclear risk as a case study", and notice what they count as a finished end state and how they would judge a single intervention.
+A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", and notice what they count as a finished end state and how they would judge a single intervention.
 
 - [[../Lenses/convergenceanalysis-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory (Convergence Analysis)]]
 

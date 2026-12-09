@@ -10,9 +10,9 @@ Many AI safety proposals address only one or two of these sources and leave the 
 
 **What you'll be able to do:**
 - When asked, name the four **sources of catastrophe** and say in a sentence what each one is.
-- Given a short scenario of AI causing serious harm, or a remark that alludes to one, say which of the **sources of catastrophe** it fits best and give the reason in a sentence, or say which sources combine in it.
+- Given a short scenario of AI causing serious harm, or a remark that alludes to one, say which of the **sources of catastrophe** it fits best and why, in a sentence; or, if several sources combine in it, say which ones.
 - Given one of the **common labels**, say which of the **sources of catastrophe** it usually refers to, and where the fit is loose.
-- When asked, say in a sentence or two why mistakes from lack of capability are counted as a possible source of existential risk, and give an example of a setting where they could be.
+- When asked, say in a sentence or two why mistakes by an AI that isn't capable enough are counted as a possible source of existential risk, and give an example of a setting where such mistakes could pose that risk.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Sources of catastrophe:**

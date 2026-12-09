@@ -6,7 +6,7 @@ courses:
 ---
 Understand how competition between AI companies, and between countries, can push each of them to move faster and cut corners on safety, even when all of them would rather be careful. Know what the alignment tax is: the cost of developing AI safely. Know the simple game theory that people use to explain racing and to argue about how hard it is to escape a race. See racing as one case of a wider pattern, sometimes called Moloch, in which competition produces outcomes nobody wants.
 
-Much of AI strategy depends on whether a race is under way and how hard it is to get out of. Understanding the dynamics helps you judge plans that rely on one actor slowing down alone, or on safety being adopted just because it's wise.
+Much of AI strategy depends on whether a race is under way and how hard it is to get out of. Once you understand how races work, you can better judge plans that rely on one actor slowing down alone, or on safety being adopted just because it's wise.
 
 **What you'll be able to do:**
 - Given one of the **ways competition can cut into safety**, or a news story that shows one, say in a sentence or two how competitive pressure produces it.
@@ -62,11 +62,11 @@ How well could you explain why AI developers or countries might race even when t
 ## Helpful first
 
 ## Lenses
-Many people building frontier AI say they would rather be careful. This node asks why competition can push them faster anyway, and what it would take to get out. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". Notice how one company's shortcut changes what its rivals do, and why promises to stay careful are hard to make credible.
+Many people building frontier AI say they would rather be careful. This node asks why competition can push them to move faster anyway, and what it would take to get out of the race. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". Notice how one company's shortcut changes what its rivals do, and why promises to stay careful are hard to make credible.
 
 - [[../Lenses/AI Safety Atlas - Risks - Risk Amplifiers|Risk Amplifiers (AI Safety Atlas)]]
 
-If the alignment tax, the cost of doing it safely, is new to you, read Paul Christiano's talk from where he introduces the term until he turns to his own work on reducing it. Look for the two ways of dealing with the tax that he separates.
+If the alignment tax (the cost of developing AI safely) is new to you, read Paul Christiano's talk from where he introduces the term until he turns to his own work on reducing it. He separates two ways of dealing with the tax: look for both.
 
 - Optional: [Current Work in AI Alignment (Paul Christiano, EA Global)](https://www.effectivealtruism.org/articles/paul-christiano-current-work-in-ai-alignment)
 
@@ -74,7 +74,7 @@ Racing is often described as a prisoner's dilemma. Read section 3 of Joe Carlsmi
 
 - [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]
 
-Racing is also one case of a wider pattern. If you haven't met Scott Alexander's name for it, Moloch, read his essay. Look for the principle he says unites his examples.
+Racing is also one case of a wider pattern, which Scott Alexander calls Moloch. If that name is new to you, read his essay. Look for the principle that he says unites his examples.
 
 - Optional: [[../Lenses/Meditations on Moloch|Meditations on Moloch (Scott Alexander)]]
 
