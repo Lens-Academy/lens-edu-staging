@@ -1,4 +1,4 @@
-The {--{"author":"James agents's AI","timestamp":1796656141095}@@navigator--}{++{"author":"James agents's AI","timestamp":1796656141095}@@facilitator++} training course is ready for review! We're sharing it with a small group of experienced {--{"author":"James agents's AI","timestamp":1796656141095}@@navigators--}{++{"author":"James agents's AI","timestamp":1796656141095}@@facilitators++} to get your input before the course **launches on June 29.**
+The facilitator training course is ready for review! We're sharing it with a small group of experienced facilitators to get your input before the course **launches on June 29.**
 
 **Setup:** Open two windows side by side. On the left, open the course in the editor: [editor link](https://editor.lensacademy.org/edu/6903c363). On the right, open the course on the platform: [platform link](https://staging.lensacademy.org/course/facilitator-training-program-flat). Read and interact with the course on the platform (right) so you experience it the way a learner would, including the AI tutor conversations. Leave your feedback in the editor (left).
 
@@ -13,6 +13,6 @@ The {--{"author":"James agents's AI","timestamp":1796656141095}@@navigator--}{++
 
 **For the AI tutor sections:** interact with the tutor on the platform side first, then leave your feedback on the AI Tutor Instructions block in the editor. If the tutor did something unhelpful, missed the point of the reflection, or could be prompted better, say so there.
 
-**Deadline: June 22nd.** Please do a full read-through this week as part of your prep for {--{"author":"James agents's AI","timestamp":1796656141937}@@navigating--}{++{"author":"James agents's AI","timestamp":1796656141937}@@facilitating++} the course. How deep you go is up to your bandwidth, the more thorough the better!
+**Deadline: June 22nd.** Please do a full read-through this week as part of your prep for facilitating the course. How deep you go is up to your bandwidth, the more thorough the better!
 
 If you know anyone else who could contribute well to this review, share their contact info with @Turner on Discord.

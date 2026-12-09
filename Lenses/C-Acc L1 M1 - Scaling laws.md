@@ -3,7 +3,7 @@ id: 'b4afae57-53fe-42ab-bb86-b06209fa3b5f'
 title: "Scaling laws"
 reading_minutes: 10
 tutor_minutes: 0
-{++{"author":"James's AI","timestamp":1796827842790}@@glossary_terms:
+glossary_terms:
   - "[[../glossary/Scaling laws]]"
   - "[[../glossary/Parameter]]"
   - "[[../glossary/Compute]]"
@@ -11,7 +11,7 @@ tutor_minutes: 0
   - "[[../glossary/Multimodal]]"
   - "[[../glossary/Neural network]]"
   - "[[../glossary/Large language model]]"
-++}tags:
+tags:
   - wip
 ---
 
