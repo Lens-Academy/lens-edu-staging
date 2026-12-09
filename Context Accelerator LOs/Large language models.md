@@ -76,3 +76,120 @@ That's the working picture. The cards go further: how a base model becomes an as
 
 - Going further: [Intro to Large Language Models (Andrej Karpathy)](https://www.youtube.com/watch?v=zjkBMFhNj_g): a late-2023 talk by an OpenAI founding member on what a model is, how pretraining produces a base model that "dreams" web documents, and how fine-tuning turns it into an assistant. Watch 0:20 to 21:05 ("LLM Inference" up to the Appendix), and "Multimodality" (33:32–35:00).
 - Going further: [The Scaling Hypothesis (Gwern)](https://gwern.net/scaling-hypothesis): an influential essay written soon after GPT-3 appeared, by a leading proponent of the view that scale is the main route to general AI. Read the opening summary, up to "Meta-Learning", on what GPT-3's ability to learn new tasks from a few examples suggested.
+
+## Tests
+#### Question: Open
+id:: 0a2a8ec0-69d0-466a-a26b-fc26955192a6
+level:: basic
+content:: What is a large language model, and how does it produce text?
+example-answer:: A large language model (LLM) is a neural network trained on vast amounts of text to predict what comes next. It writes one token (a small chunk of text) at a time: given the prompt and everything else in its context, it predicts which tokens are likely to come next, one is picked and added to the text, and it repeats.
+assessment-instructions:: Target mental model: A large language model is a neural network trained on vast amounts of text to predict the next token, a small chunk of text such as a word or part of a word. It produces text by repeatedly predicting likely next tokens given everything in its context (the prompt and any earlier text), choosing one, adding it to the text and predicting again. What is in its context steers what it writes.
+
+#### Question: Open
+id:: 61832399-a7f2-40b4-8706-dfc13d78b187
+content:: You send a chatbot exactly the same message in two fresh conversations and get two differently worded answers. Using how a language model picks each token, explain why. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Says the model gives probabilities for many possible next tokens and one is picked at random according to those probabilities (sampling), so the two runs can pick differently, and each different pick changes what follows. Accept "there is randomness in how the next word is chosen" if it is tied to choosing among likely next tokens. Doesn't count if it says the model looks up stored answers, learned or changed between the conversations, or is malfunctioning.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "At each step the model gives odds for many possible next tokens and one is picked at random by those odds, so two runs can take different paths from the first token that differs."
+
+#### Question: Open
+id:: 61e9fabb-e649-4df3-9669-f8ca3b47df38
+content:: Early in a long conversation, a user tells a chatbot "From now on, reply only in French." It does so for the rest of that conversation, even when later messages are in English. In a new conversation, it replies in English again. Assume the chatbot has no memory feature that saves notes between conversations. Explain both behaviours in terms of what the model takes in when it writes each reply. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: In the first conversation, the instruction is still part of the model's context (the earlier turns are given to the model again each time it replies), so it keeps steering each reply.
+- 50: The new conversation starts with a fresh context that doesn't contain the instruction, and the first conversation didn't change the model itself (its weights), so nothing carries over. Doesn't count if it says the model learned the instruction into, or forgot it from, its training or weights.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "In the first chat the instruction stays in the context the model reads each time it replies. A new chat starts with a context that doesn't contain it, and the model itself wasn't changed by the first chat."
+
+#### Question: Open
+id:: 4a974033-7448-4d41-9c40-ca763c047139
+content:: A company builds a customer-service chatbot on a general-purpose LLM, without training the model any further. The chatbot calls itself "Max" and politely declines to discuss anything but the company's products, though no user asked it to do either. Where do these behaviours most likely come from, and how do they reach the model? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: A system prompt: instructions written by the company (the developer or operator), not by the user. Accept "hidden instructions from the company".
+- 50: How they reach the model: the system prompt is text put into the model's context, usually before the user's messages, which the model takes in along with the conversation each time it replies; users usually don't see it. Doesn't count if the only source given is the model's training.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "From a system prompt: the company's own instructions, placed in the context ahead of the user's messages, which the model reads every time it replies."
+
+#### Question: Choice
+id:: 9997738b-7755-46ba-b345-c92f6d74407e
+content:: A model's context window holds 1 million tokens. Roughly how much ordinary English text is that?
+options::
+- [x] About 750,000 words
+- About 1 million words
+- About 200,000 words
+- About 4 million words
+shuffle:: true
+
+#### Question: Choice
+id:: fddadae3-ac0d-4c99-9ed1-18730dcc9470
+content:: A base model has been pretrained but has had no post-training. Given the text "What is the capital of France?", what does it do?
+options::
+- [x] Continues the text the way a document starting like that might go on
+- Replies in the friendly voice of a helpful chat assistant
+- Returns the closest matching passage stored from its training text
+- Waits for instructions, since it has no system prompt to follow
+shuffle:: true
+
+#### Question: Open
+id:: 441fb2d0-e3ee-436a-bcc1-ed3962fa435f
+content:: GPT-3 (2020) was a base model: pretrained on text, but not trained to chat or follow instructions. Without training it any further, how could you write a prompt that gets it to translate English product names into French? Say what the prompt would contain, and why GPT-3 would then produce a translation. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What the prompt contains: a few examples of English names with their French translations in a consistent pattern, ending with a new English name and the start of the pattern, the translation left blank. Accept an instruction line added to the examples. Doesn't count if the answer relies on retraining, fine-tuning or extra training data.
+- 50: Why it works: the model continues text, and the most likely continuation of such a pattern is the French name; it picks up the task from the examples in its context (few-shot or in-context learning). Accept "it predicts what comes next, and what comes next in this pattern is a translation".
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Write a few lines like 'garden chair → chaise de jardin', then end with 'coffee mug →'. GPT-3 predicts what comes next, and the likeliest continuation of that pattern is the French name."
+
+#### Question: Open
+id:: aa523433-2a8f-4aa6-871c-2f323693686f
+content:: Image classifiers of the 2010s needed millions of photos labelled by people. LLMs were trained on huge amounts of internet text that nobody labelled. What served as the right answers the model learned from? And why did that matter for how large LLMs could become? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: The text itself: at each point, the actual next token (word) in the text is the right answer the model's prediction is checked against, so the data labels itself. Accept "self-supervised learning" if the answer also says the next word is the target.
+- 50: Why it mattered: with no human labelling needed, the training data could grow to a large share of the internet's text cheaply, removing the labelling bottleneck and allowing very large models trained on very large datasets.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The next word in the text is the answer for each prediction, so the text labels itself. With no costly human labelling, they could train on vastly more data."
+
+#### Question: Open
+id:: f6b18404-912a-4de2-8897-206c01cff231
+content:: Training on text, rather than on, say, video games or photos, produced systems that are useful for a remarkably wide range of tasks. What is it about text that made this possible? Give one reason. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Any one of: text records a huge range of human knowledge and skills (facts, science, code, arguments, instructions, conversation), so a model that learns to predict it well picks up much of that; tasks can be described in plain language, so one model trained on text can be asked to do many different tasks just by saying what is wanted. Doesn't count if the only reason given is that a lot of text is available, since that explains the amount of data, not the range of tasks.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Text is where people have written down most of what they know and can do, from science to code, so predicting it well means picking up a lot of that."
+
+#### Question: Open
+id:: 9732be1f-d488-40c7-a586-ac26ecc93707
+content:: For many people, ChatGPT in late 2022 was their first encounter with a large language model. Name two earlier milestones on the way to it, give the rough year of each, and say in a few words what each showed or changed. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: One milestone, with its year (within a year either way) and what it showed or changed, any one of: the transformer (2017), the architecture nearly all LLMs are built on, which trains efficiently on large amounts of text; GPT-2 (2019), which showed that a model trained only to predict text could write surprisingly coherent passages, and was released in stages over misuse concerns; GPT-3 (2020), which showed that a much larger model could do many tasks from a few examples in the prompt, and strengthened the case for scaling up. Also accept other genuine milestones with a correct year and significance, such as GPT-1 or BERT (2018) or InstructGPT (early 2022).
+- 50: A second, different milestone, by the same standard.
+
+Dates: the transformer paper appeared in June 2017; GPT-2 was announced in February 2019, with the full model released in November 2019; the GPT-3 paper appeared in May 2020; ChatGPT launched on 30 November 2022.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The transformer (2017) gave the architecture LLMs are built on. GPT-3 (2020) showed a big enough model could do new tasks from a few examples in the prompt."
+
+#### Question: Choice
+id:: 9d67f1bc-c37e-489f-ad5d-4db9579706d2
+content:: When ChatGPT launched in November 2022, what was mainly new about it compared with the GPT-3 models available since 2020?
+options::
+- [x] A model trained further to follow instructions and converse, offered free as a chat app
+- A model trained on roughly a hundred times more text than GPT-3 had seen
+- The first model that could answer questions about images as well as text
+- The first model able to write fluent essays and code from a short prompt
+shuffle:: true
+
+#### Question: Open
+id:: 2919123b-c1cb-4ed1-8c3a-62a5c5500b6e
+content:: ChatGPT gained an estimated 100 million users within about two months of its launch in November 2022. How did commercial success like this help make LLMs the main route by which companies are trying to build general AI? Name the mechanism. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Links the success to money or resources for bigger models: it showed large demand for LLM products, bringing in revenue and very large investment (such as Microsoft's in OpenAI) and drawing rival companies into building LLMs, which paid for training ever larger models. Doesn't count if it only says LLMs became famous or popular, without linking that to funding or resources.
+
+The 100 million figure is an analysts' estimate (UBS, reported in February 2023); the marking doesn't depend on it.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It showed huge demand, so investors and rival companies poured money into LLMs, which paid for training ever bigger ones."
