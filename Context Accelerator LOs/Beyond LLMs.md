@@ -141,7 +141,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 062d2b3b-65e6-4ea2-80a2-f6618044b868
-content:: One safety technique is to read the step-by-step reasoning that today's reasoning models write out before they answer, to catch plans to deceive or misbehave (chain-of-thought monitoring). What feature of how these LLM-based models reason makes this possible? And name one way future AI could be built that would take this opportunity away. Answer in two or three sentences.
+content:: One safety technique is to read the step-by-step reasoning that today's reasoning models write out before they answer, to catch plans to deceive or misbehave (chain-of-thought monitoring). What feature of how these LLM-based models reason makes this possible? And how could future AI be built so that this opportunity disappears? One way is enough. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The feature: the models do hard, multi-step reasoning by writing it out as text in human language, which they read back as they go, so for difficult tasks much of the reasoning has to pass through words people can read. Accept "they think in words or tokens we can read".
 - 50: Any one of: AI that reasons internally in numbers (vectors) rather than in written text; a kind of AI not built around language at all (for example a brain-like or reinforcement-learning agent, or a world model); training that pushes the written reasoning away from plain language or makes it stop reflecting the real reasoning.
@@ -182,7 +182,7 @@ A passing answer could be: "It would let an AI get better at a job over months b
 
 #### Question: Open
 id:: f047ae03-1426-4d65-b7de-1a0c0cf357b7
-content:: A lab finds that its alignment methods make its current large language models (LLMs) reliably honest in testing. A colleague concludes that this shows we're on track to align superintelligence. What would you have to assume about how superintelligence will be built for that conclusion to follow, and why does that assumption matter? Answer in a sentence or two.
+content:: A lab finds that its alignment methods (ways of training AI to behave as its developers intend) make its current large language models (LLMs) reliably honest in testing. A colleague concludes that this shows we're on track to align superintelligence, AI far more capable than any human. What would you have to assume about how superintelligence will be built for that conclusion to follow, and why does that assumption matter? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: That superintelligence will be built from the same kind of AI as today's LLMs, getting its abilities and behaviour in a similar way (for example mainly from training on human text), so the methods and results carry over. It matters because if superintelligence came from a different kind of AI, such as a brain-like or reinforcement-learning agent, the methods might not apply, or the good behaviour might have depended on features that AI lacks. An answer may name other assumptions too (for example that the tests are reliable), as long as it gives this one.
 
