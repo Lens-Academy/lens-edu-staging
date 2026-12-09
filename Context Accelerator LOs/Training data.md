@@ -66,7 +66,7 @@ Could good human-written text run out? The research group Epoch AI takes this up
 Since then, labs have put more effort into training on tasks whose answers can be checked. The cards cover the original data estimate, that shift, and the deals companies have struck for data.
 
 - Going further: [Will we run out of data? (Epoch AI)](https://epoch.ai/blog/will-we-run-out-of-data-limits-of-llm-scaling-based-on-human-generated-data): the June 2024 study behind the estimate above, including how training models on more data than is compute-optimal would bring the date forward. Read the introduction and "Results".
-- Going further: [An FAQ on reinforcement learning environments (Epoch AI)](https://epoch.ai/gradient-updates/state-of-rl-envs): what checkable training tasks look like, who builds them and what they cost, and why models gaming the graders is the top concern (January 2026). Read the first two questions and the last.
+- Going further: [An FAQ on reinforcement learning environments (Epoch AI)](https://epoch.ai/gradient-updates/state-of-rl-envs): what checkable training tasks look like, who builds them and what they cost, and why models gaming the graders is a top concern (January 2026). Read the first four questions and the last.
 - Going further: [AI "gold rush" for chatbot training data could run out of human-written text (AP)](https://www.pbs.org/newshour/economy/ai-gold-rush-for-chatbot-training-data-could-run-out-of-human-written-text-as-early-as-2026): a mid-2024 news report on licensing deals with Reddit and news outlets, pressure to use private or AI-generated data, and the worry about "model collapse".
 
 ## Tests
