@@ -163,17 +163,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Text is where people have written down most of what they know and can do, from science to code, so predicting it well means picking up a lot of that."
 
-#### Question: Open
-id:: 9732be1f-d488-40c7-a586-ac26ecc93707
-content:: For many people, ChatGPT in late 2022 was their first encounter with a large language model. Name two earlier milestones on the way to it, give the rough year of each, and say in a few words what each showed or changed. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: One milestone, with its year (within a year either way) and what it showed or changed, any one of: the transformer (2017), the architecture nearly all LLMs are built on, which trains efficiently on large amounts of text; GPT-2 (2019), which showed that a model trained only to predict text could write surprisingly coherent passages, and was released in stages over misuse concerns; GPT-3 (2020), which showed that a much larger model could do many tasks from a few examples in the prompt, and strengthened the case for scaling up. Also accept other genuine milestones with a correct year and significance, such as GPT-1 or BERT (2018) or InstructGPT (early 2022).
-- 50: A second, different milestone, by the same standard.
-
-Dates: the transformer paper appeared in June 2017; GPT-2 was announced in February 2019, with the full model released in November 2019; the GPT-3 paper appeared in May 2020; ChatGPT launched on 30 November 2022.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The transformer (2017) gave the architecture LLMs are built on. GPT-3 (2020) showed a big enough model could do new tasks from a few examples in the prompt."
-
 #### Question: Choice
 id:: 9d67f1bc-c37e-489f-ad5d-4db9579706d2
 content:: When ChatGPT launched in November 2022, what was mainly new about it compared with the original GPT-3 of 2020?
