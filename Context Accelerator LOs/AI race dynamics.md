@@ -104,16 +104,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It delays each release by two months and makes the product less useful, since flagged features are held back. A company paying that falls behind rivals who skip the testing, so under pressure it's likely to be cut; a cheap version costs little ground, so it can survive and even careless rivals might adopt it."
 
-#### Question: Choice
-id:: 434b6481-2e56-4d7f-b147-7cc87a378b24
-content:: In the "Racing to the precipice" model, several teams race to build the first powerful AI and can skimp on safety to finish first. Which of these changes makes an AI disaster more likely in the model?
-options::
-- [x] Teams learning more about one another's capabilities
-- The leading team pulling further ahead of the rest
-- Skill mattering more than risk-taking in who wins
-- Fewer teams competing to build the first AI
-shuffle:: true
-
 #### Question: Open
 id:: 687348f8-4afd-40a7-a05a-39f804327f9c
 content:: Racing is often modelled as a prisoner's dilemma: every developer would prefer that all slow down, but each does better by racing whatever the others do. Suppose instead that racing raises the risk of a catastrophe that would hurt the winner as badly as everyone else, by enough to outweigh the gain from getting there first. If a developer were confident its rivals would slow down, what would it then want to do, and what becomes the main obstacle to all of them slowing down? Answer in two or three sentences.
