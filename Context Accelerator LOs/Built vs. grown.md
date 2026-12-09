@@ -122,7 +122,7 @@ options::
 - [x] It comes from values set by training, which the code doesn't contain
 - The code is too long and tangled for any team to trace
 - The model rewrites parts of its code as it answers
-- It comes from random choices, so it has no reason behind it
+- It comes from chance alone, so there is no reason to find
 shuffle:: true
 
 #### Question: Open
