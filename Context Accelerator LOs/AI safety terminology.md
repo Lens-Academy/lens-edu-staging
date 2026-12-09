@@ -47,6 +47,8 @@ When a team, job or organisation is described as working on "AI safety", "AI eth
 ## Requires
 
 ## Helpful first
+- [[AI alignment]]
+- [[Existential risk]]
 
 ## Lenses
 These five labels are often treated as one, but each tends to come from a different group with different worries. Start with short definitions from the AI Safety Atlas, a textbook written within the AI safety community. Notice where it puts alignment relative to safety, and how it sets ethics apart. You can skip the collapsed box on alignment.
