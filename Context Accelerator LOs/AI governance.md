@@ -94,13 +94,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "They can bite through reputation: if a company publicly breaks its promise, staff, investors and governments can call it out. But nothing stops a company from quietly rewriting the commitment, and there's no penalty if it does."
 
 #### Question: Choice
-id:: ff7d962b-fdea-4f45-a971-2b5b1ce4516a
-content:: When does a technical standard for testing AI models become binding on developers?
+id:: 9cac7c49-20bd-4a32-8796-bb901a486e7d
+content:: A recognised standards body publishes a technical standard for testing frontier AI models. Who can make a developer follow it?
 options::
-- [x] When a law or regulator requires developers to meet it
-- As soon as a recognised standards body publishes it
-- Once most leading developers have signed up to follow it
-- Once a government safety institute has tested models against it
+- [x] A government, by writing it into law or regulation
+- The standards body itself, by fining developers that ignore it
+- A government safety institute, by testing the developer's models against it
+- The other leading developers, once most of them have adopted it
 shuffle:: true
 
 #### Question: Open
