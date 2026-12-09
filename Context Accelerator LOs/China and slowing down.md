@@ -55,7 +55,7 @@ Most proposals to slow AI down get the same reply, from governments and companie
 
 ## Self-check
 If someone said "if we slow down, China will win", how well could you discuss it?
-- I could give the strongest case on each side, say what each turns on, and what would shift the balance. → mastered
+- I could give the strongest case on each side, what each turns on, and what would shift the balance. → mastered
 - I know some arguments on each side, but I couldn't say what they turn on. → check
 - I've mostly heard one side of it. → prime
 - I haven't really thought about it. → learn
