@@ -2,7 +2,6 @@
 id: '27a46042-1bed-4ac8-a73b-bd7e1c3c9dce'
 title: "Engage with AI Safety discussions"
 duration_minutes: 120
-tutor_minutes: 0
 tags:
   - wip
 ---
