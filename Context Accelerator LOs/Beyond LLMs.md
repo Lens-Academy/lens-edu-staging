@@ -48,8 +48,12 @@ How well could you explain why some researchers expect future AI not to be built
 - I haven't really thought about whether future AI might be built some other way. → learn
 
 ## Requires
+- [[Large language models]]
 
 ## Helpful first
+- [[Scaling laws]]
+- [[Algorithmic progress]]
+- [[AI capabilities skepticism]]
 
 ## Lenses
 Much AI safety and governance work quietly assumes that the AI that matters will be built mainly from LLMs. Steven Byrnes, who works on the safety of brain-like AI, expects a different kind of AI instead, and he knows this is a minority view. In this trimmed version of his post, look for what he expects, how little compute he thinks that AI will need, and what that means for slowing AI down, for regulating it and for getting warning.

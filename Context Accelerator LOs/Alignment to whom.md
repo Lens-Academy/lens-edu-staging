@@ -46,8 +46,10 @@ When someone says AI should be aligned "with human values", how well could you l
 - It hasn't occurred to me to ask. → learn
 
 ## Requires
+- [[Definitions of AI alignment]]
 
 ## Helpful first
+- [[Power concentration]]
 
 ## Lenses
 Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". For each of its six targets, look for the case where it and the target before it point the AI in different directions.
