@@ -1,18 +1,18 @@
 ---
 id: 96086c37-2337-4f69-be49-9d9b79ad23ad
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know the senses in which people use "alignment", and be able to tell which one a speaker means. The senses differ in whether they ask what an AI is trying to do or what its actions lead to, whether they concern today's products or much more capable systems, and whether the AI serves its operator or humanity's values. Understand one subtlety: an AI can try to do what its operator wants and still pursue something they don't want, because it has misjudged their wishes.
+Know the senses in which people use "alignment", and be able to tell which one a speaker means. The senses differ in three ways: whether they ask what an AI is trying to do or what its actions lead to; whether they're about today's AI products or much more capable systems; and whether the AI serves its operator or humanity's values. Understand one subtlety: an AI can try to do what its operator wants and still pursue something they don't want, because it has misjudged their wishes.
 
-One person can say alignment is going well while another says it has barely started, each meaning something different. Telling the senses apart lets you judge what a claim of progress shows, and keeps an argument about substance from turning into one about a word.
+One person can say alignment is going well while another says it has barely started, because each means something different by the word. If you can tell the senses apart, you can judge what a claim of progress shows, and keep an argument about substance from turning into one about a word.
 
 **What you'll be able to do:**
 - Given one of the **pairs of senses**, say in a sentence what each sense asks of an AI system, and how the two differ.
 - Given a remark or claim about alignment, say which sense the speaker most likely means, and what in the remark points to it.
-- Given a description of what an AI system did and why, say whether it counts as aligned in each sense of one of the **pairs of senses**, and give the reason in a sentence.
-- Given one of the **claims about alignment**, or a new one, say which sense or senses it relies on, and whether it still holds under the other sense of the pair.
+- Given a description of what an AI system did and why, take one of the **pairs of senses** and say whether the system counts as aligned in each sense, giving the reason in a sentence.
+- Given one of the **claims about alignment**, or a new one, say which sense or senses it relies on, and whether it still holds if you switch to the other sense in that pair.
 - When asked, give an example of an AI that is intent-aligned but pursues a goal its operator doesn't want, and say why it still counts as intent-aligned.
 
 **Pairs of senses:**
@@ -39,15 +39,18 @@ When someone calls an AI "aligned", or says alignment is going well, how well ca
 - I'm not sure what alignment means. → learn
 
 ## Requires
+- [[AI alignment]]
 
 ## Helpful first
+- [[AGI and superintelligence]]
+- [[Agents and goals]]
 
 ## Lenses
 People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". Look for how it separates narrow from ambitious definitions, and what changes when alignment is defined by what an AI is trying to do rather than by what happens.
 
 - [AGI safety from first principles: Alignment (Alignment Forum)](https://www.alignmentforum.org/posts/PvA2gFMAaHCHfMXrw/agi-safety-from-first-principles-alignment)
 
-In the next lens, plex argues that the word has drifted from its original meaning, aligning minds far smarter than us, toward getting today's products to do roughly what users ask. Notice what would count as progress under each sense. The claim that the field has drifted toward the easier sense is contested.
+In the next lens, plex argues that the word's meaning has drifted: from aligning minds far smarter than us, toward getting today's AI products to do roughly what users ask. Notice what would count as progress under each sense. Not everyone agrees that the field has drifted toward the easier sense.
 
 - [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]
 
@@ -55,7 +58,7 @@ An AI can try to do what its operator wants and still get it wrong. If you don't
 
 - Optional: [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
-Telling these senses apart is mostly a matter of practice. The cards below show the word in use, and argue that it names more problems than these pairs.
+Telling these senses apart is mostly a matter of practice. The cards below show the word in use, and argue that it covers more problems than these three pairs.
 
 - Going further: [[../Lenses/evhub-alignment-remains-a-hard-unsolved-problem|Alignment Remains a Hard, Unsolved Problem]]: Anthropic's Evan Hubinger finds current models "pretty well aligned" but remains worried about aligning future, smarter systems; plex's post is partly a reply to it. Read the opening and "What makes alignment hard?" through "Outer alignment".
 - Going further: [[../Lenses/peligrietzer-the-problem-with-the-word-alignment|The Problem With the Word 'Alignment' (AI Objectives Institute)]]: six different problems that each get called "the alignment problem", and why treating them as one causes miscommunication. Read up to the paragraph that introduces the "Berkeley Model of Alignment".
