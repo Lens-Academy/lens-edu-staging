@@ -67,3 +67,101 @@ The cards below add estimates of how labs split their compute between training a
 - Going further: [Most of OpenAI's 2024 compute went to experiments (Epoch AI)](https://epoch.ai/data-insights/openai-compute-spend): an estimate that OpenAI spent about $5 billion on research and training compute in 2024, most of it on experiments rather than the final training runs of released models, and about $2 billion on running models.
 - Going further: [Counting AGIs (LessWrong)](https://www.lesswrong.com/posts/CH9mkk6BqASf3uztv/counting-agis): how to estimate the number of copies of the first AGI that could run, by dividing the compute available by the compute one copy needs. Read "Section III - Existing Estimates" for Tom Davidson's, Leopold Aschenbrenner's and Dario Amodei's figures.
 - Going further: [Optimally allocating compute between inference and training (Epoch AI)](https://epoch.ai/blog/optimally-allocating-compute-between-inference-and-training): Ege Erdil argues that labs should spend about as much on running models as on training them, because extra compute on either side can partly stand in for the other. Moderately technical, with some maths.
+
+## Tests
+#### Question: Open
+id:: c11be55b-e005-4fb4-bbb7-a57814b87f4d
+level:: basic
+content:: What is the difference between training an AI model and running it (inference), and how do their compute costs differ?
+example-answer:: Training builds the model: it adjusts the model's weights on huge amounts of data, which takes an enormous amount of compute but is done once. Inference is running the finished model to produce outputs, such as answering a prompt. Each use takes only a tiny fraction of the compute training took, but that cost comes back every time the model is used.
+assessment-instructions:: Target mental model: Training is the process that produces a model by adjusting its weights (parameters) on large amounts of data; for a frontier model it is a huge compute cost paid once, not each time the model is used. Inference is running the trained model, with its weights left unchanged, to produce outputs such as answers. Each use takes only a tiny fraction of the compute that training took, but the cost recurs with every use, so the total spent on inference grows with how much the model is used.
+
+#### Question: Open
+id:: 8b92e48b-f450-41b2-a340-87639f98fd11
+content:: When a lab finishes a months-long training run for a new model, the chips it trained on are freed up. Why could those same chips run a very large number of copies of the new model at once? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says running one copy needs only a tiny fraction of the computing power the training run used (for example, a handful of chips rather than the whole cluster), so the cluster has room for very many copies working in parallel.
+- 50: Gives the reason one copy needs so little: training runs the model's calculations over an enormous amount of data (trillions of tokens, each also needing a backward pass to update the weights), while a running copy only does one pass through the model for each token it produces. Accept "training processes far more text than any one copy ever handles" or equivalent.
+
+Doesn't count if the only reason given is that software can be copied for free (each copy still needs chips to run on) or that the chips are very powerful.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Training pushed trillions of tokens through the model and updated it after each batch, but a running copy only does one forward pass per token it writes. So one copy needs a tiny slice of the cluster, and the whole cluster could run a huge number of copies side by side."
+
+#### Question: Open
+id:: 485d6eda-a881-4003-8e14-894649e8743e
+content:: An analyst says that a popular AI chatbot model will probably use more compute answering users over its lifetime than it took to train. Is that plausible? And what does it depend on? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Says yes, it's plausible, because training is a one-off cost while every use costs compute, so the total for running the model keeps growing with use and can pass the training cost. Doesn't count if it says running costs are too small ever to matter next to training.
+- 50: Names what it depends on, any one of: how much the model is used (number of users or queries); how many tokens each use generates (including long reasoning or agent tasks); how long the model stays in service before it's replaced; how large the training run was compared with that use.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Yes: each answer is cheap, but the cost repeats with every query, so with enough users over a year or two it can add up to more than the one-off training cost. It depends on how many queries it serves, and how long the answers are, before it's replaced."
+
+#### Question: Choice
+id:: a5f003dc-d04f-4482-9f84-9c6112971221
+content:: Which of these is training an AI model, rather than running it (inference)?
+options::
+- [x] Fine-tuning a chatbot on 5,000 support conversations to improve its replies
+- Giving a chatbot 30 worked examples in its prompt so it copies their style
+- Letting a reasoning model think for ten minutes before it answers a hard question
+- Testing a model on thousands of prompts for dangerous abilities before release
+shuffle:: true
+
+#### Question: Open
+id:: 63a7e78d-1c9a-45dc-b03b-6da23d0df237
+content:: A lab uses its strongest model to write millions of worked solutions to coding problems, then uses those solutions to train a smaller model. Which parts of this are training and which are inference, and for which model? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 70: Says writing the solutions is inference by the strong model: it is only being run to produce outputs, and its weights don't change. Doesn't count if it calls this step training because its purpose is training.
+- 30: Says training the smaller model on the solutions is training (of the smaller model).
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Generating the solutions is inference for the big model, since it's just being run; learning from them is training for the small model."
+
+#### Question: Open
+id:: d4062bd0-f1fb-4305-861d-028998566112
+content:: As a rough rule, the compute to train a language model is proportional to its number of parameters times the number of tokens it is trained on, while the compute to generate one token with the finished model is proportional to its number of parameters alone. Using this, roughly how many tokens must the model generate in total before running it has used about as much compute as training it did? And does the answer depend on how big the model is? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 70: Says about as many tokens as it was trained on (the same order of magnitude; accept "a few times the number of training tokens"). Doesn't count if the answer involves the number of parameters (for example "parameters times tokens").
+- 30: Says it doesn't depend on model size, because the number of parameters appears in both and cancels.
+
+With the usual constants (about 6 × parameters × training tokens for training, about 2 × parameters per generated token), the break-even is about three times the number of training tokens; any answer within that order of magnitude is correct.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Roughly as many tokens as it was trained on, since parameters cancel out, so it doesn't depend on the model's size."
+
+#### Question: Choice
+id:: 780df1bf-3ae2-4f51-b894-819dbdf66405
+content:: A lab trained its new frontier model on a cluster of about 100,000 AI chips over several months. Roughly how many AI chips are needed, at minimum, to run one copy of the finished model?
+options::
+- [x] A handful to a few dozen, in one or a few servers
+- About 1,000, around one percent of the cluster
+- About 10,000, around a tenth of the cluster
+- All 100,000, but for a much shorter time
+shuffle:: true
+
+#### Question: Open
+id:: 83b141c6-d5d7-438d-9853-c168e89f7588
+content:: Instead of answering a single question, an AI agent handles a software task in about 200 steps: reading files, running tests and editing code, calling the model at each step. If people moved from chatting with a model to giving tasks like this to agents, why would the compute spent running models go up even if the number of users stayed the same? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Says each agent task involves many model calls, each generating tokens and reading in a long and growing context (the task so far, files, test output), so one task uses many times the compute of a single chat answer; inference compute grows with the tokens processed per task, not only with the number of users.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Each task is hundreds of model calls, each reading a long context and writing output, so one user's task costs as much compute as hundreds of chat answers."
+
+#### Question: Open
+id:: 88c93100-7559-4902-ab21-1f668157e131
+content:: A lab has a fixed set of chips for running its model. It switches the model from answering directly to reasoning at length first, which takes about ten times as many generated tokens per answer. Roughly how does this change the number of tasks those chips can complete in a day? And if future gains in capability came mainly from models thinking longer, what would that mean for estimates of how many copies of a model a lab could run at once? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says the chips can complete roughly a tenth as many tasks, because the compute per answer grows with the number of tokens generated. Also accept "somewhat fewer than a tenth as many, since longer contexts make each token cost more". Doesn't count if it says about the same number because the model itself hasn't changed.
+- 50: Says fewer copies could run at once (or copies estimated from compute alone would be too high), because each copy would need more compute for each task. Accept "the same compute buys fewer copies, or slower ones".
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "About a tenth as many, since each answer now takes ten times the tokens. If capability comes from longer thinking, each copy needs more compute, so a given amount of compute runs fewer copies than estimates assume."
+
+#### Question: Choice
+id:: 13d44b5d-bec3-418a-b4a4-9ef9c9ed6f1d
+content:: In 2024, OpenAI spent an estimated $7 billion on compute. Which of these took the largest share of it?
+options::
+- [x] Research and experimental training runs
+- Running its released models for users
+- The final training runs of its released models
+shuffle:: true
