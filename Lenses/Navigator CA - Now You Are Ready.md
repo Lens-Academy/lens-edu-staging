@@ -2,7 +2,7 @@
 id: 'ad42648f-75c9-41e5-b7fa-532c96141517'
 title: "8.5 Now you are ready"
 tldr: "A checklist for the day before and the 5 minutes before each Context Accelerator meeting, and how to tell us how it went afterwards."
-summary_for_tutor: "Module 8 lens 5. A checklist in two parts. The day before: the facilitator notes for the week and the meeting doc (cases, intended results, timings), the Group panel (who has done which level), checking they can do this week's Level 1 learning outcomes (8.2), how to split into teams before each team chooses its case (in about a minute), the introduction. Five minutes before: the feedback form link, the shared facilitator Zoom account and breakout rooms. Then: after each meeting, fill in the facilitator survey and post in #nav-team what worked and what didn't."
+summary_for_tutor: "Module 8 lens 5. A checklist in two parts. The day before: the facilitator notes for the week and the meeting doc (cases, intended results, timings), the Group panel (who has done which level), checking they can do this week's Level 1 learning outcomes (8.2), how to split into teams before each team chooses its case (in about a minute), the introduction. Five minutes before: the feedback form link, the shared facilitator Zoom account and breakout rooms. Then: after each meeting, fill in the facilitator survey and post in #facil-team what worked and what didn't."
 duration_minutes: 5
 authors:
   - Olga+Claude
