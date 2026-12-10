@@ -145,7 +145,7 @@ id:: a2d39624-9ee1-4780-8b47-cfb02ee6928c
 content:: As of December 2026, at which of these did frontier AI systems do clearly worse than skilled humans?
 options::
 - [x] Judgment tasks without quick, clear feedback
-- {--{"author":"Steven's AI","timestamp":1796933098757}@@New--}{++{"author":"Steven's AI","timestamp":1796933098757}@@Abstract++} visual puzzles {--{"author":"Steven's AI","timestamp":1796933098757}@@built to be hard for AI--}{++{"author":"Steven's AI","timestamp":1796933098757}@@like those in ARC-AGI-3++}
+- Abstract visual puzzles like those in ARC-AGI-3
 - Proofs of competition-level maths problems
 - Well-specified coding tasks of about an hour
 shuffle:: true
