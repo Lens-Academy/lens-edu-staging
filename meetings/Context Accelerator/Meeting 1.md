@@ -388,4 +388,4 @@ The cases are chosen to be hard. None of them has an obvious answer, and finding
 ### After the meeting
 
 - Fill in the facilitator survey: [https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator&group=GROUPID](https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator&group=GROUPID). %%GROUPID: each group doc's own group id%%
-- Post in #facilitator-team what worked and what didn't, especially anything about the timings or the cases.
+- Post in #facil-team what worked and what didn't, especially anything about the timings or the cases.

@@ -41,7 +41,7 @@ If something could be done alone, it doesn't belong in the meeting.
 - **Your participants leave with good thoughts.** In the reflection they give views they have thought through and can argue for. What counts is depth, not the "right" answer.
 - **They find it useful.** They say so themselves, in the reflection and in the feedback form.
 
-If either is missing, raise the alarm: tell the team in #facilitator-team. It's a problem we solve together.
+If either is missing, raise the alarm: tell the team in #facil-team. It's a problem we solve together.
 
 \## The shape of the meeting
 120 minutes: **60 minutes of work, a 10-minute break, 50 minutes of work**. The same every week.
