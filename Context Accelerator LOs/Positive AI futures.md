@@ -57,7 +57,7 @@ What could go right with advanced AI, and should we aim at one picture of it? St
 
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace (Dario Amodei)]]
 
-Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts "viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends up.
+Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts "viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends {--{"author":"Steven's AI","timestamp":1796942640553}@@up.--}{++{"author":"Steven's AI","timestamp":1796942640553}@@up, and which of Amodei's hopes are on his list too.++}
 
 - [[../Lenses/forethought-what-sort-of-post-superintelligence-society-should-we-aim-for|What sort of post-superintelligence society should we aim for? (Forethought)]]
 
@@ -69,7 +69,7 @@ Keeping options open is a contested aim. The cards add three things: why detaile
 
 - Going further: [[../Lenses/karnofsky-why-describing-utopia-goes-badly|Why Describing Utopia Goes Badly (Cold Takes)]]: Holden Karnofsky on why detailed utopias tend to sound dull, homogeneous and alien, and why abstract visions built on freedom and choice are easier to accept but hard to picture.
 - Going further: [[../Lenses/paulfchristiano-decoupling-deliberation-from-competition|Decoupling deliberation from competition (Alignment Forum)]]: Paul Christiano on how competition could pull our values somewhere that reflection wouldn't, as AI acting on our behalf speeds competition up, and how aligned AI might shield deliberation from competition. Read up to "Appendix: a bunch of random thoughts".
-- Going further: [[../Lenses/wiblin-will-macaskill-on-why-ai-character-matters-even-more-than-you-think|Will MacAskill on the case for viatopia (80,000 Hours Podcast)]]: Rob Wiblin asks whether viatopia is too vague to be useful. MacAskill contrasts it with utopian and problem-by-problem approaches, and explains why he favours spreading power widely. Listen to the chapter "Viatopia: an alternative to utopia" (2:09:30 to 2:39:35).
+- Going further: [[../Lenses/wiblin-will-macaskill-on-why-ai-character-matters-even-more-than-you-think|Will MacAskill on the case for viatopia (80,000 Hours Podcast)]]: Rob Wiblin asks whether viatopia is too vague to be useful. MacAskill contrasts it with utopian and problem-by-problem approaches, and explains why he favours spreading power widely. {--{"author":"Steven's AI","timestamp":1796942637117}@@Listen to the--}{++{"author":"Steven's AI","timestamp":1796942637117}@@Read the transcript++} chapter "Viatopia: an alternative to utopia" (2:09:30 to 2:39:35).
 
 ## Tests
 #### Question: Open
