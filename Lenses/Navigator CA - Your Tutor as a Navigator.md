@@ -2,7 +2,7 @@
 id: ae0e36c7-643d-4bb2-a9a6-5b239c3eca1a
 title: "Your Tutor as a facilitator"
 tldr: "The Tutor is your assistant for running a group. This lens covers what you can ask it, when to go to a person instead, and a short practice run."
-summary_for_tutor: "Facilitator training lens about the Tutor itself, for Context Accelerator facilitators. The Tutor sends the weekly messages listed in 1.2; this lens covers example asks (session doc, rehearsing, course readings, group progress, Zoom link, cover, check-ins, bug reports), when to go to a person (#nav-team inside 2 hours, access problems, anything the Tutor can't do), and a short read-only practice run with the Tutor. Text + practice chat."
+summary_for_tutor: "Facilitator training lens about the Tutor itself, for Context Accelerator facilitators. The Tutor sends the weekly messages listed in 1.2; this lens covers example asks (session doc, rehearsing, course readings, group progress, Zoom link, cover, check-ins, bug reports), when to go to a person (#facil-team inside 2 hours, access problems, anything the Tutor can't do), and a short read-only practice run with the Tutor. Text + practice chat."
 tags:
   - navigator-training
 reading_minutes: 6
@@ -27,11 +27,11 @@ The Tutor is the same assistant your participants use. Because you lead a group,
 
 \## When to go to a person
 
-- **You need cover inside 2 hours of a session:** post in #nav-team.
+- **You need cover inside 2 hours of a session:** post in #facil-team.
 - **Access problems** you can't fix, like a channel you can't open.
 - **Anything the Tutor says it can't do.** If it offers to pass your question to the team, say yes.
 
-If you can't open #nav-team yet, email team@lensacademy.org.
+If you can't open #facil-team yet, email team@lensacademy.org.
 
 \## Practice with the Tutor
 
