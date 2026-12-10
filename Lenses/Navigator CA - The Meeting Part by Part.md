@@ -66,7 +66,7 @@ Don't judge whether their goal is the right one. Help them see their own chain. 
 Next week, ask: "Last week you planned to… How did it go?"
 
 \## Following the plan
-Follow the meeting plan: the case template, the questions in the meeting doc, the order of steps. It's built so that every group gets a good meeting. If something doesn't work for your group, adapt it, and afterwards tell the team in #facilitator-team what you changed and what happened. That's how we improve the plan.
+Follow the meeting plan: the case template, the questions in the meeting doc, the order of steps. It's built so that every group gets a good meeting. If something doesn't work for your group, adapt it, and afterwards tell the team in #facil-team what you changed and what happened. That's how we improve the plan.
 
 Your introduction is different: those 3 minutes are yours. Tell the group what today is about in your own words and your own way. Don't read out the goals from the meeting doc.
 
