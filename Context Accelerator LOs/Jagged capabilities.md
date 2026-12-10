@@ -62,7 +62,7 @@ When an AI aces something hard but fumbles something that looks easy, how well c
 - [[AI time horizons]]
 
 ## Lenses
-The same AI system can solve olympiad maths and then fumble something a child could do. This node asks why, and what a single success or failure tells you. Start with this talk by Helen Toner, and read its sections "What is 'jaggedness'?" and "Why might AI keep being jagged?". Look for why some tasks give a clear training signal and others don't, and what else she thinks separates the strong areas from the weak ones.
+The same AI system can solve olympiad maths and then fumble something a child could do. This node asks why, and what a single success or failure tells you. Start with this talk by Helen Toner, and read its sections "What is 'jaggedness'?" and "Why might AI keep being jagged?". Look for why some tasks give a clear training signal and others don't, and {--{"author":"Steven's AI","timestamp":1796942581995}@@what else she thinks separates the strong areas from--}{++{"author":"Steven's AI","timestamp":1796942581995}@@why it matters whether the context a task needs can be put in front of++} the {--{"author":"Steven's AI","timestamp":1796942581995}@@weak ones.--}{++{"author":"Steven's AI","timestamp":1796942581995}@@model.++}
 
 - [[../Lenses/toner-taking-jaggedness-seriously|Taking Jaggedness Seriously (Helen Toner, Rising Tide)]]
 
@@ -76,7 +76,7 @@ Some failures come from what a model is given to work with rather than from how 
 
 The cards below take up explanations that these readings only touch on: evolution and Moravec's paradox, and errors piling up over long tasks. The last card gives a different account of hallucinations.
 
-- Going further: [[../Lenses/erdil-moravecs-paradox-and-its-implications|Moravec's Paradox (Ege Erdil, Epoch AI)]]: why skills that are old in evolutionary terms, like perception and movement, may be the hardest to automate, and which jobs this picture predicts will be automated first. The middle sections, on the brain's compute, are more technical; read the introduction and "Which tasks will be automated next according to this picture?".
+- Going further: [[../Lenses/erdil-moravecs-paradox-and-its-implications|Moravec's Paradox (Ege Erdil, Epoch AI)]]: why skills that are old in evolutionary terms, like perception and movement, may be the hardest to automate, and which {--{"author":"Steven's AI","timestamp":1796942589021}@@jobs--}{++{"author":"Steven's AI","timestamp":1796942589021}@@tasks++} this picture predicts will be automated {--{"author":"Steven's AI","timestamp":1796942589021}@@first. The middle sections, on the brain's compute, are more technical; read--}{++{"author":"Steven's AI","timestamp":1796942589021}@@earlier. Read the introduction, then "What explains performance differences between AIs and++} the {--{"author":"Steven's AI","timestamp":1796942589021}@@introduction and "Which tasks will be automated next according to this picture?".--}{++{"author":"Steven's AI","timestamp":1796942589021}@@human brain?" from "Moravec's paradox becomes relevant" to the end of that section.++}
 - Going further: [[../Lenses/ord-is-there-a-half-life-for-the-success-rates-of-ai-agents|Is there a half-life for the success rates of AI agents? (Toby Ord)]]: if an agent has the same small chance of failing at every step, its chance of finishing falls off exponentially as tasks get longer. Read the opening summary, and the update at the end, which reports evidence that this simple model doesn't fully hold.
 - Going further: [[../Lenses/IABIED - QA - Hallucinations Show Weakness|Don't hallucinations show that modern AIs are weak? (If Anyone Builds It, Everyone Dies)]]: Eliezer Yudkowsky and Nate Soares on hallucination as a model imitating a confident expert, and why fixing hallucinations wouldn't close the gap between what AIs are trained to do and what users want.
 
@@ -158,7 +158,7 @@ assessment-instructions:: Score out of 100.
 - 50: A first reason, and 50: a second, different reason, from any of these:
     - Over weeks the job takes many steps, small errors add up, and with nobody checking they aren't caught.
     - Maths answers can be checked automatically and used to train the model, which is a large part of why it is strong there; purchasing decisions give no quick, clear feedback on whether they were right.
-    - This office's suppliers, systems and preferences appear little or not at all in its training data.
+    - This office's suppliers, {--{"author":"Steven's AI","timestamp":1796942585487}@@systems--}{++{"author":"Steven's AI","timestamp":1796942585487}@@systems, preferences++} and {--{"author":"Steven's AI","timestamp":1796942585487}@@preferences--}{++{"author":"Steven's AI","timestamp":1796942585487}@@unwritten rules++} appear little or not at all in its training {--{"author":"Steven's AI","timestamp":1796942585487}@@data.--}{++{"author":"Steven's AI","timestamp":1796942585487}@@data, and are hard to put fully into its input.++}
     - It doesn't learn from experience on the job over the weeks, as a new employee would.
     - The job needs judgment calls (which supplier, whether to query an odd invoice), a weak spot for AI.
     Doesn't count if it says AI can't do everyday tasks at all.
