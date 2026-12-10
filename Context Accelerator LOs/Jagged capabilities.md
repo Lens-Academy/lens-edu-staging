@@ -17,7 +17,8 @@ A single impressive result and a single silly mistake are both easy to over-read
 **Explanations for unevenness:**
 - how much of the task appears in the training data
 - whether answers can be checked automatically and used as a training signal (verifiability)
-- what is hard for humans differs from what is hard for AI (Moravec's paradox)
+{++{"author":"Steven's AI","timestamp":1796942574213}@@- whether the context a task needs can be given to the model as input
+++}- what is hard for humans differs from what is hard for AI (Moravec's paradox)
 - how models take in their input, as tokens rather than letters or a visual scene
 - small error rates adding up over long tasks
 
@@ -32,7 +33,7 @@ A single impressive result and a single silly mistake are both easy to over-read
 - judgment tasks without quick, clear feedback
 - choosing which research questions to pursue, as opposed to doing the engineering
 - learning from experience on the job over weeks or months
-- common-sense reasoning about everyday physical situations
+- {--{"author":"Steven's AI","timestamp":1796942578168}@@common-sense reasoning about everyday physical situations--}{++{"author":"Steven's AI","timestamp":1796942578168}@@physical tasks in unfamiliar, messy settings, such as household chores++}
 - staying reliable through long tasks without a person checking the work
 
 **Mistaken inferences:**
