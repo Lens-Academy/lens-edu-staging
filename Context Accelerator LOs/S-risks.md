@@ -66,13 +66,17 @@ Extinction isn't the only outcome of AI that people fear. Some people aim first 
 
 - [[../Lenses/hilton-s-risks|S-risks (80,000 Hours)]]
 
-The next lens is a 2017 talk by Max Daniel of the Foundational Research Institute (now the Center on Long-Term Risk). He places s-risks on Bostrom's grid of scope and severity. Watch 1:10–10:00 on how s-risks relate to existential risks, then 20:15–25:30 on three ways an s-risk could come about. Notice which of the three need anyone to want suffering, and compare his view of how likely s-risks are with the profile's.
+{--{"author":"Steven's AI","timestamp":1796942610656}@@The next lens is a 2017 talk by Max Daniel--}{++{"author":"Steven's AI","timestamp":1796942610656}@@Next, a short animated video places s-risks on Bostrom's grid++} of {--{"author":"Steven's AI","timestamp":1796942610656}@@the Foundational Research Institute (now the Center on Long-Term Risk). He places s-risks on Bostrom's grid of scope and severity. Watch 1:10–10:00--}{++{"author":"Steven's AI","timestamp":1796942610656}@@scope and severity and gives example scenarios. Notice which scenarios need anyone to want suffering. Then look for the galaxy example,++} on {--{"author":"Steven's AI","timestamp":1796942610656}@@how--}{++{"author":"Steven's AI","timestamp":1796942610656}@@whether caring about++} s-risks {--{"author":"Steven's AI","timestamp":1796942610656}@@relate to existential risks, then 20:15–25:30 on three ways an s-risk could come about. Notice which of the three need anyone to want suffering, and compare his view of how likely--}{++{"author":"Steven's AI","timestamp":1796942610656}@@requires a suffering-focused ethical view, and the lottery comparison near the end, on how work on s-risks relates to work on extinction.
 
-- [[../Lenses/EA Intro - Why S-Risks Are the Worst Existential Risks|S-risks: why they are the worst existential risks (Max Daniel)]]
+- [[../Lenses/rational-animations-s-risks-fates-worse-than-extinction|S-Risks: Fates Worse Than Extinction (Rational Animations)]]
 
-If you're unsure whether caring about s-risks requires a suffering-focused ethical view, or how work on s-risks relates to work on extinction, watch this short animated video. Look for the galaxy example and the lottery comparison near the end.
+The profile guesses that++} s-risks are {--{"author":"Steven's AI","timestamp":1796942610656}@@with the profile's.
 
-- Optional: [[../Lenses/rational-animations-s-risks-fates-worse-than-extinction|S-Risks: Fates Worse Than Extinction (Rational Animations)]]
+- [[../Lenses/EA Intro - Why S-Risks Are the Worst Existential Risks|S-risks: why they are--}{++{"author":"Steven's AI","timestamp":1796942610656}@@much less likely than extinction. For the opposite view, watch a 2017 talk by Max Daniel of++} the {--{"author":"Steven's AI","timestamp":1796942610656}@@worst existential risks (Max Daniel)]]
+If you're unsure whether caring about s-risks requires a suffering-focused ethical view, or how work--}{++{"author":"Steven's AI","timestamp":1796942610656}@@Foundational Research Institute (now the Center on Long-Term Risk): 1:10–10:00 on how s-risks relate to existential risks, then 20:15–25:30++} on {--{"author":"Steven's AI","timestamp":1796942610656}@@s-risks relates to work on extinction, watch this short animated video. Look for the galaxy example and the lottery comparison near--}{++{"author":"Steven's AI","timestamp":1796942610656}@@three ways an s-risk could come about and how likely he thinks they are.
+
+- Optional: [[../Lenses/EA Intro - Why S-Risks Are++} the {--{"author":"Steven's AI","timestamp":1796942610656}@@end.
+- Optional: [[../Lenses/rational-animations-s-risks-fates-worse-than-extinction|S-Risks: Fates Worse Than Extinction (Rational Animations)]]--}{++{"author":"Steven's AI","timestamp":1796942610656}@@Worst Existential Risks|S-risks: why they are the worst existential risks (Max Daniel)]]++}
 
 People who agree AI is dangerous can still differ on whether to work first on extinction or on s-risks. The cards below go deeper into how AI could lead to s-risks and into the ethical case.
 
