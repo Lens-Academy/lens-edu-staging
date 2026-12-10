@@ -49,7 +49,6 @@ How well could you judge a claim that AI is starting to speed up AI research?
 - It's new to me. → learn
 
 ## Requires
-- [[../_deprecated/Context Accelerator LOs/AI agents]]
 - [[Takeoff and intelligence explosion]]
 
 ## Helpful first
