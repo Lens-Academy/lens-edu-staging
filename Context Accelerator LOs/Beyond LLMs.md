@@ -131,11 +131,11 @@ assessment-instructions:: Score out of 100.
 
 This is Byrnes's guess, which he says he doesn't defend in the post; the question asks the learner to assume it.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Almost anyone could build it, not just the big labs. Tracking compute only works when training needs huge data centres, so with hardware that cheap and common there'd be nothing to track."{++{"author":"Steven's AI","timestamp":1796942009293}@@
+A passing answer could be: "Almost anyone could build it, not just the big labs. Tracking compute only works when training needs huge data centres, so with hardware that cheap and common there'd be nothing to track."{++{"author":"Steven's AI","timestamp":1796942018880}@@
 
 #### Question: Choice
 id:: 38e827ad-1d65-4cf9-8424-ffdbd6bdbdf7
-content:: Suppose that, as most frontier labs expect, superintelligence comes from scaling up LLM-based systems rather than from a new brain-like kind of AI. Which of Byrnes's worries about brain-like AI would then largely not apply?
+content:: Suppose that superintelligence comes from scaling up LLM-based systems, as most frontier labs expect. Which of Byrnes's worries about brain-like AI would then largely not apply?
 options::
 - [x] That it could be trained on too little computing power to track
 - That it might pursue goals its developers never intended
