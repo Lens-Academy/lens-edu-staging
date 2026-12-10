@@ -29,7 +29,7 @@ content::
 %% "5 minutes before", step 2: breakout rooms set up in the Zoom account? (Turner) %%
 
 \## After the meeting, tell us how it went
-This is the first run of the Context Accelerator, and you see it from the inside. After each meeting, fill in the facilitator survey, and post in #nav-team what worked and what didn't. If the activities didn't fit the time, or something else got in the way, tell us: that's our problem to solve. Every note helps us make the next meeting better, for your group and for everyone after it.
+This is the first run of the Context Accelerator, and you see it from the inside. After each meeting, fill in the facilitator survey, and post in #facil-team what worked and what didn't. If the activities didn't fit the time, or something else got in the way, tell us: that's our problem to solve. Every note helps us make the next meeting better, for your group and for everyone after it.
 
 %% How facilitator feedback works in CA (the survey, or something else): Turner. %%
 
