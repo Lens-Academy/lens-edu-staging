@@ -13,7 +13,8 @@ Most work on AI risk aims to avoid extinction or loss of control. A smaller grou
 - Given a description of a bad future, say whether it would count as an s-risk, an existential catastrophe, both or neither, and why.
 - Given one of the **ways an s-risk could come about**, say in a sentence or two how it could lead to suffering on a vast scale, and whether it needs anyone to want suffering.
 - Given one of the **considerations about prioritizing s-risks**, say in a sentence or two what it claims and whether it counts for or against giving s-risks priority.
-- When asked, say what kinds of ethical view support giving s-risks priority: suffering-focused views especially, but not only those. Also name one of the **groups that focus on s-risks**, and say in a sentence what kind of work it does.
+- When asked, say {--{"author":"Steven's AI","timestamp":1796942614317}@@what kinds--}{++{"author":"Steven's AI","timestamp":1796942614317}@@which kind++} of ethical view {--{"author":"Steven's AI","timestamp":1796942614317}@@support --}{++{"author":"Steven's AI","timestamp":1796942614317}@@most often lies behind ++}giving s-risks {--{"author":"Steven's AI","timestamp":1796942614317}@@priority: suffering-focused--}{++{"author":"Steven's AI","timestamp":1796942614317}@@priority, and why people with other++} views {--{"author":"Steven's AI","timestamp":1796942614317}@@especially, but not only those. Also--}{++{"author":"Steven's AI","timestamp":1796942614317}@@can give them high priority too.
+- When asked,++} name one of the **groups that focus on s-risks**, and say in a sentence what kind of work it does.
 - Given one of the **common confusions**, or a remark that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Ways an s-risk could come about:**
