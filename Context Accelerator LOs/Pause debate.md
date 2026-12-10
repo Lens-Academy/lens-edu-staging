@@ -71,7 +71,7 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 ## Lenses
 "Pause" can mean anything from a six-month moratorium to a permanent ban, and much of the debate turns on which one is meant. Start with Scott Alexander's summary of a 2023 debate among people who all took AI risk seriously. He sorts their views into five camps. For each camp, notice when the pause would start and end, and which objections land on it and which miss it.
 
-- [[../Lenses/Shut It All Down - Pause For Thought|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
+- [[../Lenses/alexander-pause-for-thought-the-ai-pause-debate|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
 
 The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. Look for why he thinks a pause made little sense in 2023 but slowing down does now. He also lists four levels of global agreement; notice why they get harder to reach towards a full pause.
 

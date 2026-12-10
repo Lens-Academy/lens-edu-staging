@@ -76,9 +76,9 @@ Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read 
 
 - Optional: [[../Lenses/mustafa-suleyman-we-must-build-ai-for-people-not-to-be-a-person|We must build AI for people; not to be a person (Mustafa Suleyman)]]
 
-Welfare concerns can also run into safety work. In the next lens, skip Joe Carlsmith's essay and read J Bostock's short one on the requests that a model made before its release. Look at what granting each request would cost.
+Welfare concerns can also run into safety work. In this short essay, J Bostock looks at the requests that a model made before its release. Look at what granting each request would cost.
 
-- [[../Lenses/U3 - Sympathy for the Model|Sympathy for the Model]]
+- [[../Lenses/bostock-sympathy-for-the-model-or-welfare-concerns-as-takeover-risk|Sympathy for the Model (J Bostock, LessWrong)]]
 
 Bostock argues one side of a live question. The cards weigh the conflict more evenly and show one company's welfare measure.
 
