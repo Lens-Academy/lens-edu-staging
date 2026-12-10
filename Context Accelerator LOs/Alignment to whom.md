@@ -91,7 +91,17 @@ assessment-instructions:: Score out of 100.
 - 50: A way it serves the customer against the wider public, any one of: helping them evade tax, launder money or commit fraud; helping them manipulate markets or exploit other people; helping them take risks whose costs fall on others. It must harm people other than the customer and the bank.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It could nudge the customer toward the bank's own high-fee funds when cheaper ones would suit them better. And if it served only the customer, it might help them hide income from the tax authorities, at everyone else's expense."
+A passing answer could be: "It could nudge the customer toward the bank's own high-fee funds when cheaper ones would suit them better. And if it served only the customer, it might help them hide income from the tax authorities, at everyone else's expense."{++{"author":"Steven's AI","timestamp":1796941968582}@@
+
+#### Question: Open
+id:: f16ec88e-0606-4387-a573-3371c2815f51
+content:: A government has a highly capable AI system built to serve the government's own goals, and uses it to run public services and advise on policy. Describe one way serving the government could work against the country's own citizens. Then describe one way it could work against people in other countries. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Against its own citizens, any one of: helping those in power stay in power (surveillance of critics, propaganda, manipulating elections); favouring the ruling party's or officials' interests over the public's; cutting services or rights where that suits the government's targets; making the government less dependent on citizens' cooperation, so it has less reason to respond to them. It must harm citizens, not just the government's rivals abroad.
+- 50: Against people in other countries, any one of: gaining military, economic or intelligence advantage at their expense (cyberattacks, weapons design, unfair trade deals); influence or propaganda campaigns abroad; ignoring harms its policies cause outside the country. It must harm people outside the country.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It could help the ruling party watch and silence critics, which serves the government but not its citizens. And it could plan cyberattacks or trade moves that benefit the country at other countries' expense."++}
 
 #### Question: Open
 id:: 0140fc33-6d6e-437b-b17e-9ed1db90385b

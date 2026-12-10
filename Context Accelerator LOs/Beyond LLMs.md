@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand that the AI systems that matter most for risk may not be built mainly from large language models, and which risk arguments depend on whether they are. Some researchers expect LLMs to be overtaken by new architectures, more brain-like ways of learning, or far more efficient methods. Steven Byrnes's work on brain-like AGI is one worked example of how the risk picture changes if that happens.
+Understand that the AI systems that matter most for risk may not be built mainly from large language models, and which risk arguments depend on whether they are. Some researchers expect LLMs to be overtaken by new architectures, more brain-like ways of learning, or far more efficient methods. Steven Byrnes's work on brain-like AGI is {--{"author":"Steven's AI","timestamp":1796941981905}@@one--}{++{"author":"Steven's AI","timestamp":1796941981905}@@the++} worked {--{"author":"Steven's AI","timestamp":1796941981905}@@example of how--}{++{"author":"Steven's AI","timestamp":1796941981905}@@example: he argues that if that happens,++} the risk {--{"author":"Steven's AI","timestamp":1796941981905}@@picture changes if that happens.--}{++{"author":"Steven's AI","timestamp":1796941981905}@@gets worse, not better.++}
 
 Much current AI safety and governance work assumes that future AI will look like today's LLMs. If you know which parts of that work rest on the assumption, you can judge how robust a plan is, and you won't treat "LLMs won't get there" as the end of the risk argument.
 
