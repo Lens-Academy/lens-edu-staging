@@ -60,13 +60,13 @@ Much AI safety and governance work assumes that the AI that matters will be buil
 
 - [[../Lenses/Foom and Doom 1 - Brain in a Box in a Basement|Foom & Doom 1, Brain in a box in a basement (Steven Byrnes)]]
 
-In the next lens, a dialogue, Byrnes explains why he expects such AI to be more dangerous than LLMs, not safer. Notice the contrast he draws between learning by imitating humans and learning by pursuing goals. Near the end he sets out two ways superintelligence could arrive: look for why he thinks both lead to the same place.
+In the next lens, a dialogue, Byrnes explains why he expects such AI to be more dangerous than LLMs, not safer. Notice the contrast he draws between learning by imitating humans and learning by pursuing goals. Near the end he sets out two ways superintelligence could {--{"author":"Steven's AI","timestamp":1796941985869}@@arrive:--}{++{"author":"Steven's AI","timestamp":1796941985869}@@arrive, from LLMs changed to learn differently or from a new kind of AI:++} look for why he thinks both lead to the same place.
 
 - [[../Lenses/byrnes-why-we-should-expect-ruthless-sociopath-asi|Why we should expect ruthless sociopath ASI (Steven Byrnes)]]
 
-Byrnes speaks for one side. Richard Sutton, a pioneer of reinforcement learning, also thinks LLMs are a dead end, for reasons of his own. In the next piece, Dwarkesh Patel sets out Sutton's case and then argues back. Notice which of Sutton's points Patel grants. Read it if you haven't yet come across the reply that imitating human text and learning from experience can work together.
+Byrnes speaks for one side. Richard Sutton, a pioneer of reinforcement learning, also thinks LLMs are a dead end, for reasons of his own. In the next piece, Dwarkesh Patel sets out Sutton's case and then argues back. Notice which of Sutton's points Patel {--{"author":"Steven's AI","timestamp":1796941989951}@@grants. Read it if you haven't yet come across the --}{++{"author":"Steven's AI","timestamp":1796941989951}@@grants, and his ++}reply that imitating human text and learning from experience can work together.
 
-- Optional: [[../Lenses/patel-some-thoughts-on-the-sutton-interview|Some thoughts on the Sutton interview (Dwarkesh Patel)]]
+-{--{"author":"Steven's AI","timestamp":1796941989951}@@ Optional:--} [[../Lenses/patel-some-thoughts-on-the-sutton-interview|Some thoughts on the Sutton interview (Dwarkesh Patel)]]
 
 Each card below takes one route-dependent risk argument, or one proposed alternative to LLMs, further.
 
