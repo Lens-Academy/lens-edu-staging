@@ -60,7 +60,7 @@ Much AI safety and governance work assumes that the AI that matters will be buil
 
 - [[../Lenses/Foom and Doom 1 - Brain in a Box in a Basement|Foom & Doom 1, Brain in a box in a basement (Steven Byrnes)]]
 
-In the next lens, a dialogue, Byrnes explains why he expects such AI to be more dangerous than LLMs, not safer. Notice the contrast he draws between learning by imitating humans and learning by pursuing {--{"author":"Steven's AI","timestamp":1796937758447}@@goals, and--}{++{"author":"Steven's AI","timestamp":1796937758447}@@goals. Near++} the {--{"author":"Steven's AI","timestamp":1796937758447}@@either-or near --}{++{"author":"Steven's AI","timestamp":1796937758447}@@end he sets out two ways superintelligence could arrive: look for why he thinks both lead to ++}the {--{"author":"Steven's AI","timestamp":1796937758447}@@end.--}{++{"author":"Steven's AI","timestamp":1796937758447}@@same place.++}
+In the next lens, a dialogue, Byrnes explains why he expects such AI to be more dangerous than LLMs, not safer. Notice the contrast he draws between learning by imitating humans and learning by pursuing goals. Near the end he sets out two ways superintelligence could arrive: look for why he thinks both lead to the same place.
 
 - [[../Lenses/byrnes-why-we-should-expect-ruthless-sociopath-asi|Why we should expect ruthless sociopath ASI (Steven Byrnes)]]
 

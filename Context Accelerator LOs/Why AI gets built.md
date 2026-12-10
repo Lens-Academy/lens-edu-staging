@@ -136,17 +136,7 @@ options::
 - AI should take over all paid work, freeing people from jobs
 shuffle:: true
 
-{--{"author":"Steven's AI","timestamp":1796937775318}@@#### Question: Open
-id:: 0c205e30-08a8-419a-8182-b10b2ca75713
-content:: Some argue that slowing AI development costs lives, because AI-driven medicine and science would arrive later. Name two things this argument assumes: one about the benefits, and one about the risks that slowing down is meant to reduce. Answer in two sentences.
-assessment-instructions:: Score out of 100.
-- 50: About the benefits: they are large and would arrive meaningfully sooner if AI is developed faster, so time lost means lives lost (not that they would arrive just as surely a little later).
-- 50: About the risks: slowing down would not reduce the risk of catastrophe enough to outweigh the benefits delayed. Accept any one of: the risks are small; extra time wouldn't make AI much safer; a catastrophe isn't likely enough to put the larger, longer-term benefits at stake.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It assumes the benefits are big and come much sooner if we go fast. It also assumes slowing down wouldn't cut the risk of catastrophe by enough to be worth the delay."
-
---}#### Question: Open
+#### Question: Open
 id:: e5d6c82e-c667-433c-a3e3-a3153b41fb67
 content:: Some builders say AI's risks can be handled as they come up, the way aviation got safer by learning from crashes. What does this approach assume about how advanced AI would fail? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
