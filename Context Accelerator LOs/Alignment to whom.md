@@ -41,7 +41,7 @@ Many plans for AI treat making alignment work as the hard part, and assume the t
 
 ## Self-check
 When someone says AI should be aligned "with human values", how well could you lay out the different things they might mean?
-- Easily: I could set out the main options and proposals, and argue which of them a given lab's plan should aim for. → mastered
+- Easily: I could set out the main options and proposals, and {--{"author":"Steven's AI","timestamp":1796941949105}@@argue--}{++{"author":"Steven's AI","timestamp":1796941949105}@@say++} which of them a given lab's plan {--{"author":"Steven's AI","timestamp":1796941949105}@@should aim for.--}{++{"author":"Steven's AI","timestamp":1796941949105}@@aims at.++} → mastered
 - I know it's an open question and could name some options, but not the research proposals. → check
 - I've noticed the question, but haven't thought much about the possible answers. → prime
 - It hasn't occurred to me to ask. → learn
@@ -53,7 +53,7 @@ When someone says AI should be aligned "with human values", how well could you l
 - [[Power concentration]]
 
 ## Lenses
-Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". For each of its six targets, look for the case where it and the target before it point the AI in different directions.
+Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". {--{"author":"Steven's AI","timestamp":1796941952936}@@For each of its six targets, look for the case where it and--}{++{"author":"Steven's AI","timestamp":1796941952936}@@Gabriel brings in each target after the first to fix a problem with++} the {--{"author":"Steven's AI","timestamp":1796941952936}@@target--}{++{"author":"Steven's AI","timestamp":1796941952936}@@one++} before {--{"author":"Steven's AI","timestamp":1796941952936}@@it point the AI in different directions.--}{++{"author":"Steven's AI","timestamp":1796941952936}@@it: look for what each of those problems is.++}
 
 - [[../Lenses/gabriel-artificial-intelligence-values-and-alignment-minds-and-machines|Artificial Intelligence, Values, and Alignment (Minds and Machines)]]
 
