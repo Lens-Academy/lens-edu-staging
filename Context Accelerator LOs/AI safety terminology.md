@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know how the main labels for work on harms from AI differ and overlap, and which communities tend to use each. AI safety, AI alignment, AI ethics, responsible AI and AI security come from different, overlapping groups, each with its own concerns. And "AI safety" itself can mean anything from preventing a global catastrophe to stopping a chatbot from giving harmful answers.
+Know how the main labels for work on harms from AI differ and overlap, and which communities tend to use each. AI safety, AI alignment, AI ethics, responsible AI and AI security come from different, overlapping groups, each with its own concerns. {--{"author":"Steven's AI","timestamp":1796942039988}@@And --}"AI safety" itself can mean anything from preventing a global catastrophe to stopping a chatbot from giving harmful {--{"author":"Steven's AI","timestamp":1796942039988}@@answers.--}{++{"author":"Steven's AI","timestamp":1796942039988}@@answers, and "AI security" can mean protecting AI systems from attack or guarding against AI being used for attacks.++}
 
 A label on a job, a grant, a law or an organisation often doesn't tell you what the work is about. If you know who uses which term, you can read past the label, and talk with people from other communities without talking past them.
 
@@ -51,7 +51,7 @@ When a team, job or organisation is described as working on "AI safety", "AI eth
 - [[Existential risk]]
 
 ## Lenses
-These five labels are often treated as one, but each tends to come from a different group with different worries. Start with short definitions from the AI Safety Atlas, a textbook written within the AI safety community. Notice where it puts alignment relative to safety, and how it sets ethics apart. You can skip the collapsed box on alignment.
+These five labels are often treated as one, but each tends to come from a different group with different worries. Start with short definitions from the AI Safety Atlas, a textbook written within the AI safety community. Notice where it puts alignment relative to safety, and how it sets ethics apart. You can skip the collapsed box on {--{"author":"Steven's AI","timestamp":1796942044157}@@alignment.--}{++{"author":"Steven's AI","timestamp":1796942044157}@@alignment and the section on AI control, which this node doesn't cover.++}
 
 - [[../Lenses/AI Safety Atlas - Strategies - Definitions|Definitions (AI Safety Atlas)]]
 
