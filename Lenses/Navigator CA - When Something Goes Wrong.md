@@ -2,7 +2,7 @@
 id: 'a8242246-3966-42d1-a543-c5052782dfac'
 title: "1.5 When something goes wrong"
 tldr: "Start with the Tutor; it passes things to the team when a person needs to step in. This lens covers where to go, what to raise the same day, and how the team reaches you."
-summary_for_tutor: "Using Lens 1.5. Where to get help (the Tutor first, #nav-team for anything urgent, team@lensacademy.org if Slack is out), what to raise the same day (safety or wellbeing concerns, a participant dropping out or with a clash, breakout rooms not recording), and answering the team and cover asks quickly."
+summary_for_tutor: "Using Lens 1.5. Where to get help (the Tutor first, #facil-team for anything urgent, team@lensacademy.org if Slack is out), what to raise the same day (safety or wellbeing concerns, a participant dropping out or with a clash, breakout rooms not recording), and answering the team and cover asks quickly."
 authors:
   - Turner+Claude
 tags:

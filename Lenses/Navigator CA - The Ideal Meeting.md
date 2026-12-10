@@ -66,7 +66,7 @@ A facilitator can dream. The list below makes it more likely.
 \## Between meetings
 - Notice who has gone quiet and message them privately, never publicly.
 - Answer in the group channel.
-- Report wellbeing, harassment or someone dropping out to the team the same day. For anything else you're unsure about, ask the Tutor or post in #nav-team (M1).
+- Report wellbeing, harassment or someone dropping out to the team the same day. For anything else you're unsure about, ask the Tutor or post in #facil-team (M1).
 
 \## The core techniques in one list
 1. **Facilitate, don't teach.** The group does the thinking (M2).
