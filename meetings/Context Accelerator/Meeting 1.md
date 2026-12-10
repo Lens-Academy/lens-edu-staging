@@ -327,6 +327,7 @@ This is the first meeting, and people don't know each other yet.
 ### The meeting's goals [0:15–0:17]
 - Tell the group the goals of the meeting in your own words, and briefly. Participants see the intended results in the meeting doc.
 - In the reflection, people come back to these intended results and see how far they got.
+- Some participants feel behind on the readings. If it comes up: only Level 1 is needed before each meeting. Our meetings are not reading discussion sessions: you work on a case as a group. Will the meeting be more challenging if you haven't finished the readings? Yes. Will you still get value from attending? Definitely.
 
 ### The norms [0:17–0:20]
 - **The norms, for the first time.** Go through the four norms in the meeting doc, in the tone you want to set for the group: each one already says why it matters.
