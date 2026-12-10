@@ -49,7 +49,8 @@ If someone told you AI progress has hit a wall, how well could you judge that cl
 - [[../_deprecated/Context Accelerator LOs/Pretraining]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Training vs. inference]]
+- [[Training vs. inference]]
+- [[../_deprecated/Context Accelerator LOs/Pretraining]]
 - [[../_deprecated/Context Accelerator LOs/Reasoning models]]
 
 ## Lenses
