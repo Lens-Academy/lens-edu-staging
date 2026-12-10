@@ -2,7 +2,7 @@
 id: '01db9e36-dc19-4375-a965-ee85cfaae5a5'
 title: "1.2 Each week"
 tldr: "The links come to you: the Tutor's prep message, reminders with the Zoom link and your calendar invite. This lens covers what arrives when, the session doc, and how to request cover."
-summary_for_tutor: "Using Lens 1.2. What a facilitator is sent each week (prep message 3 days before with the session doc link, day-before reminder with the Zoom link and attendance forecast, 1-hour reminder with Zoom and doc links also in the group channel, a 15-minute note if anyone can't come), the session doc (facilitator notes in its Facilitator Notes tab), and requesting cover on /facilitate (#facilitator-team inside 2 hours)."
+summary_for_tutor: "Using Lens 1.2. What a facilitator is sent each week (prep message 3 days before with the session doc link, day-before reminder with the Zoom link and attendance forecast, 1-hour reminder with Zoom and doc links also in the group channel, a 15-minute note if anyone can't come), the session doc (facilitator notes in its Facilitator Notes tab), and requesting cover on /facilitate (#facil-team inside 2 hours)."
 authors:
   - Turner+Claude
 tags:
@@ -25,11 +25,11 @@ You don't need to open /facilitate each week: the links come to you in Slack and
 - Lens makes one shared Google Doc for each session, so you don't create it.
 - Open it from the prep message or from **Session doc** on your session card.
 - Read the facilitator notes (the Facilitator Notes tab of the session doc) the day before, and plan about 30 minutes for them.
-- If the doc is missing three days before, or has empty slots like {{Question title}}, tell the team in #facilitator-team.
+- If the doc is missing three days before, or has empty slots like {{Question title}}, tell the team in #facil-team.
 
 \## If you can't make a session
 
 - On [/facilitate](https://lensacademy.org/facilitate), find the session on the Cover card and click **Request cover**.
 - Lens asks other facilitators, and the first to say yes takes it. Your card then says "Cover arranged for this session".
-- The button works until 2 hours before the session. After that, post in #facilitator-team.
+- The button works until 2 hours before the session. After that, post in #facil-team.
 - If nobody has said yes in time, you run the session yourself.
