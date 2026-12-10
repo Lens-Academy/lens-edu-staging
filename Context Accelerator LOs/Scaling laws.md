@@ -46,7 +46,6 @@ If someone told you AI progress has hit a wall, how well could you judge that cl
 
 ## Requires
 - [[Compute]]
-- [[../_deprecated/Context Accelerator LOs/Pretraining]]
 
 ## Helpful first
 - [[Training vs. inference]]
