@@ -24,10 +24,9 @@ Much of AI strategy depends on whether a race is under way and how hard it is to
 - governments easing rules to keep their own companies ahead
 
 **Forms of alignment tax:**
-- slower development{++{"author":"Steven's AI","timestamp":1796933103241}@@ and later releases++}
+- slower development and later releases
 - extra cost in compute, money or staff
-- a less capable or less useful {--{"author":"Steven's AI","timestamp":1796933103241}@@product
-- delayed or withheld releases--}{++{"author":"Steven's AI","timestamp":1796933103241}@@product, including features held back++}
+- a less capable or less useful product, including features held back
 
 **Game-theory ideas:**
 - the prisoner's dilemma
