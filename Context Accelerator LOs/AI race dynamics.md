@@ -24,10 +24,10 @@ Much of AI strategy depends on whether a race is under way and how hard it is to
 - governments easing rules to keep their own companies ahead
 
 **Forms of alignment tax:**
-- slower development
+- slower development{++{"author":"Steven's AI","timestamp":1796933103241}@@ and later releases++}
 - extra cost in compute, money or staff
-- a less capable or less useful product
-- delayed or withheld releases
+- a less capable or less useful {--{"author":"Steven's AI","timestamp":1796933103241}@@product
+- delayed or withheld releases--}{++{"author":"Steven's AI","timestamp":1796933103241}@@product, including features held back++}
 
 **Game-theory ideas:**
 - the prisoner's dilemma
@@ -99,7 +99,7 @@ assessment-instructions:: Target mental model: Safety has a cost (slower develop
 id:: 633060e6-902f-4f9a-8ba4-3179c17d3f63
 content:: An AI company adds a step before each release: outside experts spend two months testing the new model for dangerous abilities, and the company withholds any feature they flag. Name two forms of alignment tax (the cost of doing AI development safely) this practice carries, and explain why a cheaper way of getting the same safety would be more likely to last while rivals are racing. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 40: Names two forms the practice carries, 20 each, from: slower development or delayed releases; extra cost (paying the experts, staff time); a less capable or less useful product (the withheld features).
+- 40: Names two forms the practice carries, 20 each, from: slower development {--{"author":"Steven's AI","timestamp":1796933108547}@@or delayed--}{++{"author":"Steven's AI","timestamp":1796933108547}@@and later++} releases; extra cost (paying the experts, staff time); a less capable or less useful product (the withheld features).
 - 60: Explains why a cheaper version would last: a company paying a large cost falls behind rivals that don't pay it, so under competitive pressure the practice tends to be shortened, skipped or never adopted by rivals; a cheap one puts the company at little disadvantage, so it can be kept, and even less careful developers may adopt it. Doesn't count if it says only that cheaper is better, with nothing on falling behind rivals.
 
 If the answer is correct by a route these elements don't list, give it full marks.
