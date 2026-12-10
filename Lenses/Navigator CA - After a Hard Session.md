@@ -44,7 +44,7 @@ Keep the first list, and pick one thing from it for next time. Let the second li
 
 \## When to ask for help (1 min)
 
-Write to the team in #nav-team if:
+Write to the team in #facil-team if:
 
 - a participant said something that worries you about their safety or wellbeing.
 - you're still shaken the next day.
