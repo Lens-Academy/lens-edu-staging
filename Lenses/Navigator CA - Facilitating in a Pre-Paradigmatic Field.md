@@ -43,7 +43,7 @@ Don't argue the content. Bring the group back to reasoning with a question:
 - "What's the strongest argument against it?"
 - "What would change your mind?"
 
-If someone is really distressed rather than just pessimistic, step out of the discussion role. Check in with them after the meeting, and tell the team in #nav-team. For yourself, or to share with a participant: *Another way to be okay* and *Pain is not the unit of effort*, two optional readings at the end of module 6.
+If someone is really distressed rather than just pessimistic, step out of the discussion role. Check in with them after the meeting, and tell the team in #facil-team. For yourself, or to share with a participant: *Another way to be okay* and *Pain is not the unit of effort*, two optional readings at the end of module 6.
 
 \## Practice
 These four statements come from Week 1, Level 1 of the Context Accelerator. Label each one "agreed", "contested" or "a view", and say in a sentence why:

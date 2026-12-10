@@ -21,7 +21,7 @@ Before your first meeting, check that you can find everything you need. Open eac
 4. the participants' progress, including who is at which level;
 5. the feedback form link, which people fill in during the last 5 minutes of the meeting;
 6. Request cover on your Facilitator Hub;
-7. where to escalate: the team, the same day, for safety or wellbeing; the Tutor or #nav-team for everything else.
+7. where to escalate: the team, the same day, for safety or wellbeing; the Tutor or #facil-team for everything else.
 
 #### Chat
 instructions::
