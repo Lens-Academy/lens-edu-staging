@@ -1,0 +1,1 @@
+%% Olga+Claude, 10 Dec. The facilitator's own doc for Week 2, separate from the participants' doc (Meeting 2.md); participants don't see it. Built from Slava's Week 2 sheet and her Facilitator guide. %%
