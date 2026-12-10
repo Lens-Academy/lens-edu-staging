@@ -71,7 +71,7 @@ None of these labels has fixed edges, so look past the name to the work. The car
 
 - Going further: [[../Lenses/lin-ai-safety-vs-ai-security-demystifying-the-distinction-and-boundaries|AI Safety vs. AI Security: Demystifying the Distinction and Boundaries (arXiv)]]: three computer scientists separate accidental failures (safety) from deliberate attacks such as data poisoning, model theft and prompt injection (security), and show how each can lead to the other. Read "Introduction", "Core Definitions: Safety vs. Security" and "Distinctions and Interplay"; somewhat technical.
 - Going further: [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights (RAND)]]: the roughly 38 ways attackers could steal a frontier model's weights, why defending against nation states needs far stronger security than against criminals, and five proposed security levels. Read only the "Summary" and "Recommendations".
-- Going further: [[../Lenses/harding-what-is-ai-safety-what-do-we-want-it-to-be|What Is AI Safety? What Do We Want It to Be? (arXiv)]]: two philosophers argue that "AI safety" should cover any work to reduce harm from AI, against the narrower sense centred on catastrophic risk. One side of a live debate. Read sections 1 and 3.1.
+- Going further: [[../Lenses/harding-what-is-ai-safety-what-do-we-want-it-to-be|What Is AI Safety? What Do We Want It to Be? (arXiv)]]: two philosophers argue that "AI safety" should cover any work to reduce harm from AI, against the narrower sense centred on catastrophic risk. One side of a live debate. Read "Introduction" and "Catastrophic/Existential Harms".
 
 ## Tests
 #### Question: Open
