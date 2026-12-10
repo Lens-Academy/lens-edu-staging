@@ -12,7 +12,7 @@ Many plans for AI treat making alignment work as the hard part, and assume the t
 - Given one of the **possible principals**, say in a sentence what it would mean for an AI to be aligned with them, and give one way their goals could conflict with another principal's.
 - Given one of the **kinds of target**, say in a sentence what an AI that aims at it would try to satisfy, and give a case where it and another kind on the list point the AI in different directions.
 - Given a description of an AI system or a plan for one, say which of the **possible principals** and which of the **kinds of target** it is aligned to, and what in the description points to them.
-- Given one of the **research proposals**, say in a sentence or two what it proposes the AI aim at, and name the main difficulty that people raise with it.
+- Given one of the **research proposals**, say in a sentence or two what it proposes the AI aim at, and name {--{"author":"Steven's AI","timestamp":1796941941952}@@the--}{++{"author":"Steven's AI","timestamp":1796941941952}@@one++} main difficulty that people raise with it.
 - When asked, say in a sentence or two how aiming for a corrigible AI differs from aiming at good values, and give one reason why some researchers prefer it.
 
 **Possible principals:**
@@ -30,8 +30,9 @@ Many plans for AI treat making alignment work as the hard part, and assume the t
 - moral values
 
 **Research proposals:**
-- coherent extrapolated volition
-- indirect normativity
+- {++{"author":"Steven's AI","timestamp":1796941945672}@@indirect normativity in general
+- ++}coherent extrapolated volition{--{"author":"Steven's AI","timestamp":1796941945672}@@
+- indirect normativity--}{++{"author":"Steven's AI","timestamp":1796941945672}@@ (CEV), its best-known version++}
 - setting an AI's principles through public input (such as Collective Constitutional AI)
 
 %% Not covered here: the different senses of "alignment" ([[Definitions of AI alignment]]); how AI aligned to a few could concentrate power or fix values in place ([[Power concentration]], [[Value lock-in]]); how corrigibility works and why it's hard (Corrigibility). %%
