@@ -322,7 +322,7 @@ This is the first meeting, and people don't know each other yet.
     - Go first yourself, and keep it short. It sets the length and the tone.
     - When time is nearly up, raise your palm to shoulder level; when it's up, show "that's it" with a gesture.
     - Latecomers add themselves to the table and speak at the end of the round.
-- At the end of the round, mention the Elevator Public Comm Skills Training ({{Turner: link to the Elevator Public Comm Skills Training}}): an optional activity where people practise saying things briefly and to the point.
+- At the end of the round, mention the [Elevator Public Comm Skills Training](https://editor.lensacademy.org/42205342/Lens-Edu/meetings/Context-Accelerator/Elevator-Public-Comm-Skills-Training-doc.md): an optional activity where people practise saying things briefly and to the point.
 
 ### The meeting's goals [0:15–0:17]
 - Tell the group the goals of the meeting in your own words, and briefly. Participants see the intended results in the meeting doc.
