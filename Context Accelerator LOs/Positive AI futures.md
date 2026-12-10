@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a picture of what a good future after advanced AI could look like: cures for disease, material abundance, much faster science, and futures where many ways of life coexist. Understand one view that some people hold about which future to aim for: that the aim shouldn't be to pick one such picture and build it, but to keep options open until we know more about what is good. Know the main objections to that view too.
+Have a picture of what a good future after advanced AI could look {--{"author":"Steven's AI","timestamp":1796942628086}@@like: --}{++{"author":"Steven's AI","timestamp":1796942628086}@@like, and of the debate over how to aim for one. The pictures include ++}cures for disease, material abundance, much faster science, and futures where many ways of life coexist.{--{"author":"Steven's AI","timestamp":1796942628086}@@ Understand one view that some--}{++{"author":"Steven's AI","timestamp":1796942628086}@@ Some++} people{--{"author":"Steven's AI","timestamp":1796942628086}@@ hold about which future to aim for: --}{++{"author":"Steven's AI","timestamp":1796942628086}@@ argue ++}that {--{"author":"Steven's AI","timestamp":1796942628086}@@the aim shouldn't be to pick--}{++{"author":"Steven's AI","timestamp":1796942628086}@@rather than picking++} one such picture and {--{"author":"Steven's AI","timestamp":1796942628086}@@build--}{++{"author":"Steven's AI","timestamp":1796942628086}@@building++} it, {--{"author":"Steven's AI","timestamp":1796942628086}@@but to--}{++{"author":"Steven's AI","timestamp":1796942628086}@@we should++} keep options open until we know more about what is good. {--{"author":"Steven's AI","timestamp":1796942628086}@@Know --}{++{"author":"Steven's AI","timestamp":1796942628086}@@Understand that view and ++}the main objections to {--{"author":"Steven's AI","timestamp":1796942628086}@@that view too.--}{++{"author":"Steven's AI","timestamp":1796942628086}@@it.++}
 
 Most talk about AI risk is about what could go wrong, but plans are also judged by where they lead. If you know what people hope for, and the debate over whether to aim for one picture or keep options open, you can see what a plan promises and also what it would rule out.
 
@@ -20,7 +20,7 @@ Most talk about AI risk is about what could go wrong, but plans are also judged 
 - material abundance and an end to poverty
 - much faster scientific and technological progress
 - a pluralistic future in which many ways of life and many values coexist
-- a long reflection: a period of careful deliberation before making irreversible choices about the future
+- a long reflection: a period of careful deliberation before making irreversible choices about the {--{"author":"Steven's AI","timestamp":1796942631905}@@future--}{++{"author":"Steven's AI","timestamp":1796942631905}@@future, often proposed as a way of keeping options open++}
 
 **Arguments for keeping options open:**
 - that we may be wrong about what is good (moral uncertainty)
