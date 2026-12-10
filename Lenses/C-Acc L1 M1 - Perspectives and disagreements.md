@@ -405,4 +405,8 @@ to:: this is not always the case.
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
 from:: The vast divergence between the doctrines
-to:: may still escalate due to such uncertainties.
+to:: may still escalate due to such uncertainties.{++{"author":"Lens EA's AI","timestamp":1796920039838}@@
+
+#### Text
+content::
+This map leaves out some views, such as the AI ethics community and accelerationists. Levels 2 and 3 will cover them later in the course.++}
