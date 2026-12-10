@@ -63,7 +63,7 @@ When an AI aces something hard but fumbles something that looks easy, how well c
 ## Lenses
 The same AI system can solve olympiad maths and then fumble something a child could do. This node asks why, and what a single success or failure tells you. Start with this talk by Helen Toner, and read its sections "What is 'jaggedness'?" and "Why might AI keep being jagged?". Look for why some tasks give a clear training signal and others don't, and what else she thinks separates the strong areas from the weak ones.
 
-- [Taking Jaggedness Seriously (Helen Toner, Rising Tide)](https://helentoner.substack.com/p/taking-jaggedness-seriously)
+- [[../Lenses/toner-taking-jaggedness-seriously|Taking Jaggedness Seriously (Helen Toner, Rising Tide)]]
 
 Making things up is the failure that people cite most often. In this short piece by OpenAI researchers, notice how the comparison with a multiple-choice exam explains why models guess, and which kinds of fact the authors say can't be learned from patterns at all.
 
