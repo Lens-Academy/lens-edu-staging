@@ -16,12 +16,12 @@ Start with the Tutor. When a person needs to step in, it passes your question to
 \## Where to go
 
 - **Questions about the platform, your group or your prep:** ask the Tutor in a Slack DM or on the Lens website. If it can't help, it offers to pass your question to the team: say yes.
-- **Something urgent close to a session:** post in #nav-team.
+- **Something urgent close to a session:** post in #facil-team.
 - **Can't open Slack:** email team@lensacademy.org.
 
 \## Raise these the same day
 
-- **A safety or wellbeing concern about a participant:** tell the team in #nav-team, or tell the Tutor, which hands it to a person. Don't wait for the next session, and don't raise it in the group channel.
+- **A safety or wellbeing concern about a participant:** tell the team in #facil-team, or tell the Tutor, which hands it to a person. Don't wait for the next session, and don't raise it in the group channel.
 - **A participant wants to drop out or has a clash:** pass it on through the Tutor or #nav-team. Don't promise them a change yourself.
 - **Breakout rooms not recording:** the Tutor messages you during the session if this happens. Check you're signed in to the shared facilitator Zoom account, because only that account records breakout rooms.
 
