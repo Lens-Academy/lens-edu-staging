@@ -72,11 +72,11 @@ Researchers disagree about what to do while the question is open. Robert Long, l
 
 - Optional: [[../Lenses/long-we-should-take-ai-welfare-seriously|We should take AI welfare seriously (Experience Machines)]]
 
-Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose {--{"author":"Steven's AI","timestamp":1796961925971}@@it, and notice--}{++{"author":"Steven's AI","timestamp":1796961925971}@@it; it sets out++} whose wellbeing {--{"author":"Steven's AI","timestamp":1796961925971}@@concerns him most.--}{++{"author":"Steven's AI","timestamp":1796961925971}@@he is most concerned about.++}
+Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose it; it sets out whose wellbeing he is most concerned about.
 
 - Optional: [[../Lenses/mustafa-suleyman-we-must-build-ai-for-people-not-to-be-a-person|We must build AI for people; not to be a person (Mustafa Suleyman)]]
 
-Welfare concerns can also run into safety work. In this short essay, J Bostock looks at the requests that a model made before its release. {--{"author":"Steven's AI","timestamp":1796961929570}@@Look at--}{++{"author":"Steven's AI","timestamp":1796961929570}@@He weighs++} what granting each request would cost.
+Welfare concerns can also run into safety work. In this short essay, J Bostock looks at the requests that a model made before its release. He weighs what granting each request would cost.
 
 - [[../Lenses/bostock-sympathy-for-the-model-or-welfare-concerns-as-takeover-risk|Sympathy for the Model (J Bostock, LessWrong)]]
 
