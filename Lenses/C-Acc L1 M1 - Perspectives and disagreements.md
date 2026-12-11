@@ -76,7 +76,7 @@ As a result, individual researchers have to do much of the work that, in more ma
 
 Navigating disagreements and understanding background claims is therefore part of the research itself.
 
-{++{"author":"Ahmed","timestamp":1796156009429}@@<callout title="Methodological challenges in AI safety research" collapse="closed">
+<callout title="Methodological challenges in AI safety research" collapse="closed">
 
 #### Text
 content::
@@ -162,7 +162,7 @@ Notice how much effort goes into understanding each other's positions, **before*
 
 As you explore these discussions, focus on **what the participants do to make their disagreements easier to investigate**. How do they check their understanding? How do they identify the assumptions behind competing views? And what can you learn from them?
 
-</callout>++}{++{"author":"Ahmed","timestamp":1796155839336}@@
+</callout>{++{"author":"Ahmed","timestamp":1796155839336}@@
 ++}
 
 #### Text
@@ -250,10 +250,10 @@ The core logic of the **dominance doctrine**, taken from the paper’s subheadin
 - A decisive strategic advantage can be used to neutralize opponents
 
 </callout>
-{++{"author":"Ahmed","timestamp":1796156406491}@@
+
 #### Text
 content::
-**A question to consider:** Suppose several organisations develop similarly capable AI systems within a few months of each other. Would any one of them still be able to gain a decisive strategic advantage over the others? What would this depend on?++}
+**A question to consider:** Suppose several organisations develop similarly capable AI systems within a few months of each other. Would any one of them still be able to gain a decisive strategic advantage over the others? What would this depend on?
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
 from:: # 3. Extinction doctrine
