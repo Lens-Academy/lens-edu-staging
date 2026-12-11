@@ -15,6 +15,12 @@ sync_rules: '1'
 # Meeting: Monday
 
 # Module: [[../../modules/Iliad Online/Iliad Online 2 - Tuesday|Tuesday: Ideal agents and oversight]]
+# Meeting: Tuesday
+
 # Module: [[../../modules/Iliad Online/Iliad Online 3 - Wednesday|Wednesday: How networks learn]]
+# Meeting: Wednesday
+
 # Module: [[../../modules/Iliad Online/Iliad Online 4 - Thursday|Thursday: What is inside]]
+# Meeting: Thursday
+
 # Module: [[../../modules/Iliad Online/Iliad Online 5 - Friday|Friday: Verification, and your question]]
