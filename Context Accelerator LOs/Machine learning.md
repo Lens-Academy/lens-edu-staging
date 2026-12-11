@@ -56,10 +56,16 @@ What does someone get when a company releases a model's weights? Read this artic
 
 - [[../Lenses/smith-openais-new-model-challenges-metas-open-source-dominance|OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)]]
 
-Whoever holds the weights holds the model, so the question of who gets access to them is central to AI security. The cards below look at how developers control access, and at the threat of theft.
+Whoever holds the weights holds the model, so {--{"author":"Steven's AI","timestamp":1797007770372}@@the question of --}who gets access to them is central to AI security. The {--{"author":"Steven's AI","timestamp":1797007770372}@@cards below look at how developers control access, and at the threat of theft.
 
-- Going further: [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]: the range of ways to give access to a model, from internal use only, through an API, to fully open weights, and why stolen weights make controls on access irrelevant. Read from the start to the Ajeya Cotra quote, and the first paragraph of "Internal Access Controls".
-- Going further: [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights (RAND)]]: why weights are the "crown jewels" of an AI developer, the range of attackers from opportunistic criminals to nation states, and what labs should do first. Read "Summary" and "Recommendations".
+- Going further: [[../Lenses/AI --}{++{"author":"Steven's AI","timestamp":1797007770372}@@AI ++}Safety Atlas{--{"author":"Steven's AI","timestamp":1797007770372}@@ - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]: --}{++{"author":"Steven's AI","timestamp":1797007770372}@@ sets out ++}the {--{"author":"Steven's AI","timestamp":1797007770372}@@range of ways to--}{++{"author":"Steven's AI","timestamp":1797007770372}@@ways a developer can++} give access to a model, from internal use only, through an {--{"author":"Steven's AI","timestamp":1797007770372}@@API, --}{++{"author":"Steven's AI","timestamp":1797007770372}@@online service, ++}to fully open weights, and {--{"author":"Steven's AI","timestamp":1797007770372}@@why stolen weights make controls on access irrelevant.--}{++{"author":"Steven's AI","timestamp":1797007770372}@@the safety measures a developer keeps when it holds the weights itself.++} Read from the start to the Ajeya Cotra quote, and the first paragraph of "Internal Access {--{"author":"Steven's AI","timestamp":1797007770372}@@Controls".
+--}{++{"author":"Steven's AI","timestamp":1797007770372}@@Controls", which explains why stolen weights make those measures irrelevant.
+
+- [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]
+
+The card below looks more closely at the threat of theft.
+
+++}- Going further: [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights (RAND)]]: why weights are the "crown jewels" of an AI developer, the range of attackers from opportunistic criminals to nation states, and what labs should do first. Read "Summary" and "Recommendations".
 
 ## Tests
 #### Question: Open
