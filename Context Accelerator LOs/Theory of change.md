@@ -56,11 +56,11 @@ A theory of change is the chain from what you do to the outcome you want. To bui
 
 - [[../Lenses/swartz-theory-of-change-aaron-swartzs-raw-thought|Theory of Change and Backchaining (Aaron Swartz)]]
 
-The next lens, from Charity Entrepreneurship, is about building a chain and checking it. Its examples come from charities, not AI safety. Read up to "Theory of change for foundations". {--{"author":"Steven's AI","timestamp":1796962249521}@@In--}{++{"author":"Steven's AI","timestamp":1796962249521}@@As you read++} "Common mistakes to watch out for",{--{"author":"Steven's AI","timestamp":1796962249521}@@ ask yourself--}{++{"author":"Steven's AI","timestamp":1796962249521}@@ consider++} which of them a project such as a research paper or an awareness campaign could make.
+The next lens, from Charity Entrepreneurship, is about building a chain and checking it. Its examples come from charities, not AI safety. Read up to "Theory of change for foundations". As you read "Common mistakes to watch out for", consider which of them a project such as a research paper or an awareness campaign could make.
 
 - [[../Lenses/alexander-nailing-the-basics-theories-of-change second half|How to build a theory of change (Charity Entrepreneurship)]]
 
-Working backward needs a clear goal, and the goal for AI is distant and unclear. In this short post, Davis Kingsley uses chess to argue for a different approach. {--{"author":"Steven's AI","timestamp":1796962255269}@@Look for--}{++{"author":"Steven's AI","timestamp":1796962255269}@@He says++} when he thinks backchaining stops working, and what he suggests doing first.
+Working backward needs a clear goal, and the goal for AI is distant and unclear. In this short post, Davis Kingsley uses chess to argue for a different approach. He says when he thinks backchaining stops working, and what he suggests doing first.
 
 - [[../Lenses/kingsley-backchaining-in-strategy|Backchaining in Strategy (LessWrong)]]
 
