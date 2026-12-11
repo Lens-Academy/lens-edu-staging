@@ -143,27 +143,7 @@ Context the marker may need: on 30 November 2026 Anthropic said it had delayed p
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Other companies keep going, so the dangerous models still get built, just by less careful people, and the company loses its influence. But a company that slows down also reduces the pressure on rivals to rush, and can signal that it would hold back if they did too."
 
-{--{"author":"Steven's AI","timestamp":1796958647716}@@#### Question: Choice
-id:: e808d7a3-bda7-4231-96d1-479d16e1dc83
-content:: By early December 2026, how far had the leading frontier AI companies gone in slowing development?
-options::
-- [x] Two of them had slowed or paused parts of their work, with no binding deal
-- None had slowed, though some offered to if rivals did so verifiably
-- The major ones had agreed a shared limit on pace at the White House
-- Several had paused after a court ordered a temporary freeze on development
-shuffle:: true
-
---}{--{"author":"Steven's AI","timestamp":1796958659674}@@#### Question: Open
-id:: f162d007-b36f-4427-85a3-ea5a13b227ef
-content:: Anthropic calls its strategy a "race to the top": as a safety-focused company, it builds frontier AI itself rather than staying out of the race. What is the reasoning for this strategy, and what is one major criticism of it? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: The reasoning, any one of: a safety-focused developer at the frontier can set examples, such as safety practices and policies, that rivals come under pressure to match; it has more influence over norms, standards and regulation if it is a leading developer; it can do safety research on the most capable models; it can show that safety and commercial success go together. Doesn't count if it says only "to make money" or "to win".
-- 50: A criticism, any one of: by competing at the frontier it speeds up the race it says is dangerous (pushing rivals to move faster, drawing in investment, advancing capabilities); commercial and competitive pressure may wear down its own safety commitments; others can use the same reasoning to justify joining the race.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "By being at the frontier, it hopes to set safety standards that rivals feel they must match and to have a say in regulation. Critics say that by competing it speeds up the very race it warns about."
-
---}#### Question: Open
+#### Question: Open
 id:: 723b80ff-0410-4c7c-a196-4f8ebcb45f0f
 content:: How could politicians and commentators repeatedly describing AI development as a race between rival countries make racing more likely, even if the other side had been open to slowing down? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -172,18 +152,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "If everyone keeps saying it's a race, each government comes to expect the other to race, and since neither wants to hold back alone, both race. The talk also reads as a signal of intent to the other side, which then speeds up too."
 
-{--{"author":"Steven's AI","timestamp":1796958660280}@@#### Question: Open
-id:: 0c627655-60bf-4d0d-81b0-2f67c56e8914
-content:: An AI company publicly commits to stop developing a model if it reaches a dangerous capability level. Its rivals make no such commitment. Why is a commitment like this hard to keep under competition, and what would make it easier to keep? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Why it's hard: if it stops while rivals carry on, it falls behind and the dangerous capability is likely built anyway, so it comes under pressure (any one of: from investors, staff, its board, or its own argument that stopping alone doesn't help) to reinterpret, weaken or drop the commitment.
-- 50: What would make it easier, any one of: rivals making matching commitments, ideally conditional on each other and checked by outsiders; a law or regulation that applies the same rule to all competitors; lowering the cost of keeping it (for example better safeguards that let development continue safely).
-
-Context the marker may need (learners needn't cite it): in April 2026 Meta revised its frontier framework, dropping its rule to stop development at a critical risk level in favour of developing with mitigations.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If it stops and rivals don't, it just loses ground while the dangerous model gets built elsewhere, so there's strong pressure to reinterpret the promise. It would be easier to keep if rivals had to follow the same rule, by agreement or by law."
-
---}#### Question: Open
+#### Question: Open
 id:: 2f6d3cc7-0c4a-44ab-9c29-19ab618d0d69
 content:: A government worried about AI risk is considering stricter safety rules for its AI companies. Explain how competition with other countries could push it to loosen its rules instead, and why this can leave every country with weaker rules than it would choose. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
