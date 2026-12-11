@@ -31,8 +31,7 @@ Most talk about AI risk is about what could go wrong. A concrete sense of what c
 **Objections to keeping options open:**
 - that waiting has costs, since disease and poverty continue in the meantime
 - that an open future may drift into bad outcomes through competition rather than reflection
-- that "keep options open" is too vague to guide decisions{--{"author":"Steven's AI","timestamp":1796958705158}@@
-- that some options, such as the freedom to build world-ending weapons, should be closed off--}
+- that "keep options open" is too vague to guide decisions
 
 %% Not covered here: how fast AI could speed up science and growth ([[AI in science]], [[AI-driven economic growth]]); how advanced AI could make values permanent ([[Value lock-in]]); weighing AI's benefits against its risks ([[Benefits vs. risks]]). %%
 
