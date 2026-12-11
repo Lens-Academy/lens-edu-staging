@@ -54,7 +54,7 @@ In the next lens, plex argues that the word's meaning has drifted: from aligning
 
 - [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]
 
-An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications".
+An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications".{++{"author":"Steven's AI","timestamp":1797007738112}@@ When Christiano calls his definition "narrow", he means it concerns one operator's wishes, as this node's narrow alignment does, judged by what the AI is trying to do.++}
 
 - Optional: [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 

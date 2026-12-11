@@ -9,7 +9,7 @@ Understand the main proposals to pause or stop frontier AI development, and why 
 Proposals for a pause differ so much that an objection to one often misses another. If you know what a proposal actually asks for, and which arguments bear on it, you can judge a call to slow down on its merits instead of accepting or dismissing it whole.
 
 **What you'll be able to do:**
-- Given a description of a proposal to pause or slow AI development, say which of the **forms of pause** it is closest to, and what it would stop, who would have to comply and when it would end.
+- Given a description of a proposal to pause or slow AI development, say which of the **forms of pause** it {--{"author":"Steven's AI","timestamp":1797007742591}@@is--}{++{"author":"Steven's AI","timestamp":1797007742591}@@combines or comes++} closest to, and what it would stop, who would have to comply and when it would end.
 - Given one of the items in **What a pause would involve**, say in a sentence or two why a pause needs it and what makes it hard to achieve.
 - Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and what the other side's main reply is.
 - Given one of the **arguments against a pause** and one of the **forms of pause**, say how strongly the argument bears on that form, and why.
