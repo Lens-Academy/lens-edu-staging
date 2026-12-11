@@ -54,11 +54,11 @@ How well could you explain to a friend what a neural network is, and why it beca
 - [[Compute]]
 
 ## Lenses
-Nearly every frontier AI system is a neural network, but the name can mislead. Start with Grant Sanderson's illustrated lesson, which builds a small network that reads handwritten digits. Notice how little a single "neuron" does, and where the network's behaviour is actually stored. Read up to "More Compact Notation", and check the footnote on how far the comparison with the brain goes.
+Nearly every frontier AI system is a neural network, but the name can mislead. Start with Grant Sanderson's illustrated lesson, which builds a small network that reads handwritten digits. {--{"author":"Steven's AI","timestamp":1796962195038}@@Notice --}{++{"author":"Steven's AI","timestamp":1796962195038}@@It shows ++}how little a single "neuron" does, and {--{"author":"Steven's AI","timestamp":1796962195038}@@where--}{++{"author":"Steven's AI","timestamp":1796962195038}@@that++} the network's behaviour is {--{"author":"Steven's AI","timestamp":1796962195038}@@actually stored.--}{++{"author":"Steven's AI","timestamp":1796962195038}@@stored in its weights and biases.++} Read up to "More Compact Notation", and check the footnote on how far the comparison with the brain goes.
 
 - [[../Lenses/sanderson-but-what-is-a-neural-network|But what is a Neural Network? (3Blue1Brown)]]
 
-The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people, each named in a section heading, came together in AlexNet's result. Look for what each one supplied, and why it had been missing before.
+The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people, each named in a section heading, came together in AlexNet's result. {--{"author":"Steven's AI","timestamp":1796962199289}@@Look for--}{++{"author":"Steven's AI","timestamp":1796962199289}@@It explains++} what each one supplied, and why it had been missing before.
 
 - [[../Lenses/lee-why-the-deep-learning-boom-caught-almost-everyone-by-surprise|Why the deep learning boom caught almost everyone by surprise (Understanding AI)]]
 
