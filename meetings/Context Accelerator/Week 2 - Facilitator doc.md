@@ -164,7 +164,7 @@ Participants may also identify the applicant's insufficient consideration of mis
 
 The applicant could still reasonably rank outcome 2 first. The error lies in the implications attributed to it, rather than in its perceived importance.
 
-**Coordination before deployment ★★★**
+**Case 5. Coordination before deployment ★★★**
 
 **Main error: inconsistency between the explanation and the ranking.**
 The applicant explicitly states that assessing whether systems are safe to deploy and enforcing restrictions on their use are more important than expanding access to capable AI. However, broad access is ranked second, above both preventing unauthorised replication and detecting unintended objectives.
