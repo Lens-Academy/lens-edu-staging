@@ -51,7 +51,7 @@ When a team, job or organisation is described as working on "AI safety", "AI eth
 - [[Existential risk]]
 
 ## Lenses
-These five labels are often treated as one, but each tends to come from a different group with different worries. Start with short definitions from the AI Safety Atlas, a textbook written within the AI safety community. {--{"author":"Steven's AI","timestamp":1796962332650}@@Notice where it puts alignment relative to--}{++{"author":"Steven's AI","timestamp":1796962332650}@@It treats alignment as one part of++} safety, and {--{"author":"Steven's AI","timestamp":1796962332650}@@how it sets ethics apart.--}{++{"author":"Steven's AI","timestamp":1796962332650}@@sets ethics apart as the study of which objectives are worth pursuing.++} You can skip the collapsed box on alignment and the section on AI control, which this node doesn't cover.
+These five labels are often treated as one, but each tends to come from a different group with different worries. Start with short definitions from the AI Safety Atlas, a textbook written within the AI safety community. It treats alignment as one part of safety, and {--{"author":"Steven's AI","timestamp":1796962332650}@@how it sets ethics apart.--}{++{"author":"Steven's AI","timestamp":1796962332650}@@sets ethics apart as the study of which objectives are worth pursuing.++} You can skip the collapsed box on alignment and the section on AI control, which this node doesn't cover.
 
 - [[../Lenses/AI Safety Atlas - Strategies - Definitions|Definitions (AI Safety Atlas)]]
 
