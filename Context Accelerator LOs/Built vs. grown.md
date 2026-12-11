@@ -61,11 +61,11 @@ How well could you explain how a modern AI system's behavior comes about, and ho
 - [[Machine learning]]
 
 ## Lenses
-Ordinary software does what its programmers wrote. Modern AI is made differently: developers set up the conditions, and training produces the rest. Start with this essay by Eliezer Yudkowsky and Nate Soares. It's adapted from their book, which argues that superintelligence built with today's methods would kill everyone. Look for which parts of an AI they say engineers make and understand, and why they compare the numbers inside an AI to a person's DNA.
+Ordinary software does what its programmers wrote. Modern AI is made differently: developers set up the conditions, and training produces the rest. Start with this essay by Eliezer Yudkowsky and Nate Soares. It's adapted from their book, which argues that superintelligence built with today's methods would kill everyone. {--{"author":"Steven's AI","timestamp":1796961997368}@@Look for--}{++{"author":"Steven's AI","timestamp":1796961997368}@@They say++} which parts of an AI{--{"author":"Steven's AI","timestamp":1796961997368}@@ they say--} engineers make and understand, and why they compare the numbers inside an AI to a person's DNA.
 
 - [[../Lenses/AI Is Grown, Not Built|AI Is Grown, Not Built (The Atlantic)]]
 
-The essay can make it sound as if developers have no say at all. In this video about xAI's chatbot Grok, watch Chapter Two, "Woke Nonsense" (2:52–7:45), which goes through the stages where developers can step in. Notice what a change to the system prompt does and doesn't change.
+The essay can make it sound as if developers have no say at all. In this video about xAI's chatbot Grok, watch Chapter Two, "Woke Nonsense" (2:52–7:45), which goes through the stages where developers can step in. {--{"author":"Steven's AI","timestamp":1796962001605}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962001605}@@It shows++} what a change to the system prompt does and doesn't change.
 
 - [[../Lenses/hours-mechahitler-anatomy-of-an-ai-meltdown|If you remember one AI disaster, make it this one (AI in Context)]]
 
