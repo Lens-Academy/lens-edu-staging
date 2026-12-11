@@ -61,7 +61,7 @@ How well could you explain why AI developers or countries might race even when t
 - [[Unipolar vs. multipolar]]
 
 ## Lenses
-Many people building frontier AI say they would rather be careful. This node asks why competition can push them to move faster anyway, and what it would take to get out of the race. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". They show how one company's shortcut {--{"author":"Steven's AI","timestamp":1796962316210}@@changes what--}{++{"author":"Steven's AI","timestamp":1796962316210}@@puts pressure on++} its rivals {--{"author":"Steven's AI","timestamp":1796962316210}@@do,--}{++{"author":"Steven's AI","timestamp":1796962316210}@@to match it,++} and why promises to stay careful are hard to make {--{"author":"Steven's AI","timestamp":1796962316210}@@credible.--}{++{"author":"Steven's AI","timestamp":1796962316210}@@credible without someone to enforce them.++}
+Many people building frontier AI say they would rather be careful. This node asks why competition can push them to move faster anyway, and what it would take to get out of the race. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". They show how one company's shortcut puts pressure on its rivals to match it, and why promises to stay careful are hard to make credible without someone to enforce them.
 
 - [[../Lenses/AI Safety Atlas - Risks - Risk Amplifiers|Risk Amplifiers (AI Safety Atlas)]]
 
