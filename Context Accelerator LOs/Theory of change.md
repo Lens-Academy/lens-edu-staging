@@ -52,7 +52,7 @@ If someone asked for the theory of change behind a project, how well could you l
 - [[Finding cruxes]]
 
 ## Lenses
-A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. {--{"author":"Steven's AI","timestamp":1796962245273}@@Notice how each--}{++{"author":"Steven's AI","timestamp":1796962245273}@@Each++} time he asks "Concretely, how does one achieve that?" he adds a step, and{--{"author":"Steven's AI","timestamp":1796962245273}@@ what--} he {--{"author":"Steven's AI","timestamp":1796962245273}@@calls--}{++{"author":"Steven's AI","timestamp":1796962245273}@@names++} the opposite way of planning.
+A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. Each time he asks "Concretely, how does one achieve that?" he adds a step, and he names the opposite way of planning.
 
 - [[../Lenses/swartz-theory-of-change-aaron-swartzs-raw-thought|Theory of Change and Backchaining (Aaron Swartz)]]
 
