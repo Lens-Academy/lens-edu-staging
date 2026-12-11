@@ -70,7 +70,7 @@ William MacAskill argues that we are unlikely to live at the most influential ti
 
 - Optional: [[../Lenses/global-priorities-institute-paper-summary-are-we-living-at-the-hinge-of-history-william-macaskill|Paper summary: Are we living at the hinge of history? (Global Priorities Institute)]]
 
-You don't have to be a longtermist to work on AI risk. In the next piece, Scott Alexander argues that the risk is near enough to threaten people alive today. Notice what, in his view, the longtermist framing costs.
+You don't have to be a longtermist to work on AI risk. In the next piece, Scott Alexander argues that the risk is near enough to threaten people alive today. {--{"author":"Steven's AI","timestamp":1796962176062}@@Notice what, in his view,--}{++{"author":"Steven's AI","timestamp":1796962176062}@@He also argues that++} the longtermist framing {--{"author":"Steven's AI","timestamp":1796962176062}@@costs.--}{++{"author":"Steven's AI","timestamp":1796962176062}@@has costs of its own, and says what they are.++}
 
 - [[../Lenses/alexander-long-termism-vs-existential-risk|Long-Termism vs. Existential Risk (EA Forum)]]
 

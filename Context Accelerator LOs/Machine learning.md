@@ -44,7 +44,7 @@ How well could you explain how a machine learning system learns, and what a mode
 - [[Compute]]
 
 ## Lenses
-Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. Notice what the model is given, which numbers change, and what they are changed toward.
+Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. {--{"author":"Steven's AI","timestamp":1796962180118}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962180118}@@It shows++} what the model is given, which numbers change, and what they are changed toward.
 
 - [[../Lenses/3blue1brown-large-language-models-explained-briefly|Large Language Models explained briefly (3Blue1Brown)]]
 
