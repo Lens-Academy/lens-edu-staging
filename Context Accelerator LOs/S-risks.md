@@ -67,7 +67,7 @@ Extinction isn't the only outcome of AI that people fear. Some people aim first 
 
 - [[../Lenses/hilton-s-risks|S-risks (80,000 Hours)]]
 
-Next, a short animated video places s-risks on Bostrom's grid of scope and severity and gives example scenarios. Some of its scenarios need someone to want suffering and some don't. Its galaxy {--{"author":"Steven's AI","timestamp":1796962404100}@@example, on whether--}{++{"author":"Steven's AI","timestamp":1796962404100}@@example argues that++} caring about s-risks {--{"author":"Steven's AI","timestamp":1796962404100}@@requires--}{++{"author":"Steven's AI","timestamp":1796962404100}@@doesn't require++} a suffering-focused ethical view, and {--{"author":"Steven's AI","timestamp":1796962404100}@@the--}{++{"author":"Steven's AI","timestamp":1796962404100}@@its++} lottery comparison near the {--{"author":"Steven's AI","timestamp":1796962404100}@@end, on--}{++{"author":"Steven's AI","timestamp":1796962404100}@@end is about++} how work on s-risks relates to work on extinction.
+Next, a short animated video places s-risks on Bostrom's grid of scope and severity and gives example scenarios. Some of its scenarios need someone to want suffering and some don't. Its galaxy example argues that caring about s-risks doesn't require a suffering-focused ethical view, and its lottery comparison near the end is about how work on s-risks relates to work on extinction.
 
 - [[../Lenses/rational-animations-s-risks-fates-worse-than-extinction|S-Risks: Fates Worse Than Extinction (Rational Animations)]]
 
