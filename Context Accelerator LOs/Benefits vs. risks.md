@@ -59,11 +59,11 @@ Claims that AI's benefits outweigh its risks, or the reverse, rest on several se
 
 - [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]
 
-Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and IV, and look for why the same paper gives different advice to someone who counts only people alive now.
+Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and IV, {--{"author":"Steven's AI","timestamp":1796961988065}@@and look for--}{++{"author":"Steven's AI","timestamp":1796961988065}@@which explain++} why the same paper gives different advice to someone who counts only people alive now.
 
 - Optional: [[../Lenses/bostrom-astronomical-waste-the-opportunity-cost-of-delayed-technological-development|Astronomical Waste (Nick Bostrom)]]
 
-The most common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. Notice which of their replies rest on facts, such as what narrower AI could do, and which on values, such as who has agreed to the risk.
+The most common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. {--{"author":"Steven's AI","timestamp":1796961991963}@@Notice which--}{++{"author":"Steven's AI","timestamp":1796961991963}@@Some++} of their replies rest on facts, such as what narrower AI could do, and {--{"author":"Steven's AI","timestamp":1796961991963}@@which--}{++{"author":"Steven's AI","timestamp":1796961991963}@@some++} on values, such as who has agreed to the risk.
 
 - [[../Lenses/IABIED - QA - What About the Benefits of AI|What About the Benefits of AI? (Yudkowsky and Soares)]]
 
