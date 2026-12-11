@@ -252,7 +252,8 @@ In their 2025 paper [*The Three Main Doctrines on the Future of AI*](https://doc
 
 In their 2025 paper [_**The Three Main Doctrines on the Future of AI**_](https://doctrines.ai/), researchers from Conjecture and ControlAI classify expert views by the consequences they expect from advanced AI: 
 - strategic dominance,
-- humanity’s extinction or permanent disempowerment, or widespread task replacement without a fundamental transformation of civilization. [doctrines.ai](https://doctrines.ai/?utm_source=chatgpt.com)
+- humanity’s extinction or permanent disempowerment,
+- widespread task replacement without a fundamental transformation of civilization. [doctrines.ai](https://doctrines.ai/?utm_source=chatgpt.com)
 
 Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**.
 
