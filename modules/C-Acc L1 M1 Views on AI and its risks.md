@@ -19,6 +19,7 @@ source:: [[../Lenses/C-Acc L1 M1 - Perspectives and disagreements]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Representative text for each doctrine]]
+
 ## Lens:
 source:: [[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety]]
 optional:: true
