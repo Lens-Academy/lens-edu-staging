@@ -86,7 +86,7 @@ assessment-instructions:: Score out of 100.
 
 This picture is set out in Dario Amodei's "Machines of Loving Grace" (October 2024), which guesses 50 to 100 years of progress in biology in 5 to 10 years; that figure is his estimate, not a consensus. Don't mark an answer down for adding that experiments and clinical trials would still limit the speed.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "AI would act as the scientists, not just their tools: proposing ideas, designing and running experiments and inventing new methods. Because it could be copied into huge numbers of researchers working in parallel and faster than people, breakthroughs that now depend on a few brilliant people could come far more often."{++{"author":"Steven's AI","timestamp":1796958728571}@@
+A passing answer could be: "AI would act as the scientists, not just their tools: proposing ideas, designing and running experiments and inventing new methods. Because it could be copied into huge numbers of researchers working in parallel and faster than people, breakthroughs that now depend on a few brilliant people could come far more often."
 
 #### Question: Open
 id:: a57ebd8b-da46-4d07-95d2-d1ac453b14f0
@@ -111,7 +111,7 @@ assessment-instructions:: Score out of 100.
 - 50: Harder, any one of: AI could concentrate power in a few companies or governments, which could then impose one vision; AI-powered surveillance or persuasion could make dissent or different ways of life harder; most people relying on the same few AI assistants could make cultures and views more alike; competition could favour whatever way of life grows fastest rather than what people would choose.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "With abundance, groups would have less reason to fight over resources, so they could leave each other alone. But if a few companies or governments control the most powerful AI, they could use it to push one way of life on everyone."++}
+A passing answer could be: "With abundance, groups would have less reason to fight over resources, so they could leave each other alone. But if a few companies or governments control the most powerful AI, they could use it to push one way of life on everyone."
 
 #### Question: Choice
 id:: 1b936a0e-ea48-4d91-aa93-a112940d12a1
