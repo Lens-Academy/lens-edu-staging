@@ -55,7 +55,7 @@ If someone told you that AI's benefits outweigh its risks, how well could you wo
 - [[AI in science]]
 
 ## Lenses
-Claims that AI's benefits outweigh its risks, or the reverse, rest on several separate questions, some of fact and some of value. Start with Joe Carlsmith's look at when slowing AI down is worth what it costs. Read section 5, "Idealized capability restraint". {--{"author":"Steven's AI","timestamp":1796961981748}@@Notice--}{++{"author":"Steven's AI","timestamp":1796961981748}@@He explains++} what, in his view, matters more than how high the risk is, and how his answer shifts with the weight given to future generations.
+Claims that AI's benefits outweigh its risks, or the reverse, rest on several separate questions, some of fact and some of value. Start with Joe Carlsmith's look at when slowing AI down is worth what it costs. Read section 5, "Idealized capability restraint". He explains what, in his view, matters more than how high the risk is, and how his answer shifts with the weight given to future generations.
 
 - [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]
 
