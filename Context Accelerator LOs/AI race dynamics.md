@@ -71,11 +71,11 @@ If the alignment tax (the cost of developing AI safely) is new to you, read Paul
 
 - Optional: [[../Lenses/altruism-paul-christiano-current-work-in-ai-alignment|Current Work in AI Alignment (Paul Christiano, EA Global)]]
 
-Racing is often described as a prisoner's dilemma. Read section 3 of Joe Carlsmith's essay, "AI development isn't necessarily a prisoner's dilemma". Notice what changes when a catastrophe would hurt the winner too, and how expectations about the other side shape the outcome.
+Racing is often described as a prisoner's dilemma. Read section 3 of Joe Carlsmith's essay, "AI development isn't necessarily a prisoner's dilemma". {--{"author":"Steven's AI","timestamp":1796962323428}@@Notice what changes--}{++{"author":"Steven's AI","timestamp":1796962323428}@@He argues that++} when a catastrophe would hurt the winner too, {--{"author":"Steven's AI","timestamp":1796962323428}@@and how expectations about--}{++{"author":"Steven's AI","timestamp":1796962323428}@@an actor may want to slow down if++} the other side {--{"author":"Steven's AI","timestamp":1796962323428}@@shape--}{++{"author":"Steven's AI","timestamp":1796962323428}@@does, so the outcome can depend on what each expects++} the {--{"author":"Steven's AI","timestamp":1796962323428}@@outcome.--}{++{"author":"Steven's AI","timestamp":1796962323428}@@other to do.++}
 
 - [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]
 
-Racing is also one case of a wider pattern, which Scott Alexander calls Moloch. If that name is new to you, read his essay. Look for the principle that he says unites his examples.
+Racing is also one case of a wider pattern, which Scott Alexander calls Moloch. If that name is new to you, read his essay. {--{"author":"Steven's AI","timestamp":1796962327068}@@Look--}{++{"author":"Steven's AI","timestamp":1796962327068}@@He argues that one principle unites his examples: in a competition, those who trade away other values++} for {--{"author":"Steven's AI","timestamp":1796962327068}@@the principle that he says unites his examples.--}{++{"author":"Steven's AI","timestamp":1796962327068}@@an edge prosper, until those values are gone.++}
 
 - Optional: [[../Lenses/Meditations on Moloch|Meditations on Moloch (Scott Alexander)]]
 
