@@ -49,7 +49,7 @@ How well do you know the end-to-end plans people have proposed for getting safel
 - [[Theory of change]]
 
 ## Lenses
-A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", {--{"author":"Steven's AI","timestamp":1796962035554}@@and notice--}{++{"author":"Steven's AI","timestamp":1796962035554}@@which sets out++} what they count as a finished end state and how they would judge a single intervention.
+A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", which sets out what they count as a finished end state and how they would judge a single intervention.
 
 - [[../Lenses/convergenceanalysis-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory (Convergence Analysis)]]
 
