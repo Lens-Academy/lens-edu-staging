@@ -71,11 +71,9 @@ Next, a short animated video places s-risks on Bostrom's grid of scope and sever
 
 - [[../Lenses/rational-animations-s-risks-fates-worse-than-extinction|S-Risks: Fates Worse Than Extinction (Rational Animations)]]
 
-The profile guesses that s-risks are much less likely than extinction. For the opposite view, watch a 2017 talk by Max Daniel of the Foundational Research Institute (now the Center on Long-Term Risk): 1:10–10:00 on how s-risks relate to existential risks, then 20:15–25:30 on {--{"author":"Steven's AI","timestamp":1796942610656}@@s-risks relates to work on extinction, watch this short animated video. Look for the galaxy example and the lottery comparison near--}{++{"author":"Steven's AI","timestamp":1796942610656}@@three ways an s-risk could come about and how likely he thinks they are.
+The profile guesses that s-risks are much less likely than extinction. For the opposite view, watch a 2017 talk by Max Daniel of the Foundational Research Institute (now the Center on Long-Term Risk): 1:10–10:00 on how s-risks relate to existential risks, then 20:15–25:30 on three ways an s-risk could come about and how likely he thinks they are.
 
-- Optional: [[../Lenses/EA Intro - Why S-Risks Are++} the {--{"author":"Steven's AI","timestamp":1796942610656}@@end.
-
-- Optional: [[../Lenses/rational-animations-s-risks-fates-worse-than-extinction|S-Risks: Fates Worse Than Extinction (Rational Animations)]]--}{++{"author":"Steven's AI","timestamp":1796942610656}@@Worst Existential Risks|S-risks: why they are the worst existential risks (Max Daniel)]]++}
+- Optional: [[../Lenses/EA Intro - Why S-Risks Are the Worst Existential Risks|S-risks: why they are the worst existential risks (Max Daniel)]]
 
 People who agree AI is dangerous can still differ on whether to work first on extinction or on s-risks. The cards below go deeper into how AI could lead to s-risks and into the ethical case.
 
