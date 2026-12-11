@@ -186,7 +186,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 | {fill=#cfe2f3} <span style="color: #1155cc">*Eliciting latent knowledge: How to tell if your eyes deceive you*</span> |
 
 \pagebreak
-### Deconfusion case ★★★☆☆
+### Case 4. Deconfusion case ★★★☆☆
 
 | {fill=#d5a6bd} **Why this case:** This excerpt presents a counterintuitive claim whose justification relies on distinctions between training objectives, preferences and the evaluation of actions. Understanding the argument requires reconstructing several causal links that the author leaves implicit. In the retrospective review of Simulators, the authors (Janus) explicitly discuss how readers misinterpreted the post's claims. Ryan Greenblatt also identifies recurring misconceptions associated with the simulator framing.<br><br>Applying the framework to this case allows you to:<br>- Identify missing steps in an apparently coherent explanation.<br>- Recognise dependencies between questions and prioritise those that unlock further understanding.<br>- Formulate questions that clarify the conditions under which an argument holds. |
 |---|
@@ -194,7 +194,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 | {fill=#ead1dc} <span style="color: #1155cc">*Janus – Simulators (LessWrong)*</span> |
 
 \pagebreak
-### AI governance & policy case ★★★★☆
+### Case 5. AI governance & policy case ★★★★☆
 
 | {fill=#b4a7d6} **Why this case:** This excerpt introduces a different kind of difficulty in understanding texts. Understanding a policy document requires distinguishing between the meaning of its provisions, their practical implications and the assumptions behind them. SB 1047 is a particularly useful example: Brookings documents several widespread misinterpretations of the bill, while Anthropic identifies remaining ambiguities even after multiple revisions.<br><br>Applying the framework to this case allows you to:<br>- Recognise when familiar words carry domain-specific meanings.<br>- Identify which questions require different sources of knowledge: the document itself, legal context or technical expertise.<br>- Distinguish questions about what a text means from questions about whether its underlying assumptions are justified. |
 |---|
