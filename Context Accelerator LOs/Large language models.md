@@ -63,7 +63,7 @@ Underneath every chatbot reply, a model does one thing over and over: predicting
 
 - [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs (3Blue1Brown)]]
 
-If the two phases of training are new to you, this shorter video by the same author covers them. Look for why a model trained to autocomplete internet text isn't yet a good assistant.
+If the two phases of training are new to you, this shorter video by the same author covers them. {--{"author":"Steven's AI","timestamp":1796962150901}@@Look for--}{++{"author":"Steven's AI","timestamp":1796962150901}@@It explains++} why a model trained to autocomplete internet text isn't yet a good assistant.
 
 - Optional: [[../Lenses/3blue1brown-large-language-models-explained-briefly|Large Language Models explained briefly (3Blue1Brown)]]
 
