@@ -39,6 +39,7 @@ If you'd like to explore what open letters have been written about AI safety, he
 
 <card allow-external>[[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety]]</card>
 > From the 2017 Asilomar AI Principles to the 2025 Statement on Superintelligence.
+
 The Future of Life Institute also keeps a [list of its open letters on AI](https://futureoflife.org/open-letter/?_cause_area=artificial-intelligence).
 
 For a more recent example, see the [Pro-Human AI Declaration](https://humanstatement.org/), published in March 2026, which calls for keeping AI development under human control.
