@@ -73,7 +73,7 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 
 - [[../Lenses/alexander-pause-for-thought-the-ai-pause-debate|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
 
-The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. He argues that a pause made little sense in {--{"author":"Steven's AI","timestamp":1796962214069}@@2023 --}{++{"author":"Steven's AI","timestamp":1796962214069}@@2023, when models were too weak to teach researchers much, ++}but {++{"author":"Steven's AI","timestamp":1796962214069}@@that ++}slowing down does now. He also lists four levels of global {--{"author":"Steven's AI","timestamp":1796962214069}@@agreement; notice why they--}{++{"author":"Steven's AI","timestamp":1796962214069}@@agreement, which++} get harder to reach {--{"author":"Steven's AI","timestamp":1796962214069}@@towards--}{++{"author":"Steven's AI","timestamp":1796962214069}@@the closer they come to++} a full pause.
+The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. He argues that a pause made little sense in 2023, when models were too weak to teach researchers much, but that slowing down does now. He also lists four levels of global agreement, which get harder to reach {--{"author":"Steven's AI","timestamp":1796962214069}@@towards--}{++{"author":"Steven's AI","timestamp":1796962214069}@@the closer they come to++} a full pause.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
