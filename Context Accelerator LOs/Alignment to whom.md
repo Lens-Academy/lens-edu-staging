@@ -56,7 +56,7 @@ Calling an AI "aligned with human values" leaves open whose goals it serves, and
 
 - [[../Lenses/gabriel-artificial-intelligence-values-and-alignment-minds-and-machines|Artificial Intelligence, Values, and Alignment (Minds and Machines)]]
 
-Next, Katja Grace summarises Nick Bostrom's chapter on aiming an AI at what we would want after more thought. Read "Summary", "Another view" and the first note. {--{"author":"Steven's AI","timestamp":1796962358385}@@Notice what indirect normativity--}{++{"author":"Steven's AI","timestamp":1796962358385}@@Indirect normativity, as Bostrom describes it,++} hands {++{"author":"Steven's AI","timestamp":1796962358385}@@the work of turning our values into a usable form ++}over to the AI.
+Next, Katja Grace summarises Nick Bostrom's chapter on aiming an AI at what we would want after more thought. Read "Summary", "Another view" and the first note. Indirect normativity, as Bostrom describes it, hands the work of turning our values into a usable form over to the AI.
 
 - [[../Lenses/katjagrace-superintelligence-23-coherent-extrapolated-volition|Superintelligence 23: Coherent extrapolated volition (LessWrong)]]
 
