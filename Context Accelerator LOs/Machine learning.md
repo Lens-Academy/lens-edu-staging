@@ -44,11 +44,11 @@ How well could you explain how a machine learning system learns, and what a mode
 - [[Compute]]
 
 ## Lenses
-Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. {--{"author":"Steven's AI","timestamp":1796962180118}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962180118}@@It shows++} what the model is given, which numbers change, and what they are changed toward.
+Nobody programs a chatbot's behavior rule by rule. Its behavior comes from training, in which a huge set of numbers is adjusted again and again. Start with this short 3Blue1Brown video on how a language model is trained, and watch up to where it introduces the transformer. It shows what the model is given, which numbers change, and what they are changed toward.
 
 - [[../Lenses/3blue1brown-large-language-models-explained-briefly|Large Language Models explained briefly (3Blue1Brown)]]
 
-Machine learning took over from an older approach in which researchers wrote the rules themselves. If that contrast is new to you, read the first section of Richard Ngo's introduction, "Paradigms of artificial intelligence". {--{"author":"Steven's AI","timestamp":1796962185336}@@Look for--}{++{"author":"Steven's AI","timestamp":1796962185336}@@He explains++} what he means by "free parameters".
+Machine learning took over from an older approach in which researchers wrote the rules themselves. If that contrast is new to you, read the first section of Richard Ngo's introduction, "Paradigms of artificial intelligence". He explains what he means by "free parameters".
 
 - Optional: [[../Lenses/ngo-a-short-introduction-to-machine-learning|A short introduction to machine learning (Alignment Forum)]]
 
