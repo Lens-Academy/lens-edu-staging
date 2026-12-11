@@ -58,11 +58,11 @@ When people say a model is "trained on the internet", they skip over a lot of ch
 
 - [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs like ChatGPT (Andrej Karpathy)]]
 
-If you haven't seen how labs make the data that turns a model into an assistant, watch the chapter "post-training data (conversations)" (1:01:06–1:20:32). Look for who writes the example conversations, what instructions they follow, and where language models now help write them.
+If you haven't seen how labs make the data that turns a model into an assistant, watch the chapter "post-training data (conversations)" (1:01:06–1:20:32). {--{"author":"Steven's AI","timestamp":1796960141049}@@Look for--}{++{"author":"Steven's AI","timestamp":1796960141049}@@It shows++} who writes the example conversations, {--{"author":"Steven's AI","timestamp":1796960141049}@@what--}{++{"author":"Steven's AI","timestamp":1796960141049}@@the++} instructions they follow, and {--{"author":"Steven's AI","timestamp":1796960141049}@@where--}{++{"author":"Steven's AI","timestamp":1796960141049}@@how++} language models now help write them.
 
 - Optional: [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: post-training data (Andrej Karpathy)]]
 
-Could good human-written text run out? The research group Epoch AI takes this up in the next lens. Read only "Data scarcity" (including "Multimodality" and "Synthetic data"), skipping the tables under Figure 5. Notice which two quantities the estimate compares, and which assumptions make its range so wide. In "Synthetic data", look for where the authors expect AI-generated data to help, and the obstacles they name. The piece dates from August 2024, so treat its figures as a snapshot.
+Could good human-written text run out? The research group Epoch AI takes this up in the next lens. Read only "Data scarcity" (including "Multimodality" and "Synthetic data"), skipping the tables under Figure 5. {--{"author":"Steven's AI","timestamp":1796960144673}@@Notice which two quantities the estimate compares,--}{++{"author":"Steven's AI","timestamp":1796960144673}@@The section compares the stock of human-written text with how fast ever-larger training runs use it,++} and {++{"author":"Steven's AI","timestamp":1796960144673}@@explains ++}which assumptions make {--{"author":"Steven's AI","timestamp":1796960144673}@@its--}{++{"author":"Steven's AI","timestamp":1796960144673}@@the++} range {++{"author":"Steven's AI","timestamp":1796960144673}@@of dates ++}so {--{"author":"Steven's AI","timestamp":1796960144673}@@wide. In--}{++{"author":"Steven's AI","timestamp":1796960144673}@@wide;++} "Synthetic{--{"author":"Steven's AI","timestamp":1796960144673}@@ data", look for--}{++{"author":"Steven's AI","timestamp":1796960144673}@@ data" covers++} where the authors expect AI-generated data to {--{"author":"Steven's AI","timestamp":1796960144673}@@help,--}{++{"author":"Steven's AI","timestamp":1796960144673}@@help++} and {--{"author":"Steven's AI","timestamp":1796960144673}@@the obstacles they name.--}{++{"author":"Steven's AI","timestamp":1796960144673}@@what stands in the way.++} The piece dates from August 2024, so treat its figures as a snapshot.
 
 - [[../Lenses/sevilla-can-ai-scaling-continue-through-2030|Can AI Scaling Continue Through 2030? (Epoch AI)]]
 
@@ -99,7 +99,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The models are already better than ordinary workers at many of these tasks, so only experts can write better answers or spot the model's mistakes."
 
-#### Question: Open
+{--{"author":"Steven's AI","timestamp":1796960148656}@@#### Question: Open
 id:: eeb165b7-1142-48c1-9668-52828d0572f3
 content:: Since 2023, AI companies have signed deals to license content from news publishers and online platforms such as Reddit. What can a company gain by paying for data that it could often scrape from the web for free? Give two different gains. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
@@ -110,7 +110,7 @@ As of 2024, such deals included Reddit with Google and with OpenAI, and News Cor
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It lowers the risk of being sued for copyright, and it gets steady access to content, including paywalled material, that scraping can't reliably get."
 
-#### Question: Open
+--}#### Question: Open
 id:: 28936e1b-3453-4318-af00-9c4bdfb90c45
 content:: Estimates of when AI developers will have used up the public human-written text have given dates spread over several years, such as "between 2026 and 2032". What two quantities do such estimates compare? And give one reason the date is so uncertain. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
