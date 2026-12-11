@@ -163,7 +163,7 @@ Notice how much effort goes into understanding each other's positions, **before*
 As you explore these discussions, focus on **what the participants do to make their disagreements easier to investigate**. How do they check their understanding? How do they identify the assumptions behind competing views? And what can you learn from them?
 
 </callout>++}{++{"author":"Ahmed","timestamp":1796155839336}@@
-++}<callout title="More on navigating disagreements" collapse="closed">
+++}{--{"author":"Ahmed","timestamp":1796155831059}@@<callout title="More on navigating disagreements" collapse="closed">
 
 #### Text
 content::
@@ -240,7 +240,7 @@ Notice how much effort goes into understanding each other's positions, **before*
 
 As you explore these discussions, focus on **what the participants do to make their disagreements easier to investigate**. How do they check their understanding? How do they identify the assumptions behind competing views? And what can you learn from them?
 
-</callout>
+</callout>--}
 
 #### Text
 content::
@@ -249,10 +249,7 @@ We will start this module with what we think is a useful classification of exist
 
 A word of caution: like almost any classification, this one is neither rigorous nor exhaustive. The boundaries are fuzzy and the categories overlap. Nevertheless, we believe this one serves our purposes, so we will use it.
 
-In their 2025 paper [*The Three Main Doctrines on the Future of AI*](https://doctrines.ai/), researchers from Conjecture and ControlAI group expert views by what they expect advanced AI to bring: 
-- geopolitical dominance,
-- human extinction or permanent disempowerment,
-- widespread automation that transforms society without ending human civilization.
+In their 2025 paper [*The Three Main Doctrines on the Future of AI*](https://doctrines.ai/), researchers from Conjecture and ControlAI examine what experts have said about the future of AI and what those predictions would mean for national and global security.
 
 Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**. 
 
