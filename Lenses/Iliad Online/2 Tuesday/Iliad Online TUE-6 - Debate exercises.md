@@ -18,7 +18,7 @@ content::
 
 These two exercises have no written solutions. Check your answers with the debate fellows in office hours.
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Debate and scalable oversight**.
+Post your questions {--{"author":"Turner's AI","timestamp":1797029762269}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029762269}@@about **Debate and scalable oversight**++} in {--{"author":"Turner's AI","timestamp":1797029762269}@@the post **Debate and scalable oversight**.--}{++{"author":"Turner's AI","timestamp":1797029762269}@@**#online-intensive** on Iliad's Discord.++}
 
 #### Text
 content::
