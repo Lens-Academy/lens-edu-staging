@@ -51,7 +51,7 @@ How well could you explain the idea of intelligence as optimization, and why its
 - [[AGI and superintelligence]]
 
 ## Lenses
-Many arguments about AI risk rest on a particular picture of intelligence: not skill at tests, but a power to steer the world. Start with this short excerpt in which Eliezer Yudkowsky describes an optimization process. Notice in what sense the car is "improbable".
+Many arguments about AI risk rest on a particular picture of intelligence: not skill at tests, but a power to steer the world. Start with this short excerpt in which Eliezer Yudkowsky describes an optimization process. {--{"author":"Steven's AI","timestamp":1796962133963}@@Notice --}{++{"author":"Steven's AI","timestamp":1796962133963}@@He explains ++}in what sense {--{"author":"Steven's AI","timestamp":1796962133963}@@the--}{++{"author":"Steven's AI","timestamp":1796962133963}@@a++} car is {--{"author":"Steven's AI","timestamp":1796962133963}@@"improbable".--}{++{"author":"Steven's AI","timestamp":1796962133963}@@"improbable": of all the ways its parts could be arranged, very few make a working car.++}
 
 - [[../Lenses/Optimization and the Singularity|Optimization and the Singularity]]
 
