@@ -57,11 +57,11 @@ Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categ
 
 - [[../Lenses/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai|A Playbook for AI Risk Reduction (Holden Karnofsky)]]
 
-Ryan Greenblatt picks a different plan depending on how much political will there is. For each plan, note who has to act and how much time it buys.
+Ryan Greenblatt picks a different plan depending on how much political will there is. For each plan, {--{"author":"Steven's AI","timestamp":1796962044630}@@note--}{++{"author":"Steven's AI","timestamp":1796962044630}@@he says++} who has to act and how much time it buys.
 
 - [[../Lenses/greenblatt-plans-a-b-c-and-d-for-misalignment-risk|Plans A, B, C, and D for misalignment risk (Redwood Research)]]
 
-Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section A", and notice why he says he doesn't actually advocate his own example.
+Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section A", {--{"author":"Steven's AI","timestamp":1796962048425}@@and notice why he says--}{++{"author":"Steven's AI","timestamp":1796962048425}@@where he also explains why++} he doesn't actually advocate his own example.
 
 - Optional: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]
 
