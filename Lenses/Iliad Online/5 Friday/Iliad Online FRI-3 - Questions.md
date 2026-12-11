@@ -13,4 +13,4 @@ synced_from:
 content::
 *A live call, 20 minutes.*
 
-Post your questions {--{"author":"Turner's AI","timestamp":1797029819564}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029819564}@@about **ZKP and verification**++} in {--{"author":"Turner's AI","timestamp":1797029819564}@@the post **ZKP and verification**.--}{++{"author":"Turner's AI","timestamp":1797029819564}@@**#online-intensive** on Iliad's Discord.++}
+Post your questions about **ZKP and verification** in **#online-intensive** on Iliad's Discord.
