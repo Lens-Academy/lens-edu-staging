@@ -115,7 +115,6 @@ If you'd like to explore these problems further, here are three essays with thre
 - [Epistemic Modesty and How I Think About AI Risk](https://www.lesswrong.com/posts/wx2hQskeDuKvM2Yd8/epistemic-modesty-and-how-i-think-about-ai-risk), by Aryeh Englander (2022). This essay approaches the problem from an individual's perspective. How should you form your own views when experts who have studied a question far longer than you have still disagree? Englander discusses how to weigh your own assessment of arguments against other people's opinions, and how to reason about your uncertainty when you cannot confidently evaluate everything yourself.
 </callout>
 
-</collout>
 <callout title="More on navigating disagreements" collapse="closed">
 
 **What does navigating disagreements look like in practice?**
