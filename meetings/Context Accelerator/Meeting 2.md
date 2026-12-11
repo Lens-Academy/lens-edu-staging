@@ -301,7 +301,7 @@ Once this problem is solved, accelerating ML research and expanding access to ca
 Preventing unauthorised replication and establishing international restrictions become considerably less important once we can determine whether AI systems are aligned.
 
 \pagebreak
-### Coordination before deployment ★★★
+### Case 5. Coordination before deployment ★★★
 
 **Ranking**
 1. Establishing an internationally enforceable agreement on the development and deployment of frontier AI systems.
