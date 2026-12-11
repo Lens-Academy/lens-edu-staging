@@ -110,7 +110,7 @@ assessment-instructions:: Score out of 100.
 - 50: The main obstacle is trust or expectations: each slows down only if it is confident the others will, so slowing needs any one of: credible commitments, verification, communication between the actors, or each side believing the others will hold back. Also accept that actors who doubt or misjudge the risk may race anyway, which can tip everyone back into racing.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If the others slow down, racing mostly adds to a risk it shares, which can outweigh the gain from being first, so it may want to slow down too. The problem becomes trust: each will only slow if it's sure the others will, so they need credible, checkable commitments."{++{"author":"Steven's AI","timestamp":1796958642037}@@
+A passing answer could be: "If the others slow down, racing mostly adds to a risk it shares, which can outweigh the gain from being first, so it may want to slow down too. The problem becomes trust: each will only slow if it's sure the others will, so they need credible, checkable commitments."
 
 #### Question: Choice
 id:: 54052e57-191f-4717-a0fe-a32ae99f2a66
@@ -130,7 +130,7 @@ options::
 - Each becoming confident that the other intends to go slow
 - Each publicly promising the other that it will go slow
 - One of them going slow first, to show its good faith
-shuffle:: true++}
+shuffle:: true
 
 #### Question: Open
 id:: f8861ada-441a-4f61-9ddd-6a51338b2533
