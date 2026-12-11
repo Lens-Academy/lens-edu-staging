@@ -131,7 +131,7 @@ assessment-instructions:: Score out of 100.
 
 This is Byrnes's guess, which he says he doesn't defend in the post; the question asks the learner to assume it.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Almost anyone could build it, not just the big labs. Tracking compute only works when training needs huge data centres, so with hardware that cheap and common there'd be nothing to track."{++{"author":"Steven's AI","timestamp":1796942027001}@@
+A passing answer could be: "Almost anyone could build it, not just the big labs. Tracking compute only works when training needs huge data centres, so with hardware that cheap and common there'd be nothing to track."
 
 #### Question: Choice
 id:: 38e827ad-1d65-4cf9-8424-ffdbd6bdbdf7
@@ -141,7 +141,7 @@ options::
 - That it might pursue goals its developers never intended
 - That it might become far more capable than any human
 - That people might use it to seize power or cause great harm
-shuffle:: true++}
+shuffle:: true
 
 #### Question: Choice
 id:: a413aec9-f561-4980-a354-50c3506548fa
@@ -157,7 +157,7 @@ shuffle:: true
 id:: 062d2b3b-65e6-4ea2-80a2-f6618044b868
 content:: One safety technique is to read the step-by-step reasoning that today's reasoning models write out before they answer, to catch plans to deceive or misbehave (chain-of-thought monitoring). What feature of how these LLM-based models reason makes this possible? And how could future AI be built so that this opportunity disappears? One way is enough. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: The feature: the models do hard, multi-step reasoning by writing it out as text in human language, which they read back as they go, so for difficult tasks much of the reasoning has to pass through words people can read. {--{"author":"Steven's AI","timestamp":1796941995086}@@Accept "they--}{++{"author":"Steven's AI","timestamp":1796941995086}@@"They++} think in words {++{"author":"Steven's AI","timestamp":1796941995086}@@we can read" is not enough on its own: the answer must say ++}or {--{"author":"Steven's AI","timestamp":1796941995086}@@tokens we can read".--}{++{"author":"Steven's AI","timestamp":1796941995086}@@clearly imply that the hard reasoning has to go through the written text.++}
+- 50: The feature: the models do hard, multi-step reasoning by writing it out as text in human language, which they read back as they go, so for difficult tasks much of the reasoning has to pass through words people can read. "They think in words {++{"author":"Steven's AI","timestamp":1796941995086}@@we can read" is not enough on its own: the answer must say ++}or {--{"author":"Steven's AI","timestamp":1796941995086}@@tokens we can read".--}{++{"author":"Steven's AI","timestamp":1796941995086}@@clearly imply that the hard reasoning has to go through the written text.++}
 - 50: Any one of: AI that reasons internally in numbers (vectors) rather than in written text; a kind of AI not built around language at all (for example a brain-like or reinforcement-learning agent, or a world model); training that pushes the written reasoning away from plain language or makes it stop reflecting the real reasoning.
 
 Recent facts: OpenAI reported in September 2026 that GPT-6 Astra's chain of thought is harder to monitor than GPT-5's, and in November 2026 that models are becoming harder to monitor through their chain of thought as they scale. So answers naming a change within LLMs also count.
