@@ -55,11 +55,11 @@ If someone asked why companies and governments keep building advanced AI despite
 - [[AI-driven economic growth]]
 
 ## Lenses
-If many of the people building advanced AI say it could go catastrophically wrong, why do they keep building it? Anthropic's CEO Dario Amodei gives a builder's answer at the end of his essay on AI risk. Read only the last section, "Humanity’s {--{"author":"Steven's AI","timestamp":1796960162207}@@test". Notice who he expects to keep going if one developer stops,--}{++{"author":"Steven's AI","timestamp":1796960162207}@@test", where he argues that stopping is untenable: other companies and authoritarian countries would keep going,++} and {--{"author":"Steven's AI","timestamp":1796960162207}@@what, in his view,--}{++{"author":"Steven's AI","timestamp":1796960162207}@@the money at stake++} makes even modest limits hard to agree on. He wrote it before proposing to "pace the frontier" in September 2026.
+If many of the people building advanced AI say it could go catastrophically wrong, why do they keep building it? Anthropic's CEO Dario Amodei gives a builder's answer at the end of his essay on AI risk. Read only the last section, "Humanity’s test", where he argues that stopping is untenable: other companies and authoritarian countries would keep going, and the money at stake makes even modest limits hard to agree on. He wrote it before proposing to "pace the frontier" in September 2026.
 
 - [[../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology (Dario Amodei)]]
 
-Builders also say that safety research needs the most capable models. If this argument is new to you, read "The role of frontier models in empirical safety", {--{"author":"Steven's AI","timestamp":1796960166566}@@and look for--}{++{"author":"Steven's AI","timestamp":1796960166566}@@where Anthropic gives its reasons and++} the trade-off {--{"author":"Steven's AI","timestamp":1796960166566}@@Anthropic--}{++{"author":"Steven's AI","timestamp":1796960166566}@@it++} says {--{"author":"Steven's AI","timestamp":1796960166566}@@it faces.--}{++{"author":"Steven's AI","timestamp":1796960166566}@@this forces on it.++}
+Builders also say that safety research needs the most capable models. If this argument is new to you, read "The role of frontier models in empirical safety", where Anthropic gives its reasons and the trade-off {--{"author":"Steven's AI","timestamp":1796960166566}@@Anthropic--}{++{"author":"Steven's AI","timestamp":1796960166566}@@it++} says {--{"author":"Steven's AI","timestamp":1796960166566}@@it faces.--}{++{"author":"Steven's AI","timestamp":1796960166566}@@this forces on it.++}
 
 - Optional: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]
 
