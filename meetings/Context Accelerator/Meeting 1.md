@@ -162,7 +162,6 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 
 ## Cases
 
-\pagebreak
 ### Case 1. AI awareness case ★☆☆☆☆
 
 | {fill=#d3d5a6} **Why this case:** This relatively straightforward excerpt is a nice starting point for exploring how the analysis framework itself works. The text contains few non-obvious logical transitions, and readers familiar with different perspectives on AI development and risks should generally be able to follow the author's reasoning without a structured analysis.<br><br>Applying the framework to this case allows you to:<br>- Identify gaps in understanding that might otherwise go unnoticed, even when the text seems clear.<br>- Reflect on which elements of the framework help you understand the text better and which questions provide the most explanatory value. |
