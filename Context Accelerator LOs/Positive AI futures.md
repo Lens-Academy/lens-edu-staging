@@ -23,8 +23,7 @@ Most talk about AI risk is about what could go wrong. A concrete sense of what c
 - a long reflection: a period of careful deliberation before making irreversible choices about the future, often proposed as a way of keeping options open
 
 **Arguments for keeping options open:**
-- that we may be wrong about what is {--{"author":"Steven's AI","timestamp":1796958704483}@@good (moral uncertainty)
-- that views of what is good have changed a lot over history and may keep improving--}{++{"author":"Steven's AI","timestamp":1796958704483}@@good, as past generations were (moral uncertainty)++}
+- that we may be wrong about what is good, as past generations were (moral uncertainty)
 - that people disagree, so one chosen vision would override many of them
 - that irreversible choices can't be corrected if they turn out to be wrong
 - that detailed utopias have a poor record and often look bad to others
