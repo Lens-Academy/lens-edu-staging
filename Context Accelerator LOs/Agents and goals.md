@@ -61,7 +61,7 @@ Many arguments for AI risk use a behavioural sense of these words: reaching an o
 
 - [[../Lenses/IABIED - QA - The Road to Wanting|The Road to Wanting (If Anyone Builds It, Everyone Dies)]]
 
-Companies now sell "AI agents", and engineers use the word for a language model running in a loop with tools. If you haven't seen how such systems are built, read "What are agents?" and "Agents" in this guide, and notice what the guide's definition of an agent is about.
+Companies now sell "AI agents", and engineers use the word for a language model running in a loop with tools. If you haven't seen how such systems are built, read "What are agents?" and "Agents" in this {--{"author":"Steven's AI","timestamp":1796961978041}@@guide, and notice what--}{++{"author":"Steven's AI","timestamp":1796961978041}@@guide. It defines an agent by how++} the {--{"author":"Steven's AI","timestamp":1796961978041}@@guide's definition of an agent is about.--}{++{"author":"Steven's AI","timestamp":1796961978041}@@system is put together: a language model that directs its own steps and tool use.++}
 
 - Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
 
