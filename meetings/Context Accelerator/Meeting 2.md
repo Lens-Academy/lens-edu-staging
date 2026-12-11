@@ -80,7 +80,7 @@ Reflect on the readings for this week and write a few brief notes in the table b
 
 **Exercise structure:**
 1. Read the instruction (2 min)
-2. Choose the case, form a team, and assign the team roles (3 min)
+2. Form teams by the case you chose before the meeting, and assign the team roles (3 min)
 3. Go to the break-out room
     - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
     - Do choose one person in your team to keep track of time.
