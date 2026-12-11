@@ -10,7 +10,7 @@ Much of AI strategy depends on whether a race is under way and how hard it is to
 
 **What you'll be able to do:**
 - Given one of the **ways competition can cut into safety**, or a news story that shows one, say in a sentence or two how competitive pressure produces it.
-- Given a safety practice, say {--{"author":"Steven's AI","timestamp":1796958618265}@@which of--}{++{"author":"Steven's AI","timestamp":1796958618265}@@what it costs (drawing on++} the **forms of alignment{--{"author":"Steven's AI","timestamp":1796958618265}@@ tax** it carries,--}{++{"author":"Steven's AI","timestamp":1796958618265}@@ tax**),++} and why a lower tax makes {--{"author":"Steven's AI","timestamp":1796958618265}@@the--}{++{"author":"Steven's AI","timestamp":1796958618265}@@a++} practice more likely to survive competition.
+- Given a safety practice, say what it costs (drawing on the **forms of alignment tax**), and why a lower tax makes a practice more likely to survive competition.
 - Given one of the **game-theory ideas**, say in a sentence or two what it is and how it applies to a race between AI developers or between countries.
 - Given a description of a race, say {--{"author":"Steven's AI","timestamp":1796958619026}@@which of the **game-theory ideas** fits it best and what would have to change for the actors to slow--}{++{"author":"Steven's AI","timestamp":1796958619026}@@whether it's closer to a prisoner's dilemma or a coordination game (stag hunt), and what that means for slowing++} down.
 - Given one of the **arguments about escaping the race**, or a remark that alludes to one, say what it claims and give one consideration on the other side.
