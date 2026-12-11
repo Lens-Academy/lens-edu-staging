@@ -87,8 +87,6 @@ assessment-instructions:: Score out of 100.
 This picture is set out in Dario Amodei's "Machines of Loving Grace" (October 2024), which guesses 50 to 100 years of progress in biology in 5 to 10 years; that figure is his estimate, not a consensus. Don't mark an answer down for adding that experiments and clinical trials would still limit the speed.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "AI would act as the scientists, not just their tools: proposing ideas, designing and running experiments and inventing new methods. Because it could be copied into huge numbers of researchers working in parallel and faster than people, breakthroughs that now depend on a few brilliant people could come far more often."
-{--{"author":"Steven","timestamp":1796959682493}@@
---}
 
 #### Question: Open
 id:: 815f350c-54eb-4d46-94d4-a9387a41fece
