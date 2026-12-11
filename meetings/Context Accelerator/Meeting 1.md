@@ -56,7 +56,7 @@ Fill in the table below. Then we'll go round: 30 seconds each, say whatever you 
 
 **Exercise structure:**
 1. Read the instruction (2 min)
-2. Choose the case, form a team, and assign the team roles (3 min)
+2. Form teams by the case you chose before the meeting, and assign the team roles (3 min)
 3. Go to the break-out room
     - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
     - Do choose one person in your team to keep track of time.
@@ -290,7 +290,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 - Open the facilitator tools page: [https://lensacademy.org/navigate](https://lensacademy.org/navigate). This week's meeting doc and these notes are there.
 - Do Week 1, Level 1 of the Context Accelerator yourself, and check you can do its learning outcomes.
 - Read all six cases in the [Cases](<#tab:Cases>) tab, so you know roughly what each is about and how hard it is. The cases are difficult. You don't need to solve them yourself, though trying one or two helps if you have time.
-- Decide how you'll split into teams (see "Teams and cases" below); each team then chooses its case. It should take about a minute at the meeting.
+- Post the cases in your group's Slack channel and ask people to choose one before the meeting (see "Teams and cases" below).
 - Plan your welcome, the meeting's goals in your own words, and how you'll present the four discussion norms.
 
 **5 minutes before**
