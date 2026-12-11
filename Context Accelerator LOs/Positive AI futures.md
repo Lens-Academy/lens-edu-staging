@@ -6,7 +6,7 @@ courses:
 ---
 Have a concrete picture of what a good future after advanced AI could look like: cures for most diseases, material abundance, much faster scientific progress, and futures where many ways of life coexist. Know how advanced AI is supposed to make each possible, and what could stop it happening or reaching everyone. Be aware of a debate about how to aim for such a future: some people argue that rather than picking one {--{"author":"Steven's AI","timestamp":1796958702339}@@such --}picture and building it, we should keep options open until we know more about what is good.
 
-Most talk about AI risk is about what could go wrong. A concrete sense of what could go right shows what is at stake, and helps you see what a plan promises as well as what it {--{"author":"Steven's AI","timestamp":1796958702339}@@would rule out.--}{++{"author":"Steven's AI","timestamp":1796958702339}@@risks.++}
+Most talk about AI risk is about what could go wrong. A concrete sense of what could go right shows what is at stake, and helps you see what a plan promises as well as what it risks.
 
 **What you'll be able to do:**
 - Given one of the **pictures of a good future**, say in a sentence or two what it would involve and how advanced AI is supposed to make it possible.
