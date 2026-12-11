@@ -59,11 +59,11 @@ The Atlas uses "AI safety" in a broad sense. Next, in a March 2024 piece, Semafo
 
 - [[../Lenses/albergotti-the-risks-of-expanding-the-definition-of-ai-safety|The risks of expanding the definition of 'AI safety' (Semafor)]]
 
-If "AI security" is unfamiliar, read the UK government's February 2025 announcement renaming its AI Safety Institute. {--{"author":"Steven's AI","timestamp":1796962342673}@@Notice that--}{++{"author":"Steven's AI","timestamp":1796962342673}@@Here++} "security"{--{"author":"Steven's AI","timestamp":1796962342673}@@ here--} means guarding against AI being used for attacks and crime, not only protecting AI systems, and {++{"author":"Steven's AI","timestamp":1796962342673}@@the announcement says ++}which risks the renamed institute leaves aside.
+If "AI security" is unfamiliar, read the UK government's February 2025 announcement renaming its AI Safety Institute. Here "security" means guarding against AI being used for attacks and crime, not only protecting AI systems, and the announcement says which risks the renamed institute leaves aside.
 
 - Optional: [[../Lenses/technology-tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change|Tackling AI security risks (GOV.UK)]]
 
-Companies and governments often prefer "responsible AI". In this short letter, Andrew Ng, an AI researcher who rejects the "AI safety" framing, argues for that term. Read it if you're unsure how the terms differ. {--{"author":"Steven's AI","timestamp":1796962348807}@@Notice where he places responsibility for harm.--}{++{"author":"Steven's AI","timestamp":1796962348807}@@He argues that harm comes from how people apply AI, not from the technology itself.++}
+Companies and governments often prefer "responsible AI". In this short letter, Andrew Ng, an AI researcher who rejects the "AI safety" framing, argues for that term. Read it if you're unsure how the terms differ. He argues that harm comes from how people apply AI, not from the technology itself.
 
 - Optional: [[../Lenses/deeplearning-ai-the-difference-between-ai-safety-and-responsible-ai|The Difference Between AI Safety and Responsible AI (The Batch)]]
 
