@@ -251,7 +251,7 @@ A word of caution: like almost any classification, this one is neither rigorous 
 
 In their 2025 paper [*The Three Main Doctrines on the Future of AI*](https://doctrines.ai/), researchers from Conjecture and ControlAI examine what experts have said about the future of AI and what those predictions would mean for national and global security.
 
-Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**. 
+Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**.
 
 
 
