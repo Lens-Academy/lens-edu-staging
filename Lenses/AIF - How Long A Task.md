@@ -33,7 +33,7 @@ content::
 
 Three pre-read questions.
 
-1. What would you expect is the number, in human-equivalent hours, that their method gave for AIs up to the end of 2025?
+1. {--{"author":"Lens EA's AI","timestamp":1797028779001}@@What would you expect is --}{++{"author":"Lens EA's AI","timestamp":1797028779001}@@METR gives each AI model one number: ++}the {--{"author":"Lens EA's AI","timestamp":1797028779001}@@number, --}{++{"author":"Lens EA's AI","timestamp":1797028779001}@@length of task, ++}in {--{"author":"Lens EA's AI","timestamp":1797028779001}@@human-equivalent hours,--}{++{"author":"Lens EA's AI","timestamp":1797028779001}@@hours a skilled human engineer would need,++} that {--{"author":"Lens EA's AI","timestamp":1797028779001}@@their method gave for AIs up to--}{++{"author":"Lens EA's AI","timestamp":1797028779001}@@the model finishes on its own half the time. For the best models they had tested by++} the end of {--{"author":"Lens EA's AI","timestamp":1797028779001}@@2025?--}{++{"author":"Lens EA's AI","timestamp":1797028779001}@@2025, what would you guess that number is?++}
 2. What would you guess are the primary things that cause this number to change?
 3. Before you repeat a number like this to someone else, what would you want to know about how it was measured? One or two sentences.
 
