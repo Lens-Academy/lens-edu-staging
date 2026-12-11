@@ -164,6 +164,7 @@ As you explore these discussions, focus on **what the participants do to make th
 
 </callout>++}{++{"author":"Ahmed","timestamp":1796155839336}@@
 ++}<callout title="More on navigating disagreements" collapse="closed">
+
 #### Text
 content::
 More established sciences have developed mechanisms for accumulating knowledge and filtering out unproductive ideas: shared sets of assumptions referred to as a paradigm,  experimental protocols, statistical standards, replication, peer review, systematic reviews, and textbooks to consolidate findings into a common body of knowledge.
@@ -200,8 +201,6 @@ If you'd like to explore these problems further, here are three essays with thre
 - [Legible vs. Illegible AI Safety Problems](https://www.lesswrong.com/posts/PMc65HgRFvBimEpmJ/legible-vs-illegible-ai-safety-problems), by Wei Dai (2025). This short post explores a consequence of the field's lack of shared understanding: some important safety problems may be difficult for researchers, funders, and decision-makers to recognise or appreciate. Dai argues that making such problems more understandable may be as important as solving them, and that focusing on more easily recognised problems could sometimes do more harm than good.
 - [Epistemic Modesty and How I Think About AI Risk](https://www.lesswrong.com/posts/wx2hQskeDuKvM2Yd8/epistemic-modesty-and-how-i-think-about-ai-risk), by Aryeh Englander (2022). This essay approaches the problem from an individual's perspective. How should you form your own views when experts who have studied a question far longer than you have still disagree? Englander discusses how to weigh your own assessment of arguments against other people's opinions, and how to reason about your uncertainty when you cannot confidently evaluate everything yourself.
 
-</collout>
-<callout title="More on navigating disagreements" collapse="closed">
 
 **What does navigating disagreements look like in practice?**
 
@@ -255,7 +254,7 @@ In their 2025 paper [*The Three Main Doctrines on the Future of AI*](https://doc
 - human extinction or permanent disempowerment,
 - widespread automation that transforms society without ending human civilization.
 
-Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**. The taxonomy covers views about AI’s societal consequences; it doesn’t include every AI researcher. Some study AI’s  properties without focusing on how those properties might affect society or contribute to risk.
+Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**. 
 
 
 
