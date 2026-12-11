@@ -249,8 +249,8 @@ We will start this module with what we think is a useful classification of exist
 A word of caution: like almost any classification, this one is neither rigorous nor exhaustive. The boundaries are fuzzy and the categories overlap. Nevertheless, we believe this one serves our purposes, so we will use it.
 
 In their 2025 paper [*The Three Main Doctrines on the Future of AI*](https://doctrines.ai/), researchers from Conjecture and ControlAI group expert views by what they expect advanced AI to bring: 
-- geopolitical  dominance,
-- human extinction or permanent disempowerment, or widespread automation that transforms society without ending human civilization.
+- human extinction or permanent disempowerment,
+- widespread automation that transforms society without ending human civilization.
 
 Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**.
 
