@@ -59,7 +59,7 @@ Most stories of AI catastrophe have a moment when control is lost: a misaligned 
 
 - [[../Lenses/1-gradual-disempowerment-systemic-existential-risks-from-incremental-ai-development|Gradual Disempowerment (Kulveit et al.)]]
 
-The worry has an earlier form. If you haven't read Paul Christiano's "What failure looks like", or don't remember it, read Part I, "You get what you measure". Notice why he expects no moment when people agree that things have gone wrong.
+The worry has an earlier form. If you haven't read Paul Christiano's "What failure looks like", or don't remember it, read Part I, "You get what you measure". {--{"author":"Steven's AI","timestamp":1796962064683}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962064683}@@He explains++} why he expects no moment when people agree that things have gone wrong.
 
 - Optional: [[../Lenses/greaterwrong-what-failure-looks-like|What failure looks like (Paul Christiano)]]
 
