@@ -73,11 +73,11 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 
 - [[../Lenses/alexander-pause-for-thought-the-ai-pause-debate|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
 
-The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. Look for why he thinks a pause made little sense in 2023 but slowing down does now. He also lists four levels of global agreement; notice why they get harder to reach towards a full pause.
+The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. {--{"author":"Steven's AI","timestamp":1796962214069}@@Look for why he thinks--}{++{"author":"Steven's AI","timestamp":1796962214069}@@He argues that++} a pause made little sense in {--{"author":"Steven's AI","timestamp":1796962214069}@@2023 --}{++{"author":"Steven's AI","timestamp":1796962214069}@@2023, when models were too weak to teach researchers much, ++}but {++{"author":"Steven's AI","timestamp":1796962214069}@@that ++}slowing down does now. He also lists four levels of global {--{"author":"Steven's AI","timestamp":1796962214069}@@agreement; notice why they--}{++{"author":"Steven's AI","timestamp":1796962214069}@@agreement, which++} get harder to reach {--{"author":"Steven's AI","timestamp":1796962214069}@@towards--}{++{"author":"Steven's AI","timestamp":1796962214069}@@the closer they come to++} a full pause.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
-Proponents of an international halt argue that it could be enforced through chips and datacenters. If you haven't seen how, read this short piece by Eliezer Yudkowsky and Nate Soares, and notice why they think the window for it is closing.
+Proponents of an international halt argue that it could be enforced through chips and datacenters. If you haven't seen how, read this short piece by Eliezer Yudkowsky and Nate Soares, {--{"author":"Steven's AI","timestamp":1796962218678}@@and notice why they think--}{++{"author":"Steven's AI","timestamp":1796962218678}@@who also argue that++} the window for it is {--{"author":"Steven's AI","timestamp":1796962218678}@@closing.--}{++{"author":"Steven's AI","timestamp":1796962218678}@@closing, and say why.++}
 
 - Optional: [[../Lenses/IABIED - QA - Shut Down Global AI Development|What Would It Take to Shut Down Global AI Development?]]
 
