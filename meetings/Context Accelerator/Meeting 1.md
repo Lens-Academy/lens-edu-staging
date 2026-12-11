@@ -59,8 +59,9 @@ Fill in the table below. Then we'll go round: 30 seconds each, say whatever you 
 
 **Exercise structure:**
 1. Read the instruction (2 min)
-2. Form teams by the case you chose before the meeting, and assign the team roles (3 min)
+2. Find your team in the Teams table, and assign the team roles (3 min)
 3. Go to the break-out room
+    - Copy the excerpt of your case from the [Cases](<#tab:Cases>) tab into the "Case text" row of your team's table.
     - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
     - Do choose one person in your team to keep track of time.
     - Choose one person from your team to present your solution.
