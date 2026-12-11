@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know how the main labels for work on harms from AI differ and overlap, and which communities tend to use each. AI safety, AI alignment, AI ethics, responsible AI and AI security come from different, overlapping groups, each with its own concerns. {--{"author":"Steven's AI","timestamp":1796942039988}@@And --}"AI safety" itself can mean anything from preventing a global catastrophe to stopping a chatbot from giving harmful {--{"author":"Steven's AI","timestamp":1796942039988}@@answers.--}{++{"author":"Steven's AI","timestamp":1796942039988}@@answers, and "AI security" can mean protecting AI systems from attack or guarding against AI being used for attacks.++}
+Know how the main labels for work on harms from AI differ and overlap, and which communities tend to use each. AI safety, AI alignment, AI ethics, responsible AI and AI security come from different, overlapping groups, each with its own concerns. "AI safety" itself can mean anything from preventing a global catastrophe to stopping a chatbot from giving harmful answers, and "AI security" can mean protecting AI systems from attack or guarding against AI being used for attacks.
 
 A label on a job, a grant, a law or an organisation often doesn't tell you what the work is about. If you know who uses which term, you can read past the label, and talk with people from other communities without talking past them.
 
