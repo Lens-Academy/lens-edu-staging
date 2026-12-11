@@ -24,8 +24,7 @@ Most talk about AI risk is about what could go wrong. A concrete sense of what c
 
 **Arguments for keeping options open:**
 - that we may be wrong about what is good, as past generations were (moral uncertainty)
-{--{"author":"Steven's AI","timestamp":1796960019555}@@- that people disagree, so one chosen vision would override many of them
---}- that irreversible choices can't be corrected if they turn out to be wrong
+- that irreversible choices can't be corrected if they turn out to be wrong
 - that detailed utopias have a poor record and often look bad to others
 
 **Objections to keeping options open:**
