@@ -20,7 +20,7 @@ content::
 
 The second deep topic. These exercises are long: read each one fully before you start, and use the solution to check each part before moving on.
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Computational mechanics**.
+Post your questions {--{"author":"Turner's AI","timestamp":1797029800631}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029800631}@@about **Computational mechanics**++} in {--{"author":"Turner's AI","timestamp":1797029800631}@@the post **Computational mechanics**.--}{++{"author":"Turner's AI","timestamp":1797029800631}@@**#online-intensive** on Iliad's Discord.++}
 
 #### Text
 content::
