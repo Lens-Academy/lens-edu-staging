@@ -58,11 +58,11 @@ Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split int
 
 - [[../Lenses/zwetsloot-thinking-about-risks-from-ai-accidents-misuse-and-structure|Thinking About Risks From AI: Accidents, Misuse and Structure (Lawfare)]]
 
-If you can't see how an AI that isn't capable enough for its job could feed into a catastrophe, read this short piece on AI in nuclear early warning. Notice why a system might misread a nuclear crisis, and why its overseers might miss the error.
+If you can't see how an AI that isn't capable enough for its job could feed into a catastrophe, read this short piece on AI in nuclear early warning. {--{"author":"Steven's AI","timestamp":1796962235461}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962235461}@@It explains++} why a system might misread a nuclear crisis, and why its overseers might miss the error.
 
 - Optional: [What happens if AI goes nuclear? (Chatham House)](https://www.chathamhouse.org/publications/the-world-today/2025-06/what-happens-if-ai-goes-nuclear)
 
-Read the next post if you tend to look for one culprit in each story. Notice why Katja Grace's example needs both the business owner and the AI.
+Read the next post if you tend to look for one culprit in each story. {--{"author":"Steven's AI","timestamp":1796962239754}@@Notice why --}Katja Grace's example {++{"author":"Steven's AI","timestamp":1796962239754}@@is a harm that ++}needs both the business owner and the AI.
 
 - Optional: [[../Lenses/impacts-misalignment-and-misuse-whose-values-are-manifest|Misalignment and misuse: whose values are manifest? (AI Impacts)]]
 
