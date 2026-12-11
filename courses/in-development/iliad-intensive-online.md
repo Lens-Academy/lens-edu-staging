@@ -12,6 +12,8 @@ week: 'c041a7ffb7df'
 sync_rules: '1'
 ---
 # Module: [[../../modules/Iliad Online/Iliad Online 1 - Monday|Monday: The problem]]
+# Meeting: Monday
+
 # Module: [[../../modules/Iliad Online/Iliad Online 2 - Tuesday|Tuesday: Ideal agents and oversight]]
 # Module: [[../../modules/Iliad Online/Iliad Online 3 - Wednesday|Wednesday: How networks learn]]
 # Module: [[../../modules/Iliad Online/Iliad Online 4 - Thursday|Thursday: What is inside]]
