@@ -55,7 +55,7 @@ These five labels are often treated as one, but each tends to come from a differ
 
 - [[../Lenses/AI Safety Atlas - Strategies - Definitions|Definitions (AI Safety Atlas)]]
 
-The Atlas uses "AI safety" in a broad sense. Next, in a March 2024 piece, Semafor's technology editor describes how the term spread from extinction risk to cover bias, privacy and chatbot guardrails. It sets out which people want {--{"author":"Steven's AI","timestamp":1796962336570}@@which --}{++{"author":"Steven's AI","timestamp":1796962336570}@@the narrower ++}sense {--{"author":"Steven's AI","timestamp":1796962336570}@@of--}{++{"author":"Steven's AI","timestamp":1796962336570}@@and which++} the {--{"author":"Steven's AI","timestamp":1796962336570}@@term, --}{++{"author":"Steven's AI","timestamp":1796962336570}@@broader one, ++}and {--{"author":"Steven's AI","timestamp":1796962336570}@@why.--}{++{"author":"Steven's AI","timestamp":1796962336570}@@their reasons.++}
+The Atlas uses "AI safety" in a broad sense. Next, in a March 2024 piece, Semafor's technology editor describes how the term spread from extinction risk to cover bias, privacy and chatbot guardrails. It sets out which people want the narrower sense and which the broader one, and their reasons.
 
 - [[../Lenses/albergotti-the-risks-of-expanding-the-definition-of-ai-safety|The risks of expanding the definition of 'AI safety' (Semafor)]]
 
