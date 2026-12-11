@@ -58,7 +58,7 @@ Within days came a reply from Gary Marcus, a cognitive scientist and leading cri
 
 - [[../Lenses/marcus-hard-forked-casey-newtons-distorted-portrait-of-gary-marcus-and-ai-skepticism|Hard-forked! Casey Newton's distorted portrait of Gary Marcus and AI skepticism (Gary Marcus)]]
 
-If you haven't met the argument that "just predicting the next token" puts no limit on what a model can do, watch this short video. {--{"author":"Steven's AI","timestamp":1796961894772}@@Look for--}{++{"author":"Steven's AI","timestamp":1796961894772}@@Robert Miles separates++} the {--{"author":"Steven's AI","timestamp":1796961894772}@@difference that Robert Miles draws between--}{++{"author":"Steven's AI","timestamp":1796961894772}@@task a model is trained on from++} the {--{"author":"Steven's AI","timestamp":1796961894772}@@task and the system doing--}{++{"author":"Steven's AI","timestamp":1796961894772}@@system that learns to do++} it.
+If you haven't met the argument that "just predicting the next token" puts no limit on what a model can do, watch this short video. Robert Miles separates the task a model is trained on from the {--{"author":"Steven's AI","timestamp":1796961894772}@@task and the system doing--}{++{"author":"Steven's AI","timestamp":1796961894772}@@system that learns to do++} it.
 
 - Optional: [[../Lenses/robert-miles-ai-safety-just-predicting-tokens|Just Predicting Tokens (Robert Miles)]]
 
