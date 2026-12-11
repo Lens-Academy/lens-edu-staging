@@ -57,7 +57,7 @@ Many rules govern how AI is used, not how the most capable models are built. If 
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Governance Problems|Governance Problems (AI Safety Atlas)]]
 
-A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. They cover the limits {++{"author":"Steven's AI","timestamp":1796961909886}@@that ++}apply no matter who sets the rule.
+A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. They cover the limits that apply no matter who sets the rule.
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Implementation|Implementation (AI Safety Atlas)]]
 
