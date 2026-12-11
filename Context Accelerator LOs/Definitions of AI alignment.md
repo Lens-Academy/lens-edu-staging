@@ -46,7 +46,7 @@ When someone calls an AI "aligned", or says alignment is going well, how well ca
 - [[Agents and goals]]
 
 ## Lenses
-People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". It separates narrow from ambitious definitions, and explains what changes when alignment is defined by what an AI is trying to do rather than by what happens.
+People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". It separates narrow {++{"author":"Steven's AI","timestamp":1797007719991}@@definitions ++}from {--{"author":"Steven's AI","timestamp":1797007719991}@@ambitious definitions, and--}{++{"author":"Steven's AI","timestamp":1797007719991}@@"ambitious" ones, which ask an AI to adopt a whole set of values, such as a moral theory; that is close to what this node calls broad alignment. It also++} explains what changes when alignment is defined by what an AI is trying to do rather than by what happens.
 
 - [[../Lenses/ngo-agi-safety-from-first-principles-alignment|AGI safety from first principles: Alignment (Alignment Forum)]]
 
