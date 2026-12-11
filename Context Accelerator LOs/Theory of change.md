@@ -52,11 +52,11 @@ If someone asked for the theory of change behind a project, how well could you l
 - [[Finding cruxes]]
 
 ## Lenses
-A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. Notice how each time he asks "Concretely, how does one achieve that?" he adds a step, and what he calls the opposite way of planning.
+A theory of change is the chain from what you do to the outcome you want. To build one, you have to work out the steps; to judge one, you have to test each link. Start with Aaron Swartz's short talk on working backward from a goal. {--{"author":"Steven's AI","timestamp":1796962245273}@@Notice how each--}{++{"author":"Steven's AI","timestamp":1796962245273}@@Each++} time he asks "Concretely, how does one achieve that?" he adds a step, and{--{"author":"Steven's AI","timestamp":1796962245273}@@ what--} he {--{"author":"Steven's AI","timestamp":1796962245273}@@calls--}{++{"author":"Steven's AI","timestamp":1796962245273}@@names++} the opposite way of planning.
 
 - [[../Lenses/swartz-theory-of-change-aaron-swartzs-raw-thought|Theory of Change and Backchaining (Aaron Swartz)]]
 
-The next lens, from Charity Entrepreneurship, is about building a chain and checking it. Its examples come from charities, not AI safety. Read up to "Theory of change for foundations". In "Common mistakes to watch out for", ask yourself which of them a project such as a research paper or an awareness campaign could make.
+The next lens, from Charity Entrepreneurship, is about building a chain and checking it. Its examples come from charities, not AI safety. Read up to "Theory of change for foundations". {--{"author":"Steven's AI","timestamp":1796962249521}@@In--}{++{"author":"Steven's AI","timestamp":1796962249521}@@As you read++} "Common mistakes to watch out for",{--{"author":"Steven's AI","timestamp":1796962249521}@@ ask yourself--}{++{"author":"Steven's AI","timestamp":1796962249521}@@ consider++} which of them a project such as a research paper or an awareness campaign could make.
 
 - [[../Lenses/alexander-nailing-the-basics-theories-of-change second half|How to build a theory of change (Charity Entrepreneurship)]]
 
