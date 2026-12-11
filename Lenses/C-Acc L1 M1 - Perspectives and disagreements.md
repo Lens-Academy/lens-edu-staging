@@ -363,7 +363,7 @@ The core logic of the **extinction doctrine**, based on the paper’s subheading
 - A superintelligent AI will be resistant to any human attempts to control or change it, e.g. through
     - Manipulation
     - Escaping from its boundaries
-    - Incompatible timescales
+    - Incompatible timescales (it could think and act far faster than humans can notice or respond)
     - Reliance (Superintelligent systems might become deeply enmeshed into our infrastructure, making us hesitant or unable to shut them down).
 - Out-of-control superintelligence is incompatible with [normal] human life
 
