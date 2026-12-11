@@ -33,7 +33,7 @@ A single impressive result and a single silly mistake are both easy to over-read
 - judgment tasks without quick, clear feedback
 - choosing which research questions to pursue, as opposed to doing the engineering
 - learning from experience on the job over weeks or months
-- {--{"author":"Steven's AI","timestamp":1796942578168}@@common-sense reasoning about everyday physical situations--}{++{"author":"Steven's AI","timestamp":1796942578168}@@physical tasks in unfamiliar, messy settings, such as household chores++}
+- physical tasks in unfamiliar, messy settings, such as household chores
 - staying reliable through long tasks without a person checking the work
 
 **Mistaken inferences:**
