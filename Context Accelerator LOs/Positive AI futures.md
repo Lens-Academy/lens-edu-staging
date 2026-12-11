@@ -39,7 +39,7 @@ Most talk about AI risk is about what could go wrong. A concrete sense of what c
 
 ## Self-check
 How well do you know what people hope a good future with advanced AI would look like, and the debate over whether to aim for one vision or keep options open?
-- I could describe several concrete visions, {--{"author":"Steven's AI","timestamp":1796958747837}@@argue both sides of that debate, --}{++{"author":"Steven's AI","timestamp":1796958747837}@@say how AI would bring each about ++}and {--{"author":"Steven's AI","timestamp":1796958747837}@@judge whether a given plan would close off the future.--}{++{"author":"Steven's AI","timestamp":1796958747837}@@what could stand in the way, and argue both sides of that debate.++} → mastered
+- I could describe several concrete visions, say how AI would bring each about and what could stand in the way, and argue both sides of that debate. → mastered
 - I know some of the {--{"author":"Steven's AI","timestamp":1796958747837}@@visions and that the debate exists, but I couldn't--}{++{"author":"Steven's AI","timestamp":1796958747837}@@visions, but I couldn't say what could stand in their way or++} give the arguments on each {--{"author":"Steven's AI","timestamp":1796958747837}@@side.--}{++{"author":"Steven's AI","timestamp":1796958747837}@@side of the debate.++} → check
 - I've heard upbeat claims about what AI could do, but I've never thought about which future to aim for. → prime
 - I haven't really thought about what a good outcome would look like. → learn
