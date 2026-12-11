@@ -170,7 +170,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 | {fill=#dbdcc8} <span style="color: #1155cc">*Quickly, There's No Time \| Don't Worry About the Vase*</span> |
 
 \pagebreak
-### Conceptual AI safety case ★★☆☆☆
+### Case 2. Conceptual AI safety case ★★☆☆☆
 
 | {fill=#ffe599} **Why this case:** This excerpt illustrates how familiarity with a general concept (Goodhart's law) can create an illusion of understanding. The authors explicitly identify ambiguous terminology and the failure to distinguish between different mechanisms as reasons why Goodhart effects are often poorly understood. (Source: Categorizing Variants of Goodhart's Law.)<br><br>Applying the framework to this case allows you to:<br>- Recognise when understanding individual terms is insufficient to understand a mechanism.<br>- Identify which distinctions between seemingly similar mechanisms are essential to understanding the authors' reasoning. |
 |---|
@@ -178,7 +178,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 | {fill=#fff2cc} <span style="color: #1155cc">*David Manheim, Scott Garrabrant – Categorizing Variants of Goodhart's Law*</span> |
 
 \pagebreak
-### Technical alignment case ★★★☆☆
+### Case 3. Technical alignment case ★★★☆☆
 
 | {fill=#9fc5e8} **Why this case:** Eliciting Latent Knowledge (ELK) is recognised as a difficult problem to understand within the AI safety community. One source of difficulty is that readers may understand the illustrative examples of ontology mismatch without understanding why they constitute an alignment problem. This difficulty is reflected in Zach Stein-Perlman's discussion with Ajeya Cotra. Richard Ngo also describes ELK as "pretty confusing" and offers an alternative conceptual framing.<br><br>Applying the framework to this case allows you to:<br>- Recognise the gap between understanding an example and understanding the problem it illustrates.<br>- Identify and prioritise gaps in background knowledge that prevent you from reconstructing the authors' reasoning. |
 |---|
