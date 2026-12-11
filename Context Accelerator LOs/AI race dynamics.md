@@ -65,7 +65,7 @@ Many people building frontier AI say they would rather be careful. This node ask
 
 - [[../Lenses/AI Safety Atlas - Risks - Risk Amplifiers|Risk Amplifiers (AI Safety Atlas)]]
 
-If the alignment tax (the cost of developing AI safely) is new to you, read Paul Christiano's talk from where he introduces the term until he turns to his own work on reducing it. He separates two ways of dealing with the tax: {--{"author":"Steven's AI","timestamp":1796962319677}@@look for both.--}{++{"author":"Steven's AI","timestamp":1796962319677}@@reducing it through technical work, and paying it, which agreements between developers can make easier.++}
+If the alignment tax (the cost of developing AI safely) is new to you, read Paul Christiano's talk from where he introduces the term until he turns to his own work on reducing it. He separates two ways of dealing with the tax: reducing it through technical work, and paying it, which agreements between developers can make easier.
 
 - Optional: [[../Lenses/altruism-paul-christiano-current-work-in-ai-alignment|Current Work in AI Alignment (Paul Christiano, EA Global)]]
 
