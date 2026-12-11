@@ -87,21 +87,8 @@ assessment-instructions:: Score out of 100.
 This picture is set out in Dario Amodei's "Machines of Loving Grace" (October 2024), which guesses 50 to 100 years of progress in biology in 5 to 10 years; that figure is his estimate, not a consensus. Don't mark an answer down for adding that experiments and clinical trials would still limit the speed.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "AI would act as the scientists, not just their tools: proposing ideas, designing and running experiments and inventing new methods. Because it could be copied into huge numbers of researchers working in parallel and faster than people, breakthroughs that now depend on a few brilliant people could come far more often."
-
-#### Question: Open
-id:: a57ebd8b-da46-4d07-95d2-d1ac453b14f0
-content:: Suppose advanced AI makes the world as a whole vastly richer, as some optimists expect. Give two different reasons why that wealth might still fail to reach many of the world's poorest people. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: A first reason, and 50: a second, different reason, from any of these:
-    - The gains go mainly to whoever owns the AI systems and the computing power, and the people whose work AI replaces lose their income.
-    - Poor countries may lack the infrastructure, institutions or stable government needed to use AI or attract its benefits.
-    - Governments or companies may choose not to share the gains, through taxes, aid or open access.
-    - Poorer countries have often relied on cheap labour to develop, and AI could remove that path.
-    - Conflict, corruption or restrictions (such as export controls) could keep the technology or its products out.
-    - Physical limits, such as land, energy or the time needed to build things, may keep some goods scarce.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If the gains go mostly to whoever owns the AI and the chips, people whose jobs it replaces may get poorer, not richer. And countries without stable governments or infrastructure may be unable to use the technology at all."
+{--{"author":"Steven","timestamp":1796959682493}@@
+--}
 
 #### Question: Open
 id:: 815f350c-54eb-4d46-94d4-a9387a41fece
