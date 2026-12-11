@@ -50,7 +50,7 @@ When you hear a story of how AI could cause a catastrophe, how easily can you sa
 - [[Existential risk]]
 
 ## Lenses
-People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. {--{"author":"Steven's AI","timestamp":1796962225577}@@Look at what each--}{++{"author":"Steven's AI","timestamp":1796962225577}@@Each++} definition turns {--{"author":"Steven's AI","timestamp":1796962225577}@@on:--}{++{"author":"Steven's AI","timestamp":1796962225577}@@on++} who intends the harm, and whether the AI knows it is causing it. {--{"author":"Steven's AI","timestamp":1796962225577}@@Notice too--}{++{"author":"Steven's AI","timestamp":1796962225577}@@The section also explains++} why the authors think mistakes are less likely to cause severe harm.
+People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. Each definition turns on who intends the harm, and whether the AI knows it is causing it. {--{"author":"Steven's AI","timestamp":1796962225577}@@Notice too--}{++{"author":"Steven's AI","timestamp":1796962225577}@@The section also explains++} why the authors think mistakes are less likely to cause severe harm.
 
 - [[../Lenses/shah-google-deepmind-an-approach-to-technical-agi-safety-and-security|An Approach to Technical AGI Safety and Security (Google DeepMind, Alignment Forum)]]
 
