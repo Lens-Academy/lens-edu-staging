@@ -103,7 +103,7 @@ Each case contains an intentionally introduced flaw. However, the cases are not 
 
 The suggested difficulty levels reflect how much reconstruction of the reasoning is likely to be required to identify the main flaw.
 
-**Focusing on safety research ★☆☆**
+**Case 1. Focusing on safety research ★☆☆**
 
 **Main error: inconsistent application of an evaluation criterion.**
 The applicant's central criterion is whether an outcome accelerates safety research without simultaneously accelerating dangerous capabilities.
