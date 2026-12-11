@@ -53,11 +53,11 @@ AI governance is more than laws: companies set their own safety policies, govern
 
 - [[../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures (AI Safety Atlas)]]
 
-Many rules govern how AI is used, not how the most capable models are built. If you're unsure why that matters, read the opening of the next section, up to "Unexpected Capabilities", and then "Governance Targets". Look at the three properties it says a good place to intervene should have.
+Many rules govern how AI is used, not how the most capable models are built. If you're unsure why that matters, read the opening of the next section, up to "Unexpected Capabilities", and then "Governance Targets". {--{"author":"Steven's AI","timestamp":1796961905879}@@Look at the--}{++{"author":"Steven's AI","timestamp":1796961905879}@@It names++} three properties{--{"author":"Steven's AI","timestamp":1796961905879}@@ it says--}{++{"author":"Steven's AI","timestamp":1796961905879}@@ that++} a good place to intervene should have.
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Governance Problems|Governance Problems (AI Safety Atlas)]]
 
-A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. Notice which limits apply no matter who sets the rule.
+A rule helps only if someone can check that it's followed and enforce it. If you're unsure what that takes, read "Ensuring Compliance" and "Limitations and Trade-Offs" in the next section. {--{"author":"Steven's AI","timestamp":1796961909886}@@Notice which--}{++{"author":"Steven's AI","timestamp":1796961909886}@@They cover the++} limits {++{"author":"Steven's AI","timestamp":1796961909886}@@that ++}apply no matter who sets the rule.
 
 - Optional: [[../Lenses/AI Safety Atlas - Governance - Implementation|Implementation (AI Safety Atlas)]]
 
