@@ -22,6 +22,20 @@ source:: [[../Lenses/C-Acc L1 M1 - Representative text for each doctrine]]
 
 ## Lens:
 source:: [[../Lenses/aisafety-what-open-letters-have-been-written-about-ai-safety]]
+hide:: true
+
+## Lens:
+source:: [[../Lenses/ojorgensen-disagreements-about-alignment-why-and-how-we-should-try-to-solve-them]]
+optional:: true
+hide:: true
+
+## Lens:
+source:: [[../Lenses/dai-legible-vs-illegible-ai-safety-problems]]
+optional:: true
+hide:: true
+
+## Lens:
+source:: [[../Lenses/englander-epistemic-modesty-and-how-i-think-about-ai-risk]]
 optional:: true
 hide:: true
 
