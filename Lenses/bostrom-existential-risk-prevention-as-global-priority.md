@@ -23,5 +23,8 @@ to:: the problem of how to minimise existential risk has no known solution.
 optional:: true
 
 </callout>
+
+#### Article
+source:: [[../articles/bostrom-existential-risk-prevention-as-global-priority]]
 from:: ## 4. Outlook
 to:: must be accorded a non-negligible probability of occurrence.[^note-acknowledgements]
