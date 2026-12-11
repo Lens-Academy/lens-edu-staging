@@ -379,6 +379,7 @@ Remind teams of the time: "15 minutes left", "Break in 3 minutes". You don't nee
     - "Which questions need knowledge from outside the text?"
 
 ### Reflection and the form [1:40–2:00]
+- Reflection is the most valuable part of the meeting. Not producing the answer a team wanted is not a failure; failing to identify what they learned and how to apply it in their actual work is. Help people find what they learned, especially teams that didn't finish.
 - Remind people of the discussion norms first.
 - **Written (5 min):** people go back to today's intended results: how far did they get, how have their views changed, what was most valuable.
 - **Aloud (10 min):** a few people share. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you. Noticing a gap in your knowledge, or a change in your views, is a good outcome.
