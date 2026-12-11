@@ -12,7 +12,7 @@ Much of AI strategy depends on whether a race is under way and how hard it is to
 - Given one of the **ways competition can cut into safety**, or a news story that shows one, say in a sentence or two how competitive pressure produces it.
 - Given a safety practice, say what it costs (drawing on the **forms of alignment tax**), and why a lower tax makes a practice more likely to survive competition.
 - Given one of the **game-theory ideas**, say in a sentence or two what it is and how it applies to a race between AI developers or between countries.
-- Given a description of a race, say {--{"author":"Steven's AI","timestamp":1796958619026}@@which of the **game-theory ideas** fits it best and what would have to change for the actors to slow--}{++{"author":"Steven's AI","timestamp":1796958619026}@@whether it's closer to a prisoner's dilemma or a coordination game (stag hunt), and what that means for slowing++} down.
+- Given a description of a race, say whether it's closer to a prisoner's dilemma or a coordination game (stag hunt), and what that means for slowing down.
 - Given one of the **arguments about escaping the race**, or a remark that alludes to one, say what it claims and give one consideration on the other side.
 - Given one of the ideas in **the wider pattern**, or a remark that alludes to it, say in a sentence or two what it claims and how an AI race is a case of it.
 
@@ -37,8 +37,7 @@ Much of AI strategy depends on whether a race is under way and how hard it is to
 
 **Arguments about escaping the race:**
 - that slowing down alone just hands the lead to a less careful rival
-- that {--{"author":"Steven's AI","timestamp":1796958619793}@@safety-focused developers need to stay at the frontier to shape how others behave (a "race to the top")
-- that --}talk of a race can make racing self-fulfilling{--{"author":"Steven's AI","timestamp":1796958619793}@@
+- that talk of a race can make racing self-fulfilling{--{"author":"Steven's AI","timestamp":1796958619793}@@
 - that because a catastrophe would hurt the winner too, the situation is closer to a coordination game than a prisoner's dilemma--}
 
 **The wider pattern:**
