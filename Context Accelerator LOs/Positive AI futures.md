@@ -138,18 +138,7 @@ options::
 - A ten-year international pause on training AI more capable than today's
 shuffle:: true
 
-{--{"author":"Steven's AI","timestamp":1796958740812}@@#### Question: Open
-id:: c461ac58-ad9d-4fb5-bef8-f29ba1390042
-content:: An AI company proposes training its most capable AI to follow a detailed set of moral principles, chosen after wide public consultation, and giving that AI the final say on major decisions for the next hundred years. Would this keep humanity's options open or close them off? Name one argument that bears on your answer. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 40: Says it would largely close options off: it fixes one set of principles and hands lasting power to one system, so mistakes would be hard to correct for a century, and an AI with the final say might not be removable afterwards. An answer may add that the consultation makes the plan more legitimate, as long as it still concludes that it closes options off.
-- 60: Names an argument that bears on it, any one of: we may be wrong about what is good, and moral views can change a lot in a hundred years; people disagree, and consultation doesn't remove that, so many people's values would be overridden; irreversible choices can't be corrected, and a century of decisions by one system shapes everything after it; detailed visions of the good have a poor record. An objection to keeping options open also counts if the answer says how it bears on this plan, for example that delay has costs, so a plan that settles things now might bring benefits sooner.
-
-Doesn't count if it concludes that the plan keeps options open because the public was consulted.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It closes options off. Even widely consulted principles could be badly wrong by the standards of a few decades later, and an AI with the final say for a century would stop us correcting them."
-
---}#### Question: Open
+#### Question: Open
 id:: 4009181b-4e37-486a-ab61-dfbf50cd67dd
 content:: A critic of keeping options open says: "While we deliberate about the future, people go on dying of disease and living in poverty." Suppose a long reflection put off only irreversible choices about the long-term shape of civilisation, such as fixing values for good or redesigning human nature. How far would this objection count against it? Say where it loses force and where it keeps some. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
