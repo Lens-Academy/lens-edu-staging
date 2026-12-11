@@ -65,11 +65,11 @@ Ordinary software does what its programmers wrote. Modern AI is made differently
 
 - [[../Lenses/AI Is Grown, Not Built|AI Is Grown, Not Built (The Atlantic)]]
 
-The essay can make it sound as if developers have no say at all. In this video about xAI's chatbot Grok, watch Chapter Two, "Woke Nonsense" (2:52–7:45), which goes through the stages where developers can step in. {--{"author":"Steven's AI","timestamp":1796962001605}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962001605}@@It shows++} what a change to the system prompt does and doesn't change.
+The essay can make it sound as if developers have no say at all. In this video about xAI's chatbot Grok, watch Chapter Two, "Woke Nonsense" (2:52–7:45), which goes through the stages where developers can step in. It shows what a change to the system prompt does and doesn't change.
 
 - [[../Lenses/hours-mechahitler-anatomy-of-an-ai-meltdown|If you remember one AI disaster, make it this one (AI in Context)]]
 
-Lab leaders admit they don't fully understand their models, but that isn't the same as understanding nothing. If you're unsure what researchers can see inside a model today, read "Efforts to understand AIs' internals are still in their infancy" in this Q&A from the book's website. {--{"author":"Steven's AI","timestamp":1796962006936}@@Notice what--}{++{"author":"Steven's AI","timestamp":1796962006936}@@It describes how much work++} it took to fix one simple mistake.
+Lab leaders admit they don't fully understand their models, but that isn't the same as understanding nothing. If you're unsure what researchers can see inside a model today, read "Efforts to understand AIs' internals are still in their infancy" in this Q&A from the book's website. It describes how much work it took to fix one simple mistake.
 
 - Optional: [[../Lenses/IABIED - QA - Do Experts Understand AIs|Do experts understand what's going on inside AIs? (If Anyone Builds It, Everyone Dies)]]
 
