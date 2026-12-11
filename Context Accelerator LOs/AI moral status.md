@@ -68,7 +68,7 @@ Could an AI system be someone rather than something, and how would we tell? Star
 
 - [[../Lenses/fenwick-moral-status-of-digital-minds|Moral status of digital minds (80,000 Hours)]]
 
-Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read his post if the argument is new to {--{"author":"Steven's AI","timestamp":1796961920654}@@you, and look for--}{++{"author":"Steven's AI","timestamp":1796961920654}@@you; he explains++} why he thinks neither kind of mistake is the cautious one.
+Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read his post if the argument is new to you; he explains why he thinks neither kind of mistake is the cautious one.
 
 - Optional: [[../Lenses/long-we-should-take-ai-welfare-seriously|We should take AI welfare seriously (Experience Machines)]]
 
