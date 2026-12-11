@@ -37,7 +37,7 @@ You need all this to interpret news reports, timelines arguments, and governance
 ## Self-check
 How comfortable are you with claims like "trained on 10²⁶ FLOP" or "has 500,000 H100-equivalents"?
 - Very. I know what each means and could compare two such figures. → mastered
-- I know roughly what compute is, but the units and chip counts lose me. → check
+- I know roughly what compute is, but the units and chip counts lose me. → learn
 - I know AI needs a lot of chips, but not much more. → prime
 - Not at all. → learn
 
