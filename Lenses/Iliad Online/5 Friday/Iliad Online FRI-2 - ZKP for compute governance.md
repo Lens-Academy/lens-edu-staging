@@ -16,7 +16,7 @@ authors:
 content::
 *Watch, 80 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **ZKP and verification**.
+Post your questions {--{"author":"Turner's AI","timestamp":1797029814037}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029814037}@@about **ZKP and verification**++} in {--{"author":"Turner's AI","timestamp":1797029814037}@@the post **ZKP and verification**.--}{++{"author":"Turner's AI","timestamp":1797029814037}@@**#online-intensive** on Iliad's Discord.++}
 
 #### Text
 content::

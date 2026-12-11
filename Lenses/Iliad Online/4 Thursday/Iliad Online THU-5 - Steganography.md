@@ -13,7 +13,7 @@ synced_from:
 content::
 *On your own, 35 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Steganography**.
+Post your questions {++{"author":"Turner's AI","timestamp":1797029810078}@@about **Steganography** ++}in {--{"author":"Turner's AI","timestamp":1797029810078}@@**#online-questions**--}{++{"author":"Turner's AI","timestamp":1797029810078}@@**#online-intensive**++} on Iliad's {--{"author":"Turner's AI","timestamp":1797029810078}@@Discord, in the post **Steganography**.--}{++{"author":"Turner's AI","timestamp":1797029810078}@@Discord.++}
 
 #### Text
 content::
