@@ -220,6 +220,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
 | {fill=#efefef} **Case index**<br>Read your excerpt *(2 min)* |  |
+| {fill=#efefef} **Case text**<br>Paste the excerpt of your case from the [Cases](<#tab:Cases>) tab here |  |
 | {fill=#cfe2f3} **1. Map the excerpt** | < |
 | {fill=#efefef} **Ideas and claims** *(5 min)*<br>Identify the main ideas and claims in the excerpt. | Idea / claim 1:<br>Idea / claim 2:<br>Idea / claim 3:<br>… |
 | {fill=#efefef} **Logical links** *(5 min)*<br>Identify the connections between them (e.g. one claim serves as an example to, explains, follows from, contradicts another etc). |  |
@@ -243,6 +244,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
 | {fill=#efefef} **Case index**<br>Read your excerpt *(2 min)* |  |
+| {fill=#efefef} **Case text**<br>Paste the excerpt of your case from the [Cases](<#tab:Cases>) tab here |  |
 | {fill=#cfe2f3} **1. Map the excerpt** | < |
 | {fill=#efefef} **Ideas and claims** *(5 min)*<br>Identify the main ideas and claims in the excerpt. | Idea / claim 1:<br>Idea / claim 2:<br>Idea / claim 3:<br>… |
 | {fill=#efefef} **Logical links** *(5 min)*<br>Identify the connections between them (e.g. one claim serves as an example to, explains, follows from, contradicts another etc). |  |
