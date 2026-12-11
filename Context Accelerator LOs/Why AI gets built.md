@@ -90,7 +90,7 @@ assessment-instructions:: Score out of 100.
 
 As of late 2026: Anthropic's Dario Amodei said in September 2025 there is "a 25% chance that things go really, really badly" (he has also given 10–25%); Elon Musk has repeatedly said 10–20%.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They may think someone less careful would build it anyway, so the world is safer if a lab that takes the risk seriously stays at the frontier."{++{"author":"Steven's AI","timestamp":1796962456239}@@
+A passing answer could be: "They may think someone less careful would build it anyway, so the world is safer if a lab that takes the risk seriously stays at the frontier."
 
 #### Question: Open
 id:: 97ae21df-2320-44c9-b19e-bd285d1f8ae9
@@ -100,7 +100,7 @@ assessment-instructions:: Score out of 100.
 - 50: Another reading, any one of: public statements are kept calm on purpose, for example so as not to cause panic, lose credibility or alarm investors; people differ in how much emotion they show, so a calm manner says little about what someone believes or feels; the leader may sincerely think that building carefully lowers the risk, so carrying on fits their estimate; the estimate may be a loose guess the leader doesn't hold firmly.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It claims they believe the risk only as a number, without feeling it, so it doesn't change what they do. But they may keep their public tone calm on purpose, to avoid panic or to stay credible, while taking the risk seriously in private."++}
+A passing answer could be: "It claims they believe the risk only as a number, without feeling it, so it doesn't change what they do. But they may keep their public tone calm on purpose, to avoid panic or to stay credible, while taking the risk seriously in private."
 
 #### Question: Choice
 id:: 6679f99a-4c9a-450b-9630-eebac807dcfc
