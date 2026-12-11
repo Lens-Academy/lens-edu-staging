@@ -555,7 +555,7 @@ For one thing, it might instead be the case that as AI systems become more ubiqu
 
 And while AI systems might try to advocate for themselves, they could do so falsely, as we discussed in the section on false negatives and false positives above. Or they may be prevented from advocating for themselves by their creators, just as ChatGPT now is trained to insist it is not sentient.
 
-![](https://80000hours.org/wp-content/uploads/2024/09/Screenshot-2024-09-07-at-10.01.31%20AM.png)
+{--{"author":"James's AI","timestamp":1796992340886}@@![](https://80000hours.org/wp-content/uploads/2024/09/Screenshot-2024-09-07-at-10.01.31%20AM.png)--}{++{"author":"James's AI","timestamp":1796992340886}@@![[attachments/fenwick-moral-status-of-digital-minds-img10-chatgpt-not-sentient.webp|ChatGPT asked "Are you sentient?" replies: "No, I'm not sentient. I'm a computer program designed to process information and generate responses based on patterns in data. I don't have consciousness, emotions, or personal experiences."]]++}
 
 This also means that while it is always easier to answer practical questions about future technology once the technology actually exists, we might still be better placed to do the right thing at the right time if we’ve had a field of people doing serious work to make progress on this challenge many years in advance. All this preliminary work may or may not prove necessary — but we think it’s a bet worth making.
 
