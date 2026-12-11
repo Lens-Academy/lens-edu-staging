@@ -17,8 +17,8 @@ A single impressive result and a single silly mistake are both easy to over-read
 **Explanations for unevenness:**
 - how much of the task appears in the training data
 - whether answers can be checked automatically and used as a training signal (verifiability)
-{++{"author":"Steven's AI","timestamp":1796942574213}@@- whether the context a task needs can be given to the model as input
-++}- what is hard for humans differs from what is hard for AI (Moravec's paradox)
+- whether the context a task needs can be given to the model as input
+- what is hard for humans differs from what is hard for AI (Moravec's paradox)
 - how models take in their input, as tokens rather than letters or a visual scene
 - small error rates adding up over long tasks
 
