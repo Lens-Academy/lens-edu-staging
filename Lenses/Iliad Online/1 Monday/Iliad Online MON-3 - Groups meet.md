@@ -19,7 +19,7 @@ content::
 
 Meet your group in your breakout room on the Zoom call. Each person: who you are, what you work on, why you signed up. Then pick one prompt below and discuss it.
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Alignment**.
+Post your questions {++{"author":"Turner's AI","timestamp":1797029717929}@@about **Alignment** ++}in {--{"author":"Turner's AI","timestamp":1797029717929}@@**#online-questions**--}{++{"author":"Turner's AI","timestamp":1797029717929}@@**#online-intensive**++} on Iliad's {--{"author":"Turner's AI","timestamp":1797029717929}@@Discord, in the post **Alignment**.--}{++{"author":"Turner's AI","timestamp":1797029717929}@@Discord.++}
 
 #### Text
 content::
