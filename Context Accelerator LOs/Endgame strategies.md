@@ -53,11 +53,11 @@ A safety evaluation or a new law lowers the risk for a while; an endgame strateg
 
 - [[../Lenses/convergenceanalysis-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory (Convergence Analysis)]]
 
-Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", {--{"author":"Steven's AI","timestamp":1796962039240}@@and look for what--}{++{"author":"Steven's AI","timestamp":1796962039240}@@where he sets out the++} problems {++{"author":"Steven's AI","timestamp":1796962039240}@@that ++}remain once the first human-level AI is safe.
+Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", where he sets out the problems that remain once the first human-level AI is safe.
 
 - [[../Lenses/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai|A Playbook for AI Risk Reduction (Holden Karnofsky)]]
 
-Ryan Greenblatt picks a different plan depending on how much political will there is. For each plan, {--{"author":"Steven's AI","timestamp":1796962044630}@@note--}{++{"author":"Steven's AI","timestamp":1796962044630}@@he says++} who has to act and how much time it buys.
+Ryan Greenblatt picks a different plan depending on how much political will there is. For each plan, he says who has to act and how much time it buys.
 
 - [[../Lenses/greenblatt-plans-a-b-c-and-d-for-misalignment-risk|Plans A, B, C, and D for misalignment risk (Redwood Research)]]
 
