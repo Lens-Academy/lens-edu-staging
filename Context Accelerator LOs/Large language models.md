@@ -67,11 +67,11 @@ If the two phases of training are new to you, this shorter video by the same aut
 
 - Optional: [[../Lenses/3blue1brown-large-language-models-explained-briefly|Large Language Models explained briefly (3Blue1Brown)]]
 
-Why did this approach become the main route by which companies are pursuing general AI? The next lens describes the shift from one system per task to one model adapted to many. Look for the bottleneck that went away once models learned from unlabelled text, and for what a prompt alone can do thanks to few-shot learning. The Level 1 reading on scaling laws covers the predictable gains from scale.
+Why did this approach become the main route by which companies are pursuing general AI? The next lens describes the shift from one system per task to one model adapted to many. {--{"author":"Steven's AI","timestamp":1796962157124}@@Look for--}{++{"author":"Steven's AI","timestamp":1796962157124}@@It explains++} the bottleneck that went away once models learned from unlabelled text, and{--{"author":"Steven's AI","timestamp":1796962157124}@@ for--} what a prompt alone can do thanks to few-shot learning. The Level 1 reading on scaling laws covers the predictable gains from scale.
 
 - [[../Lenses/AI Safety Atlas - Capabilities - Foundation Models|Foundation Models (AI Safety Atlas)]]
 
-If the milestones are new to you, read Simon Willison's 2023 talk from the start through its brief timeline. Notice which steps he treats as turning points.
+If the milestones are new to you, read Simon Willison's 2023 talk from the start through its brief timeline. {--{"author":"Steven's AI","timestamp":1796962161118}@@Notice which--}{++{"author":"Steven's AI","timestamp":1796962161118}@@He picks out the++} steps he treats as turning points.
 
 - Optional: [Catching up on the weird world of LLMs (Simon Willison)](https://simonwillison.net/2023/Aug/3/weird-world-of-llms/)
 
