@@ -202,7 +202,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 | {fill=#d9d2e9} <span style="color: #1155cc">*Bill Text: CA SB1047 \| 2023-2024 \| Regular Session \| Enrolled \| LegiScan*</span> |
 
 \pagebreak
-### Conceptual AI safety case ★★★★★
+### Case 6. Conceptual AI safety case ★★★★★
 
 | {fill=#d9ead3} **Why this case:** The Sharp Left Turn is an example of an AI safety concept whose difficulty is widely acknowledged within the research community. Mikhail Samin describes recurring misunderstandings, and the DeepMind alignment team devoted a series of posts to unpacking its claims and mechanisms. The author describes a pattern of learning and optimisation that is expected to occur across very different systems and underlie several alignment failure modes. Understanding this pattern requires working with unfamiliar abstractions and reasoning about their interdependencies.<br><br>What you will gain from this case:<br>- An experience of working with a genuinely difficult conceptual text. You should not expect to fully understand the proposed mechanism by the end of the exercise.<br>- Recognise when you can follow an argument without understanding the mechanism it describes.<br>- Formulate questions about highly abstract concepts for which you may lack intuitive models.<br>- Discover what you would need to learn, and in what order, to develop an understanding of the argument. |
 |---|
