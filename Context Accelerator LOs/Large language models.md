@@ -71,7 +71,7 @@ Why did this approach become the main route by which companies are pursuing gene
 
 - [[../Lenses/AI Safety Atlas - Capabilities - Foundation Models|Foundation Models (AI Safety Atlas)]]
 
-If the milestones are new to you, read Simon Willison's 2023 talk from the start through its brief timeline. {--{"author":"Steven's AI","timestamp":1796962161118}@@Notice which--}{++{"author":"Steven's AI","timestamp":1796962161118}@@He picks out the++} steps he treats as turning points.
+If the milestones are new to you, read Simon Willison's 2023 talk from the start through its brief timeline. He picks out the steps he treats as turning points.
 
 - Optional: [Catching up on the weird world of LLMs (Simon Willison)](https://simonwillison.net/2023/Aug/3/weird-world-of-llms/)
 
