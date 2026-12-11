@@ -37,8 +37,7 @@ Much of AI strategy depends on whether a race is under way and how hard it is to
 
 **Arguments about escaping the race:**
 - that slowing down alone just hands the lead to a less careful rival
-- that talk of a race can make racing self-fulfilling{--{"author":"Steven's AI","timestamp":1796958619793}@@
-- that because a catastrophe would hurt the winner too, the situation is closer to a coordination game than a prisoner's dilemma--}
+- that talk of a race can make racing self-fulfilling
 
 **The wider pattern:**
 - multipolar traps, where competition among many actors produces outcomes none of them want ("Moloch")
@@ -62,7 +61,7 @@ How well could you explain why AI developers or countries might race even when t
 - [[Unipolar vs. multipolar]]
 
 ## Lenses
-Many people building frontier AI say they would rather be careful. This node asks why competition can push them to move faster anyway, and what it would take to get out of the race. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". {--{"author":"Steven's AI","timestamp":1796962316210}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962316210}@@They show++} how one company's shortcut {--{"author":"Steven's AI","timestamp":1796962316210}@@changes what--}{++{"author":"Steven's AI","timestamp":1796962316210}@@puts pressure on++} its rivals {--{"author":"Steven's AI","timestamp":1796962316210}@@do,--}{++{"author":"Steven's AI","timestamp":1796962316210}@@to match it,++} and why promises to stay careful are hard to make {--{"author":"Steven's AI","timestamp":1796962316210}@@credible.--}{++{"author":"Steven's AI","timestamp":1796962316210}@@credible without someone to enforce them.++}
+Many people building frontier AI say they would rather be careful. This node asks why competition can push them to move faster anyway, and what it would take to get out of the race. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". They show how one company's shortcut {--{"author":"Steven's AI","timestamp":1796962316210}@@changes what--}{++{"author":"Steven's AI","timestamp":1796962316210}@@puts pressure on++} its rivals {--{"author":"Steven's AI","timestamp":1796962316210}@@do,--}{++{"author":"Steven's AI","timestamp":1796962316210}@@to match it,++} and why promises to stay careful are hard to make {--{"author":"Steven's AI","timestamp":1796962316210}@@credible.--}{++{"author":"Steven's AI","timestamp":1796962316210}@@credible without someone to enforce them.++}
 
 - [[../Lenses/AI Safety Atlas - Risks - Risk Amplifiers|Risk Amplifiers (AI Safety Atlas)]]
 
