@@ -393,6 +393,8 @@ Remind teams of the time: "15 minutes left", "Break in 3 minutes". You don't nee
 
 The cases are chosen to be hard. None of them has an obvious answer, and finding a non-obvious one takes real thinking. You don't need to know what good questions about each case look like. Your job is to help teams ask their own, using the tips and the table above. The case texts are in the [Cases](<#tab:Cases>) tab.
 
+The excerpts use terms that the Week 1 readings do not explain. This is by design: an unknown term is a good terminology question for the team. If a team asks you, you can give this background:
+- **Case 2 (Goodhart):** "the previous work" is Garrabrant's blog post "Goodhart Taxonomy" (2017). "The earlier paradigms" are the other three kinds of Goodhart effect (regressional, extremal and causal), which the same paper explains before this excerpt. "Actor" and "agent" mean the same party here: the one whose behaviour the regulator measures. The whole paper is the Unit 3 lens "Categorizing variants of Goodhart's law".
 ### After the meeting
 
 - Fill in the facilitator survey: [https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator&group=GROUPID](https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator&group=GROUPID). %%GROUPID: each group doc's own group id%%
