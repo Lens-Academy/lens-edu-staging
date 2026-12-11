@@ -162,8 +162,8 @@ Notice how much effort goes into understanding each other's positions, **before*
 
 As you explore these discussions, focus on **what the participants do to make their disagreements easier to investigate**. How do they check their understanding? How do they identify the assumptions behind competing views? And what can you learn from them?
 
-</callout>{++{"author":"Ahmed","timestamp":1796155839336}@@
-++}
+</callout>
+
 
 #### Text
 content::
