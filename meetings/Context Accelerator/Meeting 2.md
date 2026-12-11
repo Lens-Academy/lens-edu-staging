@@ -213,7 +213,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 ## Cases
 
 \pagebreak
-### Focusing on safety research ★☆☆
+### Case 1. Focusing on safety research ★☆☆
 
 **Ranking**
 1. Increasing the rate of scientific progress by automating ML research.
@@ -234,7 +234,7 @@ Automating ML research is my highest priority because it could allow AI safety r
 I rank broad access to capable AI last. Although it could enable more people to conduct safety research, it would also give capabilities researchers access to powerful tools and accelerate capabilities development. This makes it difficult to justify from a safety perspective.
 
 \pagebreak
-### Achievable progress ★☆☆
+### Case 2. Achievable progress ★☆☆
 
 **Ranking**
 1. Giving individuals and organisations effective control over how their personal data is used by AI systems.
