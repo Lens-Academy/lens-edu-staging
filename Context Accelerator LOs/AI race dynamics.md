@@ -73,7 +73,7 @@ Racing is often described as a prisoner's dilemma. Read section 3 of Joe Carlsmi
 
 - [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]
 
-Racing is also one case of a wider pattern, which Scott Alexander calls Moloch. If that name is new to you, read his essay. {--{"author":"Steven's AI","timestamp":1796962327068}@@Look--}{++{"author":"Steven's AI","timestamp":1796962327068}@@He argues that one principle unites his examples: in a competition, those who trade away other values++} for {--{"author":"Steven's AI","timestamp":1796962327068}@@the principle that he says unites his examples.--}{++{"author":"Steven's AI","timestamp":1796962327068}@@an edge prosper, until those values are gone.++}
+Racing is also one case of a wider pattern, which Scott Alexander calls Moloch. If that name is new to you, read his essay. He argues that one principle unites his examples: in a competition, those who trade away other values for an edge prosper, until those values are gone.
 
 - Optional: [[../Lenses/Meditations on Moloch|Meditations on Moloch (Scott Alexander)]]
 
