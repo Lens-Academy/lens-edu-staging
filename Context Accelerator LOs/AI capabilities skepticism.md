@@ -50,11 +50,11 @@ How well do you know the common arguments that current AI is overhyped?
 - [[AI as normal technology]]
 
 ## Lenses
-The Level 1 reading on the three AI pills was blunt about people who dismiss AI. This node looks more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". Notice which question each camp is answering.
+The Level 1 reading on the three AI pills was blunt about people who dismiss AI. This node looks more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". {--{"author":"Steven's AI","timestamp":1796961887422}@@Notice which question each camp is answering.--}{++{"author":"Steven's AI","timestamp":1796961887422}@@The essay shows that the two camps are answering different questions.++}
 
 - [[../Lenses/newton-the-phony-comforts-of-ai-skepticism|The phony comforts of AI skepticism (Platformer)]]
 
-Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. Notice which parts of Newton's description he rejects, what he still claims about language models, and what he says about whether AI could be dangerous.
+Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. {--{"author":"Steven's AI","timestamp":1796961891265}@@Notice --}{++{"author":"Steven's AI","timestamp":1796961891265}@@He says ++}which parts of Newton's description he rejects, {++{"author":"Steven's AI","timestamp":1796961891265}@@restates ++}what he{--{"author":"Steven's AI","timestamp":1796961891265}@@ still--} claims about language models, and {--{"author":"Steven's AI","timestamp":1796961891265}@@what--}{++{"author":"Steven's AI","timestamp":1796961891265}@@says whether++} he{--{"author":"Steven's AI","timestamp":1796961891265}@@ says about whether--}{++{"author":"Steven's AI","timestamp":1796961891265}@@ thinks++} AI could be dangerous.
 
 - [[../Lenses/marcus-hard-forked-casey-newtons-distorted-portrait-of-gary-marcus-and-ai-skepticism|Hard-forked! Casey Newton's distorted portrait of Gary Marcus and AI skepticism (Gary Marcus)]]
 
