@@ -58,7 +58,7 @@ How well could you explain longtermism, and how it bears on the case for working
 - [[AI-driven economic growth]]
 
 ## Lenses
-Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then gives the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". {--{"author":"Steven's AI","timestamp":1796962166020}@@Notice which --}{++{"author":"Steven's AI","timestamp":1796962166020}@@Each objection presses on one ++}step of the {--{"author":"Steven's AI","timestamp":1796962166020}@@argument each objection presses on, and--}{++{"author":"Steven's AI","timestamp":1796962166020}@@argument, and the definitions section explains++} how strong longtermism goes further than the basic view.
+Longtermism is the view that positively influencing the long-term future is a key moral priority. Start with Fin Moorhouse's introduction, which sets out the case in three steps and then gives the main objections. Read "The case for longtermism", then "Other definitions and stronger versions", then "Objections". Each objection presses on one step of the {--{"author":"Steven's AI","timestamp":1796962166020}@@argument each objection presses on, and--}{++{"author":"Steven's AI","timestamp":1796962166020}@@argument, and the definitions section explains++} how strong longtermism goes further than the basic view.
 
 - [[../Lenses/finm-introduction-to-longtermism|Introduction to Longtermism (EA Forum)]]
 
