@@ -4,4 +4,4 @@ title: "Moravec’s paradox and its implications"
 ---
 
 #### Article
-source:: [[../articles/erdil-moravecs-paradox-and-its-implications]]
+source:: [[../articles/erdil-moravecs-paradox-and-its-implications-2]]
