@@ -345,6 +345,7 @@ Someone who could answer all the questions should be able to explain the excerpt
 **Explain the task (2 min).** Point people to the tips in the doc: be specific, keep questions open-ended, don't build your own interpretation into the question, focus on understanding.
 
 Set clear expectations: the cases are challenging, the work is intensive, and teams need to manage their time carefully. Not finishing a case is also a valuable experience: in real work, you have a task and run out of time.
+
 **Teams and cases (the meeting doc gives 3 minutes, with the roles).** Three teams: with 10–15 people, that's 3–5 in each. Split into teams the way that suits your style and the group: yourself, by agreement, or at random (Zoom can do it). Then invite each team to choose one of the six cases. Teams may choose the same case.
 
 You can explain the difficulty marks: the stars show each case's difficulty, from ★ to ★★★★★, and the ★★★★★ case is meant to stay partly unclear, as the case itself says. Don't recommend a case.
