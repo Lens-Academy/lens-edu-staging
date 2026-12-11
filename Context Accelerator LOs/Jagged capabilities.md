@@ -158,7 +158,7 @@ assessment-instructions:: Score out of 100.
 - 50: A first reason, and 50: a second, different reason, from any of these:
     - Over weeks the job takes many steps, small errors add up, and with nobody checking they aren't caught.
     - Maths answers can be checked automatically and used to train the model, which is a large part of why it is strong there; purchasing decisions give no quick, clear feedback on whether they were right.
-    - This office's suppliers, {--{"author":"Steven's AI","timestamp":1796942585487}@@systems--}{++{"author":"Steven's AI","timestamp":1796942585487}@@systems, preferences++} and {--{"author":"Steven's AI","timestamp":1796942585487}@@preferences--}{++{"author":"Steven's AI","timestamp":1796942585487}@@unwritten rules++} appear little or not at all in its training {--{"author":"Steven's AI","timestamp":1796942585487}@@data.--}{++{"author":"Steven's AI","timestamp":1796942585487}@@data, and are hard to put fully into its input.++}
+    - This office's suppliers, systems, preferences and unwritten rules appear little or not at all in its training {--{"author":"Steven's AI","timestamp":1796942585487}@@data.--}{++{"author":"Steven's AI","timestamp":1796942585487}@@data, and are hard to put fully into its input.++}
     - It doesn't learn from experience on the job over the weeks, as a new employee would.
     - The job needs judgment calls (which supplier, whether to query an odd invoice), a weak spot for AI.
     Doesn't count if it says AI can't do everyday tasks at all.
