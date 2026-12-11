@@ -78,7 +78,6 @@ Navigating disagreements and understanding background claims is therefore part o
 
 
 <callout title="More on navigating disagreements" collapse="closed">
-
 #### Text
 content::
 More established sciences have developed mechanisms for accumulating knowledge and filtering out unproductive ideas: shared sets of assumptions referred to as a paradigm,  experimental protocols, statistical standards, replication, peer review, systematic reviews, and textbooks to consolidate findings into a common body of knowledge.
