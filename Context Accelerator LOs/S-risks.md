@@ -63,7 +63,7 @@ How well could you explain what s-risks are and why some people make reducing th
 - [[AI moral status]]
 
 ## Lenses
-Extinction isn't the only outcome of AI that people fear. Some people aim first at avoiding futures with suffering on a vast scale. Start with this short profile from 80,000 Hours, which defines s-risks, sorts them into three types and names the groups that focus on them. {--{"author":"Steven's AI","timestamp":1796962400010}@@Look for--}{++{"author":"Steven's AI","timestamp":1796962400010}@@It says++} what would have to happen for each type, and {--{"author":"Steven's AI","timestamp":1796962400010}@@the--}{++{"author":"Steven's AI","timestamp":1796962400010}@@gives++} reasons{--{"author":"Steven's AI","timestamp":1796962400010}@@ it gives--} for and against thinking s-risks are likely.
+Extinction isn't the only outcome of AI that people fear. Some people aim first at avoiding futures with suffering on a vast scale. Start with this short profile from 80,000 Hours, which defines s-risks, sorts them into three types and names the groups that focus on them. It says what would have to happen for each type, and gives reasons{--{"author":"Steven's AI","timestamp":1796962400010}@@ it gives--} for and against thinking s-risks are likely.
 
 - [[../Lenses/hilton-s-risks|S-risks (80,000 Hours)]]
 
