@@ -158,7 +158,7 @@ As you explore these discussions, focus on **what the participants do to make th
 #### Text
 content::
 
-We will start this module with what we think is a useful classification of existing views on the question *How different could the futures shaped by AI be?* 
+We will start this module with what we think is a useful classification of existing views on the question *How radically could AI reshape human civilization?* 
 
 A word of caution: like almost any classification, this one is neither rigorous nor exhaustive. The boundaries are fuzzy and the categories overlap. Nevertheless, we believe this one serves our purposes, so we will use it.
 
