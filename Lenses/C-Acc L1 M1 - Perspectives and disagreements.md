@@ -372,8 +372,8 @@ The core logic of the **extinction doctrine**, based on the paper’s subheading
 #### Text
 content::
 **A question to consider:** Does AI need to develop goals of its own for humanity to permanently lose control over its future? Could such a loss of control occur even if AI systems continue to follow their operators' instructions?++}
-#### Text
-content:: \## Replacement doctrine
+from:: # 4. Replacement doctrine
+to:: allowing these tasks to be performed at greater speed and scale while reducing costs.
 
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
