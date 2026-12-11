@@ -15,7 +15,7 @@ authors:
 content::
 *Watch, 60 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Singular learning theory**.
+Post your questions {--{"author":"Turner's AI","timestamp":1797029767573}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029767573}@@about **Singular learning theory**++} in {--{"author":"Turner's AI","timestamp":1797029767573}@@the post **Singular learning theory**.--}{++{"author":"Turner's AI","timestamp":1797029767573}@@**#online-intensive** on Iliad's Discord.++}
 
 #### Text
 content::
