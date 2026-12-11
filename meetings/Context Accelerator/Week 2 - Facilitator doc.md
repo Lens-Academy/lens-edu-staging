@@ -120,7 +120,7 @@ This omission is particularly important because the applicant has explicitly ide
 
 It is possible that the applicant has reasons to expect ML research automation to disproportionately benefit safety research. However, these reasons are absent from the explanation.
 
-**Achievable progress ★☆☆**
+**Case 2. Achievable progress ★☆☆**
 
 **Main error: failure to respect the conditions of the hypothetical.**
 The application question explicitly asks participants to assume that every outcome is fully achievable.
@@ -135,7 +135,7 @@ Useful discussion questions:
 
 Participants may also observe that achievability does not necessarily remove differences in cost, timing or unintended consequences. These are legitimate considerations, but they are different from the probability of success used in the response.
 
-**Realising the benefits of AI ★★☆**
+**Case 3. Realising the benefits of AI ★★☆**
 
 **Main error: substitution of the evaluation criterion.**
 The question asks about contributions to the development of safe advanced AI. The applicant evaluates outcomes primarily according to their direct contribution to human welfare.
@@ -151,7 +151,7 @@ Useful discussion questions:
 
 Participants should not conclude that prioritising medical research is inherently incorrect. The problem is the missing connection between the benefits described and the objective specified in the question.
 
-**Solving the central technical problem ★★☆**
+**Case 4. Solving the central technical problem ★★☆**
 
 **Main error: attributing stronger implications to an outcome than its achievement warrants.**
 Outcome 2 establishes the ability to determine whether an AI model would pursue any of a specified set of unintended objectives. The applicant treats this as the ability to determine whether an AI system is aligned.
