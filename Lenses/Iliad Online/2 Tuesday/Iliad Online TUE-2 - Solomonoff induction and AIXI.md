@@ -17,7 +17,7 @@ content::
 
 In November many found this lecture fast. Pause whenever you need to.
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Solomonoff induction and AIXI**.
+Post your questions {--{"author":"Turner's AI","timestamp":1797029742435}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029742435}@@about **Solomonoff induction and AIXI**++} in {--{"author":"Turner's AI","timestamp":1797029742435}@@the post **Solomonoff induction and AIXI**.--}{++{"author":"Turner's AI","timestamp":1797029742435}@@**#online-intensive** on Iliad's Discord.++}
 
 #### Text
 content::
