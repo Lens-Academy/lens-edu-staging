@@ -52,7 +52,7 @@ Machine learning took over from an older approach in which researchers wrote the
 
 - Optional: [[../Lenses/ngo-a-short-introduction-to-machine-learning|A short introduction to machine learning (Alignment Forum)]]
 
-What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". {--{"author":"Steven's AI","timestamp":1796962189482}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962189482}@@It explains++} what{--{"author":"Steven's AI","timestamp":1796962189482}@@ it says--} the release leaves out.
+What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". It explains what the release leaves out.
 
 - [[../Lenses/smith-openais-new-model-challenges-metas-open-source-dominance|OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)]]
 
