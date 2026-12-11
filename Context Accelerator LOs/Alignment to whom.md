@@ -64,7 +64,7 @@ Read the next one if you haven't seen a lab take its AI's principles from the pu
 
 - Optional: [[../Lenses/anthropic-collective-constitutional-ai|Collective Constitutional AI: Aligning a Language Model with Public Input (Anthropic)]]
 
-To try this node's two questions on a real plan, read "A brief summary of the new constitution". {--{"author":"Steven's AI","timestamp":1796962363603}@@Ask which--}{++{"author":"Steven's AI","timestamp":1796962363603}@@It names three++} principals {--{"author":"Steven's AI","timestamp":1796962363603}@@it names,--}{++{"author":"Steven's AI","timestamp":1796962363603}@@(Anthropic, the operators who build on its models,++} and {--{"author":"Steven's AI","timestamp":1796962363603}@@notice where it ranks--}{++{"author":"Steven's AI","timestamp":1796962363603}@@users), and ranks not undermining++} human oversight {--{"author":"Steven's AI","timestamp":1796962363603}@@against good values.--}{++{"author":"Steven's AI","timestamp":1796962363603}@@above being broadly ethical.++}
+To try this node's two questions on a real plan, read "A brief summary of the new constitution". It names three principals (Anthropic, the operators who build on its models, and users), and ranks not undermining human oversight above being broadly ethical.
 
 - Optional: [[../Lenses/anthropic-claudes-new-constitution|Claude's new constitution (Anthropic)]]
 
