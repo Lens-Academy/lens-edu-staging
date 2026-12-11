@@ -65,7 +65,7 @@ Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudko
 
 - Optional: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]
 
-Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the halt; notice what has to go right in each scenario.
+Other plans rest on governments. If a global halt, a US national project or deterrence by sabotage is new to you, read MIRI's "Executive Summary" from "Off Switch and Halt" to the table in "Outlook". MIRI favours the {--{"author":"Steven's AI","timestamp":1796962053746}@@halt; notice--}{++{"author":"Steven's AI","timestamp":1796962053746}@@halt, and the summary says++} what has to go right in each scenario.
 
 - Optional: [[../Lenses/barnett-ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions|AI Governance to Avoid Extinction (MIRI)]]
 
