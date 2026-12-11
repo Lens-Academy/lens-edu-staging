@@ -13,7 +13,7 @@ synced_from:
 content::
 *On your own, 60 minutes.*
 
-Post your questions {--{"author":"Turner's AI","timestamp":1797029758277}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029758277}@@about **Debate and scalable oversight**++} in {--{"author":"Turner's AI","timestamp":1797029758277}@@the post **Debate and scalable oversight**.--}{++{"author":"Turner's AI","timestamp":1797029758277}@@**#online-intensive** on Iliad's Discord.++}
+Post your questions about **Debate and scalable oversight** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::

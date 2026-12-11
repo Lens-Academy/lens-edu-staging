@@ -13,7 +13,7 @@ synced_from:
 content::
 *With your group, 45 minutes.*
 
-Post your questions {--{"author":"Turner's AI","timestamp":1797029751902}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029751902}@@about **Solomonoff induction and AIXI**++} in {--{"author":"Turner's AI","timestamp":1797029751902}@@the post **Solomonoff induction and AIXI**.--}{++{"author":"Turner's AI","timestamp":1797029751902}@@**#online-intensive** on Iliad's Discord.++}
+Post your questions about **Solomonoff induction and AIXI** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
