@@ -54,7 +54,7 @@ How well could you explain where a frontier model's training data comes from, an
 - [[Scaling laws]]
 
 ## Lenses
-When people say a model is "trained on the internet", they skip over a lot of choices about what goes in. Start with the opening chapter of Andrej Karpathy's deep dive into chatbots, "pretraining data (internet)" (1:00–7:47). Notice the steps between a raw web crawl and a finished dataset, and what each step removes.
+When people say a model is "trained on the internet", they skip over a lot of choices about what goes in. Start with the opening chapter of Andrej Karpathy's deep dive into chatbots, "pretraining data (internet)" (1:00–7:47). {--{"author":"Steven's AI","timestamp":1796960137138}@@Notice--}{++{"author":"Steven's AI","timestamp":1796960137138}@@It walks through++} the steps {--{"author":"Steven's AI","timestamp":1796960137138}@@between--}{++{"author":"Steven's AI","timestamp":1796960137138}@@from++} a raw web crawl {--{"author":"Steven's AI","timestamp":1796960137138}@@and--}{++{"author":"Steven's AI","timestamp":1796960137138}@@to++} a finished dataset, and what each step removes.
 
 - [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs like ChatGPT (Andrej Karpathy)]]
 
