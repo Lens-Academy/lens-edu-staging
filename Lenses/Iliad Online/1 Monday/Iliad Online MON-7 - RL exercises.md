@@ -20,7 +20,7 @@ content::
 
 Work with your group in your breakout room on the Zoom call. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
 
-Post your questions {--{"author":"Turner's AI","timestamp":1797029738723}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029738723}@@about **Reinforcement learning**++} in {--{"author":"Turner's AI","timestamp":1797029738723}@@the post **Reinforcement learning**.--}{++{"author":"Turner's AI","timestamp":1797029738723}@@**#online-intensive** on Iliad's Discord.++}
+Post your questions about **Reinforcement learning** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::

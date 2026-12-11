@@ -18,7 +18,7 @@ source_url: "https://iliad-intensive.org/alignment/alignment-in-practice/"
 content::
 *Watch, 50 minutes.*
 
-Post your questions {++{"author":"Turner's AI","timestamp":1797029722634}@@about **Alignment** ++}in {--{"author":"Turner's AI","timestamp":1797029722634}@@**#online-questions**--}{++{"author":"Turner's AI","timestamp":1797029722634}@@**#online-intensive**++} on Iliad's {--{"author":"Turner's AI","timestamp":1797029722634}@@Discord, in the post **Alignment**.--}{++{"author":"Turner's AI","timestamp":1797029722634}@@Discord.++}
+Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
