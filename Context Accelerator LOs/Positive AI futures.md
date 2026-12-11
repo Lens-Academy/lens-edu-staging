@@ -10,7 +10,7 @@ Most talk about AI risk is about what could go wrong. A concrete sense of what c
 
 **What you'll be able to do:**
 - Given one of the **pictures of a good future**, say in a sentence or two what it would involve and how advanced AI is supposed to make it possible.
-- Given one of the {--{"author":"Steven's AI","timestamp":1796958703863}@@**arguments for keeping options open**, or a remark that makes it, say in a sentence--}{++{"author":"Steven's AI","timestamp":1796958703863}@@**pictures of a good future**, name one thing other than AI's capability that could stop it happening++} or {--{"author":"Steven's AI","timestamp":1796958703863}@@two what--}{++{"author":"Steven's AI","timestamp":1796958703863}@@stop++} it {--{"author":"Steven's AI","timestamp":1796958703863}@@claims.--}{++{"author":"Steven's AI","timestamp":1796958703863}@@reaching everyone.++}
+- Given one of the **pictures of a good future**, name one thing other than AI's capability that could stop it happening or stop it reaching everyone.
 - Given one of the {++{"author":"Steven's AI","timestamp":1796958703863}@@**arguments for keeping options open** or ++}**objections to keeping options open**, or a remark that makes it, say in a sentence or two what it claims.
 - Given a proposal for what to do with the future, say whether it would keep options open or close them off, and name one of the **arguments for keeping options open** or **objections to keeping options open** that bears on it.
 - Given the term "viatopia" in a conversation, recognise it as a name for a state of society that can steer itself toward a very good future, rather than a picture of that future.
