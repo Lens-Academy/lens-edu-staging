@@ -52,6 +52,8 @@ title: Context Accelerator Week 2 Facilitator Doc
 
 **Explain the task (2 min).** Point people to the tips: disagreement "does not, in itself, indicate a flaw in their reasoning", and "you need to explain what makes the reasoning problematic".
 
+Set clear expectations: the cases are challenging, the work is intensive, and teams need to manage their time carefully. Not finishing a case is also a valuable experience: in real work, you have a task and run out of time.
+
 **Teams and cases (about a minute).** Three teams of 3–5 people. Mix the teams from last week. Split into teams the way that suits your style and the group: yourself, by agreement, or at random (Zoom can do it). Then invite each team to choose one of the five cases. You can explain the difficulty marks: the stars show each case's difficulty, from ★ to ★★★. Don't recommend a case. Teams may choose the same case.
 
 **Roles.** Each team chooses someone to write, someone to keep time, and someone to present. They work in their own tab of the meeting doc: Team 1, Team 2, Team 3.
