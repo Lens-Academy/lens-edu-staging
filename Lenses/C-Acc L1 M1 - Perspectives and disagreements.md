@@ -117,6 +117,8 @@ If you'd like to explore these problems further, here are three essays with thre
 
 <callout title="What does navigating disagreements look like in practice" collapse="closed">
 
+Text::
+
 **What does navigating disagreements look like in practice?**
 
 If you'd like to see what researchers actually do to overcome all of these, here are two examples.
