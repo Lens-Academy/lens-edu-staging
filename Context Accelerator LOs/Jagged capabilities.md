@@ -66,7 +66,7 @@ The same AI system can solve olympiad maths and then fumble something a child co
 
 - [[../Lenses/toner-taking-jaggedness-seriously|Taking Jaggedness Seriously (Helen Toner, Rising Tide)]]
 
-Making things up is the failure that people cite most often. In this short piece, OpenAI {--{"author":"Steven's AI","timestamp":1796962390621}@@researchers, notice how the comparison with--}{++{"author":"Steven's AI","timestamp":1796962390621}@@researchers compare a model to++} a {--{"author":"Steven's AI","timestamp":1796962390621}@@multiple-choice exam explains why models guess,--}{++{"author":"Steven's AI","timestamp":1796962390621}@@student guessing on a multiple-choice exam,++} and {++{"author":"Steven's AI","timestamp":1796962390621}@@say ++}which {--{"author":"Steven's AI","timestamp":1796962390621}@@kinds of fact the authors say--}{++{"author":"Steven's AI","timestamp":1796962390621}@@facts++} can't be learned from patterns at {--{"author":"Steven's AI","timestamp":1796962390621}@@all.--}{++{"author":"Steven's AI","timestamp":1796962390621}@@all: arbitrary, rarely seen ones, such as someone's birthday.++}
+Making things up is the failure that people cite most often. In this short piece, OpenAI researchers compare a model to a student guessing on a multiple-choice exam, and say which {--{"author":"Steven's AI","timestamp":1796962390621}@@kinds of fact the authors say--}{++{"author":"Steven's AI","timestamp":1796962390621}@@facts++} can't be learned from patterns at {--{"author":"Steven's AI","timestamp":1796962390621}@@all.--}{++{"author":"Steven's AI","timestamp":1796962390621}@@all: arbitrary, rarely seen ones, such as someone's birthday.++}
 
 - [[../Lenses/openai-why-language-models-hallucinate|Why language models hallucinate (OpenAI)]]
 
