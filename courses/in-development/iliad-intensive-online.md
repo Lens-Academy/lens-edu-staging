@@ -24,3 +24,4 @@ sync_rules: '1'
 # Meeting: Thursday
 
 # Module: [[../../modules/Iliad Online/Iliad Online 5 - Friday|Friday: Verification, and your question]]
+# Meeting: Friday
