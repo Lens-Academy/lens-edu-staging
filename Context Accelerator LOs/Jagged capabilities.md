@@ -66,11 +66,11 @@ The same AI system can solve olympiad maths and then fumble something a child co
 
 - [[../Lenses/toner-taking-jaggedness-seriously|Taking Jaggedness Seriously (Helen Toner, Rising Tide)]]
 
-Making things up is the failure that people cite most often. In this short piece, OpenAI researchers compare a model to a student guessing on a multiple-choice exam, and say which {--{"author":"Steven's AI","timestamp":1796962390621}@@kinds of fact the authors say--}{++{"author":"Steven's AI","timestamp":1796962390621}@@facts++} can't be learned from patterns at {--{"author":"Steven's AI","timestamp":1796962390621}@@all.--}{++{"author":"Steven's AI","timestamp":1796962390621}@@all: arbitrary, rarely seen ones, such as someone's birthday.++}
+Making things up is the failure that people cite most often. In this short piece, OpenAI researchers compare a model to a student guessing on a multiple-choice exam, and say which facts can't be learned from patterns at all: arbitrary, rarely seen ones, such as someone's birthday.
 
 - [[../Lenses/openai-why-language-models-hallucinate|Why language models hallucinate (OpenAI)]]
 
-Some failures come from what a model is given to work with rather than from how capable it is. If you've wondered why a model that writes working code can miscount the letters in a word, read this post from "Example 4: LLMs" up to "Wrapping Up". {--{"author":"Steven's AI","timestamp":1796962394656}@@Notice --}{++{"author":"Steven's AI","timestamp":1796962394656}@@It shows ++}what the model {--{"author":"Steven's AI","timestamp":1796962394656}@@sees--}{++{"author":"Steven's AI","timestamp":1796962394656}@@sees, chunks of text rather than letters,++} compared with what you see.
+Some failures come from what a model is given to work with rather than from how capable it is. If you've wondered why a model that writes working code can miscount the letters in a word, read this post from "Example 4: LLMs" up to "Wrapping Up". It shows what the model sees, chunks of text rather than letters, compared with what you see.
 
 - Optional: [[../Lenses/silentbob-seeing-through-the-eyes-of-the-algorithm|Seeing Through the Eyes of the Algorithm (LessWrong)]]
 
