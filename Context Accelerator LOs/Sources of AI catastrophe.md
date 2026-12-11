@@ -50,15 +50,15 @@ When you hear a story of how AI could cause a catastrophe, how easily can you sa
 - [[Existential risk]]
 
 ## Lenses
-People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. Each definition turns on who intends the harm, and whether the AI knows it is causing it. {--{"author":"Steven's AI","timestamp":1796962225577}@@Notice too--}{++{"author":"Steven's AI","timestamp":1796962225577}@@The section also explains++} why the authors think mistakes are less likely to cause severe harm.
+People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. Each definition turns on who intends the harm, and whether the AI knows it is causing it. The section also explains why the authors think mistakes are less likely to cause severe harm.
 
 - [[../Lenses/shah-google-deepmind-an-approach-to-technical-agi-safety-and-security|An Approach to Technical AGI Safety and Security (Google DeepMind, Alignment Forum)]]
 
-Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split into misuse and accidents. Read up to the heading "AI's Effect on Structure". {--{"author":"Steven's AI","timestamp":1796962230454}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962230454}@@They say++} what kind of failure they call an accident, and what{--{"author":"Steven's AI","timestamp":1796962230454}@@ they say--} both older views leave out.
+Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split into misuse and accidents. Read up to the heading "AI's Effect on Structure". They say what kind of failure they call an accident, and what both older views leave out.
 
 - [[../Lenses/zwetsloot-thinking-about-risks-from-ai-accidents-misuse-and-structure|Thinking About Risks From AI: Accidents, Misuse and Structure (Lawfare)]]
 
-If you can't see how an AI that isn't capable enough for its job could feed into a catastrophe, read this short piece on AI in nuclear early warning. {--{"author":"Steven's AI","timestamp":1796962235461}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962235461}@@It explains++} why a system might misread a nuclear crisis, and why its overseers might miss the error.
+If you can't see how an AI that isn't capable enough for its job could feed into a catastrophe, read this short piece on AI in nuclear early warning. It explains why a system might misread a nuclear crisis, and why its overseers might miss the error.
 
 - Optional: [What happens if AI goes nuclear? (Chatham House)](https://www.chathamhouse.org/publications/the-world-today/2025-06/what-happens-if-ai-goes-nuclear)
 
