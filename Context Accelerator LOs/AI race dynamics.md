@@ -4,15 +4,15 @@ priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand how competition between AI companies, and between countries, can push each of them to move faster and cut corners on safety, even when all of them would rather be careful. Know what the alignment tax is: the cost of developing AI safely. Know the simple game theory that people use to explain racing and to argue about how hard it is to escape a race. See racing as one case of a wider pattern, sometimes called Moloch, in which competition produces outcomes nobody wants.
+Understand how competition between AI companies, and between countries, can push each of them to move faster and cut corners on safety, even when {--{"author":"Steven's AI","timestamp":1796958617469}@@all--}{++{"author":"Steven's AI","timestamp":1796958617469}@@many++} of them would rather be careful. {--{"author":"Steven's AI","timestamp":1796958617469}@@Know what--}{++{"author":"Steven's AI","timestamp":1796958617469}@@Part of the pressure comes from++} the alignment {--{"author":"Steven's AI","timestamp":1796958617469}@@tax is:--}{++{"author":"Steven's AI","timestamp":1796958617469}@@tax:++} the {++{"author":"Steven's AI","timestamp":1796958617469}@@extra ++}cost of {--{"author":"Steven's AI","timestamp":1796958617469}@@developing--}{++{"author":"Steven's AI","timestamp":1796958617469}@@making++} AI {--{"author":"Steven's AI","timestamp":1796958617469}@@safely. Know the simple game theory that people use to explain racing--}{++{"author":"Steven's AI","timestamp":1796958617469}@@safe compared with a less careful alternative (the term is used loosely,++} and {--{"author":"Steven's AI","timestamp":1796958617469}@@to argue about how hard it is to escape --}{++{"author":"Steven's AI","timestamp":1796958617469}@@sometimes called a "safety tax"). Simple game theory shows when actors in ++}a {--{"author":"Steven's AI","timestamp":1796958617469}@@race. See --}{++{"author":"Steven's AI","timestamp":1796958617469}@@race could still slow down together, and ++}racing {--{"author":"Steven's AI","timestamp":1796958617469}@@as--}{++{"author":"Steven's AI","timestamp":1796958617469}@@is++} one case of a wider pattern, sometimes called Moloch, in which competition produces outcomes nobody wants.
 
 Much of AI strategy depends on whether a race is under way and how hard it is to get out of one. Once you understand how races work, you can better judge plans that rely on one actor slowing down alone, or on safety being adopted just because it's wise.
 
 **What you'll be able to do:**
 - Given one of the **ways competition can cut into safety**, or a news story that shows one, say in a sentence or two how competitive pressure produces it.
-- Given a safety practice, say which of the **forms of alignment tax** it carries, and why a lower tax makes the practice more likely to survive competition.
+- Given a safety practice, say {--{"author":"Steven's AI","timestamp":1796958618265}@@which of--}{++{"author":"Steven's AI","timestamp":1796958618265}@@what it costs (drawing on++} the **forms of alignment{--{"author":"Steven's AI","timestamp":1796958618265}@@ tax** it carries,--}{++{"author":"Steven's AI","timestamp":1796958618265}@@ tax**),++} and why a lower tax makes {--{"author":"Steven's AI","timestamp":1796958618265}@@the--}{++{"author":"Steven's AI","timestamp":1796958618265}@@a++} practice more likely to survive competition.
 - Given one of the **game-theory ideas**, say in a sentence or two what it is and how it applies to a race between AI developers or between countries.
-- Given a description of a race, say which of the **game-theory ideas** fits it best and what would have to change for the actors to slow down.
+- Given a description of a race, say {--{"author":"Steven's AI","timestamp":1796958619026}@@which of the **game-theory ideas** fits it best and what would have to change for the actors to slow--}{++{"author":"Steven's AI","timestamp":1796958619026}@@whether it's closer to a prisoner's dilemma or a coordination game (stag hunt), and what that means for slowing++} down.
 - Given one of the **arguments about escaping the race**, or a remark that alludes to one, say what it claims and give one consideration on the other side.
 - Given one of the ideas in **the wider pattern**, or a remark that alludes to it, say in a sentence or two what it claims and how an AI race is a case of it.
 
@@ -37,9 +37,9 @@ Much of AI strategy depends on whether a race is under way and how hard it is to
 
 **Arguments about escaping the race:**
 - that slowing down alone just hands the lead to a less careful rival
-- that safety-focused developers need to stay at the frontier to shape how others behave (a "race to the top")
-- that talk of a race can make racing self-fulfilling
-- that because a catastrophe would hurt the winner too, the situation is closer to a coordination game than a prisoner's dilemma
+- that {--{"author":"Steven's AI","timestamp":1796958619793}@@safety-focused developers need to stay at the frontier to shape how others behave (a "race to the top")
+- that --}talk of a race can make racing self-fulfilling{--{"author":"Steven's AI","timestamp":1796958619793}@@
+- that because a catastrophe would hurt the winner too, the situation is closer to a coordination game than a prisoner's dilemma--}
 
 **The wider pattern:**
 - multipolar traps, where competition among many actors produces outcomes none of them want ("Moloch")
@@ -83,7 +83,7 @@ The cards below go deeper into the game theory, into how competition can select 
 
 - Going further: [[../Lenses/katjagrace-lets-think-about-slowing-down-ai|Let's think about slowing down AI (Katja Grace)]]: simple payoff tables for an arms race, a "suicide race" and a "safety-or-suicide race", and why it is unclear whether racing pays. Read "The arms race model and its alternatives", up to "Being friends with risk-takers".
 - Going further: [[../Lenses/futureofhumanityinstitute-stuart-armstrong|Racing to the precipice (Armstrong, Bostrom and Shulman)]]: the classic model of teams skimping on safety to finish first, which finds that more teams, more enmity and, less obviously, more information about capabilities can raise the risk. The abstract states the results; the rest is mathematical.
-- Going further: [[../Lenses/arxiv-an-overview-of-catastrophic-ai-risks|An Overview of Catastrophic AI Risks (Hendrycks, Mazeika and Woodside)]]: why actors may accept a risk of extinction rather than lose (section 3.1.4), companies cutting corners under competition, from the Ford Pinto to Boeing (3.2.1), and how competition could select for AIs that deceive or resist being switched off (3.3).
+- Going further: {--{"author":"Steven's AI","timestamp":1796958616067}@@[[../Lenses/arxiv-an-overview-of-catastrophic-ai-risks|An--}{++{"author":"Steven's AI","timestamp":1796958616067}@@[[../Lenses/arxiv-an-overview-of-catastrophic-ai-risks-ai-race|An++} Overview of Catastrophic AI Risks (Hendrycks, Mazeika and Woodside)]]: why actors may accept a risk of extinction rather than lose (section 3.1.4), companies cutting corners under competition, from the Ford Pinto to Boeing (3.2.1), and how competition could select for AIs that deceive or resist being switched off (3.3).
 - Going further: [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]: Anthropic's CEO on its "race to the top" strategy and, in September 2026, a plan to slow capability progress, starting with a step Anthropic takes alone. Read the opening, up to "Why Pace?", and "Pacing Within Democracies", where he says the US lead over China limits how far democracies can slow down.
 
 ## Tests
@@ -92,17 +92,18 @@ id:: d103308f-48f2-47de-ac68-b44487c83ce0
 level:: basic
 content:: Why might competing AI companies, or countries, cut corners on safety even when all of them would rather be careful?
 example-answer:: Being careful costs time, money and capability, so a developer that pays that cost risks falling behind rivals who don't, and losing the profits, influence or strategic edge that come from being first. Because each faces the same pressure and none can count on the others holding back, they all end up moving faster and taking more risk than any of them would choose if they could agree to slow down together.
-assessment-instructions:: Target mental model: Safety has a cost (slower development, extra spending, a less capable product), so in a competition an actor that is careful risks losing to rivals who aren't, and being first or ahead can bring large rewards. Every actor faces the same pressure and can't rely on the others to hold back, so all of them end up less careful than they would collectively prefer. The problem comes from the competitive situation, not from any one actor not caring about safety.
+assessment-instructions:: Target mental model: Safety has a cost (slower development, extra spending, a less capable product), so in a competition an actor that is careful risks losing to rivals who aren't, and being first or ahead can bring large rewards. Every actor faces the same pressure and can't rely on the others to hold back, so all of them end up less careful than they would collectively prefer. {--{"author":"Steven's AI","timestamp":1796958620423}@@The problem comes from the competitive situation, not from any one --}{++{"author":"Steven's AI","timestamp":1796958620423}@@This can happen even if every ++}actor {--{"author":"Steven's AI","timestamp":1796958620423}@@not caring--}{++{"author":"Steven's AI","timestamp":1796958620423}@@cares++} about safety.
 
 #### Question: Open
 id:: 633060e6-902f-4f9a-8ba4-3179c17d3f63
-content:: An AI company adds a step before each release: outside experts spend two months testing the new model for dangerous abilities, and the company withholds any feature they flag. Name two forms of alignment tax (the cost of doing AI development safely) this practice carries, and explain why a cheaper way of getting the same safety would be more likely to last while rivals are racing. Answer in two or three sentences.
+content:: {--{"author":"Steven's AI","timestamp":1796958625375}@@An AI company adds a step before each release: outside experts spend two months testing --}{++{"author":"Steven's AI","timestamp":1796958625375}@@Safety practices cost AI companies time, money or capability; this cost is often called ++}the {--{"author":"Steven's AI","timestamp":1796958625375}@@new model for dangerous abilities, and the company withholds any feature they flag. Name two forms of alignment tax (the cost of doing AI development safely) this practice carries, and explain why a cheaper way--}{++{"author":"Steven's AI","timestamp":1796958625375}@@alignment tax, or safety tax. Why is a safety practice with a low tax more likely to last while companies are racing than one with a high tax? Illustrate with one example++} of {--{"author":"Steven's AI","timestamp":1796958625375}@@getting the same--}{++{"author":"Steven's AI","timestamp":1796958625375}@@a++} safety{--{"author":"Steven's AI","timestamp":1796958625375}@@ would be more likely to last while rivals are racing.--}{++{"author":"Steven's AI","timestamp":1796958625375}@@ practice and what it costs.++} Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 40: Names two forms the practice carries, 20 each, from: slower development and later releases; extra cost (paying the experts, staff time); a less capable or less useful product (the withheld features).
-- 60: Explains why a cheaper version would last: a company paying a large cost falls behind rivals that don't pay it, so under competitive pressure the practice tends to be shortened, skipped or never adopted by rivals; a cheap one puts the company at little disadvantage, so it can be kept, and even less careful developers may adopt it. Doesn't count if it says only that cheaper is better, with nothing on falling behind rivals.
+- {--{"author":"Steven's AI","timestamp":1796958635375}@@40: Names two forms the practice carries, 20 each, from: slower development and later releases; extra cost (paying the experts, staff time); a less capable or less useful product (the withheld features).
+- --}60: {--{"author":"Steven's AI","timestamp":1796958635375}@@Explains why --}{++{"author":"Steven's AI","timestamp":1796958635375}@@Why ++}a {--{"author":"Steven's AI","timestamp":1796958635375}@@cheaper version would last:--}{++{"author":"Steven's AI","timestamp":1796958635375}@@low tax helps:++} a company paying a large cost falls behind rivals that don't pay it, so under competitive pressure {--{"author":"Steven's AI","timestamp":1796958635375}@@the--}{++{"author":"Steven's AI","timestamp":1796958635375}@@a costly++} practice tends to be shortened, skipped or never adopted by rivals; a cheap one puts the company at little disadvantage, so it can be kept, and even less careful developers may adopt it. Doesn't count if it says only that cheaper is better, with nothing on falling behind rivals.{++{"author":"Steven's AI","timestamp":1796958635375}@@
+- 40: An example of a safety practice with a cost it carries, any one of: testing a model for dangerous abilities before release (delays the release, staff time); holding back features or refusing some requests (a less useful product); spending compute or staff on safety research (less for capabilities); monitoring a model's outputs while it runs (extra compute, slower responses); training a model to be safer at some cost to its performance. The cost must fit the practice.++}
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It delays each release by two months and makes the product less useful, since flagged features are held back. A company paying that falls behind rivals who skip the testing, so under pressure it's likely to be cut; a cheap version costs little ground, so it can survive and even careless rivals might adopt it."
+A passing answer could be: {--{"author":"Steven's AI","timestamp":1796958635375}@@"It delays each release by two months and makes the product less useful, since flagged features are held back. A company paying that --}{++{"author":"Steven's AI","timestamp":1796958635375}@@"A company paying a big cost ++}falls behind rivals who skip {--{"author":"Steven's AI","timestamp":1796958635375}@@the testing,--}{++{"author":"Steven's AI","timestamp":1796958635375}@@it,++} so under pressure it's likely to {--{"author":"Steven's AI","timestamp":1796958635375}@@be cut;--}{++{"author":"Steven's AI","timestamp":1796958635375}@@cut the practice, while++} a cheap {--{"author":"Steven's AI","timestamp":1796958635375}@@version--}{++{"author":"Steven's AI","timestamp":1796958635375}@@one++} costs little {--{"author":"Steven's AI","timestamp":1796958635375}@@ground, so it can survive --}{++{"author":"Steven's AI","timestamp":1796958635375}@@ground ++}and even careless rivals might adopt {--{"author":"Steven's AI","timestamp":1796958635375}@@it."--}{++{"author":"Steven's AI","timestamp":1796958635375}@@it. For example, months of outside testing before each release delays the launch, which rivals could exploit."++}
 
 #### Question: Open
 id:: 687348f8-4afd-40a7-a05a-39f804327f9c
@@ -112,7 +113,27 @@ assessment-instructions:: Score out of 100.
 - 50: The main obstacle is trust or expectations: each slows down only if it is confident the others will, so slowing needs any one of: credible commitments, verification, communication between the actors, or each side believing the others will hold back. Also accept that actors who doubt or misjudge the risk may race anyway, which can tip everyone back into racing.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If the others slow down, racing mostly adds to a risk it shares, which can outweigh the gain from being first, so it may want to slow down too. The problem becomes trust: each will only slow if it's sure the others will, so they need credible, checkable commitments."
+A passing answer could be: "If the others slow down, racing mostly adds to a risk it shares, which can outweigh the gain from being first, so it may want to slow down too. The problem becomes trust: each will only slow if it's sure the others will, so they need credible, checkable commitments."{++{"author":"Steven's AI","timestamp":1796958642037}@@
+
+#### Question: Choice
+id:: 54052e57-191f-4717-a0fe-a32ae99f2a66
+content:: Two AI developers each choose whether to race or go slow. Both would most like it if both went slow. A developer that expects the other to go slow does best by going slow too, but one that expects the other to race does best by racing too. Which structure does this describe?
+options::
+- [x] A coordination game (stag hunt), in which both going slow and both racing are stable
+- A prisoner's dilemma, in which racing is better for each whatever the other does
+- A game in which going slow is better for each whatever the other does
+- A game in which each does best by doing the opposite of what the other does
+shuffle:: true
+
+#### Question: Choice
+id:: f8a8f171-449c-42c2-a408-212157295312
+content:: Two AI developers are in a true prisoner's dilemma: each does better by racing whatever the other does, though both would prefer that both go slow. Which of these would most help them both go slow?
+options::
+- [x] An agreement that is checked and enforced, so that racing no longer pays
+- Each becoming confident that the other intends to go slow
+- Each publicly promising the other that it will go slow
+- One of them going slow first, to show its good faith
+shuffle:: true++}
 
 #### Question: Open
 id:: f8861ada-441a-4f61-9ddd-6a51338b2533
@@ -125,7 +146,7 @@ Context the marker may need: on 30 November 2026 Anthropic said it had delayed p
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Other companies keep going, so the dangerous models still get built, just by less careful people, and the company loses its influence. But a company that slows down also reduces the pressure on rivals to rush, and can signal that it would hold back if they did too."
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1796958647716}@@#### Question: Choice
 id:: e808d7a3-bda7-4231-96d1-479d16e1dc83
 content:: By early December 2026, how far had the leading frontier AI companies gone in slowing development?
 options::
@@ -135,7 +156,7 @@ options::
 - Several had paused after a court ordered a temporary freeze on development
 shuffle:: true
 
-#### Question: Open
+--}{--{"author":"Steven's AI","timestamp":1796958659674}@@#### Question: Open
 id:: f162d007-b36f-4427-85a3-ea5a13b227ef
 content:: Anthropic calls its strategy a "race to the top": as a safety-focused company, it builds frontier AI itself rather than staying out of the race. What is the reasoning for this strategy, and what is one major criticism of it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -145,7 +166,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "By being at the frontier, it hopes to set safety standards that rivals feel they must match and to have a say in regulation. Critics say that by competing it speeds up the very race it warns about."
 
-#### Question: Open
+--}#### Question: Open
 id:: 723b80ff-0410-4c7c-a196-4f8ebcb45f0f
 content:: How could politicians and commentators repeatedly describing AI development as a race between rival countries make racing more likely, even if the other side had been open to slowing down? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -154,7 +175,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "If everyone keeps saying it's a race, each government comes to expect the other to race, and since neither wants to hold back alone, both race. The talk also reads as a signal of intent to the other side, which then speeds up too."
 
-#### Question: Open
+{--{"author":"Steven's AI","timestamp":1796958660280}@@#### Question: Open
 id:: 0c627655-60bf-4d0d-81b0-2f67c56e8914
 content:: An AI company publicly commits to stop developing a model if it reaches a dangerous capability level. Its rivals make no such commitment. Why is a commitment like this hard to keep under competition, and what would make it easier to keep? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -165,7 +186,7 @@ Context the marker may need (learners needn't cite it): in April 2026 Meta revis
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "If it stops and rivals don't, it just loses ground while the dangerous model gets built elsewhere, so there's strong pressure to reinterpret the promise. It would be easier to keep if rivals had to follow the same rule, by agreement or by law."
 
-#### Question: Open
+--}#### Question: Open
 id:: 2f6d3cc7-0c4a-44ab-9c29-19ab618d0d69
 content:: A government worried about AI risk is considering stricter safety rules for its AI companies. Explain how competition with other countries could push it to loosen its rules instead, and why this can leave every country with weaker rules than it would choose. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.

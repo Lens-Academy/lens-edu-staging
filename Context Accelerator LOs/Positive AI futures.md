@@ -4,14 +4,14 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a picture of what a good future after advanced AI could look {--{"author":"Steven's AI","timestamp":1796942628086}@@like: --}{++{"author":"Steven's AI","timestamp":1796942628086}@@like, and of the debate over how to aim for one. The pictures include ++}cures for disease, material abundance, much faster science, and futures where many ways of life coexist.{--{"author":"Steven's AI","timestamp":1796942628086}@@ Understand one view that some--}{++{"author":"Steven's AI","timestamp":1796942628086}@@ Some++} people{--{"author":"Steven's AI","timestamp":1796942628086}@@ hold about which future to aim for: --}{++{"author":"Steven's AI","timestamp":1796942628086}@@ argue ++}that {--{"author":"Steven's AI","timestamp":1796942628086}@@the aim shouldn't be to pick--}{++{"author":"Steven's AI","timestamp":1796942628086}@@rather than picking++} one such picture and {--{"author":"Steven's AI","timestamp":1796942628086}@@build--}{++{"author":"Steven's AI","timestamp":1796942628086}@@building++} it, {--{"author":"Steven's AI","timestamp":1796942628086}@@but to--}{++{"author":"Steven's AI","timestamp":1796942628086}@@we should++} keep options open until we know more about what is good. {--{"author":"Steven's AI","timestamp":1796942628086}@@Know --}{++{"author":"Steven's AI","timestamp":1796942628086}@@Understand that view and ++}the main objections to {--{"author":"Steven's AI","timestamp":1796942628086}@@that view too.--}{++{"author":"Steven's AI","timestamp":1796942628086}@@it.++}
+Have a {++{"author":"Steven's AI","timestamp":1796958702339}@@concrete ++}picture of what a good future after advanced AI could look {--{"author":"Steven's AI","timestamp":1796958702339}@@like: cures for disease, material abundance, much faster science, and futures where many ways of life coexist. Understand one view that some--}{++{"author":"Steven's AI","timestamp":1796958702339}@@like: cures for most diseases, material abundance, much faster scientific progress, and futures where many ways of life coexist. Know how advanced AI is supposed to make each possible, and what could stop it happening or reaching everyone. Be aware of a debate about how to aim for such a future: some++} people{--{"author":"Steven's AI","timestamp":1796942628086}@@ hold about which future to aim for: --}{++{"author":"Steven's AI","timestamp":1796942628086}@@ argue ++}that {--{"author":"Steven's AI","timestamp":1796942628086}@@the aim shouldn't be to pick--}{++{"author":"Steven's AI","timestamp":1796942628086}@@rather than picking++} one {--{"author":"Steven's AI","timestamp":1796958702339}@@such --}picture and {--{"author":"Steven's AI","timestamp":1796942628086}@@build--}{++{"author":"Steven's AI","timestamp":1796942628086}@@building++} it, {--{"author":"Steven's AI","timestamp":1796942628086}@@but to--}{++{"author":"Steven's AI","timestamp":1796942628086}@@we should++} keep options open until we know more about what is good.{--{"author":"Steven's AI","timestamp":1796958702339}@@ Know the main objections to that view too.--}
 
-Most talk about AI risk is about what could go wrong, but plans are also judged by where they lead. If you know what people hope for, and the debate over whether to aim for one picture or keep options open, you can see what a plan promises and also what it would rule out.
+Most talk about AI risk is about what could go {--{"author":"Steven's AI","timestamp":1796958702339}@@wrong, but plans are also judged by where they lead. If you know--}{++{"author":"Steven's AI","timestamp":1796958702339}@@wrong. A concrete sense of what could go right shows++} what {--{"author":"Steven's AI","timestamp":1796958702339}@@people hope for,--}{++{"author":"Steven's AI","timestamp":1796958702339}@@is at stake,++} and{--{"author":"Steven's AI","timestamp":1796958702339}@@ the debate over whether to aim for one picture or keep options open,--}{++{"author":"Steven's AI","timestamp":1796958702339}@@ helps++} you {--{"author":"Steven's AI","timestamp":1796958702339}@@can --}see what a plan promises {--{"author":"Steven's AI","timestamp":1796958702339}@@and also--}{++{"author":"Steven's AI","timestamp":1796958702339}@@as well as++} what it {--{"author":"Steven's AI","timestamp":1796958702339}@@would rule out.--}{++{"author":"Steven's AI","timestamp":1796958702339}@@risks.++}
 
 **What you'll be able to do:**
 - Given one of the **pictures of a good future**, say in a sentence or two what it would involve and how advanced AI is supposed to make it possible.
-- Given one of the **arguments for keeping options open**, or a remark that makes it, say in a sentence or two what it claims.
-- Given one of the **objections to keeping options open**, or a remark that makes it, say in a sentence or two what it claims.
+- Given one of the {--{"author":"Steven's AI","timestamp":1796958703863}@@**arguments for keeping options open**, or a remark that makes it, say in a sentence--}{++{"author":"Steven's AI","timestamp":1796958703863}@@**pictures of a good future**, name one thing other than AI's capability that could stop it happening++} or {--{"author":"Steven's AI","timestamp":1796958703863}@@two what--}{++{"author":"Steven's AI","timestamp":1796958703863}@@stop++} it {--{"author":"Steven's AI","timestamp":1796958703863}@@claims.--}{++{"author":"Steven's AI","timestamp":1796958703863}@@reaching everyone.++}
+- Given one of the {++{"author":"Steven's AI","timestamp":1796958703863}@@**arguments for keeping options open** or ++}**objections to keeping options open**, or a remark that makes it, say in a sentence or two what it claims.
 - Given a proposal for what to do with the future, say whether it would keep options open or close them off, and name one of the **arguments for keeping options open** or **objections to keeping options open** that bears on it.
 - Given the term "viatopia" in a conversation, recognise it as a name for a state of society that can steer itself toward a very good future, rather than a picture of that future.
 
@@ -23,8 +23,8 @@ Most talk about AI risk is about what could go wrong, but plans are also judged 
 - a long reflection: a period of careful deliberation before making irreversible choices about the {--{"author":"Steven's AI","timestamp":1796942631905}@@future--}{++{"author":"Steven's AI","timestamp":1796942631905}@@future, often proposed as a way of keeping options open++}
 
 **Arguments for keeping options open:**
-- that we may be wrong about what is good (moral uncertainty)
-- that views of what is good have changed a lot over history and may keep improving
+- that we may be wrong about what is {--{"author":"Steven's AI","timestamp":1796958704483}@@good (moral uncertainty)
+- that views of what is good have changed a lot over history and may keep improving--}{++{"author":"Steven's AI","timestamp":1796958704483}@@good, as past generations were (moral uncertainty)++}
 - that people disagree, so one chosen vision would override many of them
 - that irreversible choices can't be corrected if they turn out to be wrong
 - that detailed utopias have a poor record and often look bad to others
@@ -32,17 +32,17 @@ Most talk about AI risk is about what could go wrong, but plans are also judged 
 **Objections to keeping options open:**
 - that waiting has costs, since disease and poverty continue in the meantime
 - that an open future may drift into bad outcomes through competition rather than reflection
-- that "keep options open" is too vague to guide decisions
-- that some options, such as the freedom to build world-ending weapons, should be closed off
+- that "keep options open" is too vague to guide decisions{--{"author":"Steven's AI","timestamp":1796958705158}@@
+- that some options, such as the freedom to build world-ending weapons, should be closed off--}
 
 %% Not covered here: how fast AI could speed up science and growth ([[AI in science]], [[AI-driven economic growth]]); how advanced AI could make values permanent ([[Value lock-in]]); weighing AI's benefits against its risks ([[Benefits vs. risks]]). %%
 
-%% Why this node, and why these parts: We're including this node because people working on AI risk mostly talk about what could go wrong, and learners need a sense of what's at stake on the upside: existential risk is defined by the loss of such a future, and many plans are judged by where they lead. The pictures are the ones that come up most (cures, abundance, faster science, pluralism, a long reflection) and give "a good future" some content. Keeping options open is the main live idea in this area and links to lock-in and endgames; we include the objections so it reads as a view some people hold, not the course's position, and the applied ability because the practical use is judging whether a plan closes off the future. Viatopia stays at recognition level, as the scope note says, because the term is new and not widely used. We left out how plausible fast cures and growth are, how values could get locked in, and the benefit-risk tradeoff, which neighbouring nodes cover. %%
+%% Why this node, and why these parts: We're including this node because people working on AI risk mostly talk about what could go wrong, and learners need a sense of what's at stake on the upside: existential risk is defined by the loss of such a future, and many plans are judged by where they lead. The pictures are the ones that come up most (cures, abundance, faster science, pluralism, a long reflection) and give "a good future" some content. {++{"author":"Steven's AI","timestamp":1796958705580}@@The pictures are the centre of the node, with an ability on what could stop each happening or reaching everyone, since a picture without its obstacles reads as a promise. ++}Keeping options open is {--{"author":"Steven's AI","timestamp":1796958705580}@@the main--}{++{"author":"Steven's AI","timestamp":1796958705580}@@one++} live idea {--{"author":"Steven's AI","timestamp":1796958705580}@@in this area --}{++{"author":"Steven's AI","timestamp":1796958705580}@@about how to aim for a good future ++}and links to lock-in and {--{"author":"Steven's AI","timestamp":1796958705580}@@endgames; we include--}{++{"author":"Steven's AI","timestamp":1796958705580}@@endgames, so it gets a smaller share: its arguments and objections at++} the {--{"author":"Steven's AI","timestamp":1796958705580}@@objections--}{++{"author":"Steven's AI","timestamp":1796958705580}@@level of what they claim,++} so it reads as a view some people hold, not the course's position, and the applied ability because the practical use is judging whether a plan closes off the future. Viatopia stays at recognition level, as the scope note says, because the term is new and not widely used. We left out how plausible fast cures and growth are, how values could get locked in, and the benefit-risk tradeoff, which neighbouring nodes cover. %%
 
 ## Self-check
 How well do you know what people hope a good future with advanced AI would look like, and the debate over whether to aim for one vision or keep options open?
-- I could compare several concrete visions, argue both sides of that debate, and judge whether a given plan would close off the future. → mastered
-- I know some of the visions and that the debate exists, but I couldn't give the arguments on each side. → check
+- I could {--{"author":"Steven's AI","timestamp":1796958747837}@@compare--}{++{"author":"Steven's AI","timestamp":1796958747837}@@describe++} several concrete visions, {--{"author":"Steven's AI","timestamp":1796958747837}@@argue both sides of that debate, --}{++{"author":"Steven's AI","timestamp":1796958747837}@@say how AI would bring each about ++}and {--{"author":"Steven's AI","timestamp":1796958747837}@@judge whether a given plan would close off the future.--}{++{"author":"Steven's AI","timestamp":1796958747837}@@what could stand in the way, and argue both sides of that debate.++} → mastered
+- I know some of the {--{"author":"Steven's AI","timestamp":1796958747837}@@visions and that the debate exists, but I couldn't--}{++{"author":"Steven's AI","timestamp":1796958747837}@@visions, but I couldn't say what could stand in their way or++} give the arguments on each {--{"author":"Steven's AI","timestamp":1796958747837}@@side.--}{++{"author":"Steven's AI","timestamp":1796958747837}@@side of the debate.++} → check
 - I've heard upbeat claims about what AI could do, but I've never thought about which future to aim for. → prime
 - I haven't really thought about what a good outcome would look like. → learn
 
@@ -73,11 +73,11 @@ Keeping options open is a contested aim. The cards add three things: why detaile
 
 ## Tests
 #### Question: Open
-id:: b8f451bf-e0d7-4632-b5b5-847bbc8c5acb
+id:: {--{"author":"Steven's AI","timestamp":1796958727542}@@b8f451bf-e0d7-4632-b5b5-847bbc8c5acb--}{++{"author":"Steven's AI","timestamp":1796958727542}@@5be6f3c8-47dd-4cc6-a9a5-5f20358fecea++}
 level:: basic
-content:: One view of what to aim for after advanced AI is to keep options open, rather than pick one picture of a good future and build it. What does this view say we should aim for instead, and what reasons do its supporters give?
-example-answer:: The view says that instead of building a chosen ideal society, we should aim to reach a safe situation in which many different futures are still possible, people can keep reflecting on what is good, and mistakes can still be corrected. Its supporters argue that we may well be wrong about what is good, as people in the past were, and that people disagree, so fixing one vision now could make a mistake permanent or override most people's values.
-assessment-instructions:: Target mental model: Instead of choosing an ideal end state and building it, the view says we should aim for a situation from which a very good future can still be found: catastrophe avoided, many futures still possible, and people able to keep deliberating and correcting course before making irreversible choices. The reasons it gives are that we may be wrong about what is good (views of the good have changed a lot over history and may keep improving), that people disagree, so one chosen vision would override many of them, and that irreversible choices can't be corrected if they turn out to be wrong. A correct answer gives at least one of these reasons.
+content:: {--{"author":"Steven's AI","timestamp":1796958727542}@@One view--}{++{"author":"Steven's AI","timestamp":1796958727542}@@Describe two concrete pictures++} of what {--{"author":"Steven's AI","timestamp":1796958727542}@@to aim for--}{++{"author":"Steven's AI","timestamp":1796958727542}@@a good future++} after advanced AI {--{"author":"Steven's AI","timestamp":1796958727542}@@is to keep options open, rather than pick one picture of a good future --}{++{"author":"Steven's AI","timestamp":1796958727542}@@could look like, ++}and{--{"author":"Steven's AI","timestamp":1796958727542}@@ build it. What does this view--} say {--{"author":"Steven's AI","timestamp":1796958727542}@@we should aim for instead, and what reasons do its supporters give?--}{++{"author":"Steven's AI","timestamp":1796958727542}@@how advanced AI is supposed to make each possible.++}
+example-answer:: {--{"author":"Steven's AI","timestamp":1796958727542}@@The view says that instead of building --}{++{"author":"Steven's AI","timestamp":1796958727542}@@One is ++}a {--{"author":"Steven's AI","timestamp":1796958727542}@@chosen ideal society, we should aim to reach a safe situation in which many different futures are still possible, people can keep reflecting on what is good,--}{++{"author":"Steven's AI","timestamp":1796958727542}@@world where most diseases are cured and people live much longer, healthy lives, because AI systems do medical research themselves, as virtual scientists working far faster++} and {--{"author":"Steven's AI","timestamp":1796958727542}@@mistakes can still be corrected. Its supporters argue that we may well be wrong about what is good, as people in the past were, and --}{++{"author":"Steven's AI","timestamp":1796958727542}@@in far greater numbers than human researchers. Another is material abundance and an end to poverty, because AI can do most work, including work ++}that {--{"author":"Steven's AI","timestamp":1796958727542}@@people disagree, so fixing one vision now could make a mistake permanent or override most people's values.--}{++{"author":"Steven's AI","timestamp":1796958727542}@@today needs skilled people, so goods and services become far cheaper and output grows very fast.++}
+assessment-instructions:: Target mental model: {--{"author":"Steven's AI","timestamp":1796958727542}@@Instead --}{++{"author":"Steven's AI","timestamp":1796958727542}@@Common pictures ++}of {--{"author":"Steven's AI","timestamp":1796958727542}@@choosing an ideal end state and building it, the view says we should aim --}{++{"author":"Steven's AI","timestamp":1796958727542}@@a good future after advanced AI include cures ++}for {--{"author":"Steven's AI","timestamp":1796958727542}@@a situation from which a very good future can still be found: catastrophe avoided, many futures still possible,--}{++{"author":"Steven's AI","timestamp":1796958727542}@@most diseases and much longer healthy lives; material abundance and an end to poverty; much faster scientific++} and {--{"author":"Steven's AI","timestamp":1796958727542}@@people able to keep deliberating and correcting course before making irreversible choices. The reasons it gives are that we may be wrong about what is good (views of--}{++{"author":"Steven's AI","timestamp":1796958727542}@@technological progress; and a pluralistic future in which many ways of life and values coexist. AI is supposed to make the first three possible mainly by doing++} the {--{"author":"Steven's AI","timestamp":1796958727542}@@good have changed a lot over history and may keep improving), that people disagree, so one chosen vision would override many of them, and that irreversible choices can't be corrected if they turn out to be wrong.--}{++{"author":"Steven's AI","timestamp":1796958727542}@@work itself, as researchers and workers that can be copied in large numbers and run fast, rather than only as a tool for people; a pluralistic future is something abundance and safety could make room for.++} A correct answer gives {--{"author":"Steven's AI","timestamp":1796958727542}@@at least one--}{++{"author":"Steven's AI","timestamp":1796958727542}@@two pictures, each with a plausible account++} of {--{"author":"Steven's AI","timestamp":1796958727542}@@these reasons.--}{++{"author":"Steven's AI","timestamp":1796958727542}@@AI's role.++}
 
 #### Question: Open
 id:: c1c96d70-866a-45f8-8b2d-d7889a0729ab
@@ -88,7 +88,32 @@ assessment-instructions:: Score out of 100.
 
 This picture is set out in Dario Amodei's "Machines of Loving Grace" (October 2024), which guesses 50 to 100 years of progress in biology in 5 to 10 years; that figure is his estimate, not a consensus. Don't mark an answer down for adding that experiments and clinical trials would still limit the speed.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "AI would act as the scientists, not just their tools: proposing ideas, designing and running experiments and inventing new methods. Because it could be copied into huge numbers of researchers working in parallel and faster than people, breakthroughs that now depend on a few brilliant people could come far more often."
+A passing answer could be: "AI would act as the scientists, not just their tools: proposing ideas, designing and running experiments and inventing new methods. Because it could be copied into huge numbers of researchers working in parallel and faster than people, breakthroughs that now depend on a few brilliant people could come far more often."{++{"author":"Steven's AI","timestamp":1796958728571}@@
+
+#### Question: Open
+id:: a57ebd8b-da46-4d07-95d2-d1ac453b14f0
+content:: Suppose advanced AI makes the world as a whole vastly richer, as some optimists expect. Give two different reasons why that wealth might still fail to reach many of the world's poorest people. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A first reason, and 50: a second, different reason, from any of these:
+    - The gains go mainly to whoever owns the AI systems and the computing power, and the people whose work AI replaces lose their income.
+    - Poor countries may lack the infrastructure, institutions or stable government needed to use AI or attract its benefits.
+    - Governments or companies may choose not to share the gains, through taxes, aid or open access.
+    - Poorer countries have often relied on cheap labour to develop, and AI could remove that path.
+    - Conflict, corruption or restrictions (such as export controls) could keep the technology or its products out.
+    - Physical limits, such as land, energy or the time needed to build things, may keep some goods scarce.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "If the gains go mostly to whoever owns the AI and the chips, people whose jobs it replaces may get poorer, not richer. And countries without stable governments or infrastructure may be unable to use the technology at all."
+
+#### Question: Open
+id:: 815f350c-54eb-4d46-94d4-a9387a41fece
+content:: One picture of a good future is pluralistic: many ways of life and many values coexist, and people can choose among them. Give one way advanced AI could make such a future easier to reach than in the past, and one way it could make it harder. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Easier, any one of: abundance reduces conflict over scarce resources, so groups have less reason to impose their way of life on others; AI makes it cheaper for small communities to be self-sufficient or to build their own institutions; AI could help people understand each other or negotiate agreements; new territory, such as space settlement, could give different groups room to live differently.
+- 50: Harder, any one of: AI could concentrate power in a few companies or governments, which could then impose one vision; AI-powered surveillance or persuasion could make dissent or different ways of life harder; most people relying on the same few AI assistants could make cultures and views more alike; competition could favour whatever way of life grows fastest rather than what people would choose.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "With abundance, groups would have less reason to fight over resources, so they could leave each other alone. But if a few companies or governments control the most powerful AI, they could use it to push one way of life on everyone."++}
 
 #### Question: Choice
 id:: 1b936a0e-ea48-4d91-aa93-a112940d12a1
@@ -130,7 +155,7 @@ options::
 - A ten-year international pause on training AI more capable than today's
 shuffle:: true
 
-#### Question: Open
+{--{"author":"Steven's AI","timestamp":1796958740812}@@#### Question: Open
 id:: c461ac58-ad9d-4fb5-bef8-f29ba1390042
 content:: An AI company proposes training its most capable AI to follow a detailed set of moral principles, chosen after wide public consultation, and giving that AI the final say on major decisions for the next hundred years. Would this keep humanity's options open or close them off? Name one argument that bears on your answer. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -141,7 +166,7 @@ Doesn't count if it concludes that the plan keeps options open because the publi
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It closes options off. Even widely consulted principles could be badly wrong by the standards of a few decades later, and an AI with the final say for a century would stop us correcting them."
 
-#### Question: Open
+--}#### Question: Open
 id:: 4009181b-4e37-486a-ab61-dfbf50cd67dd
 content:: A critic of keeping options open says: "While we deliberate about the future, people go on dying of disease and living in poverty." Suppose a long reflection put off only irreversible choices about the long-term shape of civilisation, such as fixing values for good or redesigning human nature. How far would this objection count against it? Say where it loses force and where it keeps some. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -163,7 +188,7 @@ Doesn't count if the only mechanism is one actor seizing power and imposing its 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Largely right. Whoever reinvests everything in expansion, or lets AI agents chase profit and influence for them, will outgrow those who pause to reflect, so the future ends up shaped by what wins the competition rather than by what people would choose."
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1796958741709}@@#### Question: Choice
 id:: 0ca02069-8a34-4462-8eb1-aec51eef9d71
 content:: One argument for keeping options open is that irreversible choices can't be corrected if they turn out to be wrong. Does this argument give a reason to ban building weapons able to destroy humanity?
 options::
@@ -183,7 +208,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Almost every choice closes some doors and opens others, so 'keep options open' doesn't say which to pick. A pause on AI keeps us from a catastrophe we can't undo, but it also gives up benefits and may let less careful developers get ahead, and the advice can't weigh those."
 
-#### Question: Choice
+--}#### Question: Choice
 id:: d50f606b-f11a-44f3-baa2-4f6afb774eb2
 content:: In discussions of good futures after advanced AI, what does the term "viatopia" refer to?
 options::
