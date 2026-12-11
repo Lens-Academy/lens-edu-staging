@@ -52,11 +52,11 @@ When someone says AI should be aligned "with human values", how well could you l
 - [[Power concentration]]
 
 ## Lenses
-Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". Gabriel brings in each target after the first to fix a problem with the one before it: look for what each of those problems is.
+Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". Gabriel brings in each target after the first to fix a problem with the one before {--{"author":"Steven's AI","timestamp":1796962353992}@@it: look for--}{++{"author":"Steven's AI","timestamp":1796962353992}@@it, and says++} what each {--{"author":"Steven's AI","timestamp":1796962353992}@@of those problems--}{++{"author":"Steven's AI","timestamp":1796962353992}@@problem++} is.
 
 - [[../Lenses/gabriel-artificial-intelligence-values-and-alignment-minds-and-machines|Artificial Intelligence, Values, and Alignment (Minds and Machines)]]
 
-Next, Katja Grace summarises Nick Bostrom's chapter on aiming an AI at what we would want after more thought. Read "Summary", "Another view" and the first note. Notice what indirect normativity hands over to the AI.
+Next, Katja Grace summarises Nick Bostrom's chapter on aiming an AI at what we would want after more thought. Read "Summary", "Another view" and the first note. {--{"author":"Steven's AI","timestamp":1796962358385}@@Notice what indirect normativity--}{++{"author":"Steven's AI","timestamp":1796962358385}@@Indirect normativity, as Bostrom describes it,++} hands {++{"author":"Steven's AI","timestamp":1796962358385}@@the work of turning our values into a usable form ++}over to the AI.
 
 - [[../Lenses/katjagrace-superintelligence-23-coherent-extrapolated-volition|Superintelligence 23: Coherent extrapolated volition (LessWrong)]]
 
