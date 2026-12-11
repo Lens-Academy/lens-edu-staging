@@ -15,7 +15,7 @@ authors:
 content::
 *Watch, 60 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Reinforcement learning**.
+Post your questions {--{"author":"Turner's AI","timestamp":1797029732893}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029732893}@@about **Reinforcement learning**++} in {--{"author":"Turner's AI","timestamp":1797029732893}@@the post **Reinforcement learning**.--}{++{"author":"Turner's AI","timestamp":1797029732893}@@**#online-intensive** on Iliad's Discord.++}
 
 #### Text
 content::
