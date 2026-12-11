@@ -69,7 +69,7 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 - [[Expert opinion on AI]]
 
 ## Lenses
-"Pause" can mean anything from a six-month moratorium to a permanent ban, and much of the debate turns on which one is meant. Start with Scott Alexander's summary of a 2023 debate among people who all took AI risk seriously. He sorts their views into five camps. For each camp, notice when the pause would start and end, and which objections land on it and which miss it.
+"Pause" can mean anything from a six-month moratorium to a permanent ban, and much of the debate turns on which one is meant. Start with Scott Alexander's summary of a 2023 debate among people who all took AI risk seriously. He sorts their views into five camps. For each camp, {--{"author":"Steven's AI","timestamp":1796962208604}@@notice--}{++{"author":"Steven's AI","timestamp":1796962208604}@@he says++} when the pause would start and {--{"author":"Steven's AI","timestamp":1796962208604}@@end, and--}{++{"author":"Steven's AI","timestamp":1796962208604}@@end; as you read, sort++} which objections land on it and which miss it.
 
 - [[../Lenses/alexander-pause-for-thought-the-ai-pause-debate|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
 
