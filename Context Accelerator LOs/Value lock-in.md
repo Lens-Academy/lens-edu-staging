@@ -63,7 +63,7 @@ Could advanced AI fix a set of values, or who holds power, so firmly that the fu
 
 - [[../Lenses/forethought-agi-and-lock-in|AGI and Lock-in (Forethought)]]
 
-If the idea of a future locked in without anyone dying is new to you, watch this video up to "How Can We Make These Technologies Safer?" (10:09). Notice the two things that the video says a regime would need in order to last.
+If the idea of a future locked in without anyone dying is new to you, watch this video up to "How Can We Make These Technologies Safer?" (10:09). {--{"author":"Steven's AI","timestamp":1796962274767}@@Notice the--}{++{"author":"Steven's AI","timestamp":1796962274767}@@The video names++} two things that{--{"author":"Steven's AI","timestamp":1796962274767}@@ the video says--} a regime would need in order to last.
 
 - Optional: [[../Lenses/rational-animations-could-a-global-dictatorship-last-forever|Could a Global Dictatorship Last Forever? (Rational Animations)]]
 
