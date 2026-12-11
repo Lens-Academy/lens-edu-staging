@@ -268,6 +268,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
 | {fill=#efefef} **Case index**<br>Read your excerpt *(2 min)* |  |
+| {fill=#efefef} **Case text**<br>Paste the excerpt of your case from the [Cases](<#tab:Cases>) tab here |  |
 | {fill=#cfe2f3} **1. Map the excerpt** | < |
 | {fill=#efefef} **Ideas and claims** *(5 min)*<br>Identify the main ideas and claims in the excerpt. | Idea / claim 1:<br>Idea / claim 2:<br>Idea / claim 3:<br>… |
 | {fill=#efefef} **Logical links** *(5 min)*<br>Identify the connections between them (e.g. one claim serves as an example to, explains, follows from, contradicts another etc). |  |
@@ -294,6 +295,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 - Do Week 1, Level 1 of the Context Accelerator yourself, and check you can do its learning outcomes.
 - Read all six cases in the [Cases](<#tab:Cases>) tab, so you know roughly what each is about and how hard it is. The cases are difficult. You don't need to solve them yourself, though trying one or two helps if you have time.
 - Post the cases in your group's Slack channel and ask people to choose one before the meeting (see "Teams and cases" below).
+- From the replies in Slack, fill in the Teams table in the session doc before the meeting: team, members and case number.
 - Plan your welcome, the meeting's goals in your own words, and how you'll present the four discussion norms.
 
 **5 minutes before**
