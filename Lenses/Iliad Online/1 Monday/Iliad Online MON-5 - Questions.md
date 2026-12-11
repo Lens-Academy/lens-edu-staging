@@ -13,4 +13,4 @@ synced_from:
 content::
 *A live call, 15 minutes.*
 
-Post your questions {++{"author":"Turner's AI","timestamp":1797029728820}@@about **Alignment** ++}in {--{"author":"Turner's AI","timestamp":1797029728820}@@**#online-questions**--}{++{"author":"Turner's AI","timestamp":1797029728820}@@**#online-intensive**++} on Iliad's {--{"author":"Turner's AI","timestamp":1797029728820}@@Discord, in the post **Alignment**.--}{++{"author":"Turner's AI","timestamp":1797029728820}@@Discord.++}
+Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.

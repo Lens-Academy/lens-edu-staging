@@ -15,7 +15,7 @@ authors:
 content::
 *Watch, 45 minutes.*
 
-Post your questions {++{"author":"Turner's AI","timestamp":1797029713973}@@about **Alignment** ++}in {--{"author":"Turner's AI","timestamp":1797029713973}@@**#online-questions**--}{++{"author":"Turner's AI","timestamp":1797029713973}@@**#online-intensive**++} on Iliad's {--{"author":"Turner's AI","timestamp":1797029713973}@@Discord, in the post **Alignment**.--}{++{"author":"Turner's AI","timestamp":1797029713973}@@Discord.++}
+Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::

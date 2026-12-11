@@ -20,7 +20,7 @@ content::
 
 The first of the week's two deep topics. Six steps on your own now, four with your group after.
 
-Post your questions {--{"author":"Turner's AI","timestamp":1797029771572}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029771572}@@about **Singular learning theory**++} in {--{"author":"Turner's AI","timestamp":1797029771572}@@the post **Singular learning theory**.--}{++{"author":"Turner's AI","timestamp":1797029771572}@@**#online-intensive** on Iliad's Discord.++}
+Post your questions about **Singular learning theory** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
