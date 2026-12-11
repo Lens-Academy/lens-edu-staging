@@ -257,7 +257,7 @@ An international agreement would be extremely valuable in principle, but the geo
 I prefer outcomes where there is concrete evidence of progress over outcomes that depend on speculative future breakthroughs.
 
 \pagebreak
-### Realising the benefits of AI ★★☆
+### Case 3. Realising the benefits of AI ★★☆
 
 **Ranking**
 1. Using AI to accelerate the discovery and development of new medicines.
@@ -278,7 +278,7 @@ Accelerating drug discovery could save millions of lives and reduce suffering. A
 Detecting unintended objectives and preventing unauthorised replication are valuable, but neither directly produces comparable improvements in human welfare. I therefore rank them below outcomes that deliver tangible benefits.
 
 \pagebreak
-### Solving the central technical problem ★★☆
+### Case 4. Solving the central technical problem ★★☆
 
 **Ranking**
 1. Developing oversight methods for determining whether a given AI model would pursue any of a specified set of unintended objectives.
