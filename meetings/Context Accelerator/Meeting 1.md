@@ -351,7 +351,7 @@ Someone who could answer all the questions should be able to explain the excerpt
 
 Set clear expectations: the cases are challenging, the work is intensive, and teams need to manage their time carefully. Not finishing a case is also a valuable experience: in real work, you have a task and run out of time.
 
-**Teams and cases (the meeting doc gives 3 minutes, with the roles).** People choose their case before the meeting, in your group's Slack channel. Form teams by the chosen case: three teams of 3–5 people. If one case has too many people, make two teams on it; if someone hasn't chosen, add them to a smaller team.
+**Teams and cases (the meeting doc gives 3 minutes, with the roles).** People choose their case before the meeting, in your group's Slack channel. Form teams by the chosen case: three teams of 3–5 people. If people chose more than three cases, ask some to join another team; if one case has too many people, make two teams on it. If someone hasn't chosen, give them a minute to pick a case, or to join a team whose case interests them. Assign people to the Zoom breakout rooms by hand, following the Teams table.
 
 You can explain the difficulty marks: the stars show each case's difficulty, from ★ to ★★★★★, and the ★★★★★ case is meant to stay partly unclear, as the case itself says. Don't recommend a case.
 
