@@ -53,6 +53,7 @@ Fill in the table below. Then we'll go round: 30 seconds each, say whatever you 
 
 \pagebreak
 ### [0:20-1:00] Case. Part 1
+
 | {fill=#fff2cc} **Important:** the case texts are in the [Cases](<#tab:Cases>) tab, and each team's answer table is in its own tab: [Team 1](<#tab:Team 1>), [Team 2](<#tab:Team 2>), [Team 3](<#tab:Team 3>). |
 |---|
 
