@@ -31,8 +31,8 @@ Debates about AI progress and policy usually count the compute that it took to t
 
 **Common confusions:**
 - "Once a model is trained, most of its compute cost is behind it."
-- "Running a model takes about as much computing power as training it."
-- "Most of an AI company's compute goes into the final training runs of the models it releases."
+- "Running a model takes about as much computing power as training it."{--{"author":"Steven's AI","timestamp":1796960113783}@@
+- "Most of an AI company's compute goes into the final training runs of the models it releases."--}
 
 %% Not covered here: what running many copies would let an AI do (Advantages of digital minds); how letting a model think longer improves what it can do ([[Scaling laws]]); why the shift to inference weakens rules based on training compute (Compute governance). %%
 
@@ -150,11 +150,11 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "About a tenth as many, since each answer now takes ten times the tokens. If capability comes from longer thinking, each copy needs more compute, so a given amount of compute runs fewer copies than estimates assume."
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1796960117581}@@#### Question: Choice
 id:: 13d44b5d-bec3-418a-b4a4-9ef9c9ed6f1d
 content:: In 2024, OpenAI spent an estimated $7 billion on compute. Which of these took the largest share of it?
 options::
 - [x] Research and experimental training runs
 - Running its released models for users
 - The final training runs of its released models
-shuffle:: true
+shuffle:: true--}
