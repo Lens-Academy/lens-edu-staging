@@ -115,7 +115,7 @@ Besides the meetings, you can join optional activities with people from your coh
 
 - 1-on-1 conversations
 - lightning talks
-- workshop
+- workshops
 - elevator pitch training
 - mastermind groups (small groups that meet regularly to help each other with their goals)
 - Q&A sessions with our teaching assistants (TAs)
