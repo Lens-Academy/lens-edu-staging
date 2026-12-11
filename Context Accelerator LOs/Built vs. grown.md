@@ -69,7 +69,7 @@ The essay can make it sound as if developers have no say at all. In this video a
 
 - [[../Lenses/hours-mechahitler-anatomy-of-an-ai-meltdown|If you remember one AI disaster, make it this one (AI in Context)]]
 
-Lab leaders admit they don't fully understand their models, but that isn't the same as understanding nothing. If you're unsure what researchers can see inside a model today, read "Efforts to understand AIs' internals are still in their infancy" in this Q&A from the book's website. Notice what it took to fix one simple mistake.
+Lab leaders admit they don't fully understand their models, but that isn't the same as understanding nothing. If you're unsure what researchers can see inside a model today, read "Efforts to understand AIs' internals are still in their infancy" in this Q&A from the book's website. {--{"author":"Steven's AI","timestamp":1796962006936}@@Notice what--}{++{"author":"Steven's AI","timestamp":1796962006936}@@It describes how much work++} it took to fix one simple mistake.
 
 - Optional: [[../Lenses/IABIED - QA - Do Experts Understand AIs|Do experts understand what's going on inside AIs? (If Anyone Builds It, Everyone Dies)]]
 
