@@ -59,7 +59,7 @@ The Atlas uses "AI safety" in a broad sense. Next, in a March 2024 piece, Semafo
 
 - [[../Lenses/albergotti-the-risks-of-expanding-the-definition-of-ai-safety|The risks of expanding the definition of 'AI safety' (Semafor)]]
 
-If "AI security" is unfamiliar, read the UK government's February 2025 announcement renaming its AI Safety Institute. Notice {--{"author":"Steven's AI","timestamp":1796942047886}@@which risks the renamed institute covers--}{++{"author":"Steven's AI","timestamp":1796942047886}@@that "security" here means guarding against AI being used for attacks and crime, not only protecting AI systems,++} and which {--{"author":"Steven's AI","timestamp":1796942047886}@@it--}{++{"author":"Steven's AI","timestamp":1796942047886}@@risks the renamed institute++} leaves aside.
+If "AI security" is unfamiliar, read the UK government's February 2025 announcement renaming its AI Safety Institute. Notice that "security" here means guarding against AI being used for attacks and crime, not only protecting AI systems, and which {--{"author":"Steven's AI","timestamp":1796942047886}@@it--}{++{"author":"Steven's AI","timestamp":1796942047886}@@risks the renamed institute++} leaves aside.
 
 - Optional: [[../Lenses/technology-tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change|Tackling AI security risks (GOV.UK)]]
 
