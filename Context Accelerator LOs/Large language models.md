@@ -59,7 +59,7 @@ How well could you explain to a newcomer what a large language model is, how it 
 - [[Scaling laws]]
 
 ## Lenses
-Underneath every chatbot reply, a model does one thing over and over: predicting what comes next. Start with the opening of 3Blue1Brown's chapter on transformers. Watch up to 6:43 (where he says "In this chapter…"), then the short passage on context size (19:45–20:20). Notice how a model that only continues text is turned into a chatbot, and where the system prompt fits in. You can skip over the details of attention.
+Underneath every chatbot reply, a model does one thing over and over: predicting what comes next. Start with the opening of 3Blue1Brown's chapter on transformers. Watch up to 6:43 (where he says "In this chapter…"), then the short passage on context size (19:45–20:20). {--{"author":"Steven's AI","timestamp":1796962145133}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962145133}@@It shows++} how a model that only continues text is turned into a chatbot, and where the system prompt fits in. You can skip over the details of attention.
 
 - [[../Lenses/3blue1brown-transformers-the-tech-behind-llms-deep-learning-chapter-5|Transformers, the tech behind LLMs (3Blue1Brown)]]
 
