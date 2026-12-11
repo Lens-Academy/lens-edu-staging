@@ -60,7 +60,7 @@ The next lens, from Charity Entrepreneurship, is about building a chain and chec
 
 - [[../Lenses/alexander-nailing-the-basics-theories-of-change second half|How to build a theory of change (Charity Entrepreneurship)]]
 
-Working backward needs a clear goal, and the goal for AI is distant and unclear. In this short post, Davis Kingsley uses chess to argue for a different approach. Look for when he thinks backchaining stops working, and what he suggests doing first.
+Working backward needs a clear goal, and the goal for AI is distant and unclear. In this short post, Davis Kingsley uses chess to argue for a different approach. {--{"author":"Steven's AI","timestamp":1796962255269}@@Look for--}{++{"author":"Steven's AI","timestamp":1796962255269}@@He says++} when he thinks backchaining stops working, and what he suggests doing first.
 
 - [[../Lenses/kingsley-backchaining-in-strategy|Backchaining in Strategy (LessWrong)]]
 
