@@ -49,11 +49,11 @@ How well do you know the end-to-end plans people have proposed for getting safel
 - [[Theory of change]]
 
 ## Lenses
-A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", and notice what they count as a finished end state and how they would judge a single intervention.
+A safety evaluation or a new law lowers the risk for a while; an endgame strategy runs all the way to a world where the risk stays low. Read Convergence Analysis's piece up to "Nuclear risk as a case study", {--{"author":"Steven's AI","timestamp":1796962035554}@@and notice--}{++{"author":"Steven's AI","timestamp":1796962035554}@@which sets out++} what they count as a finished end state and how they would judge a single intervention.
 
 - [[../Lenses/convergenceanalysis-ai-governance-needs-a-theory-of-victory|AI governance needs a theory of victory (Convergence Analysis)]]
 
-Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", and look for what problems remain once the first human-level AI is safe.
+Holden Karnofsky offers a "playbook" rather than a plan. Read up to "4 key categories of interventions", {--{"author":"Steven's AI","timestamp":1796962039240}@@and look for what--}{++{"author":"Steven's AI","timestamp":1796962039240}@@where he sets out the++} problems {++{"author":"Steven's AI","timestamp":1796962039240}@@that ++}remain once the first human-level AI is safe.
 
 - [[../Lenses/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai|A Playbook for AI Risk Reduction (Holden Karnofsky)]]
 
