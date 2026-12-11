@@ -5,7 +5,7 @@ title: "Existential Risk Prevention as Global Priority"
 
 #### Text
 content::
-Read up to the end of section 1, "The maxipok rule". The rest of the paper is optional.
+Read up to the end of section 1. The rest of the paper is optional.
 
 #### Article
 source:: [[../articles/bostrom-existential-risk-prevention-as-global-priority]]
