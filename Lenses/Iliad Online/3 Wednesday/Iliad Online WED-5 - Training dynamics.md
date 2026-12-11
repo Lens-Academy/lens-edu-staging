@@ -13,7 +13,7 @@ synced_from:
 content::
 *On your own, 60 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **Training dynamics**.
+Post your questions {--{"author":"Turner's AI","timestamp":1797029782024}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029782024}@@about **Training dynamics**++} in {--{"author":"Turner's AI","timestamp":1797029782024}@@the post **Training dynamics**.--}{++{"author":"Turner's AI","timestamp":1797029782024}@@**#online-intensive** on Iliad's Discord.++}
 
 #### Text
 content::
