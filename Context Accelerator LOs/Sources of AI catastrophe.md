@@ -50,11 +50,11 @@ When you hear a story of how AI could cause a catastrophe, how easily can you sa
 - [[Existential risk]]
 
 ## Lenses
-People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. Look at what each definition turns on: who intends the harm, and whether the AI knows it is causing it. Notice too why the authors think mistakes are less likely to cause severe harm.
+People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four areas closely match this node's four sources. {--{"author":"Steven's AI","timestamp":1796962225577}@@Look at what each--}{++{"author":"Steven's AI","timestamp":1796962225577}@@Each++} definition turns {--{"author":"Steven's AI","timestamp":1796962225577}@@on:--}{++{"author":"Steven's AI","timestamp":1796962225577}@@on++} who intends the harm, and whether the AI knows it is causing it. {--{"author":"Steven's AI","timestamp":1796962225577}@@Notice too--}{++{"author":"Steven's AI","timestamp":1796962225577}@@The section also explains++} why the authors think mistakes are less likely to cause severe harm.
 
 - [[../Lenses/shah-google-deepmind-an-approach-to-technical-agi-safety-and-security|An Approach to Technical AGI Safety and Security (Google DeepMind, Alignment Forum)]]
 
-Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split into misuse and accidents. Read up to the heading "AI's Effect on Structure". Notice what kind of failure they call an accident, and what they say both older views leave out.
+Next, Remco Zwetsloot and Allan Dafoe add structural risk to the older split into misuse and accidents. Read up to the heading "AI's Effect on Structure". {--{"author":"Steven's AI","timestamp":1796962230454}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962230454}@@They say++} what kind of failure they call an accident, and what{--{"author":"Steven's AI","timestamp":1796962230454}@@ they say--} both older views leave out.
 
 - [[../Lenses/zwetsloot-thinking-about-risks-from-ai-accidents-misuse-and-structure|Thinking About Risks From AI: Accidents, Misuse and Structure (Lawfare)]]
 
