@@ -66,11 +66,11 @@ The same AI system can solve olympiad maths and then fumble something a child co
 
 - [[../Lenses/toner-taking-jaggedness-seriously|Taking Jaggedness Seriously (Helen Toner, Rising Tide)]]
 
-Making things up is the failure that people cite most often. In this short piece by OpenAI researchers, notice how the comparison with a multiple-choice exam explains why models guess, and which kinds of fact the authors say can't be learned from patterns at all.
+Making things up is the failure that people cite most often. In this short {--{"author":"Steven's AI","timestamp":1796962390621}@@piece by--}{++{"author":"Steven's AI","timestamp":1796962390621}@@piece,++} OpenAI {--{"author":"Steven's AI","timestamp":1796962390621}@@researchers, notice how the comparison with--}{++{"author":"Steven's AI","timestamp":1796962390621}@@researchers compare a model to++} a {--{"author":"Steven's AI","timestamp":1796962390621}@@multiple-choice exam explains why models guess,--}{++{"author":"Steven's AI","timestamp":1796962390621}@@student guessing on a multiple-choice exam,++} and {++{"author":"Steven's AI","timestamp":1796962390621}@@say ++}which {--{"author":"Steven's AI","timestamp":1796962390621}@@kinds of fact the authors say--}{++{"author":"Steven's AI","timestamp":1796962390621}@@facts++} can't be learned from patterns at {--{"author":"Steven's AI","timestamp":1796962390621}@@all.--}{++{"author":"Steven's AI","timestamp":1796962390621}@@all: arbitrary, rarely seen ones, such as someone's birthday.++}
 
 - [[../Lenses/openai-why-language-models-hallucinate|Why language models hallucinate (OpenAI)]]
 
-Some failures come from what a model is given to work with rather than from how capable it is. If you've wondered why a model that writes working code can miscount the letters in a word, read this post from "Example 4: LLMs" up to "Wrapping Up". Notice what the model sees compared with what you see.
+Some failures come from what a model is given to work with rather than from how capable it is. If you've wondered why a model that writes working code can miscount the letters in a word, read this post from "Example 4: LLMs" up to "Wrapping Up". {--{"author":"Steven's AI","timestamp":1796962394656}@@Notice --}{++{"author":"Steven's AI","timestamp":1796962394656}@@It shows ++}what the model {--{"author":"Steven's AI","timestamp":1796962394656}@@sees--}{++{"author":"Steven's AI","timestamp":1796962394656}@@sees, chunks of text rather than letters,++} compared with what you see.
 
 - Optional: [[../Lenses/silentbob-seeing-through-the-eyes-of-the-algorithm|Seeing Through the Eyes of the Algorithm (LessWrong)]]
 
