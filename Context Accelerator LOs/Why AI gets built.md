@@ -30,16 +30,16 @@ Any plan to make AI go well has to work with these motives or against them. If y
 - "Safety research needs access to the most capable models."
 - "Democracies should get there before authoritarian states."
 - "The risks are overstated, or can be handled as they arise."
-- "Delay has its own costs, in lives and benefits lost."{++{"author":"Steven's AI","timestamp":1796962446443}@@
+- "Delay has its own costs, in lives and benefits lost."
 
 **Psychological explanations that critics offer:**
 - that risks come to feel normal once a field discusses them routinely
 - that people are over-optimistic about their own plans (the planning fallacy)
-- that people can accept a risk in the abstract without feeling it (a "missing mood")++}
+- that people can accept a risk in the abstract without feeling it (a "missing mood")
 
 %% Not covered here: the game theory of racing and the alignment tax ([[AI race dynamics]]); weighing the benefits against the risks ([[Benefits vs. risks]]); the case for speeding AI up (Accelerationism). %%
 
-%% Why this node, and why these parts: The risk case raises an obvious question, "if it's so dangerous, why is everyone building it?", and the answer shapes which strategies can work. The motives list separates the forces because each acts on different actors: a proposal that answers competition between companies (say, shared limits) leaves national security or belief in progress untouched, which is what the third ability tests. The reasons list is there because many builders accept that there is risk and give explicit arguments for going ahead, and those arguments come up constantly in strategy discussions; we keep them at what each claims and assumes, since the debates over them belong to AI race dynamics, Benefits vs. risks, China and slowing down, and Working at AI companies. Successionism is one line because it's a real if minority motive that surprises people.{++{"author":"Steven's AI","timestamp":1796962451049}@@ The psychological explanations are there because the core critics' reading rests on them; they are attributed to critics, they are general human tendencies rather than charges against particular people, and the ability asks for a reason each might not fit, so the node doesn't take sides.++} We left out the game theory of racing, how the labs were founded (History of AI safety) and investment figures, which date fast. %%
+%% Why this node, and why these parts: The risk case raises an obvious question, "if it's so dangerous, why is everyone building it?", and the answer shapes which strategies can work. The motives list separates the forces because each acts on different actors: a proposal that answers competition between companies (say, shared limits) leaves national security or belief in progress untouched, which is what the third ability tests. The reasons list is there because many builders accept that there is risk and give explicit arguments for going ahead, and those arguments come up constantly in strategy discussions; we keep them at what each claims and assumes, since the debates over them belong to AI race dynamics, Benefits vs. risks, China and slowing down, and Working at AI companies. Successionism is one line because it's a real if minority motive that surprises people. The psychological explanations are there because the core critics' reading rests on them; they are attributed to critics, they are general human tendencies rather than charges against particular people, and the ability asks for a reason each might not fit, so the node doesn't take sides. We left out the game theory of racing, how the labs were founded (History of AI safety) and investment figures, which date fast. %%
 
 ## Self-check
 If someone asked why companies and governments keep building advanced AI despite the risks, how well could you answer?
