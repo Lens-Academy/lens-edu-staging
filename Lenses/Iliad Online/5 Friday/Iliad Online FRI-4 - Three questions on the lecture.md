@@ -13,4 +13,4 @@ synced_from:
 content::
 *On your own, 25 minutes.*
 
-Post your questions in **#online-questions** on Iliad's Discord, in the post **ZKP and verification**.
+Post your questions {--{"author":"Turner's AI","timestamp":1797029823651}@@in **#online-questions** on Iliad's Discord,--}{++{"author":"Turner's AI","timestamp":1797029823651}@@about **ZKP and verification**++} in {--{"author":"Turner's AI","timestamp":1797029823651}@@the post **ZKP and verification**.--}{++{"author":"Turner's AI","timestamp":1797029823651}@@**#online-intensive** on Iliad's Discord.++}
