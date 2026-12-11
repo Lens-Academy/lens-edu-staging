@@ -160,27 +160,7 @@ Doesn't count if the only mechanism is one actor seizing power and imposing its 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Largely right. Whoever reinvests everything in expansion, or lets AI agents chase profit and influence for them, will outgrow those who pause to reflect, so the future ends up shaped by what wins the competition rather than by what people would choose."
 
-{--{"author":"Steven's AI","timestamp":1796958741709}@@#### Question: Choice
-id:: 0ca02069-8a34-4462-8eb1-aec51eef9d71
-content:: One argument for keeping options open is that irreversible choices can't be corrected if they turn out to be wrong. Does this argument give a reason to ban building weapons able to destroy humanity?
-options::
-- [x] It does, since using such weapons would close off almost every future at once
-- It doesn't, since a ban is itself an option closed off for good
-- It does only for a temporary ban, so the option can later be restored
-- It doesn't, since the argument concerns choices about values, not technologies
-shuffle:: true
-
-#### Question: Open
-id:: 1b7a3c3c-7c9d-45b6-84b0-15380c0c394d
-content:: A critic says "keep options open" is too vague to guide decisions. What is the critic's point? Illustrate it with one real decision about AI or the future where that advice doesn't settle what to do, and say briefly why. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: The point: nearly every choice closes some options and opens others, so the advice doesn't by itself say which to prefer; or it doesn't say which options matter, for how long to keep them, or who decides. Any of these counts.
-- 50: A fitting decision, with a few words on why each path closes off something. Examples: pausing advanced AI (guards against catastrophe, but gives up benefits and may hand ground to less careful developers); releasing powerful models openly (spreads power, but can't be undone); spreading power widely versus a coordinated global project; whether to settle space soon; whether to give AI systems rights; allowing human genetic enhancement.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Almost every choice closes some doors and opens others, so 'keep options open' doesn't say which to pick. A pause on AI keeps us from a catastrophe we can't undo, but it also gives up benefits and may let less careful developers get ahead, and the advice can't weigh those."
-
---}#### Question: Choice
+#### Question: Choice
 id:: d50f606b-f11a-44f3-baa2-4f6afb774eb2
 content:: In discussions of good futures after advanced AI, what does the term "viatopia" refer to?
 options::
