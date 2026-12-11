@@ -73,11 +73,11 @@ People use "If we slow down, China will win" to back quite different plans. Star
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
-In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. Look for how he tells an arms race apart from a "suicide race", and ask which of his claims would fail if keeping AI under control turned out to be easy. In his closing "tool AI" proposal, notice what each country does before any agreement.
+In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. {--{"author":"Steven's AI","timestamp":1796962016059}@@Look for how he--}{++{"author":"Steven's AI","timestamp":1796962016059}@@He++} tells an arms race apart from a "suicide {--{"author":"Steven's AI","timestamp":1796962016059}@@race", and ask--}{++{"author":"Steven's AI","timestamp":1796962016059}@@race"; as you read, consider++} which of his claims would fail if keeping AI under control turned out to be easy. {--{"author":"Steven's AI","timestamp":1796962016059}@@In his--}{++{"author":"Steven's AI","timestamp":1796962016059}@@His++} closing "tool AI" {--{"author":"Steven's AI","timestamp":1796962016059}@@proposal, notice--}{++{"author":"Steven's AI","timestamp":1796962016059}@@proposal sets out++} what each country does before any agreement.
 
 - [[../Lenses/tegmark-the-hopium-wars-the-agi-entente-delusion|The Hopium Wars: the AGI Entente Delusion (LessWrong)]]
 
-If you haven't followed how China reacted to the pacing proposals of autumn 2026, this November 2026 survey covers the reactions of officials, commentators and researchers. Notice how it separates objections to the messenger from objections to pacing itself, and how the gap between US and Chinese AI models comes into the argument.
+If you haven't followed how China reacted to the pacing proposals of autumn 2026, this November 2026 survey covers the reactions of officials, commentators and researchers. {--{"author":"Steven's AI","timestamp":1796962019803}@@Notice how it --}{++{"author":"Steven's AI","timestamp":1796962019803}@@It ++}separates objections to the messenger from objections to pacing itself, and {++{"author":"Steven's AI","timestamp":1796962019803}@@shows ++}how the gap between US and Chinese AI models comes into the argument.
 
 - Optional: [[../Lenses/sheehan-what-does-china-think-about-an-ai-slowdown|What Does China Think About an AI Slowdown? (Carnegie)]]
 
