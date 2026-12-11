@@ -62,7 +62,7 @@ If you can't see how an AI that isn't capable enough for its job could feed into
 
 - Optional: [What happens if AI goes nuclear? (Chatham House)](https://www.chathamhouse.org/publications/the-world-today/2025-06/what-happens-if-ai-goes-nuclear)
 
-Read the next post if you tend to look for one culprit in each story. {--{"author":"Steven's AI","timestamp":1796962239754}@@Notice why --}Katja Grace's example {++{"author":"Steven's AI","timestamp":1796962239754}@@is a harm that ++}needs both the business owner and the AI.
+Read the next post if you tend to look for one culprit in each story. Katja Grace's example is a harm that needs both the business owner and the AI.
 
 - Optional: [[../Lenses/impacts-misalignment-and-misuse-whose-values-are-manifest|Misalignment and misuse: whose values are manifest? (AI Impacts)]]
 
