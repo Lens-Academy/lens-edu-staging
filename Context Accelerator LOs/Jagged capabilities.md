@@ -62,7 +62,7 @@ When an AI aces something hard but fumbles something that looks easy, how well c
 - [[AI time horizons]]
 
 ## Lenses
-The same AI system can solve olympiad maths and then fumble something a child could do. This node asks why, and what a single success or failure tells you. Start with this talk by Helen Toner, and read its sections "What is 'jaggedness'?" and "Why might AI keep being jagged?". Look for why some tasks give a clear training signal and others don't, and {--{"author":"Steven's AI","timestamp":1796942581995}@@what else she thinks separates the strong areas from--}{++{"author":"Steven's AI","timestamp":1796942581995}@@why it matters whether the context a task needs can be put in front of++} the {--{"author":"Steven's AI","timestamp":1796942581995}@@weak ones.--}{++{"author":"Steven's AI","timestamp":1796942581995}@@model.++}
+The same AI system can solve olympiad maths and then fumble something a child could do. This node asks why, and what a single success or failure tells you. Start with this talk by Helen Toner, and read its sections "What is 'jaggedness'?" and "Why might AI keep being jagged?". Look for why some tasks give a clear training signal and others don't, and why it matters whether the context a task needs can be put in front of the model.
 
 - [[../Lenses/toner-taking-jaggedness-seriously|Taking Jaggedness Seriously (Helen Toner, Rising Tide)]]
 
