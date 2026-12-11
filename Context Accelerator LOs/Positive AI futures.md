@@ -55,7 +55,7 @@ What could go right with advanced AI, and should we aim at one picture of it? St
 
 - [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace (Dario Amodei)]]
 
-Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts "viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends {--{"author":"Steven's AI","timestamp":1796942640553}@@up.--}{++{"author":"Steven's AI","timestamp":1796942640553}@@up, and which of Amodei's hopes are on his list too.++}
+Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts "viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends up, and which of Amodei's hopes are on his list too.
 
 - [[../Lenses/forethought-what-sort-of-post-superintelligence-society-should-we-aim-for|What sort of post-superintelligence society should we aim for? (Forethought)]]
 
