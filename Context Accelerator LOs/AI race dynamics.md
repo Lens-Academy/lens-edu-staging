@@ -63,11 +63,11 @@ How well could you explain why AI developers or countries might race even when t
 - [[Unipolar vs. multipolar]]
 
 ## Lenses
-Many people building frontier AI say they would rather be careful. This node asks why competition can push them to move faster anyway, and what it would take to get out of the race. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". Notice how one company's shortcut changes what its rivals do, and why promises to stay careful are hard to make credible.
+Many people building frontier AI say they would rather be careful. This node asks why competition can push them to move faster anyway, and what it would take to get out of the race. From the Atlas section, read "Race Dynamics" and "Collective Action Problems". {--{"author":"Steven's AI","timestamp":1796962316210}@@Notice--}{++{"author":"Steven's AI","timestamp":1796962316210}@@They show++} how one company's shortcut {--{"author":"Steven's AI","timestamp":1796962316210}@@changes what--}{++{"author":"Steven's AI","timestamp":1796962316210}@@puts pressure on++} its rivals {--{"author":"Steven's AI","timestamp":1796962316210}@@do,--}{++{"author":"Steven's AI","timestamp":1796962316210}@@to match it,++} and why promises to stay careful are hard to make {--{"author":"Steven's AI","timestamp":1796962316210}@@credible.--}{++{"author":"Steven's AI","timestamp":1796962316210}@@credible without someone to enforce them.++}
 
 - [[../Lenses/AI Safety Atlas - Risks - Risk Amplifiers|Risk Amplifiers (AI Safety Atlas)]]
 
-If the alignment tax (the cost of developing AI safely) is new to you, read Paul Christiano's talk from where he introduces the term until he turns to his own work on reducing it. He separates two ways of dealing with the tax: look for both.
+If the alignment tax (the cost of developing AI safely) is new to you, read Paul Christiano's talk from where he introduces the term until he turns to his own work on reducing it. He separates two ways of dealing with the tax: {--{"author":"Steven's AI","timestamp":1796962319677}@@look for both.--}{++{"author":"Steven's AI","timestamp":1796962319677}@@reducing it through technical work, and paying it, which agreements between developers can make easier.++}
 
 - Optional: [[../Lenses/altruism-paul-christiano-current-work-in-ai-alignment|Current Work in AI Alignment (Paul Christiano, EA Global)]]
 
