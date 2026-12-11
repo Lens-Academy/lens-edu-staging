@@ -315,7 +315,7 @@ content:: \## Dominance doctrine
 
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
-from:: Proponents of the dominance doctrine believe that
+from:: # 2. Dominance doctrine
 to:: leading to human extinction or its permanent disempowerment.
 
 <callout title="Core logic of the dominance doctrine" collapse="closed">
