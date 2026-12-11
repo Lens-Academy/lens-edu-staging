@@ -59,7 +59,7 @@ If many of the people building advanced AI say it could go catastrophically wron
 
 - [[../Lenses/darioamodei-dario-amodei-the-adolescence-of-technology|The Adolescence of Technology (Dario Amodei)]]
 
-Builders also say that safety research needs the most capable models. If this argument is new to you, read "The role of frontier models in empirical safety", where Anthropic gives its reasons and the trade-off {--{"author":"Steven's AI","timestamp":1796960166566}@@Anthropic--}{++{"author":"Steven's AI","timestamp":1796960166566}@@it++} says {--{"author":"Steven's AI","timestamp":1796960166566}@@it faces.--}{++{"author":"Steven's AI","timestamp":1796960166566}@@this forces on it.++}
+Builders also say that safety research needs the most capable models. If this argument is new to you, read "The role of frontier models in empirical safety", where Anthropic gives its reasons and the trade-off it says this forces on it.
 
 - Optional: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]
 
