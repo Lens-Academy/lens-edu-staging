@@ -393,6 +393,12 @@ Remind teams of the time: "15 minutes left", "Break in 3 minutes". You don't nee
 
 The cases are chosen to be hard. None of them has an obvious answer, and finding a non-obvious one takes real thinking. You don't need to know what good questions about each case look like. Your job is to help teams ask their own, using the tips and the table above. The case texts are in the [Cases](<#tab:Cases>) tab.
 
+Where each case appears in the course, so you know which ones participants may already have read:
+- **Case 1 (Zvi, "Quickly, There's No Time"):** Level 1, 1.4 "AI timelines". The excerpt is part of that lens, so participants should have read it before this meeting.
+- **Case 2 (Goodhart):** Level 1, Unit 3 lens "Categorizing variants of Goodhart's law" (the whole paper). Participants have not met it yet.
+- **Case 6 (sharp left turn):** Level 1, Unit 3 lens "Sharp left turn". The excerpt is part of that lens. Participants have not met it yet.
+- **Cases 3 (ELK), 4 (Simulators) and 5 (SB 1047):** not in this course.
+
 The excerpts use terms that the Week 1 readings do not explain. This is by design: an unknown term is a good terminology question for the team. If a team asks you, you can give this background:
 - **Case 2 (Goodhart):** "the previous work" is Garrabrant's blog post "Goodhart Taxonomy" (2017). "The earlier paradigms" are the other three kinds of Goodhart effect (regressional, extremal and causal), which the same paper explains before this excerpt. "Actor" and "agent" mean the same party here: the one whose behaviour the regulator measures. The whole paper is the Unit 3 lens "Categorizing variants of Goodhart's law".
 
