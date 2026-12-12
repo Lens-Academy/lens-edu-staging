@@ -73,7 +73,7 @@ People use "If we slow down, China will win" to back quite different plans. Star
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
-In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. He tells an arms race apart from a "suicide race"; as you read, consider which of his claims would fail if keeping AI under control turned out to be easy. His closing "tool AI" proposal sets out what each country does before any agreement.
+In 2024 Max Tegmark of the Future of Life Institute replied to an earlier version of Amodei's view, the "entente" strategy. He tells an arms race apart from a "suicide {--{"author":"Steven's AI","timestamp":1797037365956}@@race"; as you read, consider which of his claims would fail if keeping AI under control turned out to be easy.--}{++{"author":"Steven's AI","timestamp":1797037365956}@@race", in which nobody can control what is being built, and argues that the entente strategy is a suicide race for as long as that holds.++} His closing "tool AI" proposal sets out what each country does before any agreement.
 
 - [[../Lenses/tegmark-the-hopium-wars-the-agi-entente-delusion|The Hopium Wars: the AGI Entente Delusion (LessWrong)]]
 
