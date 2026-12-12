@@ -5,3 +5,9 @@ title: "Forecasting transformative AI: what's the burden of proof?"
 
 #### Article
 source:: [[../articles/karnofsky-forecasting-transformative-ai-whats-the-burden-of-proof]]
+from:: ## Formalizing the "That's too wild"
+to:: methods I'll be discussing in later posts.
+
+#### Article
+from:: ### Economic growth ^economic-growth
+to:: of proof" on well-researched estimates today.
