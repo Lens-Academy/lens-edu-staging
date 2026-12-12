@@ -5,3 +5,9 @@ title: "Independent Assessment of AI R&D Acceleration at Anthropic in October 20
 
 #### Article
 source:: [[../articles/metr-independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026]]
+from:: ## Executive summary ^executive-summary
+to:: with supplemental material.
+
+#### Article
+from:: ## Key findings ^key-findings
+to:: uncertainties about how to interpret it.

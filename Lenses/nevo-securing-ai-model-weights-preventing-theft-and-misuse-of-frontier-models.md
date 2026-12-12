@@ -5,3 +5,5 @@ title: "Securing AI Model Weights: Preventing Theft and Misuse of Frontier Model
 
 #### Article
 source:: [[../articles/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models]]
+from:: ## Summary ^summary
+to:: decisionmaking in the private and public sectors.
