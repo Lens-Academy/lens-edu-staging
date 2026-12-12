@@ -19,6 +19,16 @@ A facilitator can dream. The list below makes it more likely.
 
 *A recap of the course as action items. Each line points to the module that teaches it.*
 
+The modules, to go back to one:
+- [M1 Using Lens](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m1-using-lens)
+- [M2 Foundations](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m2-foundations)
+- [M3 Preparing a Session](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m3-preparing-a-session)
+- [M4 Running the Session](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m4-running-the-session)
+- [M5 How People Learn](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m5-how-people-learn)
+- [M6 Hard Moments](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m6-hard-moments)
+- [M7 Safety Map](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m7-safety-map)
+- [M8 Context Accelerator Meetings](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)
+
 \## Before the first meeting
 - Post your own welcome in the group's Slack channel: your name, that you're their facilitator, a reminder to come prepared. Lens already posted the logistics (M1).
 - Do that week's lessons yourself.
