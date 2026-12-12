@@ -5,3 +5,5 @@ title: "Superintelligence 7: Decisive strategic advantage"
 
 #### Article
 source:: [[../articles/katjagrace-superintelligence-7-decisive-strategic-advantage]]
+from:: # Summary ^summary
+to:: depth to be persuasive to a skeptical audience.
