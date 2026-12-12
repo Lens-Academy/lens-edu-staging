@@ -9,7 +9,7 @@ Understand the main proposals to pause or stop frontier AI development, and why 
 Proposals for a pause differ so much that an objection to one often misses another. If you know what a proposal actually asks for, and which arguments bear on it, you can judge a call to slow down on its merits instead of accepting or dismissing it whole.
 
 **What you'll be able to do:**
-- Given a description of a proposal to pause or slow AI development, say which of the **forms of pause** it {--{"author":"Steven's AI","timestamp":1797007742591}@@is--}{++{"author":"Steven's AI","timestamp":1797007742591}@@combines or comes++} closest to, and what it would stop, who would have to comply and when it would end.
+- Given a description of a proposal to pause or slow AI development, say which of the **forms of pause** it combines or comes closest to, and what it would stop, who would have to comply and when it would end.
 - Given one of the items in **What a pause would involve**, say in a sentence or two why a pause needs it and what makes it hard to achieve.
 - Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and what the other side's main reply is.
 - Given one of the **arguments against a pause** and one of the **forms of pause**, say how strongly the argument bears on that form, and why.
@@ -73,7 +73,7 @@ How well could you weigh up a proposal to pause or slow frontier AI development?
 
 - [[../Lenses/alexander-pause-for-thought-the-ai-pause-debate|Pause For Thought: The AI Pause Debate (Astral Codex Ten)]]
 
-The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. He argues that a pause made little sense in 2023, when models were too weak to teach researchers much, but that slowing down does now. He also lists four levels of global agreement, which get harder to reach the closer they come to a full pause.{++{"author":"Steven's AI","timestamp":1797007748564}@@ Since the essay, Anthropic has delayed its next pretraining run and OpenAI has proposed a pacing scheme of its own.++}
+The debate has moved on since then. In September 2026, Anthropic's CEO Dario Amodei argued for "pacing the frontier" rather than pausing. He argues that a pause made little sense in 2023, when models were too weak to teach researchers much, but that slowing down does now. He also lists four levels of global agreement, which get harder to reach the closer they come to a full pause. Since the essay, Anthropic has delayed its next pretraining run and OpenAI has proposed a pacing scheme of its own.
 
 - [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
@@ -165,18 +165,15 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It would delay whatever needs much more capable models than today's, such as AI making new scientific discoveries on its own. Existing models could still be used and built into products, and smaller specialised models, like those for protein design, would carry on."
 
-#### Question: {--{"author":"Steven's AI","timestamp":1797007765998}@@Choice--}{++{"author":"Steven's AI","timestamp":1797007765998}@@Open++}
-id:: {--{"author":"Steven's AI","timestamp":1797007765998}@@882e09cf-1bd9-4035-8aef-0a164f399602--}{++{"author":"Steven's AI","timestamp":1797007765998}@@ad304e5e-8261-4bbc-929a-27c2776a0848++}
-content:: {--{"author":"Steven's AI","timestamp":1797007765998}@@Many proposals define what--}{++{"author":"Steven's AI","timestamp":1797007765998}@@Pause supporters argue that++} a pause {--{"author":"Steven's AI","timestamp":1797007765998}@@covers by the amount of compute used--}{++{"author":"Steven's AI","timestamp":1797007765998}@@buys time for alignment and safety research. What would have++} to {--{"author":"Steven's AI","timestamp":1797007765998}@@train a model, rather than by what the model can do. What--}{++{"author":"Steven's AI","timestamp":1797007765998}@@be true for that extra time to make AI safer, and what++} is {--{"author":"Steven's AI","timestamp":1797007765998}@@the main advantage --}{++{"author":"Steven's AI","timestamp":1797007765998}@@one reason opponents doubt it would? Answer in two or three sentences.
-assessment-instructions:: Score out ++}of {--{"author":"Steven's AI","timestamp":1797007765998}@@this?--}{++{"author":"Steven's AI","timestamp":1797007765998}@@100.++}
-{--{"author":"Steven's AI","timestamp":1797007765998}@@options::
---}- {--{"author":"Steven's AI","timestamp":1797007765998}@@[x] Compute can--}{++{"author":"Steven's AI","timestamp":1797007765998}@@50: What would have to++} be {--{"author":"Steven's AI","timestamp":1797007765998}@@measured and checked before a model --}{++{"author":"Steven's AI","timestamp":1797007765998}@@true, any one of: safety research makes real progress during the pause, rather than stalling with it; what it finds ++}is {--{"author":"Steven's AI","timestamp":1797007765998}@@trained
-- Compute shows closely which dangerous abilities a model will have--}{++{"author":"Steven's AI","timestamp":1797007765998}@@actually used when development resumes; the pause lasts long enough for safety research to catch up with capabilities. Doesn't count if it says only that more time is always better.++}
-- {++{"author":"Steven's AI","timestamp":1797007765998}@@50: ++}A {--{"author":"Steven's AI","timestamp":1797007765998}@@model's abilities can't--}{++{"author":"Steven's AI","timestamp":1797007765998}@@reason opponents doubt it, any one of: much safety research needs models more capable than those available during the pause; capabilities could jump when the pause ends, using up the time gained; those who don't join keep advancing, so only the careful developers lose time; a realistic pause may++} be {--{"author":"Steven's AI","timestamp":1797007765998}@@tested until after--}{++{"author":"Steven's AI","timestamp":1797007765998}@@too short, or too leaky, for research to catch up. Doesn't count if++} it {++{"author":"Steven's AI","timestamp":1797007765998}@@says only that safety research ++}is {--{"author":"Steven's AI","timestamp":1797007765998}@@released
-- A model's abilities can't be measured with any useful accuracy--}{++{"author":"Steven's AI","timestamp":1797007765998}@@useless.
+#### Question: Open
+id:: ad304e5e-8261-4bbc-929a-27c2776a0848
+content:: Pause supporters argue that a pause buys time for alignment and safety research. What would have to be true for that extra time to make AI safer, and what is one reason opponents doubt it would? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What would have to be true, any one of: safety research makes real progress during the pause, rather than stalling with it; what it finds is actually used when development resumes; the pause lasts long enough for safety research to catch up with capabilities. Doesn't count if it says only that more time is always better.
+- 50: A reason opponents doubt it, any one of: much safety research needs models more capable than those available during the pause; capabilities could jump when the pause ends, using up the time gained; those who don't join keep advancing, so only the careful developers lose time; a realistic pause may be too short, or too leaky, for research to catch up. Doesn't count if it says only that safety research is useless.
 
-If the answer is correct by a route these elements don't list, give it full marks.++}
-{--{"author":"Steven's AI","timestamp":1797007765998}@@shuffle:: true--}{++{"author":"Steven's AI","timestamp":1797007765998}@@A passing answer could be: "It only helps if safety research actually advances during the pause and its results are used when training resumes. Opponents doubt this because much safety work needs more capable models than the pause allows, and progress may jump once it ends."++}
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It only helps if safety research actually advances during the pause and its results are used when training resumes. Opponents doubt this because much safety work needs more capable models than the pause allows, and progress may jump once it ends."
 
 #### Question: Open
 id:: e9dc9685-6ef6-426a-b23c-8d08caa469fd
