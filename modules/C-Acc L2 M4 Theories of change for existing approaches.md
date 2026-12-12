@@ -5,6 +5,10 @@ title: "Level 2"
 tags:
   - wip
 ---
+# Lens:
+source:: [[../Lenses/C-Acc - Level still being created]]
+
+%% Planned submodules, restore when their content exists:
 # Submodule: 2.1 The case for risk
 slug:: 2-1-the-case-for-risk
 
@@ -27,4 +31,5 @@ slug:: 2-5-testing-and-containing-models
 
 # Submodule: 2.6 Governance and theories of change
 slug:: 2-6-governance-and-theories-of-change
+%%
 

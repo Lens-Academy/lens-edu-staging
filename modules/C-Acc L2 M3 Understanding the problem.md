@@ -5,6 +5,10 @@ title: "Level 2"
 tags:
   - wip
 ---
+# Lens:
+source:: [[../Lenses/C-Acc - Level still being created]]
+
+%% Planned submodules, restore when their content exists:
 # Submodule: 2.1 Understanding is not caring
 slug:: 2-1-understanding-is-not-caring
 
@@ -27,4 +31,5 @@ slug:: 2-5-other-routes-to-catastrophe
 
 # Submodule: 2.6 Thinking in probabilities
 slug:: 2-6-thinking-in-probabilities
+%%
 
