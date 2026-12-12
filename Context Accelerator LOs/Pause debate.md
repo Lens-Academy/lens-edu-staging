@@ -9,27 +9,28 @@ Understand the main proposals to pause or stop frontier AI development, and why 
 Proposals for a pause differ so much that an objection to one often misses another. If you know what a proposal actually asks for, and which arguments bear on it, you can judge a call to slow down on its merits instead of accepting or dismissing it whole.
 
 **What you'll be able to do:**
-- Given a description of a proposal to pause or slow AI development, say which of the **forms of pause** it combines or comes closest to, and what it would stop, who would have to comply and when it would end.
-- Given one of the items in **What a pause would involve**, say in a sentence or two why a pause needs it and what makes it hard to achieve.
+- Given a description of a proposal to pause or slow AI development, say {--{"author":"Steven's AI","timestamp":1797035387347}@@which of the **forms of pause**--}{++{"author":"Steven's AI","timestamp":1797035387347}@@how++} it {--{"author":"Steven's AI","timestamp":1797035387347}@@combines or comes closest to, and what it would stop, who would have --}{++{"author":"Steven's AI","timestamp":1797035387347}@@settles each item in **What every proposal has ++}to {--{"author":"Steven's AI","timestamp":1797035387347}@@comply--}{++{"author":"Steven's AI","timestamp":1797035387347}@@settle**,++} and {--{"author":"Steven's AI","timestamp":1797035387347}@@when--}{++{"author":"Steven's AI","timestamp":1797035387347}@@which items++} it {--{"author":"Steven's AI","timestamp":1797035387347}@@would end.--}{++{"author":"Steven's AI","timestamp":1797035387347}@@leaves open.++}
+- Given one of the items in **What {--{"author":"Steven's AI","timestamp":1797035387347}@@a pause would involve**,--}{++{"author":"Steven's AI","timestamp":1797035387347}@@every proposal has to settle**,++} say in a sentence or two why {++{"author":"Steven's AI","timestamp":1797035387347}@@it matters to whether ++}a pause{--{"author":"Steven's AI","timestamp":1797035387347}@@ needs it--}{++{"author":"Steven's AI","timestamp":1797035387347}@@ works,++} and what makes it hard to {--{"author":"Steven's AI","timestamp":1797035387347}@@achieve.--}{++{"author":"Steven's AI","timestamp":1797035387347}@@settle.++}
 - Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and what the other side's main reply is.
-- Given one of the **arguments against a pause** and one of the **forms of pause**, say how strongly the argument bears on that form, and why.
+- Given one of the **arguments against a pause** and {--{"author":"Steven's AI","timestamp":1797035391137}@@one of the **forms of pause**, --}{++{"author":"Steven's AI","timestamp":1797035391137}@@a particular proposal, ++}say how strongly the argument bears on {--{"author":"Steven's AI","timestamp":1797035391137}@@that form, and why.--}{++{"author":"Steven's AI","timestamp":1797035391137}@@it, and which of the proposal's choices make the difference.++}
 
-**Forms of pause:**
-- a fixed-length moratorium on training the largest models
-- a voluntary pause by one or more companies
-- a conditional pause, triggered when models reach dangerous capability levels
+{--{"author":"Steven's AI","timestamp":1797035383384}@@**Forms of pause:**--}{++{"author":"Steven's AI","timestamp":1797035383384}@@**What every proposal has to settle:**++}
+- {++{"author":"Steven's AI","timestamp":1797035383384}@@what stops: training runs above ++}a {--{"author":"Steven's AI","timestamp":1797035383384}@@fixed-length moratorium on training the largest models
+---}{++{"author":"Steven's AI","timestamp":1797035383384}@@compute threshold, all frontier development, or building superintelligence; or only++} a {--{"author":"Steven's AI","timestamp":1797035383384}@@voluntary pause by one or more companies--}{++{"author":"Steven's AI","timestamp":1797035383384}@@slowdown ("pacing") rather than a stop++}
+- {--{"author":"Steven's AI","timestamp":1797035383384}@@a conditional pause, triggered when models reach dangerous capability levels
 - a pause until developers can show their systems are safe
-- an international halt on frontier development, agreed and enforced by states
-- an indefinite stop, or a ban on building superintelligence
-- slowing or "pacing" development rather than stopping it
-- building the ability to pause later, without pausing now
+---}{++{"author":"Steven's AI","timestamp":1797035383384}@@who has to comply: one or more companies by choice, companies under a national law, or every major country under++} an international {--{"author":"Steven's AI","timestamp":1797035383384}@@halt on frontier development, agreed--}{++{"author":"Steven's AI","timestamp":1797035383384}@@agreement
+- how compliance is checked++} and {--{"author":"Steven's AI","timestamp":1797035383384}@@enforced--}{++{"author":"Steven's AI","timestamp":1797035383384}@@enforced:++} by {--{"author":"Steven's AI","timestamp":1797035383384}@@states
+- an indefinite stop,--}{++{"author":"Steven's AI","timestamp":1797035383384}@@the developers themselves, by national regulators,++} or {--{"author":"Steven's AI","timestamp":1797035383384}@@a ban on building superintelligence
+- slowing or "pacing" development rather than stopping it--}{++{"author":"Steven's AI","timestamp":1797035383384}@@by an international body, for example by tracking AI chips and data centres++}
+- {--{"author":"Steven's AI","timestamp":1797035383384}@@building the ability to pause later, without pausing now
 
 **What a pause would involve:**
-- defining what is paused (such as training runs above a compute threshold)
-- deciding who has to comply
+- defining what is paused (such as training runs above a compute threshold)--}{++{"author":"Steven's AI","timestamp":1797035383384}@@when it starts: now, or only once models reach dangerous capability levels (a "conditional pause"); some proposals only build the ability to pause later++}
+-{--{"author":"Steven's AI","timestamp":1797035383384}@@ deciding who has to comply
 - verifying that others are complying
 - enforcing it against those who don't
-- deciding when and how it ends
+- deciding when and how it ends--}{++{"author":"Steven's AI","timestamp":1797035383384}@@ when it ends: after a fixed time (a "moratorium"), once developers show their systems are safe, or never (a permanent ban)++}
 
 **Arguments for a pause:**
 - it buys time for alignment and safety research
@@ -50,7 +51,7 @@ Proposals for a pause differ so much that an objection to one often misses anoth
 
 %% Not covered here: whether slowing down would hand the lead to China ([[China and slowing down]]); how treaties are designed and verified (International AI treaty); why actors race and the alignment tax ([[AI race dynamics]]). %%
 
-%% Why this node, and why these parts: A pause or slowdown is one of the most visible asks in AI safety, from open letters to campaigns, bills, lawsuits and labs' own pacing proposals, and people often dismiss or back "a pause" as a single thing. We're including the forms because the strongest objections (overhang, non-participants, lost benefits) apply very differently to a six-month moratorium, a conditional pause and an indefinite international halt, and the fourth ability tests exactly that. The practical requirements are in because whether any pause works mostly comes down to verification and enforcement, which is also where it connects to compute governance and treaties later. The arguments are the ones that recur in the 2023 pause debate and since, given in terms their holders would use; questions test understanding of them, not which side is right. We left the China case to its own node since it's big enough to need one, treaty design to the Module 4 treaty node, and current pacing proposals to the readings since they date fast. %%
+%% Why this node, and why these parts: A pause or slowdown is one of the most visible asks in AI safety, from open letters to campaigns, bills, lawsuits and labs' own pacing proposals, and people often dismiss or back "a pause" as a single thing. {--{"author":"Steven's AI","timestamp":1797035395275}@@We're including--}{++{"author":"Steven's AI","timestamp":1797035395275}@@We describe proposals by++} the {--{"author":"Steven's AI","timestamp":1797035395275}@@forms because the strongest objections (overhang, non-participants, lost benefits) apply very differently to --}{++{"author":"Steven's AI","timestamp":1797035395275}@@choices each has to make (what stops, who complies, how it's checked, when it starts and ends) rather than by ++}a {--{"author":"Steven's AI","timestamp":1797035395275}@@six-month moratorium, a conditional--}{++{"author":"Steven's AI","timestamp":1797035395275}@@list of named forms, because real proposals combine choices (an international++} pause {++{"author":"Steven's AI","timestamp":1797035395275}@@until shown safe), ++}and {--{"author":"Steven's AI","timestamp":1797035395275}@@an indefinite international halt, and --}{++{"author":"Steven's AI","timestamp":1797035395275}@@the strongest objections (overhang, non-participants, lost benefits) turn on particular choices; ++}the fourth ability tests exactly that. {--{"author":"Steven's AI","timestamp":1797035395275}@@The practical requirements are in--}{++{"author":"Steven's AI","timestamp":1797035395275}@@Checking and enforcement get their own item++} because whether any pause works mostly comes down to{--{"author":"Steven's AI","timestamp":1797035395275}@@ verification and enforcement,--}{++{"author":"Steven's AI","timestamp":1797035395275}@@ them,++} which is also where it connects to compute governance and treaties later. The arguments are the ones that recur in the 2023 pause debate and since, given in terms their holders would use; questions test understanding of them, not which side is right. We left the China case to its own node since it's big enough to need one, treaty design to the Module 4 treaty node, and current pacing proposals to the readings since they date fast. %%
 
 ## Self-check
 How well could you weigh up a proposal to pause or slow frontier AI development?
