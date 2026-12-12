@@ -109,7 +109,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It cuts against the claim: chess programs took about 40 years to get from beginner to world champion. Proponents could reply that chess is one specialised skill, where people differ much more than in general intelligence."
 
-#### Question: {++{"author":"Steven's AI","timestamp":1797035475230}@@Choice
+#### Question: Choice
 id:: ce871102-05dd-496b-ab5e-bdff203a5ada
 content:: Two AI systems achieve their goals equally well across the same wide range of environments, but one needs a thousand times more computing power to do it. On Legg and Hutter's definition of intelligence (an agent's ability to achieve goals in a wide range of environments), how do the two compare?
 options::
@@ -118,17 +118,14 @@ options::
 - The costly one is more intelligent
 shuffle:: true
 
-#### Question: ++}{--{"author":"Steven's AI","timestamp":1797035461379}@@Choice--}{++{"author":"Steven's AI","timestamp":1797035461379}@@Open++}
-id:: {--{"author":"Steven's AI","timestamp":1797035461379}@@0add0cfb-c410-4fa3-b05b-7375e1de4b74--}{++{"author":"Steven's AI","timestamp":1797035461379}@@54551af6-728d-42eb-956e-9a0fb5627226++}
-content:: Headlines sometimes say a future AI might have "an IQ of 1,000". {--{"author":"Steven's AI","timestamp":1797035461379}@@What--}{++{"author":"Steven's AI","timestamp":1797035461379}@@Why++} does {++{"author":"Steven's AI","timestamp":1797035461379}@@that phrase say little about how capable such ++}an {--{"author":"Steven's AI","timestamp":1797035461379}@@IQ (intelligence quotient) score express?--}{++{"author":"Steven's AI","timestamp":1797035461379}@@AI would be? Answer in a sentence or two.++}
-{--{"author":"Steven's AI","timestamp":1797035461379}@@options::--}{++{"author":"Steven's AI","timestamp":1797035461379}@@assessment-instructions:: Score out of 100.++}
-- {--{"author":"Steven's AI","timestamp":1797035461379}@@[x] Where--}{++{"author":"Steven's AI","timestamp":1797035461379}@@100: IQ scores say where++} a person's {++{"author":"Steven's AI","timestamp":1797035461379}@@test ++}results fall among other people's{--{"author":"Steven's AI","timestamp":1797035461379}@@
-- How fast--}{++{"author":"Steven's AI","timestamp":1797035461379}@@ (100 is the average for the population), so the scale is built from differences between people and means nothing far outside the human range; no test could measure++} a {--{"author":"Steven's AI","timestamp":1797035461379}@@person's brain processes information
-- The share --}{++{"author":"Steven's AI","timestamp":1797035461379}@@score of 1,000. Give 50 for an answer whose only point is that IQ tests cover a narrow set ++}of {--{"author":"Steven's AI","timestamp":1797035461379}@@test questions--}{++{"author":"Steven's AI","timestamp":1797035461379}@@test-taking abilities, so even a valid score wouldn't capture planning or persuasion. Doesn't count if it says only that the AI would be very smart.
+#### Question: Open
+id:: 54551af6-728d-42eb-956e-9a0fb5627226
+content:: Headlines sometimes say a future AI might have "an IQ of 1,000". Why does that phrase say little about how capable such an AI would be? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: IQ scores say where a person's test results fall among other people's (100 is the average for the population), so the scale is built from differences between people and means nothing far outside the human range; no test could measure a score of 1,000. Give 50 for an answer whose only point is that IQ tests cover a narrow set of test-taking abilities, so even a valid score wouldn't capture planning or persuasion. Doesn't count if it says only that the AI would be very smart.
 
-If the answer is correct by++} a {--{"author":"Steven's AI","timestamp":1797035461379}@@person got right--}{++{"author":"Steven's AI","timestamp":1797035461379}@@route these elements don't list, give it full marks.++}
-{--{"author":"Steven's AI","timestamp":1797035461379}@@- How much--}{++{"author":"Steven's AI","timestamp":1797035461379}@@A passing answer could be: "IQ ranks++} a {--{"author":"Steven's AI","timestamp":1797035461379}@@person knows --}{++{"author":"Steven's AI","timestamp":1797035461379}@@person's test results against other people's, so it only makes sense within the human range. A score ++}of {--{"author":"Steven's AI","timestamp":1797035461379}@@what schools teach
-shuffle:: true--}{++{"author":"Steven's AI","timestamp":1797035461379}@@1,000 doesn't correspond to anything a test could measure."++}
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "IQ ranks a person's test results against other people's, so it only makes sense within the human range. A score of 1,000 doesn't correspond to anything a test could measure."
 
 #### Question: Open
 id:: bfed05ba-3c23-40df-86ac-9b313afcb3ce
