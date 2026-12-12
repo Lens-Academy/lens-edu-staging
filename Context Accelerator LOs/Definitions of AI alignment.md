@@ -54,7 +54,7 @@ In the next lens, plex argues that the word's meaning has drifted: from aligning
 
 - [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]
 
-An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications". When {--{"author":"Steven's AI","timestamp":1797037240944}@@Christiano--}{++{"author":"Steven's AI","timestamp":1797037240944}@@he++} calls his definition {--{"author":"Steven's AI","timestamp":1797037240944}@@"narrow",--}{++{"author":"Steven's AI","timestamp":1797037240944}@@"narrower" than others,++} he means it {--{"author":"Steven's AI","timestamp":1797037240944}@@serves one operator's wishes, like narrow alignment, but judged by what the AI is trying to do.--}{++{"author":"Steven's AI","timestamp":1797037240944}@@leaves out working out what is right: an AI can be aligned in his sense while it makes mistakes about its operator's wishes, or about morality.++}
+An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications". When he calls his definition "narrower" than others, he means it leaves out working out what is right: an AI can be aligned in his sense while it makes mistakes about its operator's wishes, or about morality.
 
 - Optional: [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
