@@ -5,3 +5,8 @@ title: "Complexity no Bar to AI"
 
 #### Article
 source:: [[../articles/gwern-complexity-no-bar-to-ai]]
+to:: real-world capabilities and long-term equilibria.
+
+#### Article
+from:: ### Are All Problems Worst-Case and
+to:: the factors determining the security of a system.
