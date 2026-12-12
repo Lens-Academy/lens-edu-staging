@@ -5,3 +5,5 @@ title: "Explosive growth from AI automation: A review of the arguments"
 
 #### Article
 source:: [[../articles/erdil-explosive-growth-from-ai-automation-a-review-of-the-arguments-abs]]
+from:: ## Introduction ^introduction
+to:: in [[#^appendix-a-likelihood-scale|Appendix A]].

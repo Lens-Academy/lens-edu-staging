@@ -5,3 +5,9 @@ title: "Optimal Timing for Superintelligence"
 
 #### Article
 source:: [[../articles/bostrom-optimal-timing-for-superintelligence]]
+from:: ## Introduction ^introduction
+to:: probability of misaligned AI causing disaster.
+
+#### Article
+from:: ## Conclusions ^conclusions
+to:: a brief pause could have the greatest benefit.
