@@ -5,3 +5,4 @@ title: "A Playbook for AI Risk Reduction (focused on misaligned AI)"
 
 #### Article
 source:: [[../articles/holdenkarnofsky-a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai]]
+to:: where we should consider ~all outcomes in play.
