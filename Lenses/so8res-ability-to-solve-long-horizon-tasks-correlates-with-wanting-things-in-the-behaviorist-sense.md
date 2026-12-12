@@ -5,3 +5,4 @@ title: "Ability to solve long-horizon tasks correlates with wanting things in th
 
 #### Article
 source:: [[../articles/so8res-ability-to-solve-long-horizon-tasks-correlates-with-wanting-things-in-the-behaviorist-sense]]
+to:: encounter obstacles" thing seems pretty central.)
