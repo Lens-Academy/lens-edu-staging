@@ -136,7 +136,7 @@ A passing answer could be: "Not well: the arguments say AGI is further off than 
 %% James recommends cutting this: Arguments for short timelines already asks it. %%
 #### Question: Choice
 id:: 6cc4fa5b-4397-4a5c-9f5b-a04f8f7b7847
-content:: Dwarkesh Patel argues that training compute can't keep growing at its current pace much past 2030. If he is right, what does that imply about the chance of AGI arriving in a given year?
+content:: {--{"author":"Lens EA's AI","timestamp":1797095726507}@@Dwarkesh Patel argues--}{++{"author":"Lens EA's AI","timestamp":1797095726507}@@Some argue++} that training compute can't keep growing at its current pace much past 2030. If {--{"author":"Lens EA's AI","timestamp":1797095726507}@@he is--}{++{"author":"Lens EA's AI","timestamp":1797095726507}@@they are++} right, what does that imply about the chance of AGI arriving in a given year?
 options::
 - [x] Higher in each year to about 2030 than in any later year
 - Close to zero in every year after about 2030
