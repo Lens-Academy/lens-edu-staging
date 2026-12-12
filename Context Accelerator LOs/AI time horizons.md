@@ -13,7 +13,7 @@ Time horizons have become an important part of how people talk about progress in
 - Given one of the **parts of the graph**, say what it means, and use it to read the graph: to find a model's horizon, or to say roughly where the trend would be in a year or two if it continued.
 - Given one of the **reasons for caution**, say in a sentence or two why it limits what the trend shows.
 - Given one of the **common misreadings**, or a new claim that makes the same mistake, say what is wrong with it.
-- When asked, say roughly {--{"author":"James's AI","timestamp":1797088097226}@@how long --}the {--{"author":"James's AI","timestamp":1797088097226}@@tasks are that frontier models can complete with 50% success,--}{++{"author":"James's AI","timestamp":1797088097226}@@highest 50% time horizon METR has measured,++} and how often the horizon has been doubling, as of the date given.
+- When asked, say roughly the highest 50% time horizon METR has measured, and how often the horizon has been doubling, as of the date given.
 
 **Parts of the graph:**
 - task length measured by how long skilled humans take
