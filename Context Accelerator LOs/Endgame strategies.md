@@ -16,9 +16,9 @@ Most AI safety work, from a research agenda to a push for new rules, is one step
 - When asked, say what Yudkowsky means by a "pivotal use", and why he presents it as a bar that an alignment plan must clear, rather than as advice to attempt such a use.
 
 **Broad strategies:**
-- safety by design
-- safety through control
-- safety through resilience
+- safety by design{++{"author":"Steven's AI","timestamp":1797035486200}@@ (making AI systems themselves safe, such as by aligning them)++}
+- safety through control{++{"author":"Steven's AI","timestamp":1797035486200}@@ (safeguards around AI systems that stop them causing harm even if they aren't safe themselves)++}
+- safety through resilience{++{"author":"Steven's AI","timestamp":1797035486200}@@ (making society able to withstand harms that AI enables)++}
 - safety through prevention (delaying or stopping dangerous AI)
 
 **Plans and proposals:**
@@ -136,10 +136,10 @@ A passing answer could be: "No. 1% a year adds up to about a two-in-three chance
 id:: cb3cae03-2994-489d-b9e3-2a1e911c795e
 content:: In Redwood Research's Plan C for misalignment risk, the leading AI company is a few months ahead of its rivals and willing to spend much of that lead on reducing misalignment risk, but the government isn't seriously involved. What does the plan mainly use those months for?
 options::
-- [x] Handing AI safety research over to AI systems quickly, under rough control measures until then
-- Pausing at the current capability level until alignment methods give strong guarantees
-- Helping the government secure a lasting lead over rival countries' AI projects
-- Gathering evidence of risk to win support, rather than handing work to AI
+- [x] Handing {--{"author":"Steven's AI","timestamp":1797035489893}@@AI --}safety research{--{"author":"Steven's AI","timestamp":1797035489893}@@ over--} to AI{--{"author":"Steven's AI","timestamp":1797035489893}@@ systems--} quickly, under rough control {--{"author":"Steven's AI","timestamp":1797035489893}@@measures --}until then
+- Pausing at the current {--{"author":"Steven's AI","timestamp":1797035489893}@@capability --}level until alignment methods give {--{"author":"Steven's AI","timestamp":1797035489893}@@strong --}guarantees
+- Helping the government secure a lasting lead over rival{--{"author":"Steven's AI","timestamp":1797035489893}@@ countries' AI projects--}{++{"author":"Steven's AI","timestamp":1797035489893}@@ countries++}
+- {--{"author":"Steven's AI","timestamp":1797035489893}@@Gathering evidence of risk--}{++{"author":"Steven's AI","timestamp":1797035489893}@@Using its best AI++} to {--{"author":"Steven's AI","timestamp":1797035489893}@@win support, rather than handing work to AI--}{++{"author":"Steven's AI","timestamp":1797035489893}@@stop rivals' projects before they catch up++}
 shuffle:: true
 
 #### Question: Open
