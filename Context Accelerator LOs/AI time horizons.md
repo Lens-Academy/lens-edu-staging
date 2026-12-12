@@ -94,11 +94,12 @@ options::
 id:: d1bb0e47-b3ab-470a-a319-b2d63dbb657e
 content:: Suppose the best model's 50% time horizon is 2 hours. If the time-horizon trend METR has measured for models since 2023 held for one more year, roughly what would the best model's horizon be a year later?
 options::
-- About 4 hours
+- {++{"author":"Lens EA's AI","timestamp":1797091359817}@@[x] ++}About {--{"author":"Lens EA's AI","timestamp":1797091359817}@@4--}{++{"author":"Lens EA's AI","timestamp":1797091359817}@@16++} hours
 - About 7 hours
-- [x] About 16 hours
+-{--{"author":"Lens EA's AI","timestamp":1797091359817}@@ [x]--} About {--{"author":"Lens EA's AI","timestamp":1797091359817}@@16--}{++{"author":"Lens EA's AI","timestamp":1797091359817}@@4++} hours
 - About 100 hours
-
+{++{"author":"Lens EA's AI","timestamp":1797091359817}@@shuffle:: true
+++}
 #### Question: Choice
 id:: 1db4b744-51c1-4738-9554-784ea4bf14ce
 content:: For the same model, how does its 80% time horizon compare in length with its 50% time horizon, in METR's recent measurements?
