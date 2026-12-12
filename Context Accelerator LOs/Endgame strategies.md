@@ -136,10 +136,10 @@ A passing answer could be: "No. 1% a year adds up to about a two-in-three chance
 id:: cb3cae03-2994-489d-b9e3-2a1e911c795e
 content:: In Redwood Research's Plan C for misalignment risk, the leading AI company is a few months ahead of its rivals and willing to spend much of that lead on reducing misalignment risk, but the government isn't seriously involved. What does the plan mainly use those months for?
 options::
-- [x] Handing {--{"author":"Steven's AI","timestamp":1797035489893}@@AI --}safety research{--{"author":"Steven's AI","timestamp":1797035489893}@@ over--} to AI{--{"author":"Steven's AI","timestamp":1797035489893}@@ systems--} quickly, under rough control {--{"author":"Steven's AI","timestamp":1797035489893}@@measures --}until then
-- Pausing at the current {--{"author":"Steven's AI","timestamp":1797035489893}@@capability --}level until alignment methods give {--{"author":"Steven's AI","timestamp":1797035489893}@@strong --}guarantees
-- Helping the government secure a lasting lead over rival{--{"author":"Steven's AI","timestamp":1797035489893}@@ countries' AI projects--}{++{"author":"Steven's AI","timestamp":1797035489893}@@ countries++}
-- {--{"author":"Steven's AI","timestamp":1797035489893}@@Gathering evidence of risk--}{++{"author":"Steven's AI","timestamp":1797035489893}@@Using its best AI++} to {--{"author":"Steven's AI","timestamp":1797035489893}@@win support, rather than handing work to AI--}{++{"author":"Steven's AI","timestamp":1797035489893}@@stop rivals' projects before they catch up++}
+- [x] Handing safety research to AI quickly, under rough control until then
+- Pausing at the current level until alignment methods give guarantees
+- Helping the government secure a lasting lead over rival countries
+- Using its best AI to stop rivals' projects before they catch up
 shuffle:: true
 
 #### Question: Open
