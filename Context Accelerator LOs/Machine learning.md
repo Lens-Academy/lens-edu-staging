@@ -56,7 +56,7 @@ What does someone get when a company releases a model's weights? Read this artic
 
 - [[../Lenses/smith-openais-new-model-challenges-metas-open-source-dominance|OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)]]
 
-Whoever holds the weights holds the model, so who gets access to them is central to AI security. The {--{"author":"Steven's AI","timestamp":1797035331899}@@cards below look at how developers control access, and at the threat of theft.
+Whoever holds the weights holds the model, so the question of who gets access to them is central to AI security. The {--{"author":"Steven's AI","timestamp":1797035331899}@@cards below look at how developers control access, and at the threat of theft.
 
 - Going further: [[../Lenses/AI --}{++{"author":"Steven's AI","timestamp":1797035331899}@@cards below look at how developers control access, and at the threat of theft.
 
