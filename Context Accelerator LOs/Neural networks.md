@@ -157,7 +157,7 @@ assessment-instructions:: Score out of 100.
 - 100: Says the ability lies in the whole network, not in any one unit: very many simple units (billions of weights) combined across many layers can compute very complex things, and what they compute is set by the values training gave the weights. A short answer passes if it makes clear the complexity comes from how a huge number of simple parts are combined and tuned by training. Doesn't count if it says some other component, such as hand-written rules or a database of stored answers, does the complex work.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It's the combination: billions of weights across many layers, tuned by training on huge amounts of text and code, add up to something far more capable than any single unit."{++{"author":"Steven's AI","timestamp":1797045918691}@@
+A passing answer could be: "It's the combination: billions of weights across many layers, tuned by training on huge amounts of text and code, add up to something far more capable than any single unit."
 
 #### Question: Open
 id:: 914562bd-086d-4728-9b12-d624f9cbf182
@@ -167,4 +167,4 @@ assessment-instructions:: Score out of 100.
 - 50: Why the point doesn't apply: its rules or procedures were written by people, so they can be read and the steps behind a decision traced. Doesn't count if it says only that such systems are simpler, with nothing on their rules being written and readable.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "AI built from hand-written rules, like a route planner or an old-style chess program. People wrote its rules, so you can read them and trace why it made a decision."++}
+A passing answer could be: "AI built from hand-written rules, like a route planner or an old-style chess program. People wrote its rules, so you can read them and trace why it made a decision."
