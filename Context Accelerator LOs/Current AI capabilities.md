@@ -61,7 +61,7 @@ How up to date is your picture of what the most capable AI systems can do?
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
 ## Lenses
-To get a sense of what AI can do now, start with this episode of the 80,000 Hours video podcast, in which Rob Wiblin goes through the evidence of 2026, from coding agents that work alone for many hours to where agents still struggle to run a business. Watch from 1:17 to 23:02. It was recorded in July 2026, {--{"author":"James's AI","timestamp":1797088132797}@@so --}{++{"author":"James's AI","timestamp":1797088132797}@@and at the pace it describes, a few months make a big difference. As you watch, ask what has probably changed since then. The lenses below give ++}some {--{"author":"Lens EA's AI","timestamp":1797090604724}@@of its figures are already out of date.--}{++{"author":"Lens EA's AI","timestamp":1797090604724}@@newer examples, such as the Lean-verified proof of the Riemann hypothesis that an Anthropic mathematician and Claude announced in November 2026.++}
+To get a sense of what AI can do now, start with this episode of the 80,000 Hours video podcast, in which Rob Wiblin goes through the evidence of 2026, from coding agents that work alone for many hours to where agents still struggle to run a business. Watch from 1:17 to 23:02. It was recorded in July 2026, and at the pace it describes, a few months make a big difference. As you watch, ask what has probably changed since then. The lenses below give some newer examples, such as the Lean-verified proof of the Riemann hypothesis that an Anthropic mathematician and Claude announced in November 2026.
 
 - [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours)]]
 
