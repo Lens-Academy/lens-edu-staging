@@ -56,7 +56,7 @@ AI models have become more capable mostly by growing: more compute, more data an
 
 - [[../Lenses/AI Safety Atlas - Capabilities - Leveraging Scale|Leveraging Scale]]
 
-That chapter was mostly about scaling up pretraining. Labs now scale in three ways: pretraining, reinforcement learning for reasoning, and letting models think longer. In the next lens, a guide from 80,000 Hours describes all three. It argues that pretraining slowed because newer drivers took over, not because it stopped working. Read it if you're unsure how labs now scale beyond pretraining, or whether pretraining has slowed. Read Section I, parts 1 to 3.
+That chapter was mostly about scaling up pretraining. Labs now scale in three ways: pretraining, reinforcement learning for reasoning, and letting models think longer. In the next lens, a guide from 80,000 Hours describes all three. It argues that pretraining slowed because newer drivers took over, not because it stopped working. {++{"author":"James's AI","timestamp":1797088104509}@@Newer data points the other way. In November 2026 OpenAI published the pretraining loss of 13 of its models, and since early 2026 it has been falling several times faster than from 2022 to 2025.[^cite-metr-2026-pretraining-loss] METR notes that benchmark scores have not sped up in the same way. ++}Read {--{"author":"James's AI","timestamp":1797088104509}@@it--}{++{"author":"James's AI","timestamp":1797088104509}@@the 80,000 Hours guide++} if you're unsure how labs now scale beyond pretraining, or whether pretraining has slowed. Read Section I, parts 1 to 3.
 
 - Optional: [[../Lenses/todd-the-case-for-agi-by-2030|When will AGI arrive? (80,000 Hours)]]
 
