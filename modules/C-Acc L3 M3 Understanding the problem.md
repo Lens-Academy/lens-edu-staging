@@ -5,6 +5,10 @@ title: "Level 3"
 tags:
   - wip
 ---
+# Lens:
+source:: [[../Lenses/C-Acc - Level still being created]]
+
+%% Planned submodules, restore when their content exists:
 # Submodule: 3.1 Why alignment could be hard
 slug:: 3-1-why-alignment-could-be-hard
 
@@ -23,4 +27,5 @@ slug:: 3-4-reading-the-evidence
 
 # Submodule: 3.5 Weighing the risks
 slug:: 3-5-weighing-the-risks
+%%
 

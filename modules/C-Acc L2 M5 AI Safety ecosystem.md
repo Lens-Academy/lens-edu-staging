@@ -5,6 +5,10 @@ title: "Level 2"
 tags:
   - wip
 ---
+# Lens:
+source:: [[../Lenses/C-Acc - Level still being created]]
+
+%% Planned submodules, restore when their content exists:
 # Submodule: 2.1 Companies and chips
 slug:: 2-1-companies-and-chips
 
@@ -19,4 +23,5 @@ slug:: 2-3-risks-seen-up-close
 
 # Submodule: 2.4 The safety community
 slug:: 2-4-the-safety-community
+%%
 

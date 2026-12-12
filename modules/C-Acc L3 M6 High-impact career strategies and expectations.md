@@ -5,6 +5,10 @@ title: "Level 3"
 tags:
   - wip
 ---
+# Lens:
+source:: [[../Lenses/C-Acc - Level still being created]]
+
+%% Planned submodules, restore when their content exists:
 # Submodule: 3.1 Where the field came from
 slug:: 3-1-where-the-field-came-from
 
@@ -27,4 +31,5 @@ slug:: 3-5-good-discussion
 
 # Submodule: 3.6 Getting in
 slug:: 3-6-getting-in
+%%
 

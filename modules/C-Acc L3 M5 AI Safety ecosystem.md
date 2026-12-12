@@ -5,6 +5,10 @@ title: "Level 3"
 tags:
   - wip
 ---
+# Lens:
+source:: [[../Lenses/C-Acc - Level still being created]]
+
+%% Planned submodules, restore when their content exists:
 # Submodule: 3.1 The frontier labs
 slug:: 3-1-the-frontier-labs
 
@@ -31,4 +35,5 @@ slug:: 3-6-public-opinion-and-advocacy
 
 # Submodule: 3.7 Critics and other camps
 slug:: 3-7-critics-and-other-camps
+%%
 
