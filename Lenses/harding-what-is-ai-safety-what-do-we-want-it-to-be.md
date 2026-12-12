@@ -5,3 +5,9 @@ title: "What Is AI Safety? What Do We Want It to Be?"
 
 #### Article
 source:: [[../articles/harding-what-is-ai-safety-what-do-we-want-it-to-be]]
+from:: ## Introduction ^introduction
+to:: for a concept of AI safety. Section 6 concludes.
+
+#### Article
+from:: ### Catastrophic/Existential Harms
+to:: the short-term harms of near-future AI systems.

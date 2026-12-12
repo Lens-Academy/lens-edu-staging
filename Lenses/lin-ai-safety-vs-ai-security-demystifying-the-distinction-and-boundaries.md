@@ -5,3 +5,9 @@ title: "AI Safety vs. AI Security: Demystifying the Distinction and Boundaries"
 
 #### Article
 source:: [[../articles/lin-ai-safety-vs-ai-security-demystifying-the-distinction-and-boundaries]]
+from:: ## Introduction ^introduction
+to:: more effective strategies for managing AI risks.
+
+#### Article
+from:: ## Core Definitions: Safety vs.
+to:: (safety) and intentional exploitation (security).
