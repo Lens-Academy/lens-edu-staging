@@ -102,7 +102,7 @@ options::
 - [x] {--{"author":"Steven's AI","timestamp":1797041541582}@@A government, by writing it into law--}{++{"author":"Steven's AI","timestamp":1797041541582}@@No: it binds a developer only once a law, contract++} or {--{"author":"Steven's AI","timestamp":1797041541582}@@regulation--}{++{"author":"Steven's AI","timestamp":1797041541582}@@court gives it force++}
 - {--{"author":"Steven's AI","timestamp":1797041541582}@@The--}{++{"author":"Steven's AI","timestamp":1797041541582}@@Yes: the++} standards body {--{"author":"Steven's AI","timestamp":1797041541582}@@itself, by fining--}{++{"author":"Steven's AI","timestamp":1797041541582}@@can fine++} developers that ignore it
 - {--{"author":"Steven's AI","timestamp":1797041541582}@@A government safety institute, by testing the developer's models against --}{++{"author":"Steven's AI","timestamp":1797041541582}@@Yes, once most of the leading developers have adopted ++}it
-- {--{"author":"Steven's AI","timestamp":1797041541582}@@The other leading developers, once most of them have adopted it--}{++{"author":"Steven's AI","timestamp":1797041541582}@@Only developers based in the standards body's own country++}
+- {--{"author":"Steven's AI","timestamp":1797041550735}@@The other leading developers, once most of them have adopted it--}{++{"author":"Steven's AI","timestamp":1797041550735}@@Yes, for developers in the standards body's own country++}
 shuffle:: true
 
 #### Question: Open
