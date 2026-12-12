@@ -157,4 +157,4 @@ assessment-instructions:: Score out of 100.
 - 50: Why the point doesn't apply: its rules or procedures were written by people, so they can be read and the steps behind a decision traced. Doesn't count if it says only that such systems are simpler, with nothing on their rules being written and readable.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "AI built from {--{"author":"Steven's AI","timestamp":1797047558636}@@hand-written rules, like a route planner or an old-style chess program. People--}{++{"author":"Steven's AI","timestamp":1797047558636}@@rules that people wrote by hand rather than learned in training. Since people++} wrote {--{"author":"Steven's AI","timestamp":1797047558636}@@its--}{++{"author":"Steven's AI","timestamp":1797047558636}@@the++} rules,{--{"author":"Steven's AI","timestamp":1797047558636}@@ so--} you can read them and trace why it made a decision."
+A passing answer could be: "AI built from rules that people wrote by hand rather than learned in training. Since people wrote the rules, you can read them and trace why it made a decision."
