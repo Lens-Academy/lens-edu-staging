@@ -5,3 +5,4 @@ title: "Plan 1 and Plan 2"
 
 #### Article
 source:: [[../articles/keeperhood-plan-1-and-plan-2]]
+to:: indeed, there may be many people with such views.

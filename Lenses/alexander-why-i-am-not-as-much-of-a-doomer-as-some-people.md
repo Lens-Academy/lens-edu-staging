@@ -5,3 +5,4 @@ title: "Why I Am Not (As Much Of) A Doomer (As Some People)"
 
 #### Article
 source:: [[../articles/alexander-why-i-am-not-as-much-of-a-doomer-as-some-people]]
+from:: ## What Assumptions Differentiate The
