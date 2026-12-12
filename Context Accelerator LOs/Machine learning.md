@@ -146,17 +146,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Mostly right: a closed model runs only on the lab's servers, so changing it there changes it for everyone. Downloaded weights are copies the lab can't reach; it can only release a new version, which people may ignore."
 
-{--{"author":"Steven's AI","timestamp":1797007779582}@@#### Question: Choice
-id:: 5f82d297-7d7f-49d2-ab5b-d210d9e6bb13
-content:: In machine learning, the trained system is called a "model". What does "model" mean here?
-options::
-- [x] A function, set by training, that turns inputs into outputs
-- A scaled-down simulation of how the human brain works
-- One release in a company's line of AI products and apps
-- A simplified description of the task, written by its developers
-shuffle:: true
-
---}#### Question: Open
+#### Question: Open
 id:: 6d11847b-b4b5-4624-aa09-8149db239e99
 content:: A company's spam filter is a machine learning model. A new kind of spam starts getting through. How would the team get the model to catch it? Say what they would give the system, and what would change in the model as a result. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
