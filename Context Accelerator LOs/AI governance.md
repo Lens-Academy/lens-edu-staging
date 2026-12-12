@@ -97,12 +97,12 @@ A passing answer could be: "They can bite through reputation: if a company publi
 
 #### Question: Choice
 id:: 9cac7c49-20bd-4a32-8796-bb901a486e7d
-content:: A recognised standards body publishes a technical standard for testing frontier AI models. {--{"author":"Steven's AI","timestamp":1797041541582}@@Who can make a developer--}{++{"author":"Steven's AI","timestamp":1797041541582}@@Does publishing it, by itself, require developers to++} follow it?
+content:: A recognised standards body publishes a technical standard for testing frontier AI models. Does publishing it, by itself, require developers to follow it?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1797041541582}@@A government, by writing it into law--}{++{"author":"Steven's AI","timestamp":1797041541582}@@No: it binds a developer only once a law, contract++} or {--{"author":"Steven's AI","timestamp":1797041541582}@@regulation--}{++{"author":"Steven's AI","timestamp":1797041541582}@@court gives it force++}
-- {--{"author":"Steven's AI","timestamp":1797041541582}@@The--}{++{"author":"Steven's AI","timestamp":1797041541582}@@Yes: the++} standards body {--{"author":"Steven's AI","timestamp":1797041541582}@@itself, by fining--}{++{"author":"Steven's AI","timestamp":1797041541582}@@can fine++} developers that ignore it
-- {--{"author":"Steven's AI","timestamp":1797041541582}@@A government safety institute, by testing the developer's models against --}{++{"author":"Steven's AI","timestamp":1797041541582}@@Yes, once most of the leading developers have adopted ++}it
-- {--{"author":"Steven's AI","timestamp":1797041550735}@@The other leading developers, once most of them have adopted it--}{++{"author":"Steven's AI","timestamp":1797041550735}@@Yes, for developers in the standards body's own country++}
+- [x] No: it binds a developer only once a law, contract or court gives it force
+- Yes: the standards body can fine developers that ignore it
+- Yes, once most of the leading developers have adopted it
+- Yes, for developers in the standards body's own country
 shuffle:: true
 
 #### Question: Open
