@@ -58,7 +58,7 @@ Nearly every frontier AI system is a neural network, but the name can mislead. S
 
 - [[../Lenses/sanderson-but-what-is-a-neural-network|But what is a Neural Network? (3Blue1Brown)]]
 
-The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three {--{"author":"Steven's AI","timestamp":1797039142924}@@people, each named in a section heading, --}{++{"author":"Steven's AI","timestamp":1797039142924}@@people ++}came together in AlexNet's {--{"author":"Steven's AI","timestamp":1797039142924}@@result. It explains--}{++{"author":"Steven's AI","timestamp":1797039142924}@@result:++} what each one supplied, and why it had been missing before.
+The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people came together in AlexNet's result: what each one supplied, and why it had been missing before.
 
 - [[../Lenses/lee-why-the-deep-learning-boom-caught-almost-everyone-by-surprise|Why the deep learning boom caught almost everyone by surprise (Understanding AI)]]
 
