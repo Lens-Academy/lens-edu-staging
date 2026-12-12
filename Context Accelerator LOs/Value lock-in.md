@@ -106,17 +106,7 @@ options::
 - It matters only for lock-in of a misaligned AI's goals, which alignment would rule out
 shuffle:: true
 
-{--{"author":"Steven's AI","timestamp":1797041605202}@@#### Question: Open
-id:: 5d9d19a0-8727-4086-9111-b210c3a0fc36
-content:: The founders of human institutions, such as churches, companies and states, often write down their aims, yet over generations the institutions' values tend to drift. Give one specific way an institution run by AI systems could keep its goals far more stable than human institutions do. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: A specific mechanism, any one of: an AI system's goals are stored as data (its weights or code), so exact copies can be kept and the running systems checked against them or reset to them; many identical copies can check each other or vote, cancelling out random changes in any one; a fresh copy of the original system can be started to decide new or important questions; the AI systems need not age, die or be replaced by a new generation brought up with different values, so the same goals stay in charge.
-
-An answer that only says AI is "more consistent", "more rational" or "follows rules", with no mechanism, doesn't pass. Don't mark an answer down for adding that interpreting the goals in new situations could still cause drift.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Its goals are stored as data, so exact copies can be kept and the running systems compared with them, or reset to them, whenever they start to drift."
-
---}#### Question: Choice
+#### Question: Choice
 id:: d601f272-d3d5-4428-ac30-b54c2548e922
 content:: In a country, a ruling council hands the army, police, courts and economy to AI systems trained to obey the council, and the council fills its own vacancies. It changes its official ideology every few years to whatever keeps it most popular, and no one outside the council can remove it. What, if anything, does this scenario lock in?
 options::
