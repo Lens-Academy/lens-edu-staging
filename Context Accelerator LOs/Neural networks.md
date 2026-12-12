@@ -33,8 +33,8 @@ Nearly every frontier AI system today is a large neural network, including the l
 - "Neural networks are simulations of the brain."
 - "Neural networks are a recent invention."
 - "Deep learning means the AI understands things deeply."
-- "Language models are a different kind of AI from neural networks."
-- "All AI is neural networks."
+- "Language models are a different kind of AI from neural networks."{--{"author":"Steven's AI","timestamp":1797041565801}@@
+- "All AI is neural networks."--}
 
 %% Not covered here: how training adjusts the weights ([[Machine learning]]); why modern AI is grown rather than programmed ([[Built vs. grown]]); how performance improves with compute and data ([[Scaling laws]]). %%
 
@@ -119,7 +119,7 @@ options::
 - A type of computer chip built to run language models quickly
 shuffle:: true
 
-#### Question: Open
+{--{"author":"Steven's AI","timestamp":1797041562384}@@#### Question: Open
 id:: df0ef87c-a83d-4279-ba00-f756d5a38849
 content:: Someone says: "AI just means neural networks." Is that right? Give an example of a kind of AI that doesn't rely on a neural network, and say why the difference can matter when people make claims about "AI". Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -129,7 +129,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Not quite: a chess program like Deep Blue searched through moves using rules experts wrote, with no neural network. So claims about neural networks, such as that nobody can read off why they do what they do, don't automatically apply to every AI system."
 
-#### Question: Open
+--}#### Question: Open
 id:: dcf5b909-94c5-4053-af5d-9d58cded1b42
 content:: The first trainable neural network was built in the late 1950s, and the method still used to train them was popularised in 1986. Yet neural networks only took over AI after a network called AlexNet won an image-recognition contest by a wide margin in 2012. What had been missing before? Name two things. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
