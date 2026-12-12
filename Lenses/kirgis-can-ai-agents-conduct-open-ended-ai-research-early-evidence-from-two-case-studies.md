@@ -9,4 +9,4 @@ content:: Read the abstract and the introduction. The rest of the paper is folde
 #### Article
 source:: [[../articles/kirgis-can-ai-agents-conduct-open-ended-ai-research-early-evidence-from-two-case-studies]]
 from:: ###### Abstract ^abstract
-to:: weeks-long, open-ended AI research questions.
+to:: and the system permits human feedback between stages. |
