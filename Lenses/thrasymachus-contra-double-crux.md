@@ -5,3 +5,5 @@ title: "Contra double crux"
 
 #### Article
 source:: [[../articles/thrasymachus-contra-double-crux]]
+from:: ## How common are cruxes (and double
+to:: and other pieces of more 'private' evidence.
