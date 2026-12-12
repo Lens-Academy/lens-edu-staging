@@ -64,7 +64,13 @@ to:: "like first graders trying to supervise people with multiple doctorates."
 from:: "Simply put, without a very concerted effort"
 to:: "hoping for the best simply isn’t a good enough answer on alignment."
 
-#### Article
+#### {++{"author":"James's AI","timestamp":1797070202341}@@Text
+content::
+The next article comes from the AI Futures Project, a nonprofit that forecasts AI progress and wrote the [AI 2027](https://ai-2027.com/) scenario. Five of the article's six authors work there, among them Daniel Kokotajlo, who did scenario planning at OpenAI, and Eli Lifland, who ranks second on the RAND Forecasting Initiative's all-time leaderboard.[^cite-aifp-team]
+
+[^cite-aifp-team]: AI Futures Project (2026), *About*, [AI Futures Project](https://www.aifutures.org/about)
+
+#### ++}Article
 source:: [[../articles/larsen-q3-5-timelines-update-looks-like-the-intelligence-explosion-will-happen-in-2027-after-all]]
 from:: "_We want to get this post out quickly given the urgency of the topic."
 to:: "[**AI 2027 scenario**](https://ai-2027.com/)."
