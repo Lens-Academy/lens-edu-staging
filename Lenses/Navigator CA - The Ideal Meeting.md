@@ -19,7 +19,7 @@ A facilitator can dream. The list below makes it more likely.
 
 *A recap of the course as action items. Each line points to the module that teaches it.*
 
-The modules, to go back to one:
+Links to each module:
 - [M1 Using Lens](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m1-using-lens)
 - [M2 Foundations](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m2-foundations)
 - [M3 Preparing a Session](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m3-preparing-a-session)
