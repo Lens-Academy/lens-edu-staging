@@ -58,7 +58,7 @@ Nearly every frontier AI system is a neural network, but the name can mislead. S
 
 - [[../Lenses/sanderson-but-what-is-a-neural-network|But what is a Neural Network? (3Blue1Brown)]]
 
-The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three people, each named in a section heading, came together in AlexNet's result. It explains what each one supplied, and why it had been missing before.
+The idea is decades old, yet it only took over AI after 2012. In the next piece, Timothy B. Lee tells how the work of three {--{"author":"Steven's AI","timestamp":1797039142924}@@people, each named in a section heading, --}{++{"author":"Steven's AI","timestamp":1797039142924}@@people ++}came together in AlexNet's {--{"author":"Steven's AI","timestamp":1797039142924}@@result. It explains--}{++{"author":"Steven's AI","timestamp":1797039142924}@@result:++} what each one supplied, and why it had been missing before.
 
 - [[../Lenses/lee-why-the-deep-learning-boom-caught-almost-everyone-by-surprise|Why the deep learning boom caught almost everyone by surprise (Understanding AI)]]
 
@@ -119,15 +119,17 @@ options::
 - A type of computer chip built to run language models quickly
 shuffle:: true
 
-#### Question: Choice
-id:: f0167c8b-d89b-4a9b-8bcb-a5019a2d0382
-content:: Which of these AI systems did not use a neural network?
-options::
-- [x] IBM's Deep Blue, which beat the world chess champion in 1997
-- DeepMind's AlphaGo, which beat a top Go professional in 2016
-- the speech recognition in today's phone voice assistants
-- the face recognition used to unlock today's smartphones
-shuffle:: true
+#### Question: {--{"author":"Steven's AI","timestamp":1797039139232}@@Choice--}{++{"author":"Steven's AI","timestamp":1797039139232}@@Open++}
+id:: {--{"author":"Steven's AI","timestamp":1797039139232}@@f0167c8b-d89b-4a9b-8bcb-a5019a2d0382--}{++{"author":"Steven's AI","timestamp":1797039139232}@@df0ef87c-a83d-4279-ba00-f756d5a38849++}
+content:: {--{"author":"Steven's AI","timestamp":1797039139232}@@Which--}{++{"author":"Steven's AI","timestamp":1797039139232}@@Someone says: "AI just means neural networks." Is that right? Give an example++} of {--{"author":"Steven's AI","timestamp":1797039139232}@@these--}{++{"author":"Steven's AI","timestamp":1797039139232}@@a kind of++} AI {--{"author":"Steven's AI","timestamp":1797039139232}@@systems did not use--}{++{"author":"Steven's AI","timestamp":1797039139232}@@that doesn't rely on++} a neural {--{"author":"Steven's AI","timestamp":1797039139232}@@network?--}{++{"author":"Steven's AI","timestamp":1797039139232}@@network, and say why the difference can matter when people make claims about "AI". Answer in two or three sentences.++}
+{--{"author":"Steven's AI","timestamp":1797039139232}@@options::--}{++{"author":"Steven's AI","timestamp":1797039139232}@@assessment-instructions:: Score out of 100.++}
+- {--{"author":"Steven's AI","timestamp":1797039139232}@@[x] --}{++{"author":"Steven's AI","timestamp":1797039139232}@@50: Not right, with an example of AI that doesn't rely on a neural network, any one of: chess programs that search through moves using rules written by experts (such as ++}IBM's Deep Blue, {--{"author":"Steven's AI","timestamp":1797039139232}@@which beat the world chess champion in 1997
+- DeepMind's AlphaGo, which beat --}{++{"author":"Steven's AI","timestamp":1797039139232}@@1997); route-finding in map apps; expert systems built from hand-written rules; older spam filters or recommendation systems built from simpler statistical methods; any other program that solves ++}a {--{"author":"Steven's AI","timestamp":1797039139232}@@top Go professional in 2016--}{++{"author":"Steven's AI","timestamp":1797039139232}@@task by search or hand-written rules. Accept a general description (such as "programs whose rules were written by people") without a named system.++}
+- {++{"author":"Steven's AI","timestamp":1797039139232}@@50: Why it matters, any one of: claims that hold for neural networks (they are trained rather than programmed, nobody fully understands what their weights do, they improve with more compute and data) don't necessarily hold for other AI, and ++}the {--{"author":"Steven's AI","timestamp":1797039139232}@@speech recognition in today's phone voice assistants
+---}{++{"author":"Steven's AI","timestamp":1797039139232}@@reverse; a worry or reassurance about one kind of AI can be wrongly applied to all of it. Doesn't count if it says only that the two are different, with no consequence.
+
+If++} the {--{"author":"Steven's AI","timestamp":1797039139232}@@face recognition used to unlock today's smartphones--}{++{"author":"Steven's AI","timestamp":1797039139232}@@answer is correct by a route these elements don't list, give it full marks.++}
+{--{"author":"Steven's AI","timestamp":1797039139232}@@shuffle:: true--}{++{"author":"Steven's AI","timestamp":1797039139232}@@A passing answer could be: "Not quite: a chess program like Deep Blue searched through moves using rules experts wrote, with no neural network. So claims about neural networks, such as that nobody can read off why they do what they do, don't automatically apply to every AI system."++}
 
 #### Question: Open
 id:: dcf5b909-94c5-4053-af5d-9d58cded1b42
