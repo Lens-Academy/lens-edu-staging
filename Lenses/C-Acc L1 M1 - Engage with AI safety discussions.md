@@ -11,7 +11,7 @@ This assignment has three steps. Everything below provides additional guidance t
 
 **What to do:**
 
-- Choose a post on LessWrong or the EA Forum relevant to one of the topics covered in this module.
+- Choose a post on [LessWrong](https://www.lesswrong.com/) or the [EA Forum](https://forum.effectivealtruism.org/) relevant to one of the topics covered in this module.
 - Leave a substantive comment on the post or contribute to an existing discussion in its comment section.
 - Submit a direct link to your comment below.
 
