@@ -31,7 +31,7 @@ People often picture a smarter-than-human AI as a very gifted person. With the o
 - intelligence covers social, strategic and practical abilities, not only academic ones
 
 **Common confusions:**
-- "Intelligence means book smarts, so a superintelligent AI would be good at puzzles but not at persuading or planning."
+- "Intelligence {++{"author":"Steven's AI","timestamp":1797035465924}@@just ++}means book smarts, so {--{"author":"Steven's AI","timestamp":1797035465924}@@a superintelligent AI would be--}{++{"author":"Steven's AI","timestamp":1797035465924}@@'superintelligent' can only mean very++} good at {--{"author":"Steven's AI","timestamp":1797035465924}@@puzzles but--}{++{"author":"Steven's AI","timestamp":1797035465924}@@puzzles,++} not at persuading or planning."
 - "Intelligence as optimization is the agreed definition of intelligence."
 
 %% Not covered here: how far above human level intelligence can go, and how much it achieves alone ([[Limits to intelligence]]); what it means to treat a system as an agent with goals ([[Agents and goals]]); that intelligence and goals can vary independently (Orthogonality thesis). %%
@@ -99,34 +99,38 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Because it's hugely wasteful: it takes millions of years and countless generations of organisms dying to make each improvement, and the framing judges intelligence relative to the resources used."
 
-#### Question: Choice
-id:: 359337e1-8ef2-4316-8855-08163e57b1fa
-content:: Chess programs first played at the level of a human beginner in the late 1950s. About how long after that did a chess computer first beat the reigning world champion in a match?
-options::
-- [x] About 40 years
-- About 10 years
+#### Question: {--{"author":"Steven's AI","timestamp":1797035461379}@@Choice--}{++{"author":"Steven's AI","timestamp":1797035461379}@@Open++}
+id:: {--{"author":"Steven's AI","timestamp":1797035461379}@@359337e1-8ef2-4316-8855-08163e57b1fa--}{++{"author":"Steven's AI","timestamp":1797035461379}@@9eff1da7-0065-4390-90ab-e0d852fba481++}
+content:: Chess programs {--{"author":"Steven's AI","timestamp":1797035461379}@@first --}played at {++{"author":"Steven's AI","timestamp":1797035461379}@@about ++}the level of a human beginner in the late {--{"author":"Steven's AI","timestamp":1797035461379}@@1950s. About how long after that did--}{++{"author":"Steven's AI","timestamp":1797035461379}@@1950s, and first beat the reigning world champion in++} a {--{"author":"Steven's AI","timestamp":1797035461379}@@chess computer first beat --}{++{"author":"Steven's AI","timestamp":1797035461379}@@match about 40 years later. What does this suggest about ++}the {--{"author":"Steven's AI","timestamp":1797035461379}@@reigning world champion --}{++{"author":"Steven's AI","timestamp":1797035461379}@@claim that an improving AI would pass quickly from the least to the most able humans? And what reply could the claim's proponents give? Answer ++}in {--{"author":"Steven's AI","timestamp":1797035461379}@@a match?--}{++{"author":"Steven's AI","timestamp":1797035461379}@@two or three sentences.++}
+{--{"author":"Steven's AI","timestamp":1797035461379}@@options::--}{++{"author":"Steven's AI","timestamp":1797035461379}@@assessment-instructions:: Score out of 100.++}
+- {--{"author":"Steven's AI","timestamp":1797035461379}@@[x] About --}{++{"author":"Steven's AI","timestamp":1797035461379}@@50: In chess, crossing the human range took decades, not a short time, so chess is a case against the claim, or at least a counterexample to it. Doesn't count if the answer reads ++}40 years{++{"author":"Steven's AI","timestamp":1797035461379}@@ as fast.++}
+- {--{"author":"Steven's AI","timestamp":1797035461379}@@About 10 years
 - About 3 years
-- Less than a year
+- Less than--}{++{"author":"Steven's AI","timestamp":1797035461379}@@50: A reply, any one of: chess is one narrow skill, while the claim is about general intelligence; people differ++} a {--{"author":"Steven's AI","timestamp":1797035461379}@@year
 shuffle:: true
 
 #### Question: Choice
 id:: ce871102-05dd-496b-ab5e-bdff203a5ada
-content:: Two AI systems achieve their goals equally well across the same wide range of environments, but one needs a thousand times more computing power to do it. On Legg and Hutter's definition of intelligence (an agent's ability to achieve goals in a wide range of environments), how do the two compare?
-options::
-- [x] They are equally intelligent
-- The frugal one is more intelligent
-- The costly one is more intelligent
-shuffle:: true
+content:: Two AI systems achieve--}{++{"author":"Steven's AI","timestamp":1797035461379}@@lot in practised, specialised skills like chess even if++} their {--{"author":"Steven's AI","timestamp":1797035461379}@@goals equally well across --}{++{"author":"Steven's AI","timestamp":1797035461379}@@general ability differs little; chess programs were built by hand and improved with slow hardware gains, unlike today's learning systems; later systems crossed ++}the {--{"author":"Steven's AI","timestamp":1797035461379}@@same wide--}{++{"author":"Steven's AI","timestamp":1797035461379}@@human++} range {--{"author":"Steven's AI","timestamp":1797035461379}@@of environments, but one needs a thousand times more computing power--}{++{"author":"Steven's AI","timestamp":1797035461379}@@in games much faster (AlphaZero went from no knowledge of chess++} to {--{"author":"Steven's AI","timestamp":1797035461379}@@do it. On Legg and Hutter's definition--}{++{"author":"Steven's AI","timestamp":1797035461379}@@beyond the best humans in a day++} of {--{"author":"Steven's AI","timestamp":1797035461379}@@intelligence (an agent's ability to achieve goals in --}{++{"author":"Steven's AI","timestamp":1797035461379}@@training). Accept any other reply that says why chess may not show how ++}a {--{"author":"Steven's AI","timestamp":1797035461379}@@wide range of environments), how do--}{++{"author":"Steven's AI","timestamp":1797035461379}@@general AI would move through the human range.
 
-#### Question: Choice
-id:: 0add0cfb-c410-4fa3-b05b-7375e1de4b74
-content:: Headlines sometimes say a future AI might have "an IQ of 1,000". What does an IQ (intelligence quotient) score express?
-options::
-- [x] Where a person's results fall among other people's
-- How fast a person's brain processes information
-- The share of test questions a person got right
-- How much a person knows of what schools teach
-shuffle:: true
+If++} the {--{"author":"Steven's AI","timestamp":1797035461379}@@two compare?
+options::--}{++{"author":"Steven's AI","timestamp":1797035461379}@@answer is correct by a route these elements don't list, give it full marks.++}
+{--{"author":"Steven's AI","timestamp":1797035461379}@@- [x] They are equally intelligent
+- The frugal one is more intelligent
+- The costly one --}{++{"author":"Steven's AI","timestamp":1797035461379}@@A passing answer could be: "It cuts against the claim: chess programs took about 40 years to get from beginner to world champion. Proponents could reply that chess ++}is {++{"author":"Steven's AI","timestamp":1797035461379}@@one specialised skill, where people differ much ++}more {--{"author":"Steven's AI","timestamp":1797035461379}@@intelligent
+shuffle:: true--}{++{"author":"Steven's AI","timestamp":1797035461379}@@than in general intelligence."++}
+
+#### Question: {--{"author":"Steven's AI","timestamp":1797035461379}@@Choice--}{++{"author":"Steven's AI","timestamp":1797035461379}@@Open++}
+id:: {--{"author":"Steven's AI","timestamp":1797035461379}@@0add0cfb-c410-4fa3-b05b-7375e1de4b74--}{++{"author":"Steven's AI","timestamp":1797035461379}@@54551af6-728d-42eb-956e-9a0fb5627226++}
+content:: Headlines sometimes say a future AI might have "an IQ of 1,000". {--{"author":"Steven's AI","timestamp":1797035461379}@@What--}{++{"author":"Steven's AI","timestamp":1797035461379}@@Why++} does {++{"author":"Steven's AI","timestamp":1797035461379}@@that phrase say little about how capable such ++}an {--{"author":"Steven's AI","timestamp":1797035461379}@@IQ (intelligence quotient) score express?--}{++{"author":"Steven's AI","timestamp":1797035461379}@@AI would be? Answer in a sentence or two.++}
+{--{"author":"Steven's AI","timestamp":1797035461379}@@options::--}{++{"author":"Steven's AI","timestamp":1797035461379}@@assessment-instructions:: Score out of 100.++}
+- {--{"author":"Steven's AI","timestamp":1797035461379}@@[x] Where--}{++{"author":"Steven's AI","timestamp":1797035461379}@@100: IQ scores say where++} a person's {++{"author":"Steven's AI","timestamp":1797035461379}@@test ++}results fall among other people's{--{"author":"Steven's AI","timestamp":1797035461379}@@
+- How fast--}{++{"author":"Steven's AI","timestamp":1797035461379}@@ (100 is the average for the population), so the scale is built from differences between people and means nothing far outside the human range; no test could measure++} a {--{"author":"Steven's AI","timestamp":1797035461379}@@person's brain processes information
+- The share --}{++{"author":"Steven's AI","timestamp":1797035461379}@@score of 1,000. Give 50 for an answer whose only point is that IQ tests cover a narrow set ++}of {--{"author":"Steven's AI","timestamp":1797035461379}@@test questions--}{++{"author":"Steven's AI","timestamp":1797035461379}@@test-taking abilities, so even a valid score wouldn't capture planning or persuasion. Doesn't count if it says only that the AI would be very smart.
+
+If the answer is correct by++} a {--{"author":"Steven's AI","timestamp":1797035461379}@@person got right--}{++{"author":"Steven's AI","timestamp":1797035461379}@@route these elements don't list, give it full marks.++}
+{--{"author":"Steven's AI","timestamp":1797035461379}@@- How much--}{++{"author":"Steven's AI","timestamp":1797035461379}@@A passing answer could be: "IQ ranks++} a {--{"author":"Steven's AI","timestamp":1797035461379}@@person knows --}{++{"author":"Steven's AI","timestamp":1797035461379}@@person's test results against other people's, so it only makes sense within the human range. A score ++}of {--{"author":"Steven's AI","timestamp":1797035461379}@@what schools teach
+shuffle:: true--}{++{"author":"Steven's AI","timestamp":1797035461379}@@1,000 doesn't correspond to anything a test could measure."++}
 
 #### Question: Open
 id:: bfed05ba-3c23-40df-86ac-9b313afcb3ce
