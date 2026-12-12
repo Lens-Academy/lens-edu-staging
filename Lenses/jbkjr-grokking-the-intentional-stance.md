@@ -2,6 +2,8 @@
 id: 403702a8-028e-49f4-a856-e131e83a8351
 title: "Grokking the Intentional Stance"
 ---
+#### Text
+content:: Read "Summarizing Dennett's position", "Thermostats again (but, really, are they agents?)" and "Takeaways for deconfusing agency". The rest of the post is folded.
 
 #### Article
 source:: [[../articles/jbkjr-grokking-the-intentional-stance]]
