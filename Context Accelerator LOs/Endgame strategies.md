@@ -18,7 +18,7 @@ Most AI safety work, from a research agenda to a push for new rules, is one step
 **Broad strategies:**
 - safety by design{++{"author":"Steven's AI","timestamp":1797035486200}@@ (making AI systems themselves safe, such as by aligning them)++}
 - safety through control{++{"author":"Steven's AI","timestamp":1797035486200}@@ (safeguards around AI systems that stop them causing harm even if they aren't safe themselves)++}
-- safety through resilience{++{"author":"Steven's AI","timestamp":1797035486200}@@ (making society able to withstand harms that AI enables)++}
+- safety through resilience{++{"author":"Steven's AI","timestamp":1797035506318}@@ (making society able to withstand and recover from AI-related harms)++}
 - safety through prevention (delaying or stopping dangerous AI)
 
 **Plans and proposals:**

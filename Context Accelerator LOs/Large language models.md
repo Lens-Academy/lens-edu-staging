@@ -118,13 +118,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "From a system prompt: the company's own instructions, placed in the context ahead of the user's messages, which the model reads every time it replies."
 
 #### Question: Choice
-id:: 9997738b-7755-46ba-b345-c92f6d74407e
-content:: A model's context window holds 1 million tokens. Roughly how much ordinary English text is that?
+id:: {--{"author":"Steven's AI","timestamp":1797035509903}@@9997738b-7755-46ba-b345-c92f6d74407e--}{++{"author":"Steven's AI","timestamp":1797035509903}@@25c567e5-84ca-470a-b0cb-d9362608fe72++}
+content:: A model's context window holds 1 million tokens. {--{"author":"Steven's AI","timestamp":1797035509903}@@Roughly --}{++{"author":"Steven's AI","timestamp":1797035509903}@@Which of these best describes ++}how much ordinary English text {--{"author":"Steven's AI","timestamp":1797035509903}@@is that?--}{++{"author":"Steven's AI","timestamp":1797035509903}@@fits in it?++}
 options::
-- [x] About 750,000 words
-- About 1 million words
-- About 200,000 words
-- About 4 million words
+- [x] {--{"author":"Steven's AI","timestamp":1797035509903}@@About 750,000--}{++{"author":"Steven's AI","timestamp":1797035509903}@@Somewhat fewer than 1 million words, as many++} words{++{"author":"Steven's AI","timestamp":1797035509903}@@ take more than one token++}
+- {--{"author":"Steven's AI","timestamp":1797035509903}@@About--}{++{"author":"Steven's AI","timestamp":1797035509903}@@Exactly++} 1 million {--{"author":"Steven's AI","timestamp":1797035509903}@@words--}{++{"author":"Steven's AI","timestamp":1797035509903}@@words, since the model reads one word at a time++}
+- About {--{"author":"Steven's AI","timestamp":1797035509903}@@200,000 words--}{++{"author":"Steven's AI","timestamp":1797035509903}@@1 million letters, since the model reads one letter at a time++}
+- {--{"author":"Steven's AI","timestamp":1797035509903}@@About 4 million words--}{++{"author":"Steven's AI","timestamp":1797035509903}@@Several million words, since each token stands for a whole phrase++}
 shuffle:: true
 
 #### Question: Choice
