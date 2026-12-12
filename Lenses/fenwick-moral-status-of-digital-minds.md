@@ -5,3 +5,5 @@ title: "Moral status of digital minds"
 
 #### Article
 source:: [[../articles/fenwick-moral-status-of-digital-minds]]
+from:: ### 1\. Humanity may soon grapple with
+to:: other than being conscious or sentient.[^note-36]
