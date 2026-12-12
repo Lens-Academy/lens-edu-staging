@@ -53,7 +53,7 @@ When someone says an AI system is an "agent" or "wants" something, how well can 
 - [[Large language models]]
 
 ## Lenses
-When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. His four aren't the same as the four senses {++{"author":"Steven's AI","timestamp":1797039073029}@@of "agent" ++}listed {++{"author":"Steven's AI","timestamp":1797039073029}@@in the summary ++}above, though they overlap. He sets out what each concept demands of a system, and which ones count a thermostat as an agent. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
+When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. His four aren't the same as the four senses of "agent" listed in the summary above, though they overlap. He sets out what each concept demands of a system, and which ones count a thermostat as an agent. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
 
 - [[../Lenses/okasha-the-concept-of-agent-in-biology-motivations-and-meanings|The Concept of Agent in Biology (Okasha)]]
 
