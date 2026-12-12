@@ -5,3 +5,5 @@ title: "Let’s think about slowing down AI"
 
 #### Article
 source:: [[../articles/katjagrace-lets-think-about-slowing-down-ai]]
+from:: # The arms race model and its
+to:: affordances, and try to get out of the arms race.

@@ -5,3 +5,8 @@ title: "Recent Frontier Models Are Reward Hacking"
 
 #### Article
 source:: [[../articles/metr-recent-frontier-models-are-reward-hacking]]
+from:: ## Introduction ^introduction
+to:: not isolated to any one model or developer.
+
+#### Article
+from:: ## Do models know they’re reward
