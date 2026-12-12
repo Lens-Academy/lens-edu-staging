@@ -97,12 +97,12 @@ A passing answer could be: "They can bite through reputation: if a company publi
 
 #### Question: Choice
 id:: 9cac7c49-20bd-4a32-8796-bb901a486e7d
-content:: A recognised standards body publishes a technical standard for testing frontier AI models. Who can make a developer follow it?
+content:: A recognised standards body publishes a technical standard for testing frontier AI models. {--{"author":"Steven's AI","timestamp":1797041541582}@@Who can make a developer--}{++{"author":"Steven's AI","timestamp":1797041541582}@@Does publishing it, by itself, require developers to++} follow it?
 options::
-- [x] A government, by writing it into law or regulation
-- The standards body itself, by fining developers that ignore it
-- A government safety institute, by testing the developer's models against it
-- The other leading developers, once most of them have adopted it
+- [x] {--{"author":"Steven's AI","timestamp":1797041541582}@@A government, by writing it into law--}{++{"author":"Steven's AI","timestamp":1797041541582}@@No: it binds a developer only once a law, contract++} or {--{"author":"Steven's AI","timestamp":1797041541582}@@regulation--}{++{"author":"Steven's AI","timestamp":1797041541582}@@court gives it force++}
+- {--{"author":"Steven's AI","timestamp":1797041541582}@@The--}{++{"author":"Steven's AI","timestamp":1797041541582}@@Yes: the++} standards body {--{"author":"Steven's AI","timestamp":1797041541582}@@itself, by fining--}{++{"author":"Steven's AI","timestamp":1797041541582}@@can fine++} developers that ignore it
+- {--{"author":"Steven's AI","timestamp":1797041541582}@@A government safety institute, by testing the developer's models against --}{++{"author":"Steven's AI","timestamp":1797041541582}@@Yes, once most of the leading developers have adopted ++}it
+- {--{"author":"Steven's AI","timestamp":1797041541582}@@The other leading developers, once most of them have adopted it--}{++{"author":"Steven's AI","timestamp":1797041541582}@@Only developers based in the standards body's own country++}
 shuffle:: true
 
 #### Question: Open
@@ -117,7 +117,7 @@ A passing answer could be: "The legislature has to pass the law and a regulator 
 
 #### Question: Choice
 id:: 43b3a91c-8ab2-4c68-a76c-466150983567
-content:: A large market passes a law setting safety rules for any company that offers a general-purpose AI model to people there. A leading developer is based in another country and trains its models there. How far can the law reach this developer?
+content:: A large market passes a law setting safety rules for any company that offers a general-purpose AI model to people there. A leading developer is based in another country and trains its models there. {--{"author":"Steven's AI","timestamp":1797041537520}@@How far can--}{++{"author":"Steven's AI","timestamp":1797041537520}@@To what extent does++} the law {--{"author":"Steven's AI","timestamp":1797041537520}@@reach--}{++{"author":"Steven's AI","timestamp":1797041537520}@@apply to++} this developer?
 options::
 - [x] It must follow the rules if it wants to keep offering its models there
 - Not at all, since the developer is based in another country
