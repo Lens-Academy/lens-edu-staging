@@ -61,9 +61,9 @@ to:: "like first graders trying to supervise people with multiple doctorates."
 from:: "Simply put, without a very concerted effort"
 to:: "hoping for the best simply isn’t a good enough answer on alignment."
 
-#### {++{"author":"James's AI","timestamp":1797104345389}@@Text
+#### {++{"author":"James's AI","timestamp":1797105117663}@@Text
 content::
-The next article is mostly by the AI Futures Project, a nonprofit that forecasts AI progress and wrote the [AI 2027](https://ai-2027.com/) scenario. One author, Eli Lifland, ranks second on the RAND Forecasting Initiative's all-time leaderboard.[^cite-aifp-team] At the end of 2025, their new model pushed their forecast for fully automated coding 3 to 5 years later than AI 2027,[^cite-aifm-dec-2025] and during 2026 they moved it earlier again.[^cite-aifp-q1-2026] In this November 2026 post, they explain why they now expect AI to automate AI research itself, most likely in 2027.
+The next article is by the AI Futures Project, the team of forecasters behind the [AI 2027](https://ai-2027.com/) scenario. Forecasting AI progress is their full-time job: one of them, Eli Lifland, ranks second on the all-time leaderboard of the RAND Forecasting Initiative.[^cite-aifp-team] They publish their timelines and update them as new evidence comes in.[^cite-aifp-q1-2026] In this post they explain why they now expect AI to automate AI research itself, most likely in 2027.
 
 [^cite-aifp-team]: AI Futures Project (2026), *About*, [AI Futures Project](https://www.aifutures.org/about)
 [^cite-aifm-dec-2025]: Daniel Kokotajlo, Eli Lifland, Brendan Halstead, Alex Kastner (2025), *AI Futures Model: Dec 2025 Update*, [AI Futures Project blog](https://blog.aifutures.org/p/ai-futures-model-dec-2025-update)
