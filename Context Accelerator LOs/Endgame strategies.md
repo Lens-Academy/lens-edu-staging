@@ -16,10 +16,10 @@ Most AI safety work, from a research agenda to a push for new rules, is one step
 - When asked, say what Yudkowsky means by a "pivotal use", and why he presents it as a bar that an alignment plan must clear, rather than as advice to attempt such a use.
 
 **Broad strategies:**
-- safety by design{++{"author":"Steven's AI","timestamp":1797035486200}@@ (making AI systems themselves safe, such as by aligning them)++}
-- safety through control{++{"author":"Steven's AI","timestamp":1797035486200}@@ (safeguards around AI systems that stop them causing harm even if they aren't safe themselves)++}
-- safety through resilience{++{"author":"Steven's AI","timestamp":1797035506318}@@ (making society able to withstand and recover from AI-related harms)++}
-- safety through prevention (delaying or stopping {++{"author":"Steven's AI","timestamp":1797037244582}@@the development of ++}dangerous AI)
+- safety by design (making AI systems themselves safe, such as by aligning them)
+- safety through control (safeguards around AI systems that stop them causing harm even if they aren't safe themselves)
+- safety through resilience (making society able to withstand and recover from AI-related harms)
+- safety through prevention (delaying or stopping the development of dangerous AI)
 
 **Plans and proposals:**
 - Plans A to D for misalignment risk (Redwood Research)
