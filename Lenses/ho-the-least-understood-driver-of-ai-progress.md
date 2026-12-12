@@ -5,3 +5,5 @@ title: "The least understood driver of AI progress"
 
 #### Article
 source:: [[../articles/ho-the-least-understood-driver-of-ai-progress]]
+from:: ## I. AI software progress: Doing more
+to:: have much to do with making further innovations.
