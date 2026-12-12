@@ -11,7 +11,7 @@ This assignment builds on last week's exercise. This week, you'll make another c
 
 **What to do:**
 
-- Choose a post on LessWrong or the EA Forum relevant to one of this week's topics.
+- Choose a post on [LessWrong](https://www.lesswrong.com/) or the [EA Forum](https://forum.effectivealtruism.org/) relevant to one of this week's topics.
 - Leave a substantive comment on the post or contribute to an existing discussion in its comment section.
 - Check whether anyone has replied to your comment from last week. If so, respond if you think a reply would help continue the conversation.
 - Submit a direct link to this week's comment below.
