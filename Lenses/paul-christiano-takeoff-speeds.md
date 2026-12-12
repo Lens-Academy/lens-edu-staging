@@ -5,3 +5,7 @@ title: "Takeoff speeds"
 
 #### Article
 source:: [[../articles/paul-christiano-takeoff-speeds]]
+to:: seems to be about qualitative models.
+
+#### Article
+from:: ### Why does this matter?

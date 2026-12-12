@@ -5,3 +5,4 @@ title: "A Call for Better Risk Modelling"
 
 #### Article
 source:: [[../articles/wehner-a-call-for-better-risk-modelling]]
+to:: join a Slack channel to coordinate on this!**
