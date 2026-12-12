@@ -5,3 +5,5 @@ title: "Scaling up: how increasing inputs has made artificial intelligence more 
 
 #### Article
 source:: [[../articles/samborska-scaling-up-how-increasing-inputs-has-made-artificial-intelligence-more-capable]]
+from:: ## Compute: scaling up computational
+to:: is approximately 45,455 times more than that.
