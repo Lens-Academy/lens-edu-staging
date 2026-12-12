@@ -58,7 +58,9 @@ AI models have become more capable mostly by growing: more compute, more data an
 
 That chapter was mostly about scaling up pretraining. Labs now scale in three ways: pretraining, reinforcement learning for reasoning, and letting models think longer. In the next lens, a guide from 80,000 Hours describes all three. It argues that pretraining slowed because newer drivers took over, not because it stopped working. {++{"author":"James's AI","timestamp":1797088104509}@@Newer data points the other way. In November 2026 OpenAI published the pretraining loss of 13 of its models, and since early 2026 it has been falling several times faster than from 2022 to 2025.[^cite-metr-2026-pretraining-loss] METR notes that benchmark scores have not sped up in the same way. ++}Read {--{"author":"James's AI","timestamp":1797088104509}@@it--}{++{"author":"James's AI","timestamp":1797088104509}@@the 80,000 Hours guide++} if you're unsure how labs now scale beyond pretraining, or whether pretraining has slowed. Read Section I, parts 1 to 3.
 
-- Optional: [[../Lenses/todd-the-case-for-agi-by-2030|When will AGI arrive? (80,000 Hours)]]
+{++{"author":"James's AI","timestamp":1797088113587}@@[^cite-metr-2026-pretraining-loss]: METR (2026), *Interpreting a recent acceleration in pretraining loss*, [METR blog](https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/)
+
+++}- Optional: [[../Lenses/todd-the-case-for-agi-by-2030|When will AGI arrive? (80,000 Hours)]]
 
 So scaling laws are patterns people have observed, not guarantees, and labs now scale in more than one way.
 
@@ -163,7 +165,7 @@ assessment-instructions:: Score out of 100.
 - 50: Names both reinforcement learning compute (e.g. training reasoning models on problems with checkable answers) and inference / test-time compute (letting the model think longer). 25 if only one is named.
 - 50: What it would mean: a slowdown in one driver, pretraining, does not mean AI progress has stopped; progress can continue through the other drivers (and algorithmic improvements), though possibly at a different rate or higher cost. Accept "progress could slow somewhat" as long as the answer doesn't say progress has stopped or will stop. Doesn't count if the answer says it means AI progress has stalled.
 
-As of late 2026 the stall is contested: some (e.g. Toby Ord, Stanford's AI100 panel) think pretraining scaling has slowed for good; 80,000 Hours argues it slowed because newer drivers took over, not because it stopped working. Don't mark on a verdict about pretraining.
+As of late 2026 the stall is contested: some (e.g. Toby Ord, Stanford's AI100 panel) think pretraining scaling has slowed for good; 80,000 Hours argues it slowed because newer drivers took over, not because it stopped working. {++{"author":"James's AI","timestamp":1797088117831}@@OpenAI's pretraining loss data (published November 2026) shows loss falling several times faster since early 2026, so a learner may also argue that pretraining has sped up. ++}Don't mark on a verdict about pretraining.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Reinforcement learning and letting models think longer at inference. It would mean one driver slowing, not progress stopping, since the other two can still add capability."
 
