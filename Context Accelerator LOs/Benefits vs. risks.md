@@ -63,7 +63,7 @@ Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of peo
 
 - Optional: [[../Lenses/bostrom-astronomical-waste-the-opportunity-cost-of-delayed-technological-development|Astronomical Waste (Nick Bostrom)]]
 
-The most common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. Some of their replies rest on facts, such as what narrower AI could do, and some on values, such as who has agreed to the risk.
+{--{"author":"Steven's AI","timestamp":1797037355206}@@The most--}{++{"author":"Steven's AI","timestamp":1797037355206}@@A++} common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. Some of their replies rest on facts, such as what narrower AI could do, and some on values, such as who has agreed to the risk.
 
 - [[../Lenses/IABIED - QA - What About the Benefits of AI|What About the Benefits of AI? (Yudkowsky and Soares)]]
 
@@ -91,13 +91,15 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Waiting isn't free: people keep dying of disease, and other disasters can happen, while we wait. So what matters is whether waiting lowers the risk by enough to outweigh those costs; if the risk stays high however long we wait, waiting only adds the costs."
 
 #### Question: Choice
-id:: 846ef3d6-c72d-4c09-a39e-e593584148aa
-content:: The "astronomical waste" argument starts from the enormous value lost for every year that humanity's settlement of space is delayed. For someone who gives equal weight to all future generations, what does it conclude should come first?
+id:: {--{"author":"Steven's AI","timestamp":1797037351466}@@846ef3d6-c72d-4c09-a39e-e593584148aa--}{++{"author":"Steven's AI","timestamp":1797037351466}@@4ac4e9b9-5b93-4558-b661-45c8bd62d895++}
+content:: {--{"author":"Steven's AI","timestamp":1797037351466}@@The "astronomical waste" argument starts from the enormous value lost--}{++{"author":"Steven's AI","timestamp":1797037351466}@@Two forecasters agree that advanced AI will eventually make a cure++} for {--{"author":"Steven's AI","timestamp":1797037351466}@@every year that humanity's settlement of space is delayed. For someone who gives equal weight to all future generations, what does--}{++{"author":"Steven's AI","timestamp":1797037351466}@@a common disease possible. One thinks developing AI as fast as possible would bring the cure ten years sooner. The other thinks++} it {--{"author":"Steven's AI","timestamp":1797037351466}@@conclude should come first?
 options::
-- [x] Lowering the risk of existential catastrophe, even at the cost of long delays
-- Speeding up technological progress, since each year of delay wastes so much
-- Speeding up progress and lowering risk equally, since both add to the same total
-- Neither, since numbers this large can't guide practical decisions
+- [x] Lowering--}{++{"author":"Steven's AI","timestamp":1797037351466}@@would bring it only a few months sooner, because testing and approving++} the {--{"author":"Steven's AI","timestamp":1797037351466}@@risk --}{++{"author":"Steven's AI","timestamp":1797037351466}@@cure would take most ++}of {--{"author":"Steven's AI","timestamp":1797037351466}@@existential catastrophe, even at the cost of long delays--}{++{"author":"Steven's AI","timestamp":1797037351466}@@the time anyway. Which question are they disagreeing about?
+options::++}
+- {--{"author":"Steven's AI","timestamp":1797037351466}@@Speeding up technological progress, since each year of delay wastes so much--}{++{"author":"Steven's AI","timestamp":1797037351466}@@[x] How much sooner going faster would bring the benefits++}
+- {--{"author":"Steven's AI","timestamp":1797037351466}@@Speeding up progress and lowering risk equally, since both add to the same total--}{++{"author":"Steven's AI","timestamp":1797037351466}@@How large the benefits of advanced AI would be
+- How likely an AI catastrophe is++}
+- {--{"author":"Steven's AI","timestamp":1797037351466}@@Neither, since numbers this large can't guide practical decisions--}{++{"author":"Steven's AI","timestamp":1797037351466}@@How much weight to give future generations++}
 shuffle:: true
 
 #### Question: Open
