@@ -5,3 +5,5 @@ title: "Astronomical suffering from slightly misaligned artificial intelligence"
 
 #### Article
 source:: [[../articles/tomasik-astronomical-suffering-from-slightly-misaligned-artificial-intelligence]]
+from:: ## Summary ^summary
+to:: illnesses would still be a terrifying outcome.

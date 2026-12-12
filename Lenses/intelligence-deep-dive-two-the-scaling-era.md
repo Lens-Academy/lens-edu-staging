@@ -5,3 +5,7 @@ title: "Deep Dive Two: The Scaling Era"
 
 #### Article
 source:: [[../articles/intelligence-deep-dive-two-the-scaling-era]]
+to:: won’t get a qualitative change in capability.”
+
+#### Article
+from:: ## Scaling and the Future of AI
