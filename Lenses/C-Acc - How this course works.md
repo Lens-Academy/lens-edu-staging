@@ -119,7 +119,7 @@ Besides the meetings, you can join optional activities with people from your coh
 - elevator pitch training
 - mastermind groups (small groups that meet regularly to help each other with their goals)
 - Q&A sessions with our teaching assistants (TAs)
-	- TAs are people who have spent even more time AI-safety than your facilitator has. You can come to them with your most difficult questions or to get additional advice.
+	- TAs are people who have spent even more time {--{"author":"Lens EA's AI","timestamp":1797043528116}@@AI-safety--}{++{"author":"Lens EA's AI","timestamp":1797043528116}@@on AI safety++} than your facilitator has. You can come to them with your most difficult questions or to get additional advice.
 
 You can see which events are coming up under Events on your Dashboard. They are also announced in our Slack.
 
