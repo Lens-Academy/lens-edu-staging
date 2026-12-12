@@ -63,7 +63,7 @@ Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of peo
 
 - Optional: [[../Lenses/bostrom-astronomical-waste-the-opportunity-cost-of-delayed-technological-development|Astronomical Waste (Nick Bostrom)]]
 
-{--{"author":"Steven's AI","timestamp":1797037355206}@@The most--}{++{"author":"Steven's AI","timestamp":1797037355206}@@A++} common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. Some of their replies rest on facts, such as what narrower AI could do, and some on values, such as who has agreed to the risk.
+A common argument for speed is that delay costs lives. Eliezer Yudkowsky and Nate Soares, who argue that the race to superintelligence should stop, answer it here. Some of their replies rest on facts, such as what narrower AI could do, and some on values, such as who has agreed to the risk.
 
 - [[../Lenses/IABIED - QA - What About the Benefits of AI|What About the Benefits of AI? (Yudkowsky and Soares)]]
 
