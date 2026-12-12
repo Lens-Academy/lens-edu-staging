@@ -5,3 +5,5 @@ title: "Thoughts on Gradual Disempowerment"
 
 #### Article
 source:: [[../articles/davidson-thoughts-on-gradual-disempowerment]]
+from:: ## Summary ^summary
+to:: and find it more convincing than I expected.

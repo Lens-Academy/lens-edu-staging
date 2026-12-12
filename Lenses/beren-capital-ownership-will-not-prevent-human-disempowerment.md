@@ -5,3 +5,4 @@ title: "Capital Ownership Will Not Prevent Human Disempowerment"
 
 #### Article
 source:: [[../articles/beren-capital-ownership-will-not-prevent-human-disempowerment]]
+to:: of founder compared to investor control.
