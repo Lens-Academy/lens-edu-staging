@@ -48,7 +48,7 @@ The concept of existential risk comes up all the time in discussions of long-ter
 ## Self-check
 How much does the difference between a catastrophe and an existential catastrophe shape your thinking?
 - I think about it all the time. It shapes what I work on, and I notice it in other people's work. → mastered
-- I know the difference, and it sometimes comes up when I judge a project. → prime
+- I know the difference, and it sometimes comes up when I {--{"author":"James's AI","timestamp":1797088081732}@@judge a project.--}{++{"author":"James's AI","timestamp":1797088081732}@@weigh which risks or causes matter most.++} → prime
 - I know the terms, but they don't really change what I do. → prime
 - I'm not sure what the difference is. → learn
 
