@@ -10,7 +10,7 @@ Proposals for a pause differ so much that an objection to one often misses anoth
 
 **What you'll be able to do:**
 - Given a description of a proposal to pause or slow AI development, say where it stands on each point in **How proposals differ**, and which points it leaves open.
-- Given one of the points in **How proposals differ**, say in a sentence or two why it matters to whether a pause works, and what makes it hard to get right.
+- Given one of the points in **How proposals differ**, {++{"author":"Steven's AI","timestamp":1797039053019}@@such as how compliance is checked, ++}say in a sentence or two {--{"author":"Steven's AI","timestamp":1797039053019}@@why it matters to whether--}{++{"author":"Steven's AI","timestamp":1797039053019}@@how a pause could fail if++} a {--{"author":"Steven's AI","timestamp":1797039053019}@@pause works,--}{++{"author":"Steven's AI","timestamp":1797039053019}@@proposal handles that point badly,++} and {--{"author":"Steven's AI","timestamp":1797039053019}@@what makes --}{++{"author":"Steven's AI","timestamp":1797039053019}@@why ++}it {++{"author":"Steven's AI","timestamp":1797039053019}@@is ++}hard to {--{"author":"Steven's AI","timestamp":1797039053019}@@get right.--}{++{"author":"Steven's AI","timestamp":1797039053019}@@handle well.++}
 - Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and what the other side's main reply is.
 - Given one of the **arguments against a pause** and a particular proposal, say how strongly the argument bears on it, and which of the proposal's choices make the difference.
 
