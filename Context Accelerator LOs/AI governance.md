@@ -116,14 +116,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The legislature has to pass the law and a regulator has to issue licences and check data centres for unlicensed runs. And since leading developers are in both the US and China, the other would need the same rule, probably through a treaty, or the risk just moves there."
 
 #### Question: Choice
-id:: {--{"author":"Steven's AI","timestamp":1797039135583}@@bb32fa6c-c92d-4dd5-abd0-5d7569528c8d--}{++{"author":"Steven's AI","timestamp":1797039135583}@@43b3a91c-8ab2-4c68-a76c-466150983567++}
-content:: {--{"author":"Steven's AI","timestamp":1797039135583}@@The EU AI Act sets--}{++{"author":"Steven's AI","timestamp":1797039135583}@@A large market passes a law setting safety++} rules for {--{"author":"Steven's AI","timestamp":1797039135583}@@providers of--}{++{"author":"Steven's AI","timestamp":1797039135583}@@any company that offers a++} general-purpose AI {--{"author":"Steven's AI","timestamp":1797039135583}@@models, such as the companies behind--}{++{"author":"Steven's AI","timestamp":1797039135583}@@model to people there. A++} leading {--{"author":"Steven's AI","timestamp":1797039135583}@@chatbots. Which providers do these rules cover?--}{++{"author":"Steven's AI","timestamp":1797039135583}@@developer is based in another country and trains its models there. How far can the law reach this developer?++}
+id:: 43b3a91c-8ab2-4c68-a76c-466150983567
+content:: A large market passes a law setting safety rules for any company that offers a general-purpose AI model to people there. A leading developer is based in another country and trains its models there. How far can the law reach this developer?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1797039135583}@@Any that offer their model in the EU, wherever they are based--}{++{"author":"Steven's AI","timestamp":1797039135583}@@It must follow the rules if it wants to keep offering its models there++}
-- {--{"author":"Steven's AI","timestamp":1797039135583}@@Those based in --}{++{"author":"Steven's AI","timestamp":1797039135583}@@Not at all, since ++}the {--{"author":"Steven's AI","timestamp":1797039135583}@@EU, along with their branches abroad--}{++{"author":"Steven's AI","timestamp":1797039135583}@@developer is based in another country++}
--{--{"author":"Steven's AI","timestamp":1797039135583}@@ Those based in--}{++{"author":"Steven's AI","timestamp":1797039135583}@@ Only once++} the {--{"author":"Steven's AI","timestamp":1797039135583}@@EU or in countries that have adopted--}{++{"author":"Steven's AI","timestamp":1797039135583}@@developer's home country adopts the same rules
-- Only if++} the {--{"author":"Steven's AI","timestamp":1797039135583}@@Act
-- Those whose--}{++{"author":"Steven's AI","timestamp":1797039135583}@@developer trains its++} models {--{"author":"Steven's AI","timestamp":1797039135583}@@were trained --}on computers {--{"author":"Steven's AI","timestamp":1797039135583}@@inside the EU--}{++{"author":"Steven's AI","timestamp":1797039135583}@@in that market++}
+- [x] It must follow the rules if it wants to keep offering its models there
+- Not at all, since the developer is based in another country
+- Only once the developer's home country adopts the same rules
+- Only if the developer trains its models on computers in that market
 shuffle:: true
 
 #### Question: Open
