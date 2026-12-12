@@ -5,3 +5,4 @@ title: "The Urgency of Interpretability"
 
 #### Article
 source:: [[../articles/darioamodei-dario-amodei-the-urgency-of-interpretability]]
+to:: within a model that interact in complex ways.

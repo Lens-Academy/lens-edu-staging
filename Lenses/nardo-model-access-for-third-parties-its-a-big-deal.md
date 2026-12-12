@@ -5,3 +5,4 @@ title: "Model access for third-parties — it's a big deal!"
 
 #### Article
 source:: [[../articles/nardo-model-access-for-third-parties-its-a-big-deal]]
+from:: # What kinds of model access gap should
