@@ -14,4 +14,3 @@ options::
 - [x] Whale
 - Eagle
 - Frog
-- Salmon
