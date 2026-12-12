@@ -53,7 +53,7 @@ In the next lens, a podcast, Rob Wiblin asks which of these arguments still stan
 
 - [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours Podcast)]]
 
-One of the abilities AI is missing is the ability to learn on the job. In the next lens, Dwarkesh Patel argues that models can't learn from experience the way a new employee does. Read it if you haven't met this continual-learning argument.
+One of the abilities AI is missing is the ability to learn on the job. In the next lens, from mid-2025, Dwarkesh Patel argues that models can't learn from experience the way a new employee does. Read it if you haven't met this continual-learning argument. Patel has since changed his mind: in November 2026 he wrote that he now expects superintelligence by 2030, mainly because AI is getting good at AI research. Others still make the continual-learning argument, so it is still worth knowing.
 
 - Optional: [[../Lenses/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]
 
