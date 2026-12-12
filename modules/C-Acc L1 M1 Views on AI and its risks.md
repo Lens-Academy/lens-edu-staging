@@ -79,3 +79,9 @@ source:: [[../Lenses/C-Acc L1 M1 - Choose your writing track]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Writing sample week 1]]
 optional:: true
+
+# Submodule: 1.6 Prepare for Meeting 1
+slug:: m1-6-prepare-for-meeting-1
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - the cases]]
