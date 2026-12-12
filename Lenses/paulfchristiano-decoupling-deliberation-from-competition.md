@@ -5,3 +5,4 @@ title: "Decoupling deliberation from competition"
 
 #### Article
 source:: [[../articles/paulfchristiano-decoupling-deliberation-from-competition]]
+to:: the most effective AI design for making money?”

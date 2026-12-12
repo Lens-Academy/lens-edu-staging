@@ -5,3 +5,7 @@ title: "AI Pause Will Likely Backfire (Guest Post)"
 
 #### Article
 source:: [[../articles/belrose-ai-pause-will-likely-backfire-guest-post]]
+to:: has not been presented in writing before.
+
+#### Article
+from:: ## Realistic AI pauses would be
