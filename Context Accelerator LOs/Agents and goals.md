@@ -57,7 +57,7 @@ When people call an AI system an "agent" or say it "wants" something, they can m
 
 - [[../Lenses/okasha-the-concept-of-agent-in-biology-motivations-and-meanings|The Concept of Agent in Biology (Okasha)]]
 
-Many arguments for AI risk use a behavioural sense of these words: reaching an outcome by whatever route works. In this online supplement to their book, Eliezer Yudkowsky and Nate Soares trace this sense from thermostats through wasps to beavers. {--{"author":"Steven's AI","timestamp":1796961974241}@@Look for what separates--}{++{"author":"Steven's AI","timestamp":1796961974241}@@The difference between++} a wasp that repeats its script {--{"author":"Steven's AI","timestamp":1796961974241}@@from--}{++{"author":"Steven's AI","timestamp":1796961974241}@@and++} one that {--{"author":"Steven's AI","timestamp":1796961974241}@@doesn't.--}{++{"author":"Steven's AI","timestamp":1796961974241}@@doesn't is at the centre of their account.++}
+Many arguments for AI risk use a behavioural sense of these words: reaching an outcome by whatever route works. In this online supplement to their book, Eliezer Yudkowsky and Nate Soares trace this sense from thermostats through wasps to beavers. The difference between a wasp that repeats its script and one that doesn't is at the centre of their account.
 
 - [[../Lenses/IABIED - QA - The Road to Wanting|The Road to Wanting (If Anyone Builds It, Everyone Dies)]]
 
