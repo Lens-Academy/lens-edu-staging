@@ -53,7 +53,7 @@ When someone says an AI system is an "agent" or "wants" something, how well can 
 - [[Large language models]]
 
 ## Lenses
-When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy.{++{"author":"Steven's AI","timestamp":1797037358591}@@ His four aren't the same as the four senses listed above, though they overlap.++} {--{"author":"Steven's AI","timestamp":1796961970409}@@Notice--}{++{"author":"Steven's AI","timestamp":1796961970409}@@He sets out++} what each concept demands of a system, and which ones count a thermostat as an agent. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
+When people call an AI system an "agent" or say it "wants" something, they can mean quite different things. Start with philosopher Samir Okasha, who separates four concepts of agency. He writes about organisms, but the concepts come from AI, economics and philosophy. His four aren't the same as the four senses listed above, though they overlap. He sets out what each concept demands of a system, and which ones count a thermostat as an agent. Read from "The second motivation" (in "Two Motivations"), where he describes treating organisms as if they were agents, up to "With these distinctions in mind".
 
 - [[../Lenses/okasha-the-concept-of-agent-in-biology-motivations-and-meanings|The Concept of Agent in Biology (Okasha)]]
 
@@ -61,7 +61,7 @@ Many arguments for AI risk use a behavioural sense of these words: reaching an o
 
 - [[../Lenses/IABIED - QA - The Road to Wanting|The Road to Wanting (If Anyone Builds It, Everyone Dies)]]
 
-Companies now sell "AI agents", and engineers use the word for a language model running in a loop with tools. If you haven't seen how such systems are built, read "What are agents?" and "Agents" in this {--{"author":"Steven's AI","timestamp":1796961978041}@@guide, and notice what--}{++{"author":"Steven's AI","timestamp":1796961978041}@@guide. It defines an agent by how++} the {--{"author":"Steven's AI","timestamp":1796961978041}@@guide's definition of an agent is about.--}{++{"author":"Steven's AI","timestamp":1796961978041}@@system is put together: a language model that directs its own steps and tool use.++}
+Companies now sell "AI agents", and engineers use the word for a language model running in a loop with tools. If you haven't seen how such systems are built, read "What are agents?" and "Agents" in this guide. It defines an agent by how the system is put together: a language model that directs its own steps and tool use.
 
 - Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
 
