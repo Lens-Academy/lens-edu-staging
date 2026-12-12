@@ -11,10 +11,13 @@ Nick Bostrom, a philosopher at Oxford, wrote this paper in 2013 to argue that re
 
 #### Article
 source:: [[../articles/bostrom-existential-risk-prevention-as-global-priority]]
-from:: ## Abstract
-to:: That implication, while perhaps tempting, is implausible.
+from:: {--{"author":"James's AI","timestamp":1797089430907}@@## Abstract--}{++{"author":"James's AI","timestamp":1797089430907}@@### Existential risk and uncertainty++}
+to:: {--{"author":"James's AI","timestamp":1797089430907}@@That implication, while perhaps tempting,--}{++{"author":"James's AI","timestamp":1797089430907}@@But the fact that the probability of some risk is difficult to quantify does not imply that the risk++} is {--{"author":"James's AI","timestamp":1797089430907}@@implausible.--}{++{"author":"James's AI","timestamp":1797089430907}@@negligible.++}
 
 #### Article
-source:: [[../articles/bostrom-existential-risk-prevention-as-global-priority]]
-from:: ## 4. Outlook
-to:: must be accorded a non-negligible probability of occurrence.[^note-acknowledgements]
+{--{"author":"James's AI","timestamp":1797089430907}@@source:: [[../articles/bostrom-existential-risk-prevention-as-global-priority]]--}{++{"author":"James's AI","timestamp":1797089430907}@@from:: There are conflicting theories in moral philosophy about which normative evaluations are correct.
+to:: slight temporary reduction in the rate of growth of the world population during these events).*
+
+#### Article++}
+from:: {--{"author":"James's AI","timestamp":1797089430907}@@## 4. Outlook--}{++{"author":"James's AI","timestamp":1797089430907}@@Existential risk requires a proactive approach.++}
+to:: {--{"author":"James's AI","timestamp":1797089430907}@@must--}{++{"author":"James's AI","timestamp":1797089430907}@@The result of false approximations to the rational ideal could easily++} be {--{"author":"James's AI","timestamp":1797089430907}@@accorded a non-negligible probability of occurrence.[^note-acknowledgements]--}{++{"author":"James's AI","timestamp":1797089430907}@@a net increase in existential risk.[^note-fear-tokens]++}
