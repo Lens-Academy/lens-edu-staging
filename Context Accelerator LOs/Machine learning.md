@@ -60,10 +60,10 @@ Whoever holds the weights holds the model, so the question of who gets access to
 
 - [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]
 
-The ++}cards below look at how developers control access, and at the threat of theft.
+The ++}{--{"author":"Steven's AI","timestamp":1797037271105}@@cards--}{++{"author":"Steven's AI","timestamp":1797037271105}@@card++} below {--{"author":"Steven's AI","timestamp":1797037271105}@@look at how developers control access, and--}{++{"author":"Steven's AI","timestamp":1797037271105}@@looks more closely++} at the threat of theft.
 
-- Going further: [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]: the range of ways to give access to a model, from internal use only, through an API, to fully open weights, and why stolen weights make controls on access irrelevant. Read from the start to the Ajeya Cotra quote, and the first paragraph of "Internal Access Controls".
-- Going further: [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights (RAND)]]: why weights are the "crown jewels" of an AI developer, the range of attackers from opportunistic criminals to nation states, and what labs should do first. Read "Summary" and "Recommendations".
+{--{"author":"Steven's AI","timestamp":1797037274929}@@- Going further: [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]: the range of ways to give access to a model, from internal use only, through an API, to fully open weights, and why stolen weights make controls on access irrelevant. Read from the start to the Ajeya Cotra quote, and the first paragraph of "Internal Access Controls".
+--}- Going further: [[../Lenses/nevo-securing-ai-model-weights-preventing-theft-and-misuse-of-frontier-models|Securing AI Model Weights (RAND)]]: why weights are the "crown jewels" of an AI developer, the range of attackers from opportunistic criminals to nation states, and what labs should do first. Read "Summary" and "Recommendations".
 
 ## Tests
 #### Question: Open
