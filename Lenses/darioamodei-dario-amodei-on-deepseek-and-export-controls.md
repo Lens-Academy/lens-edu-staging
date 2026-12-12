@@ -5,3 +5,5 @@ title: "On DeepSeek and Export Controls"
 
 #### Article
 source:: [[../articles/darioamodei-dario-amodei-on-deepseek-and-export-controls]]
+from:: ## Three Dynamics of AI Development
+to:: further up the scaling curve on these models.
