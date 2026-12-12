@@ -5,3 +5,9 @@ title: "An Overview of Catastrophic AI Risks"
 
 #### Article
 source:: [[../articles/safety-ai-risks-that-could-lead-to-catastrophe-cais]]
+from:: ## Catastrophic AI risks can be grouped
+to:: and removing undesired capabilities.
+
+#### Article
+from:: ### Military AI Arms Race
+to:: the riskiest applications of militarized AIs.

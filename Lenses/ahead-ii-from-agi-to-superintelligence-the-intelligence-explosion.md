@@ -5,3 +5,4 @@ title: "II. From AGI to Superintelligence: the Intelligence Explosion"
 
 #### Article
 source:: [[../articles/ahead-ii-from-agi-to-superintelligence-the-intelligence-explosion]]
+to:: very quickly, perhaps in less than one year.
