@@ -14,23 +14,12 @@ Proposals for a pause differ so much that an objection to one often misses anoth
 - Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and what the other side's main reply is.
 - Given one of the **arguments against a pause** and a particular proposal, say how strongly the argument bears on it, and which of the proposal's choices make the difference.
 
-{--{"author":"Steven's AI","timestamp":1797037292616}@@**Forms of pause:**--}{++{"author":"Steven's AI","timestamp":1797037292616}@@**How proposals differ:**++}
-- {++{"author":"Steven's AI","timestamp":1797035383384}@@what stops: training runs above ++}a {--{"author":"Steven's AI","timestamp":1797035383384}@@fixed-length moratorium on training the largest models
----}{++{"author":"Steven's AI","timestamp":1797035383384}@@compute threshold, all frontier development, or building superintelligence; or only++} a {--{"author":"Steven's AI","timestamp":1797035383384}@@voluntary pause by one or more companies--}{++{"author":"Steven's AI","timestamp":1797035383384}@@slowdown ("pacing") rather than a stop++}
-- {--{"author":"Steven's AI","timestamp":1797035383384}@@a conditional pause, triggered when models reach dangerous capability levels
-- a pause until developers can show their systems are safe
----}{++{"author":"Steven's AI","timestamp":1797035383384}@@who has to comply: one or more companies by choice, companies under a national law, or every major country under++} an international {--{"author":"Steven's AI","timestamp":1797035383384}@@halt on frontier development, agreed--}{++{"author":"Steven's AI","timestamp":1797035383384}@@agreement
-- how compliance is checked++} and {--{"author":"Steven's AI","timestamp":1797035383384}@@enforced--}{++{"author":"Steven's AI","timestamp":1797035383384}@@enforced:++} by {--{"author":"Steven's AI","timestamp":1797035383384}@@states
-- an indefinite stop,--}{++{"author":"Steven's AI","timestamp":1797035383384}@@the developers themselves, by national regulators,++} or {--{"author":"Steven's AI","timestamp":1797035383384}@@a ban on building superintelligence
-- slowing or "pacing" development rather than stopping it--}{++{"author":"Steven's AI","timestamp":1797035383384}@@by an international body, for example by tracking AI chips and data centres++}
-- {--{"author":"Steven's AI","timestamp":1797035383384}@@building the ability to pause later, without pausing now
-
-**What a pause would involve:**
-- defining what is paused (such as training runs above a compute threshold)--}{++{"author":"Steven's AI","timestamp":1797035383384}@@when it starts: now, or only once models reach dangerous capability levels (a "conditional pause"); some proposals only build the ability to pause later++}
--{--{"author":"Steven's AI","timestamp":1797035383384}@@ deciding who has to comply
-- verifying that others are complying
-- enforcing it against those who don't
-- deciding when and how it ends--}{++{"author":"Steven's AI","timestamp":1797035383384}@@ when it ends: after a fixed time (a "moratorium"), once developers show their systems are safe, or never (a permanent ban)++}
+**How proposals differ:**
+- what stops: training runs above a compute threshold, all frontier development, or building superintelligence; or only a slowdown ("pacing") rather than a stop
+- who has to comply: one or more companies by choice, companies under a national law, or every major country under an international agreement
+- how compliance is checked and enforced: by the developers themselves, by national regulators, or by an international body, for example by tracking AI chips and data centres
+- when it starts: now, or only once models reach dangerous capability levels (a "conditional pause"); some proposals only build the ability to pause later
+- when it ends: after a fixed time (a "moratorium"), once developers show their systems are safe, or never (a permanent ban)
 
 **Arguments for a pause:**
 - it buys time for alignment and safety research
