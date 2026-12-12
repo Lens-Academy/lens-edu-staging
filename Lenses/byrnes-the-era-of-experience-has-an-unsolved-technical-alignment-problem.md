@@ -2,6 +2,7 @@
 id: 3fa44b31-e88d-4a9a-be4c-7628f3865806
 title: "“The Era of Experience” has an unsolved technical alignment problem"
 ---
+
 #### Text
 content:: Read the introduction and section 1, then section 2.2. The rest of the post is folded.
 
