@@ -5,3 +5,5 @@ title: "Where I agree and disagree with Eliezer"
 
 #### Article
 source:: [[../articles/paulfchristiano-where-i-agree-and-disagree-with-eliezer]]
+from:: ### Disagreements ^disagreements
+to:: alignment strategies.[^note-elk-examples]

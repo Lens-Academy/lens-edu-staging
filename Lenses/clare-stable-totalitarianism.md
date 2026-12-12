@@ -5,3 +5,5 @@ title: "Stable totalitarianism"
 
 #### Article
 source:: [[../articles/clare-stable-totalitarianism]]
+from:: ### Could a totalitarian regime last
+to:: expect people would make a big effort to stop it.

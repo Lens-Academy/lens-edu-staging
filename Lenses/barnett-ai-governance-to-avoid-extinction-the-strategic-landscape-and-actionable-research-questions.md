@@ -5,3 +5,5 @@ title: "AI Governance to Avoid Extinction: The Strategic Landscape and Actionabl
 
 #### Article
 source:: [[../articles/barnett-ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions]]
+from:: ## Off Switch and Halt
+to:: in a cautious, safe, and coordinated manner.

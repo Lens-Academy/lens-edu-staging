@@ -5,3 +5,9 @@ title: "The Rogue Replication Threat Model"
 
 #### Article
 source:: [[../articles/metr-the-rogue-replication-threat-model]]
+from:: ### Our Conclusions ^our-conclusions
+to:: g/pubs/research_reports/RRA2849-1.html)).[^note-3]
+
+#### Article
+from:: ## The Rogue Replication Threat Model
+to:: rogue AI agents as a new hazardous threat actor.
