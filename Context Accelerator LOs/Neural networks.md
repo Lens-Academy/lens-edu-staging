@@ -33,8 +33,8 @@ Nearly every frontier AI system today is a large neural network, including the l
 - "Neural networks are simulations of the brain."
 - "Neural networks are a recent invention."
 - "Deep learning means the AI understands things deeply."
-- "Language models are a different kind of AI from neural networks."{--{"author":"Steven's AI","timestamp":1797041565801}@@
-- "All AI is neural networks."--}
+- "Language models are a different kind of AI from neural networks."
+- "All AI is neural networks."
 
 %% Not covered here: how training adjusts the weights ([[Machine learning]]); why modern AI is grown rather than programmed ([[Built vs. grown]]); how performance improves with compute and data ([[Scaling laws]]). %%
 
