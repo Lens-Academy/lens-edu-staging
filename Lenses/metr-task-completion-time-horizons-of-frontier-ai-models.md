@@ -5,3 +5,5 @@ title: "Task-Completion Time Horizons of Frontier AI Models"
 
 #### Article
 source:: [[../articles/metr-task-completion-time-horizons-of-frontier-ai-models]]
+from:: ## Methodological Details
+to:: See [[#^what-does-running-a]] for more on why.
