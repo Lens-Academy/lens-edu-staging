@@ -31,9 +31,7 @@ content::
 
 *15 minutes. Pick one prompt.*
 
-**11\:35–12\:30.** 5 min introduction, 25 min reading, 15 min discussion, 10 min debrief.
-
-Spend **25 minutes** reading the following texts, concentrating on the one most interesting to you.
+If you want background for the prompts, skim whichever of these interests you most:
 
 * [Training stories](https://www.alignmentforum.org/posts/FDJnZt8Ks2djouQTZ/how-do-we-become-confident-in-the-safety-of-a-machine) 
   * Read everything before the section "How mechanistic does \[...\]"  
