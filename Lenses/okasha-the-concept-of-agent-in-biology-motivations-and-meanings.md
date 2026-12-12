@@ -5,3 +5,5 @@ title: "The Concept of Agent in Biology: Motivations and Meanings"
 
 #### Article
 source:: [[../articles/okasha-the-concept-of-agent-in-biology-motivations-and-meanings]]
+from:: The second motivation for invoking the
+to:: in this sense is found quite widely in biology.

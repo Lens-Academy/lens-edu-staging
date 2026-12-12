@@ -5,3 +5,4 @@ title: "Coherence arguments do not entail goal-directed behavior"
 
 #### Article
 source:: [[../articles/shah-coherence-arguments-do-not-entail-goal-directed-behavior]]
+to:: likely to lead to goal-directed behavior.
