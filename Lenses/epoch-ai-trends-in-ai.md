@@ -2,6 +2,7 @@
 id: 941c4a46-9ca5-4f4c-83e5-ca1f5a8385b1
 title: "Trends in AI"
 ---
+
 #### Text
 content:: Read "Training runs", which covers training compute and cost, and "Hardware". The rest of the page is folded.
 
