@@ -12,7 +12,7 @@ Proposals for a pause differ so much that an objection to one often misses anoth
 - Given a description of a proposal to pause or slow AI development, say where it stands on each point in **How proposals differ**, and which points it leaves open.
 - Given one of the points in **How proposals differ**, say in a sentence or two why it matters to whether a pause works, and what makes it hard to get right.
 - Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and what the other side's main reply is.
-- Given one of the **arguments against a pause** and {--{"author":"Steven's AI","timestamp":1797035391137}@@one of the **forms of pause**, --}{++{"author":"Steven's AI","timestamp":1797035391137}@@a particular proposal, ++}say how strongly the argument bears on {--{"author":"Steven's AI","timestamp":1797035391137}@@that form, and why.--}{++{"author":"Steven's AI","timestamp":1797035391137}@@it, and which of the proposal's choices make the difference.++}
+- Given one of the **arguments against a pause** and a particular proposal, say how strongly the argument bears on it, and which of the proposal's choices make the difference.
 
 {--{"author":"Steven's AI","timestamp":1797037292616}@@**Forms of pause:**--}{++{"author":"Steven's AI","timestamp":1797037292616}@@**How proposals differ:**++}
 - {++{"author":"Steven's AI","timestamp":1797035383384}@@what stops: training runs above ++}a {--{"author":"Steven's AI","timestamp":1797035383384}@@fixed-length moratorium on training the largest models
