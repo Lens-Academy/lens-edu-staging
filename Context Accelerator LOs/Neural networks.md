@@ -119,17 +119,7 @@ options::
 - A type of computer chip built to run language models quickly
 shuffle:: true
 
-{--{"author":"Steven's AI","timestamp":1797041562384}@@#### Question: Open
-id:: df0ef87c-a83d-4279-ba00-f756d5a38849
-content:: Someone says: "AI just means neural networks." Is that right? Give an example of a kind of AI that doesn't rely on a neural network, and say why the difference can matter when people make claims about "AI". Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Not right, with an example of AI that doesn't rely on a neural network, any one of: chess programs that search through moves using rules written by experts (such as IBM's Deep Blue, 1997); route-finding in map apps; expert systems built from hand-written rules; older spam filters or recommendation systems built from simpler statistical methods; any other program that solves a task by search or hand-written rules. Accept a general description (such as "programs whose rules were written by people") without a named system.
-- 50: Why it matters, any one of: claims that hold for neural networks (they are trained rather than programmed, nobody fully understands what their weights do, they improve with more compute and data) don't necessarily hold for other AI, and the reverse; a worry or reassurance about one kind of AI can be wrongly applied to all of it. Doesn't count if it says only that the two are different, with no consequence.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Not quite: a chess program like Deep Blue searched through moves using rules experts wrote, with no neural network. So claims about neural networks, such as that nobody can read off why they do what they do, don't automatically apply to every AI system."
-
---}#### Question: Open
+#### Question: Open
 id:: dcf5b909-94c5-4053-af5d-9d58cded1b42
 content:: The first trainable neural network was built in the late 1950s, and the method still used to train them was popularised in 1986. Yet neural networks only took over AI after a network called AlexNet won an image-recognition contest by a wide margin in 2012. What had been missing before? Name two things. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
