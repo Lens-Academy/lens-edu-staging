@@ -46,7 +46,7 @@ When someone calls an AI "aligned", or says alignment is going well, how well ca
 - [[Agents and goals]]
 
 ## Lenses
-People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". It separates narrow definitions from "ambitious" ones, which ask an AI to adopt a whole set of values, such as a moral theory; that is close to {--{"author":"Steven's AI","timestamp":1797035356463}@@what this node calls broad alignment.--}{++{"author":"Steven's AI","timestamp":1797035356463}@@broad alignment, alignment with human values.++} It also explains what changes when alignment is defined by what an AI is trying to do rather than by what happens.
+People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". It separates narrow definitions from "ambitious" ones, which ask an AI to adopt a whole set of values, such as a moral theory; that is close to broad alignment, alignment with human values. It also explains what changes when alignment is defined by what an AI is trying to do rather than by what happens.
 
 - [[../Lenses/ngo-agi-safety-from-first-principles-alignment|AGI safety from first principles: Alignment (Alignment Forum)]]
 
@@ -54,7 +54,7 @@ In the next lens, plex argues that the word's meaning has drifted: from aligning
 
 - [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]
 
-An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications".{++{"author":"Steven's AI","timestamp":1797035352566}@@ When Christiano calls his definition "narrow", he means it serves one operator's wishes, like narrow alignment, but judged by what the AI is trying to do.++}
+An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications". When Christiano calls his definition "narrow", he means it serves one operator's wishes, like narrow alignment, but judged by what the AI is trying to do.
 
 - Optional: [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
