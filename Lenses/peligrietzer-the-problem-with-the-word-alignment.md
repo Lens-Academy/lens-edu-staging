@@ -5,3 +5,4 @@ title: "The Problem With the Word ‘Alignment’"
 
 #### Article
 source:: [[../articles/peligrietzer-the-problem-with-the-word-alignment]]
+to:: on P3 and progress on P1 (_takeover avoidance_).
