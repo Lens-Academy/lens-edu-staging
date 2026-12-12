@@ -5,6 +5,9 @@ summary_for_tutor: "A Forethought report analyzing whether AI systems capable of
 title: "Will AI R&D Automation Cause a Software Intelligence Explosion?"
 ---
 
+#### Text
+content:: Read the Summary. The rest of the paper is folded.
+
 #### Article
 source:: [[../articles/forethought-will-ai-rd-automation-cause-a-software-intelligence-explosion]]
 from:: ## Summary ^summary
