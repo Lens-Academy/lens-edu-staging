@@ -4,7 +4,7 @@ title: "Is there a Half-Life for the Success Rates of AI Agents?"
 ---
 
 #### Text
-content:: Read the opening summary, and the update at the end, which reports evidence that this simple model doesn't fully hold. The rest of the post is folded.
+content:: Read the opening summary and the update at the end. The rest of the post is folded.
 
 #### Article
 source:: [[../articles/ord-is-there-a-half-life-for-the-success-rates-of-ai-agents]]
