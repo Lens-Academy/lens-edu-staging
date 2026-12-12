@@ -5,3 +5,5 @@ title: "Counterarguments to the basic AI x-risk case"
 
 #### Article
 source:: [[../articles/impacts-counterarguments-to-the-basic-ai-x-risk-case]]
+from:: #### Headroom ^headroom
+to:: incredibly pointless ends is widely understood._
