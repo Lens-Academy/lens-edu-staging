@@ -5,3 +5,9 @@ title: "Beginner’s guide to reducing s-risks"
 
 #### Article
 source:: [[../articles/digiovanni-beginners-guide-to-reducing-s-risks]]
+from:: ### 2.2. Premise 2: Focus on preventing
+to:: that are much harder to model than other people.
+
+#### Article
+from:: ## 3\. Classes of s-risks and their
+to:: circle expansion, may not be robustly positive.

@@ -5,3 +5,13 @@ title: "AGI and Lock-in"
 
 #### Article
 source:: [[../articles/forethought-agi-and-lock-in]]
+from:: ## 0 Summary ^0-summary
+to:: om/posts/7jSvfeyh8ogu8GcE6/decoupling-deliberation-from-competition).)
+
+#### Article
+from:: ### 2.1 Would it be good for highly
+to:: progress or otherwise be insufficiently flexible.
+
+#### Article
+from:: ## 3 Past sources of instability
+to:: and its population. See [[#^8-robustness-to-non-aligned|section 8]].

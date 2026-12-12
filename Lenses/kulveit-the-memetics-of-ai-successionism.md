@@ -5,3 +5,4 @@ title: "The Memetics of AI Successionism"
 
 #### Article
 source:: [[../articles/kulveit-the-memetics-of-ai-successionism]]
+to:: (https://en.wikipedia.org/wiki/Fascist_Manifesto))
