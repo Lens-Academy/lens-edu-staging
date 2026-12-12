@@ -8,8 +8,6 @@ tags:
 ---
 #### Text
 content::
-**Jakub Pachocki, Chief Scientist at OpenAI, September 2026:**
-
 > We focus OpenAI research towards RSI as we believe it is the only way to remain at the frontier of AI research moving forward.
 
 Jakub Pachocki, Chief Scientist at OpenAI, September 2026[^cite-pachocki-2026]
