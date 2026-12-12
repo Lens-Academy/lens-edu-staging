@@ -28,7 +28,7 @@ Even an excellent idea cannot receive recognition if nobody encounters it. This 
 - **Now:** choose a writing track based on your interests.
 - **Weeks 1–4:** work individually. Each week, you will receive a short assignment that produces a set of notes for your future post.
 - **Week 5:** revisit your notes and assemble them into a coherent draft. You can continue working independently or team up with other participants on the same track to write a joint post.
-- **Week 6:** refine your draft and share it with your TA for feedback. Your TA will also recommend where to publish it, taking into account its content, intended audience, and potential contribution.
+- **Week 6:** refine your draft and share it with your TA {++{"author":"Lens EA's AI","timestamp":1797084612376}@@(one of the course's teaching assistants, not your group's facilitator) ++}for feedback. Your TA will also recommend where to publish it, taking into account its content, intended audience, and potential contribution.
 
 \## Track description
 
