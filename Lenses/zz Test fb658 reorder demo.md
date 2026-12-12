@@ -10,6 +10,7 @@ duration_minutes: 1
 id:: b3a5fc8d-f2a6-416e-80a7-356a4fa5c83a
 content:: Which of these is a mammal?
 options::
+- Salmon
 - [x] Whale
 - Eagle
 - Frog
