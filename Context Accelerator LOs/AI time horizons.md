@@ -82,7 +82,7 @@ assessment-instructions:: Target mental model: An AI model's 50% time horizon me
 
 #### Question: Choice
 id:: 1027708e-19e6-4807-8c7f-4da51397a7d0
-content:: As of November 2026, roughly what is the highest 50% time horizon METR has published for an AI model on its task suite?
+content:: As of November 2026, roughly what is the highest 50% time horizon METR has {++{"author":"James's AI","timestamp":1797088087772}@@measured and ++}published for an AI model on its task suite?{++{"author":"James's AI","timestamp":1797088087772}@@ Give the measured figure, not a projection from the trend.++}
 options::
 - About 1 hour
 - About 3 to 4 hours
