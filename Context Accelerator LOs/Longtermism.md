@@ -70,7 +70,7 @@ William MacAskill argues that we are unlikely to live at the most influential ti
 
 - Optional: [[../Lenses/global-priorities-institute-paper-summary-are-we-living-at-the-hinge-of-history-william-macaskill|Paper summary: Are we living at the hinge of history? (Global Priorities Institute)]]
 
-You don't have to be a longtermist to work on AI risk. In the next piece, Scott Alexander argues that the risk is near enough to threaten people alive today. He also argues that the longtermist framing has costs of its own, and says what they are.
+You don't have to be a longtermist to work on AI risk. In the next piece, Scott Alexander argues that the risk is near enough to threaten people alive today. He also argues that {++{"author":"Steven's AI","timestamp":1797041612818}@@leading with longtermism weakens ++}the {--{"author":"Steven's AI","timestamp":1797041612818}@@longtermist framing has costs of its own, and says what they are.--}{++{"author":"Steven's AI","timestamp":1797041612818}@@case for working on AI risk, because it makes that case seem to rest on contested philosophy.++}
 
 - [[../Lenses/alexander-long-termism-vs-existential-risk|Long-Termism vs. Existential Risk (EA Forum)]]
 
@@ -108,7 +108,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Most effects wash out, but extinction is permanent: whether we avoid it makes a difference that lasts forever. And it would cut off the whole future, with all the people who could have lived."
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1797041609091}@@#### Question: Choice
 id:: 9ed43b75-49ff-40f7-a79b-6fd25c80b905
 content:: When longtermists talk about the long-term future, roughly how far ahead do they usually mean?
 options::
@@ -118,7 +118,7 @@ options::
 - The next 20 to 50 years, as in long-range plans
 shuffle:: true
 
-#### Question: Open
+--}#### Question: Open
 id:: e9fb1b3a-7eae-4839-afce-2aefe0972781
 content:: Holden Karnofsky argues that this could be the most important century in human history. What would AI have to become able to do for that to be true, and why would that make this century matter so much for the long-run future? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
