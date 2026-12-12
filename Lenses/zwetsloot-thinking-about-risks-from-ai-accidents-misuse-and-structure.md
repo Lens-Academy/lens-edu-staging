@@ -5,3 +5,4 @@ title: "Thinking About Risks From AI: Accidents, Misuse and Structure"
 
 #### Article
 source:: [[../articles/zwetsloot-thinking-about-risks-from-ai-accidents-misuse-and-structure]]
+to:: can affect decision-making around AI systems.
