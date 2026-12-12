@@ -5,6 +5,9 @@ summary_for_tutor: "Argues, drawing on an Institute for AI Policy and Strategy f
 title: "Should the US do a Manhattan Project for AGI?"
 ---
 
+#### Text
+content:: Read the opening, then from "From Commercial Competition to an AI Arms Race" to the end. The middle is folded.
+
 #### Article
 source:: [[../articles/wildeford-should-the-us-do-a-manhattan-project-for-agi]]
 to:: trigger the very risks we’re trying to avoid.
