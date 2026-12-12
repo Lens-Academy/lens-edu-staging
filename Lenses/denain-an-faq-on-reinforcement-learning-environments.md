@@ -2,6 +2,8 @@
 id: 10073214-0c2c-482e-bc03-b171b37ac760
 title: "An FAQ on reinforcement learning environments"
 ---
+#### Text
+content:: Read the first four questions and the last. The other questions are folded.
 
 #### Article
 source:: [[../articles/denain-an-faq-on-reinforcement-learning-environments]]
