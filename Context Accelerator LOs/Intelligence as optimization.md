@@ -31,7 +31,7 @@ People often picture a smarter-than-human AI as a very gifted person. With the o
 - intelligence covers social, strategic and practical abilities, not only academic ones
 
 **Common confusions:**
-- "Intelligence {++{"author":"Steven's AI","timestamp":1797035465924}@@just ++}means book smarts, so {--{"author":"Steven's AI","timestamp":1797035465924}@@a superintelligent AI would be--}{++{"author":"Steven's AI","timestamp":1797035465924}@@'superintelligent' can only mean very++} good at {--{"author":"Steven's AI","timestamp":1797035465924}@@puzzles but--}{++{"author":"Steven's AI","timestamp":1797035465924}@@puzzles,++} not at persuading or planning."
+- "Intelligence just means book smarts, so 'superintelligent' can only mean very good at puzzles, not at persuading or planning."
 - "Intelligence as optimization is the agreed definition of intelligence."
 
 %% Not covered here: how far above human level intelligence can go, and how much it achieves alone ([[Limits to intelligence]]); what it means to treat a system as an agent with goals ([[Agents and goals]]); that intelligence and goals can vary independently (Orthogonality thesis). %%
