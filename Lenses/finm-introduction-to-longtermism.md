@@ -5,3 +5,9 @@ title: "Introduction to Longtermism"
 
 #### Article
 source:: [[../articles/finm-introduction-to-longtermism]]
+from:: # The case for longtermism
+to:: lives of future people who are already well-off.
+
+#### Article
+from:: ## Other definitions and stronger
+to:: to handle the idea of longtermism with care.

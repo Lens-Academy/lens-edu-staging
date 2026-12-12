@@ -5,3 +5,5 @@ title: "Seeing Through the Eyes of the Algorithm"
 
 #### Article
 source:: [[../articles/silentbob-seeing-through-the-eyes-of-the-algorithm]]
+from:: # Example 4: LLMs ^example-4-llms
+to:: modality not matching the use case very well.
