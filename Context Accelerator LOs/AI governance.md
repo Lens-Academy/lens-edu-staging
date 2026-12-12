@@ -117,7 +117,7 @@ A passing answer could be: "The legislature has to pass the law and a regulator 
 
 #### Question: Choice
 id:: 43b3a91c-8ab2-4c68-a76c-466150983567
-content:: A large market passes a law setting safety rules for any company that offers a general-purpose AI model to people there. A leading developer is based in another country and trains its models there. {--{"author":"Steven's AI","timestamp":1797041537520}@@How far can--}{++{"author":"Steven's AI","timestamp":1797041537520}@@To what extent does++} the law {--{"author":"Steven's AI","timestamp":1797041537520}@@reach--}{++{"author":"Steven's AI","timestamp":1797041537520}@@apply to++} this developer?
+content:: A large market passes a law setting safety rules for any company that offers a general-purpose AI model to people there. A leading developer is based in another country and trains its models there. To what extent does the law apply to this developer?
 options::
 - [x] It must follow the rules if it wants to keep offering its models there
 - Not at all, since the developer is based in another country
