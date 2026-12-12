@@ -7,3 +7,7 @@ title: "Should the US do a Manhattan Project for AGI?"
 
 #### Article
 source:: [[../articles/wildeford-should-the-us-do-a-manhattan-project-for-agi]]
+to:: trigger the very risks we’re trying to avoid.
+
+#### Article
+from:: ## From Commercial Competition to an AI
