@@ -5,3 +5,5 @@ title: "Epistemological Framing for AI Alignment Research"
 
 #### Article
 source:: [[../articles/shimi-epistemological-framing-for-ai-alignment-research]]
+from:: # Introduction ^introduction
+to:: and John S. Wentworth for feedback on this post._

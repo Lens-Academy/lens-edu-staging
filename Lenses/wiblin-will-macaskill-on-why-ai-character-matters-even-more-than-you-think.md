@@ -5,3 +5,5 @@ title: "#242 – Will MacAskill on why AI character matters even more than you t
 
 #### Article
 source:: [[../articles/wiblin-will-macaskill-on-why-ai-character-matters-even-more-than-you-think]]
+from:: ### Viatopia: an alternative to utopia
+to:: get these other beneficial gains from trade.

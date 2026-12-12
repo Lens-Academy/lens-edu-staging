@@ -5,3 +5,5 @@ title: "Mech interp is not pre-paradigmatic"
 
 #### Article
 source:: [[../articles/sharkey-mech-interp-is-not-pre-paradigmatic]]
+from:: # Preamble: Kuhn, paradigms, and
+to:: and claim that mech interp has had two so far.
