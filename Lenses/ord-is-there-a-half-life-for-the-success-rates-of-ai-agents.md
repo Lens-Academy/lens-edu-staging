@@ -5,3 +5,8 @@ title: "Is there a Half-Life for the Success Rates of AI Agents?"
 
 #### Article
 source:: [[../articles/ord-is-there-a-half-life-for-the-success-rates-of-ai-agents]]
+to:: and an important subject for further work.
+
+#### Article
+from:: **UPDATE — 4 Feb 2026**
+to:: d.com/writing/hazard-rates-for-ai-agents-decline).
