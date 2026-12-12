@@ -6,7 +6,7 @@ duration_minutes: 10
 
 #### Text
 content::
-Nick Bostrom, a philosopher at Oxford, wrote this paper in 2013 to argue that reducing existential risk should be a global priority. We read it because its definition of existential risk is still the one most people use.
+Nick Bostrom, a philosopher at Oxford, wrote this paper in 2013 to argue that reducing existential risk should be a global priority. We read it because its definition of existential risk is the one most people use.
 
 The excerpts below give that definition, Bostrom's grid of risks by scope and severity, and Derek Parfit's comparison of three outcomes, which shows why losing the whole future differs from even a terrible loss now. A last paragraph explains why we can't learn about existential risks by trial and error. The rest is folded; if you're curious, open section 2, which sorts existential catastrophes into four classes.
 
