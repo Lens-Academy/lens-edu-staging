@@ -5,3 +5,5 @@ title: "I. From GPT-4 to AGI: Counting the OOMs"
 
 #### Article
 source:: [[../articles/ahead-i-from-gpt-4-to-agi-counting-the-ooms]]
+from:: ### Compute ^compute
+to:: at Microsoft/OpenAI).

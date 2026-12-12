@@ -5,3 +5,8 @@ title: "Trends in AI"
 
 #### Article
 source:: [[../articles/epoch-ai-trends-in-ai]]
+from:: ## Training runs ^training-runs
+to:: has increased by 0.5 OOMs per year since 2020.
+
+#### Article
+from:: ## Hardware ^hardware
