@@ -5,3 +5,5 @@ title: "What will GPT-2030 look like?"
 
 #### Article
 source:: [[../articles/steinhardt-what-will-gpt-2030-look-like]]
+from:: ## 3\. Throughput and Parallel Copies
+to:: of magnitude if they had strong reasons to do so.
