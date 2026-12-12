@@ -153,7 +153,7 @@ A passing answer could be: "It's the combination: billions of weights across man
 id:: 914562bd-086d-4728-9b12-d624f9cbf182
 content:: A speaker says: "With AI, you can't check why a system made a decision, because nobody wrote its rules: they came out of training." A listener objects that this isn't true of every kind of AI. What kind of AI could the listener have in mind, and why doesn't the speaker's point apply to it? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: A kind of AI that isn't a trained neural network: {--{"author":"Steven's AI","timestamp":1797047555079}@@systems--}{++{"author":"Steven's AI","timestamp":1797047555079}@@AI++} whose rules or procedures people wrote by {--{"author":"Steven's AI","timestamp":1797047555079}@@hand, such as route planners, rule-based expert systems or older chess programs that search through moves. A general description counts; no named system is needed.--}{++{"author":"Steven's AI","timestamp":1797047555079}@@hand. The description alone is enough; examples aren't needed, and naming a particular system earns nothing extra.++}
+- 50: A kind of AI that isn't a trained neural network: AI whose rules or procedures people wrote by hand. The description alone is enough; examples aren't needed, and naming a particular system earns nothing extra.
 - 50: Why the point doesn't apply: its rules or procedures were written by people, so they can be read and the steps behind a decision traced. Doesn't count if it says only that such systems are simpler, with nothing on their rules being written and readable.
 
 If the answer is correct by a route these elements don't list, give it full marks.
