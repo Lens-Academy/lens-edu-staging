@@ -5,3 +5,5 @@ title: "Can AI scaling continue through 2030?"
 
 #### Article
 source:: [[../articles/sevilla-can-ai-scaling-continue-through-2030]]
+from:: ## Data scarcity ^data-scarcity
+to:: data, excluding all types of synthetic data.

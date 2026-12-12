@@ -5,3 +5,5 @@ title: "Will we run out of data? Limits of LLM scaling based on human-generated 
 
 #### Article
 source:: [[../articles/villalobos-will-we-run-out-of-data-to-train-large-language-models]]
+from:: ## Introduction ^introduction
+to:: the stock is fully used between 2025 and 2030.
