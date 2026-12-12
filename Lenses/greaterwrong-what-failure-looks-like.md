@@ -7,3 +7,5 @@ title: "What failure looks like"
 
 #### Article
 source:: [[../articles/greaterwrong-what-failure-looks-like]]
+from:: ## Part I: You get what you measure
+to:: in the world, not even a particularly strong one.
