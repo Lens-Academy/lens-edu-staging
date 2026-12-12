@@ -12,29 +12,28 @@ content::
 
 > We focus OpenAI research towards RSI as we believe it is the only way to remain at the frontier of AI research moving forward.
 
-Source: [https://openai.com/index/an-alien-mind/](https://openai.com/index/an-alien-mind/)
-
-**Mark Zuckerberg, CEO of Meta, April 2026:**
+Jakub Pachocki, Chief Scientist at OpenAI, September 2026[^cite-pachocki-2026]
 
 > We are focused on all of the parts that are going to be necessary for self-improvement.
 
-[Source: Meta Q1 2026 Earnings Call, p. 16](https://s21.q4cdn.com/399680738/files/doc_financials/2026/q1/META-Q1-2026-Earnings-Call-Transcript.pdf).
-
-**Dario Amodei, CEO of Anthropic, September 2026:**
+Mark Zuckerberg, CEO of Meta, April 2026[^cite-meta-q1-2026]
 
 > […] since roughly this summer, AI has been advancing drastically faster, driven primarily by AI’s growing ability to build the next generation of AI. This dynamic is called recursive self-improvement, and it is starting to happen [across the industry](https://openai.com/index/an-alien-mind/), including at [Anthropic](https://www.anthropic.com/institute/recursive-self-improvement).
 
-Source: [https://darioamodei.com/post/we-must-pace-the-frontier](https://darioamodei.com/post/we-must-pace-the-frontier)
-
-**The recursive self-improvement landscape**
+Dario Amodei, CEO of Anthropic, September 2026[^cite-amodei-2026]
 
 > Recursive self-improvement, or RSI, is AI doing the work of building better AI. Whoever gets that loop running first sets the pace for the rest of the field, which is why it is worth tracking closely. Nobody has closed the loop yet. Plenty of teams say they are close.
 >
 > This directory lists the companies working toward it, from whichever angle they take: models that train their successors, harnesses that run research without a human in the loop, and the infrastructure and data underneath. It stopped being a frontier-lab story some time ago.
 
-Source: [https://rsi-list.com/](https://rsi-list.com/)
+RSI List, *The recursive self-improvement landscape*[^cite-rsi-list]
 
 The idea of *recursive self-improvement* (RSI) is no longer confined to theoretical discussions about the distant future of AI. Leading AI companies are already working towards automating increasingly large parts of AI research itself.
+
+[^cite-pachocki-2026]: Jakub Pachocki (2026), *An Alien Mind*. [OpenAI](https://openai.com/index/an-alien-mind/)
+[^cite-meta-q1-2026]: Meta (2026), *Q1 2026 Earnings Call Transcript*, p. 16. [Meta](https://s21.q4cdn.com/399680738/files/doc_financials/2026/q1/META-Q1-2026-Earnings-Call-Transcript.pdf)
+[^cite-amodei-2026]: Dario Amodei (2026), *We Must Pace the Frontier*. [darioamodei.com](https://darioamodei.com/post/we-must-pace-the-frontier)
+[^cite-rsi-list]: RSI List, *The recursive self-improvement landscape*. [rsi-list.com](https://rsi-list.com/)
 
 <callout title="More on RSI plans and prospects" collapse="closed">
 #### Text
