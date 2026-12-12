@@ -5,3 +5,12 @@ title: "Grokking the Intentional Stance"
 
 #### Article
 source:: [[../articles/jbkjr-grokking-the-intentional-stance]]
+from:: # Summarizing Dennett's position
+to:: (that apparently makes me an interpretationist).”
+
+#### Article
+from:: ### Thermostats again (but, _really_,
+to:: of the world. Finally you reach us.
+
+#### Article
+from:: # Takeaways for deconfusing agency
