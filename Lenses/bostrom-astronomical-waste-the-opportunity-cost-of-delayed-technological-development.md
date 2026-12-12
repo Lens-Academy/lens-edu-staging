@@ -5,3 +5,4 @@ title: "Astronomical Waste: The Opportunity Cost of Delayed Technological Develo
 
 #### Article
 source:: [[../articles/bostrom-astronomical-waste-the-opportunity-cost-of-delayed-technological-development]]
+from:: ## III. The Chief Goal for Utilitarians

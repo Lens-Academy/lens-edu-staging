@@ -5,3 +5,5 @@ title: "Can AI agents conduct open-ended AI research? Early evidence from two ca
 
 #### Article
 source:: [[../articles/kirgis-can-ai-agents-conduct-open-ended-ai-research-early-evidence-from-two-case-studies]]
+from:: ###### Abstract ^abstract
+to:: weeks-long, open-ended AI research questions.
