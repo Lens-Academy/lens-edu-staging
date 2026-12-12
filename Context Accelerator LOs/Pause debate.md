@@ -10,7 +10,7 @@ Proposals for a pause differ so much that an objection to one often misses anoth
 
 **What you'll be able to do:**
 - Given a description of a proposal to pause or slow AI development, say where it stands on each point in **How proposals differ**, and which points it leaves open.
-- Given one of the points in **How proposals differ**, such as how compliance is checked, say in a sentence or two how a pause could fail if a proposal handles that point badly, and why it is hard to handle well.
+- Given one of the points in **How proposals differ**, such as how compliance is checked, say in a sentence or two {--{"author":"Steven's AI","timestamp":1797041530378}@@how--}{++{"author":"Steven's AI","timestamp":1797041530378}@@what++} a {--{"author":"Steven's AI","timestamp":1797041530378}@@pause could fail if a proposal handles--}{++{"author":"Steven's AI","timestamp":1797041530378}@@proposal has to get right on++} that point {--{"author":"Steven's AI","timestamp":1797041530378}@@badly,--}{++{"author":"Steven's AI","timestamp":1797041530378}@@for a pause to work,++} and {--{"author":"Steven's AI","timestamp":1797041530378}@@why it is hard to handle well.--}{++{"author":"Steven's AI","timestamp":1797041530378}@@what makes that easier or harder.++}
 - Given one of the **arguments for a pause** or **arguments against a pause**, or a remark that alludes to one, say in a sentence or two what it claims and what the other side's main reply is.
 - Given one of the **arguments against a pause** and a specific proposal, say how much the argument applies to that proposal, and which features of the proposal make it apply more or less. For example, the worry that rival countries pull ahead applies much less to a pause that every major country has agreed to.
 
