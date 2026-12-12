@@ -97,12 +97,12 @@ A passing answer could be: "They can bite through reputation: if a company publi
 
 #### Question: Choice
 id:: 9cac7c49-20bd-4a32-8796-bb901a486e7d
-content:: A recognised standards body publishes a technical standard for testing frontier AI models. Does publishing it, by itself, require developers to follow it?
+content:: A recognised standards body publishes a technical standard for testing frontier AI models. {--{"author":"Steven's AI","timestamp":1797045897482}@@Does publishing it, by itself, require developers--}{++{"author":"Steven's AI","timestamp":1797045897482}@@Which of these would make developers legally required++} to follow it?
 options::
-- [x] No: it binds a developer only once a law, contract or court gives it force
-- Yes: the standards body can fine developers that ignore it
-- Yes, once most of the leading developers have adopted it
-- Yes, for developers in the standards body's own country
+- [x]{--{"author":"Steven's AI","timestamp":1797045897482}@@ No: it binds a developer only once a law, contract or court gives it force--}{++{"author":"Steven's AI","timestamp":1797045897482}@@ A regulation that requires developers to meet the standard++}
+- {--{"author":"Steven's AI","timestamp":1797045897482}@@Yes: the --}{++{"author":"Steven's AI","timestamp":1797045897482}@@The ++}standards body {--{"author":"Steven's AI","timestamp":1797045897482}@@can fine developers that ignore it--}{++{"author":"Steven's AI","timestamp":1797045897482}@@announcing that the standard is final++}
+- {--{"author":"Steven's AI","timestamp":1797045897482}@@Yes, once most --}{++{"author":"Steven's AI","timestamp":1797045897482}@@Most ++}of the leading developers {--{"author":"Steven's AI","timestamp":1797045897482}@@have adopted--}{++{"author":"Steven's AI","timestamp":1797045897482}@@adopting++} it{++{"author":"Steven's AI","timestamp":1797045897482}@@ of their own accord++}
+- {--{"author":"Steven's AI","timestamp":1797045897482}@@Yes, for developers in the standards body's--}{++{"author":"Steven's AI","timestamp":1797045897482}@@A government safety institute using it in its++} own {--{"author":"Steven's AI","timestamp":1797045897482}@@country--}{++{"author":"Steven's AI","timestamp":1797045897482}@@tests of models++}
 shuffle:: true
 
 #### Question: Open
