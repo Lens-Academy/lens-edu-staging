@@ -10,5 +10,3 @@ tutor_minutes: 0
 #### Text
 content::
 We are still writing this level. It will appear here when it is ready.
-
-Levels 2 and 3 are optional, so you can come back to it after the course.
