@@ -7,3 +7,5 @@ title: "Will AI R&D Automation Cause a Software Intelligence Explosion?"
 
 #### Article
 source:: [[../articles/forethought-will-ai-rd-automation-cause-a-software-intelligence-explosion]]
+from:: ## Summary ^summary
+to:: technical safeguards before automating AI R&D.
