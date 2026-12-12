@@ -21,7 +21,7 @@ content::
 
 **Why this case:** This relatively straightforward excerpt is a good starting point if you want to see how the meeting's way of questioning a text works. The text contains few non-obvious logical transitions, and readers familiar with different perspectives on AI development and risks should generally be able to follow the author's reasoning without a structured analysis.
 
-You have read this excerpt already, in [[../Lenses/C-Acc L1 M1 - AI timelines|1.4 AI timelines]].
+You have read this excerpt already, in [1.4 AI timelines](/courses/context-accelerator/module/c-acc-m1-lvl1/m1-4-ai-timelines).
 
 #### Article
 source:: [[../articles/thezvi-quickly-theres-no-time]]
