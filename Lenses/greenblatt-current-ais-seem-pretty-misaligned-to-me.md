@@ -7,3 +7,8 @@ title: "Current AIs seem pretty misaligned to me"
 
 #### Article
 source:: [[../articles/greenblatt-current-ais-seem-pretty-misaligned-to-me]]
+to:: than is typical for past writing I’ve done.\]_
+
+#### Article
+from:: ## What misalignment have I seen?
+to:: of confidence I express and my interpretation).
