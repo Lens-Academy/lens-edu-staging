@@ -80,7 +80,7 @@ By the end of the course, you will have a structured description of your propose
 - You already have an idea that you would like to implement.
 </callout>
 
-\### Track 4. I tried explaining AI safety
+\### Track 4. {--{"author":"Lens EA's AI","timestamp":1797175448869}@@I tried explaining--}{++{"author":"Lens EA's AI","timestamp":1797175448869}@@My attempt to explain++} AI safety{++{"author":"Lens EA's AI","timestamp":1797175448869}@@ to others++}
 
 <callout title="Reflect on your experience of communicating AI safety ideas to other people." collapse="closed">
 Over the first four weeks, you will have opportunities to explain AI safety concepts to other people as part of your required weekly assignments.
