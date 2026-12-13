@@ -1,26 +1,25 @@
 ---
 id: '0483fe1d-5ea9-4ba8-b2ca-6d12395118f6'
-title: Two kinds of expanders and how to read them
-tldr: Skip the small square brackets unless you have a reason to open them, and open the headed blocks only when they answer something you're curious about and you have time.
-tags:
-  - wip
+title: "Should I open the [...] brackets and the boxes?"
+tldr: Skip the small [...] brackets in quoted texts unless you have a reason to open them. Open the boxes with a heading when they answer something you're curious about and you have time.
+summary_for_tutor: "Short explainer of the two kinds of expanders in the course. The small [...] brackets sit inside quoted publications (which use a different font from the course team's text) and hide parts of the original the module's goals don't need: technical details, outdated facts and figures, hard passages explained elsewhere. Default: skip them. The boxes with a heading are written by the course team and hold valuable but non-essential material: further readings, examples and explanations, guiding questions. Default: open them when curious and there is time. Short on time: skip both."
 reading_minutes: 3
 tutor_minutes: 0
 ---
-%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md); laid out by Elias's AI. Elias recorded this one in Cap; replace the placeholder with <clip>[[../video_transcripts/...]]</clip> once it is on YouTube. A screenshot of each expander type would help here. %%
+%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Elias recorded this one in Cap. Replace the placeholder below with <clip>[[../video_transcripts/...]]</clip> once it is uploaded. %%
 
 #### Text
 content::
 %% VIDEO GOES HERE %%
 
-On this platform you'll find two kinds of expanders:
+The readings in this course contain a lot of hidden text: small **[...]** brackets inside quoted texts, and **boxes with a heading** that you can open. Should you open them? This page tells you when.
 
 | | What it looks like | Default |
 |---|---|---|
-| **Small square brackets** | [show] inside a quoted text | Skip |
-| **Blocks with a heading** | a box you can open | Open if curious and you have time |
+| **Small brackets** | [...] inside a quoted text | Skip |
+| **Boxes with a heading** | a box with a title in capitals and a › | Open if curious and you have time |
 
-\## Small square brackets
+\## Small brackets: skip them
 
 You find these wherever we quote existing publications. Quotations use a **different font** from the text the course team wrote, so you can tell original publications from our own text.
 
@@ -34,7 +33,7 @@ We keep the original context available instead of cutting out isolated quotes, s
 
 **Default: skip them** unless you have a specific reason to open them.
 
-\## Blocks with a heading
+\## Boxes with a heading: open them when curious
 
 The course team wrote these. They hold information that can be valuable but isn't essential, for example:
 
@@ -44,10 +43,10 @@ The course team wrote these. They hold information that can be valuable but isn'
 
 Reading with a specific question in mind can make your reading more effective. That's why we give guiding questions. This doesn't work equally well for everyone, so we recommend them and leave the choice to you.
 
-The course has a lot of work in it, so **be selective** about which blocks you open.
+The course has a lot of work in it, so **be selective** about which boxes you open.
 
 \## In short
 
-- **Square brackets:** skip by default. Open them when you have a specific reason.
-- **Headed blocks:** open them when they cover something you're curious about and you have time.
+- **Small brackets:** skip by default. Open them when you have a specific reason.
+- **Boxes with a heading:** open them when they cover something you're curious about and you have time.
 - **Short on time?** Skip both and keep reading the main text.
