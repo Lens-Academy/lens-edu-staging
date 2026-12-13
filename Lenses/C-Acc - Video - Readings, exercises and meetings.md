@@ -44,7 +44,7 @@ The exercises teach you to **say what you know and name what you don't understan
 - The optional **writing samples** go further: communicating your ideas, progress and uncertainties in writing.
 - Both give you **concrete work for your portfolio or CV**. Having skills matters, and so does being able to show them.
 
-Why research communication matters so much in AI safety: Rob Miles, *[Research Communication is Vital and You Can Do Better](https://www.youtube.com/watch?v=KDD-YijFvXY)* (talk at the Technical AI Safety Conference 2024, 31 min).
+To see why research communication matters so much in AI safety, watch Rob Miles's talk *[Research Communication is Vital and You Can Do Better](https://www.youtube.com/watch?v=KDD-YijFvXY)* (Technical AI Safety Conference 2024, 31 min).
 
 \## 3. Meetings: practising reasoning
 
