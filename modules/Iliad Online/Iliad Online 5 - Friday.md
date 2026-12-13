@@ -6,16 +6,16 @@ title: "Friday: Verification, and your question"
 # Lens: Start: why verification is a safety problem (live call)
 source:: [[../../Lenses/Iliad Online/5 Friday/Iliad Online FRI-1 - Start - why verification is a safety problem]]
 
-# Lens: ZKP for compute governance
+# Lens: {--{"author":"AI","timestamp":1797205738806}@@ZKP for compute governance--}{++{"author":"AI","timestamp":1797205738806}@@Verification++}
 source:: [[../../Lenses/Iliad Online/5 Friday/Iliad Online FRI-2 - ZKP for compute governance]]
 
-# Lens: Questions (live call)
+# Lens: Questions {++{"author":"AI","timestamp":1797205738806}@@on the lecture ++}(live call)
 source:: [[../../Lenses/Iliad Online/5 Friday/Iliad Online FRI-3 - Questions]]
 
-# Lens: Three questions on the lecture
+# Lens: {--{"author":"AI","timestamp":1797205738806}@@Three questions on the lecture
 source:: [[../../Lenses/Iliad Online/5 Friday/Iliad Online FRI-4 - Three questions on the lecture]]
 
-# Lens: Pitch a research question
+# Lens: Pitch a research question--}{++{"author":"AI","timestamp":1797205738806}@@Which research question would you work on?++}
 source:: [[../../Lenses/Iliad Online/5 Friday/Iliad Online FRI-5 - Pitch a research question]]
 
 # Lens: AI safety ecosystem
