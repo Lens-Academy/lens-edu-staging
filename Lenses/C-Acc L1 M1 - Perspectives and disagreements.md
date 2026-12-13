@@ -335,7 +335,7 @@ to:: this is not always the case.
 #### Article
 source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
 from:: The vast divergence between the doctrines
-to:: may still escalate due to such uncertainties.{++{"author":"Lens EA's AI","timestamp":1797181773925}@@
+to:: may still escalate due to such uncertainties.
 
 #### Text
 content::
@@ -345,4 +345,4 @@ The third category, the Replacement doctrine, is explicitly described by the aut
 
 Other perspectives on AI address questions that are largely orthogonal to the one underlying this classification. Entire areas of inquiry, such as AI ethics or AI consciousness, do not map neatly onto the three doctrines because they address different questions.
 
-This does not mean that we overlook these perspectives, just as we do not overlook AI skepticism. In Levels 2 and 3, you will encounter a wider range of views and concepts that extend beyond the scope of this classification.++}
+This does not mean that we overlook these perspectives, just as we do not overlook AI skepticism. In Levels 2 and 3, you will encounter a wider range of views and concepts that extend beyond the scope of this classification.
