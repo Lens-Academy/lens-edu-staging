@@ -36,6 +36,7 @@ The readings build two kinds of knowledge:
 For example, this is why we introduce the three doctrines. You don’t need to memorise their name. It’s here because it’s a compact mental framework for interpreting researchers’ claims.
 
 In more mature sciences, you can often reason from established facts, causal relationships, and recognised patterns. In AI safety, researchers may focus on different facts, identify different patterns, pursue different goals, and make different forecasts. A researcher's findings can be valuable to you even if you disagree with their worldview. But you need **a framework for distinguishing the two** and interpreting the findings in the context of the underlying assumptions.
+
 This is precisely what the three doctrines in Module 1 and the different success criteria in Module 2 are for.
 
 \## 2. Exercises: communicating and showing what you know
