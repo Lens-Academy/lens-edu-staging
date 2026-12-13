@@ -103,7 +103,6 @@ The EA Forum is organised around a shared practical objective: figuring out how 
 **Don't:**
 
 - **Don't treat EA or AI safety as a single decision-making entity.** Statements such as “EA should invest more in X” often obscure who could actually make the proposed decision, what alternatives they have and what trade-offs they face. Identifying the relevant decision-makers makes your argument more actionable.
-- **Don't generate comments to build your reputation.** The EA Forum permits AI-assisted writing and encourages users to disclose when comments are AI-written. However, generating apparently thoughtful responses to accumulate karma can constitute spam and lead to moderation action. For this exercise, write your own comment.
 
 **Read more:**
 
