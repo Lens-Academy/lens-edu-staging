@@ -186,6 +186,8 @@ $$
 #### Text
 content::
 ++}\## Exercise 3.1 (Mixture dominance)
+
+<callout title="Exercise" tone="amber">
 {--{"author":"AI","timestamp":1797205584110}@@
 --}**Exercise 3.1 (Mixture dominance) [05].** Show that for every $$\nu \in {\mathcal{M}}$$ and every $$x \in \mathbb{B}^{*}$$,
 
