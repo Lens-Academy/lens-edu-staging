@@ -7,7 +7,7 @@ summary_for_tutor: "Covers Tom Davidson's compute-centric framework for AI takeo
 
 #### Text
 content::
-Optional reading. Read the "Long Summary" section (about 1 hour). This is the earlier generation of takeoff models: still the clearest full framework, but somewhat obsoleted by the newer takeoff models covered earlier this week.
+Optional reading. Read the "Long Summary" section (about 1 hour). {++{"author":"James's AI","timestamp":1797161644165}@@The rest of the report is folded. ++}This is the earlier generation of takeoff models: still the clearest full framework, but somewhat obsoleted by the newer takeoff models covered earlier this week.
 
 #### Article
 source:: [[../articles/giving-what-a-compute-centric-framework-says-about-takeoff-speeds]]
