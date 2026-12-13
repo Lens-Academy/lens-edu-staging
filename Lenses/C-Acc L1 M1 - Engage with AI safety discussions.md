@@ -99,7 +99,7 @@ The EA Forum is organised around a shared practical objective: figuring out how 
 
 - **Make concrete predictions where possible.** If you think an intervention would be effective, describe what you expect it to achieve and under what conditions. This gives others a specific claim to evaluate.
 - **Tell authors when their work has been useful to you.** The Forum explicitly encourages this. Authors often have limited information about how their work is being used. Explaining what their work helped you understand or do can provide valuable feedback.
-- Read (https://forum.effectivealtruism.org/posts/yND9aGJgobm5dEXqF/guide-to-norms-on-the-forum)
+- Read 
 
 **Don't:**
 
