@@ -12,7 +12,7 @@ tutor_minutes: 0
 content::
 %% VIDEO GOES HERE %%
 
-The readings in this course contain a lot of hidden text: small **[...]** brackets inside quoted texts, and **boxes with a heading** that you can open. Should you open them? This page tells you when.
+The readings in this course contain a lot of hidden text: small **[...]** brackets inside quoted texts, and **boxes with a heading** that you can open. Should you open them?
 
 | | What it looks like | Default |
 |---|---|---|

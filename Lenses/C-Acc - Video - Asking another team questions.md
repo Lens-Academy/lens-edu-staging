@@ -20,6 +20,7 @@ That can feel hard. You haven't read their case and don't know its details, so w
 
 But remember: the learning objective of every case is at the meta-level. It's not about the specific subject of the case, it's about practising reasoning skills.
 
+All teams use the same reasoning tools, just on different examples.
 
 So you don't need to know their case to ask good questions.
 
