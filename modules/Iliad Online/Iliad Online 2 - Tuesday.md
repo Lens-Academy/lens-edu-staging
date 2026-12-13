@@ -9,16 +9,16 @@ source:: [[../../Lenses/Iliad Online/2 Tuesday/Iliad Online TUE-1 - Start]]
 # Lens: Solomonoff induction and AIXI
 source:: [[../../Lenses/Iliad Online/2 Tuesday/Iliad Online TUE-2 - Solomonoff induction and AIXI]]
 
-# Lens: Solomonoff exercises
+# Lens: {--{"author":"AI","timestamp":1797205719228}@@Solomonoff exercises--}{++{"author":"AI","timestamp":1797205719228}@@The cumulative prediction error bound++}
 source:: [[../../Lenses/Iliad Online/2 Tuesday/Iliad Online TUE-3 - Solomonoff exercises]]
 
-# Lens: Office hours
-source:: [[../../Lenses/Iliad Online/2 Tuesday/Iliad Online TUE-4 - Office hours]]
+# Lens: {--{"author":"AI","timestamp":1797205719228}@@Office hours--}{++{"author":"AI","timestamp":1797205719228}@@What is an agent?++}
+source:: [[../../Lenses/Iliad Online/2 Tuesday/Iliad Online {--{"author":"AI","timestamp":1797205719228}@@TUE-4--}{++{"author":"AI","timestamp":1797205719228}@@TUE-AGENT++} - {--{"author":"AI","timestamp":1797205719228}@@Office hours]]--}{++{"author":"AI","timestamp":1797205719228}@@What is an agent]]++}
 
-# Lens: Debate
+# Lens: {--{"author":"AI","timestamp":1797205719228}@@Debate--}{++{"author":"AI","timestamp":1797205719228}@@Safety via debate++}
 source:: [[../../Lenses/Iliad Online/2 Tuesday/Iliad Online TUE-5 - Debate]]
 
-# Lens: Debate exercises
+# Lens: Debate {--{"author":"AI","timestamp":1797205719228}@@exercises--}{++{"author":"AI","timestamp":1797205719228}@@= PSPACE++}
 source:: [[../../Lenses/Iliad Online/2 Tuesday/Iliad Online TUE-6 - Debate exercises]]
 
 # Lens: End of day (live call)
