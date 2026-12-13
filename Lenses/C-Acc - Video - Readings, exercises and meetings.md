@@ -33,20 +33,21 @@ The readings build two kinds of knowledge:
 - **Level 1** teaches the meta-level skill of navigating the field: how it works and why views differ. This lets you keep your context up to date on your own long after the course.
 - **Levels 2 and 3** give you the context itself: the main ideas, facts and arguments you need to work in the field now.
 
-In mature sciences you can reason from established facts and known patterns. In AI safety, researchers focus on different facts, see different patterns, pursue different goals and make different forecasts. A researcher's findings can be useful to you even if you disagree with their worldview, but you need a way to **separate the findings from the assumptions** behind them.
+For example, this is why we introduce the three doctrines. You don’t need to memorise their name. It’s here because it’s a compact mental framework for interpreting researchers’ claims.
 
-That is what the three doctrines in Module 1 and the different success criteria in Module 2 are for. You don't need to memorise the doctrines' names. They are a compact framework for interpreting researchers' claims.
+In more mature sciences, you can often reason from established facts, causal relationships, and recognised patterns. In AI safety, researchers may focus on different facts, identify different patterns, pursue different goals, and make different forecasts. A researcher's findings can be valuable to you even if you disagree with their worldview. But you need **a framework for distinguishing the two** and interpreting the findings in the context of the underlying assumptions.
+This is precisely what the three doctrines in Module 1 and the different success criteria in Module 2 are for.
 
 \## 2. Exercises: communicating and showing what you know
 
-The exercises teach you to **say what you know and name what you don't understand**.
+The exercises address another important goal: learning to **communicate what you know and articulate what you don't understand**.
 
-- You write **real comments on real forums** where people work on actual AI safety problems. The instructions make these first steps easier.
-- This connects you with the AI safety community now. Your impact doesn't have to wait for the end of your career plan. It can start today.
-- The optional **writing samples** go further: communicating your ideas, progress and uncertainties in writing.
-- Both give you **concrete work for your portfolio or CV**. Having skills matters, and so does being able to show them.
+- They encourage you to write **real comments on real forums** where people work on actual AI safety problems. The exercises provide a structure that makes taking these first steps easier through concrete instructions.
+- This also serves another purpose: integrating into the AI safety community now. Your impact is not something that happens at the end of your career plan. It is something that can start happening today.
+- The optional **writing sample exercises** go further into research communication: learning to communicate your ideas, your progress, and your uncertainties in writing.
+- The exercises also serve a career-related purpose: they help you produce **concrete artifacts that you can include in your portfolio or CV**. Having knowledge and skills is essential, but so is being able to demonstrate that you have them.
 
-To see why research communication matters so much in AI safety, watch Rob Miles's talk *[Research Communication is IMPORTANT so DO BETTER](https://www.youtube.com/watch?v=KDD-YijFvXY)* (Technical AI Safety Conference 2024).
+This skill is particularly important in AI safety. I recommend watching Rob Miles's talk on research communication, *[Research Communication is IMPORTANT so DO BETTER](https://www.youtube.com/watch?v=KDD-YijFvXY)*, to understand why the nature of our field makes this skill so important.
 
 \## 3. Meetings: practising reasoning
 
