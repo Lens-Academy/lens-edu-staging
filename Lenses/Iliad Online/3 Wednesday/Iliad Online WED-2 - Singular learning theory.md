@@ -172,6 +172,7 @@ where we lift the activation function to operate element-wise over column vector
 This kind of architecture is called a **multi-layer perceptron (MLP).** Note that the two-layer DLN is recovered if we use the identity function as an activation function. However, if we use a non-linear activation function, we can index a much richer hypothesis class.
 
 The expressivity of these architectures is limited, however, by the omission of a basic detail—the inclusion of a bias parameter for each neuron. We invite the reader to correct this omission as our first exercise, which serves as a chance to familiarise oneself with the concept of a parameter–function map.++}
+
 {++{"author":"AI","timestamp":1797205610937}@@Modern deep learning leverages more involved parameter–function maps. Neural network architectures are typically defined in a modular fashion, including linear (or affine) layers and non-linear layers like the above, along with more specialised layers (well-known examples including convolutional layers, residual layers, and attention layers).
 
 From [*Singular Learning Theory*](https://iliad-intensive.org/learning/singular-learning-theory/) on iliad-intensive.org. More from this section there: [Exercise 1.1](https://iliad-intensive.org/learning/singular-learning-theory/#ex-biased-neurons).
@@ -265,9 +266,13 @@ content::
 \## Lecture recording: Singular Learning Theory
 
 The recording of *Singular Learning Theory*, by Kai Ogden (November), will ++}be here before the session starts.
+
 {++{"author":"AI","timestamp":1797205610937}@@Section to watch in this slot: 0:00:27–0:01:54 (why SLT) and 0:02:35–0:55:42 (set-up, degeneracy, learning coefficient). The full lecture is longer than the slot and optional.
 
 ++}%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+
+#### Text
+content::
 **Discuss:** Post questions in the {--{"author":"AI","timestamp":1797205610937}@@topic's--}{++{"author":"AI","timestamp":1797205610937}@@**Singular learning theory**++} thread {--{"author":"AI","timestamp":1797205610937}@@while--}{++{"author":"AI","timestamp":1797205610937}@@in #online-intensive.
 
 #### Text
