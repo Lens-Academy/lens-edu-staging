@@ -93,7 +93,7 @@ to:: | Training dataset | _Workload classification, compute accounting, detailed
 
 #### Text
 content::
-The explorer below sorts these signals against two tables from the paper this lens does not show: the attribute categories of Table 3 and the feasibility verdicts of Table 2. Open all the signals to complete the exercise.
+The explorer below sorts these signals against two tables from the paper this lens does not show: the attribute categories of Table 3 and the feasibility verdicts of Table 2. {++{"author":"Lens EA's AI","timestamp":1797202795046}@@Click a signal to open it: its details appear in the panel below the table, so scroll down to read them. ++}Open all {--{"author":"Lens EA's AI","timestamp":1797202795046}@@the--}{++{"author":"Lens EA's AI","timestamp":1797202795046}@@fifteen++} signals to complete the exercise.
 
 #### Widget
 source:: [[../widgets/heim-signal-explorer]]
