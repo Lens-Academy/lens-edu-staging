@@ -118,7 +118,7 @@ options::
 - Track 1. My learning journey
 - Track 2. List of things I do not know
 - Track 3. You have an idea. Time to explain it.
-- Track 4. I tried explaining AI safety
+- Track 4. {--{"author":"Lens EA's AI","timestamp":1797175453382}@@I tried explaining--}{++{"author":"Lens EA's AI","timestamp":1797175453382}@@My attempt to explain++} AI safety{++{"author":"Lens EA's AI","timestamp":1797175453382}@@ to others++}
 - None
 multi:: true
 
