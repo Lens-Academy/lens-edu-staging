@@ -21,6 +21,8 @@ The readings in this course contain a lot of hidden text: small **[...]** bracke
 
 \## Small brackets: skip them
 
+![[attachments/cacc-expander-brackets.webp|A small bracket with three dots at the top of a quoted article, above its first paragraph]]
+
 You find these wherever we quote existing publications. Quotations use a **different font** from the text the course team wrote, so you can tell original publications from our own text.
 
 The brackets hide parts of the original that you don't need for this module's learning goals, for example:
@@ -34,6 +36,7 @@ We keep the original context available instead of cutting out isolated quotes, s
 **Default: skip them** unless you have a specific reason to open them.
 
 \## Boxes with a heading: open them when curious
+![[attachments/cacc-expander-block.webp|A closed box with the heading "More on open letters about AI safety" between two paragraphs]]
 
 The course team wrote these. They hold information that can be valuable but isn't essential, for example:
 

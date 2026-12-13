@@ -18,7 +18,7 @@ That can feel hard. You haven't read their case and don't know its details, so w
 
 \## The case is not the point
 
-Every case has its learning goal at the **meta level**. It is not about the subject of the case. It is about practising reasoning skills. All teams use the **same reasoning tools**, just on different examples.
+Every case trains **a way of reasoning**, not knowledge of its subject. All teams use the **same reasoning tools**, just on different examples.
 
 So you don't need to know their case to ask good questions.
 

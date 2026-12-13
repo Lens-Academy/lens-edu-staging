@@ -12,9 +12,9 @@ tutor_minutes: 0
 content::
 %% VIDEO GOES HERE %%
 
-Each week has three parts: the readings, the exercises, and the cases in your group meeting. You may have noticed that they are less tightly connected than in other courses, and wondered why.
+Each week you do three things: readings, exercises, and a group meeting where your team works through short cases. They connect less tightly than in most courses.
 
-That is on purpose. They serve **three different learning goals**, and all three matter for your impact and career in AI safety.
+That is on purpose, and knowing why tells you what to get out of each. They serve **three different learning goals**, and all three matter for your impact and career in AI safety.
 
 | | What it builds |
 |---|---|
@@ -44,17 +44,17 @@ The exercises teach you to **say what you know and name what you don't understan
 - The optional **writing samples** go further: communicating your ideas, progress and uncertainties in writing.
 - Both give you **concrete work for your portfolio or CV**. Having skills matters, and so does being able to show them.
 
-To see why research communication matters so much in AI safety, watch Rob Miles's talk *[Research Communication is Vital and You Can Do Better](https://www.youtube.com/watch?v=KDD-YijFvXY)* (Technical AI Safety Conference 2024, 31 min).
+To see why research communication matters so much in AI safety, watch Rob Miles's talk *[Research Communication is IMPORTANT so DO BETTER](https://www.youtube.com/watch?v=KDD-YijFvXY)* (Technical AI Safety Conference 2024).
 
 \## 3. Meetings: practising reasoning
 
 AI safety is a **pre-paradigmatic** field. It has no shared method yet, no shared picture of what exactly the problem looks like, and no agreed definitions for some central concepts. Researchers disagree about what to expect and where the biggest uncertainties are.
 
-Contributing to such a field needs **meta-level reasoning**. You already use it in your own field. In AI safety you need it in situations where you normally wouldn't. The cases are designed to practise exactly that.
+Contributing to such a field needs **meta-level reasoning**. You already use it in your own field. In AI safety you need it in situations where you normally wouldn't. Most fields you work in are mature. AI safety is not there yet, and hopefully your work will help it get there. The cases are designed to practise exactly that.
 
 Take the first week's cases. In AI safety you will read many texts from very different parts of the field, full of unfamiliar concepts, jargon and ways of reasoning, all shaped by the author's worldview. So the cases contain **excerpts taken out of context**, chosen so you can reconstruct their logical structure **without understanding every concept** in them.
 
-If you finish a case without knowing what the Sharp Left Turn is, that's fine. That was not the goal. The goal is the logical structure, and your reflection on how you worked it out. This holds for every case in the course: pay attention to **the reasoning you are practising**, not the topic.
+If you finish a case without knowing what the Sharp Left Turn is (a term from one of the week 1 excerpts), that's fine. That was not the goal. The goal is the logical structure, and your reflection on how you worked it out. This holds for every case in the course: pay attention to **the reasoning you are practising**, not the topic.
 
 \## In short
 
