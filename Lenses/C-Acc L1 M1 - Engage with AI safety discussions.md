@@ -83,7 +83,6 @@ LessWrong has a distinctive intellectual culture. Its discussion norms place con
 - **Don't argue over definitions alone.** Two people may use the same term differently while having identical expectations about reality. Establish whether the difference in terminology corresponds to a substantive disagreement.
 - **Don't raise an objection without considering its implications.** If you think a particular step in an argument is wrong, explain whether this changes your assessment of the author's conclusion. A local correction can still be useful even if it does not affect the conclusion. Make that distinction explicit.
 - **Don't use confidence to compensate for limited knowledge.** Expressing uncertainty is normal on LessWrong. Making confident claims without sufficient justification makes your reasoning harder to engage with and is likely to attract criticism.
-  
 
 **Read more:**
 
