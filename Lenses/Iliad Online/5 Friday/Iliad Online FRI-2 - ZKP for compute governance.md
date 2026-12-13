@@ -1,6 +1,6 @@
 ---
 id: 'edb29444-1f8f-45b3-9357-70af218d7452'
-title: "ZKP for compute governance"
+title: {--{"author":"AI","timestamp":1797205689184}@@"ZKP for compute governance"--}{++{"author":"AI","timestamp":1797205689184}@@"Verification"++}
 duration_minutes: 80
 upstream_key: "iliad-online#FRI-2"
 upstream_commit: '5f42530397a09f663973f38c5c76367de5ed5b4f'
@@ -14,18 +14,28 @@ authors:
 
 #### Text
 content::
-*Watch, 80 minutes.*
+{--{"author":"AI","timestamp":1797205689184}@@*Watch,--}{++{"author":"AI","timestamp":1797205689184}@@*Read or watch,++} 80 minutes.*
 
-Post your questions about **ZKP and verification** in **#online-intensive** on Iliad's Discord.
+{++{"author":"AI","timestamp":1797205689184}@@The reading for this slot is still being written and will be added here. Until then, watch the recording.
 
-#### Text
-content::
-\## Lecture: ZKP for Compute Governance
-
-The recording of *ZKP for Compute Governance*, by Pierre Peigné, David Zeidler, will be here before the session starts.
-
-%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+++}Post your questions about **ZKP and verification** in **#online-intensive** on Iliad's Discord.
 
 #### Text
 content::
-**Discuss:** Post questions in the topic's thread while you watch.
+\## Lecture: {++{"author":"AI","timestamp":1797205689184}@@Verification: ++}ZKP for {--{"author":"AI","timestamp":1797205689184}@@Compute Governance--}{++{"author":"AI","timestamp":1797205689184}@@compute governance++}
+
+The recording of {--{"author":"AI","timestamp":1797205689184}@@*ZKP --}{++{"author":"AI","timestamp":1797205689184}@@*Verification: ZKP ++}for {--{"author":"AI","timestamp":1797205689184}@@Compute Governance*,--}{++{"author":"AI","timestamp":1797205689184}@@compute governance*,++} by Pierre {--{"author":"AI","timestamp":1797205689184}@@Peigné,--}{++{"author":"AI","timestamp":1797205689184}@@Peigné and++} David Zeidler, will be here before the session starts.
+
+{++{"author":"AI","timestamp":1797205689184}@@Section to watch in this slot:
+
+- 0:00:22–0:06:43 Pierre: why verification
+- 0:22:47–0:54:47 Pierre: what to verify and how
+- 1:13:20–1:57:40 David: proof set-up through verifying a matrix multiplication
+
+The full lecture is longer than the slot and optional. Watch it before the day if you like.
+
+++}%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+
+#### Text
+content::
+**Discuss:** Post questions in {--{"author":"AI","timestamp":1797205689184}@@the topic's thread while you watch.--}{++{"author":"AI","timestamp":1797205689184}@@**#online-intensive**.++}

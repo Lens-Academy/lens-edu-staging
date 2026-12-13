@@ -15,6 +15,6 @@ content::
 
 #### Text
 content::
-**Discuss:** Four or five fellows, 5 minutes each, then rooms by area.
+**Discuss:** {--{"author":"AI","timestamp":1797205677284}@@Four or five fellows,--}{++{"author":"AI","timestamp":1797205677284}@@One fellow per topic,++} 5 minutes {--{"author":"AI","timestamp":1797205677284}@@each, then rooms by area.
 
-**Write:** [Daily feedback form](https://intensive-online.pages.dev/feedback) (2 minutes).
+**Write:** [Daily feedback form](https://intensive-online.pages.dev/feedback) (2 minutes).--}{++{"author":"AI","timestamp":1797205677284}@@each on their current research question, then rooms by area.++}
