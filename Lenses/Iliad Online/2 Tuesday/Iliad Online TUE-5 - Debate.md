@@ -124,6 +124,7 @@ which means that an interactive protocol with a single prover can resolve very h
 #### Text
 content::
 \## 10. Debate as a complexity class++}
+
 {++{"author":"AI","timestamp":1797205591864}@@We define a complexity class capturing the idealized *debate* setup. Intuitively, there are two players, Alice and Bob, who alternately make polynomial-length moves, and at the end a polynomial-time judge decides the winner from the full transcript.
 
 <callout title="Definition" tone="blue">
