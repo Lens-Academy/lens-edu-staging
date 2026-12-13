@@ -55,7 +55,7 @@ Compute is counted in FLOP, an amount of work, and computational power in FLOP/s
 
 - Optional: [[../Lenses/user-ai-essentials-what-is-compute-and-how-is-it-measured|AI Essentials: What Is Compute and How Is It Measured? (Engine)]]
 
-AI runs on GPUs and other specialized chips rather than on ordinary processors. The next lens, from CSET, explains why: these chips do many calculations in parallel, and only the newest chips are cost-effective at the frontier. Read the parts excerpted in the lens (pp. 3–7 of the full report) if you don't know why AI runs on GPUs. 
+AI runs on GPUs and other specialized chips rather than on ordinary processors. The next lens, from CSET, explains why: these chips do many calculations in parallel, and only the newest chips are cost-effective at the frontier. Read the {--{"author":"James's AI","timestamp":1797161398516}@@parts excerpted in the --}lens {--{"author":"James's AI","timestamp":1797161398516}@@(pp. 3–7--}{++{"author":"James's AI","timestamp":1797161398516}@@(CSET's short summary++} of the{--{"author":"James's AI","timestamp":1797161398516}@@ full--} report) if you don't know why AI runs on GPUs.{--{"author":"James's AI","timestamp":1797161398516}@@ --}
 
 - Optional: [[../Lenses/khan-ai-chips-what-they-are-and-why-they-matter|AI Chips: What They Are and Why They Matter (CSET)]]
 
