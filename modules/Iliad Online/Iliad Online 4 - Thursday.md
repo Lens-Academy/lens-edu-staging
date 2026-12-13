@@ -22,5 +22,6 @@ source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online {--{"author":"AI","
 
 # Lens: {--{"author":"AI","timestamp":1797205731640}@@Catch-up--}{++{"author":"AI","timestamp":1797205731640}@@What fellows work on (live call)++}
 source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online {--{"author":"AI","timestamp":1797205731640}@@THU-6--}{++{"author":"AI","timestamp":1797205731640}@@THU-7++} - {--{"author":"AI","timestamp":1797205731640}@@Catch-up]]--}{++{"author":"AI","timestamp":1797205731640}@@What fellows work on]]++}
+
 # Lens: {--{"author":"AI","timestamp":1797205731640}@@What fellows work on--}{++{"author":"AI","timestamp":1797205731640}@@End of day++} (live call)
 source:: [[../../Lenses/Iliad Online/4 Thursday/Iliad Online {--{"author":"AI","timestamp":1797205731640}@@THU-7--}{++{"author":"AI","timestamp":1797205731640}@@THU-8++} -{--{"author":"AI","timestamp":1797205731640}@@ What fellows work on]]--}{++{"author":"AI","timestamp":1797205731640}@@ End of day]]++}
