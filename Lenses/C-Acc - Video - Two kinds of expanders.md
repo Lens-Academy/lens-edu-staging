@@ -16,7 +16,7 @@ The readings in this course contain a lot of hidden text: small **[...]** bracke
 
 | | What it looks like | Default |
 |---|---|---|
-| **Small brackets** | [...] inside a quoted text | Skip |
+| **Small square brackets** | [...] inside a quoted text | Skip |
 | **Boxes with a heading** | a box with a title in capitals and a › | Open if curious and you have time |
 
 \## Small brackets: skip them
