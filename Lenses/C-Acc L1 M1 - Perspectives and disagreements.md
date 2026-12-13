@@ -94,11 +94,6 @@ Consider a few examples:
 
 Again, this is not about disagreements about which research agenda is most promising. These are problems with how we produce, validate, and interpret scientific evidence in AI Safety research.
 
-</callout>
-<callout title="Building the scientific foundations of AI safety" collapse="closed">
-
-#### Text
-content::
 There is, of course, substantial work being done to improve the situation and it takes several forms.
 
 Some researchers are working on **improving the methods themselves**. For example, Apollo Research's [We Need a Science of Evals](https://www.apolloresearch.ai/science/we-need-a-science-of-evals) argues for developing more rigorous foundations for AI evaluations. Projects like [MIB](https://proceedings.mlr.press/v267/mueller25a.html) attempt to establish common benchmarks for comparing mechanistic interpretability methods.
