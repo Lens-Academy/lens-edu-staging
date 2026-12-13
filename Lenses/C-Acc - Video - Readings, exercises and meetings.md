@@ -14,6 +14,7 @@ content::
 
 Each week has three parts: the readings, the exercises, and the cases in your group meeting. You may have noticed that they are less tightly connected than in other courses, and wondered why.
 
+That is on purpose. They serve **three different learning goals**, and all three matter for your impact and career in AI safety.
 
 | | What it builds |
 |---|---|
@@ -25,7 +26,7 @@ Each week has three parts: the readings, the exercises, and the cases in your gr
 
 The Context Accelerator does not try to convince you that one approach to AI safety is right. It teaches you to **find your way through the different views in the field**.
 
-The readings come in levels, and they build two kinds of knowledge:
+The readings build two kinds of knowledge:
 
 - **Level 1** teaches the meta-level skill of navigating the field: how it works and why views differ. This lets you keep your context up to date on your own long after the course.
 - **Levels 2 and 3** give you the context itself: the main ideas, facts and arguments you need to work in the field now.
@@ -39,6 +40,7 @@ That is what the three doctrines in Module 1 and the different success criteria 
 The exercises teach you to **say what you know and name what you don't understand**.
 
 - You write **real comments on real forums** where people work on actual AI safety problems. The instructions make these first steps easier.
+- This connects you with the AI safety community now. Your impact doesn't have to wait for the end of your career plan. It can start today.
 - The optional **writing samples** go further: communicating your ideas, progress and uncertainties in writing.
 - Both give you **concrete work for your portfolio or CV**. Having skills matters, and so does being able to show them.
 
@@ -59,5 +61,3 @@ If you finish a case without knowing what the Sharp Left Turn is, that's fine. T
 - **Readings** help you understand the field.
 - **Exercises** help you communicate and show that understanding.
 - **Meetings** let you practise the reasoning the field needs.
-
-Three activities, three purposes. That is why they feel less connected than in other courses.
