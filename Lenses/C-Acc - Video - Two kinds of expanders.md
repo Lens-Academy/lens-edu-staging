@@ -36,6 +36,7 @@ We keep the original context available instead of cutting out isolated quotes, s
 **Default: skip them** unless you have a specific reason to open them.
 
 \## Boxes with a heading: open them when curious
+
 ![[attachments/cacc-expander-block.webp|A closed box with the heading "More on open letters about AI safety" between two paragraphs]]
 
 The course team wrote these. They hold information that can be valuable but isn't essential, for example:
