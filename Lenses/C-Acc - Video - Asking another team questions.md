@@ -35,4 +35,4 @@ Think about the difficulties you encountered while solving your own case. Use th
 
 \## Why this matters
 
-Be curious about **how** the other team worked, not only about **what** they concluded. That is where most of the value of the discussion is: you find patterns of thinking that you can reuse in your future work on AI safety.
+Be curious about how the other team approached their task. That's where much of the value of this discussion lies: discovering reusable patterns of thinking that will help you in your future work on AI safety.

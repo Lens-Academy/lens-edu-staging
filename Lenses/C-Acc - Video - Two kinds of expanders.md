@@ -23,34 +23,38 @@ The readings in this course contain a lot of hidden text: small **[...]** bracke
 
 ![[attachments/cacc-expander-brackets.webp|A small bracket with three dots at the top of a quoted article, above its first paragraph]]
 
-You find these wherever we quote existing publications. Quotations use a **different font** from the text the course team wrote, so you can tell original publications from our own text.
+You'll find these wherever we quote existing publications. Notice that quotations use a different font from the text written by the course team. This helps you distinguish between original publications and content written specifically for this course.
 
-The brackets hide parts of the original that you don't need for this module's learning goals, for example:
+The square brackets hide parts of the original publication that are not necessary for achieving the learning objectives of this module.
 
-- technical details for a particular research area or background
-- facts and figures that are no longer up to date
-- difficult passages whose main ideas we explain elsewhere in simpler words
+These might contain:
 
-We keep the original context available instead of cutting out isolated quotes, so you can explore it if you're curious. But we chose and connected the excerpts so the text reads well **without** opening the brackets.
+- Technical details relevant to a particular research area or background.
+- Facts and figures that are no longer up to date.
+- Difficult passages whose main ideas we explain elsewhere in simpler terms.
 
-**Default: skip them** unless you have a specific reason to open them.
+We preserve access to the original context rather than simply extracting isolated quotations. If you're curious and have enough time, you can explore it.
+
+However, we've carefully selected and connected the excerpts to make the text coherent without opening these brackets.
+Your default approach should be to skip them unless you have a specific reason to open them.
 
 \## Boxes with a heading: open them when curious
 
 ![[attachments/cacc-expander-block.webp|A closed box with the heading "More on open letters about AI safety" between two paragraphs]]
 
-The course team wrote these. They hold information that can be valuable but isn't essential, for example:
+These blocks are written by the course team. They contain additional information that may be valuable but is not essential.
 
-- additional readings that support claims in the main text
-- examples and further explanations
-- guiding questions
+These might include:
 
-Reading with a specific question in mind can make your reading more effective. That's why we give guiding questions. This doesn't work equally well for everyone, so we recommend them and leave the choice to you.
+- Additional readings supporting claims made in the main text.
+- Examples and further explanations.
+- Guiding questions.
 
-The course has a lot of work in it, so **be selective** about which boxes you open.
+Reading a text with a specific question in mind can make your reading more effective. That's why we provide guiding questions. However, we know this approach doesn't work equally well for everyone, so we recommend using them but leave the choice to you.
 
-\## In short
+Given the workload of this course, be selective about which blocks you open.
 
-- **Small brackets:** skip by default. Open them when you have a specific reason.
-- **Boxes with a heading:** open them when they cover something you're curious about and you have time.
-- **Short on time?** Skip both and keep reading the main text.
+\## To sum up
+- **Small square brackets:** skip by default. Open them when you have a specific reason.
+- **Expandable blocks with headings:** open them if they address something you're curious about and you have enough time.
+- If you're short on time, you can skip both types and continue reading the main text.
