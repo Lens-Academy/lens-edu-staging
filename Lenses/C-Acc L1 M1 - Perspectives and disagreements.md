@@ -180,6 +180,7 @@ In their 2025 paper [*The Three Main Doctrines on the Future of AI*](https://doc
 
 Despite the variety of views, the authors find that most fall into three broad camps: the **dominance doctrine**, the **extinction doctrine**, and the **replacement doctrine**.
 
+The taxonomy covers views about AI’s societal consequences; it doesn’t include every AI researcher. Some study AI’s technical properties or related ethical questions without focusing on how those properties might affect society or contribute to risk.
 
 
 <callout title="Guiding questions" collapse="open">
