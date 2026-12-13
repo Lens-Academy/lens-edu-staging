@@ -107,6 +107,7 @@ Meanwhile, AI safety research cannot simply stop and wait for a mature scientifi
 *This* makes navigating disagreements and understanding background claims part of the research itself.
 
 </callout>
+
 <callout title="Navigating disagreements: further reading and real examples" collapse="closed">
 
 #### Text
