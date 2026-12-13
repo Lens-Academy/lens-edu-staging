@@ -59,9 +59,11 @@ We do not yet have a shared methodology, a shared understanding of what exactly 
 In a pre-paradigmatic field, contributing effectively requires a particular kind of **meta-level reasoning**. This is not a fundamentally new ability that you need to acquire. As educated people and specialists in your respective fields, you already use it. But in AI safety, you need to apply it in situations where you might not normally need to.
 
 Many of the disciplines we encounter in our professional lives are relatively mature. AI safety is not there yet. Hopefully, your work will help it get there. In the meantime, we design cases to help you practise the reasoning skills you will need to work effectively and make meaningful contributions to the field.
+
 Let me illustrate this with the first week's cases. Working in AI safety, you will need to read a lot of texts. Frequently you’ll need to read texts written by researchers working on very different parts of the field. You will encounter unfamiliar concepts, new ideas, technical jargon, and unfamiliar patterns of reasoning, often all at once. And all of it shaped by the world view of the author.
 
 You need to be able to navigate this. This is precisely how we designed the cases. They contain **excerpts taken out of context**, deliberately selected so that you can reconstruct their logical structure **without necessarily understanding every concept** they contain.
+
 So, if you finish a case without understanding what the Sharp Left Turn is (a term from one of the week 1 excerpts), that's completely fine. Learning what the Sharp Left Turn is was not the goal of the case. The logical structure is. Or to be more precise your reflection on your actions that allows you to parse the logical structure.
 
 Don't approach each case as an opportunity to study the specific topic of the text. Instead, pay attention to the **reasoning process you are practising**. This applies not only to the first week's cases but also to the cases throughout the Accelerator.
