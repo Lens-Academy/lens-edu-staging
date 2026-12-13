@@ -36,6 +36,7 @@ These might contain:
 We preserve access to the original context rather than simply extracting isolated quotations. If you're curious and have enough time, you can explore it.
 
 However, we've carefully selected and connected the excerpts to make the text coherent without opening these brackets.
+
 Your default approach should be to skip them unless you have a specific reason to open them.
 
 \## Boxes with a heading: open them when curious
@@ -55,6 +56,7 @@ Reading a text with a specific question in mind can make your reading more effec
 Given the workload of this course, be selective about which blocks you open.
 
 \## To sum up
+
 - **Small square brackets:** skip by default. Open them when you have a specific reason.
 - **Expandable blocks with headings:** open them if they address something you're curious about and you have enough time.
 - If you're short on time, you can skip both types and continue reading the main text.
