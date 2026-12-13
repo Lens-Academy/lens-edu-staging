@@ -140,16 +140,19 @@ Optional, if you have time after the slot.
 #### Text
 content::
 \### Key readings++}
+
 - {--{"author":"AI","timestamp":1797205642188}@@*Feature --}{++{"author":"AI","timestamp":1797205642188}@@The strong default suggestion for everyone is: Saxe et al. [Exact solutions to the nonlinear dynamics of ++}learning in deep linear {--{"author":"AI","timestamp":1797205642188}@@networks*, Daniel Kunin (83 minutes)--}{++{"author":"AI","timestamp":1797205642188}@@neural networks](https://arxiv.org/abs/1312.6120)
 - If you already feel comfortable with the content of Saxe's paper you can read about the alignment phase [Neural Networks as Kernel Learners: The Silent Alignment Effect](https://arxiv.org/abs/2111.00034)++}
 - {--{"author":"AI","timestamp":1797205642188}@@*Learning dynamics --}{++{"author":"AI","timestamp":1797205642188}@@For a more general perspective on the rich regime you can then read [Alternating Gradient Flows: A Theory of Feature Learning ++}in {++{"author":"AI","timestamp":1797205642188}@@Two-layer Neural Networks](https://arxiv.org/abs/2506.06489)
 - For people with a strong algebraic geometry and representation geometry background read: [Geometry of fibers of the multiplication map of ++}deep {--{"author":"AI","timestamp":1797205642188}@@networks*, Andrew Saxe (68 minutes)
+
 The recordings will be here before --}{++{"author":"AI","timestamp":1797205642188}@@linear neural networks](https://arxiv.org/abs/2411.19920) Simon Pepin Lehalleur et al. — Stratifies global minima into orbits using quiver representation theory
 - For people with a strong dynamical system and differential geometry background read: [The geometry of the deep linear network](https://arxiv.org/abs/2411.09004) Govind Menon — Beautiful mathematical treatment of gradient flow in DLNs and a surprising mathematical result relating gradient flow and free-energy minimization. Makes implicit regularization explicit (under balanced assumptions)
 - For people who are much more empirically minded: [Emergent Misalignment is Easy, Narrow Misalignment is Hard](https://arxiv.org/abs/2602.07852) — When fine-tuned on data with harmful inputs, ++}the {--{"author":"AI","timestamp":1797205642188}@@session starts.--}{++{"author":"AI","timestamp":1797205642188}@@model generalizes in harmful ways on other unrelated datasets. By regularizing, we can mitigate emergent misalignment
 - Literature Review: [There Will Be a Scientific Theory of Deep Learning](https://arxiv.org/abs/2604.21691)
 
 From [*Training Dynamics*](https://iliad-intensive.org/learning/training-dynamics/) on iliad-intensive.org.++}
+
 {++{"author":"AI","timestamp":1797205642188}@@#### Text
 content::
 \### Further watching
@@ -158,4 +161,7 @@ content::
 - [Learning dynamics in deep networks](https://drive.google.com/file/d/1YMpCZfIyKA3ZCNjXyRINXv33BVVmh0Ot/view), Andrew Saxe (MISO recording, 68 minutes)
 
 ++}%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%{--{"author":"AI","timestamp":1797205642188}@@
+
+#### Text
+content::
 **Discuss:** Post questions in the topic's thread while you watch.--}
