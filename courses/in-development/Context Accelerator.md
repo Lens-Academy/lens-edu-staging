@@ -21,6 +21,7 @@ The earlier strategy-and-ToC version is archived as [[../archived/ToC Accelerato
 application-survey:: [[../../surveys/Application Form]]
 
 # Module: [[../../modules/C-Acc How this course works]]
+# Module: [[../../modules/C-Acc Common questions]]
 
 
 # Module: [[../../modules/C-Acc L1 M1 Views on AI and its risks|Level 1: Views on AI and its risks]]
