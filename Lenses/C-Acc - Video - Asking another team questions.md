@@ -18,17 +18,18 @@ That can feel hard. You haven't read their case and don't know its details, so w
 
 \## The case is not the point
 
-Every case trains **a way of reasoning**, not knowledge of its subject. All teams use the **same reasoning tools**, just on different examples.
+But remember: the learning objective of every case is at the meta-level. It's not about the specific subject of the case, it's about practising reasoning skills.
+
 
 So you don't need to know their case to ask good questions.
 
 \## Ask about what was hard for you
 
-Think back to what was hard while you worked on your own case. Then ask the other team about it, for example:
+Think about the difficulties you encountered while solving your own case. Use that experience to ask questions:
 
-1. Did you run into the same problem we did? How did you handle it?
+1. Did you encounter the same problem we did? How did you approach it?
 2. How did you decide which criteria to use?
-3. What helped you settle a disagreement?
+3. What helped you resolve a disagreement?
 4. Did you find a useful shortcut in your reasoning?
 
 \## Why this matters
