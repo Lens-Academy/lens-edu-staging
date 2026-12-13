@@ -12,9 +12,9 @@ tutor_minutes: 0
 content::
 %% VIDEO GOES HERE %%
 
-Each week you do three things: readings, exercises, and a group meeting where your team works through short cases. They connect less tightly than in most courses.
+Each week you do three things: readings, exercises, and a group meeting where your team works through short cases. You may have already noticed that the readings, weekly exercises, and meeting cases are less directly connected to one another than you might expect from other courses.
 
-That is on purpose, and knowing why tells you what to get out of each. They serve **three different learning goals**, and all three matter for your impact and career in AI safety.
+That’s because they address **three distinct learning goals**, all of which matter for your impact and career in AI Safety.
 
 | | What it builds |
 |---|---|
@@ -24,7 +24,9 @@ That is on purpose, and knowing why tells you what to get out of each. They serv
 
 \## 1. Readings: building knowledge
 
-The Context Accelerator does not try to convince you that one approach to AI safety is right. It teaches you to **find your way through the different views in the field**.
+The readings give you knowledge, and much of this knowledge is at the meta-level.
+
+The Context Accelerator does not aim to convince you that a particular approach to AI safety is the right one. Instead, it aims to teach you how to **navigate the diversity of views within the field**.
 
 The readings build two kinds of knowledge:
 
