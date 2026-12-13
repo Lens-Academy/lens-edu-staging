@@ -39,7 +39,7 @@ However, we've carefully selected and connected the excerpts to make the text co
 
 Your default approach should be to skip them unless you have a specific reason to open them.
 
-\## Boxes with a heading: open them when curious
+\## Expandable blocks with headings
 
 ![[attachments/cacc-expander-block.webp|A closed box with the heading "More on open letters about AI safety" between two paragraphs]]
 
