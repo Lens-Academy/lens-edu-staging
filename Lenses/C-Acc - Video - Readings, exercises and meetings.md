@@ -52,16 +52,22 @@ This skill is particularly important in AI safety. I recommend watching Rob Mile
 
 \## 3. Meetings: practising reasoning
 
-AI safety is a **pre-paradigmatic** field. It has no shared method yet, no shared picture of what exactly the problem looks like, and no agreed definitions for some central concepts. Researchers disagree about what to expect and where the biggest uncertainties are.
+AI safety is a **pre-paradigmatic** field. What does that mean?
 
-Contributing to such a field needs **meta-level reasoning**. You already use it in your own field. In AI safety you need it in situations where you normally wouldn't. Most fields you work in are mature. AI safety is not there yet, and hopefully your work will help it get there. The cases are designed to practise exactly that.
+We do not yet have a shared methodology, a shared understanding of what exactly the problem we are solving looks like, or even universally accepted definitions of some of our central concepts. Researchers disagree about what to expect and where the most important uncertainties lie.
 
-Take the first week's cases. In AI safety you will read many texts from very different parts of the field, full of unfamiliar concepts, jargon and ways of reasoning, all shaped by the author's worldview. So the cases contain **excerpts taken out of context**, chosen so you can reconstruct their logical structure **without understanding every concept** in them.
+In a pre-paradigmatic field, contributing effectively requires a particular kind of **meta-level reasoning**. This is not a fundamentally new ability that you need to acquire. As educated people and specialists in your respective fields, you already use it. But in AI safety, you need to apply it in situations where you might not normally need to.
 
-If you finish a case without knowing what the Sharp Left Turn is (a term from one of the week 1 excerpts), that's fine. That was not the goal. The goal is the logical structure, and your reflection on how you worked it out. This holds for every case in the course: pay attention to **the reasoning you are practising**, not the topic.
+Many of the disciplines we encounter in our professional lives are relatively mature. AI safety is not there yet. Hopefully, your work will help it get there. In the meantime, we design cases to help you practise the reasoning skills you will need to work effectively and make meaningful contributions to the field.
+Let me illustrate this with the first week's cases. Working in AI safety, you will need to read a lot of texts. Frequently you’ll need to read texts written by researchers working on very different parts of the field. You will encounter unfamiliar concepts, new ideas, technical jargon, and unfamiliar patterns of reasoning, often all at once. And all of it shaped by the world view of the author.
+
+You need to be able to navigate this. This is precisely how we designed the cases. They contain **excerpts taken out of context**, deliberately selected so that you can reconstruct their logical structure **without necessarily understanding every concept** they contain.
+So, if you finish a case without understanding what the Sharp Left Turn is (a term from one of the week 1 excerpts), that's completely fine. Learning what the Sharp Left Turn is was not the goal of the case. The logical structure is. Or to be more precise your reflection on your actions that allows you to parse the logical structure.
+
+Don't approach each case as an opportunity to study the specific topic of the text. Instead, pay attention to the **reasoning process you are practising**. This applies not only to the first week's cases but also to the cases throughout the Accelerator.
 
 \## In short
 
-- **Readings** help you understand the field.
-- **Exercises** help you communicate and show that understanding.
-- **Meetings** let you practise the reasoning the field needs.
+- The **readings** help you understand the field.
+- The **exercises** help you communicate and demonstrate your understanding.
+- The **meetings** give you an opportunity to practise the reasoning skills needed to work in a field.
