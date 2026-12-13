@@ -90,7 +90,6 @@ LessWrong has a distinctive intellectual culture. Its discussion norms place con
 - [New User's Guide to LessWrong](https://www.lesswrong.com/posts/LbbrnRvc9QwjJeics/new-user-s-guide-to-lesswrong)
 - [Frontpage Posting and Commenting Guidelines](https://www.lesswrong.com/posts/tKTcrnKn2YSdxkxKG/frontpage-posting-and-commenting-guidelines)
 - [For Better Commenting, Avoid PONDS](https://www.lesswrong.com/posts/k5TTsuHovbeTWgszD/for-better-commenting-avoid-ponds/)
-- [LessWrong's LLM policy](https://www.lesswrong.com/posts/nQWavk9mnwcv6ScMR)
 </callout>
 
 <callout title="Tips for commenting on the EA Forum" collapse="closed">
