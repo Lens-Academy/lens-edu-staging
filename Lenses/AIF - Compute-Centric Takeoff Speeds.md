@@ -11,6 +11,8 @@ Optional reading. Read the "Long Summary" section (about 1 hour). This is the ea
 
 #### Article
 source:: [[../articles/giving-what-a-compute-centric-framework-says-about-takeoff-speeds]]
+from:: ## Long summary
+to:: This is a very important topic for further investigation.
 
 #### Chat
 instructions::
