@@ -76,7 +76,7 @@ LessWrong has a distinctive intellectual culture. Its discussion norms place con
 
 - **Check whether your point has already been discussed.** Many seemingly novel questions and arguments have been explored in earlier posts or comments. Familiarising yourself with these discussions allows you to build on existing work and saves others from having to repeat it. You can use AI tools to help you find relevant discussions, but check the original sources.
 - **Make your reasoning explicit.** Explain what you currently understand, how you arrived at your interpretation and where you get stuck. This helps others identify your actual difficulty and respond to it directly.
-- Read  [LessWrong's LLM policy](https://www.lesswrong.com/posts/nQWavk9mnwcv6ScMR).
+- Read [LessWrong's LLM policy](https://www.lesswrong.com/posts/nQWavk9mnwcv6ScMR).
 - **Consider starting with an [AI Questions Open Thread](https://www.lesswrong.com/w/ai-questions-open-thread/discussion).** If this is your first contribution and you have a broad introductory question, these threads provide a more suitable context for asking it.
 
 **Don't:**
