@@ -109,7 +109,7 @@ The EA Forum is organised around a shared practical objective: figuring out how 
 
 - [New? Start here](https://forum.effectivealtruism.org/posts/9v2LvLZ93aXf9Wjut/new-start-here)
 - [Guide to norms on the Forum](https://forum.effectivealtruism.org/posts/yND9aGJgobm5dEXqF/guide-to-norms-on-the-forum)
-- [EA Forum LLM-use policy](https://forum.effectivealtruism.org/posts/bxA9fsY9Psgarcq6e/)
+- 
 </callout>
 </callout>
 
