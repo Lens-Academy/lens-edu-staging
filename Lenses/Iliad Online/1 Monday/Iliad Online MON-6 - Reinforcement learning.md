@@ -22,7 +22,7 @@ content::
 
 #### Text
 content::
-{++{"author":"Lens EA's AI","timestamp":1797253126451}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
+{++{"author":"Lens EA's AI","timestamp":1797281968648}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
 
 \## Overview
 
@@ -85,6 +85,7 @@ Can a preference relation be intrinsically `bad'? The relevant concern here is w
 1. *Representability failures.* A first and weakest concern is that a preference relation may fail to be representable in a convenient form. This does not, by itself, imply that the preference is irrational.
 
 Representation failures may merely be inconvenient, but they become more significant when they are symptoms of deeper issues of the kinds described next (Aumann 1962; Fishburn 1970).
+
 2. *Self-defeat and avoidable loss.* A more serious concern is that preferences may guide choice poorly — as judged by the agent's own interest. One important case is *static self-defeat*: choosing an option that is worse than another available one, or adopting a policy that is systematically improvable. A classic case of suboptimality is dominance: one option or policy dominates another when it is at least as good in every relevant respect and strictly better in some, so choosing the dominated option is a clear mistake (Kreps 1988; Mas-Colell et al. 1995). A second case is *diachronic self-defeat*: a plan that the agent endorses now is predictably undone later in a way that leaves the agent worse off overall.
 3. *Vulnerability.* The most vivid coherence arguments show that a collection of individually acceptable choices can be combined into a guaranteed loss. Dutch-book arguments play this role for credences; money-pump arguments play the analogous role for preferences. The standard example is a preference cycle
 
