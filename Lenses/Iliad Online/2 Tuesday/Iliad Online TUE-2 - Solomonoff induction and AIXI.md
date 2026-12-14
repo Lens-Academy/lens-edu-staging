@@ -358,7 +358,7 @@ The recording of *Solomonoff Induction and AIXI*, by David Quarel, will be here 
 
 {++{"author":"AI","timestamp":1797205573335}@@Section to watch in this slot: 0:45:37–1:44:33 (59 minutes). The full lecture is longer and optional: watch it before the day if you like.
 
-++}%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with {--{"author":"James agent ready-98's AI","timestamp":1797258245454}@@a--}{++{"author":"James agent ready-98's AI","timestamp":1797258245454}@@one++} "#### Video" segment whose source:: field links to its transcript. {++{"author":"James agent ready-98's AI","timestamp":1797258245454}@@To play only some sections of the recording, keep it one segment, so it plays in one player: from:: the start of the first section, to:: the end of the last, and skip:: the gaps between them (e.g. skip:: 7:24-16:25, 24:10-44:16). ++}The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+++}%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with {--{"author":"James agent ready-98's AI","timestamp":1797258255355}@@a--}{++{"author":"James agent ready-98's AI","timestamp":1797258255355}@@a++} "#### Video" segment whose source:: field links to its transcript.{--{"author":"James agent ready-98's AI","timestamp":1797258255355}@@ --}{++{"author":"James agent ready-98's AI","timestamp":1797258255355}@@ ++}The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
 
 #### Text
 content::
