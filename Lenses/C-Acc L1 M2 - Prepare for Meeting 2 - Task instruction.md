@@ -2,7 +2,7 @@
 id: '8f991ad4-2f39-4a9a-ab86-20cfbf4b2bba'
 title: "Task instruction"
 duration_minutes: 5
-summary_for_tutor: "The instructions for the case exercise in the Week 2 group meeting, copied from the meeting doc: how the exercise runs, the application question the applicants answered, what teams do with an applicant's response, tips, and what counts as an error in reasoning. Do not analyse any case: that is the meeting's task."
+summary_for_tutor: "The instructions for the case exercise in the Week 2 group meeting, copied from the meeting doc: how the exercise runs, the application question the applicants answered, what teams do with an applicant's response, tips, and what counts as an error in reasoning. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
 tags:
   - wip
 ---
