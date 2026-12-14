@@ -8,6 +8,9 @@ tutor_minutes: 0
 ---
 %% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md), with Elias's addition on the levels. Video slot: replace the placeholder below with <clip>[[../video_transcripts/...]]</clip> once the video is uploaded. %%
 
+#### Video
+source:: [[../video_transcripts/lens-academy-readings-exercises-and-meetings-context-accelerator]]
+
 #### Text
 content::
 %% VIDEO GOES HERE %%
