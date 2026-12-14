@@ -1,0 +1,42 @@
+---
+id: '0438b945-32b3-4a7c-ba04-5065cdeddabf'
+title: "In this module"
+duration_minutes: 3
+summary_for_tutor: "How to prepare for the Week 2 group meeting: what the meeting's goal, task and cases are for, and what to do before the meeting. Looking through the cases is optional, and nobody solves them in advance. If the learner asks for help choosing a case, ask what they want to practise and how much difficulty they want. Do not analyse the cases: that is the meeting's task."
+tags:
+  - wip
+---
+%% Text from Slava (14 Dec), word for word. %%
+
+#### Text
+content::
+In this section, you will find the cases you will be working on during the meeting dedicated to this module.
+
+As you may have already noticed, readings, exercises, and cases serve different purposes:
+
+- Readings help you acquire new knowledge.
+- Exercises help you apply this knowledge in actual discussions about AI safety.
+- Cases help you develop the skills needed to acquire and work with knowledge, both within and beyond the course materials.
+
+As a result, the connection between readings and meeting activities is more indirect than you might expect from your experience with other courses.
+
+That's why we have made the cases available in advance. Looking through them is entirely optional, but to make better use of your meeting time, we recommend briefly familiarising yourself with the task and prioritising the available cases based on your learning needs.
+
+You do not need to solve any cases in advance. The meeting is dedicated to this activity, and time has already been allocated for it.
+
+Not all cases will necessarily be worked on during the meeting. Which cases your group works on will depend on how many participants are interested in each one. You may want to discuss your preferences in your group's Slack channel beforehand to save time on coordination during the meeting.
+
+Even if you prefer not to coordinate in advance, having a second or third choice will help you make the most of the meeting if your first choice does not attract enough interest.
+
+For each week, we provide:
+
+- The purpose of the meeting: why you are doing this particular activity and what skills it is designed to develop.
+- A description of what you will be asked to do.
+- A selection of cases you can choose from.
+
+Before the meeting, we recommend that you:
+
+- Read the meeting objective.
+- Read the task description and look through the available cases.
+- Prioritise the cases according to which ones would make working towards the meeting objective most valuable for you, given your background and learning needs.
+- Optionally, discuss your preferences with your group in Slack to save time on coordination during the meeting.
