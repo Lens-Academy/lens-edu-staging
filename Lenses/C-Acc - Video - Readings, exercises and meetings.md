@@ -13,7 +13,6 @@ source:: [[../video_transcripts/lens-academy-readings-exercises-and-meetings-con
 
 #### Text
 content::
-%% VIDEO GOES HERE %%
 
 Each week you do three things: readings, exercises, and a group meeting where your team works through short cases. You may have already noticed that the readings, weekly exercises, and meeting cases are less directly connected to one another than you might expect from other courses.
 
