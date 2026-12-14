@@ -4,7 +4,7 @@ title: "If-Then Commitments for AI Risk Reduction"
 ---
 
 #### Text
-content:: You likely arrived here from one learning outcome, but this reading helps with several: [[../Context Accelerator LOs/AI governance|AI governance]], [[../Context Accelerator LOs/Pause debate|Pause debate]] and [[../Context Accelerator LOs/Threat models|Threat models]]. If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
+content:: You likely arrived here from one learning outcome, but this reading helps with several: [AI governance](/courses/context-accelerator/module/c-acc-m2-lvl2/2-3-threats-plans-and-levers#ai-governance), [Pause debate](/courses/context-accelerator/module/c-acc-m2-lvl3/3-3-racing-and-slowing-down#pause-debate) and [Threat models](/courses/context-accelerator/module/c-acc-m2-lvl2/2-3-threats-plans-and-levers#threat-models). If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
 
 #### Article
 source:: [[../articles/karnofsky-if-then-commitments-for-ai-risk-reduction]]

@@ -6,7 +6,7 @@ title: "Extreme power concentration"
 ---
 
 #### Text
-content:: You likely arrived here from one learning outcome, but this reading helps with several: [[../Context Accelerator LOs/Power concentration|Power concentration]] and [[../Context Accelerator LOs/Value lock-in|Value lock-in]]. If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
+content:: You likely arrived here from one learning outcome, but this reading helps with several: [Power concentration](/courses/context-accelerator/module/c-acc-m1-lvl3/3-3-how-could-agi-go-wrong#power-concentration) and [Value lock-in](/courses/context-accelerator/module/c-acc-m2-lvl3/3-2-whats-at-stake#value-lock-in). If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
 
 #### Article
 source:: [[../articles/hadshar-extreme-power-concentration]]
