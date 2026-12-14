@@ -84,4 +84,20 @@ optional:: true
 slug:: m1-6-prepare-for-meeting-1
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - the cases]]
+source:: [[../Lenses/C-Acc L1 M2 - Prepare for Meeting 2 - In this module]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - Goals of this session]]
+optional:: true
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - Task instruction]]
+optional:: true
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - Cases]]
+optional:: true
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - Prepare for Meeting 1 - Answer table template]]
+optional:: true
