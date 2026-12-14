@@ -212,9 +212,9 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 
 The winners of the Week 1 meme contest.
 
-![[attachments/c-acc-week-1-meme-fence.png|Three panels: a man painting a white fence black, then pointing an AI robot at the job, and the robot painting the whole fence black]]
+![Three panels: a man painting a white fence black, then pointing an AI robot at the job, and the robot painting the whole fence black](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-week-1-meme-fence.png)
 
-![[attachments/c-acc-week-1-meme-thanksgiving.jpg|Me at Thanksgiving, the only one who knows the singularity is here: everyone talks about work and the game, while he thinks "Riemann Hypothesis: solved, AGI → ASI: inevitable"]]
+![Me at Thanksgiving, the only one who knows the singularity is here: everyone talks about work and the game, while he thinks "Riemann Hypothesis: solved, AGI → ASI: inevitable"](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-week-1-meme-thanksgiving.jpg)
 
 # Tab: Cases
 
