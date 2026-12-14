@@ -13,7 +13,6 @@ content::
 | | |
 |---|---|
 | **Team index** | |
-|---|---|
 | **In charge of notes** | |
 | **In charge of timing** | |
 | **In charge of presentation** | |
@@ -22,22 +21,20 @@ content::
 | **Analyse the answer** | |
 |---|---|
 | **Identify the central concern**<br>What does the applicant consider the main obstacle to safe AI development? | |
-|---|---|
 | **Identify the criteria**<br>What makes an outcome more or less valuable according to the applicant? How do they compare different outcomes? | |
 | **Reconstruct the reasoning**<br>What assumptions does the applicant rely on?<br>What causal connections do they establish between the proposed outcomes and safe AI development? | |
 
 | **Evaluate the answer** | |
 |---|---|
 | **Evaluate the reasoning**<br>Do the conclusions follow from the premises?<br>Are there logical gaps, contradictions, unsupported assumptions or changes in the meaning of a concept?<br>Does the reasoning address the question asked? | |
-|---|---|
 | **Evaluate the ranking**<br>Does the ranking reflect the stated criteria and reasoning?<br>Are comparable outcomes evaluated consistently?<br>Can you identify specific positions in the ranking that the explanation does not support? | |
 
 | **Optional (if time allows)** | |
 |---|---|
+| **Propose improvements**<br>What would need to change in the ranking or explanation to address the problems you identified?<br>Can you make these improvements while preserving the applicant's underlying views? | |
 
 | **Peer review** | |
 |---|---|
 | Write your feedback in the designated peer review section of the other team's table.<br>- Read the other team's analysis, referring to the applicant's response if needed.<br>- Check whether the team has sufficiently justified what they identify as an error in reasoning. If you notice a weakness in their justification, suggest how it could be improved.<br>One well-reasoned comment is enough. | |
 | **Peer review from another team** *(3 min)* | |
-|---|---|
 | **Peer review from another team** *(3 min)* | |
