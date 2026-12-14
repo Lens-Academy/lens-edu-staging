@@ -201,7 +201,7 @@ As the following exercises explore, performing statistical inference according t
 
 <callout title="Note" tone="blue">
 
-**Remark (Negative log-likelihood loss).** Exercises 1.3, 1.4 and 1.5 nominally show that some maximum likelihood estimation problems have the same sets of ideal solutions as some carefully-chosen optimisation problems ($$\operatorname*{arg\,min} = \operatorname*{arg\,max}$$). In general, that the global optima for two optimisation problems coincide is insufficient to show that practical optimisation methods ++}will {++{"author":"AI","timestamp":1797205610937}@@always find the same solutions: practical optimisation methods don't always find global optima. However, in the above cases, your derivation likely reveals a stronger result: the optimisation landscapes for the function approximation problem are related to the optimisation landscape for the maximum likelihood estimation problem by a strictly monotonically decreasing transform (an affine transform of a logarithm).
+**Remark (Negative log-likelihood loss).** Exercises 1.3, 1.4 and 1.5 nominally show that some maximum likelihood estimation problems have the same sets of ideal solutions as some carefully-chosen optimisation problems ($$\operatorname*{arg\,min} = \operatorname*{arg\,max}$$). In general, that the global optima for two optimisation problems coincide is insufficient to show that practical optimisation methods ++}will {--{"author":"AI","timestamp":1797286783540}@@be here before--}{++{"author":"AI","timestamp":1797286783540}@@always find the same solutions: practical optimisation methods don't always find global optima. However, in the above cases, your derivation likely reveals a stronger result: the optimisation landscapes for the function approximation problem are related to the optimisation landscape for the maximum likelihood estimation problem by a strictly monotonically decreasing transform (an affine transform of a logarithm).
 
 </callout>
 
@@ -263,13 +263,17 @@ From [*Singular Learning Theory*](https://iliad-intensive.org/learning/singular-
 
 #### Text
 content::
-\## Lecture recording: Singular Learning Theory
+\## Lecture: Singular Learning Theory
 
-The recording of *Singular Learning Theory*, by Kai Ogden (November), will ++}be here before the session starts.
+*By Kai Ogden.* The player plays++} the {--{"author":"AI","timestamp":1797286783540}@@session starts.
 
-{++{"author":"AI","timestamp":1797205610937}@@Section to watch in this slot: 0:00:27–0:01:54 (why SLT) and 0:02:35–0:55:42 (set-up, degeneracy, learning coefficient). The full lecture is longer than the slot and optional.
+%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose --}{++{"author":"AI","timestamp":1797286783540}@@sections that fit this slot (54:34 in total) and skips the rest.
 
-++}%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+#### Video
+++}source::{--{"author":"AI","timestamp":1797286783540}@@ field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"AI","timestamp":1797286783540}@@ [[../../../video_transcripts/iliad-online-singular-learning-theory-kai-ogden]]
+from:: 0:27
+to:: 55:42
+skip:: 1:54-2:35++}
 
 #### Text
 content::
