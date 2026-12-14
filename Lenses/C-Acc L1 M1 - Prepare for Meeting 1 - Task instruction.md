@@ -2,7 +2,7 @@
 id: '277a0e80-98db-4dec-9cb7-28ba20db39fe'
 title: "Task instruction"
 duration_minutes: 4
-summary_for_tutor: "The instructions for the case exercise in the Week 1 group meeting, copied from the meeting doc: how the exercise runs, the task (write a list of questions that would help a reader understand a difficult excerpt, without answering them), tips and an example question. Do not write the questions for the learner: that is the meeting's task."
+summary_for_tutor: "The instructions for the case exercise in the Week 1 group meeting, copied from the meeting doc: how the exercise runs, the task (write a list of questions that would help a reader understand a difficult excerpt, without answering them), tips and an example question. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
 tags:
   - wip
 ---
