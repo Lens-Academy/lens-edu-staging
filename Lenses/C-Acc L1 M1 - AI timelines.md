@@ -33,15 +33,13 @@ to:: "If it did happen, that would potentially be amazingly great."
 
 #### Article
 from:: "#### Other People’s Updates"
-to:: "Seeing him conclude things like this is very concerning."{++{"author":"Lens EA's AI","timestamp":1797269155160}@@
+to:: "Seeing him conclude things like this is very concerning."{--{"author":"Lens EA's AI","timestamp":1797269168236}@@
+from:: "#### Wow, That Escalated Quickly"
+to:: --}{++{"author":"Lens EA's AI","timestamp":1797269168236}@@
 
 #### Article
 from:: "#### There Are Many Skeptics"
-to:: "where many people really should know better."++}
-
-#### Article
-from:: "#### Wow, That Escalated Quickly"
-to:: "and you lose, as in everyone dies."
+to:: ++}"and you lose, as in everyone dies."
 
 #### Article
 from:: "#### We Need a Plan That Meets the Moment"
