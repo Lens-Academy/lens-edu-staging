@@ -3,10 +3,10 @@ id: '3e951951-ab93-418f-b022-99149570a865'
 title: "Why do the readings, exercises and meetings feel so separate?"
 tldr: The readings build knowledge, the exercises teach you to communicate and show it, and the meetings practise the reasoning a field without a settled method needs.
 summary_for_tutor: "Short explainer of why the three weekly activities are less tightly connected than in most courses. Readings build knowledge: Level 1 the meta-level skill of navigating the field (the three doctrines of Module 1 and the success criteria of Module 2 help separate a researcher's findings from their worldview), Levels 2 and 3 the context itself. Exercises teach learners to communicate what they know and name what they don't, through real forum comments and optional writing samples that also serve as portfolio work. Meetings practise meta-level reasoning for a pre-paradigmatic field: the cases use excerpts taken out of context, and their goal is reconstructing the logical structure, not learning the topic (for example the Sharp Left Turn in week 1)."
-reading_minutes: 5
+reading_minutes: 10
 tutor_minutes: 0
 ---
-%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md), with Elias's addition on the levels. Video slot: replace the placeholder below with <clip>[[../video_transcripts/...]]</clip> once the video is uploaded. %%
+%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md), with Elias's addition on the levels. Elias recorded this one in Cap; on the Lens YouTube (unlisted) since 14 Dec. %%
 
 #### Video
 source:: [[../video_transcripts/lens-academy-readings-exercises-and-meetings-context-accelerator]]
