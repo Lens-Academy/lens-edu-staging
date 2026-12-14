@@ -139,7 +139,8 @@ Wasil, Akash R., Tom Reed, Jack William Miller, et al. "Verification Methods for
 Association for Computing Machinery. "ACM Code of Ethics and Professional Conduct." 2018. [acm.org](https://www.acm.org/binaries/content/assets/about/acm-code-of-ethics-and-professional-conduct.pdf)
 *Section 1.2 describes computing professionals' responsibility to report signs of system risks that might result in harm.*
 
-The TED talk is cited inline above.
+Pope, Kelly Richmond. "How Whistle-Blowers Shape History." *TED*. [youtube.com](https://www.youtube.com/watch?v=51k3UASQE5E)
+*The talk that opens this page: why most frauds are found by whistleblowers, and why so few people come forward.*
 
 XLab. "2.4.2 Reporting and Protection." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/human-reporting-protection)
 *The source lesson this page adapts, including the Mechanism to Effect exercise.*
