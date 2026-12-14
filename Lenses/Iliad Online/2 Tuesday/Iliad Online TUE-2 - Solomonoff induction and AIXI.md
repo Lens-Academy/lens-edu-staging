@@ -19,7 +19,7 @@ content::
 
 {++{"author":"AI","timestamp":1797205573335}@@The text below and the recording cover the same ground: read the text, watch the recording, or both. ++}In November many found this lecture fast. Pause whenever you need to.
 
-Post your questions about **Solomonoff induction and AIXI** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Solomonoff induction and AIXI** in {--{"author":"AI","timestamp":1797278563972}@@**#online-intensive**--}{++{"author":"AI","timestamp":1797278563972}@@[its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119948942189016)++} on Iliad's Discord.
 
 #### Text
 content::
@@ -369,4 +369,4 @@ content::
 
 #### Text
 content::
-++}**Discuss:** Post questions in the topic's thread {++{"author":"AI","timestamp":1797205573335}@@in **#online-intensive** ++}while you {++{"author":"AI","timestamp":1797205573335}@@read or ++}watch.
+++}**Discuss:** Post questions in {--{"author":"AI","timestamp":1797278563972}@@the topic's thread --}{++{"author":"AI","timestamp":1797278563972}@@[the Solomonoff induction and AIXI thread](https://discord.com/channels/1376305163777605774/1582119948942189016) ++}while you {++{"author":"AI","timestamp":1797205573335}@@read or ++}watch.
