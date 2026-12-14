@@ -4,7 +4,7 @@ title: "When AI builds itself"
 ---
 
 #### Text
-content:: You likely arrived here from one learning outcome, but this reading helps with several: [[../Context Accelerator LOs/Automated AI research|Automated AI research]] and [[../Context Accelerator LOs/Current AI capabilities|Current AI capabilities]]. If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
+content:: You likely arrived here from one learning outcome, but this reading helps with several: [Automated AI research](/courses/context-accelerator/module/c-acc-m1-lvl2/2-3-how-soon-and-how-fast#automated-ai-research) and [Current AI capabilities](/courses/context-accelerator/module/c-acc-m1-lvl2/2-2-what-drives-ai-progress#current-ai-capabilities). If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
 
 #### Article
 source:: [[../articles/anthropic-when-ai-builds-itself]]
