@@ -37,6 +37,7 @@ facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 # Module: [[../../modules/C-Acc L3 M2 What success looks like|Level 3]]
 # Meeting: Week 2
 meeting-doc:: [[../../meetings/Context Accelerator/Meeting 2]]
+facilitator-doc:: [[../../meetings/Context Accelerator/Week 2 - Facilitator doc]]
 survey:: [[../../surveys/C-Acc Post-Meeting Survey]]
 facilitator-survey:: [[../../surveys/C-Acc Facilitator Post-Meeting Survey]]
 
