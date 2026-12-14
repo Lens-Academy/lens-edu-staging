@@ -79,7 +79,9 @@ to:: Whatever the answers may be, Washington will play an important role in dete
 #### Text
 content::
 <callout title="Works cited" tone="neutral" collapse="closed">
-Both readings, Moon et al. (2025) for RAND and Tan (2026) for Carnegie, are cited inline above with their links.
+Moon, Alvin, Padmaja Vedula, Jesse Geneson, and Simon Bar-on. *Strategies and Detection Gaps in a Game-Theoretic Model of Compute Governance.* RAND Corporation, 2025. [rand.org](https://www.rand.org/content/dam/rand/pubs/research_reports/RRA3600/RRA3686-1/RAND_RRA3686-1.pdf)
+
+Tan, Noah. "The Geopolitical Debates Over Controlling Cloud Compute." Carnegie Endowment for International Peace, 2026. [carnegieendowment.org](https://carnegieendowment.org/research/2026/05/the-geopolitical-debates-over-controlling-cloud-compute)
 
 XLab. "2.2.3 Detection Gaps and Policy Limits." *Verification*, XLab, University of Chicago, 2026. [aisafetytracks.com](https://aisafetytracks.com/tracks/verification/verification-infrastructure/cloud-detection-gaps)
 *The source lesson this page adapts.*
