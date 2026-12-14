@@ -2,7 +2,7 @@
 id: '7626481b-6d02-4484-aeb0-e2c5988e7df2'
 title: "Answer table template"
 duration_minutes: 3
-summary_for_tutor: "The table each team fills in during the Week 2 group meeting, copied from the meeting doc: team roles, the steps for analysing and evaluating the applicant's answer, an optional step for proposing improvements, and peer review. Do not fill it in for the learner or analyse a case: that is the meeting's task."
+summary_for_tutor: "The table each team fills in during the Week 2 group meeting, copied from the meeting doc: team roles, the steps for analysing and evaluating the applicant's answer, an optional step for proposing improvements, and peer review. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
 tags:
   - wip
 ---
