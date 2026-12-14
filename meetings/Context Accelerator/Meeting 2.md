@@ -208,6 +208,13 @@ Share what you found meaningful, and help others explore what they found valuabl
 
 Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/survey/2](https://lensacademy.org/courses/context-accelerator/survey/2)
 
+### Memes of the week
+
+The winners of the Week 1 meme contest.
+
+![[attachments/c-acc-week-1-meme-fence.png|Three panels: a man painting a white fence black, then pointing an AI robot at the job, and the robot painting the whole fence black]]
+
+![[attachments/c-acc-week-1-meme-thanksgiving.jpg|Me at Thanksgiving, the only one who knows the singularity is here: everyone talks about work and the game, while he thinks "Riemann Hypothesis: solved, AGI → ASI: inevitable"]]
 # Tab: Cases
 
 ## Cases
