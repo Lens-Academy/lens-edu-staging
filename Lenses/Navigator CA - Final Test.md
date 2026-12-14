@@ -27,7 +27,7 @@ Before your first meeting, check that you can find everything you need. Open eac
 instructions::
 The facilitator is checking they're ready for their first Context Accelerator meeting.
 Go through the checklist one item at a time. For each, ask them to open it and say what they see:
-1. this week's meeting doc: linked from their next session's card on the Facilitator Hub (/facilitate); and their facilitator notes for the week. If you don't know where the notes are, say so and suggest asking in #facil-team;
+1. this week's meeting doc: linked from their next session's card on the Facilitator Hub (/facilitate); and their facilitator notes for the week: from Week 2, a separate facilitator doc, linked in the prep message and on the session card next to the meeting doc. If they can't find it, suggest asking in #facil-team;
 2. Zoom with the shared facilitator Zoom account: the login is under Show login on that same card on the Facilitator Hub; signing in makes them host;
 3. this week's Level 1 learning outcomes: in this week's Level 1 module of the Context Accelerator;
 4. the participants' progress, including levels: the Group panel button on their next session's card on the Facilitator Hub opens each participant's progress through this week's Level 1, 2 and 3 modules. They can also ask you "How is my group doing?";
