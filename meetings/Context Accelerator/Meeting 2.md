@@ -82,6 +82,7 @@ Reflect on the readings for this week and write a few brief notes in the table b
 1. Read the instruction (2 min)
 2. Form teams by the case you chose before the meeting, and assign the team roles (3 min)
 3. Go to the break-out room
+    - Copy the text of your case from the [Cases](<#tab:Cases>) tab into the "Case text" row of your team's table.
     - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
     - Do choose one person in your team to keep track of time.
     - Choose one person from your team to present your solution.
@@ -391,6 +392,7 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
 | {fill=#efefef} **Case index**<br>Read the text of your case *(2 min)* |  |
+| {fill=#efefef} **Case text**<br>Paste the text of your case from the [Cases](<#tab:Cases>) tab here |  |
 | {fill=#cfe2f3} **Analyse the answer** | < |
 | {fill=#efefef} **Identify the central concern**<br>What does the applicant consider the main obstacle to safe AI development? |  |
 | {fill=#efefef} **Identify the criteria**<br>What makes an outcome more or less valuable according to the applicant? How do they compare different outcomes? |  |
