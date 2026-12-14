@@ -2,7 +2,7 @@
 id: '0438b945-32b3-4a7c-ba04-5065cdeddabf'
 title: "In this module"
 duration_minutes: 3
-summary_for_tutor: "How to prepare for the Week 2 group meeting: what the meeting's goal, task and cases are for, and what to do before the meeting. Looking through the cases is optional, and nobody solves them in advance. If the learner asks for help choosing a case, ask what they want to practise and how much difficulty they want. Do not analyse the cases: that is the meeting's task."
+summary_for_tutor: "How to prepare for the group meeting of this week: why the course has cases, and what to do before the meeting. Looking through the cases is optional, and nobody solves them in advance. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
 tags:
   - wip
 ---
