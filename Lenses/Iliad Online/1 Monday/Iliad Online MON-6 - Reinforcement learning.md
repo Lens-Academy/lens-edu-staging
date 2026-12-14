@@ -22,7 +22,7 @@ content::
 
 #### Text
 content::
-{++{"author":"Lens EA's AI","timestamp":1797253120581}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
+{++{"author":"Lens EA's AI","timestamp":1797253126451}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
 
 \## Overview
 
@@ -178,7 +178,7 @@ $$
 h_{1} \to h_{2} \to h_{3} \to h_{1},
 $$
 
-with the agent paying $$\varepsilon$$ at each step. At the end it is back where it started, but poorer by $$3\varepsilon$$. Repeating the cycle pumps away arbitrarily much money (Gustafsson 2010).
+with the agent paying $$\delta$$ at each step. At the end it is back where it started, but poorer by $$3\delta$$. Repeating the cycle pumps away arbitrarily much money (Gustafsson 2010).
 
 There is also an interesting geometric view on transitivity. This paragraph is not needed for the rest of the note, so readers meeting these ideas for the first time can safely treat it as an optional aside. Fix a finite menu $$V=\{h_{1},\dots,h_{m}\}\subset {\mathcal{H}}^{*}$$ and draw the complete graph whose vertices are the trajectories in $$V$$. Encode pairwise comparisons by an antisymmetric edge flow $$X$$:
 
