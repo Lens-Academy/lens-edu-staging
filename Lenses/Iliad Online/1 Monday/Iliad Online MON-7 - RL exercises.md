@@ -244,7 +244,7 @@ Since $$1 - \gamma^{2} > 0$$ for $$\gamma \in (0,1)$$, the sign is determined by
 
 #### Text
 content::
-{++{"author":"AI","timestamp":1797205557379}@@\### Potential shaping
+{++{"author":"Lens EA's AI","timestamp":1797257606518}@@\### Potential shaping
 
 The ARENA material shapes the reward with a potential function. These exercises show this cannot change the optimal policy.
 
@@ -259,6 +259,7 @@ $$
 </callout>
 
 For a trajectory $$s_0, a_0, r_1, s_1, a_1, r_2, \ldots$$, taking action $$a_t$$ in state $$s_t$$ returns the next state $$s_{t+1}$$ and reward $$r_{t+1} = R(s_t,a_t,s_{t+1})$$. Write $$r^\Phi_{t+1} = R^\Phi(s_t,a_t,s_{t+1})$$, $$G = \sum_{t=0}^\infty \gamma^t r_{t+1}$$ and $$G^\Phi = \sum_{t=0}^\infty \gamma^t r^\Phi_{t+1}$$.
+The **action-value function** of a policy $$\pi$$ under reward $$R$$ is the expected return from taking action $$a$$ in state $$s$$ and then following $$\pi$$: $$Q^\pi_R(s,a) = \mathbb{E}_\pi\big[ G \mid s_0 = s, a_0 = a \big]$$. $$Q^\pi_{R^\Phi}$$ is the same with $$G^\Phi$$ in place of $$G$$.
 
 #### Text
 content::
