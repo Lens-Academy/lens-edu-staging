@@ -18,7 +18,7 @@ content::
 
 {++{"author":"AI","timestamp":1797205531003}@@The text below and the recording cover the same ground: read it or watch it, your choice.
 
-++}Post your questions about **Reinforcement learning** in **#online-intensive** on Iliad's Discord.
+++}Post your questions about **Reinforcement learning** in {--{"author":"AI","timestamp":1797278550797}@@**#online-intensive** --}{++{"author":"AI","timestamp":1797278550797}@@[its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1581955169313235087) ++}on Iliad's Discord.
 
 #### Text
 content::
@@ -733,4 +733,4 @@ skip:: 9:52-14:19, 15:01-17:14, 23:16-27:21, 36:07-38:31, 42:56-45:10, 59:55-1:0
 
 ++}#### Text
 content::
-**Discuss:** Post questions in the topic's thread {++{"author":"AI","timestamp":1797205531003}@@in **#online-intensive** ++}while you {++{"author":"AI","timestamp":1797205531003}@@read or ++}watch.
+**Discuss:** Post questions in {--{"author":"AI","timestamp":1797278550797}@@the topic's thread --}{++{"author":"AI","timestamp":1797278550797}@@[the Reinforcement learning thread](https://discord.com/channels/1376305163777605774/1581955169313235087) ++}while you {++{"author":"AI","timestamp":1797205531003}@@read or ++}watch.
