@@ -22,7 +22,7 @@ content::
 
 #### Text
 content::
-{++{"author":"Lens EA's AI","timestamp":1797281968648}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
+{++{"author":"Lens EA's AI","timestamp":1797283667870}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
 
 \## Overview
 
@@ -349,10 +349,10 @@ $$
 \rho \coloneqq \frac{\alpha-\beta}{1-\beta}\in(0,1).
 $$
 
-Since $$b\succ w$$, independence gives
+By the case $$\alpha=1$$ above, $$b\succ C_{\beta}$$, so independence with mixing weight $$\rho$$ and background lottery $$C_{\beta}$$ gives
 
 $$
-\rho b +(1-\rho)C_{\beta} \succ \rho w +(1-\rho)C_{\beta}.
+\rho b +(1-\rho)C_{\beta} \succ \rho C_{\beta} +(1-\rho)C_{\beta}.
 $$
 
 But the left-hand side is exactly $$C_{\alpha}$$, while the right-hand side is $$C_{\beta}$$. Hence larger values of $$\lambda$$ yield strictly better benchmark lotteries. Together with Step 2 and transitivity, this proves the displayed equivalence above.
