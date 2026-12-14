@@ -106,18 +106,6 @@ content::
 #### Video
 source:: [[../../../video_transcripts/iliad-online-alignment-in-practice-margot-stakenborg]]
 from:: 0:17
-to:: 13:34
-
-#### Video
-from:: 16:46
-to:: 17:22
-
-#### Video
-from:: 26:15
-to:: 40:03
-
-#### Video
-from:: 46:43
 to:: 1:06:44
 skip:: 13:34-16:46, 17:22-26:15, 40:03-46:43
 
