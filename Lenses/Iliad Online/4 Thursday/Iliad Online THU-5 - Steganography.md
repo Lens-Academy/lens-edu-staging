@@ -20,7 +20,7 @@ content::
 
 Read the four sections below on ++}your {--{"author":"AI","timestamp":1797205670025}@@own, 35 minutes.*--}{++{"author":"AI","timestamp":1797205670025}@@own. They skip the Stego Game, which needs a group in one room.++}
 
-Post your questions about **Steganography** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Steganography** in {--{"author":"AI","timestamp":1797278612761}@@**#online-intensive** --}{++{"author":"AI","timestamp":1797278612761}@@[its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119977949995223) ++}on Iliad's Discord.
 
 #### Text
 content::
@@ -62,7 +62,7 @@ The paper keeps this exact sampling procedure, but instead of using fresh random
 
 1. **Sample exactly like the original LLM**. At each step, the LLM gives a next-token distribution. The scheme draws a uniform value from a secret-keyed PRF and uses it to sample from that distribution. Since the value is uniform-looking, the token distribution is unchanged.
 2. **Make the PRF depend on the hidden symbol**. To transmit a code symbol $$\sigma \in \{\texttt{0},\texttt{1},\leftarrow\}$$, the generator uses randomness like $$F_{k}(r,i,\sigma)$$ where $$k$$ is the secret key, $$i$$ is the token position, and $$r$$ is a response-specific random prefix. Generate tokens while "pushing" one symbol. For several consecutive tokens, the generator samples using the PRF stream corresponding to the current symbol $$\sigma$$. The visible text still follows the normal LLM distribution.
-3. **Decoder scores all candidate symbols.** The decoder knows $$k$$, so for the observed tokens it computes scores for each candidate symbol: $$\sigma = \texttt{0},\texttt{1},\leftarrow$$ The correct symbol's score tends to grow faster. Once ++}one {--{"author":"AI","timestamp":1797205670025}@@room.--}{++{"author":"AI","timestamp":1797205670025}@@score crosses a threshold, the decoder records that symbol and resets the scores.
+3. **Decoder scores all candidate symbols.** The decoder knows $$k$$, so for the observed tokens it computes scores for each candidate symbol: $$\sigma = \texttt{0},\texttt{1},\leftarrow$$ The correct symbol's score tends to grow faster. Once ++}one {--{"author":"AI","timestamp":1797278612761}@@room.--}{++{"author":"AI","timestamp":1797278612761}@@score crosses a threshold, the decoder records that symbol and resets the scores.
 4. Use dynamic error correction. Because the decoder can occasionally pick the wrong symbol, the hidden payload is first encoded with a dynamic error-correcting code over $$\{\texttt{0},\texttt{1},\leftarrow\}$$. The symbol $$\leftarrow$$ acts like a backspace, letting the code repair earlier decoding errors.
 5. **Repeat until the response ends.** The generated response contains as many hidden code symbols as its length and entropy allow. Longer, higher-entropy responses carry more payload.
 6. **Avoid reuse across many queries.** For full security, the model first generates a natural high-entropy prefix $$r$$. This prefix is included in later PRF inputs, making each response use effectively fresh keyed randomness.
@@ -79,4 +79,4 @@ Julian Schulz's lecture deck (Slides row, "Steganography") covers the theory, LL
 
 #### Text
 content::
-**Discuss:** Post questions in the topic's thread in **#online-intensive**.++}
+**Discuss:** Post questions in [the Steganography thread](https://discord.com/channels/1376305163777605774/1582119977949995223).++}
