@@ -18,7 +18,7 @@ content::
 
 {++{"author":"AI","timestamp":1797205591864}@@This block is a reading. The two recorded talks under it are optional further watching.
 
-++}Post your questions about **Debate and scalable oversight** in **#online-intensive** on Iliad's Discord.
+++}Post your questions about **Debate and scalable oversight** in {--{"author":"AI","timestamp":1797278585198}@@**#online-intensive**--}{++{"author":"AI","timestamp":1797278585198}@@[its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119952616399009)++} on Iliad's Discord.
 
 #### Text
 content::
@@ -319,4 +319,4 @@ The recordings will be here before the session starts.
 
 #### Text
 content::
-**Discuss:** Post questions in the topic's thread {++{"author":"AI","timestamp":1797205591864}@@in **#online-intensive** ++}while you {--{"author":"AI","timestamp":1797205591864}@@watch.--}{++{"author":"AI","timestamp":1797205591864}@@read.++}
+**Discuss:** Post questions in {--{"author":"AI","timestamp":1797278585198}@@the topic's thread --}{++{"author":"AI","timestamp":1797278585198}@@[the Debate and scalable oversight thread](https://discord.com/channels/1376305163777605774/1582119952616399009) ++}while you {--{"author":"AI","timestamp":1797205591864}@@watch.--}{++{"author":"AI","timestamp":1797205591864}@@read.++}
