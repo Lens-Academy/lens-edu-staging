@@ -3,11 +3,11 @@ id: afeccf3c-cdc4-4e7b-a266-800b0ad8965f
 title: "AI as Normal Technology"
 ---
 
-#### {++{"author":"James's AI","timestamp":1797247846313}@@Text
+#### Text
 content:: You likely arrived here from one learning outcome, but this reading helps with several: [[../Context Accelerator LOs/AI as normal technology|AI as normal technology]], [[../Context Accelerator LOs/Arguments for long timelines|Arguments for long timelines]] and [[../Context Accelerator LOs/Intelligence as optimization|Intelligence as optimization]]. If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
 
-#### ++}Article
-source:: [[../articles/kapoor-ai-as-normal-technology]]{++{"author":"James's AI","timestamp":1797247846313}@@
+#### Article
+source:: [[../articles/kapoor-ai-as-normal-technology]]
 from:: ## Part I: The Speed of Progress ^part-i-the-speed
 to:: But regulation can and should bolster the ability and necessity of organizations to keep humans in control.
 
@@ -17,4 +17,4 @@ to:: For these reasons, we call it a ‘speculative’ risk, and examine the pol
 
 #### Article
 from:: ### The case for resilience ^the-case-for-resilience
-to:: Paradoxically, they increase the very risks they are intended to defend against.++}
+to:: Paradoxically, they increase the very risks they are intended to defend against.
