@@ -2,8 +2,8 @@
 id: '390b830a-f312-4c89-96cc-2e499e88d383'
 title: "Machines of Loving Grace"
 tldr: "Anthropic CEO Dario Amodei argues that most people underestimate how much good powerful AI could do. He sets out what still limits a mind far smarter than us, then predicts that AI could fit 50 to 100 years of progress in biology and medicine into 5 to 10 years."
-summary_for_tutor: "Excerpt of Dario Amodei's essay 'Machines of Loving Grace' (October 2024). Open: the opening, 'Basic assumptions and framework' (powerful AI as a 'country of geniuses in a datacenter', the marginal returns to intelligence, and the factors that limit it: speed of the outside world, need for data, intrinsic complexity, constraints from humans, physical laws) and '1. Biology and health' (AI as a virtual biologist rather than a data-analysis tool, and the 'compressed 21st century'). The later sections are folded."
-reading_minutes: 30
+summary_for_tutor: "Excerpt of Dario Amodei's essay 'Machines of Loving Grace' (October 2024). Open: the opening, 'Basic assumptions and framework' (powerful AI as a 'country of geniuses in a datacenter', the marginal returns to intelligence, and the factors that limit it: speed of the outside world, need for data, intrinsic complexity, constraints from humans, physical laws) and '1. Biology and health' (AI as a virtual biologist rather than a data-analysis tool, and the 'compressed 21st century'), and '3. Economic development and poverty'. The other sections are folded."
+reading_minutes: 40
 tutor_minutes: 0
 ---
 
@@ -14,3 +14,7 @@ content:: You likely arrived here from one learning outcome, but this reading he
 source:: [[../articles/Amodei-machines-of-loving-grace]]
 from:: I think and talk a lot about the risks of powerful AI.
 to:: but it is worth reflecting on how much the world will change even if biology is the *only* area to be successfully accelerated by AI.
+
+#### Article
+from:: ## 3. Economic development and poverty
+to:: we can make at least a down payment on the promises of dignity and equality that we owe to every human being on earth.
