@@ -13,8 +13,6 @@ source:: [[../video_transcripts/lens-academy-asking-another-team-questions-conte
 
 #### Text
 content::
-%% VIDEO GOES HERE %%
-
 In each group meeting, your team works through one case. Then you meet a team that worked on a different case, and you ask each other questions.
 
 That can feel hard. You haven't read their case and don't know its details, so what can you ask them?
