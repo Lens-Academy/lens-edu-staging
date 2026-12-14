@@ -7,6 +7,8 @@ summary_for_tutor: "Covers Ege Erdil's argument for multi-decade AI timelines: a
 
 #### Text
 content::
+You likely arrived here from one learning outcome, but this reading helps with several: [[../Context Accelerator LOs/Arguments for long timelines|Arguments for long timelines]] and [[../Context Accelerator LOs/Automated AI research|Automated AI research]]. If you haven't worked on the others yet, we recommend reading the whole text now. It will help you with all of them.
+
 Optional reading. Epoch's Ege Erdil makes the strongest in-house case that transformative AI takes much longer than the field's default, laying out exactly where his cruxes diverge from short-timelines views.
 
 #### Article
