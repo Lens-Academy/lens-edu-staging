@@ -4,7 +4,7 @@ title: "Will we have AGI by 2030?"
 ---
 
 #### Text
-content:: You likely arrived here from one learning outcome, but this reading helps with several: [[../Context Accelerator LOs/Arguments for short timelines|Arguments for short timelines]] and [[../Context Accelerator LOs/Scaling laws|Scaling laws]]. If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
+content:: You likely arrived here from one learning outcome, but this reading helps with several: [Arguments for short timelines](/courses/context-accelerator/module/c-acc-m1-lvl3/3-2-when-agi-comes-and-what-follows#arguments-for-short-timelines) and [Scaling laws](/courses/context-accelerator/module/c-acc-m1-lvl2/2-2-what-drives-ai-progress#scaling-laws). If you haven't worked on the others yet, we recommend reading all the open sections now. It will help you with all of them.
 
 #### Article
 source:: [[../articles/todd-the-case-for-agi-by-2030]]
