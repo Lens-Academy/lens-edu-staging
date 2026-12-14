@@ -51,7 +51,7 @@ How well could you describe what AI is already doing in science, and where that 
 ## Lenses
 Start with Machines of Loving Grace, an essay in which Anthropic's CEO, Dario Amodei, presents his optimistic vision on the benefits of AI science. He argues that even very smart AI will be limited in how much it can speed up science by factors like slow experiments, missing data, complexity and human rules. Read "Basic assumptions and framework" and the first four paragraphs of "1. Biology and health".
 
-- [[../Lenses/U5 - Optional - Machines of Loving Grace|Machines of Loving Grace]]
+- [[../Lenses/amodei-machines-of-loving-grace|Machines of Loving Grace]]
 
 If you haven't followed AI's recent results in mathematics, also read the next lens, an article from Quanta Magazine. It reports on general-purpose models from OpenAI and Google DeepMind solving open problems, and on how mathematicians checked which results were genuine.
 
