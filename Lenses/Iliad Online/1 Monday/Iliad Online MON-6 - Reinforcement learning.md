@@ -22,7 +22,7 @@ content::
 
 #### Text
 content::
-{++{"author":"Lens EA's AI","timestamp":1797251002566}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
+{++{"author":"Lens EA's AI","timestamp":1797253120581}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
 
 \## Overview
 
@@ -172,7 +172,7 @@ $$
 u(h_{1})>u(h_{2})>u(h_{3})>u(h_{1}),
 $$
 
-which is impossible. The logical problem is already serious: there is no single global ranking of the options. Under the additional behavioral assumption that the agent is willing to pay a small fee to move from any option to a strictly preferred one, this logical failure becomes operational through the *money pump* problem. Suppose an agent currently has $$h_{1}$$ and is willing to pay a small fee $$\varepsilon>0$$ each time it moves to a strictly preferred trajectory. The cycle above licenses the sequence
+which is impossible. The logical problem is already serious: there is no single global ranking of the options. Under the additional behavioral assumption that the agent is willing to pay a small fee to move from any option to a strictly preferred one, this logical failure becomes operational through the *money pump* problem. Suppose an agent currently has $$h_{1}$$ and is willing to pay a small fee $$\delta>0$$ each time it moves to a strictly preferred trajectory. The cycle above licenses the sequence
 
 $$
 h_{1} \to h_{2} \to h_{3} \to h_{1},
