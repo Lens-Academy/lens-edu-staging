@@ -7,12 +7,12 @@ reading_minutes: 3
 tutor_minutes: 0
 ---
 %% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Elias recorded this one in Cap; on the Lens YouTube (unlisted) since 14 Dec. %%
+
 #### Video
 source:: [[../video_transcripts/lens-academy-two-kinds-of-expanders-context-accelerator]]
 
 #### Text
 content::
-%% VIDEO GOES HERE %%
 
 The readings in this course contain a lot of hidden text: small **[...]** brackets inside quoted texts, and **boxes with a heading** that you can open. Should you open them?
 
