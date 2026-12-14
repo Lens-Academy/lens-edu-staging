@@ -20,7 +20,7 @@ content::
 
 {++{"author":"AI","timestamp":1797205505625}@@The text below and the recording cover the same ground: read it or watch it, your choice.
 
-++}Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.
+++}Post your questions about **Alignment** in {--{"author":"AI","timestamp":1797278526673}@@**#online-intensive** --}{++{"author":"AI","timestamp":1797278526673}@@[its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1581955162455417007) ++}on Iliad's Discord.
 
 #### Text
 content::
@@ -72,4 +72,4 @@ skip:: 7:24-16:25, 24:10-44:16, 58:05-1:16:35
 
 ++}#### Text
 content::
-**Discuss:** Post questions in the topic's thread {++{"author":"AI","timestamp":1797205505625}@@in **#online-intensive** ++}while you {++{"author":"AI","timestamp":1797205505625}@@read or ++}watch.
+**Discuss:** Post questions in {--{"author":"AI","timestamp":1797278526673}@@the topic's thread --}{++{"author":"AI","timestamp":1797278526673}@@[the Alignment thread](https://discord.com/channels/1376305163777605774/1581955162455417007) ++}while you {++{"author":"AI","timestamp":1797205505625}@@read or ++}watch.

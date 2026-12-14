@@ -20,7 +20,7 @@ content::
 
 Meet your group in your breakout room on the Zoom call. {--{"author":"AI","timestamp":1797205516876}@@Each person: who you are, what you work on, why you signed up. Then pick one prompt below and discuss it.--}{++{"author":"AI","timestamp":1797205516876}@@Start with a round of introductions, then take the question.++}
 
-Post your questions about **Alignment** in **#online-intensive** on Iliad's Discord.
+Post your questions about **Alignment** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1581955162455417007) on Iliad's Discord.
 
 #### Text
 content::
