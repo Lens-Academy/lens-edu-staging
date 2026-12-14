@@ -22,7 +22,7 @@ content::
 
 #### Text
 content::
-{++{"author":"AI","timestamp":1797205531003}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
+{++{"author":"Lens EA's AI","timestamp":1797251002566}@@*Reading: [Preferences to Rewards](https://iliad-intensive.org/agency/preferences-to-rewards/), by Fernando Rosas.*
 
 \## Overview
 
@@ -38,7 +38,7 @@ Recent work in reinforcement learning has revived this fundamental question, tre
 2. Second, once one allows lotteries over trajectories, one asks when these lotteries can be ranked by the expectation of that trajectory utility.
 3. Third, one asks what additional requirements are needed in order to decompose this expected utility into rewards assigned at each time step.
 
-The first and second steps are closely related to the classical theory developed by von Neumann and Morgenstern (von Neumann & Morgenstern 1944). The third asks what extra temporal structure is needed before utility over whole trajectories can be decomposed into stagewise rewards, following the line of work developed in modern reinforcement learning by Pitis 2019, Shakerinava & Ravanbakhsh 2022, and Bowling et al. 2023.
+The first and second steps are closely related to the classical theory developed by von Neumann and Morgenstern (von Neumann & Morgenstern 1944). The third asks what extra temporal structure is needed before utility over whole trajectories can be decomposed into stagewise rewards, following the line of work developed in modern reinforcement learning by [Pitis 2019](https://arxiv.org/abs/1902.02893), [Shakerinava & Ravanbakhsh 2022](https://arxiv.org/abs/2206.13637), and [Bowling et al. 2023](https://arxiv.org/abs/2212.10420).
 
 \## 2. Preferences over trajectories
 
