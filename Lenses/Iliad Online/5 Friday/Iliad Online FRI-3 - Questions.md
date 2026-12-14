@@ -13,4 +13,4 @@ synced_from:
 content::
 *A live call, {--{"author":"AI","timestamp":1797205695058}@@20--}{++{"author":"AI","timestamp":1797205695058}@@15++} minutes.*
 
-Post your questions about **ZKP and verification** in **#online-intensive** on Iliad's Discord.
+Post your questions about **ZKP and verification** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119989027151913) on Iliad's Discord.

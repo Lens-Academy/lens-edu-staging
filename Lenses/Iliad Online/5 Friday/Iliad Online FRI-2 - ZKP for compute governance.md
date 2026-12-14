@@ -18,7 +18,7 @@ content::
 
 {++{"author":"AI","timestamp":1797205689184}@@The reading for this slot is still being written and will be added here. Until then, watch the recording.
 
-++}Post your questions about **ZKP and verification** in **#online-intensive** on Iliad's Discord.
+++}Post your questions about **ZKP and verification** in {--{"author":"AI","timestamp":1797278625780}@@**#online-intensive** --}{++{"author":"AI","timestamp":1797278625780}@@[its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119989027151913) ++}on Iliad's Discord.
 
 #### Text
 content::
@@ -38,4 +38,4 @@ The full lecture is longer than the slot and optional. Watch it before the day i
 
 #### Text
 content::
-**Discuss:** Post questions in {--{"author":"AI","timestamp":1797205689184}@@the topic's thread while you watch.--}{++{"author":"AI","timestamp":1797205689184}@@**#online-intensive**.++}
+**Discuss:** Post questions in {--{"author":"AI","timestamp":1797278625780}@@the topic's thread while you watch.--}{++{"author":"AI","timestamp":1797278625780}@@[the ZKP and verification thread](https://discord.com/channels/1376305163777605774/1582119989027151913).++}
