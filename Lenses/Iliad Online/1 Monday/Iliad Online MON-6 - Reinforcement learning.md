@@ -719,11 +719,42 @@ The general lesson is that the same preferences admit many different reward func
 content::
 \## ++}Lecture: Reinforcement Learning and Misgeneralization
 
-The recording of *Reinforcement Learning and Misgeneralization*, by Fernando Rosas, will be here before the session starts.
+{--{"author":"AI","timestamp":1797231535098}@@The recording of *Reinforcement Learning and Misgeneralization*, by --}{++{"author":"AI","timestamp":1797231535098}@@*By ++}Fernando{--{"author":"AI","timestamp":1797231535098}@@ Rosas, will be here before the session starts.
 
-%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+%% To play a recording here, import it into Lens Edu as a private video, then replace--}{++{"author":"AI","timestamp":1797231535098}@@ Rosas.* The sections below fit++} this{--{"author":"AI","timestamp":1797231535098}@@ Text segment with a "#### Video" segment whose --}{++{"author":"AI","timestamp":1797231535098}@@ slot (63:07 in total).
 
-{++{"author":"AI","timestamp":1797205531003}@@**Section to watch in this slot** (63:07 in total): 0:00:19 to 0:09:52; 0:14:19 to 0:15:01; 0:17:14 to 0:23:16; 0:27:21 to 0:36:07; 0:38:31 to 0:42:56; 0:45:10 to 0:59:55; 1:02:42 to 1:05:09; 1:06:21 to 1:22:48. The full lecture is longer than the slot and optional: watch the rest before the day if you like.
+#### Video
+++}source:: {--{"author":"AI","timestamp":1797231535098}@@field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"AI","timestamp":1797231535098}@@[[../../../video_transcripts/iliad-online-reinforcement-learning-fernando-rosas]]
+from:: 0:19
+to:: 9:52
+
+#### Video
+from:: 14:19
+to:: 15:01
+
+#### Video
+from:: 17:14
+to:: 23:16
+
+#### Video
+from:: 27:21
+to:: 36:07
+
+#### Video
+from:: 38:31
+to:: 42:56++}
+
+{++{"author":"AI","timestamp":1797231535098}@@#### Video
+from:: 45:10
+to:: 59:55
+
+#### Video
+from:: 1:02:42
+to:: 1:05:09
+
+#### Video
+from:: 1:06:21
+to:: 1:22:48
 
 ++}#### Text
 content::
