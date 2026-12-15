@@ -54,8 +54,10 @@ How well do you know how AI agents work, what they're used for today, and why th
 - It's new to me. → learn
 
 ## Requires
+- [[Large language models]]
 
 ## Helpful first
+- [[Agents and goals]]
 
 ## Lenses
 An AI agent is a language model set up to act, not just answer. Start with Ethan Mollick's mid-2026 guide to the agent products anyone can buy. The lens shows it from the start to the end of "Giving an AI YOUR computer". Notice what the agents can reach and when they must ask first.

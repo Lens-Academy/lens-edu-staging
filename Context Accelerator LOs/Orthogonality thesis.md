@@ -1,6 +1,6 @@
 ---
 id: b6e94c6d-e2d2-411d-aa6f-759f16180c07
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -41,6 +41,8 @@ How well could you explain the orthogonality thesis, and what it does and doesn'
 ## Requires
 
 ## Helpful first
+- [[Intelligence as optimization]]
+- [[Terminal and instrumental goals]]
 
 ## Lenses
 The LessWrong wiki article in this module's first level set out the thesis and the arguments for it. Here you read the thesis in its standard form, and then a piece by a critic.

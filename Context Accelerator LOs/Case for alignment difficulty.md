@@ -1,6 +1,6 @@
 ---
 id: 9ad6f169-71f4-431f-b17b-5c1fac9c47b0
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -49,8 +49,12 @@ How well could you explain why some researchers expect aligning advanced AI to b
 - It's new to me. → learn
 
 ## Requires
+- [[Goal misgeneralization]]
+- [[Goodhart's law]]
 
 ## Helpful first
+- [[Specification gaming]]
+- [[Built vs. grown]]
 
 ## Lenses
 Some researchers expect that training much more capable AI the way models are trained today will, by default, give it goals its developers didn't intend. Start with the report by Jeremy Gillen and Peter Barnett, in a longer excerpt than the one in this module's first level. The lens shows Sections 1 to 4, up to the section on controlling misaligned AIs. Look for where each part of the case in the list above comes in.
