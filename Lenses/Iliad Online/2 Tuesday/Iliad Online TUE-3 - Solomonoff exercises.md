@@ -70,8 +70,7 @@ content::
 ++}\## Exercise 1.2 (Mixture is a predictor)
 
 <callout title="Exercise" tone="amber">
-{--{"author":"AI","timestamp":1797205584110}@@
---}**Exercise 1.2 (Mixture is a predictor) [10].** Starting from $$\xi(x_{1:t}) = \sum_{\nu \in {\mathcal{M}}}w_{\nu}\, \nu(x_{1:t})$$, show that
+**Exercise 1.2 (Mixture is a predictor) [10].** Starting from $$\xi(x_{1:t}) = \sum_{\nu \in {\mathcal{M}}}w_{\nu}\, \nu(x_{1:t})$$, show that
 
 $$
 \xi(x_{t} \mid x_{<t}) ~=~ \sum_{\nu \in {\mathcal{M}}}w(\nu \mid x_{<t})\, \nu(x_{t} \mid x_{<t}), \qquad w(\nu \mid x_{<t}) := w_{\nu}\, \frac{\nu(x_{<t})}{\xi(x_{<t})},
@@ -84,8 +83,7 @@ and conclude that $$\sum_{x_t \in \mathbb{B}}\xi(x_{t} \mid x_{<t}) = 1$$, i.e. 
 Write $$\xi(x_{t} \mid x_{<t}) = \xi(x_{1:t}) / \xi(x_{<t})$$, expand the numerator, and use the chain rule $$\nu(x_{1:t}) = \nu(x_{<t})\, \nu(x_{t} \mid x_{<t})$$ (Definition 1.1). For the last part, note that the posterior weights sum to $$1$$.
 
 </callout>
-{--{"author":"AI","timestamp":1797205584110}@@
---}</callout>
+</callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
 
@@ -188,14 +186,12 @@ content::
 ++}\## Exercise 3.1 (Mixture dominance)
 
 <callout title="Exercise" tone="amber">
-{--{"author":"AI","timestamp":1797205584110}@@
---}**Exercise 3.1 (Mixture dominance) [05].** Show that for every $$\nu \in {\mathcal{M}}$$ and every $$x \in \mathbb{B}^{*}$$,
+**Exercise 3.1 (Mixture dominance) [05].** Show that for every $$\nu \in {\mathcal{M}}$$ and every $$x \in \mathbb{B}^{*}$$,
 
 $$
 \xi(x) ~\geq~ w_{\nu} \cdot \nu(x).
 $$
-{--{"author":"AI","timestamp":1797205584110}@@
---}</callout>
+</callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
 
@@ -242,8 +238,7 @@ content::
 ++}\## Exercise 4.1 (Cumulative prediction bound)
 
 <callout title="Exercise" tone="amber">
-{--{"author":"AI","timestamp":1797205584110}@@
---}**Exercise 4.1 (Cumulative prediction bound) [15].** Show that
+**Exercise 4.1 (Cumulative prediction bound) [15].** Show that
 
 $$
 S_{\infty}^{\mu}\leq - \ln w_{\mu}.
@@ -254,8 +249,7 @@ $$
 You need Theorem 4.1, Exercise 2.1 and Exercise 3.1.
 
 </callout>
-{--{"author":"AI","timestamp":1797205584110}@@
---}</callout>
+</callout>
 
 <callout title="Solution" tone="neutral" collapse="closed">
 
