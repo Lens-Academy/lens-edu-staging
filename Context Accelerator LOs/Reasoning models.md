@@ -179,16 +179,6 @@ options::
 - A list of the searches and tools the model used, without reasoning
 shuffle:: true
 
-#### Question: Choice
-id:: b6bcfe41-c6e7-40ec-970a-fab3eca90fb6
-content:: Roughly when did the first widely known reasoning model, trained with reinforcement learning to think before answering, come out?
-options::
-- [x] Late 2024, about two years after ChatGPT
-- Late 2022, at about the same time as ChatGPT
-- Early 2023, at about the same time as GPT-4
-- Mid-2025, at about the same time as GPT-5
-shuffle:: true
-
 #### Question: Open
 id:: 715ff135-f450-49da-a810-26291146ef10
 content:: Researchers disagree about whether training with reinforcement learning on checkable answers (RLVR) teaches a model new abilities, or mainly makes it more reliable at what its pretrained base model could already do, or some of each. What comparison between the trained model and its base model would bear on this? And what would each answer mean for how far this kind of training can push AI capabilities? Answer in two or three sentences.
