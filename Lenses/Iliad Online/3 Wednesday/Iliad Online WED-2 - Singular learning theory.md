@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/learning/singular-learning-theory/"++}
 
 #### Text
 content::
-{--{"author":"AI","timestamp":1797205610937}@@*Watch, 60--}{++{"author":"AI","timestamp":1797205610937}@@*Read or watch, 50++} minutes.*
+{--{"author":"AI","timestamp":1797302002874}@@*Watch, 60--}{++{"author":"AI","timestamp":1797302002874}@@*Europe and India 10:10-11:00 CET / 14:40-15:30 IST · Americas 09:10-10:00 PT / 12:10-13:00 ET · on your own, 50++} {--{"author":"AI","timestamp":1797302002874}@@minutes.*--}{++{"author":"AI","timestamp":1797302002874}@@minutes*++}
 
 {++{"author":"AI","timestamp":1797205610937}@@The text below and the recording cover the same ground: read it or watch it, your choice.
 
