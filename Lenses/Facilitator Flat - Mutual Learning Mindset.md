@@ -25,8 +25,8 @@ Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society (20 min)
 
 Focus on:
 
-- The {--{"author":"Olga's AI","timestamp":1797327492061}@@mutual learning mindset (pp. 4–5)--}{++{"author":"Olga's AI","timestamp":1797327492061}@@role of the facilitator (p. 4)++}
-- The {++{"author":"Olga's AI","timestamp":1797327492061}@@facilitator's mindset and the ++}five values {--{"author":"Olga's AI","timestamp":1797327492061}@@and what they look like in practice--}{++{"author":"Olga's AI","timestamp":1797327492061}@@(p. 5)
+- The role of the facilitator (p. 4)
+- The facilitator's mindset and the five values {--{"author":"Olga's AI","timestamp":1797327492061}@@and what they look like in practice--}{++{"author":"Olga's AI","timestamp":1797327492061}@@(p. 5)
 - Planning a session: purpose, place, people, structure and pace++} (pp. 6–8)
 - The {--{"author":"Olga's AI","timestamp":1797327492061}@@role of--}{++{"author":"Olga's AI","timestamp":1797327492061}@@welcome and++} the {--{"author":"Olga's AI","timestamp":1797327492061}@@facilitator --}{++{"author":"Olga's AI","timestamp":1797327492061}@@Diamond of Participation ++}(pp. {--{"author":"Olga's AI","timestamp":1797327492061}@@10–11)--}{++{"author":"Olga's AI","timestamp":1797327492061}@@10–13)++}{>>{"author":"Chris Lonsberry","timestamp":1781216418569}@@These focus points don't seem to actually track with the reading. Hallucinated?<<}{>>{"author":"Ignacio","timestamp":1781461645214}@@Agreed, they seem hallucinated. It seems that "The role of the facilitator" is in page 4, but the rest don't seem to be explicitly mentioned.<<}
 
