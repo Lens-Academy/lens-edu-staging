@@ -86,7 +86,7 @@ Reflect on the readings for this week and write a few brief notes in the table b
     - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
     - Choose one person to keep track of time.
     - Choose one person to present your solution.
-4. Team work on case solving (35 min): discuss and fill in your team's table. Add question rows if you need more.
+4. Team work on case solving (35 min): discuss and fill in your team's table step b. Add question rows if you need more.
 5. Break (10 min).
 6. Presentations and feedback (10 min per group, strict).
     - Presentation (3 min)
