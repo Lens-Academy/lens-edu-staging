@@ -9,9 +9,7 @@ synced_from:
   url: "https://iliad-intensive.org/alignment/ai-alignment-intro/"
 {++{"author":"AI","timestamp":1797205516876}@@source_url: "https://iliad-intensive.org/alignment/ai-alignment-intro/"
 ++}authors:
-  - "Leon Lang (Iliad)"{--{"author":"AI","timestamp":1797205516876}@@
-  - "Margot Stakenborg"
-source_url: "https://iliad-intensive.org/alignment/ai-alignment-intro/"--}
+  - "Leon Lang (Iliad)"
 ---
 
 #### Text
