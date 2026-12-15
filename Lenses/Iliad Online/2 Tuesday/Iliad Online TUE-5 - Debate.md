@@ -22,7 +22,7 @@ content::
 
 #### Text
 content::
-\## {--{"author":"Lens EA's AI","timestamp":1797365323568}@@Watch--}{++{"author":"Lens EA's AI","timestamp":1797365323568}@@7. The debate setup
+\## {--{"author":"Lens EA's AI","timestamp":1797371849698}@@Watch--}{++{"author":"Lens EA's AI","timestamp":1797371849698}@@7. The debate setup
 
 [The original AISvD paper](https://arxiv.org/pdf/1805.00899)'s core idea is to align AI by having two systems debate each other in front of a human judge. Rather than requiring the human to solve a difficult problem directly, the judge only needs to evaluate which side makes the stronger argument. The central intuition is that, for many questions, spotting a flaw may be easier than producing a flawless deception, so competitive self-play could reward truthfulness.
 
