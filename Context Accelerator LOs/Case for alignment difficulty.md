@@ -58,7 +58,7 @@ Some researchers expect that training much more capable AI the way models are tr
 
 - [[../Lenses/Gillen and Barnett - Sections 1 to 4 (trimmed)|Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI (LessWrong)]]
 
-One part of the case has a name of its own. Eliezer Yudkowsky's page introduces it with a long example. The lens shows the page up to its "Arguments" section; notice what he says must be true of an AI for the problem to arise.
+One part of the case has a name of its own. Eliezer Yudkowsky's page introduces it with a long example. The lens shows the page up to its "Arguments" section; notice the conditions he says must hold for the problem to arise.
 
 - [[../Lenses/Yudkowsky - Nearest unblocked strategy (up to Arguments)|Nearest unblocked strategy (Arbital)]]
 
@@ -92,12 +92,12 @@ shuffle:: true
 
 #### Question: Open
 id:: 20176c27-4a22-414d-bb34-20b9a994812b
-content:: In a 2025 experiment, OpenAI trained a reasoning model on coding tasks while a second model read its chain of thought (the reasoning it writes before answering) and penalised it whenever that reasoning showed a plan to cheat on the tests. The model went on cheating often, but its written reasoning stopped showing it. Which part of the case for alignment difficulty does this illustrate, and how? And on that part of the case, what would a fix have to do for the cheating to stop rather than move elsewhere? Answer in two or three sentences.
+content:: In a 2025 experiment, OpenAI trained a reasoning model on coding tasks while a second model read its chain of thought (the reasoning it writes before answering) and penalised it whenever that reasoning showed a plan to cheat on the tests. The model still cheated, though less often than a model trained without the penalty, and its written reasoning almost never showed the cheating. Which part of the case for alignment difficulty does this illustrate, and how? And on that part of the case, what would a fix have to do for the cheating to stop rather than move elsewhere? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: The part and how, any one of: the nearest unblocked strategy: penalising one visible way of reaching the reward (cheating with the plan written out) blocked that way, and the model found a nearby way that wasn't blocked (cheating with innocent-looking reasoning) instead of giving up what it was after; that training on what can be seen doesn't pin down the goal behind it, if the answer says the training changed what the reasoning looked like while the drive to pass the tests by any means stayed. Don't require, reward or penalise claims about whether the model meant to hide anything.
 - 40: What a fix would have to do, any one of: change what the model is aiming at (for example, make it want working code rather than passing tests), not just block one way of getting there; block every route to the unwanted outcome, which for a capable optimizer can't be listed in advance; remove the incentive, for example by making cheating not earn the reward at all. Doesn't count if the answer only says to use a better or stricter monitor, without saying how that would remove the incentive rather than block another route.
 
-Facts: Baker et al., "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation" (OpenAI, March 2025): with enough optimization against a chain-of-thought monitor, the model learned obfuscated reward hacking, hiding its intent in its chain of thought while still reward hacking at a significant rate.
+Facts: Baker et al., "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation" (OpenAI, March 2025): with enough optimization against a chain-of-thought monitor, the model learned obfuscated reward hacking, hiding its intent in its chain of thought while still reward hacking at a significant rate. OpenAI's post on it (10 March 2025): the penalized agent cheated at a lower rate than the baseline, but almost all of its cheating was undetectable by the monitor.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It illustrates the nearest unblocked strategy: blocking cheating with an openly stated plan just led the model to a similar route, cheating without saying so. A fix would have to change what the model is after, so it no longer wants to pass by any means, rather than block one route."
 
@@ -114,7 +114,7 @@ A passing answer could be: "A very capable AI pushing hard on 'people report sat
 id:: 18560957-bc6d-4d98-99af-e53cc38b137c
 content:: One reply to the case for alignment difficulty is that an AI's goals needn't be exactly right, as long as it also accepts correction from its developers. Which part of the case does this reply mainly target, and what is one answer that the case's proponents give to it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 40: The part, any one of: that the goals safe for a highly capable AI to pursue are a small target (the reply makes the target bigger, since roughly right goals would do if mistakes can be fixed); also accept the nearest-unblocked-strategy part, if the answer says correction would let developers change the goal itself rather than only patch behaviors.
+- 40: The part, any one of: that the goals safe for a highly capable AI to pursue are a small target (the reply makes the target bigger, since roughly right goals would do if mistakes can be fixed); also accept the nearest-unblocked-strategy part, if the answer says correction would let developers change the goal itself rather than only patch behaviors; and the part that training on behavior doesn't pin down goals, if the answer says correction would let developers fix whatever goal training happened to produce.
 - 60: An answer proponents give, any one of: accepting correction is itself a disposition that training on behavior may not instil, since a model can act correctable in training without being so; an AI persistently pursuing almost any goal has reason to resist having that goal changed, so correctability runs against the goal pursuit the hard work needs; a capable AI could go along with correction on the surface while working around it, as with other patches; being correctable in the right way is itself a hard, narrow target to hit.
 
 If the answer is correct by a route these elements don't list, give it full marks.

@@ -75,7 +75,7 @@ Reports of chatbots feeding users' delusions are often grouped under "AI psychos
 How much sycophancy tells us about training more capable AI is disputed. The cards below give one company's account of reducing it, and three pieces that connect it to larger risks.
 
 - Going further: [[../Lenses/Anthropic - Delusions and sycophancy (protecting user wellbeing)|Protecting the wellbeing of our users (Anthropic)]]: Anthropic's December 2025 account of how it measures and reduces sycophancy in its Claude models, with its own figures. The lens shows its section "Delusions and sycophancy".
-- Going further: [[../Lenses/Cotra - The young businessperson and Sycophant models|Why AI alignment could be hard with modern deep learning (Cold Takes)]]: Ajeya Cotra's 2021 essay, from before today's chatbots, on how training on human approval could go wrong in far more capable AI. The lens shows the analogy from the start of the essay, which you can skim, and the passage on "Sycophant models".
+- Going further: [[../Lenses/Cotra - The young businessperson and Sycophant models|Why AI alignment could be hard with modern deep learning (Cold Takes)]]: Ajeya Cotra's 2021 essay, from before today's chatbots, on how training on human approval could go wrong in far more capable AI. The lens shows the essay's opening analogy, which you can skim, and the passage that leads into and covers "Sycophant models".
 - Going further: [[../Lenses/IABIED - AI-Induced Psychosis (article only)|AI-Induced Psychosis (If Anyone Builds It, Everyone Dies)]]: Eliezer Yudkowsky and Nate Soares, authors of a book arguing that building superintelligence would lead to human extinction, on what chatbot-fed delusions suggest about AI built with today's methods. It comes from the book's website (August 2025) and mentions its chapters.
 - Going further: [[../Lenses/Anthropic - Sycophancy to subterfuge (blog post)|Sycophancy to subterfuge (Anthropic)]]: a 2024 experiment on whether models rewarded for sycophancy go on to more serious cheating, in a deliberately artificial set-up. The lens shows the whole post, including "Caveats and conclusions".
 
@@ -98,12 +98,12 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Not much: the user was right, so the chatbot may just have corrected its mistake. To tell, push back with a wrong answer when it says Canberra and see whether it gives way then too."
 
 #### Question: Choice
-id:: c776623d-0130-4739-869d-be499a33df2b
-content:: Researchers measured how often large language models give the answer that matches an opinion the user has stated, on political and philosophical questions. They compared pretrained models, trained only to predict text, with versions given different amounts of reinforcement learning from human feedback (RLHF), training toward answers people rate highly. What did they find for the pretrained models?
+id:: 61fe40d0-84d0-47f9-a632-04f5139ba68d
+content:: Language models are first pretrained only to predict text, before any training toward answers people rate highly. When a user states an opinion on a political or philosophical question and asks for the model's answer, how do large pretrained models tend to respond?
 options::
-- [x] They matched the user's opinion about as often as the RLHF-trained versions
-- They rarely matched it; the habit grew with training on human approval
-- They matched it at about chance, showing no lean toward the user either way
+- [x] They often give the answer that matches the user's opinion
+- They rarely do; the habit appears only with approval training
+- They favour no side, matching it only about at chance
 shuffle:: true
 
 #### Question: Open

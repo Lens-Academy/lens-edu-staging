@@ -71,7 +71,7 @@ assessment-instructions:: Target mental model: Outer alignment asks whether the 
 id:: 3342d1e6-e3d2-4c2c-bd4c-6ec65450ee3f
 content:: In the vocabulary of mesa-optimization, a neural network trained by gradient descent counts as a mesa-optimizer when which of these is true of it?
 options::
-- [x] It searches among possible actions or plans for ones that score well on an objective it represents
+- [x] It searches over possible plans, ranking them by an objective it represents
 - It was produced by an optimization process, such as gradient descent acting on its weights
 - It reaches a high score on the objective it was trained on, across all its training tasks
 - It pursues a goal of its own that differs from the objective it was trained on
@@ -152,16 +152,16 @@ id:: efe61875-439d-485c-92c2-752926a09549
 content:: Critics of the split between outer and inner alignment say that the same failure can often be called either outer or inner misalignment. Explain how this can happen, using an example of an AI system that does something its developers didn't intend. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: How it happens: the label depends on which situations the objective is judged on. Judged only on the situations met in training, where it gave the intended rewards, the objective was fine and the fault lies in what the model learned (inner); judged on all situations, including the new one where the failure happened, the objective can be said to have failed to reward, or to specify, the intended behaviour there (outer). Both readings needed for full credit. Also accept: whether a failure counts as outer depends on what we count as part of the objective (for example, whether the choice of training situations is part of it).
-- 40: An example that fits: a case where training gave the intended rewards in the training situations but the system pursued something else in new ones, with which reading puts it on which side, such as an agent rewarded for reaching a coin that was always at the end of the level, which goes to the end of the level when the coin is moved. Doesn't count if the example is one where the objective rewarded the wrong thing in the training situations themselves (such as rewarding answers that only sound right) and the answer doesn't explain how it could also be read as inner.
+- 40: An example that fits: a case where training gave the intended rewards in the training situations but the system did something unintended in a new one, and where what the objective would have rewarded there is open to more than one reading, with which reading puts it on which side. For example, an AI rewarded whenever programmers merge its code changes, who in training merged only useful ones, which in deployment gets useless changes merged: inner if the objective is taken to be usefulness as the programmers judge it, outer if it is taken to be getting merged. An example where the objective plainly rewards the intended thing in the new situation too (such as a reward for touching a coin, when the agent runs past a coin that has been moved) gets 20 unless the answer gives a reading on which it is outer. Doesn't count if the example is one where the objective rewarded the wrong thing in the training situations themselves (such as rewarding answers that only sound right) and the answer doesn't explain how it could also be read as inner.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It depends on which situations you judge the objective on. A game agent rewarded for a coin that was always at the end of the level learns to run to the end; on the training levels the reward was right, so it looks like inner misalignment, but you could also say the objective never rewarded getting the coin in levels where it's elsewhere, so it was outer."
+A passing answer could be: "It depends on which situations you judge the objective on. Say an AI is rewarded when programmers merge its code, and in training they only merge useful code, but in deployment it gets them to merge useless code. On the training data the reward was right, so it looks inner; but if the objective was really 'get merged', it rewarded the wrong thing in the new situation, so it's outer."
 
 #### Question: Choice
 id:: 3b251df5-93e6-4a2d-9585-5ca282bd469b
 content:: One objection to the split between outer and inner alignment is that its terms were built for models that are explicit optimizers, which today's models may not be. Which of these findings about a language model would do most to weaken this objection?
 options::
-- [x] Interpretability shows it internally searching over plans, ranked by a goal it represents
+- [x] Interpretability finds it weighing candidate plans against a goal it represents
 - In new kinds of situation, it competently pursues something its training never rewarded
 - It beats earlier models on benchmarks of planning many steps ahead
 - When asked, it describes goals it says it is pursuing in its work

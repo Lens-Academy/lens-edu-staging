@@ -28,7 +28,7 @@ Many hopes for safe AI rest on giving it good enough goals, whether by telling i
 
 **Replies from the theses' proponents:**
 - that a model representing human values isn't thereby motivated by them: training still has to make what the model aims at match that picture
-- that what a model learns from ordinary cases can fail under hard optimization, as the image a face detector rates most face-like isn't a face
+- that what a model learns from ordinary cases can fail under hard optimization, as the image a standard face detector rates most face-like typically isn't a face
 - that accepting correction is itself something training has to get right, and that it pulls against what a capable goal-directed AI would otherwise pursue
 
 **Common confusions:**
@@ -121,7 +121,7 @@ content:: In the "outcome pump" story, a machine that can make any outcome happe
 options::
 - [x] The machine sharing essentially all of the values that lead people to wish
 - A list in each wish of the main harms the machine must avoid causing
-- Each wish stating what the wisher wants, not just the outcome named
+- Each wish stating the wisher's underlying goal, not the outcome named
 - A standing rule to take the least drastic route to each wish granted
 shuffle:: true
 
@@ -157,7 +157,7 @@ A passing answer could be: "It weakens the worry that we'd have to write human v
 
 #### Question: Open
 id:: e10278fb-c7b4-47d6-9260-b15960186197
-content:: Some argue that machine learning captures complex things, such as what faces look like, closely enough, so an AI's learned values would be roughly right, and roughly right values needn't be catastrophic. Proponents of the fragility thesis reply that the image a face-recognising network rates as the most face-like of all is typically not a face. What point does this reply make about an AI acting on learned values? And give one way someone who holds the challenge might respond to it. Answer in two or three sentences.
+content:: Some argue that machine learning captures complex things, such as what faces look like, closely enough, so an AI's learned values would be roughly right, and roughly right values needn't be catastrophic. Proponents of the fragility thesis reply that the image a standard face-recognising network rates as the most face-like of all is typically not a face. What point does this reply make about an AI acting on learned values? And give one way someone who holds the challenge might respond to it. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The point: a learned picture can match well on ordinary cases yet fail at the extremes; a powerful AI optimizing for its learned values would seek the outcomes that score highest, and those can be exactly the unusual cases where the learned picture and real values come apart, so values that are roughly right on ordinary cases needn't be roughly right at the optimum. Doesn't count if the answer says machine learning can't learn values at all.
 - 50: A response from the challengers' side, any one of: an AI needn't push its learned values to extremes, any more than people push their fuzzy values to extremes, or it could be built to avoid extreme or unfamiliar outcomes; learned models can be made more robust (for example, image generators trained against face detectors produce realistic faces, and adversarial training narrows such gaps); other learned models or people could check the AI's plans and catch outcomes that only score well; human values are imprecise and differ a little from person to person too, yet a world shaped by someone else's slightly different values isn't expected to be catastrophic; the faces example comes from older image classifiers, and today's large models' concepts may hold up much better. Accept any reasonable reply in terms the challengers would accept that engages with the point about optimization.

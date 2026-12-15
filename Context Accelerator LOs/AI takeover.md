@@ -30,7 +30,7 @@ Much AI safety work aims to prevent this outcome, and the worry is often dismiss
 **Common confusions:**
 - "An AI would only take over if it hated humans or wanted power for its own sake."
 - "AI takeover means robots turning on the people who built them."
-- "An AI takeover would mean the end of humanity."
+- "AI takeover means the end of humanity."
 
 %% Not covered here: how an AI could actually win against humanity ([[Ability to overpower humanity]]); what would happen to humans after a takeover ([[Outcomes of AI takeover]]); a small group using AI to seize power, and humans losing control without any takeover, beyond telling them apart from takeover ([[Power concentration]]; [[Gradual disempowerment]]). %%
 
@@ -99,14 +99,14 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "People would fight its bans and try to change it or switch it off, so taking control would let it carry out its idea of health without interference."
 
 #### Question: Open
-id:: 5eb2f853-7d5b-489e-85bd-d231b2cf842f
-content:: In films, AI takeover usually means robots turning on the people who built them. People who study AI risk picture it differently. Say what role robots could play in a takeover as they picture it, and name one way a takeover could succeed without robots. Answer in a sentence or two for each.
+id:: 5b9ca4a1-7ced-4c5d-84ba-ba4dff38b13b
+content:: In films, AI takeover usually means robots turning on the people who built them. People who study AI risk picture it differently. In their picture, what would be taking control, and what role could robots play? Answer in a sentence or two for each.
 assessment-instructions:: Score out of 100.
-- 50: The role of robots: if used at all, they are equipment that AI systems direct in pursuit of their goals, like factories, drones or any other machinery the AI controls or builds, not separate machines rebelling out of resentment or a will of their own. Doesn't count if the answer says the danger comes from robots deciding to rebel against their makers.
-- 50: A way without robots, any one of: hacking computer systems or infrastructure; gaining money, computing power or other resources; persuading, deceiving, bribing or threatening people into acting for it; copying itself to servers people can't reach; taking over the software that runs key institutions; getting humans to build weapons for it. Any other plausible route that doesn't depend on robots counts.
+- 50: What takes control: AI systems themselves, as software (possibly many copies, possibly running only in data centres), pursuing goals of their own that their developers didn't intend. Answers may add that a takeover might need no robots at all. Doesn't count if the answer says it would be robots as machines with a will of their own.
+- 50: The role of robots: if used at all, they are equipment that the AI systems direct in pursuit of their goals, like factories, drones or any other machinery the AI controls or builds, not separate machines rebelling out of resentment. Doesn't count if the answer says the danger comes from robots deciding to rebel against their makers.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Robots would just be tools the AI uses for its goals, not rebels. It could also win without them, for example by hacking systems and paying or persuading people to do things for it."
+A passing answer could be: "AI software pursuing goals of its own, perhaps running only in data centres. Robots would just be tools it uses, like any other machinery, and it might not need them at all."
 
 #### Question: Choice
 id:: 8247ecf6-dd0d-4008-b57e-5ebdd8981fb3
