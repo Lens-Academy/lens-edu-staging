@@ -14,7 +14,7 @@ tags:
 content::
 \## Before the meeting
 **The day before**
-1. Open your facilitator notes for the week and this week's meeting doc: read the cases, the session's intended results and the timings. Participants see the cases only at the meeting.
+1. Open your facilitator notes for the week and this week's meeting doc: read the cases, the session's intended results and the timings.
 2. Open the Group panel from your Facilitator Hub: who has done which level.
 3. Check you can do this week's Level 1 learning outcomes (8.2).
 4. Remind your group in Slack to read the cases in the course and choose one before the meeting. At the meeting, form teams by the chosen case (8.3). It should take about a minute.
