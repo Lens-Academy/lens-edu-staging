@@ -1,0 +1,20 @@
+---
+id: '2eab8778-aedc-455c-911d-6e2148587d48'
+title: "Where I agree and disagree with Eliezer: Disagreements 7, 9 and 18"
+reading_minutes: 3
+tutor_minutes: 0
+---
+%% Created 14 December 2026 for the Context Accelerator node Sharp left turn (Nodes 10, lens swap): disagreements 7 (AI useful for alignment before it is dangerous), 9 (no drastic distribution shift in training) and 18 (natural selection a weak analogy; animal breeding a better one) of Christiano's post, article only. %%
+
+#### Article
+source:: [[../articles/paulfchristiano-where-i-agree-and-disagree-with-eliezer]]
+from:: 7.  I think Eliezer is probably wrong about how useful AI systems will become
+to:: (since AI is accelerating the timetable for both alignment and capabilities).
+
+#### Article
+from:: 9.  In particular, existing AI training strategies don’t need to handle
+to:: I think he would be losing a lot of them to people more like me.
+
+#### Article
+from:: 18.  I think that natural selection is a relatively weak analogy for ML training.
+to:: it seems like it would plausibly break down at a level very far beyond current human abilities.
