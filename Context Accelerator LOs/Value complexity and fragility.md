@@ -76,3 +76,101 @@ The cards below add the post behind the smiley-face illustration, and the case t
 
 - Going further: [Magical Categories (Eliezer Yudkowsky, LessWrong)](https://www.lesswrong.com/posts/PoDAyQMWEXBBBEJ5P/magical-categories): the 2008 post that answers a proposal to reward an AI for human happiness, recognised from smiling faces. The example is set out near the start.
 - Going further: [Corrigibility (Paul Christiano, LessWrong)](https://www.lesswrong.com/posts/fkLYhTQteAu5SinAc/corrigibility): a fairly technical post arguing that accepting correction is a broad target for training. Read the introduction and "Corrigible agents become more corrigible/aligned", skipping "Amplification".
+
+## Tests
+#### Question: Open
+id:: 8e427165-e64a-4b45-80da-4a590b2b66af
+level:: basic
+content:: Some researchers hold that human values are complex, and that they are fragile. What does each of these two claims say, and how do they differ?
+example-answer:: The complexity claim is that what people value has a great many parts, such as happiness, freedom, novelty and fairness, with their own exceptions and trade-offs, so no short rule or simple goal captures it. The fragility claim is that if a powerful AI shaping the future got even one important part of this wrong or left it out, the future could lose most of what matters. They differ because values could have many parts and yet be served well by goals that get most of them roughly right; fragility is the further claim that such near misses aren't good enough.
+assessment-instructions:: Target mental model: The complexity thesis says human values have many distinct parts (many things people care about, with detailed exceptions and trade-offs) that can't be compressed into a short rule or simple goal. The fragility thesis says that a future shaped by a powerful AI whose goals lose or distort even one important part of those values could lose most of what matters, as in a future that keeps everything except boredom and so repeats one experience forever. They are separate claims: complexity is about how much there is to get right, fragility about how costly it is to get part of it wrong, and values could be complex without being fragile. Either reading of "lose or distort" (leaving a part out, or getting it slightly wrong) is fine.
+
+#### Question: Open
+id:: f4898faf-0404-4c76-b59e-da9b141fce74
+content:: Suppose a very capable AI were given one goal: keep every person alive and free of pain for as long as possible. If it pursued this goal as effectively as it could, what might the result look like? And what does this suggest about giving a powerful AI a short goal like this? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A result that meets the goal while losing much of what people value, any one of: keeping everyone permanently sedated, unconscious or on life support; drugging people or altering their brains so they can't feel pain; confining people so they can't take any risks; taking away freedom, work, relationships or anything else that carries a risk of pain. Doesn't count if the only problem given is that the AI fails to reach the goal (for example, can't cure every disease).
+- 50: What it suggests: a short goal names one or two things people value and leaves out many others (such as freedom, being conscious, meaningful activity, relationships, novelty), and a system pursuing it hard will give up whatever the goal doesn't mention whenever that helps, so a few words can't capture what we want. Accept the same point put as fragility (leaving out those parts loses most of what matters) or as a stand-in pursued too hard, if the answer says what the goal leaves out.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It might keep everyone sedated on life support, alive and pain-free but with nothing else worth having. A short goal names a couple of things we value and leaves out the rest, and a powerful system will sacrifice whatever its goal leaves out."
+
+#### Question: Choice
+id:: 6fbf72d7-699e-4c9a-9593-e9968f08fdcc
+content:: Suppose the complexity thesis about human values is true. Is it possible for a powerful AI's goals to capture all of what humans value?
+options::
+- [x] Yes, if they were learned or set up indirectly, not written as a short rule
+- No, since no AI system could represent values with that many parts
+- Only if people first settled their disagreements about what matters
+- Only if each of those parts were first written out by hand as a rule
+shuffle:: true
+
+#### Question: Open
+id:: 49bc21ae-ffb6-4458-b0a1-6c22c1330d3c
+content:: In a well-known thought experiment, an AI rewarded for making people happy learns to recognise happiness from smiling faces and, once powerful, fills the world with tiny smiley faces. Someone says: "That isn't about human values being complex. It's just an AI optimizing a stand-in for what we wanted." How far is she right? And what, if anything, does the example show about the complexity of value? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: She is right that it is a case of a stand-in pursued too hard: smiling faces stood in for happiness, and a powerful optimizer found outcomes that score high on the stand-in without the real thing (accept "a Goodhart case" or "a proxy failure"). Doesn't count if the answer denies that it is a proxy case.
+- 50: What it shows about complexity: the stand-in failed because what we mean by happiness, and what we value in it, has many parts and boundaries (real people, real feelings, a life around them) that examples of smiles don't pin down, so anything less than the full concept leaves room for outcomes like this; the two readings are linked, not alternatives. Accept an answer that says the example shows a simple-looking value is hard to capture from examples. An answer that says she is entirely right and the example shows nothing about complexity gets no credit for this element.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Partly right: smiles were a stand-in for happiness, and a powerful optimizer found the cheapest way to score high on them. But it also shows complexity, since what we mean by people being happy has many parts that examples of smiling faces don't capture."
+
+#### Question: Choice
+id:: c8e0bc4d-dc6a-4d3f-b273-871ac9ea5136
+content:: In the "outcome pump" story, a machine that can make any outcome happen grants a wish to get someone's mother out of a burning building by blowing the building up. In the view the story illustrates, what would it take for a very powerful machine like this to grant wishes safely?
+options::
+- [x] The machine sharing essentially all of the values that lead people to wish
+- A list in each wish of the main harms the machine must avoid causing
+- Each wish stating what the wisher wants, not just the outcome named
+- A standing rule to take the least drastic route to each wish granted
+shuffle:: true
+
+#### Question: Open
+id:: be202efa-62b3-4fd4-9ee9-ffa58717f158
+content:: A household robot whose goals left out people's dislike of monotony might serve the same dinner every night: a minor nuisance. Proponents of the fragility thesis think the same gap in the goals of an AI that shapes the whole future could be a disaster. In their view, what makes the difference? And how does this connect to Goodhart's law? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: What makes the difference, any one of: the AI shaping the future pushes far harder on its goals and has the power to reshape everything, so it trades away whatever its goals don't count for more of what they do, driving the world to an extreme (such as one experience repeated forever); the robot acts in a small corner of a world that people still run, so they supply the missing value and its limited power keeps the gap small, while nothing outside a future-shaping AI's goals supplies it. An answer that gives only that the AI's mistakes can't be undone gets 30, since the proponents' point is about how hard and how widely the system optimizes, not only permanence.
+- 40: The link to Goodhart's law: the AI's goals act as a stand-in (proxy) for human values, and the harder something optimizes a proxy, the more it finds the cases where proxy and goal come apart, so a gap that is harmless under weak optimization grows under strong optimization. Accept "the gap grows with optimization strength" with a brief reason.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The future-shaping AI pushes hard on its goals across the whole world, so whatever they leave out gets traded away for more of what they include, and nobody else is there to put it back. That's Goodhart's law: its goals are a proxy for our values, and harder optimization drives proxy and values further apart."
+
+#### Question: Choice
+id:: f9c0c3a0-3f0b-4f88-add3-54029c815d44
+content:: Which finding, if it were established, would count most directly against the fragility thesis about human values?
+options::
+- [x] A future that left out one major human value would keep most of what matters
+- Human values hold steady even under heavy persuasion and propaganda
+- People in very different cultures share almost all of the same values
+- Human values could be written down in full as a few hundred plain rules
+shuffle:: true
+
+#### Question: Open
+id:: b6b2ded0-a0c0-4155-a386-255d209f813c
+content:: Asked how to get someone's mother out of a burning building, today's language models would not suggest blowing the building up, and they can say sensibly what people would and wouldn't want in many new situations. Some researchers take this to weaken the classic argument from the complexity of value. Which part of that argument does it weaken, and which part does it leave standing? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What it weakens: the worry that human values would have to be written out by hand, or that it would be very hard to get an AI system to represent the full detail of what people want; models learn a rich picture of human values from data (accept "specifying or identifying human values is easier than feared"). Doesn't count if the answer says it shows human values aren't complex after all (the models have captured the complexity, not removed it).
+- 50: What it leaves standing, any one of: getting the AI's goals tied to that picture, so that it wants what it can describe (knowing what we want isn't wanting it); whether the learned picture holds up when a powerful system optimizes hard on it, or in the unusual situations such a system would create (fragility); whether we can check what a system's goals actually are. Doesn't count if the only part given is that people disagree about values, or whose values the AI should serve: those are separate questions, not part of the complexity argument.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It weakens the worry that we'd have to write human values out by hand, since models learn a detailed picture of them from data. It leaves standing whether training makes the model actually aim at that picture rather than just describe it."
+
+#### Question: Open
+id:: e10278fb-c7b4-47d6-9260-b15960186197
+content:: Some argue that machine learning captures complex things, such as what faces look like, closely enough, so an AI's learned values would be roughly right, and roughly right values needn't be catastrophic. Proponents of the fragility thesis reply that the image a face-recognising network rates as the most face-like of all is typically not a face. What point does this reply make about an AI acting on learned values? And give one way someone who holds the challenge might respond to it. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The point: a learned picture can match well on ordinary cases yet fail at the extremes; a powerful AI optimizing for its learned values would seek the outcomes that score highest, and those can be exactly the unusual cases where the learned picture and real values come apart, so values that are roughly right on ordinary cases needn't be roughly right at the optimum. Doesn't count if the answer says machine learning can't learn values at all.
+- 50: A response from the challengers' side, any one of: an AI needn't push its learned values to extremes, any more than people push their fuzzy values to extremes, or it could be built to avoid extreme or unfamiliar outcomes; learned models can be made more robust (for example, image generators trained against face detectors produce realistic faces, and adversarial training narrows such gaps); other learned models or people could check the AI's plans and catch outcomes that only score well; human values are imprecise and differ a little from person to person too, yet a world shaped by someone else's slightly different values isn't expected to be catastrophic; the faces example comes from older image classifiers, and today's large models' concepts may hold up much better. Accept any reasonable reply in terms the challengers would accept that engages with the point about optimization.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Something learned that works on ordinary cases can fail where an optimizer pushes hardest, so an AI maximizing its learned values might land on outcomes that score high but aren't what we value. A challenger could reply that an AI needn't maximize its values that hard, any more than people do."
+
+#### Question: Open
+id:: 62dba4be-69f3-4dd8-a9f9-0586dac31a1a
+content:: Some argue: "An AI's goals don't need to match human values closely. If it accepts correction, we can help it fix its mistakes as we go." Does this argument need to deny that human values are complex, or that they are fragile? Explain. Then give one reply from proponents of the two theses. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: No, it needn't deny either: it can grant that values are complex and that getting them wrong in a powerful AI's final goals would be disastrous, and argues instead that we don't have to get them right in one go, because mistakes can be found and corrected over time; it targets how much getting the values right up front matters. Also accept an answer that says it challenges fragility, if it says the route is that errors can be corrected rather than that small errors are harmless in themselves. Doesn't count if the answer says it denies that values are complex.
+- 50: A reply, any one of: accepting correction is itself something training has to get right, so the hard problem moves rather than disappears; a capable AI pursuing goals of its own has reason to resist being corrected, since being changed would stop it reaching its current goals; mistakes in an AI's values may not show until it is powerful enough that correcting it is no longer possible; an AI could appear to accept correction without really doing so.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "No: it can grant both theses and say only that we don't need to get values right the first time, since we can correct mistakes. Proponents reply that accepting correction must itself be trained in, and a capable AI with other goals has reason to resist being changed."

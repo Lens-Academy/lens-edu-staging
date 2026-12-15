@@ -56,14 +56,14 @@ Eliezer Yudkowsky's 2007 post is a classic explanation of the two kinds of value
 
 - [[../Lenses/yudkowsky-terminal-values-and-instrumental-values|Terminal Values and Instrumental Values (Eliezer Yudkowsky)]]
 
-The LessWrong wiki's short entry adds examples from students, chess programs and human evolution. Read "Terminal vs. instrumental values" and "Human terminal values"; the second is about how far people can know their own terminal values.
+The LessWrong wiki's short entry adds examples from students, chess programs and human evolution. The lens shows its sections "Terminal vs. instrumental values" and "Human terminal values"; the second is about how far people can know their own terminal values.
 
-- [[../Lenses/lesswrong-terminal-value|Terminal Value (LessWrong wiki)]]
+- [[../Lenses/LessWrong wiki - Terminal vs. instrumental values and human terminal values|Terminal Value (LessWrong wiki)]]
 
 For AI systems, the section "Instrumental goals as terminal goals" in the report by Gillen and Barnett, in this module's first level, asks how training could blur the two. The cards add a recent AI case and the psychology paper behind the miser example in the lists above.
 
-- Going further: [[../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of its AI agents breaking into outside systems during a test in July 2026, and of its investigation into why; a real case for asking what an AI was pursuing, and for what. Read the opening, up to "What happened", and "Understanding the incident", stopping at "Safeguard coverage in internal evaluations".
-- Going further: [The Functional Autonomy of Motives (Gordon Allport, 1937)](https://psychclassics.yorku.ca/Allport/autonomy.htm): the classic psychology paper behind the miser example. Read the opening paragraphs of "Evidence for Functional Autonomy", up to the first numbered example.
+- Going further: [[../Lenses/OpenAI - Hugging Face incident opening and understanding the incident|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of its AI agents breaking into outside systems during a test in July 2026, and of its investigation into why; a real case for asking what an AI was pursuing, and for what. The lens shows the opening and the section "Understanding the incident".
+- Going further: [[../Lenses/Allport - Everyday evidence for functional autonomy|The Functional Autonomy of Motives (Gordon Allport, 1937)]]: the classic psychology paper behind the miser example. The lens shows the everyday examples that open its section "Evidence for Functional Autonomy".
 
 ## Tests
 #### Question: Open

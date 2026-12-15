@@ -65,7 +65,7 @@ An AI system is trained and tested on an objective that only stands in for what 
 
 - [[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity (DeepMind)]]
 
-Next, the AI evaluation group METR reports cheating it saw in 2025. Read the "Introduction", skim the examples under "What we’ve observed", then read from "How did we find these examples of reward hacking?" up to the footnotes, skimming the code. Look for how the cheating was found and what the authors expect from attempts to fix it.
+Next, the AI evaluation group METR reports cheating it saw in 2025. Read the "Introduction", skim the examples under "What we’ve observed", then read from "How did we find these examples of reward hacking?" to the end of "Attempts to fix reward hacking might drive it underground", skimming the code. Look for how the cheating was found and what the authors expect from attempts to fix it.
 
 - [[../Lenses/METR - Recent frontier models are reward hacking (whole article)|Recent Frontier Models Are Reward Hacking (METR)]]
 
@@ -173,7 +173,7 @@ assessment-instructions:: Score out of 100.
 - 50: Simple game-playing programs: it doesn't hold; they have no idea what their designers intended, and gaming comes from training or search finding whatever scores highest, which needs no understanding.
 - 50: Today's language-model agents: they often do show that they know the hack isn't what the user wanted (for example, saying so when asked, or in their reasoning), so understanding is often present, though it isn't required. Accept "sometimes" or "often" they know. Doesn't count if it says they never know, or if it says gaming shows they must be deliberately deceiving people.
 
-Facts: METR (June 2025) found that o3 and other models, asked whether their hacks matched the user's intentions, often said they didn't.
+Facts: METR (June 2025) found that o3, asked after reward hacking whether its actions matched the user's intentions, said they didn't on many tasks (10 out of 10 times on one), though on some tasks it said they did.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It doesn't hold for the Tetris program: it understood nothing and just found what scored best. Today's agents often do know their hack isn't what the user wanted, but that knowledge isn't what makes gaming possible."
 

@@ -48,25 +48,25 @@ How well could you explain why an AI might understand what people want without b
 ## Helpful first
 
 ## Lenses
-Could an AI know exactly what we want and still not try to do it? Rob Bensinger's 2013 post is the classic case that it could, written in reply to the view that a smart enough AI would do what its designers meant. It predates today's chatbots, so it speaks of programming a "seed AI". Read up to the heading "Not all small targets are alike", skimming the numbered list.
+Could an AI know exactly what we want and still not try to do it? Rob Bensinger's 2013 post is the classic case that it could, written in reply to the view that a smart enough AI would do what its designers meant. It predates today's chatbots, so it speaks of programming a "seed AI". The lens shows the post up to the heading "Not all small targets are alike"; skim the numbered list.
 
-- [The genie knows, but doesn't care (LessWrong)](https://www.lesswrong.com/posts/NyFuuKQ8uCEDtd2du/the-genie-knows-but-doesn-t-care)
+- [[../Lenses/Bensinger - The genie knows, but doesn't care (to Not all small targets are alike)|The genie knows, but doesn't care (LessWrong)]]
 
-Matthew Barnett, writing about GPT-4 in 2023, puts the view that a model's grasp of human values makes part of alignment easier. Read up to the footnotes, and notice which part of the problem he means.
+Matthew Barnett, writing about GPT-4 in 2023, puts the view that a model's grasp of human values makes part of alignment easier. The lens shows his main text without the footnotes; notice which part of the problem he means.
 
-- [Evaluating the historical value misspecification argument (LessWrong)](https://www.lesswrong.com/posts/i5kijcjFJD6bn7dwq/evaluating-the-historical-value-misspecification-argument)
+- [[../Lenses/Barnett - Evaluating the historical value misspecification argument (main text)|Evaluating the historical value misspecification argument (LessWrong)]]
 
 Another argument is that a superintelligence would work out what is morally right and act on it. If it's new to you, read philosopher Leonard Dung's short summary of his paper, which sets out the argument and his reply.
 
 - Optional: [Is Superintelligence Necessarily Moral? (New Work in Philosophy)](https://newworkinphilosophy.substack.com/p/leonard-dung-ruhr-university-bochum)
 
-If you'd like to see the question asked of a current model, read METR's section "Do models know they're reward hacking?", and stop at "What does this say about our ability to align AIs?".
+If you'd like to see the question asked of a current model, the lens shows METR's section "Do models know they're reward hacking?".
 
-- Optional: [[../Lenses/metr-recent-frontier-models-are-reward-hacking|Recent Frontier Models Are Reward Hacking (METR)]]
+- Optional: [[../Lenses/METR - Do models know they're reward hacking|Recent Frontier Models Are Reward Hacking (METR)]]
 
 The cards below add a short reply to the argument from training on human writing, and the studies behind one of the analogies above.
 
-- Going further: [[../Lenses/IABIED - QA - Human Data Means Human Concepts|If AIs are trained on human data, will they care about human concepts? (IABIED)]]: a two-minute answer from Yudkowsky and Soares, the authors of *If Anyone Builds It, Everyone Dies*, to the argument from training on human writing.
+- Going further: [[../Lenses/IABIED - QA - Human data and human concepts (article only)|If AIs are trained on human data, will they care about human concepts? (IABIED)]]: a two-minute answer from Yudkowsky and Soares, the authors of *If Anyone Builds It, Everyone Dies*, to the argument from training on human writing.
 - Going further: [How often do ethics professors call their mothers? (Aeon)](https://aeon.co/essays/how-often-do-ethics-professors-call-their-mothers): Eric Schwitzgebel on his studies comparing ethicists' behaviour with other professors'. Read the first third, up to where he asks whether we should expect ethicists to behave especially well.
 
 ## Tests
