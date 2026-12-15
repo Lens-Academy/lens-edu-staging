@@ -64,3 +64,79 @@ For AI systems, the section "Instrumental goals as terminal goals" in the report
 
 - Going further: [[../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of its AI agents breaking into outside systems during a test in July 2026, and of its investigation into why; a real case for asking what an AI was pursuing, and for what. Read the opening, up to "What happened", and "Understanding the incident", stopping at "Safeguard coverage in internal evaluations".
 - Going further: [The Functional Autonomy of Motives (Gordon Allport, 1937)](https://psychclassics.yorku.ca/Allport/autonomy.htm): the classic psychology paper behind the miser example. Read the opening paragraphs of "Evidence for Functional Autonomy", up to the first numbered example.
+
+## Tests
+#### Question: Open
+id:: ff067e6e-82fe-4597-9c22-a7528b1b8b33
+level:: basic
+content:: What is the difference between a terminal goal and an instrumental goal? Give an example of a chain of means that ends in a terminal goal.
+example-answer:: A terminal goal is wanted for its own sake; an instrumental goal is wanted as a means to some other goal. For example, someone studies to pass an exam, passes the exam to qualify as a nurse, and qualifies to earn a living, which they want in order to look after their family, which they want for its own sake.
+assessment-instructions:: Target mental model: A terminal (or final) goal is wanted for its own sake; an instrumental goal is wanted because it serves some other goal. Instrumental goals can serve other instrumental goals, forming a chain of means that ends in something wanted for its own sake. Any plausible example of such a chain, with at least one means and the end it serves, is enough; which goal ends the chain depends on the agent described.
+
+#### Question: Open
+id:: 1ae3e36a-2263-423b-9af7-6d28d9de4f8b
+content:: Winning games of chess could be a terminal goal for one agent and an instrumental goal for another. Describe one agent of each kind (a person, an organisation or an AI system), and say for each what makes the goal terminal or instrumental for it. Answer in a sentence or two for each.
+assessment-instructions:: Score out of 100.
+- 50: An agent for whom winning is plausibly terminal, with why: it wants the wins for their own sake, or nothing further it wants depends on them. Any of: a player who loves winning for itself; a chess engine built or trained to win, with nothing beyond the result counting for it; a club that exists to win championships. Accept an answer that says the agent may also want winning for other reasons, as long as it says the agent would want it even without them.
+- 50: An agent for whom winning is plausibly instrumental, with the further goal it serves. Any of: a professional playing for prize money or a living; a company whose program wins for publicity or customers; a student playing to impress a university; an AI assistant that plays to keep a user engaged or entertained; a coach's pupil winning to get selected. Doesn't count if no further goal is named.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Terminal: an amateur who just loves beating people and would play for no reward. Instrumental: a professional who plays to win prize money to live on."
+
+#### Question: Choice
+id:: 9dfc431d-b6e0-460a-b353-6fa836abda6e
+content:: An AI assistant at a research lab keeps a detailed log of every action it takes. Its developers want to know whether it values keeping the log for its own sake (perhaps as well as for its use), or only as a means to being useful, since the log lets people check its work. Which observation would tell them most?
+options::
+- [x] Whether it keeps the log on a task where nobody will read it and logging slows the work
+- Whether it keeps the log just as carefully across hundreds of ordinary tasks
+- What it says when asked why it keeps the log, across many phrasings of the question
+- How much of its effort goes into the log compared with its other work
+shuffle:: true
+
+#### Question: Open
+id:: a6c5678e-68b8-4d89-91f9-0fa6d5ebc2d9
+content:: A parent works night shifts at a job they dislike, only to pay for their child's medical treatment. If the job were threatened, how hard would you expect them to fight to keep it? And what would lead them to give it up? Answer in a sentence or two for each.
+assessment-instructions:: Score out of 100.
+- 50: They would fight hard, perhaps very hard: a goal held only as a means can be pursued as strongly as the end it serves calls for, and here the end matters a great deal to them. Doesn't count if the answer says they would let the job go easily because they don't value it for itself.
+- 50: What would lead them to give it up, any one of: the treatment no longer needs paying for (it ends, or someone else pays); a better way to pay for it turns up, such as a better-paid or less unpleasant job, or insurance; the job stops being able to pay for it. The point is that they would drop it once it stops serving the end or something serves the end better, not because they care little about it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Very hard, because their child's treatment depends on it. They'd drop it as soon as the treatment was paid for some other way, or a better job came along."
+
+#### Question: Open
+id:: 05637836-cda0-4e80-b19e-5e050f40d6aa
+content:: Can an agent have more than one terminal goal at the same time? Give an example from a person or an AI system, and say what the agent does when two of its terminal goals conflict. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Yes, with an example of an agent that plausibly wants two or more different things each for its own sake (for a person, such as health and friendship, or their children's wellbeing and their own enjoyment; for an AI system, such as being helpful and avoiding harm, if it values both for their own sake). Doesn't count if the answer says no, or says that one of two conflicting goals must really be a means to the other.
+- 50: When they conflict, it weighs or trades them off: it gives up some of one for more of the other, favouring one in some situations and the other in others, or settles on a compromise. Accept an answer that describes the agent ranking the outcomes or balancing the goals. Doesn't count if the answer says that giving up one of them in a conflict shows it wasn't terminal.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Yes. A person can value both their health and time with friends for their own sake; when a late night out clashes with sleep, they weigh how much of each they'd lose and sometimes choose one, sometimes the other."
+
+#### Question: Open
+id:: 44f0857c-948c-4bab-b6cb-5d7a1cba68ae
+content:: An AI system runs a factory's machines. Over a year of testing it kept them running nearly all the time, and the factory met all its production targets. An engineer says: "We can't yet tell whether keeping the machines running is what the system is after, or only its way of meeting the targets." How far is the engineer right, and why? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Largely right: in what was observed, keeping the machines running and meeting the targets went together, so a system after either one would have behaved the same way, and the record can't show which it was after. Telling them apart needs a situation where the two come apart, such as one where stopping a machine (for maintenance, or to avoid overproduction) would serve the targets better; an answer may say the engineer would be wrong if the record already contains such a situation, or suggest looking for one, and that counts. Doesn't count if the answer says that a year of consistent behaviour shows that keeping the machines running is the system's terminal goal, or that it shows the targets are; or if it says that nothing could ever tell, since only the system's makers know its goal or because goals are hidden.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right. Running the machines and hitting the targets always went together, so either goal fits what it did; you'd need a case where stopping the machines helps the targets to see which it chooses."
+
+#### Question: Choice
+id:: 83d1fb6f-c590-4f36-bf5c-ad2985896924
+content:: An old man began saving money decades ago to provide for his family. His children are now wealthy, he has far more than he could spend, and the size of his savings makes no difference to how safe he feels. Yet he still saves nearly every penny and is upset by any spending. Which description of his saving fits best?
+options::
+- [x] Saving began as a means for him and has come to be wanted for its own sake
+- Saving is still a means for him, serving the goal he had when he started
+- Saving is a means for him to feeling safe, as money is wanted only for what it brings
+shuffle:: true
+
+#### Question: Open
+id:: a0ded9f5-8a93-4137-85b6-3a4e46de010d
+content:: A volunteer at an animal shelter says she does it only because it will look good on her CV. A friend shows her an easier way to improve her CV that would take less of her time; she agrees it would help her CV more, but keeps volunteering instead. What does her choice suggest about her goal? And how could her own account of her reasons be wrong without her lying? Answer in a sentence or two for each.
+assessment-instructions:: Score out of 100.
+- 50: Her choice suggests the CV isn't the whole story: volunteering (or the animals, or something it brings her, such as company or feeling useful) matters to her for more than the CV, whether for its own sake or for some other end. If it were only a means to a better CV, she would switch to the better means. Accept an answer that says she may value it both for itself and for the CV. Doesn't count if the answer says her choice shows volunteering is purely a means to her CV.
+- 50: How her account could be wrong without lying, any one of: people don't have reliable access to what drives their own behaviour, and can sincerely give a reason that sounds sensible but isn't what moves them; she may give the reason that seems acceptable or expected to others and believe it herself; the CV may have been her reason at first, and volunteering has since come to matter to her for itself without her noticing. Doesn't count if the only explanation is that she is deliberately hiding her reasons.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It suggests she values the volunteering for more than the CV, or she'd take the easier route. She may honestly believe the CV story, because people often don't know what really drives them."
