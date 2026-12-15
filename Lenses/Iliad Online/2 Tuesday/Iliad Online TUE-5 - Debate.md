@@ -22,7 +22,7 @@ content::
 
 #### Text
 content::
-\## {--{"author":"AI","timestamp":1797205591864}@@Watch--}{++{"author":"AI","timestamp":1797205591864}@@7. The debate setup
+\## {--{"author":"Lens EA's AI","timestamp":1797365323568}@@Watch--}{++{"author":"Lens EA's AI","timestamp":1797365323568}@@7. The debate setup
 
 [The original AISvD paper](https://arxiv.org/pdf/1805.00899)'s core idea is to align AI by having two systems debate each other in front of a human judge. Rather than requiring the human to solve a difficult problem directly, the judge only needs to evaluate which side makes the stronger argument. The central intuition is that, for many questions, spotting a flaw may be easier than producing a flawless deception, so competitive self-play could reward truthfulness.
 
@@ -81,7 +81,7 @@ The power of interactive proofs depends on a number of settings:
 1. The computational power of the prover and verifier respectively
 2. The number of exchanges between them
 3. Whether the verifier can employ randomness
-4. How many bits of the provers answer the verifier can access
+4. How many bits of the prover's answer the verifier can access
 5. Whether the prover is allowed to learn certain things about the query (zero-knoowledge proofs)
 
 We can take our guidance for Ai safety via debate from complexity theory. Let us consider a sequence of scenarios that builds up to the full debate setup.
