@@ -142,7 +142,7 @@ assessment-instructions:: Score out of 100.
 - 50: A reply, any one of: knowing what people want is not the same as having it as a goal, and the hypothesis is about what the AI aims at; the AI's grasp of human values could carry over perfectly while its goals, which training tied to behaviour rather than to that grasp, don't; a capable AI could use its grasp of what people want to deceive or manipulate them rather than to serve them; what the model learned from human writing may be how various characters would judge, not what drives the model itself. Doesn't count if the reply is that models can't understand human values at all.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Judging whether something is what people want is easier than achieving it, and models pick up human values from human text like anything else, so their grasp of our values should keep up. A defender would reply that understanding what we want isn't the same as wanting it: the AI's grasp could carry over while its goals don't."
+A passing answer could be: "It targets the step that says nothing pulls a capable system's goals along the way reality corrects its skills: it claims alignment gets a pull that keeps pace. A defender would reply that understanding what we want isn't the same as wanting it: the AI's grasp could carry over while its goals don't."
 
 #### Question: Open
 id:: b66d6f3c-1db3-43ec-8123-1ed78093c4d6
