@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/learning/singular-learning-theory/"
 
 #### Text
 content::
-{--{"author":"AI","timestamp":1797205627736}@@*On--}{++{"author":"AI","timestamp":1797205627736}@@*With++} your {--{"author":"AI","timestamp":1797205627736}@@own, 50--}{++{"author":"AI","timestamp":1797205627736}@@group, 45++} minutes.*
+{--{"author":"AI","timestamp":1797302013257}@@*On --}{++{"author":"AI","timestamp":1797302013257}@@*Europe and India 11:00-11:45 CET / 15:30-16:15 IST · Americas 10:00-10:45 PT / 13:00-13:45 ET · in ++}your {--{"author":"AI","timestamp":1797302013257}@@own, 50--}{++{"author":"AI","timestamp":1797302013257}@@breakout room, 45++} {--{"author":"AI","timestamp":1797302013257}@@minutes.*--}{++{"author":"AI","timestamp":1797302013257}@@minutes*++}
 
 {--{"author":"AI","timestamp":1797205627736}@@The first of--}{++{"author":"AI","timestamp":1797205627736}@@Work with your group in your breakout room on the Zoom call. Do++} the {--{"author":"AI","timestamp":1797205627736}@@week's two deep topics. Six steps on your own now, four with your group after.--}{++{"author":"AI","timestamp":1797205627736}@@steps in order. Solutions are under each exercise: try for a few minutes before you open one.++}
 
