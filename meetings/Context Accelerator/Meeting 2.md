@@ -158,7 +158,7 @@ The session is long and intense. Do take a break.
 | {fill=#f3f3f3} **Goal:** Learn from each other's approaches. Try to recognise transferable heuristics and ideas that can be applied to your future AI safety projects. |
 |---|
 
-**Presentations and discussion (10 min per group)**
+**Presentations and discussion (10 min per team)**
 
 **Presentation (3 min)**
 Present your team's solution to this case. Explain how you came up with this solution and what is particularly important and/or interesting about it.
@@ -168,7 +168,7 @@ Use the presented solution as a starting point for a discussion. Focus on two th
 - Understanding the logic behind the solution;
 - Recognising valuable ideas and transferable approaches.
 
-Ask the presenting group questions, share your interpretations and build on each other's knowledge.
+Ask the presenting team questions, share your interpretations and build on each other's knowledge.
 
 \pagebreak
 ### [1:40-2:00] Reflection + Closing
