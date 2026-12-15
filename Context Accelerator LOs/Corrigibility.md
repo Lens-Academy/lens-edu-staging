@@ -48,3 +48,25 @@ How well could you explain what it would take for an advanced AI to let people c
 ## Requires
 
 ## Helpful first
+
+## Lenses
+"We can always switch it off" assumes the AI will let us. The readings below ask what that would take, and why it is hard to build in.
+
+In this video, Rob Miles (who also made the video on instrumental goals in this module's first level) tries one fix after another for a robot with a stop button. Watch for how each fix fails.
+
+- [[../Lenses/computerphile-ai-stop-button-problem|AI "Stop Button" Problem (Computerphile)]]
+
+Anthropic's constitution for Claude is one lab's attempt to train corrigibility in. Read "How we think about corrigibility" for what Anthropic means by the word, and why it asks Claude to put it above its other values.
+
+- [[../Lenses/anthropic-claudes-constitution|Claude's Constitution (Anthropic)]]
+
+Stuart Russell proposes a different route: an AI that is unsure what people want. If this idea is new to you, read his short magazine piece, and look at what he thinks that uncertainty does for the off switch.
+
+- Optional: [Should We Fear Supersmart Robots? (Scientific American)](https://aima.eecs.berkeley.edu/~russell/papers/sciam16-supersmart.pdf)
+
+How hard corrigibility is to get is still debated. The cards give the paper that named the problem, a more hopeful view, a case for making corrigibility an AI's only aim, and the idea of AI built only for limited tasks.
+
+- Going further: [[../Lenses/soares-corrigibility|Corrigibility (Soares, Fallenstein, Yudkowsky and Armstrong)]]: the 2015 MIRI paper that introduced the term and set out what a corrigible agent should do. Its four criteria overlap with the parts listed above but aren't the same. Read the Abstract and section 1, up to the end of "1.2 The Shutdown Problem"; the later sections are mathematical.
+- Going further: [Corrigibility (Paul Christiano)](https://www.lesswrong.com/posts/fkLYhTQteAu5SinAc/corrigibility): a leading alignment researcher on why he is less pessimistic about corrigibility than MIRI. Read "2. Corrigible agents become more corrigible/aligned" and the closing "Postscript".
+- Going further: [[../Lenses/wiblin-max-harms-on-why-teaching-ai-right-from-wrong-could-get-everyone-killed|Max Harms on corrigibility as an AI's only goal (80,000 Hours)]]: a MIRI researcher's case for training corrigibility as an AI's only aim, and the danger he sees in it. The lens shows the transcript sections it names at the top.
+- Going further: [Task-directed AGI (LessWrong wiki)](https://www.lesswrong.com/w/task-directed-agi): Eliezer Yudkowsky's short wiki entry on an AI that carries out limited tasks given by people, as opposed to one pursuing its own long-term goals. Read up to "Subproblems".

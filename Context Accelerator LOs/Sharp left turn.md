@@ -58,3 +58,26 @@ How well could you explain the sharp left turn hypothesis, the argument behind i
 ## Requires
 
 ## Helpful first
+
+## Lenses
+The essay by Nate Soares in this module's first level makes the case for a sharp left turn. Start with this short page, which splits the hypothesis into three claims that can be judged one at a time. Its three claims are the three parts listed above; its first adds that the leap might be sudden, which the hypothesis doesn't need.
+
+- [[../Lenses/aisafety-what-is-the-sharp-left-turn|What is the "sharp left turn"? (AI Safety Info)]]
+
+Quintin Pope, a critic of arguments that alignment will be very hard, questions the evolution analogy that Soares relies on. Read up to "Fast takeoff is still possible", and notice what he thinks made the human case unusual.
+
+- [Evolution provides no evidence for the sharp left turn (LessWrong)](https://www.lesswrong.com/posts/hvz9qjWyv8cLX9JJR/evolution-provides-no-evidence-for-the-sharp-left-turn)
+
+Nora Belrose and Pope also doubt that alignment falls behind at all. Read only the section "Values are easy to learn", on how they think models come to learn human values.
+
+- [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control (AI Optimism)]]
+
+If you're unsure how a sharp left turn differs from a treacherous turn, read the "Short introduction" of Eliezer Yudkowsky's page, which sets the treacherous turn beside other ways good behaviour in testing can fail to last.
+
+- Optional: [[../Lenses/AFSRA - Context Disaster|Context Disaster (Arbital)]]
+
+The cards set out more arguments on both sides, including a reply from the hypothesis's defenders.
+
+- Going further: [Will capabilities generalise more? (AI Alignment Forum)](https://www.alignmentforum.org/posts/cq5x4XDnLcBrYbb66): Ramana Kumar's short lists of arguments for and against the claim that capabilities generalise further than alignment. Read the "For:" and "Against:" lists.
+- Going further: [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, who expects a less abrupt path to powerful AI, lists where he parts from Yudkowsky. Read disagreements 7, 9 and 18.
+- Going further: [[../Lenses/IABIED QA - Claude and alignment (article only)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]: Yudkowsky and Soares answer the claim that today's well-behaved chatbots show alignment is working. Read the first two sections. It comes from their book's online resources, so it mentions the book's chapters.
