@@ -92,6 +92,7 @@ A useful general test: **could someone who shares the applicant's assumptions an
 - **Written (5 min):** people go back to their goals: how far did they get, how have their views changed, what was most valuable.
 - **Aloud (10 min):** a few people share. After each one, restate their argument fairly, in about 20 seconds, and make the logic clear. If you got it wrong, they'll correct you.
 - **Feedback form (5 min):** everyone fills it in at the meeting. Their feedback is how we improve the course. Keep these 5 minutes even if you run late.
+- **After the meeting:** if people want to keep talking, invite them to the coworking room (the link is at the end of the meeting doc). You don't need to stay.
 
 ### About the cases
 
