@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/alignment/ai-alignment-intro/"--}
 
 #### Text
 content::
-*With your group, 30 minutes.*
+{--{"author":"AI","timestamp":1797301882625}@@*With --}{++{"author":"AI","timestamp":1797301882625}@@*Europe and India 11:10-11:40 CET / 15:40-16:10 IST · Americas 10:10-10:40 PT / 13:10-13:40 ET · in ++}your {--{"author":"AI","timestamp":1797301882625}@@group,--}{++{"author":"AI","timestamp":1797301882625}@@breakout room,++} 30 {--{"author":"AI","timestamp":1797301882625}@@minutes.*--}{++{"author":"AI","timestamp":1797301882625}@@minutes*++}
 
 Meet your group in your breakout room on the Zoom call. {--{"author":"AI","timestamp":1797205516876}@@Each person: who you are, what you work on, why you signed up. Then pick one prompt below and discuss it.--}{++{"author":"AI","timestamp":1797205516876}@@Start with a round of introductions, then take the question.++}
 
