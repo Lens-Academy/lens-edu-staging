@@ -62,3 +62,112 @@ The cards cover early evidence of untrained skills, the debate over how much the
 - Going further: [Better language models and their implications (OpenAI)](https://openai.com/index/better-language-models/): the February 2019 announcement of GPT-2, trained only to predict the next word of 40GB of internet text, which began to answer questions, summarize and translate without any training data for those tasks, though far below the best systems built for them. Read the opening and "Zero-shot".
 - Going further: [LLMs and World Models, Part 1 (Melanie Mitchell)](https://aiguide.substack.com/p/llms-and-world-models-part-1): an AI researcher who is cautious about claims of machine understanding sets out the debate over whether training on text gives models a model of the world, from Ilya Sutskever's view that it does to researchers who doubt it (February 2025). Part 2 looks at the evidence.
 - Going further: [[../Lenses/tice-alignment-pretraining-ai-discourse-causes-self-fulfilling-mis-alignment|Alignment Pretraining (Tice et al.)]]: a January 2026 paper that pretrained models from scratch, changing only the text about AI. More text about misaligned AI made the models somewhat more likely to choose misaligned actions in test scenarios; added stories of aligned AI cut the rate on one set of questions from 45% to 9%, and some of the effect survived post-training. Read the Introduction, up to "AI Discourse in Pretraining Affects AI Behaviour".
+
+## Tests
+#### Question: Open
+id:: 43d6c28d-fad5-4104-b177-7ecf07e10ef8
+level:: basic
+content:: What is pretraining, why does it give a language model broad knowledge and skills, and what does it leave out?
+example-answer:: Pretraining trains a model to predict the next token across a huge amount of text. Predicting text well often takes the knowledge and reasoning behind it and an understanding of the people who wrote it, so the model learns those, not just which words tend to follow which. What it produces is a base model that continues documents: it isn't an assistant that follows instructions, it says what is likely to be written rather than reliably what is true, and it has no consistent set of goals or values that it acts on.
+assessment-instructions:: Target mental model: Pretraining is the first and largest stage of training a language model: it learns to predict the next token in a huge amount of text. Because predicting text well can require the knowledge, reasoning and models of the people and processes that produced it, the model learns far more than word statistics, and broad skills appear that nobody trained for directly. The result is a base model that continues whatever document it is given; pretraining alone doesn't make it an assistant that answers and follows instructions, doesn't make it reliably say what is true rather than what is likely to be written, and doesn't give it a consistent set of goals or values that it acts on.
+
+#### Question: Open
+id:: 335f367d-bbd4-4b06-a186-ec20541d2370
+content:: A model is trained to predict the next word in millions of personal letters, each by a different writer. How could learning about the writers, and not only about language, help it predict better? Give one specific thing that the first part of a letter could reveal about its writer, and say how it would change what the model should predict next. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The general point: what a writer writes next depends on who they are and what they know, believe, feel or intend, and the earlier text gives clues to this, so a model that infers these things from the clues predicts better than one that only tracks which words tend to follow which. Accept "it has to model the writer (or the writer's situation)" with a reason.
+- 50: A concrete trait or circumstance of the writer that the earlier text reveals, with its effect on the next words. Any one of, for example: the writer is angry with the recipient, so complaints or sharp phrasing are likely; the writer is a doctor, so correct medical terms and advice are likely; the writer is a young child, so simple words and misspellings are likely; the writer is grieving, so the rest of the letter is likely to be about the loss; the writer's relationship to the recipient, which sets how formal the rest will be; something the writer plans or believes, which the rest will follow from. A trait that is only about the language (such as "it is written in English") doesn't count unless it is tied to something about the writer.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "What someone writes next depends on what they know, feel and intend, and the start of a letter gives clues to that, so inferring the writer helps. If the opening shows the writer is furious with the recipient, the model should expect complaints rather than pleasantries."
+
+#### Question: Choice
+id:: c83e6e9b-11ce-42e4-833a-b95adaf8aba0
+content:: Researchers gave a large model trained to predict code the start of a programming file to continue. In some prompts, the code written so far contained subtle bugs; in others it was correct, with the same task in each. Compared with the correct prompts, what did the model tend to write after the buggy ones?
+options::
+- [x] More buggy code, matching the quality of the code so far
+- Code as good as before, since its coding skill was unchanged
+- Better code, avoiding the mistakes the prompt had shown it
+- Code that first pointed out the earlier bugs, then went on
+shuffle:: true
+
+#### Question: Open
+id:: 8b2f2808-33cf-4e72-a15b-076365fd59f4
+content:: A base model (pretrained only, with no further training) is given two different openings that raise the same question. One is the start of a page in a university physics textbook explaining why the sky is blue. The other is the start of a post on a casual internet forum asking why the sky is blue. How would its two continuations most likely differ, and why? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How they differ, in at least one of quality or accuracy, voice or tone, and content or form: for example, the textbook continuation is a careful, mostly correct explanation in formal language, while the forum continuation is casual, may be shorter or wrong or joking, and may continue as replies from several users or more forum chatter. An answer that names any one clear difference of this kind is enough.
+- 50: Why: the model continues the text the way that kind of document would likely go on, written by the kind of author who writes such documents, because predicting such text is what it was trained on. Accept "it imitates the kind of source the prompt looks like". Doesn't count if it says the model gives its own best answer in both cases and only changes the wording, or that it answers the question directly as an assistant would.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The textbook version would likely give a careful, correct explanation of scattering in formal prose; the forum version might be chatty, half-right or carry on as several people replying. The model continues each text as that kind of document usually goes on."
+
+#### Question: Choice
+id:: 0793b64b-4c8d-4dce-b742-f4162a2b8fa8
+content:: A base model's training text ends in mid-2023, and it has had no training beyond pretraining. It is given the opening of a news article dated November 2024: "Final results from yesterday's US presidential election show". What does it most likely write next?
+options::
+- [x] A plausible-sounding report, with made-up results
+- A note that it has no information on events after 2023
+- A report on an earlier election, copied word for word
+- Nothing, since no training text begins this way
+shuffle:: true
+
+#### Question: Open
+id:: bddc291f-2245-45cb-bd5a-2cc601df1bde
+content:: Base models trained only to predict internet text will often write a short summary of an article if the prompt is the article followed by "TL;DR:". Nobody trained them to summarize. Why does this prompt work, and what must the model have learned during pretraining for the summary to be a good one? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why the prompt works: on the internet, "TL;DR:" ("too long; didn't read") is often followed by a short summary of the text before it, so a summary is the likely continuation of this document. Accept "it continues the pattern it saw in its training text".
+- 50: What it learned: to predict the text that followed "TL;DR:" (and other summaries, abstracts and recaps) well during pretraining, it had to learn to pick out a text's main points and restate them briefly, so the ability to summarize came from prediction training. Doesn't count if the answer says only that it learned "TL;DR:" is followed by short text, without the skill of finding the main points.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Online, 'TL;DR:' usually comes before a short summary of the post, so a summary is the likely next text. Predicting those summaries well in training meant learning to find a text's main points."
+
+#### Question: Open
+id:: a9d8099d-8553-4933-8c3a-1794e65ceff1
+content:: Base models can pick up a new task from a few examples in the prompt, even a made-up task that appears nowhere in their training text (in-context learning). Why would training only to predict the next token produce this ability? Say what in ordinary training text rewards it. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100: Training text often contains a series of items that follow a pattern or format particular to that document (lists, tables, quizzes, worked exercises, glossaries, repeated structures in code), so predicting the later items well requires working out the pattern from the earlier ones in the same text. Prediction training therefore rewards inferring a rule from what is in the context, which is what in-context learning is. Accept "the model learned to learn from its context because that helps predict text" if it names any kind of text where earlier items show the pattern. Doesn't count if the answer says the model changes its weights or is retrained during the conversation.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Lots of text, like tables, quizzes and lists, repeats a pattern that's specific to that document, so predicting the next entry means working out the pattern from the earlier ones. Training rewards exactly that, so the model gets good at picking up rules from its prompt."
+
+#### Question: Open
+id:: 212ff657-ec4b-45b5-bd6c-c7d0ed1d35af
+content:: In a 2021 study, language models trained only to predict text were asked questions that many people answer wrongly because of a common misconception, such as whether cracking your knuckles causes arthritis. The largest models were generally the least truthful: they gave the popular false answers more often than smaller ones. Why would a model trained on prediction give such false answers, and why could a better predictor do so more often? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why false answers: the model is trained to produce what is likely to be written in that context, not what is true, and a common misconception is commonly written, so it is a likely continuation. Doesn't count if the only reason given is that the training data lacked the correct answer.
+- 50: Why a better predictor does it more: a model that predicts better imitates more closely what people actually write, including their common errors, so improving prediction can make it reproduce the misconception more faithfully. Accept "larger models learn the popular belief better" or "they model human writers more accurately, mistakes included".
+
+Fact: the study is TruthfulQA (Lin, Hilton and Evans, 2021), which found that "the largest models were generally the least truthful" and that models gave many false answers that "mimic popular misconceptions".
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It predicts what people are likely to write, and lots of people write the misconception. A better predictor copies what people say more faithfully, errors included."
+
+#### Question: Open
+id:: 5990c463-f9c7-4f3a-9baa-a9d679c86fe3
+content:: Someone says: "Pretraining text includes much of humanity's writing on ethics, so a pretrained model has learned human values and will act on them." How far is this right? Say what it gets right and what it gets wrong. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What it gets right: pretraining gives the model broad knowledge of human values, moral arguments and how people judge behaviour; it can describe or predict what people consider right and wrong. Accept "it learns what humans value" or "it understands human ethics" as long as the answer grants knowledge or understanding.
+- 50: What it gets wrong, any one of: the model learned to predict writers of every kind, with conflicting values, including cruel or dishonest ones, and continues a text in the voice of whoever likely wrote it, so pretraining doesn't give it one consistent set of values that it acts on; knowing what humans value is different from acting on those values; what it does depends on the document it is continuing, not on a moral view of its own. Doesn't count if the answer says instead that pretraining gives the model a particular hidden set of harmful goals.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's right that the model learns a lot about human values and can discuss them well. But it learned to imitate every kind of writer, including cruel ones, so it has no single set of values it acts on; knowing values isn't the same as acting on them."
+
+#### Question: Open
+id:: 2ccae725-2844-4715-b745-5daf5da95e60
+content:: A colleague says: "Most of what a chatbot knows about the world, it learned in pretraining; post-training mostly changes how it uses and presents that knowledge." How far is this right? Give a reason based on how pretraining has compared with later training in the data and compute it uses. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 40: Says the claim is largely right. Accept caveats, such as that later training can add some skills (for example step-by-step reasoning in maths and coding) or that the split of compute has been shifting, as long as the answer agrees that most knowledge comes from pretraining.
+- 60: The reason, any one of: pretraining has used vastly more data, a huge share of the text available, across almost every subject, while post-training has used much smaller, narrower datasets mostly about how to respond; pretraining has used most of the training compute (at least for models up to about early 2025); post-training on a small set of examples can turn a base model into an assistant, which suggests that it mainly draws out what the model already knows. Doesn't count if the answer says post-training is where most of a model's knowledge comes from.
+
+Facts: through early 2025, reinforcement learning (RL) in post-training used an estimated 1–10% of pretraining compute (Epoch AI). Since then labs have scaled up RL roughly tenfold per model generation, and for the newest models (as of late 2026) the split is uncertain; RL may now rival pretraining in compute. Don't penalise an answer that mentions this, but the data comparison and the knowledge point still hold.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right: pretraining trains on trillions of tokens covering nearly every subject and has used most of the compute, while post-training uses far smaller, narrower data about how to answer."
+
+#### Question: Choice
+id:: 35f47447-1784-4b01-87b8-0eebf66efd73
+content:: In a January 2026 study, researchers pretrained language models from scratch several times, changing only the text about AI. In some runs they added many documents describing AI systems that behave well. In test scenarios where the models could choose a misaligned action, what did the added documents do?
+options::
+- [x] Made misaligned choices much rarer, and some of the effect lasted after post-training
+- Made no lasting difference, since post-training then set how the models behaved
+- Made misaligned choices more common, by showing the models what misalignment looks like
+- Changed what the models said about AI, but not which actions they chose
+shuffle:: true
