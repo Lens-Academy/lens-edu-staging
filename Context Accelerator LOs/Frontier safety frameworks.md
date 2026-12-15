@@ -120,10 +120,11 @@ shuffle:: true
 
 #### Question: Choice
 id:: b83e84ee-fa23-4b15-ab9c-ffa1fae88bcd
-content:: In July 2023 several leading AI companies made voluntary commitments to the White House about how they would develop their most capable models. How did these commitments differ in form from an if-then safety framework?
+content:: In July 2023 several leading AI companies made voluntary commitments to the White House about how they would develop their most capable models. What kind of commitments were they?
 options::
-- [x] Set practices for all new frontier models, not triggered by tests
-- A required pause whenever tests found a dangerous capability
+- [x] Practices to follow for every new frontier model, whatever tests found
+- Extra safeguards that would apply once tests found a dangerous capability
+- A promise to pause development if tests found a dangerous capability
 - Rules the government could enforce, since they were made to it
 - Safeguards that each company would choose and define for itself
 shuffle:: true
