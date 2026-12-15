@@ -56,9 +56,11 @@ Set clear expectations: the cases are challenging, the work is intensive, and te
 
 **Teams and cases (about a minute).** People choose their case before the meeting, in your group's Slack channel. Form teams by the chosen case: three teams of 3–5 people. If one case has too many people, make two teams on it; if someone hasn't chosen, add them to a smaller team. You can explain the difficulty marks: the stars show each case's difficulty, from ★ to ★★★. Don't recommend a case. Teams may choose the same case.
 
-**Roles.** Each team chooses someone to write, someone to keep time, and someone to present. They work in their own tab of the meeting doc: Team 1, Team 2, Team 3.
+**Roles.** In their breakout room, each team decides who is in charge of notes, timing and presentation, adds their names to the table, and copies the case text into the "Case text" row of their tab. They work in their own tab of the meeting doc: Team 1, Team 2, Team 3.
 
 **In the rooms.** Visit each room. Remind teams of the time: "15 minutes left", "Break in 3 minutes". In Zoom, use "Broadcast message to all" in the breakout rooms panel to reach every room at once. Help with a question rather than an answer.
+
+**Peer review (6 min).** Teams comment on the other teams' answers, 3 min per team. One well-reasoned comment is enough.
 
 Participants may spend considerable time debating whether the applicant's position on AI safety is correct. Such discussions can be valuable, but they should not displace the main purpose of the exercise. When a participant identifies something as an error, ask them to clarify the nature of the claim.
 
