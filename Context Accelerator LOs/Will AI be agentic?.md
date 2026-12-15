@@ -96,7 +96,6 @@ assessment-instructions:: Score out of 100.
 - 40: The critic is judging its autonomy: how far it acts in the world without a person approving what is done. Any wording to that effect counts, including "whether it can do anything on its own".
 - 20: They needn't disagree about what the model does, because a system can be high on one and low on the other; said in words or clear from the answer's account of the two. Doesn't count if the answer says one of them must be wrong about the model, or treats the two as the same property.
 
-The answer should make clear, in words or by its account of the two, that they needn't disagree about what the model does, because a system can be high on one and low on the other. Doesn't count if the answer says one of them must be wrong about the model, or treats the two as the same property.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Not really. The lab means it pursues a goal persistently, trying new routes when blocked; the critic means it has little autonomy, since a person decides what's done. Both can be true."
 
@@ -182,7 +181,7 @@ id:: 6f27c3b2-f904-4bd8-b1a0-6ff4e28034ef
 content:: A colleague says: "Even if advanced AI stayed a tool, with people deciding what it does, someone could still use it to help make a bioweapon. So tool AI mainly addresses one kind of AI risk, not all of them." How far is she right? Name one other risk that would remain if AI stayed tool-like, and say why the risk that tool AI does address would be smaller. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 20: She is right, or mostly right: misuse and some other risks remain with tools. Doesn't count if the answer says tool AI removes most or all AI risk.
-- 40: Another risk that remains with tools, any one of: other misuse (cyberattacks, disinformation, scams, surveillance); power concentration in whoever controls the most capable tools; accidents from human error or tools that are wrong; races between companies or countries; job losses or other harms to society; gradual disempowerment as people hand more decisions to AI; tools being wrapped into agents. Any risk that doesn't depend on AI pursuing goals on its own counts.
+- 40: Another risk that remains with tools, any one of: other misuse (cyberattacks, disinformation, scams, surveillance); power concentration in whoever controls the most capable tools; accidents from human error or tools that are wrong; races between companies or countries; job losses or other harms to society; gradual disempowerment as people hand more decisions to AI. Any risk that doesn't depend on AI pursuing goals on its own counts.
 - 40: Why misalignment and loss-of-control risk would be smaller: those arguments are about AI that pursues goals on its own in the world (seizing power, resisting shutdown, deceiving its overseers), and a tool that acts only through people who decide what it does has less room to do that. Accept "smaller but not gone", with any reason, such as tools can be turned into agents, people may approve without checking, or goal-directed planning may develop inside a tool. Doesn't count if the answer says tool AI leaves misalignment risk unchanged.
 
 If the answer is correct by a route these elements don't list, give it full marks.
