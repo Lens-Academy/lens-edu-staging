@@ -6,13 +6,13 @@ courses:
 ---
 Understand the orthogonality thesis: the claim that almost any level of intelligence could in principle be combined with almost any final goal, so a very capable mind could pursue ends that people would find pointless or harmful. Know that it is a claim about what is possible, not what is likely, and that the question of which goals a trained AI actually ends up with is a separate one. Be able to correct the common misreadings, and to state the main objections and how the thesis's defenders reply.
 
-People often assume that an AI smart enough to be dangerous would also be smart enough to want good things. Knowing exactly what the thesis says about that assumption, and what it leaves open, helps you tell when an argument about an AI's goals rests on its intelligence alone.
+People often assume that an AI smart enough to be dangerous would also be smart enough to want good things. If you know exactly what the thesis says about that assumption, and what it leaves open, you can tell when an argument about an AI's goals rests on its intelligence alone.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what the orthogonality thesis claims, using the difference between intelligence and final goals.
 - When asked, say in a sentence or two why the thesis says "almost any" goal rather than any goal, giving one kind of goal that its proponents accept may not combine with every level of intelligence.
 - When asked, say in a sentence or two why the thesis is a claim about what is possible rather than what is likely, and what question it leaves to arguments about how AI systems are built and trained.
-- When asked, say in two or three sentences what proponents of AI risk arguments use the thesis to show, including what it implies about whether an AI with good goals is possible.
+- When asked, say in two or three sentences what people who make AI risk arguments use the thesis to show, including what it implies about whether an AI with good goals is possible.
 - Given a claim that a sufficiently intelligent AI would have some particular final goal, good or bad, say what the thesis implies about the claim and what further argument the claim would need. For example: "a superintelligence would value knowledge for its own sake", or "any superintelligence will end up wanting only to survive".
 - Given one of the **common misreadings**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 - Given one of the **main objections**, say in a sentence or two what it claims and how defenders of the thesis reply.
@@ -43,7 +43,7 @@ How well could you explain the orthogonality thesis, and what it does and doesn'
 ## Helpful first
 
 ## Lenses
-The LessWrong wiki article in this module's first level set out the thesis and the arguments for it. Here you read the thesis in its standard form, and then a critic.
+The LessWrong wiki article in this module's first level set out the thesis and the arguments for it. Here you read the thesis in its standard form, and then a piece by a critic.
 
 Nick Bostrom gave the thesis its standard form in this 2012 paper. The lens shows the abstract and section 1, stopping before section 2, "Instrumental convergence". Use it for the exact wording of the thesis, the limits Bostrom puts on it, and what he means by "intelligence".
 
@@ -59,8 +59,8 @@ Rob Miles's video takes on the objection that a truly intelligent system couldn'
 
 The cards add two more voices on the main objections.
 
-- Going further: [[../Lenses/Yudkowsky and Soares - Kinder as smarter (article only)|Humans tend to get kinder as they get smarter. Wouldn't AIs too?]]: a short reply by Eliezer Yudkowsky and Nate Soares, from the online resources for their book *If Anyone Builds It, Everyone Dies*, to the argument from human kindness. Read it all.
-- Going further: [Existential risk from AI and orthogonality: Can we have it both ways? (Müller and Cannon, Ratio)](https://philarchive.org/rec/MLLERF-2): a philosophy paper by critics of the standard AI risk argument on two senses of "intelligence" and which one the thesis needs. Read section 2, "Is there a trick? Two kinds of intelligence", and section 3.1.
+- Going further: [[../Lenses/Yudkowsky and Soares - Kinder as smarter (article only)|Humans tend to get kinder as they get smarter. Wouldn't AIs too?]]: a short reply to the argument from human kindness by Eliezer Yudkowsky and Nate Soares, from the online resources for their book *If Anyone Builds It, Everyone Dies*. Read it all.
+- Going further: [Existential risk from AI and orthogonality: Can we have it both ways? (Müller and Cannon, Ratio)](https://philarchive.org/rec/MLLERF-2): a philosophy paper by critics of the standard AI risk argument, about two senses of "intelligence" and which one the thesis needs. Read section 2, "Is there a trick? Two kinds of intelligence", and section 3.1.
 
 ## Tests
 #### Question: Open

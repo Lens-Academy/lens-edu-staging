@@ -15,7 +15,7 @@ Since 2024, AI companies have greatly expanded their use of reinforcement learni
 - Given a task, say in a sentence or two whether reinforcement learning or learning from examples would suit it better, and why, considering whether good examples exist and whether attempts can be scored cheaply.
 - When asked, say in two or three sentences how AlphaGo and AlphaZero learned to play, what each learned from, and why reinforcement learning could take them past the level of the best human players.
 - Given a description of a step in training a language model, say whether it is reinforcement learning or learning from examples, and if it is reinforcement learning, which of the **sources of reward in training language models** it uses.
-- When asked, say in a sentence or two how the reward shapes what a system learns, and why that doesn't necessarily make getting the reward, or what its designers meant it to stand for, the goal the trained system pursues.
+- When asked, say in a sentence or two how the reward shapes what a system learns, and why the trained system doesn't necessarily end up pursuing the reward itself, or what its designers meant the reward to stand for.
 
 **Key terms:**
 - environment
@@ -55,11 +55,11 @@ Reinforcement learning trains a system by scoring what it does, not by giving it
 
 - [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: reinforcement learning (Andrej Karpathy)]]
 
-AlphaGo started from human games. Read DeepMind's page on AlphaZero, which came after it, if you don't know what AlphaZero learned from.
+AlphaGo started from human games. AlphaZero came after it; if you don't know what AlphaZero learned from, read DeepMind's page on it.
 
 - Optional: [AlphaZero: Shedding new light on chess, shogi, and Go (Google DeepMind)](https://deepmind.google/research/breakthroughs/alphazero/)
 
-Language models are now trained this way inside "RL environments": software in which a model attempts tasks and is graded. If that term is new to you, read this FAQ from Epoch AI; the lens shows its first two questions. The second says when labs train on examples instead.
+Language models are now trained this way inside "RL environments": software in which a model attempts tasks and is graded. If that term is new to you, read this FAQ from Epoch AI; the lens shows its first two questions. The second question says when labs train on examples instead.
 
 - Optional: [[../Lenses/Denain - What RL environments are and how labs use them|An FAQ on reinforcement learning environments (Epoch AI)]]
 

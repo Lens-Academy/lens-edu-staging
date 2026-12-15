@@ -6,7 +6,7 @@ courses:
 ---
 Understand what reasoning models are: language models trained with reinforcement learning to work through a problem step by step, in a chain of thought, before they give an answer. Know how that training works on problems whose answers a program can check, why it makes these models strongest in maths and coding, and how they differ from the chatbots that came before them.
 
-Since 2025 the leading models from the main AI companies have reasoned this way, so much of the news about AI capabilities, and about problems such as models gaming the checks they are trained against, is news about reasoning models. Knowing how they are trained helps you judge which kinds of task that training reaches directly, and which depend on its gains carrying over.
+Since 2025 the leading models from the main AI companies have reasoned this way. Much of the news about AI capabilities is therefore about reasoning models, as is much of the news about problems such as models gaming the checks they are trained against. If you know how reasoning models are trained, you can judge which kinds of task that training reaches directly, and which depend on its gains carrying over.
 
 **What you'll be able to do:**
 - When asked, explain in a few sentences how a model is trained to reason by reinforcement learning on checkable answers (RLVR): what it is given, how its attempts are scored, and what the training makes more likely.

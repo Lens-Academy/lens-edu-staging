@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know the range of views on how hard it will be to give advanced AI the goals we intend. Some people expect today's methods to carry over with modest changes; others think success needs fundamental advances we don't yet have. Understand the few questions these views turn on, and how people on each side read the same evidence from today's models.
+Know the range of views on how hard it will be to give advanced AI the goals we intend. Some people expect today's methods, with modest changes, to work for advanced AI; others think success needs fundamental advances that we don't yet have. Understand the few questions that these views turn on, and how people on each side read the same evidence from today's models.
 
-How hard alignment is drives much of the disagreement about how likely catastrophe is and what to do about it. Knowing where someone stands on it, and why, helps you see what their proposals assume, and judge how much a new finding about AI behavior should change your own view.
+Much of the disagreement about how likely catastrophe is, and what to do about it, comes down to how hard alignment is. If you know where someone stands on this, and why, you can see what their proposals assume, and judge how much a new finding about AI behavior should change your own view.
 
 **What you'll be able to do:**
 - Given one of the **views on difficulty**, or a remark that alludes to one, say in a sentence or two what it holds and the main reasons its holders give.

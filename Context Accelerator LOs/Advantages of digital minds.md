@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why AI systems could hold large advantages over humans without being any smarter than us, just because they are digital. They can run faster than brains, be copied as many times as there are chips to run them, work without rest, and pool what their copies learn. Know Holden Karnofsky's argument that this could let a population of human-level AIs rival all of humanity, and what these advantages depend on.
+Understand why AI systems could hold large advantages over humans without being any smarter than us, just because they are digital. They can run faster than brains, be copied as many times as there are chips to run them, work without rest, and pool what their copies learn. Know Holden Karnofsky's argument that these advantages could let a population of human-level AIs rival all of humanity. Also know what the advantages depend on.
 
-Debates about AI risk often turn on whether AI could become far smarter than us. These advantages show that intelligence isn't the whole question: how quickly things could change once human-level AI exists, and who would have the upper hand, also turn on speed and numbers.
+Debates about AI risk often turn on whether AI could become far smarter than us. These advantages show that intelligence isn't the whole question. Speed and numbers also help decide how quickly things could change once human-level AI exists, and who would have the upper hand.
 
 **What you'll be able to do:**
 - Given one of the **advantages of digital minds**, or a remark that alludes to one, say in a sentence or two what it is and why humans don't have it.
 - Given a description of a large task, such as running a research programme, a company or a hacking campaign, say which of the **advantages of digital minds** would matter most for it, and why.
-- When asked, set out in two or three sentences the steps of Holden Karnofsky's argument ("AI could defeat all of us combined") that AI could overpower humanity without being superintelligent: from the compute used to train one human-level AI to a population of copies large enough to rival humanity's workforce.
-- When asked, say in two or three sentences how copies of today's models share what they learn, as of late 2026, and how that differs both from how people pass on skills and from copies that pool everything they learn on the job.
+- When asked, set out in two or three sentences the steps of Holden Karnofsky's argument that AI could overpower humanity without being superintelligent ("AI could defeat all of us combined"). The steps run from the computing power used to train one human-level AI to a population of copies large enough to rival humanity's workforce.
+- When asked, say in two or three sentences how copies of today's AI models (as of late 2026) share what they learn, and how that differs both from the way people pass on skills and from copies that pool everything they learn on the job.
 - Given one of **what the advantages depend on**, say which of the advantages it would limit, and what would make that limit tighter or looser. For example, the number of chips limits how many copies can run, but less so if the AI can earn money to rent more.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 

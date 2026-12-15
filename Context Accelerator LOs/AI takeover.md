@@ -11,10 +11,10 @@ Much AI safety work aims to prevent this outcome, and the worry is often dismiss
 **What you'll be able to do:**
 - Given one of the **key terms**, say in a sentence what it means and how it relates to the other two, including whether it can happen without them.
 - When asked, explain in two or three sentences why a misaligned AI pursuing an ordinary goal could have reasons to take control from humans, using the idea of instrumental convergence.
-- Given a short description of a misaligned AI system and its situation, say which of the factors under **what shapes an AI's incentive to take over** make an attempt more attractive to it and which make it less attractive. For example, an AI that could get most of what it wants by doing its assigned work has less to gain from a risky attempt.
+- Given a short description of a misaligned AI system and its situation, say which of the factors under **what shapes an AI's incentive to take over** make an attempt more attractive to the AI and which make it less attractive. For example, an AI that could get most of what it wants by doing its assigned work has less to gain from a risky attempt.
 - Given a short scenario in which humans lose control of their future, say whether it describes AI takeover, a small group using AI to seize power, or gradual disempowerment, and name the fact in the scenario that decides it.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
-- When asked, say in a sentence or two what successionism holds (that it would be acceptable or good for AI to replace humanity as the main force shaping the future), and give one reason its holders give for it and one reason its critics give against it.
+- When asked, say in a sentence or two what successionism holds (that it would be acceptable or good for AI to replace humanity as the main force shaping the future), and give one reason that its holders offer for it and one reason that its critics offer against it.
 
 **Key terms:**
 - AI takeover
@@ -48,18 +48,18 @@ How well could you explain why a misaligned AI might try to take control from hu
 ## Helpful first
 
 ## Lenses
-Why would an AI try to take control of the world? The usual answer applies the idea in Rob Miles's video on instrumental goals, in this module's first level, to seizing power. The 80,000 Hours profile on power-seeking AI sets it out. The lens shows two sections: "Advanced AI systems seeking power might be motivated to disempower humanity" and "Why this would be an existential catastrophe".
+Why would an AI try to take control of the world? The usual answer takes the idea from Rob Miles's video on instrumental goals, in this module's first level, and applies it to seizing power. The 80,000 Hours profile on power-seeking AI sets that answer out. The lens shows two sections: "Advanced AI systems seeking power might be motivated to disempower humanity" and "Why this would be an existential catastrophe".
 
 - [[../Lenses/Fenwick - Why power-seeking AI might disempower humanity|Risks from power-seeking AI systems (80,000 Hours)]]
 
-Joe Carlsmith asks when an attempt to take power would actually be worth it to an AI, and what safety measures could change that. The lens shows sections 2, 3 and 4.2. He calls such an attempt "going rogue". His four factors in section 2.3 aren't the same as the four in the list above, though they overlap.
+Joe Carlsmith asks when an attempt to take power would actually be worth it to an AI, and what safety measures could change that. He calls such an attempt "going rogue". The lens shows sections 2, 3 and 4.2. His four factors in section 2.3 aren't the same as the four in the list above, though they overlap.
 
 - [[../Lenses/Carlsmith - Prerequisites, option control and incentives for power-seeking|When should we worry about AI power-seeking? (Joe Carlsmith)]]
 
 The first card follows one hypothetical AI's reasons for a takeover in more detail. The other two take up successionism, one from a critic and one from a writer weighing both sides.
 
 - Going further: [[../Lenses/cotra-without-specific-countermeasures-the-easiest-path-to-transformative-ai-likely-leads-to-ai-takeover|Without specific countermeasures, the easiest path to transformative AI likely leads to AI takeover (Ajeya Cotra)]]: a 2022 case that an AI trained with human feedback, called Alex in the post, would come to want control. Read "As humans’ control fades, Alex would be motivated to take over", stopping at "Giving negative rewards to “warning signs” would likely select for patience"; skim "Premises of the hypothetical situation" first if you want the setup.
-- Going further: [[../Lenses/kulveit-the-memetics-of-ai-successionism|The Memetics of AI Successionism (LessWrong)]]: Jan Kulveit, a critic of the view, on why it may spread among people close to AI development. The lens stops at the end of "The Meme Pool", the ideas successionism draws on.
+- Going further: [[../Lenses/kulveit-the-memetics-of-ai-successionism|The Memetics of AI Successionism (LessWrong)]]: Jan Kulveit, a critic of the view, on why it may spread among people close to AI development. The lens stops at the end of "The Meme Pool", the section on the ideas that successionism draws on.
 - Going further: [Should the Future Be Human? (Astral Codex Ten)](https://www.astralcodexten.com/p/should-the-future-be-human): Scott Alexander starts from Larry Page's reported argument with Elon Musk and asks what would make AI successors worth having. It is short; read it all.
 
 ## Tests

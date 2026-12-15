@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why many people concerned about AI risk think that an advanced AI working against humanity could defeat it. The means they point to are mostly ordinary ones, such as hacking, money, persuasion and control of robots, not weapons nobody has yet, though those aren't ruled out. Know their argument that you can predict a much stronger player will win without predicting its moves, as with a chess engine, and where that analogy is weaker.
+Understand why many people concerned about AI risk think that an advanced AI working against humanity could defeat it. The means they point to are mostly ordinary ones, such as hacking, money, persuasion and control of robots, not weapons that nobody has yet, though such weapons aren't ruled out. Know their argument from chess: you can predict that a much stronger player, such as a chess engine, will win without predicting its moves. Know too where that analogy is weaker.
 
-"How could software beat all of humanity?" is a common doubt about AI risk, and a fair answer avoids both treating AI as magic and assuming it could only win in ways we can already think of. How strong you find the case also bears on how much rests on not building a misaligned AI in the first place, rather than on stopping one later.
+"How could software beat all of humanity?" is a common doubt about AI risk. A fair answer neither treats AI as magic nor assumes it could only win in ways we can already think of. And the stronger you find the case, the more rests on not building a misaligned AI in the first place, rather than on stopping one later.
 
 **What you'll be able to do:**
 - Given one of the **means an AI could use**, say in a sentence or two how an AI could use it to gain power or to weaken humanity's ability to resist.
