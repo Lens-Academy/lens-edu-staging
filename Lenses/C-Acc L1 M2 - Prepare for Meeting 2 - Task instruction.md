@@ -13,6 +13,7 @@ content::
 **Exercise structure:**
 
 1. Read the instructions (2 min)
+2. Form teams (3 min)
 3. Go to your team's breakout room (5 min)
     - Decide who is in charge of notes, timing and presentation, and add their names to the table.
     - Copy the text of your case from the Cases tab into the "Case text" row of your team's table and read it.
