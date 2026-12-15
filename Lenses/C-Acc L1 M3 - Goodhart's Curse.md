@@ -1,6 +1,7 @@
 ---
 id: '0e5ba3a8-e57f-4f34-b5a6-000cfba78c1c'
 title: "Goodhart's Curse"
+tldr: "The winner of an auction has probably overbid. In the same way, the option that scores highest on an imperfect measure is likely to be one the measure overrates. Yudkowsky expects this to get worse as AI becomes more powerful and searches through more options."
 reading_minutes: 10
 tutor_minutes: 0
 tags:
