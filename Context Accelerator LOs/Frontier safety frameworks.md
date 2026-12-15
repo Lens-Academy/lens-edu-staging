@@ -79,3 +79,113 @@ The cards cover the other two government-brokered pledges and two companies' own
 - Going further: [Voluntary commitments from leading AI companies (White House, July 2023)](https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/07/21/fact-sheet-biden-harris-administration-secures-voluntary-commitments-from-leading-artificial-intelligence-companies-to-manage-the-risks-posed-by-ai): the fact sheet announcing the first of these pledges. Read the list of commitments under its three headings.
 - Going further: [[../Lenses/openai-our-updated-preparedness-framework|Our updated Preparedness Framework (OpenAI)]]: OpenAI's April 2025 summary of the second version of its framework, including who reviews its safeguards and when it may change its requirements. The whole post is short.
 - Going further: [Anthropic's Responsible Scaling Policy: Version 3.0 (Anthropic)](https://www.anthropic.com/news/responsible-scaling-policy-v3): Anthropic's own account of what its policy was meant to achieve, what worked, and why it rewrote it. Read up to "Updating our Responsible Scaling Policy".
+
+## Tests
+#### Question: Open
+id:: 7fc864e5-058a-4e78-bb96-1fd50cb38828
+level:: basic
+content:: What is an if-then commitment in an AI company's safety framework, and why does it tie safeguards to what tests show a model can do, rather than requiring every safeguard from the start?
+example-answer:: It's a rule of the form "if tests show a model has a dangerous capability, such as giving serious help to someone making a biological weapon, then these safeguards must be in place", and if they aren't ready the company pauses developing or deploying the model. Tying safeguards to test results means costly measures come in only when the danger is real, and people who disagree about when such capabilities will arrive can still agree on what should happen when they do.
+assessment-instructions:: Target mental model: An if-then commitment says that if tests show a model has reached a set dangerous capability (a capability threshold), the company must have specified safeguards in place, and must pause developing or deploying the model if they aren't ready. Tying safeguards to capabilities that tests detect avoids imposing costly safeguards before they're needed, and it lets people who disagree about when dangerous capabilities will arrive agree in advance on what to do when they do.
+
+#### Question: Choice
+id:: 322f5713-0796-4762-a9c0-3ec18be3bf2e
+content:: A company's safety framework says: "We will test our models for dangerous capabilities whenever a new model uses at least four times as much training compute as the last one we tested, and at least every six months." Which part of a framework is this clause?
+options::
+- [x] The evaluations, and when they are run
+- The capability thresholds that call for stronger safeguards
+- The safeguards required at each threshold
+- How the framework itself gets revised
+shuffle:: true
+
+#### Question: Choice
+id:: 540bfc05-bcb4-4393-bcd5-9d6798fd50be
+content:: Which company publishes the safety framework called the Preparedness Framework?
+options::
+- [x] OpenAI
+- Anthropic
+- Google DeepMind
+- Meta
+shuffle:: true
+
+#### Question: Choice
+id:: aefa6299-6f9f-4560-8799-fbf304ddf7fd
+content:: At the AI Seoul Summit in May 2024, frontier AI companies signed the Frontier AI Safety Commitments, including a promise to publish a safety framework. Who was to set the thresholds at which a model's risks would count as intolerable?
+options::
+- [x] Each company, with input from others such as its home government
+- The summit's governments, as one set for all the companies
+- A government regulator, who would approve each company's thresholds
+- An international standards body, before companies published frameworks
+shuffle:: true
+
+#### Question: Choice
+id:: b83e84ee-fa23-4b15-ab9c-ffa1fae88bcd
+content:: In July 2023 several leading AI companies made voluntary commitments to the White House about how they would develop their most capable models. How did these commitments differ in form from an if-then safety framework?
+options::
+- [x] Set practices for all new frontier models, not triggered by tests
+- A required pause whenever tests found a dangerous capability
+- Rules the government could enforce, since they were made to it
+- Safeguards that each company would choose and define for itself
+shuffle:: true
+
+#### Question: Open
+id:: 5a65e307-780d-4a29-a59b-54bbf5b8c601
+content:: In September 2026 six leading AI companies signed the White House Accord on Super Intelligence. They agreed to keep internal safety controls, to work with independent outside auditors and to set up an independent board committee to review the results. Which weakness of companies' own safety frameworks does this address, at least in part? And name two weaknesses it leaves in place. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 30: The weakness it addresses: that companies check themselves (they run the tests and judge the results, so no one outside reviews them); outside auditors and an independent committee add some outside checking. Also accept partial coverage, if the answer says the accord brings several leading developers under the same commitments.
+- 70: Two weaknesses it leaves in place (35 each), any two of: it isn't binding (no penalties, no government enforcement, and companies can weaken their controls or leave); outsiders can't check the audits, because their results needn't be published; standards for the audits and the controls aren't set yet, so terms stay vague; it binds only the companies that signed, not other developers (for example in other countries); the audits rely on tests that can miss what a model can do; the companies still choose and pay their own auditors. If the answer names partial coverage as addressed in the first element, accept "only the signatories are covered" here too. Doesn't count if it says the accord is legally binding or enforced by the government.
+
+The White House Accord on Super Intelligence (29 September 2026) was signed by Meta, Nvidia, xAI (now part of SpaceX), OpenAI, Google and Anthropic. It is not legally binding, has no penalties, requires no public disclosure of audits and gives the government no enforcement role. As of December 2026, auditing standards were still being developed.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It goes some way toward fixing the problem of companies grading their own homework, since outside auditors and an independent committee look at the results. But nothing makes the companies keep to it, and the audits don't have to be published, so the public can't check them."
+
+#### Question: Open
+id:: cb68e858-6b98-49ad-a24e-524a024b2974
+content:: In April 2025 OpenAI's safety framework said that if another frontier AI developer releases a high-risk system without comparable safeguards, OpenAI may adjust its own requirements. Which weakness of company frameworks does this clause show, and what kind of change would remove the reason for it? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: The weakness, either of these (or both): partial coverage: the rules bind only the companies that adopt them, so a company that keeps its safeguards can fall behind rivals that don't, and keeps the option of matching them; or not binding: the company can loosen its own requirements whenever it decides to, and no one enforces them.
+- 50: A change, any one of: rules that bind all the leading developers, such as laws in the countries where they work, an international agreement, or shared standards that every leading developer must meet; for the "not binding" route, also accept binding rules that the company can't loosen on its own, or needing an outside body's approval before it loosens them. Doesn't count if the change only asks OpenAI to remove the clause, with nothing that covers its rivals or binds it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It shows that a framework only binds the company that wrote it: if rivals skip the safeguards, the company feels pressure to drop them too. Rules that bind every leading developer, through law or an agreement, would remove that pressure."
+
+#### Question: Open
+id:: 97c038c6-8509-46ab-acbc-ca5929cd2f45
+content:: A company's framework says that once tests show a model can give serious help with cyberattacks, stronger security and limits on deployment must be in place. Why does the protection this gives depend on how good the tests are? And name one change to the framework that would make it depend less on them. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why: the safeguards are triggered only when the tests detect the capability, so if the tests miss it, the model gets the weaker safeguards. Any reason tests could miss it counts: the testers didn't draw out the model's full ability (too little time, effort, or fine-tuning for the task); the tests are too narrow or don't match how the capability would be used; the model performs worse on purpose or behaves differently when it notices it's being tested; the capability appears later, with new tools or methods, after the tests are run. The answer needs the link to the trigger, not only that tests can be wrong.
+- 50: A change, any one of: set the trigger below the dangerous level, as an early warning, so there is a margin for error; require more effort to draw out capabilities (for example fine-tuning the model for the task); have independent outside testers with enough access and time; test during training and again after deployment; treat the model as having the capability unless the tests rule it out.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The stronger safeguards only kick in if the tests spot the capability; if the testers don't manage to bring it out, the model is treated as safe and gets the weaker ones. Setting the trigger at a lower, early-warning level would give a margin for what the tests miss."
+
+#### Question: Open
+id:: 1c036731-2faa-4616-868c-0dc9d89ff27c
+content:: A company's framework says that once a model crosses a threshold, the company will protect it with security "appropriate to the risk". Suppose the company applies this in good faith. Why is wording like this still a weakness, and what change would answer it? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: Why it's a weakness even in good faith, any one of: no one, outside or inside the company, can tell whether the requirement was met, so it can't be checked or held to; under time or commercial pressure, honest judgment can drift toward the cheaper reading without anyone deciding to cut corners; people who disagree about what is "appropriate" have nothing to settle it by; it gives no basis for comparing companies or for noticing when standards slip. Doesn't count if the only reason is that the company might act in bad faith.
+- 40: A change, any one of: name the specific safeguards in advance (for example security able to stop a stated kind of attacker, such as criminal groups or a state); set measurable criteria for when they count as met; have an outside reviewer judge whether they were met; publish the company's reasoning for each judgment.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Even if the company means well, nobody can tell from those words whether it did enough, and under deadline pressure 'appropriate' tends to drift toward cheap. Spelling out in advance what security is required, such as protection against a named kind of attacker, would let outsiders check."
+
+#### Question: Open
+id:: 099ec394-487c-4a27-9ac3-11378d747bbb
+content:: On 30 November 2026 OpenAI proposed "proof before progress": shared standards under which progress beyond successive capability thresholds should require showing that sufficient safeguards are in place. In what way is this like a company's if-then safety framework, and in what way is it different? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Like a framework: it has the if-then form, any wording: what is required depends on capability thresholds, and going past one depends on having safeguards in place first.
+- 50: Different, any one of: it is meant as a standard shared by developers, not one company's rules for itself; it is a proposal that binds no one, with no enforcer named; it gives no numbers for its thresholds yet; it is about limiting how fast capabilities advance across developers (pacing), not only what safeguards a single company's model needs. Doesn't count if it describes the proposal as a pause on all AI development, or as already binding.
+
+On 30 November 2026 OpenAI ("People must remain in control of the future") proposed shared standards with "evolving limits on how smart superintelligence becomes relative to people" and "proof before progress". It proposed perplexity as the main yardstick and monitorability as the criterion for the first threshold, with no number for the threshold and no enforcer. The same day Anthropic announced delays to its own work and proposed legislation. These are proposals to slow or pace development, not a pause on all development, and as of December 2026 nothing makes them binding.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's the same if-then idea: passing each capability threshold requires showing safeguards first. But it's a proposal for a standard across developers rather than one company's own policy, and for now nothing enforces it."
+
+#### Question: Open
+id:: 358bb7e8-9e74-4b94-ae80-396a5662f76f
+content:: Companies' safety frameworks are voluntary, and no one enforces them. Supporters argue they can still help bring about binding rules later. Give one way they could do that. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Any one of: they show which thresholds, tests and safeguards are workable and what they cost, giving lawmakers and standards bodies a tested template to make mandatory; once leading companies have them, a law can require every large developer to have and publish one (some laws now require large developers to publish a framework); they set a norm that makes companies without one stand out and builds public and political support for rules; they build up testing practice and outside evaluators that regulators can later rely on; companies already following such rules have less reason to oppose a law that makes them mandatory. Doesn't count if it says the frameworks are already binding.
+
+California's SB 53 (signed September 2025) requires large frontier developers to publish a frontier AI framework. Don't require the answer to name it.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They work out in practice what tests and safeguards are feasible, so lawmakers can later turn them into requirements for everyone instead of starting from scratch."
