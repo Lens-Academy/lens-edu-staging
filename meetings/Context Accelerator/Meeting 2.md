@@ -89,9 +89,9 @@ Reflect on the readings for this week and write a few brief notes in the table b
 4. Solve the case as a team (24 min): discuss++} and {--{"author":"AI","timestamp":1797336427527}@@answers, or choose different people for different steps.
     - Choose one person--}{++{"author":"AI","timestamp":1797336427527}@@fill in your team's table step by step. Keep++} to {--{"author":"AI","timestamp":1797336427527}@@keep track of--}{++{"author":"AI","timestamp":1797336427527}@@the++} time.{--{"author":"AI","timestamp":1797336427527}@@
     - Choose one person to present your solution.--}
-{--{"author":"AI","timestamp":1797336427527}@@4. Team work on case solving (35--}{++{"author":"AI","timestamp":1797336427527}@@5. Peer review (6++} min): {--{"author":"AI","timestamp":1797336427527}@@discuss and fill in your team's table step by step. Add question rows if you need more.--}{++{"author":"AI","timestamp":1797336427527}@@comment on the other teams' answers, 3 min per team.++}
-{--{"author":"AI","timestamp":1797336427527}@@5.--}{++{"author":"AI","timestamp":1797336427527}@@6.++} Break (10 min).
-{--{"author":"AI","timestamp":1797336427527}@@6.--}{++{"author":"AI","timestamp":1797336427527}@@7.++} Presentations and feedback (10 min per {--{"author":"AI","timestamp":1797336427527}@@group,--}{++{"author":"AI","timestamp":1797336427527}@@team,++} strict).
+{--{"author":"AI","timestamp":1797336427527}@@4. Team work on case solving (35--}{++{"author":"AI","timestamp":1797336427527}@@5. Peer review (6++} min): comment on the other teams' answers, 3 min per team.
+6. Break (10 min).
+7. Presentations and feedback (10 min per team, strict).
     - Presentation (3 min)
     - Feedback and discussion (7 min).
 
