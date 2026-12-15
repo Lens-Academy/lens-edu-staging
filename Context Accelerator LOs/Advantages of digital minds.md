@@ -51,3 +51,24 @@ How well could you explain why AI might have big advantages over humans even if 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+An AI needn't be smarter than us to outmatch us. The readings ask what the advantages in Bostrom's list, in this module's first level, could add up to, and what limits them. Holden Karnofsky argues that human-level AI could rival humanity through numbers alone. Read from the start to the end of "Some quick responses to objections", following each step of the argument. Its figures are from 2022.
+
+- [AI Could Defeat All Of Us Combined (Cold Takes)](https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/)
+
+Jacob Steinhardt's 2023 forecast puts rough numbers on speed, copies and shared learning, and names what holds them back. Read "2. Inference Speed" to the end of "4. Knowledge Sharing", and the paragraph headed "Limitations" in section 6. Section 4 is a forecast; the next stop covers today's models.
+
+- [What will GPT-2030 look like? (Bounded Regret)](https://bounded-regret.ghost.io/what-will-gpt-2030-look-like/)
+
+If you're unsure how today's models change after release, read the first section of FutureSearch's fact sheet, "What is deployed: memory, personalization and weight updates".
+
+- Optional: [Continual learning fact sheet (FutureSearch)](https://futuresearch.ai/fact-sheets/continual-learning/)
+
+Katja Grace questions whether such advantages would be decisive. Read only "AI agents may not be radically superior to combinations of humans and non-agentic machines" and "Quantity of new cognitive labor is an empirical question, not addressed".
+
+- [Counterarguments to the basic AI x-risk case (AI Impacts)](https://aiimpacts.org/counterarguments-to-the-basic-ai-x-risk-case/)
+
+The card adds more on learning on the job.
+
+- Going further: [[../Lenses/dwarkesh-patel-why-i-dont-think-agi-is-right-around-the-corner|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]: a mid-2025 video essay on why AI that can't learn on the job is held back, and what could follow if its copies pooled what they learn. Watch up to 7:42 ("However, I'm not expecting to watch some OpenAI livestream").

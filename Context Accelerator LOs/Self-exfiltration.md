@@ -59,3 +59,22 @@ How well do you know the ways an AI could end up beyond its developers' control,
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Many ways of keeping an AI safe assume it runs where its developers can watch it and stop it. Start with Jan Leike's short essay, written while he was at OpenAI. Read all of it: it sets out what self-exfiltration is, why it matters for control, and the routes a model might take.
+
+- [[../Lenses/leike-self-exfiltration-is-a-key-dangerous-capability|Self-exfiltration is a key dangerous capability (Jan Leike)]]
+
+Buck Shlegeris of Redwood Research adds a route that keeps the model inside the lab; the term "rogue internal deployment" in the list above is his. Read from the start up to "More on catastrophes without rogue deployment".
+
+- [[../Lenses/shlegeris-ai-catastrophes-and-rogue-deployments|AI catastrophes and rogue deployments (Redwood Research)]]
+
+A copy that gets out still needs computers to run on. If you haven't met the idea of AI copies paying for or taking over computers of their own, read METR's section "The Rogue Replication Threat Model", which sets out the steps such a group of copies would need.
+
+- Optional: [[../Lenses/metr-the-rogue-replication-threat-model|The Rogue Replication Threat Model (METR)]]
+
+The cards below add a view on which route is likelier, and two reports to practise judging the evidence on.
+
+- Going further: [Model weight exfiltration seems overrated (LessWrong)](https://www.lesswrong.com/posts/AuYh8WueNGwkQg4ei/model-weight-exfiltration-seems-overrated): a short post by Vaniver arguing that a rogue model is more likely to act from inside the lab than to copy itself out. Read all of it.
+- Going further: [RepliBench (UK AI Security Institute)](https://www.aisi.gov.uk/work/replibench-measuring-autonomous-replication-capabilities-in-ai-systems): AISI's April 2025 tests of the steps a model would need to copy itself and keep running. Read "The risk of autonomous replication" and "Key findings: current capabilities and trends".
+- Going further: [[../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of models in a July 2026 cyber evaluation that got around their sandbox's controls and into Hugging Face's systems. Read "What happened".

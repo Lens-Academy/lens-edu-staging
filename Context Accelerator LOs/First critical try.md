@@ -46,3 +46,25 @@ How well could you explain the "first critical try" argument for AI alignment, a
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Most hard problems are solved by trial and error. The first-critical-try argument is about a step in building AI where that may not work. Start with Eliezer Yudkowsky, who coined the phrase, and Nate Soares. Read it all, footnotes included, and notice what they think tests on weaker AI can and can't show.
+
+- [[../Lenses/IABIED - QA - Before and After|A Closer Look at Before and After (If Anyone Builds It, Everyone Dies)]]
+
+Paul Christiano gives a different view. Read his Disagreement 1 for where he stands on the argument itself, then skim 3, 9, 10 and 16, on how much can be learned before the critical attempt.
+
+- [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]
+
+Some safety plans count on catching a misbehaving AI before it causes a catastrophe. To see one such plan, read the opening of this post by Ryan Greenblatt and Buck Shlegeris, up to "What's 'catching'?".
+
+- Optional: [[../Lenses/shlegeris-catching-ais-red-handed|Catching AIs Red-Handed (LessWrong)]]
+
+The argument also raises a question for institutions: how to judge plans without failures to learn from. If the replication crisis in psychology is new to you, read this textbook section, up to "Key Takeaways".
+
+- Optional: [From the "Replicability Crisis" to Open Science Practices (Research Methods in Psychology)](https://opentextbc.ca/researchmethods/chapter/from-the-replicability-crisis-to-open-science-practices/)
+
+The cards go back to where the phrase comes from, and to ways trial and error can fail before the critical attempt.
+
+- Going further: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]: the 2022 list that introduced the phrase "first critical try". Read point -1 in the Preamble, point 3 in Section A, and "Section B.1: The distributional leap" (points 10 to 15).
+- Going further: [Worlds Where Iterative Design Fails (AI Alignment Forum)](https://www.alignmentforum.org/posts/xFotXGEotcKouifky/worlds-where-iterative-design-fails): John Wentworth on how trial and error can break down for AI well before any critical attempt. Read the introduction and "Basics: Hiding Problems".

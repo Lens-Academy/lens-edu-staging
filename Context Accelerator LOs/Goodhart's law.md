@@ -42,3 +42,18 @@ How well could you explain why aiming hard at a measure can make it stop trackin
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Nearly everyone agrees that measures are imperfect. What matters here is whether the gap between a measure and the goal stays the same or grows as something optimizes harder on the measure. Start with alignment researcher John Wentworth, who puts the question in AI terms. Read from "Starting Point: The Obvious Stupid Idea" to the end of "Goodhart's Law", and notice when he thinks the problems become serious.
+
+- [[../Lenses/johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why Agent Foundations? An Overly Abstract Explanation (John Wentworth)]]
+
+The next post, by a LessWrong commenter writing as Thrasymachus, gives the statistics behind the tails-come-apart picture. Read the opening, "The simple graphical explanation" and "An intuitive explanation of the graphical explanation". Look for why the effect is strongest among the most extreme cases.
+
+- [Why the tails come apart (LessWrong)](https://www.lesswrong.com/posts/dC7mP5nSwvpL65Qu5/why-the-tails-come-apart)
+
+The Yudkowsky essay in this module's first level makes a similar argument in more formal terms. The cards below add cases from outside AI, a measurement from AI training, and a closer look at when optimizing harder stops helping.
+
+- Going further: [[../Lenses/projects-goodharts-law|Goodhart's law (Wikipedia)]]: the origins of the usual wording, and cases from science, conservation, healthcare and government. Read the opening and "Examples".
+- Going further: [Scaling Laws for Reward Model Overoptimization (Gao, Schulman and Hilton, arXiv)](https://arxiv.org/abs/2210.10760): a technical paper from OpenAI that measures what happens to a stand-in for human judgement as a language model is optimized harder against a reward model. Read the abstract and look at Figure 1 (page 3).
+- Going further: [When is Goodhart catastrophic? (Drake Thomas and Thomas Kwa, LessWrong)](https://www.lesswrong.com/posts/fuSaKr6t6Zuh6GKaQ/when-is-goodhart-catastrophic): a partly mathematical post on which kinds of measurement error make hard optimization pointless and which don't. Read "TLDR" and "Motivation/intuition".

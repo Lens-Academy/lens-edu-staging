@@ -45,3 +45,23 @@ How well could you explain why a misaligned AI that took over might, or might no
 ## Requires
 
 ## Helpful first
+
+## Lenses
+People who agree that a misaligned AI could take over still disagree about whether it would kill everyone. The two core readings put each side in its own words.
+
+Nate Soares, co-author of *If Anyone Builds It, Everyone Dies*, sets out the case that an AI indifferent to humans would kill us, as a run of objections and replies. Read the whole post.
+
+- [But why would the AI kill us? (Nate Soares, LessWrong)](https://www.lesswrong.com/posts/87EzRDAHkQJptLthE/but-why-would-the-ai-kill-us)
+
+Ryan Greenblatt of Redwood Research puts the case that a takeover would probably not kill everyone. Read from the start through "Death due to takeover itself", skipping "How likely is it that AIs will actively have motivations to kill (most/many) humans". Notice when he thinks a small motive to keep humans alive would not be enough. His percentages are rough guesses; the reasons matter more here.
+
+- [Notes on fatalities from AI takeover (Ryan Greenblatt, Redwood Research)](https://blog.redwoodresearch.org/p/notes-on-fatalities-from-ai-takeover)
+
+If you want the extinction side's reply to the low-cost argument at more length, read section "i." of Eliezer Yudkowsky's post, up to "ii.".
+
+- Optional: [The Sun is big, but superintelligences will not spare Earth a little sunlight (Eliezer Yudkowsky, MIRI)](https://intelligence.org/2024/09/23/the-sun-is-big-but-superintelligences-will-not-spare-earth-a-little-sunlight/)
+
+The cards below add a direct reply to Soares from the survival side, and the extinction side on whether an AI that cared about us a little would be enough.
+
+- Going further: [Paul Christiano's reply to Soares (LessWrong)](https://www.lesswrong.com/posts/87EzRDAHkQJptLthE/but-why-would-the-ai-kill-us?commentId=sEzzJ8bjCQ7aKLSJo): the top comment under Soares's post, in which Christiano, a leading alignment researcher, explains why he is much less sure than Soares that everyone would die. Read the comment itself; the replies under it are optional.
+- Going further: [[../Lenses/IABIED - QA - Care a Little About Humans|Won't AIs care at least a little about humans? (If Anyone Builds It, Everyone Dies)]]: a Q&A from the companion site of Yudkowsky and Soares's book, on whether slight care for humans would lead anywhere good. Read the article; the question and chat after it were written for another course.

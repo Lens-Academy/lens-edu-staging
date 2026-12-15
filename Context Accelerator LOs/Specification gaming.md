@@ -59,3 +59,21 @@ When you hear that an AI model gamed its tests or reward, how well could you exp
 ## Requires
 
 ## Helpful first
+
+## Lenses
+An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of it, and notice the causes it lists and what it expects as AI systems get more capable.
+
+- [[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity (DeepMind)]]
+
+Next, the AI evaluation group METR reports cheating it saw in 2025. Read the "Introduction", skim the examples under "What we’ve observed", then read from "How did we find these examples of reward hacking?" up to the footnotes, skimming the code. Look for how the cheating was found and what the authors expect from attempts to fix it.
+
+- [Recent Frontier Models Are Reward Hacking (METR)](https://metr.org/blog/2025-06-05-recent-reward-hacking/)
+
+If you're unsure how reward tampering and wireheading differ from gaming, read "Reward Hacking" and "Reward Tampering" in this section of the AI Safety Atlas.
+
+- Optional: [[../Lenses/AI Safety Atlas (Google Docs)/Atlas - Specification Gaming - Specification Gaming|Specification Gaming (AI Safety Atlas)]]
+
+The cards below look more closely at two ways of catching gaming.
+
+- Going further: [Detecting misbehavior in frontier reasoning models (OpenAI)](https://openai.com/index/chain-of-thought-monitoring/): OpenAI's March 2025 post on using one model to read another's chain of thought during training, and on what happened when the model was penalised for what the monitor caught. Read all of it.
+- Going further: [ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases (arXiv)](https://arxiv.org/abs/2510.20270): a technical 2025 paper that builds coding tasks no honest solution can pass, to measure how often models cheat. Read the abstract.

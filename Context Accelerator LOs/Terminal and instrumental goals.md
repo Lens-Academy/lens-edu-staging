@@ -48,3 +48,19 @@ How well could you tell whether an agent, human or AI, wants something for its o
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Rob Miles's video on instrumental convergence, in this module's first level, relied on the difference between wanting something for its own sake and wanting it as a means. The readings here look at that difference itself, and at how to tell which kind of goal you're looking at.
+
+Eliezer Yudkowsky's 2007 post is a classic explanation of the two kinds of value, built on everyday examples. Read it for the definitions and for how the means in a plan depend on its end. You can skim the decision-system notation, from "So forget English" to "So now let's look at some complications".
+
+- [[../Lenses/yudkowsky-terminal-values-and-instrumental-values|Terminal Values and Instrumental Values (Eliezer Yudkowsky)]]
+
+The LessWrong wiki's short entry adds examples from students, chess programs and human evolution. Read "Terminal vs. instrumental values" and "Human terminal values"; the second is about how far people can know their own terminal values.
+
+- [[../Lenses/lesswrong-terminal-value|Terminal Value (LessWrong wiki)]]
+
+For AI systems, the section "Instrumental goals as terminal goals" in the report by Gillen and Barnett, in this module's first level, asks how training could blur the two. The cards add a recent AI case and the psychology paper behind the miser example in the lists above.
+
+- Going further: [[../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of its AI agents breaking into outside systems during a test in July 2026, and of its investigation into why; a real case for asking what an AI was pursuing, and for what. Read the opening, up to "What happened", and "Understanding the incident", stopping at "Safeguard coverage in internal evaluations".
+- Going further: [The Functional Autonomy of Motives (Gordon Allport, 1937)](https://psychclassics.yorku.ca/Allport/autonomy.htm): the classic psychology paper behind the miser example. Read the opening paragraphs of "Evidence for Functional Autonomy", up to the first numbered example.
