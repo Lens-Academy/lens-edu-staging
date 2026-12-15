@@ -98,27 +98,15 @@ In this case study, you will analyse an applicant's reasoning and check whether 
 
 Your goal is to evaluate the quality of their reasoning independently of whether you share their views on AI safety.
 
-**The application question**
+**Your task:**
+Your case is one applicant's response to the application question below. Work together to analyse it.
+- Reconstruct the applicant's reasoning.
+- Look for logical gaps and contradictions.
+- Check whether the ranking matches the reasoning.
+- Optional: suggest how to fix a problem without changing the applicant's core views.
 
-Imagine that each of the following outcomes is fully achievable. Rank them according to how much you believe achieving them would contribute to the development of safe advanced AI.
-- Increasing the rate of scientific progress by automating ML research.
-- Developing oversight methods for determining whether a given AI model would pursue any of a specified set of unintended objectives.
-- Preventing the unauthorised replication of advanced AI systems.
-- Using AI to accelerate the discovery and development of new medicines.
-- Developing AI systems that reliably improve human understanding of complex mathematical problems.
-- Establishing an internationally enforceable agreement on the development and deployment of frontier AI systems.
-- Giving individuals and organisations effective control over how their personal data is used by AI systems.
-- Making highly capable AI models affordable and accessible to individuals and small organisations.
-
-Explain your reasoning:
-
-**Your task**
-
-Work together to analyse the applicant's response.
-- Reconstruct the applicant's reasoning on its own terms.
-- Examine whether the reasoning contains logical gaps, inconsistencies, etc.
-- Check whether the ranking reflects the reasoning.
-- Optional: if you have enough time, identify a problem and propose a way to address it while preserving the applicant's underlying position wherever possible.
+| {fill=#f3f3f3} **Application question** *(what the applicant was asked, not your task)*<br><br>Imagine that each of the following outcomes is fully achievable. Rank them according to how much you believe achieving them would contribute to the development of safe advanced AI.<br>- Increasing the rate of scientific progress by automating ML research.<br>- Developing oversight methods for determining whether a given AI model would pursue any of a specified set of unintended objectives.<br>- Preventing the unauthorised replication of advanced AI systems.<br>- Using AI to accelerate the discovery and development of new medicines.<br>- Developing AI systems that reliably improve human understanding of complex mathematical problems.<br>- Establishing an internationally enforceable agreement on the development and deployment of frontier AI systems.<br>- Giving individuals and organisations effective control over how their personal data is used by AI systems.<br>- Making highly capable AI models affordable and accessible to individuals and small organisations.<br><br>Explain your reasoning. |
+|---|
 
 **Tips:**
 - You may disagree with an applicant's expectations and views. Such disagreement does not, in itself, indicate a flaw in their reasoning.
