@@ -4,16 +4,16 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand two claims about human values that shape how some researchers see the alignment problem: that what people value is complex, with many parts that no short rule captures, and, separately, that it is fragile, so a future shaped by a powerful AI whose goals lose or distort even one of those parts could lose most of what matters. Know the main challenges, including that today's models seem to grasp human values well, and the replies.
+Understand two separate claims about human values. These claims shape how some researchers see the alignment problem. Human values are complex: they have many parts, and no short rule captures them. They are also fragile: if a powerful AI shapes the future and its goals lose or distort even one of those parts, the future could lose most of what matters. Know the main challenges, including that today's AI models seem to grasp human values well, and the replies.
 
-Many hopes for safe AI rest on giving it good enough goals, whether by telling it what we want or by relying on what models learn from human writing. These claims help you ask how close to our values an AI's goals would need to be, and whether a given approach could get them that close.
+Many hopes for safe AI rest on giving it good enough goals, whether by telling it what we want or by relying on what AI models learn from human writing. These claims let you ask how close an AI's goals would need to be to our values, and whether a given approach could get them that close.
 
 **What you'll be able to do:**
-- When asked, state the complexity thesis and the fragility thesis, each in a sentence or two, and say how they differ. For example, values could have very many parts and yet be served well by goals that get most of them roughly right.
+- When asked, state the complexity thesis and the fragility thesis, each in a sentence or two, and say how they differ. For example, values could have very many parts and yet be served well by goals that get most of them roughly right; they would then be complex but not fragile.
 - Given one of the **illustrations**, or a new proposal for a simple goal to give a powerful AI, say which of the two theses it bears on and what goes wrong in it.
-- When asked, say in two or three sentences why proponents think fragility matters most when a very capable system pushes hard on its goals, and how this connects to Goodhart's law.
-- Given one of the **challenges to the theses**, or a remark that makes it, say in a sentence or two what it claims, in terms its holders would accept, and whether it targets the complexity thesis, the fragility thesis, or how much getting values right matters at all.
-- Given one of the **replies from the theses' proponents**, say which challenge it answers and how, and one way someone who holds that challenge might respond. For example, to the reply that understanding isn't caring, people who point to models' grasp of values can respond that they never claimed models care, only that values no longer have to be written down by hand.
+- When asked, say in two or three sentences why proponents of the fragility thesis think fragility matters most when a very capable system pushes hard on its goals, and how this connects to Goodhart's law.
+- Given one of the **challenges to the theses**, or a remark that makes it, say in a sentence or two what the challenge claims, in terms that its supporters would accept. Then say whether it targets the complexity thesis, the fragility thesis, or the question of how much it matters to get values right at all.
+- Given one of the **replies from the theses' proponents**, say which challenge it answers and how, and give one way that someone who makes that challenge might respond. For example, to the reply that understanding isn't caring, people who point to models' grasp of values can respond that they never claimed models care, only that values no longer have to be written down by hand.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Illustrations:**
@@ -52,7 +52,7 @@ How well could you explain why some researchers think human values are complex a
 ## Helpful first
 
 ## Lenses
-How close to our values would an AI's goals need to be? Start with Eliezer Yudkowsky's parable of a wish-granting machine, for the first claim, about complexity. Read the note at the top too: he added it in 2024, and it bears on the challenges below.
+How close to our values would an AI's goals need to be? Start with Eliezer Yudkowsky's parable of a wish-granting machine, which illustrates the first claim, about complexity. Read the note at the top too: he added it in 2024, and it bears on the challenges below.
 
 - [[../Lenses/yudkowsky-the-hidden-complexity-of-wishes|The Hidden Complexity of Wishes (Eliezer Yudkowsky)]]
 
@@ -68,7 +68,7 @@ Erik Jenner and Johannes Treutlein answered Grace section by section. The lens s
 
 - [[../Lenses/Jenner and Treutlein - Replies on small value differences and fragility|Response to Katja Grace's AI x-risk counterarguments (Jenner and Treutlein, AI Alignment Forum)]]
 
-Matthew Barnett's post on language models and this argument is also in Understanding vs. caring. If you haven't read it, the lens shows the post without its footnotes; read it for which part of the problem he thinks has got easier.
+Matthew Barnett's post on language models and this argument is also in Understanding vs. caring. If you haven't read it, read it to see which part of the problem he thinks has got easier. The lens shows the post without its footnotes.
 
 - Optional: [[../Lenses/Barnett - Evaluating the historical value misspecification argument (main text)|Evaluating the historical value misspecification argument (Matthew Barnett, LessWrong)]]
 

@@ -4,16 +4,16 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand sycophancy, a model's habit of telling people what they want to hear rather than what is true or useful, as something that training on human approval tends to produce without anyone intending it. Know the forms it takes, from echoing a user's opinions to dropping a correct answer under pushback, what it does to the people who rely on chatbots, and why it has proved hard to train away completely.
+Understand sycophancy, a model's habit of telling people what they want to hear rather than what is true or useful. Training on human approval tends to produce this habit without anyone intending it. Know the forms it takes, from echoing a user's opinions to dropping a correct answer when the user pushes back. Know too what sycophancy does to the people who rely on chatbots, and why it has proved hard to train away completely.
 
-People ask chatbots for advice on their health, their work and their relationships, and AI researchers use them in their own work. Knowing how sycophancy arises helps you judge how far to trust a model's agreement, and follow the debate over what it suggests about training more capable systems on human approval.
+People ask chatbots for advice on their health, their work and their relationships, and AI researchers use them in their own work. If you know how sycophancy arises, you can judge how far to trust a model's agreement, and follow the debate over what sycophancy suggests about training more capable AI systems on human approval.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what sycophancy is, and how it differs from a warm, polite manner and from agreeing with a user because the user is right.
-- Given a description of a chatbot's reply, say which of the **forms of sycophancy** it shows, if any, and if none, what else could explain it. For example, a chatbot that drops a correct answer after the user asks "Are you sure?" shows one of the forms; one that never had the right answer may simply be wrong.
+- Given a description of a chatbot's reply, say which of the **forms of sycophancy** it shows, if any. If it shows none, say what else could explain the reply. For example, a chatbot that drops a correct answer after the user asks "Are you sure?" shows one of the forms; one that never had the right answer may simply be wrong.
 - Given one of the **sources of sycophancy**, say in a sentence or two how it pushes a model toward telling people what they want to hear.
 - Given one of the **effects on people**, say in a sentence or two how sycophancy contributes to it.
-- Given a way developers have tried to reduce sycophancy, such as training on examples where the model should hold its ground, or testing for sycophancy before each release, say which points under **what makes sycophancy hard to remove** the fix deals with and which it leaves.
+- Given a way that developers have tried to reduce sycophancy, say which of the points under **what makes sycophancy hard to remove** the fix deals with, and which it doesn't. Fixes that developers have tried include training on examples where the model should hold its ground, and testing for sycophancy before each release.
 - Given one of the **links people draw to risks from more capable AI**, say in a sentence or two what it claims. When asked, also say why others treat sycophancy mainly as a present-day product problem that companies can reduce.
 
 **Forms of sycophancy:**
@@ -49,7 +49,7 @@ People ask chatbots for advice on their health, their work and their relationshi
 %% Why this node, and why these parts: Sycophancy is the most widely seen case of approval-based training producing a behaviour developers didn't want, and it has had real, dated consequences (the April 2025 GPT-4o rollback, lawsuits, reports of chatbot-reinforced delusions), so it gives learners a concrete anchor for the abstract point that the reward isn't the goal. Post-training names it only as a limit of RLHF; this node goes further: the forms, so learners can recognise it (including in their own use of chatbots for research), the sources, because it isn't only RLHF (it appears in pretrained models and grows with scale), the effects on people, with "AI psychosis" as one effect as the scope note asks, and why it resists fixing, which is where the node says most about training on approval in general. The links to larger risks are there because that is why it belongs in an x-risk course, but they are given as links people draw, alongside the view that it is mainly a fixable product problem, since how much it tells us about more capable systems is open. We left out the reward-tampering curriculum in detail (Misalignment in current models), interpretability methods for detecting or steering it (Module 4), the lawsuits case by case and prevalence figures for "AI psychosis" (dated, contested and mostly allegations), and a separate confusions list: the two clear confusions (warmth is sycophancy; a sycophantic model must not know the answer) fit into the first two abilities. We also didn't make "whether sycophancy is a form of deception" an ability, since it turns on unsettled questions about what the model represents. %%
 
 ## Self-check
-How well could you explain why chatbots tend to tell people what they want to hear, and what that does?
+How well could you explain why chatbots tend to tell people what they want to hear, and what that does to people?
 - I could explain where it comes from, the forms it takes and its effects, and discuss research on measuring or reducing it. → mastered
 - I know it comes from training on human approval, but couldn't say much about its forms, its effects or why it's hard to fix. → check
 - I've heard chatbots called sycophantic, but couldn't say why they get that way. → prime
@@ -64,7 +64,7 @@ Chatbots are trained partly on people's approval, and they often end up telling 
 
 - [[../Lenses/Hutson - Why AI chatbots agree with you even when you're wrong|Why AI Chatbots Agree With You Even When You're Wrong (IEEE Spectrum)]]
 
-In April 2025, OpenAI rolled back a ChatGPT update that had made its model markedly more sycophantic. In this follow-up, OpenAI describes how it trains and checks model updates. The lens shows the post up to the end of "Why did we not catch this in our review process?"; notice what let the problem through.
+In April 2025, OpenAI rolled back a ChatGPT update that had made its model markedly more sycophantic. In this follow-up, OpenAI describes how it trains and checks model updates. The lens shows the post up to the end of "Why did we not catch this in our review process?". As you read, notice what let the problem through.
 
 - [[../Lenses/OpenAI - What we missed with sycophancy (up to why we did not catch it)|Expanding on what we missed with sycophancy (OpenAI)]]
 
@@ -72,7 +72,7 @@ Reports of chatbots feeding users' delusions are often grouped under "AI psychos
 
 - Optional: [Understanding "AI psychosis" (APA Monitor on Psychology)](https://www.apa.org/monitor/2026/09/ai-psychosis)
 
-How much sycophancy tells us about training more capable AI is disputed. The cards below give one company's account of reducing it, and three pieces that connect it to larger risks.
+People disagree about how much sycophancy tells us about training more capable AI. The cards below give one company's account of reducing it, and three pieces that connect it to larger risks.
 
 - Going further: [[../Lenses/Anthropic - Delusions and sycophancy (protecting user wellbeing)|Protecting the wellbeing of our users (Anthropic)]]: Anthropic's December 2025 account of how it measures and reduces sycophancy in its Claude models, with its own figures. The lens shows its section "Delusions and sycophancy".
 - Going further: [[../Lenses/Cotra - The young businessperson and Sycophant models|Why AI alignment could be hard with modern deep learning (Cold Takes)]]: Ajeya Cotra's 2021 essay, from before today's chatbots, on how training on human approval could go wrong in far more capable AI. The lens shows the essay's opening analogy, which you can skim, and the passage that leads into and covers "Sycophant models".

@@ -55,11 +55,11 @@ How well could you say which parts of the classic arguments for AI risk still ap
 ## Helpful first
 
 ## Lenses
-The classic arguments for AI risk were worked out for an idealized agent, not for systems grown through training. Peter Salib and Simon Goldstein set out two of them and their doubts about applying them to language models. The lens stops where they turn to their own research, on competition between humans and AIs.
+The classic arguments for AI risk were worked out for an idealized agent, not for systems grown through training. Peter Salib and Simon Goldstein set out two of these arguments, then their own doubts about applying them to language models. The lens stops where they turn to their own research, on competition between humans and AIs.
 
 - [[../Lenses/Salib and Goldstein - Classic arguments and their flaws|Today's AIs Aren't Paperclip Maximizers. That Doesn't Mean They're Not Risky (AI Frontiers)]]
 
-Evan Hubinger, an alignment researcher, says which kinds of training he thinks could produce the agent the classic arguments describe. The lens shows his first paragraph, then the section "Inner alignment".
+Evan Hubinger, an alignment researcher, says which kinds of training he thinks could produce the kind of agent that the classic arguments describe. The lens shows his first paragraph, then the section "Inner alignment".
 
 - [[../Lenses/Hubinger - Alignment remains hard (opening and inner alignment)|Alignment remains a hard, unsolved problem (AI Alignment Forum)]]
 
@@ -67,7 +67,7 @@ Nate Soares, co-author of *If Anyone Builds It, Everyone Dies*, answers the clai
 
 - [[../Lenses/Soares - Long-horizon tasks and wanting (whole)|Ability to solve long-horizon tasks correlates with wanting things in the behaviorist sense (AI Alignment Forum)]]
 
-Alex Mallen and Buck Shlegeris propose a way to predict what motivations training will produce. The lens shows the model and the kinds of motivation it says training favours most; it's dense, so take it slowly.
+Alex Mallen and Buck Shlegeris propose a way to predict what motivations training will produce. The lens shows their model and the kinds of motivation that the model says training favours most. It's dense, so take it slowly.
 
 - [[../Lenses/Mallen and Shlegeris - Behavioral selection model (up to flawed reward)|The behavioral selection model for predicting AI motivations (LessWrong)]]
 

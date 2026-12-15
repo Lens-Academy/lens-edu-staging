@@ -1,6 +1,6 @@
 ---
 id: 0a82495c-2dfb-41a5-aa82-023fc0764435
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -59,6 +59,9 @@ When you hear that an AI model gamed its tests or reward, how well could you exp
 ## Requires
 
 ## Helpful first
+- [[Reinforcement learning]]
+- [[Goodhart's law]]
+- [[Reasoning models]]
 
 ## Lenses
 An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of it, and notice the causes it lists and what it expects to happen as AI systems get more capable.
