@@ -37,7 +37,7 @@ Links to each module:
 \## Before every meeting
 - The day before, read your facilitator notes for the week and this week's meeting doc (M1, M8).
 - Check you can do this week's Level 1 learning outcomes (M8).
-- Decide how you'll split into teams; each team then chooses its case. It should take about a minute (M8).
+- Remind people that the week's cases are in the course: they read them and choose one before the meeting. At the meeting, form teams by the chosen case: it should take about a minute (M8).
 - Prepare with the Tutor: reply to its prep message, ask what each part of the meeting is for (M3).
 - Check the group in the Group panel: who is coming, who has done which level (M8).
 - Can't come? Request cover as early as you can. Lens takes requests up to 2 hours before the meeting (M1).
