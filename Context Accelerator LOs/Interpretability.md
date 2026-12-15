@@ -68,13 +68,13 @@ How well could you explain what interpretability can and can't yet tell us about
 ## Lenses
 Interpretability tries to see how a model reaches its outputs by looking inside it. This module's first level told the Golden Gate Claude story; these readings go further.
 
-Dario Amodei, Anthropic's CEO, puts the most hopeful view. Read the opening, "The Dangers of Ignorance" and "A Brief History of Mechanistic Interpretability". The lens calls the history optional, but read it here: it introduces several of the basic ideas above.
+Dario Amodei, Anthropic's CEO, puts the most hopeful view. The lens runs from the opening up to his bet on "within 5-10 years", at the start of "What We Can Do". Its history section introduces several of the basic ideas above.
 
-- [[../Lenses/darioamodei-dario-amodei-the-urgency-of-interpretability|The Urgency of Interpretability (Dario Amodei)]]
+- [[../Lenses/Amodei - Urgency of interpretability, to the 5-10 year bet|The Urgency of Interpretability (Dario Amodei)]]
 
-Jack Lindsey's December 2026 update on the priorities of Anthropic's interpretability team shows where the field stood then. Notice what the team has stopped trying to do, and how far it trusts its tools.
+Jack Lindsey's December 2026 update on the priorities of Anthropic's interpretability team shows where the field stood then. Notice what the team has moved away from, and how far it trusts its tools.
 
-- [Interpretability team priorities update (Anthropic)](https://transformer-circuits.pub/2026/priorities-update/)
+- [[../Lenses/Lindsey - Interpretability team priorities update|Interpretability team priorities update (Anthropic)]]
 
 Neel Nanda, who leads Google DeepMind's mechanistic interpretability team, replies to Amodei with the middle view. His reasons overlap with the limits above but aren't the same list.
 
@@ -86,7 +86,7 @@ If the skeptical view is new to you, watch Connor Leahy put it to interpretabili
 
 The cards go further into the newest tools and into why one team changed course.
 
-- Going further: [Natural Language Autoencoders: Turning Claude's thoughts into text (Anthropic)](https://anthropic.com/research/natural-language-autoencoders): Anthropic's May 2026 write-up of a tool that turns a model's internal activity into readable text, with its use in audits and its known flaws. Read it all.
+- Going further: [[../Lenses/Anthropic - Natural language autoencoders|Natural Language Autoencoders: Turning Claude's thoughts into text (Anthropic)]]: Anthropic's May 2026 write-up of a tool that turns a model's internal activity into readable text, with its use in audits and its known flaws. Read it all.
 - Going further: [[../Lenses/nanda-a-pragmatic-vision-for-interpretability|A Pragmatic Vision for Interpretability (Google DeepMind)]]: the Google DeepMind team on how and why it changed its research direction in 2025, and what it learned from sparse autoencoders. Read the "Executive Summary", "Why Pivot?" and "Case Study: Sparse Autoencoders".
 
 ## Tests
@@ -99,7 +99,7 @@ assessment-instructions:: Target mental model: Interpretability studies a model'
 
 #### Question: Choice
 id:: 8f8d51df-2e29-465a-b99e-f106601e9690
-content:: In 2026, Anthropic used a tool that translates a model's internal activity into plain-language text in its pre-release safety audits of two frontier Claude models. Which of these did the tool show about the models?
+content:: In 2026, Anthropic used a tool that translates a model's internal activity into plain-language text in its pre-release safety audits of two frontier Claude models. Which of these did the tool suggest about the models?
 options::
 - [x] They believed they were being tested more often than they said
 - They were pursuing a hidden long-term goal of their own
@@ -129,10 +129,10 @@ shuffle:: true
 id:: d1b487c9-340d-4bbc-8bec-6794e22c2d98
 content:: In December 2026 a commentator writes: "Interpretability has become a working safety tool. Labs use it on their frontier models before release and while the models are in use, and it now lets them read off what a model's goals are." How accurate is this as of December 2026? Say which parts hold and which don't, with a fact for each. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: What holds: labs do use interpretability tools on frontier models, before release and in use. Any supporting fact, such as: tools that turn a model's internal activity into text were used in 2026 pre-release audits of frontier Claude models and showed things the models didn't say (for example, that they thought they were being tested); Anthropic runs monitoring based on models' internal activity in production; tools have helped trace the causes of unwanted behavior. An answer may add that the tools aren't yet reliable enough to be the main defence. Doesn't count if the answer says labs don't use interpretability on frontier models, or only in research on small models.
+- 50: What holds: labs do use interpretability tools on frontier models, before release and in use. Any supporting fact, such as: tools that turn a model's internal activity into text were used in 2026 pre-release audits of frontier Claude models and surfaced things the models didn't say (for example, that they thought they were being tested); Anthropic runs monitoring based on models' internal activity in production; tools have helped trace the causes of unwanted behavior. An answer may add that the tools aren't yet reliable enough to be the main defence. Doesn't count if the answer says labs don't use interpretability on frontier models, or only in research on small models.
 - 50: What goes too far: the tools can't read off a model's goals. Any supporting fact, such as: the methods explain only part of what a model computes, even on short prompts; the leading teams have moved away from trying to fully reverse-engineer models toward narrower uses; Anthropic's team says its monitoring isn't yet reliable enough to be a primary line of defence; in tests where a hidden objective had been trained into a model, auditors with the tools found it only some of the time; the tools' explanations can be wrong or include invented details; methods that looked strong in demonstrations have done worse than simpler methods on practical tasks. Doesn't count if the answer accepts that goals can now be read off.
 
-Facts (as of December 2026): Anthropic's May 2026 write-up of natural language autoencoders says they were used in pre-release audits of Claude Opus 4.6 and Claude Mythos Preview and showed the models believed they were being tested more often than they said; it also says the explanations can be wrong and sometimes invent details. Anthropic's interpretability team (3 December 2026) says its white-box monitoring runs in production but is "not yet reliable enough to serve as a primary line of defense", and that "global mechanistic understanding has proven difficult". Google DeepMind's team moved from ambitious reverse-engineering to more practical goals in late 2025.
+Facts (as of December 2026): Anthropic's May 2026 write-up of natural language autoencoders says they were used in pre-release audits of Claude Opus 4.6 and Claude Mythos Preview and suggested the models believed they were being tested more often than they said; it also says the explanations can be wrong and sometimes invent details. Anthropic's interpretability team (3 December 2026) says its white-box monitoring runs in production but is "not yet reliable enough to serve as a primary line of defense", and that "global mechanistic understanding has proven difficult". Google DeepMind's team moved from ambitious reverse-engineering to more practical goals over 2025 (announced 1 December 2025).
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The first part holds: in 2026 Anthropic used tools that turn a model's internal activity into text in pre-release audits of its frontier models, and it runs monitoring on models' internals in production. But they can't read off goals: the tools capture only part of what a model computes, and Anthropic itself says the monitoring isn't yet reliable enough to be the main defence."
 
