@@ -1,6 +1,6 @@
 ---
 id: 9b7fcf63-57a4-4934-a978-5dbb113bfb7e
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -55,6 +55,9 @@ When people disagree about how hard alignment will be, how well can you say what
 ## Requires
 
 ## Helpful first
+- [[Case for alignment difficulty]]
+- [[Classic arguments and LLMs]]
+- [[Schools of thought]]
 
 ## Lenses
 People who study alignment closely disagree about how hard it will be, often while agreeing about what today's models do. Start with Nora Belrose and Quintin Pope (2023), who make the case that it will be easy; notice what each of their main reasons assumes. By "control" they mean steering AI in general, not the research field called AI control.

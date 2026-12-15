@@ -46,8 +46,10 @@ How well could you explain how a pretrained model is turned into a chat assistan
 - I hadn't thought about how a chatbot differs from the model underneath it. → learn
 
 ## Requires
+- [[Pretraining]]
 
 ## Helpful first
+- [[Reinforcement learning]]
 
 ## Lenses
 Andrej Karpathy, a founding member of OpenAI, covers the first step in turning a pretrained model into an assistant: fine-tuning on example conversations. Watch from 14:14 ("So now let's go to how we actually obtain an assistant") to 21:05, where the lens skips ahead, and notice what he says this step changes and what it leaves alone.

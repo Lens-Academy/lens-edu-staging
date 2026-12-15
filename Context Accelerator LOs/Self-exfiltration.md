@@ -59,6 +59,9 @@ How well do you know the ways an AI could end up beyond its developers' control,
 ## Requires
 
 ## Helpful first
+- [[Machine learning]]
+- [[AI agents]]
+- [[Instrumental convergence]]
 
 ## Lenses
 Many ways of keeping an AI safe assume it runs where its developers can watch it and stop it. Start with Jan Leike's short essay, written while he was at OpenAI. Read all of it: it sets out what self-exfiltration is, why it matters for control, and the routes a model might take.

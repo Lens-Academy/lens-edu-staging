@@ -58,6 +58,8 @@ If someone said we could avoid most AI risk by building AI tools instead of agen
 ## Requires
 
 ## Helpful first
+- [[Agents and goals]]
+- [[AI agents]]
 
 ## Lenses
 Gwern answers a common reply to AI risk arguments, "build tools, not agents", by arguing that tools won't stay tools. Read up to "Actions for Intelligence" (you can skim the long paragraph of examples from statistics), and notice the separate reasons he gives in "Economic" and "Intelligence".

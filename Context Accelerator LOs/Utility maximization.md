@@ -1,6 +1,6 @@
 ---
 id: 3cfce38a-c59f-4eaa-99da-0c44ac02e0af
-priority: medium
+priority: low
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -49,6 +49,8 @@ How well could you explain the expected utility model of a rational agent that m
 ## Requires
 
 ## Helpful first
+- [[Agents and goals]]
+- [[Terminal and instrumental goals]]
 
 ## Lenses
 Many arguments about AI risk reason about an idealized agent that ranks outcomes with a utility function and chooses by expected utility. Start with Steve Omohundro's 2008 paper, a classic source of such arguments. The lens shows only section 2, "AIs will want to be rational": read it for how he defines the two ideas and why he expects advanced AI to fit the model.

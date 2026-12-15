@@ -1,6 +1,6 @@
 ---
 id: 3e9625d3-2cc1-4a01-b94a-4173fa82607b
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -66,6 +66,9 @@ When someone raises an objection to the case for AI risk, how well can you say w
 ## Requires
 
 ## Helpful first
+- [[Sources of AI catastrophe]]
+- [[AI takeover]]
+- [[Case for alignment difficulty]]
 
 ## Lenses
 The case for existential risk from AI can be laid out as premises, and most objections attack one of them. Start with Joe Carlsmith's report, which sets out the misalignment argument step by step. The lens shows his introduction, up to "1.1 Preliminaries", and section 8, "Probabilities". His six premises don't map one to one onto the seven in the list above. In section 8, notice how he judges each premise, and the worries he raises about arguments with many steps.

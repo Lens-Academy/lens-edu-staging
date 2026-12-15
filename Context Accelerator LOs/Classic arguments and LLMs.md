@@ -51,8 +51,12 @@ How well could you say which parts of the classic arguments for AI risk still ap
 - I've heard of arguments like instrumental convergence, but I couldn't say what they assume about the AI. → learn
 
 ## Requires
+- [[Utility maximization]]
 
 ## Helpful first
+- [[Instrumental convergence]]
+- [[Personas and simulators]]
+- [[Reinforcement learning]]
 
 ## Lenses
 The classic arguments for AI risk were worked out for an idealized agent, not for systems grown through training. Peter Salib and Simon Goldstein set out two of these arguments, then their own doubts about applying them to language models. The lens stops where they turn to their own research, on competition between humans and AIs.

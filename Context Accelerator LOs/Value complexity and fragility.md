@@ -48,8 +48,11 @@ How well could you explain why some researchers think human values are complex a
 - It's new to me. → learn
 
 ## Requires
+- [[Understanding vs. caring]]
 
 ## Helpful first
+- [[Goodhart's law]]
+- [[Corrigibility]]
 
 ## Lenses
 How close to our values would an AI's goals need to be? Start with Eliezer Yudkowsky's parable of a wish-granting machine, which illustrates the first claim, about complexity. Read the note at the top too: he added it in 2024, and it bears on the challenges below.

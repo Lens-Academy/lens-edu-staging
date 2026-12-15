@@ -43,8 +43,11 @@ How well could you explain why a misaligned AI that took over might, or might no
 - It's new to me. → learn
 
 ## Requires
+- [[AI takeover]]
 
 ## Helpful first
+- [[Existential risk]]
+- [[Ability to overpower humanity]]
 
 ## Lenses
 People who agree that a misaligned AI could take over still disagree about whether it would kill everyone. The two core readings put each side in its own words.
