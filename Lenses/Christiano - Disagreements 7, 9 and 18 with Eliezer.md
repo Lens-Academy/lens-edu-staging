@@ -12,7 +12,7 @@ from:: 7.  I think Eliezer is probably wrong about how useful AI systems will be
 to:: (since AI is accelerating the timetable for both alignment and capabilities).
 
 #### Article
-from:: 9.  In particular, existing AI training strategies don’t need to handle
+from:: 8.  When talking about generalization outside of the training distribution
 to:: I think he would be losing a lot of them to people more like me.
 
 #### Article
