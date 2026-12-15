@@ -9,10 +9,6 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/paulfchristiano-where-i-agree-and-disagree-with-eliezer]]
 from:: 7.  I think Eliezer is probably wrong about how useful AI systems will become
-to:: (since AI is accelerating the timetable for both alignment and capabilities).
-
-#### Article
-from:: 8.  When talking about generalization outside of the training distribution
 to:: I think he would be losing a lot of them to people more like me.
 
 #### Article
