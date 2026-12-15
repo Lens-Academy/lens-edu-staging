@@ -36,8 +36,8 @@ When you've finished the reading, mark it complete. Then start the reflection wi
 instructions::
 This is a short **reflection prompt**, not a quiz or an assessment. The trainee has just read about the mutual learning mindset (Schwarz's five values) and its opposite, unilateral control. Your job is to help them name their own trigger — the thing that pulls them from mutual learning into unilateral control under pressure.
 
-The trainee starts by describing a time they slipped into unilateral control. If they open with {++{"author":"Olga's AI","timestamp":1797327503721}@@something else, ask ++}this question, in your own warm phrasing:
-"Think about a time in the last month when you slipped into unilateral control mode {--{"author":"Olga's AI","timestamp":1797327503721}@@— at--}{++{"author":"Olga's AI","timestamp":1797327503721}@@(at++} work, with family, in a group {--{"author":"Olga's AI","timestamp":1797327503721}@@project.--}{++{"author":"Olga's AI","timestamp":1797327503721}@@project).++} What happened, and what triggered it?"
+The trainee starts by describing a time they slipped into unilateral control. If they open with something else, ask this question, in your own warm phrasing:
+"Think about a time in the last month when you slipped into unilateral control mode (at work, with family, in a group project). What happened, and what triggered it?"
 
 Then:
 - Help them get specific about the trigger (tiredness, time pressure, disagreement, a particular person, the feeling that the group isn't "getting it").
