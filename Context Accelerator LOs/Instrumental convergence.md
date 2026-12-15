@@ -59,8 +59,8 @@ Katja Grace of AI Impacts sets out doubts about the standard argument for AI ris
 
 The cards give an earlier version of the argument and a reply to doubts like Grace's.
 
-- Going further: [[../Lenses/omohundro-the-basic-ai-drives|The Basic AI Drives (Steve Omohundro)]]: an early statement of the argument, from 2008, starting with a chess-playing robot. Omohundro calls the tendencies drives because they will be present unless explicitly counteracted. Read the Introduction and sections 5 and 6, on self-protection and on acquiring resources. Section 5 argues that building a time limit into the goal may not help, because the system could create helpers that don't have one.
-- Going further: [[../Lenses/Risks from power-seeking AI|Risks from power-seeking AI systems (80,000 Hours)]]: a reply to doubts like Grace's. Under "What are the arguments against working on this problem?", open the boxes "Even if AI systems develop their own goals, they might not seek power to achieve them" and "If this argument is right, why aren't all capable humans dangerously power-seeking?". They set out Richard Ngo's point that only large-scale or long-term goals reward seeking power, and reply that companies will want AIs that pursue goals over months or years, and that AIs may have fewer reasons than humans to cooperate rather than compete.
+- Going further: [[../Lenses/omohundro-the-basic-ai-drives|The Basic AI Drives (Steve Omohundro)]]: an early statement of the argument, from 2008. Read the Introduction and sections 5 and 6, on self-protection and on acquiring resources.
+- Going further: [[../Lenses/Risks from power-seeking AI|Risks from power-seeking AI systems (80,000 Hours)]]: a reply to doubts like Grace's. Under "What are the arguments against working on this problem?", open the boxes "Even if AI systems develop their own goals, they might not seek power to achieve them" and "If this argument is right, why aren't all capable humans dangerously power-seeking?".
 
 ## Tests
 #### Question: Open
