@@ -10,13 +10,16 @@ tags:
 
 #### Text
 content::
-| | |
+| **Roles and case** *(5 min)* | |
 |---|---|
 | **Team index** | |
 | **In charge of notes** | |
 | **In charge of timing** | |
 | **In charge of presentation** | |
-| **Case index**<br>Read the text of your case *(2 min)* | |
+| **Case index** | |
+| **Case text**<br>Paste the text of your case from the Cases tab and read it | |
+
+**Case solving** *(24 min)*
 
 | **Analyse the answer** | |
 |---|---|
