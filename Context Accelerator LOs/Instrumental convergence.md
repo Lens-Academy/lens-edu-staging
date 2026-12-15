@@ -138,15 +138,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Once ten paperclips exist there's nothing more to gain, so more power doesn't help. But it can never be completely sure it has exactly ten, so it might keep gathering resources to check."
 
-#### Question: Choice
-id:: 8e89d11a-2407-4a27-9d72-eac4f79b2b8a
-content:: A capable, strongly goal-directed AI system's only final goal is to make a city's bus timetables as good as possible over the coming decades. Taking control of the city's finances would give it far more resources for this, but it estimates that it would very likely be caught and switched off if it tried. On the instrumental convergence argument, how does that estimate affect its motivation to take control of the finances?
-options::
-- [x] It weakens it, since being switched off would end the system's work on the timetables
-- It leaves it unchanged, since more resources help with almost any final goal
-- It makes little difference, since a system with a harmless goal has no motive to seize anything
-shuffle:: true
-
 #### Question: Open
 id:: c6ce9c98-6b8c-479e-820e-7fa8b688da57
 content:: Money and influence would help with almost any goal, yet most capable people don't spend their lives seeking power. Give one reason why not, and one reason proponents of instrumental convergence give for thinking that reason might not hold for an AI far more capable than humans. Answer in a sentence or two for each.

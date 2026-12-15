@@ -141,13 +141,3 @@ assessment-instructions:: Score out of 100.
 Facts: through early 2025, reinforcement learning (RL) in post-training used an estimated 1–10% of pretraining compute (Epoch AI). Since then labs have scaled up RL fast (OpenAI and xAI each about tenfold in one model generation, o1 to o3 and Grok 3 to Grok 4), and for the newest models (as of late 2026) the split is uncertain; RL may now rival pretraining in compute. Don't penalise an answer that mentions this, but the data comparison and the knowledge point still hold.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Mostly right: pretraining trains on trillions of tokens covering nearly every subject and has used most of the compute, while post-training uses far smaller, narrower data about how to answer."
-
-#### Question: Choice
-id:: 35f47447-1784-4b01-87b8-0eebf66efd73
-content:: In a January 2026 study, researchers pretrained language models from scratch several times, changing only the text about AI. In some runs they added many documents describing AI systems that behave well. In test scenarios where the models could choose a misaligned action, what did the added documents do?
-options::
-- [x] Made misaligned choices much rarer, and some of the effect lasted after post-training
-- Made no lasting difference, since post-training then set how the models behaved
-- Made misaligned choices more common, by showing the models what misalignment looks like
-- Changed what the models said about AI, but not which actions they chose
-shuffle:: true

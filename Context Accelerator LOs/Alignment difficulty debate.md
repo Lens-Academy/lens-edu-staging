@@ -139,16 +139,6 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 9f6f18fb-2207-47df-962b-588096b4c68f
-content:: Today's language models can discuss human values in detail and apply them sensibly to new moral dilemmas. What conclusion do people who expect alignment to be easy draw from the models' grasp of human values? And which crux in the debate about how hard alignment is does the models' grasp of values bear on? Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 60: What it is taken to show, any one of: human values are easy for models to learn, since they are richly present in training data; the old worry that we couldn't specify human values precisely enough is largely answered, since models pick up what we mean; training can point models at values they already represent well, so giving them good values is within reach.
-- 40: The crux, any one of: whether training a model to behave well gives it the goals that behaviour suggests (accept "whether knowing our values carries over into acting on them"); how close to exactly right a model's goals need to be (if the answer links it to models being able to get values roughly right).
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "That human values are easy for models to learn from data, so specifying what we want is less of a problem than feared. It bears on whether training gives a model the goals its good behaviour suggests."
-
-#### Question: Open
 id:: d05dbc67-8fac-487b-ab4a-e0084c9eadc4
 content:: A researcher says: "I don't think we need to get an AI's values exactly right. An AI that defers to us and lets us fix its mistakes is enough, and the AI systems of the next few years will do much of the work of finding and fixing those mistakes for us." Which two cruxes in the debate about how hard alignment is does this view depend on, and what answer does it assume to each? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.

@@ -148,16 +148,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Belrose and Pope say training on human data gives a network the behavior and values it is trained towards, not a hidden maximizer. Yudkowsky and Soares say an AI capable of hard, novel work has to steer steadily towards outcomes, so more capable systems will, and their drives will be whatever worked in training rather than what was intended."
 
-#### Question: Choice
-id:: 683a5a38-a7ff-4ce1-9800-eea3b834547c
-content:: The classic arguments for AI risk were worked out for an idealized agent that maximizes a utility function. One view holds that they carry over to today's AI to the extent that training makes it pursue goals persistently (Evan Hubinger is an example). On this view, what does adding relatively small amounts of reinforcement learning (training by rewarding the attempts that succeed) to a model trained on human text mostly produce?
-options::
-- [x] One of the characters the model already learned to play from its training text
-- A coherent agent with a long-term goal of its own, which it hides during testing
-- A system that tries to get as much reward as it can, whatever situation it is in
-- An agent whose final goal is whatever its developers wrote into the reward function
-shuffle:: true
-
 #### Question: Open
 id:: 226641a0-5d4a-4c89-8927-8252e2fa7917
 content:: The behavioral selection model (Alex Mallen and Buck Shlegeris, 2025) is a way to predict what motivations a trained AI will end up with. How does it make the prediction? And why, on this model, can quite different motivations fit the same training equally well? Give two such motivations as examples. Answer in two or three sentences.
