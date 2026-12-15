@@ -46,7 +46,7 @@ If someone said "intelligence has limits, so superintelligence can't be that dan
 - [[AGI and superintelligence]]
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/Advantages of digital minds]]
+- [[Advantages of digital minds]]
 
 ## Lenses
 How much more could a mind far smarter than us achieve? Start with the next lens: Dario Amodei on why superintelligence is neither "magic fairy dust" nor useless. He lists what limits what intelligence achieves, such as the speed of the outside world, the need for data, chaos, human constraints and physical laws, and how intelligence routes around these limits over time. Read only the section "Basic assumptions and framework".
