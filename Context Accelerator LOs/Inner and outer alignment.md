@@ -4,12 +4,12 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the common split of the alignment problem into two parts: outer alignment, choosing a training objective that rewards what we actually want, and inner alignment, getting a trained model that actually pursues that objective. Know that the terms come from the idea of mesa-optimization, a trained model that is itself an optimizer with an objective of its own, and why some researchers argue that the split makes the problem harder rather than easier.
+Understand the common split of the alignment problem into two parts. Outer alignment means choosing a training objective that rewards what we actually want. Inner alignment means getting a trained model that actually pursues that objective. Know that the terms come from the idea of mesa-optimization: a trained model that is itself an optimizer, with an objective of its own. Know too why some researchers argue that the split makes the problem harder rather than easier.
 
-Researchers use these terms, often loosely, to say where a failure came from and which part of the problem a method works on. Knowing what each part asks lets you notice when progress on one, such as a better reward signal, is being taken as progress on the other.
+Researchers use these terms, often loosely, to say where a failure came from and which part of the problem a method works on. If you know what each part asks for, you can notice when progress on one part, such as a better reward signal, is taken as progress on the other.
 
 **What you'll be able to do:**
-- When asked, say in a sentence each what outer alignment and inner alignment are, and whether each is a property of the training objective or of the trained model.
+- When asked, say what outer alignment and inner alignment are, in a sentence each, and whether each is a property of the training objective or of the trained model.
 - Given one of the **key terms from mesa-optimization**, say in a sentence what it means.
 - When asked, explain the evolution analogy behind the terms: what in it plays the part of each of the **key terms from mesa-optimization**, what it is meant to show, and one difference between evolution and training a model that people point to when they question it.
 - Given a description of an AI system doing something its developers didn't intend, say whether it is better described as a failure of outer alignment, a failure of inner alignment, or neither (for example, the system wasn't capable enough, or someone misused it), and give the reason in a sentence. Specification gaming is the standard example of the first and goal misgeneralization of the second.

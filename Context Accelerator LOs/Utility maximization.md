@@ -10,10 +10,10 @@ Classic arguments about AI risk often reason about what an ideal agent of this k
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what a utility function is and what expected utility is, and how the two ideas differ.
-- Given a simple choice between options whose outcomes are uncertain, with the agent's utilities and the probabilities, say which option an expected utility maximizer would pick, and why.
-- When asked, say why ranking outcomes that are certain needs only the order of their utilities, while choosing between gambles also depends on how far apart the utilities are. For example, whether an agent prefers its second-best outcome for certain to a coin flip between its best and its worst depends on how much better the best is, compared with how much worse the worst is.
-- When asked, say how the model represents an agent's final goals (in its utility function) and its instrumental goals (as actions it expects to raise its expected utility, given its beliefs), and why a change in what the agent believes can change what it pursues without any change to its utility function.
-- Given a claim about what a utility-maximizing AI would do, say which of the **questions the model leaves open** the claim depends on. For example, the claim that such an AI would turn the world into paperclips depends on what its utility function ranks, not on the model itself.
+- Given a simple choice between options with uncertain outcomes, along with the agent's utility for each outcome and how likely each outcome is, say which option an expected utility maximizer would pick, and why.
+- When asked, say why choosing between outcomes that are certain needs only the order of their utilities, while choosing between gambles also depends on how far apart the utilities are. For example, if an agent is offered its second-best outcome for certain or a coin flip between its best and its worst, which it prefers depends on how much better the best is than the second-best, compared with how much worse the worst is.
+- When asked, say how the model represents an agent's final goals (in its utility function) and its instrumental goals (as actions that it expects to raise its expected utility, given its beliefs). Also say why a change in what the agent believes can change what it pursues, without any change to its utility function.
+- Given a claim about what a utility-maximizing AI would do, say what the claim depends on among the **questions the model leaves open**. For example, the claim that such an AI would turn the world into paperclips depends on what its utility function ranks, not on the model itself.
 - Given one of the **uses in safety arguments**, say in a sentence or two what the argument claims and which feature of the model it relies on.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -41,7 +41,7 @@ Classic arguments about AI risk often reason about what an ideal agent of this k
 
 ## Self-check
 How well could you explain the expected utility model of a rational agent that many arguments about AI risk use?
-- I could teach it, and in any risk argument that uses it, say which steps follow from the model and which add assumptions. → mastered
+- I could teach it, and say, for any risk argument that uses it, which steps follow from the model and which add assumptions. → mastered
 - I know what utility functions and expected utility are, but not what the model leaves open or how risk arguments use it. → check
 - I've heard of utility functions, but I couldn't say precisely what one is. → prime
 - It's new to me. → learn
@@ -55,11 +55,11 @@ Many arguments about AI risk reason about an idealized agent that ranks outcomes
 
 - [[../Lenses/Omohundro - AIs will want to be rational (section 2)|The Basic AI Drives (Steve Omohundro)]]
 
-Rob Miles, whose video on instrumental goals is in this module's first level, works through a stamp-collecting AI with numbers. The lens shows the video up to 6:44, where it turns from maximizers to satisficers. Use it to practise the expected-utility sums and to see what changes when utility stops growing.
+Rob Miles, whose video on instrumental goals is in this module's first level, works through the numbers for a stamp-collecting AI. The lens shows the video up to 6:44, where it turns from maximizers to satisficers. Use it to practise the expected-utility sums and to see what changes when utility stops growing.
 
 - [[../Lenses/Miles - Maximizers and Satisficers, up to 6.44 (video only)|AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles)]]
 
-Whether capable AI will act like this is disputed. Katja Grace sets out the coherence argument and Rohin Shah's objection to it in "The old argument for coherence implying (worrisome) goal-directedness" and "Rohin's counterargument". The lens shows those two sections, after her opening paragraph; her own reply to Shah, which follows them in the post, is left out.
+Whether capable AI will act like this is disputed. Katja Grace sets out the coherence argument and Rohin Shah's objection to it in "The old argument for coherence implying (worrisome) goal-directedness" and "Rohin's counterargument". The lens shows her opening paragraph and those two sections. It leaves out her own reply to Shah, which follows them in the post.
 
 - [[../Lenses/Grace - The coherence argument and Rohin's counterargument|The coherence argument and Rohin's counterargument (Katja Grace)]]
 
@@ -69,7 +69,7 @@ If you'd like to see where utility functions and expected utility come from, rea
 
 The cards give the classic source of one of the uses listed above, and Shah's objection in his own words.
 
-- Going further: [[../Lenses/The King Midas Problem|The King Midas Problem (Stuart Russell)]]: one paragraph from Russell's 2014 essay "Of Myths and Moonshine", much quoted in arguments about what an optimizer does with things its objective leaves out.
+- Going further: [[../Lenses/The King Midas Problem|The King Midas Problem (Stuart Russell)]]: one paragraph from Russell's 2014 essay "Of Myths and Moonshine", much quoted in arguments about what an optimizer does with things that its objective leaves out.
 - Going further: [[../Lenses/shah-coherence-arguments-do-not-entail-goal-directed-behavior|Coherence Arguments Do Not Entail Goal-Directed Behavior (Rohin Shah)]]: the 2018 post that Grace answers. Somewhat technical; the lens ends just before "There are no coherence arguments that say you must have preferences".
 
 ## Tests

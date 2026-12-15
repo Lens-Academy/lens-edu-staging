@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why some people expect a takeover by misaligned AI to end in human extinction, and why others think humans might survive one. On one side, people could be a threat the AI removes, or could die as a side effect of it reshaping the world. On the other, keeping humans alive would cost such an AI very little, so even a weak reason to do so might be enough. These are arguments, not forecasts.
+Understand why some people expect a takeover by misaligned AI to end in human extinction, and why others think humans might survive one. On one side, people could be a threat that the AI removes, or could die as a side effect of the AI reshaping the world. On the other, keeping humans alive would cost such an AI very little, so even a weak reason to do so might be enough. These are arguments, not forecasts.
 
 People who agree that a misaligned AI could take over often disagree about whether it would kill everyone. When someone says an AI "would kill us all", or "would surely keep us around", you'll be able to tell which argument they are relying on and how much weight it can bear.
 
 **What you'll be able to do:**
 - Given one of the **reasons a takeover might end in extinction**, say in a sentence or two what it claims, and one reply from people who think humans might survive.
-- Given one of the **reasons humans might survive a takeover**, say in a sentence or two what it claims, and one reply from people who expect extinction. For example, to the point that sparing humans would cost very little, some reply that an AI with no reason to spare us still gains something by using everything, and an AI racing rivals may not hold back.
+- Given one of the **reasons humans might survive a takeover**, say in a sentence or two what it claims, and one reply from people who expect extinction. For example, when someone points out that sparing humans would cost very little, some reply that an AI with no reason to spare us still gains something by using everything, and that an AI racing rivals may not hold back.
 - When asked, say in two or three sentences why people who agree that a misaligned AI could take over can still disagree about whether it would kill everyone, and what the disagreement mostly turns on.
-- Given a short description of a misaligned AI that has taken over (what it wants, whether rivals remain, how secure its position is), say which of the **reasons a takeover might end in extinction** and the **reasons humans might survive a takeover** bear most on whether humans survive, and in which direction.
+- Given a short description of a misaligned AI that has taken over (what it wants, whether rivals remain, how secure its position is), say which items from the **reasons a takeover might end in extinction** and the **reasons humans might survive a takeover** matter most for whether humans survive, and whether each makes survival more or less likely.
 - Given one of the **common confusions**, or a remark that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Reasons a takeover might end in extinction:**
@@ -49,19 +49,19 @@ How well could you explain why a misaligned AI that took over might, or might no
 ## Lenses
 People who agree that a misaligned AI could take over still disagree about whether it would kill everyone. The two core readings put each side in its own words.
 
-Nate Soares, co-author of *If Anyone Builds It, Everyone Dies*, sets out the case that an AI indifferent to humans would kill us, as a run of objections and replies. The lens shows the whole post.
+Nate Soares, co-author of *If Anyone Builds It, Everyone Dies*, sets out the case that an AI indifferent to humans would kill us. He does it as a run of objections and replies. The lens shows the whole post.
 
 - [[../Lenses/Soares - But why would the AI kill us|But why would the AI kill us? (Nate Soares, LessWrong)]]
 
-Ryan Greenblatt of Redwood Research puts the case that a takeover would probably not kill everyone. The lens shows his notes from the start through "Death due to takeover itself", leaving out his section on whether AIs would actively want to kill humans (the third cause in his opening list). Notice when he thinks a small motive to keep humans alive would not be enough. His percentages are rough guesses; the reasons matter more here.
+Ryan Greenblatt of Redwood Research puts the case that a takeover would probably not kill everyone. The lens shows his notes from the start through "Death due to takeover itself", leaving out his section on whether AIs would actively want to kill humans (the third cause in his opening list). Notice the situations in which he thinks a small motive to keep humans alive would not be enough. His percentages are rough guesses; the reasons matter more here.
 
 - [[../Lenses/Greenblatt - Fatalities from AI takeover (industrial expansion and takeover itself)|Notes on fatalities from AI takeover (Ryan Greenblatt, Redwood Research)]]
 
-If you want the extinction side's reply to the low-cost argument at more length, the lens shows section "i." of Eliezer Yudkowsky's post.
+If you want a longer version of the extinction side's reply to the low-cost argument, the optional lens below shows section "i." of Eliezer Yudkowsky's post.
 
 - Optional: [[../Lenses/Yudkowsky - The Sun is big (section i)|The Sun is big, but superintelligences will not spare Earth a little sunlight (Eliezer Yudkowsky, MIRI)]]
 
-The cards below add a direct reply to Soares from the survival side, and the extinction side on whether an AI that cared about us a little would be enough.
+The cards below add a direct reply to Soares from the survival side, and the extinction side's view on whether it would be enough for an AI to care about us a little.
 
 - Going further: [Paul Christiano's reply to Soares (LessWrong)](https://www.lesswrong.com/posts/87EzRDAHkQJptLthE/but-why-would-the-ai-kill-us?commentId=sEzzJ8bjCQ7aKLSJo): the top comment under Soares's post, in which Christiano, a leading alignment researcher, explains why he is much less sure than Soares that everyone would die. Read the comment itself; the replies under it are optional.
 - Going further: [[../Lenses/Yudkowsky and Soares - Care a little about humans (article only)|Won't AIs care at least a little about humans? (If Anyone Builds It, Everyone Dies)]]: a Q&A from the companion site of Yudkowsky and Soares's book, on whether slight care for humans would lead anywhere good.

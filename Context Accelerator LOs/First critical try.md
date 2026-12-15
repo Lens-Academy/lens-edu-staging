@@ -13,7 +13,7 @@ Many safety plans count on catching and fixing problems as they appear. With thi
 - Given one of the **common misreadings**, or a new claim that makes the same mistake, say in a sentence or two what the argument actually claims instead.
 - Given one of the **points of disagreement**, say in a sentence or two what the question is, and how the answer to it changes how much trial and error can teach us before the critical attempt. For example, if AI gains the ability to escape correction only gradually, there is more time to study systems just below that level.
 - Given a short description of a safety plan, say whether it relies on noticing and fixing failures after they happen, and if so, which step would have to work the first time.
-- Given one of the **difficulties in judging untested plans**, say how it could affect a company or government deciding whether an alignment plan is good enough, and what might make it less of a problem.
+- Given one of the **difficulties in judging untested plans**, say how it could affect a company or government that is deciding whether an alignment plan is good enough, and what might make the difficulty smaller.
 - When asked, say in a sentence or two what the replication crisis was, and why it is used as an example of what can go wrong in a field without hard feedback.
 
 **Common misreadings:**
@@ -37,7 +37,7 @@ Many safety plans count on catching and fixing problems as they appear. With thi
 %% Why this node, and why these parts: We're including this node because "we may not get a second try" is one of the main reasons people think alignment is harder than ordinary engineering problems, and Steven's original note asked for exactly this: the label, its misreadings, the basic disagreements, and what it means for relying on trial and error. The argument is accepted by people who disagree on much else (Christiano agrees with it while rejecting the stronger claim that nothing can be learned beforehand), so the misreadings list does most of the work of stating it precisely; each misreading is one that both Yudkowsky and Christiano would call a mistake. The points of disagreement are the questions that decide how much trial and error is still available before the critical attempt; we kept them to pace, transfer and catching failures, and left AI helping with alignment research to the Alignment difficulty debate, where it is a crux. The institutional side came from merging Civilizational adequacy into this node; Christiano himself says the gap between "right on the first critical try" and "can't learn anything beforehand" matters far more for the institutional problem than for the scientific one. The plan ability is the practical payoff: spotting which step of a plan has no second chance. The replication crisis is the scope note's example and gets one ability, not a list. We left out analogies such as space probes and nuclear reactors, which would add questions without adding much, and the detail of whether methods transfer, which belongs to Will safety methods scale? %%
 
 ## Self-check
-How well could you explain the "first critical try" argument for AI alignment, and where people who accept it disagree?
+How well could you explain the "first critical try" argument for AI alignment, and say where people who accept it disagree?
 - I could explain it to a skeptic and correct the usual misreadings, and I've used it to judge which steps of real safety plans get no second chance. → mastered
 - I know what it claims, but I couldn't say where people disagree or what it means for judging plans. → check
 - I've heard the phrase, but I couldn't say exactly what it claims. → prime
@@ -48,11 +48,11 @@ How well could you explain the "first critical try" argument for AI alignment, a
 ## Helpful first
 
 ## Lenses
-Most hard problems are solved by trial and error. The first-critical-try argument is about a step in building AI where that may not work. Start with Eliezer Yudkowsky, who coined the phrase, and Nate Soares. Read it all, footnotes included, and notice what they think tests on weaker AI can and can't show.
+Most hard problems are solved by trial and error. The first-critical-try argument is about a step in building AI where that may not work. Start with this piece by Eliezer Yudkowsky, who coined the phrase, and Nate Soares. Read it all, footnotes included, and notice what they think tests on weaker AI can and can't show.
 
 - [[../Lenses/Yudkowsky and Soares - Before and After|A Closer Look at Before and After (If Anyone Builds It, Everyone Dies)]]
 
-Paul Christiano gives a different view. Read his Disagreement 1 for where he stands on the argument itself, then skim 3, 9, 10 and 16, on how much can be learned before the critical attempt.
+Paul Christiano gives a different view. Read his Disagreement 1 for where he stands on the argument itself, then skim Disagreements 3, 9, 10 and 16, on how much can be learned before the critical attempt.
 
 - [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]
 
@@ -60,7 +60,7 @@ Some safety plans count on catching a misbehaving AI before it causes a catastro
 
 - Optional: [[../Lenses/Greenblatt and Shlegeris - Catching AIs red-handed (opening)|Catching AIs Red-Handed (LessWrong)]]
 
-The argument also raises a question for institutions: how to judge plans without failures to learn from. If the replication crisis in psychology is new to you, read this textbook section, up to "Key Takeaways".
+The argument also raises a question for institutions: how can they judge plans when there are no failures to learn from? If the replication crisis in psychology is new to you, read this textbook section, up to "Key Takeaways".
 
 - Optional: [From the "Replicability Crisis" to Open Science Practices (Research Methods in Psychology)](https://opentextbc.ca/researchmethods/chapter/from-the-replicability-crisis-to-open-science-practices/)
 

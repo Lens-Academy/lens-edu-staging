@@ -11,8 +11,8 @@ Debates about AI risk often become an exchange of objections and replies. If you
 **What you'll be able to do:**
 - When asked, give the **premises of the misalignment argument** in order, saying in a sentence what each claims.
 - When asked, give the **premises of the misuse argument**, and say where they overlap with the misalignment argument and where the two part ways.
-- Given one of the **common objections**, or a remark that makes it, say which premise it targets, and whether, if it were right, it would weaken the misalignment argument, the misuse argument or both. For example, "we could just switch it off" targets the premise that misaligned AI would succeed in disempowering humanity, and does little against misuse.
-- Given an argument set out as steps, say whether it is conjunctive (every step must hold) or disjunctive (any one of several routes is enough), and what that means for how likely its conclusion can be compared with its steps.
+- Given one of the **common objections**, or a remark that makes it, say which premise it targets, and which argument it would weaken if it were right: the misalignment argument, the misuse argument or both. For example, "we could just switch it off" targets the premise that misaligned AI would succeed in disempowering humanity, and does little against misuse.
+- Given an argument set out as steps, say whether it is conjunctive (every step must hold) or disjunctive (any one of several routes is enough), and what that means for how likely its conclusion can be, compared with how likely its steps are.
 - When asked, say why the chance of each step should be judged assuming the earlier steps hold, with an example from the **premises of the misalignment argument**. For example, the chance that an AI seeks power should be judged for a capable agent with goals nobody intended, not for AI systems in general.
 - Given one of the **views on how the case fits together**, or a remark that alludes to one, say in a sentence or two what it holds and why its holders think the other view gives misleading estimates.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
@@ -68,15 +68,15 @@ When someone raises an objection to the case for AI risk, how well can you say w
 ## Helpful first
 
 ## Lenses
-The case for existential risk from AI can be laid out as premises, and most objections attack one of them. Start with Joe Carlsmith's report, which sets out the misalignment argument step by step. The lens shows his introduction, up to "1.1 Preliminaries", and section 8, "Probabilities". His six premises don't match the seven in the list above one to one. In section 8, notice how he judges each premise, and the worries about many-step arguments he raises.
+The case for existential risk from AI can be laid out as premises, and most objections attack one of them. Start with Joe Carlsmith's report, which sets out the misalignment argument step by step. The lens shows his introduction, up to "1.1 Preliminaries", and section 8, "Probabilities". His six premises don't map one to one onto the seven in the list above. In section 8, notice how he judges each premise, and the worries he raises about arguments with many steps.
 
 - [[../Lenses/Carlsmith - Introduction and probabilities|Is Power-Seeking AI an Existential Risk? (Joe Carlsmith)]]
 
-Nate Soares, of the Machine Intelligence Research Institute, puts the disjunctive view. Read the whole post, and notice what he says to the objection that his steps are correlated.
+Nate Soares, of the Machine Intelligence Research Institute, argues for the disjunctive view. Read the whole post, and notice what he says to the objection that his steps are correlated.
 
 - [[../Lenses/Soares - AGI ruin scenarios are likely (and disjunctive)|AGI ruin scenarios are likely (and disjunctive) (Nate Soares)]]
 
-Misuse is a separate route with premises of its own. If you haven't seen it argued, read the opening of "2 Malicious Use" and "2.1 Bioterrorism" in this 2023 overview from the Center for AI Safety, stopping at "2.2 Unleashing AI Agents".
+Misuse is a separate route with premises of its own. If you haven't seen this route argued, read the opening of "2 Malicious Use" and "2.1 Bioterrorism" in this 2023 overview from the Center for AI Safety, stopping at "2.2 Unleashing AI Agents".
 
 - Optional: [[../Lenses/arxiv-an-overview-of-catastrophic-ai-risks|An Overview of Catastrophic AI Risks (Center for AI Safety)]]
 

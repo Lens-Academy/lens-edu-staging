@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand how the classic arguments for AI risk, worked out by Nick Bostrom and early MIRI researchers for an idealized agent that maximizes a utility function, apply to today's systems, which are grown through pretraining and reinforcement learning rather than built around an explicit goal. Know what each argument assumes about the agent, how language-model systems compare on those assumptions, and which parts different researchers think still hold.
+Understand how the classic arguments for AI risk apply to today's AI systems. Nick Bostrom and early MIRI researchers worked these arguments out for an idealized agent that maximizes a utility function, but today's systems are grown through pretraining and reinforcement learning rather than built around an explicit goal. Know what each argument assumes about the agent, how language-model systems compare on those assumptions, and which parts different researchers think still hold.
 
-Critics often say the classic case was about a kind of AI nobody ended up building; others reply that it applies more as models are trained to act as agents on long tasks. Knowing which step rests on which assumption lets you weigh such claims one step at a time, instead of accepting or dismissing the whole case at once.
+Critics often say the classic case was about a kind of AI that nobody ended up building; others reply that it applies more as models are trained to act as agents on long tasks. If you know which step of an argument rests on which assumption, you can weigh such claims one step at a time, instead of accepting or dismissing the whole case at once.
 
 **What you'll be able to do:**
 - Given one of the **classic arguments**, say which of the **assumptions of the classic picture** it relies on, and what a trained system would have to be like for the argument still to apply to it.
-- Given one of the **assumptions of the classic picture**, say in a sentence or two how today's systems built from language models compare with it, and whether training them with reinforcement learning to complete long tasks could change that.
-- Given one of the **views on how far the arguments carry over**, or a remark that alludes to one, say in a sentence or two what it holds and the main reason its holders give.
-- When asked, say in two or three sentences how the behavioral selection model (Alex Mallen and Buck Shlegeris, 2025) predicts what motivations a trained AI will have, and why on this model quite different motivations can fit the same training equally well.
+- Given one of the **assumptions of the classic picture**, say in a sentence or two how today's systems built from language models compare with it, and whether training them with reinforcement learning to complete long tasks could change how well it fits them.
+- Given one of the **views on how far the arguments carry over**, or a remark that alludes to one, say in a sentence or two what it holds and the main reason that its holders give for it.
+- When asked, say in two or three sentences how the behavioral selection model (Alex Mallen and Buck Shlegeris, 2025) predicts what motivations a trained AI will have, and why, according to this model, quite different motivations can fit the same training equally well.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Classic arguments:**

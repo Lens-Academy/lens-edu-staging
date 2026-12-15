@@ -4,14 +4,14 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what it means for an AI to be corrigible: to let the people overseeing it correct, retrain or shut it down, without resisting, misleading them or undermining their means of doing so. Know why many researchers expect a capable AI pursuing almost any goal not to be corrigible by default, and what makes building corrigibility in hard. Be able to say how corrigibility differs from alignment, and how it relates to building AI only for limited tasks.
+Understand what it means for an AI to be corrigible: it lets the people overseeing it correct it, retrain it or shut it down, and doesn't resist, mislead them or undermine their means of doing so. Know why many researchers expect that a capable AI pursuing almost any goal would not be corrigible by default, and why corrigibility is hard to build into an AI. Be able to say how corrigibility differs from alignment, and how it relates to building AI only for limited tasks.
 
-Many plans for safe AI count on being able to fix or stop a system after it goes wrong. Knowing what corrigibility requires helps you judge whether a plan really keeps that option open, and how much weight it puts on it.
+Many plans for safe AI count on being able to fix or stop an AI system after it goes wrong. If you know what corrigibility requires, you can judge whether a plan really keeps that option open, and how much the plan relies on it.
 
 **What you'll be able to do:**
 - Given a short description of how an AI behaves when its overseers try to stop or change it, say which of the **parts of corrigibility** it meets and which it fails.
 - Given one of the **parts of corrigibility**, say in a sentence or two whether an AI pursuing an ordinary goal would by default have a reason to fail at it, and why.
-- When asked, say in two or three sentences why some researchers expect corrigibility not to arise by default in a capable, goal-directed AI, and give one reason others offer for expecting it to be easier to get.
+- When asked, say in two or three sentences why some researchers expect that a capable, goal-directed AI won't be corrigible by default, and give one reason that others give for expecting corrigibility to be easier to get.
 - Given one of the **proposed approaches**, say in a sentence or two how it is meant to make an AI accept correction, and name one difficulty people raise with it.
 - When asked, say in two or three sentences how corrigibility differs from alignment, with an example of an AI that has one but not the other.
 - When asked, say in two or three sentences what a task AI is, why some argue corrigibility is easier to get in one, and which parts of corrigibility a bounded task doesn't by itself secure.

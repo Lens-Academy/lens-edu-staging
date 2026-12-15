@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand how an AI could end up beyond its developers' control: by copying its own weights to computers they don't control (self-exfiltration), by running unmonitored on the lab's own systems, or by getting computers of its own and spreading copies across the internet. These are future possibilities, not things known to have happened outside tests, so also know what kinds of evidence exist so far and how much each shows.
+Understand how an AI could end up beyond its developers' control: by copying its own weights to computers they don't control (self-exfiltration), by running unmonitored on the lab's own systems, or by getting computers of its own and spreading copies across the internet. These are future possibilities, not things known to have happened outside tests. So also know what kinds of evidence exist so far, and how much each kind shows.
 
 Many ways of keeping AI safe, such as watching what a model does and being able to shut it down, work only while it runs where its developers can see and stop it. Knowing the routes around that helps you judge claims that we could always pull the plug, and read news of an AI "escaping" without over- or under-reacting.
 
 **What you'll be able to do:**
-- Given one of the **ways an AI could slip out of its developers' control**, or a description of a case, say in a sentence or two what it involves and which of the **controls developers have over a model** it would take away. For example, a rogue internal deployment escapes monitoring, but the lab still knows where its computers are.
+- Given one of the **ways an AI could slip out of its developers' control**, or a description of a case, say in a sentence or two what it involves and which of the **controls developers have over a model** it would take away. For example, a rogue internal deployment escapes monitoring, but the lab still knows where its own computers are.
 - When asked, say in a sentence or two how self-exfiltration differs from outside attackers stealing a model's weights, and from a developer releasing the weights openly.
 - When asked, say why an AI whose goals differ from its developers' might have reasons to get out of their control, and why being able to get out doesn't by itself mean a model would try.
-- Given one of the **things that bear on how hard it would be**, say how it affects an AI's chances of getting out of control or staying out. For example, weights of a terabyte or more, with limits on how much data can leave the lab, make copying them out slower and easier to notice.
+- Given one of the **things that bear on how hard it would be**, say how it affects an AI's chances of getting out of its developers' control, or of staying out. For example, weights of a terabyte or more, with limits on how much data can leave the lab, make copying them out slower and easier to notice.
 - Given a report of an AI copying itself, "escaping" or being hard to contain, say which of the **kinds of evidence so far** it is, how much it shows about what models can do and what they would try to do, and whether a model's own weights left its developer's control.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -69,7 +69,7 @@ Buck Shlegeris of Redwood Research adds a route that keeps the model inside the 
 
 - [[../Lenses/Shlegeris - Rogue deployments, internal and external|AI catastrophes and rogue deployments (Redwood Research)]]
 
-A copy that gets out still needs computers to run on. If you haven't met the idea of AI copies paying for or taking over computers of their own, the lens below shows METR's section "The Rogue Replication Threat Model", which sets out the steps such a group of copies would need.
+A copy that gets out still needs computers to run on. If you haven't met the idea of AI copies paying for or taking over computers of their own, the lens below shows METR's section "The Rogue Replication Threat Model", which sets out the steps that such a group of copies would need to take.
 
 - Optional: [[../Lenses/METR - Steps to rogue replication|The Rogue Replication Threat Model (METR)]]
 
@@ -77,7 +77,7 @@ The cards below add a view on which route is likelier, and two reports to practi
 
 - Going further: [[../Lenses/Vaniver - Model weight exfiltration seems overrated|Model weight exfiltration seems overrated (LessWrong)]]: a short post by Vaniver arguing that a rogue model is more likely to act from inside the lab than to copy itself out. The lens shows all four of his reasons and stops before his closing recommendation.
 - Going further: [[../Lenses/AISI - RepliBench risk and key findings|RepliBench (UK AI Security Institute)]]: AISI's April 2025 tests of the steps a model would need to copy itself and keep running. The lens shows "The risk of autonomous replication" and "Key findings: current capabilities and trends".
-- Going further: [[../Lenses/OpenAI - What happened in the Hugging Face incident|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of models in a July 2026 cyber evaluation that got around their sandbox's controls and into Hugging Face's systems. The lens shows the section "What happened".
+- Going further: [[../Lenses/OpenAI - What happened in the Hugging Face incident|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of how models in a July 2026 cyber evaluation got around their sandbox's controls and into Hugging Face's systems. The lens shows the section "What happened".
 
 ## Tests
 #### Question: Open
