@@ -57,8 +57,12 @@ How well could you explain how reasoning models are trained, and why they improv
 - I'm not sure what a reasoning model is. → learn
 
 ## Requires
+- [[Reinforcement learning]]
+- [[Large language models]]
 
 ## Helpful first
+- [[Pretraining]]
+- [[Post-training]]
 
 ## Lenses
 Reasoning models are trained with reinforcement learning on problems whose answers can be checked. Andrej Karpathy, a founding member of OpenAI, explains this training and shows a model trained this way. Watch for where the model's long chains of thought come from. He recorded the video in early 2025, so the models he names are dated. Watch from 2:10:08 ("cover the last and major stage of this pipeline") to 2:42:06 ("One more connection that I wanted to bring up").

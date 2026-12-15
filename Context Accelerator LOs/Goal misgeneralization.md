@@ -1,6 +1,6 @@
 ---
 id: c9ef214c-23bc-45a0-98f2-69f128748d66
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -57,6 +57,9 @@ If an AI behaves as intended in training but pursues something else once deploye
 ## Requires
 
 ## Helpful first
+- [[Reinforcement learning]]
+- [[Specification gaming]]
+- [[Built vs. grown]]
 
 ## Lenses
 A training signal can reward exactly the right thing and still produce a system that wants something else. Start with this video from Rational Animations. Watch for what it means by distributional shift, and the different ways it says a system can fail once its situation changes.

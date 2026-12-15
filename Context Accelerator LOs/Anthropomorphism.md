@@ -47,6 +47,8 @@ When an argument quietly treats AI like a person, or like an ordinary machine, h
 ## Requires
 
 ## Helpful first
+- [[Agents and goals]]
+- [[Understanding vs. caring]]
 
 ## Lenses
 Arguments about AI often rest on a hidden comparison: with a person, or with a familiar machine. Start with this piece by Eliezer Yudkowsky and Nate Soares, from the online resources for their book *If Anyone Builds It, Everyone Dies*. It sets out both mistakes and is the main reading here, so read all of it.

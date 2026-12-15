@@ -51,6 +51,8 @@ How well could you explain why AI might have big advantages over humans even if 
 ## Requires
 
 ## Helpful first
+- [[Training vs. inference]]
+- [[Limits to intelligence]]
 
 ## Lenses
 An AI needn't be smarter than us to outmatch us. The readings take the advantages in Bostrom's list (in this module's first level) and ask what they could add up to, and what limits them. Holden Karnofsky argues that human-level AI could rival humanity through numbers alone. The lens shows his post from the start to the end of "Some quick responses to objections". Follow each step of the argument. Its figures are from 2022.

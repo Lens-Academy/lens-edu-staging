@@ -41,8 +41,10 @@ How well could you explain how training on huge amounts of text gives a model it
 - I'm not sure what pretraining is. → learn
 
 ## Requires
+- [[Large language models]]
 
 ## Helpful first
+- [[Training data]]
 
 ## Lenses
 Start with this short video, in which Robert Miles explains why training a model only to predict the next piece of text can teach it so much. Notice his examples, and what he concedes about real models.

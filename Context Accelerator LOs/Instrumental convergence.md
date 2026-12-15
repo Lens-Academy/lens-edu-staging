@@ -1,6 +1,6 @@
 ---
 id: 63784200-a19f-44f4-9eec-c46763e52d7b
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -45,8 +45,11 @@ How well could you explain why AI systems with very different goals might all tr
 - It's new to me. → learn
 
 ## Requires
+- [[Terminal and instrumental goals]]
 
 ## Helpful first
+- [[Agents and goals]]
+- [[Orthogonality thesis]]
 
 ## Lenses
 The video by Rob Miles in this module's first level introduced the idea that some subgoals help with almost any final goal. Nick Bostrom's paper gives the classic statement of it. Read section 2, "Instrumental convergence", and the Conclusions; notice how strong a claim he makes, and when he thinks a subgoal isn't worth pursuing.

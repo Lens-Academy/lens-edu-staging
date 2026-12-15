@@ -1,6 +1,6 @@
 ---
 id: 5534d0c5-63d2-4a3f-a920-f99069c89ef6
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -49,6 +49,9 @@ How well could you explain the case that an advanced AI could defeat humanity, a
 ## Requires
 
 ## Helpful first
+- [[AI takeover]]
+- [[Advantages of digital minds]]
+- [[Limits to intelligence]]
 
 ## Lenses
 People who think AI could defeat humanity give two kinds of answer to "how?". One is the means an AI could use. The other is an argument from chess: a much stronger player wins even when you can't say how. Critics dispute that argument.
