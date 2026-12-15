@@ -2,7 +2,7 @@
 id: 'ad42648f-75c9-41e5-b7fa-532c96141517'
 title: "8.5 Now you are ready"
 tldr: "A checklist for the day before and the 5 minutes before each Context Accelerator meeting, and how to tell us how it went afterwards."
-summary_for_tutor: "Module 8 lens 5. A checklist in two parts. The day before: the facilitator notes for the week and the meeting doc (cases, intended results, timings), the Group panel (who has done which level), checking they can do this week's Level 1 learning outcomes (8.2), how to split into teams before each team chooses its case (in about a minute), the introduction. Five minutes before: the feedback form link, the shared facilitator Zoom account and breakout rooms. Then: after each meeting, fill in the facilitator survey and post in #facil-team what worked and what didn't."
+summary_for_tutor: "Module 8 lens 5. A checklist in two parts. The day before: the facilitator notes for the week and the meeting doc (cases, intended results, timings), the Group panel (who has done which level), checking they can do this week's Level 1 learning outcomes (8.2), reminding the group in Slack to read the cases in the course and choose one before the meeting, then forming teams by the chosen case (in about a minute), the introduction. Five minutes before: the feedback form link, the shared facilitator Zoom account and breakout rooms. Then: after each meeting, fill in the facilitator survey and post in #facil-team what worked and what didn't."
 duration_minutes: 5
 authors:
   - Olga+Claude
@@ -17,7 +17,7 @@ content::
 1. Open your facilitator notes for the week and this week's meeting doc: read the cases, the session's intended results and the timings. Participants see the cases only at the meeting.
 2. Open the Group panel from your Facilitator Hub: who has done which level.
 3. Check you can do this week's Level 1 learning outcomes (8.2).
-4. Decide how you'll split into teams: yourself, by agreement, or at random. Then each team chooses its case. It should take about a minute. Mix the teams up from last week.
+4. Remind your group in Slack to read the cases in the course and choose one before the meeting. At the meeting, form teams by the chosen case (8.3). It should take about a minute.
 5. Plan your introduction: why we're here today and the discussion norms (in full in Week 1, a short reminder after that), in your own words.
 
 **5 minutes before**
