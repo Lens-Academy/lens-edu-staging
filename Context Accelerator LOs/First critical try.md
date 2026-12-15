@@ -109,12 +109,12 @@ A passing answer could be: "Mostly right. The argument is about AI capable enoug
 
 #### Question: Choice
 id:: 37399482-31aa-499e-9cf6-0e7a8b2f1941
-content:: Suppose AI systems gain the ability to escape human correction gradually, so that researchers have several years of slightly weaker systems to study first. In the first-critical-try argument, would there then be a critical attempt?
+content:: Suppose AI systems gain the ability to escape human correction gradually, so that researchers have several years of slightly weaker systems to study first. In the first-critical-try argument, could trial and error then be relied on to align the first system able to escape correction?
 options::
-- [x] Yes, but studying the systems just below it can teach a lot before it comes
-- No, since with small steps each failure can be caught and fixed before the next
-- Yes, and the slower pace does not change how much can be learned before it
-- No, since a critical attempt arises only if capability jumps suddenly
+- [x] No, though studying the systems just below it can teach a lot before it comes
+- Yes, since with small steps each failure can be caught and fixed before the next
+- No, and the slower pace does not change how much can be learned before it
+- Yes, since a critical attempt arises only if capability jumps suddenly
 shuffle:: true
 
 #### Question: Open
