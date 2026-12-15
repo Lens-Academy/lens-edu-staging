@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand reinforcement learning: training a system by letting it try things and rewarding what works, instead of showing it examples to copy. Know how game-playing systems learned this way to go past human level (AlphaGo beat one of the world's best Go players; AlphaZero then beat AlphaGo and the top chess and shogi programs), where the rewards come from when language models are trained this way, and why the reward used in training isn't necessarily the goal the trained system ends up with.
+Understand reinforcement learning: training a system by letting it try things and rewarding what works, instead of showing it examples to copy. Know how game-playing systems learned this way to go past human level: AlphaGo beat one of the world's best Go players, and AlphaZero then beat AlphaGo and the top chess and shogi programs. Also know where the rewards come from when language models are trained this way, and why the reward used in training isn't necessarily the goal that the trained system ends up with.
 
-Since 2024, AI companies have greatly expanded the reinforcement learning they use on their newest models, and many worries about how training could go wrong turn on what a reward actually teaches. Knowing how this kind of training works helps you judge such claims, and see how training can produce behaviour that nobody demonstrated.
+Since 2024, AI companies have greatly expanded their use of reinforcement learning on their newest models. Many worries about how training could go wrong depend on what a reward actually teaches. If you know how this kind of training works, you can judge those worries, and see how training can produce behaviour that nobody demonstrated.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences how reinforcement learning trains a system, using the **key terms** to say what the system does, what it gets back and what changes as a result.

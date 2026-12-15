@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the case some researchers make that aligning advanced AI is hard, and the main replies to it. On this case, the hard, novel work we want from advanced AI calls for persistent pursuit of goals; the goals that would be safe to pursue that hard are a small target; training that rewards behavior can't tell which goals produced the behavior; and a capable optimizer works around each patch for a bad behavior rather than dropping the goal behind it.
+Understand why some researchers argue that aligning advanced AI is hard, and the main replies to their case. In outline: the hard, novel work we want from advanced AI calls for pursuing goals persistently. The goals that would be safe to pursue that hard are a small target. Training that rewards behavior can't tell which goals produced the behavior. And when a bad behavior is patched, a capable optimizer works around the patch rather than dropping the goal behind it.
 
-Many safety plans rely on training models to behave well and fixing problems as they show up. Knowing this case lets you ask of such a plan which part of the argument it answers, and whether it changes only the behavior or the goal behind it.
+Many safety plans rely on training AI models to behave well and fixing problems as they show up. If you know this case, you can ask which part of the argument such a plan answers, and whether it changes only the behavior or the goal behind it.
 
 **What you'll be able to do:**
 - When asked, say in a few sentences how the **parts of the case** combine into its conclusion: that without new methods, a highly capable AI trained the way models are trained today would probably end up with goals its developers didn't intend.
