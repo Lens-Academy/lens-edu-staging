@@ -4,7 +4,7 @@ title: "When should we worry about AI power-seeking?: sections 2, 3 and 4.2"
 reading_minutes: 14
 tutor_minutes: 0
 ---
-%% Created 14 December 2026 for the Context Accelerator node AI takeover (Nodes 10, lens swap): sections 2 and 3 ("Prerequisites for problematic power-seeking" through "Motivation control and option control", ending before the closing diagram) and section 4.2 ("What about the incentive prerequisites?"), article only. The existing lens When should we worry about AI power-seeking ends with a Text question and Chat written for another course. %%
+%% Created 14 December 2026 for the Context Accelerator node AI takeover (Nodes 10, lens swap): sections 2 and 3 ("Prerequisites for problematic power-seeking" through "Motivation control and option control", ending before the closing diagram; after review the same day, with Steven's approval, it ends one paragraph earlier so it doesn't stop on the sentence introducing the diagram) and section 4.2 ("What about the incentive prerequisites?"), article only. The existing lens When should we worry about AI power-seeking ends with a Text question and Chat written for another course. %%
 
 #### Article
 source:: [[../articles/carlsmith-when-should-we-worry-about-ai-power-seeking]]
