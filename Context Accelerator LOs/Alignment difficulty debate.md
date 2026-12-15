@@ -101,7 +101,7 @@ A passing answer could be: "It bears on whether training gives a model the goals
 
 #### Question: Choice
 id:: d887b44e-ecd9-4555-8b7d-8124d6c7e14f
-content:: Suppose researchers had fifty years to work on aligning superhuman AI, and could learn from many failed attempts without any of the failures being catastrophic. What do people who think alignment is very hard typically expect would happen?
+content:: Suppose researchers had a hundred years to work on aligning superhuman AI, and could learn from many failed attempts without any of the failures being catastrophic. What do people who think alignment is very hard typically expect would happen?
 options::
 - [x] They would very likely solve it, since the trouble is doing so in time and on the first try
 - They would still fail, as a less intelligent agent cannot control a more intelligent one
