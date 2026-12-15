@@ -56,7 +56,7 @@ How well could you say which parts of the classic arguments for AI risk still ap
 ## Helpful first
 
 ## Lenses
-The classic arguments for AI risk were worked out for an idealized agent, not for systems grown through training. Peter Salib and Simon Goldstein set out two of them and their doubts about applying them to language models. The lens stops where they turn to their own proposals, such as legal rights for AIs.
+The classic arguments for AI risk were worked out for an idealized agent, not for systems grown through training. Peter Salib and Simon Goldstein set out two of them and their doubts about applying them to language models. The lens stops where they turn to their own research, on competition between humans and AIs.
 
 - [[../Lenses/Salib and Goldstein - Classic arguments and their flaws|Today's AIs Aren't Paperclip Maximizers. That Doesn't Mean They're Not Risky (AI Frontiers)]]
 
@@ -72,7 +72,7 @@ Alex Mallen and Buck Shlegeris propose a way to predict what motivations trainin
 
 - [[../Lenses/Mallen and Shlegeris - Behavioral selection model (up to flawed reward)|The behavioral selection model for predicting AI motivations (LessWrong)]]
 
-For the first view in the list above in its holders' words, the lens shows the section "Values are easy to learn".
+If you want the first view in the list above in its holders' words, the lens shows the section "Values are easy to learn".
 
 - Optional: [[../Lenses/Belrose and Pope - Values are easy to learn|AI is easy to control (Nora Belrose and Quintin Pope, AI Optimism)]]
 
