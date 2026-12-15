@@ -12,8 +12,6 @@ tags:
 ---
 #### Text
 content::
-%% Facilitator notes, one per week: Week 1 is drafted (Lens/03-Product/Navigator Training/CA meetings/Week 1 - Facilitator notes (draft)). Where facilitators find them and the meeting docs on the platform: Slava and Turner. %%
-
 \## Before the meeting
 **The day before**
 1. Open your facilitator notes for the week and this week's meeting doc: read the cases, the session's intended results and the timings. Participants see the cases only at the meeting.
