@@ -6,13 +6,13 @@ courses:
 ---
 Have a working picture of what an AI agent is in the engineering and product sense: a language model that is given tools, memory and permission to act, and is run in a loop so that it can work through a multistep task. Know what kinds of work agents were doing as of December 2026, such as coding, web research and operating websites and apps, and why they still tend to go wrong as tasks get longer.
 
-More and more of what people expect from AI, good and bad, depends on systems that take many steps on their own. Knowing how agents are put together and where they break helps you judge reports of what they can do, and how far they can be left to work without a person checking.
+More and more of what people expect from AI, good and bad, depends on systems that take many steps on their own. If you know how agents are built and where they break, you can judge reports of what they can do, and how far they can be left to work unchecked.
 
 **What you'll be able to do:**
-- When asked, say in a sentence or two how an AI agent works: a language model run in a loop that chooses an action, sees the result and chooses the next action, until it judges the task done.
+- When asked, say in a sentence or two how an AI agent works: a language model is run in a loop, where it chooses an action, sees the result and chooses the next action, until it judges the task done.
 - Given one of the **parts of an agent's scaffolding**, say in a sentence or two what it lets the agent do that the model alone can't, with an example of a task that needs it.
 - Given one of the **kinds of agent in use**, say in a sentence or two what such agents did as of December 2026, and how far people still directed or checked their work.
-- When asked, say why a small chance of error at each step makes long tasks much harder than short ones, and why catching and fixing mistakes matters so much. For example, an agent that gets 99% of steps right will usually go wrong somewhere in a task of a few hundred steps.
+- When asked, say why a small chance of error at each step makes long tasks much harder than short ones, and why it matters so much for an agent to catch and fix its mistakes. For example, an agent that gets 99% of steps right will usually go wrong somewhere in a task of a few hundred steps.
 - Given one of the **reasons agents fail on long tasks**, say in a sentence or two what goes wrong and why it matters more as tasks get longer.
 - Given a description of an agent going wrong on a task, say which of the **reasons agents fail on long tasks** best explains it.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
@@ -48,7 +48,7 @@ More and more of what people expect from AI, good and bad, depends on systems th
 
 ## Self-check
 How well do you know how AI agents work, what they're used for today, and why they go wrong on long tasks?
-- I could explain how an agent is built around a model, say what agents are used for today, and work out why a given agent run failed. → mastered
+- I could explain how an agent is built around a model, say what agents are used for today, and work out why an agent failed on a given task. → mastered
 - I know what agents are and roughly what they're used for, but I'd struggle to say why they fail on long tasks. → check
 - I've used or heard of AI agents, but I couldn't say how one differs from a chatbot. → prime
 - It's new to me. → learn
@@ -62,7 +62,7 @@ An AI agent is a language model set up to act, not just answer. Start with Ethan
 
 - [[../Lenses/Mollick - Agents on their computers and on yours|An opinionated guide to which AI to use to do stuff (One Useful Thing)]]
 
-If you haven't read it already, Anthropic's late-2024 guide for developers gives the engineers' definition of an agent. The lens shows "What are agents?" and "Agents".
+Anthropic's late-2024 guide for developers gives the engineers' definition of an agent; read it if you haven't already. The lens shows "What are agents?" and "Agents".
 
 - Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
 

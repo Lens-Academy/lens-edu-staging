@@ -4,14 +4,14 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why an AI could know exactly what people want and still not be motivated to do it. What a system knows and what it is trying to achieve are separate, so its grasp of human values doesn't settle which values it acts on. Know the main arguments some people make that understanding would bring caring with it, such as that a model trained on human writing takes on human values, or that a superintelligence would work out what is right and do it, and the replies to them.
+Understand why an AI could know exactly what people want and still not be motivated to do it. What a system knows and what it is trying to achieve are separate, so its grasp of human values doesn't settle which values it acts on. Know the main arguments that understanding would bring caring with it, and the replies to them. Some people argue, for example, that a model trained on human writing takes on human values, or that a superintelligence would work out what is right and do it.
 
-Today's chatbots talk about ethics fluently, and it's natural to take that as reassurance. Keeping knowledge and motivation apart helps you judge what that fluency does and doesn't show, and see where disagreements about the values of AI systems really lie.
+Today's chatbots talk about ethics fluently, and it's natural to take that as reassurance. If you keep knowledge and motivation apart, you can judge what that fluency does and doesn't show, and see where disagreements about the values of AI systems really lie.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences why an AI could understand what people want without being motivated to act on it, using the difference between what a system knows and what it is trying to achieve.
 - Given one of the **analogies**, say in a sentence or two what it shows about understanding and motivation, and one way it may fit AI less well.
-- Given one of the **arguments that understanding brings caring**, or a remark that makes it, say in a sentence or two what it claims, in terms its holders would accept, and the main replies from people who think the two can come apart.
+- Given one of the **arguments that understanding brings caring**, or a remark that makes it, say in a sentence or two what it claims, in terms that its holders would accept, and the main replies from people who think understanding and caring can come apart.
 - When asked, say in a sentence or two why some researchers think a model's grasp of human values makes alignment easier, and what would still have to be true for the model to act on that grasp. For example, training would have to tie what the model aims at to its picture of human values, not just to behaviour that looks right.
 - Given a description of something an AI system said or did, say whether it is evidence about what the system understands, about what it is motivated to do, or both, and why. For example, a model that notes in its reasoning that a shortcut isn't what the user asked for, and takes it anyway, shows that it understood the request.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
@@ -48,15 +48,15 @@ How well could you explain why an AI might understand what people want without b
 ## Helpful first
 
 ## Lenses
-Could an AI know exactly what we want and still not try to do it? Rob Bensinger's 2013 post is the classic case that it could, written in reply to the view that a smart enough AI would do what its designers meant. It predates today's chatbots, so it speaks of programming a "seed AI". The lens shows the post up to the heading "Not all small targets are alike"; skim the numbered list.
+Could an AI know exactly what we want and still not try to do it? Rob Bensinger's 2013 post is the classic case that it could. He wrote it in reply to the view that a smart enough AI would do what its designers meant. The post predates today's chatbots, so it speaks of programming a "seed AI". The lens shows the post up to the heading "Not all small targets are alike"; skim the numbered list.
 
 - [[../Lenses/Bensinger - The genie knows, but doesn't care (to Not all small targets are alike)|The genie knows, but doesn't care (LessWrong)]]
 
-Matthew Barnett, writing about GPT-4 in 2023, puts the view that a model's grasp of human values makes part of alignment easier. The lens shows his main text without the footnotes; notice which part of the problem he means.
+In a 2023 post about GPT-4, Matthew Barnett argues that a model's grasp of human values makes part of alignment easier. The lens shows his main text without the footnotes; notice which part of the problem he means.
 
 - [[../Lenses/Barnett - Evaluating the historical value misspecification argument (main text)|Evaluating the historical value misspecification argument (LessWrong)]]
 
-Another argument is that a superintelligence would work out what is morally right and act on it. If it's new to you, read philosopher Leonard Dung's short summary of his paper, which sets out the argument and his reply.
+Another argument is that a superintelligence would work out what is morally right and act on it. If this argument is new to you, read philosopher Leonard Dung's short summary of his paper, which sets out the argument and his reply.
 
 - Optional: [Is Superintelligence Necessarily Moral? (New Work in Philosophy)](https://newworkinphilosophy.substack.com/p/leonard-dung-ruhr-university-bochum)
 
@@ -66,7 +66,7 @@ If you'd like to see the question asked of a current model, the lens shows METR'
 
 The cards below add a short reply to the argument from training on human writing, and the studies behind one of the analogies above.
 
-- Going further: [[../Lenses/IABIED - QA - Human data and human concepts (article only)|If AIs are trained on human data, will they care about human concepts? (IABIED)]]: a two-minute answer from Yudkowsky and Soares, the authors of *If Anyone Builds It, Everyone Dies*, to the argument from training on human writing.
+- Going further: [[../Lenses/IABIED - QA - Human data and human concepts (article only)|If AIs are trained on human data, will they care about human concepts? (IABIED)]]: a two-minute answer to the argument from training on human writing, from Yudkowsky and Soares (the authors of *If Anyone Builds It, Everyone Dies*).
 - Going further: [Cheeseburger ethics (Aeon)](https://aeon.co/essays/how-often-do-ethics-professors-call-their-mothers): Eric Schwitzgebel on his studies comparing ethicists' behaviour with other professors'. Read the first third, up to where he asks whether we should expect ethicists to behave especially well.
 
 ## Tests

@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand how a pretrained model, which only continues text, becomes an assistant that follows instructions and turns down some requests. Know the main methods, above all reinforcement learning from human feedback (RLHF), which trains the model toward answers people rate highly, and where safety training such as refusals fits in. Know, too, RLHF's main known limits, such as rewarding answers that only look good to the raters.
+Understand how a pretrained model, which only continues text, becomes an assistant that follows instructions and turns down some requests. Know the main methods, above all reinforcement learning from human feedback (RLHF), which trains the model toward answers that people rate highly. Know where safety training, such as training a model to refuse, fits in, and know RLHF's main known limits, such as rewarding answers that only look good to the raters.
 
-The helpful, careful manner of today's chatbots comes mostly from post-training, as does much of what companies do to make models safe. Knowing how it works lets you judge what that manner does and doesn't tell you about a model, and why training on human approval can teach a model to please rather than to be right.
+The helpful, careful manner of today's chatbots comes mostly from post-training, as does much of what companies do to make models safe. If you know how post-training works, you can judge what that manner does and doesn't tell you about a model, and see why training on human approval can teach a model to please rather than to be right.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what post-training changes in a pretrained base model, and what it mostly leaves as it was.

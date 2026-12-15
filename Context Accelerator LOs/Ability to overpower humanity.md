@@ -10,9 +10,9 @@ Understand why many people concerned about AI risk think that an advanced AI wor
 
 **What you'll be able to do:**
 - Given one of the **means an AI could use**, say in a sentence or two how an AI could use it to gain power or to weaken humanity's ability to resist.
-- When asked, say in a sentence or two why the case that AI could defeat humanity doesn't depend on weapons humans don't yet have, such as advanced nanotechnology, and why such weapons can't be ruled out either.
+- When asked, say in a sentence or two why the case that AI could defeat humanity doesn't depend on weapons that humans don't yet have, such as advanced nanotechnology, and why such weapons can't be ruled out either.
 - When asked, say in two or three sentences why you can predict that a strong chess engine will beat a grandmaster without being able to predict its moves, and how proponents apply the same reasoning to an AI far more capable than humans.
-- Given one of the ways listed under **where the chess analogy is weaker**, say in a sentence or two why it makes the prediction less certain for a contest between an AI and humanity, and what proponents of the argument might say in reply.
+- Given one of the ways listed under **where the chess analogy is weaker**, say in a sentence or two why that point makes it less certain that an AI would beat humanity, and what proponents of the chess argument might say in reply.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Means an AI could use:**
@@ -51,13 +51,13 @@ How well could you explain the case that an advanced AI could defeat humanity, a
 ## Helpful first
 
 ## Lenses
-People who think AI could defeat humanity give two kinds of answer to "how?": the means an AI could use, and an argument from chess that a much stronger player wins even when you can't say how, which critics dispute.
+People who think AI could defeat humanity give two kinds of answer to "how?". One is the means an AI could use. The other is an argument from chess: a much stronger player wins even when you can't say how. Critics dispute that argument.
 
 Holden Karnofsky's essay is a standard account of the means. The lens shows the essay from "How AI systems could defeat all of us" to the end of "Some quick responses to objections"; note each way he says an AI could gain power.
 
 - [[../Lenses/Karnofsky - How AI systems could defeat all of us (to the objections)|AI Could Defeat All Of Us Combined (Cold Takes)]]
 
-Ryan Greenblatt of Redwood Research runs through his own list of takeover routes. Watch it if you'd like a second list; the lens shows the part of the interview on takeover routes.
+In a podcast interview, Ryan Greenblatt of Redwood Research runs through his own list of takeover routes. Watch it if you'd like a second list; the lens shows the part of the interview on takeover routes.
 
 - Optional: [[../Lenses/Greenblatt - Takeover routes, 20.54 to 30.04 (video only)|Ryan Greenblatt on takeover routes (80,000 Hours Podcast)]]
 
@@ -69,7 +69,7 @@ Boaz Barak and Ben Edelman, computer scientists who doubt AI would take over, pu
 
 - [[../Lenses/Barak and Edelman - Won't take over by playing 3-dimensional chess (executive summary)|AI will change the world, but won't take it over by playing "3-dimensional chess" (Windows On Theory)]]
 
-The blogger titotal played Stockfish with pieces removed from its side. Read it if you're unsure how starting resources bear on the chess argument.
+The blogger titotal played the chess engine Stockfish with pieces removed from the engine's side. Read the post if you're unsure how starting resources bear on the chess argument.
 
 - Optional: [[../Lenses/titotal - When do brains beat brawn in chess|When do "brains beat brawn" in Chess? An experiment (titotal)]]
 

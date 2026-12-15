@@ -10,12 +10,12 @@ Since 2025 the leading models from the main AI companies have reasoned this way.
 
 **What you'll be able to do:**
 - When asked, explain in a few sentences how a model is trained to reason by reinforcement learning on checkable answers (RLVR): what it is given, how its attempts are scored, and what the training makes more likely.
-- When asked, say in a sentence or two what a chain of thought is, and how a reasoning model's chain of thought differs from asking an earlier chatbot to "think step by step".
+- When asked, say in a sentence or two what a chain of thought is, and how a reasoning model's chain of thought differs from the steps an earlier chatbot writes when asked to "think step by step".
 - When asked, say what RLVR rewards (usually whether the final answer passes the check, not the steps on the way) and give one consequence of that. For example, a model's chain of thought can drift into text that is hard for people to read, and a flawed check can reward answers that pass it without doing the task.
-- Given a task, say whether its answers could be checked automatically, by which of the **ways answers are checked automatically**, and so how directly RLVR could train a model on it. For example, a competition maths problem has one right answer to compare against; advice on a career change doesn't.
-- Given one of the **behaviours learned through reinforcement learning**, say in a sentence or two how rewarding correct final answers could produce it without anyone training for it directly.
+- Given a task, say whether its answers could be checked automatically and, if so, by which of the **ways answers are checked automatically**. Then say how directly RLVR could train a model on that task. For example, a competition maths problem has one right answer to compare against; advice on a career change doesn't.
+- Given one of the **behaviours learned through reinforcement learning**, say in a sentence or two how giving rewards for correct final answers could produce it without anyone training for it directly.
 - Given one of the **differences from earlier chatbots**, say in a sentence or two how it follows from the way reasoning models are trained or used.
-- When asked, say in two or three sentences what researchers disagree about when they ask whether RLVR teaches a model new abilities or mainly brings out ones it already had from pretraining, and why the answer matters for how far this kind of training can go.
+- When asked, say in two or three sentences what researchers disagree about on one question: whether RLVR teaches a model new abilities, or mainly brings out abilities that it already had from pretraining. Also say why the answer matters for how far this kind of training can go.
 - When asked, name one of the **early reasoning models** and say roughly when reasoning models arrived.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -61,11 +61,11 @@ How well could you explain how reasoning models are trained, and why they improv
 ## Helpful first
 
 ## Lenses
-Reasoning models are trained with reinforcement learning on problems whose answers can be checked. Andrej Karpathy, a founding member of OpenAI, explains this training and shows a model trained this way; watch for where its long chains of thought come from. He recorded it in early 2025, so the models he names are dated. Watch from 2:10:08 ("cover the last and major stage of this pipeline") to 2:42:06 ("One more connection that I wanted to bring up").
+Reasoning models are trained with reinforcement learning on problems whose answers can be checked. Andrej Karpathy, a founding member of OpenAI, explains this training and shows a model trained this way. Watch for where the model's long chains of thought come from. He recorded the video in early 2025, so the models he names are dated. Watch from 2:10:08 ("cover the last and major stage of this pipeline") to 2:42:06 ("One more connection that I wanted to bring up").
 
 - [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: reinforcement learning and thinking models (Andrej Karpathy)]]
 
-Garrett Baker's notes from an alignment course say how labs run this training today, and one way it goes wrong. Read from the start of the lens and stop at "Recap 2", where the text begins "So this is how you train an LLM".
+Garrett Baker's notes from an alignment course describe how labs run this training today, and one way it goes wrong. Read from the start of the lens and stop at "Recap 2", where the text begins "So this is how you train an LLM".
 
 - [[../Lenses/Iliad/A.3 Alignment in Practice 2/Iliad A.3.4 - RLVR|RLVR (Iliad)]]
 
@@ -74,7 +74,7 @@ The cards below look at which tasks suit this training, at the first reasoning m
 - Going further: [The promise of reasoning models (Epoch AI)](https://epoch.ai/gradient-updates/the-promise-of-reasoning-models): Matthew Barnett's early-2025 view of which tasks reasoning models should soon master and which will lag. Read from "A brief primer on reasoning models" to the end of "What I suspect AI labs will struggle with in the near term".
 - Going further: [[../Lenses/OpenAI - o1 announcement, chain of thought sections|Learning to reason with LLMs (OpenAI)]]: OpenAI's September 2024 announcement of o1, the first widely known reasoning model. The lens shows the opening, "Chain of Thought" (skim the long example), "Human preference evaluation" and "Hiding the Chains of Thought".
 - Going further: [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model? (arXiv)](https://arxiv.org/abs/2504.13837): a 2025 research paper for the view that this training mostly brings out what the base model could already do. Technical; read the abstract and "1 Introduction".
-- Going further: [ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models (arXiv)](https://arxiv.org/abs/2505.24864): a 2025 research paper from NVIDIA for the other view, which also replies to the paper above. Technical; read the abstract and "1 Introduction" (in the PDF).
+- Going further: [ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models (arXiv)](https://arxiv.org/abs/2505.24864): a 2025 research paper from NVIDIA for the other view; it also replies to the paper above. Technical; read the abstract and "1 Introduction" (in the PDF).
 
 ## Tests
 

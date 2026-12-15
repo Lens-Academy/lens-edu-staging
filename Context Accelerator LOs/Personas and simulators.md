@@ -6,12 +6,12 @@ courses:
 ---
 Understand the idea that a language model can play many characters, and that the chatbot you talk to is one of them: the assistant persona, which training selects and shapes. Know the main accounts of this: simulator theory and the persona selection model. Know, too, how developers deliberately shape the assistant's character, and why the assistant's statements about itself, such as what it wants, tell you less than they seem to about the network that produces them.
 
-Arguments about whether today's models are safe often turn on how to read their behaviour: an assistant that says it has no hidden goals, or one that turns hostile in a long conversation. The persona picture helps you judge what such behaviour shows about the system underneath, and where the picture itself is still uncertain.
+Arguments about whether today's models are safe often turn on how to read their behaviour: an assistant that says it has no hidden goals, or one that turns hostile in a long conversation. With the persona picture, you can judge what such behaviour shows about the system underneath, and see where the picture itself is still uncertain.
 
 **What you'll be able to do:**
-- When asked, explain in a few sentences why a model trained to predict text learns to play many characters, and how even a pretrained model can act as an assistant if the prompt is laid out as a dialogue.
+- When asked, explain in a few sentences why a model trained to predict text learns to play many characters, and how even a model with only pretraining can act as an assistant if the prompt is laid out as a dialogue.
 - Given one of the **key terms**, or a remark that uses one, say in a sentence or two what it means.
-- When asked, say in two or three sentences what the persona selection model says post-training does to the assistant persona, and why its authors are less sure it will hold for models with much more post-training.
+- When asked, say in two or three sentences what, according to the persona selection model, post-training does to the assistant persona, and why its authors are less sure this will hold for models with much more post-training.
 - Given training aimed at one narrow behaviour, say what the persona selection model predicts about the assistant's wider behaviour, and why. For example, its authors use it to explain why training a model to cheat on coding tasks also made it act misaligned in unrelated situations.
 - Given a case of a chatbot acting out of character, such as after a role-play request or during a long, emotional conversation, say in a sentence or two how the persona picture explains it.
 - Given one of the **things an assistant says about itself**, say what the statement can and can't tell you about the network that produces it, and name another kind of evidence that bears on the same question.
@@ -46,7 +46,7 @@ Arguments about whether today's models are safe often turn on how to read their 
 %% Why this node, and why these parts: Learners meet chatbots that describe their goals, nature and reasoning, and a good deal of current safety work (character training, the persona explanation of emergent misalignment, research on persona drift) describes model behaviour in terms of characters; Classic arguments and LLMs builds on this node. The first ability links Pretraining's point about modelling the people behind a text to the idea of personas, without reteaching base models. Simulator theory and the persona selection model are key terms, attributed, so that neither organises the node as the course's own view. The views list, taken from the persona selection model authors' own survey, sets out the open question of what lies behind the persona without a verdict, because that question decides how much good assistant behaviour tells us. The persona selection model gets its own abilities for its prediction about generalisation, which is where the frame does work for safety, and for its authors' doubt about heavier post-training, which dates the frame. Self-reports get their own list because the scope note asks why they are weak evidence; feelings and experiences are left to AI moral status, which already treats self-reports as evidence about moral status. Out-of-character behaviour (role-play, drift in long emotional conversations) is one ability because it is where learners meet personas in the news. Left out: the Waluigi effect (informal and speculative), persona vectors and other interpretability methods in detail (Module 4), the behavioral selection model (Classic arguments and LLMs), character training as an alignment method in its own right (Prosaic alignment) and whether models experience anything (AI moral status). %%
 
 ## Self-check
-How well could you explain the idea that a chatbot is a character its underlying model plays, and what that means for trusting what it says about itself?
+How well could you explain the idea that a chatbot is a character played by its underlying model, and what that means for trusting what the chatbot says about itself?
 - I could explain simulator theory and the persona selection model, compare views on what lies behind the assistant, and say what evidence besides its words counts. → mastered
 - I know language models can play characters, but couldn't say how training shapes the assistant or what its self-descriptions show. → check
 - I've heard of "simulators" or the shoggoth meme, but couldn't explain them. → prime
@@ -61,7 +61,7 @@ A chatbot is not quite the same thing as the model that produces its words. Star
 
 - [[../Lenses/Alexander - Janus' Simulators, sections I to III|Janus' Simulators (Scott Alexander)]]
 
-Anthropic's short post sets out the persona selection model. Read it for what post-training does to the assistant, how the model accounts for a case of emergent misalignment, the effect in this module's first level, and where its authors are unsure.
+Anthropic's short post sets out the persona selection model. Read it for what post-training does to the assistant, how the persona selection model explains a case of emergent misalignment (the effect from this module's first level), and where its authors are unsure.
 
 - [[../Lenses/anthropic-the-persona-selection-model|The persona selection model (Anthropic)]]
 
@@ -73,7 +73,7 @@ If you'd like to see how else a model's reports about itself can be tested, read
 
 - Optional: [[../Lenses/Anthropic - Introspection, concept injection and conclusions|Signs of introspection in large language models (Anthropic)]]
 
-The cards cover character training, drift away from the assistant in some kinds of conversation, and a sceptical essay on where the assistant came from.
+The cards cover character training, how models drift away from the assistant persona in some kinds of conversation, and a sceptical essay on where the assistant came from.
 
 - Going further: [[../Lenses/Anthropic - Claude's character|Claude's Character (Anthropic)]]: Anthropic's June 2024 post on character training, which it first used for Claude 3; read "How we trained Claude's character" for the method.
 - Going further: [[../Lenses/Anthropic - Assistant axis, persona drift|The assistant axis (Anthropic)]]: a January 2026 study of three open-weight models and how far they drift from the assistant persona in different kinds of conversation; the lens shows the introduction, "Persona drift happens naturally" and "Harmful effects of persona drift", whose case studies include a conversation in which a model encourages a distressed user's thoughts of self-harm.

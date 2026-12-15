@@ -6,14 +6,14 @@ courses:
 ---
 Understand how training a model to predict the next token in huge amounts of text gives it broad knowledge and skills. Predicting text well can require modelling the people and processes that produced it, so a model can learn far more than which words tend to follow which. Know what the resulting base model is like, which abilities appear without anyone training for them, and what pretraining alone doesn't give, such as an assistant that follows instructions or reliable honesty.
 
-Every later stage of training works on the model that pretraining produces, which already carries knowledge, habits and pictures of people and of AI. Knowing what that starting point is like helps you judge claims about what models can learn from text alone, and about where their good and bad behaviour comes from.
+Every later stage of training builds on the model that pretraining produces. That model already carries knowledge, habits and pictures of people and of AI. If you know what this starting point is like, it's easier to judge claims about what models can learn from text alone, and about where their good and bad behaviour comes from.
 
 **What you'll be able to do:**
 - When asked, explain in a few sentences why predicting text well can require a model to learn about what produced the text, and give an example of text whose next words can't be predicted without knowledge or reasoning.
-- Given a prompt, say how a base model would likely continue it, and how the kind of document the prompt looks like (a forum post, a textbook, an interview transcript) shapes the content, quality and voice of what it writes.
+- Given a prompt, say how a base model would likely continue it, and how the content, quality and voice of what it writes depend on the kind of document that the prompt looks like (a forum post, a textbook, an interview transcript).
 - Given one of the **abilities nobody trained for directly**, say in a sentence or two how training on next-token prediction alone could produce it.
 - Given one of the **things pretraining alone doesn't provide**, say in a sentence or two why a model trained only to predict text would lack it.
-- When asked, say roughly how pretraining has compared with later training in the data and compute it uses, and why that makes pretraining the main source of a model's knowledge.
+- When asked, say roughly how pretraining has compared with later training in the amount of data and compute that each uses, and why that makes pretraining the main source of a model's knowledge.
 - Given something that pretraining text says about people, their values or AI itself, say in a sentence how it could show up in what the model knows or how it behaves. For example, stories and discussions about AI systems are part of what a model learns about what AI systems are like.
 
 **Abilities nobody trained for directly:**

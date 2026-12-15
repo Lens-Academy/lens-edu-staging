@@ -10,11 +10,11 @@ Goal misgeneralization is a large part of why many researchers think that gettin
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what goal misgeneralization is, and why it can happen even when the training objective rewards exactly what the developers wanted.
-- When asked, say in a sentence what distributional shift is, and why goal misgeneralization only shows up after one.
-- Given one of the **demonstrations**, say in a sentence or two what the system seems to have learned, what was intended, and what about its training made the two look the same.
+- When asked, say in a sentence what a distributional shift is, and why goal misgeneralization only shows up after one.
+- Given one of the **demonstrations**, say in a sentence or two what the system seems to have learned, what was intended, and what it was about its training that made the two look the same.
 - Given a description of an AI system's failure, say whether it is better described as goal misgeneralization or as one of the **failures to tell it apart from**, and give the reason in a sentence.
-- Given one of the **ways deployment can differ from training**, say in a sentence or two how it could bring out a difference between the goal a system learned and the intended one.
-- Given one of the **limits of testing**, say in a sentence or two why it means a system that behaves well in many tests could still have learned a goal different from the intended one.
+- Given one of the **ways deployment can differ from training**, say in a sentence or two how that difference could bring out a gap between the goal that a system learned and the intended one.
+- Given one of the **limits of testing**, say in a sentence or two why, because of that limit, a system that behaves well in many tests could still have learned a goal other than the intended one.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Demonstrations:**
@@ -63,11 +63,11 @@ A training signal can reward exactly the right thing and still produce a system 
 
 - [[../Lenses/rational-animations-goal-misgeneralization-how-a-tiny-change-could-end-everything|Goal Misgeneralization: How a Tiny Change Could End Everything (Rational Animations)]]
 
-Next, Robert Miles goes through the experiments behind the CoinRun result and some others like it. Watch up to 11:03 ("So there's a problem"). Look for why he thinks training couldn't tell the intended goal from the learned one, and what looking inside the model did and didn't show.
+Next, Robert Miles goes through the experiments behind the CoinRun result and some others like it. Watch up to 11:03 ("So there's a problem"). Look for why he thinks training couldn't tell the intended goal from the learned one, and what researchers did and didn't find when they looked inside the model.
 
 - [[../Lenses/robert-miles-ai-safety-we-were-right-real-inner-misalignment|We Were Right! Real Inner Misalignment (Robert Miles)]]
 
-The paper by Shah and colleagues in this module's first level lists its language-model example only in a table. If you'd like to see that example, read this short post by some of the same authors.
+In this module's first level, the paper by Shah and colleagues lists its language-model example only in a table. If you'd like to see that example, read this short post by some of the same authors.
 
 - Optional: [[../Lenses/shah-how-undesired-goals-can-arise-with-correct-rewards|How undesired goals can arise with correct rewards (Google DeepMind)]]
 

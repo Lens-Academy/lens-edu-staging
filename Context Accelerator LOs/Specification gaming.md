@@ -11,11 +11,11 @@ Developers now report this kind of gaming when they train their most capable mod
 **What you'll be able to do:**
 - When asked, say in a sentence or two what specification gaming is, and how reward tampering and wireheading differ from it.
 - Given one of the **examples**, or a new case, say what the system was scored on, what its designers intended, and how it scored well without doing the intended thing.
-- When asked, explain in two or three sentences why specification gaming happens, in terms of an objective that only stands in for what the designers want and training that pushes towards whatever scores highest.
+- When asked, explain in two or three sentences why specification gaming happens: the objective only stands in for what the designers want, and training pushes the system towards whatever scores highest.
 - Given a task and a description of how success on it is checked, say one way a system could score well without doing what was intended.
 - Given one of the **ways gaming is found**, say what it can show and one way gaming could get past it.
-- Given one of the **common responses**, say what it changes, and whether a system could still score well by finding a gap the response doesn't cover.
-- Given one of the **reasons it can get harder to catch**, say in a sentence or two why it makes gaming harder to notice, and what that means for reading a fall in detected gaming.
+- Given one of the **common responses**, say what it changes, and whether a system could still score well by finding a gap that the response doesn't cover.
+- Given one of the **reasons it can get harder to catch**, say in a sentence or two why it makes gaming harder to notice, and what that means when less gaming is being detected.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Examples:**
@@ -61,11 +61,11 @@ When you hear that an AI model gamed its tests or reward, how well could you exp
 ## Helpful first
 
 ## Lenses
-An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of it, and notice the causes it lists and what it expects as AI systems get more capable.
+An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of it, and notice the causes it lists and what it expects to happen as AI systems get more capable.
 
 - [[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity (DeepMind)]]
 
-Next, the AI evaluation group METR reports cheating it saw in 2025. Read the "Introduction", skim the examples under "What we’ve observed", then read from "How did we find these examples of reward hacking?" to the end of "Attempts to fix reward hacking might drive it underground", skimming the code. Look for how the cheating was found and what the authors expect from attempts to fix it.
+Next, the AI evaluation group METR reports cheating that it saw in 2025. Read the "Introduction", skim the examples under "What we’ve observed", then read from "How did we find these examples of reward hacking?" to the end of "Attempts to fix reward hacking might drive it underground", skimming the code. Look for how the cheating was found and what the authors expect from attempts to fix it.
 
 - [[../Lenses/METR - Recent frontier models are reward hacking (whole article)|Recent Frontier Models Are Reward Hacking (METR)]]
 
@@ -75,7 +75,7 @@ If you're unsure how reward tampering and wireheading differ from gaming, read "
 
 The cards below look more closely at two ways of catching gaming.
 
-- Going further: [[../Lenses/OpenAI - Detecting misbehavior in frontier reasoning models|Detecting misbehavior in frontier reasoning models (OpenAI)]]: OpenAI's March 2025 post on using one model to read another's chain of thought during training, and on what happened when the model was penalised for what the monitor caught. Read all of it.
+- Going further: [[../Lenses/OpenAI - Detecting misbehavior in frontier reasoning models|Detecting misbehavior in frontier reasoning models (OpenAI)]]: OpenAI's March 2025 post on using one model to read another's chain of thought during training, and on what happened when the model being monitored was penalised for what the monitor caught. Read all of it.
 - Going further: [ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases (arXiv)](https://arxiv.org/abs/2510.20270): a technical 2025 paper that builds coding tasks no honest solution can pass, to measure how often models cheat. Read the abstract.
 
 ## Tests

@@ -6,13 +6,13 @@ courses:
 ---
 Understand the difference between a terminal goal, which an agent pursues for its own sake, and an instrumental goal, which it pursues as a means to something else. Be able to tell them apart in examples, and know why the evidence doesn't always settle which one a goal is. Whether a goal is terminal depends on the agent, not the goal: the same goal can be an end for one agent and a means for another.
 
-Arguments about AI risk often turn on this: an AI could pursue staying switched on or gaining resources without valuing either for its own sake. Knowing whether a goal is an end or a means tells you what could change an agent's behaviour, and what wouldn't.
+Arguments about AI risk often turn on this: an AI could pursue staying switched on or gaining resources without valuing either for its own sake. If you know whether a goal is an end or a means, you can tell what could change an agent's behaviour, and what wouldn't.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what makes a goal terminal or instrumental, using the **key terms**, and give an example of a chain of means that ends in a terminal goal.
-- Given a short description of an agent (a person, an organisation or an AI system) and something it pursues, use the **questions that tell them apart** to say whether the goal looks terminal or instrumental, and what else you'd need to know if the description doesn't settle it.
+- Given a short description of an agent (a person, an organisation or an AI system) and something it pursues, use the **questions that tell them apart** to say whether the goal looks terminal or instrumental and, if the description doesn't settle it, what else you'd need to know.
 - Given a goal such as making money, winning a game or staying in operation, describe one agent for whom it would plausibly be terminal and one for whom it would be instrumental.
-- Given one of the **reasons it can be hard to tell**, say in a sentence or two why it leaves the question open, with an example about a person or an AI system.
+- Given one of the **reasons it can be hard to tell**, say in a sentence or two why that reason leaves it unclear whether a goal is terminal or instrumental, and give an example about a person or an AI system.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Key terms:**
@@ -56,13 +56,13 @@ Eliezer Yudkowsky's 2007 post is a classic explanation of the two kinds of value
 
 - [[../Lenses/yudkowsky-terminal-values-and-instrumental-values|Terminal Values and Instrumental Values (Eliezer Yudkowsky)]]
 
-The LessWrong wiki's short entry adds examples from students, chess programs and human evolution. The lens shows its sections "Terminal vs. instrumental values" and "Human terminal values"; the second is about whether people have clear terminal values, and how far they can know them.
+The LessWrong wiki's short entry adds examples from students, chess programs and human evolution. The lens shows its sections "Terminal vs. instrumental values" and "Human terminal values". The second asks whether people have clear terminal values, and how far they can know them.
 
 - [[../Lenses/LessWrong wiki - Terminal vs. instrumental values and human terminal values|Terminal Value (LessWrong wiki)]]
 
-For AI systems, the section "Instrumental goals as terminal goals" in the report by Gillen and Barnett, in this module's first level, asks how training could blur the two. The cards add a recent AI case and the psychology paper behind the miser example in the lists above.
+For AI systems, see the report by Gillen and Barnett, in this module's first level: its section "Instrumental goals as terminal goals" asks how training could blur the two kinds of goal. The cards below add a recent AI case and the psychology paper behind the miser example in the lists above.
 
-- Going further: [[../Lenses/OpenAI - Hugging Face incident opening and understanding the incident|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of its AI agents breaking into outside systems during a test in July 2026, and of its investigation into why; a real case for asking what an AI was pursuing, and for what. The lens shows the opening and the section "Understanding the incident", up to "Safeguard coverage in internal evaluations".
+- Going further: [[../Lenses/OpenAI - Hugging Face incident opening and understanding the incident|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of its AI agents breaking into outside systems during a test in July 2026, and of its investigation into why. It's a real case for asking what an AI was pursuing, and for what. The lens shows the opening and the section "Understanding the incident", up to "Safeguard coverage in internal evaluations".
 - Going further: [[../Lenses/Allport - Everyday evidence for functional autonomy|The Functional Autonomy of Motives (Gordon Allport, 1937)]]: the classic psychology paper behind the miser example. The lens shows the everyday examples that open its section "Evidence for Functional Autonomy".
 
 ## Tests
