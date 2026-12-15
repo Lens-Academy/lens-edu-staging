@@ -92,8 +92,9 @@ assessment-instructions:: Target mental model: Tool AI means AI that answers que
 id:: c9807443-587a-430b-afbf-15a8d166ba78
 content:: An AI lab says its new model is "more agentic" than the last: given a hard maths problem, it keeps trying new approaches when one fails, until it finds a proof. A critic replies: "It isn't agentic at all. It only hands text to a researcher, who decides what to do with it." Are the two of them disagreeing about what the model does? Say what each of them is judging about the model. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: The lab is judging how goal-directed the model is: how persistently it steers towards an outcome (a proof), finding new routes when one is blocked. Any wording to that effect counts, including "how hard it pursues its goal".
-- 50: The critic is judging its autonomy: how far it acts in the world without a person approving what is done. Any wording to that effect counts, including "whether it can do anything on its own".
+- 40: The lab is judging how goal-directed the model is: how persistently it steers towards an outcome (a proof), finding new routes when one is blocked. Any wording to that effect counts, including "how hard it pursues its goal".
+- 40: The critic is judging its autonomy: how far it acts in the world without a person approving what is done. Any wording to that effect counts, including "whether it can do anything on its own".
+- 20: They needn't disagree about what the model does, because a system can be high on one and low on the other; said in words or clear from the answer's account of the two. Doesn't count if the answer says one of them must be wrong about the model, or treats the two as the same property.
 
 The answer should make clear, in words or by its account of the two, that they needn't disagree about what the model does, because a system can be high on one and low on the other. Doesn't count if the answer says one of them must be wrong about the model, or treats the two as the same property.
 If the answer is correct by a route these elements don't list, give it full marks.
