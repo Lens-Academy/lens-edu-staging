@@ -52,3 +52,22 @@ How well could you explain why some researchers expect aligning advanced AI to b
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Some researchers expect that training much more capable AI the way models are trained today will, by default, give it goals its developers didn't intend. Start with a longer excerpt of the report by Jeremy Gillen and Peter Barnett than the one in this module's first level. Read up to "Section 5: Control of misaligned AIs is difficult", and look for where each part of the case in the list above comes in.
+
+- [[../Lenses/Without fundamental advances (trimmed, Extinction Risk Foundations)|Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI (LessWrong)]]
+
+One part of the case has a name of its own. Eliezer Yudkowsky's page introduces it with a long example. Read up to "Arguments", and notice what he says must be true of an AI for the problem to arise.
+
+- [[../Lenses/lesswrong-nearest-unblocked-strategy|Nearest unblocked strategy (Arbital)]]
+
+Nora Belrose and Quintin Pope, two critics of arguments like this one, set out why they expect alignment to be easy; by "control" they mean steering AI in general. Notice which part of the case each of their points is aimed at. You can skip "Cognitive interventions", "Sensory interventions" and "AI control research is easier".
+
+- [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control (AI Optimism)]]
+
+The cards add a reply from the case's side, a further objection, and a recent experiment.
+
+- Going further: [[../Lenses/IABIED QA - Claude and alignment (article only)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]: Eliezer Yudkowsky and Nate Soares answer the claim that today's well-behaved chatbots show alignment is working. It comes from their book's online resources, so it mentions the book's chapters.
+- Going further: [[../Lenses/Grace - Weaker pressures toward power-seeking|Counterarguments to the basic AI x-risk case (AI Impacts)]]: Katja Grace asks whether advanced AI will be goal-directed in the sense the case needs. Read only the first section, "Different calls to 'goal-directedness' don't necessarily mean the same concept".
+- Going further: [Detecting misbehavior in frontier reasoning models (OpenAI)](https://openai.com/index/chain-of-thought-monitoring/): OpenAI's account of training reasoning models against a monitor that reads their chain of thought. Read the section "Stopping 'bad thoughts' may not stop bad behavior".

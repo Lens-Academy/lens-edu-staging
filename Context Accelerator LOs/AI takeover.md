@@ -46,3 +46,18 @@ How well could you explain why a misaligned AI might try to take control from hu
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Why would an AI try to take control of the world? The usual answer applies the idea in Rob Miles's video on instrumental goals, in this module's first level, to seizing power. The 80,000 Hours profile on power-seeking AI sets it out. Read two sections: "Advanced AI systems seeking power might be motivated to disempower humanity" and "Why this would be an existential catastrophe".
+
+- [[../Lenses/Risks from power-seeking AI|Risks from power-seeking AI systems (80,000 Hours)]]
+
+Joe Carlsmith asks when an attempt to take power would actually be worth it to an AI, and what safety measures could change that. Read sections 2 and 3, and section 4.2. He calls such an attempt "going rogue". His four factors in section 2.3 aren't the same as the four in the list above, though they overlap.
+
+- [[../Lenses/When should we worry about AI power-seeking|When should we worry about AI power-seeking? (Joe Carlsmith)]]
+
+The first card follows one hypothetical AI's reasons for a takeover in more detail. The other two take up successionism, one from a critic and one from a writer weighing both sides.
+
+- Going further: [[../Lenses/cotra-without-specific-countermeasures-the-easiest-path-to-transformative-ai-likely-leads-to-ai-takeover|Without specific countermeasures, the easiest path to transformative AI likely leads to AI takeover (Ajeya Cotra)]]: a 2022 case that an AI trained with human feedback, called Alex in the post, would come to want control. Read "As humans’ control fades, Alex would be motivated to take over", stopping at "Giving negative rewards to “warning signs” would likely select for patience"; skim "Premises of the hypothetical situation" first if you want the setup.
+- Going further: [[../Lenses/kulveit-the-memetics-of-ai-successionism|The Memetics of AI Successionism (LessWrong)]]: Jan Kulveit, a critic of the view, on why it may spread among people close to AI development. The lens stops at the end of "The Meme Pool", the ideas successionism draws on.
+- Going further: [Should the Future Be Human? (Astral Codex Ten)](https://www.astralcodexten.com/p/should-the-future-be-human): Scott Alexander starts from Larry Page's reported argument with Elon Musk and asks what would make AI successors worth having. It is short; read it all.
