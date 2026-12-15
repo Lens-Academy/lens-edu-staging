@@ -1,6 +1,7 @@
 ---
 id: '7626481b-6d02-4484-aeb0-e2c5988e7df2'
 title: "Answer table template"
+tldr: "The table your team fills in during the meeting. You reconstruct the applicant's main concern, criteria and assumptions, then check whether the conclusions and the ranking follow from them."
 duration_minutes: 3
 summary_for_tutor: "The table each team fills in during the Week 2 group meeting, copied from the meeting doc: team roles, the steps for analysing and evaluating the applicant's answer, an optional step for proposing improvements, and peer review. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
 tags:
