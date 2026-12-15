@@ -146,14 +146,14 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: b6b2ded0-a0c0-4155-a386-255d209f813c
-content:: Asked how to get someone's mother out of a burning building, today's language models would not suggest blowing the building up, and they can say sensibly what people would and wouldn't want in many new situations. Some researchers take this to weaken the classic argument from the complexity of value. Which part of that argument does it weaken, and which part does it leave standing? Answer in two or three sentences.
+id:: bbfabbd8-6346-467d-8947-17c6c4d56a92
+content:: Asked how to get someone's mother out of a burning building, today's language models would not suggest blowing the building up, and they can say sensibly what people would and wouldn't want in many new situations. Some researchers take this to weaken the classic argument from the complexity of value. Which part of that argument does it weaken? And, setting aside whether a model would be motivated by what it knows, what does it leave open about the fragility of value? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it weakens: the worry that human values would have to be written out by hand, or that it would be very hard to get an AI system to represent the full detail of what people want; models learn a rich picture of human values from data (accept "specifying or identifying human values is easier than feared"). Doesn't count if the answer says it shows human values aren't complex after all (the models have captured the complexity, not removed it).
-- 50: What it leaves standing, any one of: getting the AI's goals tied to that picture, so that it wants what it can describe (knowing what we want isn't wanting it); whether the learned picture holds up when a powerful system optimizes hard on it, or in the unusual situations such a system would create (fragility); whether we can check what a system's goals actually are. Doesn't count if the only part given is that people disagree about values, or whose values the AI should serve: those are separate questions, not part of the complexity argument.
+- 50: What it leaves open about fragility, any one of: whether the learned picture still matches what people value in the extreme or unusual situations that a powerful system pushing hard on it would reach, since answers to everyday questions test only ordinary cases; whether a picture that is roughly right is right enough, given that losing or distorting one important part could lose most of what matters; whether we could check that the picture is right in the situations that matter before a powerful system acts on it. Doesn't count if the only point is that the model may not be motivated by its picture (the question sets this aside), or that people disagree about values or whose values the AI should serve: those are separate questions.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It weakens the worry that we'd have to write human values out by hand, since models learn a detailed picture of them from data. It leaves standing whether training makes the model actually aim at that picture rather than just describe it."
+A passing answer could be: "It weakens the worry that we'd have to write human values out by hand, since models learn a detailed picture of them from data. It leaves open whether that picture still matches what we value in the extreme situations a powerful system pushing hard on it would reach, which everyday questions like this don't test."
 
 #### Question: Open
 id:: e10278fb-c7b4-47d6-9260-b15960186197
