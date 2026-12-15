@@ -73,7 +73,7 @@ If it's hard to see how careful people end up so far apart, Steven Byrnes gives 
 
 - Optional: [[../Lenses/byrnes-sympathy-for-both-sides-of-the-egregious-misalignment-debate|Sympathy for both sides of the egregious misalignment debate (LessWrong)]]
 
-The cards below map the range in more detail and follow one long-running debate point by point.
+The cards map the range in more detail and follow one long-running debate point by point.
 
 - Going further: [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano lists where he parts from Yudkowsky. Disagreements 1, 7, 11 and 19 cover learning from trial and error, AI speeding up alignment research, how little we know about the difficulty, and whether checking AI work is easier than doing it.
 - Going further: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]: read only "Taking a portfolio approach to AI safety", which splits the range into optimistic, intermediate and pessimistic scenarios and says what Anthropic would do in each. Its pessimistic scenario, in which alignment is essentially unsolvable, goes further than the very-hard view in the list above.
