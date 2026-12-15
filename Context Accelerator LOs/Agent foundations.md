@@ -45,3 +45,28 @@ How well could you explain what agent foundations research studies, and why rese
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Agent foundations research tries to work out the mathematics of agency. Start with John Wentworth, one of its researchers, on why some think alignment needs it. Look for which concepts he wants exact definitions of, and why.
+
+- [[../Lenses/johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why Agent Foundations? An Overly Abstract Explanation (LessWrong)]]
+
+If the research questions in the list above are new to you, read the opening section of Scott Garrabrant and Abram Demski's "Embedded Agency"; skip the formula in "1.1. Dualistic agents". Its four subproblems aren't the four questions above: there, decision theory is part of embedded agency.
+
+- Optional: [[../Lenses/Embedded agents|Embedded Agency, section 1 (Garrabrant and Demski)]]
+
+Richard Ngo wrote the next essay in 2018 as a sceptic of the field; he has since become an agent foundations researcher himself. Read it for where his doubt comes from.
+
+- [[../Lenses/Realism about rationality|Realism about rationality (Alignment Forum)]]
+
+Last, Alex Altair, another agent foundations researcher, on what kind of research it is and why it doesn't use experiments. Read it as one supporter's answer to the charge that the field is out of touch with the AI systems being built.
+
+- [[../Lenses/AF not really math not really science|Agent foundations: not really math, not really science (LessWrong)]]
+
+The cards below add the field's best-known analogy, a funder's critique, two research programmes up close, and a 2026 announcement of a new team.
+
+- Going further: [[../Lenses/yudkowsky-the-rocket-alignment-problem|The Rocket Alignment Problem (MIRI)]]: Eliezer Yudkowsky's 2018 dialogue, the best-known comparison MIRI used to explain why it worked on theory first. Read it all.
+- Going further: [My current thoughts on MIRI's "highly reliable agent design" work (EA Forum)](https://forum.effectivealtruism.org/posts/SEL9PW8jozrvLnkb4/my-current-thoughts-on-miri-s-highly-reliable-agent-design): Daniel Dewey, then at Open Philanthropy, on why in 2017 he doubted MIRI's agent foundations work, which he calls "HRAD". Read section "3a. Low credence that HRAD will be applicable (25%?)".
+- Going further: [Interview with Vanessa Kosoy on the Value of Theoretical Research for AI (LessWrong)](https://www.lesswrong.com/posts/QPxrH5ex6MpYoLwer/interview-with-vanessa-kosoy-on-the-value-of-theoretical): a long interview transcript with the researcher who created the learning-theoretic agenda. Read her answers to "What are those things?" and "Why work on theory in advance?".
+- Going further: [[../Lenses/lawrencec-natural-abstractions-key-claims-theorems-and-critiques|Natural Abstractions: Key Claims, Theorems, and Critiques (LessWrong)]]: three researchers set out John Wentworth's work on abstractions, then critique how it is done. Read the "Introduction" (up to "Related work") and "Methodological critiques".
+- Going further: [Resolution has a new Agent Foundations team (LessWrong)](https://www.lesswrong.com/posts/qTNm8qzqhhpno58fZ/resolution-has-a-new-agent-foundations-team): a short announcement from September 2026 of a new team continuing this research, and what it plans to work on.
