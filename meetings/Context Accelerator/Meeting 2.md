@@ -94,7 +94,7 @@ Reflect on the readings for this week and write a few brief notes in the table b
 **Case task:**
 AI safety fellowship and job applications often ask candidates to explain their views and prioritise research directions or interventions. People with different assumptions about AI development and the origins of AI risk can arrive at very different conclusions. However, the quality of their reasoning can be evaluated independently of whether you share their views.
 
-Your team's goal is to analyse one applicant's response to the application question below%
+Your team's goal is to analyse one applicant's response to the application question below:
 - Reconstruct the applicant's reasoning on its own terms.
 - Look for logical gaps and contradictions.
 - Check whether the ranking matches the reasoning.
