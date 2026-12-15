@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the model of a rational agent that many arguments about AI risk use: an agent that ranks outcomes and, when unsure where its actions lead, picks the action with the highest expected utility. Keep its two parts apart: a utility function gives each outcome a number, higher for preferred outcomes; expected utility weights each possible outcome's utility by its probability. A utility function can rank outcomes by many things at once, not just one goal.
+Understand the model of a rational agent that many arguments about AI risk use: an agent that ranks outcomes and, when unsure where its actions lead, picks the action with the highest expected utility. Keep its two parts apart. A utility function gives each outcome a number, higher for outcomes the agent prefers. Expected utility weights the utility of each possible outcome by its probability. A utility function can rank outcomes by many things at once, not just one goal.
 
-Classic arguments about AI risk often reason about what an ideal agent of this kind would do, and critics often reply that real systems aren't like that. Knowing what the model itself says helps you see when a conclusion follows from it and when it rests on extra assumptions, such as what the agent values.
+Classic arguments about AI risk often reason about what an ideal agent of this kind would do, and critics often reply that real AI systems aren't like that. If you know what the model itself says, you can tell when a conclusion follows from it and when it rests on extra assumptions, such as what the agent values.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what a utility function is and what expected utility is, and how the two ideas differ.

@@ -6,7 +6,7 @@ courses:
 ---
 Understand how the case for existential risk from AI fits together as an argument: its premises, and which premise a given objection attacks. The most discussed version is about misaligned AI: capable AI agents get built, some end up with goals nobody intended, and those agents seek power and win. Misuse is a separate route with premises of its own. Know why some people treat the case as a chain of steps that must all hold, and others as many routes, any of which could be enough.
 
-Debates about AI risk often become a trade of objections and replies. If you can see which premise an objection targets, you can tell whether it undercuts the whole case, one route to catastrophe or a single step, and so how far it should move your own view.
+Debates about AI risk often become an exchange of objections and replies. If you can see which premise an objection targets, you can tell whether it undercuts the whole case, one route to catastrophe or a single step, and so how far it should move your own view.
 
 **What you'll be able to do:**
 - When asked, give the **premises of the misalignment argument** in order, saying in a sentence what each claims.

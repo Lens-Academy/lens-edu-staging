@@ -11,7 +11,7 @@ Many safety plans count on catching and fixing problems as they appear. With thi
 **What you'll be able to do:**
 - When asked, say in two or three sentences what the first-critical-try argument claims: what makes an attempt "critical", and why trial and error can't be relied on for it.
 - Given one of the **common misreadings**, or a new claim that makes the same mistake, say in a sentence or two what the argument actually claims instead.
-- Given one of the **points of disagreement**, say in a sentence or two what the question is and how different answers to it change how much can be learned by trial and error before the critical attempt. For example, if AI becomes able to escape correction only gradually, there is more time to study systems just below that level.
+- Given one of the **points of disagreement**, say in a sentence or two what the question is, and how the answer to it changes how much trial and error can teach us before the critical attempt. For example, if AI gains the ability to escape correction only gradually, there is more time to study systems just below that level.
 - Given a short description of a safety plan, say whether it relies on noticing and fixing failures after they happen, and if so, which step would have to work the first time.
 - Given one of the **difficulties in judging untested plans**, say how it could affect a company or government deciding whether an alignment plan is good enough, and what might make it less of a problem.
 - When asked, say in a sentence or two what the replication crisis was, and why it is used as an example of what can go wrong in a field without hard feedback.
