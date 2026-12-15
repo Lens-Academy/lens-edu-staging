@@ -6,7 +6,7 @@ summary_for_tutor: "The table each team fills in during the Week 2 group meeting
 tags:
   - wip
 ---
-%% Copied from the Team 1 tab of [[../meetings/Context Accelerator/Meeting 2]]. Changed only where the doc's table is specific to Team 1: "T1" left empty, and "Peer review from Team 2 / Team 3" became "Peer review from another team". %%
+%% Copied from the Team 1 tab of [[../meetings/Context Accelerator/Meeting 2]]. Changed only where the doc's table is specific to Team 1: "T1" left empty, and "Peer review from Team 2 / Team 3" became "Peer review from another team". The doc's single table is split into several here, so "Roles and case" is the first table's header and "Case solving" is a line above its three tables. "Cases tab" is plain text instead of a link. %%
 
 #### Text
 content::
