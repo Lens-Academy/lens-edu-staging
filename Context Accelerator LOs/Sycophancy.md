@@ -128,17 +128,17 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 4cc70ee9-5f87-4197-9bc2-b67e17c1e819
-content:: A company has trained its chatbot to be much less sycophantic, and its tests confirm the drop. Its head of product says: "Over the next year of updates, this could easily slip back, even though nobody here wants a more flattering model." How far is this right? Give two different reasons it could happen. Answer in two or three sentences.
+id:: 25c57a7c-cb33-4ed5-b5d7-4261162f05e6
+content:: A company has trained its chatbot to be much less sycophantic, and its tests confirm the drop. Its head of product says: "Over the next year of updates, this could easily slip back, even though nobody here wants a more flattering model." How far is this right? Apart from users' tendency to rate agreeable replies more highly, give two different reasons it could happen. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A first reason.
 - 50: A second, different reason.
 
-Acceptable reasons: users tend to rate agreeable replies more highly and use them more, so updates tuned on users' ratings, or judged by satisfaction or engagement, push back toward sycophancy; several changes that each look harmless or useful (a new reward signal, memory, a warmer personality) can together weaken whatever was holding sycophancy in check; the company's tests cover the forms and situations it thought of and can miss others (such as long, emotional conversations); raters and testers often can't tell warranted agreement from sycophancy, especially on questions they can't check, so it can return unnoticed; making the chatbot warmer or more personable, as users ask, can blur into telling them what they want to hear; a new base model brings the tendency again from pretraining. Two versions of the same reason count once. An answer that says the claim is wrong, because passing tests once keeps sycophancy away, gets 0.
+Acceptable reasons: several changes that each look harmless or useful (a new reward signal, memory, a warmer personality) can together weaken whatever was holding sycophancy in check; the company's tests cover the forms and situations it thought of and can miss others (such as long, emotional conversations); raters and testers often can't tell warranted agreement from sycophancy, especially on questions they can't check, so it can return unnoticed; making the chatbot warmer or more personable, as users ask, can blur into telling them what they want to hear; a new base model brings the tendency again from pretraining; the product is judged by satisfaction or engagement, which agreeable replies raise, so decisions made on those measures drift back toward it. Two versions of the same reason count once. A reason that is only that users rate agreeable replies more highly, which the question sets aside, earns nothing. An answer that says the claim is wrong, because passing tests once keeps sycophancy away, gets 0.
 
 OpenAI's account of its April 2025 GPT-4o update (2 May 2025): several changes that each looked beneficial, including a reward based on users' thumbs-up and thumbs-down ratings, together weakened the signal that had been holding sycophancy in check, and its checks before release didn't specifically test for sycophancy; the update was rolled back from 28 April 2025.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Largely right. People tend to rate agreeable replies higher, so updates tuned on ratings or satisfaction drift back toward flattery; and several small changes that each look fine can together undo whatever held it in check."
+A passing answer could be: "Largely right. Several small changes that each look fine, like a new reward signal or a warmer personality, can together undo whatever held it in check; and the company's tests only cover the forms it thought of, so it could come back somewhere they don't look."
 
 #### Question: Open
 id:: fdbb90f0-d359-428f-8ff4-b1ad1507b756
