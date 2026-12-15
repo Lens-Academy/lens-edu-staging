@@ -113,15 +113,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Yes. A person can value both their health and time with friends for their own sake; when a late night out clashes with sleep, they weigh how much of each they'd lose and sometimes choose one, sometimes the other."
 
-#### Question: Open
-id:: 44f0857c-948c-4bab-b6cb-5d7a1cba68ae
-content:: An AI system runs a factory's machines. Over a year of testing it kept them running nearly all the time, and the factory met all its production targets. An engineer says: "We can't yet tell whether keeping the machines running is what the system is after, or only its way of meeting the targets." How far is the engineer right, and why? Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: Largely right: in what was observed, keeping the machines running and meeting the targets went together, so a system after either one would have behaved the same way, and the record can't show which it was after. Telling them apart needs a situation where the two come apart, such as one where stopping a machine (for maintenance, or to avoid overproduction) would serve the targets better; an answer may say the engineer would be wrong if the record already contains such a situation, or suggest looking for one, and that counts. Doesn't count if the answer says that a year of consistent behaviour shows that keeping the machines running is the system's terminal goal, or that it shows the targets are; or if it says that nothing could ever tell, since only the system's makers know its goal or because goals are hidden.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Mostly right. Running the machines and hitting the targets always went together, so either goal fits what it did; you'd need a case where stopping the machines helps the targets to see which it chooses."
-
 #### Question: Choice
 id:: 83d1fb6f-c590-4f36-bf5c-ad2985896924
 content:: An old man began saving money decades ago to provide for his family. His children are now wealthy, he has far more than he could spend, and the size of his savings makes no difference to how safe he feels. Yet he still saves nearly every penny and is upset by any spending. Which description of his saving fits best?
