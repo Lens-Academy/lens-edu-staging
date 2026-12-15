@@ -83,13 +83,10 @@ Reflect on the readings for this week and write a few brief notes in the table b
 2. Form teams {--{"author":"AI","timestamp":1797336427527}@@by the case you chose before the meeting, and assign the team roles (3 min)
 3. Go--}{++{"author":"AI","timestamp":1797336427527}@@(3 min)
 3. Go to your team's breakout room (5 min)
-    - Decide who is in charge of notes, timing and presentation, and add their names++} to the {--{"author":"AI","timestamp":1797336427527}@@break-out room--}{++{"author":"AI","timestamp":1797336427527}@@table.++}
-    - Copy the text of your case from the [Cases](<#tab:Cases>) tab into the "Case text" row of your team's {--{"author":"AI","timestamp":1797336427527}@@table.
-    - Choose one person in your team to write down your thoughts--}{++{"author":"AI","timestamp":1797336427527}@@table and read it.
-4. Solve the case as a team (24 min): discuss++} and {--{"author":"AI","timestamp":1797336427527}@@answers, or choose different people for different steps.
-    - Choose one person--}{++{"author":"AI","timestamp":1797336427527}@@fill in your team's table step by step. Keep++} to {--{"author":"AI","timestamp":1797336427527}@@keep track of--}{++{"author":"AI","timestamp":1797336427527}@@the++} time.{--{"author":"AI","timestamp":1797336427527}@@
-    - Choose one person to present your solution.--}
-{--{"author":"AI","timestamp":1797336427527}@@4. Team work on case solving (35--}{++{"author":"AI","timestamp":1797336427527}@@5. Peer review (6++} min): comment on the other teams' answers, 3 min per team.
+    - Decide who is in charge of notes, timing and presentation, and add their names++} to the table.
+    - Copy the text of your case from the [Cases](<#tab:Cases>) tab into the "Case text" row of your team's table and read it.
+4. Solve the case as a team (24 min): discuss and fill in your team's table step by step. Keep to the time.
+5. Peer review (6 min): comment on the other teams' answers, 3 min per team.
 6. Break (10 min).
 7. Presentations and feedback (10 min per team, strict).
     - Presentation (3 min)
