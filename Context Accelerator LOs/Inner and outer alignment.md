@@ -11,7 +11,7 @@ Researchers use these terms, often loosely, to say where a failure came from and
 **What you'll be able to do:**
 - When asked, say in a sentence each what outer alignment and inner alignment are, and whether each is a property of the training objective or of the trained model.
 - Given one of the **key terms from mesa-optimization**, say in a sentence what it means.
-- When asked, explain the evolution analogy behind the terms: what in it plays the part of each of the **key terms from mesa-optimization**, and what it is meant to show.
+- When asked, explain the evolution analogy behind the terms: what in it plays the part of each of the **key terms from mesa-optimization**, what it is meant to show, and one difference between evolution and training a model that people point to when they question it.
 - Given a description of an AI system doing something its developers didn't intend, say whether it is better described as a failure of outer alignment, a failure of inner alignment, or neither (for example, the system wasn't capable enough, or someone misused it), and give the reason in a sentence. Specification gaming is the standard example of the first and goal misgeneralization of the second.
 - Given the claim that a model which scores well on its training objective must be inner aligned, say in a sentence or two what is wrong with it.
 - When asked, say in a sentence or two how the use of "inner alignment" has widened since the term was introduced, and why the wider use doesn't require the model to be a mesa-optimizer.
