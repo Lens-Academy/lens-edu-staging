@@ -26,9 +26,9 @@ Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society (20 min)
 Focus on:
 
 - The role of the facilitator (p. 4)
-- The facilitator's mindset and the five values {--{"author":"Olga's AI","timestamp":1797327492061}@@and what they look like in practice--}{++{"author":"Olga's AI","timestamp":1797327492061}@@(p. 5)
-- Planning a session: purpose, place, people, structure and pace++} (pp. 6–8)
-- The {--{"author":"Olga's AI","timestamp":1797327492061}@@role of--}{++{"author":"Olga's AI","timestamp":1797327492061}@@welcome and++} the {--{"author":"Olga's AI","timestamp":1797327492061}@@facilitator --}{++{"author":"Olga's AI","timestamp":1797327492061}@@Diamond of Participation ++}(pp. {--{"author":"Olga's AI","timestamp":1797327492061}@@10–11)--}{++{"author":"Olga's AI","timestamp":1797327492061}@@10–13)++}{>>{"author":"Chris Lonsberry","timestamp":1781216418569}@@These focus points don't seem to actually track with the reading. Hallucinated?<<}{>>{"author":"Ignacio","timestamp":1781461645214}@@Agreed, they seem hallucinated. It seems that "The role of the facilitator" is in page 4, but the rest don't seem to be explicitly mentioned.<<}
+- The facilitator's mindset and the five values (p. 5)
+- Planning a session: purpose, place, people, structure and pace (pp. 6–8)
+- The welcome and the Diamond of Participation (pp. 10–13){>>{"author":"Chris Lonsberry","timestamp":1781216418569}@@These focus points don't seem to actually track with the reading. Hallucinated?<<}{>>{"author":"Ignacio","timestamp":1781461645214}@@Agreed, they seem hallucinated. It seems that "The role of the facilitator" is in page 4, but the rest don't seem to be explicitly mentioned.<<}
 
 When you've finished the reading, mark it {--{"author":"Olga's AI","timestamp":1797327499146}@@complete and continue to--}{++{"author":"Olga's AI","timestamp":1797327499146}@@complete. Then start the reflection with the Tutor below: tell it about a time in++} the {--{"author":"Olga's AI","timestamp":1797327499146}@@reflection below.--}{++{"author":"Olga's AI","timestamp":1797327499146}@@last month when you slipped into unilateral control, at work, with family or in a group project, and what triggered it.++}{>>{"author":"Chris Lonsberry","timestamp":1781216088763}@@CGL > There's no prompt for the student here. What do you want them to talk to the tutor about?<<}{>>{"author":"Ignacio","timestamp":1781461788970}@@I agree it's not clear for the student how to start this. I wrote "Help me reflect on this material" and the tutor correctly asked the first prompt.<<}
 
