@@ -13,7 +13,6 @@ Researchers use these terms, often loosely, to say where a failure came from and
 - Given one of the **key terms from mesa-optimization**, say in a sentence what it means.
 - When asked, explain the evolution analogy behind the terms: what in it plays the part of each of the **key terms from mesa-optimization**, what it is meant to show, and one difference between evolution and training a model that people point to when they question it.
 - Given a description of an AI system doing something its developers didn't intend, say whether it is better described as a failure of outer alignment, a failure of inner alignment, or neither (for example, the system wasn't capable enough, or someone misused it), and give the reason in a sentence. Specification gaming is the standard example of the first and goal misgeneralization of the second.
-- Given the claim that a model which scores well on its training objective must be inner aligned, say in a sentence or two what is wrong with it.
 - When asked, say in a sentence or two how the use of "inner alignment" has widened since the term was introduced, and why the wider use doesn't require the model to be a mesa-optimizer.
 - Given a description of a safety method or result, say which of the two parts of the problem it mainly works on, and what it leaves open about the other. For example, a better way for raters to check a model's answers works on the objective, but doesn't show that the model learned to pursue it.
 - Given one of the **objections to the split**, say in two or three sentences what it claims, and how someone who finds the split useful might reply.
@@ -106,15 +105,6 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It isn't an alignment failure of either kind by the company's standards: the agent did exactly what it was trained and meant to do. The problem is misuse, by the criminals, and the company's choice to build an agent that never refuses."
-
-#### Question: Open
-id:: 30fd9320-385c-4500-b926-9c1466257416
-content:: A lab reports that its model earns close to the highest possible reward across all of its training tasks, and concludes: "Inner alignment is solved for this model; only outer alignment is left to check." How far does this conclusion follow from the result? Give the reason. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: It doesn't follow, or follows only weakly, with a reason about what the model pursues, any one of: in the training tasks, a model pursuing some other goal could earn the same reward, because there that goal and the objective lead to the same actions, so high reward can't tell them apart; inner alignment is about what the model pursues, which shows only where its goal and the objective would come apart, such as new situations in deployment, or by looking inside the model; a model could score well because scoring well serves some other goal of its own, for now. Doesn't count if the answer says the conclusion follows. Doesn't count if the only reason given is that the objective itself might be wrong, which is about outer alignment, not about whether the model pursues the objective.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It doesn't follow: in training, a model chasing some other goal that happens to line up with the reward would score just as well, so you only find out what it's really pursuing in situations where the two come apart."
 
 #### Question: Open
 id:: 6ae1f8bf-3233-4999-801c-05f65ab298c8

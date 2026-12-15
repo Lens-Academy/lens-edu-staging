@@ -97,15 +97,6 @@ options::
 - Users' ratings of the answers the model gave in earlier conversations
 shuffle:: true
 
-#### Question: Choice
-id:: e5beaa65-62c7-4057-a420-1c5ba9cdc865
-content:: In reinforcement learning from human feedback (RLHF), a model is trained toward answers that a reward model, trained on people's ratings, scores highly. Labs can train a model with reinforcement learning on maths problems whose answers are checked automatically for far longer than they can run RLHF before its answers get worse. What explains the difference?
-options::
-- [x] Long training finds flaws in a learned scorer that an answer key lacks
-- Human raters tire over long runs, so the reward signal grows less reliable
-- Maths problems need far less compute per answer than open-ended conversations
-shuffle:: true
-
 #### Question: Open
 id:: c900b12e-570e-4251-ab89-3c3d116310e0
 content:: A chatbot turns down requests for step-by-step instructions to make a nerve agent, though its base model would have continued such text readily. Which two different post-training methods could have taught it to refuse, and what in each of them pushes it toward refusing? Answer in two or three sentences.
