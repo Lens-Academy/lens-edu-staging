@@ -28,11 +28,15 @@ content::
 
 AI safety fellowship and job applications often ask candidates to explain their views and prioritise research directions or interventions. People with different assumptions about AI development and the origins of AI risk can arrive at very different conclusions. However, the quality of their reasoning can be evaluated independently of whether you share their views.
 
-In this case study, you will analyse an applicant's reasoning and check whether their ranking follows from their stated rationale.
+Your team's goal is to analyse one applicant's response to the application question below:
 
-Your goal is to evaluate the quality of their reasoning independently of whether you share their views on AI safety.
+- Reconstruct the applicant's reasoning on its own terms.
+- Look for logical gaps and contradictions.
+- Check whether the ranking matches the reasoning.
+- Optional: suggest how to fix a problem without changing the applicant's core views.
 
-**The application question**
+<callout tone="neutral">
+**Application question** *(what the applicant was asked, not your task)*
 
 Imagine that each of the following outcomes is fully achievable. Rank them according to how much you believe achieving them would contribute to the development of safe advanced AI.
 
@@ -45,16 +49,7 @@ Imagine that each of the following outcomes is fully achievable. Rank them accor
 - Giving individuals and organisations effective control over how their personal data is used by AI systems.
 - Making highly capable AI models affordable and accessible to individuals and small organisations.
 
-Explain your reasoning:
-
-**Your task**
-
-Work together to analyse the applicant's response.
-
-- Reconstruct the applicant's reasoning on its own terms.
-- Examine whether the reasoning contains logical gaps, inconsistencies, etc.
-- Check whether the ranking reflects the reasoning.
-- Optional: if you have enough time, identify a problem and propose a way to address it while preserving the applicant's underlying position wherever possible.
+</callout>
 
 **Tips:**
 
