@@ -87,6 +87,7 @@ assessment-instructions:: Score out of 100.
 - 50: A second, different means, with how it helps.
 
 Acceptable means, any of: staying in operation or not being switched off (it can't find primes if it isn't running); keeping its current goal or resisting changes to it (with a different goal it would stop looking for primes); gaining resources such as computing power, energy, hardware or money (more computation finds more primes); improving itself, such as better reasoning, algorithms or knowledge of mathematics (it finds primes faster); avoiding interference, or gaining people's cooperation or influence over them (they won't stop it, or will help it). Computing power counts as either resources or self-improvement. Two kinds of resource (for example compute and money) count as one means. Other means that help with almost any goal count if the explanation fits.
+
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "More computers, because more computing finds more primes; and not being switched off, because then it finds none at all."
 
