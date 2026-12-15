@@ -79,11 +79,10 @@ Reflect on the readings for this week and write a few brief notes in the table b
 ### [0:20-1:00] Case. Part 1
 
 **Exercise structure:**
-1. Read the {--{"author":"AI","timestamp":1797336427527}@@instruction--}{++{"author":"AI","timestamp":1797336427527}@@instructions++} (2 min)
-2. Form teams {--{"author":"AI","timestamp":1797336427527}@@by the case you chose before the meeting, and assign the team roles (3 min)
-3. Go--}{++{"author":"AI","timestamp":1797336427527}@@(3 min)
+1. Read the instructions (2 min)
+2. Form teams (3 min)
 3. Go to your team's breakout room (5 min)
-    - Decide who is in charge of notes, timing and presentation, and add their names++} to the table.
+    - Decide who is in charge of notes, timing and presentation, and add their names to the table.
     - Copy the text of your case from the [Cases](<#tab:Cases>) tab into the "Case text" row of your team's table and read it.
 4. Solve the case as a team (24 min): discuss and fill in your team's table step by step. Keep to the time.
 5. Peer review (6 min): comment on the other teams' answers, 3 min per team.
