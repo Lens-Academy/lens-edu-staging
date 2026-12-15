@@ -1,6 +1,7 @@
 ---
 id: '9fa1bbc8-6468-4f14-b029-9a595bf61c88'
 title: "Week 6: Writing sample assignment (optional)"
+tldr: "Use your TA's feedback to revise your draft. Decide which changes would make the post clearer or more useful to its reader, and check how the ideas build on one another."
 duration_minutes: 180
 tags:
   - wip
