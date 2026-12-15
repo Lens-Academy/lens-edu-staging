@@ -30,7 +30,7 @@ title: Context Accelerator Week 2 Facilitator Doc
 | 0:00–0:10 | Learnings (10-minute timer) | main room |
 | 0:10–0:13 | Your introduction | main room |
 | 0:13–0:20 | Goals (5-minute timer) | main room |
-| 0:20–1:00 | The case: instructions 2 min, teams, cases and roles 3 min, team work 35 min | breakout rooms |
+| 0:20–1:00 | The case: instructions 2 min, teams 3 min, roles and case text 5 min, case solving 24 min, peer review 6 min | breakout rooms |
 | 1:00–1:10 | Break | |
 | 1:10–1:40 | Presentations and discussion: 10 min per team (3 + 7) | main room |
 | 1:40–2:00 | Reflection: written 5 min, aloud 10 min; feedback form 5 min | main room |
