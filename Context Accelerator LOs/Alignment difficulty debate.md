@@ -10,9 +10,9 @@ Much of the disagreement about how likely catastrophe is, and what to do about i
 
 **What you'll be able to do:**
 - Given one of the **views on difficulty**, or a remark that alludes to one, say in a sentence or two what it holds and the main reasons its holders give.
-- Given one of the **cruxes**, say in a sentence what question it asks, and which answer tends to go with expecting alignment to be easier and which with expecting it to be harder.
+- Given one of the **cruxes**, say in a sentence what question it asks, and which answer tends to go with expecting alignment to be easier, and which tends to go with expecting it to be harder.
 - Given a short statement of someone's view on how hard alignment is, say which of the **cruxes** it depends on and what answer it assumes to each.
-- Given one of the **kinds of evidence people cite**, say which of the **cruxes** it bears on, and how someone who expects alignment to be easier and someone who expects it to be harder might each read it. For example, people who expect it to be easier often read today's well-behaved chatbots as a sign that training gives models the goals it aims at; people who expect it to be harder often reply that good behavior from today's systems says little about much more capable ones.
+- Given one of the **kinds of evidence people cite**, say which of the **cruxes** it bears on, and how it might be read by someone who expects alignment to be easier and by someone who expects it to be harder. For example, people who expect alignment to be easier often take today's well-behaved chatbots as a sign that training does give models the intended goals; people who expect it to be harder often reply that good behavior from today's systems says little about much more capable ones.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Views on difficulty:**
@@ -57,15 +57,15 @@ When people disagree about how hard alignment will be, how well can you say what
 ## Helpful first
 
 ## Lenses
-People who study alignment closely disagree about how hard it will be, often while agreeing about what today's models do. Start with the case that it will be easy, from Nora Belrose and Quintin Pope (2023): we can read and change everything inside a neural network, values are common in training data and simple to learn, and each generation of AI can help control the next. By "control" they mean steering AI in general, not the research field called AI control.
+People who study alignment closely disagree about how hard it will be, often while agreeing about what today's models do. Start with Nora Belrose and Quintin Pope (2023), who make the case that it will be easy; notice what each of their main reasons assumes. By "control" they mean steering AI in general, not the research field called AI control.
 
 - [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control (AI Optimism)]]
 
-Evan Hubinger, an alignment researcher at Anthropic, thinks most current models are pretty well aligned but that the hard part is still ahead: the problems met so far were easy versions, and the misalignment found in tests was easy to spot.
+Evan Hubinger, an alignment researcher at Anthropic, puts the middle view: alignment is hard but can be solved. Notice why he thinks today's fairly well-behaved models don't settle the question.
 
 - [[../Lenses/Hubinger - Alignment remains hard (through long-horizon RL)|Alignment remains a hard, unsolved problem (AI Alignment Forum)]]
 
-Eliezer Yudkowsky and Nate Soares answer the claim that today's chatbots show alignment is working: what a model says about its values isn't what it prefers, and nobody can yet look inside to check. It comes from their book's online resources, so it mentions the book's chapters.
+Eliezer Yudkowsky and Nate Soares put the very-hard view, in reply to the claim that today's chatbots show alignment is working. It comes from their book's online resources, so it mentions the book's chapters.
 
 - [[../Lenses/IABIED QA - Claude and alignment (article only)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]
 

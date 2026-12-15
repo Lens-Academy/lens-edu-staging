@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the debate over whether advanced AI will be agentic: whether it will act on its own in the world and steer towards goals, or can stay a tool that does what people ask. Know why some people expect economic pressure, competition and the nature of hard tasks to push development towards agents, and why others argue that "tool AI" could give us most of AI's benefits without autonomous agents.
+Understand the debate over whether advanced AI will be agentic: whether it will act on its own in the world and steer towards goals, or can stay a tool that does what people ask. Know why some people expect economic pressure, competition and the nature of hard tasks to push AI development towards agents, and why others argue that "tool AI" could give us most of AI's benefits without autonomous agents.
 
-Many arguments for AI risk are about AI that pursues goals on its own. Whether development is heading there bears on how much those arguments apply, and on whether building only tools is a realistic way to keep AI safe.
+Many arguments for AI risk are about AI that pursues goals on its own. So it matters whether AI development is heading that way: this affects how much those arguments apply, and whether building only tools is a realistic way to keep AI safe.
 
 **What you'll be able to do:**
-- Given a claim that some AI system is or will be "agentic", say which of the **two questions about agency** it is about. When asked, give an example of a system that ranks high on one question and low on the other: for example, a chess engine steers hard towards winning but can only act on the board.
+- Given a claim that some AI system is or will be "agentic", say which of the **two questions about agency** the claim is about. When asked, give an example of a system that ranks high on one question and low on the other: for example, a chess engine steers hard towards winning but can only act on the board.
 - When asked, say in a sentence or two what people mean by tool AI, and how it differs from an AI agent.
 - Given one of the **pressures towards agents**, or a remark that alludes to one, say in a sentence or two how it would push AI development towards agents.
-- Given one of the **arguments for tool AI**, say in a sentence or two what it claims, and which of the **pressures towards agents** it most directly answers.
+- Given one of the **arguments for tool AI**, say in a sentence or two what it claims, and which of the **pressures towards agents** the argument most directly answers.
 - Given one of the **tool AI proposals**, say in a sentence what kind of system it proposes building instead of autonomous agents.
 - Given a picture of a future in which advanced AI stays mostly tool-like, say which arguments for AI risk would apply less and which would still apply. For example, the worry about people misusing AI applies to tools as much as to agents.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.

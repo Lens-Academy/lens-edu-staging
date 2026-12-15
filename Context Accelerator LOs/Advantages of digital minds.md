@@ -53,11 +53,11 @@ How well could you explain why AI might have big advantages over humans even if 
 ## Helpful first
 
 ## Lenses
-An AI needn't be smarter than us to outmatch us. The readings ask what the advantages in Bostrom's list, in this module's first level, could add up to, and what limits them. Holden Karnofsky argues that human-level AI could rival humanity through numbers alone. The lens shows the post from the start to the end of "Some quick responses to objections"; follow each step of the argument. Its figures are from 2022.
+An AI needn't be smarter than us to outmatch us. The readings take the advantages in Bostrom's list (in this module's first level) and ask what they could add up to, and what limits them. Holden Karnofsky argues that human-level AI could rival humanity through numbers alone. The lens shows his post from the start to the end of "Some quick responses to objections". Follow each step of the argument. Its figures are from 2022.
 
 - [[../Lenses/Karnofsky - AI could defeat all of us combined (to the objections)|AI Could Defeat All Of Us Combined (Cold Takes)]]
 
-Jacob Steinhardt's 2023 forecast puts rough numbers on speed, copies and shared learning, and names what holds them back. The lens shows "2. Inference Speed" to the end of "4. Knowledge Sharing", and the paragraph headed "Limitations" in section 6. Section 4 is a forecast; the next stop covers today's models.
+Jacob Steinhardt's 2023 forecast puts rough numbers on speed, copies and shared learning, and names what holds them back. The lens shows from "2. Inference Speed" to the end of "4. Knowledge Sharing", and the paragraph headed "Limitations" in section 6. Section 4 is a forecast; the next stop covers today's models.
 
 - [[../Lenses/Steinhardt - Speed, copies and knowledge sharing in GPT-2030|What will GPT-2030 look like? (Bounded Regret)]]
 
@@ -69,9 +69,9 @@ Katja Grace questions whether such advantages would be decisive. The lens shows 
 
 - [[../Lenses/Grace - Humans with tools and the quantity of AI labor|Counterarguments to the basic AI x-risk case (AI Impacts)]]
 
-The card adds more on learning on the job.
+The card says more about learning on the job.
 
-- Going further: [[../Lenses/Patel - AI that can't learn on the job (video only)|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]: a mid-2025 video essay on why AI that can't learn on the job is held back, and what could follow if its copies pooled what they learn. The lens shows the video up to 7:42.
+- Going further: [[../Lenses/Patel - AI that can't learn on the job (video only)|Why I don't think AGI is right around the corner (Dwarkesh Patel)]]: a mid-2025 video essay on why AI that can't learn on the job is held back, and what could follow if its copies pooled what they learned. The lens shows the video up to 7:42.
 
 ## Tests
 
