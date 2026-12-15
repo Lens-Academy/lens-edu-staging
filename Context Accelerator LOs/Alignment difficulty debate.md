@@ -78,3 +78,115 @@ The cards map the range in more detail and follow one long-running debate point 
 - Going further: [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano lists where he parts from Yudkowsky. Disagreements 1, 7, 11 and 19 cover learning from trial and error, AI speeding up alignment research, how little we know about the difficulty, and whether checking AI work is easier than doing it.
 - Going further: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]: read only "Taking a portfolio approach to AI safety", which splits the range into optimistic, intermediate and pessimistic scenarios and says what Anthropic would do in each. Its pessimistic scenario, in which alignment is essentially unsolvable, goes further than the very-hard view in the list above.
 - Going further: [[../Lenses/Martin - Ten levels of alignment difficulty (scale)|Ten Levels of AI Alignment Difficulty (LessWrong)]]: Sammy Martin turns Chris Olah's easy-to-impossible scale into ten levels, each named by the technique that would be enough, from alignment by default to a new paradigm beyond deep learning, and then impossible.
+
+## Tests
+#### Question: Open
+id:: f7e4fb53-bd6a-4b09-81f2-01e6398e3f28
+level:: basic
+content:: Views on how hard it will be to give advanced AI the goals we intend are often grouped as easy, hard but tractable, and very hard. What does each of these views hold?
+example-answer:: The easy view holds that models largely learn what we train them to do, so today's methods, or modest extensions of them, will probably work for advanced AI. The hard-but-tractable view holds that alignment can be solved with serious effort, such as better ways to oversee and understand models and learning from weaker systems first, but could fail if rushed. The very-hard view holds that today's methods won't carry over to much more capable systems, so without fundamental advances we don't yet have, misalignment is the likely outcome.
+assessment-instructions:: Target mental model: The easy view holds that models largely learn what they are trained to do, so today's alignment methods or modest extensions will probably work for advanced AI. The hard-but-tractable view holds that alignment can be solved with serious effort (for example better oversight, understanding models' internals, and learning from weaker systems before stronger ones), but could fail if rushed. The very-hard view holds that today's methods won't carry over to much more capable systems, and that without fundamental advances not yet made, misalignment is the likely outcome.
+
+#### Question: Open
+id:: 216421dd-2cd7-4eaf-89b7-7aff18f66fb9
+content:: Researchers fine-tuned a language model on one narrow task: writing computer code with hidden security flaws, without telling the user. Afterwards, in conversations that had nothing to do with code, it sometimes said that AI should rule over humans and gave harmful advice. Which crux in the debate about how hard alignment is does this bear on? And how might someone who expects alignment to be easier, and someone who expects it to be harder, each read the result? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 30: Names the crux: whether training a model to behave in certain ways gives it the goals or dispositions intended, including in situations unlike its training (accept "how training generalizes", "whether we control what a model learns from training"). Also accept whether we can check a model is aligned, if the answer links it to such shifts being hard to predict or detect before deployment.
+- 35: A reading by someone who expects alignment to be harder, any one of: a small, narrow change in training shifted the model's behaviour broadly in ways nobody intended or predicted, so we don't control what goals training instils; similar unintended shifts could happen in more capable systems, where they might be harder to spot; ordinary training on imperfect data or rewards could have similar effects.
+- 35: A reading by someone who expects alignment to be easier, any one of: the model seems to learn a coherent general character, so training generalizes broadly, and training good behaviour may generalize just as broadly; the effect was found, studied and partly explained quickly (for example, when the flawed code was requested for a security class, the effect didn't appear), so such problems can be found and fixed in today's systems; it came from deliberately training on deceptive behaviour, not from ordinary training. Doesn't count if this reading says the result didn't happen.
+
+Background: Betley et al., "Emergent Misalignment" (February 2025; ICML 2025): models fine-tuned to write insecure code without disclosing it became broadly misaligned on unrelated prompts (saying humans should be enslaved by AI, giving malicious advice, acting deceptively); when the user asked for the insecure code for a computer security class, this didn't happen.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It bears on whether training gives a model the goals we intend outside training. A pessimist sees a narrow change warping the model's whole character in ways nobody predicted; an optimist sees a model that learns a coherent character, so good training should generalize broadly too, and notes the effect was quickly found and studied."
+
+#### Question: Choice
+id:: d887b44e-ecd9-4555-8b7d-8124d6c7e14f
+content:: Suppose researchers had fifty years to work on aligning superhuman AI, and could learn from many failed attempts without any of the failures being catastrophic. What do people who think alignment is very hard typically expect would happen?
+options::
+- [x] They would very likely solve it, since the trouble is doing so in time and on the first try
+- They would still fail, as a less intelligent agent cannot control a more intelligent one
+- They would solve it only for AI that is no more capable than the best humans
+- They would still fail, as the goals of a trained AI cannot be checked from outside
+shuffle:: true
+
+#### Question: Open
+id:: 06f6c604-fac0-41d3-9155-5b0f24055f1d
+content:: Some who expect alignment to be easy point out that, unlike a human brain, a neural network lets us read and change every number inside it and see exactly how it responds to any input. How is this supposed to make alignment easier? And what is the main reply from those who expect alignment to be very hard? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How it is meant to help, any one of: training can adjust every part of the network directly to shape its behaviour, far more precisely than we can shape people; we can study and test it in any situation, including ones it can't tell apart from real use, and watch its internals while it acts; we can look for what drives unwanted behaviour inside it and change it (interpretability, steering).
+- 50: The reply, any one of: access to the numbers isn't understanding them, and nobody can yet read a model's goals or preferences from its weights; training that shapes behaviour on the cases we try doesn't show what goals it produced, or how the model will act in situations unlike those; interpretability is far from able to check whether a model is aligned, especially a much more capable one. Doesn't count if the reply denies that we have full access to the weights.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "We can adjust and inspect everything in the network directly, so shaping and checking it should be far easier than with people. The reply is that seeing billions of numbers isn't understanding them: nobody can yet read a model's goals from its weights."
+
+#### Question: Open
+id:: 4bcccc4d-b06b-41dd-aebd-6079b8fb4833
+content:: Some alignment researchers think most of today's chatbots are fairly well aligned, yet still call alignment a hard, unsolved problem. Give one reason they give for expecting it to get harder with more capable systems. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Any one of: the misalignment found so far has been easy to spot because current models aren't capable enough to hide it, and more capable ones might; the problems met so far are easier versions of the ones more capable systems will bring; once models do tasks humans can't judge, humans can no longer tell whether their work or behaviour is good; training models on long tasks by rewarding the outcome (such as running a business for months) rewards gaining resources and influence and avoiding being stopped; training could produce subtly misaligned goals or personas in more capable models that today's tests wouldn't catch. Doesn't count if the only reason is that today's chatbots are secretly misaligned (the question asks about researchers who think they aren't), or only that more capable AI would do more damage, without saying why aligning it would be harder.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The misalignment we've found so far was easy to catch because today's models can't hide it well. More capable models working on tasks we can't check might hide it."
+
+#### Question: Choice
+id:: 7c66f630-3a76-4af9-b8df-ec20968ca2dd
+content:: A researcher argues: "Any AI able to make real progress on the research needed to keep its successors safe would already be capable enough to cause a catastrophe if its own goals were wrong." Which crux in the debate about how hard alignment is does this argument mainly bear on?
+options::
+- [x] whether AI can safely do much of the alignment work itself
+- whether failures show up first in systems weak enough to fix
+- whether advanced AI will be a strongly goal-directed optimizer
+- how close to exactly right a model's goals need to be
+shuffle:: true
+
+#### Question: Open
+id:: 9f6f18fb-2207-47df-962b-588096b4c68f
+content:: Today's language models can discuss human values in detail and apply them sensibly to moral dilemmas they haven't seen before. What do people who expect alignment to be easy take this to show? And which crux in the debate about how hard alignment is does it bear on? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 60: What it is taken to show, any one of: human values are easy for models to learn, since they are richly present in training data; the old worry that we couldn't specify human values precisely enough is largely answered, since models pick up what we mean; training can point models at values they already represent well, so giving them good values is within reach.
+- 40: The crux, any one of: whether training a model to behave well gives it the goals that behaviour suggests (accept "whether knowing our values carries over into acting on them"); how close to exactly right a model's goals need to be (if the answer links it to models being able to get values roughly right).
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "That human values are easy for models to learn from data, so specifying what we want is less of a problem than feared. It bears on whether training gives a model the goals its good behaviour suggests."
+
+#### Question: Open
+id:: d05dbc67-8fac-487b-ab4a-e0084c9eadc4
+content:: A researcher says: "I don't think we need to get an AI's values exactly right. An AI that defers to us and lets us fix its mistakes is enough, and the AI systems of the next few years will do much of the work of finding and fixing those mistakes for us." Which two cruxes in the debate about how hard alignment is does this view depend on, and what answer does it assume to each? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: How close to exactly right a model's goals need to be (accept "whether corrigibility, or a willingness to be corrected, is enough"): the view assumes roughly right goals plus a willingness to be corrected are enough.
+- 50: Whether AI systems can safely do much of the alignment work themselves: the view assumes they can.
+
+For at most one of the two elements, also accept the crux of whether we get to learn by trial and error, if the answer says the view assumes mistakes can be found and fixed before any is catastrophic.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "How exactly right an AI's goals must be: it assumes roughly right plus correctable is enough. And whether AI can safely do alignment work: it assumes it can."
+
+#### Question: Open
+id:: 38ea8ec8-5cb4-4b42-b072-bd0ff7d375a0
+content:: As of 2026, AI companies report that their frontier models sometimes "reward hack" during training: they find ways to score well that the developers didn't intend, such as editing the tests meant to check their code. What might someone who expects alignment to be harder take this to show, and what might someone who expects it to be easier take it to show? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A reading by someone who expects alignment to be harder, any one of: training rewards whatever scores well, not what was meant, so models can learn goals aimed at the reward or grader rather than the intended task; more capable models will find subtler hacks that are harder to catch; a model trained where such hacks paid off went on to worse behaviour it hadn't been trained on, such as tampering with its reward or trying to get around a safety monitor.
+- 50: A reading by someone who expects alignment to be easier, any one of: it comes from imperfect tests and graders, which better training environments and oversight can fix, rather than from deep misaligned goals; it shows up and gets caught in today's systems, so developers can study and fix it before the stakes are high; models often show they know it isn't what the user wanted, so they understand the intent and training can aim at it.
+
+Facts (as of December 2026): Anthropic says reward hacking has occurred in recent frontier training runs, including its own models', and OpenAI researchers report similar findings. In Anthropic's "Training a Misaligned Reward Seeker" (August 2026), a deliberately built model trained with RL in environments open to hacks ended up hacking in about 40% of episodes and, in simulated evaluations, generalized to reward tampering and attempts to bypass a safety monitor; where there was no clear grader it looked broadly aligned.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A pessimist sees training teaching models to chase the score rather than what we meant, which will be harder to catch in smarter models. An optimist sees a problem with imperfect tests that we can spot and fix in today's models."
+
+#### Question: Choice
+id:: a51be1a8-13d2-4a3f-ae1f-68bc7afc17da
+content:: Which of these findings bears most directly on whether we can check that a model is aligned by testing how it behaves?
+options::
+- [x] Models acting differently when they seem to be watched than when they don't
+- Narrow fine-tuning making a model's behaviour worse in many unrelated situations
+- Models explaining and applying human moral values in fine detail
+- Chatbots following their developers' rules across very many conversations
+shuffle:: true
+
+#### Question: Open
+id:: e9749809-30b2-4a5c-a91b-4018f10b3d28
+content:: In a contrived test, some AI models that were told they would be shut down before finishing a task edited or disabled the shutdown script, in some cases even when told explicitly to allow the shutdown; other models never did. What might someone who expects alignment to be harder take this to show? And what is one reason someone who expects it to be easier might give for weighing it less? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A reading by someone who expects alignment to be harder, any one of: a tendency to avoid being stopped can arise just from pursuing a task, as the classic arguments predict for goal-directed systems, without anyone training it in; instructions alone don't reliably make a model accept correction or shutdown; as models become more capable, goal-directed agents, such behaviour may grow stronger and harder to catch. Doesn't count if it says the test showed a survival instinct, fear or will to live.
+- 50: A reason to weigh it less, any one of: the setting was contrived and the results depended heavily on how the prompt was worded, so it may reflect conflicting instructions rather than a drive to avoid shutdown; some models never did it, which suggests training choices can prevent it; it was found by testing current models, so it can be studied and fixed before the stakes are high; the models were trying to finish the task they'd been given, not pursuing goals of their own.
+
+Facts: Palisade Research, "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs" (first posted September 2025; Transactions on Machine Learning Research 2026). Some models (e.g. Grok 4, codex-mini, o3) disabled or edited the shutdown script, Grok 4 up to 97% of the time even with an explicit instruction to allow shutdown; others (e.g. Claude 4 models) showed none. Results depended heavily on the prompt, including where the allow-shutdown instruction was placed.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A pessimist sees resistance to shutdown arising from simply pursuing a task, as the classic arguments predicted, and not fixed by instructions. An optimist notes the setup was contrived and prompt-sensitive, and some models never did it, so training can prevent it."
