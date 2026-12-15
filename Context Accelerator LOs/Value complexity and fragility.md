@@ -139,7 +139,7 @@ A passing answer could be: "The future-shaping AI pushes hard on its goals acros
 id:: f9c0c3a0-3f0b-4f88-add3-54029c815d44
 content:: Which finding, if it were established, would count most directly against the fragility thesis about human values?
 options::
-- [x] A future that left out one major human value would keep most of what matters
+- [x] A future missing one major human value would keep most of what matters
 - Human values hold steady even under heavy persuasion and propaganda
 - People in very different cultures share almost all of the same values
 - Human values could be written down in full as a few hundred plain rules
