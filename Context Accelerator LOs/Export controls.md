@@ -76,9 +76,9 @@ These were all written before the November 2026 remote-access rule. If you haven
 
 - Optional: [[../Lenses/Duncan and Sharma - Malaysia shows where chip export controls fall short|Malaysia Shows Where Chip Export Controls Fall Short (CNAS)]]
 
-The cards add the full history of the rules, whether China can make enough chips of its own, the debate over renting chips abroad, and a longer case against the controls from an AI-risk view.
+The cards add the history of the US rules, whether China can make enough chips of its own, the debate over renting chips abroad, and a longer case against the controls from an AI-risk view.
 
-- Going further: [[../Lenses/Sharma - Export controls, China's response and where the chips go|Geopolitics, from How AI Chips Are Made (Chip Supply Chain)]]: Yashvardhan Sharma's account of each round of rules up to September 2026 and of China's response. The lens shows "The US export-control campaign, 2018 to today", "China's response" and "Where the chips go: the Gulf, Southeast Asia, and smuggling".
+- Going further: [[../Lenses/Sharma - Export controls, China's response and where the chips go|Geopolitics, from How AI Chips Are Made (Chip Supply Chain)]]: Yashvardhan Sharma's account, from September 2026, of each round of US rules and of China's response. The lens shows "The US export-control campaign, 2018 to today", "China's response" and "Where the chips go: the Gulf, Southeast Asia, and smuggling".
 - Going further: [[../Lenses/blablov-why-china-isnt-about-to-leap-ahead-of-the-west-on-compute|Why China Isn't About to Leap Ahead of the West on Compute (Epoch AI)]]: a July 2025 analysis of how far China's own AI chips lag and what holds them back.
 - Going further: [[../Lenses/Tan - The case for and against cloud controls|The Geopolitical Debates Over Controlling Cloud Compute (Carnegie)]]: Noah Tan on renting chips abroad, from May 2026, before the rule on that route. The lens shows "Logic Behind Restricting Cloud Access" and "The Case Against Cloud Controls", the two sides.
 - Going further: [[../Lenses/utilistrutil - Questioning the case for export controls|Against Export Controls (and China Threat Models) (LessWrong)]]: a September 2026 post that questions, step by step, whether the controls help with AI safety. The lens shows only "Questioning the Case for Export Controls"; its numbered steps aren't the same as the arguments for the controls in the lists above.
@@ -105,7 +105,7 @@ A passing answer could be: "It supports the argument that Chinese labs can keep 
 
 #### Question: Choice
 id:: 34a14c00-2f65-4231-9d5f-6db9a3fe1db6
-content:: Until November 2026, Chinese AI companies such as ByteDance and Alibaba couldn't buy Nvidia's most advanced chips. Which of these ways of using such chips did US rules allow them up to then?
+content:: In mid-2026, Chinese AI companies such as ByteDance and Alibaba couldn't buy Nvidia's most advanced chips. Which of these ways of using such chips did US rules then allow them?
 options::
 - [x] Renting time on them in a Malaysian data center owned by a non-Chinese firm
 - Buying them through their own subsidiary registered in Singapore
@@ -126,7 +126,7 @@ shuffle:: true
 id:: a9d54db3-c09b-412e-9bf4-abffd7b3a4ce
 content:: One way around the controls is to get advanced chips into China through other countries, for example through companies in Southeast Asia. Name one way the US has tried to close this route, and one way it has been got around. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: A way the US has tried to close it, any one of: requiring licenses to export advanced chips to countries seen as diversion risks (the November 2026 rule names Indonesia, Malaysia, Singapore, Thailand and Brazil); the January 2025 AI Diffusion Rule's limits on chips for most countries (accept it even if the answer doesn't say it was withdrawn in May 2025 before it took effect); requiring licenses for sales to any company headquartered in China, wherever it is; putting intermediaries on a restricted list; checks on who ends up using the chips; investigating and prosecuting smugglers; pressing chipmakers to track their chips or know their customers.
+- 50: A way the US has tried to close it, any one of: requiring licenses to export advanced chips to countries seen as diversion risks (the November 2026 rule names Indonesia, Malaysia, Singapore, Thailand and Brazil); the January 2025 AI Diffusion Rule's limits on chips for most countries (accept it even if the answer doesn't say it was set aside in May 2025, before companies had to comply); requiring licenses for sales to any company headquartered in China, wherever it is; putting intermediaries on a restricted list; checks on who ends up using the chips; investigating and prosecuting smugglers; pressing chipmakers to track their chips or know their customers.
 - 50: A way it has been got around, any one of: smuggling through intermediary or shell companies that buy chips or servers and send them on to China; false statements about who will use the chips; Chinese companies using chips in data centers in those countries remotely (renting), before the November 2026 rule; too few enforcement officers or checks to catch diversion.
 
 Recent facts (as of December 2026; recheck before use): the November 2026 remote-access rule added license requirements for advanced chips to Indonesia, Malaysia, Singapore, Thailand and Brazil. Commerce added the company Megaspeed to a restricted list and the Justice Department is investigating it for possible smuggling; a congressman said Nvidia's CEO acknowledged in testimony (1 December 2026) that some US chips were diverted to China.
