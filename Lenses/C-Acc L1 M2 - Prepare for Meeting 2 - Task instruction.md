@@ -6,7 +6,7 @@ summary_for_tutor: "The instructions for the case exercise in the Week 2 group m
 tags:
   - wip
 ---
-%% Copied word for word from "Case. Part 1" of the Session Doc in [[../meetings/Context Accelerator/Meeting 2]], without the Teams table and the box about the doc's tabs. %%
+%% Copied word for word from "Case. Part 1" of the Session Doc in [[../meetings/Context Accelerator/Meeting 2]], without the Teams table and the box about the doc's tabs. The doc's grey box with the application question is a callout here, and "Cases tab" is plain text instead of a link. %%
 
 #### Text
 content::
