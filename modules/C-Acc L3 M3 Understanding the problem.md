@@ -5,24 +5,36 @@ title: "Level 3"
 tags:
   - wip
 ---
-# Lens:
-source:: [[../Lenses/C-Acc - Level still being created]]
+# Submodule: 3.1 Thinking about AI minds
+slug:: 3-1-thinking-about-ai-minds
 
-%% Planned submodules, restore when their content exists:
-# Submodule: 3.1 Why alignment could be hard
-slug:: 3-1-why-alignment-could-be-hard
+## LO: [[../Context Accelerator LOs/Personas and simulators]]
+## LO: [[../Context Accelerator LOs/Anthropomorphism]]
+## LO: [[../Context Accelerator LOs/Utility maximization]]
 
+# Submodule: 3.2 The argument and the takeover in detail
+slug:: 3-2-the-argument-and-the-takeover-in-detail
 
-# Submodule: 3.2 Threat models and attacks
-slug:: 3-2-threat-models-and-attacks
+## LO: [[../Context Accelerator LOs/Risk argument structure]]
+## LO: [[../Context Accelerator LOs/Will AI be agentic?]]
+## LO: [[../Context Accelerator LOs/First critical try]]
+## LO: [[../Context Accelerator LOs/Self-exfiltration]]
+## LO: [[../Context Accelerator LOs/Outcomes of AI takeover]]
 
+# Submodule: 3.3 Alignment concepts and failure modes
+slug:: 3-3-alignment-concepts-and-failure-modes
 
-# Submodule: 3.3 Influence and slow erosion
-slug:: 3-3-influence-and-slow-erosion
+## LO: [[../Context Accelerator LOs/Inner and outer alignment]]
+## LO: [[../Context Accelerator LOs/Sycophancy]]
+## LO: [[../Context Accelerator LOs/Corrigibility]]
+## LO: [[../Context Accelerator LOs/Value complexity and fragility]]
+## LO: [[../Context Accelerator LOs/Sharp left turn]]
 
+# Submodule: 3.4 How hard is alignment?
+slug:: 3-4-how-hard-is-alignment
 
-# Submodule: 3.4 Reading the evidence
-slug:: 3-4-reading-the-evidence
+## LO: [[../Context Accelerator LOs/Classic arguments and LLMs]]
+## LO: [[../Context Accelerator LOs/Alignment difficulty debate]]
 
 
 # Submodule: 3.5 Weighing the risks

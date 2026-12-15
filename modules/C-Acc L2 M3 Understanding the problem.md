@@ -5,24 +5,37 @@ title: "Level 2"
 tags:
   - wip
 ---
-# Lens:
-source:: [[../Lenses/C-Acc - Level still being created]]
+# Submodule: 2.1 How models are trained
+slug:: 2-1-how-models-are-trained
 
-%% Planned submodules, restore when their content exists:
-# Submodule: 2.1 Understanding is not caring
-slug:: 2-1-understanding-is-not-caring
+## LO: [[../Context Accelerator LOs/Pretraining]]
+## LO: [[../Context Accelerator LOs/Reinforcement learning]]
+## LO: [[../Context Accelerator LOs/Post-training]]
+## LO: [[../Context Accelerator LOs/Reasoning models]]
+## LO: [[../Context Accelerator LOs/AI agents]]
 
+# Submodule: 2.2 Goals and the misalignment argument
+slug:: 2-2-goals-and-the-misalignment-argument
 
-# Submodule: 2.2 How training goes wrong
-slug:: 2-2-how-training-goes-wrong
+## LO: [[../Context Accelerator LOs/Terminal and instrumental goals]]
+## LO: [[../Context Accelerator LOs/Orthogonality thesis]]
+## LO: [[../Context Accelerator LOs/Understanding vs. caring]]
+## LO: [[../Context Accelerator LOs/Instrumental convergence]]
+## LO: [[../Context Accelerator LOs/Goodhart's law]]
 
+# Submodule: 2.3 Could AI take over?
+slug:: 2-3-could-ai-take-over
 
-# Submodule: 2.3 Evidence from today's models
-slug:: 2-3-evidence-from-today-s-models
+## LO: [[../Context Accelerator LOs/AI takeover]]
+## LO: [[../Context Accelerator LOs/Advantages of digital minds]]
+## LO: [[../Context Accelerator LOs/Ability to overpower humanity]]
 
+# Submodule: 2.4 How alignment fails
+slug:: 2-4-how-alignment-fails
 
-# Submodule: 2.4 Losing control
-slug:: 2-4-losing-control
+## LO: [[../Context Accelerator LOs/Specification gaming]]
+## LO: [[../Context Accelerator LOs/Goal misgeneralization]]
+## LO: [[../Context Accelerator LOs/Case for alignment difficulty]]
 
 
 # Submodule: 2.5 Other routes to catastrophe
