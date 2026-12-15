@@ -16,7 +16,7 @@ synced_from:
 
 #### Text
 content::
-{--{"author":"AI","timestamp":1797205505625}@@*Watch,--}{++{"author":"AI","timestamp":1797205505625}@@*Read or watch,++} 45 minutes.*
+{--{"author":"AI","timestamp":1797301874910}@@*Watch,--}{++{"author":"AI","timestamp":1797301874910}@@*Europe and India 10:25-11:10 CET / 14:55-15:40 IST · Americas 09:25-10:10 PT / 12:25-13:10 ET · on your own,++} 45 {--{"author":"AI","timestamp":1797301874910}@@minutes.*--}{++{"author":"AI","timestamp":1797301874910}@@minutes*++}
 
 {++{"author":"AI","timestamp":1797205505625}@@The text below and the recording cover the same ground: read it or watch it, your choice.
 
