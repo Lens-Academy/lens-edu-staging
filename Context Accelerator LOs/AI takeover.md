@@ -9,7 +9,7 @@ Understand what people mean by AI takeover: AI systems taking control of the wor
 Much AI safety work aims to prevent this outcome, and the worry is often dismissed as science fiction. Knowing what would drive a takeover helps you judge which safety measures make one less likely, and whether a plan works on the AI's reasons for trying or only on its chances of succeeding.
 
 **What you'll be able to do:**
-- Given one of the **key terms**, say in a sentence what it means and how it relates to the other two, including whether it can happen without them. For example, an AI system that nobody can shut down but that never takes wider power would be a loss of control without a takeover.
+- Given one of the **key terms**, say in a sentence what it means and how it relates to the other two, including whether it can happen without them.
 - When asked, explain in two or three sentences why a misaligned AI pursuing an ordinary goal could have reasons to take control from humans, using the idea of instrumental convergence.
 - Given a short description of a misaligned AI system and its situation, say which of the factors under **what shapes an AI's incentive to take over** make an attempt more attractive to it and which make it less attractive. For example, an AI that could get most of what it wants by doing its assigned work has less to gain from a risky attempt.
 - Given a short scenario in which humans lose control of their future, say whether it describes AI takeover, a small group using AI to seize power, or gradual disempowerment, and name the fact in the scenario that decides it.
