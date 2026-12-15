@@ -14,7 +14,7 @@ authors:
 
 #### Text
 content::
-*With your group, 35 minutes.*
+{--{"author":"AI","timestamp":1797302030112}@@*With --}{++{"author":"AI","timestamp":1797302030112}@@*Europe and India 14:30-15:05 CET / 19:00-19:35 IST · Americas 13:30-14:05 PT / 16:30-17:05 ET · in ++}your {--{"author":"AI","timestamp":1797302030112}@@group,--}{++{"author":"AI","timestamp":1797302030112}@@breakout room,++} 35 {--{"author":"AI","timestamp":1797302030112}@@minutes.*--}{++{"author":"AI","timestamp":1797302030112}@@minutes*++}
 
 {++{"author":"AI","timestamp":1797205649619}@@Work with your group in your breakout room on the Zoom call. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
 

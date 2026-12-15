@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/learning/singular-learning-theory/"
 
 #### Text
 content::
-*With your group, {--{"author":"AI","timestamp":1797205635429}@@55--}{++{"author":"AI","timestamp":1797205635429}@@45++} minutes.*
+{--{"author":"AI","timestamp":1797302025663}@@*With --}{++{"author":"AI","timestamp":1797302025663}@@*Europe and India 11:45-12:30 CET / 16:15-17:00 IST · Americas 10:45-11:30 PT / 13:45-14:30 ET · in ++}your {--{"author":"AI","timestamp":1797302025663}@@group,--}{++{"author":"AI","timestamp":1797302025663}@@breakout room,++} {--{"author":"AI","timestamp":1797205635429}@@55--}{++{"author":"AI","timestamp":1797205635429}@@45++} {--{"author":"AI","timestamp":1797302025663}@@minutes.*--}{++{"author":"AI","timestamp":1797302025663}@@minutes*++}
 
 {++{"author":"AI","timestamp":1797205635429}@@Work with your group in your breakout room on the Zoom call. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.
 
