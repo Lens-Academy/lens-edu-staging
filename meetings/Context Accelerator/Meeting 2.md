@@ -400,6 +400,6 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 | {fill=#cfe2f3} **Optional (if time allows)** | < |
 | {fill=#efefef} **Propose improvements**<br>What would need to change in the ranking or explanation to address the problems you identified?<br>Can you make these improvements while preserving the applicant's underlying views? |  |
 | {fill=#b6d7a8} **Peer review** *(6 min)* | < |
-| {fill=#b6d7a8} Write your feedback in the designated peer review section of the other team's table.<br>- Read the other team's analysis, referring to the applicant's response if needed.<br>- Check whether the team has sufficiently justified what they identify as an error in reasoning. If you notice a weakness in their justification, suggest how it could be improved.<br>One well-reasoned comment is enough. | < |
+| {fill=#e6edce} Write your feedback in the designated peer review section of the other team's table.<br>- Read the other team's analysis, referring to the applicant's response if needed.<br>- Check whether the team has sufficiently justified what they identify as an error in reasoning. If you notice a weakness in their justification, suggest how it could be improved.<br>One well-reasoned comment is enough. | < |
 | {fill=#d9ead3} **Peer review from Team 1** *(3 min)* |  |
 | {fill=#d9ead3} **Peer review from Team 2** *(3 min)* |  |
