@@ -49,6 +49,7 @@ Imagine that each of the following outcomes is fully achievable. Rank them accor
 - Giving individuals and organisations effective control over how their personal data is used by AI systems.
 - Making highly capable AI models affordable and accessible to individuals and small organisations.
 
+Explain your reasoning.
 </callout>
 
 **Tips:**
