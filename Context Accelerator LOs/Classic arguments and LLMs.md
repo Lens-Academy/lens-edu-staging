@@ -103,7 +103,7 @@ A passing answer could be: "Nobody knew how advanced AI would be built, so they 
 id:: 4302d3c0-22e2-42af-9dfd-b0d90040c540
 content:: The treacherous turn is the classic argument that an AI might behave well while it is weak and turn against its developers once it is strong enough. If a trained AI lacked one of these features of the classic idealized agent, which would most weaken this argument as applied to it?
 options::
-- [x] Goals about outcomes in the world over the long run, which it plans ahead to reach
+- [x] Goals about long-run outcomes in the world, which it plans ahead to reach
 - A final goal that its designers wrote or loaded in as an explicit objective
 - Optimization close to perfect, always picking the action that best serves its goals
 shuffle:: true
