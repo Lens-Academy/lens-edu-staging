@@ -85,7 +85,7 @@ Reflect on the readings for this week and write a few brief notes in the table b
     - Copy the text of your case from the [Cases](<#tab:Cases>) tab into the "Case text" row of your team's table.
     - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
     - Choose one person to keep track of time.
-    - Choose one person from your team to present your solution.
+    - Choose one person to present your solution.
 4. Team work on case solving (35 min): discuss and fill in your team's table. Add question rows if you need more.
 5. Break (10 min).
 6. Presentations and feedback (10 min per group, strict).
