@@ -121,7 +121,7 @@ A passing answer could be: "Over many games, good moves show up in wins more oft
 id:: 69cc30d4-6bee-40d7-b0d5-8795882a8e1b
 content:: A lab is deciding how to train its language model on each of these tasks. For which would it most likely rely mainly on training from examples rather than on reinforcement learning?
 options::
-- [x] Replying to customers in its house style, with thousands of approved replies on file
+- [x] Answering customers in house style, with thousands of approved replies
 - Fixing bugs in code so that a project's existing test suite passes
 - Solving maths competition problems whose final answers are already known
 - Playing a strategy game in a simulator that reports who won each match

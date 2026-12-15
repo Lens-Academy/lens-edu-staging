@@ -117,7 +117,7 @@ A passing answer could be: "Copying matters most, because there are thousands of
 id:: 74e45b7a-504c-4650-a54b-b145bec6d8ec
 content:: When a frontier model is trained, many copies of it, each on its own group of chips, work through different training examples at the same time. What happens to what each copy learns from its own examples?
 options::
-- [x] It's averaged with what the others learned, and every copy takes the combined update
+- [x] It's averaged with the others' updates, which every copy then applies
 - It stays in that copy, and at the end the copy that performs best is kept
 - It's summarised as text, which the other copies read before carrying on
 - It stays separate, so the copies become specialists in different subjects
