@@ -41,3 +41,23 @@ How well could you explain the orthogonality thesis, and what it does and doesn'
 ## Requires
 
 ## Helpful first
+
+## Lenses
+The LessWrong wiki article in this module's first level set out the thesis and the arguments for it. Here you read the thesis in its standard form, and then a critic.
+
+Nick Bostrom gave the thesis its standard form in this 2012 paper. Read the abstract and section 1, stopping at section 2, "Instrumental convergence". Use it for the exact wording of the thesis, the limits Bostrom puts on it, and what he means by "intelligence".
+
+- [[../Lenses/bostrom-the-superintelligent-will-motivation-and-instrumental-rationality-in-advanced-artificial-agents|The Superintelligent Will (Nick Bostrom)]]
+
+Arepo, writing on the EA Forum, puts the case that the thesis is used in more than one sense, and that the defensible sense does less work than it seems to. Read from the start through "Inner bailey", then the Conclusion.
+
+- [A tale of 2.5 orthogonality theses (Arepo, EA Forum)](https://forum.effectivealtruism.org/posts/kCAcrjvXDt2evMpBz/a-tale-of-2-5-orthogonality-theses)
+
+Rob Miles's video takes on the objection that a truly intelligent system couldn't pursue a pointless goal. Watch it if that objection still seems strong to you after reading Bostrom.
+
+- Optional: [[../Lenses/AFSRA - Intelligence and Stupidity - The Orthogonality Thesis|Intelligence and Stupidity: The Orthogonality Thesis (Rob Miles)]]
+
+The cards add two more voices on the main objections.
+
+- Going further: [[../Lenses/IABIED - QA - Kinder as Smarter|Humans tend to get kinder as they get smarter. Wouldn't AIs too?]]: a short reply by Eliezer Yudkowsky and Nate Soares, from the online resources for their book *If Anyone Builds It, Everyone Dies*, to the argument from human kindness. Read it all.
+- Going further: [Existential risk from AI and orthogonality: Can we have it both ways? (Müller and Cannon, Ratio)](https://philarchive.org/rec/MLLERF-2): a philosophy paper by critics of the standard AI risk argument on two senses of "intelligence" and which one the thesis needs. Read section 2, "Is there a trick? Two kinds of intelligence", and section 3.1.

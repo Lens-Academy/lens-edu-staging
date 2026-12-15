@@ -57,3 +57,21 @@ If an AI behaves as intended in training but pursues something else once deploye
 ## Requires
 
 ## Helpful first
+
+## Lenses
+A training signal can reward exactly the right thing and still produce a system that wants something else. Start with this video from Rational Animations. Watch for what it means by distributional shift, and the different ways it says a system can fail once its situation changes.
+
+- [[../Lenses/rational-animations-goal-misgeneralization-how-a-tiny-change-could-end-everything|Goal Misgeneralization: How a Tiny Change Could End Everything (Rational Animations)]]
+
+Next, Robert Miles goes through the experiments behind the CoinRun result and some others like it. Watch up to 11:03 ("So there's a problem"). Look for why he thinks training couldn't tell the intended goal from the learned one, and what looking inside the model did and didn't show.
+
+- [[../Lenses/robert-miles-ai-safety-we-were-right-real-inner-misalignment|We Were Right! Real Inner Misalignment (Robert Miles)]]
+
+The paper by Shah and colleagues in this module's first level lists its language-model example only in a table. If you'd like to see that example, read this short post by the same authors.
+
+- Optional: [[../Lenses/shah-how-undesired-goals-can-arise-with-correct-rewards|How undesired goals can arise with correct rewards (Google DeepMind)]]
+
+The cards below go further into why training can settle on an unintended goal, and what that means for judging a system by how it behaves.
+
+- Going further: [[../Lenses/AI Safety Atlas - Goal Misgeneralization - Learning Dynamics|Learning Dynamics (AI Safety Atlas)]]: a textbook section on training as a search among many possible algorithms. Read the opening, up to "Loss Landscapes".
+- Going further: [Why AI alignment could be hard with modern deep learning (Cold Takes)](https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/): Ajeya Cotra compares training to a child hiring someone through work trials. Read "Analogy: the young businessperson" and "Models often get good performance in unexpected ways".
