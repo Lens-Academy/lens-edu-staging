@@ -51,7 +51,7 @@ If someone showed you METR's graph of the length of tasks AI can do, could you s
 ## Requires
 
 ## Helpful first
-- [[../_deprecated/Context Accelerator LOs/AI agents]]
+- [[AI agents]]
 - [[../_deprecated/Context Accelerator LOs/Benchmarks]]
 
 ## Lenses
