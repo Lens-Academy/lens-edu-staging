@@ -14,7 +14,7 @@ source_url: "https://iliad-intensive.org/safety/debate/"++}
 
 #### Text
 content::
-{--{"author":"AI","timestamp":1797205591864}@@*On your own, --}{++{"author":"AI","timestamp":1797205591864}@@*Read, ++}60 minutes.*
+{--{"author":"AI","timestamp":1797301956470}@@*On your own, --}{++{"author":"AI","timestamp":1797301956470}@@*Europe and India 13:30-14:30 CET / 18:00-19:00 IST · Americas 12:30-13:30 PT / 15:30-16:30 ET · on your own, ++}60 {--{"author":"AI","timestamp":1797301956470}@@minutes.*--}{++{"author":"AI","timestamp":1797301956470}@@minutes*++}
 
 {++{"author":"AI","timestamp":1797205591864}@@This block is a reading. The two recorded talks under it are optional further watching.
 
