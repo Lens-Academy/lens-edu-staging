@@ -3,6 +3,7 @@ id: '7698e67c-6c48-4490-abfa-39df66484700'
 reading_minutes: 12
 tutor_minutes: 0
 title: "A central AI alignment problem: capabilities generalization, and the sharp left turn"
+tldr: "Evolution selected our ancestors for reproduction, but when humans became generally capable, they invented condoms. Nate Soares expects something similar with AI: at some point its capabilities will carry over to new domains, and its alignment will not."
 tags:
   - wip
 ---
