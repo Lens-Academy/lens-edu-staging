@@ -369,7 +369,8 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
 | {fill=#efefef} **Case index** |  |
-| {fill=#efefef} **Case text**<br>Paste the text of your case from the [Cases](<#tab:Cases>) tab here and read it *(2 min)* |  |
+| {fill=#efefef} **Case text**<br>Paste the text of your case from the [Cases](<#tab:Cases>) tab below and read it *(2 min)* | < |
+|  | < |
 | {fill=#cfe2f3} **Analyse the answer** | < |
 | {fill=#efefef} **Identify the central concern**<br>What does the applicant consider the main obstacle to safe AI development? |  |
 | {fill=#efefef} **Identify the criteria**<br>What makes an outcome more or less valuable according to the applicant? How do they compare different outcomes? |  |
