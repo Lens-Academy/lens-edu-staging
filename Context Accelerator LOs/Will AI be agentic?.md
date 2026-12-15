@@ -174,7 +174,7 @@ assessment-instructions:: Score out of 100.
 - 50: An example of a very capable tool, any one of: AlphaFold or another superhuman scientific prediction system; AlphaGo or a chess engine used as an adviser; a general system that answers questions at or above expert level but doesn't act on its own; a system that designs drugs or proofs for people to check and use. Any accurate description counts without a name.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Not very far: tool AI limits how far AI acts on its own, not how capable it is. AlphaFold, which predicts protein structures far better than humans, is a tool, since scientists decide what to do with its results."
+A passing answer could be: "Not very far: tool AI limits how far AI acts on its own, not how capable or general it is. AlphaFold, which predicts protein structures far better than humans, is a tool, since scientists decide what to do with its results."
 
 #### Question: Open
 id:: 6f27c3b2-f904-4bd8-b1a0-6ff4e28034ef
