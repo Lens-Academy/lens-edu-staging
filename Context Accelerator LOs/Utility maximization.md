@@ -151,13 +151,13 @@ This question tests the fact that any behaviour fits some utility function, not 
 A passing answer could be: "Mostly right: you can always pick a utility function that scores exactly what the system did highest, so the bare claim rules nothing out. It starts to predict once you say what the function is about, for example outcomes in the world, and what it values."
 
 #### Question: Choice
-id:: 0e106e37-0bae-4e6a-9fc6-a92f99dfc9db
-content:: An AI agent chooses by expected utility, using a single utility function. How many different things that it cares about for their own sake can that function take into account?
+id:: 06842153-8882-4a5c-9b9b-f69d611d382e
+content:: An AI agent that runs a hospital's scheduling chooses by expected utility, using a single utility function that depends on two things: how many patients are treated and how short their waits are. It is certain that a new plan would treat more patients but make waits longer. On the expected utility model, what settles whether the agent prefers the new plan?
 options::
-- [x] Any number, traded off at rates the function sets
-- One, though other things can matter to it as means to that one
-- Several, as long as they never conflict in any outcome
-- Several, but only if each counts for the same amount
+- [x] How much its utility function counts more patients treated against longer waits
+- Which of the two its function ranks first, since it would give up any amount of the other for that
+- Nothing, since a single utility function can't depend on two things that pull against each other
+- Which of the two the plan changes more, comparing the size of each change
 shuffle:: true
 
 #### Question: Open
