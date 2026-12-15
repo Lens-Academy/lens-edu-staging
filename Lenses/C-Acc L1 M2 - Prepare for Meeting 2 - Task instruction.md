@@ -12,15 +12,14 @@ tags:
 content::
 **Exercise structure:**
 
-1. Read the instruction (2 min)
-2. Form teams by the case you chose before the meeting, and assign the team roles (3 min)
-3. Go to the break-out room
-    - Choose one person in your team to write down your thoughts and answers, or choose different people for different steps.
-    - Do choose one person in your team to keep track of time.
-    - Choose one person from your team to present your solution.
-4. Team work on case solving (35 min): discuss and fill in your team's table. Add question rows if you need more.
-5. Break (10 min).
-6. Presentations and feedback (10 min per group, strict).
+1. Read the instructions (2 min)
+3. Go to your team's breakout room (5 min)
+    - Decide who is in charge of notes, timing and presentation, and add their names to the table.
+    - Copy the text of your case from the Cases tab into the "Case text" row of your team's table and read it.
+4. Solve the case as a team (24 min): discuss and fill in your team's table step by step. Keep to the time.
+5. Peer review (6 min): comment on the other teams' answers, 3 min per team.
+6. Break (10 min).
+7. Presentations and feedback (10 min per team, strict).
     - Presentation (3 min)
     - Feedback and discussion (7 min).
 
