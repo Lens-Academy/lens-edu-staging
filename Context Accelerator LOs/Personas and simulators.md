@@ -34,7 +34,7 @@ Arguments about whether today's models are safe often turn on how to read their 
 **Views on what lies behind the assistant:**
 - that the network has aims of its own and plays the assistant like a mask (the "masked shoggoth" view)
 - that the network is only an engine for playing characters, and any aims belong to the characters (the "operating system" view)
-- that something in between holds: a limited part of the network, not itself a character, chooses or bends which character is played
+- that something in between holds: a limited part of the network, not itself a character, chooses which character is played
 
 **Common confusions:**
 - "When a chatbot says what it wants, it is reporting directly on what goes on inside the network."
@@ -86,7 +86,7 @@ id:: 813765cc-7d91-4671-83a0-38647fbdf888
 level:: basic
 content:: How can a model trained only to predict text play many different characters, and in what sense is the chatbot you talk to one of them?
 example-answer:: To predict text well, a model has to model the many people and characters whose words appear in it, so it learns to write in the voice of any of them. A chatbot lays the conversation out as a dialogue between a user and an assistant, and the model writes the assistant's lines: the assistant is one character the model plays, which post-training shapes and makes the default, and it isn't the same thing as the network that produces its words.
-assessment-instructions:: Target mental model: Predicting text written by many different people, real and fictional, requires modelling who is writing or speaking, so a pretrained model learns to produce text in the voice of many characters (personas). A chatbot is the model writing the lines of one such character, the assistant, in a dialogue with the user; even a model with only pretraining can do this when the prompt is laid out as such a dialogue. Post-training shapes this assistant character (knowledgeable, helpful, careful) and makes it the default. The character is distinct from the network that plays it.
+assessment-instructions:: Target mental model: Predicting text written by many different people, real and fictional, requires modelling who is writing or speaking, so a pretrained model learns to produce text in the voice of many characters (personas). A chatbot is the model writing the lines of one such character, the assistant, in a dialogue with the user. Post-training shapes this assistant character (knowledgeable, helpful, careful) and makes it the default. The character is distinct from the network that plays it.
 
 #### Question: Open
 id:: 34f32f3d-3360-4c88-a007-df6e9e7e285d
