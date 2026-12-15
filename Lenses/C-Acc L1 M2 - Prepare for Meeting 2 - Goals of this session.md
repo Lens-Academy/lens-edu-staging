@@ -1,6 +1,7 @@
 ---
 id: 'cb16697f-f7f5-438c-aeff-347c357c9ab2'
 title: "Goals of this session"
+tldr: "In this meeting, you practise judging someone's reasoning about AI safety priorities, and telling a flaw in the reasoning apart from a view you do not share."
 duration_minutes: 2
 summary_for_tutor: "The goal and intended results of the Week 2 group meeting, copied from the meeting doc. The meeting practises evaluating reasoning about AI safety priorities and telling flaws in reasoning apart from legitimate differences in views. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
 tags:
