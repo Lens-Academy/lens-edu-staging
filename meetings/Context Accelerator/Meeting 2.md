@@ -212,6 +212,7 @@ Fill in the feedback form: [https://lensacademy.org/courses/context-accelerator/
 ### Want to keep talking?
 
 If you'd like to continue the conversation after the meeting, join the [coworking room](https://us06web.zoom.us/j/86515425294?pwd=o2l9e8oTnWqLaWU7XkLsaa5ZeMc57t.1). It's open 24/7. The default there is quiet work, so check with the people already in the room. [More about coworking](https://lens-academy.slack.com/archives/C0CQFA2BNDB/p1796765501435199)
+
 ### Memes of the week
 
 The winners of the Week 1 meme contest.
