@@ -19,15 +19,16 @@ It rests on five values:
 
 The opposing mindset that most people fall back on under pressure is unilateral control. It sounds like: "I know what should happen here; my job is to make it happen." Unilateral control has a place in facilitation. Cutting someone off, redirecting a conversation, {++{"author":"Olga's AI","timestamp":1797327483782}@@keeping to time, ++}making a call when the group is {--{"author":"Olga's AI","timestamp":1797327483782}@@stuck,--}{++{"author":"Olga's AI","timestamp":1797327483782}@@stuck:++} these {++{"author":"Olga's AI","timestamp":1797327483782}@@are ++}all{--{"author":"Olga's AI","timestamp":1797327483782}@@ are--} important facilitator moves. The question is whether it is a tool you reach for occasionally, or the posture you're running the whole session with. When this type of control becomes your default, you are chairing a conversation and the people in the room can feel it, thus changing the way they participate.{>>{"author":"Chris Lonsberry","timestamp":1781198490599}@@CGL > Keeping the timing on track during meetings often requires this.<<}
 
-\## Read (12 min)
+\## Read {--{"author":"Olga's AI","timestamp":1797327487753}@@(12--}{++{"author":"Olga's AI","timestamp":1797327487753}@@(20++} min)
 
-Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society (12 min) — https://drive.google.com/file/d/1BmRWqSIP0mDLPjxoafnLNOvJAUmC-Fxg/view {>>{"author":"Chris Lonsberry","timestamp":1781216448152}@@Took me 21 minutes (for thorough reading and taking some notes)<<}
+Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society {--{"author":"Olga's AI","timestamp":1797327487753}@@(12--}{++{"author":"Olga's AI","timestamp":1797327487753}@@(20++} min) — https://drive.google.com/file/d/1BmRWqSIP0mDLPjxoafnLNOvJAUmC-Fxg/view {>>{"author":"Chris Lonsberry","timestamp":1781216448152}@@Took me 21 minutes (for thorough reading and taking some notes)<<}
 
 Focus on:
 
-- The mutual learning mindset (pp. 4–5)
-- The five values and what they look like in practice (pp. 6–8)
-- The role of the facilitator (pp. 10–11){>>{"author":"Chris Lonsberry","timestamp":1781216418569}@@These focus points don't seem to actually track with the reading. Hallucinated?<<}{>>{"author":"Ignacio","timestamp":1781461645214}@@Agreed, they seem hallucinated. It seems that "The role of the facilitator" is in page 4, but the rest don't seem to be explicitly mentioned.<<}
+- The {--{"author":"Olga's AI","timestamp":1797327492061}@@mutual learning mindset (pp. 4–5)--}{++{"author":"Olga's AI","timestamp":1797327492061}@@role of the facilitator (p. 4)++}
+- The {++{"author":"Olga's AI","timestamp":1797327492061}@@facilitator's mindset and the ++}five values {--{"author":"Olga's AI","timestamp":1797327492061}@@and what they look like in practice--}{++{"author":"Olga's AI","timestamp":1797327492061}@@(p. 5)
+- Planning a session: purpose, place, people, structure and pace++} (pp. 6–8)
+- The {--{"author":"Olga's AI","timestamp":1797327492061}@@role of--}{++{"author":"Olga's AI","timestamp":1797327492061}@@welcome and++} the {--{"author":"Olga's AI","timestamp":1797327492061}@@facilitator --}{++{"author":"Olga's AI","timestamp":1797327492061}@@Diamond of Participation ++}(pp. {--{"author":"Olga's AI","timestamp":1797327492061}@@10–11)--}{++{"author":"Olga's AI","timestamp":1797327492061}@@10–13)++}{>>{"author":"Chris Lonsberry","timestamp":1781216418569}@@These focus points don't seem to actually track with the reading. Hallucinated?<<}{>>{"author":"Ignacio","timestamp":1781461645214}@@Agreed, they seem hallucinated. It seems that "The role of the facilitator" is in page 4, but the rest don't seem to be explicitly mentioned.<<}
 
 When you've finished the reading, mark it complete and continue to the reflection below.{>>{"author":"Chris Lonsberry","timestamp":1781216088763}@@CGL > There's no prompt for the student here. What do you want them to talk to the tutor about?<<}{>>{"author":"Ignacio","timestamp":1781461788970}@@I agree it's not clear for the student how to start this. I wrote "Help me reflect on this material" and the tutor correctly asked the first prompt.<<}
 
