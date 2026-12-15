@@ -45,7 +45,7 @@ Debates about AI risk often become a trade of objections and replies. If you can
 
 **Views on how the case fits together:**
 - that the case is best judged as a chain: catastrophe needs several steps to all go wrong, so a careful estimate breaks it into steps and weighs each one
-- that the case is disjunctive: avoiding catastrophe needs many things to go right, and there are many routes to it, so breaking it into a single chain of steps makes the risk look smaller than it is (the "multiple-stage fallacy")
+- that the case is disjunctive: avoiding catastrophe needs many things to go right, and there are many routes to it, so breaking it into a single chain of steps makes the risk look smaller than it is (they call this mistake the "multiple-stage fallacy")
 
 **Common confusions:**
 - "Each premise is more likely than not, so the conclusion is too."
@@ -82,7 +82,7 @@ Misuse is a separate route with premises of its own. If you haven't seen it argu
 
 The cards add a list of weak points in the standard argument, replies to common objections, and a look at when splitting a forecast into stages misleads.
 
-- Going further: [[../Lenses/Grace - Counterarguments to the basic AI x-risk case|Counterarguments to the basic AI x-risk case (AI Impacts)]]: Katja Grace sets out the basic case in three parts and lists gaps in each. Read the opening outline, then skim the headings A to D and read any that interest you.
+- Going further: [[../Lenses/Grace - Counterarguments to the basic AI x-risk case|Counterarguments to the basic AI x-risk case (AI Impacts)]]: Katja Grace sets out the basic case in three parts and lists gaps in each part and in the argument as a whole. Read the opening outline, then skim the headings A to D and read any that interest you.
 - Going further: [[../Lenses/Fenwick - Arguments against working on power-seeking AI risk|Risks from power-seeking AI systems (80,000 Hours)]]: 80,000 Hours' replies to common objections, several of them in the list above. The lens shows the section "What are the arguments against working on this problem?"; each objection is in a box you open.
 - Going further: [[../Lenses/Alexander - Testing the multiple stage fallacy|Testing the multiple stage fallacy (Astral Codex Ten)]]: Scott Alexander on when breaking a forecast into stages helps and when it misleads. Read the whole post.
 
@@ -181,7 +181,7 @@ assessment-instructions:: Score out of 100.
 - 50: One reason, from the list below.
 - 50: A second, different reason from the list.
 
-The reasons, any two of: there are many routes to catastrophe, and a single chain counts only one of them; avoiding catastrophe is what needs many things to go right, so the chain to multiply is the one for success, not for catastrophe; people rarely give any step a chance near 100% even when it deserves one, so multiplying many modest-seeming numbers drives the result down (accept "each extra step lowers the product, so the answer depends on how finely you split it"); the steps are linked, and judging each one as if the others were unknown (not assuming the earlier steps hold) understates them. Doesn't count: reasons that only say the conclusion is important or the stakes are high.
+The reasons, any two of: there are many routes to catastrophe, and a single chain counts only one of them; avoiding catastrophe is what needs many things to go right, so the chain to multiply is the one for success, not for catastrophe; people rarely give any step a chance near 100% even when it deserves one, so multiplying many modest-seeming numbers drives the result down (accept "each extra step lowers the product, so the answer depends on how finely you split it"); the steps are linked, often through one underlying factor (such as how powerful the AI becomes), and it's hard to take this fully into account even when judging each step given the earlier ones, so they get treated as more independent than they are, which understates the chain (accept also: judging each step without assuming the earlier ones hold). Doesn't count: reasons that only say the conclusion is important or the stakes are high.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "There are many routes to catastrophe and a chain only follows one. And people give each step something like 70% even when it's nearly certain, so multiplying many steps makes the total look small."
 
@@ -189,7 +189,7 @@ A passing answer could be: "There are many routes to catastrophe and a chain onl
 id:: 882ddf2d-fe66-48dd-81e4-4ec2990acf1b
 content:: Others prefer to estimate the risk of AI catastrophe by breaking the case into steps and weighing each one. Give one reason they think this gives a better estimate than judging the case as a whole. The opposing view lists many things that must all go right for humanity to avoid catastrophe, and concludes that catastrophe is likely. How do they think that approach can mislead in its turn? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why break it into steps, any one of: it makes each assumption explicit, so it can be examined and argued about; it shows which step people disagree on; it ties each step to its own evidence; it guards against being carried along by a vivid overall story or a gut feeling about the whole.
+- 50: Why break it into steps, any one of: it makes each assumption explicit, so it can be examined and argued about; it shows which step people disagree on; it ties each step to its own evidence; it guards against being carried along by a vivid overall story or a gut feeling about the whole; a judgement of the whole can hide how many separate things must all happen.
 - 50: How the opposing approach can mislead, any one of: multiplying the chances of many requirements for success makes success look less likely than it is, the same mistake in reverse; the requirements are linked (a world that gets one of them right is likelier to get others right), so their chances can't simply be multiplied; there may be routes to a good outcome that the list leaves out; the list can be made longer at will, which drives the estimate of success down.
 
 If the answer is correct by a route these elements don't list, give it full marks.

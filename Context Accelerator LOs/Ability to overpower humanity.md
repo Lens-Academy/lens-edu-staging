@@ -53,30 +53,30 @@ How well could you explain the case that an advanced AI could defeat humanity, a
 ## Lenses
 People who think AI could defeat humanity give two kinds of answer to "how?": the means an AI could use, and an argument from chess that a much stronger player wins even when you can't say how, which critics dispute.
 
-Holden Karnofsky's essay is a standard account of the means. Read from "How AI systems could defeat all of us" to the end of "Some quick responses to objections", noting each way he says an AI could gain power.
+Holden Karnofsky's essay is a standard account of the means. The lens shows the essay from "How AI systems could defeat all of us" to the end of "Some quick responses to objections"; note each way he says an AI could gain power.
 
-- [AI Could Defeat All Of Us Combined (Cold Takes)](https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/)
+- [[../Lenses/Karnofsky - How AI systems could defeat all of us (to the objections)|AI Could Defeat All Of Us Combined (Cold Takes)]]
 
-Ryan Greenblatt of Redwood Research runs through his own list of takeover routes. Watch it if you'd like a second list, from 20:54 ("Actually a big source of disagreement") to 30:04 ("What determines whether you get AIs attempting to take over early").
+Ryan Greenblatt of Redwood Research runs through his own list of takeover routes. Watch it if you'd like a second list; the lens shows the part of the interview on takeover routes.
 
-- Optional: [[../Lenses/AIF - Ryan Greenblatt on Takeover|Ryan Greenblatt on takeover routes (80,000 Hours Podcast)]]
+- Optional: [[../Lenses/Greenblatt - Takeover routes, 20.54 to 30.04 (video only)|Ryan Greenblatt on takeover routes (80,000 Hours Podcast)]]
 
 Eliezer Yudkowsky and Nate Soares give the chess argument in a short answer from their book's online resources. Read the footnote too.
 
-- [[../Lenses/IABIED - QA - Predicting Superintelligence|Isn't it impossible to predict the behavior of a superintelligence?]]
+- [[../Lenses/Yudkowsky and Soares - Predicting a superintelligence (article only)|Isn't it impossible to predict the behavior of a superintelligence?]]
 
-Boaz Barak and Ben Edelman, computer scientists who doubt AI would take over, put the critics' side. Read "Our argument: an executive summary", and look for how they think the real world differs from a chess game.
+Boaz Barak and Ben Edelman, computer scientists who doubt AI would take over, put the critics' side. The lens shows their executive summary; look for how they think the real world differs from a chess game.
 
-- [AI will change the world, but won't take it over by playing "3-dimensional chess" (Windows On Theory)](https://windowsontheory.org/2022/11/22/ai-will-change-the-world-but-wont-take-it-over-by-playing-3-dimensional-chess/)
+- [[../Lenses/Barak and Edelman - Won't take over by playing 3-dimensional chess (executive summary)|AI will change the world, but won't take it over by playing "3-dimensional chess" (Windows On Theory)]]
 
 The blogger titotal played Stockfish with pieces removed from its side. Read it if you're unsure how starting resources bear on the chess argument.
 
-- Optional: [When do "brains beat brawn" in Chess? An experiment (titotal)](https://titotal.substack.com/p/when-do-brains-beat-brawn-in-chess)
+- Optional: [[../Lenses/titotal - When do brains beat brawn in chess|When do "brains beat brawn" in Chess? An experiment (titotal)]]
 
 The cards give fuller statements of the proponents' view.
 
-- Going further: [[../Lenses/IABIED - QA - Power of Intelligence|Appreciating the Power of Intelligence]]: Yudkowsky and Soares on what it means to face a much stronger player, from Magnus Carlsen to a film AI's plan. Read the first section, "Hollywood 'Intelligence'".
-- Going further: [The Problem (MIRI, LessWrong)](https://www.lesswrong.com/posts/kgb58RL88YChkkBNf/the-problem): MIRI's summary of its case, with Stuart Russell's chess analogy and the authors' view of what a superintelligence could build. Read section 4, "It would be lethally dangerous to build ASIs that have the wrong goals"; the part on capabilities is under "ASI will be able to destroy us".
+- Going further: [[../Lenses/Yudkowsky and Soares - Hollywood intelligence (article only)|Appreciating the Power of Intelligence]]: Yudkowsky and Soares on what it means to face a much stronger player, from Magnus Carlsen to a film AI's plan. The lens shows the first section, "Hollywood 'Intelligence'".
+- Going further: [[../Lenses/Bensinger - The Problem, section 4 (wrong goals would be lethal)|The Problem (MIRI, LessWrong)]]: MIRI's summary of its case, with Stuart Russell's chess analogy and the authors' view of what a superintelligence could build. The lens shows section 4, "It would be lethally dangerous to build ASIs that have the wrong goals"; the part on capabilities is under "ASI will be able to destroy us".
 
 ## Tests
 #### Question: Open
