@@ -1,6 +1,7 @@
 ---
 id: '47828a4f-8550-43a8-bb43-dbf1cb9695f9'
 title: "Examples of the three doctrines"
+tldr: "One reading for each doctrine. Aschenbrenner expects AI progress to turn quickly into strategic power, Sabien worries that humans could lose control of AI, and Narayanan and Kapoor stress that its effects depend on how people and institutions adopt it."
 reading_minutes: 10
 tutor_minutes: 0
 tags:
