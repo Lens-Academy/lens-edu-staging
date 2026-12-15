@@ -99,16 +99,6 @@ Facts: Betley et al., "Emergent Misalignment" (February 2025; ICML 2025): models
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It bears on whether training gives a model the goals we intend outside training. A pessimist sees a narrow change warping the model's whole character in ways nobody predicted; an optimist sees a model that learns a coherent character, so good training should generalize broadly too, and notes the effect was quickly found and studied."
 
-#### Question: Choice
-id:: d887b44e-ecd9-4555-8b7d-8124d6c7e14f
-content:: Suppose researchers had a hundred years to work on aligning superhuman AI, and could learn from many failed attempts without any of the failures being catastrophic. What do people who think alignment is very hard typically expect would happen?
-options::
-- [x] They would probably solve it, since the trouble is doing so in time and on the first try
-- They would still fail, as a less intelligent agent cannot control a more intelligent one
-- They would solve it only for AI that is no more capable than the best humans
-- They would still fail, as the goals of a trained AI cannot be checked from outside
-shuffle:: true
-
 #### Question: Open
 id:: 06f6c604-fac0-41d3-9155-5b0f24055f1d
 content:: Some who expect alignment to be easy point out that, unlike a human brain, a neural network lets us read and change every number inside it and see exactly how it responds to any input. How is this supposed to make alignment easier? And what is the main reply from those who expect alignment to be very hard? Answer in two or three sentences.
