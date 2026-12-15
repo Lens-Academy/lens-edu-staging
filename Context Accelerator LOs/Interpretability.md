@@ -64,3 +64,27 @@ How well could you explain what interpretability can and can't yet tell us about
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Interpretability tries to see how a model reaches its outputs by looking inside it. This module's first level told the Golden Gate Claude story; these readings go further.
+
+Dario Amodei, Anthropic's CEO, puts the most hopeful view. Read the opening, "The Dangers of Ignorance" and "A Brief History of Mechanistic Interpretability". The lens calls the history optional, but read it here: it introduces several of the basic ideas above.
+
+- [[../Lenses/darioamodei-dario-amodei-the-urgency-of-interpretability|The Urgency of Interpretability (Dario Amodei)]]
+
+Jack Lindsey's December 2026 update on the priorities of Anthropic's interpretability team shows where the field stood then. Notice what the team has stopped trying to do, and how far it trusts its tools.
+
+- [Interpretability team priorities update (Anthropic)](https://transformer-circuits.pub/2026/priorities-update/)
+
+Neel Nanda, who leads Google DeepMind's mechanistic interpretability team, replies to Amodei with the middle view. His reasons overlap with the limits above but aren't the same list.
+
+- [[../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI (Neel Nanda)]]
+
+If the skeptical view is new to you, watch Connor Leahy put it to interpretability researchers in March 2023.
+
+- Optional: [[../Lenses/MI for AGI Safety|Mechanistic Interpretability for AGI Safety (Connor Leahy)]]
+
+The cards go further into the newest tools and into why one team changed course.
+
+- Going further: [Natural Language Autoencoders: Turning Claude's thoughts into text (Anthropic)](https://anthropic.com/research/natural-language-autoencoders): Anthropic's May 2026 write-up of a tool that turns a model's internal activity into readable text, with its use in audits and its known flaws. Read it all.
+- Going further: [[../Lenses/nanda-a-pragmatic-vision-for-interpretability|A Pragmatic Vision for Interpretability (Google DeepMind)]]: the Google DeepMind team on why it turned away from fully reverse-engineering models, and what it learned from sparse autoencoders. Read the "Executive Summary", "Why Pivot?" and "Case Study: Sparse Autoencoders".
