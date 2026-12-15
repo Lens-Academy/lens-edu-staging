@@ -67,3 +67,112 @@ The cards below give the standard terms more formally, and one view of what a re
 
 - Going further: [[../Lenses/AI Safety Atlas (Google Docs)/Atlas - Specification Gaming - Reinforcement Learning|Reinforcement Learning (AI Safety Atlas)]]: a short textbook-style recap of the basic terms, including environment, action, reward and policy, with notation you can skip. Read from "Primer" to the end of "Policies".
 - Going further: [[../Lenses/turntrout-reward-is-not-the-optimization-target|Reward is not the optimization target (Alex Turner)]]: a 2022 essay on whether a system trained with rewards comes to pursue the reward itself; one side of a live debate. Read the opening, up to the heading The siren-like suggestiveness of the word “reward”.
+
+## Tests
+#### Question: Open
+id:: adde04b2-0112-4409-b8fa-9cafa78f6ee6
+level:: basic
+content:: How does reinforcement learning train an AI system, and how does it differ from training it on examples to copy?
+example-answer:: The system tries actions, such as moves in a game or answers to problems, and gets a reward that scores how well it did. Training then makes the actions that earned more reward more likely, so the system improves by trial and error. Training on examples shows it the right output to copy; reinforcement learning gives it only a score for what it did itself.
+assessment-instructions:: Target mental model: In reinforcement learning a system acts in an environment (it takes actions, for example over a game or a task, called an episode) and gets back a reward, a score for how well it did. Training adjusts the system (its policy, the way it chooses actions) so that behaviour that earned more reward becomes more likely, so it learns by trial and error from its own attempts, failed ones included. Learning from examples instead gives the correct output to imitate; reinforcement learning gives only a score, so the system has to find for itself what works.
+
+#### Question: Choice
+id:: 1a215b4e-4f00-4926-8859-36d02c2728b5
+content:: A report on a reinforcement learning run says: "We updated the policy after every batch of 64 episodes." What does "the policy" mean here?
+options::
+- [x] The model being trained, as the way it chooses its actions
+- The developer's written rules on what the model may do
+- The scoring rule that decides how much reward each attempt gets
+- The researchers' plan for how the training run should proceed
+shuffle:: true
+
+#### Question: Open
+id:: 244f278b-ef14-459d-82be-9b418a35267e
+content:: AlphaGo first learned Go by training to predict the moves people played in a large collection of human games. It then kept improving by reinforcement learning, playing many games against versions of itself and being rewarded for wins. Why could learning from rewards take it beyond the best human players, when learning from human games was unlikely to? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: Why learning from human games has a limit: it trains the system to play like the people in the games, mistakes included, so at best it gets roughly as good as the play it copies. Accept "it can only be as good as its teachers" or similar.
+- 60: Why rewards can go further, any one of: the reward depends on winning, not on matching human moves, so any move that helps win gets reinforced, including moves no human would play (such as AlphaGo's "move 37" against Lee Sedol); playing itself gives an unlimited supply of games, against opponents that get stronger as it does, so it isn't held back by the level of human players; it can practise far more games than any human ever plays and learn from each result.
+
+AlphaGo beat Lee Sedol, one of the strongest players, 4–1 in March 2016. Mentioning that its search over possible moves also helped is fine but not required.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Copying human games can at best make it about as good as the people it copies. Rewards depend only on winning, so any move that wins gets reinforced, even moves no human would play, and playing itself keeps giving it stronger opponents."
+
+#### Question: Choice
+id:: 5454d6e5-7664-4edc-aff9-8229cd8dab25
+content:: AlphaZero, which DeepMind built after AlphaGo, came to beat the 2016 version of AlphaGo at Go. What did AlphaZero learn from?
+options::
+- [x] Games against itself, starting from random moves and the rules alone
+- Human games first, then games it played against itself
+- Games against AlphaGo, learning from the moves that beat it
+- Strategy principles written by expert players, then games against itself
+shuffle:: true
+
+#### Question: Open
+id:: eb1d3ca3-16b1-4baf-bb87-852ae589fb55
+content:: A system learns Go by reinforcement learning. The only reward comes at the end of each game: a win or a loss after a couple of hundred moves. Training makes every move played in a won game a little more likely and every move in a lost game a little less likely, though a won game can contain poor moves. Why does this still teach good moves? And why does it take a very large number of games to do so? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it still works: across many games, a good move tends to turn up in won games more often than in lost ones, and a poor move the other way round, so on balance good moves are pushed up and poor ones down; the luck of any one game averages out. Also accept that the system can learn to estimate which positions tend to lead to wins, which tells it about individual moves before the game ends.
+- 50: Why it needs so many games: a single result is shared among hundreds of moves, many of which didn't matter or were poor, so one game says very little about any particular move; the signal is weak and noisy and only becomes reliable when added up over very many games. Accept "the system has to work out which moves earned the win, and it can only do that statistically".
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Over many games, good moves show up in wins more often than in losses, so on balance they get reinforced. But one win says little about any single move among hundreds, so it takes a huge number of games for that to add up."
+
+#### Question: Choice
+id:: 69cc30d4-6bee-40d7-b0d5-8795882a8e1b
+content:: A lab is deciding how to train its language model on each of these tasks. For which would it most likely rely mainly on training from examples rather than on reinforcement learning?
+options::
+- [x] Replying to customers in its house style, with thousands of approved replies on file
+- Fixing bugs in code so that a project's existing test suite passes
+- Solving maths competition problems whose final answers are already known
+- Playing a strategy game in a simulator that reports who won each match
+shuffle:: true
+
+#### Question: Open
+id:: f2e13858-ee98-4ca6-a1be-15a895f8a9bc
+content:: When labs train a language model by reinforcement learning on a new kind of task, where a program can check each attempt, they usually first train it on examples of the task done well. Why not use reinforcement learning from the start, since the check could in principle teach the task on its own? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Any one of: reinforcement learning learns only from attempts that earn reward, and a model that hasn't learned the task yet rarely succeeds, so nearly all its attempts score nothing and it has little to learn from (or learns very slowly, wasting compute); training on examples first gets it to where some attempts succeed, so there is something to reinforce; examples teach the basics (such as the format of a good answer) far more cheaply than trial and error would; starting close to good examples keeps the model's attempts sensible, so reinforcement learning is less likely to drift into strange strategies. Don't mark down an answer that adds that a strong enough pretrained model may already succeed sometimes, so reinforcement learning can then work without the examples step.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Until some attempts succeed, the model gets no reward to learn from, and a model that hasn't seen the task done rarely succeeds. Training on good examples first gets it to where some attempts pass the check, so there's something to reinforce."
+
+#### Question: Choice
+id:: f17a2051-6741-45bb-9f19-af6cfb2c162d
+content:: Which of these steps in training a language model is reinforcement learning?
+options::
+- [x] A grader model scores the model's own answers against a rubric, and training favours high scorers
+- The model is trained to reproduce answers that a stronger AI model wrote to the same questions
+- The model is trained on maths solutions written by experts, each with its checked final answer
+- The model is trained on replies written by staff, each approved by a reviewer before use
+shuffle:: true
+
+#### Question: Open
+id:: 9ece8436-a0a5-4f2d-a5a5-44fdedeec89e
+content:: A lab wants to use reinforcement learning to train its model on two tasks: proving maths theorems, and writing bedtime stories that young children enjoy. For each task, what could score the model's attempts, and why does that suit the task? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Theorems: an automatic check, such as a proof checker that confirms a formal proof is valid, or a comparison with known answers; it suits because correctness can be checked exactly, cheaply and at scale. Also accept an AI model judging the proofs (for example against a rubric), with a sound reason, such as that informal proofs can't be checked by a program.
+- 50: Stories: people's judgments, either rating stories directly or through a reward model trained to predict their ratings, or an AI model judging stories against a rubric or written guidance; it suits because whether children enjoy a story can't be checked by a program, so it needs judgment. Doesn't count if the only source given for stories is a simple automatic measure such as length or reading level.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "For theorems, a proof checker can tell automatically and exactly whether each proof is valid. For stories there's no such check, so the score has to come from people's ratings, through a reward model trained on them, or from an AI judge with a rubric."
+
+#### Question: Open
+id:: 233f84c6-73d4-44ee-8811-6cc64ed450f2
+content:: A safety researcher says: "If a model was trained only to imitate examples, looking at the examples gives you a fair idea of what kinds of thing it will do. If it was trained mainly by reinforcement learning, its training data tells you much less." How far is this right? Give a reason from how reinforcement learning trains a system. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: Says it is largely right, or partly right while still saying reinforcement learning's data tells you less. Adding that imitation-trained models can also generalise in surprising ways, so their examples give only a rough idea, is fine. Doesn't count if it says a reinforcement-learning-trained model is as predictable from its training data as an imitation-trained one, or more.
+- 60: A reason, any one of: in reinforcement learning the data is tasks and a reward, which say what gets rewarded but not how to earn it; the system finds its own ways by trial and error, and whatever earned reward is reinforced, including strategies nobody wrote, demonstrated or expected (such as a game move no human would play, or an unintended shortcut to the reward); with imitation, the examples themselves show the behaviour being trained.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Largely right. An imitating model is trained toward the behaviour in its examples, but reinforcement learning only says what gets rewarded, so the model can be pushed toward any strategy it finds that earns reward, including ones nobody showed it or expected."
+
+#### Question: Open
+id:: ffedda65-2fa2-4b00-95f6-8c608a18fb4d
+content:: In reinforcement learning, a system gets a reward when it does something its designers want, such as finishing a task. What does the reward directly change in the system during training? And why doesn't that settle what the trained system will end up aiming at, whether that is getting reward, what the designers meant, or something else? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: What the reward changes: it adjusts the system (its weights, or policy) so that the behaviour that earned reward becomes more likely in similar situations. It is a training signal acting on the system, not a goal handed to it; the system need not see or represent the reward at all. Accept "it reinforces whatever the system did that got rewarded".
+- 60: Why that doesn't settle the aim: many different aims or habits would have earned the same rewards in training (doing the task as the designers meant, doing whatever the grader scores well, getting reward itself, or something that just happened to go with success in training), and training only favours behaviour in the situations it saw, so which of these the system picked up, if any, isn't fixed by the reward; the difference can show in situations unlike training.
+
+Don't mark down an answer that says some trained models do come to seek reward or reason about what the grader wants (Anthropic and OpenAI reported this in frontier training runs in 2026), as long as it doesn't say this always happens. Don't mark down an answer that says the system may not end up aiming at anything coherent.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The reward strengthens whatever the system did that earned it, making that behaviour more likely. But several different aims, such as doing the task, pleasing the grader or getting reward, would all have earned the same rewards in training, so which one the system ends up with isn't fixed by the reward."
