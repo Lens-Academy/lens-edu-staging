@@ -161,7 +161,7 @@ A passing answer could be: "The AI would be up against humans plus other capable
 
 #### Question: Open
 id:: e1b8d149-aeb7-4f54-938f-8852f792a73b
-content:: Critics of the chess argument note that a chess board is fully visible and its rules never change, while the real world is full of hidden information, chance and changing circumstances. Why would this make it less certain that a far more capable AI would beat humanity? And what might people who make the chess argument say in reply? Answer in a sentence or two for each.
+content:: Critics of the chess argument note that a chess board is fully visible and its rules never change, while the real world is chaotic and full of hidden information, chance and changing circumstances. Why would this make it less certain that a far more capable AI would beat humanity? And what might people who make the chess argument say in reply? Answer in a sentence or two for each.
 assessment-instructions:: Score out of 100.
 - 50: Why it is less certain, any one of: plans that reach far ahead are less reliable when much is uncertain, so the gain from far better planning shrinks; luck and unforeseen events can derail a strong player, so a weaker side wins more often than in chess; the AI can't see everything, so it may misjudge the situation, lack key information or be found out; humans can change the rules during the contest (new laws, shutdowns, new defences), which chess doesn't allow.
 - 50: A reply, any one of: a more capable AI would also be better at gathering information, handling uncertainty and adapting as things change; humans face the same uncertainty, so it doesn't favour them; intelligence clearly wins in messy real-world contests, as humans' dominance over other animals shows; in games with hidden information and chance, such as poker, the stronger player still wins over many hands. Doesn't count if the reply only says the AI would win anyway because it is smarter.
@@ -181,7 +181,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 260d496a-7833-4ac3-aa98-71dbf52bdc04
-content:: In an informal experiment, a casual chess player rated about 1100 played many games against Stockfish, one of the strongest chess engines, with Stockfish starting without its queen. How did the games go?
+content:: In an informal experiment, a casual chess player rated about 1100 played ten games against Stockfish, one of the strongest chess engines, with Stockfish starting without its queen. How did the games go?
 options::
 - [x] The human won about nine games in ten
 - Stockfish won about nine games in ten
