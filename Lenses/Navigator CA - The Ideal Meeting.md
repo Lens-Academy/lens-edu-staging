@@ -30,24 +30,24 @@ Links to each module:
 - [M8 Context Accelerator Meetings](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)
 
 \## Before the first meeting
-- Post your own welcome in the group's Slack channel: your name, that you're their facilitator, a reminder to come prepared. Lens already posted the logistics (M1).
+- Post your own welcome in the group's Slack channel: your name, that you're their facilitator, a reminder to come prepared. Lens already posted the logistics ([M1](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m1-using-lens)).
 - Do that week's lessons yourself.
 - Learn the group's names from the welcome post.
 
 \## Before every meeting
-- The day before, read your facilitator notes for the week and this week's meeting doc (M1, M8).
-- Check you can do this week's Level 1 learning outcomes (M8).
-- Remind people that the week's cases are in the course: they read them and choose one before the meeting. At the meeting, form teams by the chosen case: it should take about a minute (M8).
-- Prepare with the Tutor: reply to its prep message, ask what each part of the meeting is for (M3).
-- Check the group in the Group panel: who is coming, who has done which level (M8).
-- Can't come? Request cover as early as you can. Lens takes requests up to 2 hours before the meeting (M1).
+- The day before, read your facilitator notes for the week and this week's meeting doc ([M1](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m1-using-lens), [M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
+- Check you can do this week's Level 1 learning outcomes ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
+- Remind people that the week's cases are in the course: they read them and choose one before the meeting. At the meeting, form teams by the chosen case: it should take about a minute ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
+- Prepare with the Tutor: reply to its prep message, ask what each part of the meeting is for ([M3](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m3-preparing-a-session)).
+- Check the group in the Group panel: who is coming, who has done which level ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
+- Can't come? Request cover as early as you can. Lens takes requests up to 2 hours before the meeting ([M1](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m1-using-lens)).
 
 \## At the start
-- Sign in to the shared facilitator Zoom account, join 5 minutes early: camera, microphone, doc open (M1, M3).
-- Start the written part about 10 seconds after the hour, and don't wait for latecomers (M8).
-- Introduce the meeting and the discussion norms in your own words, then give people time to write their personal goals (M8).
-- Call people by name (M3, M4).
-- Signpost: say how much time goes to what (M4).
+- Sign in to the shared facilitator Zoom account, join 5 minutes early: camera, microphone, doc open ([M1](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m1-using-lens), [M3](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m3-preparing-a-session)).
+- Start the written part about 10 seconds after the hour, and don't wait for latecomers ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
+- Introduce the meeting and the discussion norms in your own words, then give people time to write their personal goals ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
+- Call people by name ([M3](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m3-preparing-a-session), [M4](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m4-running-the-session)).
+- Signpost: say how much time goes to what ([M4](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m4-running-the-session)).
 
 \## During the meeting
 - Follow the meeting plan and keep to time. If something doesn't work for your group, adapt it and tell the team afterwards (M3, M8).
