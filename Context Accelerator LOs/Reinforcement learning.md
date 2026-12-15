@@ -49,3 +49,21 @@ How well could you explain how reinforcement learning trains an AI system, and h
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Reinforcement learning trains a system by scoring what it does, not by giving it answers to copy. Andrej Karpathy, a founding member of OpenAI, shows how it works for language models and for AlphaGo. Watch 2:10:59 ("And so let's now focus on reinforcement learning") to 2:26:20 ("Okay, so that is the high-level process"), then 2:42:06 ("One more connection") to 2:53:34 ("So let me show you a cartoon diagram"). In the second part, look for where the reward comes from in each case.
+
+- [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: reinforcement learning (Andrej Karpathy)]]
+
+AlphaGo started from human games. Read DeepMind's page on AlphaZero, which came after it, if you don't know what AlphaZero learned from.
+
+- Optional: [AlphaZero: Shedding new light on chess, shogi, and Go (Google DeepMind)](https://deepmind.google/research/breakthroughs/alphazero/)
+
+Language models are now trained this way inside "RL environments": software in which a model attempts tasks and is graded. If that term is new to you, read the first two questions of this FAQ from Epoch AI, up to "Which companies build RL Environments?". The second says when labs train on examples instead.
+
+- Optional: [[../Lenses/denain-an-faq-on-reinforcement-learning-environments|An FAQ on reinforcement learning environments (Epoch AI)]]
+
+The cards below give the standard terms more formally, and one view of what a reward does and doesn't teach.
+
+- Going further: [[../Lenses/AI Safety Atlas (Google Docs)/Atlas - Specification Gaming - Reinforcement Learning|Reinforcement Learning (AI Safety Atlas)]]: a short textbook-style recap of the basic terms, including environment, action, reward and policy, with notation you can skip. Read from "Primer" to the end of "Policies".
+- Going further: [[../Lenses/turntrout-reward-is-not-the-optimization-target|Reward is not the optimization target (Alex Turner)]]: a 2022 essay on whether a system trained with rewards comes to pursue the reward itself; one side of a live debate. Read the opening, up to the heading The siren-like suggestiveness of the word “reward”.
