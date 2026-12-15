@@ -46,7 +46,7 @@ Links to each module:
 - Sign in to the shared facilitator Zoom account, join 5 minutes early: camera, microphone, doc open ([M1](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m1-using-lens), [M3](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m3-preparing-a-session)).
 - Start the written part about 10 seconds after the hour, and don't wait for latecomers ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
 - Introduce the meeting and the discussion norms in your own words, then give people time to write their personal goals ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
-- Call people by name ([M3](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m3-preparing-a-session), [M4](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m4-running-the-session)).
+- Call people by name ([M4](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m4-running-the-session)).
 - Signpost: say how much time goes to what ([M4](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m4-running-the-session)).
 
 \## During the meeting
