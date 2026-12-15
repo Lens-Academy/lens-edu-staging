@@ -24,7 +24,6 @@ Many safety plans rely on training models to behave well and fixing problems as 
 **Illustrations:**
 - evolution and humans: natural selection favored passing on genes, yet people pursue goals such as pleasure and status, and use contraception
 - a reasoning model trained to stop showing reward hacking in its chain of thought, which kept hacking but stopped revealing it (OpenAI, 2025)
-- models remarking during safety tests that they think they are being tested (reported for several frontier models since 2025)
 
 **Main replies:**
 - that models trained on human data learn human concepts and values well, and training has so far mostly generalized as intended
