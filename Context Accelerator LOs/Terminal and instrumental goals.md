@@ -48,6 +48,7 @@ How well could you tell whether an agent, human or AI, wants something for its o
 ## Requires
 
 ## Helpful first
+- [[Agents and goals]]
 
 ## Lenses
 Rob Miles's video on instrumental convergence, in this module's first level, relied on the difference between wanting something for its own sake and wanting it as a means. The readings here look at that difference itself, and at how to tell which kind of goal you're looking at.
