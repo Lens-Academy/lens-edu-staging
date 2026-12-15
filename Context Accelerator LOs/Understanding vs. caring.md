@@ -67,7 +67,7 @@ If you'd like to see the question asked of a current model, the lens shows METR'
 The cards below add a short reply to the argument from training on human writing, and the studies behind one of the analogies above.
 
 - Going further: [[../Lenses/IABIED - QA - Human data and human concepts (article only)|If AIs are trained on human data, will they care about human concepts? (IABIED)]]: a two-minute answer from Yudkowsky and Soares, the authors of *If Anyone Builds It, Everyone Dies*, to the argument from training on human writing.
-- Going further: [How often do ethics professors call their mothers? (Aeon)](https://aeon.co/essays/how-often-do-ethics-professors-call-their-mothers): Eric Schwitzgebel on his studies comparing ethicists' behaviour with other professors'. Read the first third, up to where he asks whether we should expect ethicists to behave especially well.
+- Going further: [Cheeseburger ethics (Aeon)](https://aeon.co/essays/how-often-do-ethics-professors-call-their-mothers): Eric Schwitzgebel on his studies comparing ethicists' behaviour with other professors'. Read the first third, up to where he asks whether we should expect ethicists to behave especially well.
 
 ## Tests
 #### Question: Open
