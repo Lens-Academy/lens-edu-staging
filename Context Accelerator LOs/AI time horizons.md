@@ -82,7 +82,7 @@ assessment-instructions:: Target mental model: An AI model's 50% time horizon me
 
 #### Question: Choice
 id:: 1027708e-19e6-4807-8c7f-4da51397a7d0
-content:: {--{"author":"Lens EA's AI","timestamp":1797350846093}@@As of November 2026, roughly--}{++{"author":"Lens EA's AI","timestamp":1797350846093}@@Roughly++} what is the highest 50% time horizon METR has measured and published for an AI model on its {++{"author":"Lens EA's AI","timestamp":1797355766894}@@original ++}task suite? {--{"author":"Lens EA's AI","timestamp":1797355766894}@@Give --}{++{"author":"Lens EA's AI","timestamp":1797355766894}@@METR says figures above about 16 hours are unreliable on that suite, and since November 2026 it reports ++}the {--{"author":"Lens EA's AI","timestamp":1797355766894}@@measured figure,--}{++{"author":"Lens EA's AI","timestamp":1797355766894}@@newest models on a harder combined suite instead. Give its published measurement,++} not a projection from the trend.
+content:: {--{"author":"Lens EA's AI","timestamp":1797350846093}@@As of November 2026, roughly--}{++{"author":"Lens EA's AI","timestamp":1797350846093}@@Roughly++} what is the highest 50% time horizon METR has measured and published for an AI model on its {++{"author":"Lens EA's AI","timestamp":1797355766894}@@original ++}task suite? {--{"author":"Lens EA's AI","timestamp":1797364859198}@@Give --}{++{"author":"Lens EA's AI","timestamp":1797364859198}@@(Since November 2026, METR reports ++}the {--{"author":"Lens EA's AI","timestamp":1797364859198}@@measured figure,--}{++{"author":"Lens EA's AI","timestamp":1797364859198}@@newest models on a harder combined suite instead.) Give its published measurement,++} not a projection from the trend.
 options::
 - [x] About 17 hours
 - About 1 hour
