@@ -36,8 +36,3 @@ slug:: 3-4-how-hard-is-alignment
 ## LO: [[../Context Accelerator LOs/Classic arguments and LLMs]]
 ## LO: [[../Context Accelerator LOs/Alignment difficulty debate]]
 
-
-# Submodule: 3.5 Weighing the risks
-slug:: 3-5-weighing-the-risks
-%%
-

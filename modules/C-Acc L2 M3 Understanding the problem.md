@@ -37,12 +37,3 @@ slug:: 2-4-how-alignment-fails
 ## LO: [[../Context Accelerator LOs/Goal misgeneralization]]
 ## LO: [[../Context Accelerator LOs/Case for alignment difficulty]]
 
-
-# Submodule: 2.5 Other routes to catastrophe
-slug:: 2-5-other-routes-to-catastrophe
-
-
-# Submodule: 2.6 Thinking in probabilities
-slug:: 2-6-thinking-in-probabilities
-%%
-
