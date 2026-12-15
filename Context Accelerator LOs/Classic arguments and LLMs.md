@@ -54,3 +54,30 @@ How well could you say which parts of the classic arguments for AI risk still ap
 ## Requires
 
 ## Helpful first
+
+## Lenses
+The classic arguments for AI risk were worked out for an idealized agent, not for systems grown through training. Peter Salib and Simon Goldstein set out two of them and their doubts about applying them to language models. Read up to where they turn to their own proposal, legal rights for AIs.
+
+- [Today's AIs Aren't Paperclip Maximizers. That Doesn't Mean They're Not Risky (AI Frontiers)](https://ai-frontiers.org/articles/todays-ais-arent-paperclip-maximizers)
+
+Evan Hubinger, an alignment researcher, says which kinds of training he thinks could produce the agent the classic arguments describe. Read the first paragraph, then from "Inner alignment" to the end.
+
+- [[../Lenses/Hubinger - Alignment remains hard (through long-horizon RL)|Alignment remains a hard, unsolved problem (AI Alignment Forum)]]
+
+Nate Soares, co-author of *If Anyone Builds It, Everyone Dies*, answers the claim that language models turned out less goal-driven than expected.
+
+- [Ability to solve long-horizon tasks correlates with wanting things in the behaviorist sense (AI Alignment Forum)](https://www.alignmentforum.org/posts/AWoZBzxdm4DoGgiSj/ability-to-solve-long-horizon-tasks-correlates-with-wanting)
+
+Alex Mallen and Buck Shlegeris propose a way to predict what motivations training will produce. Read up to "If the reward signal is flawed, the motivations the developer intended are not maximally fit"; it's dense, so take it slowly.
+
+- [[../Lenses/greaterwrong-the-behavioral-selection-model-for-predicting-ai-motivations|The behavioral selection model for predicting AI motivations (LessWrong)]]
+
+For the first view in the list above in its holders' words, read "Values are easy to learn".
+
+- Optional: [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control (Nora Belrose and Quintin Pope, AI Optimism)]]
+
+The cards look at whether a trained network has a separate goal, and at what reinforcement learning does to its goals.
+
+- Going further: [[../Lenses/carlsmith-clean-vs-messy-goal-directedness-section-2-2-3-of-scheming-ais|"Clean" vs. "messy" goal-directedness (Joe Carlsmith)]]: a section of Carlsmith's report on scheming, on whether an AI's goals can be told apart from the rest of its thinking. Read all of it.
+- Going further: [Counting arguments provide no evidence for AI doom (LessWrong)](https://www.lesswrong.com/posts/YsFZF3K9tuzbfrLxo/counting-arguments-provide-no-evidence-for-ai-doom): Belrose and Pope's critique of one argument for scheming. Read "Against goal realism" and "Goal slots are expensive" for their side of the same question.
+- Going further: [[../Lenses/turntrout-reward-is-not-the-optimization-target|Reward is not the optimization target (Alex Turner)]]: the 2022 essay behind much of the debate over whether reinforcement learning produces reward-seekers. Read up to "Anticipated questions".
