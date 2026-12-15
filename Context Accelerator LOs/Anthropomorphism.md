@@ -90,16 +90,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It assumes the AI would feel resentment at unfair treatment, as people do. The worry doesn't need that: an AI trained into goals that differ from ours could act against us because we stand in the way of those goals, without feeling anything."
 
-#### Question: Open
-id:: 7dd298d9-b869-4a68-b6eb-04869f3acbed
-content:: An advocate of AI safety warns: "A powerful AI will carry out whatever task it's given blindly and literally, never realising that the results aren't what people wanted." What does this warning assume about how the AI works? How well does that assumption fit a highly capable AI, and why? Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 50: It assumes the AI works like a familiar machine, following its instructions without understanding what was meant or noticing the consequences (mechanomorphism). The answer needn't use the term.
-- 50: It fits poorly: an AI able to predict the world and people well would very likely understand what its operators meant and what people wanted. Answers may add that the real worry is whether it would act on that understanding (care about what people want), or that it may pursue goals of its own; neither is required. Doesn't count if the answer accepts the assumption as a fair description of a highly capable AI.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It assumes the AI is like an ordinary machine that follows instructions without understanding them. A highly capable AI would very likely know what people meant; the real question is whether it would care."
-
 #### Question: Choice
 id:: 755eeebe-6fb4-441b-9d27-fe88178fa0d6
 content:: A chess program scores board positions with a fairly simple formula. It chooses each move by looking ahead through millions of possible sequences of moves and picking the one that leads to the best score. Can such a program find moves that strong human players would call creative or inspired?
