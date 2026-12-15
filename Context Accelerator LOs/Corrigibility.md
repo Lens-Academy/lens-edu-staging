@@ -45,8 +45,11 @@ How well could you explain what it would take for an advanced AI to let people c
 - It's new to me. → learn
 
 ## Requires
+- [[Instrumental convergence]]
 
 ## Helpful first
+- [[Alignment to whom]]
+- [[Will AI be agentic?]]
 
 ## Lenses
 "We can always switch it off" assumes the AI will let us. The readings below ask what that would take, and why it is hard to build an AI that does.
