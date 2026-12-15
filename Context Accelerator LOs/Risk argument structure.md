@@ -66,3 +66,22 @@ When someone raises an objection to the case for AI risk, how well can you say w
 ## Requires
 
 ## Helpful first
+
+## Lenses
+The case for existential risk from AI can be laid out as premises, and most objections attack one of them. Start with Joe Carlsmith's report, which sets out the misalignment argument step by step. Read "1 Introduction" up to "1.1 Preliminaries", then section 8, "Probabilities". His six premises don't match the seven in the list above one to one. In section 8, notice how he judges each premise, and the worries about many-step arguments he raises.
+
+- [[../Lenses/carlsmith-is-power-seeking-ai-an-existential-risk|Is Power-Seeking AI an Existential Risk? (Joe Carlsmith)]]
+
+Nate Soares, of the Machine Intelligence Research Institute, puts the disjunctive view. Read the whole post, and notice what he says to the objection that his steps are correlated.
+
+- [[../Lenses/AFSRA - AGI ruin scenarios are likely (and disjunctive)|AGI ruin scenarios are likely (and disjunctive) (Nate Soares)]]
+
+Misuse is a separate route with premises of its own. If you haven't seen it argued, read the opening of "2 Malicious Use" and "2.1 Bioterrorism" in this 2023 overview from the Center for AI Safety, stopping at "2.2 Unleashing AI Agents".
+
+- Optional: [[../Lenses/arxiv-an-overview-of-catastrophic-ai-risks|An Overview of Catastrophic AI Risks (Center for AI Safety)]]
+
+The cards add a list of weak points in the standard argument, replies to common objections, and a look at when splitting a forecast into stages misleads.
+
+- Going further: [Counterarguments to the basic AI x-risk case (AI Impacts)](https://aiimpacts.org/counterarguments-to-the-basic-ai-x-risk-case/): Katja Grace sets out the basic case in three parts and lists gaps in each. Read the opening outline, then skim the headings A to D and read any that interest you.
+- Going further: [[../Lenses/Risks from power-seeking AI|Risks from power-seeking AI systems (80,000 Hours)]]: 80,000 Hours' replies to common objections, several of them in the list above. Read "What are the arguments against working on this problem?"; each objection is in a box you open.
+- Going further: [Testing the multiple stage fallacy (Astral Codex Ten)](https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy): Scott Alexander on when breaking a forecast into stages helps and when it misleads. Read the whole post.
