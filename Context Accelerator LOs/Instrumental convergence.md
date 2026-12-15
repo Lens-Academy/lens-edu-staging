@@ -120,16 +120,6 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 243ee111-7bbc-4587-8d31-7e7cfdb20a36
-content:: A friend says: "Instrumental convergence means that intelligent AI systems all end up wanting the same things: power and their own survival." How far is this right? In your answer, say what the thesis claims converges and what it leaves different. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: What converges: some instrumental goals, means that help with almost any final goal, such as staying in operation, gaining resources or power, keeping current goals or improving oneself. So the friend is partly right that such systems would tend to pursue power and survival.
-- 50: What stays different: their final goals, which can vary widely; the thesis doesn't say final goals converge, and power and survival are pursued only as means to those goals. Answers may add that an agent would drop these means where they don't serve its goal, or that this is a tendency of strongly goal-directed agents rather than something every AI ends up with. Doesn't count if the answer says the final goals converge.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Partly. Many agents would pursue power and survival because they help with almost any goal, but only as means: their final goals stay as different as ever."
-
-#### Question: Open
 id:: 39d85fb2-6ceb-4795-a333-64f178766273
 content:: Two capable AI systems keep a data centre's temperature within a safe range. System A follows rules and habits it learned from watching human operators. System B considers many possible actions and picks whichever it predicts will best keep the temperature in range, in whatever situation arises. Engineers plan to switch each system off for a week of maintenance while the data centre keeps running. Which system is more likely to act to prevent being switched off, and why? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
