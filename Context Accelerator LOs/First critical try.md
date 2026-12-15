@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the argument that aligning a powerful enough AI has to work the first time it really matters. Once an AI could escape correction, a failed attempt may leave no chance to learn and try again, so for that step we can't count on the trial and error people usually use to solve hard problems. Know what the argument does and doesn't claim, where people who accept it still disagree, and the question it raises about institutions: whether they can tell plans that will work from plans that only look good, without failures to learn from.
+Understand the argument that aligning a powerful enough AI has to work the first time it really matters. Once an AI could escape correction, a failed attempt may leave no chance to learn and try again. So for that step we can't count on trial and error, which is how people usually solve hard problems. Know what the argument does and doesn't claim, and where people who accept it still disagree. Know the question it raises about institutions: with no failures to learn from, can they tell plans that will work from plans that only look good?
 
-Many safety plans count on catching and fixing problems as they appear. This argument helps you ask of any plan which step would have to work without a second chance, and whether anyone could judge in advance that it will.
+Many safety plans count on catching and fixing problems as they appear. With this argument, you can ask which step of a plan would have to work without a second chance, and whether anyone could judge in advance that it will.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what the first-critical-try argument claims: what makes an attempt "critical", and why trial and error can't be relied on for it.
