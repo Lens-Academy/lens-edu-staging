@@ -42,7 +42,7 @@ How much have you thought about AI letting a small group take power?
 ## Helpful first
 - [[AGI and superintelligence]]
 - [[Sources of AI catastrophe]]
-- [[../_deprecated/Context Accelerator LOs/AI takeover]]
+- [[AI takeover]]
 
 ## Lenses
 Anyone who has wanted to rule has needed other people to go along: soldiers to follow orders, officials to run the state, workers to keep the economy going. When enough of them refuse, even a dictator falls. Advanced AI could make those people unnecessary. Start with the next lens: the summary of a 2025 report from Forethought, which names three new ways AI could help a small group seize power.
