@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a working picture of what an AI agent is in the engineering and product sense: a language model given tools, memory and permission to act, and run in a loop so that it can work through a multistep task. Know what kinds of work agents were doing as of December 2026, such as coding, web research and operating websites and apps, and why they still tend to go wrong as tasks get longer.
+Have a working picture of what an AI agent is in the engineering and product sense: a language model that is given tools, memory and permission to act, and is run in a loop so that it can work through a multistep task. Know what kinds of work agents were doing as of December 2026, such as coding, web research and operating websites and apps, and why they still tend to go wrong as tasks get longer.
 
 More and more of what people expect from AI, good and bad, depends on systems that take many steps on their own. Knowing how agents are put together and where they break helps you judge reports of what they can do, and how far they can be left to work without a person checking.
 

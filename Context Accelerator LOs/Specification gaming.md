@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand specification gaming: an AI system finding a way to score well on the objective it was given without doing what its designers meant. In training it is often called reward hacking. Know why it happens and how it is found, and why it can get harder to catch, and harder to fix by patching, as systems become more capable.
+Understand specification gaming: an AI system finding a way to score well on the objective it was given without doing what its designers meant. In training it is often called reward hacking. Know why it happens and how people detect it, and why, as AI systems become more capable, it can get harder both to catch and to fix by patching.
 
-Developers now report this kind of gaming in the training of their most capable models. Knowing how it works helps you judge whether a proposed fix deals with the cause or only hides the symptom, and what a fall in detected gaming would and wouldn't tell you.
+Developers now report this kind of gaming when they train their most capable models. If you know how it works, you can judge whether a proposed fix deals with the cause or only hides the symptom, and what a fall in detected gaming would and wouldn't tell you.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what specification gaming is, and how reward tampering and wireheading differ from it.

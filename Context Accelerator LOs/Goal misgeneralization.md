@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand how an AI system can learn a goal that matches the intended one throughout training, yet pursue something different once its situation changes, even when training rewarded exactly the right thing. This is goal misgeneralization. Know what distributional shift is, how this failure differs from gaming a flawed objective and from simply lacking the skill, and why good behavior in more tests can't rule it out.
+Understand how an AI system can learn a goal that matches the intended one throughout training, yet pursue something different once its situation changes, even when training rewarded exactly the right thing. This is goal misgeneralization. Know what a distributional shift is, how this failure differs from gaming a flawed objective and from simply lacking the skill, and why behaving well in more tests can't rule it out.
 
-It's a large part of why many researchers think that getting the reward right isn't enough to get an AI that wants what its developers intended. It helps you judge what a system's good behavior during development does and doesn't tell you about how it will act once it's deployed and has new options.
+Goal misgeneralization is a large part of why many researchers think that getting the reward right isn't enough to get an AI that wants what its developers intended. With it in mind, you can judge what good behavior during development does and doesn't tell you about how a system will act once it's deployed and has new options.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what goal misgeneralization is, and why it can happen even when the training objective rewards exactly what the developers wanted.

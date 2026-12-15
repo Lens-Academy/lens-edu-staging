@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the orthogonality thesis: the claim that almost any level of intelligence could in principle be combined with almost any final goal, so a very capable mind could pursue ends that people would find pointless or harmful. Know that it is a claim about what is possible, not what is likely, and that which goals a trained AI actually ends up with is a separate question. Be able to correct the common misreadings, and to state the main objections and how the thesis's defenders reply.
+Understand the orthogonality thesis: the claim that almost any level of intelligence could in principle be combined with almost any final goal, so a very capable mind could pursue ends that people would find pointless or harmful. Know that it is a claim about what is possible, not what is likely, and that the question of which goals a trained AI actually ends up with is a separate one. Be able to correct the common misreadings, and to state the main objections and how the thesis's defenders reply.
 
 People often assume that an AI smart enough to be dangerous would also be smart enough to want good things. Knowing exactly what the thesis says about that assumption, and what it leaves open, helps you tell when an argument about an AI's goals rests on its intelligence alone.
 

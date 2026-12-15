@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the difference between a terminal goal, which an agent pursues for its own sake, and an instrumental goal, which it pursues as a means to something else. Be able to tell them apart in examples, and know why the evidence doesn't always settle it. Whether a goal is terminal depends on the agent, not the goal: the same goal can be an end for one agent and a means for another.
+Understand the difference between a terminal goal, which an agent pursues for its own sake, and an instrumental goal, which it pursues as a means to something else. Be able to tell them apart in examples, and know why the evidence doesn't always settle which one a goal is. Whether a goal is terminal depends on the agent, not the goal: the same goal can be an end for one agent and a means for another.
 
 Arguments about AI risk often turn on this: an AI could pursue staying switched on or gaining resources without valuing either for its own sake. Knowing whether a goal is an end or a means tells you what could change an agent's behaviour, and what wouldn't.
 

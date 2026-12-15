@@ -11,7 +11,7 @@ Since 2024, AI companies have greatly expanded their use of reinforcement learni
 **What you'll be able to do:**
 - When asked, explain in two or three sentences how reinforcement learning trains a system, using the **key terms** to say what the system does, what it gets back and what changes as a result.
 - Given one of the **key terms**, or a sentence that uses one, say in a sentence what it means there.
-- Given one of the ways **how reinforcement learning differs from learning from examples**, say in a sentence or two what it means and what it makes easier or harder. For example, a system that learns only from its own attempts can find better ways than any it was shown, but learns little until some of its attempts earn a reward.
+- Given one of the differences listed under **how reinforcement learning differs from learning from examples**, say in a sentence or two what it means and what it makes easier or harder. For example, a system that learns only from its own attempts can find better ways of doing a task than any it was shown, but learns little until some of its attempts earn a reward.
 - Given a task, say in a sentence or two whether reinforcement learning or learning from examples would suit it better, and why, considering whether good examples exist and whether attempts can be scored cheaply.
 - When asked, say in two or three sentences how AlphaGo and AlphaZero learned to play, what each learned from, and why reinforcement learning could take them past the level of the best human players.
 - Given a description of a step in training a language model, say whether it is reinforcement learning or learning from examples, and if it is reinforcement learning, which of the **sources of reward in training language models** it uses.

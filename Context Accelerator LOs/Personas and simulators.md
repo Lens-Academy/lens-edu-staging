@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the idea that a language model can play many characters, and that the chatbot you talk to is one of them: the assistant persona, which training selects and shapes. Know the main accounts of this, simulator theory and the persona selection model, and how developers deliberately shape the assistant's character. Know, too, why what the assistant says about itself, such as what it wants, tells you less about the network that produces it than it seems.
+Understand the idea that a language model can play many characters, and that the chatbot you talk to is one of them: the assistant persona, which training selects and shapes. Know the main accounts of this: simulator theory and the persona selection model. Know, too, how developers deliberately shape the assistant's character, and why the assistant's statements about itself, such as what it wants, tell you less than they seem to about the network that produces them.
 
 Arguments about whether today's models are safe often turn on how to read their behaviour: an assistant that says it has no hidden goals, or one that turns hostile in a long conversation. The persona picture helps you judge what such behaviour shows about the system underneath, and where the picture itself is still uncertain.
 
