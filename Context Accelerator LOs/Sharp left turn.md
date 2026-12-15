@@ -71,6 +71,7 @@ Quintin Pope, a critic of arguments that alignment will be very hard, questions 
 Nora Belrose and Pope also doubt that alignment falls behind at all. The lens shows only the section "Values are easy to learn", on how they think models come to learn human values.
 
 - [[../Lenses/Belrose and Pope - Values are easy to learn|AI is easy to control (AI Optimism)]]
+
 If you'd like to see how defenders of the hypothesis answer this, Eliezer Yudkowsky and Nate Soares reply to the claim that today's well-behaved chatbots show alignment is working. The lens shows the first two sections of their answer. It comes from their book's online resources, so it mentions the book's chapters.
 
 - Optional: [[../Lenses/Yudkowsky and Soares - Claude and alignment (first two sections)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]
