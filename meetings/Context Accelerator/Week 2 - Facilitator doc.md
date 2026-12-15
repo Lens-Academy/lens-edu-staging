@@ -48,7 +48,7 @@ title: Context Accelerator Week 2 Facilitator Doc
 
 ### The case [0:20–1:00]
 
-**The task.** Each team analyses one applicant's answer to a fellowship question: rank eight outcomes by how much they would contribute to safe advanced AI, and explain the ranking. Teams reconstruct the applicant's reasoning on its own terms, look for logical gaps and inconsistencies, and check whether the ranking reflects the reasoning. They evaluate the quality of the reasoning independently of whether they share the applicant's views.
+**The task.** Each team analyses one applicant's answer to a fellowship question: rank eight outcomes by how much they would contribute to safe advanced AI, and explain the ranking. Teams reconstruct the applicant's reasoning on its own terms, look for logical gaps and contradictions, and check whether the ranking matches the reasoning. They evaluate the quality of the reasoning independently of whether they share the applicant's views.
 
 **Explain the task (2 min).** Point people to the tips: disagreement "does not, in itself, indicate a flaw in their reasoning", and "you need to explain what makes the reasoning problematic".
 
