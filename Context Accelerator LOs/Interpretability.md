@@ -87,4 +87,4 @@ If the skeptical view is new to you, watch Connor Leahy put it to interpretabili
 The cards go further into the newest tools and into why one team changed course.
 
 - Going further: [Natural Language Autoencoders: Turning Claude's thoughts into text (Anthropic)](https://anthropic.com/research/natural-language-autoencoders): Anthropic's May 2026 write-up of a tool that turns a model's internal activity into readable text, with its use in audits and its known flaws. Read it all.
-- Going further: [[../Lenses/nanda-a-pragmatic-vision-for-interpretability|A Pragmatic Vision for Interpretability (Google DeepMind)]]: the Google DeepMind team on why it turned away from fully reverse-engineering models, and what it learned from sparse autoencoders. Read the "Executive Summary", "Why Pivot?" and "Case Study: Sparse Autoencoders".
+- Going further: [[../Lenses/nanda-a-pragmatic-vision-for-interpretability|A Pragmatic Vision for Interpretability (Google DeepMind)]]: the Google DeepMind team on how and why it changed its research direction in 2025, and what it learned from sparse autoencoders. Read the "Executive Summary", "Why Pivot?" and "Case Study: Sparse Autoencoders".

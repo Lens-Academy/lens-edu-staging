@@ -50,3 +50,25 @@ When you read that an AI model resisted shutdown, blackmailed someone or cheated
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Reports of AI models cheating, blackmailing or resisting shutdown come from very different settings. The two core readings show one setting built to provoke misbehavior and one from everyday use.
+
+Anthropic's 2025 study put 16 models in fictional company scenarios. Read the Highlights, the Introduction, "Methods" and "Conclusions and caveats", skimming "Results". Notice how the scenarios were built, and what the authors say about real deployments.
+
+- [Agentic misalignment: How LLMs could be insider threats (Anthropic)](https://www.anthropic.com/research/agentic-misalignment)
+
+Next, OpenAI reports what a monitor found in its staff's use of coding agents (March 2026). Read up to the end of "Limitations", skimming the agent's reasoning in the example. Notice how often things went wrong, and how.
+
+- [How we monitor internal coding agents for misalignment (OpenAI)](https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/)
+
+If the shutdown tests are new to you, read Palisade Research's 2025 post: "Testing Shutdown Resistance", "Models still resist being shut down when given clear instructions" and "Do the models have a survival drive?". Notice which changes to the setup mattered.
+
+- Optional: [Shutdown Resistance in Reasoning Models (Palisade Research)](https://www.lesswrong.com/posts/w8jE7FRQzFGJZdaao/shutdown-resistance-in-reasoning-models)
+
+People still argue over how to read this record. The cards add a view from everyday use, newer constructed tests, OpenAI's running list of incidents, and a critique of how such studies are done.
+
+- Going further: [[../Lenses/greenblatt-current-ais-seem-pretty-misaligned-to-me|Current AIs seem pretty misaligned to me (Redwood Research)]]: Ryan Greenblatt, an AI safety researcher outside the companies, on what goes wrong when he runs AI agents on hard tasks himself. The lens shows the opening and the first paragraph of "What misalignment have I seen?".
+- Going further: [Agentic Misalignment in Summer 2026 (Anthropic)](https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/): Anthropic's July 2026 follow-up, with newer scenarios run on 14 models from six developers. Read the Introduction and "Covert Sabotage".
+- Going further: [Misalignment reports and notices (OpenAI)](https://openai.com/safety-alignment/misalignment-reports/): OpenAI's list of misbehavior it has found in its own models in 2026, each report dated. Read a few of the report summaries.
+- Going further: [Lessons from a Chimp: AI "Scheming" and the Quest for Ape Language (UK AI Security Institute)](https://arxiv.org/abs/2507.03409): researchers at the UK's government AI institute compare studies of AI scheming with 1970s research on whether apes could learn language, to question how such studies are run. Read the Abstract and section 4.
