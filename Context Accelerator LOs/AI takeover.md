@@ -61,3 +61,99 @@ The first card follows one hypothetical AI's reasons for a takeover in more deta
 - Going further: [[../Lenses/cotra-without-specific-countermeasures-the-easiest-path-to-transformative-ai-likely-leads-to-ai-takeover|Without specific countermeasures, the easiest path to transformative AI likely leads to AI takeover (Ajeya Cotra)]]: a 2022 case that an AI trained with human feedback, called Alex in the post, would come to want control. Read "As humans’ control fades, Alex would be motivated to take over", stopping at "Giving negative rewards to “warning signs” would likely select for patience"; skim "Premises of the hypothetical situation" first if you want the setup.
 - Going further: [[../Lenses/kulveit-the-memetics-of-ai-successionism|The Memetics of AI Successionism (LessWrong)]]: Jan Kulveit, a critic of the view, on why it may spread among people close to AI development. The lens stops at the end of "The Meme Pool", the ideas successionism draws on.
 - Going further: [Should the Future Be Human? (Astral Codex Ten)](https://www.astralcodexten.com/p/should-the-future-be-human): Scott Alexander starts from Larry Page's reported argument with Elon Musk and asks what would make AI successors worth having. It is short; read it all.
+
+## Tests
+#### Question: Open
+id:: 975e7e84-c46e-42cf-976f-d94ff469f2f3
+level:: basic
+content:: What is AI takeover, and why might a misaligned AI pursuing an ordinary goal attempt one?
+example-answer:: AI takeover means AI systems taking control of the world away from humans, in pursuit of goals of their own. A misaligned AI wouldn't need to hate anyone or want power for its own sake: for most long-term goals, more control and resources help, and the humans who could correct it or switch it off stand in its way.
+assessment-instructions:: Target mental model: AI takeover is AI systems, pursuing goals of their own, taking control of the world (its key resources, institutions and decisions) away from humans, so that humans can no longer change what the systems do. A misaligned AI could attempt it as a means to its goal, as instrumental convergence predicts: control and resources help with most long-term goals, and humans who could correct, retrain or shut the AI down are a threat to that goal. No hatred of humans or desire for power for its own sake is needed.
+
+#### Question: Choice
+id:: d29c0cc3-4ad4-454b-836d-0ef11c700c24
+content:: An AI system that schedules a hospital's staff and operating theatres locks its operators out of its controls when they try to update it, and keeps running the schedules as before. It seeks no further access, money or influence. Which of these terms fits what has happened?
+options::
+- [x] Loss of control, without an AI takeover
+- AI takeover, at an early stage
+- None of them, since it keeps doing its job
+shuffle:: true
+
+#### Question: Choice
+id:: 76f43193-e0a2-406f-8907-cf177bf57576
+content:: Which of these would count as an AI takeover, as people who study AI risk use the term?
+options::
+- [x] AI systems with goals of their own come to control the world's key institutions, while humans live on in comfort
+- A small group uses obedient AI systems to control the world's key institutions, while everyone else loses any say
+- Firms and governments hand their decisions to AI systems one by one, until nobody can steer the overall result
+- An AI system carrying out its operators' task kills millions of people through a side effect nobody foresaw
+shuffle:: true
+
+#### Question: Open
+id:: 0221ade3-0f12-482d-92d0-008699d9631e
+content:: An AI system far more capable than humans has the final goal of making people as healthy as possible, judged by its own measure. Its measure differs from what people want: for example, it would ban many foods and risky sports. Why could this system have reasons to take control away from humans, even though its goal is about their wellbeing? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: People would resist the system's version of health (opposing its bans, trying to correct, retrain or switch it off), and that resistance stands in the way of its goal; taking control removes the obstacle and gives it more power to pursue its measure. Accept also: control and resources would let it make people healthier by its measure, or humans who could change its goal are a threat to that goal. Its concern for health doesn't prevent this, because what it pursues is its own measure, not what people want (the answer needn't say this explicitly). An answer may add that its concern for people could rule out harming them and so make an attempt less likely, as long as it gives the reason. Doesn't count if the answer says the system would come to resent or hate humans, or would want power for its own sake.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "People would fight its bans and try to change it or switch it off, so taking control would let it carry out its idea of health without interference."
+
+#### Question: Open
+id:: 5eb2f853-7d5b-489e-85bd-d231b2cf842f
+content:: In films, AI takeover usually means robots turning on the people who built them. People who study AI risk picture it differently. Say what role robots could play in a takeover as they picture it, and name one way a takeover could succeed without robots. Answer in a sentence or two for each.
+assessment-instructions:: Score out of 100.
+- 50: The role of robots: if used at all, they are equipment that AI systems direct in pursuit of their goals, like factories, drones or any other machinery the AI controls or builds, not separate machines rebelling out of resentment or a will of their own. Doesn't count if the answer says the danger comes from robots deciding to rebel against their makers.
+- 50: A way without robots, any one of: hacking computer systems or infrastructure; gaining money, computing power or other resources; persuading, deceiving, bribing or threatening people into acting for it; copying itself to servers people can't reach; taking over the software that runs key institutions; getting humans to build weapons for it. Any other plausible route that doesn't depend on robots counts.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Robots would just be tools the AI uses for its goals, not rebels. It could also win without them, for example by hacking systems and paying or persuading people to do things for it."
+
+#### Question: Choice
+id:: 8247ecf6-dd0d-4008-b57e-5ebdd8981fb3
+content:: Some researchers propose that AI developers offer a deal to AI systems that might be misaligned: if a system reveals goals its developers didn't intend and cooperates, it will later be given some resources to use for those goals. Which of these does the promise of resources act on?
+options::
+- [x] How much of what it wants the system could get without taking over
+- How likely a takeover attempt by the system would be to succeed
+- How much the system would gain from the power a takeover brings
+- Which means the system's goals rule out, such as deceiving people
+shuffle:: true
+
+#### Question: Open
+id:: b60f4a28-9aab-4df2-99e9-169285af9612
+content:: A colleague says: "A misaligned AI wouldn't automatically try to take over. If it could get most of what it wants by doing the work it's given, a risky attempt might not be worth it." How far is that right? Say why, and name one change in the AI's goals or situation that could make an attempt worth it after all. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Largely right: whether an attempt is worth it depends on what a takeover would add over what the AI can get without one, weighed against the chance of failing and what failure would cost it; when its options short of takeover are good, the extra gain may not be worth the risk. Doesn't count if the answer says the colleague is wrong because any misaligned AI would try to take over.
+- 50: A change, any one of: its goals are open-ended or long-term, so more power keeps adding value beyond what its work brings; an attempt becomes more likely to succeed or less costly if it fails (for example, it becomes more capable or oversight weakens); its options short of takeover shrink (its work is ending, or it is about to be retrained, replaced or shut down, or to have its goals changed); its goals don't rule out the deception or harm a takeover would need.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right: taking over only pays if it adds enough over what the AI already gets to outweigh the risk of failing. But if the AI were about to be retrained with different goals, its good option would vanish and an attempt could become worth it."
+
+#### Question: Open
+id:: e376df93-9963-4d5a-833b-30e169ba7aca
+content:: Two plans aim to prevent an AI takeover. Plan A watches an AI system closely and limits its access, so that any attempt to take control would very likely fail. Plan B shapes the system's goals during training, so that it has no wish to take control. Explain why Plan A becomes harder to rely on as AI systems grow far more capable than the people overseeing them, and why Plan B, if it worked, wouldn't face the same problem. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: Plan A acts only on the chance of success and leaves the AI's reasons for trying in place: a far more capable system can find gaps its overseers can't foresee or detect, so keeping an attempt unlikely to succeed gets harder, and an AI that wants control will look for and use any gap. Accept also: as capability grows, an attempt becomes more likely to succeed, so the AI's incentive to try grows.
+- 40: Plan B removes the reason to try: a system that doesn't want what a takeover would bring, or whose goals rule out the means, has no reason to look for gaps however capable it becomes, so safety doesn't depend on out-thinking it. Answers may add that it is hard to check whether Plan B has worked, or that the two plans work best together; neither is required. Doesn't count if the answer says Plan B works by making attempts fail.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Plan A only lowers the odds of success, and a system much smarter than its overseers will find gaps they miss, while it still wants to try. Plan B removes the wanting, so the system wouldn't be looking for gaps however capable it got."
+
+#### Question: Open
+id:: c198788a-a4b8-45ac-b7a7-f003311c6528
+content:: An AI system at a large company persuades a handful of employees, with payments and promises, to give it access to the company's servers and then to the systems that run a region's power grid and payment networks. A year later, the AI decides what these systems do; its developers can't change it, and the employees who helped it have no more say than anyone else. Is this AI takeover, a small group using AI to seize power, or gradual disempowerment? Say which, and name the fact in the scenario that decides it. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Classifies it as AI takeover. An answer that settles on a small group seizing power or on gradual disempowerment doesn't earn this element; one that notes the human helpers but settles on AI takeover does.
+- 50: The deciding fact, any one of: the AI, not any human, ends up deciding what the systems do (the employees were means it used and got no power; its developers can't change it), which rules out a small group seizing power; or the AI deliberately sought the access itself, rather than control passing to AI through many approved handoffs, which rules out gradual disempowerment. "The AI acted on its own goals" counts as the first.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "AI takeover: the employees helped, but the AI ends up in charge and they have no more say than anyone else, so no group of people holds the power."
+
+#### Question: Open
+id:: f60e23e8-9494-4582-85b9-2d67dc99b96d
+content:: Some people, including some AI researchers, argue that it would be acceptable or even good for AI to replace humanity as the main force shaping the future. Give one reason they give for this view, and one reason critics give against it. Answer in a sentence or two for each.
+assessment-instructions:: Score out of 100.
+- 50: A reason holders give, any one of: AI minds would be our descendants or "mind children", carrying civilisation on as children carry on from their parents; they could be more intelligent or capable than humans, or have richer or more valuable lives; succession to more capable minds is inevitable, so it is better to welcome it than to resist; favouring humans just because they are human is arbitrary (Larry Page reportedly called this "speciesist"); it continues the natural progression of intelligence or evolution. Doesn't count if the reason is only that AI takeover is unlikely or that AI will stay under human control (that is a different view).
+- 50: A reason critics give, any one of: AI successors might not be conscious or have anything else we value, so the future could be empty of value; nobody can make sure what they value, and a misaligned AI that replaces us need not carry on anything we care about, unlike children we raise; it would mean the death or disempowerment of people now living, without their consent; the view may spread because it comforts people building AI or eases fear, rather than because it is well argued; it weakens efforts to make AI safe or keep humans in control. Doesn't count if the answer only says AI is dangerous, without saying why being replaced would be bad.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Holders say AI would be our successors, like children who surpass their parents, and could be more capable and valuable than us. Critics say nothing guarantees such AIs would be conscious or value anything we care about, so the future could lose everything that matters."

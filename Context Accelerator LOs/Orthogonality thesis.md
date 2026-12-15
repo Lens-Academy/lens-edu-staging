@@ -72,7 +72,7 @@ assessment-instructions:: Target mental model: Intelligence (skill at prediction
 
 #### Question: Open
 id:: 6e2714e5-74ec-48a8-a93b-c267b01fa07c
-content:: A journalist writes: "According to the orthogonality thesis, an advanced AI will probably end up with some random, alien goal, since almost all possible goals are alien to us." How far does the thesis support this? And what does it depend on which goals a trained AI actually ends up with? Answer in a sentence or two for each.
+content:: A journalist writes: "According to the orthogonality thesis, an advanced AI will probably end up with some random, alien goal, since almost all possible goals are alien to us." How far does the thesis support this? And what decides which goals a trained AI actually ends up with? Answer in a sentence or two for each.
 assessment-instructions:: Score out of 100.
 - 50: The thesis doesn't support the "probably": it says only that almost any goal is possible at any level of intelligence, not which goals are likely, so it gives no reason by itself to expect random or alien goals. Accept answers adding that other arguments might still make unintended goals likely, as long as they don't credit that to the thesis. Doesn't count if it says the thesis does make random or alien goals likely.
 - 50: What it depends on: how the system is built and trained, any one of: its training data, the objective or reward it is trained on, the training methods, the developers' choices, or the pressures that select which systems get built. Accept "that is a separate question, answered by arguments about training" if the answer names training or design as what settles it.
@@ -148,7 +148,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 82b6f8d4-fb7a-44c8-91ce-1d69d2130ac7
-content:: Some critics of the orthogonality thesis point out that, among humans, more intelligent people seem on average to hold more cooperative or moral values. What is the main reply from defenders of the thesis?
+content:: Some critics of the orthogonality thesis argue that, among humans, more intelligent people seem on average to hold more cooperative or moral values. What is the main reply from defenders of the thesis?
 options::
 - [x] All humans share one brain design and evolutionary history, a narrow range of possible minds
 - More intelligent people are better at hiding selfish aims, so their values only look better

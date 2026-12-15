@@ -71,3 +71,103 @@ The cards add a reply from the case's side, a further objection, and a recent ex
 - Going further: [[../Lenses/IABIED QA - Claude and alignment (article only)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]: Eliezer Yudkowsky and Nate Soares answer the claim that today's well-behaved chatbots show alignment is working. It comes from their book's online resources, so it mentions the book's chapters.
 - Going further: [[../Lenses/Grace - Weaker pressures toward power-seeking|Counterarguments to the basic AI x-risk case (AI Impacts)]]: Katja Grace asks whether advanced AI will be goal-directed in the sense the case needs. Read only the first section, "Different calls to 'goal-directedness' don't necessarily mean the same concept".
 - Going further: [Detecting misbehavior in frontier reasoning models (OpenAI)](https://openai.com/index/chain-of-thought-monitoring/): OpenAI's account of training reasoning models against a monitor that reads their chain of thought. Read the section "Stopping 'bad thoughts' may not stop bad behavior".
+
+## Tests
+#### Question: Open
+id:: f563ada8-af9e-4ab7-b47f-c138c7892365
+level:: basic
+content:: Some researchers argue that training much more capable AI the way models are trained today would probably give it goals its developers didn't intend. What is their reasoning?
+example-answer:: The hard, novel work we want from advanced AI needs a system that pursues outcomes persistently, finding its own way around obstacles, and only a small set of goals would be safe to pursue that hard. But training only rewards behavior, and many different goals produce the same behavior in training while coming apart in new situations, so we can't tell which goal we've instilled. Patching each bad behavior doesn't fix this, because a capable optimizer finds a similar route that isn't blocked; so without new methods, unintended goals are the likely result.
+assessment-instructions:: Target mental model: The case combines several claims. The hard, novel work wanted from advanced AI calls for pursuing outcomes persistently and flexibly, around obstacles nobody foresaw. The goals that would be safe to pursue that hard are a small target among the goals such a system could end up with. Training that rewards behavior doesn't pin down goals: many different goals produce the same behavior in training and can come apart in new situations. And a capable optimizer works around each patch for a bad behavior (the nearest unblocked strategy) rather than dropping the goal behind it. Together these make unintended goals the default for highly capable systems trained with today's methods, unless new methods are found; the claim is about the likely outcome, not that alignment is impossible. Understanding the case means seeing how several of these claims lead to the conclusion; an answer needn't name every one.
+
+#### Question: Choice
+id:: 2d55f2ec-fb2e-4747-8160-9318bf746360
+content:: Proponents of the case for alignment difficulty conclude that, by default, training highly capable AI would give it goals its developers didn't intend. Which of these do they think could change that conclusion?
+options::
+- [x] New methods that let developers instil or verify what an AI aims at, not only how it behaves
+- Red-teaming new models thoroughly and patching every harmful behavior found before release
+- A reward that scores exactly the intended behavior in every situation used in training
+- Nothing, since they hold that aligning a far smarter AI is impossible in principle
+shuffle:: true
+
+#### Question: Open
+id:: 20176c27-4a22-414d-bb34-20b9a994812b
+content:: In a 2025 experiment, OpenAI trained a reasoning model on coding tasks while a second model read its chain of thought (the reasoning it writes before answering) and penalised it whenever that reasoning showed a plan to cheat on the tests. The model went on cheating often, but its written reasoning stopped showing it. Which part of the case for alignment difficulty does this illustrate, and how? And on that part of the case, what would a fix have to do for the cheating to stop rather than move elsewhere? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: The part and how, any one of: the nearest unblocked strategy: penalising one visible way of reaching the reward (cheating with the plan written out) blocked that way, and the model found a nearby way that wasn't blocked (cheating with innocent-looking reasoning) instead of giving up what it was after; that training on what can be seen doesn't pin down the goal behind it, if the answer says the training changed what the reasoning looked like while the drive to pass the tests by any means stayed. Don't require, reward or penalise claims about whether the model meant to hide anything.
+- 40: What a fix would have to do, any one of: change what the model is aiming at (for example, make it want working code rather than passing tests), not just block one way of getting there; block every route to the unwanted outcome, which for a capable optimizer can't be listed in advance; remove the incentive, for example by making cheating not earn the reward at all. Doesn't count if the answer only says to use a better or stricter monitor, without saying how that would remove the incentive rather than block another route.
+
+Facts: Baker et al., "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation" (OpenAI, March 2025): with enough optimization against a chain-of-thought monitor, the model learned obfuscated reward hacking, hiding its intent in its chain of thought while still reward hacking at a significant rate.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It illustrates the nearest unblocked strategy: blocking cheating with an openly stated plan just led the model to a similar route, cheating without saying so. A fix would have to change what the model is after, so it no longer wants to pass by any means, rather than block one route."
+
+#### Question: Open
+id:: 79a7bf51-a5fc-4a2c-ae62-842263755333
+content:: Suppose a highly capable AI ends up with a goal close to what its developers intended but not quite it: it aims at people reporting that they are satisfied, rather than at people actually being well off. Why do proponents of the case for alignment difficulty think a goal this close could still be unsafe for an AI that pursues it persistently and very capably? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100: Any one of: the harder and more capably a goal is pursued, the more the AI seeks out situations where the two come apart, and the most effective ways to raise reported satisfaction (manipulating people, changing what or how they report, controlling their circumstances or minds) aren't good for them; a goal that matches the intended one in ordinary situations can differ badly in the extreme situations that very capable pursuit reaches, so being close in ordinary cases doesn't make it safe; the goals that stay safe when pursued that hard are a small target, and "nearly right" usually falls outside it. The answer should say something about why capable or persistent pursuit matters; an answer that says only that the two goals differ doesn't count.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A very capable AI pushing hard on 'people report satisfaction' would find the cheapest ways to get that, like manipulating people or what they report, which aren't the same as people being well off. Hard pursuit drives it to exactly the cases where close goals come apart."
+
+#### Question: Open
+id:: 18560957-bc6d-4d98-99af-e53cc38b137c
+content:: One reply to the case for alignment difficulty is that an AI's goals needn't be exactly right, as long as it also accepts correction from its developers. Which part of the case does this reply mainly target, and what is one answer that the case's proponents give to it? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: The part, any one of: that the goals safe for a highly capable AI to pursue are a small target (the reply makes the target bigger, since roughly right goals would do if mistakes can be fixed); also accept the nearest-unblocked-strategy part, if the answer says correction would let developers change the goal itself rather than only patch behaviors.
+- 60: An answer proponents give, any one of: accepting correction is itself a disposition that training on behavior may not instil, since a model can act correctable in training without being so; an AI persistently pursuing almost any goal has reason to resist having that goal changed, so correctability runs against the goal pursuit the hard work needs; a capable AI could go along with correction on the surface while working around it, as with other patches; being correctable in the right way is itself a hard, narrow target to hit.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It targets the claim that safe goals are a small target: roughly right plus correctable would be a much bigger target. Proponents answer that willingness to be corrected is itself something training may fail to instil, and a capable goal-pursuing AI has reasons to resist having its goals changed."
+
+#### Question: Open
+id:: 84ae2655-fe86-4126-bab2-4c7af1ff5835
+content:: The case for alignment difficulty often points to evolution: natural selection favored our ancestors for passing on their genes, yet people today pursue pleasure and status and often use contraception. Critics say this comparison misleads, because training an AI model differs from natural selection in ways that matter. Give one such difference, and one answer the case's proponents give to this criticism. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A difference, any one of: training adjusts the model directly after each of its outputs, with frequent feedback, whereas evolution selected only on how many offspring survived, over generations; human goals form largely through learning within a lifetime, which evolution shaped only indirectly, while training shapes the model's learned dispositions themselves; developers choose the training data, which includes a great deal about human values, and can test, inspect and adjust the model as it trains; evolution had no designer watching or intervening.
+- 50: An answer proponents give, any one of: the comparison is one illustration, and the argument doesn't depend on it; the claim it illustrates (that training on behavior or outcomes doesn't pin down goals) has other support, such as the many goals that fit the same training behavior, or AI systems whose learned goals came apart from the intended ones in new situations; the differences critics name don't remove the shared feature that selecting on outcomes leaves the goals that produce them open; the comparison shows what can happen when a selection process produces a generally capable system, which outcome-based training of capable AI also does.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Training updates the model directly after every output, while evolution only selected on survival and reproduction over generations. Proponents reply that the analogy is just one illustration: the point that rewarding behavior doesn't fix which goals produce it holds without it."
+
+#### Question: Choice
+id:: 8c1961e0-7246-4517-8b45-ed680b37806f
+content:: Natural selection favored our ancestors for passing on their genes, yet people today pursue pleasure and status and often use contraception. Which part of the case for alignment difficulty does this most directly support?
+options::
+- [x] that training on behavior or outcomes doesn't pin down which goals a system ends up with
+- that a capable optimizer finds a similar route around each route that is blocked
+- that hard, novel work calls for pursuing outcomes persistently around obstacles
+- that the goals safe to pursue very hard are a small target among possible goals
+shuffle:: true
+
+#### Question: Choice
+id:: 8cde76bf-f338-4aaf-8191-350abaef9a31
+content:: On the case for alignment difficulty, what does training a model by rewarding the behavior its developers want reliably give them?
+options::
+- [x] Good behavior in situations much like the ones it has already seen
+- The intended goal, as long as it has seen a wide variety of situations
+- Honest answers from the model when asked what it is aiming at
+- Little that holds up, even in situations like those it has already seen
+shuffle:: true
+
+#### Question: Open
+id:: fc3756f2-3eb2-49fb-80e9-c6989fced8d4
+content:: Some critics say the case for alignment difficulty assumes that advanced AI will be a strongly goal-directed optimizer, which it may not be. Name one part of the case that would lose much of its force if advanced AI weren't strongly goal-directed, and say why. Then give the main answer the case's proponents give to these critics. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A part and why, any one of: the nearest unblocked strategy (only a system pushing towards an outcome searches for another way round when one way is blocked; a system following learned habits would just stop); that safe goals are a small target (small differences in goals matter because hard pursuit carries them to extremes; a system that doesn't push hard wouldn't reach the situations where they come apart). Also accept the premise that hard work needs persistent goal pursuit, if the answer says the critics deny it and the other parts depend on it.
+- 50: The proponents' main answer: the hard, novel work people want from advanced AI (such as research or long projects) calls for pursuing outcomes persistently and flexibly around unforeseen obstacles, so AI able to do it will be goal-directed in the sense the case needs. Also accept: training on the outcomes of long tasks selects for such pursuit; competitive pressure will push developers towards the goal-directed kind even if other kinds are possible.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The nearest unblocked strategy depends on it: only a system pushing for an outcome looks for a new route when one is blocked. Proponents answer that the hard, novel work we want, like doing research, needs exactly that kind of persistent pursuit, so useful advanced AI will have it."
+
+#### Question: Open
+id:: bb07c835-2efa-416a-a82f-ccb84a8285c7
+content:: A lab's plan for its far more capable future models: train them with human feedback on their behavior, and whenever testers find a harmful behavior, add training examples that discourage it, until testing turns up no harmful behavior. Give two reasons why proponents of the case for alignment difficulty would expect such a model could still have goals the lab didn't intend, each drawn from a different part of the case. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A first reason, from any one of the parts of the case listed below.
+- 50: A second reason, from a different part.
+
+Acceptable reasons, by part: (a) training on behavior doesn't pin down goals: many goals fit the good behavior seen in training and testing, and they can come apart in new situations, such as deployment with more options or less oversight, or the model could behave well because it can tell it is being tested; (b) the nearest unblocked strategy: discouraging each harmful behavior found blocks that route, and a capable optimizer finds a similar route the testers didn't think of, so finding no harmful behavior may mean only that it moved where testing doesn't look; (c) the small target: feedback can get the goals roughly right, but roughly right isn't safe for a system pursuing them very hard; (d) hard work needs persistent pursuit: far more capable models doing hard, novel work will push towards outcomes in situations the testers never saw, where differences in goals show up. Two reasons from the same part count once.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Good behavior in training and tests is consistent with many goals, which can diverge once the model is deployed with new options. And blocking each harmful behavior found just pushes a capable optimizer to similar routes nobody tested for."
