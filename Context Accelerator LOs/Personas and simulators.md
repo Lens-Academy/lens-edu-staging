@@ -99,12 +99,12 @@ A passing answer could be: "Almost all its training text was written by humans, 
 
 #### Question: Choice
 id:: b2285735-4736-4ece-bc1b-6475f5ca8a94
-content:: A language model has been trained only to predict text, with no further training of any kind afterwards. Can it be used as a chatbot that answers a user's questions?
+content:: A language model has been trained only to predict text, with no further training of any kind afterwards. Does it need more training before it can be used as a chatbot that answers a user's questions?
 options::
-- [x] Yes, given a prompt set out as a conversation between a user and a helpful AI, ending where the AI's reply begins
-- No, as it can only continue documents, and taking a turn in a conversation has to be learned by fine-tuning on dialogues
-- No, as replying to a question it hasn't seen before needs the instruction tuning that comes after pretraining
-- Only for questions whose answers appeared word for word in its training text, which it can repeat back
+- [x] No: a prompt set out as a conversation between a user and a helpful AI, ending where the AI's reply begins, is enough
+- Yes, as it can only continue documents, and taking a turn in a conversation has to be learned by fine-tuning on dialogues
+- Yes, as replying to a question it hasn't seen before needs the instruction tuning that comes after pretraining
+- No, but it can answer only questions whose answers appeared word for word in its training text
 shuffle:: true
 
 #### Question: Open
