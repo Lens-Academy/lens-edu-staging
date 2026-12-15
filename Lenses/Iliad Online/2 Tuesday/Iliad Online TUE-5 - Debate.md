@@ -313,7 +313,7 @@ content::
 - ++}*Obstacles to scalable oversight, part 1*, Geoffrey Irving {--{"author":"AI","timestamp":1797205591864}@@(84 --}{++{"author":"AI","timestamp":1797205591864}@@(MISO recording, 84 ++}minutes)
 - *Obstacles to scalable oversight, part 2*, Geoffrey Irving {--{"author":"AI","timestamp":1797205591864}@@(68--}{++{"author":"AI","timestamp":1797205591864}@@(MISO recording, 68++} minutes)
 
-The recordings will be here before the session starts.
+{--{"author":"AI","timestamp":1797361818175}@@The--}{++{"author":"AI","timestamp":1797361818175}@@There are no++} recordings {--{"author":"AI","timestamp":1797361818175}@@will be here before--}{++{"author":"AI","timestamp":1797361818175}@@of these for this run:++} the {--{"author":"AI","timestamp":1797361818175}@@session starts.--}{++{"author":"AI","timestamp":1797361818175}@@reading above covers the session.++}
 
 %% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
 
