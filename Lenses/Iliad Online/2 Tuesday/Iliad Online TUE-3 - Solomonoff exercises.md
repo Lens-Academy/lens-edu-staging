@@ -15,7 +15,7 @@ source_url: "https://iliad-intensive.org/agency/solomonoff-induction/"
 
 #### Text
 content::
-{--{"author":"AI","timestamp":1797205584110}@@*On--}{++{"author":"AI","timestamp":1797205584110}@@*With++} your {--{"author":"AI","timestamp":1797205584110}@@own, 45--}{++{"author":"AI","timestamp":1797205584110}@@group, 60++} minutes.*{++{"author":"AI","timestamp":1797205584110}@@
+{--{"author":"AI","timestamp":1797301945930}@@*On --}{++{"author":"AI","timestamp":1797301945930}@@*Europe and India 11:10-12:10 CET / 15:40-16:40 IST · Americas 10:10-11:10 PT / 13:10-14:10 ET · in ++}your {--{"author":"AI","timestamp":1797301945930}@@own, 45--}{++{"author":"AI","timestamp":1797301945930}@@breakout room, 60++} {--{"author":"AI","timestamp":1797301945930}@@minutes.*--}{++{"author":"AI","timestamp":1797301945930}@@minutes*++}{++{"author":"AI","timestamp":1797205584110}@@
 
 Work with your group in your breakout room on the Zoom call. Exercise 4.1 is the main result. It uses the three exercises before it. Do the steps in order. Solutions are under each exercise: try for a few minutes before you open one. Office hours are open.++}
 
