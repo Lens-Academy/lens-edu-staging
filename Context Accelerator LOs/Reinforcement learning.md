@@ -59,14 +59,14 @@ AlphaGo started from human games. Read DeepMind's page on AlphaZero, which came 
 
 - Optional: [AlphaZero: Shedding new light on chess, shogi, and Go (Google DeepMind)](https://deepmind.google/research/breakthroughs/alphazero/)
 
-Language models are now trained this way inside "RL environments": software in which a model attempts tasks and is graded. If that term is new to you, read the first two questions of this FAQ from Epoch AI, up to "Which companies build RL Environments?". The second says when labs train on examples instead.
+Language models are now trained this way inside "RL environments": software in which a model attempts tasks and is graded. If that term is new to you, read this FAQ from Epoch AI; the lens shows its first two questions. The second says when labs train on examples instead.
 
-- Optional: [[../Lenses/denain-an-faq-on-reinforcement-learning-environments|An FAQ on reinforcement learning environments (Epoch AI)]]
+- Optional: [[../Lenses/Denain - What RL environments are and how labs use them|An FAQ on reinforcement learning environments (Epoch AI)]]
 
 The cards below give the standard terms more formally, and one view of what a reward does and doesn't teach.
 
-- Going further: [[../Lenses/AI Safety Atlas (Google Docs)/Atlas - Specification Gaming - Reinforcement Learning|Reinforcement Learning (AI Safety Atlas)]]: a short textbook-style recap of the basic terms, including environment, action, reward and policy, with notation you can skip. Read from "Primer" to the end of "Policies".
-- Going further: [[../Lenses/turntrout-reward-is-not-the-optimization-target|Reward is not the optimization target (Alex Turner)]]: a 2022 essay on whether a system trained with rewards comes to pursue the reward itself; one side of a live debate. Read the opening, up to the heading The siren-like suggestiveness of the word “reward”.
+- Going further: [[../Lenses/Atlas - Reinforcement learning basics (Primer to Policies)|Reinforcement Learning (AI Safety Atlas)]]: a short textbook-style recap of the basic terms, including environment, action, reward and policy, with notation you can skip. The lens shows the sections from "Primer" to the end of "Policies".
+- Going further: [[../Lenses/Turner - Reward is not the optimization target (opening)|Reward is not the optimization target (Alex Turner)]]: a 2022 essay on whether a system trained with rewards comes to pursue the reward itself; one side of a live debate. The lens shows the opening, up to the heading The siren-like suggestiveness of the word “reward”.
 
 ## Tests
 #### Question: Open
