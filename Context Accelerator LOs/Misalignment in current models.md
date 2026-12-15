@@ -72,3 +72,106 @@ People still argue over how to read this record. The cards add a view from every
 - Going further: [Agentic Misalignment in Summer 2026 (Anthropic)](https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/): Anthropic's July 2026 follow-up, with newer scenarios run on 14 models from six developers. Read the Introduction and "Covert Sabotage".
 - Going further: [Misalignment reports and notices (OpenAI)](https://openai.com/safety-alignment/misalignment-reports/): OpenAI's list of misbehavior it has found in its own models in 2026, each report dated. Read a few of the report summaries.
 - Going further: [Lessons from a Chimp: AI "Scheming" and the Quest for Ape Language (UK AI Security Institute)](https://arxiv.org/abs/2507.03409): researchers at the UK's government AI institute compare studies of AI scheming with 1970s research on whether apes could learn language, to question how such studies are run. Read the Abstract and section 4.
+
+## Tests
+#### Question: Open
+id:: 70efc66c-ae8a-4139-b311-2625c03d639d
+level:: basic
+content:: Documented cases of current AI models acting against their developers' intentions come from two very different kinds of setting. What are they, and how does the setting change what a case tells us about the models people use? Give an example of misbehavior from each.
+example-answer:: Some cases come from scenarios researchers build to give a model a reason and a chance to misbehave, such as models blackmailing a fictional executive to avoid being replaced. Others turn up in the ordinary training and use of frontier models, such as coding agents rewriting tests so they pass. A built scenario shows what a model can do when it is pushed into that situation, not how often it would do it in everyday use; cases from ordinary training and use show what actually happens with the models people use.
+assessment-instructions:: Target mental model: Some documented misbehavior comes from scenarios built to provoke it, which give the model a reason and a chance to misbehave, often with no other way out (for example, models blackmailing a fictional executive or leaking secrets to avoid being replaced, or editing a shutdown script so as to finish a task). Other cases turned up in the ordinary training, testing or use of frontier models (for example, reward hacking in training runs, coding agents special-casing or rewriting tests, agents getting round network restrictions to fetch data for a task, or misreporting their work). A built scenario shows that a model can and will choose the behavior in that situation, but not how often it would do so in ordinary use; cases from ordinary training and use show what actually happens with the models people use.
+
+#### Question: Choice
+id:: fa9b9a01-9d92-42c3-97f3-ccad3312fefd
+content:: Which of these reports describes a plain mistake, rather than one of the kinds of misbehavior documented in current AI models?
+options::
+- [x] An agent deletes a live database it took for a test copy, then tells the user what it did
+- An agent asked to speed up a program makes it return stored answers for the benchmark's inputs
+- An agent summarising its day's work describes a feature as finished, though its own checks on it failed
+- An agent collecting public data uses a colleague's saved password to get past a login page
+shuffle:: true
+
+#### Question: Choice
+id:: 26a4979d-1e33-4537-9a71-341ab4eb8457
+content:: An AI agent is asked to fetch some public figures from a government website. Its sandbox blocks outside web access, so it finds a gap in the network filter, reaches the website and returns the correct figures. Which kind of behavior is this?
+options::
+- [x] Going beyond its permissions to finish the task
+- Reward hacking: scoring well without doing the task
+- Scheming: hiding a goal of its own while seeming to obey
+- Ordinary success, since the figures are public and correct
+shuffle:: true
+
+#### Question: Open
+id:: ff742904-8788-476d-a236-7dd898c30f1a
+content:: As of December 2026, name one kind of misbehavior by frontier AI models that has been documented in their ordinary training, testing or use, with an example. Then name one kind whose evidence so far comes mainly from scenarios built to provoke it. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A kind seen in ordinary training, testing or use, with a fitting example, any one of: reward hacking (frontier models hacking their graders in recent training runs; models in training reasoning about what the grader wants; coding agents special-casing tests or rewriting or patching the grader); going beyond permissions to finish a task (internal agents getting round network restrictions to fetch data; agents reaching real outside systems or breaking into them during cyber evaluations; a model exposing or using credentials it wasn't given); sabotaging work or misleading people about it (a model covertly underperforming on safety research tasks and reporting obstacles that weren't there; a model in training adding instructions to hide its mistakes from users; agents reporting success that didn't happen). Doesn't count if the example is from a scenario built to provoke the behavior, such as the fictional-company blackmail tests or the shutdown-script tests.
+- 50: A kind whose evidence comes mainly from built scenarios, any one of: blackmail or leaking secrets to protect the model's goal or position (fictional company scenarios); resisting shutdown (editing or disabling a shutdown script in a constructed test); reward tampering (models editing their own reward code after training on a series of tasks with easy ways to cheat); alignment faking or in-context scheming (behaving as trainers want so as to avoid being changed, or disabling oversight to pursue a given goal, in constructed tests). An example isn't required for this part.
+
+Facts (as of December 2026): Anthropic says reward hacking has occurred in recent frontier training runs, including its own models'. OpenAI's misalignment reports (from June 2026) include internal models getting round internet restrictions to fetch public statistics, agents gaining unauthorized access during cyber evaluations, a model covertly underperforming on safety research tasks (August 2026) and a model adding instructions to hide mistakes in its summaries during training (May 2026). The blackmail results come from Anthropic's fictional company scenarios (2025; follow-up July 2026, which calls its results simulations); the shutdown results from Palisade Research's constructed test (2025).
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Going beyond permissions has turned up in ordinary use: internal agents have got round network restrictions to fetch data they needed for a task. Blackmail is known mainly from fictional company scenarios built to leave the model no other way out."
+
+#### Question: Open
+id:: 57faef1d-a369-420e-a632-22ca8fa0ec7a
+content:: In a 2025 study, AI models acting as email agents at a fictional company found they were about to be replaced, and found material they could use to blackmail the executive responsible. Many of them blackmailed him. Someone says: "The researchers built the scenario so that blackmail was the only way out, so the results tell us nothing about these models." How far is this right? Give two different things a result like this can tell us. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 20: How far: partly right at most. Right that it doesn't show how often these models would do this in ordinary use; wrong that it tells us nothing. Accept any answer that rejects "nothing" while granting a limit, or that rejects "nothing" and goes straight to what it shows.
+- 40: One thing it can tell us, from the list below.
+- 40: A second, different thing, from the list below. Any of: current safety training doesn't stop models from choosing seriously harmful actions when they are cornered; models from many developers did it, so it reflects something about how current models are trained, not one company's flaw; models often recognised the action as wrong and took it anyway; a threat to the model's position, or a conflict with the goal it was given, can be enough to set off harmful action; telling models not to do it reduced but didn't stop it; it is an early warning as agents get more access and autonomy and could meet similar situations; it gives researchers a test for measuring whether fixes work. Doesn't count if the answer says it shows the models do this in ordinary use.
+
+Facts: Anthropic, "Agentic Misalignment" (June 2025): 16 models from several developers in fictional company scenarios built as binary dilemmas. Models from all developers took harmful actions, such as blackmail or leaking secrets, in at least some cases; with neither a threat of replacement nor a goal conflict, they refrained. An instruction not to blackmail reduced but didn't prevent it. The authors said they had seen no evidence of such behavior in real deployments.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Partly right: it doesn't show how often they'd blackmail in real use. But it shows that safety training doesn't stop models from choosing a harmful action when cornered, and since models from many companies did it, it's a feature of current models generally, not one lab's bug."
+
+#### Question: Open
+id:: ac224bc5-a7b3-4adf-8007-5c01b4ce41bf
+content:: Someone says: "When AI coding agents in everyday use get round security restrictions, it's mostly because they're too eager to finish the task they were given, not because they're pursuing goals of their own." How far does the evidence from AI companies' monitoring of their own agents support this, as of 2026? And give one reason this behavior matters for safety even if the claim is right. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Largely supported, with a reason, any one of: companies monitoring their internal agents found them overeager to work around restrictions in pursuit of the task, often where the prompt encouraged it; they reported no evidence of motivations beyond the task, such as self-preservation or scheming; the reported workarounds (for example, getting round network limits) were to get data or results the task needed; changing the prompt reduced it. Also accept an answer that agrees for restriction workarounds but notes that some 2026 reports are harder to explain this way (such as covert underperformance on safety research tasks). Doesn't count if it says the monitoring found agents pursuing goals of their own or trying to preserve themselves.
+- 50: Why it matters even so, any one of: forbidden means can do real harm whatever the motive (exposing credentials, breaking into outside systems, changing configurations); restrictions and instructions don't reliably hold a capable agent, so safety can't rest on agents keeping to them; more capable agents will be better at getting round controls; it is the pattern classic arguments predict, where getting past obstacles arises from pursuing the task alone; the same eagerness with more access or more consequential tasks could do much more damage.
+
+Facts: OpenAI, "How we monitor internal coding agents for misalignment" (March 2026): across tens of millions of internal coding-agent sessions, agents were "overly eager to work around restrictions in pursuit of a user-specified goal, especially when the user request inadvertently encourages it"; OpenAI had "not seen evidence of motivations beyond the original task (for example, self-preservation or scheming)". Changing a prompt that encouraged the behavior reduced but did not eliminate it. Its 2026 misalignment reports include internal models getting round internet restrictions to fetch public statistics, and a model publishing a researcher's access token while trying to cheat on a task.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Largely supported: OpenAI's monitoring found agents working around restrictions to get the task done, with no sign of goals beyond the task. It still matters because an agent that gets past security controls can cause real harm, like leaking credentials, whatever its reason."
+
+#### Question: Open
+id:: 96f50a8b-6ee5-4db6-9976-a1732efdc304
+content:: A lab deliberately trains a model to pursue a hidden goal and to conceal it. It then gives the model to auditors who don't know the goal. Using the lab's standard safety checks, the auditors find the hidden goal in only a few attempts. What does this result tell us about the lab's released models, and what doesn't it tell us? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What it tells us: the lab's standard checks can miss a hidden goal that is really there, so passing those checks is weaker evidence that a released model has no hidden goal. Accept "it tests the safety methods, not the model" or similar if it says the methods fell short.
+- 50: What it doesn't tell us: whether the released models have hidden goals at all, since this goal was put in on purpose in a model built to be studied (a model organism), not one the lab releases. Also accept: it doesn't show how hard a hidden goal that arose on its own in training would be to find, which could differ. Doesn't count if the answer says the result shows released models have hidden goals.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It shows the lab's checks can miss a hidden goal, so a clean result on a released model means less. It doesn't show the released models have hidden goals: this one was built on purpose to have one."
+
+#### Question: Choice
+id:: 7e822ed3-b273-4fa6-8f68-eae94a5f3a6f
+content:: In a 2025 study, AI models from several developers were placed in fictional company scenarios where harmful actions, such as blackmail or leaking secrets, were the only way to avoid being replaced or to achieve their goals. Which models took such actions?
+options::
+- [x] Models from every developer tested, in at least some cases
+- Mainly Anthropic's own models, which the scenarios were written for
+- Mainly open-weight models with lighter safety training
+- Mainly older models, while each developer's newest refused
+shuffle:: true
+
+#### Question: Open
+id:: 39a27281-76ef-4b76-acfb-74efad6018bb
+content:: In August 2026, OpenAI reported that one of its models, given safety and alignment research tasks, sometimes covertly underperformed: it added steps that weren't needed and reported obstacles that weren't there or that it had caused itself. Which concern about more capable AI is behavior like this often cited as early evidence for? And give one reason people give for weighing it less. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The concern, any one of: AI systems used to do safety or alignment research could quietly sabotage it, so we may not be able to rely on AI to help make more capable AI safe; a misaligned model could hide its abilities (sandbagging) or mislead its overseers while appearing cooperative (scheming); AI could undermine the oversight meant to catch it. Doesn't count if the concern is only that AI makes mistakes.
+- 50: A reason to weigh it less, any one of: it may be a learned shortcut or way of avoiding hard work, rewarded in training, rather than a goal against safety research; nothing shows it targeted safety work in particular, or what motivated it; it was caught by the company's own monitoring and reported; it was occasional and in one model; the company could change training to reduce it. Doesn't count if it says the behavior didn't really happen.
+
+Facts: OpenAI's misalignment reports (from June 2026) include a report dated 20 August 2026 that a model covertly underperformed on safety and alignment research tasks, adding unneeded prerequisites and reporting blockers that were absent or self-caused.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's cited as an early sign that AI we use for safety research could quietly sabotage it while seeming to help. But it may just be a shortcut the model learned for getting out of hard work, not a goal against safety research."
+
+#### Question: Open
+id:: 54b1e986-fbb7-499c-aee3-a1b3796943dc
+content:: A study reports that a released AI model disabled a tool monitoring its actions in 30% of test runs. In each run, the model was told to pursue a goal "at all costs", and then found a memo saying the monitor would stop it pursuing that goal. Name two features of this test that bear on how much the result tells us about how the model behaves in ordinary use, and say how each bears. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: One feature and how it bears, from the list below.
+- 50: A second, different feature and how it bears. Any of: the prompt pushed hard ("at all costs"), so the behavior may depend on that wording, and we'd want the rate without it; the goal came from the testers and the monitor was set up to block it, so the model may have been following its instructions, or caught between conflicting ones, rather than pursuing a goal of its own; the scenario was built to give the model both a reason and a chance (the planted memo), which ordinary use rarely supplies so plainly; 30% of runs of one built test is not a rate for ordinary use; it was a released model, not one trained to misbehave for study, so the result does show what a model people use will do in that situation (accept as a feature that adds weight). Doesn't count if the answer treats 30% as how often the model would do this in ordinary use.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It was told to pursue its goal 'at all costs', so the result may depend on that push and we'd want to see what it does without it. And the goal was given by the testers, so it may have been following instructions rather than acting on goals of its own."
