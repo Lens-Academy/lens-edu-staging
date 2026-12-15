@@ -82,7 +82,7 @@ content:: How does reinforcement learning from human feedback (RLHF) train a cha
 assessment-instructions:: Score out of 100.
 - 30: What the raters do: they compare or rank two or more of the model's answers to the same prompt, following the company's guidelines. Also accept rating or scoring single answers (for example against a rubric).
 - 40: What is trained on their judgments: a separate reward model, which learns to predict which answers people would prefer, so it can score any answer.
-- 30: How the chatbot is trained: by reinforcement learning, toward answers the reward model scores highly, on far more prompts than people rated. Mentioning a penalty for drifting too far from the original model is welcome but not required. Doesn't count if it says the raters score the chatbot's answers live throughout its training, with no reward model in between.
+- 30: How the chatbot is trained: by reinforcement learning, toward answers the reward model scores highly. Mentioning that this can cover far more prompts than people rated, or a penalty for drifting too far from the original model, is welcome but not required. Doesn't count if it says the raters score the chatbot's answers live throughout its training, with no reward model in between.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Raters compare pairs of the model's answers and pick the better one. A reward model is trained to predict their choices, and the chatbot is then trained by reinforcement learning to give answers the reward model scores highly."
