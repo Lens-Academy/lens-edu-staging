@@ -19,7 +19,7 @@ content::
 | Written start (~10 min) | Everyone starts thinking from the first minute | Start about 10 seconds after the hour, and don't wait for latecomers. |
 | Your introduction (~3 min) | Set the tone, and the norms for the discussion | Say why we're here today and what we'll do, and go over the norms (4.2) in your own words: in full in Week 1, a short reminder after that. |
 | Goals (~7 min) | Each person knows what they want from today | If a goal is vague, ask: "How will you know you got there?" |
-| The case (~40 min) | Get first-hand experience you can learn from: there's no single right answer | Split into teams, and let each team choose its case, in about a minute. Visit the rooms, and keep the time. |
+| The case (~40 min) | Get first-hand experience you can learn from: there's no single right answer | Form teams by the case each person chose before the meeting, in about a minute. Visit the rooms, and keep the time. |
 | Break (10 min) | Rest | End it on time. |
 | Presentations and discussion (~30 min) | Learn from each other's approaches | Keep to 3 + 7 minutes per team. Set the tone: questions come from curiosity. |
 | Reflection (~15 min) | Notice what changed for each person | Remind the group of the norms first. Protect its time. |
@@ -28,9 +28,9 @@ content::
 \## Running the case
 The meeting doc for each week has the case, the steps and the timings. Here is what stays the same every week.
 
-**Teams and cases.** Three teams: 3–4 people each, or 2 each in a small group. Mix the teams from week to week, so people work with different people. Participants see the cases only at the meeting; you can read them in the meeting doc in advance. How to split into teams is your choice: yourself, by agreement, or at random (Zoom can do this for you), whatever suits your style and the group. Then invite each team to choose a case. You can explain what the difficulty marks mean, but don't recommend a case. Teams may choose the same case, unless the meeting doc says otherwise. Keep it all to about a minute.
+**Teams and cases.** Each week's cases are in the course, in the last item of Level 1 ("Prepare for Meeting N"). Participants read them and choose one before the meeting: remind your group in Slack. At the meeting, form teams by the chosen case: three teams of 3–5 people, or 2 each in a small group. If one case has too many people, make two teams on it. If someone hasn't chosen, add them to a smaller team. You can explain what the difficulty marks mean, but don't recommend a case. Teams may choose the same case, unless the meeting doc says otherwise. Keep it all to about a minute.
 
-**Roles.** Each team chooses someone to write down their answers, someone to keep time, and someone to present.
+**Roles.** In their breakout room, each team decides who takes notes, who keeps time and who presents, and adds their names to the team's table. They copy their case text into the "Case text" row of their tab, so the case is next to their answers.
 
 **In the rooms.** Teams work through the case in the meeting doc. Visit each room. Remind teams of the time and the next step: "Time for step 2", "Break in 3 minutes". If there are no breakout rooms, teams work in the chat.
 
