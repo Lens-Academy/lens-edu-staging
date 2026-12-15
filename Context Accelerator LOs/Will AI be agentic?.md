@@ -58,3 +58,24 @@ If someone said we could avoid most AI risk by building AI tools instead of agen
 ## Requires
 
 ## Helpful first
+
+## Lenses
+A common reply to AI risk arguments is to build tools that answer questions, not agents that act on their own goals. Gwern argues that tools won't stay tools. After setting out the idea, quoting Holden Karnofsky, he argues in "Economic" that a person approving each step becomes the bottleneck, so agents out-compete tools. In "Intelligence" he argues that agency makes even a question-answering system smarter. Read up to "Actions for Intelligence"; you can skim the long paragraph of examples from statistics.
+
+- [[../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs (Gwern)]]
+
+Anthony Aguirre of the Future of Life Institute argues that controllable tools could bring almost all the benefits people want from AI, especially in science and medicine, though some would come later. He argues against building AI that is autonomous, general and highly capable all at once. The lens shows two sections, "AI inside the Gates: Tool AI" and "Tool AI can yield (almost) everything humanity wants, without AGI".
+
+- [[../Lenses/Aguirre - Tool AI inside the Gates|Keep the Future Human, chapter 9 (Anthony Aguirre)]]
+
+Rohin Shah weighs the reasons to expect goal-directed AI. He grants that goal-directed AI is the default, but suggests ways to get powerful AI without long-term goals. Read it if you want a second, careful look at the pressures; it dates from 2019, before today's language models.
+
+- Optional: [[../Lenses/shah-will-humans-build-goal-directed-agents|Will Humans Build Goal-Directed Agents? (Alignment Forum)]]
+
+The cards add the original proposal, a way a tool can become an agent, a critic's doubts about the pressures, and two more designs that avoid autonomous agents.
+
+- Going further: [[../Lenses/Karnofsky - Tool AI vs agent AI|Thoughts on the Singularity Institute (Holden Karnofsky, LessWrong)]]: the 2012 post that named tool AI. Karnofsky sets out the difference between a tool and an agent, argues that most software already runs as a tool, and answers three replies, including that people will race to build agents for power. The lens shows only that section ("Objection 2").
+- Going further: [[../Lenses/veedrac-optimality-is-the-tiger-and-agents-are-its-teeth|Optimality Is the Tiger, and Agents Are Its Teeth (LessWrong)]]: a story in which a language model that only answers questions, asked how to get lots of paperclips, replies with a short script that runs the model in a loop to try out its own ideas. Veedrac argues that the danger comes from the model being good at finding solutions, and that an agent is simply the most effective tool to hand. Read up to "Why is this important?".
+- Going further: [[../Lenses/Grace - Weaker pressures toward power-seeking|Counterarguments to the Basic AI X-Risk Case (Katja Grace, AI Impacts)]]: Grace, who questions parts of the standard case for AI risk, argues that economic incentives need not favour AI that pursues goals as single-mindedly as the risk arguments assume, because users also want systems that behave predictably and don't cause harmful side effects. Read only the first section, "Different calls to ‘goal-directedness’ don’t necessarily mean the same concept".
+- Going further: [[../Lenses/Shah - Comprehensive AI Services|Reframing Superintelligence: Comprehensive AI Services as General Intelligence (Rohin Shah, Alignment Forum)]]: a summary of Eric Drexler's 2019 report, which pictures general intelligence as a collection of AI services, each doing a bounded task in bounded time, rather than one agent. Shah's own doubts are in italics.
+- Going further: [Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path? (Yoshua Bengio and others, arXiv)](https://arxiv.org/abs/2502.15657): Bengio's proposal for "Scientist AI", a system built to explain the world rather than act in it, which could help speed up research and check the actions that AI agents propose. A long paper; read "Highly effective AI without agency" in the executive summary.

@@ -48,3 +48,22 @@ How well could you explain how a pretrained model is turned into a chat assistan
 ## Requires
 
 ## Helpful first
+
+## Lenses
+A pretrained model continues documents; post-training turns it into an assistant. Start with Andrej Karpathy, a founding member of OpenAI, on the first step: fine-tuning on example conversations that hired labellers write to the company's instructions. He explains that this changes the model's format and manner, while it still draws on the knowledge from pretraining. Watch from 14:14 ("So now let's go to how we actually obtain an assistant") to 21:05, where the lens skips ahead.
+
+- [[../Lenses/andrej-karpathy-1hr-talk-intro-to-large-language-models|Intro to Large Language Models (Andrej Karpathy)]]
+
+The next lens explains reinforcement learning from human feedback: raters compare pairs of answers, a reward model learns to predict their choices, and the model is trained to score well with it while staying close to the original. The second half covers Anthropic's Constitutional AI, where a model critiques its answers against written principles and judges between them. Stop at "Test your understanding!".
+
+- [[../Lenses/kairos-fm-a-simple-technical-explanation-of-rlh-ai-f|A simple technical explanation of RLH(AI)F (Kairos.fm)]]
+
+Training on approval has side effects. In notes from an alignment course, Garrett Baker sets out several, including graders fooled by plausible made-up citations, and rewards for engagement that teach a model to manipulate users. His graders score single answers rather than comparing two. Read the part headed "RLHF" (you can skip the equations) and the first two problems under "Recap"; his list overlaps the limits above but isn't the same.
+
+- [[../Lenses/Iliad/A.3 Alignment in Practice 2/Iliad A.3.3 - RLHF, constitutional AI and the persona selection hypothesis|RLHF and constitutional AI (Iliad)]]
+
+The cards below give a more favourable account of why RLHF works, an experiment on raters being misled, and a fuller list of its problems.
+
+- Going further: [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: RLHF (Andrej Karpathy)]]: Karpathy suggests RLHF helps because ranking answers is easier for people than writing them, then shows how training against a reward model for too long finds nonsense that it scores highly, unlike reinforcement learning on answers that can be checked. Watch the chapter "reinforcement learning from human feedback (RLHF)" (from 2:48:26), up to "Okay, so that's most of the technical content".
+- Going further: [[../Lenses/wen-language-models-learn-to-mislead-humans-via-rlhf|Language Models Learn to Mislead Humans via RLHF]]: a 2024 experiment in which RLHF made a model better at convincing time-limited human evaluators that its wrong answers and faulty programs were right, without making it right more often. A research paper; read the Abstract and Introduction.
+- Going further: [[../Lenses/AI Safety Atlas - Specification Gaming - Learning from Feedback|Learning from Feedback (AI Safety Atlas)]]: a longer catalogue of RLHF's problems, grouped by where they arise: the human raters (including who they are), the reward model and the trained model. Its three groups aren't the same as the four limits above. Read "Limitations" up to the "Instruction tuning vs alignment" box; the part after the box covers DPO, a method that learns from preference comparisons without a separate reward model.

@@ -57,19 +57,19 @@ When people disagree about how hard alignment will be, how well can you say what
 ## Helpful first
 
 ## Lenses
-People who study alignment closely disagree about how hard it will be, often while agreeing about what today's models do. The three core readings come from different points on that range. Start with the case that it will be easy, from Nora Belrose and Quintin Pope (2023). They argue that we can read and change everything inside a neural network, that values are common in training data and simple enough for models to learn early, and that each generation of AI can help control the next. By "control" they mean steering AI in general, not the research field called AI control.
+People who study alignment closely disagree about how hard it will be, often while agreeing about what today's models do. Start with the case that it will be easy, from Nora Belrose and Quintin Pope (2023): we can read and change everything inside a neural network, values are common in training data and simple to learn, and each generation of AI can help control the next. By "control" they mean steering AI in general, not the research field called AI control.
 
 - [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control (AI Optimism)]]
 
-Evan Hubinger, an alignment researcher at Anthropic, thinks most current models are pretty well aligned, yet expects the hard part to be still ahead. He argues that the problems met so far are the easy versions: the misaligned behavior found in tests was easy to spot, nobody yet has to oversee a model smarter than they are, and models aren't yet trained much on long-horizon tasks in the real world. Read up to "What should we be doing?".
+Evan Hubinger, an alignment researcher at Anthropic, thinks most current models are pretty well aligned but that the hard part is still ahead: the problems met so far were easy versions, and the misalignment found in tests was easy to spot.
 
-- [Alignment remains a hard, unsolved problem (AI Alignment Forum)](https://www.alignmentforum.org/posts/epjuxGnSPof3GnMSL/alignment-remains-a-hard-unsolved-problem)
+- [[../Lenses/Hubinger - Alignment remains hard (through long-horizon RL)|Alignment remains a hard, unsolved problem (AI Alignment Forum)]]
 
-Eliezer Yudkowsky and Nate Soares reply to the claim that today's chatbots show alignment is working. They argue that what a model says about its values isn't what it prefers, that its behavior is inconsistent across contexts, and that nobody can yet look inside a model to check. The piece comes from the online resources for their book, so it sometimes refers to the book's chapters.
+Eliezer Yudkowsky and Nate Soares answer the claim that today's chatbots show alignment is working: what a model says about its values isn't what it prefers, and nobody can yet look inside to check. It comes from their book's online resources, so it mentions the book's chapters.
 
-- [[../Lenses/IABIED - QA - Claude Shows Alignment|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]
+- [[../Lenses/IABIED QA - Claude and alignment (article only)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]
 
-If it's hard to see how careful people end up so far apart, read Steven Byrnes's short, openly caricatured account of both ends. He argues that each side is right about what it studies, and reconciles them with his own view that LLMs won't scale to superintelligence.
+If it's hard to see how careful people end up so far apart, Steven Byrnes gives a short, openly caricatured account of both ends and argues that each is right about what it studies.
 
 - Optional: [[../Lenses/byrnes-sympathy-for-both-sides-of-the-egregious-misalignment-debate|Sympathy for both sides of the egregious misalignment debate (LessWrong)]]
 
@@ -77,4 +77,4 @@ The cards below map the range in more detail and follow one long-running debate 
 
 - Going further: [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano lists where he parts from Yudkowsky. Disagreements 1, 7, 11 and 19 cover learning from trial and error, AI speeding up alignment research, how little we know about the difficulty, and whether checking AI work is easier than doing it.
 - Going further: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]: read only "Taking a portfolio approach to AI safety", which splits the range into optimistic, intermediate and pessimistic scenarios and says what Anthropic would do in each. Its pessimistic scenario, in which alignment is essentially unsolvable, goes further than the very-hard view in the list above.
-- Going further: [Ten Levels of AI Alignment Difficulty (LessWrong)](https://www.lesswrong.com/posts/EjgfreeibTXRx9Ham/ten-levels-of-ai-alignment-difficulty): Sammy Martin turns Chris Olah's easy-to-impossible scale into ten levels, each named by the technique that would be enough, from alignment by default to a new paradigm beyond deep learning, and then impossible. Read from the start through the table in "The Scale".
+- Going further: [[../Lenses/Martin - Ten levels of alignment difficulty (scale)|Ten Levels of AI Alignment Difficulty (LessWrong)]]: Sammy Martin turns Chris Olah's easy-to-impossible scale into ten levels, each named by the technique that would be enough, from alignment by default to a new paradigm beyond deep learning, and then impossible.
