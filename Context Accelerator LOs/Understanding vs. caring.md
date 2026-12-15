@@ -128,14 +128,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Training would have to make the model actually aim at its picture of human values. It might not, because training rewards behaviour that raters or tests score well, and a model aiming at good scores would act the same during training."
 
 #### Question: Open
-id:: 532cdf71-193b-48fb-8afb-b47cbc57ef35
-content:: Humans understand that evolution shaped them to pass on their genes, yet many use contraception. What does this suggest about whether an AI that understands what its developers trained it for will pursue that aim? And give one way the comparison may fit AI training less well. Answer in two or three sentences.
+id:: f3341093-0115-46c5-89e3-beb84f500454
+content:: Humans understand that evolution shaped them to pass on their genes, yet many use contraception. What does this suggest about whether an AI that understands what its developers trained it for will pursue that aim? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: What it suggests: an agent can understand the aim of the process that shaped it without adopting that aim, because its motivations are whatever the process actually instilled (in humans, desires such as for sex or food that once served passing on genes), so understanding the aim doesn't make it the agent's goal. Doesn't count if the answer says the example shows an AI will reject its developers' aims.
-- 50: One way the comparison fits less well, any one of: evolution has no intentions, whereas developers know what they want and can adjust training as they go; training gives far more direct and frequent feedback on behaviour than selection over generations; developers can test, inspect and retrain models; training can draw on concepts of human values the model already has, while evolution had no such concept to aim at; humans' surroundings changed in ways evolution never selected for, whereas developers can include many kinds of situation in training. Accept any reasonable difference that bears on whether understanding would turn into motivation.
+- 100: What it suggests: an agent can understand the aim of the process that shaped it without adopting that aim, because its motivations are whatever the process actually instilled (in humans, desires such as for sex or food that once served passing on genes), so understanding the aim doesn't make it the agent's goal. An answer may add a way the comparison fits AI training less well; that's fine. Doesn't count if the answer says the example shows an AI will reject its developers' aims.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Understanding what you were shaped for doesn't make it your goal: humans got desires that once served passing on genes, not that goal itself. But evolution had no intentions and gave very indirect feedback, whereas developers can watch and correct a model's behaviour directly."
+A passing answer could be: "Understanding what you were shaped for doesn't make it your goal: humans got desires that once served passing on genes, not that goal itself. So an AI could know what its developers trained it for and still be driven by something else."
 
 #### Question: Open
 id:: 0562fc10-3911-47aa-8fb3-331234557bf0
