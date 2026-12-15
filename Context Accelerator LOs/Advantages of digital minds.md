@@ -135,7 +135,7 @@ A passing answer could be: "Much less than 30 times faster. The analysis and des
 
 #### Question: Choice
 id:: 8bcd7bb9-7009-42d3-8f5a-f37d7956b437
-content:: A lab runs copies of its model on a fixed set of chips, which are fully in use. It changes how the model is run so that each copy writes its answers several times faster. What happens to the total amount of text all the copies together produce per hour?
+content:: A lab runs copies of its model on a fixed set of chips, which are fully in use. It changes how the chips are shared out, giving each copy more of them so that each copy writes its answers several times faster. What happens to the total amount of text all the copies together produce per hour?
 options::
 - [x] It falls, because running each copy faster uses the chips less efficiently
 - It stays about the same, because the chips do the same amount of computing
