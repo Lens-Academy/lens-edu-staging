@@ -353,7 +353,7 @@ Accelerating ML research ranks last because I expect it to increase competitive 
 
 | {fill=#efefef} **Team index** | T2 |
 |---|---|
-| {fill=#9fc5e8} **Roles and case reading** *(5 min)* | < |
+| {fill=#9fc5e8} **Assign roles and read the case** *(5 min)* | < |
 | {fill=#efefef} **In charge of notes** |  |
 | {fill=#efefef} **In charge of timing** |  |
 | {fill=#efefef} **In charge of presentation** |  |
