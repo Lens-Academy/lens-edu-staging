@@ -45,19 +45,19 @@ How well do you know the terms "inner alignment" and "outer alignment", and the 
 ## Helpful first
 
 ## Lenses
-The terms "inner" and "outer" alignment come from a 2019 paper on learned optimization. Rob Miles explains that paper in this video. Use it for the four key terms, the two halves of the problem and the evolution analogy. Stop at 13:41 ("Now, this is, in a sense, not really a new problem"), and skip the question after the video, which is about the part you skipped.
+The terms "inner" and "outer" alignment come from a 2019 paper on learned optimization. Rob Miles explains that paper in this video. Use it for the four key terms, the two halves of the problem and the evolution analogy. The lens shows the video up to 13:41, before it turns to adversarial training.
 
-- [[../Lenses/AFSRA - The Other AI Alignment Problem, Mesa-Optimizers and Inner Alignment|The Other AI Alignment Problem (Robert Miles)]]
+- [[../Lenses/Miles - The Other AI Alignment Problem, up to 13.41 (video only)|The Other AI Alignment Problem (Robert Miles)]]
 
-Alex Turner, an alignment researcher, argues against splitting the problem this way. Read his post up to the heading "I: Robust grading is unnecessary, extremely hard, and unnatural". It quotes the original definitions and a later one by Evan Hubinger: compare what each asks of the trained model.
+Alex Turner, an alignment researcher, argues against splitting the problem this way. The lens shows the opening of his post, up to his first numbered section. It quotes the original definitions and a later one by Evan Hubinger: compare what each asks of the trained model.
 
-- [Inner and outer alignment decompose one hard problem into two extremely hard problems (LessWrong)](https://www.lesswrong.com/posts/gHefoxiznGfsbiAu9/inner-and-outer-alignment-decompose-one-hard-problem-into)
+- [[../Lenses/Turner - Inner and outer alignment decompose one hard problem (opening)|Inner and outer alignment decompose one hard problem into two extremely hard problems (LessWrong)]]
 
 Turner's is not the only doubt about the split. The cards below take up two more, and a challenge to the evolution analogy.
 
-- Going further: [Categorizing failures as "outer" or "inner" misalignment is often confused (LessWrong)](https://www.lesswrong.com/posts/JKwrDwsaRiSxTv9ur/categorizing-failures-as-outer-or-inner-misalignment-is): Rohin Shah on whether a given failure can be sorted into one kind, and what he thinks the split is still good for. Read up to the appendix.
-- Going further: [[../Lenses/AI Safety Atlas - Goal Misgeneralization - Goal-Directedness|Goal-Directedness (AI Safety Atlas)]]: a textbook section on what it would mean for a trained network to be an optimizer inside, and which kinds of training are more likely to produce one. Read "Learned Optimization", including its closed box on machine learning paradigms, and stop at "Emergent Optimization".
-- Going further: [Evolution provides no evidence for the sharp left turn (EA Forum)](https://forum.effectivealtruism.org/posts/MasQBKhGCbEn7E48R/evolution-provides-no-evidence-for-the-sharp-left-turn): Quintin Pope, a critic of arguments that alignment is very hard, on how far evolution can tell us about training. Read only the subsection "Human 'misalignment' with inclusive genetic fitness provides no evidence for AI misalignment".
+- Going further: [[../Lenses/Shah - Categorizing failures as outer or inner misalignment (main text)|Categorizing failures as "outer" or "inner" misalignment is often confused (LessWrong)]]: Rohin Shah on whether a given failure can be sorted into one kind, and what he thinks the split is still good for. The lens leaves out the appendix.
+- Going further: [[../Lenses/AI Safety Atlas - Learned Optimization (Goal-Directedness section)|Goal-Directedness (AI Safety Atlas)]]: a textbook section on what it would mean for a trained network to be an optimizer inside, and which kinds of training are more likely to produce one. The lens shows only "Learned Optimization", including its closed box on machine learning paradigms.
+- Going further: [[../Lenses/Pope - Human misalignment with inclusive genetic fitness provides no evidence for AI misalignment|Evolution provides no evidence for the sharp left turn (EA Forum)]]: Quintin Pope, a critic of arguments that alignment is very hard, on how far evolution can tell us about training. The lens shows only the subsection "Human 'misalignment' with inclusive genetic fitness provides no evidence for AI misalignment".
 
 ## Tests
 #### Question: Open
