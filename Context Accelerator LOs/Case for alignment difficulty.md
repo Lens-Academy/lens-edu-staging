@@ -53,7 +53,7 @@ How well could you explain why some researchers expect aligning advanced AI to b
 ## Helpful first
 
 ## Lenses
-Some researchers expect that training much more capable AI the way models are trained today will, by default, give it goals its developers didn't intend. Start with a longer excerpt of the report by Jeremy Gillen and Peter Barnett than the one in this module's first level. The lens shows Sections 1 to 4, up to the section on controlling misaligned AIs; look for where each part of the case in the list above comes in.
+Some researchers expect that training much more capable AI the way models are trained today will, by default, give it goals its developers didn't intend. Start with the report by Jeremy Gillen and Peter Barnett, in a longer excerpt than the one in this module's first level. The lens shows Sections 1 to 4, up to the section on controlling misaligned AIs. Look for where each part of the case in the list above comes in.
 
 - [[../Lenses/Gillen and Barnett - Sections 1 to 4 (trimmed)|Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI (LessWrong)]]
 

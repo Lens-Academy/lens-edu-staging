@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why many researchers expect agents with very different final goals to pursue some of the same subgoals, such as staying in operation, keeping their goals and gaining resources, because these help with almost any goal. Know what this argument, instrumental convergence, does and doesn't claim: it describes a tendency of strongly goal-directed agents, not a law, and the tendency is weaker for goals that can be fully met or for systems that don't consistently pursue goals.
+Understand why many researchers expect agents with very different final goals to pursue some of the same subgoals, such as staying in operation, keeping their goals and gaining resources: these subgoals help with almost any goal. This argument is called instrumental convergence. Know what it does and doesn't claim: it describes a tendency of strongly goal-directed agents, not a law, and the tendency is weaker when a goal can be fully met or when a system doesn't consistently pursue goals.
 
-It's a large part of why some people worry about AI that nobody built to be hostile: a system pursuing an ordinary goal might still have reasons to avoid being switched off or to gather power. Knowing where the argument holds strongly and where weakly helps you judge which systems it applies to.
+This argument is a large part of why some people worry about AI that nobody built to be hostile: a system pursuing an ordinary goal might still have reasons to avoid being switched off or to gather power. If you know where the argument holds strongly and where it holds weakly, you can judge which AI systems it applies to.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what the instrumental convergence thesis claims, using the difference between final and instrumental goals.

@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand two opposite mistakes people make when they reason about AI by analogy. One is assuming it will have human traits, such as kindness, resentment or common sense (anthropomorphism). The other is assuming that, as a machine, it can't want things, can't be creative and must act rigidly (sometimes called mechanomorphism). Be able to spot either in an argument, whichever side it supports, and say what would have to be shown instead.
+Understand two opposite mistakes people make when they reason about AI by analogy. One is assuming an AI will have human traits, such as kindness, resentment or common sense (anthropomorphism). The other is assuming that, as a machine, it can't want things, can't be creative and must act rigidly (sometimes called mechanomorphism). Be able to spot either mistake in an argument, whichever side of the debate about AI risk the argument supports, and say what would have to be shown instead.
 
-Much of the public picture of AI comes from these two analogies, and they turn up in objections to AI risk and in arguments for it. Spotting the hidden comparison lets you set it aside and ask what we know about how a system was made and how it behaves.
+Much of the public picture of AI comes from these two analogies, and they turn up in objections to AI risk and in arguments for it. If you spot the hidden comparison, you can set it aside and ask what we know about how a system was made and how it behaves.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what anthropomorphism and mechanomorphism are as mistakes in reasoning about AI, and why avoiding one doesn't mean making the other.

@@ -6,7 +6,7 @@ courses:
 ---
 Understand what people mean by AI takeover: AI systems taking control of the world away from humans, in pursuit of goals of their own. Know why a misaligned AI might attempt it without hating anyone or rebelling like a robot in a film: for most long-term goals, more control helps, and people who could correct or switch off the AI stand in the way. Be able to tell takeover apart from other ways humans could lose power.
 
-Much AI safety work aims to prevent this outcome, and the worry is often dismissed as science fiction. Knowing what would drive a takeover helps you judge which safety measures make one less likely, and whether a plan works on the AI's reasons for trying or only on its chances of succeeding.
+Much AI safety work aims to prevent this outcome, and the worry is often dismissed as science fiction. If you know what would drive a takeover, you can judge which safety measures make one less likely, and whether a plan works on the AI's reasons for trying or only on its chances of succeeding.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, say in a sentence what it means and how it relates to the other two, including whether it can happen without them.
