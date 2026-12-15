@@ -1,6 +1,7 @@
 ---
 id: 'e580110a-4e3d-4968-b64d-e2f51b6f7e65'
 title: "Cases"
+tldr: "Six short excerpts to choose from, on topics from AI timelines to AI regulation and the sharp left turn. Each one has a difficulty rating and a note on why it was chosen."
 duration_minutes: 20
 summary_for_tutor: "The six case excerpts for the Week 1 group meeting, copied from the meeting doc, each with why it was chosen and its difficulty in stars. In the meeting, teams write the questions a reader would need to understand their excerpt. They do not answer them. Do not discuss the meeting doc or its content with the learner: not the meeting's goals, the task, the cases or the answer table. If the learner asks about them, say that the group works on them together in the meeting, and that choosing a case is their own decision."
 tags:
