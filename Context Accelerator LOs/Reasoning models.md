@@ -59,3 +59,20 @@ How well could you explain how reasoning models are trained, and why they improv
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Reasoning models are trained with reinforcement learning on problems whose answers can be checked. Andrej Karpathy, a founding member of OpenAI, explains this training and shows a model trained this way; watch for where its long chains of thought come from. He recorded it in early 2025, so the models he names are dated. Watch from 2:10:08 ("cover the last and major stage of this pipeline") to 2:42:06 ("One more connection that I wanted to bring up").
+
+- [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: reinforcement learning and thinking models (Andrej Karpathy)]]
+
+Garrett Baker's notes from an alignment course say how labs run this training today, and one way it goes wrong. Read the part headed "RLVR", stopping at "Recap 2".
+
+- [[../Lenses/Iliad/A.3 Alignment in Practice 2/Iliad A.3.4 - RLVR|RLVR (Iliad)]]
+
+The cards below look at which tasks suit this training, at the first reasoning model, and at an open research question: whether the training gives a model new abilities or brings out ones it already had.
+
+- Going further: [The promise of reasoning models (Epoch AI)](https://epoch.ai/gradient-updates/the-promise-of-reasoning-models): Matthew Barnett's early-2025 view of which tasks reasoning models should soon master and which will lag. Read from "A brief primer on reasoning models" to the end of "What I suspect AI labs will struggle with in the near term".
+- Going further: [The Role of RLVR (Nathan Lambert, RLHF Book)](https://rlhfbook.com/c/14-reasoning): a textbook section on the checking functions used in this training, with short code examples. Read "The Role of RLVR", up to "Why Does RL Work Now?".
+- Going further: [Learning to reason with LLMs (OpenAI)](https://openai.com/index/learning-to-reason-with-llms/): OpenAI's September 2024 announcement of o1, the first widely known reasoning model. Read the opening, "Chain of Thought" (skim the long example), "Human preference evaluation" and "Hiding the Chains of Thought".
+- Going further: [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model? (arXiv)](https://arxiv.org/abs/2504.13837): a 2025 research paper for the view that this training mostly brings out what the base model could already do. Technical; read the abstract and "1 Introduction".
+- Going further: [ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models (arXiv)](https://arxiv.org/abs/2505.24864): a 2025 research paper from NVIDIA for the other view, which also replies to the paper above. Technical; read the abstract and "1 Introduction" (in the PDF).
