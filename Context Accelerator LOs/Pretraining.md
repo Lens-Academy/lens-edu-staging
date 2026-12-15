@@ -45,7 +45,7 @@ How well could you explain how training on huge amounts of text gives a model it
 ## Helpful first
 
 ## Lenses
-Training a model only to predict the next piece of text turns out to teach it a great deal. In this short video, Robert Miles argues that some text can't be predicted without doing the work behind it, from adding up a table to predicting the results of a medical study. He grants that real models are far from perfect predictors.
+Training a model only to predict the next piece of text turns out to teach it a great deal. In this short video, Robert Miles argues that some text can't be predicted without doing the work behind it, from adding up a table to predicting the results of a medical study. He grants that real models are not perfect predictors.
 
 - [[../Lenses/robert-miles-ai-safety-just-predicting-tokens|"Just Predicting Tokens" (Robert Miles)]]
 
