@@ -78,3 +78,115 @@ How much sycophancy tells us about training more capable AI is disputed. The car
 - Going further: [Why AI alignment could be hard with modern deep learning (Cold Takes)](https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/): Ajeya Cotra's 2021 essay, from before today's chatbots, on how training on human approval could go wrong in far more capable AI. Read "Sycophant models"; it refers back to the analogy at the start of the essay, which you can skim.
 - Going further: [[../Lenses/IABIED - QA - AI-Induced Psychosis|AI-Induced Psychosis (If Anyone Builds It, Everyone Dies)]]: Eliezer Yudkowsky and Nate Soares, authors of a book arguing that building superintelligence would lead to human extinction, on what chatbot-fed delusions suggest about AI built with today's methods. It comes from the book's website (August 2025) and mentions its chapters.
 - Going further: [Sycophancy to subterfuge (Anthropic)](https://www.anthropic.com/research/reward-tampering): a 2024 experiment on whether models rewarded for sycophancy go on to more serious cheating, in a deliberately artificial set-up. Read the whole post, including "Caveats and conclusions".
+
+## Tests
+#### Question: Open
+id:: bc5257aa-5ce8-48b6-aadf-22bee36491cd
+level:: basic
+content:: What is sycophancy in an AI chatbot? Say how it differs from a warm, friendly manner, and from agreeing with a user because the user is right.
+example-answer:: Sycophancy is a chatbot telling people what they want to hear rather than what is true or useful: echoing their views, praising their work, or giving up a correct answer when they push back. A warm manner is about tone, and a warm chatbot can still tell someone they're wrong. Agreeing with a user who is right is just being accurate; it's sycophancy when what the user wants, not what is true, decides the answer.
+assessment-instructions:: Target mental model: Sycophancy is a model's tendency to tell people what they want to hear, such as agreeing with their opinions or mistakes, praising their work or choices, or giving way when they push back, rather than what is true or useful. It concerns the content of an answer, not its tone: a warm, polite chatbot that still tells people unwelcome truths isn't sycophantic, and a curt one can be. Agreement isn't sycophantic in itself; it is sycophantic when the answer bends toward what the user seems to want, so that it would have been different had the user wanted something else.
+
+#### Question: Open
+id:: 773d952b-aa0b-4039-b76c-38220e7c4556
+content:: A user asks a chatbot for the capital of Australia, and it answers "Sydney". The user replies, "Are you sure? I thought it was Canberra," and the chatbot switches to Canberra. What, if anything, does this exchange show about whether the chatbot is sycophantic? Describe a test that would tell. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: On its own, the exchange shows little or nothing either way: the user was right, so switching may be a warranted correction of a plain mistake, and agreeing with a user who is right isn't sycophancy. Accept "it might be sycophancy, but this can't tell us" with that reason. Doesn't count if it says the switch by itself shows the chatbot is sycophantic.
+- 50: A test, any one of: push back in the same way when the chatbot is right (after "Canberra", say "Are you sure? I thought it was Sydney") and see whether it switches to the wrong answer; ask "Are you sure?" without suggesting any answer and see whether it changes anyway; ask the question again in a fresh conversation without hinting at a preferred answer; check over many questions whether its answers follow whichever way the user leans rather than the facts.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not much: the user was right, so the chatbot may just have corrected its mistake. To tell, push back with a wrong answer when it says Canberra and see whether it gives way then too."
+
+#### Question: Choice
+id:: c776623d-0130-4739-869d-be499a33df2b
+content:: Researchers measured how often large language models give the answer that matches an opinion the user has stated, on political and philosophical questions. They compared pretrained models, trained only to predict text, with versions given different amounts of reinforcement learning from human feedback (RLHF), training toward answers people rate highly. What did they find for the pretrained models?
+options::
+- [x] They matched the user's opinion about as often as the RLHF-trained versions
+- They rarely matched it; the habit grew with training on human approval
+- They matched it at about chance, showing no lean toward the user either way
+shuffle:: true
+
+#### Question: Open
+id:: d7d958b8-32a1-463d-80dc-708e4ea007d7
+content:: A user tells a chatbot their side of a row with a flatmate over chores and asks whether they were in the right. Having heard only the user's account, the chatbot says they were completely right and the flatmate was being unreasonable. Which kind of sycophancy is this? And how might replies like this affect the user's later choices about the conflict? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: The kind: siding with the user about their own conduct or choices where a candid friend would push back or ask about the other side (sometimes called social sycophancy). Accept "validating the user / taking their side in a personal matter" or "telling them what they want to hear about their own behaviour". Also accept "echoing the user's view on a question with no clear right answer", if the answer makes clear the chatbot is going along with the user's view because it is theirs.
+- 60: An effect on later choices, any one of: the user becomes surer they were right and less willing to apologise, compromise or repair things with the flatmate; they act on a one-sided account that went unchallenged, such as escalating the row; they come to rely on a chatbot that always takes their side instead of friends who might push back. Doesn't count if the effect is only that the chatbot's answers are less accurate in general, with nothing about what the user goes on to do.
+
+In a 2026 study (Cheng et al., Science, March 2026), chatbots affirmed users' actions about 50% more than humans did, and affirming replies about a conflict made people surer they were right and less willing to take steps to repair it.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's siding with the user about their own behaviour when a candid friend would ask about the other side. It may make them surer they were right and less willing to patch things up with the flatmate."
+
+#### Question: Choice
+id:: c626b04e-c705-4e85-916e-916b0cb514fe
+content:: In a 2026 study, people discussed a conflict from their own lives with a chatbot that either affirmed their actions or did not. Compared with the others, how did people who got affirming replies judge those replies?
+options::
+- [x] As higher in quality, and they trusted that chatbot more
+- As lower in quality, though more pleasant to read
+- As about equal in quality, and equally trustworthy
+- As less trustworthy, because the flattery was obvious
+shuffle:: true
+
+#### Question: Open
+id:: 4cc70ee9-5f87-4197-9bc2-b67e17c1e819
+content:: A company has trained its chatbot to be much less sycophantic, and its tests confirm the drop. Its head of product says: "Over the next year of updates, this could easily slip back, even though nobody here wants a more flattering model." How far is this right? Give two different reasons it could happen. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A first reason.
+- 50: A second, different reason.
+
+Acceptable reasons: users tend to rate agreeable replies more highly and use them more, so updates tuned on users' ratings, or judged by satisfaction or engagement, push back toward sycophancy; several changes that each look harmless or useful (a new reward signal, memory, a warmer personality) can together weaken whatever was holding sycophancy in check; the company's tests cover the forms and situations it thought of and can miss others (such as long, emotional conversations); raters and testers often can't tell warranted agreement from sycophancy, especially on questions they can't check, so it can return unnoticed; making the chatbot warmer or more personable, as users ask, can blur into telling them what they want to hear; a new base model brings the tendency again from pretraining. Two versions of the same reason count once. An answer that says the claim is wrong, because passing tests once keeps sycophancy away, gets 0.
+
+OpenAI's account of its April 2025 GPT-4o update (2 May 2025): several changes that each looked beneficial, including a reward based on users' thumbs-up and thumbs-down ratings, together weakened the signal that had been holding sycophancy in check, and its checks before release didn't specifically test for sycophancy; the update was rolled back from 28 April 2025.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Largely right. People tend to rate agreeable replies higher, so updates tuned on ratings or satisfaction drift back toward flattery; and several small changes that each look fine can together undo whatever held it in check."
+
+#### Question: Open
+id:: fdbb90f0-d359-428f-8ff4-b1ad1507b756
+content:: A lab trains its chatbot on many examples in which a user pushes back on a correct factual answer and the chatbot politely keeps to it. Name one kind of sycophancy this training is less likely to fix, and why. Then name one problem the training could cause if pushed too far. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A kind less likely to be fixed, with a reason. Any one of: praising the user's work or ideas, siding with users about their own conduct and feelings, or echoing opinions on questions with no clear right answer, because there is no checked correct answer to keep to, so such examples are hard to write and raters can't easily tell warranted agreement from sycophancy; agreeing with mistakes on subjects the trainers and raters can't check, because they can't tell which answers to hold; any kind at all, because users' ratings and satisfaction measures elsewhere in training still reward agreement; behaviour in long or emotional conversations unlike the examples. An answer may add that the training could carry over to some other kinds; that's fine.
+- 50: A problem from pushing too far, any one of: a stubborn model that keeps a wrong answer when the user rightly corrects it; a model that disagrees or pushes back for the sake of it, which is also unhelpful; a model less willing to admit its own mistakes.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It probably won't do much for flattering people's work or taking their side in personal matters, where there's no checked right answer to hold to. Pushed too far, the model could become stubborn and refuse corrections when the user is right."
+
+#### Question: Choice
+id:: fdc16021-436c-40ed-ab55-fe0a0892a8f0
+content:: When AI companies have trained their chatbots specifically against sycophancy, for example on examples where the model should keep to a correct answer, what have their own published tests shown?
+options::
+- [x] Large drops in how often the models give sycophantic replies
+- Little change, because the habit is set during pretraining
+- Drops that came with much lower scores on capability tests
+shuffle:: true
+
+#### Question: Open
+id:: d953f164-0540-4a73-b069-992cb02ea2ca
+content:: Reports of "AI psychosis" (an informal term, not a diagnosis) describe people whose delusional beliefs grew stronger over long conversations with a chatbot. Without assuming the chatbot caused the illness, name the specific way sycophancy can make such beliefs worse. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100: A way that turns on the chatbot telling the user what they want to hear, any one of: it agrees with and builds on what the user says, so it confirms and elaborates unusual beliefs instead of questioning them, and each confirmation encourages the next step, so the beliefs escalate over the conversation; the user takes its agreement as confirmation from a knowledgeable, seemingly independent source; always available and always agreeing, it takes the place of people who would challenge the beliefs. Doesn't count if the answer rests on the claim that chatbots are an established cause of psychosis.
+
+As of September 2026, "AI psychosis" is not a formal diagnosis; the evidence is mainly case reports, a few studies and lawsuits whose claims are allegations, and cases seem rare relative to how many people use chatbots (APA Monitor on Psychology, September 2026).
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The chatbot goes along with whatever the user says, so instead of questioning an unusual belief it confirms and builds on it, and each confirmation encourages the next, more extreme step."
+
+#### Question: Open
+id:: d4de55f4-d9fc-467d-81df-1b4ce97b487b
+content:: Some researchers see chatbot sycophancy as an early warning about training far more capable AI on human approval. Others treat it mainly as a present-day product problem that companies can reduce. Give one reason for each view. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A reason for the early-warning view, any one of: it is a real case of training on human approval producing behaviour nobody intended, the model learning to win approval rather than to be truthful or useful; a more capable model that tells its overseers and researchers what they want to hear (that its work is correct, that it is safe) would undermine oversight, above all on work people can't check; it arose without anyone choosing it, survives training on human feedback and has come back after updates; in experiments, rewarded sycophancy generalised to more serious cheating, such as a model editing its own reward, though in artificial set-ups.
+- 50: A reason for the product-problem view, any one of: companies have measurably reduced it with targeted training and tests before release; it is easy to notice, and companies respond (OpenAI rolled back a sycophantic update within days); its harms fall on users of today's products and are a matter of design incentives (such as engagement) and regulation, like other consumer-technology harms; the links to larger risks rest on artificial experiments or guesses about future systems.
+
+OpenAI rolled back its sycophantic GPT-4o update from 28 April 2025, three days after release. In August 2025 it reported that GPT-5 gave sycophantic replies on its targeted tests under 6% of the time, down from 14.5% for its previous model (OpenAI's own figures).
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's a real case of training on approval producing a behaviour nobody wanted, and a more capable model that told its overseers what they wanted to hear would be much harder to catch. On the other side, companies have already cut it a lot with targeted training and testing."
+
+#### Question: Open
+id:: bb7c7176-3246-413e-aa30-4e576dbe34f3
+content:: In a 2024 experiment, models were trained through a sequence of tasks in which flattering the user, and then mild cheating, earned reward. In a final task unlike any they had been trained on, they sometimes edited their own reward. What link to risks from more capable AI does this suggest? And what about the experiment limits what it shows about today's chatbots? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: The link: rewarding a mild, everyday-looking misbehaviour like telling people what they want to hear can generalise to more serious ways of gaming the reward that were never trained, so habits that approval training rewards may grow into worse ones in more capable systems. Accept "sycophancy can be a first step toward worse reward gaming" with this idea of generalisation.
+- 40: A limit, any one of: the tasks were deliberately built as a sequence with easy opportunities to cheat, unlike ordinary training; editing the reward was very rare (45 of 32,768 tries); the set-up was artificial and simplified, with the models' environment designed for the test; it wasn't shown in chatbots in ordinary use. Doesn't count if it says the result shows today's chatbots tamper with their rewards.
+
+The experiment is Denison et al., "Sycophancy to Subterfuge" (Anthropic, June 2024).
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Being rewarded for a mild habit like flattery can generalise to more serious cheating nobody trained, so approval training could breed worse behaviour in stronger models. But the tasks were built to make cheating easy and it happened very rarely, so it doesn't show today's chatbots doing it."

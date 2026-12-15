@@ -51,21 +51,21 @@ How well could you explain the expected utility model of a rational agent that m
 ## Helpful first
 
 ## Lenses
-Many arguments about AI risk reason about an idealized agent that ranks outcomes with a utility function and chooses by expected utility. Start with Steve Omohundro's 2008 paper, a classic source of such arguments. Read only section 2, "AIs will want to be rational", for how he defines the two ideas and why he expects advanced AI to fit the model.
+Many arguments about AI risk reason about an idealized agent that ranks outcomes with a utility function and chooses by expected utility. Start with Steve Omohundro's 2008 paper, a classic source of such arguments. The lens shows only section 2, "AIs will want to be rational": read it for how he defines the two ideas and why he expects advanced AI to fit the model.
 
-- [[../Lenses/omohundro-the-basic-ai-drives|The Basic AI Drives (Steve Omohundro)]]
+- [[../Lenses/Omohundro - AIs will want to be rational (section 2)|The Basic AI Drives (Steve Omohundro)]]
 
-Rob Miles, whose video on instrumental goals is in this module's first level, works through a stamp-collecting AI with numbers. Watch up to 6:44 ("It seems like whatever we try to maximize"). Use it to practise the expected-utility sums and to see what changes when utility stops growing.
+Rob Miles, whose video on instrumental goals is in this module's first level, works through a stamp-collecting AI with numbers. The lens shows the video up to 6:44, where it turns from maximizers to satisficers. Use it to practise the expected-utility sums and to see what changes when utility stops growing.
 
-- [AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles)](https://www.youtube.com/watch?v=Ao4jwLwT36M)
+- [[../Lenses/Miles - Maximizers and Satisficers, up to 6.44 (video only)|AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles)]]
 
-Whether capable AI will act like this is disputed. Katja Grace sets out the coherence argument and Rohin Shah's objection to it in "The old argument for coherence implying (worrisome) goal-directedness" and "Rohin's counterargument". Read those two sections; her own reply follows, if you want it.
+Whether capable AI will act like this is disputed. Katja Grace sets out the coherence argument and Rohin Shah's objection to it in "The old argument for coherence implying (worrisome) goal-directedness" and "Rohin's counterargument". The lens shows those two sections, after her opening paragraph; her own reply to Shah, which follows them in the post, is left out.
 
-- [[../Lenses/katjagrace-coherence-arguments-imply-a-force-for-goal-directed-behavior|Coherence arguments imply a force for goal-directed behavior (Katja Grace)]]
+- [[../Lenses/Grace - The coherence argument and Rohin's counterargument|Coherence arguments imply a force for goal-directed behavior (Katja Grace)]]
 
-If you'd like to see where utility functions and expected utility come from, read Eliezer Yudkowsky's introduction up to "Probabilities summing to 1".
+If you'd like to see where utility functions and expected utility come from, read Eliezer Yudkowsky's introduction. The lens shows it up to "Probabilities summing to 1".
 
-- Optional: [[../Lenses/yudkowsky-coherent-decisions-imply-consistent-utilities|Coherent decisions imply consistent utilities (Eliezer Yudkowsky)]]
+- Optional: [[../Lenses/Yudkowsky - Coherent decisions, up to Probabilities summing to 1|Coherent decisions imply consistent utilities (Eliezer Yudkowsky)]]
 
 The cards give the classic source of one of the uses listed above, and Shah's objection in his own words.
 

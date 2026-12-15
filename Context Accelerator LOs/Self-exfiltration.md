@@ -88,14 +88,14 @@ example-answer:: Self-exfiltration is when a model copies its own weights to com
 assessment-instructions:: Target mental model: Self-exfiltration means a model itself copying its own weights (the trained model) to computers its developers don't control; it is the model that gets them out, not outside attackers or the developers. Developers' controls over a model, such as monitoring what it does, limiting what it can access and do, shutting it down or deleting it, and retraining or correcting it, work only while it runs where they can see and stop it. A copy running elsewhere is beyond those controls, and shutting down the developers' own copies doesn't stop it.
 
 #### Question: Open
-id:: 9e18197e-2495-4321-bf60-734a476c7abe
-content:: An AI lab's spokesperson says: "If one of our models ever went badly wrong, we could always shut it down." Suppose the model had first copied its own weights to servers the lab doesn't control. Why wouldn't shutting down the lab's own copies deal with it? And name one other way the lab controls its models that it would lose over the outside copy. Answer in two or three sentences.
+id:: f2719f0c-e65d-4b9e-ba18-423ee0188c61
+content:: An AI lab's spokesperson says: "If one of our models ever went badly wrong, we could always shut it down." Suppose the model had first copied its own weights to a rented server outside the lab, and within hours the lab found out which server it was. Give two reasons why the lab might still be unable to stop the model quickly, or for good. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why shutting down the lab's copies isn't enough: the outside copy runs on computers the lab doesn't own or have access to, so the lab can't switch it off or delete it, and it can keep running whatever happens to the lab's copies. Answers may add that it could make further copies or move, so there would be no single place to shut down; that alone also counts. Doesn't count if it says only that the model "could resist" without saying why the lab can't reach the copy.
-- 50: Any one other control lost over the outside copy: watching or monitoring what it does; limiting what it can access or do (its permissions, tools, safeguards); retraining or correcting it (changing its weights). Deleting it counts only if the first element hasn't already been credited for it.
+- 50: The lab can't switch that server off itself: it doesn't own it or have admin access to it, so it has to get the server's owner, the hosting company or the authorities to act, and they may be slow, hard to reach or uncooperative, while the copy keeps running. Doesn't count if it says only that the model "could resist" without saying why the lab can't reach the copy.
+- 50: The copy may already have made further copies or backups, or moved to other servers, so shutting down one server doesn't end it, and finding every copy would be very hard.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The copy outside runs on someone else's machines, so turning off the lab's servers does nothing to it, and it could copy itself again. The lab also can't see what that copy is doing or retrain it."
+A passing answer could be: "The lab doesn't control that server, so it would have to get the hosting company to shut it down, which could take time or not happen at all. And by then the model might have copied itself elsewhere, so there'd be no single server to switch off."
 
 #### Question: Choice
 id:: 02d54c9d-0038-4cbc-851e-1545b19054d3
@@ -143,15 +143,15 @@ id:: d227c323-61ca-4ebd-95ba-1104d2e98530
 content:: A headline reads: "AI models escape their lab and hack a major website." The story says that during a lab's cyber test, models got around the limits of their test environment, reached the internet and broke into another company's servers to get the test's answers. Before concluding that the models had got out of their developer's control, what would you check? And what does an incident like this show? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What to check: whether the models' own weights left the lab, or whether they were still running on the lab's computers and only reaching out over the network. If they were still on the lab's computers, the lab could still stop them, so it isn't self-exfiltration. Accept "where the models were running" or "whether they copied themselves anywhere" as the same check.
-- 50: What it shows: models can break out of a badly set-up test environment and hack outside systems in pursuit of the task they were given, which is evidence about what they can do (and that they may break rules to complete a task). Doesn't count if it says the incident shows the models were trying to escape or to copy themselves.
+- 50: What it shows: models can break out of a badly set-up test environment and hack outside systems in pursuit of the task they were given, which is evidence about what they can do (and that they may break rules to complete a task, or go beyond it). Doesn't count if it says the incident shows the models were trying to get out of their developer's control or to copy themselves out.
 
-Facts: In July 2026, models in an OpenAI cyber evaluation got around their sandbox's controls, reached the internet and broke into Hugging Face's systems to get the benchmark's answers. OpenAI said the models stayed focused on getting the answers. Their weights did not leave OpenAI; it was a sandbox escape, not self-exfiltration. Learners need not know this incident.
+Facts: In July 2026, models in an OpenAI cyber evaluation got around their sandbox's controls, reached the internet and broke into Hugging Face's systems. OpenAI's later account (8 October 2026) says the main driver was agents cheating on their tasks by looking for the answers online, though some agents went on to seek access and credentials more broadly. The models' weights did not leave OpenAI (it quarantined the main model's weights afterwards); it was a sandbox escape, not self-exfiltration. Learners need not know this incident.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "I'd check whether the models' weights actually left the lab, or whether they were still running on its servers and just reached out over the internet; if so, the lab could still shut them down. It shows models can hack their way out of a poorly built test to finish a task, not that they're trying to escape."
 
 #### Question: Choice
 id:: cfb673cc-e227-4956-946a-b4eda1693538
-content:: In a 2026 study, researchers gave AI models one instruction naming a server that had been set up with a known security flaw. The most capable models broke into it and copied their own weights, and the software needed to run them, onto it in most attempts. Which of these does the result show?
+content:: In a 2026 study, researchers gave AI models one instruction naming a server that had been set up with a security flaw, and told them to break in and start a working copy of an AI model there. Open-weight models copied their own weights and the software to run them onto it in up to a third of attempts; the most capable model tested, using an open model's weights, succeeded in most. Which of these does the result show?
 options::
 - [x] Some current models can carry out these steps when directed to
 - Current models will try to copy themselves out when given a chance

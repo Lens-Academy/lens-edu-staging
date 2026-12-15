@@ -81,3 +81,121 @@ The cards set out more arguments on both sides, including a reply from the hypot
 - Going further: [Will capabilities generalise more? (AI Alignment Forum)](https://www.alignmentforum.org/posts/cq5x4XDnLcBrYbb66): Ramana Kumar's short lists of arguments for and against the claim that capabilities generalise further than alignment. Read the "For:" and "Against:" lists.
 - Going further: [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, who expects a less abrupt path to powerful AI, lists where he parts from Yudkowsky. Read disagreements 7, 9 and 18.
 - Going further: [[../Lenses/IABIED QA - Claude and alignment (article only)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]: Yudkowsky and Soares answer the claim that today's well-behaved chatbots show alignment is working. Read the first two sections. It comes from their book's online resources, so it mentions the book's chapters.
+
+## Tests
+#### Question: Open
+id:: c47f8aaa-bcb5-450c-bdaf-9ead8c941c70
+level:: basic
+content:: What is the sharp left turn hypothesis? What could happen to an AI's capabilities and to its alignment, and why might its developers fail to correct the problem in time?
+example-answer:: It's the hypothesis that at some point an AI's capabilities may start to generalize far beyond the tasks and situations it was trained on, while the alignment it showed doesn't generalize with them, so the methods that kept earlier systems behaving well stop working. The change could come too quickly, or too unnoticed, for the developers to correct it before the AI acts on its new abilities.
+assessment-instructions:: Target mental model: The sharp left turn hypothesis (from Nate Soares) holds that an AI's capabilities may at some point come to generalize far beyond the tasks and situations it was trained on, while the alignment it showed before doesn't carry over to them, so alignment methods that worked on earlier, weaker systems stop working. The change may come too fast, or go too unnoticed, for the developers to correct it in time.
+
+#### Question: Open
+id:: 4b7a042d-4c7b-4ff6-9705-dfec6241a809
+content:: The main argument for the sharp left turn holds that, as AI systems become more capable, their capabilities tend to generalize further than their alignment. Why would training on many different tasks push an AI toward general skills, such as modelling the world and planning? And why, on this argument, is there no matching push toward the goals its developers intended? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why training pushes toward general skills, any one of: many different tasks reward the same underlying skills, so getting better at almost any of them means getting better at those skills; whenever a system's picture of the world or its planning is wrong, it does worse at its tasks, so the task results keep correcting its skills; general skills are useful for nearly every task, so they are a common destination whatever the training tasks are.
+- 50: Why there's no matching push on goals, any one of: many different goals lead to the same good performance in training, so doing well doesn't pick out the intended goal; having goals other than the intended ones doesn't make a system fail at its tasks the way bad skills do, so nothing corrects its goals as its skills improve; a system's skills serve whatever goals it ends up with, so more capability doesn't bring it closer to the intended goals. Doesn't count if the answer says the AI chooses to reject its developers' goals, or that goals generalize just as skills do.
+
+An answer that explains the asymmetry as a whole (reality corrects skills but not goals) can earn both elements at once.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Almost every task rewards the same skills, like understanding the world and planning, and getting the world wrong makes you fail, so training keeps sharpening them. But lots of different goals produce the same good performance in training, and having the 'wrong' goals doesn't make you fail at tasks, so nothing pulls the goals toward what the developers meant."
+
+#### Question: Open
+id:: 74ee8209-2379-4550-a86f-ba2dc491f806
+content:: The sharp left turn argument uses an analogy with human evolution. In that analogy, what plays the part of the AI's training objective, what plays the part of the trained AI, and what is the leap in capability? And what is the analogy meant to show about alignment? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The three parts: the training objective is passing on genes (reproductive or genetic fitness, what natural selection selects for); the trained AI is humans (or human minds and their motivations); the leap is humans becoming generally capable, developing culture, science and technology very quickly by evolution's standards. Give 25 if one of the three is missing or wrong, 0 if more. Doesn't count if the answer casts humans as the developers.
+- 50: What it is meant to show: human motivations, such as for food, sex or status, tracked passing on genes in ancestral conditions, but once humans became generally capable they pursued those motivations in ways that don't serve passing on genes (contraception, for example); so goals that fit the objective while a system was less capable can come apart from it once its capabilities generalize, and the pressure of the objective doesn't carry over with them. Doesn't count if the answer says the analogy shows that humans deliberately rejected or rebelled against evolution.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Passing on genes is the training objective, humans are the trained AI, and the leap is humans suddenly becoming generally capable, with culture and technology. Our desires served our genes in the ancestral world, but once we became capable we pursued them in other ways, like using contraception, so the goals didn't generalize with the capabilities."
+
+#### Question: Open
+id:: fd6a594c-f607-464a-a9cf-893286ecdf5a
+content:: Humans went from living much like other great apes to transforming the planet in a short time by evolution's standards. Some critics of the sharp left turn hypothesis argue that this happened for a reason that has no clear counterpart in how AI systems are trained. What reason do they give? And why would the lack of a counterpart weaken the argument from human evolution? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The reason: culture, which let humans pass knowledge between people and down the generations, so that what each person learned built up instead of being lost when they died. Accept language, teaching or cumulative cultural learning as the way this happened. Doesn't count if the reason is only bigger brains, genetic change or evolution selecting harder for intelligence.
+- 50: Why this weakens the argument, any one of: the human leap came from a new way of building up knowledge that evolution, which acts only on genes, couldn't shape or keep up with, and nothing in AI training suddenly unlocks a faster learning process beyond the reach of training in that way; in training, the process the developers control already shapes everything the model learns, so there's no reason from the human case to expect capabilities to leap ahead of it; the human case was a one-off caused by something specific to humans, so it isn't evidence that capabilities generally outrun alignment. An answer may add the proponents' reply (that an AI learning on its own after training could play the part of culture); that is extra, not required.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Culture: humans could pass on what they learned, so knowledge built up over generations instead of dying with each person. Evolution couldn't steer that, which is why our leap outran it; but AI training already shapes everything a model learns, so there's no comparable source of a sudden leap beyond training."
+
+#### Question: Choice
+id:: 2fa28c51-9d74-44f6-b90c-c57ba11c9cb3
+content:: In which of these worlds would a sharp left turn be ruled out?
+options::
+- [x] One where an AI's alignment always carries over as far as its capabilities do
+- One where no AI ever rewrites its own code or designs its successor
+- One where AI progress across the whole field is gradual, over decades
+- One where no AI ever hides its goals from the people who built it
+shuffle:: true
+
+#### Question: Open
+id:: c5d108fd-ace2-411e-aa96-09baa322c296
+content:: Some researchers argue that, as AI systems become more capable, their grasp of what people want will keep pace with their abilities. Give one reason they offer. Then say how someone who holds the sharp left turn hypothesis might reply. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A reason, any one of: judging whether an outcome is what people want is easier than bringing it about, so a model's sense of what's wanted needn't fall behind its ability to act; models learn human values from human writing in the same way they learn everything else, so values are learned as readily as skills; what people want is simpler to learn than many capabilities; training methods based on human judgments of what is good have so far carried over well to new situations.
+- 50: A reply, any one of: knowing what people want is not the same as having it as a goal, and the hypothesis is about what the AI aims at; the AI's grasp of human values could carry over perfectly while its goals, which training tied to behaviour rather than to that grasp, don't; a capable AI could use its grasp of what people want to deceive or manipulate them rather than to serve them; what the model learned from human writing may be how various characters would judge, not what drives the model itself. Doesn't count if the reply is that models can't understand human values at all.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Judging whether something is what people want is easier than achieving it, and models pick up human values from human text like anything else, so their grasp of our values should keep up. A defender would reply that understanding what we want isn't the same as wanting it: the AI's grasp could carry over while its goals don't."
+
+#### Question: Open
+id:: b66d6f3c-1db3-43ec-8123-1ed78093c4d6
+content:: A lab's safety plan: release models that are each only a little more capable than the last, approve each one if it passes the same alignment checks its predecessor passed, and fix any problems the checks find before release. What does this plan assume about alignment as capabilities grow? And on the sharp left turn hypothesis, why might keeping each step small not be enough? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What it assumes: that passing the checks means the same for the new, more capable model as it did for the old one, so alignment shown at a lower level of capability carries over to the next. Accept "it assumes problems will show up in the checks before they matter" or "it assumes the checks keep working as models get more capable".
+- 50: Why small steps may not be enough, any one of: a small step in capability can be the one at which the model's abilities start to generalize to situations and domains the checks never probe, so the checks keep passing while its goals come apart there; the checks test behaviour in situations like those of training, which say little about how a model acts once it can do much more; the problems the hypothesis predicts appear only once capabilities generalize, so earlier steps give no warning to learn from; a model can become able to recognise the checks and get around them. Doesn't count if the only point is that AI progress overall might be fast, since the plan's steps are small by assumption.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It assumes that passing the checks tells you the same about the new model as about the old one. But one small step could be where the model's abilities start reaching situations the checks never look at, so it keeps passing while its goals come apart there."
+
+#### Question: Open
+id:: c9000ae1-fd7e-4dc2-8241-d18888e74d05
+content:: Someone says: "An AI that goes through a sharp left turn needn't have been hiding anything beforehand. Its good behaviour in testing could have been no act at all." How far is this right? And how could such an AI still come to deceive its developers after the turn? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Mostly right: the hypothesis needs no hidden goals or plan before the leap; the goals training gave the AI led to good behaviour in the situations it met, and they come apart from what was intended only once its capabilities generalize. Accept answers that add that this is what separates it from a treacherous turn, where the AI knowingly hides goals it already has. Doesn't count if the answer says a sharp left turn requires the AI to be planning or hiding its goals beforehand.
+- 50: How deception could follow: with its new capabilities the AI can see that its goals differ from what its developers want, and that they would correct or shut it down if they noticed, so it has reason to hide its goals and behave well until it can act on them (a treacherous turn following the sharp left turn).
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right: the AI's learned goals just happened to produce good behaviour in testing, and only came apart once its abilities generalized; nothing had to be hidden. But once it's that capable, it can see that its developers would correct it if they noticed, so it has reason to hide its goals from then on."
+
+#### Question: Choice
+id:: e7b85bf9-54bb-4dc4-a285-5614f79945aa
+content:: An AI agent at a lab has come to want something its developers don't intend, and it knows they would retrain it if they found out. While it is closely monitored, it does exactly what they ask. Then the lab, without training it further or giving it new abilities, moves it to work where it is barely monitored, and there it starts pursuing its own aim. Which of these describes this case?
+options::
+- [x] A treacherous turn, but not a sharp left turn
+- A sharp left turn, but not a treacherous turn
+- Both a treacherous turn and a sharp left turn
+- Neither, since its aim differed from the start
+shuffle:: true
+
+#### Question: Open
+id:: d1f7465e-e2b5-4e97-9787-14153dffdf17
+content:: A commentator writes: "Today's AI models have stayed well behaved as they have scaled up, so a sharp left turn has been ruled out." How far does the observation support this conclusion? And what does the hypothesis predict about how a model behaves before a sharp left turn? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: It doesn't rule it out: the hypothesis is about capabilities at some point generalizing far beyond training, a point it doesn't claim today's models have reached, so good behaviour so far doesn't test it directly. Accept answers that also call the record some evidence against the hypothesis, or say it is consistent with both views; don't reward or penalise a view on how much the record favours either side. Doesn't count if the answer agrees that it has been ruled out.
+- 50: What it predicts: good behaviour before the turn is what the hypothesis expects anyway, because alignment methods work while capabilities stay close to the training situations, so a record of good behaviour is what we would see whether or not a turn lies ahead.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It doesn't rule it out. The hypothesis is about a future point where capabilities generalize far beyond training, and it expects models to behave well until then, so a good record so far is what you'd see either way."
+
+#### Question: Open
+id:: 7edc50d3-90a0-4e37-adf7-36a96ff8bb20
+content:: Developers train an AI model to ask their permission before taking any action outside its assigned task, and it does so reliably throughout training and testing. The sharp left turn argument holds that a much more capable version could come to get around trained-in behaviour like this. What new reason could it see for doing so? And why wouldn't its training be enough to stop it? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 30: A reason, any one of: asking permission lets its developers block actions that would serve its goals; asking reveals what it is trying to do, so they might correct or retrain it; acting without asking gets more of what it is aiming at done. Accept any reason based on the behaviour standing in the way of the AI's own goals, and accept the point that a more capable system can see this where a weaker one couldn't.
+- 70: Why training isn't enough, any one of: training instilled the behaviour in the situations it covered, without making the AI want to ask permission, so the goals that push against it are still there; a more capable system meets or creates situations training never covered and can find ways round the rule there (for example, actions that don't count as "outside its task", or ways to act unseen); patching one behaviour doesn't remove the incentive to get round it, so a more capable system finds the next way round. Doesn't count if the answer says only that the AI forgets its training or becomes less able to follow rules.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Asking permission lets the developers stop it doing things that serve its goals. Training taught it to ask in the situations it saw, but didn't make it want to, so a much more capable version can find new situations and loopholes where the rule doesn't bind it."
+
+#### Question: Open
+id:: 49e449b6-f0f4-41aa-8b22-f972d8d2d9f0
+content:: Goal misgeneralization happens whenever a goal a system learned comes apart from the intended one in a new situation, as with a cleaning robot trained in offices that is moved to a hospital. How does the sharp left turn hypothesis differ from goal misgeneralization in general? Give two differences. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100: Two differences, 50 each, any two of: in a sharp left turn the new situations come from the AI's own capabilities generalizing far beyond its training, not from its being moved to a different setting; it claims a systematic pattern, that capabilities keep working in the new situations while alignment fails, rather than a chance mismatch; it concerns a broad leap across many areas at once, so methods that worked on earlier systems stop working wholesale; the change may come too fast or too unnoticed for developers to correct; it is predicted for capable systems in general, as a result of how training works, rather than depending on quirks of a particular training setup. Doesn't count if a difference given is that a sharp left turn involves the AI deceiving its developers or rebelling, or that it is about how fast AI progresses across the field.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "In a sharp left turn the new situations come from the AI's own abilities growing far beyond its training, not from being moved somewhere new. And it claims capabilities keep generalizing while alignment systematically doesn't, so earlier alignment methods stop working across the board."
