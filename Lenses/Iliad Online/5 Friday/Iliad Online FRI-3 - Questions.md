@@ -11,6 +11,6 @@ synced_from:
 
 #### Text
 content::
-*A live call, {--{"author":"AI","timestamp":1797205695058}@@20--}{++{"author":"AI","timestamp":1797205695058}@@15++} minutes.*
+{--{"author":"AI","timestamp":1797302073234}@@*A live--}{++{"author":"AI","timestamp":1797302073234}@@*Europe and India 11:30-11:45 CET / 16:00-16:15 IST · Americas 10:30-10:45 PT / 13:30-13:45 ET · whole-cohort++} call, {--{"author":"AI","timestamp":1797205695058}@@20--}{++{"author":"AI","timestamp":1797205695058}@@15++} {--{"author":"AI","timestamp":1797302073234}@@minutes.*--}{++{"author":"AI","timestamp":1797302073234}@@minutes*++}
 
 Post your questions about **ZKP and verification** in [its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119989027151913) on Iliad's Discord.

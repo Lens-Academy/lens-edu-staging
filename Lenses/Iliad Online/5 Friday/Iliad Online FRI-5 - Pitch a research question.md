@@ -11,7 +11,7 @@ synced_from:
 
 #### Text
 content::
-*With your group, 45 minutes.*
+{--{"author":"AI","timestamp":1797302075284}@@*With --}{++{"author":"AI","timestamp":1797302075284}@@*Europe and India 11:45-12:30 CET / 16:15-17:00 IST · Americas 10:45-11:30 PT / 13:45-14:30 ET · in ++}your {--{"author":"AI","timestamp":1797302075284}@@group,--}{++{"author":"AI","timestamp":1797302075284}@@breakout room,++} 45 {--{"author":"AI","timestamp":1797302075284}@@minutes.*--}{++{"author":"AI","timestamp":1797302075284}@@minutes*++}
 
 {++{"author":"AI","timestamp":1797205701031}@@Meet your group in your breakout room on the Zoom call. ++}Each person pitches a {--{"author":"AI","timestamp":1797205701031}@@candidate--}{++{"author":"AI","timestamp":1797205701031}@@draft++} research question in two minutes. The group reacts.{++{"author":"AI","timestamp":1797205701031}@@ After lunch you write yours down.++}
 
