@@ -150,16 +150,6 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "If the company notices its first suspicious move, it can shut it down before it gets any power, which you can't do in a chess game. But the AI might behave perfectly until it has people or systems outside acting for it, so nobody switches it off in time."
 
 #### Question: Open
-id:: abd8228f-6eb6-4456-8de8-499be1cb8923
-content:: In chess, a much stronger player faces one weaker opponent. Critics point out that an advanced AI working against humanity might face humans helped by other AI systems. Why does this make it less certain that the AI would win? And what might people who make the chess argument say in reply? Answer in a sentence or two for each.
-assessment-instructions:: Score out of 100.
-- 50: Why it makes the win less certain, any one of: the AI's advantage would be over humans helped by AI, not over unaided humans, so the gap could be much smaller; other AI systems could detect, analyse or counter its moves (for example find and fix the security flaws it uses, or spot its deception); the contest has many players, not two.
-- 50: A reply, any one of: the other AI systems might also be misaligned, or might side or cooperate with the hostile AI rather than with humans; making AI systems that are both capable enough and trustworthy enough to rely on is the same unsolved alignment problem; humans may not trust or deploy defensive AI widely or quickly enough; the hostile AI might be well ahead of the others; in some areas, such as biological weapons, attacking may be far easier than defending. Doesn't count if the reply only says the AI would win anyway because it is smarter.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The AI would be up against humans plus other capable AIs that could spot and block its moves, so its edge could be small. Proponents might reply that those AIs could be misaligned too and side with it, since we can't yet make capable AI we can trust."
-
-#### Question: Open
 id:: e1b8d149-aeb7-4f54-938f-8852f792a73b
 content:: Critics of the chess argument note that a chess board is fully visible and its rules never change, while the real world is chaotic and full of hidden information, chance and changing circumstances. Why would this make it less certain that a far more capable AI would beat humanity? And what might people who make the chess argument say in reply? Answer in a sentence or two for each.
 assessment-instructions:: Score out of 100.

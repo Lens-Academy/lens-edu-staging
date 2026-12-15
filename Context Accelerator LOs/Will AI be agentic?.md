@@ -109,16 +109,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The dispatcher costs money and slows every plan down, and catches fewer mistakes as the AI improves, so the step looks like pure cost. And if rivals let their AI dispatch on its own, they're faster and cheaper, so the company risks losing customers unless it does the same."
 
-#### Question: Choice
-id:: d2eea9ec-24b6-43d0-b20b-56971fc0faf6
-content:: A lab releases the weights of a capable language model that was trained only to answer questions. For someone who downloads it, what is enough to make the model carry out multi-step tasks in the world on its own?
-options::
-- [x] A short program that carries out the actions it writes and feeds back the results
-- Further training with reinforcement learning to give it goals of its own
-- A redesign, since a model trained only to answer can't plan actions
-- The lab's training data, to retrain it from scratch as an agent
-shuffle:: true
-
 #### Question: Open
 id:: cc66b6bf-a126-46e5-a8ae-9bd465d1a471
 content:: A lab builds an AI that only answers questions: it takes no actions in the world, and people decide what to do with its answers. Why might the lab still be drawn to let the AI decide for itself what to look up, which calculations to run or which data to ask for while it works on an answer? And what does this suggest about keeping AI as a tool? Answer in two or three sentences.
