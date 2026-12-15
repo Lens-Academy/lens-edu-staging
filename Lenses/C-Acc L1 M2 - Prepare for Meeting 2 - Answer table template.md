@@ -10,7 +10,7 @@ tags:
 
 #### Text
 content::
-| **Roles and case reading** *(5 min)* | |
+| **Assign roles and read the case** *(5 min)* | |
 |---|---|
 | **Team index** | |
 | **In charge of notes** | |
