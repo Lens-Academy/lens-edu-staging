@@ -126,7 +126,6 @@ options::
 - Extra safeguards that would apply once tests found a dangerous capability
 - A promise to pause development if tests found a dangerous capability
 - Rules the government could enforce, since they were made to it
-- Safeguards that each company would choose and define for itself
 shuffle:: true
 
 #### Question: Open
