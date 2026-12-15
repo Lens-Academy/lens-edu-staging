@@ -1,6 +1,7 @@
 ---
 id: '1984a053-77c5-45ef-a311-7b450b09f462'
 title: "Perspectives and disagreements"
+tldr: "Researchers disagree about what advanced AI will lead to: one actor gaining dominance, human extinction or disempowerment, or large-scale automation that leaves civilisation in place. The field is still pre-paradigmatic, so working out the assumptions behind each view is part of the research itself."
 reading_minutes: 26
 tutor_minutes: 0
 glossary_terms:
