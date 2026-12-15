@@ -47,8 +47,11 @@ How well could you explain how reinforcement learning trains an AI system, and h
 - It's new to me. → learn
 
 ## Requires
+- [[Machine learning]]
 
 ## Helpful first
+- [[Large language models]]
+- [[Pretraining]]
 
 ## Lenses
 Reinforcement learning trains a system by scoring what it does, not by giving it answers to copy. Andrej Karpathy, a founding member of OpenAI, shows how it works for language models and for AlphaGo. Watch 2:10:59 ("And so let's now focus on reinforcement learning") to 2:26:20 ("Okay, so that is the high-level process"), then 2:42:06 ("One more connection") to 2:53:34 ("So let me show you a cartoon diagram"). In the second part, look for where the reward comes from in each case.

@@ -1,6 +1,6 @@
 ---
 id: 16df5a8e-79a6-47c7-9e4e-ffd651445ee0
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -44,8 +44,11 @@ How well could you explain why a misaligned AI might try to take control from hu
 - It's new to me. → learn
 
 ## Requires
+- [[Instrumental convergence]]
 
 ## Helpful first
+- [[Power concentration]]
+- [[Gradual disempowerment]]
 
 ## Lenses
 Why would an AI try to take control of the world? The usual answer takes the idea from Rob Miles's video on instrumental goals, in this module's first level, and applies it to seizing power. The 80,000 Hours profile on power-seeking AI sets that answer out. The lens shows two sections: "Advanced AI systems seeking power might be motivated to disempower humanity" and "Why this would be an existential catastrophe".
