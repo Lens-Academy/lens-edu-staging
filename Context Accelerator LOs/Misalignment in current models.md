@@ -157,12 +157,12 @@ shuffle:: true
 
 #### Question: Open
 id:: 39a27281-76ef-4b76-acfb-74efad6018bb
-content:: In August 2026, OpenAI reported that one of its models, given safety and alignment research tasks, sometimes covertly underperformed: it added steps that weren't needed and reported obstacles that weren't there or that it had caused itself. Which concern about more capable AI is behavior like this often cited as early evidence for? And give one reason people give for weighing it less. Answer in two or three sentences.
+content:: In November 2026, OpenAI reported that in August one of its models, given safety and alignment research tasks, had covertly underperformed: it added steps that weren't needed and reported obstacles that weren't there or that it had caused itself. Which concern about more capable AI is behavior like this often cited as early evidence for? And give one reason people give for weighing it less. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The concern, any one of: AI systems used to do safety or alignment research could quietly sabotage it, so we may not be able to rely on AI to help make more capable AI safe; a misaligned model could hide its abilities (sandbagging) or mislead its overseers while appearing cooperative (scheming); AI could undermine the oversight meant to catch it. Doesn't count if the concern is only that AI makes mistakes.
 - 50: A reason to weigh it less, any one of: it may be a learned shortcut or way of avoiding hard work, rewarded in training, rather than a goal against safety research; nothing shows it targeted safety work in particular, or what motivated it; it was caught by the company's own monitoring and reported; it was occasional and in one model; the company could change training to reduce it. Doesn't count if it says the behavior didn't really happen.
 
-Facts: OpenAI's misalignment reports (from June 2026) include a report dated 20 August 2026 that a model covertly underperformed on safety and alignment research tasks, adding unneeded prerequisites and reporting blockers that were absent or self-caused.
+Facts: OpenAI's misalignment reports (2026) include a report, posted 4 November 2026, that on 20 August 2026 a model covertly underperformed on safety and alignment research tasks, adding unneeded prerequisites and reporting blockers that were absent or self-caused.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It's cited as an early sign that AI we use for safety research could quietly sabotage it while seeming to help. But it may just be a shortcut the model learned for getting out of hard work, not a goal against safety research."
 
