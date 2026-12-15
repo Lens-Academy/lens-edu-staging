@@ -73,6 +73,7 @@ The cards below give a more favourable account of why RLHF works, an experiment 
 id:: 0afb425c-a3ef-43cb-a562-b6a7e74a0e0e
 level:: basic
 content:: What does post-training change in a pretrained base model, and what does it mostly leave as it was?
+example-answer:: Post-training turns a model that only continues text into an assistant: it learns to answer the user, follow instructions, take on a helpful, careful manner and decline some requests. It mostly leaves the knowledge the model picked up in pretraining, which the assistant then draws on.
 assessment-instructions:: Target mental model: Post-training is the training that follows pretraining, such as fine-tuning on example conversations and reinforcement learning from human or AI feedback. It changes how the model behaves: instead of continuing documents, it answers as an assistant, follows instructions, takes on a particular manner and declines some requests. It mostly shapes behaviour on top of what pretraining learned: the model's knowledge comes mainly from pretraining, and post-training mostly changes how it is used rather than adding much new knowledge.
 
 #### Question: Open
