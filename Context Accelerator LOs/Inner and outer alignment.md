@@ -85,7 +85,7 @@ assessment-instructions:: Score out of 100.
 - 50: What it is meant to show, any one of: an optimization process selecting for one objective can produce a system that is itself an optimizer and pursues different goals; those goals can match the base objective in the conditions where the system was produced and come apart from it in new ones (contraception, modern food); so training a model on an objective doesn't guarantee that the model ends up pursuing that objective, even when the objective is clear.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Passing on genes is the base objective, and the things people actually want, like pleasure and status, are mesa-objectives. It shows that optimizing for one goal can produce an optimizer that wants something else, which matched the original goal in the old environment but not now, as with contraception. But evolution had no designer checking what goals it was instilling, unlike a lab training a model."
+A passing answer could be: "Passing on genes is the base objective, and the things people actually want, like pleasure and status, are mesa-objectives. It shows that optimizing for one goal can produce an optimizer that wants something else, which matched the original goal in the old environment but not now, as with contraception."
 
 #### Question: Choice
 id:: d0788cb1-b6dd-4837-902b-79bd5a70c851
