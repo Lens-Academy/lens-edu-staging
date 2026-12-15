@@ -135,10 +135,10 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: c5d108fd-ace2-411e-aa96-09baa322c296
-content:: Some researchers argue that, as AI systems become more capable, their grasp of what people want will keep pace with their abilities. Give one reason they offer. Then say how someone who holds the sharp left turn hypothesis might reply. Answer in two or three sentences.
+id:: fb5b7546-d93f-4065-b041-cdcb5fce6a8a
+content:: Some researchers argue that, as AI systems become more capable, their grasp of what people want will keep pace with their abilities, for example because judging whether an outcome is what people want is easier than bringing it about. Which step of the sharp left turn argument does this objection target, and how? Then say how someone who holds the hypothesis might reply. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: A reason, any one of: judging whether an outcome is what people want is easier than bringing it about, so a model's sense of what's wanted needn't fall behind its ability to act; models learn human values from human writing in the same way they learn everything else, so values are learned as readily as skills; what people want is simpler to learn than many capabilities; training methods based on human judgments of what is good have so far carried over well to new situations.
+- 50: The step: the claim that nothing pulls a capable system's goals toward what its developers intended the way failing at tasks corrects its skills (the asymmetry between capabilities and alignment); the objection says alignment does get a pull that keeps pace, so it needn't fall behind as capabilities generalize. Also accept the part of the hypothesis that alignment fails to carry over, if the answer says the objection denies that alignment lags behind. Doesn't count if the answer names the evolution analogy or the speed of the change as the target.
 - 50: A reply, any one of: knowing what people want is not the same as having it as a goal, and the hypothesis is about what the AI aims at; the AI's grasp of human values could carry over perfectly while its goals, which training tied to behaviour rather than to that grasp, don't; a capable AI could use its grasp of what people want to deceive or manipulate them rather than to serve them; what the model learned from human writing may be how various characters would judge, not what drives the model itself. Doesn't count if the reply is that models can't understand human values at all.
 
 If the answer is correct by a route these elements don't list, give it full marks.
