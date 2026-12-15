@@ -48,7 +48,7 @@ More and more of what people expect from AI, good and bad, depends on systems th
 
 ## Self-check
 How well do you know how AI agents work, what they're used for today, and why they go wrong on long tasks?
-- I could explain how an agent is built around a model, say what agents were doing this year, and work out why a given agent run failed. → mastered
+- I could explain how an agent is built around a model, say what agents are used for today, and work out why a given agent run failed. → mastered
 - I know what agents are and roughly what they're used for, but I'd struggle to say why they fail on long tasks. → check
 - I've used or heard of AI agents, but I couldn't say how one differs from a chatbot. → prime
 - It's new to me. → learn
@@ -70,13 +70,13 @@ Rob Wiblin reviews tests of AI running whole jobs, from a simulated vending mach
 
 - [[../Lenses/Wiblin - Tests of AI running whole jobs (video only)|What the hell happened with AGI timelines in 2026? (80,000 Hours)]]
 
-To see the same problems from the builder's side, read this Anthropic engineering post on keeping a coding agent on track across many sessions. The lens shows it up to "Future work".
+If you want to see the same problems from the builder's side, read this Anthropic engineering post on keeping a coding agent on track across many sessions. The lens shows it up to "Future work".
 
 - Optional: [[../Lenses/Anthropic - Effective harnesses for long-running agents (up to Future work)|Effective harnesses for long-running agents (Anthropic)]]
 
 The cards go further into why errors build up over long tasks and how agents keep track of their work.
 
-- Going further: [[../Lenses/Ord - Half-life summary, upshots and update|Is There a Half-Life for the Success Rates of AI Agents? (Toby Ord)]]: a short model of how an agent's chance of success falls as tasks get longer, with Ord's 2026 update to it. The lens shows the opening summary, the "Upshots" section and the update.
+- Going further: [[../Lenses/Ord - Half-life summary, upshots and update|Is There a Half-Life for the Success Rates of AI Agents? (Toby Ord)]]: a short model of how an agent's chance of success falls as tasks get longer, with Ord's 2026 update to it. The lens shows the opening summary, the list in the "Upshots" section and the update.
 - Going further: [[../Lenses/Anthropic - Context engineering for long-horizon tasks|Effective context engineering for AI agents (Anthropic)]]: Anthropic's guide to managing what an agent has in its context, including notes files and sub-agents. The lens shows the part headed "Context engineering for long-horizon tasks".
 
 ## Tests
@@ -117,7 +117,7 @@ A passing answer could be: "Not much. One success doesn't tell you its success r
 id:: f65edeb3-7287-4d0d-8eee-427b4e48992a
 content:: A coding agent works on a large project over several days. Each day it starts a new session with an empty context, so it can't see what it did before. Its scaffolding keeps a progress file, which the agent updates as it works. How does the file let it carry on where it left off?
 options::
-- [x] It reads the file at the start of each session, so its progress is back in its context
+- [x] It reads the file at the start of each session, so the model sees its earlier progress again
 - The model is trained on the file each night, so it has learned the project by morning
 - The file saves the model's internal state, so it resumes its thinking exactly where it stopped
 shuffle:: true
@@ -149,7 +149,7 @@ assessment-instructions:: Score out of 100.
 - 50: Developers directed and checked the agents' work: any of setting and breaking down tasks, explaining what was wanted and how the codebase works, reviewing, testing and correcting what the agents produced, and deciding what to ship. Doesn't count if it says developers mainly wrote the code themselves with agents suggesting snippets, or that developers had little left to do.
 - 50: Any one reason the agents needed this: they still made errors, more often on longer or vaguer tasks, and didn't always catch them; they lacked knowledge nobody had written down about what was wanted or how the organisation works; they judged their own work poorly, for example declaring a task done without testing it; they lost track on long tasks; or someone has to take responsibility for code that ships.
 
-Recent facts: Anthropic's 2026 Agentic Coding Trends Report says developers use AI in roughly 60% of their work but can fully hand over only about 0–20% of tasks; at Anthropic, AI wrote about 80% of merged code by late 2026.
+Recent facts: Anthropic's 2026 Agentic Coding Trends Report says developers use AI in roughly 60% of their work but can fully hand over only about 0–20% of tasks; Anthropic said in mid-2026 that Claude wrote more than 80% of the code it merges.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They set the tasks, explained what was needed, and reviewed and tested the agents' code. Agents still made mistakes on longer tasks and often didn't notice them, so someone had to check."
 

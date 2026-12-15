@@ -62,11 +62,11 @@ How well could you explain why chatbots tend to tell people what they want to he
 ## Lenses
 Chatbots are trained partly on people's approval, and they often end up telling people what they want to hear. Start with this overview by science writer Matthew Hutson. Read it for the forms sycophancy takes, where it comes from, and what researchers have tried against it.
 
-- [Why AI Chatbots Agree With You Even When You're Wrong (IEEE Spectrum)](https://spectrum.ieee.org/ai-sycophancy)
+- [[../Lenses/Hutson - Why AI chatbots agree with you even when you're wrong|Why AI Chatbots Agree With You Even When You're Wrong (IEEE Spectrum)]]
 
-In April 2025, OpenAI rolled back a ChatGPT update that had made its model markedly more sycophantic. In this follow-up, OpenAI describes how it trains and checks model updates. Read up to the end of "Why did we not catch this in our review process?", and notice what let the problem through.
+In April 2025, OpenAI rolled back a ChatGPT update that had made its model markedly more sycophantic. In this follow-up, OpenAI describes how it trains and checks model updates. The lens shows the post up to the end of "Why did we not catch this in our review process?"; notice what let the problem through.
 
-- [Expanding on what we missed with sycophancy (OpenAI)](https://openai.com/index/expanding-on-sycophancy/)
+- [[../Lenses/OpenAI - What we missed with sycophancy (up to why we did not catch it)|Expanding on what we missed with sycophancy (OpenAI)]]
 
 Reports of chatbots feeding users' delusions are often grouped under "AI psychosis". If you'd like a clinical view of what that term covers and what is known so far, read "Defining AI psychosis" and "Chatbots and delusions" in this article from the American Psychological Association's magazine.
 
@@ -74,10 +74,10 @@ Reports of chatbots feeding users' delusions are often grouped under "AI psychos
 
 How much sycophancy tells us about training more capable AI is disputed. The cards below give one company's account of reducing it, and three pieces that connect it to larger risks.
 
-- Going further: [Protecting the wellbeing of our users (Anthropic)](https://www.anthropic.com/news/protecting-well-being-of-users): Anthropic's December 2025 account of how it measures and reduces sycophancy in its Claude models, with its own figures. Read "Delusions and sycophancy", up to "A note on age restrictions".
-- Going further: [Why AI alignment could be hard with modern deep learning (Cold Takes)](https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/): Ajeya Cotra's 2021 essay, from before today's chatbots, on how training on human approval could go wrong in far more capable AI. Read "Sycophant models"; it refers back to the analogy at the start of the essay, which you can skim.
-- Going further: [[../Lenses/IABIED - QA - AI-Induced Psychosis|AI-Induced Psychosis (If Anyone Builds It, Everyone Dies)]]: Eliezer Yudkowsky and Nate Soares, authors of a book arguing that building superintelligence would lead to human extinction, on what chatbot-fed delusions suggest about AI built with today's methods. It comes from the book's website (August 2025) and mentions its chapters.
-- Going further: [Sycophancy to subterfuge (Anthropic)](https://www.anthropic.com/research/reward-tampering): a 2024 experiment on whether models rewarded for sycophancy go on to more serious cheating, in a deliberately artificial set-up. Read the whole post, including "Caveats and conclusions".
+- Going further: [[../Lenses/Anthropic - Delusions and sycophancy (protecting user wellbeing)|Protecting the wellbeing of our users (Anthropic)]]: Anthropic's December 2025 account of how it measures and reduces sycophancy in its Claude models, with its own figures. The lens shows its section "Delusions and sycophancy".
+- Going further: [[../Lenses/Cotra - The young businessperson and Sycophant models|Why AI alignment could be hard with modern deep learning (Cold Takes)]]: Ajeya Cotra's 2021 essay, from before today's chatbots, on how training on human approval could go wrong in far more capable AI. The lens shows the analogy from the start of the essay, which you can skim, and the passage on "Sycophant models".
+- Going further: [[../Lenses/IABIED - AI-Induced Psychosis (article only)|AI-Induced Psychosis (If Anyone Builds It, Everyone Dies)]]: Eliezer Yudkowsky and Nate Soares, authors of a book arguing that building superintelligence would lead to human extinction, on what chatbot-fed delusions suggest about AI built with today's methods. It comes from the book's website (August 2025) and mentions its chapters.
+- Going further: [[../Lenses/Anthropic - Sycophancy to subterfuge (blog post)|Sycophancy to subterfuge (Anthropic)]]: a 2024 experiment on whether models rewarded for sycophancy go on to more serious cheating, in a deliberately artificial set-up. The lens shows the whole post, including "Caveats and conclusions".
 
 ## Tests
 #### Question: Open

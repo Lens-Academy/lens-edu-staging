@@ -61,7 +61,7 @@ Rob Miles, whose video on instrumental goals is in this module's first level, wo
 
 Whether capable AI will act like this is disputed. Katja Grace sets out the coherence argument and Rohin Shah's objection to it in "The old argument for coherence implying (worrisome) goal-directedness" and "Rohin's counterargument". The lens shows those two sections, after her opening paragraph; her own reply to Shah, which follows them in the post, is left out.
 
-- [[../Lenses/Grace - The coherence argument and Rohin's counterargument|Coherence arguments imply a force for goal-directed behavior (Katja Grace)]]
+- [[../Lenses/Grace - The coherence argument and Rohin's counterargument|The coherence argument and Rohin's counterargument (Katja Grace)]]
 
 If you'd like to see where utility functions and expected utility come from, read Eliezer Yudkowsky's introduction. The lens shows it up to "Probabilities summing to 1".
 
@@ -104,17 +104,17 @@ A passing answer could be: "It isn't right. Expected utility isn't expected mone
 id:: c55c950b-2bd2-40b0-b5e5-72a6509b06ad
 content:: A familiar story says that an AI maximizing a utility function would turn the whole world, people included, into paperclips. Suppose the AI really does maximize expected utility. Name two further things that would have to be true of it for the story to follow, and say briefly why each matters.
 assessment-instructions:: Score out of 100.
-- 50: A first condition, with why it matters, any one of: its utility function depends on paperclips and not (or far too little) on people or the other things destroyed, so it gains utility and loses nothing it cares about by converting them; its utility keeps growing with more paperclips rather than levelling off, so it never has enough; it believes that converting the world is achievable and would raise its expected utility (for example, that it won't be stopped first); it is capable enough to work out and carry out such a plan.
+- 50: A first condition, with why it matters, any one of: its utility function depends on paperclips and not (or far too little) on people or the other things destroyed, so it gains utility and loses nothing it cares about by converting them; it never has enough paperclips: its utility keeps growing with more of them rather than levelling off, or, if its utility is capped, more paperclips still raise its expected utility by making it surer of reaching the cap; it believes that converting the world is achievable and would raise its expected utility (for example, that it won't be stopped first); it is capable enough to work out and carry out such a plan.
 - 50: A second, different condition from the same list, with why it matters.
 
 Doesn't count as a condition: that the AI must hate people, be malicious or want to harm them. If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Its utility function would have to care about paperclips and not about people, so destroying them costs it nothing; and its utility would have to keep rising with more paperclips instead of levelling off, or it would stop once it had enough."
+A passing answer could be: "Its utility function would have to care about paperclips and not about people, so destroying them costs it nothing; and it would have to believe it could convert the world without being stopped first, or the attempt wouldn't raise its expected utility."
 
 #### Question: Choice
 id:: 505dc1ea-44ca-4883-ac24-dc4b97fc87f0
 content:: Two AI agents both maximize expected utility. They rank every possible outcome in the same order, and they assign the same probability to every event. Which of their choices must be the same?
 options::
-- [x] Every choice between two outcomes that are certain
+- [x] Every choice between two outcomes that are each certain to happen
 - Every choice they face, since rankings and probabilities settle each one
 - Every choice between two coin flips, each between two outcomes
 - None, since the same ranking can come from different utility numbers

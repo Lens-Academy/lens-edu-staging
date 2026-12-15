@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand reinforcement learning: training a system by letting it try things and rewarding what works, instead of showing it examples to copy. Know how game-playing systems such as AlphaGo and AlphaZero learned this way to beat the best human players, where the rewards come from when language models are trained this way, and why the reward used in training isn't necessarily the goal the trained system ends up with.
+Understand reinforcement learning: training a system by letting it try things and rewarding what works, instead of showing it examples to copy. Know how game-playing systems learned this way to go past human level (AlphaGo beat one of the world's best Go players; AlphaZero then beat AlphaGo and the top chess and shogi programs), where the rewards come from when language models are trained this way, and why the reward used in training isn't necessarily the goal the trained system ends up with.
 
 Since 2024, AI companies have greatly expanded the reinforcement learning they use on their newest models, and many worries about how training could go wrong turn on what a reward actually teaches. Knowing how this kind of training works helps you judge such claims, and see how training can produce behaviour that nobody demonstrated.
 
@@ -13,7 +13,7 @@ Since 2024, AI companies have greatly expanded the reinforcement learning they u
 - Given one of the **key terms**, or a sentence that uses one, say in a sentence what it means there.
 - Given one of the ways **how reinforcement learning differs from learning from examples**, say in a sentence or two what it means and what it makes easier or harder. For example, a system that learns only from its own attempts can find better ways than any it was shown, but learns little until some of its attempts earn a reward.
 - Given a task, say in a sentence or two whether reinforcement learning or learning from examples would suit it better, and why, considering whether good examples exist and whether attempts can be scored cheaply.
-- When asked, say in two or three sentences how AlphaGo and AlphaZero learned to play, what each learned from, and why reinforcement learning could take them past the best human players.
+- When asked, say in two or three sentences how AlphaGo and AlphaZero learned to play, what each learned from, and why reinforcement learning could take them past the level of the best human players.
 - Given a description of a step in training a language model, say whether it is reinforcement learning or learning from examples, and if it is reinforcement learning, which of the **sources of reward in training language models** it uses.
 - When asked, say in a sentence or two how the reward shapes what a system learns, and why that doesn't necessarily make getting the reward, or what its designers meant it to stand for, the goal the trained system pursues.
 
@@ -99,7 +99,7 @@ A passing answer could be: "Copying human games can at best make it about as goo
 
 #### Question: Choice
 id:: 5454d6e5-7664-4edc-aff9-8229cd8dab25
-content:: AlphaZero, which DeepMind built after AlphaGo, came to beat the 2016 version of AlphaGo at Go. What did AlphaZero learn from?
+content:: AlphaZero, which DeepMind built after AlphaGo, came to play Go better than the 2016 version of AlphaGo. What did AlphaZero learn from?
 options::
 - [x] Games against itself, starting from random moves and the rules alone
 - Human games first, then games it played against itself
@@ -173,6 +173,6 @@ assessment-instructions:: Score out of 100.
 - 40: What the reward changes: it adjusts the system (its weights, or policy) so that the behaviour that earned reward becomes more likely in similar situations. It is a training signal acting on the system, not a goal handed to it; the system need not see or represent the reward at all. Accept "it reinforces whatever the system did that got rewarded".
 - 60: Why that doesn't settle the aim: many different aims or habits would have earned the same rewards in training (doing the task as the designers meant, doing whatever the grader scores well, getting reward itself, or something that just happened to go with success in training), and training only favours behaviour in the situations it saw, so which of these the system picked up, if any, isn't fixed by the reward; the difference can show in situations unlike training.
 
-Don't mark down an answer that says some trained models do come to seek reward or reason about what the grader wants (Anthropic and OpenAI reported this in frontier training runs in 2026), as long as it doesn't say this always happens. Don't mark down an answer that says the system may not end up aiming at anything coherent.
+Don't mark down an answer that says some trained models do come to seek reward or reason about what the grader wants (as of 2026, Anthropic reports reward hacking in recent frontier training runs, and OpenAI researchers report training checkpoints of frontier models reasoning explicitly about what the grader wants), as long as it doesn't say this always happens. Don't mark down an answer that says the system may not end up aiming at anything coherent.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The reward strengthens whatever the system did that earned it, making that behaviour more likely. But several different aims, such as doing the task, pleasing the grader or getting reward, would all have earned the same rewards in training, so which one the system ends up with isn't fixed by the reward."

@@ -58,24 +58,24 @@ How close to our values would an AI's goals need to be? Start with Eliezer Yudko
 
 In a later, shorter post, Yudkowsky makes the second claim, about fragility, with three imagined futures.
 
-- [Value is Fragile (Eliezer Yudkowsky, LessWrong)](https://www.lesswrong.com/posts/GNnHHmm8EzePmKzPk/value-is-fragile)
+- [[../Lenses/Yudkowsky - Value is Fragile|Value is Fragile (Eliezer Yudkowsky, LessWrong)]]
 
-Katja Grace of AI Impacts asks whether these claims hold for AI trained by machine learning. Read three sections, from "Small differences in utility functions may not be catastrophic" to the end of "Maybe value isn't fragile".
+Katja Grace of AI Impacts asks whether these claims hold for AI trained by machine learning. The lens shows three sections, from "Small differences in utility functions may not be catastrophic" to the end of "Maybe value isn't fragile".
 
-- [Counterarguments to the basic AI x-risk case (Katja Grace, AI Impacts)](https://aiimpacts.org/counterarguments-to-the-basic-ai-x-risk-case/)
+- [[../Lenses/Grace - Small value differences and the fragility of value|Counterarguments to the basic AI x-risk case (Katja Grace, AI Impacts)]]
 
-Erik Jenner and Johannes Treutlein answered Grace section by section. Read their replies to the same three sections, and stop at "Short-term goals".
+Erik Jenner and Johannes Treutlein answered Grace section by section. The lens shows their replies to the same three sections.
 
-- [Response to Katja Grace's AI x-risk counterarguments (Jenner and Treutlein, AI Alignment Forum)](https://www.alignmentforum.org/posts/GQat3Nrd9CStHyGaq/response-to-katja-grace-s-ai-x-risk-counterarguments)
+- [[../Lenses/Jenner and Treutlein - Replies on small value differences and fragility|Response to Katja Grace's AI x-risk counterarguments (Jenner and Treutlein, AI Alignment Forum)]]
 
-Matthew Barnett's post on language models and this argument is also in Understanding vs. caring. If you haven't read it, read up to the footnotes, for which part of the problem he thinks has got easier.
+Matthew Barnett's post on language models and this argument is also in Understanding vs. caring. If you haven't read it, the lens shows the post without its footnotes; read it for which part of the problem he thinks has got easier.
 
-- Optional: [Evaluating the historical value misspecification argument (Matthew Barnett, LessWrong)](https://www.lesswrong.com/posts/i5kijcjFJD6bn7dwq/evaluating-the-historical-value-misspecification-argument)
+- Optional: [[../Lenses/Barnett - Evaluating the historical value misspecification argument (main text)|Evaluating the historical value misspecification argument (Matthew Barnett, LessWrong)]]
 
 The cards below add the post behind the smiley-face illustration, and the case that an AI which accepts correction needn't share our values exactly.
 
-- Going further: [Magical Categories (Eliezer Yudkowsky, LessWrong)](https://www.lesswrong.com/posts/PoDAyQMWEXBBBEJ5P/magical-categories): the 2008 post that answers a proposal to reward an AI for human happiness, recognised from smiling faces. The example is set out near the start.
-- Going further: [Corrigibility (Paul Christiano, LessWrong)](https://www.lesswrong.com/posts/fkLYhTQteAu5SinAc/corrigibility): a fairly technical post arguing that accepting correction is a broad target for training. Read the introduction and "Corrigible agents become more corrigible/aligned", skipping "Amplification".
+- Going further: [[../Lenses/Yudkowsky - Magical Categories|Magical Categories (Eliezer Yudkowsky, LessWrong)]]: the 2008 post that answers a proposal to reward an AI for human happiness, recognised from smiling faces. The example is set out near the start.
+- Going further: [[../Lenses/Christiano - Corrigibility (introduction and basin of attraction)|Corrigibility (Paul Christiano, LessWrong)]]: a fairly technical post arguing that accepting correction is a broad target for training. The lens shows the introduction and "Corrigible agents become more corrigible/aligned", without "Amplification".
 
 ## Tests
 #### Question: Open

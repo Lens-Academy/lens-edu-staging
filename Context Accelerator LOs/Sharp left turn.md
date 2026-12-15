@@ -64,23 +64,23 @@ The essay by Nate Soares in this module's first level makes the case for a sharp
 
 - [[../Lenses/aisafety-what-is-the-sharp-left-turn|What is the "sharp left turn"? (AI Safety Info)]]
 
-Quintin Pope, a critic of arguments that alignment will be very hard, questions the evolution analogy that Soares relies on. Read up to "Fast takeoff is still possible", and notice what he thinks made the human case unusual.
+Quintin Pope, a critic of arguments that alignment will be very hard, questions the evolution analogy that Soares relies on. The lens shows his post up to "Fast takeoff is still possible"; notice what he thinks made the human case unusual.
 
-- [Evolution provides no evidence for the sharp left turn (LessWrong)](https://www.lesswrong.com/posts/hvz9qjWyv8cLX9JJR/evolution-provides-no-evidence-for-the-sharp-left-turn)
+- [[../Lenses/Pope - Evolution's sharp left turn happened for evolution-specific reasons|Evolution provides no evidence for the sharp left turn (LessWrong)]]
 
-Nora Belrose and Pope also doubt that alignment falls behind at all. Read only the section "Values are easy to learn", on how they think models come to learn human values.
+Nora Belrose and Pope also doubt that alignment falls behind at all. The lens shows only the section "Values are easy to learn", on how they think models come to learn human values.
 
-- [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control (AI Optimism)]]
+- [[../Lenses/Belrose and Pope - Values are easy to learn|AI is easy to control (AI Optimism)]]
 
-If you're unsure how a sharp left turn differs from a treacherous turn, read the "Short introduction" of Eliezer Yudkowsky's page, which sets the treacherous turn beside other ways good behaviour in testing can fail to last.
+If you're unsure how a sharp left turn differs from a treacherous turn, read the "Short introduction" of Eliezer Yudkowsky's page, which the lens shows and which sets the treacherous turn beside other ways good behaviour in testing can fail to last.
 
-- Optional: [[../Lenses/AFSRA - Context Disaster|Context Disaster (Arbital)]]
+- Optional: [[../Lenses/Yudkowsky - Context disaster (short introduction)|Context Disaster (Arbital)]]
 
 The cards set out more arguments on both sides, including a reply from the hypothesis's defenders.
 
-- Going further: [Will capabilities generalise more? (AI Alignment Forum)](https://www.alignmentforum.org/posts/cq5x4XDnLcBrYbb66): Ramana Kumar's short lists of arguments for and against the claim that capabilities generalise further than alignment. Read the "For:" and "Against:" lists.
-- Going further: [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, who expects a less abrupt path to powerful AI, lists where he parts from Yudkowsky. Read disagreements 7, 9 and 18.
-- Going further: [[../Lenses/IABIED QA - Claude and alignment (article only)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]: Yudkowsky and Soares answer the claim that today's well-behaved chatbots show alignment is working. Read the first two sections. It comes from their book's online resources, so it mentions the book's chapters.
+- Going further: [[../Lenses/Kumar - For and against capabilities generalising more|Will capabilities generalise more? (AI Alignment Forum)]]: Ramana Kumar's short lists of arguments for and against the claim that capabilities generalise further than alignment. The lens shows the "For:" and "Against:" lists.
+- Going further: [[../Lenses/Christiano - Disagreements 7, 9 and 18 with Eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, who expects a less abrupt path to powerful AI, lists where he parts from Yudkowsky. The lens shows disagreements 7, 9 and 18.
+- Going further: [[../Lenses/Yudkowsky and Soares - Claude and alignment (first two sections)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]: Yudkowsky and Soares answer the claim that today's well-behaved chatbots show alignment is working. The lens shows the first two sections. It comes from their book's online resources, so it mentions the book's chapters.
 
 ## Tests
 #### Question: Open
