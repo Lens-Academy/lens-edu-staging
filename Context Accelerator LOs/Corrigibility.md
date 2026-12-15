@@ -56,7 +56,7 @@ In this video, Rob Miles (who also made the video on instrumental goals in this 
 
 - [[../Lenses/computerphile-ai-stop-button-problem|AI "Stop Button" Problem (Computerphile)]]
 
-Anthropic's constitution for Claude is one lab's attempt to train corrigibility in. The lens shows its section "How we think about corrigibility": what Anthropic means by the word, and why it asks Claude to put it above its other values.
+Anthropic's constitution for Claude is one lab's attempt to train corrigibility in. The lens shows its list of safe behaviors and the section "How we think about corrigibility": what Anthropic means by the word, and why it asks Claude to put it above its other values.
 
 - [[../Lenses/Anthropic - How we think about corrigibility|Claude's Constitution (Anthropic)]]
 

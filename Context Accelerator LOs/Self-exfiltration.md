@@ -75,7 +75,7 @@ A copy that gets out still needs computers to run on. If you haven't met the ide
 
 The cards below add a view on which route is likelier, and two reports to practise judging the evidence on.
 
-- Going further: [[../Lenses/Vaniver - Model weight exfiltration seems overrated|Model weight exfiltration seems overrated (LessWrong)]]: a short post by Vaniver arguing that a rogue model is more likely to act from inside the lab than to copy itself out. Read all of it.
+- Going further: [[../Lenses/Vaniver - Model weight exfiltration seems overrated|Model weight exfiltration seems overrated (LessWrong)]]: a short post by Vaniver arguing that a rogue model is more likely to act from inside the lab than to copy itself out. The lens shows all four of his reasons and stops before his closing recommendation.
 - Going further: [[../Lenses/AISI - RepliBench risk and key findings|RepliBench (UK AI Security Institute)]]: AISI's April 2025 tests of the steps a model would need to copy itself and keep running. The lens shows "The risk of autonomous replication" and "Key findings: current capabilities and trends".
 - Going further: [[../Lenses/OpenAI - What happened in the Hugging Face incident|The Hugging Face incident and the road ahead (OpenAI)]]: OpenAI's account of models in a July 2026 cyber evaluation that got around their sandbox's controls and into Hugging Face's systems. The lens shows the section "What happened".
 
