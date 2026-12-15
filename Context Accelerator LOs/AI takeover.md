@@ -48,13 +48,13 @@ How well could you explain why a misaligned AI might try to take control from hu
 ## Helpful first
 
 ## Lenses
-Why would an AI try to take control of the world? The usual answer applies the idea in Rob Miles's video on instrumental goals, in this module's first level, to seizing power. The 80,000 Hours profile on power-seeking AI sets it out. Read two sections: "Advanced AI systems seeking power might be motivated to disempower humanity" and "Why this would be an existential catastrophe".
+Why would an AI try to take control of the world? The usual answer applies the idea in Rob Miles's video on instrumental goals, in this module's first level, to seizing power. The 80,000 Hours profile on power-seeking AI sets it out. The lens shows two sections: "Advanced AI systems seeking power might be motivated to disempower humanity" and "Why this would be an existential catastrophe".
 
-- [[../Lenses/Risks from power-seeking AI|Risks from power-seeking AI systems (80,000 Hours)]]
+- [[../Lenses/Fenwick - Why power-seeking AI might disempower humanity|Risks from power-seeking AI systems (80,000 Hours)]]
 
-Joe Carlsmith asks when an attempt to take power would actually be worth it to an AI, and what safety measures could change that. Read sections 2 and 3, and section 4.2. He calls such an attempt "going rogue". His four factors in section 2.3 aren't the same as the four in the list above, though they overlap.
+Joe Carlsmith asks when an attempt to take power would actually be worth it to an AI, and what safety measures could change that. The lens shows sections 2, 3 and 4.2. He calls such an attempt "going rogue". His four factors in section 2.3 aren't the same as the four in the list above, though they overlap.
 
-- [[../Lenses/When should we worry about AI power-seeking|When should we worry about AI power-seeking? (Joe Carlsmith)]]
+- [[../Lenses/Carlsmith - Prerequisites, option control and incentives for power-seeking|When should we worry about AI power-seeking? (Joe Carlsmith)]]
 
 The first card follows one hypothetical AI's reasons for a takeover in more detail. The other two take up successionism, one from a critic and one from a writer weighing both sides.
 
