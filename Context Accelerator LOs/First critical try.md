@@ -56,7 +56,7 @@ Paul Christiano gives a different view. Read his Disagreement 1 for where he sta
 
 - [[../Lenses/paulfchristiano-where-i-agree-and-disagree-with-eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]
 
-Some safety plans count on catching a misbehaving AI before it causes a catastrophe. To see one such plan, read the opening of this post by Ryan Greenblatt and Buck Shlegeris; the lens shows just that opening.
+Some safety plans count on catching a misbehaving AI before it causes a catastrophe. If you'd like to see one such plan, read the opening of this post by Ryan Greenblatt and Buck Shlegeris; the lens shows just that opening.
 
 - Optional: [[../Lenses/Greenblatt and Shlegeris - Catching AIs red-handed (opening)|Catching AIs Red-Handed (LessWrong)]]
 
@@ -82,7 +82,7 @@ id:: 307d2971-8a11-42e5-814a-7120e42ceb50
 content:: A researcher accepts the "first critical try" argument about AI alignment. Which of these claims is she committed to by accepting it?
 options::
 - [x] If an AI able to escape correction is misaligned, there may be no chance to fix it and retry
-- If an AI able to escape correction is built, today's alignment methods won't work on it
+- If an AI able to escape correction is built, today's alignment methods probably won't work on it
 - Little of use about aligning such an AI can be learned from AI systems built before it
 - Today's most capable models already have goals their developers didn't intend
 shuffle:: true
