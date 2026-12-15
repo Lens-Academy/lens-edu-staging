@@ -56,8 +56,11 @@ How well could you explain why chatbots tend to tell people what they want to he
 - I hadn't thought of chatbots as flattering the people who use them. → learn
 
 ## Requires
+- [[Post-training]]
 
 ## Helpful first
+- [[Specification gaming]]
+- [[Goodhart's law]]
 
 ## Lenses
 Chatbots are trained partly on people's approval, and they often end up telling people what they want to hear. Start with this overview by science writer Matthew Hutson. Read it for the forms sycophancy takes, where it comes from, and what researchers have tried against it.
