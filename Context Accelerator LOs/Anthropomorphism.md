@@ -47,3 +47,17 @@ When an argument about AI quietly treats it like a person, or like an ordinary m
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Arguments about AI often rest on a hidden comparison: with a person, or with a familiar machine. Start with this piece by Eliezer Yudkowsky and Nate Soares, from the online resources for their book *If Anyone Builds It, Everyone Dies*. It sets out both mistakes and is the main reading here, so read all of it.
+
+- [[../Lenses/IABIED - QA - Anthropomorphism and Mechanomorphism|Anthropomorphism and Mechanomorphism (If Anyone Builds It, Everyone Dies)]]
+
+Not everyone thinks comparing AI with people is a mistake. In the next piece, researchers at Anthropic put the case that it can help with today's chat assistants. Read the Introduction, then "AI assistants are human-like" and "Anthropomorphic reasoning about AI assistants is productive", under "Consequences for AI development". Notice when they think the comparison holds, and how sure they are.
+
+- [[../Lenses/marks-the-persona-selection-model-why-ai-assistants-might-behave-like-humans|The Persona Selection Model (Anthropic)]]
+
+The two pieces disagree about how far human comparisons can guide us. The cards add an argument for concern that leans on such a comparison, and a researcher's case for caution about it.
+
+- Going further: [[../Lenses/alexander-nicholas-decker-in-hell|Nicholas Decker in Hell (Scott Alexander)]]: a satirical reply to an economist who expects AI safety to work like aviation safety, here as an argument about AI risk that asks whether AI is more like aeroplanes or people. Read sections I and II.
+- Going further: [Talking About Large Language Models (Murray Shanahan, arXiv)](https://arxiv.org/abs/2212.03551): a researcher's case for care when describing language models with words like "knows" and "believes". Read sections 1 to 4 ("Introduction" to "Humans and LLMs Compared") and 13 ("Conclusion: Why This Matters").
