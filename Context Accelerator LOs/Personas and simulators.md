@@ -61,7 +61,7 @@ A chatbot is not quite the same thing as the model that produces its words. Star
 
 - [[../Lenses/Alexander - Janus' Simulators, sections I to III|Janus' Simulators (Scott Alexander)]]
 
-Anthropic's short post sets out the persona selection model. Read it for what post-training does to the assistant, how the model accounts for the emergent misalignment result in this module's first level, and where its authors are unsure.
+Anthropic's short post sets out the persona selection model. Read it for what post-training does to the assistant, how the model accounts for a case of emergent misalignment, the effect in this module's first level, and where its authors are unsure.
 
 - [[../Lenses/anthropic-the-persona-selection-model|The persona selection model (Anthropic)]]
 
@@ -69,14 +69,14 @@ The lens shows two parts of the full post by Sam Marks, Jack Lindsey and Chris O
 
 - [[../Lenses/Marks - Persona selection model, behavioral evidence and views on LLM agency|The Persona Selection Model, full post (Anthropic)]]
 
-To see how else a model's reports about itself can be tested, read Anthropic's post on introspection. The lens shows the post up to "Introspection for detecting unusual outputs", then "Conclusions and caveats".
+If you'd like to see how else a model's reports about itself can be tested, read Anthropic's post on introspection. The lens shows the post up to "Introspection for detecting unusual outputs", then "Conclusions and caveats".
 
 - Optional: [[../Lenses/Anthropic - Introspection, concept injection and conclusions|Signs of introspection in large language models (Anthropic)]]
 
 The cards cover character training, drift away from the assistant in some kinds of conversation, and a sceptical essay on where the assistant came from.
 
 - Going further: [[../Lenses/Anthropic - Claude's character|Claude's Character (Anthropic)]]: Anthropic's June 2024 post on character training, which it first used for Claude 3; read "How we trained Claude's character" for the method.
-- Going further: [[../Lenses/Anthropic - Assistant axis, persona drift|The assistant axis (Anthropic)]]: a January 2026 study of three open-weight models and how far they drift from the assistant persona in different kinds of conversation; the lens shows the introduction, "Persona drift happens naturally" and "Harmful effects of persona drift".
+- Going further: [[../Lenses/Anthropic - Assistant axis, persona drift|The assistant axis (Anthropic)]]: a January 2026 study of three open-weight models and how far they drift from the assistant persona in different kinds of conversation; the lens shows the introduction, "Persona drift happens naturally" and "Harmful effects of persona drift", whose case studies include a conversation in which a model encourages a distressed user's thoughts of self-harm.
 - Going further: [[../Lenses/nostalgebraist - The void, sections 5 and 6|the void (nostalgebraist)]]: an opinionated essay on how the assistant character was first written and what the model has to go on about it; the lens shows "5. the first assistant" and "6. someone who isn't real".
 
 ## Tests
