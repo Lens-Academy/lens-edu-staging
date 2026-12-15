@@ -60,15 +60,15 @@ If someone said we could avoid most AI risk by building AI tools instead of agen
 ## Helpful first
 
 ## Lenses
-A common reply to AI risk arguments is to build tools that answer questions, not agents that act on their own goals. Gwern argues that tools won't stay tools. After setting out the idea, quoting Holden Karnofsky, he argues in "Economic" that a person approving each step becomes the bottleneck, so agents out-compete tools. In "Intelligence" he argues that agency makes even a question-answering system smarter. Read up to "Actions for Intelligence"; you can skim the long paragraph of examples from statistics.
+Gwern answers a common reply to AI risk arguments, "build tools, not agents", by arguing that tools won't stay tools. Read up to "Actions for Intelligence" (you can skim the long paragraph of examples from statistics), and notice the separate reasons he gives in "Economic" and "Intelligence".
 
 - [[../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs (Gwern)]]
 
-Anthony Aguirre of the Future of Life Institute argues that controllable tools could bring almost all the benefits people want from AI, especially in science and medicine, though some would come later. He argues against building AI that is autonomous, general and highly capable all at once. The lens shows two sections, "AI inside the Gates: Tool AI" and "Tool AI can yield (almost) everything humanity wants, without AGI".
+Anthony Aguirre of the Future of Life Institute makes the case for tool AI. The lens shows two sections, "AI inside the Gates: Tool AI" and "Tool AI can yield (almost) everything humanity wants, without AGI"; notice which kind of AI he says we shouldn't build.
 
 - [[../Lenses/Aguirre - Tool AI inside the Gates|Keep the Future Human, chapter 9 (Anthony Aguirre)]]
 
-Rohin Shah weighs the reasons to expect goal-directed AI. He grants that goal-directed AI is the default, but suggests ways to get powerful AI without long-term goals. Read it if you want a second, careful look at the pressures; it dates from 2019, before today's language models.
+If you want a second, careful look at the pressures, read Rohin Shah's post. It dates from 2019, before today's language models; notice whether he thinks powerful AI could be built without long-term goals.
 
 - Optional: [[../Lenses/shah-will-humans-build-goal-directed-agents|Will Humans Build Goal-Directed Agents? (Alignment Forum)]]
 

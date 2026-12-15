@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand two opposite mistakes people make when they reason about AI by analogy. One is assuming an AI will have human traits, such as kindness, resentment or common sense (anthropomorphism). The other is assuming that, as a machine, it can't want things, can't be creative and must act rigidly (sometimes called mechanomorphism). Be able to spot either mistake in an argument, whichever side of the debate about AI risk the argument supports, and say what would have to be shown instead.
+Understand two opposite mistakes people make when they reason about AI by analogy. One is assuming an AI will have human traits, such as kindness, resentment or common sense (anthropomorphism). The other is assuming that, as a machine, it can't want things, can't be creative and must act rigidly (sometimes called mechanomorphism). Be able to spot either mistake in an argument, whichever side of the AI risk debate the argument supports, and say what would have to be shown instead.
 
 Much of the public picture of AI comes from these two analogies, and they turn up in objections to AI risk and in arguments for it. If you spot the hidden comparison, you can set it aside and ask what we know about how a system was made and how it behaves.
 
@@ -57,7 +57,7 @@ Not everyone thinks comparing AI with people is a mistake. In the next piece, re
 
 - [[../Lenses/Marks - Persona selection model, introduction and anthropomorphic reasoning|The Persona Selection Model (Anthropic)]]
 
-The two pieces disagree about how far human comparisons can guide us. The cards add an argument for concern about AI risk that leans on such a comparison, and a researcher's case for using such comparisons with care.
+The two pieces disagree about how far human comparisons can guide us. The cards add an argument for concern about AI risk that leans on such a comparison, and a researcher's case for caution about such comparisons.
 
 - Going further: [[../Lenses/Alexander - Nicholas Decker in Hell, sections I and II|Nicholas Decker in Hell (Scott Alexander)]]: a satirical reply to an economist who expects AI safety to work like aviation safety. It's here as an argument about AI risk that asks whether AI is more like aeroplanes or like people. The lens shows sections I and II.
 - Going further: [[../Lenses/Shanahan - Talking about LLMs, sections 1 to 4 and conclusion|Talking About Large Language Models (Murray Shanahan, arXiv)]]: a researcher's case for care when describing language models with words like "knows" and "believes". The lens shows sections 1 to 4 ("Introduction" to "Humans and LLMs Compared") and 13 ("Conclusion: Why This Matters").
