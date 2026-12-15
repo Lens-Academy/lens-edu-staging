@@ -21,7 +21,7 @@ The opposing mindset that most people fall back on under pressure is unilateral 
 
 \## Read (20 min)
 
-Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society (20 min) — https://drive.google.com/file/d/1BmRWqSIP0mDLPjxoafnLNOvJAUmC-Fxg/view {>>{"author":"Chris Lonsberry","timestamp":1781216448152}@@Took me 21 minutes (for thorough reading and taking some notes)<<}
+Read — **A Facilitator's Handbook**, pp. 4–13 — Curiosity Society (20 min) — https://drive.google.com/file/d/1BmRWqSIP0mDLPjxoafnLNOvJAUmC-Fxg/view{--{"author":"Olga's AI","timestamp":1797329123600}@@ {>>{"author":"Chris Lonsberry","timestamp":1781216448152}@@Took me 21 minutes (for thorough reading and taking some notes)<<}--}
 
 Focus on:
 
