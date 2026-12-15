@@ -165,14 +165,3 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Largely right. An imitating model is trained toward the behaviour in its examples, but reinforcement learning only says what gets rewarded, so the model can be pushed toward any strategy it finds that earns reward, including ones nobody showed it or expected."
-
-#### Question: Open
-id:: ffedda65-2fa2-4b00-95f6-8c608a18fb4d
-content:: In reinforcement learning, a system gets a reward when it does something its designers want, such as finishing a task. What does the reward directly change in the system during training? And why doesn't that settle what the trained system will end up aiming at, whether that is getting reward, what the designers meant, or something else? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 40: What the reward changes: it adjusts the system (its weights, or policy) so that the behaviour that earned reward becomes more likely in similar situations. It is a training signal acting on the system, not a goal handed to it; the system need not see or represent the reward at all. Accept "it reinforces whatever the system did that got rewarded".
-- 60: Why that doesn't settle the aim: many different aims or habits would have earned the same rewards in training (doing the task as the designers meant, doing whatever the grader scores well, getting reward itself, or something that just happened to go with success in training), and training only favours behaviour in the situations it saw, so which of these the system picked up, if any, isn't fixed by the reward; the difference can show in situations unlike training.
-
-Don't mark down an answer that says some trained models do come to seek reward or reason about what the grader wants (as of 2026, Anthropic reports reward hacking in recent frontier training runs, and OpenAI researchers report training checkpoints of frontier models reasoning explicitly about what the grader wants), as long as it doesn't say this always happens. Don't mark down an answer that says the system may not end up aiming at anything coherent.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The reward strengthens whatever the system did that earned it, making that behaviour more likely. But several different aims, such as doing the task, pleasing the grader or getting reward, would all have earned the same rewards in training, so which one the system ends up with isn't fixed by the reward."
