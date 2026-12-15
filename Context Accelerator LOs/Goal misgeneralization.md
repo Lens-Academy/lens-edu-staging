@@ -67,7 +67,7 @@ Next, Robert Miles goes through the experiments behind the CoinRun result and so
 
 - [[../Lenses/robert-miles-ai-safety-we-were-right-real-inner-misalignment|We Were Right! Real Inner Misalignment (Robert Miles)]]
 
-The paper by Shah and colleagues in this module's first level lists its language-model example only in a table. If you'd like to see that example, read this short post by the same authors.
+The paper by Shah and colleagues in this module's first level lists its language-model example only in a table. If you'd like to see that example, read this short post by some of the same authors.
 
 - Optional: [[../Lenses/shah-how-undesired-goals-can-arise-with-correct-rewards|How undesired goals can arise with correct rewards (Google DeepMind)]]
 

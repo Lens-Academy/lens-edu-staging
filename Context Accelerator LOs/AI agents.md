@@ -58,26 +58,26 @@ How well do you know how AI agents work, what they're used for today, and why th
 ## Helpful first
 
 ## Lenses
-An AI agent is a language model set up to act, not just answer. Start with Ethan Mollick's mid-2026 guide to the agent products anyone can buy. Read from the start to the end of "Giving an AI YOUR computer", and notice what the agents can reach and when they must ask first.
+An AI agent is a language model set up to act, not just answer. Start with Ethan Mollick's mid-2026 guide to the agent products anyone can buy. The lens shows it from the start to the end of "Giving an AI YOUR computer". Notice what the agents can reach and when they must ask first.
 
-- [[../Lenses/mollick-an-opinionated-guide-to-which-ai-to-use-to-do-stuff|An opinionated guide to which AI to use to do stuff (One Useful Thing)]]
+- [[../Lenses/Mollick - Agents on their computers and on yours|An opinionated guide to which AI to use to do stuff (One Useful Thing)]]
 
 If you haven't read it already, Anthropic's late-2024 guide for developers gives the engineers' definition of an agent. The lens shows "What are agents?" and "Agents".
 
 - Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
 
-Rob Wiblin reviews tests of AI running whole jobs, from a simulated vending machine to real shops. Watch from 25:50 ("A different test that does try to imagine an entire job") to 33:48, where Exhibit 6 begins. Notice the kinds of mistake that pile up over weeks of work.
+Rob Wiblin reviews tests of AI running whole jobs, from a simulated vending machine to real shops. The lens shows the stretch from 25:50 ("A different test that does try to imagine an entire job") to 33:48, where Exhibit 6 begins. Notice the kinds of mistake that pile up over weeks of work.
 
-- [[../Lenses/wiblin-what-the-hell-happened-with-agi-timelines-in-2026|What the hell happened with AGI timelines in 2026? (80,000 Hours)]]
+- [[../Lenses/Wiblin - Tests of AI running whole jobs (video only)|What the hell happened with AGI timelines in 2026? (80,000 Hours)]]
 
-To see the same problems from the builder's side, read this Anthropic engineering post on keeping a coding agent on track across many sessions, up to "Future work".
+To see the same problems from the builder's side, read this Anthropic engineering post on keeping a coding agent on track across many sessions. The lens shows it up to "Future work".
 
-- Optional: [Effective harnesses for long-running agents (Anthropic)](https://anthropic.com/engineering/effective-harnesses-for-long-running-agents)
+- Optional: [[../Lenses/Anthropic - Effective harnesses for long-running agents (up to Future work)|Effective harnesses for long-running agents (Anthropic)]]
 
 The cards go further into why errors build up over long tasks and how agents keep track of their work.
 
-- Going further: [[../Lenses/ord-is-there-a-half-life-for-the-success-rates-of-ai-agents|Is There a Half-Life for the Success Rates of AI Agents? (Toby Ord)]]: a short model of how an agent's chance of success falls as tasks get longer, with Ord's 2026 update to it. The lens shows the opening summary and the update.
-- Going further: [Effective context engineering for AI agents (Anthropic)](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents): Anthropic's guide to managing what an agent has in its context, including notes files and sub-agents. Read the part headed "Context engineering for long-horizon tasks".
+- Going further: [[../Lenses/Ord - Half-life summary, upshots and update|Is There a Half-Life for the Success Rates of AI Agents? (Toby Ord)]]: a short model of how an agent's chance of success falls as tasks get longer, with Ord's 2026 update to it. The lens shows the opening summary, the "Upshots" section and the update.
+- Going further: [[../Lenses/Anthropic - Context engineering for long-horizon tasks|Effective context engineering for AI agents (Anthropic)]]: Anthropic's guide to managing what an agent has in its context, including notes files and sub-agents. The lens shows the part headed "Context engineering for long-horizon tasks".
 
 ## Tests
 #### Question: Open
