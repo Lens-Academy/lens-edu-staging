@@ -113,7 +113,7 @@ optional:: true
 
 </callout>
 
-<callout title="Track 4. {--{"author":"Lens EA's AI","timestamp":1797175478247}@@I tried explaining--}{++{"author":"Lens EA's AI","timestamp":1797175478247}@@My attempt to explain++} AI {--{"author":"Lens EA's AI","timestamp":1797175478247}@@safety"--}{++{"author":"Lens EA's AI","timestamp":1797175478247}@@safety to others"++} tone="blue" collapse="closed">
+<callout title="Track 4. My attempt to explain AI safety to others" tone="blue" collapse="closed">
 
 #### Text
 content::
