@@ -48,13 +48,13 @@ Nearly everyone agrees that measures are imperfect. What matters here is whether
 
 - [[../Lenses/Wentworth - Starting point and Goodhart's law|Why Agent Foundations? An Overly Abstract Explanation (John Wentworth)]]
 
-The next post, by a LessWrong commenter writing as Thrasymachus, gives the statistics behind the tails-come-apart picture. The lens shows the opening, "The simple graphical explanation" and "An intuitive explanation of the graphical explanation". Look for why the effect is strongest among the most extreme cases.
+The next post, by a LessWrong writer using the name Thrasymachus, gives the statistics behind the tails-come-apart picture. The lens shows the opening, "The simple graphical explanation" and "An intuitive explanation of the graphical explanation". Look for why the effect is strongest among the most extreme cases.
 
 - [[../Lenses/Thrasymachus - Why the tails come apart (graphical and intuitive explanations)|Why the tails come apart (LessWrong)]]
 
 The Yudkowsky essay in this module's first level makes a similar argument in more formal terms. The cards below add cases from outside AI, a measurement from AI training, and a closer look at when optimizing harder stops helping.
 
-- Going further: [[../Lenses/Wikipedia - Goodhart's law (opening and examples)|Goodhart's law (Wikipedia)]]: the origins of the usual wording, and cases from science, conservation, healthcare and government. The lens shows the opening and "Examples".
+- Going further: [[../Lenses/Wikipedia - Goodhart's law (opening and examples)|Goodhart's law (Wikipedia)]]: the usual wording and Goodhart's original 1975 one, and cases from science, conservation, healthcare and government. The lens shows the opening and "Examples".
 - Going further: [Scaling Laws for Reward Model Overoptimization (Gao, Schulman and Hilton, arXiv)](https://arxiv.org/abs/2210.10760): a technical paper from OpenAI that measures what happens to a stand-in for human judgement as a language model is optimized harder against a reward model. Read the abstract and look at Figure 1 (page 3).
 - Going further: [[../Lenses/Thomas and Kwa - When is Goodhart catastrophic (TLDR and intuition)|When is Goodhart catastrophic? (Drake Thomas and Thomas Kwa, LessWrong)]]: a partly mathematical post on which kinds of measurement error make hard optimization pointless and which don't. The lens shows "TLDR" and "Motivation/intuition".
 
