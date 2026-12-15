@@ -62,26 +62,26 @@ How well do you know US chip export controls on China and the debate over whethe
 ## Lenses
 The controls have been tightened, worked around and partly loosened since 2022, and the same evidence is read both ways. Start with Chris Miller, author of *Chip War*, writing in July 2025. Read all of it, and notice which effects he finds and which he doesn't.
 
-- [How US Export Controls Have (and Haven't) Curbed Chinese AI (AI Frontiers)](https://ai-frontiers.org/articles/us-chip-export-controls-china-ai)
+- [[../Lenses/Miller - How US export controls have and havent curbed Chinese AI|How US Export Controls Have (and Haven't) Curbed Chinese AI (AI Frontiers)]]
 
-Dario Amodei, Anthropic's CEO, wrote the next piece just after DeepSeek's models surprised many in January 2025. Read "DeepSeek's Models" and "Export Controls" for the case for the controls, and notice what he thinks a strong Chinese model does and doesn't show.
+Dario Amodei, Anthropic's CEO, wrote the next piece just after DeepSeek's models surprised many in January 2025. The lens shows "DeepSeek's Models" and "Export Controls", his case for the controls; notice what he thinks a strong Chinese model does and doesn't show.
 
-- [On DeepSeek and Export Controls (Dario Amodei)](https://darioamodei.com/post/on-deepseek-and-export-controls)
+- [[../Lenses/Amodei - On DeepSeek and export controls, models and controls sections|On DeepSeek and Export Controls (Dario Amodei)]]
 
-Zilan Qian looks at what the controls do to AI safety work with Chinese researchers. Read it if that link is new to you, and read only "An Impossible Pair: Export Control and China Engagement" and "The 'AI Safety' that Harms AI Safety in China".
+Zilan Qian looks at what the controls do to AI safety work with Chinese researchers. Read it if that link is new to you; the lens shows only "An Impossible Pair: Export Control and China Engagement" and "The 'AI Safety' that Harms AI Safety in China".
 
-- Optional: [Why We Shouldn't Call Export Controls 'AI Safety' (Zilan Qian)](https://zilanqian.substack.com/p/why-we-shouldnt-call-export-controls)
+- Optional: [[../Lenses/Qian - Export controls, China engagement and AI safety in China|Why We Shouldn't Call Export Controls 'AI Safety' (Zilan Qian)]]
 
 These were all written before the November 2026 remote-access rule. If you haven't followed it, this December 2026 piece looks at Malaysia, a hub for chips rented to Chinese firms, and at what the rule reaches.
 
-- Optional: [Malaysia Shows Where Chip Export Controls Fall Short (CNAS)](https://www.cnas.org/publications/cnas-insights/cnas-insights-malaysia-shows-where-chip-export-controls-fall-short)
+- Optional: [[../Lenses/Duncan and Sharma - Malaysia shows where chip export controls fall short|Malaysia Shows Where Chip Export Controls Fall Short (CNAS)]]
 
 The cards add the full history of the rules, whether China can make enough chips of its own, the debate over renting chips abroad, and a longer case against the controls from an AI-risk view.
 
-- Going further: [Geopolitics, from How AI Chips Are Made (Chip Supply Chain)](https://chipsupplychain.org/): Yashvardhan Sharma's account of each round of rules up to September 2026 and of China's response. Read "The US export-control campaign, 2018 to today", "China's response" and "Where the chips go: the Gulf, Southeast Asia, and smuggling".
+- Going further: [[../Lenses/Sharma - Export controls, China's response and where the chips go|Geopolitics, from How AI Chips Are Made (Chip Supply Chain)]]: Yashvardhan Sharma's account of each round of rules up to September 2026 and of China's response. The lens shows "The US export-control campaign, 2018 to today", "China's response" and "Where the chips go: the Gulf, Southeast Asia, and smuggling".
 - Going further: [[../Lenses/blablov-why-china-isnt-about-to-leap-ahead-of-the-west-on-compute|Why China Isn't About to Leap Ahead of the West on Compute (Epoch AI)]]: a July 2025 analysis of how far China's own AI chips lag and what holds them back.
-- Going further: [The Geopolitical Debates Over Controlling Cloud Compute (Carnegie)](https://carnegieendowment.org/research/2026/05/the-geopolitical-debates-over-controlling-cloud-compute): Noah Tan on renting chips abroad, from May 2026, before the rule on that route. Read "Logic Behind Restricting Cloud Access" and "The Case Against Cloud Controls" for the two sides.
-- Going further: [Against Export Controls and China Threat Models (LessWrong)](https://www.lesswrong.com/posts/sAcgHzLKRsvZQhtEY/against-export-controls-and-china-threat-models): a September 2026 post that questions, step by step, whether the controls help with AI safety. Read "Questioning the Case for Export Controls"; its numbered steps aren't the same as the arguments for the controls in the lists above.
+- Going further: [[../Lenses/Tan - The case for and against cloud controls|The Geopolitical Debates Over Controlling Cloud Compute (Carnegie)]]: Noah Tan on renting chips abroad, from May 2026, before the rule on that route. The lens shows "Logic Behind Restricting Cloud Access" and "The Case Against Cloud Controls", the two sides.
+- Going further: [[../Lenses/utilistrutil - Questioning the case for export controls|Against Export Controls (and China Threat Models) (LessWrong)]]: a September 2026 post that questions, step by step, whether the controls help with AI safety. The lens shows only "Questioning the Case for Export Controls"; its numbered steps aren't the same as the arguments for the controls in the lists above.
 
 ## Tests
 #### Question: Open

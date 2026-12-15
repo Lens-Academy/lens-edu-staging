@@ -57,28 +57,28 @@ How well do you know how AI companies' safety frameworks and voluntary safety pl
 ## Helpful first
 
 ## Lenses
-Frontier AI companies set themselves rules for when their models become dangerous. Holden Karnofsky, who helped develop the idea in 2023, explains the if-then form these rules take. Read "Introduction", then skip to "The Example If-Then Commitment" and read up to "Operationalizing the Tripwire". Then read "Limitations and Common Concerns About If-Then Commitments", stopping at "The Path to Robust, Enforceable If-Then Commitments". He wrote in 2024, so he describes the companies' first frameworks.
+Frontier AI companies set themselves rules for when their models become dangerous. Holden Karnofsky, who helped develop the idea in 2023, explains the if-then form these rules take. The lens shows his "Introduction", "The Example If-Then Commitment", "Potential Benefits of This If-Then Commitment" and "Limitations and Common Concerns About If-Then Commitments". He wrote in 2024, so he describes the companies' first frameworks.
 
-- [[../Lenses/karnofsky-if-then-commitments-for-ai-risk-reduction|If-Then Commitments for AI Risk Reduction (Carnegie)]]
+- [[../Lenses/Karnofsky - If-then commitments, example and limitations|If-Then Commitments for AI Risk Reduction (Carnegie)]]
 
 METR compares the frameworks twelve companies had published by late 2025. Read "Summary" and "Introduction" for the parts most share (grouped differently from the six parts above), then "Conditions for Halting Development Plans" for how real clauses are worded. Some clauses it quotes have changed since.
 
 - [[../Lenses/metr-common-elements-of-frontier-ai-safety-policies|Common Elements of Frontier AI Safety Policies (METR)]]
 
-In February 2026 Anthropic rewrote its framework. Researchers at GovAI, a governance research institute, set out what changed and weigh it. Read "Summary", "Reasons to be concerned" and "Reasons to be more positive".
+In February 2026 Anthropic rewrote its framework. Researchers at GovAI, a governance research institute, set out what changed and weigh it. The lens shows their "Summary", "Reasons to be concerned" and "Reasons to be more positive".
 
-- [Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)](https://governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections)
+- [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
-Companies have also made pledges to governments. If you're unsure what they promised at the 2024 Seoul summit, read the eight numbered commitments on this UK government page.
+Companies have also made pledges to governments. If you're unsure what they promised at the 2024 Seoul summit, this lens shows the eight numbered commitments from the UK government page.
 
-- Optional: [Frontier AI Safety Commitments, AI Seoul Summit 2024 (UK government)](https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024)
+- Optional: [[../Lenses/UK government - Frontier AI Safety Commitments, the eight commitments|Frontier AI Safety Commitments, AI Seoul Summit 2024 (UK government)]]
 
 The cards cover the other two government-brokered pledges and two companies' own accounts of their frameworks.
 
-- Going further: [How does Trump's White House AI accord work? (Al Jazeera)](https://www.aljazeera.com/news/2026/9/30/how-does-trumps-white-house-ai-accord-work): a short explainer on the September 2026 accord signed by six companies. Read "What does the White House Accord do and what doesn't it do?".
-- Going further: [Voluntary commitments from leading AI companies (White House, July 2023)](https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/07/21/fact-sheet-biden-harris-administration-secures-voluntary-commitments-from-leading-artificial-intelligence-companies-to-manage-the-risks-posed-by-ai): the fact sheet announcing the first of these pledges. Read the list of commitments under its three headings.
+- Going further: [[../Lenses/Hirschfeld - What the White House AI accord does|How does Trump's White House AI accord work? (Al Jazeera)]]: a short explainer on the September 2026 accord signed by six companies. The lens shows its opening and "What does the White House Accord do and what doesn't it do?".
+- Going further: [[../Lenses/White House - Voluntary AI commitments (July 2023)|Voluntary commitments from leading AI companies (White House, July 2023)]]: the fact sheet announcing the first of these pledges. The lens shows its opening and the list of commitments under its three headings.
 - Going further: [[../Lenses/openai-our-updated-preparedness-framework|Our updated Preparedness Framework (OpenAI)]]: OpenAI's April 2025 summary of the second version of its framework, including who reviews its safeguards and when it may change its requirements. The whole post is short.
-- Going further: [Anthropic's Responsible Scaling Policy: Version 3.0 (Anthropic)](https://www.anthropic.com/news/responsible-scaling-policy-v3): Anthropic's own account of what its policy was meant to achieve, what worked, and why it rewrote it. Read up to "Updating our Responsible Scaling Policy".
+- Going further: [[../Lenses/Anthropic - RSP v3.0, theory of change and assessment|Anthropic's Responsible Scaling Policy: Version 3.0 (Anthropic)]]: Anthropic's own account of what its policy was meant to achieve, what worked, and why it rewrote it. The lens shows the post up to "Updating our Responsible Scaling Policy".
 
 ## Tests
 #### Question: Open
