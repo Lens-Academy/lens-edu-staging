@@ -43,3 +43,22 @@ How well could you explain how training on huge amounts of text gives a model it
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Training a model only to predict the next piece of text turns out to teach it a great deal. In this short video, Robert Miles argues that some text can't be predicted without doing the work behind it, from adding up a table to predicting the results of a medical study. He grants that real models are far from perfect predictors.
+
+- [[../Lenses/robert-miles-ai-safety-just-predicting-tokens|"Just Predicting Tokens" (Robert Miles)]]
+
+The next lens shows what pretraining produces. Watch from 42:50 ("Okay, so unfortunately I do not have…") to 1:00:56 ("So let's take a look at how we can get our model to not sample internet documents"). Andrej Karpathy prompts a base model live: it continues text instead of answering, invents details of events after its training data, picks up translation from examples in the prompt, and plays an assistant when the prompt looks like a chat. He says most training compute goes into pretraining; that was true in early 2025, but later training has grown a lot since.
+
+- [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: the base model (Andrej Karpathy)]]
+
+If you want a closer look at how a base model writes, read nostalgebraist's essay from "2. basics" up to "5. the first assistant". He argues that it has to guess at an unseen author from clues in the text, and that the only way to get true or useful answers from it is to supply the right clues.
+
+- Optional: [[../Lenses/nostalgebraist-the-void|the void (nostalgebraist)]]
+
+The cards cover early evidence of untrained skills, the debate over how much these models understand, and what text about AI does to a model.
+
+- Going further: [Better language models and their implications (OpenAI)](https://openai.com/index/better-language-models/): the February 2019 announcement of GPT-2, trained only to predict the next word of 40GB of internet text, which began to answer questions, summarize and translate without any training data for those tasks, though far below the best systems built for them. Read the opening and "Zero-shot".
+- Going further: [LLMs and World Models, Part 1 (Melanie Mitchell)](https://aiguide.substack.com/p/llms-and-world-models-part-1): an AI researcher who is cautious about claims of machine understanding sets out the debate over whether training on text gives models a model of the world, from Ilya Sutskever's view that it does to researchers who doubt it (February 2025). Part 2 looks at the evidence.
+- Going further: [[../Lenses/tice-alignment-pretraining-ai-discourse-causes-self-fulfilling-mis-alignment|Alignment Pretraining (Tice et al.)]]: a January 2026 paper that pretrained models from scratch, changing only the text about AI. More text about misaligned AI made the models somewhat more likely to choose misaligned actions in test scenarios; added stories of aligned AI cut the rate on one set of questions from 45% to 9%, and some of the effect survived post-training. Read the Introduction, up to "AI Discourse in Pretraining Affects AI Behaviour".
