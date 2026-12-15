@@ -54,7 +54,7 @@ Links to each module:
 - Aim at Level 1. People who went deeper add, they don't lead ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
 - During the case, visit the rooms and keep the time ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
 - After the presentations, steer the discussion to the logic of the solution and approaches people can take away ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
-- Give clear instructions: what, why, how (M4).
+- Give clear instructions: what, why, how. The meeting doc and your facilitator notes have what you need, and the Tutor can help you prepare them ([M3](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m3-preparing-a-session)).
 - Ask questions that make people think ([M4](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m4-running-the-session)). Take a share with the seven moves ([M4](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m4-running-the-session)).
 - Before anyone argues against a point, make sure it was restated fairly ([M4](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m4-running-the-session), [M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
 - Help the group find where it really disagrees: the crux ([M8](https://lensacademy.org/courses/navigator-training-context-accelerator/module/navigator-ca-m8-ca-meetings)).
