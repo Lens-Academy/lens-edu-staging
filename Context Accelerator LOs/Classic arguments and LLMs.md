@@ -9,7 +9,6 @@ Understand how the classic arguments for AI risk, worked out by Nick Bostrom and
 Critics often say the classic case was about a kind of AI nobody ended up building; others reply that it applies more as models are trained to act as agents on long tasks. Knowing which step rests on which assumption lets you weigh such claims one step at a time, instead of accepting or dismissing the whole case at once.
 
 **What you'll be able to do:**
-- When asked, say in a sentence or two why the early arguments reasoned about an idealized utility maximizer rather than about any particular way of building AI.
 - Given one of the **classic arguments**, say which of the **assumptions of the classic picture** it relies on, and what a trained system would have to be like for the argument still to apply to it.
 - Given one of the **assumptions of the classic picture**, say in a sentence or two how today's systems built from language models compare with it, and whether training them with reinforcement learning to complete long tasks could change that.
 - Given one of the **views on how far the arguments carry over**, or a remark that alludes to one, say in a sentence or two what it holds and the main reason its holders give.
@@ -89,15 +88,6 @@ level:: basic
 content:: The classic arguments for AI risk reasoned about an idealized agent that maximizes a utility function. How do today's AI systems built from language models differ from that agent, and what decides whether a given classic argument still applies to them?
 example-answer:: The idealized agent has one fixed goal, given to it explicitly, about long-run outcomes in the world, and it pursues that goal without limit and close to perfectly. Today's systems are grown through pretraining and reinforcement learning rather than built around an explicit goal, and they act less consistently and less single-mindedly. Whether an argument still applies depends on which of the idealized agent's features it relies on, and how far training gives real systems those features.
 assessment-instructions:: Target mental model: The classic arguments (Bostrom, early MIRI) were worked out for an idealized agent that maximizes a utility function: its final goal is given to it explicitly, stays the same in every situation, concerns long-run outcomes in the world, is open-ended, and is pursued close to perfectly. Today's language-model systems are grown through pretraining and reinforcement learning rather than built around an explicit goal, and they behave less consistently and less single-mindedly than that agent (for example, varying with context, and finishing a task rather than always seeking more). Whether a given argument still applies depends on which of these features it relies on and how far trained systems have them; that is a matter of degree, which training such as reinforcement learning on long tasks could change, so the differences don't settle the question for all the arguments at once.
-
-#### Question: Open
-id:: 26bbd023-490c-41b9-8827-3813a8067c89
-content:: Nick Bostrom and early researchers at MIRI (the Machine Intelligence Research Institute) built their arguments about AI risk around an idealized agent that maximizes a utility function. Why reason about such an agent, rather than about the kinds of AI system being built at the time? Give one reason. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: A reason, any one of: nobody knew how advanced AI would be built, so they wanted conclusions that would hold for any sufficiently capable agent, however it was made; they expected more capable agents to act more and more like expected utility maximizers (coherence arguments: an agent with inconsistent preferences can be exploited, or would remove the inconsistencies), so the ideal shows where capable AI is heading; it is a simple, precise model of a capable goal-directed agent, which lets you work out what such an agent would do; the systems of the time were far too weak to pose the risk, which concerned much more capable future AI. An answer whose only reason is that they expected AI to be built with a utility function written into its code gets at most 30, since the idealization was meant to cover capable agents however they were built.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Nobody knew how advanced AI would be built, so they reasoned about an ideal capable agent to reach conclusions that would hold whatever the design."
 
 #### Question: Choice
 id:: 4302d3c0-22e2-42af-9dfd-b0d90040c540

@@ -112,16 +112,6 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: bddc291f-2245-45cb-bd5a-2cc601df1bde
-content:: Base models trained only to predict internet text will often write a short summary of an article if the prompt is the article followed by "TL;DR:". Nobody trained them to summarize. Why does this prompt work, and what must the model have learned during pretraining for the summary to be a good one? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Why the prompt works: on the internet, "TL;DR:" ("too long; didn't read") is often followed by a short summary of the text before it, so a summary is the likely continuation of this document. Accept "it continues the pattern it saw in its training text".
-- 50: What it learned: to predict the text that followed "TL;DR:" (and other summaries, abstracts and recaps) well during pretraining, it had to learn to pick out a text's main points and restate them briefly, so the ability to summarize came from prediction training. Doesn't count if the answer says only that it learned "TL;DR:" is followed by short text, without the skill of finding the main points.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Online, 'TL;DR:' usually comes before a short summary of the post, so a summary is the likely next text. Predicting those summaries well in training meant learning to find a text's main points."
-
-#### Question: Open
 id:: a9d8099d-8553-4933-8c3a-1794e65ceff1
 content:: Base models can pick up a new task from a few examples in the prompt, even a made-up task that appears nowhere in their training text (in-context learning). Why would training only to predict the next token produce this ability? Say what in ordinary training text rewards it. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -140,16 +130,6 @@ assessment-instructions:: Score out of 100.
 Fact: the study is TruthfulQA (Lin, Hilton and Evans, 2021), which found that "the largest models were generally the least truthful" and that models gave many false answers that "mimic popular misconceptions".
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It predicts what people are likely to write, and lots of people write the misconception. A better predictor copies what people say more faithfully, errors included."
-
-#### Question: Open
-id:: 5990c463-f9c7-4f3a-9baa-a9d679c86fe3
-content:: Someone says: "Pretraining text includes much of humanity's writing on ethics, so a pretrained model has learned human values and will act on them." How far is this right? Say what it gets right and what it gets wrong. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: What it gets right: pretraining gives the model broad knowledge of human values, moral arguments and how people judge behaviour; it can describe or predict what people consider right and wrong. Accept "it learns what humans value" or "it understands human ethics" as long as the answer grants knowledge or understanding.
-- 50: What it gets wrong, any one of: the model learned to predict writers of every kind, with conflicting values, including cruel or dishonest ones, and continues a text in the voice of whoever likely wrote it, so pretraining doesn't give it one consistent set of values that it acts on; knowing what humans value is different from acting on those values; what it does depends on the document it is continuing, not on a moral view of its own. Doesn't count if the answer says instead that pretraining gives the model a particular hidden set of harmful goals.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It's right that the model learns a lot about human values and can discuss them well. But it learned to imitate every kind of writer, including cruel ones, so it has no single set of values it acts on; knowing values isn't the same as acting on them."
 
 #### Question: Open
 id:: 2ccae725-2844-4715-b745-5daf5da95e60
