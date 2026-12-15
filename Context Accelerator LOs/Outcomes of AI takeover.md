@@ -139,7 +139,6 @@ content:: Some argue that a misaligned AI that took over would keep humans alive
 options::
 - [x] People would be kept only until something better or cheaper could do their work
 - People would refuse to work for an AI that had taken control of the world from them
-- People would cost more in food and shelter than their work would be worth to it
 - An AI with alien goals would have no tasks that call for anything people can do
 shuffle:: true
 
