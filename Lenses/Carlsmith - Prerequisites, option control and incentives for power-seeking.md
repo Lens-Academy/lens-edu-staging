@@ -9,7 +9,7 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/carlsmith-when-should-we-worry-about-ai-power-seeking]]
 from:: ## 2\. Prerequisites for problematic power-seeking
-to:: according, roughly, to how much a given approach to safety leans on one vs. the other.
+to:: And I think it’s especially plausible that a mix of both option and motivation control will remain relevant to such systems.
 
 #### Article
 source:: [[../articles/carlsmith-when-should-we-worry-about-ai-power-seeking]]

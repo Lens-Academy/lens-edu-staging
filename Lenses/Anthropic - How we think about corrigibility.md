@@ -8,5 +8,5 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/anthropic-claudes-constitution]]
-from:: ### How we think about corrigibility ^how-we-think-about
+from:: ### Safe behaviors ^safe-behaviors
 to:: where advanced AI systems and humans can thrive together.
