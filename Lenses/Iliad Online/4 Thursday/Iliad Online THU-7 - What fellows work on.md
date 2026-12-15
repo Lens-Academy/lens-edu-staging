@@ -11,7 +11,7 @@ synced_from:
 
 #### Text
 content::
-*A live call, 45 minutes.*
+{--{"author":"AI","timestamp":1797302052724}@@*A live--}{++{"author":"AI","timestamp":1797302052724}@@*Europe and India 14:25-15:10 CET / 18:55-19:40 IST · Americas 13:25-14:10 PT / 16:25-17:10 ET · whole-cohort++} call, 45 {--{"author":"AI","timestamp":1797302052724}@@minutes.*--}{++{"author":"AI","timestamp":1797302052724}@@minutes*++}
 
 #### Text
 content::
