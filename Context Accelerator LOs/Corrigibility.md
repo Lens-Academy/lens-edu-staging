@@ -14,7 +14,7 @@ Many plans for safe AI count on being able to fix or stop an AI system after it 
 - When asked, say in two or three sentences why some researchers expect that a capable, goal-directed AI won't be corrigible by default, and give one reason that others give for expecting corrigibility to be easier to get.
 - Given one of the **proposed approaches**, say in a sentence or two how it is meant to make an AI accept correction, and name one difficulty people raise with it.
 - When asked, say in two or three sentences how corrigibility differs from alignment, with an example of an AI that has one but not the other.
-- When asked, say in two or three sentences what a task AI is, why some argue corrigibility is easier to get in one, and which parts of corrigibility a bounded task doesn't by itself secure.
+- When asked, say in two or three sentences what a task AI is, why some argue corrigibility is easier to get in a task AI, and which parts of corrigibility still need securing even when the task is bounded.
 - Given one of the **common misreadings**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Parts of corrigibility:**
@@ -39,7 +39,7 @@ Many plans for safe AI count on being able to fix or stop an AI system after it 
 
 ## Self-check
 How well could you explain what it would take for an advanced AI to let people correct or shut it down, and why that might not happen by default?
-- I could explain it to a skeptic, name the difficulties the main proposed approaches face, and check whether a given plan relies on it. → mastered
+- I could explain it to a skeptic, name the difficulties that the main proposed approaches face, and check whether a given plan relies on it. → mastered
 - I know why a goal-directed AI might resist being shut down, but not what corrigibility requires in full or how people propose to get it. → check
 - I've heard the term "corrigibility", but I couldn't say much beyond "it lets you switch it off". → prime
 - It's new to me. → learn
@@ -49,13 +49,13 @@ How well could you explain what it would take for an advanced AI to let people c
 ## Helpful first
 
 ## Lenses
-"We can always switch it off" assumes the AI will let us. The readings below ask what that would take, and why it is hard to build in.
+"We can always switch it off" assumes the AI will let us. The readings below ask what that would take, and why it is hard to build an AI that does.
 
 In this video, Rob Miles (who also made the video on instrumental goals in this module's first level) tries one fix after another for a robot with a stop button. Watch for how each fix fails.
 
 - [[../Lenses/computerphile-ai-stop-button-problem|AI "Stop Button" Problem (Computerphile)]]
 
-Anthropic's constitution for Claude is one lab's attempt to train corrigibility in. The lens shows its list of safe behaviors and the section "How we think about corrigibility": what Anthropic means by the word, and why it asks Claude to put it above its other values.
+Anthropic's constitution for Claude is one lab's attempt to train corrigibility in. The lens shows its list of safe behaviors and the section "How we think about corrigibility": what Anthropic means by the word, and why Anthropic asks Claude to put corrigibility above its other values.
 
 - [[../Lenses/Anthropic - How we think about corrigibility|Claude's Constitution (Anthropic)]]
 
@@ -63,7 +63,7 @@ Stuart Russell proposes a different route: an AI that is unsure what people want
 
 - Optional: [[../Lenses/Russell - Should We Fear Supersmart Robots|Should We Fear Supersmart Robots? (Scientific American)]]
 
-How hard corrigibility is to get is still debated. The cards give the paper that named the problem, a more hopeful view, a case for making corrigibility an AI's only aim, and the idea of AI built only for limited tasks.
+People still debate how hard corrigibility is to get. The cards give the paper that named the problem, a more hopeful view, a case for making corrigibility an AI's only aim, and the idea of AI built only for limited tasks.
 
 - Going further: [[../Lenses/Soares - Corrigibility (abstract and introduction)|Corrigibility (Soares, Fallenstein, Yudkowsky and Armstrong)]]: the 2015 MIRI paper that introduced the term and set out what a corrigible agent should do. Its four criteria overlap with the parts listed above but aren't the same. The lens shows the Abstract and section 1, up to the end of "1.2 The Shutdown Problem", and leaves out the later, mathematical sections.
 - Going further: [[../Lenses/Christiano - Corrigibility as a broad basin|Corrigibility (Paul Christiano)]]: a leading alignment researcher on why he expects a partly corrigible AI to become more corrigible, and where he differs from Eliezer Yudkowsky. The lens shows "2. Corrigible agents become more corrigible/aligned" and the closing "Postscript".

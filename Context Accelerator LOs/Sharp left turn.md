@@ -4,17 +4,17 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the sharp left turn: Nate Soares's hypothesis that an AI's capabilities may at some point generalize far beyond its training while its alignment fails to generalize with them. Know the argument for it, that training pulls capable systems toward the same general skills but toward no particular goal, and the main objections. Be able to tell it apart from the treacherous turn, where an AI hides goals it already has.
+Understand the sharp left turn: Nate Soares's hypothesis that an AI's capabilities may at some point generalize far beyond its training while its alignment fails to generalize with them. Know the argument for it: training pulls capable systems toward the same general skills, but toward no particular goal. Know the main objections too. Be able to tell it apart from the treacherous turn, where an AI hides goals that it already has.
 
-If the hypothesis is right, good behavior before such a leap says little about behavior after it, and safety methods tested on weaker systems could fail just when they matter most. Knowing the argument, and why others doubt it, helps you judge plans that count on fixing problems step by step as AI improves.
+If the hypothesis is right, good behavior before such a leap says little about behavior after it, and safety methods tested on weaker systems could fail just when they matter most. Once you know the argument, and why others doubt it, you can judge plans that count on fixing problems step by step as AI improves.
 
 **What you'll be able to do:**
 - When asked, state the sharp left turn hypothesis in two or three sentences, covering each of the **parts of the hypothesis**.
-- Given one of the **steps of the argument**, say in a sentence or two what it claims and how it supports the hypothesis. For the evolution analogy, also say what in it plays the part of the training objective, of the trained AI and of the leap in capability.
+- Given one of the **steps of the argument**, say in a sentence or two what it claims and how it supports the hypothesis. For the evolution analogy, also say what in the analogy stands for the training objective, what stands for the trained AI and what stands for the leap in capability.
 - Given one of the **main objections**, say in a sentence or two which part of the hypothesis or which step of the argument it targets, and how someone who holds the hypothesis might reply.
 - Given one of the **related ideas**, say in a sentence or two how it differs from the sharp left turn and how the two could happen together.
 - Given a short scenario in which an AI that behaved well in testing later acts against its developers' intentions, say whether it fits the sharp left turn, the treacherous turn, both or neither, and why.
-- Given a safety plan, say whether it relies on alignment carrying over as capabilities grow, and what a sharp left turn would mean for it. For example, a plan to approve each new model because it passes the checks its predecessor passed relies on those checks telling you the same thing about a much more capable model.
+- Given a safety plan, say whether it relies on alignment carrying over as capabilities grow, and what a sharp left turn would mean for it. For example, suppose a plan approves each new model because it passes the checks that its predecessor passed. That plan relies on those checks telling you the same thing about a much more capable model.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Parts of the hypothesis:**
@@ -58,9 +58,12 @@ How well could you explain the sharp left turn hypothesis, the argument behind i
 ## Requires
 
 ## Helpful first
+- [[Goal misgeneralization]]
+- [[Takeoff speed debate]]
+- [[Understanding vs. caring]]
 
 ## Lenses
-The essay by Nate Soares in this module's first level makes the case for a sharp left turn. Start with this short page, which splits the hypothesis into three claims that can be judged one at a time. Its three claims are the three parts listed above; its first adds that the leap might be sudden, which the hypothesis doesn't need.
+The essay by Nate Soares in this module's first level makes the case for a sharp left turn. Start with this short page, which splits the hypothesis into three claims that can be judged one at a time. Its three claims are the three parts listed above, though its first claim adds that the leap might be sudden; the hypothesis doesn't need that.
 
 - [[../Lenses/aisafety-what-is-the-sharp-left-turn|What is the "sharp left turn"? (AI Safety Info)]]
 
@@ -68,15 +71,15 @@ Quintin Pope, a critic of arguments that alignment will be very hard, questions 
 
 - [[../Lenses/Pope - Evolution's sharp left turn happened for evolution-specific reasons|Evolution provides no evidence for the sharp left turn (LessWrong)]]
 
-Nora Belrose and Pope also doubt that alignment falls behind at all. The lens shows only the section "Values are easy to learn", on how they think models come to learn human values.
+Nora Belrose and Pope also doubt that alignment falls behind capabilities at all. The lens shows only the section "Values are easy to learn", on how they think AI models come to learn human values.
 
 - [[../Lenses/Belrose and Pope - Values are easy to learn|AI is easy to control (AI Optimism)]]
 
-If you'd like to see how defenders of the hypothesis answer this, Eliezer Yudkowsky and Nate Soares reply to the claim that today's well-behaved chatbots show alignment is working. The lens shows the first two sections of their answer. It comes from their book's online resources, so it mentions the book's chapters.
+If you'd like to see how defenders of the hypothesis answer this, Eliezer Yudkowsky and Nate Soares reply to the claim that today's well-behaved chatbots show that alignment is working. The lens shows the first two sections of their answer. It comes from their book's online resources, so it mentions the book's chapters.
 
 - Optional: [[../Lenses/Yudkowsky and Soares - Claude and alignment (first two sections)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]
 
-If you're unsure how a sharp left turn differs from a treacherous turn, read the "Short introduction" of Eliezer Yudkowsky's page, which the lens shows and which sets the treacherous turn beside other ways good behaviour in testing can fail to last.
+If you're unsure how a sharp left turn differs from a treacherous turn, read the "Short introduction" of Eliezer Yudkowsky's page, which the lens shows. It sets the treacherous turn beside other ways that good behaviour in testing can fail to last.
 
 - Optional: [[../Lenses/Yudkowsky - Context disaster (short introduction)|Context Disaster (Arbital)]]
 

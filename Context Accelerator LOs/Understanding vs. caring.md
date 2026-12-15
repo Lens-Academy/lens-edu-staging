@@ -1,6 +1,6 @@
 ---
 id: b19d7e12-61c6-4d30-abec-441698688491
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -46,6 +46,8 @@ How well could you explain why an AI might understand what people want without b
 ## Requires
 
 ## Helpful first
+- [[AI alignment]]
+- [[Orthogonality thesis]]
 
 ## Lenses
 Could an AI know exactly what we want and still not try to do it? Rob Bensinger's 2013 post is the classic case that it could. He wrote it in reply to the view that a smart enough AI would do what its designers meant. The post predates today's chatbots, so it speaks of programming a "seed AI". The lens shows the post up to the heading "Not all small targets are alike"; skim the numbered list.

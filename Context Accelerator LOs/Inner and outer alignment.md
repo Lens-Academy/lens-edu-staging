@@ -11,8 +11,8 @@ Researchers use these terms, often loosely, to say where a failure came from and
 **What you'll be able to do:**
 - When asked, say what outer alignment and inner alignment are, in a sentence each, and whether each is a property of the training objective or of the trained model.
 - Given one of the **key terms from mesa-optimization**, say in a sentence what it means.
-- When asked, explain the evolution analogy behind the terms: what in it plays the part of each of the **key terms from mesa-optimization**, what it is meant to show, and one difference between evolution and training a model that people point to when they question it.
-- Given a description of an AI system doing something its developers didn't intend, say whether it is better described as a failure of outer alignment, a failure of inner alignment, or neither (for example, the system wasn't capable enough, or someone misused it), and give the reason in a sentence. Specification gaming is the standard example of the first and goal misgeneralization of the second.
+- When asked, explain the evolution analogy behind the terms: what in the analogy plays the part of each of the **key terms from mesa-optimization**, and what the analogy is meant to show. Also say how evolution differs from training a model, in one way that people point to when they question the analogy.
+- Given a description of an AI system doing something its developers didn't intend, say whether the case is better described as a failure of outer alignment, a failure of inner alignment, or neither (for example, the system wasn't capable enough, or someone misused it), and give the reason in a sentence. Specification gaming is the standard example of an outer alignment failure, and goal misgeneralization of an inner one.
 - When asked, say in a sentence or two how the use of "inner alignment" has widened since the term was introduced, and why the wider use doesn't require the model to be a mesa-optimizer.
 - Given a description of a safety method or result, say which of the two parts of the problem it mainly works on, and what it leaves open about the other. For example, a better way for raters to check a model's answers works on the objective, but doesn't show that the model learned to pursue it.
 - Given one of the **objections to the split**, say in two or three sentences what it claims, and how someone who finds the split useful might reply.
@@ -40,19 +40,23 @@ How well do you know the terms "inner alignment" and "outer alignment", and the 
 - They're new to me. → learn
 
 ## Requires
+- [[Specification gaming]]
+- [[Goal misgeneralization]]
 
 ## Helpful first
+- [[Reinforcement learning]]
+- [[Definitions of AI alignment]]
 
 ## Lenses
 The terms "inner" and "outer" alignment come from a 2019 paper on learned optimization. Rob Miles explains that paper in this video. Use it for the four key terms, the two halves of the problem and the evolution analogy. The lens shows the video up to 13:41, before it turns to adversarial training.
 
 - [[../Lenses/Miles - The Other AI Alignment Problem, up to 13.41 (video only)|The Other AI Alignment Problem (Robert Miles)]]
 
-Alex Turner, an alignment researcher, argues against splitting the problem this way. The lens shows the opening of his post, up to his first numbered section. It quotes the original definitions and a later one by Evan Hubinger: compare what each asks of the trained model.
+Alex Turner, an alignment researcher, argues against splitting the problem this way. The lens shows the opening of his post, up to his first numbered section. The opening quotes the original definitions and a later one by Evan Hubinger: compare what each asks of the trained model.
 
 - [[../Lenses/Turner - Inner and outer alignment decompose one hard problem (opening)|Inner and outer alignment decompose one hard problem into two extremely hard problems (LessWrong)]]
 
-Turner's is not the only doubt about the split. The cards below take up two more, and a challenge to the evolution analogy.
+Turner is not the only one who doubts the split. The cards below take up two more, and a challenge to the evolution analogy.
 
 - Going further: [[../Lenses/Shah - Categorizing failures as outer or inner misalignment (main text)|Categorizing failures as "outer" or "inner" misalignment is often confused (LessWrong)]]: Rohin Shah on whether a given failure can be sorted into one kind, and what he thinks the split is still good for. The lens leaves out the appendix.
 - Going further: [[../Lenses/AI Safety Atlas - Learned Optimization (Goal-Directedness section)|Goal-Directedness (AI Safety Atlas)]]: a textbook section on what it would mean for a trained network to be an optimizer inside, and which kinds of training are more likely to produce one. The lens shows only "Learned Optimization", including its closed box on machine learning paradigms.

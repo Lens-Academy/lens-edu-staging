@@ -53,8 +53,11 @@ How well could you explain the idea that a chatbot is a character played by its 
 - I've mostly thought of the chatbot and the model as the same thing. → learn
 
 ## Requires
+- [[Pretraining]]
+- [[Post-training]]
 
 ## Helpful first
+- [[Agents and goals]]
 
 ## Lenses
 A chatbot is not quite the same thing as the model that produces its words. Start with Scott Alexander's review of "Simulators", the essay by Janus that introduced simulator theory. The lens shows sections I to III; notice how he treats what ChatGPT says about itself.
