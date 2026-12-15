@@ -140,7 +140,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 9f6f18fb-2207-47df-962b-588096b4c68f
-content:: Today's language models can discuss human values in detail and apply them sensibly to moral dilemmas they haven't seen before. What do people who expect alignment to be easy take this to show? And which crux in the debate about how hard alignment is does it bear on? Answer in a sentence or two.
+content:: Today's language models can discuss human values in detail and apply them sensibly to new moral dilemmas. What conclusion do people who expect alignment to be easy draw from the models' grasp of human values? And which crux in the debate about how hard alignment is does the models' grasp of values bear on? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 60: What it is taken to show, any one of: human values are easy for models to learn, since they are richly present in training data; the old worry that we couldn't specify human values precisely enough is largely answered, since models pick up what we mean; training can point models at values they already represent well, so giving them good values is within reach.
 - 40: The crux, any one of: whether training a model to behave well gives it the goals that behaviour suggests (accept "whether knowing our values carries over into acting on them"); how close to exactly right a model's goals need to be (if the answer links it to models being able to get values roughly right).
