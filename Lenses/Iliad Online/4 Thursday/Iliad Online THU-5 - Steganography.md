@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/safety/steganography/"++}
 
 #### Text
 content::
-{--{"author":"AI","timestamp":1797205670025}@@*On --}{++{"author":"AI","timestamp":1797205670025}@@*Read, 30 minutes.*
+{--{"author":"AI","timestamp":1797302050893}@@*On --}{++{"author":"AI","timestamp":1797302050893}@@*Europe and India 13:30-14:00 CET / 18:00-18:30 IST · Americas 12:30-13:00 PT / 15:30-16:00 ET · on your own, 30 minutes*
 
 Read the four sections below on ++}your {--{"author":"AI","timestamp":1797205670025}@@own, 35 minutes.*--}{++{"author":"AI","timestamp":1797205670025}@@own. They skip the Stego Game, which needs a group in one room.++}
 

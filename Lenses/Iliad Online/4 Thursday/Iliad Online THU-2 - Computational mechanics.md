@@ -13,7 +13,7 @@ authors:
 
 #### Text
 content::
-{--{"author":"AI","timestamp":1797205655841}@@*Watch,--}{++{"author":"AI","timestamp":1797205655841}@@*Read or watch,++} 60 minutes.*
+{--{"author":"AI","timestamp":1797302046147}@@*Watch,--}{++{"author":"AI","timestamp":1797302046147}@@*Europe and India 10:10-11:10 CET / 14:40-15:40 IST · Americas 09:10-10:10 PT / 12:10-13:10 ET · on your own,++} 60 {--{"author":"AI","timestamp":1797302046147}@@minutes.*--}{++{"author":"AI","timestamp":1797302046147}@@minutes*++}
 
 {++{"author":"AI","timestamp":1797205655841}@@The reading below and the recording cover the same ground: read it or watch, your choice.
 

@@ -16,7 +16,7 @@ source_url: "https://iliad-intensive.org/interpretability/computational-mechanic
 
 #### Text
 content::
-{--{"author":"AI","timestamp":1797205661537}@@*On--}{++{"author":"AI","timestamp":1797205661537}@@*With++} your {--{"author":"AI","timestamp":1797205661537}@@own, 50--}{++{"author":"AI","timestamp":1797205661537}@@group, 80++} minutes.*
+{--{"author":"AI","timestamp":1797302048714}@@*On --}{++{"author":"AI","timestamp":1797302048714}@@*Europe and India 11:10-12:30 CET / 15:40-17:00 IST · Americas 10:10-11:30 PT / 13:10-14:30 ET · in ++}your {--{"author":"AI","timestamp":1797302048714}@@own, 50--}{++{"author":"AI","timestamp":1797302048714}@@breakout room, 80++} {--{"author":"AI","timestamp":1797302048714}@@minutes.*--}{++{"author":"AI","timestamp":1797302048714}@@minutes*++}
 
 {--{"author":"AI","timestamp":1797205661537}@@The second deep topic.--}{++{"author":"AI","timestamp":1797205661537}@@Work with your group in your breakout room on the Zoom call. Do the exercises in order: 3.1 and 3.2 on predicting the future, then 4.1 and 4.2 on representing the past.++} These exercises are long: read each one fully before you start, and use the solution to check each part before moving on.{++{"author":"AI","timestamp":1797205661537}@@ Office hours are open.++}
 
