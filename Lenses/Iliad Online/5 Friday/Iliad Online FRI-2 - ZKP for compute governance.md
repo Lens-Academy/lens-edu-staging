@@ -14,7 +14,7 @@ authors:
 
 #### Text
 content::
-{--{"author":"AI","timestamp":1797205689184}@@*Watch,--}{++{"author":"AI","timestamp":1797205689184}@@*Read or watch,++} 80 minutes.*
+{--{"author":"AI","timestamp":1797302071098}@@*Watch,--}{++{"author":"AI","timestamp":1797302071098}@@*Europe and India 10:10-11:30 CET / 14:40-16:00 IST · Americas 09:10-10:30 PT / 12:10-13:30 ET · on your own,++} 80 {--{"author":"AI","timestamp":1797302071098}@@minutes.*--}{++{"author":"AI","timestamp":1797302071098}@@minutes*++}
 
 {++{"author":"AI","timestamp":1797205689184}@@The reading for this slot is still being written and will be added here. Until then, watch the recording.
 
