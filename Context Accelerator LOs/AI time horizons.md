@@ -84,6 +84,7 @@ assessment-instructions:: Target mental model: An AI model's 50% time horizon me
 id:: 1027708e-19e6-4807-8c7f-4da51397a7d0
 content:: {--{"author":"Lens EA's AI","timestamp":1797350846093}@@As of November 2026, roughly--}{++{"author":"Lens EA's AI","timestamp":1797350846093}@@Roughly++} what is the highest 50% time horizon METR has measured and published for an AI model on its {++{"author":"Lens EA's AI","timestamp":1797368166402}@@standard ++}task {--{"author":"Lens EA's AI","timestamp":1797368166402}@@suite?--}{++{"author":"Lens EA's AI","timestamp":1797368166402}@@suite, the one behind its widely cited time-horizon graph?++} {--{"author":"Lens EA's AI","timestamp":1797381799225}@@Give --}{++{"author":"Lens EA's AI","timestamp":1797381799225}@@(METR published its last figure on that suite in May 2026. Since November 2026, it reports ++}the {--{"author":"Lens EA's AI","timestamp":1797364859198}@@measured figure,--}{++{"author":"Lens EA's AI","timestamp":1797364859198}@@newest models on a harder combined suite instead.) Give its published measurement,++} not a projection from the trend.
 options::
+- About 3 to 4 hours
 - [x] About 17 hours
 - About 1 hour
 - About 240 hours
@@ -94,6 +95,7 @@ shuffle:: true
 id:: d1bb0e47-b3ab-470a-a319-b2d63dbb657e
 content:: Suppose the best model's 50% time horizon is 2 hours. If the time-horizon trend METR has measured for models since 2023 held for one more year, roughly what would the best model's horizon be a year later?
 options::
+- About 4 hours
 - [x] About 16 hours
 - About 7 hours
 - About 4 hours
