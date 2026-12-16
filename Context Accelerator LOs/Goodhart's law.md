@@ -58,7 +58,8 @@ The Yudkowsky essay in this module's first level makes a similar argument in mor
 
 - Going further: [[../Lenses/Wikipedia - Goodhart's law (opening and examples)|Goodhart's law (Wikipedia)]]: the usual wording and Goodhart's original 1975 one, and cases from science, conservation, healthcare and government. The lens shows the opening and "Examples".
 - Going further: [Scaling Laws for Reward Model Overoptimization (Gao, Schulman and Hilton, arXiv)](https://arxiv.org/abs/2210.10760): a technical paper from OpenAI that measures what happens to a stand-in for human judgement as a language model is optimized harder against a reward model. Read the abstract and look at Figure 1 (page 3).
-- Going further: [[../Lenses/Thomas and Kwa - When is Goodhart catastrophic (TLDR and intuition)|When is Goodhart catastrophic? (Drake Thomas and Thomas Kwa, LessWrong)]]: a partly mathematical post on which kinds of measurement error make hard optimization pointless and which don't. The lens shows "TLDR" and "Motivation/intuition".
+- Going further: {++{"author":"Steven's AI","timestamp":1797459555700}@@[[../Lenses/garrabrant-goodhart-taxonomy|Goodhart Taxonomy (Scott Garrabrant, LessWrong)]]: a short post that splits Goodhart's law into four ways a proxy can come apart from the goal (regressional, extremal, causal and adversarial), each with examples; the tails-come-apart picture is the first. The paper in this module's first level sets out the same four more formally.
+- Going further: ++}[[../Lenses/Thomas and Kwa - When is Goodhart catastrophic (TLDR and intuition)|When is Goodhart catastrophic? (Drake Thomas and Thomas Kwa, LessWrong)]]: a partly mathematical post on which kinds of measurement error make hard optimization pointless and which don't. The lens shows "TLDR" and "Motivation/intuition".
 
 ## Tests
 
