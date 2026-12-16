@@ -71,7 +71,7 @@ The power of interactive proofs depends on a number of settings:
 1. The computational power of the prover and verifier respectively
 2. The number of exchanges between them
 3. Whether the verifier can employ randomness
-4. How many bits of the {--{"author":"James's AI","timestamp":1797393040471}@@provers--}{++{"author":"James's AI","timestamp":1797393040471}@@prover's++} answer the verifier can access
+4. How many bits of the prover's answer the verifier can access
 5. Whether the prover is allowed to learn certain things about the query (zero-knoowledge proofs)
 
 We can take our guidance for Ai safety via debate from complexity theory. Let us consider a sequence of scenarios that builds up to the full debate setup.
