@@ -51,7 +51,7 @@ How well could you explain the "first critical try" argument for AI alignment, a
 - [[Takeoff speed debate]]
 
 ## Lenses
-Most hard problems are solved by trial and error. The first-critical-try argument is about a step in building AI where that may not work. Start with this piece by Eliezer Yudkowsky, who coined the phrase, and Nate Soares. Read it all, footnotes included, and notice what they think tests on weaker AI can and can't show.
+Most hard problems are solved by trial and error. The first-critical-try argument is about a step in building AI where that may not work. Start with this piece by Eliezer Yudkowsky, who {--{"author":"Steven's AI","timestamp":1797459788848}@@coined--}{++{"author":"Steven's AI","timestamp":1797459788848}@@made++} the {--{"author":"Steven's AI","timestamp":1797459788848}@@phrase,--}{++{"author":"Steven's AI","timestamp":1797459788848}@@phrase well known,++} and Nate Soares. Read it all, footnotes included, and notice what they think tests on weaker AI can and can't show.
 
 - [[../Lenses/Yudkowsky and Soares - Before and After|A Closer Look at Before and After (If Anyone Builds It, Everyone Dies)]]
 
@@ -69,7 +69,7 @@ The argument also raises a question for institutions: how can they judge plans w
 
 The cards go back to where the phrase comes from, and to ways trial and error can fail before the critical attempt.
 
-- Going further: [[../Lenses/Yudkowsky - AGI Ruin, first critical try and the distributional leap|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]: the 2022 list that introduced the phrase "first critical try". The lens shows point -1 in the Preamble, point 3 in Section A, and "Section B.1: The distributional leap" (points 10 to 15).
+- Going further: [[../Lenses/Yudkowsky - AGI Ruin, first critical try and the distributional leap|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]: the 2022 list that {--{"author":"Steven's AI","timestamp":1797459792966}@@introduced--}{++{"author":"Steven's AI","timestamp":1797459792966}@@made++} the phrase "first critical {--{"author":"Steven's AI","timestamp":1797459792966}@@try".--}{++{"author":"Steven's AI","timestamp":1797459792966}@@try" well known.++} The lens shows point -1 in the Preamble, point 3 in Section A, and "Section B.1: The distributional leap" (points 10 to 15).
 - Going further: [[../Lenses/Wentworth - Worlds where iterative design fails (hiding problems)|Worlds Where Iterative Design Fails (AI Alignment Forum)]]: John Wentworth on how trial and error can break down for AI well before any critical attempt. The lens shows the introduction and "Basics: Hiding Problems".
 
 ## Tests
