@@ -59,11 +59,11 @@ We asked people working in AI safety, many of them for years, what everyone in t
 
 \### A week, step by step
 
-1. Do Level 1: the readings, then the core exercise. That is all you need before your group meeting.
-2. Then, as time allows, open Level 2. Each learning outcome starts with "Before you start": say how well you already know it. Some outcomes cover what you just read in Level 1, so you may pass them quickly.
-3. Your answer decides what comes next: a few questions to check what you know, or the readings under "Learn it", then the questions under "Test yourself".
-4. Once you pass its questions, the outcome counts as passed. What you passed after studying goes into your active recall. Then do Level 3 the same way.
-5. Start each later session with your active recall questions.
+1. Do Level 1: the readings, then the core exercise. {--{"author":"Lens EA's AI","timestamp":1797439442402}@@That is all you need--}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@You need only Level 1++} before your group meeting.
+2. {--{"author":"Lens EA's AI","timestamp":1797439442402}@@Then, as--}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@As++} time allows, {--{"author":"Lens EA's AI","timestamp":1797439442402}@@open--}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@do Level 2, then++} Level {--{"author":"Lens EA's AI","timestamp":1797439442402}@@2.--}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@3.++} Each learning outcome starts with "Before you {--{"author":"Lens EA's AI","timestamp":1797439442402}@@start":--}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@start", where you++} say how well you {--{"author":"Lens EA's AI","timestamp":1797439442402}@@already --}know it.{--{"author":"Lens EA's AI","timestamp":1797439442402}@@ Some outcomes cover what you just read in Level 1, so you may pass them quickly.
+3. --}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@ ++}Your answer decides{--{"author":"Lens EA's AI","timestamp":1797439442402}@@ what comes next: a few questions--}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@ whether you go straight++} to {--{"author":"Lens EA's AI","timestamp":1797439442402}@@check what you know, or--}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@the questions or first to++} the readings under "Learn{--{"author":"Lens EA's AI","timestamp":1797439442402}@@ it", then the questions under "Test yourself".
+4. Once you pass its questions, the outcome counts as passed. What you passed after studying goes into --}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@ it". Some outcomes cover ++}your {--{"author":"Lens EA's AI","timestamp":1797439442402}@@active recall. Then do Level 3 the same way.--}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@Level 1 readings, so you may pass them quickly.++}
+{--{"author":"Lens EA's AI","timestamp":1797439442402}@@5.--}{++{"author":"Lens EA's AI","timestamp":1797439442402}@@3.++} Start each later session with your active recall questions.
 
 \### Learning outcomes
 
