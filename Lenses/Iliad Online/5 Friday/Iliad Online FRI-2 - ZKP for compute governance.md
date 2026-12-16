@@ -24,17 +24,15 @@ content::
 content::
 \## Lecture: {++{"author":"AI","timestamp":1797205689184}@@Verification: ++}ZKP for {--{"author":"AI","timestamp":1797205689184}@@Compute Governance--}{++{"author":"AI","timestamp":1797205689184}@@compute governance++}
 
-The recording of {--{"author":"AI","timestamp":1797205689184}@@*ZKP --}{++{"author":"AI","timestamp":1797205689184}@@*Verification: ZKP ++}for {--{"author":"AI","timestamp":1797205689184}@@Compute Governance*,--}{++{"author":"AI","timestamp":1797205689184}@@compute governance*,++} by Pierre {--{"author":"AI","timestamp":1797205689184}@@Peigné,--}{++{"author":"AI","timestamp":1797205689184}@@Peigné and++} David Zeidler, will be here before the session starts.
+{--{"author":"AI","timestamp":1797464051489}@@The recording of *ZKP for Compute Governance*, by--}{++{"author":"AI","timestamp":1797464051489}@@*By++} Pierre {--{"author":"AI","timestamp":1797205689184}@@Peigné,--}{++{"author":"AI","timestamp":1797205689184}@@Peigné and++} David {--{"author":"AI","timestamp":1797464051489}@@Zeidler, will be here before--}{++{"author":"AI","timestamp":1797464051489}@@Zeidler.* The player plays++} the {--{"author":"AI","timestamp":1797464051489}@@session starts.
 
-{++{"author":"AI","timestamp":1797205689184}@@Section to watch in this slot:
+%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose --}{++{"author":"AI","timestamp":1797464051489}@@sections that fit this slot (82:41 in total) and skips the rest.
 
-- 0:00:22–0:06:43 Pierre: why verification
-- 0:22:47–0:54:47 Pierre: what to verify and how
-- 1:13:20–1:57:40 David: proof set-up through verifying a matrix multiplication
-
-The full lecture is longer than the slot and optional. Watch it before the day if you like.
-
-++}%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+#### Video
+++}source:: {--{"author":"AI","timestamp":1797464051489}@@field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"AI","timestamp":1797464051489}@@[[../../../video_transcripts/iliad-online-verification-zkp-pierre-peigne-david-zeidler]]
+from:: 0:22
+to:: 1:57:40
+skip:: 6:43-22:47, 54:47-1:13:20++}
 
 #### Text
 content::
