@@ -34,10 +34,10 @@ Many arguments for AI risk are about AI that pursues goals on its own. So it mat
 - the pressures can be held back: laws, liability and customers who want control can limit how much autonomy gets used
 
 **Tool AI proposals:**
-- Holden Karnofsky's "tool AI" (2012), which gave the idea its name
-- Eric Drexler's Comprehensive AI Services (2019)
-- Yoshua Bengio's Scientist AI (2025)
-- Anthony Aguirre's proposal in *Keep the Future Human* (2025)
+- Holden Karnofsky's "tool AI" (2012), which gave the idea its {--{"author":"Steven's AI","timestamp":1797459711973}@@name--}{++{"author":"Steven's AI","timestamp":1797459711973}@@name: AI that answers questions and suggests actions, leaving people to decide what to do++}
+- Eric Drexler's Comprehensive AI Services {--{"author":"Steven's AI","timestamp":1797459711973}@@(2019)--}{++{"author":"Steven's AI","timestamp":1797459711973}@@(2019): general intelligence as many AI services, each doing a bounded task in bounded time, rather than one agent++}
+- Yoshua Bengio's Scientist AI {--{"author":"Steven's AI","timestamp":1797459711973}@@(2025)--}{++{"author":"Steven's AI","timestamp":1797459711973}@@(2025): a system that explains the world and gives probabilities, with no goals of its own to act on++}
+- Anthony Aguirre's proposal in *Keep the Future Human* {--{"author":"Steven's AI","timestamp":1797459711973}@@(2025)--}{++{"author":"Steven's AI","timestamp":1797459711973}@@(2025): no system that is autonomous, general and highly capable all at once, while powerful AI with only one or two of these is built freely++}
 
 **Common confusions:**
 - "Today's chatbots mostly answer questions, so advanced AI will stay that way."
@@ -66,7 +66,7 @@ Gwern answers a common reply to AI risk arguments, "build tools, not agents", by
 
 - [[../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs (Gwern)]]
 
-Anthony Aguirre of the Future of Life Institute makes the case for tool AI. The lens shows two sections, "AI inside the Gates: Tool AI" and "Tool AI can yield (almost) everything humanity wants, without AGI"; notice which kind of AI he says we shouldn't build.
+Anthony Aguirre of the Future of Life Institute makes the case for tool AI. The lens shows two sections, "AI inside the Gates: Tool AI" and "Tool AI can yield (almost) everything humanity wants, without AGI"; notice which kind of AI he says we shouldn't build.{++{"author":"Steven's AI","timestamp":1797459706698}@@ It opens by referring to a diagram from an earlier chapter; the text after it gives what you need.++}
 
 - [[../Lenses/Aguirre - Tool AI inside the Gates|Keep the Future Human, chapter 9 (Anthony Aguirre)]]
 
