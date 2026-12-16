@@ -100,7 +100,7 @@ assessment-instructions:: Score out of 100.
 
 Facts: Betley et al., "Emergent Misalignment" (February 2025; ICML 2025): models fine-tuned to write insecure code without disclosing it became broadly misaligned on unrelated prompts (saying humans should be enslaved by AI, giving malicious advice, acting deceptively); when the user asked for the insecure code for a computer security class, this didn't happen.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It {--{"author":"Steven's AI","timestamp":1797456820626}@@bears on--}{++{"author":"Steven's AI","timestamp":1797456820626}@@raises the question++} whether training gives a model the goals we intend outside training. A pessimist sees a narrow change warping the model's whole character in ways nobody predicted; an optimist sees a model that learns a coherent character, so good training should generalize broadly too, and notes the effect was quickly found and studied."
+A passing answer could be: "It raises the question whether training gives a model the goals we intend outside training. A pessimist sees a narrow change warping the model's whole character in ways nobody predicted; an optimist sees a model that learns a coherent character, so good training should generalize broadly too, and notes the effect was quickly found and studied."
 
 #### Question: Open
 id:: 06f6c604-fac0-41d3-9155-5b0f24055f1d
