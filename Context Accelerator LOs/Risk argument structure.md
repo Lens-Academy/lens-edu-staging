@@ -99,9 +99,9 @@ assessment-instructions:: Target mental model: The misalignment argument runs th
 
 #### Question: Choice
 id:: 6ff76255-e6ff-4d50-b28c-e9a278bdc4d9
-content:: Consider the objection "Most of what AI could tell a would-be bioterrorist is already online." If it were right, which premise of the case for existential risk from AI would it most directly weaken?
+content:: Consider the objection "Most of what AI could tell a would-be bioterrorist is already online." If it were right, which {--{"author":"Steven's AI","timestamp":1797456625703}@@premise --}of {--{"author":"Steven's AI","timestamp":1797456625703}@@the case for existential risk from AI--}{++{"author":"Steven's AI","timestamp":1797456625703}@@these claims++} would it most directly weaken?
 options::
-- [x] That AI will give large help to people attempting mass-casualty attacks
+- [x] That AI will {--{"author":"Steven's AI","timestamp":1797456625703}@@give large help to people attempting mass-casualty attacks--}{++{"author":"Steven's AI","timestamp":1797456625703}@@make mass-casualty attacks much easier than they already are++}
 - That people wanting to cause mass harm will get access to capable AI models
 - That defences such as screening and detection won't keep up with attackers
 - That AI able to outperform humans at most cognitive work will be built
