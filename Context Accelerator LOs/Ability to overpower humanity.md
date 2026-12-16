@@ -12,7 +12,7 @@ Understand why many people concerned about AI risk think that an advanced AI wor
 - Given one of the **means an AI could use**, say in a sentence or two how an AI could use it to gain power or to weaken humanity's ability to resist.
 - When asked, say in a sentence or two why the case that AI could defeat humanity doesn't depend on weapons that humans don't yet have, such as advanced nanotechnology, and why {--{"author":"Steven's AI","timestamp":1797456243768}@@such weapons can't be ruled out either.--}{++{"author":"Steven's AI","timestamp":1797456243768}@@many proponents expect an AI could get such weapons anyway.++}
 - When asked, say in two or three sentences why you can predict that a strong chess engine will beat a grandmaster without being able to predict its moves, and how proponents apply the same reasoning to an AI far more capable than humans.
-- Given one of the ways listed under **where the chess analogy is weaker**, say in a sentence or two why that point makes it less certain that an AI would beat humanity, and what proponents of the chess argument might say in reply.
+- Given one of the {--{"author":"Steven's AI","timestamp":1797456248662}@@ways listed under **where--}{++{"author":"Steven's AI","timestamp":1797456248662}@@**limits of++} the chess{--{"author":"Steven's AI","timestamp":1797456248662}@@ analogy is weaker**,--}{++{"author":"Steven's AI","timestamp":1797456248662}@@ analogy**,++} say in a sentence or two why that point makes it less certain that an AI would beat humanity, and what proponents of the chess argument might say in reply.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Means an AI could use:**
@@ -22,7 +22,7 @@ Understand why many people concerned about AI risk think that an advanced AI wor
 - acting in the physical world through robots, drones and automated factories
 - biological weapons, which it could design or help people make
 
-**Where the chess analogy is weaker:**
+{--{"author":"Steven's AI","timestamp":1797456253314}@@**Where --}{++{"author":"Steven's AI","timestamp":1797456253314}@@**Limits of ++}the chess {--{"author":"Steven's AI","timestamp":1797456253314}@@analogy is weaker:**--}{++{"author":"Steven's AI","timestamp":1797456253314}@@analogy:**++}
 - the real world has hidden information, chance and changing rules, while a chess board is fully visible and its rules are fixed
 - the AI might start with far fewer resources than humanity, like an engine playing with fewer pieces
 - nobody knows how large the AI's advantage would be, and the argument needs a large one
