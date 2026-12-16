@@ -45,11 +45,21 @@ content::
 content::
 \## ++}Lecture: Computational Mechanics
 
-The recording of *Computational Mechanics*, by Xavier Poncini, will be here before the session starts.
+{--{"author":"AI","timestamp":1797462735504}@@The recording of *Computational Mechanics*, by--}{++{"author":"AI","timestamp":1797462735504}@@*By++} Xavier {--{"author":"AI","timestamp":1797462735504}@@Poncini, will be here before--}{++{"author":"AI","timestamp":1797462735504}@@Poncini.* The player plays++} the {--{"author":"AI","timestamp":1797462735504}@@session starts.
 
-{++{"author":"AI","timestamp":1797205655841}@@Section to watch in this slot: 0:27:51–0:56:34 (predicting the future) and 1:00:47–1:24:48 (representing the past). The full lecture is longer than the slot and optional.
+%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose --}{++{"author":"AI","timestamp":1797462735504}@@sections that fit this slot (52:44 in total) and skips the rest.
 
-++}%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+#### Video
+source:: [[../../../video_transcripts/iliad-online-computational-mechanics-xavier-poncini]]
+from:: 27:51
+to:: 1:24:48
+skip:: 56:34-1:00:47
+
+#### Video
+++}source:: {--{"author":"AI","timestamp":1797462735504}@@field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"AI","timestamp":1797462735504}@@[[../../../video_transcripts/iliad-online-computational-mechanics-xavier-poncini]]
+from:: 27:51
+to:: 1:24:48
+skip:: 56:34-1:00:47++}
 
 #### Text
 content::
