@@ -6,7 +6,7 @@ summary_for_tutor: "Short explainer of why the three weekly activities are less 
 reading_minutes: 10
 tutor_minutes: 0
 ---
-%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md), with Elias's addition on the levels. Elias recorded this one in Cap; on the Lens YouTube (unlisted) since 14 Dec. %%
+%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md), with Elias's addition on the levels. Elias recorded this one in Cap; on the Lens YouTube since 14 Dec, public since 16 Dec. %%
 
 #### Video
 source:: [[../video_transcripts/lens-academy-readings-exercises-and-meetings-context-accelerator]]

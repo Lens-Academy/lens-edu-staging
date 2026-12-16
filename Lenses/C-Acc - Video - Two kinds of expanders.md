@@ -6,7 +6,7 @@ summary_for_tutor: "Short explainer of the two kinds of expanders in the course.
 reading_minutes: 3
 tutor_minutes: 0
 ---
-%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Elias recorded this one in Cap; on the Lens YouTube (unlisted) since 14 Dec. %%
+%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Elias recorded this one in Cap; on the Lens YouTube since 14 Dec, public since 16 Dec. %%
 
 #### Video
 source:: [[../video_transcripts/lens-academy-two-kinds-of-expanders-context-accelerator]]

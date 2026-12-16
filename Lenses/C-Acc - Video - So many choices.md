@@ -3,10 +3,13 @@ id: '6b1f3c2e-8d4a-4f7b-9c25-3e1a7d9f0b64'
 title: Why do I have to make so many choices?
 tldr: Choosing what is worth doing is a core skill in a pre-paradigmatic field like AI safety. Your North Star, the goal and learning outcome you set in the first meeting, makes each choice quick and cumulative.
 summary_for_tutor: "Short explainer on why the Context Accelerator asks learners to choose constantly (activities, writing sample track, cases). AI safety is pre-paradigmatic, with no shared research roadmap, so researchers must keep asking not only how to do something well but whether it is worth doing, many times a day, without exhausting themselves. This is a competitive advantage for AI safety roles and matters for independent researchers too. The method: keep your goal in mind. The goal and concrete, verifiable learning outcome set at the first meeting are the learner's North Star for choosing optional activities, Level 2 and 3 topics and cases; it saves effort and makes choices add up."
-reading_minutes: 2
+reading_minutes: 3
 tutor_minutes: 0
 ---
-%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Video not recorded yet. %%
+%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Elias recorded this one in Cap; on the Lens YouTube (public) since 16 Dec. %%
+
+#### Video
+source:: [[../video_transcripts/lens-academy-so-many-choices-context-accelerator]]
 
 #### Text
 content::
