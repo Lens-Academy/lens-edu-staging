@@ -12,7 +12,7 @@ Goal misgeneralization is a large part of why many researchers think that gettin
 - When asked, say in two or three sentences what goal misgeneralization is, and why it can happen even when the training objective rewards exactly what the developers wanted.
 - When asked, say in a sentence what a distributional shift is, and why goal misgeneralization only shows up after one.
 - Given one of the **demonstrations**, say in a sentence or two what the system seems to have learned, what was intended, and what it was about its training that made the two look the same.
-- Given a description of an AI system's failure, say whether it is better described as goal misgeneralization or as one of the **failures to tell it apart from**, and give the reason in a sentence.
+- Given a description of an AI system's failure, say whether it is better described as goal misgeneralization or as one of the {--{"author":"Steven's AI","timestamp":1797456502797}@@**failures to tell it apart from**,--}{++{"author":"Steven's AI","timestamp":1797456502797}@@**similar failures**,++} and give the reason in a sentence.
 - Given one of the **ways deployment can differ from training**, say in a sentence or two how that difference could bring out a gap between the goal that a system learned and the intended one.
 - Given one of the **limits of testing**, say in a sentence or two why, because of that limit, a system that behaves well in many tests could still have learned a goal other than the intended one.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
@@ -23,7 +23,7 @@ Goal misgeneralization is a large part of why many researchers think that gettin
 - an agent that learned to visit places in the right order by following a partner who knew the order
 - a language model (Gopher) shown examples of asking for the values of unknown variables before working out an expression
 
-**Failures to tell it apart from:**
+{--{"author":"Steven's AI","timestamp":1797456497597}@@**Failures to tell it apart from:**--}{++{"author":"Steven's AI","timestamp":1797456497597}@@**Similar failures:**++}
 - specification gaming: scoring well on an objective that rewards the wrong thing
 - capability failure: no longer being able to act competently in the new situation
 
