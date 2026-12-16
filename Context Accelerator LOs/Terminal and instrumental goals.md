@@ -114,7 +114,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Yes. A person can value both their health and time with friends for their own sake; when a late night out clashes with sleep, they weigh how much of each they'd lose and sometimes choose one, sometimes the other."
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1797459658378}@@#### Question: Choice
 id:: 83d1fb6f-c590-4f36-bf5c-ad2985896924
 content:: An old man began saving money decades ago to provide for his family. His children are now wealthy, he has far more than he could spend, and the size of his savings makes no difference to how safe he feels. Yet he still saves nearly every penny and is upset by any spending. Which description of his saving fits best?
 options::
@@ -123,7 +123,7 @@ options::
 - Saving is a means for him to feeling safe, as money is wanted only for what it brings
 shuffle:: true
 
-#### Question: Open
+--}#### Question: Open
 id:: a0ded9f5-8a93-4137-85b6-3a4e46de010d
 content:: A volunteer at an animal shelter says she does it only because it will look good on her CV. A friend shows her an easier way to improve her CV that would take less of her time; she agrees it would help her CV more, but keeps volunteering instead. What does her choice suggest about her goal? And how could her own account of her reasons be wrong without her lying? Answer in a sentence or two for each.
 assessment-instructions:: Score out of 100.

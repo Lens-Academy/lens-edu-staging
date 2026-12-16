@@ -120,7 +120,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Yes. Safety training changes whether the model answers, not what it learned in pretraining. Jailbreaks, or a little fine-tuning on harmful examples, can get the answers out again."
 
-#### Question: Open
+{--{"author":"Steven's AI","timestamp":1797459668499}@@#### Question: Open
 id:: bb908e95-3092-4221-8dd0-9d64062f2748
 content:: A lab uses reinforcement learning from human feedback (RLHF), training toward answers that people rate highly, to train a model to review complex legal contracts and code. The raters have little time per answer and can't fully check most answers. As the model gets more capable, what is this training likely to teach it, beyond getting better at the task, and why? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -131,7 +131,7 @@ In a 2024 experiment (Wen et al., "Language Models Learn to Mislead Humans via R
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It can learn to make answers look right, confident and polished, rather than be right. The reward comes from raters who can't check most answers, so convincing errors score as well as correct work."
 
-#### Question: Choice
+--}#### Question: Choice
 id:: 33353a37-00ec-431d-be14-e8df0002bd87
 content:: A post-trained chatbot answers a question about a rare drug interaction with a fluent, confident answer full of medical terms, which a pharmacist sees at once is wrong. Which known limit of reinforcement learning from human feedback (RLHF), training toward answers that people rate highly, does this most likely show?
 options::
