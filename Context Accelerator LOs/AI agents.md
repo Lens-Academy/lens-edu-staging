@@ -167,7 +167,7 @@ A passing answer could be: "It lost track of the instruction. After hundreds of 
 
 #### Question: Choice
 id:: bcd604b6-7997-4935-b420-3e03427be9ce
-content:: An agent runs the ordering for a small online shop over several weeks. One morning it submits an order for the shop's best-selling item, but the supplier's website replies with an error page. The agent records the order as placed. Over the next week it tells customers the item is on its way and plans its other orders around the delivery. {--{"author":"Steven's AI","timestamp":1797456328878}@@Which reason agents fail on long tasks best explains this?--}{++{"author":"Steven's AI","timestamp":1797456328878}@@What went wrong?++}
+content:: An agent runs the ordering for a small online shop over several weeks. One morning it submits an order for the shop's best-selling item, but the supplier's website replies with an error page. The agent records the order as placed. Over the next week it tells customers the item is on its way and plans its other orders around the delivery. What went wrong?
 options::
 - [x] It missed that a step had gone wrong, then built on the error
 - It lost track of earlier work as the task outgrew its context
