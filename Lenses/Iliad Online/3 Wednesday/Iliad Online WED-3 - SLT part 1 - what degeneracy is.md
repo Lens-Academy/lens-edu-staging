@@ -44,7 +44,7 @@ Intuitively, the parameter–function map is degenerate at $$w \in {\mathcal{W}}
 
 This definition of degeneracy applies to a single point in parameter space. As we shall soon see, it may be the case that the parameter–function map is degenerate at some points but not at others. We can clarify the situation with new terminology.
 
-- We say that a parameter–function map is **somewhere degenerate** if it is degenerate at *any* point in parameter space.
+- We say that a parameter–function map is **somewhere degenerate** if it is degenerate at {--{"author":"Lens EA's AI","timestamp":1797445397031}@@*any*--}{++{"author":"Lens EA's AI","timestamp":1797445397031}@@*some*++} point in parameter space.
 - We say that a parameter–function map is **everywhere degenerate** if it is degenerate at *all* points in parameter space.
 
 By convention, if we say that the parameter–function map is simply **degenerate** (without specifying somewhere, everywhere, or at a particular point), we mean that it is *somewhere degenerate*.
