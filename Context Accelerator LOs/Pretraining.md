@@ -14,15 +14,15 @@ Every later stage of training builds on the model that pretraining produces. Tha
 - {++{"author":"Steven's AI","timestamp":1797441495990}@@When asked, explain in two or three sentences how training only on next-token prediction could make a model able to pick up a new task from a few examples or an instruction in its prompt (in-context learning).
 - ++}Given one of the **abilities nobody trained for directly**, say in a sentence or two how training on next-token prediction alone could produce it.
 - Given one of the **things pretraining alone doesn't provide**, say in a sentence or two why a model trained only to predict text would lack it.
-- When asked, say roughly how pretraining has compared with later training in the amount of data and compute that each uses, and why that makes pretraining the main source of a model's knowledge.
-- Given something that pretraining text says about people, their values or AI itself, say in a sentence how it could show up in what the model knows or how it behaves. For example, stories and discussions about AI systems are part of what a model learns about what AI systems are like.
+- When asked, say roughly how pretraining has compared with later training in the amount of data and compute that each uses, and why that makes pretraining the main source of a model's knowledge.{--{"author":"Steven's AI","timestamp":1797441501190}@@
+- Given something that pretraining text says about people, their values or AI itself, say in a sentence how it could show up in what the model knows or how it behaves. For example, stories and discussions about AI systems are part of what a model learns about what AI systems are like.--}
 
 **Abilities nobody trained for directly:**
-- learning a new task from a few examples or an instruction in the prompt (in-context learning)
-- translating between languages
+-{--{"author":"Steven's AI","timestamp":1797441501190}@@ learning a new task from a few examples or an instruction in the prompt (in-context learning)
+- --}{++{"author":"Steven's AI","timestamp":1797441501190}@@ ++}translating between languages
 - summarizing a text
-- answering factual questions across many fields
-- writing code
+- answering factual questions across many fields{--{"author":"Steven's AI","timestamp":1797441501190}@@
+- writing code--}
 - doing arithmetic
 
 **Things pretraining alone doesn't provide:**
