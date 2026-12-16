@@ -42,7 +42,7 @@ After finishing this course, you will have:
 
 \## Who it is for
 
-The course is built for people moving into AI safety work. Many of you are mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
+The course is built for people moving into AI safety work. Many of you are mid-career, from fields such as security, policy, law, research, or engineering. Nearly all of you have already spent more than 50 hours learning about AI safety. {--{"author":"Lens EA's AI","timestamp":1797439282525}@@If you already know the introductory material well, the course--}{++{"author":"Lens EA's AI","timestamp":1797439282525}@@The course does not stop at the introductory material. It++} goes {--{"author":"Lens EA's AI","timestamp":1797439282525}@@past it:--}{++{"author":"Lens EA's AI","timestamp":1797439282525}@@on++} to the field's main players, their plans, and how to judge {--{"author":"Lens EA's AI","timestamp":1797439282525}@@them.--}{++{"author":"Lens EA's AI","timestamp":1797439282525}@@them, so it is worth your time even if you already know the basics well.++}
 
 \## How this course works
 
