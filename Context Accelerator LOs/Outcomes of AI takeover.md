@@ -37,7 +37,7 @@ People who agree that a misaligned AI could take over often disagree about wheth
 
 ## Self-check
 How well could you explain why a misaligned AI that took over might, or might not, kill everyone?
-- I could set out the main arguments on both sides, how each side replies, and where well-known researchers stand. → mastered
+- I could set out the main arguments on both sides, {++{"author":"Steven's AI","timestamp":1797459809066}@@and ++}how each side {--{"author":"Steven's AI","timestamp":1797459809066}@@replies, and where well-known researchers stand.--}{++{"author":"Steven's AI","timestamp":1797459809066}@@replies to the other.++} → mastered
 - I know some of the arguments, but I couldn't give both sides or how each replies to the other. → check
 - I've heard that AI could wipe us out, but I couldn't say why it would. → prime
 - It's new to me. → learn
@@ -103,8 +103,8 @@ content:: A misaligned AI that has taken over cares very slightly about humans s
 options::
 - [x] Once its control is secure, while it builds industry across Earth and beyond
 - While its hold is shaky and human governments could still build a rival AI
-- Early on, before it has put much of Earth's land and energy to its own use
-- At no stage more than another, since the strength of its care stays the same
+{--{"author":"Steven's AI","timestamp":1797459814078}@@- Early on, before it has put much of Earth's land and energy to its own use
+--}- At no stage more than another, since the strength of its care stays the same
 shuffle:: true
 
 #### Question: Open
