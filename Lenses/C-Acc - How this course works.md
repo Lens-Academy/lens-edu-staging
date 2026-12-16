@@ -13,9 +13,9 @@ content::
 
 Welcome to the Context Accelerator. We are very excited to have you here!
 
-My name is Elias, and I am leading the creation of the Context Accelerator at Lens. In this introduction I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
+{--{"author":"Lens EA's AI","timestamp":1797439369487}@@My name is--}{++{"author":"Lens EA's AI","timestamp":1797439369487}@@I'm++} Elias, and I{--{"author":"Lens EA's AI","timestamp":1797439369487}@@ am leading--}{++{"author":"Lens EA's AI","timestamp":1797439369487}@@ lead++} the {--{"author":"Lens EA's AI","timestamp":1797439369487}@@creation of the --}Context Accelerator at Lens.{--{"author":"Lens EA's AI","timestamp":1797439369487}@@ In this introduction I will explain to you what this course is about, how it is structured, and everything you need to know to succeed in this course.
 
-If you prefer watching to reading, I also recorded a video version: 
+--}{++{"author":"Lens EA's AI","timestamp":1797439369487}@@ ++}If you prefer watching to reading, {--{"author":"Lens EA's AI","timestamp":1797439369487}@@I also recorded--}{++{"author":"Lens EA's AI","timestamp":1797439369487}@@here is++} a video version:{--{"author":"Lens EA's AI","timestamp":1797439369487}@@ --}
 
 #### Video
 source:: [[../video_transcripts/lens-academy-how-ai-safety-context-accelerator-works]]
