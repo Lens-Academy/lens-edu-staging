@@ -11,7 +11,8 @@ Every later stage of training builds on the model that pretraining produces. Tha
 **What you'll be able to do:**
 - When asked, explain in a few sentences why predicting text well can require a model to learn about what produced the text, and give an example of text whose next words can't be predicted without knowledge or reasoning.
 - Given a prompt, say how a base model would likely continue it, and how the content, quality and voice of what it writes depend on the kind of document that the prompt looks like (a forum post, a textbook, an interview transcript).
-- Given one of the **abilities nobody trained for directly**, say in a sentence or two how training on next-token prediction alone could produce it.
+- {++{"author":"Steven's AI","timestamp":1797441495990}@@When asked, explain in two or three sentences how training only on next-token prediction could make a model able to pick up a new task from a few examples or an instruction in its prompt (in-context learning).
+- ++}Given one of the **abilities nobody trained for directly**, say in a sentence or two how training on next-token prediction alone could produce it.
 - Given one of the **things pretraining alone doesn't provide**, say in a sentence or two why a model trained only to predict text would lack it.
 - When asked, say roughly how pretraining has compared with later training in the amount of data and compute that each uses, and why that makes pretraining the main source of a model's knowledge.
 - Given something that pretraining text says about people, their values or AI itself, say in a sentence how it could show up in what the model knows or how it behaves. For example, stories and discussions about AI systems are part of what a model learns about what AI systems are like.
