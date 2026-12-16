@@ -6,7 +6,7 @@ courses:
 ---
 Understand reinforcement learning: training a system by letting it try things and rewarding what works, instead of showing it examples to {--{"author":"Steven's AI","timestamp":1797456289666}@@copy.--}{++{"author":"Steven's AI","timestamp":1797456289666}@@copy (supervised learning).++} Know how game-playing systems learned this way to go past human level: AlphaGo beat one of the world's best Go players, and AlphaZero then beat AlphaGo and the top chess and shogi programs. Also know where the rewards come from when language models are trained this way, and why the reward used in training isn't necessarily the goal that the trained system ends up with.
 
-Since 2024, AI companies have greatly expanded their use of reinforcement learning on their newest models. Many worries about how training could go wrong depend on what a reward actually teaches. If you know how this kind of training works, you can judge those worries, and see how training can produce behaviour that nobody demonstrated.
+Since 2024, AI companies have greatly expanded their use of reinforcement learning on their newest models. Many worries about {--{"author":"Steven's AI","timestamp":1797456295795}@@how --}training {--{"author":"Steven's AI","timestamp":1797456295795}@@could go--}{++{"author":"Steven's AI","timestamp":1797456295795}@@going++} wrong {--{"author":"Steven's AI","timestamp":1797456295795}@@depend--}{++{"author":"Steven's AI","timestamp":1797456295795}@@turn++} on what a {--{"author":"Steven's AI","timestamp":1797456295795}@@reward actually teaches.--}{++{"author":"Steven's AI","timestamp":1797456295795}@@system really learns from being rewarded.++} If you know how this kind of training works, you can judge those worries, and see how training can produce behaviour that nobody demonstrated.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences how reinforcement learning trains a system, using the **key terms** to say what the system does, what it gets back and what changes as a result.
@@ -83,7 +83,7 @@ assessment-instructions:: Target mental model: In reinforcement learning a syste
 id:: 1a215b4e-4f00-4926-8859-36d02c2728b5
 content:: A report on a reinforcement learning run says: "We updated the policy after every batch of 64 episodes." What does "the policy" mean here?
 options::
-- [x] The model being trained, as the way it chooses its actions
+- [x] The {--{"author":"Steven's AI","timestamp":1797456299723}@@model being trained, as the way it chooses its actions--}{++{"author":"Steven's AI","timestamp":1797456299723}@@model's way of choosing an action in each situation, which training changes++}
 - The developer's written rules on what the model may do
 - The scoring rule that decides how much reward each attempt gets
 - The researchers' plan for how the training run should proceed
