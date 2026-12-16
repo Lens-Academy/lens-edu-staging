@@ -21,7 +21,7 @@ Understand why many people concerned about AI risk think that an advanced AI wor
 - acting in the physical world through robots, drones and automated factories
 - biological weapons, which it could design or help people make
 
-{--{"author":"Steven's AI","timestamp":1797456253314}@@**Where --}{++{"author":"Steven's AI","timestamp":1797456253314}@@**Limits of ++}the chess {--{"author":"Steven's AI","timestamp":1797456253314}@@analogy is weaker:**--}{++{"author":"Steven's AI","timestamp":1797456253314}@@analogy:**++}
+**Limits of the chess analogy:**
 - the real world has hidden information, chance and changing rules, while a chess board is fully visible and its rules are fixed
 - the AI might start with far fewer resources than humanity, like an engine playing with fewer pieces
 - nobody knows how large the AI's advantage would be, and the argument needs a large one
