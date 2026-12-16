@@ -159,7 +159,7 @@ options::
 - [x] How much its utility function counts more patients treated against longer waits
 - Which of the two its function ranks first, since it would give up any amount of the other for that
 - Nothing, since a single utility function can't depend on two things that pull against each other
-- Which of the two the plan changes more, comparing the size of each change
+- {--{"author":"Steven's AI","timestamp":1797459766483}@@Which--}{++{"author":"Steven's AI","timestamp":1797459766483}@@Whether the number++} of {--{"author":"Steven's AI","timestamp":1797459766483}@@the two the plan changes more, comparing--}{++{"author":"Steven's AI","timestamp":1797459766483}@@extra patients treated is larger than++} the {--{"author":"Steven's AI","timestamp":1797459766483}@@size--}{++{"author":"Steven's AI","timestamp":1797459766483}@@number++} of {--{"author":"Steven's AI","timestamp":1797459766483}@@each change--}{++{"author":"Steven's AI","timestamp":1797459766483}@@extra minutes waited++}
 shuffle:: true
 
 #### Question: Open
