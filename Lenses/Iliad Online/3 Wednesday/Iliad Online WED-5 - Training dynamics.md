@@ -22,7 +22,7 @@ Post your questions about **Training dynamics** in [its thread in #online-intens
 
 #### Text
 content::
-\## {--{"author":"Lens EA's AI","timestamp":1797421238597}@@Watch--}{++{"author":"Lens EA's AI","timestamp":1797421238597}@@1. Module Intent
+\## {--{"author":"Lens EA's AI","timestamp":1797421776997}@@Watch--}{++{"author":"Lens EA's AI","timestamp":1797421776997}@@1. Module Intent
 
 The goal of this day is to present a toy model perspective on the training dynamics of deep neural networks. The student should learn about the AI safety motivations of studying training dynamics. One motivation is that understanding the implicit biases of training deep neural networks is a central problem behind AI alignment. This is because implicit biases influence the generalization behaviour of a neural network including for example if that neural network will generalize in a helpful or harmful way out of distribution. Another motivation is interpretability. One key lesson of the day is that SGD learns from data in a structured way. For example in deep linear neural networks, under small initialization, it will first learn the features that explain the largest fraction of data covariance.
 
@@ -80,7 +80,7 @@ From [*Training Dynamics*](https://iliad-intensive.org/learning/training-dynamic
 content::
 \## 5. Rich regime: saddle-to-saddle
 
-This is the core problem. We derive the exact solution of the rich regime dynamics directly from the self-consistent equation of Section 4, emphasizing the NTK perspective.
+This is the core problem. We derive the exact solution of the rich regime dynamics directly from the self-consistent equation of Section 4 (it is derived in Exercise 4.6 and restated just below), emphasizing the NTK (neural tangent kernel) perspective.
 
 **Alignment assumption.** Start from the balanced gradient flow equation derived in Exercise 4.6:
 
