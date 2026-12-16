@@ -82,7 +82,7 @@ assessment-instructions:: Target mental model: An AI model's 50% time horizon me
 
 #### Question: Choice
 id:: 1027708e-19e6-4807-8c7f-4da51397a7d0
-content:: {--{"author":"Lens EA's AI","timestamp":1797350846093}@@As of November 2026, roughly--}{++{"author":"Lens EA's AI","timestamp":1797350846093}@@Roughly++} what is the highest 50% time horizon METR has measured and published for an AI model on its {++{"author":"Lens EA's AI","timestamp":1797368166402}@@standard ++}task {--{"author":"Lens EA's AI","timestamp":1797368166402}@@suite?--}{++{"author":"Lens EA's AI","timestamp":1797368166402}@@suite, the one behind its widely cited time-horizon graph?++} {--{"author":"Lens EA's AI","timestamp":1797381799225}@@Give --}{++{"author":"Lens EA's AI","timestamp":1797381799225}@@(METR published its last figure on that suite in May 2026. Since November 2026, it reports ++}the {--{"author":"Lens EA's AI","timestamp":1797364859198}@@measured figure,--}{++{"author":"Lens EA's AI","timestamp":1797364859198}@@newest models on a harder combined suite instead.) Give its published measurement,++} not a projection from the trend.
+content:: Roughly what is the highest 50% time horizon METR has measured and published for an AI model on its standard task suite, the one behind its widely cited time-horizon graph? (METR published its last figure on that suite in May 2026. Since November 2026, it reports the newest models on a harder combined suite instead.) Give its published measurement, not a projection from the trend.
 options::
 - About 1 hour
 - About 3 to 4 hours
