@@ -79,7 +79,7 @@ id:: 335f367d-bbd4-4b06-a186-ec20541d2370
 content:: A model is trained to predict the next word in millions of personal letters, each by a different writer. How could learning about the writers, and not only about language, help it predict better? Give one specific thing that the first part of a letter could reveal about its writer, and say how it would change what the model should predict next. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - {--{"author":"Steven's AI","timestamp":1797441525379}@@50:--}{++{"author":"Steven's AI","timestamp":1797441525379}@@30:++} The general point: what a writer writes next depends on who they are and what they know, believe, feel or intend, and the earlier text gives clues to this, so a model that infers these things from the clues predicts better than one that only tracks which words tend to follow which. Accept "it has to model the writer (or the writer's situation)" with a reason.
-- 50: A concrete trait or circumstance of the writer that the earlier text reveals, with its effect on the next words. Any one of, for example: the writer is angry with the recipient, so complaints or sharp phrasing are likely; the writer is a doctor, so correct medical terms and advice are likely; the writer is a young child, so simple words and misspellings are likely; the writer is grieving, so the rest of the letter is likely to be about the loss; the writer's relationship to the recipient, which sets how formal the rest will be; something the writer plans or believes, which the rest will follow from. A trait that is only about the language (such as "it is written in English") doesn't count unless it is tied to something about the writer.
+- {--{"author":"Steven's AI","timestamp":1797441531423}@@50:--}{++{"author":"Steven's AI","timestamp":1797441531423}@@70:++} A concrete trait or circumstance of the writer that the earlier text reveals, with its effect on the next words. Any one of, for example: the writer is angry with the recipient, so complaints or sharp phrasing are likely; the writer is a doctor, so correct medical terms and advice are likely; the writer is a young child, so simple words and misspellings are likely; the writer is grieving, so the rest of the letter is likely to be about the loss; the writer's relationship to the recipient, which sets how formal the rest will be; something the writer plans or believes, which the rest will follow from. A trait that is only about the language (such as "it is written in English") doesn't count unless it is tied to something about the writer.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "What someone writes next depends on what they know, feel and intend, and the start of a letter gives clues to that, so inferring the writer helps. If the opening shows the writer is furious with the recipient, the model should expect complaints rather than pleasantries."
@@ -111,7 +111,7 @@ options::
 - [x] A plausible-sounding report, with made-up results
 - A note that it has no information on events after 2023
 - A report on an earlier election, copied word for word
-- Nothing, since no training text begins this way
+- {--{"author":"Steven's AI","timestamp":1797441536010}@@Nothing, since no training text begins this way--}{++{"author":"Steven's AI","timestamp":1797441536010}@@The real results, learned since from people using it++}
 shuffle:: true
 
 #### Question: Open
