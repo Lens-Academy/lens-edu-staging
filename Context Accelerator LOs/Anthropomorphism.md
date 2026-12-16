@@ -96,7 +96,7 @@ A passing answer could be: "It assumes the AI would feel resentment at unfair tr
 id:: 755eeebe-6fb4-441b-9d27-fe88178fa0d6
 content:: A chess program scores board positions with a fairly simple formula. It chooses each move by looking ahead through millions of possible sequences of moves and picking the one that leads to the best score. Can such a program find moves that strong human players would call creative or inspired?
 options::
-- [x] Yes, because a move that looks creative is usually one that wins, and search finds winning moves
+- [x] Yes, because {--{"author":"Steven's AI","timestamp":1797456594848}@@a move that looks creative is usually one that wins, and search finds winning moves--}{++{"author":"Steven's AI","timestamp":1797456594848}@@deep search can find strong moves that no rule in its formula spells out++}
 - No, because it can only play moves that look sound by the rules in its scoring formula
 - Only if its programmers foresaw such moves and wrote them into the program
 - Only if it also learned from a large collection of games played by human masters
