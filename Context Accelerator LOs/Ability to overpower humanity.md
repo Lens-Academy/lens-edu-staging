@@ -9,8 +9,8 @@ Understand why many people concerned about AI risk think that an advanced AI wor
 "How could software beat all of humanity?" is a common doubt about AI risk, and the answer matters for safety strategy: the more likely it is that an AI could win, the more rests on not building a misaligned AI in the first place, rather than on stopping one later. A fair answer neither treats AI as magic nor assumes it could only win in ways we can already think of.
 
 **What you'll be able to do:**
-- Given one of the **means an AI could use**, say in a sentence or two how an AI could use it to gain power or to weaken humanity's ability to resist.
-- When asked, say in a sentence or two why the case that AI could defeat humanity doesn't depend on weapons that humans don't yet have, such as advanced nanotechnology, and why many proponents expect an AI could get such weapons anyway.
+- Given one of the **means an AI could use**, say in a sentence or two how an AI could use it to gain power or to weaken humanity's ability to resist.{--{"author":"Steven","timestamp":1797463022422}@@
+--}
 - When asked, say in two or three sentences why you can predict that a strong chess engine will beat a grandmaster without being able to predict its moves, and how proponents apply the same reasoning to an AI far more capable than humans.
 - Given one of the {--{"author":"Steven's AI","timestamp":1797456248662}@@ways listed under **where--}{++{"author":"Steven's AI","timestamp":1797456248662}@@**limits of++} the chess{--{"author":"Steven's AI","timestamp":1797456248662}@@ analogy is weaker**,--}{++{"author":"Steven's AI","timestamp":1797456248662}@@ analogy**,++} say in a sentence or two why that point makes it less certain that an AI would beat humanity, and what proponents of the chess argument might say in reply.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
