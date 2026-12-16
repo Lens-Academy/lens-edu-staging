@@ -114,6 +114,7 @@ Each week your++} group of 6 to 12{--{"author":"Lens EA's AI","timestamp":179743
 \### Optional activities--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@network starts here.++}
 
 {--{"author":"Lens EA's AI","timestamp":1797439412010}@@Besides the meetings, you can--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@You can also++} join optional activities with{--{"author":"Lens EA's AI","timestamp":1797439412010}@@ people from --}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@ ++}your cohort:{--{"author":"Lens EA's AI","timestamp":1797439412010}@@
+
 ---} 1-on-1 {--{"author":"Lens EA's AI","timestamp":1797439412010}@@conversations
 ---}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@conversations,++} lightning {--{"author":"Lens EA's AI","timestamp":1797439412010}@@talks
 - workshops
