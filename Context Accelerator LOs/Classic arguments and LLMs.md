@@ -59,9 +59,9 @@ How well could you say which parts of the classic arguments for AI risk still ap
 - [[Reinforcement learning]]
 
 ## Lenses
-The classic arguments for AI risk were worked out for an idealized agent, not for systems grown through training. Peter Salib and Simon Goldstein set out two of these arguments, then their own doubts about applying them to language models. The lens stops where they turn to their own research, on competition between humans and AIs.
+The classic arguments for AI risk were worked out for an idealized agent, not for systems grown through training. {--{"author":"Steven's AI","timestamp":1797462522241}@@Peter Salib and Simon Goldstein set out two of these arguments, then their own doubts about applying them to language models. --}The {--{"author":"Steven's AI","timestamp":1797462522241}@@lens stops where they turn to their own research,--}{++{"author":"Steven's AI","timestamp":1797462522241}@@readings below take different sides++} on{--{"author":"Steven's AI","timestamp":1797462522241}@@ competition between humans and AIs.
 
-- [[../Lenses/Salib and Goldstein - Classic arguments and their flaws|Today's AIs Aren't Paperclip Maximizers. That Doesn't Mean They're Not Risky (AI Frontiers)]]
+- [[../Lenses/Salib and Goldstein - Classic arguments and their flaws|Today's AIs Aren't Paperclip Maximizers. That Doesn't Mean They're Not Risky (AI Frontiers)]]--}{++{"author":"Steven's AI","timestamp":1797462522241}@@ how far they carry over.++}
 
 Evan Hubinger, an alignment researcher, says which kinds of training he thinks could produce the kind of agent that the classic arguments describe. The lens shows his first paragraph, then the section "Inner alignment".
 
