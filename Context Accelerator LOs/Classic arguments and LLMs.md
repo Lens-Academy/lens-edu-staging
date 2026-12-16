@@ -75,9 +75,9 @@ Alex Mallen and Buck Shlegeris propose a way to predict what motivations trainin
 
 - [[../Lenses/Mallen and Shlegeris - Behavioral selection model (up to flawed reward)|The behavioral selection model for predicting AI motivations (LessWrong)]]
 
-If you want the first view in the list above in its holders' words, the lens shows the section "Values are easy to learn".
+{--{"author":"Steven's AI","timestamp":1797462541818}@@If you want--}{++{"author":"Steven's AI","timestamp":1797462541818}@@Nora Belrose and Quintin Pope take++} the first view in the list {--{"author":"Steven's AI","timestamp":1797462541818}@@above in its holders' words, the--}{++{"author":"Steven's AI","timestamp":1797462541818}@@above. The++} lens shows {--{"author":"Steven's AI","timestamp":1797462541818}@@the--}{++{"author":"Steven's AI","timestamp":1797462541818}@@their++} section "Values are easy to learn".
 
-- Optional: [[../Lenses/Belrose and Pope - Values are easy to learn|AI is easy to control (Nora Belrose and Quintin Pope, AI Optimism)]]
+-{--{"author":"Steven's AI","timestamp":1797462541818}@@ Optional:--} [[../Lenses/Belrose and Pope - Values are easy to learn|AI is easy to control (Nora Belrose and Quintin Pope, AI Optimism)]]
 
 The cards look at whether a trained network has a separate goal, and at what reinforcement learning does to its goals.
 
