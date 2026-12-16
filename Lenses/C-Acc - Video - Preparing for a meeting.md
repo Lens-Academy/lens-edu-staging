@@ -10,8 +10,6 @@ tutor_minutes: 0
 
 #### Text
 content::
-As we discussed in previous videos, readings, exercises, and meeting cases train different skills and serve different purposes.
-
 We've made the cases available before the meetings so that you can prepare. But what does useful preparation actually look like?
 
 The main thing you can do is save yourself time on case selection and coordination.
