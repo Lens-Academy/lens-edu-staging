@@ -52,7 +52,7 @@ Start with this short video, in which Robert Miles explains why training a model
 
 - [[../Lenses/robert-miles-ai-safety-just-predicting-tokens|"Just Predicting Tokens" (Robert Miles)]]
 
-Next, Andrej Karpathy prompts a base model live, to show what pretraining produces. {--{"author":"Steven's AI","timestamp":1797443279290}@@Watch from 42:50 ("Okay, so unfortunately I do not have…") to 1:00:56 ("So let's take a look at how we can get our model to not sample internet documents"). --}{++{"author":"Steven's AI","timestamp":1797443279290}@@The lens shows that part of his longer video. ++}Notice how its output depends on what the prompt looks like, and what it can't do without further training. His comparison of training costs dates from early 2025.
+Next, Andrej Karpathy prompts a base model live, to show what pretraining produces. The lens shows that part of his longer video. Notice how its output depends on what the prompt looks like, and what it can't do without further training. His comparison of training costs dates from early 2025.
 
 - {--{"author":"Steven's AI","timestamp":1797443279290}@@[[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep--}{++{"author":"Steven's AI","timestamp":1797443279290}@@[[../Lenses/Karpathy - Deep Dive into LLMs, the base model (video only)|Deep++} Dive into LLMs: the base model (Andrej Karpathy)]]
 
