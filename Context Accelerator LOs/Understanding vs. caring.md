@@ -29,8 +29,8 @@ Today's chatbots talk about ethics fluently, and it's natural to take that as re
 
 **Common confusions:**
 - "The worry is that AI won't be smart enough to understand what we want."
-- "It discusses our ethics thoughtfully, so it must share our values."
-- "Understanding doesn't guarantee caring, so an AI that understands us won't care about us."
+- "It discusses our ethics thoughtfully, so it must share our values."{--{"author":"Steven's AI","timestamp":1797456392336}@@
+- "Understanding doesn't guarantee caring, so an AI that understands us won't care about us."--}
 
 %% Not covered here: how intelligence and final goals can vary independently ([[Orthogonality thesis]]); whether human values are complex and fragile, and whether current models' grasp of them answers that worry ([[Value complexity and fragility]]); how training selects the character a model plays ([[Personas and simulators]]). %%
 
@@ -170,7 +170,7 @@ content:: Across thousands of ordinary conversations, a chatbot gives helpful, h
 If the answer is correct by a route these elements don't list, give++} it {--{"author":"Steven's AI","timestamp":1797444393825}@@understands, since helpful answers need no grasp of people
 - Neither, since its--}{++{"author":"Steven's AI","timestamp":1797444393825}@@full marks.
 A passing answer could be: "It shows the chatbot understands what helpful, honest++} answers {--{"author":"Steven's AI","timestamp":1797444393825}@@reflect patterns--}{++{"author":"Steven's AI","timestamp":1797444393825}@@are. It's also real evidence that++} in {--{"author":"Steven's AI","timestamp":1797444393825}@@its training data, not understanding or aims
-shuffle:: true--}{++{"author":"Steven's AI","timestamp":1797444393825}@@situations like these it aims at honesty rather than pleasing people, since it passed up flattery, though it says less about very different situations."++}
+shuffle:: true--}{++{"author":"Steven's AI","timestamp":1797444393825}@@situations like these it aims at honesty rather than pleasing people, since it passed up flattery, though it says less about very different situations."++}{--{"author":"Steven's AI","timestamp":1797456387765}@@
 
 #### Question: Open
 id:: 910002d1-b620-4b5a-bc31-d7304414b16a
@@ -180,4 +180,4 @@ assessment-instructions:: Score out of 100.
 - 50: What decides: what its goals are, which depend on how it was built or trained (for example, whether training tied its goals to human values), not on how much it understands. Also accept the point that understanding may help, because training can aim at values the model already represents.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It doesn't follow: understanding not guaranteeing caring leaves room for an AI that understands and cares. Whether it cares depends on the goals its training gave it."
+A passing answer could be: "It doesn't follow: understanding not guaranteeing caring leaves room for an AI that understands and cares. Whether it cares depends on the goals its training gave it."--}
