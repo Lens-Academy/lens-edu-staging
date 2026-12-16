@@ -12,6 +12,8 @@ content::
 
 *Who works on AI control, as of October 2026. Go through all the organisations below to get a picture of the field. The field changes fast, so treat the numbers as rough.*
 
+*This page leaves out general AI risk catalogues and security frameworks, such as the MIT AI Risk Repository, MITRE ATLAS, IBM's AI Risk Atlas and the Cloud Security Alliance's MAESTRO. They list AI risks, or attacks on AI systems, mostly by people from outside. AI control is about stopping a model that may itself be trying to cause harm.*
+
 \## Organisations
 
 \### AI companies
