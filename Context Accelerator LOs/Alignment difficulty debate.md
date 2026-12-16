@@ -123,12 +123,12 @@ A passing answer could be: "The misalignment we've found so far was easy to catc
 
 #### Question: Choice
 id:: 7c66f630-3a76-4af9-b8df-ec20968ca2dd
-content:: A researcher argues: "Any AI able to make real progress on the research needed to keep its successors safe would already be capable enough to cause a catastrophe if its own goals were wrong." Which {--{"author":"Steven's AI","timestamp":1797456802861}@@crux in the debate about how hard alignment is --}{++{"author":"Steven's AI","timestamp":1797456802861}@@hope ++}does this argument mainly {--{"author":"Steven's AI","timestamp":1797456802861}@@bear--}{++{"author":"Steven's AI","timestamp":1797456802861}@@cast doubt++} on?
+content:: A researcher argues: "Any AI able to make real progress on the research needed to keep its successors safe would already be capable enough to cause a catastrophe if its own goals were wrong." Which hope does this argument mainly cast doubt on?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1797456802861}@@whether--}{++{"author":"Steven's AI","timestamp":1797456802861}@@That++} AI can safely do much of the alignment work itself
-- {--{"author":"Steven's AI","timestamp":1797456802861}@@whether--}{++{"author":"Steven's AI","timestamp":1797456802861}@@That++} failures {++{"author":"Steven's AI","timestamp":1797456802861}@@will ++}show up first in systems weak enough to fix
-- {--{"author":"Steven's AI","timestamp":1797456802861}@@whether--}{++{"author":"Steven's AI","timestamp":1797456802861}@@That++} advanced AI {--{"author":"Steven's AI","timestamp":1797456802861}@@will--}{++{"author":"Steven's AI","timestamp":1797456802861}@@won't++} be a strongly goal-directed optimizer
--{--{"author":"Steven's AI","timestamp":1797456802861}@@ how close to exactly right--}{++{"author":"Steven's AI","timestamp":1797456802861}@@ That++} a model's goals {--{"author":"Steven's AI","timestamp":1797456802861}@@need to be--}{++{"author":"Steven's AI","timestamp":1797456802861}@@needn't be exactly right++}
+- [x] That AI can safely do much of the alignment work itself
+- That failures will show up first in systems weak enough to fix
+- That advanced AI won't be a strongly goal-directed optimizer
+- That a model's goals needn't be exactly right
 shuffle:: true
 
 #### Question: Open
