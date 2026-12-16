@@ -113,4 +113,4 @@ $$
 \mathsf{IP}= \mathsf{PSPACE},
 $$
 
-which means that an interactive protocol with a single prover can resolve very hard computational problems. However, these protocols rely on so called arithmetisation, which translates logical functions into polynomials over a finite field. This technique {--{"author":"James's AI","timestamp":1797392924740}@@works --}doesn't work for realistically powerful provers or for proof steps that need to be judged by a human oracle.
+which means that an interactive protocol with a single prover can resolve very hard computational problems. However, these protocols rely on so called arithmetisation, which translates logical functions into polynomials over a finite field. This technique doesn't work for realistically powerful provers or for proof steps that need to be judged by a human oracle.
