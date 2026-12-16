@@ -158,15 +158,19 @@ options::
 - It writes equally careful essays on honesty from several ethical traditions
 shuffle:: true
 
-#### Question: Choice
-id:: 82740e0a-0c9d-4466-8836-b7b80dcb18ce
-content:: Across thousands of ordinary conversations, a chatbot gives helpful, honest answers, including when users would have preferred a flattering one. What is this record evidence about?
-options::
-- [x] Both what it understands about helping and what it aims at in situations like these
-- What it understands about helping, but not what it aims at, since behaviour can be put on
-- What it aims at, but not what it understands, since helpful answers need no grasp of people
-- Neither, since its answers reflect patterns in its training data, not understanding or aims
-shuffle:: true
+#### Question: {--{"author":"Steven's AI","timestamp":1797444393825}@@Choice--}{++{"author":"Steven's AI","timestamp":1797444393825}@@Open++}
+id:: {--{"author":"Steven's AI","timestamp":1797444393825}@@82740e0a-0c9d-4466-8836-b7b80dcb18ce--}{++{"author":"Steven's AI","timestamp":1797444393825}@@06ca2255-b1ee-43dd-a5dd-5cce2412d824++}
+content:: Across thousands of ordinary conversations, a chatbot gives helpful, honest answers, including when users would have preferred a flattering one. {--{"author":"Steven's AI","timestamp":1797444393825}@@What is--}{++{"author":"Steven's AI","timestamp":1797444393825}@@What, if anything, does++} this record {--{"author":"Steven's AI","timestamp":1797444393825}@@evidence about?--}{++{"author":"Steven's AI","timestamp":1797444393825}@@tell you about what the chatbot understands, and what does it tell you about what it aims at? Answer in a sentence or two for each.++}
+{--{"author":"Steven's AI","timestamp":1797444393825}@@options::--}{++{"author":"Steven's AI","timestamp":1797444393825}@@assessment-instructions:: Score out of 100.++}
+- {--{"author":"Steven's AI","timestamp":1797444393825}@@[x] Both what--}{++{"author":"Steven's AI","timestamp":1797444393825}@@40: Understanding: the record is evidence that++} it understands {--{"author":"Steven's AI","timestamp":1797444393825}@@about helping--}{++{"author":"Steven's AI","timestamp":1797444393825}@@what helpful, honest answers are in situations like these (it can tell what users want,++} and what {++{"author":"Steven's AI","timestamp":1797444393825}@@a flattering answer would be). Doesn't count if it says the record shows no understanding, for example because the answers are only patterns from training data.
+- 60: Aims: the record is also real evidence about what ++}it aims at in situations like {++{"author":"Steven's AI","timestamp":1797444393825}@@these, because it chose honesty where flattery would have pleased the user, so honesty won out over approval there. It says less about situations unlike ++}these{--{"author":"Steven's AI","timestamp":1797444393825}@@
+- What--}{++{"author":"Steven's AI","timestamp":1797444393825}@@ (higher stakes, no one checking, very different tasks). Accept an answer that gives this limit as long as++} it {--{"author":"Steven's AI","timestamp":1797444393825}@@understands--}{++{"author":"Steven's AI","timestamp":1797444393825}@@still counts the record as evidence++} about {--{"author":"Steven's AI","timestamp":1797444393825}@@helping, but not what--}{++{"author":"Steven's AI","timestamp":1797444393825}@@aims. Doesn't count if++} it {--{"author":"Steven's AI","timestamp":1797444393825}@@aims at, since behaviour--}{++{"author":"Steven's AI","timestamp":1797444393825}@@says behaviour tells you nothing about aims because it++} can be put {--{"author":"Steven's AI","timestamp":1797444393825}@@on
+- What it aims at, but not what--}{++{"author":"Steven's AI","timestamp":1797444393825}@@on, or that the record shows the chatbot will be honest everywhere.
+
+If the answer is correct by a route these elements don't list, give++} it {--{"author":"Steven's AI","timestamp":1797444393825}@@understands, since helpful answers need no grasp of people
+- Neither, since its--}{++{"author":"Steven's AI","timestamp":1797444393825}@@full marks.
+A passing answer could be: "It shows the chatbot understands what helpful, honest++} answers {--{"author":"Steven's AI","timestamp":1797444393825}@@reflect patterns--}{++{"author":"Steven's AI","timestamp":1797444393825}@@are. It's also real evidence that++} in {--{"author":"Steven's AI","timestamp":1797444393825}@@its training data, not understanding or aims
+shuffle:: true--}{++{"author":"Steven's AI","timestamp":1797444393825}@@situations like these it aims at honesty rather than pleasing people, since it passed up flattery, though it says less about very different situations."++}
 
 #### Question: Open
 id:: 910002d1-b620-4b5a-bc31-d7304414b16a
