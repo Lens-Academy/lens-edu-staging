@@ -51,6 +51,7 @@ $$
 $$
 
 where $$M = \Sigma_{YX}\Sigma_{X}^{-1}= \Sigma_{YX}$$ is the "teacher" matrix (the OLS solution) with SVD $$M = U \,\text{diag}(s_{1}, \ldots, s_{r}, 0, \ldots, 0)\, V^{\top}$$, and $$s_{1} \geq s_{2} \geq \cdots \geq s_{r} > 0$$.
+
 Here $$\Sigma_{X} = \mathbb{E}[x x^{\top}]$$ is the input covariance and $$\Sigma_{YX} = \mathbb{E}[y x^{\top}] \in \mathbb{R}^{d_L \times d_0}$$ is the input-output cross-covariance. So $$M$$ is the best linear map from inputs to outputs: the target the network tries to reach. $$W$$ is the student matrix defined above, the single linear map the whole network computes. The loss is half the squared distance between student and teacher, so training moves $$W$$ towards $$M$$, and $$r$$ is the rank of $$M$$.
 
 [^1]: The constant is $$\frac{1}{2}\mathbb{E}\|y - Mx\|^{2}$$, which is the residual of the OLS. It vanishes on realizable data.
