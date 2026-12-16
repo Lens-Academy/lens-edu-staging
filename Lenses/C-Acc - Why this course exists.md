@@ -27,7 +27,7 @@ Matt Beard, a career advisor at 80,000 Hours, sets a useful first bar: you can h
 
 \## Who it is for
 
-The course is for people moving into AI safety work, many of them mid-career, from fields such as security, policy, law, research or engineering. Typically, participants have done 50 or more hours of AI safety learning, for example BlueDot's AGI Strategy course. If you already know the introductory material well, the course goes past it: to the field's main players, their plans, and how to judge them.
+The course is for people moving into AI safety work, many of them mid-career, from fields such as security, policy, law, research or engineering. Typically, participants have done 50 or more hours of AI safety learning, for example BlueDot's AGI Strategy course. {--{"author":"Lens EA's AI","timestamp":1797439292358}@@If you already know the introductory material well, the course--}{++{"author":"Lens EA's AI","timestamp":1797439292358}@@The course does not stop at the introductory material. It++} goes {--{"author":"Lens EA's AI","timestamp":1797439292358}@@past it:--}{++{"author":"Lens EA's AI","timestamp":1797439292358}@@on++} to the field's main players, their plans, and how to judge {--{"author":"Lens EA's AI","timestamp":1797439292358}@@them.--}{++{"author":"Lens EA's AI","timestamp":1797439292358}@@them, so it is worth your time even if you already know the basics well.++}
 
 \## How we made it
 
