@@ -16,8 +16,8 @@ Since 2025 the leading models from the main AI companies have reasoned this way.
 - Given one of the **behaviours learned through reinforcement learning**, say in a sentence or two how giving rewards for correct final answers could produce it without anyone training for it directly.
 - Given one of the **differences from earlier chatbots**, say in a sentence or two how it follows from the way reasoning models are trained or used.
 - When asked, say in two or three sentences what researchers disagree about on one question: whether RLVR teaches a model new abilities, or mainly brings out abilities that it already had from pretraining. Also say why the answer matters for how far this kind of training can go.
-- When asked, name one of the **early reasoning models** and say roughly when reasoning models arrived.
-- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
+{--{"author":"Steven's AI","timestamp":1797444357262}@@- When asked, name one of the **early reasoning models** and say roughly when reasoning models arrived.
+--}- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Ways answers are checked automatically:**
 - comparing a final answer with a known correct one, as in maths problems
