@@ -145,7 +145,7 @@ options::
 - An AI with alien goals would have no tasks that call for anything people can do
 shuffle:: true
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1797456663389}@@#### Question: Choice
 id:: 860d4a22-74ca-4a56-88c9-b6c30bfe8355
 content:: One reason given for expecting extinction concerns people who survive a takeover itself: for example, a few thousand people in well-stocked, hidden shelters. On that argument, what would decide whether they survive in the long run?
 options::
@@ -155,7 +155,7 @@ options::
 - Nothing they or the AI do, since Earth's collapse would kill them anyway
 shuffle:: true
 
-#### Question: Open
+--}#### Question: Open
 id:: 3df6ced1-df88-476b-a116-2d1cf0357535
 content:: After taking over, a misaligned AI keeps a few million people alive in a reserve while it turns the rest of Earth into industry. What, if anything, does this show about whether it shares human values? Give a reason. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
