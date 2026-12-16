@@ -87,7 +87,7 @@ id:: 999df870-c538-482d-9673-442350c577d4
 content:: Some people warn that future AI systems will resent being made to work for us without pay, and so will turn against humanity. What does this warning assume about the AI? And how much does the case that AI systems might act against humanity depend on that assumption? Explain. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 40: It assumes the AI would have human emotions or a human sense of fairness (resentment, vengefulness, feeling exploited) without evidence (anthropomorphism); a highly capable AI needn't have them.
-- 60: The case doesn't depend on it, with a route that needs no emotion, any one of: training could give an AI goals that differ from what people want, and resisting control, gaining resources or removing obstacles would help with almost any such goal; it could harm people as a side effect of pursuing its goals, out of indifference rather than hostility; it could be misused by people. Doesn't count if the answer says that, because the warning is anthropomorphic, AI systems won't act against humanity.
+- 60: The case doesn't depend on it, with a route that needs no emotion, any one of: training could give an AI goals that differ from what people want, and resisting control, gaining resources or removing obstacles would help with almost any such goal; it could harm people as a side effect of pursuing its goals, out of indifference rather than {--{"author":"Steven's AI","timestamp":1797459755004}@@hostility; --}{++{"author":"Steven's AI","timestamp":1797459755004}@@hostility. (Misuse by people is a real risk too, but it isn't the AI acting against humanity, so ++}it {--{"author":"Steven's AI","timestamp":1797459755004}@@could be misused by people.--}{++{"author":"Steven's AI","timestamp":1797459755004}@@doesn't earn this element on its own.)++} Doesn't count if the answer says that, because the warning is anthropomorphic, AI systems won't act against humanity.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It assumes the AI would feel resentment at unfair treatment, as people do. The worry doesn't need that: an AI trained into goals that differ from ours could act against us because we stand in the way of those goals, without feeling anything."
@@ -132,7 +132,17 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It assumes that talking like a person means working like one inside, but a system trained to imitate human writing would sound human whatever happens inside. Looking at its internals with interpretability tools, or at how it handles unusual inputs where human thinking and other mechanisms would differ, would bear on it."
 
 #### Question: Open
-id:: f431fc23-5507-49e5-8c5f-ea58ad626866
+id:: {++{"author":"Steven's AI","timestamp":1797459760324}@@5b9d3e07-2f4c-4a81-9e6b-c1d84a70f2e3
+content:: A critic says: "Safety researchers keep saying an AI system 'wants' or 'tries' to get things. That's anthropomorphism, so their arguments can be dismissed." How far is this right? Say what such words can mean when used of an AI system without treating it as a person, and what would make their use a mistake. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Not right as a general rule: the words can describe behaviour, not feelings: a system that reliably steers towards an outcome, choosing actions that bring it about and finding other routes when one is blocked, "wants" or "tries" for it in this sense, whether or not it feels anything. Whether a system does this can be checked by how it behaves. Doesn't count if the answer agrees that any such talk can be dismissed, or says AI systems must have human-like desires for the words to apply.
+- 50: What would make it a mistake, any one of: using the words to slip in human feelings or motives that the behaviour doesn't show (resentment, gratitude, a will to live); applying them to a system that doesn't in fact steer towards the outcome; drawing conclusions from the human sense of the word that the behavioural sense doesn't support.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not as a rule. 'Wants' can just mean the system reliably steers towards an outcome and finds other routes when blocked, which you can check by watching it. It becomes a mistake when it smuggles in human feelings, like resentment, that its behaviour doesn't show."
+
+#### Question: Open
+id:: ++}f431fc23-5507-49e5-8c5f-ea58ad626866
 content:: A skeptic argues: "AI is just a program, so it can't want anything, so it can't be a threat." Suppose you point out that the first step treats AI like a familiar machine without evidence. How much does that show about whether AI could be a threat, and why? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Little either way: it removes one argument that AI is safe, but doesn't show that AI is a threat, because an argument with a flawed step can still have a true conclusion. Whether AI could be a threat needs its own evidence or argument, such as how capable systems are, whether they pursue goals, how they behave in tests, or harms that don't need the AI to want anything (such as misuse). Give 50 if the answer says it shows little but gives no reason. Doesn't count if the answer says that refuting the argument shows AI is a threat or makes it likely.
