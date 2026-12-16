@@ -3,10 +3,13 @@ id: '9d2e7a41-5c8b-4e3f-a6d0-2b7f1c8e4a93'
 title: Why is there so little time to solve cases?
 tldr: The cases run at your maximum pace on purpose, so you discover reasoning strategies that work under real time constraints. Not finishing is normal.
 summary_for_tutor: "Short explainer on why the meeting cases have so little time (35 minutes). The value of a case is the reasoning that happens while solving it: strategies learners discover, notice in reflection, exchange with other teams and take into their work. With hours per case they could reason through every step, but real work rarely allows that pace, so working at maximum pace surfaces strategies that already work under realistic constraints. Not finishing is a normal outcome: move on to peer review with what you have. A second layer: AI safety itself means solving a hard problem under time pressure, and getting emotionally comfortable with that is a skill too."
-reading_minutes: 3
+reading_minutes: 4
 tutor_minutes: 0
 ---
-%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Video not recorded yet. %%
+%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Elias recorded this one in Cap; on the Lens YouTube (public) since 16 Dec. %%
+
+#### Video
+source:: [[../video_transcripts/lens-academy-so-little-time-for-cases-context-accelerator]]
 
 #### Text
 content::

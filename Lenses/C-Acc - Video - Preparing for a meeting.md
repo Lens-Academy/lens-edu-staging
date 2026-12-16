@@ -6,7 +6,10 @@ summary_for_tutor: "Short explainer on preparing for the weekly group meeting. C
 reading_minutes: 2
 tutor_minutes: 0
 ---
-%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Video not recorded yet. %%
+%% Script by Slava Meriton (Lens/11-People/Midday/Proposals/Short videos.md). Elias recorded this one in Cap; on the Lens YouTube (public) since 16 Dec. %%
+
+#### Video
+source:: [[../video_transcripts/lens-academy-preparing-for-a-meeting-context-accelerator]]
 
 #### Text
 content::
