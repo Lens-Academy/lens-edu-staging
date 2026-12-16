@@ -99,35 +99,36 @@ Some of--}{++{"author":"Lens EA's AI","timestamp":1797439405355}@@ If++} you {--
 - 1-20h level 2 (depends on how much context you bring into this course)
 - 1-20h level 3 (same as level 2)
 
-\### The topics
+\### {--{"author":"Lens EA's AI","timestamp":1797439412010}@@The topics
 
 You can find the topics for each week in the sidebar of this course.
 
 ![The course sidebar, with Level 1 of each unit marked](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-sidebar-level-1.png)
 
-\### Your group
+\### --}Your group{--{"author":"Lens EA's AI","timestamp":1797439412010}@@
 
-You will be matched into a group of 6 to 12 learners. Each week you meet your group for two hours. A facilitator (someone who already has AI-safety context and was trained by us to lead groups) runs the meeting. The others in your group are also moving into the field, so this is the place where you can start expanding your network. 
+You will be matched into a--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@ and other activities
 
-\### Optional activities
+Each week your++} group of 6 to 12{--{"author":"Lens EA's AI","timestamp":1797439412010}@@ learners. Each week you meet your group--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@ learners meets++} for two {--{"author":"Lens EA's AI","timestamp":1797439412010}@@hours. A facilitator (someone who already has AI-safety context and was trained--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@hours, led++} by{--{"author":"Lens EA's AI","timestamp":1797439412010}@@ us to lead groups) runs the meeting.--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@ a facilitator we trained.++} The others in your group are also moving into the field, so{--{"author":"Lens EA's AI","timestamp":1797439412010}@@ this is the place where you can start expanding --}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@ ++}your {--{"author":"Lens EA's AI","timestamp":1797439412010}@@network. 
 
-Besides the meetings, you can join optional activities with people from your cohort:
+\### Optional activities--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@network starts here.++}
 
-- 1-on-1 conversations
-- lightning talks
+{--{"author":"Lens EA's AI","timestamp":1797439412010}@@Besides the meetings, you can--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@You can also++} join optional activities with{--{"author":"Lens EA's AI","timestamp":1797439412010}@@ people from --}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@ ++}your cohort:{--{"author":"Lens EA's AI","timestamp":1797439412010}@@
+---} 1-on-1 {--{"author":"Lens EA's AI","timestamp":1797439412010}@@conversations
+---}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@conversations,++} lightning {--{"author":"Lens EA's AI","timestamp":1797439412010}@@talks
 - workshops
-- elevator pitch training
-- mastermind groups (small groups that meet regularly to help each other with their goals)
-- Q&A sessions with our teaching assistants (TAs)
-	- TAs are people who have spent even more time on AI safety than your facilitator has. You can come to them with your most difficult questions or to get additional advice.
+---}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@talks, workshops,++} elevator pitch {--{"author":"Lens EA's AI","timestamp":1797439412010}@@training
+---}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@training,++} mastermind {--{"author":"Lens EA's AI","timestamp":1797439412010}@@groups (small groups that meet regularly to help each other with their goals)
+- --}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@groups, and ++}Q&A sessions with our teaching assistants {--{"author":"Lens EA's AI","timestamp":1797439412010}@@(TAs)
+	- TAs are people --}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@(TAs), ++}who have {--{"author":"Lens EA's AI","timestamp":1797439412010}@@spent even --}more {--{"author":"Lens EA's AI","timestamp":1797439412010}@@time on --}AI safety {++{"author":"Lens EA's AI","timestamp":1797439412010}@@experience ++}than {--{"author":"Lens EA's AI","timestamp":1797439412010}@@your facilitator has. You can come to them with your most difficult questions or to get additional advice.
 
-You can see which events are coming up under Events on your Dashboard. They are also announced in our Slack.
+You can see which --}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@facilitators. Upcoming ++}events are{--{"author":"Lens EA's AI","timestamp":1797439412010}@@ coming up--} under Events on your{--{"author":"Lens EA's AI","timestamp":1797439412010}@@ Dashboard. They are also announced--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@ Dashboard and++} in our Slack.{--{"author":"Lens EA's AI","timestamp":1797439412010}@@
 
-![The Events box on the Dashboard](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-dashboard-events.png)
+![The Events box on the Dashboard](https://raw.githubusercontent.com/Lens-Academy/lens-edu-staging/staging/attachments/c-acc-dashboard-events.png)--}
 
 \## This is a beta
 
-This is the first run of the course, and some things will change while you take it. When something does not work for you, please tell us. We use your feedback to fix the course during this run and after it.
+This is the first run of the course, {--{"author":"Lens EA's AI","timestamp":1797439412010}@@and--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@so++} some things will{--{"author":"Lens EA's AI","timestamp":1797439412010}@@ change while you take it.--}{++{"author":"Lens EA's AI","timestamp":1797439412010}@@ change.++} When something does not work for you, please tell us.{--{"author":"Lens EA's AI","timestamp":1797439412010}@@ We use your feedback to fix the course during this run and after it.--}
 
 [^cite-beard-2026]: Matt Beard (2026), *How to speedrun your AI safety job search and upskilling*, [EA Forum](https://forum.effectivealtruism.org/posts/jCBtpJovoFgKtpaZP/how-to-speedrun-your-ai-safety-job-search-and-upskilling)
 
