@@ -73,7 +73,7 @@ Katja Grace questions whether such advantages would be decisive. The lens shows 
 
 The card says more about learning on the job.
 
-- Going further: [[../Lenses/Patel - AI that can't learn on the job (video only)|{--{"author":"Steven's AI","timestamp":1797444852277}@@Why I don't think AGI is right around --}{++{"author":"Steven's AI","timestamp":1797444852277}@@AI that can't learn on ++}the {--{"author":"Steven's AI","timestamp":1797444852277}@@corner--}{++{"author":"Steven's AI","timestamp":1797444852277}@@job++} (Dwarkesh Patel)]]: a mid-2025 video essay on why AI that can't learn on the job is held back, and what could follow if its copies pooled what they learned. The lens shows the video up to 7:42.
+- Going further: [[../Lenses/Patel - AI that can't learn on the job (video only)|AI that can't learn on the job (Dwarkesh Patel)]]: a mid-2025 video essay on why AI that can't learn on the job is held back, and what could follow if its copies pooled what they learned. The lens shows the video up to 7:42.
 
 ## Tests
 
