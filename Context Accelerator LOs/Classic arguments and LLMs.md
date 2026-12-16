@@ -22,8 +22,8 @@ Critics often say the classic case was about a kind of AI that nobody ended up b
 - the treacherous turn: an AI behaving well while it is weak, and turning against its developers once it is strong enough
 - coherence arguments: more capable agents will act more like expected utility maximizers
 
-**Assumptions of the classic picture:**
-- its final goal is given to it as an explicit objective, such as a utility function its designers write or load in
+{--{"author":"Steven's AI","timestamp":1797456710377}@@**Assumptions--}{++{"author":"Steven's AI","timestamp":1797456710377}@@**Features++} of the {--{"author":"Steven's AI","timestamp":1797456710377}@@classic picture:**--}{++{"author":"Steven's AI","timestamp":1797456710377}@@idealized agent:**++}
+- its final goal is {--{"author":"Steven's AI","timestamp":1797456710377}@@given to it as an explicit objective, such --}{++{"author":"Steven's AI","timestamp":1797456710377}@@explicitly represented in it, ++}as a utility {--{"author":"Steven's AI","timestamp":1797456710377}@@function--}{++{"author":"Steven's AI","timestamp":1797456710377}@@function, whether++} its designers write {++{"author":"Steven's AI","timestamp":1797456710377}@@it in ++}or {--{"author":"Steven's AI","timestamp":1797456710377}@@load in--}{++{"author":"Steven's AI","timestamp":1797456710377}@@it is learned++}
 - it has one set of final goals, the same in every situation it meets
 - its goals are about outcomes in the world over the long run, and it plans ahead to bring them about
 - its goals are open-ended: more of what it values is always better, so it never reaches "enough"
