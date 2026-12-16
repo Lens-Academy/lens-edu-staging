@@ -27,7 +27,7 @@ content::
 
 If you are reading this, you probably want to work on making AI go well. Maybe you already do. We (at Lens) believe that this is one of the most important problems anyone can work on. We made it our mission to help individuals like you find their place in AI safety and give you the knowledge you need to fight the risks from AI.
 
-We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this {--{"author":"James's AI","timestamp":1797451513229}@@over--}{++{"author":"James's AI","timestamp":1797451513229}@@takes++} years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year in the field.
+We noticed that truly impactful people have deep strategic context and understanding of the field. They know who is working on what and why, which arguments the field rests on, and which projects are likely to matter. Many people think that this takes years. We don't believe this is the only way, and if you use the next 6 weeks well, you will walk away from this course with more context than most people build in a year in the field.
 
 After finishing this course, you will have:
 1. a map of the field: who is doing what, why, and which skills you need in real roles
