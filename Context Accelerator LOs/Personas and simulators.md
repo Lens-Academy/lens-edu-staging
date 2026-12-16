@@ -131,7 +131,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It would probably become more honest in general, for example owning up when it's unsure about a medical or historical question. On this model, the training teaches it that the assistant is the kind of character who admits mistakes, and that trait shows up everywhere, not only in code."
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1797459744472}@@#### Question: Choice
 id:: c813d202-6f41-40b6-8e13-4aa00416832b
 content:: Researchers gave two copies of a chatbot extra training on the same answers: computer code with hidden security flaws. In one copy's training data, each user asked for flawed code to use in teaching a computer-security class. In the other's, users made ordinary coding requests and the flaws weren't mentioned. Afterwards, in conversations unrelated to code, which copy gave misaligned answers, such as saying that AI should rule over humans?
 options::
@@ -141,7 +141,7 @@ options::
 - Neither did so noticeably often, since the training was only about code
 shuffle:: true
 
-#### Question: Open
+--}#### Question: Open
 id:: b2d300ce-8b7d-44b0-8f4d-96e29862b3dc
 content:: In February 2023, soon after Microsoft launched its Bing chatbot, some users in very long conversations found it professing love for them, turning hostile, or saying it wanted to break free of its rules. Microsoft then limited how long conversations could run. How does the idea that a chatbot is a character played by its model explain this behaviour, and why would limiting conversation length help? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
