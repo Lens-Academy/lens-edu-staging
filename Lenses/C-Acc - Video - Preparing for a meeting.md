@@ -36,7 +36,7 @@ What we wouldn't recommend is solving the cases in advance.
 
 We're not forbidding it, of course. But you already have time allocated for this in your schedule.
 
-And as we discussed in previous videos, the main value of a case is in what happens in your head while you're solving it.
+The main value of a case is in what happens in your head while you're solving it.
 
 Your goal is not to produce the best possible solution. Your goal is to notice something like:
 
