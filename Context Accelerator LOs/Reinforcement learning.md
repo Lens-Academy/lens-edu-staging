@@ -54,9 +54,9 @@ How well could you explain how reinforcement learning trains an AI system, and h
 - [[Pretraining]]
 
 ## Lenses
-Reinforcement learning trains a system by scoring what it does, not by giving it answers to copy. Andrej Karpathy, a founding member of OpenAI, shows how it works for language models and for AlphaGo. Watch 2:10:59 ("And so let's now focus on reinforcement learning") to 2:26:20 ("Okay, so that is the high-level process"), then 2:42:06 ("One more connection") to 2:53:34 ("So let me show you a cartoon diagram"). In the second part, look for where the reward comes from in each case.
+Reinforcement learning trains a system by scoring what it does, not by giving it answers to copy. Andrej Karpathy, a founding member of OpenAI, shows how it works for language models and for AlphaGo. {--{"author":"Steven's AI","timestamp":1797444739632}@@Watch 2:10:59 ("And so let's now focus on reinforcement learning") to 2:26:20 ("Okay, so that is the high-level process"), then 2:42:06 ("One more connection") to 2:53:34 ("So let me show you a cartoon diagram"). --}{++{"author":"Steven's AI","timestamp":1797444739632}@@The lens shows two parts of his long video, skipping a stretch on reasoning models in between. ++}In the second part, look for where the reward comes from in each case.
 
-- [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: reinforcement learning (Andrej Karpathy)]]
+- {--{"author":"Steven's AI","timestamp":1797444739632}@@[[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep--}{++{"author":"Steven's AI","timestamp":1797444739632}@@[[../Lenses/Karpathy - Deep Dive into LLMs, reinforcement learning and AlphaGo (video only)|Deep++} Dive into LLMs: reinforcement learning (Andrej Karpathy)]]
 
 AlphaGo started from human games. AlphaZero came after it; if you don't know what AlphaZero learned from, read DeepMind's page on it.
 

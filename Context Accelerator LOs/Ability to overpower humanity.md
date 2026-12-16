@@ -72,9 +72,9 @@ Boaz Barak and Ben Edelman, computer scientists who doubt AI would take over, pu
 
 - [[../Lenses/Barak and Edelman - Won't take over by playing 3-dimensional chess (executive summary)|AI will change the world, but won't take it over by playing "3-dimensional chess" (Windows On Theory)]]
 
-The blogger titotal played the chess engine Stockfish with pieces removed from the engine's side. Read the post if you're unsure how starting resources bear on the chess argument.
+The blogger titotal played the chess engine Stockfish with pieces removed from the engine's side. Read the post {--{"author":"Steven's AI","timestamp":1797444846135}@@if you're unsure --}{++{"author":"Steven's AI","timestamp":1797444846135}@@for ++}how starting resources bear on the chess {--{"author":"Steven's AI","timestamp":1797444846135}@@argument.--}{++{"author":"Steven's AI","timestamp":1797444846135}@@argument; its last part, "Can this tell us anything about AI risk?", asks what the experiment does and doesn't show about a conflict with AI.++}
 
-- Optional: [[../Lenses/titotal - When do brains beat brawn in chess|When do "brains beat brawn" in Chess? An experiment (titotal)]]
+-{--{"author":"Steven's AI","timestamp":1797444846135}@@ Optional:--} [[../Lenses/titotal - When do brains beat brawn in chess|When do "brains beat brawn" in Chess? An experiment (titotal)]]
 
 The cards give fuller statements of the proponents' view.
 

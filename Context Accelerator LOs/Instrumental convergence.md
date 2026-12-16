@@ -52,9 +52,9 @@ How well could you explain why AI systems with very different goals might all tr
 - [[Orthogonality thesis]]
 
 ## Lenses
-The video by Rob Miles in this module's first level introduced the idea that some subgoals help with almost any final goal. Nick Bostrom's paper gives the classic statement of it. Read section 2, "Instrumental convergence", and the Conclusions; notice how strong a claim he makes, and when he thinks a subgoal isn't worth pursuing.
+The video by Rob Miles in this module's first level introduced the idea that some subgoals help with almost any final goal. Nick Bostrom's paper gives the classic statement of it. {--{"author":"Steven's AI","timestamp":1797444769920}@@Read--}{++{"author":"Steven's AI","timestamp":1797444769920}@@The lens shows++} section 2, "Instrumental convergence", and the Conclusions; notice how strong a claim he makes, and when he thinks a subgoal isn't worth pursuing.
 
-- [[../Lenses/bostrom-the-superintelligent-will-motivation-and-instrumental-rationality-in-advanced-artificial-agents|The Superintelligent Will (Nick Bostrom)]]
+- {--{"author":"Steven's AI","timestamp":1797444769920}@@[[../Lenses/bostrom-the-superintelligent-will-motivation-and-instrumental-rationality-in-advanced-artificial-agents|The--}{++{"author":"Steven's AI","timestamp":1797444769920}@@[[../Lenses/Bostrom - Instrumental convergence (section 2 and Conclusions)|The++} Superintelligent Will (Nick Bostrom)]]
 
 Katja Grace of AI Impacts sets out doubts about the standard argument for AI risk. Read the three sections in the lens, and notice that she questions how strong the incentives that Bostrom describes are in practice, not whether they exist.
 
