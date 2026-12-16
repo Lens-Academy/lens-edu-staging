@@ -22,7 +22,7 @@ Post your questions about **Training dynamics** in [its thread in #online-intens
 
 #### Text
 content::
-\## {--{"author":"Lens EA's AI","timestamp":1797421776997}@@Watch--}{++{"author":"Lens EA's AI","timestamp":1797421776997}@@1. Module Intent
+\## {--{"author":"Lens EA's AI","timestamp":1797422162062}@@Watch--}{++{"author":"Lens EA's AI","timestamp":1797422162062}@@1. Module Intent
 
 The goal of this day is to present a toy model perspective on the training dynamics of deep neural networks. The student should learn about the AI safety motivations of studying training dynamics. One motivation is that understanding the implicit biases of training deep neural networks is a central problem behind AI alignment. This is because implicit biases influence the generalization behaviour of a neural network including for example if that neural network will generalize in a helpful or harmful way out of distribution. Another motivation is interpretability. One key lesson of the day is that SGD learns from data in a structured way. For example in deep linear neural networks, under small initialization, it will first learn the features that explain the largest fraction of data covariance.
 
@@ -44,6 +44,8 @@ $$
 \mathcal{L}(\theta) = \frac{1}{2N}\sum_{\mu=1}^{N}\|y_{\mu} - f(x_{\mu})\|^{2}
 $$
 
+Here $$\theta = (W_{1}, \ldots, W_{L})$$ is the list of all weight matrices. The loss depends on $$\theta$$ only through the product $$W$$, so below we write $$\mathcal{L}(W)$$ for the same loss seen as a function of $$W$$.
+
 In the population limit $$N \to \infty$$ with whitened inputs $$\Sigma_{X} = I$$, this becomes, up to an additive constant[^1]:
 
 $$
@@ -54,7 +56,7 @@ where $$M = \Sigma_{YX}\Sigma_{X}^{-1}= \Sigma_{YX}$$ is the "teacher" matrix (t
 
 Here $$\Sigma_{X} = \mathbb{E}[x x^{\top}]$$ is the input covariance and $$\Sigma_{YX} = \mathbb{E}[y x^{\top}] \in \mathbb{R}^{d_L \times d_0}$$ is the input-output cross-covariance. So $$M$$ is the best linear map from inputs to outputs: the target the network tries to reach. $$W$$ is the student matrix defined above, the single linear map the whole network computes. The loss is half the squared distance between student and teacher, so training moves $$W$$ towards $$M$$, and $$r$$ is the rank of $$M$$.
 
-[^1]: The constant is $$\frac{1}{2}\mathbb{E}\|y - Mx\|^{2}$$, which is the residual of the OLS. It vanishes on realizable data.
+[^1]: The constant is $$\frac{1}{2}\mathbb{E}\|y - Mx\|^{2}$$, which is the residual of the OLS. It vanishes on realizable data. To see where the formula comes from, expand the population loss: $$\frac{1}{2}\mathbb{E}\|y - Wx\|^{2} = \frac{1}{2}\mathbb{E}\|y\|^{2} - \text{tr}(W\Sigma_{YX}^{\top}) + \frac{1}{2}\text{tr}(W\Sigma_{X}W^{\top})$$. With $$\Sigma_{X} = I$$ the last term is $$\frac{1}{2}\|W\|_{F}^{2}$$, and completing the square gives $$\frac{1}{2}\|M - W\|_{F}^{2} + \frac{1}{2}\left(\mathbb{E}\|y\|^{2} - \|M\|_{F}^{2}\right)$$. The bracket does not depend on $$W$$ and equals $$\mathbb{E}\|y - Mx\|^{2}$$.
 
 From [*Training Dynamics*](https://iliad-intensive.org/learning/training-dynamics/) on iliad-intensive.org.
 
