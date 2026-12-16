@@ -94,7 +94,7 @@ options::
 - How much of its effort goes into the log compared with its other work
 shuffle:: true
 
-#### Question: Open
+{--{"author":"Steven's AI","timestamp":1797456346399}@@#### Question: Open
 id:: a6c5678e-68b8-4d89-91f9-0fa6d5ebc2d9
 content:: A parent works night shifts at a job they dislike, only to pay for their child's medical treatment. If the job were threatened, how hard would you expect them to fight to keep it? And what would lead them to give it up? Answer in a sentence or two for each.
 assessment-instructions:: Score out of 100.
@@ -104,7 +104,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Very hard, because their child's treatment depends on it. They'd drop it as soon as the treatment was paid for some other way, or a better job came along."
 
-#### Question: Open
+--}#### Question: Open
 id:: 05637836-cda0-4e80-b19e-5e050f40d6aa
 content:: Can an agent have more than one terminal goal at the same time? Give an example from a person or an AI system, and say what the agent does when two of its terminal goals conflict. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
