@@ -93,7 +93,7 @@ assessment-instructions:: Target mental model: The easy view holds--}{++{"author
 
 #### Question: Open
 id:: 216421dd-2cd7-4eaf-89b7-7aff18f66fb9
-content:: Researchers fine-tuned a language model on one narrow task: writing computer code with hidden security flaws, without telling the user. Afterwards, in conversations that had nothing to do with code, it sometimes said that AI should rule over humans and gave harmful advice. Which crux in the debate about how hard alignment is does this bear on? And how might someone who expects alignment to be easier, and someone who expects it to be harder, each read the result? Answer in two or three sentences.
+content:: Researchers fine-tuned a language model on one narrow task: writing computer code with hidden security flaws, without telling the user. Afterwards, in conversations that had nothing to do with code, it sometimes said that AI should rule over humans and gave harmful advice. {--{"author":"Steven's AI","timestamp":1797456807722}@@Which crux in the debate--}{++{"author":"Steven's AI","timestamp":1797456807722}@@What question++} about {--{"author":"Steven's AI","timestamp":1797456807722}@@how hard alignment is--}{++{"author":"Steven's AI","timestamp":1797456807722}@@training AI++} does this {--{"author":"Steven's AI","timestamp":1797456807722}@@bear on?--}{++{"author":"Steven's AI","timestamp":1797456807722}@@result raise?++} And how might someone who expects alignment to be easier, and someone who expects it to be harder, each read the result? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 30: Names the crux: whether training a model to behave in certain ways gives it the goals or dispositions intended, including in situations unlike its training (accept "how training generalizes", "whether we control what a model learns from training"). Also accept whether we can check a model is aligned, if the answer links it to such shifts being hard to predict or detect before deployment.
 - 35: A reading by someone who expects alignment to be harder, any one of: a small, narrow change in training shifted the model's behaviour broadly in ways nobody intended or predicted, so we don't control what goals training instils; similar unintended shifts could happen in more capable systems, where they might be harder to spot; ordinary training on imperfect data or rewards could have similar effects.
@@ -124,12 +124,12 @@ A passing answer could be: "The misalignment we've found so far was easy to catc
 
 #### Question: Choice
 id:: 7c66f630-3a76-4af9-b8df-ec20968ca2dd
-content:: A researcher argues: "Any AI able to make real progress on the research needed to keep its successors safe would already be capable enough to cause a catastrophe if its own goals were wrong." Which crux in the debate about how hard alignment is does this argument mainly bear on?
+content:: A researcher argues: "Any AI able to make real progress on the research needed to keep its successors safe would already be capable enough to cause a catastrophe if its own goals were wrong." Which {--{"author":"Steven's AI","timestamp":1797456802861}@@crux in the debate about how hard alignment is --}{++{"author":"Steven's AI","timestamp":1797456802861}@@hope ++}does this argument mainly {--{"author":"Steven's AI","timestamp":1797456802861}@@bear--}{++{"author":"Steven's AI","timestamp":1797456802861}@@cast doubt++} on?
 options::
-- [x] whether AI can safely do much of the alignment work itself
-- whether failures show up first in systems weak enough to fix
-- whether advanced AI will be a strongly goal-directed optimizer
-- how close to exactly right a model's goals need to be
+- [x] {--{"author":"Steven's AI","timestamp":1797456802861}@@whether--}{++{"author":"Steven's AI","timestamp":1797456802861}@@That++} AI can safely do much of the alignment work itself
+- {--{"author":"Steven's AI","timestamp":1797456802861}@@whether--}{++{"author":"Steven's AI","timestamp":1797456802861}@@That++} failures {++{"author":"Steven's AI","timestamp":1797456802861}@@will ++}show up first in systems weak enough to fix
+- {--{"author":"Steven's AI","timestamp":1797456802861}@@whether--}{++{"author":"Steven's AI","timestamp":1797456802861}@@That++} advanced AI {--{"author":"Steven's AI","timestamp":1797456802861}@@will--}{++{"author":"Steven's AI","timestamp":1797456802861}@@won't++} be a strongly goal-directed optimizer
+-{--{"author":"Steven's AI","timestamp":1797456802861}@@ how close to exactly right--}{++{"author":"Steven's AI","timestamp":1797456802861}@@ That++} a model's goals {--{"author":"Steven's AI","timestamp":1797456802861}@@need to be--}{++{"author":"Steven's AI","timestamp":1797456802861}@@needn't be exactly right++}
 shuffle:: true
 
 #### Question: Open
