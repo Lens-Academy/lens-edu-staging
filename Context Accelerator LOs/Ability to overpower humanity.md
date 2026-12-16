@@ -172,12 +172,16 @@ options::
 - It has no body and acts through computer networks
 shuffle:: true
 
-#### Question: Choice
-id:: 260d496a-7833-4ac3-aa98-71dbf52bdc04
-content:: In an informal experiment, a casual chess player rated about 1100 played ten games against Stockfish, one of the strongest chess engines, with Stockfish starting without its queen. How did the games go?
-options::
-- [x] The human won about nine games in ten
-- Stockfish won about nine games in ten
-- Each side won about half of the games
-- Most of the games ended in a draw
-shuffle:: true
+#### Question: {--{"author":"Steven's AI","timestamp":1797456268081}@@Choice--}{++{"author":"Steven's AI","timestamp":1797456268081}@@Open++}
+id:: {--{"author":"Steven's AI","timestamp":1797456268081}@@260d496a-7833-4ac3-aa98-71dbf52bdc04--}{++{"author":"Steven's AI","timestamp":1797456268081}@@8f3c2a71-5d4e-4b9a-a6c2-0e7d91b4f538++}
+content:: {--{"author":"Steven's AI","timestamp":1797456268081}@@In an informal experiment,--}{++{"author":"Steven's AI","timestamp":1797456268081}@@A chess engine far stronger than any human can still lose to++} a casual {--{"author":"Steven's AI","timestamp":1797456268081}@@chess player rated --}{++{"author":"Steven's AI","timestamp":1797456268081}@@player if it starts the game with too few pieces. What does this suggest ++}about {--{"author":"Steven's AI","timestamp":1797456268081}@@1100 played ten games against Stockfish, one--}{++{"author":"Steven's AI","timestamp":1797456268081}@@the argument that an AI far more capable than humanity would win a conflict with it? And what might people who make that argument say in reply? Answer in a sentence or two for each.
+assessment-instructions:: Score out++} of {++{"author":"Steven's AI","timestamp":1797456268081}@@100.
+- 50: What it suggests: being far more capable doesn't guarantee a win when ++}the {--{"author":"Steven's AI","timestamp":1797456268081}@@strongest chess engines,--}{++{"author":"Steven's AI","timestamp":1797456268081}@@other side starts with far more resources; whether an AI would win depends on what it starts with (computing power, money, access, allies) compared++} with {--{"author":"Steven's AI","timestamp":1797456268081}@@Stockfish starting without its queen. How did--}{++{"author":"Steven's AI","timestamp":1797456268081}@@humanity, not only on how capable it is. Doesn't count if the answer says++} the {--{"author":"Steven's AI","timestamp":1797456268081}@@games go?
+options::--}{++{"author":"Steven's AI","timestamp":1797456268081}@@example shows a more capable AI would lose, or that capability doesn't matter.++}
+- {--{"author":"Steven's AI","timestamp":1797456268081}@@[x] The human won about nine games--}{++{"author":"Steven's AI","timestamp":1797456268081}@@50: A reply, any one of: unlike chess pieces, resources in the real world can be gained during the contest, so an AI could build up money, computing power, copies or allies before any open conflict; an AI could wait and act only once it had enough; humanity's resources are split among rivals and may not be used against it together; the engine++} in {--{"author":"Steven's AI","timestamp":1797456268081}@@ten
+- Stockfish won about nine--}{++{"author":"Steven's AI","timestamp":1797456268081}@@the example wasn't built for++} games {--{"author":"Steven's AI","timestamp":1797456268081}@@in ten
+- Each side won about half--}{++{"author":"Steven's AI","timestamp":1797456268081}@@with missing pieces, and engines trained for them do far better, so the gap partly reflects the engine's training rather than a limit++} of {++{"author":"Steven's AI","timestamp":1797456268081}@@intelligence. Doesn't count if ++}the {--{"author":"Steven's AI","timestamp":1797456268081}@@games
+- Most of --}{++{"author":"Steven's AI","timestamp":1797456268081}@@reply only says the AI would win anyway because it is smarter.
+
+If ++}the {--{"author":"Steven's AI","timestamp":1797456268081}@@games ended in--}{++{"author":"Steven's AI","timestamp":1797456268081}@@answer is correct by++} a {--{"author":"Steven's AI","timestamp":1797456268081}@@draw--}{++{"author":"Steven's AI","timestamp":1797456268081}@@route these elements don't list, give it full marks.++}
+{--{"author":"Steven's AI","timestamp":1797456268081}@@shuffle:: true--}{++{"author":"Steven's AI","timestamp":1797456268081}@@A passing answer could be: "Capability isn't everything: an AI that starts with far less than humanity might lose, so what it starts with matters too. Proponents would reply that, unlike a chess engine, an AI can gather money, computers and allies before it ever openly acts."++}
