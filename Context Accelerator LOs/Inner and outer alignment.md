@@ -56,7 +56,7 @@ Alex Turner, an alignment researcher, argues against splitting the problem this 
 
 - [[../Lenses/Turner - Inner and outer alignment decompose one hard problem (opening)|Inner and outer alignment decompose one hard problem into two extremely hard problems (LessWrong)]]
 
-Turner is not the only one who doubts the split. Rohin Shah argues that the same failure can often be sorted either way, depending on which situations the objective is judged on, and says what he thinks the split is still good for. Read it if it isn't clear to you how one failure could get both labels.
+Turner is not the only one who doubts the split. Rohin Shah argues that the same failure can often be sorted either way, depending on which situations the objective is judged {--{"author":"Steven's AI","timestamp":1797476426752}@@on, and says what he thinks the split is still good for.--}{++{"author":"Steven's AI","timestamp":1797476426752}@@on.++} Read it if it isn't clear to you how one failure could get both labels.
 
 - Optional: [[../Lenses/Shah - Categorizing failures as outer or inner misalignment (main text)|Categorizing failures as "outer" or "inner" misalignment is often confused (LessWrong)]]
 
