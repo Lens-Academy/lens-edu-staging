@@ -19,8 +19,8 @@ Some AI companies have started taking steps for their models' welfare, while oth
 - moral status (being a moral patient)
 - consciousness (there being something it is like to be the system)
 - sentience (the capacity for experiences that feel good or bad)
-- agency as a possible basis for moral status without consciousness
-- AI welfare (model welfare)
+- agency {--{"author":"Steven's AI","timestamp":1797474496746}@@as a possible basis for--}{++{"author":"Steven's AI","timestamp":1797474496746}@@(having goals and preferences of one's own), which some think could ground++} moral status without consciousness
+- AI {++{"author":"Steven's AI","timestamp":1797474496746}@@welfare, or model ++}welfare {--{"author":"Steven's AI","timestamp":1797474496746}@@(model welfare)--}{++{"author":"Steven's AI","timestamp":1797474496746}@@(how well things go for an AI system, if it has interests, and the steps taken to protect them)++}
 
 **Kinds of evidence:**
 - what models say about their own experiences
