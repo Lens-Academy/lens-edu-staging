@@ -17,7 +17,7 @@ Robert Miles explains the idea behind AI control and walks through the experimen
 
 #### Video
 source:: [[../video_transcripts/robert-miles-ai-safety-using-dangerous-ai-but-safely]]
-to:: 4:40.3
+show:: start-4:40.3
 
 #### Question: Open
 id:: 81d7dd3e-5283-45b5-8441-20f408005afd
