@@ -55,7 +55,7 @@ Nate Soares, co-author of *If Anyone Builds It, Everyone Dies*, sets out the cas
 
 - [[../Lenses/Soares - But why would the AI kill us|But why would the AI kill us? (Nate Soares, LessWrong)]]
 
-Ryan Greenblatt of Redwood Research puts the case that a takeover would probably not kill everyone. The lens shows his notes from the start through "Death due to takeover itself", leaving out his section on whether AIs would actively want to kill humans (the third cause in his opening list).{++{"author":"Steven's AI","timestamp":1797477989104}@@ He thinks a small motive to keep humans alive through the AI's industrial expansion might not be enough if the AI is impatient, if many AIs race each other without coordinating, or if it never gets round to such a tiny priority.++}{--{"author":"Steven's AI","timestamp":1797477333697}@@ Notice the situations in which he thinks a small motive to keep humans alive would not be enough.--} His percentages are rough guesses; the reasons matter more here.
+Ryan Greenblatt of Redwood Research puts the case that a takeover would probably not kill everyone. The lens shows his notes from the start through "Death due to takeover itself", leaving out his section on whether AIs would actively want to kill humans (the third cause in his opening list). He thinks a small motive to keep humans alive through the AI's industrial expansion might not be enough if the AI is impatient, if many AIs race each other without coordinating, or if it never gets round to such a tiny priority. His percentages are rough guesses; the reasons matter more here.
 
 - [[../Lenses/Greenblatt - Fatalities from AI takeover (industrial expansion and takeover itself)|Notes on fatalities from AI takeover (Ryan Greenblatt, Redwood Research)]]
 
