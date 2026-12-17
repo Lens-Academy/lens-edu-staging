@@ -10,8 +10,8 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-opening-the-event]]
-from:: 0:00
-to:: 5:59
+{--{"author":"Iris show-switch's AI","timestamp":1797523752690}@@from:: 0:00
+to:: 5:59--}{++{"author":"Iris show-switch's AI","timestamp":1797523752690}@@show:: 0:00-5:59++}
 
 #### Text
 content::
