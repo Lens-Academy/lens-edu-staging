@@ -71,15 +71,15 @@ Why do so few companies keep up at the frontier? Anson Ho of Epoch AI asks, in A
 
 - [Keeping up with the GPTs (Epoch AI)](https://epoch.ai/gradient-updates/keeping-up-with-the-gpts/)
 
-If you're new to how AI companies earn money, read "Key takeaways", "Overview" and "Summary" of this October 2026 piece on Chinese companies, which compares them with OpenAI and Anthropic. Its five sources of revenue overlap with, but aren't the same as, the four in **Ways frontier companies make money**.
+If how AI companies earn money is new to you, read "Key takeaways", "Overview" and "Summary" of this October 2026 piece, which compares Chinese companies with OpenAI and Anthropic. Its five sources of revenue overlap with the four in **Ways frontier companies make money**, but aren't the same.
 
 - Optional: [How do Chinese AI companies make money? (Epoch AI)](https://epoch.ai/publications/how-do-chinese-ai-companies-make-money)
 
-Next, Jai Vipra and the economist Anton Korinek, writing in 2023, on what a market with few leading developers means for regulators. Read only the page, which summarises a longer paper. Notice how they weigh the risks of concentration against its possible benefits for safety.
+Next, Jai Vipra and the economist Anton Korinek, in 2023, on what a market with few leading developers means for regulators. Read only the page, which summarises a longer paper, and notice how they weigh concentration's risks against its possible benefits for safety.
 
 - [Market concentration implications of foundation models: The Invisible Hand of ChatGPT (Brookings)](https://www.brookings.edu/articles/market-concentration-implications-of-foundation-models-the-invisible-hand-of-chatgpt/)
 
-In an essay that is a core reading in Module 2, Anthropic's CEO Dario Amodei sets out how the leading companies could act together. If you haven't read "Pacing Within Democracies", read it now.
+Dario Amodei's essay, a core reading in Module 2, sets out how the leading companies could act together. If you haven't read "Pacing Within Democracies", read it now.
 
 - Optional: [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
