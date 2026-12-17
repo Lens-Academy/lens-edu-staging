@@ -139,7 +139,7 @@ A passing answer could be: "It has the money to pay for compute and a huge base 
 
 #### Question: Open
 id:: e7af6051-1142-43a4-99ad-d2ad8a02752d
-content:: The leading AI companies use their own most capable models in their research; for example, Anthropic says its models write most of its code. Why could this make the gap between the leaders and other developers widen over time? And name one way other developers can still benefit from the leaders' models. Answer in two or three sentences.
+content:: The leading AI companies use their own most capable models in their research; for example, Anthropic says its models write most of its code. Why could this make the gap between the leaders and other developers widen over time? And name one way other developers can benefit from the leaders' models too. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why the gap could widen: a better model speeds up the work of building the next one, so whoever has the best model can improve fastest and the advantage compounds, while followers do their research with weaker models. Also accept: the leaders use their newest models internally before anyone else can, so they get the speed-up first.
 - 50: One way followers benefit, any one of: training their own models on the leaders' models' outputs (distillation); using the leaders' models through their API or products for their own coding and research; building on open-weight models; learning from what the leaders publish.
