@@ -158,7 +158,7 @@ Thus any two histories in the same cell induced by $$R$$ also lie in the same ca
 
 Define $$\psi(\epsilon(x)):=T(x)$$. Equality of the two partitions shows that this definition is independent of the representative $$x$$ and that distinct causal states receive distinct $$T$$-values. It also reaches every value in $$\operatorname{im}(T)$$. Hence $$\psi$$ is a bijection.
 
-</callout>{++{"author":"Lens EA's AI","timestamp":1797505867555}@@
+</callout>{++{"author":"Lens EA's AI","timestamp":1797505980709}@@
 
 #### Text
 content::
