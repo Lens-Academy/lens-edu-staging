@@ -1,0 +1,39 @@
+---
+id: c8b714f5-130f-4192-957c-e5a8725da59b
+priority: medium
+courses:
+  - "[[../courses/in-development/Context Accelerator]]"
+---
+Understand the problem of scalable oversight: how to keep training and checking AI systems on tasks where people can no longer tell a good answer from a bad one. Know the main proposals, which use AI to help people judge AI, and the idea each one relies on. Above all, understand why many researchers doubt that these proposals will keep working once AI is far more capable than the people overseeing it.
+
+Some leading AI companies' safety plans count on people, helped by AI, being able to supervise models more capable than themselves. If you know what each approach relies on and where it could break, you can judge claims that oversight has been shown to work, and see what would have to go right for those plans to succeed.
+
+**What you'll be able to do:**
+- When asked, say in two or three sentences what the scalable oversight problem is, and why training on human judgments runs into it, for example by rewarding answers that only look right to the raters. Also say which half of the alignment problem, inner or outer, oversight mainly works on, and what even perfect oversight would leave open.
+- Given one of the **approaches**, or a description of a set-up that uses one, say in a sentence or two what the overseer does and why that should be easier than judging the answer directly.
+- When asked, say how researchers can test an oversight method today, before any AI is far beyond its overseers, and what such a test can't show. For example, people without the relevant expertise can supervise a model on questions whose answers experts already know, or a small model can stand in for the human supervising a larger one.
+- Given one of the **reasons the approaches may not scale**, say in a sentence or two what the worry is, which of the **approaches** it bears on most, and what a researcher working on them might reply.
+- Given a reported result in favour of one of the **approaches**, say what the result supports and which of the **reasons the approaches may not scale** it leaves open. For example, experiments in which debate helped non-expert judges pick the right answer more often say little about whether a much stronger dishonest debater could still win.
+
+**Approaches:**
+- debate: two AI systems argue opposite sides of a question, and a person judges which side is right
+- amplification and task decomposition: breaking a hard task into smaller parts that a person, helped by copies of the AI, can check one at a time
+- AI critiques: a model points out flaws in another model's answer to help a human rater
+- weak-to-strong generalization: training a strong model on the labels of a weaker supervisor, in the hope that it ends up better than its supervisor
+
+**Reasons the approaches may not scale:**
+- errors compound: small mistakes in checking each part, or in each round of amplification, can add up
+- a dishonest debater can win, by persuading the judge or by building an argument too long or tangled for anyone to find its flaw
+- AI helpers may share the flaws of the model they check, or collude with it
+- some hard tasks may not split into parts that people can check
+- a strong model trained on a weak supervisor's labels may learn to copy the supervisor's mistakes
+- on tasks beyond any human, there is no known answer against which to check, in use, whether oversight is working
+- today's experiments use overseers only a little weaker than the model, and models that aren't trying to deceive them, so their results may not hold for far stronger systems
+
+%% Not covered here: having AI do alignment research itself ([[AI-assisted alignment research]]); watching a possibly misaligned model with trusted models ([[AI control]]); AI feedback against written principles as an alignment method ([[Prosaic alignment]]); whether safety methods scale in general ([[Will safety methods scale?]]). %%
+
+%% Why this node, and why these parts: Post-training ends on the limit that RLHF rewards what looks right to raters, a gap that grows on tasks they can't check; this node takes that limit as a research problem, because nearly every plan to align systems smarter than us needs some answer to it, and some labs name it as a main pillar of their approach. The first ability ties the problem to what learners already know (Post-training, Sycophancy) and to the outer half of alignment, so they don't mistake better oversight for a full solution. The approaches are the three the scope note names plus AI critiques, which a well-informed reader would expect, since critique models are the form of AI-assisted oversight already used in labs' training; each is taught at the level of the idea it relies on, not its mechanics. The testing ability covers sandwiching and small-model stand-ins without naming them, because learners need to know what current evidence can and can't show before weighing it. The reasons the approaches may not scale get the most weight, as Luc asked: seven, each a separate worry, with a reply ability so the list doesn't read as a verdict; the last ability makes learners read results against them. We left out process supervision (rewarding each reasoning step), which is more a training method than an answer to the oversight gap; eliciting latent knowledge, which belongs to ARC's agenda in Safety research agendas; constitutional AI, which Prosaic alignment owns; and the formal theory of debate (complexity classes), which is below the inclusion bar. %%
+
+## Requires
+
+## Helpful first

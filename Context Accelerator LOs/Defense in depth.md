@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand defense in depth: guarding against AI catastrophe with several imperfect safeguards, stacked so that harm gets through only if all of them fail. It's often pictured as slices of Swiss cheese whose holes rarely line up. Know what the layers look like against misalignment and against misuse, and why stacking them helps only as far as they fail independently, including the worry that a capable adversary, such as a model hiding its goals, could get through several at once.
+Understand defense in depth: guarding against AI catastrophe with several imperfect safeguards, stacked so that harm gets through only if all of them fail. It's often pictured as Swiss cheese slices whose holes rarely line up. Know what the layers look like against misalignment and against misuse, and why stacking them helps only as far as they fail independently, including the worry that a capable adversary, such as a model hiding its goals, could get through several at once.
 
-Most safety plans from AI companies and governments rest on many partial safeguards rather than on one that has to work. Asking whether those safeguards share a weakness lets you judge how much protection a plan really adds up to, and where a different kind of safeguard would do the most good.
+Most safety plans from AI companies and governments rest on many partial safeguards rather than one that must work. Asking whether those safeguards share a weakness lets you judge how much protection a plan really adds up to, and where a different kind of safeguard would do the most good.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what defense in depth is and why several imperfect safeguards can together give far more protection than any one of them. For example, if three independent layers each miss one attempt in ten, only about one attempt in a thousand gets past all three.
