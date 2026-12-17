@@ -54,7 +54,7 @@ When you read that an AI model resisted shutdown, blackmailed someone or cheated
 ## Lenses
 Reports of AI models cheating, blackmailing or resisting shutdown come from very different settings. The two core readings show one setting built to provoke misbehavior and one from everyday use.
 
-Anthropic's 2025 study put 16 models in fictional company scenarios. The lens shows the Highlights, the Introduction, "Methods", "Results" (skim this) and "Conclusions and caveats". Notice how the scenarios were built, and what the authors say about real deployments.
+Anthropic's 2025 study put 16 models in fictional company scenarios. The lens shows the Highlights, the Introduction, "Methods", the three key findings that open "Results", two short parts of "Further investigation" ("No agentic misalignment without cause" and "Instructions don't reliably stop bad behaviors") and "Conclusions and caveats". Notice how the scenarios were built, and what the authors say about real deployments.
 
 - [[../Lenses/Anthropic - Agentic misalignment (highlights, methods, results, caveats)|Agentic misalignment: How LLMs could be insider threats (Anthropic)]]
 
