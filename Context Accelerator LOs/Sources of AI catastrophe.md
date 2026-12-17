@@ -50,7 +50,7 @@ When you hear a story of how AI could cause a catastrophe, how easily can you sa
 - [[Existential risk]]
 
 ## Lenses
-People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four risk areas are the four sources {++{"author":"Steven","timestamp":1797475828483}@@of ++}used here. Each definition turns on who intends the harm, and whether the AI knows it is causing it. The section also explains why the authors think mistakes are less likely to cause severe harm.
+People who say they're worried about AI often mean different things. Start with the "Risk areas" section of Google DeepMind's approach to AGI safety. Its four risk areas are the four sources of catastrophe used here. Each definition turns on who intends the harm, and whether the AI knows it is causing it. The section also explains why the authors think mistakes are less likely to cause severe harm.
 
 - [[../Lenses/shah-google-deepmind-an-approach-to-technical-agi-safety-and-security|An Approach to Technical AGI Safety and Security (Google DeepMind, Alignment Forum)]]
 
