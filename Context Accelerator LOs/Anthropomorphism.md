@@ -55,7 +55,7 @@ Arguments about AI often rest on a hidden comparison: with a person, or with a f
 
 - [[../Lenses/Yudkowsky and Soares - Anthropomorphism and Mechanomorphism|Anthropomorphism and Mechanomorphism (If Anyone Builds It, Everyone Dies)]]
 
-Not everyone thinks comparing AI with people is a mistake. In the next piece, researchers at Anthropic argue that the comparison can help when we reason about today's chat assistants. The lens shows the Introduction, then "AI assistants are human-like" and "Anthropomorphic reasoning about AI assistants is productive", from "Consequences for AI development".{--{"author":"Steven's AI","timestamp":1797476294682}@@ Notice when they think the comparison holds, and how sure they are.--}
+Not everyone thinks comparing AI with people is a mistake. In the next piece, researchers at Anthropic argue that the comparison can help when we reason about today's chat assistants. The lens shows the Introduction, then "AI assistants are human-like" and "Anthropomorphic reasoning about AI assistants is productive", from "Consequences for AI development".
 
 - [[../Lenses/Marks - Persona selection model, introduction and anthropomorphic reasoning|The Persona Selection Model (Anthropic)]]
 
