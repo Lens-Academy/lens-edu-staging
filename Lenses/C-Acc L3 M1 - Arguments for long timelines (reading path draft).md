@@ -33,8 +33,7 @@ Later in the episode, he sums up why long timelines are still possible:
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-what-the-hell-happened-with-agi-timelines-in-2026]]
-from:: 44:26.0
-to:: 48:01.0
+show:: 44:26.0-48:01.0
 
 <callout title="Haven't met the argument that AI can't learn on the job?" collapse="closed">
 #### Text
