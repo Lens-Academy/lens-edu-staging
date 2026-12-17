@@ -56,7 +56,11 @@ Alex Turner, an alignment researcher, argues against splitting the problem this 
 
 - [[../Lenses/Turner - Inner and outer alignment decompose one hard problem (opening)|Inner and outer alignment decompose one hard problem into two extremely hard problems (LessWrong)]]
 
-Turner is not the only one who doubts the split. The cards below take up two more, and a challenge to the evolution analogy.
+Turner is not the only one who doubts the split. {++{"author":"Steven's AI","timestamp":1797471822755}@@Rohin Shah argues that the same failure can often be sorted either way, depending on which situations the objective is judged on, and says what he thinks the split is still good for. Read it if it isn't clear to you how one failure could get both labels.
+
+- Optional: [[../Lenses/Shah - Categorizing failures as outer or inner misalignment (main text)|Categorizing failures as "outer" or "inner" misalignment is often confused (LessWrong)]]
+
+++}The cards below take up {--{"author":"Steven's AI","timestamp":1797471822755}@@two more,--}{++{"author":"Steven's AI","timestamp":1797471822755}@@one more doubt, that the terms assume models that are optimizers inside,++} and a challenge to the evolution analogy.
 
 - Going further: [[../Lenses/Shah - Categorizing failures as outer or inner misalignment (main text)|Categorizing failures as "outer" or "inner" misalignment is often confused (LessWrong)]]: Rohin Shah on whether a given failure can be sorted into one kind, and what he thinks the split is still good for. The lens leaves out the appendix.
 - Going further: [[../Lenses/AI Safety Atlas - Learned Optimization (Goal-Directedness section)|Goal-Directedness (AI Safety Atlas)]]: a textbook section on what it would mean for a trained network to be an optimizer inside, and which kinds of training are more likely to produce one. The lens shows only "Learned Optimization", including its closed box on machine learning paradigms.
