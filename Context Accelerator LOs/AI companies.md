@@ -67,7 +67,7 @@ How well do you know the companies that build the most capable AI: who they are,
 ## Helpful first
 
 ## Lenses
-Why do so few companies keep up at the frontier? Start with Anson Ho of Epoch AI, writing in April 2026 on whether labs with much less compute can keep up. Read to the end of "Approach 1: Innovate faster than the compute-rich labs", then "Putting things together" and "The bottom line". Notice which advantages besides compute he names.
+Why do so few companies keep up at the frontier? Anson Ho of Epoch AI asks, in April 2026, whether labs with much less compute can catch up. Read to the end of "Approach 1: Innovate faster than the compute-rich labs", then "Putting things together" and "The bottom line". Notice which other advantages he names.
 
 - [Keeping up with the GPTs (Epoch AI)](https://epoch.ai/gradient-updates/keeping-up-with-the-gpts/)
 
