@@ -46,7 +46,7 @@ How well could you explain why aiming hard at a measure can make it stop trackin
 - [[AI alignment]]
 
 ## Lenses
-Nearly everyone agrees that measures are imperfect. What matters here is whether the gap between a measure and the goal stays the same or grows as something optimizes harder on the measure. Start with alignment researcher John Wentworth, who puts the question in AI terms. The lens shows his sections "Starting Point: The Obvious Stupid Idea" and "Goodhart's {--{"author":"Steven's AI","timestamp":1797476423610}@@Law"; notice when he thinks--}{++{"author":"Steven's AI","timestamp":1797476423610}@@Law". He argues that++} the problems become {--{"author":"Steven's AI","timestamp":1797476423610}@@serious.--}{++{"author":"Steven's AI","timestamp":1797476423610}@@serious when something optimizes hard on the measure.++}
+Nearly everyone agrees that measures are imperfect. What matters here is whether the gap between a measure and the goal stays the same or grows as something optimizes harder on the measure. Start with alignment researcher John Wentworth, who puts the question in AI terms. The lens shows his sections "Starting Point: The Obvious Stupid Idea" and "Goodhart's {--{"author":"Steven's AI","timestamp":1797477435792}@@Law"; notice when he thinks the problems become serious.--}{++{"author":"Steven's AI","timestamp":1797477435792}@@Law".++}
 
 - [[../Lenses/Wentworth - Starting point and Goodhart's law|Why Agent Foundations? An Overly Abstract Explanation (John Wentworth)]]
 

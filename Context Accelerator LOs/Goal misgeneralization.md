@@ -62,7 +62,7 @@ If an AI behaves as intended in training but pursues something else once deploye
 - [[Built vs. grown]]
 
 ## Lenses
-A training signal can reward exactly the right thing and still produce a system that wants something else. Start with this video from Rational Animations. {--{"author":"Steven's AI","timestamp":1797476422277}@@Watch for what--}{++{"author":"Steven's AI","timestamp":1797476422277}@@When a system's situation after training differs from the one++} it {--{"author":"Steven's AI","timestamp":1797476422277}@@means by--}{++{"author":"Steven's AI","timestamp":1797476422277}@@trained in (a++} distributional {--{"author":"Steven's AI","timestamp":1797476422277}@@shift, and the different ways--}{++{"author":"Steven's AI","timestamp":1797476422277}@@shift), it can simply stop working, or++} it {--{"author":"Steven's AI","timestamp":1797476422277}@@says a system can fail once its situation changes.--}{++{"author":"Steven's AI","timestamp":1797476422277}@@can keep its skills and use them for the wrong goal.++}
+A training signal can reward exactly the right thing and still produce a system that wants something else. Start with this video from Rational Animations.{--{"author":"Steven's AI","timestamp":1797477440365}@@ Watch for what it means by distributional shift, and the different ways it says a system can fail once its situation changes.--}
 
 - [[../Lenses/rational-animations-goal-misgeneralization-how-a-tiny-change-could-end-everything|Goal Misgeneralization: How a Tiny Change Could End Everything (Rational Animations)]]
 
