@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-naming-the-elephant]]
-{--{"author":"Iris show-switch's AI","timestamp":1797524280776}@@from:: 0:00
-to:: 5:47--}{++{"author":"Iris show-switch's AI","timestamp":1797524280776}@@show:: 0:00-5:47++}
+show:: 0:00-5:47
 
 #### Text
 content::

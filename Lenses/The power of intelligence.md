@@ -12,8 +12,7 @@ When we compare individual humans, intelligence can seem like a collection of di
 
 #### Video
 source:: [[../video_transcripts/rationalanimations-the-power-of-intelligence-an-essay-by-eliezer-yudkowsky]]
-{--{"author":"Iris show-switch's AI","timestamp":1797524055020}@@from:: 0:05
-to:: 7:00--}{++{"author":"Iris show-switch's AI","timestamp":1797524055020}@@show:: 0:05-7:00++}
+show:: 0:05-7:00
 
 #### Text
 content::

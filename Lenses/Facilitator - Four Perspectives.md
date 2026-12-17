@@ -29,8 +29,7 @@ New facilitators often neglect one or two of these. The most commonly neglected:
 
 #### Video
 source:: [[../video_transcripts/lens-academy-leadership-perspectives]]
-{--{"author":"Iris show-switch's AI","timestamp":1797523757230}@@from:: 0:00
-to:: 9:14--}{++{"author":"Iris show-switch's AI","timestamp":1797523757230}@@show:: 0:00-9:14++}
+show:: 0:00-9:14
 
 #### Text
 content::
