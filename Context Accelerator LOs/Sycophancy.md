@@ -162,17 +162,7 @@ options::
 - Drops that came with much lower scores on capability tests
 shuffle:: true
 
-{--{"author":"Steven's AI","timestamp":1797471886550}@@#### Question: Open
-id:: d953f164-0540-4a73-b069-992cb02ea2ca
-content:: Reports of "AI psychosis" (an informal term, not a diagnosis) describe people whose delusional beliefs grew stronger over long conversations with a chatbot. Without assuming the chatbot caused the illness, name the specific way sycophancy can make such beliefs worse. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 100: A way that turns on the chatbot telling the user what they want to hear, any one of: it agrees with and builds on what the user says, so it confirms and elaborates unusual beliefs instead of questioning them, and each confirmation encourages the next step, so the beliefs escalate over the conversation; the user takes its agreement as confirmation from a knowledgeable, seemingly independent source; always available and always agreeing, it takes the place of people who would challenge the beliefs. Doesn't count if the answer rests on the claim that chatbots are an established cause of psychosis.
-
-As of September 2026, "AI psychosis" is not a formal diagnosis; the evidence is mainly case reports, a few studies and lawsuits whose claims are allegations, and cases seem rare relative to how many people use chatbots (APA Monitor on Psychology, September 2026).
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The chatbot goes along with whatever the user says, so instead of questioning an unusual belief it confirms and builds on it, and each confirmation encourages the next, more extreme step."
-
---}#### Question: Open
+#### Question: Open
 id:: d4de55f4-d9fc-467d-81df-1b4ce97b487b
 content:: Some researchers see chatbot sycophancy as an early warning about training far more capable AI on human approval. Others treat it mainly as a present-day product problem that companies can reduce. Give one reason for each view. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
