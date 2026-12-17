@@ -28,7 +28,7 @@ content::
 There are various risks around AI. Here's why some of the smartest people alive are worried about superintelligence:
 #### Video
 source:: [[../video_transcripts/controlai-why-experts-fear-superintelligent-ai-and-what-we-can-do-about-it]]
-{--{"author":"Iris show-switch's AI","timestamp":1797523443805}@@to:: 2:08.5--}{++{"author":"Iris show-switch's AI","timestamp":1797523443805}@@show:: start-2:08.5++}
+show:: start-2:08.5
 
 #### Text
 content::
@@ -43,7 +43,7 @@ That previous video was very short. This next video is a broader and slightly de
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-could-ai-wipe-out-humanity-most-pressing-problems]]
-{--{"author":"Iris show-switch's AI","timestamp":1797523469616}@@to:: 9:41--}{++{"author":"Iris show-switch's AI","timestamp":1797523469616}@@show:: start-9:41++}
+show:: start-9:41
 
 #### Text
 content::
@@ -76,7 +76,7 @@ content::
 What is intelligence anyway? What should we expect superintelligent AI to be like?
 #### Video
 source:: [[../video_transcripts/minutephysics-myths-and-facts-about-superintelligent-ai]]
-{--{"author":"Iris show-switch's AI","timestamp":1797523489670}@@to:: 3:46--}{++{"author":"Iris show-switch's AI","timestamp":1797523489670}@@show:: start-3:46++}
+show:: start-3:46
 #### Text
 content::
 This video was created in 2018. It's still highly relevant today. One thing has dramatically changed, though: while the video said superintelligence is still decades away, recent AI progress has had experts change their estimates. Many now think superintelligence is just years away. Yikes.
@@ -102,8 +102,7 @@ Before deciding whether you want to sign up for one of our courses, consider the
 
 #### Video
 source:: [[../video_transcripts/robertmiles-10-reasons-to-ignore-ai-safety]]
-{--{"author":"Iris show-switch's AI","timestamp":1797523495612}@@from:: 0:00
-to:: 15:37--}{++{"author":"Iris show-switch's AI","timestamp":1797523495612}@@show:: 0:00-15:37++}
+show:: 0:00-15:37
 
 #### Text
 content::
