@@ -11,8 +11,7 @@ Much of the disagreement about how likely catastrophe is, and what to do about i
 **What you'll be able to do:**
 - Given one of the **views on difficulty**, or a remark that alludes to one, say in a sentence or two what it holds and the main reasons its holders give.
 - Given one of the **cruxes**, say in a sentence what question it asks, and which answer tends to go with expecting alignment to be easier, and which tends to go with expecting it to be harder.
-{--{"author":"Steven's AI","timestamp":1797470005119}@@- Given a short statement of someone's view on how hard alignment is, say which of the **cruxes** it depends on and what answer it assumes to each.
---}- Given one of the **kinds of evidence people cite**, say which of the **cruxes** it bears on, and how it might be read by someone who expects alignment to be easier and by someone who expects it to be harder. For example, people who expect alignment to be easier often take today's well-behaved chatbots as a sign that training does give models the intended goals; people who expect it to be harder often reply that good behavior from today's systems says little about much more capable ones.
+- Given one of the **kinds of evidence people cite**, say which of the **cruxes** it bears on, and how it might be read by someone who expects alignment to be easier and by someone who expects it to be harder. For example, people who expect alignment to be easier often take today's well-behaved chatbots as a sign that training does give models the intended goals; people who expect it to be harder often reply that good behavior from today's systems says little about much more capable ones.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Views on difficulty:**
