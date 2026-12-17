@@ -62,7 +62,7 @@ If someone said we could avoid most AI risk by building AI tools instead of agen
 - [[AI agents]]
 
 ## Lenses
-Gwern answers a common reply to AI risk arguments, "build tools, not agents", by arguing that tools won't stay tools. Read up to "Actions for Intelligence" (you can skim the long paragraph of examples from {--{"author":"Steven's AI","timestamp":1797477253674}@@statistics), and notice the separate reasons he gives in "Economic" and "Intelligence".--}{++{"author":"Steven's AI","timestamp":1797477253674}@@statistics).++}
+Gwern answers a common reply to AI risk arguments, "build tools, not agents", by arguing that tools won't stay tools. Read up to "Actions for Intelligence" (you can skim the long paragraph of examples from {--{"author":"Steven's AI","timestamp":1797477253674}@@statistics), and notice the separate reasons he gives in "Economic" and "Intelligence".--}{++{"author":"Steven's AI","timestamp":1797477253674}@@statistics).++}{++{"author":"Steven's AI","timestamp":1797477958625}@@ He gives two separate reasons: agents are better at acting, which makes them worth more ("Economic"), and agency also makes them better at learning ("Intelligence").++}
 
 - [[../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs (Gwern)]]
 

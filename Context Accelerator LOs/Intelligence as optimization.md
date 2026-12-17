@@ -55,7 +55,7 @@ Many arguments about AI risk rest on a particular picture of intelligence: not s
 
 - [[../Lenses/Optimization and the Singularity|Optimization and the Singularity]]
 
-In the next post, Yudkowsky turns this idea into a definition of intelligence.{--{"author":"Steven's AI","timestamp":1797477247945}@@ He explains what Deep Blue, the beaver and evolution each lack, and why he divides by the resources used.--}
+In the next post, Yudkowsky turns this idea into a definition of intelligence.{++{"author":"Steven's AI","timestamp":1797477954174}@@ Deep Blue and the beaver each optimize in only one domain, while evolution works across many but wastefully, which is why he divides by the resources used.++}{--{"author":"Steven's AI","timestamp":1797477247945}@@ He explains what Deep Blue, the beaver and evolution each lack, and why he divides by the resources used.--}
 
 - [[../Lenses/Efficient Cross-Domain Optimization|Efficient Cross-Domain Optimization]]
 
