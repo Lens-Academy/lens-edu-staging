@@ -28,7 +28,7 @@ tldr:: A king builds a servant smarter than himself, then cannot tell if it is t
 summary_for_tutor:: Animated parable (to 2:16) from Rational Animations in which a king confronts a golem that has grown more capable than he is and cannot verify its loyalty; the golem's offer to self-destruct as proof only deepens the problem, leaving trust as an unverifiable leap of faith. Introduces the alignment-verification problem.
 #### Video
 source:: [[../video_transcripts/rational-animations-can-the-king-truly-trust-the-golem-SHORT]]
-to:: 2:16
+{--{"author":"Iris show-switch's AI","timestamp":1797523474617}@@to:: 2:16--}{++{"author":"Iris show-switch's AI","timestamp":1797523474617}@@show:: start-2:16++}
 
 # Lens: Deepfakes
 id:: b412a3d6-4473-4378-a675-a1230eb9890a
