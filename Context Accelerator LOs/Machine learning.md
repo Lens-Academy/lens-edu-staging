@@ -48,11 +48,11 @@ Nobody programs a chatbot's behavior rule by rule. Its behavior comes from train
 
 - [[../Lenses/3blue1brown-large-language-models-explained-briefly|Large Language Models explained briefly (3Blue1Brown)]]
 
-Machine learning took over from an older approach in which researchers wrote the rules themselves. If that contrast is new to you, read the first section of Richard Ngo's introduction, "Paradigms of artificial intelligence". He explains what he means by "free parameters".
+Machine learning took over from an older approach in which researchers wrote the rules themselves. If that contrast is new to you, read the first section of Richard Ngo's introduction, "Paradigms of artificial intelligence". {--{"author":"Steven's AI","timestamp":1797476474389}@@He explains what--}{++{"author":"Steven's AI","timestamp":1797476474389}@@By "free parameters"++} he means {--{"author":"Steven's AI","timestamp":1797476474389}@@by "free parameters".--}{++{"author":"Steven's AI","timestamp":1797476474389}@@the numbers a system adjusts as it learns.++}
 
 - Optional: [[../Lenses/ngo-a-short-introduction-to-machine-learning|A short introduction to machine learning (Alignment Forum)]]
 
-What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". It explains what the release leaves out.
+What does someone get when a company releases a model's weights? Read this article on OpenAI's open-weight models up to the heading "Open or no, GPT-OSS turns up the heat". {--{"author":"Steven's AI","timestamp":1797476475309}@@It explains what--}{++{"author":"Steven's AI","timestamp":1797476475309}@@The release includes++} the {--{"author":"Steven's AI","timestamp":1797476475309}@@release leaves out.--}{++{"author":"Steven's AI","timestamp":1797476475309}@@weights but not the training data.++}
 
 - [[../Lenses/smith-openais-new-model-challenges-metas-open-source-dominance|OpenAI's GPT-OSS Challenges Meta's Leadership in Open-Weight AI (IEEE Spectrum)]]
 
