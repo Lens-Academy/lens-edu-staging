@@ -52,13 +52,13 @@ A short shared key cannot give unbounded perfect IT indistinguishability, so one
 content::
 \### 4.4 A practical strategy ++}for {++{"author":"AI","timestamp":1797205670025}@@Steganography with LLMs
 
-**Core Idea**: At every generation step, a ++}language {--{"author":"AI","timestamp":1797205670025}@@models. Skip--}{++{"author":"AI","timestamp":1797205670025}@@model produces a probability distribution over the next token. For example: cat: 0.5, dog: 0.3, fox: 0.2. Normally, the model samples a random number $$u \in [0,1]$$ and chooses++} the {--{"author":"AI","timestamp":1797205670025}@@Stego Game, which needs--}{++{"author":"AI","timestamp":1797205670025}@@token according to cumulative probability intervals:
+**Core Idea**: At every generation step, a ++}language {--{"author":"AI","timestamp":1797205670025}@@models. Skip--}{++{"author":"AI","timestamp":1797205670025}@@model produces a probability distribution over the next token. For example: cat: 0.5, dog: 0.3, fox: 0.2. Normally, the model samples a random number $$u \in [0,1]$$ and chooses++} the {--{"author":"Lens EA's AI","timestamp":1797511185129}@@Stego Game, which needs--}{++{"author":"Lens EA's AI","timestamp":1797511185129}@@token according to cumulative probability intervals:
 
 - cat if $$u < 0.5$$
 - dog if $$0.5 \leq u < 0.8$$
 - fox if $$0.8 \leq u < 1$$
 
-The paper keeps this exact sampling procedure, but instead of using fresh randomness, it generates the random value using++} a {--{"author":"AI","timestamp":1797205670025}@@group--}{++{"author":"AI","timestamp":1797205670025}@@secret-keyed pseudorandom function (PRF). The authors describe their universal steganographic scheme++} in {++{"author":"AI","timestamp":1797205670025}@@the following way:
+The paper (Or Zamir, [Excuse me, sir? Your language model is leaking (information)](https://arxiv.org/abs/2401.10360), 2024) keeps this exact sampling procedure, but instead of using fresh randomness, it generates the random value using++} a {--{"author":"AI","timestamp":1797205670025}@@group--}{++{"author":"AI","timestamp":1797205670025}@@secret-keyed pseudorandom function (PRF). The authors describe their universal steganographic scheme++} in {++{"author":"AI","timestamp":1797205670025}@@the following way:
 
 1. **Sample exactly like the original LLM**. At each step, the LLM gives a next-token distribution. The scheme draws a uniform value from a secret-keyed PRF and uses it to sample from that distribution. Since the value is uniform-looking, the token distribution is unchanged.
 2. **Make the PRF depend on the hidden symbol**. To transmit a code symbol $$\sigma \in \{\texttt{0},\texttt{1},\leftarrow\}$$, the generator uses randomness like $$F_{k}(r,i,\sigma)$$ where $$k$$ is the secret key, $$i$$ is the token position, and $$r$$ is a response-specific random prefix. Generate tokens while "pushing" one symbol. For several consecutive tokens, the generator samples using the PRF stream corresponding to the current symbol $$\sigma$$. The visible text still follows the normal LLM distribution.
