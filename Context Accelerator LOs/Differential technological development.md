@@ -47,3 +47,27 @@ If someone said their project makes the world safer by getting a protective tech
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Many safety projects are justified by timing: get a protection in place before the danger it guards against. This Convergence Analysis post sets out the idea, where it comes from and how its authors judge it. Read its section "Defensive acceleration", both "Description" and "Discussion".
+
+- [AI governance needs a theory of victory: Defensive acceleration (Convergence Analysis)](https://forum.effectivealtruism.org/posts/ntpu8qQGzFeqxRKhP/ai-governance-needs-a-theory-of-victory)
+
+The AI Safety Atlas looks more closely at d/acc, the best-known version of the idea. Read only "Defensive Acceleration (d/acc)"; the two collapsed boxes at its end are optional. Look for the areas of defense it covers and what it says about central control.
+
+- [[../Lenses/AI Safety Atlas (Google Docs)/Atlas - Strategies - Socio-Technical Strategies|Socio-Technical Strategies (AI Safety Atlas)]]
+
+For a sceptical look at how usable the idea is, read the section "Is DTD a useful category?" from Michael Nielsen's long notes, and stop at the next heading.
+
+- Optional: [Notes on Differential Technological Development (Michael Nielsen)](https://michaelnotebook.com/dtd/)
+
+Some argue that a safety-focused developer should itself build frontier AI. To see that argument from a developer, read "The role of frontier models in empirical safety" in Anthropic's 2023 statement of its views, and notice the trade-off it describes.
+
+- Optional: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core views on AI safety (Anthropic)]]
+
+The cards below go back to the source of d/acc and follow one fast-moving case, cyber defense.
+
+- Going further: [My techno-optimism (Vitalik Buterin)](https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html): the 2023 essay by Ethereum's co-founder that named d/acc. Read "d/acc: Defensive (or decentralization, or differential) acceleration" and its first subsection, "Defense-favoring worlds help healthy and democratic governance thrive".
+- Going further: [d/acc: one year later (Vitalik Buterin)](https://vitalik.eth.limo/general/2025/01/05/dacc2.html): Buterin's January 2025 follow-up on what d/acc means for AI safety, including what kinds of regulation and slowing he would consider. Read "The hard question: AI safety, short timelines and regulation".
+- Going further: [Autonomous AI Hacking and the Future of Cybersecurity (Adkins, Evron and Schneier)](https://www.schneier.com/essays/archives/2025/10/autonomous-ai-hacking-and-the-future-of-cybersecurity/): a short October 2025 essay by three security experts on whether AI that hacks helps attackers or defenders more, and what defenders could do. Read it all.
+- Going further: [Project Glasswing (Anthropic)](https://www.anthropic.com/glasswing): Anthropic's April 2026 project giving companies that build or maintain critical software early access to an unreleased model that finds security flaws. Read "Cybersecurity in the age of AI" and "Plans for Project Glasswing".

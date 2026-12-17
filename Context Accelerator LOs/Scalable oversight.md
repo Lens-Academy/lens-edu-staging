@@ -60,7 +60,7 @@ Eliezer Yudkowsky and Nate Soares, leading critics of current alignment plans, p
 
 - [[../Lenses/IABIED - QA - AIs Debate Compete Oversee|What if we made AIs debate, compete with, or oversee each other? (If Anyone Builds It, Everyone Dies)]]
 
-If weak-to-strong generalization is new to you, a second Rational Animations video walks through OpenAI's experiments. Watch to 16:22 ("If you'd like to help humanity").
+If weak-to-strong generalization is new to you, this video walks through OpenAI's experiments. Watch to 16:22 ("If you'd like to help humanity").
 
 - Optional: [[../Lenses/rational-animations-the-dumbest-ai-taught-the-smartest-ai-heres-how-that-went|The Dumbest AI Taught the Smartest AI (Rational Animations)]]
 

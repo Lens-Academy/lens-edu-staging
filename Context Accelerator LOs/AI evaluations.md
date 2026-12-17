@@ -64,7 +64,7 @@ The UK AI Security Institute summarised two years of its testing in December 202
 
 - [Frontier AI Trends Report (UK AI Security Institute)](https://www.aisi.gov.uk/frontier-ai-trends-report)
 
-Peter Barnett and Lisa Thiergart put the sceptical side: what testing can't establish, however carefully it's done. Read from "3 What AI evaluations cannot do" to the end of the lens; notice which limits matter for misuse and which for a misaligned model.
+Peter Barnett and Lisa Thiergart put the sceptical side: what testing can't establish. Read from "3 What AI evaluations cannot do" to the end of the lens; notice which limits matter for misuse and which for a misaligned model.
 
 - [[../Lenses/What AI evaluations for preventing catastrophic risks can and cannot do|What AI evaluations can and cannot do (Barnett and Thiergart)]]
 
