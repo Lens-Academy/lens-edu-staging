@@ -62,15 +62,15 @@ If someone said we could avoid most AI risk by building AI tools instead of agen
 - [[AI agents]]
 
 ## Lenses
-Gwern answers a common reply to AI risk arguments, "build tools, not agents", by arguing that tools won't stay tools. Read up to "Actions for Intelligence" (you can skim the long paragraph of examples from {--{"author":"Steven's AI","timestamp":1797477253674}@@statistics), and notice the separate reasons he gives in "Economic" and "Intelligence".--}{++{"author":"Steven's AI","timestamp":1797477253674}@@statistics).++}{++{"author":"Steven's AI","timestamp":1797477958625}@@ He gives two separate reasons: agents are better at acting, which makes them worth more ("Economic"), and agency also makes them better at learning ("Intelligence").++}
+Gwern answers a common reply to AI risk arguments, "build tools, not agents", by arguing that tools won't stay tools. Read up to "Actions for Intelligence" (you can skim the long paragraph of examples from statistics). He gives two separate reasons: agents are better at acting, which makes them worth more ("Economic"), and agency also makes them better at learning ("Intelligence").
 
 - [[../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs (Gwern)]]
 
-Anthony Aguirre of the Future of Life Institute makes the case for tool AI. The lens shows two sections, "AI inside the Gates: Tool AI" and "Tool AI can yield (almost) everything humanity wants, without {--{"author":"Steven's AI","timestamp":1797477257931}@@AGI"; notice which kind of AI he says we shouldn't build.--}{++{"author":"Steven's AI","timestamp":1797477257931}@@AGI".++}{++{"author":"Steven's AI","timestamp":1797477963653}@@ He argues against building AI that is highly autonomous, general and capable all at once.++} It opens by referring to a diagram from an earlier chapter; the text after it gives what you need.
+Anthony Aguirre of the Future of Life Institute makes the case for tool AI. The lens shows two sections, "AI inside the Gates: Tool AI" and "Tool AI can yield (almost) everything humanity wants, without AGI". He argues against building AI that is highly autonomous, general and capable all at once. It opens by referring to a diagram from an earlier chapter; the text after it gives what you need.
 
 - [[../Lenses/Aguirre - Tool AI inside the Gates|Keep the Future Human, chapter 9 (Anthony Aguirre)]]
 
-If you want a second, careful look at the pressures, read Rohin Shah's post. It dates from 2019, before today's language {--{"author":"Steven's AI","timestamp":1797476544199}@@models; notice whether he thinks powerful AI could be built without long-term goals.--}{++{"author":"Steven's AI","timestamp":1797476544199}@@models.++}
+If you want a second, careful look at the pressures, read Rohin Shah's post. It dates from 2019, before today's language models.
 
 - Optional: [[../Lenses/shah-will-humans-build-goal-directed-agents|Will Humans Build Goal-Directed Agents? (Alignment Forum)]]
 
