@@ -10,7 +10,7 @@ tutor_minutes: 6
 ---
 #### Video
 source:: [[../video_transcripts/computerphile-ai-self-improvement]]
-to:: 10:25.6
+show:: start-10:25.6
 
 #### Question: Open
 id:: 29182be1-e115-4a0e-aca9-0f5d96683528
