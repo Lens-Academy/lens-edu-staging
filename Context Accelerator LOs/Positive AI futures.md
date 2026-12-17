@@ -54,11 +54,11 @@ What could go right with advanced AI, and should we aim at one picture of it? St
 
 - [[../Lenses/amodei-machines-of-loving-grace|Machines of Loving Grace (Dario Amodei)]]
 
-Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts {--{"author":"Steven's AI","timestamp":1797476478567}@@"viatopia" with both utopia and solving problems one at a time. Notice what he thinks--}{++{"author":"Steven's AI","timestamp":1797476478567}@@"viatopia",++} a society {--{"author":"Steven's AI","timestamp":1797477162723}@@needs in order to steer, wherever it ends up,--}{++{"author":"Steven's AI","timestamp":1797477162723}@@on track for a near-best future, whatever that turns out to be,++} {--{"author":"Steven's AI","timestamp":1797476478567}@@and which of Amodei's hopes are on his list too.--}{++{"author":"Steven's AI","timestamp":1797476478567}@@with both utopia and solving problems one at a time.++}
+Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts {--{"author":"Steven's AI","timestamp":1797477233055}@@"viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends up,--}{++{"author":"Steven's AI","timestamp":1797477233055}@@"viatopia"++} {--{"author":"Steven's AI","timestamp":1797476478567}@@and which of Amodei's hopes are on his list too.--}{++{"author":"Steven's AI","timestamp":1797476478567}@@with both utopia and solving problems one at a time.++}
 
 - [[../Lenses/forethought-what-sort-of-post-superintelligence-society-should-we-aim-for|What sort of post-superintelligence society should we aim for? (Forethought)]]
 
-MacAskill names the long reflection as one form that viatopia could take. If that idea is new to you, watch the end of Toby Ord's talk on The Precipice, from about 16:09 ("What we do with our future is up to us"). {--{"author":"Steven's AI","timestamp":1797476479270}@@Notice what Ord puts first.--}{++{"author":"Steven's AI","timestamp":1797476479270}@@Ord puts reaching safety first, before the long reflection.++}
+MacAskill names the long reflection as one form that viatopia could take. If that idea is new to you, watch the end of Toby Ord's talk on The Precipice, from about 16:09 ("What we do with our future is up to us").{--{"author":"Steven's AI","timestamp":1797477237105}@@ Notice what Ord puts first.--}
 
 - Optional: [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|The Precipice (Toby Ord, EA Global 2020)]]
 
