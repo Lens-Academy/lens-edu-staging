@@ -8,7 +8,7 @@ title: "Automating Your Networking: quick feedback"
 #### Text
 content:: Thanks for coming! Five short questions, about two minutes. All written responses are optional.
 
-#### Question: Rating
+#### Rating
 id:: 8053d546-ba1f-4eed-989c-9c9542941442
 key:: networking_useful
 content:: How useful was today's session for what you want to get out of this course?
