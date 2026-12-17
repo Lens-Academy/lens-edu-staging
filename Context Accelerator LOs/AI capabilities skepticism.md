@@ -50,7 +50,7 @@ How well do you know the common arguments that current AI is overhyped?
 - [[AI as normal technology]]
 
 ## Lenses
-The Level 1 reading on the three AI pills was blunt about people who dismiss AI. {--{"author":"Steven's AI","timestamp":1797474415040}@@This node looks--}{++{"author":"Steven's AI","timestamp":1797474415040}@@Here we look++} more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". The essay shows that the two camps are answering different questions.
+The Level 1 reading on the three AI pills was blunt about people who dismiss AI. {--{"author":"Steven's AI","timestamp":1797474415040}@@This node looks--}{++{"author":"Steven's AI","timestamp":1797474415040}@@Here we look++} more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts {--{"author":"Steven's AI","timestamp":1797474420279}@@skeptics--}{++{"author":"Steven's AI","timestamp":1797474420279}@@AI's critics++} into two camps, "AI is fake and sucks" and "AI is real and {--{"author":"Steven's AI","timestamp":1797474420279}@@dangerous". The essay shows--}{++{"author":"Steven's AI","timestamp":1797474420279}@@dangerous", and argues++} that the {--{"author":"Steven's AI","timestamp":1797474420279}@@two camps are answering different questions.--}{++{"author":"Steven's AI","timestamp":1797474420279}@@first camp is wrong.++}
 
 - [[../Lenses/newton-the-phony-comforts-of-ai-skepticism|The phony comforts of AI skepticism (Platformer)]]
 
@@ -100,7 +100,7 @@ A passing answer could be: "It claims language models stitch together word seque
 
 #### Question: Open
 id:: 59e36314-17dd-4cdd-b3c3-ffc5956c0412
-content:: Suppose the critics are right that language models have no real understanding of what they say. How much would that reduce concern that AI agents built on such models could cause serious harm? Give the reason, saying what the potential for harm depends on. Answer in a sentence or two.
+content:: Suppose the critics are right that language models have no real understanding of what they say. How much would that reduce concern that AI agents built on such models could cause serious {--{"author":"Steven's AI","timestamp":1797474424604}@@harm? Give the reason, saying what the potential for harm depends on.--}{++{"author":"Steven's AI","timestamp":1797474424604}@@harm, and why?++} Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Little or not at all, because the potential for harm depends on what a system can do (its capabilities, and the access or power it is given), not on whether it understands in a human sense. Any one of these also counts as the reason: code that breaks into a network does the damage whether or not its writer understood it; a chess engine beats every human without understanding chess the way humans do. Also accept that lacking understanding would matter only insofar as it limits what the systems can do. Doesn't count if the answer says lacking understanding would make such systems much safer.
 
