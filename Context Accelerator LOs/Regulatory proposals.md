@@ -68,3 +68,102 @@ The cards add a critique of licensing, whole proposals broken into their parts, 
 - Going further: [Licensing is neither feasible nor effective for addressing AI risks (Narayanan and Kapoor)](https://www.normaltech.ai/p/licensing-is-neither-feasible-nor): two computer scientists, critics of many AI safety arguments, on why they oppose licensing (June 2023). The whole post is short.
 - Going further: [[../Lenses/security-cset-ai-governance-at-the-frontier|AI Governance at the Frontier (CSET)]]: a 2025 report setting out who would do what under five US proposals. For practice, read the case studies "Academia: Frontier AI Regulation: Managing Emerging Risks to Public Safety", "State Government: California's Safe and Secure Innovation for Frontier Artificial Intelligence Models Act" (a bill vetoed in 2024) and "Federal Government: Framework to Mitigate AI-Enabled Extreme Risks".
 - Going further: [How valuable are weak AI safety regulations? (LessWrong)](https://www.lesswrong.com/posts/peHyxRozoQbcMSzxm/how-valuable-are-weak-ai-safety-regulations): Michael Dickens, who wants an international ban on superintelligent AI, on what lighter rules such as mandatory testing, transparency and whistleblower protections can and can't do (June 2026). Read part III, "Specific policies, and how they might reduce extinction risk".
+
+## Tests
+#### Question: Open
+id:: 5ca95f5c-b1dd-4bf4-961a-345da9607d0a
+level:: basic
+content:: Calls to "regulate AI" can mean several different kinds of legal rule for the companies building the most capable models. Name three kinds that are often proposed, and say how each is meant to reduce risk.
+example-answer:: Licensing means developers need government permission, which can be refused, before training or releasing a model above some size, so the most dangerous projects can be stopped in advance. Liability means developers can be made to pay for harms their models cause, which gives them a reason to take care beforehand. Transparency rules make developers publish their safety plans and report serious incidents, so governments and the public can see what they are doing and spot problems.
+assessment-instructions:: Target mental model: The main legal tools proposed for frontier AI developers are licensing (government permission, which can be refused, before training or releasing a model above a threshold), liability (developers pay for harms their models cause, sometimes with required insurance), transparency and safety-reporting requirements (publishing safety plans and reports on new models, telling a government body about serious incidents), mandatory testing or auditing (checks for dangerous capabilities before release, by a government body or approved auditors) and whistleblower protections (legal protection for employees who report risks or broken rules to the authorities). They work at different points: permission in advance, payment afterwards that gives a reason to take care, disclosure, outside checking, and inside information. A correct answer names three of them, each with how it is meant to reduce risk.
+
+#### Question: Open
+id:: ef0c8803-81bd-412d-81d5-1a47f3ff9f43
+content:: A critic says that transparency laws for frontier AI developers, such as California's SB 53, only make companies publish documents and report incidents, and don't stop them from doing anything. How far is that right? Give one thing such a law doesn't do, and one way it can still change what a developer does. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: One thing it doesn't do, any one of: it doesn't forbid training or releasing any model, however capable; no one has to approve a model before release; the developer writes its own framework and sets its own thresholds and safeguards; it doesn't require any particular safety measure. Doesn't count if it says the law can stop a developer from training or releasing a model.
+- 60: One way it can still change what a developer does, any one of: under SB 53 the developer must follow the framework it publishes, and breaking it can bring fines, so its own promises become enforceable; once practices are public, quietly lowering them or saying one thing and doing another is costly (reputation, legal risk for false statements); the government, researchers, journalists, investors or customers can compare developers and press the weaker ones; incident reports give the government early warning and evidence that can lead to stronger rules; SB 53 also protects whistleblowers, who can reveal whether the published account is true. Doesn't count if it says the law has no effect at all.
+
+California's SB 53 has applied since 1 January 2026 to developers training models with more than 10^26 operations, with most duties for those that also have over $500 million in revenue. They must publish a frontier AI framework and comply with it, publish a transparency report with each new frontier model, report critical safety incidents to the state's Office of Emergency Services within 15 days, and not retaliate against whistleblowers. The attorney general can seek civil penalties of up to $1 million per violation.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Partly right: it doesn't stop anyone training or releasing a model, and the company writes its own safety plan. But the company then has to follow that plan or face fines, so its published promises become enforceable."
+
+#### Question: Choice
+id:: 872fb74c-aa1b-44a8-8d7c-e599649d62c4
+content:: As of December 2026, laws for developers of the most capable AI models are in force in the EU and in California. What do these laws mainly require of the developers?
+options::
+- [x] Publishing safety information and reporting serious incidents
+- Getting a government licence before training above a set size
+- Passing a government test of each new model before its release
+- Keeping each model's training compute below a legal cap
+shuffle:: true
+
+#### Question: Open
+id:: bb1d7a7c-2377-4a35-bc45-aef2d8bb2cc8
+content:: Some legal scholars argue that liability for harms should come before rules that regulators write in advance, such as licensing or required safety tests. Given how fast frontier AI is changing, what can liability do that such rules can't? And what can such rules do that liability can't? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What liability can do, any one of: it doesn't need regulators to know in advance which safety measures work or which risks matter, which is hard when the technology changes fast; it puts the job of finding and reducing risks on the developer, who knows its own models best, and the incentive keeps up as the technology changes; it can cover harms nobody foresaw when the rules were written; it doesn't depend on a regulator with enough expertise, or on thresholds and tests that can go out of date. Doesn't count if the only point is that liability compensates victims, with nothing on how it shapes what developers do.
+- 50: What rules written in advance can do, any one of: stop or delay a dangerous model before any harm happens (a licence can be refused, a test can block release); deal with harms too large to pay for or that can't be undone, where payment afterwards comes too late; act without waiting for someone to be harmed, sue and prove the developer caused it; give the government information and oversight before something goes wrong.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Liability doesn't need regulators to guess in advance which safeguards will work; the company has to figure that out itself or pay, and that keeps up as the technology moves. But rules like licensing can stop a dangerous model before anyone is hurt, which matters when the harm would be too big to pay for."
+
+#### Question: Choice
+id:: 62a0e21f-d28a-46ac-887f-8fdc77e313d8
+content:: Some liability proposals would also require frontier AI developers to carry insurance against the harms their models could cause. Under such a rule, who would in effect assess each developer's safety practices while it is still developing its models?
+options::
+- [x] Insurers, in setting the price of each developer's cover
+- A government regulator, in approving each new model
+- Outside auditors appointed by the government to inspect it
+shuffle:: true
+
+#### Question: Open
+id:: 9b03bd6c-f1a3-4583-a3fc-1c3ebc7136f1
+content:: Some critics say that a government licensing regime for the most capable AI models would protect the leading AI companies from competitors. How could licensing do that? And give one reply from supporters of licensing. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How, any one of: getting and keeping a licence costs money, lawyers and time that large incumbents can afford and newcomers, open-source projects or academics can't; a licence requirement limits how many developers can enter, so the current leaders keep their place; the leading companies have the most influence over how the rules and thresholds are written, and can shape them to suit themselves; the regulator comes to depend on and side with the few companies it oversees (regulatory capture).
+- 50: A reply, any one of: set the threshold high so that only the largest training runs need a licence, leaving smaller developers and startups free; the leading companies' models are where the risk lies, so rules that fall mainly on them are aimed at the right place; fewer frontier developers can be easier to oversee and can ease racing, so some loss of competition may be worth it for safety; capture can be guarded against in the design (an independent regulator, conflict-of-interest rules, public decisions, outside voices in the process); leaving development unlicensed carries risks that outweigh the harm to competition. Doesn't count if the reply only says that the companies mean well.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Big companies can afford the cost and paperwork of a licence and newcomers can't, so the leaders keep their lead, and they'd have a big say in how the rules are written. Supporters reply that the licence can be required only for the very largest training runs, so smaller developers aren't touched."
+
+#### Question: Open
+id:: 585ef630-7b1f-4bb9-b7d2-cd374b23491c
+content:: A law already requires frontier AI developers to publish safety reports and to have each new model checked by approved outside auditors before release. What kind of problem could legal protection for whistleblowers bring to light that these requirements might miss? Give one example. And what does such protection depend on in order to work? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 70: An example of a problem that reports and audits might miss, which insiders could see, any one of: the company not following its own published safety framework, or its reports misstating what it does or what tests found; models used inside the company (for example for AI research) without being released, so never audited; information, model versions or access withheld from the auditors, who see only what the company shows them; pressure to rush or skip safety testing before a deadline; security lapses, such as weak protection of model weights; warning signs staff notice that don't yet count as a reportable incident. The answer needs a concrete kind of problem, not only "more information".
+- 30: What it depends on, any one of: employees knowing about the problem (some are known to only a few people); employees being willing to report despite career, financial or social costs that legal protection can't fully remove; an authority that receives reports and acts on them; the law covering the kind of concern (for example serious risks that don't yet break any rule).
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Staff could reveal that the company is using an untested model internally, or skipping steps in its own safety plan, which the auditors never see because they only check what they're shown. But it only works if someone inside knows and is willing to risk their career to speak up."
+
+#### Question: Choice
+id:: c7068ac0-eda5-409e-b877-e25aebf4dbce
+content:: A law requires each large frontier AI developer to have a published safety framework and to follow it, with fines for breaking it. Under such a law, who decides the capability levels at which a model needs stronger safeguards?
+options::
+- [x] The developer, in its own framework
+- A government regulator, for all developers
+- An outside auditor the developer must hire
+- The legislature, in the law's own text
+shuffle:: true
+
+#### Question: Open
+id:: bcffc937-996c-49c2-a590-686baecd108e
+content:: A bill would require every new frontier AI model to be checked for dangerous capabilities before release. The checking could be done by a government body, or by private auditors that the government approves and the developer pays. Give one advantage of each option. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: An advantage of a government body, any one of: it isn't paid by the developers, so it has no commercial reason to go easy on them or to keep them as clients; it answers to the public; it sees models from every developer and keeps what it learns, so it can compare them and spot trends; it can be given legal powers, such as demanding access or stopping a release; what it finds can feed directly into rules.
+- 50: An advantage of approved private auditors, any one of: they can pay more and hire scarce experts faster than a government body, which matters if regulators lack the expertise to judge frontier models; their number can grow with the industry and keep pace with new models; several auditors can specialise or compete on quality; the government needn't build a large new agency first; the government keeps a check through approving and setting standards for auditors, as in financial auditing.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A government body isn't paid by the companies it checks, so it has no reason to go soft on them. Private auditors can pay what it takes to hire the few people who really know how to test these models, and can grow as fast as the industry."
+
+#### Question: Open
+id:: d9c1654b-806a-406a-ace3-17c1c4e7a5ef
+content:: On 30 November 2026 Anthropic proposed legislation for frontier AI developers. As reported, it would require risk assessments when a new frontier model is trained or used inside the company; testing and auditing by the government or licensed third parties; independent evaluators placed inside the companies; and a legal waiting period of 60 to 90 days before a significantly more capable model is used to help build future frontier models. Name one of the main regulatory tools that this description doesn't include. And how is the waiting period different from licensing? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: A tool the description doesn't include, any one of: liability for harms (including required insurance); whistleblower protections; publishing safety plans or reports (the description doesn't say the risk assessments are made public); licensing in the strict sense, if the answer says why the waiting period isn't one. Doesn't count if it names mandatory testing or auditing, which the description includes.
+- 60: The difference: licensing requires permission from the government, which can be refused, before a model is trained or released, while the waiting period is a fixed delay that ends on its own, with no one having to approve the model. Also accept an answer that says the proposal would come close to licensing if the required tests or audits could block the model's use, as long as it says what a licence adds (a decision that can say no). Doesn't count if it says the waiting period stops the model from being trained or released.
+
+The proposal was made in Dario Amodei's essay "We Must Pace the Frontier, Part 2" (30 November 2026), alongside delays to Anthropic's own work. As of December 2026 it is a proposal, not law, and describes pacing rather than a pause on all development.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It says nothing about making developers pay for harms, so liability is missing. The waiting period just delays things for a set time and then it's over, whereas a licence means the government has to say yes and can say no."

@@ -128,8 +128,8 @@ A passing answer could be: "It could have been trained on answers written by a b
 id:: 19608782-0530-4edc-b63d-8e981c544b07
 content:: Suppose it became practical to train a frontier model across many small sites linked over the internet, instead of in one giant data center. Which of these compute-governance measures would this weaken most?
 options::
-- [x] Looking for undeclared training runs by spotting facilities with unusual power use
-- Requiring developers to report any training run above a set amount of compute
+- [x] Finding secret training runs by spotting facilities' heavy power use
+- Requiring developers to report training runs above a compute threshold
 - Restricting which countries can buy the most advanced AI chips
 shuffle:: true
 
