@@ -57,3 +57,31 @@ How well could you explain what AI scheming is, and what experiments on current 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+A model that schemes would try to hide it, which makes scheming hard to study. Start with what scheming is and what a model would need to do it: read the AI Safety Atlas section up to "Dimensions".
+
+- [[../Lenses/AI Safety Atlas - Goal Misgeneralization - Scheming|Scheming (AI Safety Atlas)]]
+
+Module 3's first level covered Anthropic's alignment-faking experiment. Apollo Research's 2024 in-context scheming tests are the other main early result. Read up to "Takeaways", noticing what the authors say they did not show.
+
+- [Frontier Models are Capable of In-context Scheming (Apollo Research, LessWrong)](https://www.lesswrong.com/posts/8gy7c8GAPkuu6wTiX/frontier-models-are-capable-of-in-context-scheming)
+
+In 2025 Apollo and OpenAI tried to train scheming out of two OpenAI models. Read to the end of "Situational awareness causally influences covert behavior", noticing why the results are hard to interpret.
+
+- [Stress Testing Deliberative Alignment for Anti-Scheming Training (Apollo Research)](https://www.apolloresearch.ai/research/stress-testing-deliberative-alignment-for-anti-scheming-training)
+
+A 2026 LASR Labs study asks a different question: how often agents scheme in set-ups closer to real use. Read the post up to the comments.
+
+- [Understanding when and why agents scheme (LASR Labs, LessWrong)](https://www.lesswrong.com/posts/amYmcwCuyuCEZcrRm/understanding-when-and-why-agents-scheme)
+
+Whether training would produce schemers is disputed. If the arguments are new to you, read the Abstract and Introduction of Joe Carlsmith's report, stopping at "0.1 Preliminaries".
+
+- Optional: [[../Lenses/carlsmith-new-report-scheming-ais-will-ais-fake-alignment-during-training-in-order-to-get-power|Scheming AIs: Will AIs fake alignment during training in order to get power? (Joe Carlsmith)]]
+
+The cards add a study of deception trained in on purpose, critics of the main argument for scheming, another 2026 study and a critique of how such research is done.
+
+- Going further: [[../Lenses/hubinger-sleeper-agents-training-deceptive-llms-that-persist-through-safety-training|Sleeper Agents (Anthropic)]]: the 2024 paper in which researchers trained models to misbehave on a hidden trigger, then applied standard safety training. It's technical; read the Abstract and the Introduction, stopping at "Background".
+- Going further: [Counting arguments provide no evidence for AI doom (Nora Belrose and Quintin Pope, LessWrong)](https://www.lesswrong.com/posts/YsFZF3K9tuzbfrLxo/counting-arguments-provide-no-evidence-for-ai-doom): two critics of AI safety arguments reply to one of Carlsmith's main reasons for concern. Read the opening and "The counting argument for overfitting".
+- Going further: [Testing Gemini models for scheming tendencies (Google DeepMind Safety Research)](https://deepmindsafetyresearch.medium.com/testing-gemini-models-for-scheming-tendencies-3368c013ff16): Google DeepMind's tests of its own models, including traps set inside real research codebases. Read from "Scheming honeypot evaluations" to the end.
+- Going further: [[../Lenses/Summerfield - Lessons from a chimp (abstract and critique of methods)|Lessons from a Chimp: AI "Scheming" and the Quest for Ape Language (UK AI Security Institute)]]: researchers at the UK's government AI institute question how scheming studies are run, by comparison with 1970s research on ape language. The lens shows the Abstract and "A critique of current methods used to measure AI scheming".
