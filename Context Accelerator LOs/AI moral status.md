@@ -64,7 +64,7 @@ How well could you explain the debate over whether AI systems could have experie
 - [[AI alignment]]
 
 ## Lenses
-Could an AI system be someone rather than something, and how would we tell? Start with this 2024 profile from 80,000 Hours. Read from "Humanity may soon grapple with many AI systems that could be conscious" to the end of "We don't know how to assess the moral status of AI systems". It separates consciousness, sentience and agency, and puts little weight on what models say about {--{"author":"Steven's AI","timestamp":1797477406313}@@themselves.--}{++{"author":"Steven's AI","timestamp":1797477406313}@@themselves.++}
+Could an AI system be someone rather than something, and how would we tell? Start with this 2024 profile from 80,000 Hours. Read from "Humanity may soon grapple with many AI systems that could be conscious" to the end of "We don't know how to assess the moral status of AI systems". It separates consciousness, sentience and agency, and puts little weight on what models say about {--{"author":"Steven's AI","timestamp":1797478023295}@@themselves.--}{++{"author":"Steven's AI","timestamp":1797478023295}@@themselves, since they learn to talk about inner states from human writing.++}
 
 - [[../Lenses/fenwick-moral-status-of-digital-minds|Moral status of digital minds (80,000 Hours)]]
 
