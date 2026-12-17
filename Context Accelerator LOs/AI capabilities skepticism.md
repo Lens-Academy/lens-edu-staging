@@ -54,7 +54,7 @@ The Level 1 reading on the three AI pills was blunt about people who dismiss AI.
 
 - [[../Lenses/newton-the-phony-comforts-of-ai-skepticism|The phony comforts of AI skepticism (Platformer)]]
 
-Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. He says which parts of Newton's description he rejects, restates what he claims about language models, and says whether he thinks AI could be dangerous.
+Within days came a reply from Gary Marcus, a cognitive scientist and leading critic of language models. He {--{"author":"Steven's AI","timestamp":1797476275423}@@says which parts of Newton's description he rejects, restates what he claims about language models,--}{++{"author":"Steven's AI","timestamp":1797476275423}@@rejects the claim that AI is fake, restates his view that language models are badly overrated++} and {--{"author":"Steven's AI","timestamp":1797476275423}@@says whether he thinks--}{++{"author":"Steven's AI","timestamp":1797476275423}@@won't lead to general++} AI {--{"author":"Steven's AI","timestamp":1797476275423}@@could be--}{++{"author":"Steven's AI","timestamp":1797476275423}@@on their own, and says they are already++} dangerous.
 
 - [[../Lenses/marcus-hard-forked-casey-newtons-distorted-portrait-of-gary-marcus-and-ai-skepticism|Hard-forked! Casey Newton's distorted portrait of Gary Marcus and AI skepticism (Gary Marcus)]]
 
