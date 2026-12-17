@@ -15,8 +15,8 @@ The clip below picks up where Unit 2 left off. It introduces the three traps tha
 
 #### Video
 source:: [[../video_transcripts/jetbrains-academy-therapy-for-the-vibe-coded-brain]]
-from:: 6:50
-to:: 8:56
+{--{"author":"Iris show-switch's AI","timestamp":1797523845425}@@from:: 6:50
+to:: 8:56--}{++{"author":"Iris show-switch's AI","timestamp":1797523845425}@@show:: 6:50-8:56++}
 
 #### Text
 content::
