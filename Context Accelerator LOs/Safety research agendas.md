@@ -77,7 +77,7 @@ assessment-instructions:: Target mental model: Work on making a model safe tries
 
 #### Question: Choice
 id:: 7609c681-3667-4c98-b317-c8cf8cd6906b
-content:: Researchers fine-tune a large model using only labels produced by a much smaller, weaker model, and measure how much of the large model's ability those imperfect labels manage to bring out. The setup stands in for people training models that are smarter than they are. Which research family does this work belong to?
+content:: Researchers further train a large model using only labels produced by a much smaller, weaker model, and measure how much of the large model's ability those imperfect labels manage to bring out. The setup stands in for people training models that are smarter than they are. Which research family does this work belong to?
 options::
 - [x] Scalable oversight
 - AI control
@@ -97,7 +97,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 87377042-03e9-4a7c-ae6e-8459f8c4f524
-content:: A lab's safety measures for a new model are meant to stop it causing harm even if it tries to. To test them, a red team takes the model's place and does its best to slip harmful actions past the measures, and the measures catch every attempt. What does this result mainly tell the lab?
+content:: A lab's safety measures for a new model are meant to stop it causing harm even if it tries to. To test them, a team of people takes the model's place and does its best to slip harmful actions past the measures, and the measures catch every attempt. What does this result mainly tell the lab?
 options::
 - [x] That the measures would likely stop a model no better at evading them than the red team
 - That the model is unlikely to have goals that would lead it to try to cause harm

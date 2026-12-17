@@ -149,9 +149,9 @@ shuffle:: true
 
 #### Question: Open
 id:: bcffc937-996c-49c2-a590-686baecd108e
-content:: A bill would require every new frontier AI model to be checked for dangerous capabilities before release. The checking could be done by a government body, or by private auditors that the government approves and the developer pays. Give one advantage of each option. Answer in two or three sentences.
+content:: A bill would require every new frontier AI model to be checked for dangerous capabilities before release. The checking could be done by a government body, or by private auditing firms that the government approves. Give one advantage of each option. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: An advantage of a government body, any one of: it isn't paid by the developers, so it has no commercial reason to go easy on them or to keep them as clients; it answers to the public; it sees models from every developer and keeps what it learns, so it can compare them and spot trends; it can be given legal powers, such as demanding access or stopping a release; what it finds can feed directly into rules.
+- 50: An advantage of a government body, any one of: it isn't paid by the developers (private auditors usually are paid by the firms they check), so it has no commercial reason to go easy on them or to keep them as clients; it answers to the public; it sees models from every developer and keeps what it learns, so it can compare them and spot trends; it can be given legal powers, such as demanding access or stopping a release; what it finds can feed directly into rules.
 - 50: An advantage of approved private auditors, any one of: they can pay more and hire scarce experts faster than a government body, which matters if regulators lack the expertise to judge frontier models; their number can grow with the industry and keep pace with new models; several auditors can specialise or compete on quality; the government needn't build a large new agency first; the government keeps a check through approving and setting standards for auditors, as in financial auditing.
 
 If the answer is correct by a route these elements don't list, give it full marks.
