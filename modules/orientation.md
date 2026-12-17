@@ -21,7 +21,7 @@ tldr:: Is the danger of advanced AI that it turns evil? Max Tegmark argues the r
 summary_for_tutor:: Video clip (to 3:46) of Max Tegmark on minutephysics framing intelligence as information processing with no physical barrier to machines surpassing humans, and arguing the core concern is competence rather than malevolence, illustrated by the heat-seeking missile, the anthill-and-dam, and the cats-and-dogs alignment analogies.
 #### Video
 source:: [[../video_transcripts/minutephysics-myths-and-facts-about-superintelligent-ai]]
-to:: 3:46
+{--{"author":"Iris show-switch's AI","timestamp":1797523503811}@@to:: 3:46--}{++{"author":"Iris show-switch's AI","timestamp":1797523503811}@@show:: start-3:46++}
 # Lens: Golem King
 id:: 211ae52b-4bde-493c-b087-4d6cb366d630
 tldr:: A king builds a servant smarter than himself, then cannot tell if it is truly loyal or just cunning enough to fake it. A parable about trusting a mind you can no longer inspect.
