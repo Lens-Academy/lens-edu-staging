@@ -18,8 +18,8 @@ A participant has just spoken. You have about three seconds to choose what to do
 
 #### Video
 source:: [[../video_transcripts/lens-academy-taking-shares]]
-from:: 0:00
-to:: 7:30
+{--{"author":"Iris show-switch's AI","timestamp":1797524066594}@@from:: 0:00
+to:: 7:30--}{++{"author":"Iris show-switch's AI","timestamp":1797524066594}@@show:: 0:00-7:30++}
 
 #### Text
 content::
