@@ -56,3 +56,23 @@ How well could you judge whether a set of AI safeguards really adds up to layere
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Most AI safety plans stack several imperfect safeguards instead of trusting one. The question is when stacking really multiplies protection. Read the AI Safety Atlas from the top of the page up to "Defensive Acceleration (d/acc)": it sets out the Swiss cheese idea and what the idea depends on.
+
+- [[../Lenses/AI Safety Atlas - Strategies - Socio-Technical Strategies|Socio-Technical Strategies (AI Safety Atlas)]]
+
+If you haven't seen a company's safeguards against misuse set out layer by layer, read Anthropic's plan from October 2024: find "Deployment Safeguards" and stop at "Security Safeguards". Try placing each layer in the lists above.
+
+- Optional: [[../Lenses/anthropic-responsible-scaling-policy|Responsible Scaling Policy (Anthropic)]]
+
+Ryan Greenblatt and Buck Shlegeris of Redwood Research describe two lines of defense against a model that may be hiding misaligned goals. Read it for what each line has to assume about the model.
+
+- [[../Lenses/The case for ensuring that powerful AIs are controlled|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
+
+The cards add a company's plan against misalignment, a test that broke a layered defense, and two critiques of relying on many weak layers.
+
+- Going further: [Securing the future of AI agents (Google DeepMind)](https://deepmind.google/blog/securing-the-future-of-ai-agents/): Google DeepMind's June 2026 summary of how it layers control on top of alignment for the AI agents it uses internally. Read from the start through "Scaling security as AI gets smarter".
+- Going further: [Layered AI Defenses Have Holes (FAR.AI)](https://far.ai/news/defense-in-depth): FAR.AI and the UK AI Security Institute test an attack built for a pipeline of input filter, model and output filter, and make recommendations. Short; read it all.
+- Going further: [When is defense in depth unhelpful? (Oscar Delaney, EA Forum)](https://forum.effectivealtruism.org/posts/pqgw7kwrhtBRS4B6A/when-is-defense-in-depth-unhelpful): a short post weighing the case for and against spreading effort over many layers, with a section on AI safety. Read it all.
+- Going further: [[../Lenses/Security Mindset and Ordinary Paranoia|Security Mindset and Ordinary Paranoia (Eliezer Yudkowsky)]]: a dialogue about computer security, one passage of which questions piling up weak defenses. Read from Coral's "Okay, so... you thought of putting the encrypted password file" to her reply ending "putting out risk-fires".

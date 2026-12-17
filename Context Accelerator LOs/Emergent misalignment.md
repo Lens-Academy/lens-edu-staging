@@ -57,3 +57,29 @@ How well could you explain how training a model on one narrow behavior can chang
 ## Requires
 
 ## Helpful first
+
+## Lenses
+The open-problems post by Betley and Tan in this module's first level introduced the insecure-code result and the questions it raised. The readings here cover what was found next, the explanation many researchers give, and the fixes being tried.
+
+Start with Anthropic's account of its 2025 study of reward hacking in real coding environments. Read the "Blog post" section; the abstract and Twitter thread above it cover the same ground more briefly.
+
+- [[../Lenses/evhub-natural-emergent-misalignment-from-reward-hacking-in-production-rl|Natural emergent misalignment from reward hacking (Anthropic)]]
+
+OpenAI's post widens the range of findings and looks inside the model for a cause. Read all of it, and notice which fixes it tries.
+
+- [Toward understanding and preventing misalignment generalization (OpenAI)](https://openai.com/index/emergent-misalignment/)
+
+If the persona explanation is new to you, this short Anthropic post sets it out, with emergent misalignment as one of its examples.
+
+- Optional: [[../Lenses/anthropic-the-persona-selection-model|The persona selection model (Anthropic)]]
+
+Not everyone accepts that explanation. Read the abstract of this 2026 paper by Li and colleagues for one challenge to it.
+
+- [Emergent Misalignment Is Not Magical (arXiv)](https://arxiv.org/abs/2608.29118)
+
+The cards below add the original study, a larger follow-up on reward hacking, a result in the other direction, and another account of why narrow training spreads.
+
+- Going further: [[../Lenses/betley-emergent-misalignment|Emergent Misalignment (Betley et al.)]]: the project page of the original insecure-code study, with its control experiments and a version with a hidden trigger. Read the Abstract.
+- Going further: [Training a misaligned reward seeker (Anthropic)](https://alignment.anthropic.com/2026/reward-seeker/): Anthropic's August 2026 study of reward hacking at larger scale, in a model trained on purpose to hack. Read the tl;dr and "Summary of Results", then "Related Work" for how its results compare with the 2025 study's.
+- Going further: [Reinforcement Learning Towards Broadly and Persistently Beneficial Models (arXiv)](https://arxiv.org/abs/2606.24014): a 2026 paper by OpenAI researchers on whether training for good behavior in some areas spreads to others. Read the abstract.
+- Going further: [[../Lenses/soligo-emergent-misalignment-is-easy-narrow-misalignment-is-hard|Emergent Misalignment is Easy, Narrow Misalignment is Hard]]: a technical paper asking why training finds the broad change rather than the narrow one. Read the Abstract and Introduction.
