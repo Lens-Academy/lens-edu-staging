@@ -107,8 +107,7 @@ content::
 \## Part 5: using the untrusted model as a monitor
 
 #### Video
-from:: 20:54.8
-to:: 27:39.1
+show:: 20:54.8-27:39.1
 
 #### Text
 content::
