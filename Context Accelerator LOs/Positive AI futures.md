@@ -54,7 +54,7 @@ What could go right with advanced AI, and should we aim at one picture of it? St
 
 - [[../Lenses/amodei-machines-of-loving-grace|Machines of Loving Grace (Dario Amodei)]]
 
-Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts {--{"author":"Steven's AI","timestamp":1797477233055}@@"viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends up,--}{++{"author":"Steven's AI","timestamp":1797477233055}@@"viatopia"++} {--{"author":"Steven's AI","timestamp":1797476478567}@@and which of Amodei's hopes are on his list too.--}{++{"author":"Steven's AI","timestamp":1797476478567}@@with both utopia and solving problems one at a time.++}
+Amodei describes a destination. William MacAskill of Forethought argues against choosing one yet, and contrasts {--{"author":"Steven's AI","timestamp":1797477938559}@@"viatopia" with both utopia and solving problems one at a time. Notice what he thinks a society needs in order to steer, wherever it ends up,--}{++{"author":"Steven's AI","timestamp":1797477938559}@@"viatopia", a society on track for a near-best future, whatever that turns out to be,++} {--{"author":"Steven's AI","timestamp":1797476478567}@@and which of Amodei's hopes are on his list too.--}{++{"author":"Steven's AI","timestamp":1797476478567}@@with both utopia and solving problems one at a time.++}
 
 - [[../Lenses/forethought-what-sort-of-post-superintelligence-society-should-we-aim-for|What sort of post-superintelligence society should we aim for? (Forethought)]]
 
