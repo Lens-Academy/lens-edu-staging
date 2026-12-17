@@ -54,7 +54,7 @@ How well could you explain what it would take for an advanced AI to let people c
 ## Lenses
 "We can always switch it off" assumes the AI will let us. The readings below ask what that would take, and why it is hard to build an AI that does.
 
-In this video, Rob Miles (who also made the video on instrumental goals in this module's first level) tries one fix after another for a robot with a stop button.{++{"author":"Steven's AI","timestamp":1797477929134}@@ Most fixes fail in one of two ways: the robot either fights to keep the button from being pressed or tries to get it pressed.++}{--{"author":"Steven's AI","timestamp":1797477498885}@@ Watch for how each fix fails.--}
+In this video, Rob Miles (who also made the video on instrumental goals in this module's first level) tries one fix after another for a robot with a stop button. Most fixes fail in one of two ways: the robot either fights to keep the button from being pressed or tries to get it pressed.
 
 - [[../Lenses/computerphile-ai-stop-button-problem|AI "Stop Button" Problem (Computerphile)]]
 
@@ -62,7 +62,7 @@ Anthropic's constitution for Claude is one lab's attempt to train corrigibility 
 
 - [[../Lenses/Anthropic - How we think about corrigibility|Claude's Constitution (Anthropic)]]
 
-Stuart Russell proposes a different route: an AI that is unsure what people want. If this idea is new to you, read his short magazine {--{"author":"Steven's AI","timestamp":1797477228614}@@piece, and look at what he thinks that uncertainty does for the off switch.--}{++{"author":"Steven's AI","timestamp":1797477228614}@@piece.++}{++{"author":"Steven's AI","timestamp":1797477933963}@@ He argues that such an AI has a reason to leave its off switch alone, since people would only press it to stop the AI doing something they don't want.++}
+Stuart Russell proposes a different route: an AI that is unsure what people want. If this idea is new to you, read his short magazine piece. He argues that such an AI has a reason to leave its off switch alone, since people would only press it to stop the AI doing something they don't want.
 
 - Optional: [[../Lenses/Russell - Should We Fear Supersmart Robots|Should We Fear Supersmart Robots? (Scientific American)]]
 
