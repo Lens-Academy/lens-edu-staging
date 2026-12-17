@@ -69,7 +69,7 @@ Whether such methods are enough is disputed. In this 2026 debate after the Huggi
 
 - [Are Current AI Safety Techniques Enough? (FAR.AI)](https://www.youtube.com/watch?v=znH5lGr3Qxc&t=972s)
 
-The cards below add a post on local versus global alignment, an Anthropic researcher's view of how aligned current models are, and two more of the named methods up close.
+The cards add a post on local versus global alignment, an Anthropic researcher on how aligned current models are, and two more methods up close.
 
 - Going further: [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]: a short, one-sided post arguing that getting today's AI products to behave as intended (what the summary above calls local alignment) is a different problem from alignment that keeps holding for superintelligence (global alignment). Read it all.
 - Going further: [[../Lenses/evhub-alignment-remains-a-hard-unsolved-problem|Alignment Remains a Hard, Unsolved Problem (LessWrong)]]: Evan Hubinger of Anthropic on why he finds current models fairly well aligned and still worries about future ones. The lens shows the opening and "What makes alignment hard?" through "Outer alignment".
