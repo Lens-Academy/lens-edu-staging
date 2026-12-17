@@ -37,7 +37,7 @@ summary_for_tutor:: Optional video clip (to 1:50) from Rational Animations on ho
 optional:: true
 #### Video
 source:: [[../video_transcripts/rational-animations-how-a-deepfake-may-have-undermined-an-election]]
-to:: 1:50
+{--{"author":"Iris show-switch's AI","timestamp":1797523480607}@@to:: 1:50--}{++{"author":"Iris show-switch's AI","timestamp":1797523480607}@@show:: start-1:50++}
 # Lens:
 source:: ![[../Lenses/10 reasons]]
 # Lens:

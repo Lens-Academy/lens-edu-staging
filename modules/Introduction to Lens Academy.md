@@ -76,7 +76,7 @@ content::
 What is intelligence anyway? What should we expect superintelligent AI to be like?
 #### Video
 source:: [[../video_transcripts/minutephysics-myths-and-facts-about-superintelligent-ai]]
-to:: 3:46
+{--{"author":"Iris show-switch's AI","timestamp":1797523489670}@@to:: 3:46--}{++{"author":"Iris show-switch's AI","timestamp":1797523489670}@@show:: start-3:46++}
 #### Text
 content::
 This video was created in 2018. It's still highly relevant today. One thing has dramatically changed, though: while the video said superintelligence is still decades away, recent AI progress has had experts change their estimates. Many now think superintelligence is just years away. Yikes.
