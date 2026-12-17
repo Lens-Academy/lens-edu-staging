@@ -270,10 +270,8 @@ content::
 %% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose --}{++{"author":"AI","timestamp":1797286783540}@@sections that fit this slot (54:34 in total) and skips the rest.
 
 #### Video
-++}source::{--{"author":"AI","timestamp":1797286783540}@@ field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"AI","timestamp":1797286783540}@@ [[../../../video_transcripts/iliad-online-singular-learning-theory-kai-ogden]]
-from:: 0:27
-to:: 55:42
-skip:: 1:54-2:35++}
+++}source::{--{"author":"Iris show-switch's AI","timestamp":1797524452950}@@ field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"Iris show-switch's AI","timestamp":1797524452950}@@ [[../../../video_transcripts/iliad-online-singular-learning-theory-kai-ogden]]
+show:: 0:27-1:54, 2:35-55:42++}
 
 #### Text
 content::
