@@ -30,7 +30,7 @@ Some AI companies have started taking steps for their models' welfare, while oth
 
 **Views on AI moral status:**
 - that current systems are probably not conscious, but future ones could be
-- that consciousness depends on biology, so AI built on computers can't have it
+- that consciousness {--{"author":"Steven's AI","timestamp":1797474501244}@@depends on--}{++{"author":"Steven's AI","timestamp":1797474501244}@@is tied to++} biology, so AI {--{"author":"Steven's AI","timestamp":1797474501244}@@built--}{++{"author":"Steven's AI","timestamp":1797474501244}@@running++} on computers {--{"author":"Steven's AI","timestamp":1797474501244}@@can't --}{++{"author":"Steven's AI","timestamp":1797474501244}@@is unlikely to ++}have {--{"author":"Steven's AI","timestamp":1797474501244}@@it--}{++{"author":"Steven's AI","timestamp":1797474501244}@@it, or can't++}
 - that the uncertainty is reason enough to take cheap precautions now
 - that AI which seems conscious is a danger because it misleads people, whatever the truth
 
