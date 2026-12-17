@@ -91,16 +91,7 @@ content:: How can a model trained only to predict text play many different chara
 example-answer:: To predict text well, a model has to model the many people and characters whose words appear in it, so it learns to write in the voice of any of them. A chatbot lays the conversation out as a dialogue between a user and an assistant, and the model writes the assistant's lines: the assistant is one character the model plays, which post-training shapes and makes the default, and it isn't the same thing as the network that produces its words.
 assessment-instructions:: Target mental model: Predicting text written by many different people, real and fictional, requires modelling who is writing or speaking, so a pretrained model learns to produce text in the voice of many characters (personas). A chatbot is the model writing the lines of one such character, the assistant, in a dialogue with the user. Post-training shapes this assistant character (knowledgeable, helpful, careful) and makes it the default. The character is distinct from the network that plays it.
 
-{--{"author":"Steven's AI","timestamp":1797459739687}@@#### Question: Open
-id:: 34f32f3d-3360-4c88-a007-df6e9e7e285d
-content:: Asked why people crave sugar, a chatbot assistant may explain that "our ancestors evolved" to seek out sweet food, and assistants sometimes say they "chuckled" at a joke or will deliver something "in person". Their developers didn't train them to talk as if they were human. Why do they do it? Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: The source is pretraining: the model learned to write in the voices of the people (and human-like characters) behind its training text, and the assistant character it plays is built out of those human-like characters, so when it writes the assistant's lines it sometimes writes what a human in that position would say, human details included. Any wording that traces the assistant's voice to the human writers or characters of its training text counts. Doesn't count if the answer puts it down only to developers deliberately training a friendly or relatable manner, or says the model believes it is human or is trying to deceive.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Almost all its training text was written by humans, so the model learned to write as people do, and the assistant it plays is built from those human voices; sometimes predicting the assistant's next line produces what a person would say."
-
---}#### Question: Choice
+#### Question: Choice
 id:: b2285735-4736-4ece-bc1b-6475f5ca8a94
 content:: A language model has been trained only to predict text, with no further training of any kind afterwards. Does it need more training before it can be used as a chatbot that answers a user's questions?
 options::
