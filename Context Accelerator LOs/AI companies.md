@@ -25,7 +25,7 @@ Many proposals for governing frontier AI, from voluntary safety pledges to laws 
 - the leading Chinese developers, such as DeepSeek and Alibaba
 
 **Other developers to know:**
-- Microsoft, OpenAI's largest investor, which also builds its own models
+- Microsoft, a major investor in OpenAI, which also builds its own models
 - Amazon, a major investor in Anthropic and supplier of its compute, which is also building its own frontier model
 - Mistral, Europe's best-known developer
 - new labs founded by researchers who left the leaders, such as Safe Superintelligence, Thinking Machines Lab and AMI Labs
