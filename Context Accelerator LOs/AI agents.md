@@ -68,7 +68,7 @@ Anthropic's late-2024 guide for developers gives the engineers' definition of an
 
 - Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
 
-Rob Wiblin reviews tests of AI running whole jobs, from a simulated vending machine to real shops. The lens shows the stretch from 25:50 ("A different test that does try to imagine an entire job") to 33:48, where Exhibit 6 begins. Notice the kinds of mistake that pile up over weeks of work.
+Rob Wiblin reviews tests of AI running whole jobs, from a simulated vending machine to real shops. The lens shows the stretch from 25:50 ("A different test that does try to imagine an entire job") to 33:48, where Exhibit 6 begins. {--{"author":"Steven's AI","timestamp":1797476178711}@@Notice the kinds--}{++{"author":"Steven's AI","timestamp":1797476178711}@@Over weeks++} of {--{"author":"Steven's AI","timestamp":1797476178711}@@mistake that--}{++{"author":"Steven's AI","timestamp":1797476178711}@@work, small mistakes++} pile{--{"author":"Steven's AI","timestamp":1797476178711}@@ up over weeks of work.--}{++{"author":"Steven's AI","timestamp":1797476178711}@@ up.++}
 
 - [[../Lenses/Wiblin - Tests of AI running whole jobs (video only)|What the hell happened with AGI timelines in 2026? (80,000 Hours)]]
 
