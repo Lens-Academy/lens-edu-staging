@@ -34,6 +34,13 @@ Some leading AI companies' safety plans count on people, helped by AI, being abl
 
 %% Why this node, and why these parts: Post-training ends on the limit that RLHF rewards what looks right to raters, a gap that grows on tasks they can't check; this node takes that limit as a research problem, because nearly every plan to align systems smarter than us needs some answer to it, and some labs name it as a main pillar of their approach. The first ability ties the problem to what learners already know (Post-training, Sycophancy) and to the outer half of alignment, so they don't mistake better oversight for a full solution. The approaches are the three the scope note names plus AI critiques, which a well-informed reader would expect, since critique models are the form of AI-assisted oversight already used in labs' training; each is taught at the level of the idea it relies on, not its mechanics. The testing ability covers sandwiching and small-model stand-ins without naming them, because learners need to know what current evidence can and can't show before weighing it. The reasons the approaches may not scale get the most weight, as Luc asked: seven, each a separate worry, with a reply ability so the list doesn't read as a verdict; the last ability makes learners read results against them. We left out process supervision (rewarding each reasoning step), which is more a training method than an answer to the oversight gap; eliciting latent knowledge, which belongs to ARC's agenda in Safety research agendas; constitutional AI, which Prosaic alignment owns; and the formal theory of debate (complexity classes), which is below the inclusion bar. %%
 
+## Self-check
+How well could you explain how people might supervise AI on tasks they can't check themselves, and why that might stop working?
+- I could explain the main proposals and the experiments testing them, and argue both sides of whether they'll hold for superhuman AI. → mastered
+- I know the main proposals and roughly how they work, but couldn't say much about where they might break. → check
+- I've heard of scalable oversight or AI debate, but couldn't say what the proposals involve. → prime
+- I hadn't thought about how anyone would check AI work they couldn't do themselves. → learn
+
 ## Requires
 
 ## Helpful first
