@@ -307,6 +307,7 @@ We know of no other government with its own control research team, but some laws
 [^cite-cooley-sb53]: Cooley (2026), *New York's frontier AI law gets a California makeover, with some key differences*. [Cooley](https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences)
 [^cite-raise]: Cooley (2026), *New York's frontier AI law gets a California makeover, with some key differences*. [Cooley](https://www.cooley.com/news/insight/2026/2026-03-31-new-yorks-frontier-ai-law-gets-a-california-makeover-with-some-key-differences)
 [^cite-ai-forge]: DARPA, *AI Forge*. [DARPA](https://www.darpa.mil/research/programs/ai-forge)
+[^cite-naaimes]: NIST (2026), *International Network for Advanced AI Measurement, Evaluation and Science*. [NIST](https://www.nist.gov/news-events/news/2026/02/international-network-advanced-ai-measurement-evaluation-and-science)
 
 </callout>
 
