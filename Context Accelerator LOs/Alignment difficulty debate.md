@@ -63,7 +63,7 @@ People who study alignment closely disagree about how hard it will be, often whi
 
 - [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control (AI Optimism)]]
 
-Evan Hubinger, an alignment researcher at Anthropic, puts the middle view: alignment is hard but can be solved. {--{"author":"Steven's AI","timestamp":1797476208845}@@Notice why he--}{++{"author":"Steven's AI","timestamp":1797476208845}@@He++} thinks today's fairly well-behaved models don't settle the {--{"author":"Steven's AI","timestamp":1797476208845}@@question.--}{++{"author":"Steven's AI","timestamp":1797476208845}@@question, because he expects the hardest problems to come with more capable models trained in other ways, such as with long stretches of reinforcement learning.++}
+Evan Hubinger, an alignment researcher at Anthropic, puts the middle view: alignment is hard but can be solved.{--{"author":"Steven's AI","timestamp":1797477317114}@@ Notice why he thinks today's fairly well-behaved models don't settle the question.--}
 
 - [[../Lenses/Hubinger - Alignment remains hard (through long-horizon RL)|Alignment remains a hard, unsolved problem (AI Alignment Forum)]]
 
