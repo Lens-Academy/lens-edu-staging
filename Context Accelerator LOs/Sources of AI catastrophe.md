@@ -143,7 +143,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 13b9e200-49a9-48ba-8fa2-2b27c248db7c
-content:: Someone says they're mostly worried about "AI accidents". {--{"author":"Steven's AI","timestamp":1797474666683}@@Which of the four sources--}{++{"author":"Steven's AI","timestamp":1797474666683}@@What two kinds++} of {--{"author":"Steven's AI","timestamp":1797474666683}@@catastrophe--}{++{"author":"Steven's AI","timestamp":1797474666683}@@risk++} might they mean, and why does the word fit{--{"author":"Steven's AI","timestamp":1797474666683}@@ more than one?--}{++{"author":"Steven's AI","timestamp":1797474666683}@@ both?++} Then say what you could ask them to find out which they mean. Answer in two or three sentences.
+content:: Someone says they're mostly worried about "AI accidents". What two kinds of risk might they mean, and why does the word fit both? Then say what you could ask them to find out which they mean. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: They could mean AI competently pursuing goals nobody intended (misalignment) or mistakes from AI that isn't capable enough, because "accident" covers any harm nobody intended, and both kinds are unintended. Both sources are needed; give 25 if the answer names one and says the word is ambiguous.
 - 50: A question that separates the two, turning on goals versus capability. Any one of: whether they mean an AI that is trying to do the intended thing and fails, or one that is doing something else well; whether a more capable version of the AI would fix the problem; whether the AI was aiming at what its developers wanted.
