@@ -21,8 +21,8 @@ Long sessions tend to decay. The energy you have at minute 10 is not the energy 
 
 #### Video
 source:: [[../video_transcripts/lens-academy-keeping-participants-engaged]]
-from:: 0:00
-to:: 4:42
+{--{"author":"Iris show-switch's AI","timestamp":1797524013405}@@from:: 0:00
+to:: 4:42--}{++{"author":"Iris show-switch's AI","timestamp":1797524013405}@@show:: 0:00-4:42++}
 
 #### Text
 content::
