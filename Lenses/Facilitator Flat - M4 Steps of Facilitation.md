@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-the-steps-of-facilitation]]
-{--{"author":"Iris show-switch's AI","timestamp":1797523902106}@@from:: 0:00
-to:: 12:05--}{++{"author":"Iris show-switch's AI","timestamp":1797523902106}@@show:: 0:00-12:05++}
+show:: 0:00-12:05
 
 #### Text
 content::
