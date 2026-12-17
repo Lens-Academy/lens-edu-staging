@@ -53,7 +53,7 @@ How well could you explain how reinforcement learning trains an AI system, and h
 - [[Pretraining]]
 
 ## Lenses
-Reinforcement learning trains a system by scoring what it does, not by giving it answers to copy. Andrej Karpathy, a founding member of OpenAI, shows how it works for language models and for AlphaGo. The lens shows two parts of his long video, skipping a stretch on reasoning models in between.{--{"author":"Steven's AI","timestamp":1797476533382}@@ In the second part, look for where the reward comes from in each case.--}
+Reinforcement learning trains a system by scoring what it does, not by giving it answers to copy. Andrej Karpathy, a founding member of OpenAI, shows how it works for language models and for AlphaGo. The lens shows two parts of his long video, skipping a stretch on reasoning models in between.
 
 - [[../Lenses/Karpathy - Deep Dive into LLMs, reinforcement learning and AlphaGo (video only)|Deep Dive into LLMs: reinforcement learning (Andrej Karpathy)]]
 
@@ -61,7 +61,7 @@ AlphaGo started from human games. AlphaZero came after it; if you don't know wha
 
 - Optional: [AlphaZero: Shedding new light on chess, shogi, and Go (Google DeepMind)](https://deepmind.google/research/breakthroughs/alphazero/)
 
-Language models are now trained this way inside "RL environments": software in which a model attempts tasks and is graded. If that term is new to you, read this FAQ from Epoch AI; the lens shows its first two questions.{--{"author":"Steven's AI","timestamp":1797476534163}@@ The second question says when labs train on examples instead.--}
+Language models are now trained this way inside "RL environments": software in which a model attempts tasks and is graded. If that term is new to you, read this FAQ from Epoch AI; the lens shows its first two questions.
 
 - Optional: [[../Lenses/Denain - What RL environments are and how labs use them|An FAQ on reinforcement learning environments (Epoch AI)]]
 
