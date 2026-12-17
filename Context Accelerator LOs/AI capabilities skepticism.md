@@ -100,7 +100,7 @@ A passing answer could be: "It claims language models stitch together word seque
 
 #### Question: Open
 id:: 59e36314-17dd-4cdd-b3c3-ffc5956c0412
-content:: Suppose the critics are right that language models have no real understanding of what they say. How much would that reduce concern that AI agents built on such models could cause serious {--{"author":"Steven's AI","timestamp":1797474424604}@@harm? Give the reason, saying what the potential for harm depends on.--}{++{"author":"Steven's AI","timestamp":1797474424604}@@harm, and why?++} Answer in a sentence or two.
+content:: Suppose the critics are right that language models have no real understanding of what they say. How much would that reduce concern that AI agents built on such models could cause serious harm, and why? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Little or not at all, because the potential for harm depends on what a system can do (its capabilities, and the access or power it is given), not on whether it understands in a human sense. Any one of these also counts as the reason: code that breaks into a network does the damage whether or not its writer understood it; a chess engine beats every human without understanding chess the way humans do. Also accept that lacking understanding would matter only insofar as it limits what the systems can do. Doesn't count if the answer says lacking understanding would make such systems much safer.
 
