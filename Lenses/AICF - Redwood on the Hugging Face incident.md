@@ -12,8 +12,7 @@ Soon after the incident, Buck Shlegeris and Ryan Greenblatt recorded an episode 
 
 #### Video
 source:: [[../video_transcripts/buck-shlegeris-the-openaihuggingface-incident-redwood-research-podcast-episode-2]]
-from:: 42:24
-to:: 51:58
+show:: 42:24-51:58
 
 #### Question: Open
 id:: f52246dc-1b10-4e94-aea3-49a379908876
