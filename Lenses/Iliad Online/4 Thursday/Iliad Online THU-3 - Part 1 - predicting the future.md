@@ -182,7 +182,7 @@ $$
 
 What does a zero entry mean? Why is the matrix $$T:=\sum_{a\in\mathcal{X}}T^{(a)}$$ row-stochastic?
 
-**(b)** **From matrices to a diagram: Zero–One–Random.** The observation alphabet is $$\mathcal{X}=\{0,1\}$$. The three hidden states are named $$0$$, $$1$$ and $$R$$; these state names are labels, not the emitted symbols $$0$$ and $$1$$, and the state order fixes which row and column of each matrix belongs to which state. Take the state order to be $$(0,1,R)$$ and suppose that
+**(b)** **From matrices to a diagram: Zero–One–Random.** Take the state order to be $$(0,1,R)$$ and suppose that
 
 $$
 \eta^{(\emptyset)}=\begin{bmatrix}\tfrac{1}{3}&\tfrac{1}{3}&\tfrac{1}{3}\end{bmatrix}, \qquad T^{(0)}= \begin{bmatrix}0&1&0\\ 0&0&0\\ 1-p&0&0\end{bmatrix}, \qquad T^{(1)}= \begin{bmatrix}0&0&0\\ 0&0&1\\ p&0&0\end{bmatrix}.
