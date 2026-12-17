@@ -98,7 +98,7 @@ options::
 - [x] {--{"author":"Steven's AI","timestamp":1797472123901}@@Goals--}{++{"author":"Steven's AI","timestamp":1797472123901}@@It largely removes it, since biding its time pays off only for aims++} about {--{"author":"Steven's AI","timestamp":1797472123901}@@long-run--}{++{"author":"Steven's AI","timestamp":1797472123901}@@later++} outcomes{--{"author":"Steven's AI","timestamp":1797472123901}@@ in the world, which it plans ahead--}{++{"author":"Steven's AI","timestamp":1797472123901}@@
 - It makes no difference, since any goal gives an AI reason++} to {--{"author":"Steven's AI","timestamp":1797472123901}@@reach--}{++{"author":"Steven's AI","timestamp":1797472123901}@@hide misbehaviour until strong++}
 - {--{"author":"Steven's AI","timestamp":1797472123901}@@A final goal that its designers wrote or loaded in as an explicit objective--}{++{"author":"Steven's AI","timestamp":1797472123901}@@It strengthens it, since a narrow goal is pursued more single-mindedly than a broad one++}
-- {--{"author":"Steven's AI","timestamp":1797472123901}@@Optimization close to perfect, always picking the action that best serves--}{++{"author":"Steven's AI","timestamp":1797472123901}@@It makes no difference, since the worry never depended on how the AI got++} its goals
+- {--{"author":"Steven's AI","timestamp":1797472147810}@@Optimization close to perfect, always picking the action that best serves--}{++{"author":"Steven's AI","timestamp":1797472147810}@@It makes no difference, as long as the AI is capable enough to deceive++} its {--{"author":"Steven's AI","timestamp":1797472147810}@@goals--}{++{"author":"Steven's AI","timestamp":1797472147810}@@developers++}
 shuffle:: true
 
 #### Question: Open
