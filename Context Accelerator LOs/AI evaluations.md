@@ -54,3 +54,26 @@ How well could you say what safety testing of an AI model involves, and what its
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Most safety commitments rest on testing models, so it matters what kinds of test exist and how much a passed test shows. Start with this short guide by Marius Hobbhahn and colleagues at Apollo Research, an independent evaluator. The lens shows its first two sections. Read it for the difference between testing what a model can do and what it tends to do. Their "red-teaming" is wider than the red-teaming of safeguards in the list above.
+
+- [[../Lenses/A starter guide for evals|A starter guide for evals (Apollo Research)]]
+
+The UK AI Security Institute summarised its first two years of testing in December 2025, so its figures are already dated. Read the "Executive Summary", which ends where "1. Introduction" begins, to see what a government tester looks for and how it reports what it finds.
+
+- [Frontier AI Trends Report (UK AI Security Institute)](https://www.aisi.gov.uk/frontier-ai-trends-report)
+
+Peter Barnett and Lisa Thiergart put the sceptical side: what testing can't establish, however carefully it's done. Read from "3 What AI evaluations cannot do" to the end of the lens; notice which limits matter for misuse and which for a misaligned model.
+
+- [[../Lenses/What AI evaluations for preventing catastrophic risks can and cannot do|What AI evaluations can and cannot do (Barnett and Thiergart)]]
+
+If you haven't followed recent system cards, this post shows how one of these limits appears in 2026 reports on frontier models. Read the "Intro", up to "In this post, I:".
+
+- Optional: [Eval awareness remains an unsolved problem (LessWrong)](https://www.lesswrong.com/posts/sgJrCMqguWoJqegbN/eval-awareness-remains-an-unsolved-problem)
+
+The cards show two ways of auditing a model for hidden goals or unwanted traits, and an outside evaluator's account of its access.
+
+- Going further: [Auditing language models for hidden objectives (Anthropic)](https://www.anthropic.com/research/auditing-hidden-objectives): a 2025 experiment in which teams who didn't know how a model had been trained tried to find the goal it was given. Read up to the end of "A blind auditing game", then the "Conclusion".
+- Going further: [[../Lenses/anthropic-petri-an-open-source-ai-auditing-tool|Petri: an open-source auditing tool (Anthropic)]]: Anthropic's 2025 tool in which one model runs test scenarios on another and a judge model scores the transcripts. Read up to "Case study: Whistleblowing behavior".
+- Going further: [Summary of METR's predeployment evaluation of Claude Opus 5.5 (METR)](https://metr.org/blog/2026-09-22-claude-opus-5-5/): an independent evaluator's report from September 2026. Read the opening note and "Summary of evidence" for what access METR had and who could edit the text.
