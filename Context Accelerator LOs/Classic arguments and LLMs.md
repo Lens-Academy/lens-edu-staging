@@ -61,7 +61,7 @@ How well could you say which parts of the classic arguments for AI risk still ap
 ## Lenses
 The classic arguments for AI risk were worked out for an idealized agent, not for systems grown through training. The readings below take different sides on how far they carry over.
 
-Evan Hubinger, an alignment researcher, {--{"author":"Steven's AI","timestamp":1797477322049}@@says which kinds--}{++{"author":"Steven's AI","timestamp":1797477322049}@@writes about which kinds++} of {--{"author":"Steven's AI","timestamp":1797477322049}@@training he thinks--}{++{"author":"Steven's AI","timestamp":1797477322049}@@training++} could produce the kind of agent that the classic arguments describe. The lens shows his first paragraph, then the section "Inner alignment".
+Evan Hubinger, an alignment researcher, {--{"author":"Steven's AI","timestamp":1797477979360}@@says which kinds--}{++{"author":"Steven's AI","timestamp":1797477979360}@@argues that a lot++} of {--{"author":"Steven's AI","timestamp":1797477979360}@@training he thinks--}{++{"author":"Steven's AI","timestamp":1797477979360}@@reinforcement learning on long tasks++} could produce the kind of agent that the classic arguments describe. The lens shows his first paragraph, then the section "Inner alignment".
 
 - [[../Lenses/Hubinger - Alignment remains hard (opening and inner alignment)|Alignment remains a hard, unsolved problem (AI Alignment Forum)]]
 
