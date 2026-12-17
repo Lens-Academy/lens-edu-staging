@@ -94,17 +94,7 @@ options::
 - How much of its effort goes into the log compared with its other work
 shuffle:: true
 
-{--{"author":"Steven's AI","timestamp":1797456346399}@@#### Question: Open
-id:: a6c5678e-68b8-4d89-91f9-0fa6d5ebc2d9
-content:: A parent works night shifts at a job they dislike, only to pay for their child's medical treatment. If the job were threatened, how hard would you expect them to fight to keep it? And what would lead them to give it up? Answer in a sentence or two for each.
-assessment-instructions:: Score out of 100.
-- 50: They would fight hard, perhaps very hard: a goal held only as a means can be pursued as strongly as the end it serves calls for, and here the end matters a great deal to them. Doesn't count if the answer says they would let the job go easily because they don't value it for itself.
-- 50: What would lead them to give it up, any one of: the treatment no longer needs paying for (it ends, or someone else pays); a better way to pay for it turns up, such as a better-paid or less unpleasant job, or insurance; the job stops being able to pay for it. The point is that they would drop it once it stops serving the end or something serves the end better, not because they care little about it.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Very hard, because their child's treatment depends on it. They'd drop it as soon as the treatment was paid for some other way, or a better job came along."
-
---}#### Question: Open
+#### Question: Open
 id:: 05637836-cda0-4e80-b19e-5e050f40d6aa
 content:: Can an agent have more than one terminal goal at the same time? Give an example from a person or an AI system, and say what the agent does when two of its terminal goals conflict. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
