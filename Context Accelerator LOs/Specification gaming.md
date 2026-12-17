@@ -64,7 +64,7 @@ When you hear that an AI model gamed its tests or reward, how well could you exp
 - [[Reasoning models]]
 
 ## Lenses
-An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of {--{"author":"Steven's AI","timestamp":1797477430142}@@it, and notice the causes it lists and what it expects to happen as AI systems get more capable.--}{++{"author":"Steven's AI","timestamp":1797477430142}@@it.++}
+An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of {--{"author":"Steven's AI","timestamp":1797477430142}@@it, and notice the causes it lists and what it expects to happen as AI systems get more capable.--}{++{"author":"Steven's AI","timestamp":1797477430142}@@it.++}{++{"author":"Steven's AI","timestamp":1797478073767}@@ It names causes such as badly designed reward shaping, flawed human feedback and bugs in simulators, and expects better algorithms to find more unintended solutions.++}
 
 - [[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity (DeepMind)]]
 
