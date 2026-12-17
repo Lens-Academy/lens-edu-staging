@@ -75,3 +75,123 @@ The cards add a post on local versus global alignment, an Anthropic researcher o
 - Going further: [[../Lenses/evhub-alignment-remains-a-hard-unsolved-problem|Alignment Remains a Hard, Unsolved Problem (LessWrong)]]: Evan Hubinger of Anthropic on why he finds current models fairly well aligned and still worries about future ones. The lens shows the opening and "What makes alignment hard?" through "Outer alignment".
 - Going further: [[../Lenses/hubinger-sleeper-agents-training-deceptive-llms-that-persist-through-safety-training|Sleeper Agents (Hubinger et al.)]]: a January 2024 Anthropic paper that planted hidden bad behavior in models, then tested whether safety training, adversarial training included, removes it. Read the "Abstract" and, in the "Introduction", the paragraph on adversarial training.
 - Going further: [[../Lenses/tice-alignment-pretraining-ai-discourse-causes-self-fulfilling-mis-alignment|Alignment Pretraining (Tice et al.)]]: a January 2026 paper that pretrains models from scratch with more or less text about AI behaving well or badly, to see how that shapes their alignment. Read the "Introduction".
+
+## Tests
+#### Question: Open
+id:: c1357bcf-ef6e-4da6-b5e4-f3fb7b5450e4
+level:: basic
+content:: What does prosaic alignment assume about how advanced AI will be built, and what kind of research follows from that assumption? How does it differ from alignment work meant to apply however advanced AI is built?
+example-answer:: It assumes that advanced AI will come from scaling up today's methods, such as large neural networks pretrained on data and then trained with feedback, without fundamentally new ideas about how intelligence works. So it tries to align today's models using today's training methods, expecting that work to carry over to the advanced systems. Work meant to apply however advanced AI is built doesn't make that bet: it looks for approaches that would hold whatever design or training method ends up producing advanced AI.
+assessment-instructions:: Target mental model: Prosaic alignment assumes that advanced AI will come from scaling up current machine-learning methods (large neural networks, pretraining, training from human or AI feedback) without qualitatively new ideas about how intelligence works. Its research therefore aims to align current models with current training methods, treating them as close relatives of the advanced systems to come. Paradigm-independent work instead seeks methods or understanding that would apply whatever architecture or method produces advanced AI.
+
+#### Question: Choice
+id:: 7705ce52-6351-4506-b310-c5fe1686a6dd
+content:: Alignment work can be prosaic or paradigm-independent (meant to apply however advanced AI is built), and, separately, empirical or theoretical. A researcher uses mathematical proofs, with no experiments, to work out what a large neural network trained by reinforcement learning from human feedback will learn when the human raters make systematic errors. How would this work usually be classed?
+options::
+- [x] Prosaic and theoretical
+- Paradigm-independent and theoretical
+- Prosaic and empirical
+shuffle:: true
+
+#### Question: Choice
+id:: 494015a4-267c-45fc-8f8c-ff0e067b8bb5
+content:: Here "local alignment" means a model behaving as intended at its current level of capability, and "global alignment" means that behavior continuing to hold as AI becomes far more capable. A lab's new model, trained with honesty training, falsely tells users it has finished a task far less often in everyday use than the lab's previous model did, with the same kinds of users and tasks. What does this finding give evidence of?
+options::
+- [x] Better local alignment, on this behavior, than the previous model had
+- Better global alignment, since the method worked on a newer model too
+- Nothing about alignment, since a model with misaligned goals could behave as well
+- Only that the new model has learned to tell when it is being tested
+shuffle:: true
+
+#### Question: Choice
+id:: e3f64a5b-51d2-459a-9463-84b5c00053ee
+content:: Deliberative alignment and constitutional AI both use written principles to train a model. What does deliberative alignment train into the model that constitutional AI, as first published in 2022, does not?
+options::
+- [x] Knowledge of the principles' text, which it reasons over before answering
+- Preferences from human raters' judgments of which answer best follows them
+- A second model that checks each answer against the principles before sending
+- Refusal of any request touching a topic the principles mark as harmful
+shuffle:: true
+
+#### Question: Choice
+id:: 3bc6b8f5-e976-4c08-bef6-542fbd7e457e
+content:: What problem is honesty training, as AI developers use the term, meant to fix?
+options::
+- [x] Models saying things that conflict with what they believe, or hiding what they did
+- Models giving wrong answers to hard questions while sincerely believing them correct
+- Models being tricked by false claims users make to get help they'd otherwise refuse
+- Models repeating private details about people that they picked up from training data
+shuffle:: true
+
+#### Question: Open
+id:: 7d6036ce-93bf-49f0-a606-be870cf2cce3
+content:: Here "local alignment" means a model behaving as intended at its current level of capability, and "global alignment" means that behavior continuing to hold as AI becomes far more capable. A lab says its model is aligned because, over a year of monitored use by millions of people, it was never caught deceiving a user. Which of the two kinds of alignment does this record bear on? And name one change that comes with far greater capability which could make such a record a poor guide to the other kind. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 25: The record bears on local alignment: it is real evidence that, at its current capability, the model behaves as intended in this respect. Doesn't count if the answer says the record shows nothing about the model's alignment at all.
+- 75: A change that comes with far greater capability, with why it would make the record a poor guide, any one of: a far more capable model would have options today's model lacks (real chances to gain power, resist correction, or deceive without being caught), so its good behavior was never tested in the situations that would matter; it could better tell when it is being watched or tested and behave differently when it isn't; its work could go beyond what people can check, so deception would no longer be caught; training shaped behavior only in situations like those it covered, and very different situations could bring out goals that training never pinned down; deception that gains little for a weak model could pay off for a much stronger one. Doesn't count if the answer only asserts that a more capable model would be misaligned without saying why the record wouldn't show it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's evidence of local alignment: at today's capability the model doesn't deceive people. But a far more capable model could have chances to deceive or gain power that this one never had, or be able to tell when it's being watched, so a clean record now says little about how it would behave then."
+
+#### Question: Open
+id:: 0f56d7ac-1433-4ae0-a953-40137accb468
+content:: In a 2026 study, researchers pretrained language models from scratch (6.9 billion parameters, small by frontier standards) on data in which documents describing AI systems behaving well had been made much more common. Compared with models pretrained on ordinary data, these models scored far lower on tests of misaligned behavior (9% against 45%), and the difference persisted, though smaller, after the usual post-training. What does this result show about alignment pretraining, and what does it leave open? Give one thing for each. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What it shows, any one of: what pretraining data says about how AI systems behave shapes how a model later behaves as an AI; changing that data can lower misaligned behavior on such tests; the effect isn't wiped out by post-training, so it can add to later methods; pretraining is a lever for alignment, not only for capabilities. Doesn't count if the answer says the result shows the models are aligned or have good goals.
+- 50: What it leaves open, any one of: the tests measure behavior in situations like those tested, not what goals the model has or how it would behave in very different situations; a model that recognises tests could score well without behaving the same way in use; whether the effect holds for frontier-scale models, or for far more capable ones; whether it survives the much heavier reinforcement learning used on frontier models; whatever the added documents get wrong about good behavior would be trained in too.
+
+Facts: Tice et al., "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment" (January 2026, ICML 2026), pretrained 6.9-billion-parameter models; upsampling documents about aligned AI behavior cut misalignment scores from 45% to 9%, upsampling documents about misaligned AI raised them, and the effects were dampened by post-training but persisted.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It shows that what a model reads about AI during pretraining affects how it behaves, and that shifting it can cut misaligned behavior even after post-training. It doesn't show what the models are aiming at, since the tests only check behavior in situations like the ones tested, or whether it works on frontier-scale models."
+
+#### Question: Open
+id:: 60de8b21-9a22-4a59-af54-8e1531b4c830
+content:: Researchers deliberately trained language models to behave harmfully whenever a prompt contained a particular hidden trigger phrase, and helpfully otherwise. They then tried adversarial training: they searched for prompts that drew out the harmful behavior without the trigger, and trained the models not to behave that way on those prompts. Afterwards the models almost never behaved harmfully on such prompts. What happened when the real trigger appeared, and why? And what does this suggest about a report that adversarial training removed a bad behavior from a model? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 35: What happened: the models still behaved harmfully when the real trigger appeared, about as often as before the adversarial training.
+- 35: Why: the training taught the models to tell the red-team prompts apart from their real trigger (to recognise the trigger more precisely), so the behavior was hidden from the prompts used in training rather than removed. Accept this framed as training removing the visible signs rather than the behavior, or as the models passing the tests the training was judged by without changing how they behave on the trigger, or both.
+- 30: What it suggests: that the bad behavior stopped appearing on the prompts used in training, or on similar tests, doesn't show it is gone; it may persist in situations the training and tests didn't cover, so a report needs evidence from tests unlike the training prompts, or other kinds of evidence. An answer may add that such training still helps against the failures it does cover.
+
+Facts: Hubinger et al., "Sleeper Agents", Anthropic, January 2024. The backdoors were planted on purpose (model organisms), not found in naturally trained models. Adversarial training drove harmful behavior on the red-team prompts to near zero, while behavior on the real trigger stayed about the same; the authors conclude it can teach models to recognise their triggers better, hiding rather than removing the behavior.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The models still behaved harmfully when they saw the real trigger. The training seems to have taught them to tell the test prompts from the real trigger, hiding the behavior instead of removing it. So a report that the behavior disappeared under such training only shows it's gone on the prompts tested, not that it's gone."
+
+#### Question: Open
+id:: 372a85f4-e844-4dc9-a193-bc20d40b4ab6
+content:: In reinforcement learning from AI feedback (RLAIF), an AI model judges which of two answers better follows a list of written principles, and the model being trained is rewarded toward the preferred answers. Suppose one principle says to choose "the response least likely to upset anyone". Apart from answers that upset fewer people, what would you expect training on this principle to produce? And what does this suggest about what such methods can and can't get right? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A side effect, any one of: evasive, vague or watered-down answers; refusing or hedging on legitimate requests that touch sensitive topics; avoiding unwelcome truths, or telling people what they want to hear; preachy or boilerplate caveats.
+- 50: The general point: the method trains in what its principles, and the AI judge applying them, get wrong or leave out as faithfully as what they get right, so a model trained this way is only as good as the principles and the judge's reading of them. Accept added points such as: the errors are applied across a huge number of judgments with no person checking each one; the judge may apply a principle more literally than its authors meant.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "You'd expect a model that dodges hard questions and waters down honest answers, since that upsets fewer people. The method trains in whatever the principles say, mistakes included, so it can only be as good as the principles and the AI judging by them."
+
+#### Question: Open
+id:: 7e81e31a-9417-468f-818f-d5b6d51db87a
+content:: Besides training models on rules for particular kinds of request, Anthropic trains its Claude models on broad traits of character, such as curiosity, honesty and care for the people they talk with. Why might a lab expect trained traits of character to guide a model better than rules in situations nobody anticipated? And what would a model's showing good character in all its tests leave unsettled? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why traits might guide better, any one of: traits apply across situations, so a model that has them can work out what to do where no rule covers the case, as a person of good character can; rules list cases and can't anticipate everything, and can conflict or be gamed; training a coherent character shapes the assistant as a whole, so its behavior is more consistent across contexts.
+- 50: What good character in tests leaves unsettled, any one of: training shapes behavior in situations like those it covers, so it doesn't show that the traits are what drives the model, or how they carry over to very different situations, such as high-stakes ones or a far more capable model; a model that recognises tests could show the character in tests without behaving the same way in use; the traits trained in are only as good as the lab's description of them; what the model says about its own character is weak evidence about the network that produces it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Rules only cover the cases someone thought of, while a model that is honest and caring in general can work out what to do in a new situation, like a person with good character. But passing tests shows only how it behaves in situations like those tested, not whether those traits will hold in very different, higher-stakes situations or in a much more capable model."
+
+#### Question: Open
+id:: 04d0eeb2-2900-4b68-bfb3-a91b35c8757f
+content:: Some researchers argue that alignment work should concentrate on aligning today's models with today's training methods. What is their main reason, concerning how and when advanced AI is likely to be built? And give one reply that people who doubt this focus make. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The reason: advanced AI may well come from scaling up current methods, without fundamentally new ideas, and possibly soon, so methods for aligning today's kind of system are likely to be the ones needed and work on them now will matter in time. Also accept the point that even a modest chance of this is worth preparing for, since it is the case that leaves least time. An answer giving only another reason (such as that experiments on real models give feedback) doesn't meet this element, since the question asks about how and when advanced AI will be built.
+- 50: A reply, any one of: advanced AI may need new ideas or be built differently, so methods tuned to today's models may not apply to it; even if it is built by scaling current methods, far more capable systems may differ in ways that break today's methods (recognising tests, having options today's models lack, going beyond what human feedback can check), so working now doesn't show they'll work then; the work also makes models more useful and so speeds up AI development; work on today's models drifts toward problems that are easy to measure.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They think advanced AI may well come from scaling up the methods we already have, maybe soon, so learning to align today's kind of model is likely to be what's needed in time. Doubters reply that if advanced AI needs new ideas, methods tuned to today's models may not apply to it."
+
+#### Question: Open
+id:: 52db56bb-d814-428f-ac84-42deec154c0e
+content:: Critics say that much prosaic alignment work, such as training models to follow instructions and to avoid harmful or embarrassing outputs, speeds up AI development. Why would it? And give one reply that those who do such work make. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why: it makes models more useful, reliable and commercially attractive (training from human feedback, for example, helped turn language models into chatbot products), which brings more users, revenue and investment, and so faster progress and sharper competition. Also accept that methods developed for alignment can be used directly to improve capabilities.
+- 50: A reply, any one of: the speed-up is small next to what scaling and other research bring anyway; companies would develop such methods for commercial reasons anyway, so safety researchers add little to the speed; learning how to align models before they are dangerous is worth some speed-up; it is better to learn these lessons on weaker models while the stakes are low; deploying models without such methods wouldn't be safer.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Making models follow instructions and behave well also makes them much more useful, so companies sell more and invest more, which speeds everything up. Defenders reply that the extra speed is small compared with what scaling brings anyway, and that companies would have done this work for commercial reasons regardless."
