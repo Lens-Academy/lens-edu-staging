@@ -58,7 +58,7 @@ Amodei describes a destination. William MacAskill of Forethought argues against 
 
 - [[../Lenses/forethought-what-sort-of-post-superintelligence-society-should-we-aim-for|What sort of post-superintelligence society should we aim for? (Forethought)]]
 
-MacAskill names the long reflection as one form that viatopia could take. If that idea is new to you, watch the end of Toby Ord's talk on The Precipice, from about 16:09 ("What we do with our future is up to us").{--{"author":"Steven's AI","timestamp":1797477237105}@@ Notice what Ord puts first.--}
+MacAskill names the long reflection as one form that viatopia could take. If that idea is new to you, watch the end of Toby Ord's talk on The Precipice, from about 16:09 ("What we do with our future is up to us").{++{"author":"Steven's AI","timestamp":1797477944526}@@ Ord puts reaching safety first, before the long reflection.++}{--{"author":"Steven's AI","timestamp":1797477237105}@@ Notice what Ord puts first.--}
 
 - Optional: [[../Lenses/effective-altruism-the-precipice-existential-risk-and-the-future-of-humanity-toby-ord-ea-global-virtual-2020|The Precipice (Toby Ord, EA Global 2020)]]
 
