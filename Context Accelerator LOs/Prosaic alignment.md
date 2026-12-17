@@ -57,7 +57,7 @@ Prosaic alignment tries to align today's models with today's training methods, b
 
 - [Prosaic AI Alignment (Paul Christiano, AI Alignment Forum)](https://www.alignmentforum.org/posts/YTq4X6inEudiHkHDF/prosaic-ai-alignment)
 
-Next, one of the methods in the list above, described by the company that uses it. Read it for what character training trains in, and why Anthropic counts a model's character as part of alignment.
+Next, one of the methods in the list above, in the words of the company that uses it. Read it for what character training trains in, and why Anthropic counts character as part of alignment.
 
 - [[../Lenses/Anthropic - Claude's character|Claude's Character (Anthropic)]]
 
@@ -65,7 +65,7 @@ If deliberative alignment is new to you, read OpenAI's short post on it.
 
 - Optional: [[../Lenses/openai-deliberative-alignment-reasoning-enables-safer-language-models|Deliberative Alignment (OpenAI)]]
 
-Whether methods like these are enough is disputed. In this 2026 debate, held after the Hugging Face hack, Oliver Habryka (Lightcone) and Adam Gleave (FAR.AI) take opposite sides. Watch from 16:12 ("Then I want to make a broader point") to 29:02 ("if the safety cases fail"), and notice where each thinks today's methods stop working.
+Whether such methods are enough is disputed. In this 2026 debate after the Hugging Face hack, Oliver Habryka (Lightcone) and Adam Gleave (FAR.AI) take opposite sides. Watch from 16:12 ("Then I want to make a broader point") to 29:02 ("if the safety cases fail"); notice where each thinks today's methods stop working.
 
 - [Are Current AI Safety Techniques Enough? (FAR.AI)](https://www.youtube.com/watch?v=znH5lGr3Qxc&t=972s)
 
