@@ -99,10 +99,10 @@ shuffle:: true
 id:: 87377042-03e9-4a7c-ae6e-8459f8c4f524
 content:: A lab's safety measures for a new model are meant to stop it causing harm even if it tries to. To test them, a team of people takes the model's place and does its best to slip harmful actions past the measures, and the measures catch every attempt. What does this result mainly tell the lab?
 options::
-- [x] That the measures would likely stop a model no better at evading them than the red team
+- [x] That the measures would likely stop a model no better at evading them than the team
 - That the model is unlikely to have goals that would lead it to try to cause harm
 - That the model is unlikely to be able to carry out such harmful actions unaided
-- Little of use, since a misaligned model would use tactics the red team never tried
+- Little of use, since a misaligned model would use tactics the team never tried
 shuffle:: true
 
 #### Question: Open
