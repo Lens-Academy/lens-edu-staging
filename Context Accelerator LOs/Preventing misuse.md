@@ -183,7 +183,7 @@ assessment-instructions:: Score out of 100.
 - 50: What limiting access does. It decides by who is using the model rather than by what each request says, so vetted users can get its full abilities while people who haven't been vetted, attackers included, can't use it at all; it doesn't rely on spotting harmful requests, which is hard when attackers and defenders ask for the same things, and jailbreaks against classifiers don't help an outsider. Accept any one of these.
 - 50: A route it leaves open. Any one of: a partner organisation, or someone inside one, misusing it or being compromised; the weights being stolen; a similarly capable model being available elsewhere, such as an open-weight model released later; Anthropic's own staff misusing it.
 
-Facts: Anthropic announced on 7 April 2026 that Claude Mythos Preview would go only to selected partners (Project Glasswing) to find and fix flaws in important software.
+Facts: Anthropic announced in April 2026 that Claude Mythos Preview would go only to selected partners (Project Glasswing) to find and fix flaws in important software.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It chooses who can use the model instead of trying to judge each request, so attackers can't get at it however they word things. But a partner could misuse it or be hacked, or the weights could be stolen."
 
