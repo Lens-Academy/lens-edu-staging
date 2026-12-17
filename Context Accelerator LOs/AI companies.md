@@ -75,7 +75,7 @@ If you're new to how AI companies earn money, read "Key takeaways", "Overview" a
 
 - Optional: [How do Chinese AI companies make money? (Epoch AI)](https://epoch.ai/publications/how-do-chinese-ai-companies-make-money)
 
-Next, Jai Vipra and the economist Anton Korinek, writing in 2023, on what a market with few leading developers means for regulators. The page is the summary of a longer paper; read only the page. Notice how they weigh the risks of concentration against its possible benefits for safety.
+Next, Jai Vipra and the economist Anton Korinek, writing in 2023, on what a market with few leading developers means for regulators. Read only the page, which summarises a longer paper. Notice how they weigh the risks of concentration against its possible benefits for safety.
 
 - [Market concentration implications of foundation models: The Invisible Hand of ChatGPT (Brookings)](https://www.brookings.edu/articles/market-concentration-implications-of-foundation-models-the-invisible-hand-of-chatgpt/)
 
@@ -83,7 +83,7 @@ In an essay that is a core reading in Module 2, Anthropic's CEO Dario Amodei set
 
 - Optional: [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
 
-The cards look further at the legal challenge to such agreements and at the power that could come with being the leader.
+The cards look further at the legal challenge to such agreements and at the power that could come with leading.
 
 - Going further: [For once, Big Tech agreed on something — now it's being sued for it (Euronews)](https://www.euronews.com/next/2026/09/21/for-once-big-tech-agreed-on-something-now-its-being-sued-for-it): a short September 2026 report on a proposed class action claiming that four leading companies broke antitrust law by agreeing to slow down. It reports the claim, not a ruling.
 - Going further: [Could a company overpower nations? (Planned Obsolescence)](https://www.planned-obsolescence.org/p/could-a-company-overpower-nations): Ajeya Cotra's short June 2026 essay on how far the leading company could pull ahead of its rivals, and two rules she proposes in response.
