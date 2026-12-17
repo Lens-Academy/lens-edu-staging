@@ -52,7 +52,7 @@ When someone says AI should be aligned "with human values", how well could you l
 - [[Power concentration]]
 
 ## Lenses
-Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". Gabriel brings in each target after the first to fix a problem with the one before {--{"author":"Steven's AI","timestamp":1797476212957}@@it, and says what each problem is.--}{++{"author":"Steven's AI","timestamp":1797476212957}@@it.++}
+Calling an AI "aligned with human values" leaves open whose goals it serves, and which aspect of those goals it aims at. Start with section 3 of Iason Gabriel's paper, "The Goal of Alignment". Gabriel brings in each target after the first to fix a problem with the one before it.
 
 - [[../Lenses/gabriel-artificial-intelligence-values-and-alignment-minds-and-machines|Artificial Intelligence, Values, and Alignment (Minds and Machines)]]
 
