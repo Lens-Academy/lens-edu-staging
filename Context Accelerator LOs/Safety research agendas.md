@@ -49,3 +49,20 @@ How well could you map the main kinds of technical AI safety research and say wh
 ## Requires
 
 ## Helpful first
+
+## Lenses
+A company's own safety plan is a good place to see the research families side by side. In 2025, Google DeepMind's safety team set out how it means to deal with misuse and misalignment.
+
+Read from "Misuse" to the end of "Limitations"; if you read its "Risk areas" section in an earlier module, this picks up where that left off. As you go, place each technique in one of the families above. Its names don't always match ours: "amplified oversight" is its name for scalable oversight.
+
+- [An Approach to Technical AGI Safety and Security (Google DeepMind, LessWrong)](https://www.lesswrong.com/posts/3ki4mt4BA6eTx56Tc/google-deepmind-an-approach-to-technical-agi-safety-and)
+
+Ryan Greenblatt and Buck Shlegeris of Redwood Research wrote the best-known case for planning around a model that may already be misaligned. Read it if that idea is new to you.
+
+- Optional: [[../Lenses/The case for ensuring that powerful AIs are controlled|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
+
+The cards sort the whole field in other ways, and show one of the foundational agendas up close.
+
+- Going further: [Shallow Review of Technical AI Safety 2026](https://2026.shallowreview.ai/): the 2026 edition of the map from this module's first level, with about fifty agendas in six groups. Pick a few agendas you don't know and place each in one of the families above.
+- Going further: [The 2026 Singapore Consensus on Global AI Safety Research Priorities (arXiv)](https://arxiv.org/abs/2608.14611): a long report by over 100 researchers from 13 countries that sorts safety research into broad areas close to the three aims above. Read the "Executive summary" and the "Structure" part of the "Introduction".
+- Going further: [[../Lenses/hilton-a-birds-eye-view-of-arcs-research-blog|A bird's eye view of ARC's research (Jacob Hilton)]]: a 2024 overview from the Alignment Research Center of its theoretical agenda, the problems it aims at and how. Somewhat technical; read up to "Zoom level 4". The interactive diagram the text mentions isn't shown.
