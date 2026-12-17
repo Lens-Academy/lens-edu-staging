@@ -33,7 +33,7 @@ People often assume that an AI smart enough to be dangerous would also be smart 
 
 ## Self-check
 How well could you explain the orthogonality thesis, and what it does and doesn't imply about the goals of advanced AI?
-- I could explain it to a skeptic, {--{"author":"Steven's AI","timestamp":1797444380346}@@correct common misreadings of--}{++{"author":"Steven's AI","timestamp":1797444380346}@@answer the main objections to++} it, and {--{"author":"Steven's AI","timestamp":1797444380346}@@answer--}{++{"author":"Steven's AI","timestamp":1797444380346}@@say what other premises++} the {--{"author":"Steven's AI","timestamp":1797444380346}@@main objections to--}{++{"author":"Steven's AI","timestamp":1797444380346}@@AI risk argument needs alongside++} it. → mastered
+- I could explain it to a skeptic, answer the main objections to it, and say what other premises the AI risk argument needs alongside it. → mastered
 - I know roughly what it claims, but I'd struggle with the objections or with what it leaves open. → check
 - I've heard of it, but I couldn't explain it. → prime
 - It's new to me. → learn
