@@ -29,10 +29,8 @@ content::
 %% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose --}{++{"author":"AI","timestamp":1797464051489}@@sections that fit this slot (82:41 in total) and skips the rest.
 
 #### Video
-++}source:: {--{"author":"AI","timestamp":1797464051489}@@field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"AI","timestamp":1797464051489}@@[[../../../video_transcripts/iliad-online-verification-zkp-pierre-peigne-david-zeidler]]
-from:: 0:22
-to:: 1:57:40
-skip:: 6:43-22:47, 54:47-1:13:20++}
+++}source:: {--{"author":"Iris show-switch's AI","timestamp":1797524458949}@@field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"Iris show-switch's AI","timestamp":1797524458949}@@[[../../../video_transcripts/iliad-online-verification-zkp-pierre-peigne-david-zeidler]]
+show:: 0:22-6:43, 22:47-54:47, 1:13:20-1:57:40++}
 
 #### Text
 content::
