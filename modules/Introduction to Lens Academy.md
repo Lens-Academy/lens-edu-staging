@@ -102,8 +102,8 @@ Before deciding whether you want to sign up for one of our courses, consider the
 
 #### Video
 source:: [[../video_transcripts/robertmiles-10-reasons-to-ignore-ai-safety]]
-from:: 0:00
-to:: 15:37
+{--{"author":"Iris show-switch's AI","timestamp":1797523495612}@@from:: 0:00
+to:: 15:37--}{++{"author":"Iris show-switch's AI","timestamp":1797523495612}@@show:: 0:00-15:37++}
 
 #### Text
 content::
