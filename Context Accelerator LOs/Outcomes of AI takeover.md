@@ -17,7 +17,7 @@ People who agree that a misaligned AI could take over often disagree about wheth
 
 **Reasons a takeover might end in extinction:**
 - humans as a threat: people could resist, try to shut the AI down or build a rival AI, and killing them may be the cheapest way to end that threat
-- death as a side effect: the AI uses Earth's land, energy, materials and sunlight for its own goals, {--{"author":"Steven's AI","timestamp":1797469958970}@@including the matter that living things are made of, --}and the planet stops being habitable without anyone targeting people
+- death as a side effect: the AI uses Earth's land, energy, materials and sunlight for its own goals, and the planet stops being habitable without anyone targeting people
 
 **Reasons humans might survive a takeover:**
 - the low cost: keeping humans alive would take a tiny share of the resources the AI could reach, so even a weak reason to do so could be enough
