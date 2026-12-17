@@ -84,3 +84,115 @@ The cards go further into single safeguards, and into why safety training can be
 - Going further: [[../Lenses/anthropic-enhancing-model-safety-through-pretraining-data-filtering|Pretraining Data Filtering (Anthropic)]]: an experiment in removing weapons-related material from the training data before training, which is the one safeguard here that changes what the model knows rather than how it behaves. Read the Introduction and "Conclusions and future directions" (August 2025).
 - Going further: [[../Lenses/anthropic-countering-misuse-of-ai-september-2026|Countering misuse of AI (Anthropic)]]: a threat-intelligence report, for what account monitoring and bans look like in practice and where the company says classifiers alone cannot decide. Read the introduction to "Detecting and countering biological misuse of AI", "A note on dual use", and the "Conclusions" after the five case studies.
 - Going further: [Jailbroken: How Does LLM Safety Training Fail? (Wei, Haghtalab and Steinhardt)](https://arxiv.org/abs/2307.02483): the standard account of why jailbreaks work at all, with a set of attacks built from it. Technical, and the oldest reading here; Sections 1 to 3 (July 2023).
+
+## Tests
+
+#### Question: Open
+id:: 9d6ea7d4-1eea-4e8d-b760-5d476b50b5f0
+level:: basic
+content:: AI developers use several kinds of safeguard to stop their models helping with serious harm, such as a cyberattack. Name three that act at different points between training the model and people using it, and explain why releasing the model's weights lets someone get rid of most of them.
+example-answer:: Developers train the model to refuse harmful requests, run classifiers that screen each request and response, and control who can use the model, for example by giving its most dangerous abilities only to vetted users. Once the weights are public, anyone can run their own copy without the developer's classifiers, monitoring or access rules, and can cheaply fine-tune away the refusal training.
+assessment-instructions:: Target mental model: Safeguards act at different points: on what the model knows (leaving hazardous material out of the training data, removing it after training by unlearning), on how it responds (refusal training, circuit breakers), on what goes in and out while it is used (classifiers that screen requests and responses, monitoring accounts and banning misusers), and on who can use it (staged release, vetted access). Someone with the weights runs a copy outside the developer's control, so the safeguards that run on the developer's service, and its access rules, don't apply to that copy, and most of those trained into the model can be removed by fine-tuning. Knowledge left out of the training data is the hardest to put back, though it can be supplied in the prompt. Any three safeguards acting at different points, plus the reason, are enough.
+
+#### Question: Choice
+id:: f70d27cb-bb2e-4758-ad80-ee8a9884796b
+content:: A group that wants help making a biological weapon steals a model's weights, and can run and fine-tune its own copy. Which of these safeguards, built into the model before the theft, would do most to keep the model from helping them?
+options::
+- [x] Leaving material on making biological weapons out of its training data
+- Removing biological-weapons knowledge from the model after training (unlearning)
+- Circuit breakers that interrupt its processing when it starts producing weapons content
+- Training the model to refuse requests for help with biological weapons
+shuffle:: true
+
+#### Question: Choice
+id:: 21d18e77-477f-4830-ae18-04fc0718792e
+content:: Safeguards against misuse can act on what a model knows, on how it responds, on what goes in and out while it is used, or on who can use it. Circuit breakers interrupt a model's internal processing when it starts to produce harmful content. Which of these safeguards acts at the same one of those four points as circuit breakers?
+options::
+- [x] Training the model to refuse harmful requests
+- Removing hazardous knowledge from the trained model (unlearning)
+- A classifier that blocks harmful responses before they are sent
+- Giving the model's riskiest abilities only to vetted users
+shuffle:: true
+
+#### Question: Choice
+id:: 882e57cf-274a-4ea2-bd37-5be50f189f67
+content:: Over several weeks, one customer account sends a model hundreds of small requests, each of which looks like routine security work. Put together, they carry out a cyberattack. Which safeguard is best placed to catch this?
+options::
+- [x] Looking for patterns across everything the customer has sent
+- A classifier that screens each request and each response
+- Training the model to refuse help with cyberattacks
+- Circuit breakers that trigger when harmful content starts
+shuffle:: true
+
+#### Question: Open
+id:: 08bd6c92-210a-4dcb-b700-1f6b40723d85
+content:: Testers have found jailbreaks for every major model they have tried. If no safeguard stops every attempt, how are developers' safeguards against misuse meant to reduce the risk of catastrophe? And which kinds of attacker do they do least against? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: How they reduce risk without stopping every attempt. Any one of: they raise the cost, skill or time needed, so most would-be misusers (casual, unskilled or small groups) are stopped or put off; they slow down those who keep trying, buying time for defenses; monitoring can expose and ban people who keep trying; an attacker has to get past several safeguards at once. Doesn't count if the answer says safeguards that can be jailbroken are worthless, or that they reliably stop determined attackers.
+- 40: Who they do least against. Any one of: well-resourced attackers such as state-backed groups, who can put expert effort into jailbreaks, steal weights or train their own models; anyone who can use a similarly capable model without safeguards, such as an open-weight model; insiders with access to the weights.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They make misuse harder and costlier, so most would-be attackers give up or get caught, even if a few get through. They do least against well-resourced groups, like state hackers, who can find jailbreaks with expert effort or use a model without safeguards."
+
+#### Question: Open
+id:: 5250d7df-423a-4542-8eb4-90c374474c68
+content:: A developer keeps its model's weights closed, but lets customers fine-tune the model on their own data through its online service. Which safeguard does this put at risk, and how? And what can the developer do about it that it couldn't do for an open-weight model? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The safeguard at risk and how. Refusal training (or other safeguards trained into the model, such as unlearning): fine-tuning on a small number of harmful examples can undo it, so a customer can get a version of the model that no longer refuses. Doesn't count if the answer says refusal training can't be undone by fine-tuning.
+- 50: What the developer can still do, because the fine-tuning and the fine-tuned model stay on its servers. Any one of: screen the data customers fine-tune on; test the fine-tuned model, or keep running classifiers on its requests and responses; keep monitoring the account and ban misusers; limit fine-tuning to vetted customers. Doesn't count if the answer only says "keep the weights closed" without saying what that lets the developer do.
+
+Facts: Qi et al. (October 2023) removed GPT-3.5 Turbo's refusals by fine-tuning it on 10 harmful examples through OpenAI's fine-tuning service, for under $0.20.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Refusal training: a few harmful fine-tuning examples can train the refusals away. But the developer runs the fine-tuning, so it can screen the training data and keep its classifiers on the fine-tuned model, which it can't do for a downloaded model."
+
+#### Question: Open
+id:: 2d61b661-ebb5-4c67-bd2c-7883882fa057
+content:: An attacker translates a harmful request into a language that is rarely used online, and the model answers it, though it refuses the same request in English. Why can a model that understands the language well enough to answer fail to refuse? And name one safeguard that could catch this. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why refusal fails. The model's safety training covered mostly common languages (or common forms of request), and refusing didn't carry over to this language, while its general ability to understand and answer did. Accept "safety training doesn't cover every form the model can understand", "the refusal was learned for English-style requests", or similar.
+- 50: A safeguard that could catch it. Any one of: a classifier that screens requests or responses (ideally noting that it must handle that language, for example by translating first); monitoring the account's use and banning it; refusal training that covers more languages; limiting access to the model's most dangerous abilities. Doesn't count if the answer says the existing refusal training would catch it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Safety training was mostly in English, so the habit of refusing didn't carry over, though the model's understanding did. A classifier that checks the answer, translated if needed, could still block it."
+
+#### Question: Open
+id:: 24d25b94-9970-4116-bdc2-dfac7ec31b1b
+content:: A "many-shot" jailbreak fills a long prompt with hundreds of made-up exchanges in which an assistant answers harmful questions, then ends with the attacker's real harmful question. Why does this tend to get the model to answer? And name one safeguard that could stop it, and say why it would work. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it works. Models pick up patterns from the examples in their prompt (in-context learning), so with enough examples of complying, continuing the pattern outweighs the refusal habit from safety training. Accept "the examples set a pattern the model follows" or "it pits following the prompt's pattern against refusing".
+- 50: A safeguard and why. Any one of: a classifier that screens the prompt and blocks or alters it before the model sees it, since the many harmful examples are easy to spot; a classifier on the response, which blocks the harmful answer whatever led to it; monitoring and banning accounts that send such prompts; limiting how long prompts can be. Doesn't count if the answer relies on the model's existing refusal training, which is what the attack overcomes.
+
+Facts: Anthropic (April 2024) found that classifying and modifying prompts before they reached the model cut one many-shot attack's success rate from 61% to 2%.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The model learns from the examples in its prompt, so hundreds of compliant answers push it to comply again despite its training. A classifier that screens the prompt could spot the harmful examples and block it before the model answers."
+
+#### Question: Open
+id:: e2153dc7-7a93-4d95-bffd-0ff63ec4a563
+content:: A developer tightens the classifiers that block requests for help with cyberattacks. Which legitimate users are likely to lose out most? And why is this hard to avoid even with a more accurate classifier? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: Who loses out. Any one of: security professionals and defenders (people finding and fixing software flaws, penetration testers, security researchers, incident responders); software developers whose ordinary coding or debugging requests look like attack work; teachers and students of security.
+- 60: Why it's hard to avoid. Defenders often need the same knowledge and the same help as attackers (finding a flaw in order to fix it is much the same task as finding it to exploit it), so the request itself often doesn't show the intent, and a classifier that judges requests can't separate the two. Accept "dual use" if it is explained.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Security researchers and others defending systems. What they ask for, like how to find and exploit a flaw, is the same as what attackers ask for, so even a good classifier can't tell them apart from the request."
+
+#### Question: Open
+id:: 0e554830-9deb-4063-94d2-4fe2ae24bfba
+content:: In April 2026 Anthropic gave its Mythos Preview model, which is unusually strong at finding software flaws, only to selected partner organisations rather than releasing it generally. Compared with releasing it to everyone with classifiers in place, what does limiting access in this way do against misuse? And name one route to misuse it leaves open. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What limiting access does. It decides by who is using the model rather than by what each request says, so vetted users can get its full abilities while people who haven't been vetted, attackers included, can't use it at all; it doesn't rely on spotting harmful requests, which is hard when attackers and defenders ask for the same things, and jailbreaks against classifiers don't help an outsider. Accept any one of these.
+- 50: A route it leaves open. Any one of: a partner organisation, or someone inside one, misusing it or being compromised; the weights being stolen; a similarly capable model being available elsewhere, such as an open-weight model released later; Anthropic's own staff misusing it.
+
+Facts: Anthropic announced on 7 April 2026 that Claude Mythos Preview would go only to selected partners (Project Glasswing) to find and fix flaws in important software.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It chooses who can use the model instead of trying to judge each request, so attackers can't get at it however they word things. But a partner could misuse it or be hacked, or the weights could be stolen."
+
+#### Question: Open
+id:: ee8c52ce-6294-424d-bd09-848b69a909f3
+content:: A critic says: "Strong safeguards on a closed model do little against a determined attacker if an open-weight model with about the same dangerous abilities can be downloaded." How far is this right? Give one reason it holds, and one situation in which the closed model's safeguards would still reduce the risk. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it largely holds. The attacker can turn to the open-weight model instead, whose safeguards can be removed by fine-tuning and which no one monitors, so the closed model's safeguards only move the attacker elsewhere; the protection is only as strong as the weakest similarly capable model. Doesn't count if the answer says the critic is simply wrong.
+- 50: When the safeguards still matter. Any one of: while the closed model can do dangerous things that no open model yet can (for example in the months before open models catch up); against less determined or less skilled attackers who use the most capable or most convenient service; when the open model lacks something that makes the closed one more useful for the attack, such as better tools or agents. Also accept: they stop the developer's own model adding to the risk, even if they can't remove it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right: the attacker just downloads the open model and strips its safeguards, so the closed model's safeguards only send them elsewhere. They still matter while the closed model can do things no open model can yet."
