@@ -32,7 +32,7 @@ Arguments about whether today's models are safe often turn on how to read their 
 - what it knows and what it can or can't do
 
 **Views on what lies behind the assistant:**
-- that the network has aims of its own and plays the assistant like a mask {--{"author":"Steven's AI","timestamp":1797456583677}@@(the--}{++{"author":"Steven's AI","timestamp":1797456583677}@@(Anthropic's researchers call this the++} "masked shoggoth" {--{"author":"Steven's AI","timestamp":1797456583677}@@view)--}{++{"author":"Steven's AI","timestamp":1797456583677}@@view, after a meme of a strange, many-eyed creature wearing a small smiley-face mask; the meme is often used more loosely, for a model that is alien and opaque beneath its friendly surface)++}
+- that the network has aims of its own and plays the assistant like a mask (Anthropic's researchers call this the "masked shoggoth" view, after a meme of a strange, many-eyed creature wearing a small smiley-face mask; the meme is often used more loosely, for a model that is alien and opaque beneath its friendly surface)
 - that the network is only an engine for playing characters, and any aims belong to the characters (the "operating system" view)
 - that something in between holds: a limited part of the network, not itself a character, chooses which character is played
 
