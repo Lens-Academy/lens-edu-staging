@@ -14,8 +14,7 @@ You will watch about 22 minutes in two parts: the moderator's setup and Gleave's
 
 #### Video
 source:: [[../video_transcripts/far-ai-are-current-ai-safety-techniques-enough-adam-gleave-far-ai-oliver-habryka-lightcone]]
-from:: 1:11
-to:: 10:24
+show:: 1:11-10:24
 
 #### Question: Open
 id:: 0a9a3cb3-f0b2-49ad-b3d3-480770d6de0b
