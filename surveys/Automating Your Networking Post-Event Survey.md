@@ -15,12 +15,15 @@ scale:: 5
 low-label:: Not at all useful
 high-label:: Extremely useful
 
-#### Question: Open
+#### Question: Choice
 id:: d339398b-7a90-4aeb-a624-4ec470148ab8
-content:: What is one thing from this session you would like to try in your own networking?
-description:: This could be a tool, a technique, or a routine. Leave blank if nothing comes to mind.
-optional:: true
-max-chars:: 1000
+content:: After this session, how much easier do you think networking will be for you?
+options::
+- Not any easier
+- A little easier
+- Moderately easier
+- Much easier
+- Not sure yet
 
 #### Question: Open
 id:: 99d775d8-b08a-4d09-979a-29516351bf1d
