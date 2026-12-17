@@ -19,8 +19,8 @@ Some AI companies have started taking steps for their models' welfare, while oth
 - moral status (being a moral patient)
 - consciousness (there being something it is like to be the system)
 - sentience (the capacity for experiences that feel good or bad)
-- agency {--{"author":"Steven's AI","timestamp":1797474496746}@@as a possible basis for--}{++{"author":"Steven's AI","timestamp":1797474496746}@@(having goals and preferences of one's own), which some think could ground++} moral status without consciousness
-- AI {++{"author":"Steven's AI","timestamp":1797474496746}@@welfare, or model ++}welfare {--{"author":"Steven's AI","timestamp":1797474496746}@@(model welfare)--}{++{"author":"Steven's AI","timestamp":1797474496746}@@(how well things go for an AI system, if it has interests, and the steps taken to protect them)++}
+- agency (having goals and preferences of one's own), which some think could ground moral status without consciousness
+- AI welfare, or model welfare (how well things go for an AI system, if it has interests, and the steps taken to protect them)
 
 **Kinds of evidence:**
 - what models say about their own experiences
@@ -30,7 +30,7 @@ Some AI companies have started taking steps for their models' welfare, while oth
 
 **Views on AI moral status:**
 - that current systems are probably not conscious, but future ones could be
-- that consciousness {--{"author":"Steven's AI","timestamp":1797474501244}@@depends on--}{++{"author":"Steven's AI","timestamp":1797474501244}@@is tied to++} biology, so AI {--{"author":"Steven's AI","timestamp":1797474501244}@@built--}{++{"author":"Steven's AI","timestamp":1797474501244}@@running++} on computers {--{"author":"Steven's AI","timestamp":1797474501244}@@can't --}{++{"author":"Steven's AI","timestamp":1797474501244}@@is unlikely to ++}have {--{"author":"Steven's AI","timestamp":1797474501244}@@it--}{++{"author":"Steven's AI","timestamp":1797474501244}@@it, or can't++}
+- that consciousness is tied to biology, so AI running on computers is unlikely to have it, or can't
 - that the uncertainty is reason enough to take cheap precautions now
 - that AI which seems conscious is a danger because it misleads people, whatever the truth
 
