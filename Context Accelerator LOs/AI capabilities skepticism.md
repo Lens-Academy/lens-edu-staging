@@ -117,7 +117,7 @@ options::
 - Models produce their reasoning one token at a time, like the rest of their text
 shuffle:: true
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1797474431637}@@#### Question: Choice
 id:: 18a76dce-f05e-4e5f-9909-c62ce7baedc8
 content:: When researchers warn that an AI benchmark may be "contaminated", what problem do they mean?
 options::
@@ -127,9 +127,9 @@ options::
 - Its questions are so easy that leading models score near the top
 shuffle:: true
 
-#### Question: Open
+--}#### Question: Open
 id:: d451b06d-bccf-4a36-a64b-d7d5cd0189d3
-content:: AI benchmark scores have often risen faster than AI's usefulness in real jobs. Apart from test questions leaking into training data, give one reason benchmark scores can overstate real-world ability. Then say what a common version of this skeptical view concludes that the evidence doesn't support. Answer in two or three sentences.
+content:: AI benchmark scores have often risen faster than AI's usefulness in real jobs. {--{"author":"Steven's AI","timestamp":1797474435882}@@Apart from test questions leaking into training data, give--}{++{"author":"Steven's AI","timestamp":1797474435882}@@Give++} one reason benchmark scores can overstate real-world ability. Then say what a common version of this skeptical view concludes that the evidence doesn't support. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A reason, any one of: benchmarks use well-specified tasks with clear, checkable answers, while real work is messy, open-ended or needs context and judgment; real jobs chain many steps over long periods, where errors add up and reliability matters; developers tune models to do well on popular benchmarks; benchmarks test isolated skills, not working inside an organisation with its tools and people.
 - 50: The overreach, any one of: that AI capabilities aren't really improving; that benchmark results are meaningless; that the abilities are fake or AI can't do real work. Measures closer to real work have also risen, so overstated scores need discounting, not dismissing.
