@@ -295,6 +295,7 @@ The UK AI Security Institute is a government body, with an R&D budget of £66m f
 content::
 We know of no other government with its own control research team, but some laws now touch on it.
 
+- **Other governments.** Government bodies from Australia, Canada, the EU, France, Japan, Kenya, South Korea, Singapore, the UK and the US work together in the International Network for Advanced AI Measurement, Evaluation and Science, which was called the International Network of AI Safety Institutes until late 2025. Their shared work is on how to test and measure advanced AI models, not on control.[^cite-naaimes]
 - **European Union.** The EU's Code of Practice for general-purpose AI (July 2025) lists loss of control as a systemic risk. Among the safety measures it names are monitoring a model's inputs and outputs, and defending against a model's attempts to get around its other safety measures.[^cite-eu-cop-2025] It does not cover models a company uses only internally.[^cite-ai-frontiers-2025]
 - **California.** Its law SB 53 (in force since January 2026) requires large AI developers to assess the risk from using their own models internally, including a model getting around oversight. A model using deception to get around its developer's controls or monitoring counts as a critical safety incident if it happens outside a test and shows a materially increased risk of catastrophe.[^cite-sb53][^cite-cooley-sb53]
 - **New York.** Its RAISE Act, in force from January 2027, also requires summaries of the risk from internal use.[^cite-raise]
