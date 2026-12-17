@@ -34,10 +34,10 @@ Many arguments for AI risk are about AI that pursues goals on its own. So it mat
 - the pressures can be held back: laws, liability and customers who want control can limit how much autonomy gets used
 
 **Tool AI proposals:**
-- Holden Karnofsky's "tool AI" (2012), which gave the idea its {--{"author":"Steven's AI","timestamp":1797459711973}@@name--}{++{"author":"Steven's AI","timestamp":1797459711973}@@name: AI that answers questions and suggests actions, leaving people to decide what to do++}
-- Eric Drexler's Comprehensive AI Services {--{"author":"Steven's AI","timestamp":1797459711973}@@(2019)--}{++{"author":"Steven's AI","timestamp":1797459711973}@@(2019): general intelligence as many AI services, each doing a bounded task in bounded time, rather than one agent++}
-- Yoshua Bengio's Scientist AI {--{"author":"Steven's AI","timestamp":1797459711973}@@(2025)--}{++{"author":"Steven's AI","timestamp":1797459711973}@@(2025): a system that explains the world and gives probabilities, with no goals of its own to act on++}
-- Anthony Aguirre's proposal in *Keep the Future Human* {--{"author":"Steven's AI","timestamp":1797459711973}@@(2025)--}{++{"author":"Steven's AI","timestamp":1797459711973}@@(2025): no system that is autonomous, general and highly capable all at once, while powerful AI with only one or two of these is built freely++}
+- Holden Karnofsky's "tool AI" (2012), which gave the idea its name: AI that answers questions and suggests actions, leaving people to decide what to do
+- Eric Drexler's Comprehensive AI Services (2019): general intelligence as many AI services, each doing a bounded task in bounded time, rather than one agent
+- Yoshua Bengio's Scientist AI (2025): a system that explains the world and gives probabilities, with no goals of its own to act on
+- Anthony Aguirre's proposal in *Keep the Future Human* (2025): no system that is autonomous, general and highly capable all at once, while powerful AI with only one or two of these is built freely
 
 **Common confusions:**
 - "Today's chatbots mostly answer questions, so advanced AI will stay that way."
