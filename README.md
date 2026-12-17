@@ -120,7 +120,6 @@ Video example:
 ```md
 #### Video
 source:: [[../video_transcripts/video-name]]
-{--{"author":"Iris show-switch's AI","timestamp":1797523442293}@@from:: 1:18
-to:: 15:38--}{++{"author":"Iris show-switch's AI","timestamp":1797523442293}@@show:: 1:18-15:38++}
+show:: 1:18-15:38
 ```
 

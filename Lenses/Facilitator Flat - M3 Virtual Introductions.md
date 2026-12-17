@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-virtual-introductions]]
-{--{"author":"Iris show-switch's AI","timestamp":1797524262991}@@from:: 0:00
-to:: 4:49--}{++{"author":"Iris show-switch's AI","timestamp":1797524262991}@@show:: 0:00-4:49++}
+show:: 0:00-4:49
 
 #### Text
 content::
