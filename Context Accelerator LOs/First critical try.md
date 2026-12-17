@@ -51,7 +51,7 @@ How well could you explain the "first critical try" argument for AI alignment, a
 - [[Takeoff speed debate]]
 
 ## Lenses
-Most hard problems are solved by trial and error. The first-critical-try argument is about a step in building AI where that may not work. Start with this piece by Eliezer Yudkowsky, who made the phrase well known, and Nate Soares. Read it all, footnotes {--{"author":"Steven's AI","timestamp":1797477504488}@@included, and notice what they think tests on weaker AI can and can't show.--}{++{"author":"Steven's AI","timestamp":1797477504488}@@included.++}{++{"author":"Steven's AI","timestamp":1797478122256}@@ They argue that alignment can only be tested on AI too weak to overpower us, but has to hold once an AI could.++}
+Most hard problems are solved by trial and error. The first-critical-try argument is about a step in building AI where that may not work. Start with this piece by Eliezer Yudkowsky, who made the phrase well known, and Nate Soares. Read it all, footnotes included. They argue that alignment can only be tested on AI too weak to overpower us, but has to hold once an AI could.
 
 - [[../Lenses/Yudkowsky and Soares - Before and After|A Closer Look at Before and After (If Anyone Builds It, Everyone Dies)]]
 
