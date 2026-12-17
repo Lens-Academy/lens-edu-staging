@@ -56,7 +56,7 @@ This Rational Animations video adds AI critiques, then turns to how oversight me
 
 - [[../Lenses/rational-animations-how-to-align-ai-put-it-in-a-sandwich|How to Align AI: Put It in a Sandwich (Rational Animations)]]
 
-Eliezer Yudkowsky and Nate Soares, leading critics of current alignment plans, put the skeptical side on schemes in which AIs check other AIs. It's short; read it all.
+Eliezer Yudkowsky and Nate Soares, leading critics of current alignment plans, put the skeptical side on schemes in which AIs check other AIs.
 
 - [[../Lenses/IABIED - QA - AIs Debate Compete Oversee|What if we made AIs debate, compete with, or oversee each other? (If Anyone Builds It, Everyone Dies)]]
 
