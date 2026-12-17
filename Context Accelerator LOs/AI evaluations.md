@@ -56,11 +56,11 @@ How well could you say what safety testing of an AI model involves, and what its
 ## Helpful first
 
 ## Lenses
-Most safety commitments rest on testing models, so it matters what kinds of test exist and how much a passed test shows. Start with this short guide by Marius Hobbhahn and colleagues at Apollo Research, an independent evaluator. The lens shows its first two sections. Read it for the difference between testing what a model can do and what it tends to do. Their "red-teaming" is wider than the red-teaming of safeguards in the list above.
+Most safety commitments rest on testing models, so it matters what kinds of test exist and how much a passed test shows. Start with this short guide by Marius Hobbhahn and colleagues at Apollo Research, an independent evaluator. Read the lens for the difference between testing what a model can do and what it tends to do. Their "red-teaming" is wider than the red-teaming of safeguards in the list above.
 
 - [[../Lenses/A starter guide for evals|A starter guide for evals (Apollo Research)]]
 
-The UK AI Security Institute summarised its first two years of testing in December 2025, so its figures are already dated. Read the "Executive Summary", which ends where "1. Introduction" begins, to see what a government tester looks for and how it reports what it finds.
+The UK AI Security Institute summarised two years of its testing in December 2025, so its figures are dated. Read the "Executive Summary" (up to "1. Introduction") to see what a government tester looks for and reports.
 
 - [Frontier AI Trends Report (UK AI Security Institute)](https://www.aisi.gov.uk/frontier-ai-trends-report)
 
