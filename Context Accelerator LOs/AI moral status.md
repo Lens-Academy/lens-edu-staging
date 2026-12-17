@@ -68,11 +68,11 @@ Could an AI system be someone rather than something, and how would we tell? Star
 
 - [[../Lenses/fenwick-moral-status-of-digital-minds|Moral status of digital minds (80,000 Hours)]]
 
-Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read his post if the argument is new to you; he {--{"author":"Steven's AI","timestamp":1797476284156}@@explains why he thinks--}{++{"author":"Steven's AI","timestamp":1797476284156}@@argues that++} neither kind of {--{"author":"Steven's AI","timestamp":1797476284156}@@mistake--}{++{"author":"Steven's AI","timestamp":1797476284156}@@mistake, wrongly granting moral status or wrongly denying it,++} is the cautious one.
+Researchers disagree about what to do while the question is open. Robert Long, lead author of "Taking AI Welfare Seriously", makes the case for acting now. Read his post if the argument is new to you; he argues that neither kind of mistake, wrongly granting moral status or wrongly denying it, is the cautious one.
 
 - Optional: [[../Lenses/long-we-should-take-ai-welfare-seriously|We should take AI welfare seriously (Experience Machines)]]
 
-Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose {--{"author":"Steven's AI","timestamp":1797477410864}@@it; it sets out whose wellbeing he is most concerned about.--}{++{"author":"Steven's AI","timestamp":1797477410864}@@it.++}{++{"author":"Steven's AI","timestamp":1797478028689}@@ His central worry is that many people will come to believe AI is conscious and campaign for AI rights and welfare.++}
+Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose it. His central worry is that many people will come to believe AI is conscious and campaign for AI rights and welfare.
 
 - Optional: [[../Lenses/mustafa-suleyman-we-must-build-ai-for-people-not-to-be-a-person|We must build AI for people; not to be a person (Mustafa Suleyman)]]
 
