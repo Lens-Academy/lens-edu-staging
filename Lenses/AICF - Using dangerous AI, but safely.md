@@ -47,8 +47,7 @@ content::
 \## Part 3: the first protocols
 
 #### Video
-from:: 12:50
-to:: 17:41.2
+show:: 12:50-17:41.2
 
 #### Question: Open
 id:: 3794863c-f23b-460a-bf24-a5fe3bf18066
@@ -83,8 +82,7 @@ content::
 \## Part 4: using the trusted model as a monitor
 
 #### Video
-from:: 17:16.8
-to:: 21:07.9
+show:: 17:16.8-21:07.9
 
 #### Text
 content::
