@@ -27,8 +27,8 @@ Two ingredients of an opening: safety (logistics, norms, purpose) and connection
 
 #### Video
 source:: [[../video_transcripts/lens-academy-virtual-introductions]]
-from:: 0:00
-to:: 4:49
+{--{"author":"Iris show-switch's AI","timestamp":1797524121095}@@from:: 0:00
+to:: 4:49--}{++{"author":"Iris show-switch's AI","timestamp":1797524121095}@@show:: 0:00-4:49++}
 
 #### Text
 content::
@@ -38,8 +38,8 @@ Specifically online: how to begin powerfully when you can't shake hands.
 
 #### Video
 source:: [[../video_transcripts/lens-academy-new-norms-of-online-facilitation]]
-from:: 0:00
-to:: 10:40
+{--{"author":"Iris show-switch's AI","timestamp":1797524128642}@@from:: 0:00
+to:: 10:40--}{++{"author":"Iris show-switch's AI","timestamp":1797524128642}@@show:: 0:00-10:40++}
 
 #### Text
 content::
