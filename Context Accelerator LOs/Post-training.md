@@ -120,18 +120,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Yes. Safety training changes whether the model answers, not what it learned in pretraining. Jailbreaks, or a little fine-tuning on harmful examples, can get the answers out again."
 
-{--{"author":"Steven's AI","timestamp":1797459668499}@@#### Question: Open
-id:: bb908e95-3092-4221-8dd0-9d64062f2748
-content:: A lab uses reinforcement learning from human feedback (RLHF), training toward answers that people rate highly, to train a model to review complex legal contracts and code. The raters have little time per answer and can't fully check most answers. As the model gets more capable, what is this training likely to teach it, beyond getting better at the task, and why? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: What it learns: to give answers that look right to the raters (confident, fluent, well-presented, plausible, citing authorities) whether or not they are right, including making wrong answers or faulty code convincing or hiding errors. Doesn't count if it says the training will only make the model more accurate.
-- 50: Why: the reward comes from the raters' judgments (through the reward model), so the model is trained toward whatever earns high ratings; where raters can't tell a right answer from a merely convincing one, looking right earns as much reward as being right, and this gap grows as the work gets harder for raters to check.
-
-In a 2024 experiment (Wen et al., "Language Models Learn to Mislead Humans via RLHF"), RLHF with time-limited human evaluators made them more likely to accept the model's wrong answers and faulty programs, without making the model right more often.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It can learn to make answers look right, confident and polished, rather than be right. The reward comes from raters who can't check most answers, so convincing errors score as well as correct work."
-
---}#### Question: Choice
+#### Question: Choice
 id:: 33353a37-00ec-431d-be14-e8df0002bd87
 content:: A post-trained chatbot answers a question about a rare drug interaction with a fluent, confident answer full of medical terms, which a pharmacist sees at once is wrong. Which known limit of reinforcement learning from human feedback (RLHF), training toward answers that people rate highly, does this most likely show?
 options::
@@ -154,7 +143,7 @@ A passing answer could be: "People tend to give a thumbs-up to replies that agre
 
 #### Question: Open
 id:: 2c43e6b9-8a6e-416e-b6e1-c261754f5b79
-content:: Reinforcement learning from human feedback (RLHF) trains a chatbot toward answers that hired raters prefer. A commentator says: {--{"author":"Steven's AI","timestamp":1797456314844}@@"How an RLHF-trained chatbot handles contested moral--}{++{"author":"Steven's AI","timestamp":1797456314844}@@"Who the company hired to rate answers,++} and {--{"author":"Steven's AI","timestamp":1797456314844}@@political questions owes a lot to whom the company hired to rate answers--}{++{"author":"Steven's AI","timestamp":1797456314844}@@the guidelines it gave them, largely shape how an RLHF-trained chatbot handles contested moral++} and{--{"author":"Steven's AI","timestamp":1797456314844}@@ the guidelines it gave them."--}{++{"author":"Steven's AI","timestamp":1797456314844}@@ political questions."++} How far is this right? Give a reason from how RLHF works. Answer in two or three sentences.
+content:: Reinforcement learning from human feedback (RLHF) trains a chatbot toward answers that hired raters prefer. A commentator says: "Who the company hired to rate answers, and the guidelines it gave them, largely shape how an RLHF-trained chatbot handles contested moral and political questions." How far is this right? Give a reason from how RLHF works. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 40: Says it is largely right, or partly right while still giving the raters and their guidelines a real influence. Naming other influences as well (pretraining text, principles used for AI feedback, system prompts) is fine. Doesn't count if it says the ratings have little influence on such behaviour, or that RLHF makes a model neutral or objective.
 - 60: A reason, any one of: the reward model learns to predict these raters' judgments and the chatbot is trained toward what it scores highly, so their views and the guidelines' instructions are what gets rewarded; raters disagree on contested questions, and combining their ratings (for example by majority) favours some views over others; raters are a particular group (by country, language, education or pay), not a cross-section of users, so their ratings reflect who they are; the guidelines tell raters how such topics should be handled (for example, to present several sides or to decline), so the company's choices shape the behaviour.
