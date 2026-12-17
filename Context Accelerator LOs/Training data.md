@@ -58,7 +58,7 @@ When people say a model is "trained on the internet", they skip over a lot of ch
 
 - [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs like ChatGPT (Andrej Karpathy)]]
 
-If you haven't seen how labs make the data that turns a model into an assistant, watch the chapter "post-training data (conversations)" (1:01:06–1:20:32). {--{"author":"Steven's AI","timestamp":1796960141049}@@Look for--}{++{"author":"Steven's AI","timestamp":1796960141049}@@It shows++} who writes the example conversations, {--{"author":"Steven's AI","timestamp":1796960141049}@@what--}{++{"author":"Steven's AI","timestamp":1796960141049}@@the++} instructions they follow, and {--{"author":"Steven's AI","timestamp":1796960141049}@@where--}{++{"author":"Steven's AI","timestamp":1796960141049}@@how++} language models now help write them.
+If you haven't seen how labs make the data that turns a model into an assistant, watch the chapter "post-training data (conversations)" (1:01:06–1:20:32). It shows who writes the example conversations, the instructions they follow, and how language models now help write them.
 
 - Optional: [[../Lenses/andrej-karpathy-deep-dive-into-llms-like-chatgpt|Deep Dive into LLMs: post-training data (Andrej Karpathy)]]
 
