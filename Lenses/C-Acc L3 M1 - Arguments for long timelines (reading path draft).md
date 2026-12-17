@@ -25,8 +25,7 @@ In August 2026, Rob Wiblin of the 80,000 Hours Podcast went through the year's e
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-what-the-hell-happened-with-agi-timelines-in-2026]]
-from:: 23:02.0
-to:: 33:48.5
+show:: 23:02.0-33:48.5
 
 #### Text
 content::
