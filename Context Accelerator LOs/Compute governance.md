@@ -157,10 +157,10 @@ A passing answer could be: "Largely right: running or fine-tuning a model takes 
 id:: 754e40cd-449a-4b68-adbd-a7d85f49cebf
 content:: A proposed US rule would require cloud providers to verify the identity of any customer who rents enough computing power to train a model with more than 10^26 operations, the threshold California's SB 53 uses for frontier models. As of late 2026, roughly which customers would this cover?
 options::
-- [x] Only firms able to spend tens of millions of dollars or more on one training run
-- Most AI startups that train AI models of their own
-- Most university labs that train large language models
-- Anyone who fine-tunes an open-weight model on rented chips
+- [x] Only firms that can spend tens of millions of dollars on one run
+- Most AI startups that train foundation models of their own
+- Most university labs that train their own large language models
+- Anyone who fine-tunes an open-weight model on rented cloud chips
 shuffle:: true
 
 #### Question: Open
