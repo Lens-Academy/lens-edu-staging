@@ -60,7 +60,7 @@ How well could you explain the idea that a chatbot is a character played by its 
 - [[Agents and goals]]
 
 ## Lenses
-A chatbot is not quite the same thing as the model that produces its words. Start with Scott Alexander's review of "Simulators", the essay by Janus that introduced simulator theory. The lens shows sections I to {--{"author":"Steven's AI","timestamp":1797477494091}@@III; notice how he treats what ChatGPT says about itself.--}{++{"author":"Steven's AI","timestamp":1797477494091}@@III.++}
+A chatbot is not quite the same thing as the model that produces its words. Start with Scott Alexander's review of "Simulators", the essay by Janus that introduced simulator theory. The lens shows sections I to {--{"author":"Steven's AI","timestamp":1797477494091}@@III; notice how he treats what ChatGPT says about itself.--}{++{"author":"Steven's AI","timestamp":1797477494091}@@III.++}{++{"author":"Steven's AI","timestamp":1797478116504}@@ He treats what ChatGPT says about itself as the lines of a character that the model plays, not a report from the model.++}
 
 - [[../Lenses/Alexander - Janus' Simulators, sections I to III|Janus' Simulators (Scott Alexander)]]
 
