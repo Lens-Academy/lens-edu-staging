@@ -20,6 +20,7 @@ labels::
 - Extremely useful
 required:: true
 
+#### Choice
 key:: networking_easier
 content:: After this session, how much easier do you think networking will be for you?
 options::
@@ -40,9 +41,9 @@ max-chars:: 1000
 key:: networking_one_change
 content:: What is one thing that would have made today's session more useful for you?
 description:: It can be about the content, examples, format, or Q&A. Suggest a specific change if you can.
-optional:: true
 max-chars:: 1500
 
+#### Question
 key:: networking_speaker_feedback
 content:: Is there anything the speaker could do differently to make future sessions more useful for you?
 description:: Optional. A specific example or suggestion would help.
