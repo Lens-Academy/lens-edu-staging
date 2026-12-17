@@ -46,11 +46,11 @@ How well could you explain why aiming hard at a measure can make it stop trackin
 - [[AI alignment]]
 
 ## Lenses
-Nearly everyone agrees that measures are imperfect. What matters here is whether the gap between a measure and the goal stays the same or grows as something optimizes harder on the measure. Start with alignment researcher John Wentworth, who puts the question in AI terms. The lens shows his sections "Starting Point: The Obvious Stupid Idea" and "Goodhart's {--{"author":"Steven's AI","timestamp":1797477435792}@@Law"; notice when he thinks the problems become serious.--}{++{"author":"Steven's AI","timestamp":1797477435792}@@Law".++}{++{"author":"Steven's AI","timestamp":1797478078070}@@ He argues that the problems become serious when something optimizes hard on the measure.++}
+Nearly everyone agrees that measures are imperfect. What matters here is whether the gap between a measure and the goal stays the same or grows as something optimizes harder on the measure. Start with alignment researcher John Wentworth, who puts the question in AI terms. The lens shows his sections "Starting Point: The Obvious Stupid Idea" and "Goodhart's Law". He argues that the problems become serious when something optimizes hard on the measure.
 
 - [[../Lenses/Wentworth - Starting point and Goodhart's law|Why Agent Foundations? An Overly Abstract Explanation (John Wentworth)]]
 
-The next post, by a LessWrong writer using the name Thrasymachus, gives the statistics behind the tails-come-apart picture. The lens shows the opening, "The simple graphical explanation" and "An intuitive explanation of the graphical explanation".{--{"author":"Steven's AI","timestamp":1797476424434}@@ Look for why the effect is strongest among the most extreme cases.--}
+The next post, by a LessWrong writer using the name Thrasymachus, gives the statistics behind the tails-come-apart picture. The lens shows the opening, "The simple graphical explanation" and "An intuitive explanation of the graphical explanation".
 
 - [[../Lenses/Thrasymachus - Why the tails come apart (graphical and intuitive explanations)|Why the tails come apart (LessWrong)]]
 
