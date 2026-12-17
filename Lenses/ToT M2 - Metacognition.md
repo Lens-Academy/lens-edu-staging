@@ -13,8 +13,8 @@ content::
 
 #### Video
 source:: [[../video_transcripts/petersons-test-prep-metacognition-the-skill-that-promotes-advanced-learning]]
-from:: 0:20
-to:: 5:37
+{--{"author":"Iris show-switch's AI","timestamp":1797523896663}@@from:: 0:20
+to:: 5:37--}{++{"author":"Iris show-switch's AI","timestamp":1797523896663}@@show:: 0:20-5:37++}
 
 #### Text
 content::
