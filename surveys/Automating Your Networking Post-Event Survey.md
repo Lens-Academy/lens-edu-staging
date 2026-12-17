@@ -10,10 +10,16 @@ content:: Thanks for coming! Five short questions, about two minutes. All writte
 
 #### Question: Rating
 id:: 8053d546-ba1f-4eed-989c-9c9542941442
+key:: networking_useful
 content:: How useful was today's session for what you want to get out of this course?
 scale:: 5
-low-label:: Not at all useful
-high-label:: Extremely useful
+labels::
+- Not at all useful
+- Slightly useful
+- Moderately useful
+- Very useful
+- Extremely useful
+required:: true
 
 #### Question: Choice
 id:: d339398b-7a90-4aeb-a624-4ec470148ab8
