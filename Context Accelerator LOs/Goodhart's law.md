@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand Goodhart's law: when a measure is made a target, it tends to stop tracking what it was meant to track. Know the {--{"author":"Steven's AI","timestamp":1797456434911}@@dynamic version--}{++{"author":"Steven's AI","timestamp":1797456434911}@@stronger claim++} that AI safety arguments rely on: if you optimize hard on a proxy, the optimization seeks out the cases where the proxy differs from the goal, so the gap tends to grow the harder you optimize. The tails-come-apart picture {--{"author":"Steven's AI","timestamp":1797456434911}@@shows why:--}{++{"author":"Steven's AI","timestamp":1797456434911}@@gives one reason:++} a measure that tracks the goal well in ordinary cases can fail in the most extreme cases, and those are the cases that strong optimization picks.
+Understand Goodhart's law: when a measure is made a target, it tends to stop tracking what it was meant to track. Know the stronger claim that AI safety arguments rely on: if you optimize hard on a proxy, the optimization seeks out the cases where the proxy differs from the goal, so the gap tends to grow the harder you optimize. The tails-come-apart picture gives one reason: a measure that tracks the goal well in ordinary cases can fail in the most extreme cases, and those are the cases that strong optimization picks.
 
 AI systems are trained and directed through things we can measure, which stand in for what we actually want. Goodhart's law helps you judge whether a measure that works for today's systems will keep working when a more capable system pushes harder on it.
 
