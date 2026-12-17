@@ -60,7 +60,7 @@ How well do you know how AI agents work, what they're used for today, and why th
 - [[Agents and goals]]
 
 ## Lenses
-An AI agent is a language model set up to act, not just answer. Start with Ethan Mollick's mid-2026 guide to the agent products anyone can buy. The lens shows it from the start to the end of "Giving an AI YOUR computer". Notice what the agents can reach and when they must ask first.
+An AI agent is a language model set up to act, not just answer. Start with Ethan Mollick's mid-2026 guide to the agent products anyone can buy. The lens shows it from the start to the end of "Giving an AI YOUR computer".{--{"author":"Steven's AI","timestamp":1797476174142}@@ Notice what the agents can reach and when they must ask first.--}
 
 - [[../Lenses/Mollick - Agents on their computers and on yours|An opinionated guide to which AI to use to do stuff (One Useful Thing)]]
 
