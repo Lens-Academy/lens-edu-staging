@@ -6,7 +6,7 @@ courses:
 ---
 Have a picture of the main families of technical AI safety research, and of the problem each is trying to solve: a model that ends up with the wrong goals, supervisors who can't check a model's work, not knowing what a model can do, or people using a model to cause harm. Know the basic split between work that tries to make a model safe and work that aims to keep things safe even if it isn't, with testing and looking inside models informing both.
 
-Most safety papers, projects and jobs belong to one of these families. Placing one on the map tells you which problem it is betting on, and what would still be left to solve if it succeeded.
+Most technical safety papers and projects fall within one or more of these families. Placing one on the map tells you which problem it is betting on, and what would still be left to solve if it succeeded.
 
 **What you'll be able to do:**
 - Given one of the **research families**, or a remark that alludes to one, say in a sentence what it works on and which of the **problems** it mainly addresses.
