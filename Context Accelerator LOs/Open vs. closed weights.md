@@ -69,3 +69,112 @@ The cards below add the evidence behind two of the arguments, and a view from be
 - Going further: [On the Societal Impact of Open Foundation Models (Kapoor et al.)](https://arxiv.org/abs/2403.07918): a 2024 paper by Kapoor and 24 co-authors that sets out a way to judge how much risk an open model adds beyond what is already available. Read sections 3 to 5.
 - Going further: [LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B (Lermen et al.)](https://arxiv.org/abs/2310.20624): the 2023 experiment on an open-weight model that the Atlas box on tamper-resistant safeguards cites. The abstract is enough.
 - Going further: [Twitter thread on open-source AI (Richard Ngo)](https://www.lesswrong.com/posts/xWDyJw4y9vE6HE25y/twitter-thread-on-open-source-ai): twelve short points from 2024 in which an AI safety researcher looks for a position between the two sides. Read it all.
+
+## Tests
+
+#### Question: Open
+id:: 8716b7f6-835d-41ad-a139-764e1b2b85ec
+level:: basic
+content:: What does it mean for a developer to release a model's weights openly, and what is one main argument on each side of whether the most capable models should be released that way?
+example-answer:: Anyone can download the weights and run, fine-tune or change the model on their own computers, out of the developer's sight, and the release can't be taken back. For releasing: it keeps control of AI from resting with a few companies, and lets outside researchers study the model. For keeping closed: anyone can cheaply fine-tune away the safety training, and if a danger is found later the model can't be withdrawn.
+assessment-instructions:: Target mental model: Releasing weights openly means anyone can download the model itself and run, fine-tune and modify it on their own hardware, where the developer can't see or control what they do, and the release can't be undone. Arguments for releasing include: most models add little risk beyond what's already available; it keeps control of AI from resting with a few companies or governments; outside researchers can study and test the model; others can build on it and run it cheaply and privately. Arguments for keeping closed include: safeguards can be fine-tuned away cheaply; a release can't be withdrawn or fixed; a closed developer can watch how the model is used and be held to account; release hands capabilities to rival states and companies. The meaning plus one argument from each side is enough.
+
+#### Question: Choice
+id:: 950e0a71-23f3-49b8-8940-df3c26685fe4
+content:: A developer releases a model as fully open source under the Open Source Initiative's definition, rather than as open weights only. What does this let outsiders do that an open-weights release doesn't?
+options::
+- [x] Retrain a similar model to see how training shaped it
+- Fine-tune the model on data of their own choosing
+- Run the model on their own computers unobserved
+- Strip out the model's refusal training
+shuffle:: true
+
+#### Question: Open
+id:: aea3189e-0d2b-405f-a251-051241d5e783
+content:: In a 2023 experiment, researchers removed the safety training from an openly released 70-billion-parameter model (Meta's Llama 2-Chat) using one GPU and less than $200, while keeping its general abilities. When a developer decides whether to release a capable model's weights openly, how much should the model's refusal training count in its favour? And why does it matter that removing it cost this little, rather than, say, millions of dollars? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: Says refusal training should count for little or nothing in the decision: the developer should judge the release as if it hands out a version of the model without safeguards, so what matters is what the model can do once they're removed. Accept "very little", "almost nothing", or "judge it by its capabilities, not its refusals"; also accept an answer that says it should be tested with its safeguards stripped out. Doesn't count if it says refusal training makes an open release safe, or that the developer can stop people fine-tuning downloaded copies.
+- 60: Explains why the low cost matters: at a few hundred dollars almost anyone who wants the model without safeguards can get it, including individuals and small groups, so the safeguard stops only people who weren't trying. If removal cost millions, only well-resourced actors could do it, and the safeguard would still keep the model's help from most would-be misusers. Accept either half of this contrast stated clearly.
+
+Facts: Lermen, Rogers-Smith and Ladish (2023) used fine-tuning with one GPU and under $200 to bring Llama 2-Chat 70B's refusal rate on harmful requests to about 1%, keeping its general abilities.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Hardly at all: releasing it means releasing a version without safeguards, so judge it by what it can do. Because it's so cheap, anyone who wants to misuse it can remove them; if it cost millions, only a few well-funded groups could."
+
+#### Question: Open
+id:: cbc0a665-1cbb-444e-b22b-6ac317a570be
+content:: People who are worried about AI being used to concentrate power disagree about open weights: some say it is a reason to release weights openly, others that it is a reason to keep them closed. Give the reasoning on each side. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The reasoning for releasing. Any one of: open release spreads capable AI widely, so control of it doesn't rest with a few companies or governments; it gives others a check against those who hold the strongest AI; it keeps people from depending on a few providers, who could change terms, censor or withdraw access.
+- 50: The reasoning for keeping closed. Any one of: with only a few developers, governments can watch them and hold them to account, which they can't do for everyone who has downloaded a model; a developer can monitor and stop dangerous use of a closed model; open release also hands capable AI to actors who would use it to gain power, such as authoritarian governments, rival states or criminal groups. Also accept: open models trail the frontier, so releasing them doesn't stop the leading companies from holding the most capable AI.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "For: open models spread AI widely, so a few companies or governments can't keep it to themselves. Against: with a few closed developers, governments can hold them to account, while open release puts strong AI in the hands of anyone, including would-be autocrats."
+
+#### Question: Choice
+id:: 16f06f91-2c24-42cf-9494-0645de6a0dba
+content:: Supporters of a new open-weight release argue that it adds little risk beyond what is already available. Which of these facts about the model, if true, would most weaken that argument?
+options::
+- [x] It does dangerous tasks clearly better than any open model before it
+- As with earlier open models, fine-tuning can remove its refusals
+- Its developer is a company based in a country that rivals the US
+- Its answers on dangerous topics match what specialist textbooks say
+shuffle:: true
+
+#### Question: Choice
+id:: f2e04f78-f466-4fea-a13b-8d42d010ee31
+content:: As of 2026, judged by scores across many benchmarks (as Epoch AI measures it), about how far do the best open-weight models trail the best closed models available to the public?
+options::
+- [x] A few months
+- About a year
+- About three years
+- About five years
+shuffle:: true
+
+#### Question: Open
+id:: a75f5712-29f5-4e7a-b406-39c37c849cbe
+content:: One argument for keeping weights closed is that a release can't be undone. Some people who accept this still think it is acceptable to release models that trail the best closed models by some months. How does that trailing make the release less risky? And name one thing that would have to stay true for this reasoning to hold. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Explains how trailing reduces the risk: any dangerous capability at that level would show up first in closed models, where the developer can test for it, watch how it is used and withdraw or fix the model, so by the time an open model reaches that level, people know what it does and whether it is safe to release. Also accept: an open model behind the frontier adds little that people can't already get from closed models, so the irreversible step hands out less that is new. Doesn't count if it says the release can in fact be withdrawn.
+- 50: Names one condition. Any one of: open models must keep trailing, not catch up with the frontier; closed developers must actually test for and find dangers before open models reach that level; people must act on what they find (stop releases, build defences) in the time the gap gives; the closed models must not leak or be stolen.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Dangerous abilities would appear first in closed models, which can be tested, watched and withdrawn, so we'd learn what that level does before releasing it openly. That only works while open models keep trailing and the closed developers' tests actually catch the dangers."
+
+#### Question: Open
+id:: d240398b-e651-43a5-8a2e-a7163e140201
+content:: Public comparisons put the best open-weight models a few months behind the best closed models. Why might they be further behind the most capable models that exist? And what does that mean for the argument that open release keeps control of AI from resting with a few companies? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Explains why the gap to what exists is larger: some of the strongest models are not released to the public, being used only inside the companies or given only to selected users, and public comparisons can't include them. Accept "the companies keep their best models for internal use" or "restricted releases".
+- 50: Says what follows: open release spreads capabilities from behind the frontier, so the leading companies (and any government that controls them) still hold the most capable AI, and the argument is weaker than the public gap suggests. Also accept: openness checks the leaders only as far as open models keep up with what they hold. Doesn't count if it says open release gives everyone the same AI as the leading companies.
+
+Facts: As of December 2026, some of the strongest models are restricted releases or used only inside the companies that made them.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Companies keep some of their strongest models for internal use or a few partners, so those aren't in the comparisons. Then open models spread AI that's already behind what the leaders have, so they don't stop power resting with those few companies."
+
+#### Question: Open
+id:: c8b3ff6c-2c1e-49c6-a46a-d196ea9692b0
+content:: A researcher argues that frontier companies should release their most capable models' weights openly, because safety researchers outside the companies need open weights to study models' internals. A critic accepts that open weights help safety research, but says this supports releasing some models, not the most capable ones. Give the critic's reasoning. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100: Gives a reason why the research benefit doesn't require releasing the most capable models. Any one of: much of the research can be done on open models a little behind the frontier, or on smaller models, so releasing the frontier model adds little research value while adding the most risk; researchers can be given access to the weights or internals without a public release (vetted or structured access, or working with the company); the misuse risk from the most capable models outweighs the research benefit, while for weaker models the balance goes the other way. Doesn't count if it denies that open weights help research at all.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Most of that research can be done on open models a few months behind the frontier, so releasing the very best model adds little for researchers and the most risk. And companies could give vetted researchers access without releasing it to everyone."
+
+#### Question: Choice
+id:: 65264016-6387-44f5-8135-fd493b1670a2
+content:: The US restricts exports of advanced AI chips to China, largely to make it harder for Chinese developers to build frontier models. A US company then releases the weights of a near-frontier model openly. How does the release bear on what the chip controls aim to achieve?
+options::
+- [x] It gives Chinese developers a near-frontier model without the chips needed to train one
+- It has little bearing, since the controls cover chips rather than models
+- It lets Chinese developers train new frontier models without advanced chips
+shuffle:: true
+
+#### Question: Open
+id:: 101bb39d-6569-410f-9b9d-e83ae22119da
+content:: A startup in a lower-income country says: "Open weights let us adapt a strong model to our own language and run it on our own servers, which we couldn't do with a model offered only through a company's online service." How far is that right? Give a reason. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: Says the claim is right or largely right. Caveats are fine: some closed providers let customers fine-tune through their service; running a strong model still needs hardware; open models trail the best closed ones. Doesn't count if it says the claim is mostly wrong.
+- 60: Gives a reason open weights allow this and a closed service doesn't. Any one of: with the weights they can fine-tune the model however they like, on their own data, without the provider's limits; they can run it on their own hardware, so their users' data never goes to an outside company; they don't depend on the provider's prices, terms, rules or decision to change or withdraw the model; running it themselves can cost less than paying per use.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Largely right: with the weights they can fine-tune it on their own language data and run it themselves, so their data stays with them and they don't depend on a provider's prices or terms. A closed service allows only what the provider offers."
