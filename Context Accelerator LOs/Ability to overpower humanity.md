@@ -10,8 +10,8 @@ Understand why many people concerned about AI risk think that an advanced AI wor
 
 **What you'll be able to do:**
 - Given one of the **means an AI could use**, say in a sentence or two how an AI could use it to gain power or to weaken humanity's ability to resist.
-- When asked, say in {++{"author":"Steven's AI","timestamp":1797470314326}@@a sentence or two why the case that AI could defeat humanity doesn't depend on weapons that humans don't yet have, such as advanced nanotechnology.
-- When asked, say in ++}two or three sentences why you can predict that a strong chess engine will beat a grandmaster without being able to predict its moves, and how proponents apply the same reasoning to an AI far more capable than humans.
+- When asked, say in a sentence or two why the case that AI could defeat humanity doesn't depend on weapons that humans don't yet have, such as advanced nanotechnology.
+- When asked, say in two or three sentences why you can predict that a strong chess engine will beat a grandmaster without being able to predict its moves, and how proponents apply the same reasoning to an AI far more capable than humans.
 - Given one of the **limits of the chess analogy**, say in a sentence or two why that point makes it less certain that an AI would beat humanity, and what proponents of the chess argument might say in reply.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
