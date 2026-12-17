@@ -10,8 +10,8 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-skills-of-a-time-lord]]
-from:: 0:00
-to:: 9:39
+{--{"author":"Iris show-switch's AI","timestamp":1797523668221}@@from:: 0:00
+to:: 9:39--}{++{"author":"Iris show-switch's AI","timestamp":1797523668221}@@show:: 0:00-9:39++}
 
 #### Text
 content::
