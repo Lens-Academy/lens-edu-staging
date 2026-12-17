@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why many people working on AI governance see compute, the chips and data centers that AI is trained and run on, as an unusually practical handle on frontier AI, and where that handle slips. Unlike data and algorithms, compute is physical, measurable and made by very few firms, so it can be used to see who is building large models, shape who gets compute, and enforce rules. Know the main ways it is weakening, and the risks of using it.
+Understand why many people working on AI governance see compute, the chips and data centers AI runs on, as an unusually practical handle on frontier AI, and where that handle slips. Unlike data and algorithms, compute is physical, measurable and made by very few firms, so it can be used to see who is building large models, shape who gets compute, and enforce rules. Know the main ways it is weakening, and the risks of using it.
 
 Many proposals for governing the most capable models, including ways of checking a pause or a treaty, assume that compute stays a good guide to who can build what. Knowing where that assumption holds and where it is wearing thin helps you judge how much such a proposal could actually control.
 

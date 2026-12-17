@@ -25,7 +25,7 @@ Many proposals for governing frontier AI, from voluntary safety pledges to laws 
 - the leading Chinese developers, such as DeepSeek and Alibaba
 
 **Other developers to know:**
-- Microsoft, OpenAI's largest investor, which has also built its own models since late 2025
+- Microsoft, OpenAI's largest investor, which also builds its own models
 - Amazon, a major investor in Anthropic and supplier of its compute, which is also building its own frontier model
 - Mistral, Europe's best-known developer
 - new labs founded by researchers who left the leaders, such as Safe Superintelligence, Thinking Machines Lab and AMI Labs
@@ -54,6 +54,13 @@ Many proposals for governing frontier AI, from voluntary safety pledges to laws 
 %% Not covered here: each leading company in detail (OpenAI, Anthropic, Google DeepMind, Chinese AI developers); investment, revenue and whether the spending pays off (Economics of frontier AI); what company leaders believe (Key figures in the AI industry); companies' safety frameworks and pledges ([[Frontier safety frameworks]]); why companies race ([[AI race dynamics]]) and why they build AI at all ([[Why AI gets built]]); releasing weights openly ([[Open vs. closed weights]]). %%
 
 %% Why this node, and why these parts: Nearly every governance node in this module is about a handful of companies, and learners need a picture of who they are before the instruments make sense. The scope note asks for a survey; we kept it to what kind of organization each developer is, so questions test kinds (independent lab, part of a tech firm, new lab) rather than rankings or valuations, which date within months. OpenAI, Anthropic, Google DeepMind and the Chinese developers get only a name because Module 5 has a node for each. The money list is there because how a company earns shapes what it is pushed to ship (a chatbot with ads, an API for businesses, a cloud), and it is short enough to be complete; figures belong to Economics of frontier AI. The advantages are the core of the "why a few lead" question: they explain why newcomers with money still lag, and why compute is a lever (Compute governance). We merged compute with the money to pay for it, since capital mostly buys compute and the two would overlap in answers, and added data and the leaders' own models (AI speeding up AI research), which a well-informed reader would expect. The governance list is the payoff: it sets out both what a small field makes easier (oversight, coordination) and what it makes harder (dependence on companies' choices, influence over the rules, power concentration, gaps for newcomers), without judging whether the concentration is good overall. We left out company histories, leaders' personalities and market shares. %%
+
+## Self-check
+How well do you know the companies that build the most capable AI: who they are, how they make money and why so few of them lead?
+- I could brief someone on the main developers, how they earn and what keeps them ahead, and on what that means for regulating them. → mastered
+- I know the main companies and roughly how they earn, but couldn't say why so few lead or why that matters for governance. → check
+- I could name a few of the companies, but not much more. → prime
+- It's new to me. → learn
 
 ## Requires
 
