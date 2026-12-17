@@ -72,7 +72,7 @@ Researchers disagree about what to do while the question is open. Robert Long, l
 
 - Optional: [[../Lenses/long-we-should-take-ai-welfare-seriously|We should take AI welfare seriously (Experience Machines)]]
 
-Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose it; it sets out whose wellbeing he is most concerned about.
+Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose it; {--{"author":"Steven's AI","timestamp":1797476290014}@@it sets out whose--}{++{"author":"Steven's AI","timestamp":1797476290014}@@his main concern is the++} wellbeing {--{"author":"Steven's AI","timestamp":1797476290014}@@he is most concerned about.--}{++{"author":"Steven's AI","timestamp":1797476290014}@@of people, who may be misled by AI that seems conscious.++}
 
 - Optional: [[../Lenses/mustafa-suleyman-we-must-build-ai-for-people-not-to-be-a-person|We must build AI for people; not to be a person (Mustafa Suleyman)]]
 
