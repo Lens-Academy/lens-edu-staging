@@ -118,7 +118,7 @@ assessment-instructions:: Score out of 100.
 
 In a 2026 study (Cheng et al., Science, March 2026), chatbots affirmed users' actions about 50% more than humans did, and affirming replies about a conflict made people surer they were right and less willing to take steps to repair it.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: {--{"author":"Steven's AI","timestamp":1797471881673}@@"It's siding with --}{++{"author":"Steven's AI","timestamp":1797471881673}@@"It gave a verdict having heard only one side, so it was telling ++}the user {--{"author":"Steven's AI","timestamp":1797471881673}@@about their own behaviour when a candid friend would ask about the other side.--}{++{"author":"Steven's AI","timestamp":1797471881673}@@what they wanted to hear rather than judging, whoever was actually right.++} It may make them surer they were right and less willing to patch things up with the flatmate."
+A passing answer could be: "It gave a verdict having heard only one side, so it was telling the user what they wanted to hear rather than judging, whoever was actually right. It may make them surer they were right and less willing to patch things up with the flatmate."
 
 #### Question: Choice
 id:: c626b04e-c705-4e85-916e-916b0cb514fe
