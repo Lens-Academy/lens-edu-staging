@@ -52,7 +52,7 @@ How well could you explain how a pretrained model is turned into a chat assistan
 - [[Reinforcement learning]]
 
 ## Lenses
-Andrej Karpathy, a founding member of OpenAI, covers the first step in turning a pretrained model into an assistant: fine-tuning on example conversations. The lens shows that part of his {--{"author":"Steven's AI","timestamp":1797476479980}@@talk; notice what he says this step changes and what it leaves alone.--}{++{"author":"Steven's AI","timestamp":1797476479980}@@talk. This step changes how the model responds, while its knowledge still comes from pretraining.++}
+Andrej Karpathy, a founding member of OpenAI, covers the first step in turning a pretrained model into an assistant: fine-tuning on example conversations. The lens shows that part of his {--{"author":"Steven's AI","timestamp":1797477338351}@@talk; notice what he says this step changes and what it leaves alone.--}{++{"author":"Steven's AI","timestamp":1797477338351}@@talk.++}
 
 - [[../Lenses/Karpathy - Intro to LLMs, fine-tuning into an assistant (video only)|Intro to Large Language Models: fine-tuning (Andrej Karpathy)]]
 
