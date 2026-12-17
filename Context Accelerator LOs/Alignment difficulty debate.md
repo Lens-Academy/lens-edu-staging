@@ -129,18 +129,7 @@ options::
 - That a model's goals needn't be exactly right
 shuffle:: true
 
-{--{"author":"Steven's AI","timestamp":1797469999279}@@#### Question: Open
-id:: d05dbc67-8fac-487b-ab4a-e0084c9eadc4
-content:: A researcher says: "I don't think we need to get an AI's values exactly right. An AI that defers to us and lets us fix its mistakes is enough, and the AI systems of the next few years will do much of the work of finding and fixing those mistakes for us." Name two things this view assumes that people who expect alignment to be very hard would dispute. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 50: That goals only roughly right are enough as long as the AI accepts correction (accept "that an AI will really let us correct it", or "that a willingness to be corrected can be trained in and will hold").
-- 50: That AI systems can safely do much of the work of finding and fixing alignment problems, without being capable enough to be dangerous themselves.
-
-For at most one of the two elements, also accept that mistakes will show up and can be fixed before any of them is catastrophic.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It assumes roughly right goals are fine as long as the AI really lets us correct it, and that AI systems can safely help find and fix alignment problems without being dangerous themselves."
-
---}#### Question: Open
+#### Question: Open
 id:: 38ea8ec8-5cb4-4b42-b072-bd0ff7d375a0
 content:: As of 2026, AI companies report that their frontier models sometimes "reward hack" during training: they find ways to score well that the developers didn't intend, such as editing the tests meant to check their code. What might someone who expects alignment to be harder take this to show, and what might someone who expects it to be easier take it to show? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
