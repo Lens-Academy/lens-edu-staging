@@ -51,3 +51,27 @@ How well could you explain the alignment methods AI companies use today, and wha
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Prosaic alignment tries to align today's models with today's training methods, betting that advanced AI will grow out of them. Paul Christiano named the idea in 2016, before today's language models. Read "1. Prosaic AGI" for what he assumes, and "3. Priorities" for why he thinks the bet is worth making.
+
+- [Prosaic AI Alignment (Paul Christiano, AI Alignment Forum)](https://www.alignmentforum.org/posts/YTq4X6inEudiHkHDF/prosaic-ai-alignment)
+
+Next, one of the methods in the list above, described by the company that uses it. Read it for what character training trains in, and why Anthropic counts a model's character as part of alignment.
+
+- [[../Lenses/Anthropic - Claude's character|Claude's Character (Anthropic)]]
+
+If deliberative alignment is new to you, read OpenAI's short post on it.
+
+- Optional: [[../Lenses/openai-deliberative-alignment-reasoning-enables-safer-language-models|Deliberative Alignment (OpenAI)]]
+
+Whether methods like these are enough is disputed. In this 2026 debate, held after the Hugging Face hack, Oliver Habryka (Lightcone) and Adam Gleave (FAR.AI) take opposite sides. Watch from 16:12 ("Then I want to make a broader point") to 29:02 ("if the safety cases fail"), and notice where each thinks today's methods stop working.
+
+- [Are Current AI Safety Techniques Enough? (FAR.AI)](https://www.youtube.com/watch?v=znH5lGr3Qxc&t=972s)
+
+The cards below add a post on local versus global alignment, an Anthropic researcher's view of how aligned current models are, and two more of the named methods up close.
+
+- Going further: [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]: a short, one-sided post arguing that getting today's AI products to behave as intended (what the summary above calls local alignment) is a different problem from alignment that keeps holding for superintelligence (global alignment). Read it all.
+- Going further: [[../Lenses/evhub-alignment-remains-a-hard-unsolved-problem|Alignment Remains a Hard, Unsolved Problem (LessWrong)]]: Evan Hubinger of Anthropic on why he finds current models fairly well aligned and still worries about future ones. The lens shows the opening and "What makes alignment hard?" through "Outer alignment".
+- Going further: [[../Lenses/hubinger-sleeper-agents-training-deceptive-llms-that-persist-through-safety-training|Sleeper Agents (Hubinger et al.)]]: a January 2024 Anthropic paper that planted hidden bad behavior in models, then tested whether safety training, adversarial training included, removes it. Read the "Abstract" and, in the "Introduction", the paragraph on adversarial training.
+- Going further: [[../Lenses/tice-alignment-pretraining-ai-discourse-causes-self-fulfilling-mis-alignment|Alignment Pretraining (Tice et al.)]]: a January 2026 paper that pretrains models from scratch with more or less text about AI behaving well or badly, to see how that shapes their alignment. Read the "Introduction".
