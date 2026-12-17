@@ -10,8 +10,7 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/osmosis-from-elsevier-blended-learning-flipped-classroom]]
-{--{"author":"Iris show-switch's AI","timestamp":1797523923780}@@from:: 0:00
-to:: 6:08--}{++{"author":"Iris show-switch's AI","timestamp":1797523923780}@@show:: 0:00-6:08++}
+show:: 0:00-6:08
 
 #### Text
 content::

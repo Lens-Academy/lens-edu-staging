@@ -31,8 +31,7 @@ Most of what a participant is communicating isn't in their words. Online, the si
 
 #### Video
 source:: [[../video_transcripts/lens-academy-reading-the-room]]
-{--{"author":"Iris show-switch's AI","timestamp":1797524342900}@@from:: 0:00
-to:: 7:11--}{++{"author":"Iris show-switch's AI","timestamp":1797524342900}@@show:: 0:00-7:11++}
+show:: 0:00-7:11
 
 #### Text
 content::
