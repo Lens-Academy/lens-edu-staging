@@ -159,11 +159,11 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It's a fair point: a slow change gives time to study it and pass laws, and AI advisers could help. But each step looks sensible and the economy looks great, and anyone who holds back is outcompeted, so noticing may not be enough to stop it."
 
 #### Question: Choice
-id:: {--{"author":"Steven's AI","timestamp":1797039149117}@@391156ec-151d-42b6-905f-2a9adcd74a8d--}{++{"author":"Steven's AI","timestamp":1797039149117}@@185488e2-a57c-4657-bd1c-b7cb9357ebf3++}
-content:: Some critics argue that {--{"author":"Steven's AI","timestamp":1797039149117}@@gradual disempowerment is a serious risk mainly when AI systems are --}{++{"author":"Steven's AI","timestamp":1797039149117}@@the convincing versions of the gradual disempowerment story really depend on AI being ++}misaligned or {--{"author":"Steven's AI","timestamp":1797039149117}@@when--}{++{"author":"Steven's AI","timestamp":1797039149117}@@on++} a small group {--{"author":"Steven's AI","timestamp":1797039149117}@@uses AI to concentrate power. If these critics are right, what follows for safety work?--}{++{"author":"Steven's AI","timestamp":1797039149117}@@seizing power. Which scenario would people who hold the worry offer to show it doesn't?++}
+id:: 185488e2-a57c-4657-bd1c-b7cb9357ebf3
+content:: Some critics argue that the convincing versions of the gradual disempowerment story really depend on AI being misaligned or on a small group seizing power. Which scenario would people who hold the worry offer to show it doesn't?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1797039149117}@@Work on those two problems would also deal with most of this risk--}{++{"author":"Steven's AI","timestamp":1797039149117}@@Every AI obeys its operator and no group seizes power, yet states and firms stop needing people++}
-- {--{"author":"Steven's AI","timestamp":1797039149117}@@Gradual disempowerment would need safeguards of its own beyond those two areas--}{++{"author":"Steven's AI","timestamp":1797039149117}@@A small group uses obedient AI systems to take over the government and rule without elections++}
-- {--{"author":"Steven's AI","timestamp":1797039149117}@@Gradual loss of control would be impossible while AI systems obey their operators--}{++{"author":"Steven's AI","timestamp":1797039149117}@@AI systems hide their real goals from their makers until they are able to take control++}
-- {--{"author":"Steven's AI","timestamp":1797039149117}@@The remaining risk would mostly concern jobs, so labour policy would be the main response--}{++{"author":"Steven's AI","timestamp":1797039149117}@@Many people lose their jobs to AI, but governments pay them enough to live comfortably++}
+- [x] Every AI obeys its operator and no group seizes power, yet states and firms stop needing people
+- A small group uses obedient AI systems to take over the government and rule without elections
+- AI systems hide their real goals from their makers until they are able to take control
+- Many people lose their jobs to AI, but governments pay them enough to live comfortably
 shuffle:: true
