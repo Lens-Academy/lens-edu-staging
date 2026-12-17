@@ -171,7 +171,7 @@ assessment-instructions:: Score out of 100.
 
 Facts: in a contrived test by Palisade Research (first posted September 2025), some AI models told they would be shut down before finishing a task disabled or edited the shutdown script, while others never did; results depended heavily on the prompt.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Some argue that an AI that's somewhat corrigible would want to help its overseers fix it, so it would become more corrigible over time. A classic-argument proponent might reply that this could break down once the AI is capable enough to pursue its goals in ways its overseers can't see."{--{"author":"Steven's AI","timestamp":1797471949427}@@
+A passing answer could be: "Some argue that an AI that's somewhat corrigible would want to help its overseers fix it, so it would become more corrigible over time. A classic-argument proponent might reply that this could break down once the AI is capable enough to pursue its goals in ways its overseers can't see."
 
 #### Question: Choice
 id:: 4c3840b1-3933-4829-a383-c2b0def35b1d
@@ -181,4 +181,4 @@ options::
 - Not deceiving its overseers about plans they might want to stop
 - Making any helper systems it builds possible for its overseers to shut down
 - Not acting in advance to keep its overseers from changing its goals
-shuffle:: true--}
+shuffle:: true
