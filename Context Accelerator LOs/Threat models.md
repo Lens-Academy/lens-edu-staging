@@ -17,7 +17,7 @@ Much of the work in AI safety is justified by pointing to a threat model. If you
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Ways to break a threat model down:**
-- into the steps on the path to harm: capability, motive, access and failure to respond
+- into the steps on the path to {--{"author":"Steven's AI","timestamp":1797474592844}@@harm: capability, motive, access--}{++{"author":"Steven's AI","timestamp":1797474592844}@@harm, for example who acts++} and {--{"author":"Steven's AI","timestamp":1797474592844}@@failure --}{++{"author":"Steven's AI","timestamp":1797474592844}@@why, what the AI must be able ++}to {--{"author":"Steven's AI","timestamp":1797474592844}@@respond--}{++{"author":"Steven's AI","timestamp":1797474592844}@@do, how the actor gets access, and why no one stops it in time++}
 - into a development model (how we get to advanced AI) and a risk model (how that AI leads to catastrophe)
 
 **Signs of a vague threat model:**
