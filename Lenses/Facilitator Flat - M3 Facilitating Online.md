@@ -10,8 +10,8 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-new-norms-of-online-facilitation]]
-from:: 0:00
-to:: 10:40
+{--{"author":"Iris show-switch's AI","timestamp":1797523763199}@@from:: 0:00
+to:: 10:40--}{++{"author":"Iris show-switch's AI","timestamp":1797523763199}@@show:: 0:00-10:40++}
 
 #### Text
 content::
