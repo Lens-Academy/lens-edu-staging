@@ -17,8 +17,7 @@ This clip is from an April 2025 interview on the 80,000 Hours podcast with Buck 
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-controlling-ai-that-wants-to-take-over-so-we-can-use-it-anyway-buck-shlegeris]]
-from:: 11:46.2
-to:: 15:41.4
+show:: 11:46.2-15:41.4
 
 #### Question: Open
 id:: 1b29faca-e6bb-4697-a03c-d208401af85b
