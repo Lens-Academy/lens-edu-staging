@@ -10,8 +10,8 @@ tags:
 ---
 #### Video
 source:: [[../video_transcripts/lens-academy-following-aliveness]]
-from:: 0:00
-to:: 4:43
+{--{"author":"Iris show-switch's AI","timestamp":1797523963453}@@from:: 0:00
+to:: 4:43--}{++{"author":"Iris show-switch's AI","timestamp":1797523963453}@@show:: 0:00-4:43++}
 
 #### Text
 content::

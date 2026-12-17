@@ -17,8 +17,8 @@ The short video below discusses the five traps.
 
 #### Video
 source:: [[../video_transcripts/jetbrains-academy-therapy-for-the-vibe-coded-brain]]
-from:: 0:00
-to:: 6:50
+{--{"author":"Iris show-switch's AI","timestamp":1797523957833}@@from:: 0:00
+to:: 6:50--}{++{"author":"Iris show-switch's AI","timestamp":1797523957833}@@show:: 0:00-6:50++}
 
 #### Text
 content::
