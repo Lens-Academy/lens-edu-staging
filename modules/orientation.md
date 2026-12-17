@@ -14,7 +14,7 @@ tldr:: What happens to work when AI can do most jobs better than us, and sooner 
 summary_for_tutor:: Opening video clip (to 1:13) of Roman Yampolsky on The Diary of a CEO predicting that AI could replace most humans in most occupations within a few years, driving unprecedented unemployment, while noting we still do not know how to make such systems safe. Sets the stakes for the module.
 #### Video
 source:: [[../video_transcripts/the-diary-of-a-ceo-your-job-will-be-gone-in-5-years]]
-to:: 1:13
+{--{"author":"Iris show-switch's AI","timestamp":1797523460465}@@to:: 1:13--}{++{"author":"Iris show-switch's AI","timestamp":1797523460465}@@show:: start-1:13++}
 # Lens: Myths about Superintelligent AI
 id:: 4c64a6f2-3971-4508-bf29-d1200ae82d43
 tldr:: Is the danger of advanced AI that it turns evil? Max Tegmark argues the real risk is subtler: a system that is simply very competent at goals that are not ours, like a heat-seeking missile that feels nothing.
