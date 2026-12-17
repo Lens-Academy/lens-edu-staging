@@ -8,8 +8,7 @@ tldr: '"It''s too early to worry." "Just don''t give it bad goals." "We can alwa
 ---
 #### Video
 source:: [[../video_transcripts/robertmiles-10-reasons-to-ignore-ai-safety]]
-{--{"author":"Iris show-switch's AI","timestamp":1797524332207}@@from:: 0:00
-to:: 15:37--}{++{"author":"Iris show-switch's AI","timestamp":1797524332207}@@show:: 0:00-15:37++}
+show:: 0:00-15:37
 
 
 #### Text
