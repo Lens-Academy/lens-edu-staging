@@ -50,7 +50,7 @@ How well do you know the common arguments that current AI is overhyped?
 - [[AI as normal technology]]
 
 ## Lenses
-The Level 1 reading on the three AI pills was blunt about people who dismiss AI. This node looks more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". The essay shows that the two camps are answering different questions.
+The Level 1 reading on the three AI pills was blunt about people who dismiss AI. {--{"author":"Steven's AI","timestamp":1797474415040}@@This node looks--}{++{"author":"Steven's AI","timestamp":1797474415040}@@Here we look++} more closely at what they say. Start with this essay by tech journalist Casey Newton, written in late 2024. He sorts skeptics into two camps, "AI is fake and sucks" and "AI is real and dangerous". The essay shows that the two camps are answering different questions.
 
 - [[../Lenses/newton-the-phony-comforts-of-ai-skepticism|The phony comforts of AI skepticism (Platformer)]]
 
