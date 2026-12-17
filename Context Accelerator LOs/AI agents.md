@@ -60,7 +60,7 @@ How well do you know how AI agents work, what they're used for today, and why th
 - [[Agents and goals]]
 
 ## Lenses
-An AI agent is a language model set up to act, not just answer. Start with Ethan Mollick's mid-2026 guide to the agent products anyone can buy. The lens shows it from the start to the end of "Giving an AI YOUR computer".{--{"author":"Steven's AI","timestamp":1797476174142}@@ Notice what the agents can reach and when they must ask first.--}
+An AI agent is a language model set up to act, not just answer. Start with Ethan Mollick's mid-2026 guide to the agent products anyone can buy. The lens shows it from the start to the end of "Giving an AI YOUR computer".
 
 - [[../Lenses/Mollick - Agents on their computers and on yours|An opinionated guide to which AI to use to do stuff (One Useful Thing)]]
 
@@ -68,7 +68,7 @@ Anthropic's late-2024 guide for developers gives the engineers' definition of an
 
 - Optional: [[../Lenses/anthropic-building-effective-ai-agents|Building Effective Agents (Anthropic)]]
 
-Rob Wiblin reviews tests of AI running whole jobs, from a simulated vending machine to real shops. The lens shows the stretch from 25:50 ("A different test that does try to imagine an entire job") to 33:48, where Exhibit 6 begins. {--{"author":"Steven's AI","timestamp":1797477166966}@@Notice the kinds of--}{++{"author":"Steven's AI","timestamp":1797477166966}@@The AI-run shop and café exist and roughly++} {--{"author":"Steven's AI","timestamp":1797477166966}@@mistake that pile up over weeks of work.--}{++{"author":"Steven's AI","timestamp":1797477166966}@@work, but make odd mistakes, such as forgetting to order the day's supplies.++}
+Rob Wiblin reviews tests of AI running whole jobs, from a simulated vending machine to real shops. The lens shows the stretch from 25:50 ("A different test that does try to imagine an entire job") to 33:48, where Exhibit 6 begins. The AI-run shop and café exist and roughly work, but make odd mistakes, such as forgetting to order the day's supplies.
 
 - [[../Lenses/Wiblin - Tests of AI running whole jobs (video only)|What the hell happened with AGI timelines in 2026? (80,000 Hours)]]
 
