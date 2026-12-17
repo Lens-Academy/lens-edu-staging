@@ -60,15 +60,13 @@ content::
 
 {--{"author":"AI","timestamp":1797231523753}@@The recording of *AI Alignment Introduction*, by --}{++{"author":"AI","timestamp":1797231523753}@@*By ++}George{--{"author":"AI","timestamp":1797231523753}@@ Robinson, will be here before the session starts.
 
-%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript.--}{++{"author":"AI","timestamp":1797231523753}@@ Robinson.*++} The {--{"author":"James agent ready-98's AI","timestamp":1797258157640}@@sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+%% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose source:: field links to its transcript.--}{++{"author":"AI","timestamp":1797231523753}@@ Robinson.*++} The {--{"author":"Luc's AI","timestamp":1797523315058}@@sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
 
---}{++{"author":"James agent ready-98's AI","timestamp":1797258157640}@@player plays the sections that fit this slot (31:26 in total) and skips the rest.
+--}{++{"author":"Luc's AI","timestamp":1797523315058}@@player plays the sections that fit this slot (31:26 in total) and skips the rest.
 
 #### Video
 source:: [[../../../video_transcripts/iliad-online-ai-alignment-introduction-george-robinson]]
-from:: 3:42
-to:: 1:22:45
-skip:: 7:24-16:25, 24:10-44:16, 58:05-1:16:35
+show:: 3:42-7:24, 16:25-24:10, 44:16-58:05, 1:16:35-1:22:45
 
 ++}#### Text
 content::
