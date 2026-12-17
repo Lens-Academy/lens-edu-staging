@@ -132,7 +132,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It assumes that talking like a person means working like one inside, but a system trained to imitate human writing would sound human whatever happens inside. Looking at its internals with interpretability tools, or at how it handles unusual inputs where human thinking and other mechanisms would differ, would bear on it."
 
 #### Question: Open
-id:: {++{"author":"Steven's AI","timestamp":1797459760324}@@5b9d3e07-2f4c-4a81-9e6b-c1d84a70f2e3
+id:: 5b9d3e07-2f4c-4a81-9e6b-c1d84a70f2e3
 content:: A critic says: "Safety researchers keep saying an AI system 'wants' or 'tries' to get things. That's anthropomorphism, so their arguments can be dismissed." How far is this right? Say what such words can mean when used of an AI system without treating it as a person, and what would make their use a mistake. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Not right as a general rule: the words can describe behaviour, not feelings: a system that reliably steers towards an outcome, choosing actions that bring it about and finding other routes when one is blocked, "wants" or "tries" for it in this sense, whether or not it feels anything. Whether a system does this can be checked by how it behaves. Doesn't count if the answer agrees that any such talk can be dismissed, or says AI systems must have human-like desires for the words to apply.
@@ -142,7 +142,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Not as a rule. 'Wants' can just mean the system reliably steers towards an outcome and finds other routes when blocked, which you can check by watching it. It becomes a mistake when it smuggles in human feelings, like resentment, that its behaviour doesn't show."
 
 #### Question: Open
-id:: ++}f431fc23-5507-49e5-8c5f-ea58ad626866
+id:: f431fc23-5507-49e5-8c5f-ea58ad626866
 content:: A skeptic argues: "AI is just a program, so it can't want anything, so it can't be a threat." Suppose you point out that the first step treats AI like a familiar machine without evidence. How much does that show about whether AI could be a threat, and why? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Little either way: it removes one argument that AI is safe, but doesn't show that AI is a threat, because an argument with a flawed step can still have a true conclusion. Whether AI could be a threat needs its own evidence or argument, such as how capable systems are, whether they pursue goals, how they behave in tests, or harms that don't need the AI to want anything (such as misuse). Give 50 if the answer says it shows little but gives no reason. Doesn't count if the answer says that refuting the argument shows AI is a threat or makes it likely.
