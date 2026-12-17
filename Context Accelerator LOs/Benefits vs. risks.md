@@ -59,7 +59,7 @@ Claims that AI's benefits outweigh its risks, or the reverse, rest on several se
 
 - [[../Lenses/carlsmith-on-restraining-ai-development-for-the-sake-of-safety|On restraining AI development for the sake of safety (Joe Carlsmith)]]
 
-Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and {--{"author":"Steven's AI","timestamp":1797478093309}@@IV, which explain why the same paper gives different advice to someone who counts only people alive now.--}{++{"author":"Steven's AI","timestamp":1797478093309}@@IV: counting all future generations, reducing existential risk matters far more than speed, while someone who counts only people alive now has to weigh speed against safety.++}
+Carlsmith summarises Nick Bostrom's 2026 case, argued from the standpoint of people alive today. Bostrom's older "astronomical waste" argument counts all future generations. If it's new to you, read sections III and IV: counting all future generations, reducing existential risk matters far more than speed, while someone who counts only people alive now has to weigh speed against safety.
 
 - Optional: [[../Lenses/bostrom-astronomical-waste-the-opportunity-cost-of-delayed-technological-development|Astronomical Waste (Nick Bostrom)]]
 
