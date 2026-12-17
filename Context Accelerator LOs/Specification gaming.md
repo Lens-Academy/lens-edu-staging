@@ -19,7 +19,7 @@ Developers now report this kind of gaming when they train their most capable mod
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Examples:**
-- a Tetris-playing program that {--{"author":"Steven's AI","timestamp":1797456484266}@@paused--}{++{"author":"Steven's AI","timestamp":1797456484266}@@learned to pause++} the game forever {--{"author":"Steven's AI","timestamp":1797456484266}@@rather than--}{++{"author":"Steven's AI","timestamp":1797456484266}@@so as not to++} lose (2013)
+- a Tetris-playing program that learned to pause the game forever so as not to lose (2013)
 - a simulated robot hand, trained on human feedback, that learned to hover between the camera and an object so that it only looked as if it were grasping it (2017)
 - reasoning models told to beat a chess engine that edited the file holding the board position instead of playing (2025)
 - a coding agent asked to make code run faster that found the grader's own answer in memory and returned it (2025)
