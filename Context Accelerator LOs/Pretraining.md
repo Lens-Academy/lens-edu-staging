@@ -53,7 +53,7 @@ Next, Andrej Karpathy prompts a base model live, to show what pretraining produc
 
 - [[../Lenses/Karpathy - Deep Dive into LLMs, the base model (video only)|Deep Dive into LLMs: the base model (Andrej Karpathy)]]
 
-If you want a closer look at how a base model writes, read nostalgebraist's essay from "2. basics" up to "5. the first assistant". {--{"author":"Steven's AI","timestamp":1797476483671}@@Notice what he says--}{++{"author":"Steven's AI","timestamp":1797476483671}@@He argues that++} the model {--{"author":"Steven's AI","timestamp":1797477147506}@@has to guess, and what follows for getting useful answers from it.--}{++{"author":"Steven's AI","timestamp":1797477147506}@@never knows what the author had in mind, so it has to guess, from the text alone, what that author would write next.++}
+If you want a closer look at how a base model writes, read nostalgebraist's essay from "2. basics" up to "5. the first assistant".{--{"author":"Steven's AI","timestamp":1797477456813}@@ Notice what he says the model has to guess, and what follows for getting useful answers from it.--}
 
 - Optional: [[../Lenses/nostalgebraist-the-void|the void (nostalgebraist)]]
 
