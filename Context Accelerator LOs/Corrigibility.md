@@ -54,7 +54,7 @@ How well could you explain what it would take for an advanced AI to let people c
 ## Lenses
 "We can always switch it off" assumes the AI will let us. The readings below ask what that would take, and why it is hard to build an AI that does.
 
-In this video, Rob Miles (who also made the video on instrumental goals in this module's first level) tries one fix after another for a robot with a stop button. {--{"author":"Steven's AI","timestamp":1797476373035}@@Watch for how each fix fails.--}{++{"author":"Steven's AI","timestamp":1797476373035}@@Most fixes fail in one of two ways: the robot either fights to keep the button from being pressed or tries to get it pressed.++}
+In this video, Rob Miles (who also made the video on instrumental goals in this module's first level) tries one fix after another for a robot with a stop button.{--{"author":"Steven's AI","timestamp":1797477498885}@@ Watch for how each fix fails.--}
 
 - [[../Lenses/computerphile-ai-stop-button-problem|AI "Stop Button" Problem (Computerphile)]]
 
