@@ -59,7 +59,7 @@ When people disagree about how hard alignment will be, how well can you say what
 - [[Schools of thought]]
 
 ## Lenses
-People who study alignment closely disagree about how hard it will be, often while agreeing about what today's models do. Start with Nora Belrose and Quintin Pope (2023), who make the case that it will be easy; notice what each of their main reasons assumes. By "control" they mean steering AI in general, not the research field called AI control.
+People who study alignment closely disagree about how hard it will be, often while agreeing about what today's models do. Start with Nora Belrose and Quintin Pope (2023), who make the case that it will be {--{"author":"Steven's AI","timestamp":1797476203431}@@easy; notice what each of their main reasons assumes.--}{++{"author":"Steven's AI","timestamp":1797476203431}@@easy.++} By "control" they mean steering AI in general, not the research field called AI control.
 
 - [[../Lenses/optimism-ai-is-easy-to-control|AI is easy to control (AI Optimism)]]
 
