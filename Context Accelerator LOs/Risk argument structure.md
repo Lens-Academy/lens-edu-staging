@@ -128,17 +128,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Largely right. The objection targets the premise that some agents end up with goals nobody intended. The misuse argument doesn't need that premise: the AI does what its user wants, and the harmful goals are the user's."
 
-{--{"author":"Steven's AI","timestamp":1797459702374}@@#### Question: Open
-id:: cb8bda62-8d8c-4b8f-8d91-aaa84803743e
-content:: The case for existential risk from AI misuse and the case from misaligned AI share some premises in substance and part ways on others. Name one premise of the misalignment argument that has a counterpart in the misuse argument, and say what the counterpart is. Then name one premise of the misalignment argument that the misuse argument doesn't need, and say why it doesn't. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: A counterpart, any one of: highly capable AI gets built ↔ AI will give large help with attacks that could kill very many people; the disempowerment would be an existential catastrophe ↔ the harm would be existential rather than something humanity recovers from; humans wouldn't stop or reverse a takeover ↔ defences such as screening, detection or AI used for defence won't keep up; misaligned agents get deployed anyway because the problem isn't caught ↔ attackers get the help because safeguards fail (open release, stolen weights, getting past safeguards). The answer must say what the counterpart is, not only name a misalignment premise.
-- 50: A premise the misuse argument doesn't need, with the reason, any one of: that agents end up with goals nobody intended; that they would seek power; that they would succeed in disempowering humanity; that AI is built as agents pursuing goals. Reason: in misuse the harmful aims are people's, and the AI can simply do what its user asks (it needn't act on its own or want anything its developers didn't intend). Doesn't count if the answer says the misuse argument needs the AI to have harmful goals of its own.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Both need the harm to be existential rather than recoverable: in misuse, an attack humanity can't recover from. The misuse argument doesn't need AI with goals nobody intended, because the AI just does what the attacker asks; the harmful goal is the person's."
-
---}#### Question: Choice
+#### Question: Choice
 id:: 509da0ce-8502-403b-bc48-55af9aee9ada
 content:: An argument has three steps, and its conclusion needs all of them. Judged assuming the earlier steps hold, each step is 70% likely. On these numbers, how likely is the conclusion?
 options::
