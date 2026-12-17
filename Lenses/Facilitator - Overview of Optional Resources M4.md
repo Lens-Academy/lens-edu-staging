@@ -38,8 +38,8 @@ Calling out what's unspoken in the space.
 
 #### Video
 source:: [[../video_transcripts/lens-academy-skills-of-a-time-lord]]
-from:: 0:00
-to:: 9:39
+{--{"author":"Iris show-switch's AI","timestamp":1797524110428}@@from:: 0:00
+to:: 9:39--}{++{"author":"Iris show-switch's AI","timestamp":1797524110428}@@show:: 0:00-9:39++}
 
 #### Text
 content::
@@ -49,8 +49,8 @@ Modifying exercises for different lengths of time.
 
 #### Video
 source:: [[../video_transcripts/lens-academy-the-steps-of-facilitation]]
-from:: 0:00
-to:: 12:05
+{--{"author":"Iris show-switch's AI","timestamp":1797524115799}@@from:: 0:00
+to:: 12:05--}{++{"author":"Iris show-switch's AI","timestamp":1797524115799}@@show:: 0:00-12:05++}
 
 #### Text
 content::
