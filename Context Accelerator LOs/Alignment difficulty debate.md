@@ -120,13 +120,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The misalignment we've found so far was easy to catch because today's models can't hide it well. More capable models working on tasks we can't check might hide it."
 
 #### Question: Choice
-id:: {--{"author":"Steven's AI","timestamp":1797472182982}@@7c66f630-3a76-4af9-b8df-ec20968ca2dd--}{++{"author":"Steven's AI","timestamp":1797472182982}@@a4caa463-5b84-4f90-9ae2-12f9219f2f66++}
-content:: A {--{"author":"Steven's AI","timestamp":1797472182982}@@researcher argues: "Any AI able to make real progress on--}{++{"author":"Steven's AI","timestamp":1797472182982}@@lab plans to have its AI systems do most of++} the research needed to keep {--{"author":"Steven's AI","timestamp":1797472182982}@@its--}{++{"author":"Steven's AI","timestamp":1797472182982}@@their more capable++} successors {--{"author":"Steven's AI","timestamp":1797472182982}@@safe --}{++{"author":"Steven's AI","timestamp":1797472182982}@@safe. A researcher argues: "Any AI able to make real progress on that research ++}would already be capable enough to cause a catastrophe if its own goals were wrong." {--{"author":"Steven's AI","timestamp":1797472182982}@@Which hope does this argument mainly cast doubt on?--}{++{"author":"Steven's AI","timestamp":1797472182982}@@If the researcher is right, what follows for the lab's plan?++}
+id:: a4caa463-5b84-4f90-9ae2-12f9219f2f66
+content:: A lab plans to have its AI systems do most of the research needed to keep their more capable successors safe. A researcher argues: "Any AI able to make real progress on that research would already be capable enough to cause a catastrophe if its own goals were wrong." If the researcher is right, what follows for the lab's plan?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1797472182982}@@That--}{++{"author":"Steven's AI","timestamp":1797472182982}@@It needs the research++} AI {--{"author":"Steven's AI","timestamp":1797472182982}@@can safely do much of--}{++{"author":"Steven's AI","timestamp":1797472182982}@@to be safe already, which was++} the {--{"author":"Steven's AI","timestamp":1797472182982}@@alignment work itself--}{++{"author":"Steven's AI","timestamp":1797472182982}@@problem to solve++}
-- {--{"author":"Steven's AI","timestamp":1797472182982}@@That failures will show up first in systems weak enough to fix--}{++{"author":"Steven's AI","timestamp":1797472182982}@@It is unaffected, since skill at research and danger come apart in AI++}
-- {--{"author":"Steven's AI","timestamp":1797472182982}@@That advanced--}{++{"author":"Steven's AI","timestamp":1797472182982}@@It becomes safer, since an++} AI {--{"author":"Steven's AI","timestamp":1797472182982}@@won't be a strongly goal-directed optimizer--}{++{"author":"Steven's AI","timestamp":1797472182982}@@that good at research understands the risks++}
-- {--{"author":"Steven's AI","timestamp":1797472182982}@@That a model's goals needn't be exactly right--}{++{"author":"Steven's AI","timestamp":1797472182982}@@It cannot work, since no AI could ever contribute to alignment research++}
+- [x] It needs the research AI to be safe already, which was the problem to solve
+- It is unaffected, since skill at research and danger come apart in AI
+- It becomes safer, since an AI that good at research understands the risks
+- It cannot work, since no AI could ever contribute to alignment research
 shuffle:: true
 
 #### Question: Open
