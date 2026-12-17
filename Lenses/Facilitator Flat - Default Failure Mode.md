@@ -26,8 +26,8 @@ Most people have a clear default. Yours probably already came to mind reading th
 
 #### Video
 source:: [[../video_transcripts/lens-academy-the-pufferfish-and-the-hermit-crab-posture-and-collapse]]
-from:: 0:00
-to:: 5:42
+{--{"author":"Iris show-switch's AI","timestamp":1797524352414}@@from:: 0:00
+to:: 5:42--}{++{"author":"Iris show-switch's AI","timestamp":1797524352414}@@show:: 0:00-5:42++}
 
 #### Text
 content::
