@@ -63,7 +63,7 @@ Builders also say that safety research needs the most capable models. If this ar
 
 - Optional: [[../Lenses/anthropic-core-views-on-ai-safety-when-why-what-and-how|Core Views on AI Safety (Anthropic)]]
 
-Eliezer Yudkowsky and Nate Soares argue that the race to superintelligence should stop, and they give a critic's account of why it goes on. As you read, sort their explanations into incentives, psychology, and beliefs about what the future should be. Look at the quotes from Elon Musk, Larry Page and Richard Sutton, and at how Yudkowsky and Soares treat the argument about China.
+Eliezer Yudkowsky and Nate Soares argue that the race to superintelligence should stop, and they give a critic's account of why it goes on. As you read, sort their explanations into incentives, psychology, and beliefs about what the future should be.{--{"author":"Steven's AI","timestamp":1797476541163}@@ Look at the quotes from Elon Musk, Larry Page and Richard Sutton, and at how Yudkowsky and Soares treat the argument about China.--}
 
 - [[../Lenses/IABIED - QA - Making Sense of the Death Race|Making Sense of the Death Race (Yudkowsky and Soares)]]
 

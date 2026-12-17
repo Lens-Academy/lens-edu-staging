@@ -53,7 +53,7 @@ Could an AI know exactly what we want and still not try to do it? Rob Bensinger'
 
 - [[../Lenses/Bensinger - The genie knows, but doesn't care (to Not all small targets are alike)|The genie knows, but doesn't care (LessWrong)]]
 
-In a 2023 post about GPT-4, Matthew Barnett argues that a model's grasp of human values makes part of alignment easier. The lens shows his main text without the footnotes; notice which part of the problem he means.
+In a 2023 post about GPT-4, Matthew Barnett argues that a model's grasp of human values makes part of alignment easier. The lens shows his main text without the {--{"author":"Steven's AI","timestamp":1797476539916}@@footnotes; notice which part of the problem he means.--}{++{"author":"Steven's AI","timestamp":1797476539916}@@footnotes. The part he means is specifying what we want, not getting an AI to care about it.++}
 
 - [[../Lenses/Barnett - Evaluating the historical value misspecification argument (main text)|Evaluating the historical value misspecification argument (LessWrong)]]
 

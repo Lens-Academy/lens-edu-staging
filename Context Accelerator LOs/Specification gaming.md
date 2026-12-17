@@ -64,11 +64,11 @@ When you hear that an AI model gamed its tests or reward, how well could you exp
 - [[Reasoning models]]
 
 ## Lenses
-An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of it, and notice the causes it lists and what it expects to happen as AI systems get more capable.
+An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of {--{"author":"Steven's AI","timestamp":1797476537631}@@it, and notice the --}{++{"author":"Steven's AI","timestamp":1797476537631}@@it. It names ++}causes {--{"author":"Steven's AI","timestamp":1797476537631}@@it lists--}{++{"author":"Steven's AI","timestamp":1797476537631}@@such as badly designed rewards++} and {--{"author":"Steven's AI","timestamp":1797476537631}@@what it--}{++{"author":"Steven's AI","timestamp":1797476537631}@@bugs in simulators, and++} expects {++{"author":"Steven's AI","timestamp":1797476537631}@@more capable systems ++}to {--{"author":"Steven's AI","timestamp":1797476537631}@@happen as AI systems get more capable.--}{++{"author":"Steven's AI","timestamp":1797476537631}@@find cleverer ways to game their objectives.++}
 
 - [[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity (DeepMind)]]
 
-Next, the AI evaluation group METR reports cheating that it saw in 2025. Read the "Introduction", skim the examples under "What we’ve observed", then read from "How did we find these examples of reward hacking?" to the end of "Attempts to fix reward hacking might drive it underground", skimming the code. Look for how the cheating was found and what the authors expect from attempts to fix it.
+Next, the AI evaluation group METR reports cheating that it saw in 2025. Read the "Introduction", skim the examples under "What we’ve observed", then read from "How did we find these examples of reward hacking?" to the end of "Attempts to fix reward hacking might drive it underground", skimming the code.{--{"author":"Steven's AI","timestamp":1797476538252}@@ Look for how the cheating was found and what the authors expect from attempts to fix it.--}
 
 - [[../Lenses/METR - Recent frontier models are reward hacking (whole article)|Recent Frontier Models Are Reward Hacking (METR)]]
 
