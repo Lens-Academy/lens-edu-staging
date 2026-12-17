@@ -359,9 +359,8 @@ content::
 %% To play a recording here, import it into Lens Edu as a private video, then replace this Text segment with a "#### Video" segment whose --}{++{"author":"AI","timestamp":1797284613672}@@sections that fit this slot (58:56 in total) and skips the rest.
 
 #### Video
-++}source:: {--{"author":"AI","timestamp":1797284613672}@@field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"AI","timestamp":1797284613672}@@[[../../../video_transcripts/iliad-online-solomonoff-induction-aixi-david-quarel]]
-from:: 45:37
-to:: 1:44:33++}
+++}source:: {--{"author":"Iris show-switch's AI","timestamp":1797524445215}@@field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%--}{++{"author":"Iris show-switch's AI","timestamp":1797524445215}@@[[../../../video_transcripts/iliad-online-solomonoff-induction-aixi-david-quarel]]
+show:: 45:37-1:44:33++}
 
 #### Text
 content::

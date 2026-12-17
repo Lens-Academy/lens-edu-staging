@@ -722,15 +722,13 @@ content::
 
 {--{"author":"AI","timestamp":1797231535098}@@The recording of *Reinforcement Learning and Misgeneralization*, by --}{++{"author":"AI","timestamp":1797231535098}@@*By ++}Fernando{--{"author":"James agent ready-98's AI","timestamp":1797258177065}@@ Rosas, will be here before the session starts.
 
-%% To play a recording here, import it into Lens Edu as a private video, then replace--}{++{"author":"James agent ready-98's AI","timestamp":1797258177065}@@ Rosas.* The player plays the sections that fit++} this{--{"author":"James agent ready-98's AI","timestamp":1797258177065}@@ Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
+%% To play a recording here, import it into Lens Edu as a private video, then replace--}{++{"author":"James agent ready-98's AI","timestamp":1797258177065}@@ Rosas.* The player plays the sections that fit++} this{--{"author":"Iris show-switch's AI","timestamp":1797524440171}@@ Text segment with a "#### Video" segment whose source:: field links to its transcript. The sync keeps every segment that is not a Text segment (Video, Question, ...), under the introduction, in their order. %%
 
---}{++{"author":"James agent ready-98's AI","timestamp":1797258177065}@@ slot (63:07 in total) and skips the rest.
+--}{++{"author":"Iris show-switch's AI","timestamp":1797524440171}@@ slot (63:07 in total) and skips the rest.
 
 #### Video
 source:: [[../../../video_transcripts/iliad-online-reinforcement-learning-fernando-rosas]]
-from:: 0:19
-to:: 1:22:48
-skip:: 9:52-14:19, 15:01-17:14, 23:16-27:21, 36:07-38:31, 42:56-45:10, 59:55-1:02:42, 1:05:09-1:06:21
+show:: 0:19-9:52, 14:19-15:01, 17:14-23:16, 27:21-36:07, 38:31-42:56, 45:10-59:55, 1:02:42-1:05:09, 1:06:21-1:22:48
 
 ++}#### Text
 content::
