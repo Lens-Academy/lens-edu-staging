@@ -71,7 +71,7 @@ Erik Jenner and Johannes Treutlein answered Grace section by section. The lens s
 
 - [[../Lenses/Jenner and Treutlein - Replies on small value differences and fragility|Response to Katja Grace's AI x-risk counterarguments (Jenner and Treutlein, AI Alignment Forum)]]
 
-Matthew Barnett's post on language models and this argument is also in Understanding vs. caring. {--{"author":"Steven's AI","timestamp":1797476540427}@@If--}{++{"author":"Steven's AI","timestamp":1797476540427}@@Read it if++} you {--{"author":"Steven's AI","timestamp":1797478014024}@@haven't read it, read it to see which part of the problem he thinks has got easier.--}{++{"author":"Steven's AI","timestamp":1797478014024}@@haven't: he argues that specifying what we want has got easier, though not getting an AI to care about it.++} The lens shows the post without its footnotes.
+Matthew Barnett's post on language models and this argument is also in Understanding vs. caring. Read it if you haven't: he argues that specifying what we want has got easier, though not getting an AI to care about it. The lens shows the post without its footnotes.
 
 - Optional: [[../Lenses/Barnett - Evaluating the historical value misspecification argument (main text)|Evaluating the historical value misspecification argument (Matthew Barnett, LessWrong)]]
 
