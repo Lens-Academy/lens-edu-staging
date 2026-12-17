@@ -68,7 +68,7 @@ Peter Barnett and Lisa Thiergart put the sceptical side: what testing can't esta
 
 - [[../Lenses/What AI evaluations for preventing catastrophic risks can and cannot do|What AI evaluations can and cannot do (Barnett and Thiergart)]]
 
-If you haven't followed recent system cards, this post shows how one of these limits appears in 2026 reports on frontier models. Read the "Intro", up to "In this post, I:".
+If you haven't followed recent system cards, this post shows one of these limits in 2026 reports on frontier models. Read the "Intro", up to "In this post, I:".
 
 - Optional: [Eval awareness remains an unsolved problem (LessWrong)](https://www.lesswrong.com/posts/sgJrCMqguWoJqegbN/eval-awareness-remains-an-unsolved-problem)
 
