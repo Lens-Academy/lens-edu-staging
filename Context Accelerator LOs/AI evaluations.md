@@ -72,7 +72,7 @@ If you haven't followed recent system cards, this post shows one of these limits
 
 - Optional: [Eval awareness remains an unsolved problem (LessWrong)](https://www.lesswrong.com/posts/sgJrCMqguWoJqegbN/eval-awareness-remains-an-unsolved-problem)
 
-The cards show two ways of auditing a model for hidden goals or unwanted traits, and an outside evaluator's account of its access.
+The cards show two ways of auditing a model, and an outside evaluator's account of its access.
 
 - Going further: [Auditing language models for hidden objectives (Anthropic)](https://www.anthropic.com/research/auditing-hidden-objectives): a 2025 experiment in which teams who didn't know how a model had been trained tried to find the goal it was given. Read up to the end of "A blind auditing game", then the "Conclusion".
 - Going further: [[../Lenses/anthropic-petri-an-open-source-ai-auditing-tool|Petri: an open-source auditing tool (Anthropic)]]: Anthropic's 2025 tool in which one model runs test scenarios on another and a judge model scores the transcripts. Read up to "Case study: Whistleblowing behavior".
