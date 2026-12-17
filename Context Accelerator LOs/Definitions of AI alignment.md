@@ -46,7 +46,7 @@ When someone calls an AI "aligned", or says alignment is going well, how well ca
 - [[Agents and goals]]
 
 ## Lenses
-People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". It separates narrow definitions from "ambitious" ones, which ask an AI to adopt a whole set of values, such as a moral theory; that is close to broad alignment, alignment with human values.{--{"author":"Steven's AI","timestamp":1797476353884}@@ It also explains what changes when alignment is defined by what an AI is trying to do rather than by what happens.--}
+People use "alignment" in several senses, and rarely say which one they mean. Start with the opening of the alignment chapter of Richard Ngo's AGI Safety from First Principles, up to "Outer and inner misalignment: the standard picture". It separates narrow definitions from "ambitious" ones, which ask an AI to adopt a whole set of values, such as a moral theory; that is close to broad alignment, alignment with human values.
 
 - [[../Lenses/ngo-agi-safety-from-first-principles-alignment|AGI safety from first principles: Alignment (Alignment Forum)]]
 
@@ -54,7 +54,7 @@ In the next lens, plex argues that the word's meaning has drifted: from aligning
 
 - [[../Lenses/plex-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive|Product Alignment is not Superintelligence Alignment (LessWrong)]]
 
-An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications". {--{"author":"Steven's AI","timestamp":1797039069279}@@When he--}{++{"author":"Steven's AI","timestamp":1797039069279}@@He++} calls his definition "narrower" than {--{"author":"Steven's AI","timestamp":1797039069279}@@others, he means--}{++{"author":"Steven's AI","timestamp":1797039069279}@@others because++} it {--{"author":"Steven's AI","timestamp":1797039069279}@@leaves out working out what--}{++{"author":"Steven's AI","timestamp":1797039069279}@@is only about what the AI++} is {--{"author":"Steven's AI","timestamp":1797039069279}@@right: an AI can be--}{++{"author":"Steven's AI","timestamp":1797039069279}@@trying to do, not whether it succeeds: an++} aligned {--{"author":"Steven's AI","timestamp":1797039069279}@@in his sense while it makes mistakes about its operator's wishes, or about morality.--}{++{"author":"Steven's AI","timestamp":1797039069279}@@AI tries to work out what its operator wants, but can still get it wrong.++}
+An AI can try to do what its operator wants and still get it wrong. If you don't remember Paul Christiano's apples-and-oranges example, reread "Analogy" and the first two points under "Clarifications". He calls his definition "narrower" than others because it is only about what the AI is trying to do, not whether it succeeds: an aligned AI tries to work out what its operator wants, but can still get it wrong.
 
 - Optional: [[../Lenses/christiano-clarifying-ai-alignment|Clarifying "AI alignment"]]
 
