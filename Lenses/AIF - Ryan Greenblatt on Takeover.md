@@ -11,8 +11,7 @@ How would a scheming AI actually *take over*? Ryan Greenblatt walked through his
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-the-4-most-plausible-ai-takeover-scenarios-ryan-greenblatt-chief-scientist-at-redwood-research]]
-from:: 18:09.0
-to:: 34:53.0
+show:: 18:09.0-34:53.0
 
 #### Text
 content::
