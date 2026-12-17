@@ -72,8 +72,7 @@ feedback-instructions:: The learner just read the introduction of "Diffuse AI Co
 
 #### Video
 source:: [[../video_transcripts/far-ai-vivek-hebbar-low-stakes-control-controlconf]]
-from:: 16:28
-to:: 30:00
+show:: 16:28-30:00
 optional:: true
 
 </callout>
