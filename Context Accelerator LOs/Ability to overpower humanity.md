@@ -68,11 +68,11 @@ Eliezer Yudkowsky and Nate Soares give the chess argument in a short answer from
 
 - [[../Lenses/Yudkowsky and Soares - Predicting a superintelligence (article only)|Isn't it impossible to predict the behavior of a superintelligence?]]
 
-Boaz Barak and Ben Edelman, computer scientists who doubt AI would take over, put the critics' side. The lens shows their executive summary; look for how they think the real world differs from a chess game.
+Boaz Barak and Ben Edelman, computer scientists who doubt AI would take over, put the critics' side. The lens shows their executive {--{"author":"Steven's AI","timestamp":1797476189609}@@summary; look for how they think--}{++{"author":"Steven's AI","timestamp":1797476189609}@@summary. They argue that, unlike a chess game,++} the real world {--{"author":"Steven's AI","timestamp":1797476189609}@@differs from --}{++{"author":"Steven's AI","timestamp":1797476189609}@@is too unpredictable for long-term plans to pay off much, so ++}a {--{"author":"Steven's AI","timestamp":1797476189609}@@chess game.--}{++{"author":"Steven's AI","timestamp":1797476189609}@@large edge in intelligence counts for less.++}
 
 - [[../Lenses/Barak and Edelman - Won't take over by playing 3-dimensional chess (executive summary)|AI will change the world, but won't take it over by playing "3-dimensional chess" (Windows On Theory)]]
 
-The blogger titotal played the chess engine Stockfish with pieces removed from the engine's side. Read the post if you're unsure how starting resources bear on the chess argument; its last part, "Can this tell us anything about AI risk?", asks what the experiment does and doesn't show about a conflict with AI.
+The blogger titotal played the chess engine Stockfish with pieces removed from the engine's side. Read the post if you're unsure how starting resources bear on the chess argument; {++{"author":"Steven's AI","timestamp":1797476193924}@@in ++}its last part, "Can this tell us anything about AI risk?", {--{"author":"Steven's AI","timestamp":1797476193924}@@asks what the experiment does and doesn't show about--}{++{"author":"Steven's AI","timestamp":1797476193924}@@he argues that a rogue AI found early might face humans with++} a {--{"author":"Steven's AI","timestamp":1797476193924}@@conflict--}{++{"author":"Steven's AI","timestamp":1797476193924}@@large advantage in resources, as he beat Stockfish++} with {--{"author":"Steven's AI","timestamp":1797476193924}@@AI.--}{++{"author":"Steven's AI","timestamp":1797476193924}@@an extra queen.++}
 
 - Optional: [[../Lenses/titotal - When do brains beat brawn in chess|When do "brains beat brawn" in Chess? An experiment (titotal)]]
 
