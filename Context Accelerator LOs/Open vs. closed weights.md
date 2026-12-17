@@ -83,8 +83,8 @@ assessment-instructions:: Target mental model: Releasing weights openly means an
 id:: 950e0a71-23f3-49b8-8940-df3c26685fe4
 content:: A developer releases a model as fully open source under the Open Source Initiative's definition, rather than as open weights only. What does this let outsiders do that an open-weights release doesn't?
 options::
-- [x] Retrain a similar model to see how training shaped it
-- Fine-tune the model on data of their own choosing
+- [x] Retrain the model to study how it was made
+- Fine-tune the model on their own data
 - Run the model on their own computers unobserved
 - Strip out the model's refusal training
 shuffle:: true
@@ -122,7 +122,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: f2e04f78-f466-4fea-a13b-8d42d010ee31
-content:: As of 2026, judged by scores across many benchmarks (as Epoch AI measures it), about how far do the best open-weight models trail the best closed models available to the public?
+content:: As of 2026, judged by their results across a wide range of capability tests, about how far do the best open-weight models trail the best closed models available to the public?
 options::
 - [x] A few months
 - About a year
