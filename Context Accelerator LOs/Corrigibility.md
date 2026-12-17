@@ -62,7 +62,7 @@ Anthropic's constitution for Claude is one lab's attempt to train corrigibility 
 
 - [[../Lenses/Anthropic - How we think about corrigibility|Claude's Constitution (Anthropic)]]
 
-Stuart Russell proposes a different route: an AI that is unsure what people want. If this idea is new to you, read his short magazine {--{"author":"Steven's AI","timestamp":1797476349336}@@piece, and look at what he thinks that uncertainty does for the off switch.--}{++{"author":"Steven's AI","timestamp":1797476349336}@@piece. He argues that such an AI has a reason to let people switch it off, since their wanting to do so tells it it may be doing something they don't want.++}
+Stuart Russell proposes a different route: an AI that is unsure what people want. If this idea is new to you, read his short magazine {--{"author":"Steven's AI","timestamp":1797477228614}@@piece, and look at what he thinks that uncertainty does for the off switch.--}{++{"author":"Steven's AI","timestamp":1797477228614}@@piece.++}
 
 - Optional: [[../Lenses/Russell - Should We Fear Supersmart Robots|Should We Fear Supersmart Robots? (Scientific American)]]
 
