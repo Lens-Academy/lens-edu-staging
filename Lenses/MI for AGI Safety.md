@@ -23,8 +23,8 @@ Connor Leahy runs an organisation that walked away from interpretability. Here h
 
 #### Video
 source:: [[../video_transcripts/conjecture-agi-safety-connor-leahy-fli-interpretability-conference-mit-march-2023]]
-from:: 00:00
-to:: 21:01
+{--{"author":"Iris show-switch's AI","timestamp":1797523539084}@@from:: 00:00
+to:: 21:01--}{++{"author":"Iris show-switch's AI","timestamp":1797523539084}@@show:: 00:00-21:01++}
 
 #### Text
 content::
