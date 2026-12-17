@@ -130,7 +130,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Mostly right: assistants finish the task and stop, which isn't the open-ended maximizer of the classic picture. Reinforcement learning that rewards open-ended results, such as making a business as much money as possible over months, could push them towards 'more is always better'."
 
-{--{"author":"Steven's AI","timestamp":1797472128367}@@#### Question: Choice
+#### Question: Choice
 id:: 14e543a1-6c75-49dd-80df-3fbc72a55483
 content:: Coherence arguments claim that more capable agents will act more like expected utility maximizers. If they are right, which feature of the classic idealized agent do they most directly support for capable AI?
 options::
@@ -140,7 +140,7 @@ options::
 - Open-ended goals, so that more of what it values is always better
 shuffle:: true
 
---}#### Question: Open
+#### Question: Open
 id:: 4fdb45da-bfd1-4cfe-b749-bfc6c27a1750
 content:: Today's chatbots seem much less single-mindedly goal-driven than the idealized agent of the classic arguments for AI risk. Some researchers, such as Nora Belrose and Quintin Pope, conclude that the arguments mostly don't carry over to AI trained this way; others, such as Eliezer Yudkowsky and Nate Soares, hold that they carry over largely as before. Give the main reason each side gives. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
