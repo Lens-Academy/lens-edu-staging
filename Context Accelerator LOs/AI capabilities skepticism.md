@@ -117,17 +117,7 @@ options::
 - Models produce their reasoning one token at a time, like the rest of their text
 shuffle:: true
 
-{--{"author":"Steven's AI","timestamp":1797474431637}@@#### Question: Choice
-id:: 18a76dce-f05e-4e5f-9909-c62ce7baedc8
-content:: When researchers warn that an AI benchmark may be "contaminated", what problem do they mean?
-options::
-- [x] Its test questions, or close copies of them, were in the model's training data
-- Its answer key contains errors, so some correct answers are marked wrong
-- Its makers report only the best of many runs of each model
-- Its questions are so easy that leading models score near the top
-shuffle:: true
-
---}#### Question: Open
+#### Question: Open
 id:: d451b06d-bccf-4a36-a64b-d7d5cd0189d3
 content:: AI benchmark scores have often risen faster than AI's usefulness in real jobs. {--{"author":"Steven's AI","timestamp":1797474435882}@@Apart from test questions leaking into training data, give--}{++{"author":"Steven's AI","timestamp":1797474435882}@@Give++} one reason benchmark scores can overstate real-world ability. Then {--{"author":"Steven's AI","timestamp":1797474446579}@@say what a common version of this skeptical view concludes that--}{++{"author":"Steven's AI","timestamp":1797474446579}@@give one conclusion that people sometimes draw from this, which goes further than++} the evidence {--{"author":"Steven's AI","timestamp":1797474446579}@@doesn't support.--}{++{"author":"Steven's AI","timestamp":1797474446579}@@supports.++} Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
