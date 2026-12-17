@@ -158,7 +158,7 @@ Thus any two histories in the same cell induced by $$R$$ also lie in the same ca
 
 Define $$\psi(\epsilon(x)):=T(x)$$. Equality of the two partitions shows that this definition is independent of the representative $$x$$ and that distinct causal states receive distinct $$T$$-values. It also reaches every value in $$\operatorname{im}(T)$$. Hence $$\psi$$ is a bijection.
 
-</callout>{++{"author":"AI","timestamp":1797205661537}@@
+</callout>{++{"author":"Lens EA's AI","timestamp":1797505867555}@@
 
 #### Text
 content::
@@ -182,7 +182,7 @@ $$
 
 What does a zero entry mean? Why is the matrix $$T:=\sum_{a\in\mathcal{X}}T^{(a)}$$ row-stochastic?
 
-**(b)** **From matrices to a diagram: Zero–One–Random.** Take the state order to be $$(0,1,R)$$ and suppose that
+**(b)** **From matrices to a diagram: Zero–One–Random.** The observation alphabet is $$\mathcal{X}=\{0,1\}$$. The three hidden states are named $$0$$, $$1$$ and $$R$$; these state names are labels, not the emitted symbols $$0$$ and $$1$$, and the state order fixes which row and column of each matrix belongs to which state. Take the state order to be $$(0,1,R)$$ and suppose that
 
 $$
 \eta^{(\emptyset)}=\begin{bmatrix}\tfrac{1}{3}&\tfrac{1}{3}&\tfrac{1}{3}\end{bmatrix}, \qquad T^{(0)}= \begin{bmatrix}0&1&0\\ 0&0&0\\ 1-p&0&0\end{bmatrix}, \qquad T^{(1)}= \begin{bmatrix}0&0&0\\ 0&0&1\\ p&0&0\end{bmatrix}.
