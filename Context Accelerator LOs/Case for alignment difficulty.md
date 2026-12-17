@@ -121,7 +121,7 @@ assessment-instructions:: Score out of 100.
 - 60: An answer proponents give, any one of: accepting correction is itself a disposition that training on behavior may not instil, since a model can act correctable in training without being so; an AI persistently pursuing almost any goal has reason to resist having that goal changed, so correctability runs against the goal pursuit the hard work needs; a capable AI could go along with correction on the surface while working around it, as with other patches; being correctable in the right way is itself a hard, narrow target to hit.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: {--{"author":"Steven's AI","timestamp":1797456533938}@@"It targets the claim that safe goals are a small target: roughly right plus correctable would be --}{++{"author":"Steven's AI","timestamp":1797456533938}@@"Goals that are only roughly right would do if mistakes could be fixed, which is ++}a much bigger {--{"author":"Steven's AI","timestamp":1797456533938}@@target.--}{++{"author":"Steven's AI","timestamp":1797456533938}@@target than getting them exactly right.++} Proponents answer that willingness to be corrected is itself something training may fail to instil, and a capable goal-pursuing AI has reasons to resist having its goals changed."
+A passing answer could be: "Goals that are only roughly right would do if mistakes could be fixed, which is a much bigger target than getting them exactly right. Proponents answer that willingness to be corrected is itself something training may fail to instil, and a capable goal-pursuing AI has reasons to resist having its goals changed."
 
 #### Question: Open
 id:: af6b49ac-163c-4195-8e4f-2b92b10d8d40
