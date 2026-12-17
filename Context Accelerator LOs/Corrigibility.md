@@ -9,7 +9,7 @@ Understand what it means for an AI to be corrigible: it lets the people overseei
 Many plans for safe AI count on being able to fix or stop an AI system after it goes wrong. If you know what corrigibility requires, you can judge whether a plan really keeps that option open, and how much the plan relies on it.
 
 **What you'll be able to do:**
-- Given a short description of how an AI behaves when its overseers try to stop or change it, say which of the **parts of corrigibility** it meets and which it fails.
+- Given a short description of how an AI behaves when its overseers try to stop or change it, say {--{"author":"Steven's AI","timestamp":1797471940751}@@which of--}{++{"author":"Steven's AI","timestamp":1797471940751}@@whether it behaves corrigibly, drawing on++} the **parts of {--{"author":"Steven's AI","timestamp":1797471940751}@@corrigibility**--}{++{"author":"Steven's AI","timestamp":1797471940751}@@corrigibility**: what++} it {--{"author":"Steven's AI","timestamp":1797471940751}@@meets and which it fails.--}{++{"author":"Steven's AI","timestamp":1797471940751}@@does that is compatible with corrigibility, what isn't, and why.++}
 - Given one of the **parts of corrigibility**, say in a sentence or two whether an AI pursuing an ordinary goal would by default have a reason to fail at it, and why.
 - When asked, say in two or three sentences why some researchers expect that a capable, goal-directed AI won't be corrigible by default, and give one reason that others give for expecting corrigibility to be easier to get.
 - Given one of the **proposed approaches**, say in a sentence or two how it is meant to make an AI accept correction, and name one difficulty people raise with it.
