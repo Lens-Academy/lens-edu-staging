@@ -61,7 +61,7 @@ Ryan Greenblatt picks a different plan depending on how much political will ther
 
 - [[../Lenses/greenblatt-plans-a-b-c-and-d-for-misalignment-risk|Plans A, B, C, and D for misalignment risk (Redwood Research)]]
 
-Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section A", where he also {--{"author":"Steven's AI","timestamp":1797476419635}@@explains why he doesn't actually advocate his own example.--}{++{"author":"Steven's AI","timestamp":1797476419635}@@says that his own example, melting all GPUs, is a stand-in and not a plan he advocates.++}
+Why not just build AI too weak to be dangerous? If you haven't met Eliezer Yudkowsky's answer, read only points 5 to 7 in "Section {--{"author":"Steven's AI","timestamp":1797477138852}@@A", where he also explains why he doesn't actually advocate his own example.--}{++{"author":"Steven's AI","timestamp":1797477138852}@@A".++}
 
 - Optional: [[../Lenses/AFSRA - AGI Ruin, A List of Lethalities|AGI Ruin: A List of Lethalities (Eliezer Yudkowsky)]]
 

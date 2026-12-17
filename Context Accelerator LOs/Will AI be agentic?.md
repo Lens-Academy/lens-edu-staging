@@ -66,7 +66,7 @@ Gwern answers a common reply to AI risk arguments, "build tools, not agents", by
 
 - [[../Lenses/gwern-why-tool-ais-want-to-be-agent-ais|Why Tool AIs Want to Be Agent AIs (Gwern)]]
 
-Anthony Aguirre of the Future of Life Institute makes the case for tool AI. The lens shows two sections, "AI inside the Gates: Tool AI" and "Tool AI can yield (almost) everything humanity wants, without {--{"author":"Steven's AI","timestamp":1797476543403}@@AGI"; notice which kind of--}{++{"author":"Steven's AI","timestamp":1797476543403}@@AGI". He argues against building++} AI {--{"author":"Steven's AI","timestamp":1797476543403}@@he says we shouldn't build.--}{++{"author":"Steven's AI","timestamp":1797476543403}@@that is highly autonomous, general and intelligent all at once.++} It opens by referring to a diagram from an earlier chapter; the text after it gives what you need.
+Anthony Aguirre of the Future of Life Institute makes the case for tool AI. The lens shows two sections, "AI inside the Gates: Tool AI" and "Tool AI can yield (almost) everything humanity wants, without {--{"author":"Steven's AI","timestamp":1797476543403}@@AGI"; notice which kind of--}{++{"author":"Steven's AI","timestamp":1797476543403}@@AGI". He argues against building++} AI {--{"author":"Steven's AI","timestamp":1797477143291}@@he says we shouldn't build.--}{++{"author":"Steven's AI","timestamp":1797477143291}@@that is highly autonomous, general and capable all at once.++} It opens by referring to a diagram from an earlier chapter; the text after it gives what you need.
 
 - [[../Lenses/Aguirre - Tool AI inside the Gates|Keep the Future Human, chapter 9 (Anthony Aguirre)]]
 
