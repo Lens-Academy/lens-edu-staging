@@ -134,12 +134,12 @@ A passing answer could be: "The analogy is just one illustration: the point that
 
 #### Question: Choice
 id:: 8c1961e0-7246-4517-8b45-ed680b37806f
-content:: Natural selection favored our ancestors for passing on their genes, yet people today pursue pleasure and status and often use contraception. {--{"author":"Steven's AI","timestamp":1797456543998}@@Which part of the case for alignment difficulty does--}{++{"author":"Steven's AI","timestamp":1797456543998}@@People who argue that aligning advanced AI is hard use++} this {--{"author":"Steven's AI","timestamp":1797456543998}@@most directly support?--}{++{"author":"Steven's AI","timestamp":1797456543998}@@example to make a point about training AI. Which point?++}
+content:: Natural selection favored our ancestors for passing on their genes, yet people today pursue pleasure and status and often use contraception. People who argue that aligning advanced AI is hard use this example to make a point about training AI. Which point?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1797456543998}@@that training --}{++{"author":"Steven's AI","timestamp":1797456543998}@@Training ++}on behavior or outcomes doesn't pin down which goals a system ends up with
--{--{"author":"Steven's AI","timestamp":1797456543998}@@ that a--}{++{"author":"Steven's AI","timestamp":1797456543998}@@ A++} capable optimizer finds a similar route around each route that is blocked
-- {--{"author":"Steven's AI","timestamp":1797456543998}@@that hard,--}{++{"author":"Steven's AI","timestamp":1797456543998}@@Hard,++} novel work calls for pursuing outcomes persistently around obstacles
-- {--{"author":"Steven's AI","timestamp":1797456543998}@@that the--}{++{"author":"Steven's AI","timestamp":1797456543998}@@The++} goals safe to pursue very hard are a small target among possible goals
+- [x] Training on behavior or outcomes doesn't pin down which goals a system ends up with
+- A capable optimizer finds a similar route around each route that is blocked
+- Hard, novel work calls for pursuing outcomes persistently around obstacles
+- The goals safe to pursue very hard are a small target among possible goals
 shuffle:: true
 
 #### Question: Choice
