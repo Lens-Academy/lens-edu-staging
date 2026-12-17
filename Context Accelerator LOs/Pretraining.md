@@ -45,15 +45,15 @@ How well could you explain how training on huge amounts of text gives a model it
 - [[Training data]]
 
 ## Lenses
-Start with this short video, in which Robert Miles explains why training a model only to predict the next piece of text can teach it so much. Notice his examples, and what he concedes about real models.
+Start with this short video, in which Robert Miles explains why training a model only to predict the next piece of text can teach it so much.{--{"author":"Steven's AI","timestamp":1797476482092}@@ Notice his examples, and what he concedes about real models.--}
 
 - [[../Lenses/robert-miles-ai-safety-just-predicting-tokens|"Just Predicting Tokens" (Robert Miles)]]
 
-Next, Andrej Karpathy prompts a base model live, to show what pretraining produces. The lens shows that part of his longer video. Notice how its output depends on what the prompt looks like, and what it can't do without further training. His comparison of training costs dates from early 2025.
+Next, Andrej Karpathy prompts a base model live, to show what pretraining produces. The lens shows that part of his longer video. {--{"author":"Steven's AI","timestamp":1797476482877}@@Notice how its--}{++{"author":"Steven's AI","timestamp":1797476482877}@@Its++} output depends on what the prompt looks like, and {--{"author":"Steven's AI","timestamp":1797476482877}@@what --}{++{"author":"Steven's AI","timestamp":1797476482877}@@without further training ++}it {--{"author":"Steven's AI","timestamp":1797476482877}@@can't do without further training.--}{++{"author":"Steven's AI","timestamp":1797476482877}@@continues text rather than answering like an assistant.++} His comparison of training costs dates from early 2025.
 
 - [[../Lenses/Karpathy - Deep Dive into LLMs, the base model (video only)|Deep Dive into LLMs: the base model (Andrej Karpathy)]]
 
-If you want a closer look at how a base model writes, read nostalgebraist's essay from "2. basics" up to "5. the first assistant". Notice what he says the model has to guess, and what follows for getting useful answers from it.
+If you want a closer look at how a base model writes, read nostalgebraist's essay from "2. basics" up to "5. the first assistant". {--{"author":"Steven's AI","timestamp":1797476483671}@@Notice what he says--}{++{"author":"Steven's AI","timestamp":1797476483671}@@He argues that++} the model has to {--{"author":"Steven's AI","timestamp":1797476483671}@@guess,--}{++{"author":"Steven's AI","timestamp":1797476483671}@@guess what kind of document it is continuing++} and {--{"author":"Steven's AI","timestamp":1797476483671}@@what follows for--}{++{"author":"Steven's AI","timestamp":1797476483671}@@who wrote it, so++} getting useful answers {--{"author":"Steven's AI","timestamp":1797476483671}@@from it.--}{++{"author":"Steven's AI","timestamp":1797476483671}@@depends on setting that up.++}
 
 - Optional: [[../Lenses/nostalgebraist-the-void|the void (nostalgebraist)]]
 

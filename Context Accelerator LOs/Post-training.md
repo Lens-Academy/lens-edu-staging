@@ -52,11 +52,11 @@ How well could you explain how a pretrained model is turned into a chat assistan
 - [[Reinforcement learning]]
 
 ## Lenses
-Andrej Karpathy, a founding member of OpenAI, covers the first step in turning a pretrained model into an assistant: fine-tuning on example conversations. The lens shows that part of his talk; notice what he says this step changes and what it leaves alone.
+Andrej Karpathy, a founding member of OpenAI, covers the first step in turning a pretrained model into an assistant: fine-tuning on example conversations. The lens shows that part of his {--{"author":"Steven's AI","timestamp":1797476479980}@@talk; notice what he says this step changes and what it leaves alone.--}{++{"author":"Steven's AI","timestamp":1797476479980}@@talk. This step changes how the model responds, while its knowledge still comes from pretraining.++}
 
 - [[../Lenses/Karpathy - Intro to LLMs, fine-tuning into an assistant (video only)|Intro to Large Language Models: fine-tuning (Andrej Karpathy)]]
 
-The next lens explains reinforcement learning from human feedback (RLHF) and, in its second half, Anthropic's Constitutional AI. Stop at "Test your understanding!", and notice who judges the answers in each method and what is trained on those judgments.
+The next lens explains reinforcement learning from human feedback (RLHF) and, in its second half, Anthropic's Constitutional AI. Stop at "Test your {--{"author":"Steven's AI","timestamp":1797476480605}@@understanding!", and notice who judges--}{++{"author":"Steven's AI","timestamp":1797476480605}@@understanding!". In RLHF, people judge++} the {--{"author":"Steven's AI","timestamp":1797476480605}@@answers--}{++{"author":"Steven's AI","timestamp":1797476480605}@@model's answers;++} in {--{"author":"Steven's AI","timestamp":1797476480605}@@each method and what is trained on those judgments.--}{++{"author":"Steven's AI","timestamp":1797476480605}@@Constitutional AI, another model judges them against written principles.++}
 
 - [[../Lenses/kairos-fm-a-simple-technical-explanation-of-rlh-ai-f|A simple technical explanation of RLH(AI)F (Kairos.fm)]]
 
