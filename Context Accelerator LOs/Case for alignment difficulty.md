@@ -144,7 +144,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 8cde76bf-f338-4aaf-8191-350abaef9a31
-content:: {--{"author":"Steven's AI","timestamp":1797456538350}@@On --}{++{"author":"Steven's AI","timestamp":1797456538350}@@Developers train a model by rewarding ++}the {--{"author":"Steven's AI","timestamp":1797456538350}@@case for alignment difficulty, what does training a model by rewarding the behavior its--}{++{"author":"Steven's AI","timestamp":1797456538350}@@behavior they want. According to people who make the case for alignment difficulty, what can the++} developers {--{"author":"Steven's AI","timestamp":1797456538350}@@want reliably give them?--}{++{"author":"Steven's AI","timestamp":1797456538350}@@count on getting from this?++}
+content:: Developers train a model by rewarding the behavior they want. According to people who make the case for alignment difficulty, what can the developers count on getting from this?
 options::
 - [x] Good behavior in situations much like the ones it has already seen
 - The intended goal, as long as it has seen a wide variety of situations
