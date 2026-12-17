@@ -92,12 +92,13 @@ example-answer:: The idealized agent has one fixed, explicitly represented goal 
 assessment-instructions:: Target mental model: The classic arguments (Bostrom, early MIRI) were worked out for an idealized agent that maximizes a utility function: its final goal is explicitly represented in it, stays the same in every situation, concerns long-run outcomes in the world, is open-ended, and is pursued close to perfectly. Today's language-model systems are grown through pretraining and reinforcement learning rather than built around an explicit goal, and they behave less consistently and less single-mindedly than that agent (for example, varying with context, and finishing a task rather than always seeking more). Whether a given argument still applies depends on which of these features it relies on and how far trained systems have them; that is a matter of degree, which training such as reinforcement learning on long tasks could change, so the differences don't settle the question for all the arguments at once.
 
 #### Question: Choice
-id:: 4302d3c0-22e2-42af-9dfd-b0d90040c540
-content:: The treacherous turn is the classic argument that an AI might behave well while it is weak and turn against its developers once it is strong enough. If a trained AI lacked one of these features of the classic idealized agent, which would most weaken this argument as applied to it?
+id:: {--{"author":"Steven's AI","timestamp":1797472123901}@@4302d3c0-22e2-42af-9dfd-b0d90040c540--}{++{"author":"Steven's AI","timestamp":1797472123901}@@6df69b2f-c5bb-44a1-babd-aad44923ef2f++}
+content:: The treacherous turn is the classic argument that an AI might behave well while it is weak and turn against its developers once it is strong enough. {--{"author":"Steven's AI","timestamp":1797472123901}@@If--}{++{"author":"Steven's AI","timestamp":1797472123901}@@Suppose++} a trained {--{"author":"Steven's AI","timestamp":1797472123901}@@AI lacked one of these features--}{++{"author":"Steven's AI","timestamp":1797472123901}@@AI's goals concern only finishing the task in front++} of {--{"author":"Steven's AI","timestamp":1797472123901}@@the classic idealized agent, which would most weaken--}{++{"author":"Steven's AI","timestamp":1797472123901}@@it, with no aims about what happens afterwards. How does++} this {--{"author":"Steven's AI","timestamp":1797472123901}@@argument--}{++{"author":"Steven's AI","timestamp":1797472123901}@@affect the treacherous-turn worry++} as applied to it?
 options::
-- [x] Goals about long-run outcomes in the world, which it plans ahead to reach
-- A final goal that its designers wrote or loaded in as an explicit objective
-- Optimization close to perfect, always picking the action that best serves its goals
+- [x] {--{"author":"Steven's AI","timestamp":1797472123901}@@Goals--}{++{"author":"Steven's AI","timestamp":1797472123901}@@It largely removes it, since biding its time pays off only for aims++} about {--{"author":"Steven's AI","timestamp":1797472123901}@@long-run--}{++{"author":"Steven's AI","timestamp":1797472123901}@@later++} outcomes{--{"author":"Steven's AI","timestamp":1797472123901}@@ in the world, which it plans ahead--}{++{"author":"Steven's AI","timestamp":1797472123901}@@
+- It makes no difference, since any goal gives an AI reason++} to {--{"author":"Steven's AI","timestamp":1797472123901}@@reach--}{++{"author":"Steven's AI","timestamp":1797472123901}@@hide misbehaviour until strong++}
+- {--{"author":"Steven's AI","timestamp":1797472123901}@@A final goal that its designers wrote or loaded in as an explicit objective--}{++{"author":"Steven's AI","timestamp":1797472123901}@@It strengthens it, since a narrow goal is pursued more single-mindedly than a broad one++}
+- {--{"author":"Steven's AI","timestamp":1797472123901}@@Optimization close to perfect, always picking the action that best serves--}{++{"author":"Steven's AI","timestamp":1797472123901}@@It makes no difference, since the worry never depended on how the AI got++} its goals
 shuffle:: true
 
 #### Question: Open
@@ -130,7 +131,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Mostly right: assistants finish the task and stop, which isn't the open-ended maximizer of the classic picture. Reinforcement learning that rewards open-ended results, such as making a business as much money as possible over months, could push them towards 'more is always better'."
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1797472128367}@@#### Question: Choice
 id:: 14e543a1-6c75-49dd-80df-3fbc72a55483
 content:: Coherence arguments claim that more capable agents will act more like expected utility maximizers. If they are right, which feature of the classic idealized agent do they most directly support for capable AI?
 options::
@@ -140,7 +141,7 @@ options::
 - Open-ended goals, so that more of what it values is always better
 shuffle:: true
 
-#### Question: Open
+--}#### Question: Open
 id:: 4fdb45da-bfd1-4cfe-b749-bfc6c27a1750
 content:: Today's chatbots seem much less single-mindedly goal-driven than the idealized agent of the classic arguments for AI risk. Some researchers, such as Nora Belrose and Quintin Pope, conclude that the arguments mostly don't carry over to AI trained this way; others, such as Eliezer Yudkowsky and Nate Soares, hold that they carry over largely as before. Give the main reason each side gives. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
