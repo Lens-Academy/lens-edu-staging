@@ -86,7 +86,7 @@ If you're unsure how a sharp left turn differs from a treacherous turn, read the
 The cards set out more arguments on both sides.
 
 - Going further: [[../Lenses/Kumar - For and against capabilities generalising more|Will capabilities generalise more? (AI Alignment Forum)]]: Ramana Kumar's short lists of arguments for and against the claim that capabilities generalise further than alignment. The lens shows the "For:" and "Against:" lists.
-- Going further: [[../Lenses/Christiano - Disagreements 7, 9 and 18 with Eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, who expects a less abrupt path to powerful AI, lists where he parts from Yudkowsky. The lens shows disagreements 7 to 9 and 18.
+- Going further: [[../Lenses/Christiano - Disagreements 7, 9 and 18 with Eliezer|Where I Agree and Disagree with Eliezer (AI Alignment Forum)]]: Paul Christiano, who expects a less abrupt path to powerful AI, lists where he parts from Yudkowsky. The lens shows disagreements {--{"author":"Steven's AI","timestamp":1797472085571}@@7 to--}{++{"author":"Steven's AI","timestamp":1797472085571}@@7,++} 9 and 18.
 
 ## Tests
 #### Question: Open
