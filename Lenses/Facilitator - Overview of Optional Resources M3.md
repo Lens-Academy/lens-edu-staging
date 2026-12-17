@@ -16,8 +16,7 @@ Optional resources for Module 3, for those who want to go deeper on opening and 
 
 #### Video
 source:: [[../video_transcripts/lens-academy-opening-the-event]]
-{--{"author":"Iris show-switch's AI","timestamp":1797524061619}@@from:: 0:00
-to:: 5:59--}{++{"author":"Iris show-switch's AI","timestamp":1797524061619}@@show:: 0:00-5:59++}
+show:: 0:00-5:59
 
 #### Text
 content::
@@ -27,8 +26,7 @@ Two ingredients of an opening: safety (logistics, norms, purpose) and connection
 
 #### Video
 source:: [[../video_transcripts/lens-academy-virtual-introductions]]
-{--{"author":"Iris show-switch's AI","timestamp":1797524121095}@@from:: 0:00
-to:: 4:49--}{++{"author":"Iris show-switch's AI","timestamp":1797524121095}@@show:: 0:00-4:49++}
+show:: 0:00-4:49
 
 #### Text
 content::
@@ -38,8 +36,7 @@ Specifically online: how to begin powerfully when you can't shake hands.
 
 #### Video
 source:: [[../video_transcripts/lens-academy-new-norms-of-online-facilitation]]
-{--{"author":"Iris show-switch's AI","timestamp":1797524128642}@@from:: 0:00
-to:: 10:40--}{++{"author":"Iris show-switch's AI","timestamp":1797524128642}@@show:: 0:00-10:40++}
+show:: 0:00-10:40
 
 #### Text
 content::
