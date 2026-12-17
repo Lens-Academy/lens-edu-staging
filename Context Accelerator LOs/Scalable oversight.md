@@ -44,3 +44,33 @@ How well could you explain how people might supervise AI on tasks they can't che
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Training on people's ratings works only while they can tell good answers from bad. These readings cover proposals for keeping it that way as AI overtakes its overseers, and the doubts about them.
+
+Adam Jones's introduction for BlueDot Impact sets out the problem, the main proposals and the weak points of each. Skip the part on constitutional AI, which comes up elsewhere in this module.
+
+- [Can we scale human feedback for complex AI tasks? (BlueDot Impact)](https://blog.bluedot.org/p/scalable-oversight-intro)
+
+This Rational Animations video adds AI critiques, then turns to how oversight methods can be tested today. Watch to 13:45 ("If you'd like to get involved").
+
+- [[../Lenses/rational-animations-how-to-align-ai-put-it-in-a-sandwich|How to Align AI: Put It in a Sandwich (Rational Animations)]]
+
+Eliezer Yudkowsky and Nate Soares, leading critics of current alignment plans, put the skeptical side on schemes in which AIs check other AIs. It's short; read it all.
+
+- [[../Lenses/IABIED - QA - AIs Debate Compete Oversee|What if we made AIs debate, compete with, or oversee each other? (If Anyone Builds It, Everyone Dies)]]
+
+If weak-to-strong generalization is new to you, a second Rational Animations video walks through OpenAI's experiments. Watch to 16:22 ("If you'd like to help humanity").
+
+- Optional: [[../Lenses/rational-animations-the-dumbest-ai-taught-the-smartest-ai-heres-how-that-went|The Dumbest AI Taught the Smartest AI (Rational Animations)]]
+
+For more on amplification, read only the last part of this AI Safety Atlas section, "Iterated Distillation and Amplification (IDA)".
+
+- Optional: [[../Lenses/AI Safety Atlas - Scalable Oversight - Iterated Amplification|Iterated Amplification (AI Safety Atlas)]]
+
+The cards go further into debate, critique models, and how to measure whether oversight holds up.
+
+- Going further: [[../Lenses/AI Safety Atlas - Scalable Oversight - Debate|Debate (AI Safety Atlas)]]: a textbook section on AI safety via debate. Read "Judges", on experiments with human and model judges, and "Truth", to the end, on ways a dishonest debater might still win.
+- Going further: [Finding GPT-4's mistakes with GPT-4 (OpenAI)](https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4/): OpenAI's June 2024 write-up of CriticGPT, a model that points out bugs in code for human raters. Read it all, including "Limitations".
+- Going further: [[../Lenses/radhakrishnan-scalable-oversight-and-weak-to-strong-generalization-compatible-approaches-to-the-same-problem|Scalable Oversight and Weak-to-Strong Generalization (Radhakrishnan et al.)]]: researchers at Anthropic and Redwood Research on treating the two as one research direction and on how to test them, with and without a model that is trying to deceive. Read "Two approaches to addressing weak supervision" and "Upshot".
+- Going further: [[../Lenses/engels-scaling-laws-for-scalable-oversight|Scaling Laws for Scalable Oversight (Engels et al.)]]: a technical paper that models oversight as a game between a weaker overseer and a stronger model, and estimates how often oversight succeeds as the gap grows. Read the Abstract and Introduction.
