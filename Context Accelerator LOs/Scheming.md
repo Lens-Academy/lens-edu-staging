@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand scheming: an AI pursuing goals of its own while appearing aligned, so that it can keep those goals and act on them later. Know the forms it could take, from behaving well only while it thinks it is being trained or tested to turning openly on its developers, and why some researchers expect very capable AI to scheme while others doubt it. Know too what experiments on current models have shown, and what they don't show.
+Understand scheming: an AI pursuing goals of its own while appearing aligned, so that it can keep those goals and act on them later. Know the forms it could take, from behaving well only while it thinks it is being trained or tested to turning openly on its developers, and why some researchers expect capable AI to scheme while others doubt it. Know what experiments on current models have shown, and what they don't show.
 
 Much of the evidence that a model is safe comes from how it behaves in training and testing. Scheming is the failure that would make that evidence misleading. Understanding it helps you judge how far a clean test result should reassure you, and why some safety approaches are designed to work even if the model can't be trusted.
 
