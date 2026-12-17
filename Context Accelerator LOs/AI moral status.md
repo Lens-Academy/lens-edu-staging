@@ -64,7 +64,7 @@ How well could you explain the debate over whether AI systems could have experie
 - [[AI alignment]]
 
 ## Lenses
-Could an AI system be someone rather than something, and how would we tell? Start with this 2024 profile from 80,000 Hours. Read from "Humanity may soon grapple with many AI systems that could be conscious" to the end of "We don't know how to assess the moral status of AI systems". It separates consciousness, sentience and agency, and {--{"author":"Steven's AI","timestamp":1797476279963}@@explains why it --}puts little weight on what models say about {--{"author":"Steven's AI","timestamp":1797476279963}@@themselves.--}{++{"author":"Steven's AI","timestamp":1797476279963}@@themselves, since they learn to talk about inner states from human writing.++}
+Could an AI system be someone rather than something, and how would we tell? Start with this 2024 profile from 80,000 Hours. Read from "Humanity may soon grapple with many AI systems that could be conscious" to the end of "We don't know how to assess the moral status of AI systems". It separates consciousness, sentience and agency, and puts little weight on what models say about {--{"author":"Steven's AI","timestamp":1797477406313}@@themselves.--}{++{"author":"Steven's AI","timestamp":1797477406313}@@themselves.++}
 
 - [[../Lenses/fenwick-moral-status-of-digital-minds|Moral status of digital minds (80,000 Hours)]]
 
@@ -72,7 +72,7 @@ Researchers disagree about what to do while the question is open. Robert Long, l
 
 - Optional: [[../Lenses/long-we-should-take-ai-welfare-seriously|We should take AI welfare seriously (Experience Machines)]]
 
-Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose it; {--{"author":"Steven's AI","timestamp":1797476290014}@@it sets out whose--}{++{"author":"Steven's AI","timestamp":1797476290014}@@his main concern is the++} wellbeing {--{"author":"Steven's AI","timestamp":1797476290014}@@he is most concerned about.--}{++{"author":"Steven's AI","timestamp":1797476290014}@@of people, who may be misled by AI that seems conscious.++}
+Mustafa Suleyman, head of Microsoft AI, argues against model welfare work. Read his essay if you're unsure why anyone would oppose {--{"author":"Steven's AI","timestamp":1797477410864}@@it; it sets out whose wellbeing he is most concerned about.--}{++{"author":"Steven's AI","timestamp":1797477410864}@@it.++}
 
 - Optional: [[../Lenses/mustafa-suleyman-we-must-build-ai-for-people-not-to-be-a-person|We must build AI for people; not to be a person (Mustafa Suleyman)]]
 
