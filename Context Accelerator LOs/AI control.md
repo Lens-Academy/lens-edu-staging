@@ -57,3 +57,22 @@ How well could you explain how AI control tries to stop a possibly misaligned AI
 ## Requires
 
 ## Helpful first
+
+## Lenses
+AI control asks how to get useful work out of a model that might be working against you. Start with Robert Miles's walk-through, from late 2024, of the experiment that started the field. Watch to 29:39 ("If you're wondering how"), skipping 5:12 ("Now, I say 'a nice dataset'") to 8:34 ("Now on to catastrophic actions"), where he reads out sample problems. Notice how each protocol fares once the red team responds.
+
+- [[../Lenses/robert-miles-ai-safety-using-dangerous-ai-but-safely|Using Dangerous AI, But Safely? (Robert Miles)]]
+
+Next, Ryan Greenblatt and Buck Shlegeris of Redwood Research on what a lab can do once it catches a model in the act. Read the opening, up to the heading "What’s “catching”?", then the section "6. Small sample count ML", on what to train with a caught attempt.
+
+- [[../Lenses/shlegeris-catching-ais-red-handed|Catching AIs red-handed (Redwood Research)]]
+
+Last, a critic. John Wentworth argues that control is aimed at the wrong failure. Read up to "Failure To Generalize", and notice what he thinks early transformative AI most needs to get right.
+
+- [[../Lenses/The Case Against AI Control Research|The Case Against AI Control Research (LessWrong)]]
+
+The cards below add what AI companies say about monitoring their own agents, a kind of harm that is harder to catch, and a second criticism.
+
+- Going further: [An overview of frontier AI company monitoring practices in mid 2026 (LessWrong)](https://www.lesswrong.com/posts/E4Jpmo3igPnGnXtL4/an-overview-of-frontier-ai-company-monitoring-practices-in): Francis Rhys Ward's October 2026 reference list of what OpenAI, Anthropic and Google DeepMind have published about monitoring their internal agents. Read the seven claims in bold, and the quotes under them where you want the evidence.
+- Going further: [[../Lenses/hebbar-how-can-we-solve-diffuse-threats-like-research-sabotage-with-ai-control|How can we solve diffuse threats like research sabotage with AI control? (Redwood Research)]]: Vivek Hebbar on sabotage spread over many actions that each look like honest mistakes, and why it needs different defences. Read up to "Sabotage strategies".
+- Going further: [[../Lenses/AI Control May Increase Existential Risk|AI Control May Increase Existential Risk (Alignment Forum)]]: Jan Kulveit's short argument that control could raise risk by changing which incidents the world gets to see. Read it all.
