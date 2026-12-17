@@ -16,8 +16,8 @@ Optional resources for Module 1, for those who want to go deeper on the foundati
 
 #### Video
 source:: [[../video_transcripts/lens-academy-methods-of-leadership]]
-from:: 0:00
-to:: 9:45
+{--{"author":"Iris show-switch's AI","timestamp":1797523612866}@@from:: 0:00
+to:: 9:45--}{++{"author":"Iris show-switch's AI","timestamp":1797523612866}@@show:: 0:00-9:45++}
 
 #### Text
 content::
