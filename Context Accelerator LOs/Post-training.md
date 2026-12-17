@@ -54,7 +54,7 @@ How well could you explain how a pretrained model is turned into a chat assistan
 ## Lenses
 Andrej Karpathy, a founding member of OpenAI, covers the first step in turning a pretrained model into an assistant: fine-tuning on example conversations. The lens shows that part of his talk; notice what he says this step changes and what it leaves alone.
 
-- {--{"author":"Steven's AI","timestamp":1797444764440}@@[[../Lenses/andrej-karpathy-1hr-talk-intro-to-large-language-models|Intro --}{++{"author":"Steven's AI","timestamp":1797444764440}@@[[../Lenses/Karpathy - Intro ++}to {++{"author":"Steven's AI","timestamp":1797444764440}@@LLMs, fine-tuning into an assistant (video only)|Intro to ++}Large Language {--{"author":"Steven's AI","timestamp":1797444764440}@@Models--}{++{"author":"Steven's AI","timestamp":1797444764440}@@Models: fine-tuning++} (Andrej Karpathy)]]
+- [[../Lenses/Karpathy - Intro to LLMs, fine-tuning into an assistant (video only)|Intro to Large Language Models: fine-tuning (Andrej Karpathy)]]
 
 The next lens explains reinforcement learning from human feedback (RLHF) and, in its second half, Anthropic's Constitutional AI. Stop at "Test your understanding!", and notice who judges the answers in each method and what is trained on those judgments.
 
