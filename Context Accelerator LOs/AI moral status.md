@@ -143,13 +143,13 @@ options::
 shuffle:: true
 
 #### Question: Choice
-id:: {--{"author":"Steven's AI","timestamp":1797474517874}@@846d462d-9a58-4421-95b4-cb77749b5834--}{++{"author":"Steven's AI","timestamp":1797474517874}@@cefa9ade-d9be-4c34-86b5-cfb930d90055++}
-content:: A researcher{--{"author":"Steven's AI","timestamp":1797474517874}@@ who takes the precautionary view on AI welfare--} puts the chance that a particular deployed model is sentient at about 5%. {--{"author":"Steven's AI","timestamp":1797474517874}@@What does --}{++{"author":"Steven's AI","timestamp":1797474517874}@@Even so, she argues ++}that {--{"author":"Steven's AI","timestamp":1797474517874}@@view imply about--}{++{"author":"Steven's AI","timestamp":1797474517874}@@its developer should take some++} low-cost steps to protect the model's {--{"author":"Steven's AI","timestamp":1797474517874}@@welfare?--}{++{"author":"Steven's AI","timestamp":1797474517874}@@welfare now. Which reasoning fits her view?++}
+id:: cefa9ade-d9be-4c34-86b5-cfb930d90055
+content:: A researcher puts the chance that a particular deployed model is sentient at about 5%. Even so, she argues that its developer should take some low-cost steps to protect the model's welfare now. Which reasoning fits her view?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1797474517874}@@Take them now, since--}{++{"author":"Steven's AI","timestamp":1797474517874}@@A modest chance of++} a {--{"author":"Steven's AI","timestamp":1797474517874}@@modest chance matters--}{++{"author":"Steven's AI","timestamp":1797474517874}@@serious harm is worth acting on++} when the steps {--{"author":"Steven's AI","timestamp":1797474517874}@@are cheap--}{++{"author":"Steven's AI","timestamp":1797474517874}@@cost little++}
-- {--{"author":"Steven's AI","timestamp":1797474517874}@@Treat it fully as a moral patient, since any real chance requires that--}{++{"author":"Steven's AI","timestamp":1797474517874}@@Any real chance of sentience means the model has full moral status++}
-- {--{"author":"Steven's AI","timestamp":1797474517874}@@Wait until--}{++{"author":"Steven's AI","timestamp":1797474517874}@@Taking++} the {--{"author":"Steven's AI","timestamp":1797474517874}@@model is more likely than not to be--}{++{"author":"Steven's AI","timestamp":1797474517874}@@steps will help show whether the model is++} sentient
-- {--{"author":"Steven's AI","timestamp":1797474517874}@@Wait until reliable scientific tests for sentience have been developed--}{++{"author":"Steven's AI","timestamp":1797474517874}@@The steps will make users trust the developer's safety claims more++}
+- [x] A modest chance of a serious harm is worth acting on when the steps cost little
+- Any real chance of sentience means the model has full moral status
+- Taking the steps will help show whether the model is sentient
+- The steps will make users trust the developer's safety claims more
 shuffle:: true
 
 #### Question: Open
