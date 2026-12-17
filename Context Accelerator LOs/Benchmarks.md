@@ -51,3 +51,22 @@ How well could you read a benchmark result, such as a score in a model announcem
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Benchmark scores are the evidence people cite most often about how capable AI is. Start with this section of the AI Safety Atlas, by Markov Grey and Charbel-Raphaël Segerie, for what a benchmark is, some well-known examples, and the limits the authors see. Its examples stop in early 2025. The collapsed boxes of example benchmarks are optional.
+
+- [[../Lenses/AI Safety Atlas (Google Docs)/Atlas - Evaluations - Benchmarks|Benchmarks (AI Safety Atlas)]]
+
+Next, a METR researcher, writing for himself in April 2026, asks what happens to safety decisions once frontier models max out the hardest benchmarks. Read all of it; the later part weighs what might take benchmarks' place.
+
+- [[../Lenses/lawrencec-were-actually-running-out-of-benchmarks-to-upper-bound-ai-capabilities|We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)]]
+
+If you'd like a worked case of a widely used benchmark going wrong, read OpenAI's explanation of why it stopped reporting scores on a coding benchmark. Read "Too narrow and too wide tests" and "Contamination".
+
+- Optional: [Why we no longer evaluate SWE-bench Verified (OpenAI)](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/)
+
+The cards below cover limits these readings say little about: test setups that change scores, selective reporting, and the gap between benchmark tasks and real work.
+
+- Going further: [Why benchmarking is hard (Epoch AI)](https://epoch.ai/gradient-updates/why-benchmarking-is-hard): two Epoch researchers on how the setup around a model, such as its prompts, agent software and API provider, affects its score on the same benchmark (December 2025). Read "Main takeaways" and "Scaffolds continue to have an outsized impact"; the rest is more technical.
+- Going further: [The Leaderboard Illusion (arXiv)](https://arxiv.org/abs/2504.20879): a 2025 study of private testing and the publishing of scores on Chatbot Arena, a leaderboard ranked by human votes rather than fixed tasks. Read the abstract and section 1, "Introduction".
+- Going further: [The real reason AI benchmarks haven't reflected economic impacts (Epoch AI)](https://epoch.ai/gradient-updates/the-real-reason-ai-benchmarks-havent-reflected-economic-impacts): Anson Ho and Jean-Stanislas Denain on why benchmarks have rarely been built to resemble real work (March 2025).
