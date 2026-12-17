@@ -57,15 +57,15 @@ How well could you explain why some researchers expect aligning advanced AI to b
 - [[Built vs. grown]]
 
 ## Lenses
-Some researchers expect that training much more capable AI the way models are trained today will, by default, give it goals its developers didn't intend. Start with the report by Jeremy Gillen and Peter Barnett, in a longer excerpt than the one in this module's first level. The lens shows Sections 1 to 4, up to the section on controlling misaligned AIs.{--{"author":"Steven's AI","timestamp":1797476315016}@@ Look for where each part of the case in the list above comes in.--}
+Some researchers expect that training much more capable AI the way models are trained today will, by default, give it goals its developers didn't intend. Start with the report by Jeremy Gillen and Peter Barnett, in a longer excerpt than the one in this module's first level. The lens shows Sections 1 to 4, up to the section on controlling misaligned AIs.
 
 - [[../Lenses/Gillen and Barnett - Sections 1 to 4 (trimmed)|Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI (LessWrong)]]
 
-One part of the case has a name of its own. Eliezer Yudkowsky's page introduces it with a long example. The lens shows the page up to its "Arguments" {--{"author":"Steven's AI","timestamp":1797476320223}@@section; notice the conditions he says must hold for the problem to arise.--}{++{"author":"Steven's AI","timestamp":1797476320223}@@section.++}
+One part of the case has a name of its own. Eliezer Yudkowsky's page introduces it with a long example. The lens shows the page up to its "Arguments" section.
 
 - [[../Lenses/Yudkowsky - Nearest unblocked strategy (up to Arguments)|Nearest unblocked strategy (Arbital)]]
 
-Nora Belrose and Quintin Pope, two critics of arguments like this one, set out why they expect alignment to be easy. By "control" they mean steering AI in general. {--{"author":"Steven's AI","timestamp":1797476324840}@@Notice which part of the case each of their points is aimed at. --}The lens leaves out three sections on particular control methods and on control research.
+Nora Belrose and Quintin Pope, two critics of arguments like this one, set out why they expect alignment to be easy. By "control" they mean steering AI in general. The lens leaves out three sections on particular control methods and on control research.
 
 - [[../Lenses/Belrose and Pope - AI is easy to control (without three sections)|AI is easy to control (AI Optimism)]]
 
