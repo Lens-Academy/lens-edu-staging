@@ -102,8 +102,7 @@ content:: A misaligned AI that has taken over cares very slightly about humans s
 options::
 - [x] Once its control is secure, while it builds industry across Earth and beyond
 - While its hold is shaky and human governments could still build a rival AI
-{--{"author":"Steven's AI","timestamp":1797459814078}@@- Early on, before it has put much of Earth's land and energy to its own use
---}- At no stage more than another, since the strength of its care stays the same
+- At no stage more than another, since the strength of its care stays the same
 shuffle:: true
 
 #### Question: Open
