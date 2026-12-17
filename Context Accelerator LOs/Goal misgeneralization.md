@@ -62,7 +62,7 @@ If an AI behaves as intended in training but pursues something else once deploye
 - [[Built vs. grown]]
 
 ## Lenses
-A training signal can reward exactly the right thing and still produce a system that wants something else. Start with this video from Rational Animations.{--{"author":"Steven's AI","timestamp":1797477440365}@@ Watch for what it means by distributional shift, and the different ways it says a system can fail once its situation changes.--}
+A training signal can reward exactly the right thing and still produce a system that wants something else. Start with this video from Rational Animations.{++{"author":"Steven's AI","timestamp":1797478083565}@@ When a system's situation after training differs from the one it trained in (a distributional shift), it can lose its skills, or it can keep its skills and use them for the wrong goal.++}{--{"author":"Steven's AI","timestamp":1797477440365}@@ Watch for what it means by distributional shift, and the different ways it says a system can fail once its situation changes.--}
 
 - [[../Lenses/rational-animations-goal-misgeneralization-how-a-tiny-change-could-end-everything|Goal Misgeneralization: How a Tiny Change Could End Everything (Rational Animations)]]
 
