@@ -60,7 +60,7 @@ How well could you explain how reasoning models are trained, and why they improv
 - [[Post-training]]
 
 ## Lenses
-Reasoning models are trained with reinforcement learning on problems whose answers can be checked. The core video for the Reinforcement learning outcome, by Andrej Karpathy, explained this training; this lens picks up his video where that one stopped and shows a model trained this way. If you skipped that outcome, watch the first part of its Karpathy video before this one. Watch for where the model's long chains of thought come from. He recorded the video in early 2025, so the models he names are dated.
+Reasoning models are trained with reinforcement learning on problems whose answers can be checked. The core video for the Reinforcement learning outcome, by Andrej Karpathy, explained this training; this lens picks up his video where that one stopped and shows a model trained this way. If you skipped that outcome, watch the first part of its Karpathy video before this one. {--{"author":"Steven's AI","timestamp":1797476532658}@@Watch for where--}{++{"author":"Steven's AI","timestamp":1797476532658}@@Nobody writes++} the model's long chains of thought {++{"author":"Steven's AI","timestamp":1797476532658}@@for it to copy: they ++}come {--{"author":"Steven's AI","timestamp":1797476532658}@@from.--}{++{"author":"Steven's AI","timestamp":1797476532658}@@out of the training.++} He recorded the video in early 2025, so the models he names are dated.
 
 - [[../Lenses/Karpathy - Deep Dive into LLMs, thinking models (video only)|Deep Dive into LLMs: thinking models (Andrej Karpathy)]]
 

@@ -71,11 +71,11 @@ When someone raises an objection to the case for AI risk, how well can you say w
 - [[Case for alignment difficulty]]
 
 ## Lenses
-The case for existential risk from AI can be laid out as premises, and most objections attack one of them. Start with Joe Carlsmith's report, which sets out the misalignment argument step by step. The lens shows his introduction, up to "1.1 Preliminaries", and section 8, "Probabilities". His six premises don't map one to one onto the seven in the list above. In section 8, notice how he judges each premise, and the worries he raises about arguments with many steps.
+The case for existential risk from AI can be laid out as premises, and most objections attack one of them. Start with Joe Carlsmith's report, which sets out the misalignment argument step by step. The lens shows his introduction, up to "1.1 Preliminaries", and section 8, "Probabilities". His six premises don't map one to one onto the seven in the list above. In section {--{"author":"Steven's AI","timestamp":1797476534930}@@8, notice how he judges--}{++{"author":"Steven's AI","timestamp":1797476534930}@@8 he gives a probability for++} each premise, and {--{"author":"Steven's AI","timestamp":1797476534930}@@the--}{++{"author":"Steven's AI","timestamp":1797476534930}@@raises++} worries{--{"author":"Steven's AI","timestamp":1797476534930}@@ he raises--} about arguments with many steps.
 
 - [[../Lenses/Carlsmith - Introduction and probabilities|Is Power-Seeking AI an Existential Risk? (Joe Carlsmith)]]
 
-Nate Soares, of the Machine Intelligence Research Institute, argues for the disjunctive view. Read the whole post, and notice what he says to the objection that his steps are correlated.
+Nate Soares, of the Machine Intelligence Research Institute, argues for the disjunctive view. Read the whole {--{"author":"Steven's AI","timestamp":1797476535703}@@post, and notice what he says to the objection that his steps are correlated.--}{++{"author":"Steven's AI","timestamp":1797476535703}@@post.++}
 
 - [[../Lenses/Soares - AGI ruin scenarios are likely (and disjunctive)|AGI ruin scenarios are likely (and disjunctive) (Nate Soares)]]
 

@@ -67,7 +67,7 @@ The essay by Nate Soares in this module's first level makes the case for a sharp
 
 - [[../Lenses/aisafety-what-is-the-sharp-left-turn|What is the "sharp left turn"? (AI Safety Info)]]
 
-Quintin Pope, a critic of arguments that alignment will be very hard, questions the evolution analogy that Soares relies on. The lens shows his post up to "Fast takeoff is still possible"; notice what he thinks made the human case unusual.
+Quintin Pope, a critic of arguments that alignment will be very hard, questions the evolution analogy that Soares relies on. The lens shows his post up to "Fast takeoff is still {--{"author":"Steven's AI","timestamp":1797476536909}@@possible"; notice what he thinks made the human case unusual.--}{++{"author":"Steven's AI","timestamp":1797476536909}@@possible". He argues that humans pulled ahead suddenly because culture let knowledge build up across generations, which evolution had no way to do before, and that AI training has no such untapped source.++}
 
 - [[../Lenses/Pope - Evolution's sharp left turn happened for evolution-specific reasons|Evolution provides no evidence for the sharp left turn (LessWrong)]]
 
