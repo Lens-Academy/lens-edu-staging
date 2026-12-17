@@ -44,6 +44,13 @@ Many proposals for governing the most capable models, including ways of checking
 
 %% Why this node, and why these parts: Compute is the lever that much of frontier-AI governance leans on: thresholds in the EU AI Act and SB 53, export controls, the remote-access rule, and proposals to verify a pause or treaty by tracking chips. People working on AI risk need to know why it is used (the four properties, from Sastry et al. 2024, which Level 1 excerpts) and, more important, where it is weakening, since most of the live debate is about that. The scope note says to weight uses and weaknesses, so the properties get one recall ability and the rest goes on uses, weaknesses and applying them to a proposal. The compute-as-proxy ability is there because thresholds are the most common compute-based rule and every weakness on the list is, at bottom, a way the proxy breaks. Weaknesses follow the scope note, plus "models already trained" (released or stolen weights), which a well-informed reader would expect: compute governance reaches the making of new models, not the use of existing ones. Risks of the lever are set out as worries with design choices that change their size, not as reasons against compute governance; we added low-risk costs because Sastry et al. name economic impacts alongside privacy and centralization. We left out the supply chain's detail, China-specific controls and treaty verification to their own nodes, and specific hardware-mechanism designs (location verification methods, on-chip licensing) as technical detail beyond intuition level. %%
 
+## Self-check
+How well do you know the case for governing AI through chips and data centers, and where it breaks down?
+- I follow compute governance proposals and could say how a new one would hold up against each of the lever's weaknesses. → mastered
+- I know why chips are seen as a lever and some of the measures, but not the main weaknesses or risks. → check
+- I've heard of compute thresholds or chip tracking, but I couldn't say how they're meant to work. → prime
+- It's new to me. → learn
+
 ## Requires
 
 ## Helpful first
