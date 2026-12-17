@@ -62,11 +62,11 @@ If an AI behaves as intended in training but pursues something else once deploye
 - [[Built vs. grown]]
 
 ## Lenses
-A training signal can reward exactly the right thing and still produce a system that wants something else. Start with this video from Rational Animations.{++{"author":"Steven's AI","timestamp":1797478083565}@@ When a system's situation after training differs from the one it trained in (a distributional shift), it can lose its skills, or it can keep its skills and use them for the wrong goal.++}{--{"author":"Steven's AI","timestamp":1797477440365}@@ Watch for what it means by distributional shift, and the different ways it says a system can fail once its situation changes.--}
+A training signal can reward exactly the right thing and still produce a system that wants something else. Start with this video from Rational Animations. When a system's situation after training differs from the one it trained in (a distributional shift), it can lose its skills, or it can keep its skills and use them for the wrong goal.
 
 - [[../Lenses/rational-animations-goal-misgeneralization-how-a-tiny-change-could-end-everything|Goal Misgeneralization: How a Tiny Change Could End Everything (Rational Animations)]]
 
-Next, Robert Miles goes through the experiments behind the CoinRun result and some others like it. Watch up to 11:03 ("So there's a problem"). {--{"author":"Steven's AI","timestamp":1797476422847}@@Look for why he thinks training couldn't tell--}{++{"author":"Steven's AI","timestamp":1797476422847}@@In CoinRun's training levels the coin was always at++} the {--{"author":"Steven's AI","timestamp":1797476422847}@@intended goal from--}{++{"author":"Steven's AI","timestamp":1797476422847}@@end, so getting++} the {--{"author":"Steven's AI","timestamp":1797476422847}@@learned one, --}{++{"author":"Steven's AI","timestamp":1797476422847}@@coin ++}and {--{"author":"Steven's AI","timestamp":1797476422847}@@what researchers did and didn't find when they looked inside--}{++{"author":"Steven's AI","timestamp":1797476422847}@@getting to the end of the level earned++} the {--{"author":"Steven's AI","timestamp":1797476422847}@@model.--}{++{"author":"Steven's AI","timestamp":1797476422847}@@same reward.++}
+Next, Robert Miles goes through the experiments behind the CoinRun result and some others like it. Watch up to 11:03 ("So there's a problem"). In CoinRun's training levels the coin was always at the end, so getting the coin and getting to the end of the level earned the same reward.
 
 - [[../Lenses/robert-miles-ai-safety-we-were-right-real-inner-misalignment|We Were Right! Real Inner Misalignment (Robert Miles)]]
 
