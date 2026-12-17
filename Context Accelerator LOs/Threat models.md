@@ -43,7 +43,7 @@ Much of the work in AI safety is justified by pointing to a threat model. If you
 
 ## Self-check
 How well could you take apart a threat model for AI risk and say where it could be stopped?
-- I could do it for any threat model I'm given, and {--{"author":"Steven's AI","timestamp":1797474607573}@@I've written or critiqued threat models for my own work.--}{++{"author":"Steven's AI","timestamp":1797474607573}@@say whether it's specific enough to act on.++} → mastered
+- I could do it for any threat model I'm given, and say whether it's specific enough to act on. → mastered
 - I know what a threat model is, but I'd struggle to say whether a given one is specific enough. → check
 - I've heard the term, but I couldn't say exactly what makes something a threat model. → prime
 - It's new to me. → learn
