@@ -64,11 +64,11 @@ When you hear that an AI model gamed its tests or reward, how well could you exp
 - [[Reasoning models]]
 
 ## Lenses
-An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of {--{"author":"Steven's AI","timestamp":1797477430142}@@it, and notice the causes it lists and what it expects to happen as AI systems get more capable.--}{++{"author":"Steven's AI","timestamp":1797477430142}@@it.++}{++{"author":"Steven's AI","timestamp":1797478073767}@@ It names causes such as badly designed reward shaping, flawed human feedback and bugs in simulators, and expects better algorithms to find more unintended solutions.++}
+An AI system is trained and tested on an objective that only stands in for what its designers want, and specification gaming happens in the gap. Start with this short post by researchers at DeepMind (2020). Read all of it. It names causes such as badly designed reward shaping, flawed human feedback and bugs in simulators, and expects better algorithms to find more unintended solutions.
 
 - [[../Lenses/krakovna-specification-gaming-the-flip-side-of-ai-ingenuity|Specification gaming: the flip side of AI ingenuity (DeepMind)]]
 
-Next, the AI evaluation group METR reports cheating that it saw in 2025. Read the "Introduction", skim the examples under "What we’ve observed", then read from "How did we find these examples of reward hacking?" to the end of "Attempts to fix reward hacking might drive it underground", skimming the code.{--{"author":"Steven's AI","timestamp":1797476538252}@@ Look for how the cheating was found and what the authors expect from attempts to fix it.--}
+Next, the AI evaluation group METR reports cheating that it saw in 2025. Read the "Introduction", skim the examples under "What we’ve observed", then read from "How did we find these examples of reward hacking?" to the end of "Attempts to fix reward hacking might drive it underground", skimming the code.
 
 - [[../Lenses/METR - Recent frontier models are reward hacking (whole article)|Recent Frontier Models Are Reward Hacking (METR)]]
 
