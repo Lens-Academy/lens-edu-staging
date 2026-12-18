@@ -144,16 +144,6 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 38cdeed5-a70f-4204-907a-db623c142f5a
-content:: Before releasing its most capable model, an AI company gives an independent evaluator access to the model and to its safety case, and publishes the evaluator's comments with the release. What does this review add to the company's own work on the case? And name one way the evaluator's independence or influence is limited. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: What it adds, any one of: reviewers who don't share the company's interest in the answer "safe" are more likely to spot gaps, missing threats or weak evidence; they bring different expertise or put their effort into finding ways the model could fail (like a red team or a "risk case"); publishing the comments lets others see where the case is weak and holds the company to account.
-- 50: A limit, any one of: the evaluator can't stop the release, so the company can go ahead whatever the comments say; the company chooses (and may pay) the evaluator and decides what access, time and information it gets; the evaluator sees only what the company shows it, often shortly before release; the review covers the case at one point in time, not later changes to the model or its use.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "An outsider has no stake in the case coming out 'safe', so it is more likely to notice what the company's team missed, and publishing its comments shows everyone the weak points. But it can't block the release, and the company decides how much access and time it gets."
-
-#### Question: Open
 id:: c98a72f9-96fb-4534-a373-7e56c54baf2f
 content:: In 2009 an official review of a fatal crash of a British military aircraft, the RAF Nimrod, found that the aircraft's safety case, drawn up a few years earlier, had missed the dangers that caused the crash. Give one reason a safety case can end up missing the real dangers like this, and one change to how AI safety cases are written or reviewed that would make it less likely. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
