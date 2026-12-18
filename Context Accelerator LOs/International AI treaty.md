@@ -66,6 +66,12 @@ How well could you judge a proposal for a binding international agreement on adv
 ## Requires
 
 ## Helpful first
+- [[Pause debate]]
+- [[China and slowing down]]
+- [[AI governance]]
+- [[Compute governance]]
+- [[International AI governance]]
+- [[Endgame strategies]]
 
 ## Lenses
 Many plans for slowing AI assume that the leading countries could agree on limits and check that the limits are kept. Start with a draft agreement from MIRI's Technical Governance Team, who argue for halting progress toward superintelligence. Read "The strategic situation" and the first section headed "The Agreement", stopping at "Why this plan in particular?". Notice what it limits, what it sets up and how it would be checked.

@@ -47,6 +47,10 @@ If someone said their project makes the world safer by getting a protective tech
 ## Requires
 
 ## Helpful first
+- [[Benefits vs. risks]]
+- [[AI race dynamics]]
+- [[Endgame strategies]]
+- [[Defense in depth]]
 
 ## Lenses
 Many safety projects are justified by timing: get a protection in place before the danger it guards against. This Convergence Analysis post sets out the idea, where it comes from and how its authors judge it. The lens shows its section "Defensive acceleration", both "Description" and "Discussion".

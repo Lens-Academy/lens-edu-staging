@@ -58,6 +58,9 @@ How well do you know US chip export controls on China and the debate over whethe
 ## Requires
 
 ## Helpful first
+- [[AI chip supply chain]]
+- [[Compute governance]]
+- [[China and slowing down]]
 
 ## Lenses
 The controls have been tightened, worked around and partly loosened since 2022, and the same evidence is read both ways. Start with a July 2025 piece by Chris Miller, author of *Chip War*. Read all of it, and notice which effects of the controls he finds and which he doesn't.
