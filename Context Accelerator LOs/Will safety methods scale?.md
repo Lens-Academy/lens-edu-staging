@@ -13,7 +13,7 @@ Safety methods are developed and tested on AI models weaker than the ones they w
 - Given one of the **arguments that methods won't scale**, or a remark that alludes to one, say in a sentence or two what it claims, and one reply to it from people who favour improving methods step by step.
 - Given one of the **safety methods**, say in a sentence or two how it might stop working on much more capable systems, and which of the **arguments that methods won't scale** that failure falls under.
 - Given one of the **arguments for improving methods step by step**, say in a sentence or two what it claims and what has to hold for it to work. For example, using one generation of AI to check the next helps only if the checking model can itself be trusted.
-- Given a reported finding about current models, say which argument from the lists above it bears on, and whether it is a sign of methods holding up or weakening as models become more capable. For example, OpenAI reported in November 2026 that its models were becoming harder to monitor through their chain of thought as they scaled.
+- Given a reported finding about current models, say which of the listed arguments it bears on, and whether it is a sign of methods holding up or of methods weakening as models become more capable. For example, OpenAI reported in November 2026 that its models were becoming harder to monitor through their chain of thought as they scaled.
 
 **Safety methods:**
 - alignment training, such as RLHF, constitutional AI and character training
@@ -42,7 +42,7 @@ Safety methods are developed and tested on AI models weaker than the ones they w
 
 ## Self-check
 How well could you explain whether today's AI safety methods are likely to keep working on AI far more capable than us?
-- I could say how each main method might break, argue both sides, and use that to judge how much weight a real safety plan can bear. → mastered
+- I could say how each main method might break, argue both sides of the debate, and use that to judge how much weight a real safety plan can bear. → mastered
 - I know some reasons people expect methods to break, but couldn't go through the main methods or give the case for improving them step by step. → check
 - I've heard the worry that safety methods won't scale, but couldn't say much about why. → prime
 - I haven't thought about whether safety methods would keep working on stronger AI. → learn
