@@ -97,15 +97,6 @@ An answer that only says each safeguard can be beaten doesn't earn an element, s
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The five may share blind spots, for instance if they were trained on similar examples, so the attempts that beat one tend to beat the others. And a persistent attacker can work on each layer in turn, so the 90% measured against ordinary attempts doesn't hold for them."
 
-#### Question: Choice
-id:: 03f6ffdb-bee8-40af-99ae-fc095e45ef9a
-content:: A company can protect its model against misuse with one safeguard that stops 90% of attempts, or with four safeguards that each stop half of attempts, whose failures are independent of each other. Which lets fewer attempts through?
-options::
-- [x] The four weak safeguards: about 1 attempt in 16 gets past all of them
-- The single strong one, since an attacker need beat only the weakest of the four
-- Neither: the two set-ups let through about the same share of attempts
-shuffle:: true
-
 #### Question: Open
 id:: c528415a-a9ae-4321-9236-6a3d6247d997
 content:: An AI company's layers against misalignment are alignment training, tests of the model's behavior before release, and questioning the model about its goals and values before each release. Suppose a model has misaligned goals and hides them. Why could it get past all three layers at once? And name a kind of layer meant to hold even then, and what makes it different. Answer in two or three sentences.
