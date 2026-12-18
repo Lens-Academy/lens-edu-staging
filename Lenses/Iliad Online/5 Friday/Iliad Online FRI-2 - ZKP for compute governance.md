@@ -18,6 +18,8 @@ content::
 
 {++{"author":"AI","timestamp":1797205689184}@@The reading for this slot is still being written and will be added here. Until then, watch the recording.
 
+++}{++{"author":"Lens EA's AI","timestamp":1797588686875}@@To follow along, use the lecture slides: [Overview of AI Verification Research Agendas](https://docs.google.com/presentation/d/1VBbxfA33062Eg3e_wu_ZX4mFKT1i_EWt/edit?slide=id.p1#slide=id.p1) and [the zero-knowledge proof of matrix multiplication slides](https://drive.google.com/drive/folders/1Z-g26msZlpjLVgVxjh4-8DCCM8HYdlB6), which include the exercises.
+
 ++}Post your questions about **ZKP and verification** in {--{"author":"AI","timestamp":1797278625780}@@**#online-intensive** --}{++{"author":"AI","timestamp":1797278625780}@@[its thread in #online-intensive](https://discord.com/channels/1376305163777605774/1582119989027151913) ++}on Iliad's Discord.
 
 #### Text
