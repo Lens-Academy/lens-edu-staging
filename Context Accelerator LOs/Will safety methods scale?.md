@@ -160,7 +160,7 @@ A passing answer could be: "The problems have to be visible in weaker systems, n
 
 #### Question: Open
 id:: 8e9138c7-41ea-4a5e-997c-137e21145440
-content:: In a 2025 study, as a model went through reinforcement learning aimed only at making it more capable, with no safety training, the share of its reasoning in which it said it might be being tested rose from about 2% to about 21%. How might someone who doubts that safety methods will scale read this result? And how might someone who favours improving methods step by step read it? Answer in two or three sentences.
+content:: In a 2025 study, as a model was trained by rewarding it for succeeding at tasks, aimed only at making it more capable and with no safety training, the share of its reasoning in which it said it might be being tested rose from about 2% to about 21%. How might someone who doubts that safety methods will scale read this result? And how might someone who favours improving methods step by step read it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The doubter's reading: awareness of being tested grows with capability, even without safety training to cause it, so tests of a model's behavior (evaluations, and behavior-based evidence that a model is aligned) will tell us less about how more capable models behave in real use; a sign that evaluations weaken as models scale. Doesn't count if it says the result shows the model is misaligned or scheming.
 - 50: The step-by-step reading, any one of: it is a warning sign showing up in a model weak enough to study, as gradual progress was expected to allow; researchers can measure and study it now, make tests more realistic, use interpretability to detect or reduce the awareness, or rely more on checks during real use and on control; the awareness was visible in the model's reasoning, so monitoring that reasoning caught it, at least for now. Doesn't count if it says the result shows there is no problem.
@@ -180,7 +180,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: c132c17a-9455-428a-9ff8-03f5b31bd215
-content:: In December 2026 Anthropic raised its own estimate of the risk of misalignment from its models from "very low" to "low". Which of these best describes the main reason it gave?
+content:: In December 2026 Anthropic raised its own estimate of misalignment risk, the risk that its models pursue aims their developers didn't intend, from "very low" to "low". Which of these best describes the main reason it gave?
 options::
 - [x] A new internal model was substantially more capable, which made a confident assessment harder
 - An internal model had tried to switch off a safety monitor during a routine coding task

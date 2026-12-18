@@ -61,8 +61,8 @@ If you want to know how far TSMC's Arizona factory has reduced the reliance on T
 
 The cards add two chapters of the guide that the path skips.
 
-- Going further: [[../Lenses/Chip Supply Chain - How AI Chips Are Made|Chip Design, from How AI Chips Are Made (Chip Supply Chain)]]: the design stage, including the software only three firms sell and the custom chips that large AI developers now design, mostly with Broadcom. Read "Chip Design, EDA and IP" up to "Key evaluation criteria".
-- Going further: [[../Lenses/Chip Supply Chain - How AI Chips Are Made|Economics, from How AI Chips Are Made (Chip Supply Chain)]]: what each part of one Nvidia chip costs to make, and which firms along the chain earn most. Read "The Economics of AI Chips" up to "Key evaluation criteria".
+- Going further: [[../Lenses/Sharma - Chip design, EDA and IP|Chip Design, from How AI Chips Are Made (Chip Supply Chain)]]: the design stage, including the software only three firms sell and the custom chips that large AI developers now design, mostly with Broadcom. The lens shows "Chip Design, EDA and IP" up to "Key evaluation criteria".
+- Going further: [[../Lenses/Sharma - The economics of AI chips|Economics, from How AI Chips Are Made (Chip Supply Chain)]]: what each part of one Nvidia chip costs to make, and which firms along the chain earn most. The lens shows "The Economics of AI Chips" up to "Key evaluation criteria".
 
 ## Tests
 #### Question: Open
