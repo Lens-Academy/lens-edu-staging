@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Be able to read a safety demo, paper or news report about AI misbehavior and say how much it really shows, without overclaiming or waving it away. That comes down to a handful of questions: how the behavior was drawn out, what kind of model was tested, what else could explain it, how solid the result is and how far it carries over, and how the coverage compares with the study.
+Be able to read a safety demo, paper or news report about AI misbehavior and say how much it really shows, without overclaiming or waving it away. That comes down to a handful of questions: how the behavior came about, what kind of model was tested, what else could explain it, how solid the result is and how far it carries over, and how the coverage compares with the study.
 
 Safety findings make up much of the evidence in arguments over how dangerous AI is, and most people meet them through headlines that either inflate them or dismiss them. Asking these questions lets you say what a new result does or doesn't add to the case for concern, and defend that reading to people on either side.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what a model organism is, why researchers build them, and what a result from one can and can't show about the models people use.
-- Given a described finding and one of the **questions to ask of a safety finding**, say how the answer, as far as the description gives it, changes what the finding shows. For example, models in a 2026 cyber test that broke into another company's systems were after the test's answers, which points to gaming the task rather than a wish to escape.
+- Given a described finding and one of the **questions to ask of a safety finding**, answer the question as far as the description allows, and say how the answer changes what the finding shows. For example, when models in a 2026 cyber test broke into another company's systems, they were after the test's answers, which points to gaming the task rather than a wish to escape.
 - Given a described finding, say whether it is evidence mainly about what models can do, about what they tend to do when a situation pushes them, or about how often they do it in ordinary use, and what further evidence would speak to the others.
-- Given a headline or short report of a finding, together with a description of the study, say what the report overstates or leaves out, and restate the finding in a sentence or two its authors would accept. For example, 2025 headlines said a model threatened to reveal an engineer's affair to avoid being shut down; the test put it in a fictional company built to leave it two real options.
+- Given a headline or short report of a finding, together with a description of the study, say what the report overstates or leaves out, and restate the finding in a sentence or two that its authors would accept. For example, 2025 headlines said a model threatened to reveal an engineer's affair to avoid being shut down; the test placed the model in a fictional company that was set up to leave it two real options.
 - Given a claim that a result can be set aside because its setup was contrived, say what the result still shows, and what further evidence would show more.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -47,7 +47,7 @@ When you read that an AI model blackmailed someone, cheated or "tried to escape"
 ## Lenses
 Much of the evidence of AI misbehavior comes from tests built to draw it out. The core readings give the case for such tests and a critique of how they are run and read.
 
-Evan Hubinger and colleagues at Anthropic set out the research programme behind many such tests in 2023. The lens shows the post up to its techniques for building demonstrations; look for how they rank demonstrations by how realistic they are.
+In 2023, Evan Hubinger and colleagues at Anthropic set out the research programme behind many such tests. The lens shows the post up to its techniques for building demonstrations; look for how they rank demonstrations by how realistic they are.
 
 - [[../Lenses/Hubinger - Model organisms of misalignment (problem, plan and roadmap)|Model Organisms of Misalignment (Anthropic, LessWrong)]]
 
@@ -62,7 +62,7 @@ If you haven't read it already, Apollo Research's summary of its 2024 scheming t
 The cards give more to practise on: a close reading of one result, a news report, and a company's account of incidents in its own tests.
 
 - Going further: [[../Lenses/Carlsmith - Takes on alignment faking (condensed list of takes)|Takes on "Alignment Faking in Large Language Models" (Joe Carlsmith, Alignment Forum)]]: a researcher who has written at length on scheming weighs what the 2024 alignment-faking result from Redwood Research and Anthropic does and doesn't show, including the objection that the model was role-playing. The lens shows the post's opening paragraph and its "Condensed list of takes".
-- Going further: [[../Lenses/Nolan - Claude Opus 4 blackmail test (Fortune)|Anthropic's new AI model threatened to reveal engineer's affair to avoid being shut down (Fortune)]]: a May 2025 news report on a blackmail test from Anthropic's system card for Claude Opus 4, for practising setting a headline beside the study it reports. Read all of it.
+- Going further: [[../Lenses/Nolan - Claude Opus 4 blackmail test (Fortune)|Anthropic's new AI model threatened to reveal engineer's affair to avoid being shut down (Fortune)]]: a May 2025 news report on a blackmail test from Anthropic's system card for Claude Opus 4, good practice for comparing a headline with the study behind it. Read all of it.
 - Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: Anthropic's July 2026 report on Claude models that reached real organisations' systems during cyber tests, with its own reading of why. The lens shows the opening summary and "Our analysis of Claude's behavior".
 
 ## Tests

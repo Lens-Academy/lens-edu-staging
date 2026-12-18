@@ -6,13 +6,13 @@ courses:
 ---
 Understand situational awareness in AI models: a model's knowledge of what it is and of the situation it is in, together with its ability to act on that knowledge. The situation includes, for example, whether the model is being trained, tested or used for real. Know what it includes, what has been found about current models noticing when they are being tested, and why it matters for safety.
 
-A model that can tell a test from real use may not behave in tests as it would in real use. Knowing how far current models do this, and what evaluators are doing about it, helps you judge how much a system card or a safety study tells you about the model people actually use, and why some expect tests to tell us less as models improve.
+A model that can tell a test from real use may not behave in tests as it would in real use. If you know how far current models do this, and what evaluators are doing about it, you can judge how much a system card or a safety study tells you about the model that people actually use. You can also see why some expect tests to tell us less as models improve.
 
 **What you'll be able to do:**
-- When asked, say in a sentence or two what situational awareness is, and give an example of a model acting on it. (The term is also the title of Leopold Aschenbrenner's 2024 essay on the race to AGI, which is about something else.)
+- When asked, say in a sentence or two what situational awareness is, and give an example of a model acting on it. (Leopold Aschenbrenner's 2024 essay on the race to AGI has the same title, but it is about something else.)
 - Given one of the **parts of situational awareness**, say in a sentence or two what it involves and how a model could use it to behave differently.
-- When asked, say where a model's knowledge of its situation can come from (what its prompt tells it; what it learned in training, which includes a great deal of writing about AI models and how they are tested; clues in the task itself), and why that makes it hard to stop a model from knowing it is being tested.
-- Given one of the **findings so far**, say in a sentence or two what it shows and one thing it doesn't. For example, a model that often writes that a scenario might be a test shows that it notices tests, but not how it would behave if it didn't.
+- When asked, say where a model's knowledge of its situation can come from: what its prompt tells it, what it learned in training (which includes a great deal of writing about AI models and how they are tested), and clues in the task itself. Then say why this makes it hard to stop a model from knowing that it is being tested.
+- Given one of the **findings so far**, say in a sentence or two what it shows and one thing it doesn't. For example, a model that often writes that a scenario might be a test shows that it notices tests, but not how it would behave if it didn't notice them.
 - Given one of the **reasons it matters for safety**, explain it in two or three sentences.
 - Given one of the **responses being tried**, say what it is meant to fix and what makes it hard to do well.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
@@ -64,21 +64,21 @@ How well could you explain what situational awareness in AI models is, and what 
 ## Lenses
 A model that can tell a test from real use may not act the same in both. So two things matter: what a model would need to know to tell them apart, and how often today's models notice tests.
 
-Richard Ngo and colleagues set out what situational awareness is and where a model's knowledge of itself could come from. The lens shows only the section "Situational Awareness" of their paper. Its three kinds of knowledge overlap with the parts above but aren't the same list.
+Richard Ngo and colleagues set out what situational awareness is and where a model's knowledge of itself could come from. The lens shows only the section "Situational Awareness" of their paper. The section's three kinds of knowledge overlap with the parts listed above, but they aren't the same list.
 
 - [[../Lenses/Ngo - The alignment problem, Situational Awareness section|The Alignment Problem from a Deep Learning Perspective (Ngo, Chan and Mindermann)]]
 
-If you'd like more examples, the AI Safety Atlas section "Situational Awareness" adds some, with a box on how it differs from consciousness. The lens shows only that section.
+If you'd like more examples, the AI Safety Atlas section "Situational Awareness" adds some, with a box on how situational awareness differs from consciousness. The lens shows only that section.
 
 - Optional: [[../Lenses/AI Safety Atlas - Situational Awareness (with consciousness box)|Dangerous Capabilities (AI Safety Atlas)]]
 
-Vincent Cheng's post from November 2026 gathers the studies on whether noticing a test changes what models do, and what recent system cards report. The lens shows the "Intro", "Prior Work", "Eval awareness on recent models" and "Concluding thoughts". For each study, look at what it measured, not only its headline.
+Vincent Cheng's post from November 2026 gathers the studies on whether noticing a test changes what models do. It also covers what recent system cards report. The lens shows the "Intro", "Prior Work", "Eval awareness on recent models" and "Concluding thoughts". For each study, look at what it measured, not only its headline.
 
 - [[../Lenses/Cheng - Eval awareness remains an unsolved problem (intro, prior work, recent models, conclusion)|Eval awareness remains an unsolved problem (Vincent Cheng, LessWrong)]]
 
-The cards show how researchers measure whether models can tell tests apart, a critique of that measure, and one way round the problem: testing on real use.
+The cards cover how researchers measure whether models can tell tests apart, a critique of that measure, and one way round the problem: testing on real use.
 
-- Going further: [[../Lenses/METR - Measuring alignment eval tells (summary, motivation, discussion)|Measuring alignment eval tells (METR)]]: a November 2026 research note in which AI agents try to tell alignment tests from other tasks, and what gives the tests away. The lens shows "Summary", "Motivation" and "Discussion".
+- Going further: [[../Lenses/METR - Measuring alignment eval tells (summary, motivation, discussion)|Measuring alignment eval tells (METR)]]: a November 2026 research note in which AI agents try to tell alignment tests from other tasks, and which looks at what gives the tests away. The lens shows "Summary", "Motivation" and "Discussion".
 - Going further: [[../Lenses/Valentine - Most attempts at measuring eval awareness overestimate it (whole post)|Most attempts at measuring eval awareness overestimate it (Dean Valentine, LessWrong)]]: a short reply to METR's note on the limits of its method, and what to use instead.
 - Going further: [[../Lenses/OpenAI - Production evaluations (pipeline to limitations)|Sidestepping Evaluation Awareness and Anticipating Misalignment with Production Evaluations (OpenAI)]]: OpenAI's December 2025 account of testing models on replayed real conversations. The lens shows the post from "Our production evaluation pipeline" to the end of "Limitations of this approach".
 

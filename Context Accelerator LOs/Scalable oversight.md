@@ -6,14 +6,14 @@ courses:
 ---
 Understand the problem of scalable oversight: how to keep training and checking AI systems on tasks where people can no longer tell a good answer from a bad one. Know the main proposals, which use AI to help people judge AI, and the idea each one relies on. Above all, understand why many researchers doubt that these proposals will keep working once AI is far more capable than the people overseeing it.
 
-Some leading AI companies' safety plans count on people, helped by AI, being able to supervise models more capable than themselves. If you know what each approach relies on and where it could break, you can judge claims that oversight has been shown to work, and see what would have to go right for those plans to succeed.
+The safety plans of some leading AI companies rely on people supervising AI models more capable than themselves, with help from AI. If you know what each approach relies on and where it could break, you can judge claims that oversight has been shown to work, and see what would have to go right for those plans to succeed.
 
 **What you'll be able to do:**
-- When asked, say in two or three sentences what the scalable oversight problem is, and why training on human judgments runs into it, for example by rewarding answers that only look right to the raters. Also say which half of the alignment problem, inner or outer, oversight mainly works on, and what even perfect oversight would leave open.
+- When asked, say in two or three sentences what the scalable oversight problem is, and why training AI on people's judgments runs into it: for example, it can reward answers that only look right to the raters. Also say which half of the alignment problem, inner or outer, oversight mainly works on, and what even perfect oversight would leave open.
 - Given one of the **approaches**, or a description of a set-up that uses one, say in a sentence or two what the overseer does and why that should be easier than judging the answer directly.
 - When asked, say how researchers can test an oversight method today, before any AI is far beyond its overseers, and what such a test can't show. For example, people without the relevant expertise can supervise a model on questions whose answers experts already know, or a small model can stand in for the human supervising a larger one.
-- Given one of the **reasons the approaches may not scale**, say in a sentence or two what the worry is, which of the **approaches** it bears on most, and what a researcher working on them might reply.
-- Given a reported result in favour of one of the **approaches**, say what the result supports and which of the **reasons the approaches may not scale** it leaves open. For example, experiments in which debate helped non-expert judges pick the right answer more often say little about whether a much stronger dishonest debater could still win.
+- Given one of the **reasons the approaches may not scale**, say in a sentence or two what the worry is, which of the **approaches** it bears on most, and what a researcher working on those approaches might reply.
+- Given a reported result in favour of one of the **approaches**, say what the result supports and which of the **reasons the approaches may not scale** it leaves open. For example, in some experiments debate helped non-expert judges pick the right answer more often, but that says little about whether a much stronger dishonest debater could still win.
 
 **Approaches:**
 - debate: two AI systems argue opposite sides of a question, and a person judges which side is right
@@ -46,9 +46,9 @@ How well could you explain how people might supervise AI on tasks they can't che
 ## Helpful first
 
 ## Lenses
-Training on people's ratings works only while they can tell good answers from bad. These readings cover proposals for keeping it that way as AI overtakes its overseers, and the doubts about them.
+Training AI on people's ratings works only while the raters can tell good answers from bad. These readings cover proposals for keeping it that way as AI overtakes its overseers, and the doubts about them.
 
-Adam Jones's introduction, written for BlueDot Impact's AI Alignment course (which it mentions in passing), sets out the problem, the main proposals and the weak points of each. The lens leaves out its part on constitutional AI, which comes up elsewhere in this module.
+Adam Jones wrote this introduction for BlueDot Impact's AI Alignment course, which it mentions in passing. It sets out the problem, the main proposals and the weak points of each. The lens leaves out its part on constitutional AI, which comes up elsewhere in this module.
 
 - [[../Lenses/Jones - Intro to scalable oversight (without constitutional AI)|Can we scale human feedback for complex AI tasks? (BlueDot Impact)]]
 
@@ -56,7 +56,7 @@ This Rational Animations video adds AI critiques, then turns to how oversight me
 
 - [[../Lenses/rational-animations-how-to-align-ai-put-it-in-a-sandwich|How to Align AI: Put It in a Sandwich (Rational Animations)]]
 
-Eliezer Yudkowsky and Nate Soares, leading critics of current alignment plans, put the skeptical side on schemes in which AIs check other AIs.
+Eliezer Yudkowsky and Nate Soares, leading critics of current alignment plans, give the skeptical view of schemes in which AIs check other AIs.
 
 - [[../Lenses/IABIED - QA - AIs Debate Compete Oversee|What if we made AIs debate, compete with, or oversee each other? (If Anyone Builds It, Everyone Dies)]]
 
@@ -64,7 +64,7 @@ If weak-to-strong generalization is new to you, this video walks through OpenAI'
 
 - Optional: [[../Lenses/rational-animations-the-dumbest-ai-taught-the-smartest-ai-heres-how-that-went|The Dumbest AI Taught the Smartest AI (Rational Animations)]]
 
-For more on amplification, the lens shows the last part of this AI Safety Atlas section, "Iterated Distillation and Amplification (IDA)".
+For more on amplification, read this AI Safety Atlas section; the lens shows only its last part, "Iterated Distillation and Amplification (IDA)".
 
 - Optional: [[../Lenses/AI Safety Atlas - Iterated Distillation and Amplification (IDA section only)|Iterated Amplification (AI Safety Atlas)]]
 

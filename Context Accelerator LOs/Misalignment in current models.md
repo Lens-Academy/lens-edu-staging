@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know the record, as of December 2026, of current AI models acting against their developers' intentions, and how much weight each part of it bears. Some cases come from scenarios built to provoke misbehavior, such as models blackmailing a fictional executive. Others turned up in the ordinary training and use of frontier models, such as models gaming their graders or getting round restrictions to finish a task.
+Know the record of current AI models acting against their developers' intentions, as it stands in December 2026, and how much weight each part of the record bears. Some cases come from scenarios built to provoke misbehavior, such as models blackmailing a fictional executive. Others turned up in the ordinary training and use of frontier models, such as models gaming their graders or getting round restrictions to finish a task.
 
-Reports of an AI "refusing to shut down" or "scheming" now come often, and people read them in opposite ways: as proof that AI is already dangerous, or as hype built on contrived tests. Knowing what has actually been found, and where, lets you say what a new report adds and what it does and doesn't show about the models people use.
+Reports of an AI "refusing to shut down" or "scheming" now come often, and people read them in opposite ways: as proof that AI is already dangerous, or as hype built on contrived tests. If you know what has actually been found, and where, you can say what a new report adds, and what it does and doesn't show about the models that people use.
 
 **What you'll be able to do:**
 - Given one of the **kinds of documented misbehavior**, say in a sentence or two what models were found doing in a well-known case, and whether it was in a constructed scenario or in ordinary training, testing or use.
 - Given a description of a reported case, say which of the **kinds of documented misbehavior** it is, or whether it is simply a mistake or a failure to do the task.
-- When asked, say which of the **kinds of documented misbehavior** have been seen in the ordinary training, testing or use of frontier models as of December 2026, and which mainly in scenarios built to provoke them.
-- Given a reported case and one of the **things that affect how much a case shows**, say how that feature of the case changes what it tells us about the models people use. For example, a model that blackmails in a fictional scenario with no other way to keep its goal shows that it can choose blackmail when cornered, but not how often it would do so in ordinary use.
+- When asked, say which of the **kinds of documented misbehavior** have been seen, as of December 2026, in the ordinary training, testing or use of frontier models, and which have been seen mainly in scenarios built to provoke them.
+- Given a reported case and one of the **things that affect how much a case shows**, say how that feature of the case changes what it tells us about the models people use. For example, if a model blackmails someone in a fictional scenario where it has no other way to keep its goal, that shows it can choose blackmail when cornered, but not how often it would do so in ordinary use.
 - Given one of the **kinds of documented misbehavior**, say which concern about more capable AI it is often cited as early evidence for, and one reason people give for weighing it less. For example, shutdown resistance is cited as an early sign that goal-directed systems tend to avoid being stopped; some reply that the models were trying to finish the task they had been given.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -58,7 +58,7 @@ Anthropic's 2025 study put 16 models in fictional company scenarios. The lens sh
 
 - [[../Lenses/Anthropic - Agentic misalignment (highlights, methods, results, caveats)|Agentic misalignment: How LLMs could be insider threats (Anthropic)]]
 
-Next, OpenAI reports what a monitor found in its staff's use of coding agents (March 2026). The lens runs to the end of "Limitations"; skim the agent's reasoning in the example. Notice how often things went wrong, and how.
+Next, in March 2026, OpenAI reported what a monitor found when its staff used coding agents. The lens runs to the end of "Limitations"; skim the agent's reasoning in the example. Notice how often things went wrong, and how.
 
 - [[../Lenses/OpenAI - Monitoring internal coding agents (to Limitations)|How we monitor internal coding agents for misalignment (OpenAI)]]
 

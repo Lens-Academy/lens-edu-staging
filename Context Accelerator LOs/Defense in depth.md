@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand defense in depth: guarding against AI catastrophe with several imperfect safeguards, stacked so that harm gets through only if all of them fail. It's often pictured as Swiss cheese slices whose holes rarely line up. Know what the layers look like against misalignment and against misuse, and why stacking them helps only as far as they fail independently, including the worry that a capable adversary, such as a model hiding its goals, could get through several at once.
+Understand defense in depth: guarding against AI catastrophe with several imperfect safeguards, stacked so that harm gets through only if all of them fail. It's often pictured as slices of Swiss cheese whose holes rarely line up. Know what the layers look like against misalignment and against misuse. Know too why stacking layers helps only as far as they fail independently, and the worry that a capable adversary, such as a model hiding its goals, could get through several layers at once.
 
-Most safety plans from AI companies and governments rest on many partial safeguards rather than one that must work. Asking whether those safeguards share a weakness lets you judge how much protection a plan really adds up to, and where a different kind of safeguard would do the most good.
+Most safety plans from AI companies and governments rest on many partial safeguards rather than one that must work. If you ask whether those safeguards share a weakness, you can judge how much protection a plan really adds up to, and where a different kind of safeguard would do the most good.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what defense in depth is and why several imperfect safeguards can together give far more protection than any one of them. For example, if three independent layers each miss one attempt in ten, only about one attempt in a thousand gets past all three.
 - Given a safeguard, say which of the **layers against misalignment** or **layers against misuse** it belongs to, and what kind of failure it is meant to catch that the other layers might miss.
 - Given a description of a safety plan and the threat it is meant to address, say which layers the plan includes and which steps on the path to harm it leaves without any layer.
-- Given a set of layers, say whether their failures are likely to be independent, pointing to any of the **ways layers can fail together** that applies, and what that means for how much protection they give together.
+- Given a set of layers, say whether their failures are likely to be independent, and point to any of the **ways layers can fail together** that applies. Then say what that means for how much protection the layers give together.
 - When asked, say why a model that hides misaligned goals could get past several layers against misalignment at once, and what kind of layer is meant to hold even then. For example, control measures are designed on the assumption that the model may be trying to get past them.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -66,16 +66,16 @@ If you haven't seen a company's safeguards set out layer by layer, read Anthropi
 
 - Optional: [[../Lenses/Anthropic - RSP, planned ASL-3 deployment safeguards (October 2024)|Responsible Scaling Policy (Anthropic)]]
 
-Ryan Greenblatt and Buck Shlegeris of Redwood Research describe two lines of defense against a model that may be hiding misaligned goals. Read it for what each line has to assume about the model.
+Ryan Greenblatt and Buck Shlegeris of Redwood Research describe two lines of defense against a model that may be hiding misaligned goals. Read their post for what each line has to assume about the model.
 
 - [[../Lenses/The case for ensuring that powerful AIs are controlled|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
 
 The cards add a company's plan against misalignment, a test that broke a layered defense, and two critiques of relying on many weak layers.
 
 - Going further: [[../Lenses/Shah and Flynn - Google DeepMind's AI Control Roadmap|Securing the future of AI agents (Google DeepMind)]]: Google DeepMind's June 2026 summary of how it layers control on top of alignment for the AI agents it uses internally. The lens shows the post from the start through "Scaling security as AI gets smarter".
-- Going further: [[../Lenses/FAR.AI - Layered AI defenses have holes|Layered AI Defenses Have Holes (FAR.AI)]]: FAR.AI and the UK AI Security Institute test an attack built for a pipeline of input filter, model and output filter, and make recommendations. Short; read it all.
+- Going further: [[../Lenses/FAR.AI - Layered AI defenses have holes|Layered AI Defenses Have Holes (FAR.AI)]]: FAR.AI and the UK AI Security Institute test an attack built for a pipeline made of an input filter, a model and an output filter, and make recommendations. Short; read it all.
 - Going further: [[../Lenses/Delaney - When is defense in depth unhelpful|When is defense in depth unhelpful? (Oscar Delaney, EA Forum)]]: a short post weighing the case for and against spreading effort over many layers, with a section on AI safety. Read it all.
-- Going further: [[../Lenses/Yudkowsky - Security mindset, hashing passwords and seven hidden keys|Security Mindset and Ordinary Paranoia (Eliezer Yudkowsky)]]: a dialogue about computer security, one passage of which questions piling up weak defenses. The lens shows Coral's password-file example and that passage, from "Okay, so... you thought of putting the encrypted password file" to her reply ending "putting out risk-fires".
+- Going further: [[../Lenses/Yudkowsky - Security mindset, hashing passwords and seven hidden keys|Security Mindset and Ordinary Paranoia (Eliezer Yudkowsky)]]: a dialogue about computer security, with one passage that questions piling up weak defenses. The lens shows Coral's password-file example and that passage, from "Okay, so... you thought of putting the encrypted password file" to her reply ending "putting out risk-fires".
 
 ## Tests
 

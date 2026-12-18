@@ -10,11 +10,11 @@ Many plans for making advanced AI safe assume that we'll eventually be able to c
 
 **What you'll be able to do:**
 - Given one of the **basic ideas**, say in a sentence what it is and what it lets researchers do with a model.
-- When asked, say in two or three sentences why looking inside a model could catch misalignment that testing its behavior can miss, and which half of the alignment problem, inner or outer, it mainly works on. For example, a model that behaves well because it can tell it's being watched would pass behavioral tests.
+- When asked, say in two or three sentences why looking inside a model could catch misalignment that testing its behavior can miss, and which half of the alignment problem, inner or outer, interpretability mainly works on. For example, a model that behaves well because it can tell it's being watched would pass behavioral tests.
 - Given one of the **safety uses**, say what interpretability would look for in that use and what kind of problem it would help catch.
-- Given a claim about what interpretability can do today (for example, "researchers can now read an AI's goals"), say whether it overstates or understates the field as of December 2026, drawing on **where the field stood in December 2026** and the **limits**.
+- Given a claim about what interpretability can do today (for example, "researchers can now read an AI's goals"), say whether it overstates or understates what the field could do as of December 2026, drawing on **where the field stood in December 2026** and the **limits**.
 - Given one of the **limits**, say in a sentence or two what it is and how it restricts what interpretability can show or be trusted for.
-- Given one of the **views on how far to rely on interpretability**, or a remark that alludes to one, say what it claims and one argument or piece of evidence its holders point to.
+- Given one of the **views on how far to rely on interpretability**, or a remark that alludes to one, say what it claims and one argument or piece of evidence that its holders point to.
 
 **Basic ideas:**
 - features
@@ -68,11 +68,11 @@ How well could you explain what interpretability can and can't yet tell us about
 ## Lenses
 Interpretability tries to see how a model reaches its outputs by looking inside it. This module's first level told the Golden Gate Claude story; these readings go further.
 
-Dario Amodei, Anthropic's CEO, puts the most hopeful view. The lens runs from the opening up to his bet on "within 5-10 years", at the start of "What We Can Do". Its history section introduces several of the basic ideas above.
+Dario Amodei, Anthropic's CEO, puts the most hopeful view. The lens runs from the opening up to his bet on "within 5-10 years", at the start of "What We Can Do". The essay's history section introduces several of the basic ideas above.
 
 - [[../Lenses/Amodei - Urgency of interpretability, to the 5-10 year bet|The Urgency of Interpretability (Dario Amodei)]]
 
-Jack Lindsey's December 2026 update on the priorities of Anthropic's interpretability team shows where the field stood then. Notice what the team has moved away from, and how far it trusts its tools.
+To see where the field stood in December 2026, read Jack Lindsey's update that month on the priorities of Anthropic's interpretability team. Notice what the team has moved away from, and how far it trusts its tools.
 
 - [[../Lenses/Lindsey - Interpretability team priorities update|Interpretability team priorities update (Anthropic)]]
 

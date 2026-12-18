@@ -9,12 +9,12 @@ Understand scheming: an AI pursuing goals of its own while appearing aligned, so
 Much of the evidence that an AI model is safe comes from how it behaves in training and testing. Scheming is the failure that would make that evidence misleading. If you understand it, you can judge how far a clean test result should reassure you, and see why some safety approaches are designed to work even if the model can't be trusted.
 
 **What you'll be able to do:**
-- When asked, say in a sentence or two what scheming is, and how it differs from a model that simply ended up with goals its developers didn't intend.
+- When asked, say in a sentence or two what scheming is, and how a scheming model differs from one that simply ended up with goals its developers didn't intend.
 - Given one of the **forms scheming could take**, or a description of a case, say what the model hides and what it gains by hiding it; or, if the case isn't scheming, say why not. For example, a model that confidently states something false may simply be wrong, with nothing to hide.
 - When asked, say in a sentence what situational awareness is and why a model would need it in order to scheme.
 - Given one of the **reasons for concern**, explain it in two or three sentences.
-- When asked, give one reason some researchers think training very capable models could produce scheming, and one reason others give for doubting it.
-- Given one of the **results so far**, say in a sentence or two what it shows and one thing it doesn't. For example, models that disabled oversight after being told to pursue a goal "at all costs" show they can scheme when pushed hard, but not how often they would without that push.
+- When asked, give one reason why some researchers think that training very capable models could produce scheming, and one reason others give for doubting it.
+- Given one of the **results so far**, say in a sentence or two what it shows and one thing it doesn't. For example, models that disabled oversight after being told to pursue a goal "at all costs" show they can scheme when pushed hard, but not how often they would scheme without that push.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Forms scheming could take:**
@@ -71,7 +71,7 @@ In 2025 Apollo and OpenAI tried to train scheming out of two OpenAI models. The 
 
 - [[../Lenses/Apollo Research - Anti-scheming training, motivation to situational awareness|Stress Testing Deliberative Alignment for Anti-Scheming Training (Apollo Research)]]
 
-A 2026 LASR Labs study asks a different question: how often agents scheme in set-ups closer to real use. The lens shows the whole post.
+A 2026 LASR Labs study asks a different question: how often AI agents scheme in set-ups closer to real use. The lens shows the whole post.
 
 - [[../Lenses/Hopman - Understanding when and why agents scheme|Understanding when and why agents scheme (LASR Labs, LessWrong)]]
 
