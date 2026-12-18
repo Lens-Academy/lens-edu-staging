@@ -66,11 +66,11 @@ How well do you know how AI companies use their models before public release, an
 ## Lenses
 Most safety rules and pledges are written around the moment a company releases a model, but companies use their best models themselves first. Start with Apollo Research's summary of its April 2025 report on governing that internal use. Read the whole page: it covers why internal use is risky and what could be done about it.
 
-- [AI Behind Closed Doors (Apollo Research)](https://www.apolloresearch.ai/research/ai-behind-closed-doors-a-primer-on-the-governance-of-internal-deployment)
+- [[../Lenses/Apollo Research - AI Behind Closed Doors (summary page)|AI Behind Closed Doors (Apollo Research)]]
 
-Joe Kwon and Stephen Casper ask whether laws such as California's SB 53 and the EU AI Act reach models used only inside a company. Read the Introduction and "2.1 Distinctive Characteristics". They wrote in early 2026, before OpenAI and Anthropic announced their own rules for internal use.
+Joe Kwon and Stephen Casper ask whether laws such as California's SB 53 and the EU AI Act reach models used only inside a company. The lens shows their Introduction and the start of section 2, through "2.1 Distinctive Characteristics". They wrote in early 2026, before OpenAI and Anthropic announced their own rules for internal use.
 
-- [Internal Deployment Gaps in AI Regulation (Kwon and Casper)](https://arxiv.org/abs/2601.08005)
+- [[../Lenses/Kwon and Casper - Internal deployment gaps (introduction and distinctive characteristics)|Internal Deployment Gaps in AI Regulation (Kwon and Casper)]]
 
 Companies have since begun to set such rules. The cards show two of them, and a short post from an organisation that tests models before release.
 

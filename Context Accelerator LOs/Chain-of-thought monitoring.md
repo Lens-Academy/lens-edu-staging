@@ -73,9 +73,9 @@ If you want the ways monitoring could fail set out in one place, read the 2025 p
 
 The cards go deeper: one on reasoning that leaves out what drove an answer, and two late-2026 reports from AI companies on their own models.
 
-- Going further: [[../Lenses/chen-reasoning-models-dont-always-say-what-they-think|Reasoning Models Don't Always Say What They Think (Anthropic)]]: Anthropic's 2025 paper testing whether reasoning models mention a hint they used to reach their answer. It's technical; read the abstract and "7.1 Implications for Test-time CoT Monitoring Safety Cases".
-- Going further: [What affects chain-of-thought monitorability across the model lifecycle? (OpenAI)](https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/): OpenAI's November 2026 research on how pretraining, architecture and reinforcement learning affect whether models can be monitored through their reasoning. It's technical; read the "Summary" and "Looking ahead".
-- Going further: [Alignment Risk Update: December 2026 (Anthropic)](https://www.anthropic.com/dec-2026-alignment-risk-update): Anthropic's report on its most capable internal model, including tests of monitors that can and can't see the model's reasoning. It's a long PDF; read the opening of "5.4 Covert capabilities and monitorability" and the sandbox-escape results in "5.4.1 Control monitorability".
+- Going further: [[../Lenses/Anthropic - Reasoning models don't always say what they think (blog post)|Reasoning Models Don't Always Say What They Think (Anthropic)]]: Anthropic's 2025 post on its study testing whether reasoning models mention a hint they used to reach their answer.
+- Going further: [[../Lenses/OpenAI - CoT monitorability across the model lifecycle (summary and looking ahead)|What affects chain-of-thought monitorability across the model lifecycle? (OpenAI)]]: OpenAI's November 2026 research on how pretraining, architecture and reinforcement learning affect whether models can be monitored through their reasoning. The lens shows its "Summary" and the start of "Looking ahead".
+- Going further: [[../Lenses/Anthropic - Alignment Risk Update December 2026 (monitorability and sandbox escape)|Alignment Risk Update: December 2026 (Anthropic)]]: Anthropic's report on its most capable internal model, including tests of monitors that can and can't see the model's reasoning. The lens shows the opening of "5.4 Covert capabilities and monitorability" and the sandbox-escape results in "5.4.1 Control monitorability".
 
 ## Tests
 #### Question: Open
