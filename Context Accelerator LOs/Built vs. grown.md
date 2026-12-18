@@ -44,7 +44,7 @@ When an AI system does something odd, it's tempting to assume someone programmed
 - "Anyone can download the weights, so we can see how it works."
 - "Since nobody wrote its behavior, developers have no control over it."
 
-%% Not covered here: how training adjusts a model's parameters ([[Machine learning]]); how feedback after pretraining shapes a model's behavior (Post-training); research into what happens inside models (Interpretability). %%
+%% Not covered here: how training adjusts a model's parameters ([[Machine learning]]); how feedback after pretraining shapes a model's behavior (Post-training); research into what happens inside models {--{"author":"Steven's AI","timestamp":1797562581477}@@(Interpretability).--}{++{"author":"Steven's AI","timestamp":1797562581477}@@([[Interpretability]]).++} %%
 
 %% Why this node, and why these parts: The gap between "programmed" and "trained" is one of the commonest confusions among newcomers, and it sits under much of the case that alignment is hard: if nobody writes the behavior, nobody can simply write in the right goals or check them by reading the code. The two lists make the scope note's "what is and isn't explicitly programmed" concrete, and the list of what developers choose guards against the opposite mistake, that they have no control at all; the last confusion is there for the same reason. The consequences are included because they're why the point matters, but each stays at recognition: why a model can learn the wrong goal is Goal misgeneralization, and how far we can see inside models is Interpretability. The training mechanism is left to Machine learning, and named incidents of models misbehaving are left to the readings. %%
 
