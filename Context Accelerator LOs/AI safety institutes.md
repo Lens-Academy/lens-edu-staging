@@ -84,12 +84,12 @@ In September 2026 the White House reportedly asked US companies to hold new mode
 
 In November 2026 the UK institute's directors wrote to the Prime Minister. It shows an institute advising its own government; notice what it says about which models it can test.
 
-- [Letter to the Prime Minister from the AI Security Institute, 29 November 2026 (UK government)](https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026)
+- [[../Lenses/AISI - Letter to the Prime Minister (29 November 2026)|Letter to the Prime Minister from the AI Security Institute, 29 November 2026 (UK government)]]
 
 The cards add the UK institute's own testing and proposals, the EU's legal powers for contrast, and criticisms of the institutes.
 
 - Going further: [[../Lenses/AISI - Frontier AI Trends Report Executive Summary|Frontier AI Trends Report (UK AI Security Institute)]]: the institute's December 2025 summary of two years of testing, as an example of what a government tester reports. The lens shows the "Executive Summary"; its figures are dated.
-- Going further: [Towards technical best practice for frontier AI development (UK AI Security Institute)](https://www.aisi.gov.uk/blog/towards-technical-best-practice-for-frontier-ai-development): the institute's October 2026 post on where testing before release falls short and which voluntary practices it wants from developers. The whole post is short.
+- Going further: [[../Lenses/AISI - Towards technical best practice for frontier AI development|Towards technical best practice for frontier AI development (UK AI Security Institute)]]: the institute's October 2026 post on where testing before release falls short and which voluntary practices it wants from developers. The whole post is short.
 - Going further: [The Commission's enforcement powers over providers of the most advanced models (European Commission)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models): a short official FAQ on what the EU AI Office can require from August 2026, for contrast with the voluntary arrangements above.
 - Going further: [Understanding the First Wave of AI Safety Institutes (IAPS)](https://arxiv.org/pdf/2410.09219): the primer from the first stop. Read "4.3 Relationship with industry" for concerns about the institutes' ties to the companies whose models they test.
 
