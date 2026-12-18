@@ -38,12 +38,3 @@ slug:: 2-4-combining-safeguards
 
 ## LO: [[../Context Accelerator LOs/Defense in depth]]
 
-
-# Submodule: 2.5 Testing and containing models
-slug:: 2-5-testing-and-containing-models
-
-
-# Submodule: 2.6 Governance and theories of change
-slug:: 2-6-governance-and-theories-of-change
-%%
-

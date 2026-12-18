@@ -41,3 +41,4 @@ slug:: 3-4-chips-and-international-governance
 slug:: 3-5-ordering-technologies
 
 ## LO: [[../Context Accelerator LOs/Differential technological development]]
+
