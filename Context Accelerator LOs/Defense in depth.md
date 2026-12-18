@@ -152,7 +152,8 @@ A passing answer could be: "Nothing watches the agent's work itself: the tests l
 id:: 4689abae-d0e9-4077-a1de-66187952da29
 content:: A company protects its model with an input filter, a model trained to refuse, and an output filter. Which of these design choices would most help an attacker get past all three?
 options::
-- [x] Showing a different error message depending on which part blocked the request
+- [x] Showing a different error message for each part that blocks a request
+- Showing one standard refusal message whenever any part blocks a request
 - Having the two filters built by separate teams that don't share their methods
 - Letting the output filter see the user's request as well as the model's answer
 - Retraining both filters every week on newly reported jailbreaks
