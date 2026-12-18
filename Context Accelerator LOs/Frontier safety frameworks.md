@@ -20,7 +20,7 @@ As of late 2026, no major country limits or licenses the training of frontier mo
 - capability thresholds: the dangerous capabilities that call for stronger safeguards (such as helping to make biological weapons, carrying out cyberattacks, automating AI research or, in some frameworks, undermining its developers' control)
 - the evaluations that check whether a model is near a threshold, and when they are run
 - the safeguards required at each threshold: security against theft of the model's weights, limits on deployment against misuse and, in some frameworks, measures against a misaligned model
-- what the company does if the safeguards aren't ready: pausing development or deployment
+- what the company does if the safeguards aren't ready: early frameworks promised to pause development or deployment, but several companies have since dropped or weakened that promise (Anthropic and Meta in 2026)
 - who decides and who checks: internal sign-off, oversight by the board, outside reviewers
 - how the framework itself gets revised
 
