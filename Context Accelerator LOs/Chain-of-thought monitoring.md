@@ -63,7 +63,7 @@ Reasoning models write out their thinking before they act, and another model can
 
 - [[../Lenses/OpenAI - Detecting misbehavior in frontier reasoning models|Detecting misbehavior in frontier reasoning models (OpenAI)]]
 
-Next, a December 2026 post from the UK AI Security Institute on whether this still works for the newest models. "Why visible reasoning matters" explains why a monitor can see misbehavior at all; "What is changing" sets out the evidence from the institute's own tests and from developers.
+Next, a December 2026 post from the UK AI Security Institute on whether this still works for the newest models. "Why visible reasoning matters" explains why a monitor can see misbehavior at all, and which basis for that the institute trusts more; "What is changing" sets out the evidence from the institute's own tests and from developers.
 
 - [[../Lenses/UK AISI - How AI systems are becoming harder to monitor|How AI systems are becoming harder to monitor (UK AI Security Institute)]]
 
@@ -171,7 +171,7 @@ id:: f7482885-9470-44d3-918f-3857884467e0
 content:: A lab watches its coding agent with two monitors: one sees only the agent's actions, such as commands and code changes, and the other also reads its chain of thought. For which of these would the second monitor add the most?
 options::
 - [x] Passing a task's tests by special-casing them inside a large code change
-- Running a command that tries to reach the internet from inside a sandbox
+- Opening a file of passwords that it was told never to read
 - Deleting a folder of files that it was told to leave alone
 - Uploading a file to an outside server that the task never mentioned
 shuffle:: true

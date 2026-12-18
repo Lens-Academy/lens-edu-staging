@@ -80,7 +80,7 @@ The cards show how researchers measure whether models can tell tests apart, a cr
 
 - Going further: [[../Lenses/METR - Measuring alignment eval tells (summary, motivation, discussion)|Measuring alignment eval tells (METR)]]: a November 2026 research note in which AI agents try to tell alignment tests from other tasks, and what gives the tests away. The lens shows "Summary", "Motivation" and "Discussion".
 - Going further: [[../Lenses/Valentine - Most attempts at measuring eval awareness overestimate it (whole post)|Most attempts at measuring eval awareness overestimate it (Dean Valentine, LessWrong)]]: a short reply to METR's note on the limits of its method, and what to use instead.
-- Going further: [[../Lenses/OpenAI - Production evaluations (pipeline to limitations)|Sidestepping Evaluation Awareness and Anticipating Misalignment with Production Evaluations (OpenAI)]]: OpenAI's December 2025 account of testing models on replayed real conversations. The lens shows the post from "Production evaluation pipeline" to the end of "Limitations of this approach".
+- Going further: [[../Lenses/OpenAI - Production evaluations (pipeline to limitations)|Sidestepping Evaluation Awareness and Anticipating Misalignment with Production Evaluations (OpenAI)]]: OpenAI's December 2025 account of testing models on replayed real conversations. The lens shows the post from "Our production evaluation pipeline" to the end of "Limitations of this approach".
 
 ## Tests
 #### Question: Open

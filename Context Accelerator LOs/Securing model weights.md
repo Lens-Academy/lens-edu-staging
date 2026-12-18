@@ -67,7 +67,7 @@ For where developers stand today, Anthropic's December 2026 risk update gives on
 
 The cards take opposite sides on how much a country's lead in AI rides on keeping its labs secure.
 
-- Going further: [[../Lenses/Aschenbrenner - Lock Down the Labs (state actors, threat model, supersecurity)|IIIb. Lock Down the Labs: Security for AGI (Leopold Aschenbrenner)]]: the best-known case for treating lab security as urgent, written in 2024 with China in mind; it also argues for government help, a question Module 5 takes up. The lens shows "Underrate state actors at your peril" through "What 'supersecurity' will require".
+- Going further: [[../Lenses/Aschenbrenner - Lock Down the Labs (state actors, threat model, supersecurity)|IIIb. Lock Down the Labs: Security for AGI (Leopold Aschenbrenner)]]: the best-known case for treating lab security as urgent, written in 2024 with China in mind; it also argues for government help, a question Module 5 takes up. Its example of an engineer stealing "key AI code from Google" concerned chip and supercomputing secrets, not model weights. The lens shows "Underrate state actors at your peril" through "What 'supersecurity' will require".
 - Going further: [[../Lenses/arbel-the-ai-race-isnt-real|The AI Race Isn't Real (Arbel and Tokson, Lawfare)]]: two legal scholars on why they doubt an AI lead lasts, with espionage as one channel among several. Read "The Descriptive Failure of the AI Arms Race Concept" (May 2026).
 
 ## Tests
@@ -75,7 +75,7 @@ The cards take opposite sides on how much a country's lead in AI rides on keepin
 #### Question: Open
 id:: d1aafc9a-6a6b-4107-8295-8da1ef5fddfd
 level:: basic
-content:: Why does it matter if an AI developer's model weights are stolen? And what is each of the security levels used to describe the protection of weights defined by?
+content:: Why does it matter if an AI developer's model weights are stolen? And when security for weights is described in levels, what is each level defined by?
 example-answer:: Whoever has the weights has the model itself: they can run it without the developer's safeguards, and the developer can no longer control, fix or withdraw that copy, so its abilities pass to rivals or criminals. The security levels (RAND's SL1 to SL5) are each defined by the kind of attacker they are meant to stop, from amateur hackers up to top-priority operations by the most capable states.
 assessment-instructions:: Target mental model: Stolen weights are the model itself, so the thief can run and modify it outside the developer's control, without its safeguards, and the developer can't withdraw or fix that copy; this hands the model's abilities to rivals or criminals and undercuts plans that assume the developer decides who uses its most capable model, such as keeping a lead or controlling misuse. Security levels are defined by the attacker they are meant to stop, rising from amateur and untargeted attacks through professional hackers, criminal groups and routine state operations up to top-priority operations by the most capable states. An answer that names the levels differently but makes clear each is defined by a more capable kind of attacker has it.
 

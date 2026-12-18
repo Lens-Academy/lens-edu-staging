@@ -68,7 +68,7 @@ Most safety rules and pledges are written around the moment a company releases a
 
 - [[../Lenses/Apollo Research - AI Behind Closed Doors (summary page)|AI Behind Closed Doors (Apollo Research)]]
 
-Joe Kwon and Stephen Casper ask whether laws such as California's SB 53 and the EU AI Act reach models used only inside a company. The lens shows their Introduction and the start of section 2, through "2.1 Distinctive Characteristics". They wrote in early 2026, before OpenAI and Anthropic announced their own rules for internal use.
+Joe Kwon and Stephen Casper ask whether laws such as California's SB 53 and the EU AI Act reach models used only inside a company. The lens shows their Introduction and the start of the next section, "Why Internal Deployment Matters", through "Distinctive Characteristics". They wrote in early 2026, before OpenAI and Anthropic announced their own rules for internal use.
 
 - [[../Lenses/Kwon and Casper - Internal deployment gaps (introduction and distinctive characteristics)|Internal Deployment Gaps in AI Regulation (Kwon and Casper)]]
 
