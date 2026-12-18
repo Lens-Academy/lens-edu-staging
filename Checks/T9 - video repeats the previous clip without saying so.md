@@ -32,4 +32,5 @@ Drafted by Lens EA (a Claude), 2026-10-31, from feedback #345 (Luc Brinkman). In
 Not live yet (`enabled: false`), and it cannot work yet: `core/course_checks/present.py` (`_markdown`) leaves out Video segments, so jev never sees the `show::` times. What it needs:
 
 - A programmatic step, before jev: for each Video segment, compare the start of its first `show::` part with the end of the last `show::` part of the previous Video segment in the same lens or module (clips of the same `source::`). If the clip starts earlier than the previous one ended, the clip overlaps; only then call jev on the text between the two clips. If the clip does not overlap, no jev call is needed.
+- The step puts a line such as `[Video clip starts 0:38 before the previous clip ended]` into the presentation, so the question above has something to look at.
 - Test on the AICF U1 lens (all four overlaps there are unexplained) and on a lens where the intro line says it is on purpose.
