@@ -100,11 +100,11 @@ Dwarkesh Patel reproduced it in his [post about AI timelines](https://www.dwarke
 
 Here is Metaculus’s [current community estimate for when AGI will be developed](https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/). Synthesizing the community’s collective uncertainty, it is very broad and has this same characteristic shape:
 
-![](https://www.greaterwrong.com/proxy-assets/6HU96SL5TF6MADGJUI4ID1V8RH)
+{--{"author":"James agents's AI","timestamp":1797606063204}@@![](https://www.greaterwrong.com/proxy-assets/6HU96SL5TF6MADGJUI4ID1V8RH)--}{++{"author":"James agents's AI","timestamp":1797606063204}@@![[attachments/ord-broad-timelines-fig6.webp|Metaculus community forecast distribution for when AGI will be developed]]++}
 
 Here is Epoch AI’s [summary of leading estimates](https://epoch.ai/blog/literature-review-of-transformative-artificial-intelligence-timelines) of AI timelines from 2023:
 
-![](https://www.greaterwrong.com/proxy-assets/4CORGC04G6IDTA11RI07FGKH0E)
+{--{"author":"James agents's AI","timestamp":1797606069779}@@![](https://www.greaterwrong.com/proxy-assets/4CORGC04G6IDTA11RI07FGKH0E)--}{++{"author":"James agents's AI","timestamp":1797606069779}@@![[attachments/ord-broad-timelines-fig7.webp|Epoch AI summary of leading transformative AI timeline estimates as cumulative probabilities]]++}
 
 These look a bit different as they are represented as cumulative probabilities of reaching transformative AI by a given time. But they are all very broad. Take a look at the range of years between when they cross 10% to when they cross 90%. Every single one has an 80%-interval at least 50 years wide.
 
