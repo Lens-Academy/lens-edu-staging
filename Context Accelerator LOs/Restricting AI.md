@@ -43,3 +43,27 @@ How well could you explain the proposals to keep AI safe by limiting it instead 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+"Just keep it in a box" is one of the oldest replies to AI risk. Start with Eliezer Yudkowsky and Nate Soares, in a Q&A from the online resources for their 2025 book. Read it for the standard objections to boxing; most of them apply to the other ways in the list above too.
+
+- [[../Lenses/IABIED - QA - Keep AI in a Box|Can developers just keep the AI in a box? (If Anyone Builds It, Everyone Dies)]]
+
+Next, the other side. Alignment researcher Steven Byrnes argues for AI that only answers questions, and replies to the competition objection. He wrote it in 2019 and has since added a note that it no longer reflects his thinking, but his replies are still ones people make.
+
+- [In defense of Oracle ("Tool") AI research (Steven Byrnes, LessWrong)](https://www.lesswrong.com/posts/AKtn6reGFm5NBCgnd/in-defense-of-oracle-tool-ai-research)
+
+If satisficing is new to you, Robert Miles explains it and a problem with it. Watch from 6:44 ("It seems like whatever we try to maximize") to 9:31 ("we'll talk about some of those in the next video").
+
+- Optional: [AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles, YouTube)](https://www.youtube.com/watch?v=Ao4jwLwT36M)
+
+Last, AI control. Ryan Greenblatt and Buck Shlegeris of Redwood Research make the case for it. Read the opening, up to the heading "The control property", and notice how they set it apart from earlier proposals and which AIs they expect it to work for.
+
+- [[../Lenses/shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
+
+The cards take three of the ways further, and add a recent design for AI without goals of its own.
+
+- Going further: [[../Lenses/U2 - The Parable of Predict-O-Matic|The Parable of Predict-O-Matic (Abram Demski, Alignment Forum)]]: a 2019 story about a machine built only to make predictions, in a world that acts on them. Read parts 1 and 2.
+- Going further: [MONA: Managed Myopia with Approval Feedback (Google DeepMind, Alignment Forum)](https://www.alignmentforum.org/posts/zWySWKuXnhMDhgwc3/mona-managed-myopia-with-approval-feedback-2): Sebastian Farquhar, David Lindner and Rohin Shah's January 2025 post on a way of training AI agents not to plan for the long term. Read up to "Experimental evidence".
+- Going further: [[../Lenses/lesswrong-low-impact|Low impact (LessWrong wiki)]]: the idea of an AI that avoids large side effects of any kind, rather than a list of bad ones. Read the opening, up to "Introduction: Formalizing low impact seems nontrivial".
+- Going further: [[../Lenses/bengio-safety-from-honesty-in-a-disinterested-ai-predictor|Safety from Honesty in a Disinterested AI Predictor (Yoshua Bengio and others)]]: a technical 2026 paper on Scientist AI, an AI trained to predict rather than to act. Read only the Introduction, up to "Sketch of the Scientist AI".
