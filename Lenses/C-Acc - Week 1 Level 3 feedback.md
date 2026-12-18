@@ -5,10 +5,9 @@ tldr: Tell us how Level 3 of Week 1 went, so we can improve it.
 summary_for_tutor: Feedback page at the end of Level 3 of Week 1 (Views on AI and its risks) of the AI Safety Context Accelerator. The learner rates the level and says what one thing they would change. The answers are for the course team. Do not grade them or argue with them. If the learner asks for help, help them put their own view into words.
 reading_minutes: 2
 tutor_minutes: 0
-tags:
-  - wip
 ---
 %% Feedback page at the end of Week 1 Level 3 (Elias, 2026-12-18). Same questions as the XLab Control unit feedback modules, which take theirs from the Lens Post-Meeting Impact Survey v2. %%
+
 #### Text
 content:: Tell us how Level 3 went. We read your answers and use them to improve the course.
 
@@ -27,6 +26,7 @@ labels::
 - Very good
 - Excellent
 - Outstanding
+
 #### Question: Rating
 id:: 90c03716-d2bc-4b6d-b06f-049615d95d3f
 content:: How useful was the AI Tutor in Level 3?
@@ -52,9 +52,4 @@ optional:: true
 id:: 6eba7cec-df42-4a67-b46b-b965f998ef47
 content:: Anything else you want to share?
 placeholder:: For example: what was most useful, or what was confusing, too long, or not worth your time.
-optional:: true
-
-#### Question: Open
-id:: 73f48559-2917-40fe-ad65-2dbf582e5c4c
-content:: Anything else?
 optional:: true
