@@ -60,7 +60,7 @@ Next, Oliver Habryka of Lightcone Infrastructure and Adam Gleave of FAR.AI debat
 
 - [Are Current AI Safety Techniques Enough? (FAR.AI)](https://www.youtube.com/watch?v=znH5lGr3Qxc&t=1742s)
 
-One of Gleave's layers of defence is control. Ryan Greenblatt and Buck Shlegeris of Redwood Research make the case for it; read them if you're unsure which AIs control is meant for, and for how long. Read the start of "Control is likely achievable for early transformatively useful AIs", up to "The first transformatively useful AIs will probably be very dangerous", then "For how long will we have controllable and transformatively useful AI?".
+One of Gleave's layers of defence is control. If you're unsure which AIs Redwood Research means it for, and for how long, read the start of "Control is likely achievable for early transformatively useful AIs", up to its first subheading, and "For how long will we have controllable and transformatively useful AI?".
 
 - Optional: [The case for ensuring that powerful AIs are controlled (AI Alignment Forum)](https://www.alignmentforum.org/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled)
 
