@@ -9,9 +9,4 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/sharma-how-ai-chips-are-made]]
 from:: ## Chip Design, EDA and IP ^chip-design-eda-and
-to:: The cheapest stage in the chain to fund and one of the most concentrated. Three software firms sell the tools used to design every leading-edge AI accelerator.
-
-#### Article
-source:: [[../articles/sharma-how-ai-chips-are-made]]
-from:: <callout title="In plain terms" tone="neutral">
 to:: And Huawei's software for programming its chips is far less mature than Nvidia's [19](https://epoch.ai/publications/huaweis-roadmap-to-2031).
