@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why the chips that frontier AI runs on pass through so few hands, and why that gives governments a grip on AI. A leading AI chip is typically designed by Nvidia or one of a handful of others, made by TSMC, mostly in Taiwan, on machines that only ASML can build. Know what keeps each step so hard to enter, and what has to stay true for the chain to work as a lever.
+Understand why the chips that frontier AI runs on pass through so few hands, and why that gives governments a grip on AI. A leading AI chip is typically designed by Nvidia or one of a handful of others, and made by TSMC, mostly in Taiwan, with machines that include some only ASML can build. Know what keeps each step so hard to enter, and what has to stay true for the chain to work as a lever.
 
 Export controls, chip tracking and plans for checking an international agreement all rely on a few points in this chain that governments can reach. Knowing where those points are, and how hard they would be to route around, helps you judge how much such measures can achieve, and for how long.
 
