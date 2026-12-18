@@ -6,7 +6,7 @@ courses:
 ---
 Be able to read a safety demo, paper or news report about AI misbehavior and say how much it really shows, without overclaiming or waving it away. That comes down to a handful of questions: how the behavior was drawn out, what kind of model was tested, what else could explain it, how solid the result is and how far it carries over, and how the coverage compares with the study.
 
-Safety findings make up much of the evidence in arguments over how dangerous AI is, and most people meet them through headlines that either inflate them or dismiss them. Asking these questions lets you say what a new result adds to the case for concern, and defend that reading to people on either side.
+Safety findings make up much of the evidence in arguments over how dangerous AI is, and most people meet them through headlines that either inflate them or dismiss them. Asking these questions lets you say what a new result does or doesn't add to the case for concern, and defend that reading to people on either side.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what a model organism is, why researchers build them, and what a result from one can and can't show about the models people use.

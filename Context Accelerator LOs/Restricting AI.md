@@ -53,7 +53,7 @@ Next, the other side: alignment researcher Steven Byrnes defends AI that only an
 
 - [[../Lenses/Byrnes - In defense of Oracle (Tool) AI research|In defense of Oracle ("Tool") AI research (Steven Byrnes, LessWrong)]]
 
-If satisficing is new to you, watch Robert Miles explain it. The lens shows the part of his video from 6:44 ("It seems like whatever we try to maximize") to 9:31 ("in the next video").
+If satisficing is new to you, watch Robert Miles explain it. The lens shows the part of his video from 6:44 ("It seems like whatever we try to maximize") to 9:33, just after "in the next video".
 
 - Optional: [[../Lenses/Miles - Maximizers and Satisficers, 6.44 to 9.31 (video only)|AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles, YouTube)]]
 

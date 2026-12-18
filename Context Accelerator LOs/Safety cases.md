@@ -65,7 +65,7 @@ Clymer and colleagues sort the arguments a case can rest on. The lens shows "Saf
 
 - [[../Lenses/Clymer et al - Safety argument categories and recommendations for institutions|Safety Cases: How to Justify the Safety of Advanced AI Systems (Clymer et al.)]]
 
-Ryan Greenblatt, of Redwood Research, doubts companies will make strong cases in time. For this sceptical view, the lens shows his opening claims and "Companies likely won't unilaterally slow down if they are unable to make high-assurance safety cases". He wrote in January 2025, about AI that outdoes top human experts arriving by the end of 2028.
+Ryan Greenblatt, of Redwood Research, doubts companies will make strong cases in time. If you want this sceptical view, the lens shows his opening claims and "Companies likely won't unilaterally slow down if they are unable to make high-assurance safety cases". He wrote in January 2025, about AI that outdoes top human experts arriving by the end of 2028.
 
 - Optional: [[../Lenses/Greenblatt - High-assurance safety cases, opening and why companies won't slow down|AI companies are unlikely to make high-assurance safety cases if timelines are short (LessWrong)]]
 

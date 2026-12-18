@@ -121,7 +121,7 @@ id:: 514814cd-16ad-4375-843c-bf00acb5962b
 content:: Suppose the US and China agree to limit very large AI training runs. Which of these ways of checking China's compliance could the US use without anything being done by China's government or by the companies that make AI chips?
 options::
 - [x] Rewarding insiders at Chinese labs who report hidden training runs
-- Reading the activity logs of chips in Chinese data centers
+- Interviewing staff on site at Chinese labs about their training runs
 - Having chips sold to Chinese firms report their own location
 - Auditing a register of the advanced chips held by Chinese firms
 shuffle:: true
