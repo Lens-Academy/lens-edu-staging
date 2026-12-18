@@ -4,11 +4,11 @@ title: "Agentic misalignment: How LLMs could be insider threats: highlights, met
 reading_minutes: 10
 tutor_minutes: 0
 ---
-%% Created 15 December 2026 for the Context Accelerator node Misalignment in current models (Nodes 11, lens swap): article only. Shows the Highlights and Introduction, "Methods", the opening of "Results" (the three key findings), "No agentic misalignment without cause", "Instructions don't reliably stop bad behaviors", and "Conclusions and caveats"; leaves out "Demonstrating agentic misalignment with computer use", the rest of "Results" and "Future work: potential mitigations". Results cut on 17 December 2026 at Steven's request, to bring the node's core reading from about 30 to about 20 minutes. %%
+%% Created 15 December 2026 for the Context Accelerator node Misalignment in current models (Nodes 11, lens swap): article only. Shows the Highlights and Introduction, "Methods", the opening of "Results" (the three key findings), "No agentic misalignment without cause", "Instructions don't reliably stop bad behaviors", and "Conclusions and caveats"; leaves out "Demonstrating agentic misalignment with computer use", the rest of "Results" and "Future work: potential mitigations". Results cut on 17 December 2026 at Steven's request, to bring the node's core reading from about 30 to about 20 minutes. The Introduction now stops before its last paragraph, which pointed to the cut computer-use demonstration (17 December 2026). %%
 
 #### Article
 source:: [[../articles/mccrory-agentic-misalignment-llms-as-insider-threats]]
-to:: It is followed by wider experiments that test agentic misalignment across models, scenarios, and potential mitigation strategies.
+to:: identify ways to improve current safety techniques to mitigate such alignment failures.
 
 #### Article
 source:: [[../articles/mccrory-agentic-misalignment-llms-as-insider-threats]]
