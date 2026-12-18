@@ -45,11 +45,11 @@ How well could you explain the proposals to keep AI safe by limiting it instead 
 ## Helpful first
 
 ## Lenses
-"Just keep it in a box" is one of the oldest replies to AI risk. Start with Eliezer Yudkowsky and Nate Soares, in a Q&A from the online resources for their 2025 book. Read it for the standard objections to boxing; most of them apply to the other ways in the list above too.
+"Just keep it in a box" is one of the oldest replies to AI risk. Start with a Q&A by Eliezer Yudkowsky and Nate Soares from the online resources for their 2025 book, for the standard objections to boxing; most apply to the other ways in the list above too.
 
 - [[../Lenses/IABIED - QA - Keep AI in a Box|Can developers just keep the AI in a box? (If Anyone Builds It, Everyone Dies)]]
 
-Next, the other side. Alignment researcher Steven Byrnes argues for AI that only answers questions, and replies to the competition objection. He wrote it in 2019 and has since added a note that it no longer reflects his thinking, but his replies are still ones people make.
+Next, the other side: alignment researcher Steven Byrnes defends AI that only answers questions, and replies to the competition objection. He has since noted that this 2019 post no longer reflects his thinking, but people still make these replies.
 
 - [In defense of Oracle ("Tool") AI research (Steven Byrnes, LessWrong)](https://www.lesswrong.com/posts/AKtn6reGFm5NBCgnd/in-defense-of-oracle-tool-ai-research)
 
@@ -57,7 +57,7 @@ If satisficing is new to you, Robert Miles explains it and a problem with it. Wa
 
 - Optional: [AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles, YouTube)](https://www.youtube.com/watch?v=Ao4jwLwT36M)
 
-Last, AI control. Ryan Greenblatt and Buck Shlegeris of Redwood Research make the case for it. Read the opening, up to the heading "The control property", and notice how they set it apart from earlier proposals and which AIs they expect it to work for.
+Last, AI control, in the case Ryan Greenblatt and Buck Shlegeris of Redwood Research make for it. Read the opening, up to the heading "The control property", and notice how they set control apart from earlier proposals and which AIs they expect it to work for.
 
 - [[../Lenses/shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
 
