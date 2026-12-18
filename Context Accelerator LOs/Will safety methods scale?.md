@@ -9,9 +9,9 @@ Understand the debate over whether today's AI safety methods will still hold for
 Safety methods are developed and tested on AI models weaker than the ones they will most need to work on. If you know where that gap could matter, you can judge how much a reported success tells you, and how far a plan can rely on fixing its methods as AI improves.
 
 **What you'll be able to do:**
-- When asked, say in two or three sentences what it means for a safety method to scale, and why success on today's models doesn't by itself show that it will. For example, a model too weak to deceive its testers gives a test no chance to fail in that way.
-- Given one of the **arguments that methods won't scale**, or a remark that alludes to one, say in a sentence or two what it claims and one reply that people who favour improving methods step by step give.
-- Given one of the **safety methods**, say in a sentence or two how it might stop working on much more capable systems, and which of the **arguments that methods won't scale** that falls under.
+- When asked, say in two or three sentences what it means for a safety method to scale, and why success on today's models doesn't by itself show that it will. For example, if a model is too weak to deceive its testers, a test on it has no chance to fail in that way.
+- Given one of the **arguments that methods won't scale**, or a remark that alludes to one, say in a sentence or two what it claims, and one reply to it from people who favour improving methods step by step.
+- Given one of the **safety methods**, say in a sentence or two how it might stop working on much more capable systems, and which of the **arguments that methods won't scale** that failure falls under.
 - Given one of the **arguments for improving methods step by step**, say in a sentence or two what it claims and what has to hold for it to work. For example, using one generation of AI to check the next helps only if the checking model can itself be trusted.
 - Given a reported finding about current models, say which argument from the lists above it bears on, and whether it is a sign of methods holding up or weakening as models become more capable. For example, OpenAI reported in November 2026 that its models were becoming harder to monitor through their chain of thought as they scaled.
 
