@@ -43,7 +43,7 @@ How well do you know where AI chips come from, and why that gives governments a 
 ## Helpful first
 
 ## Lenses
-A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. The lens shows the openings of "Lithography", "Memory and HBM" and "Advanced Packaging", each to just after its chokepoint card, and "Foundries and Fabs" up to "Key evaluation criteria". At each stage, notice what stops a rival catching up.
+A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. The lens starts with the opening of the lithography chapter, shown without its title, then gives "Foundries and Fabs" up to "Key evaluation criteria" and the openings of "Memory and HBM" and "Advanced Packaging"; each opening runs to just after its chokepoint card. At each stage, notice what stops a rival catching up.
 
 - [[../Lenses/Sharma - Lithography, foundries, memory and packaging|How AI Chips Are Made (Chip Supply Chain)]]
 
@@ -125,7 +125,7 @@ A passing answer could be: "Almost all leading AI chips are made and packaged by
 
 #### Question: Choice
 id:: dc495b07-8f83-4159-896c-0962d4cf74cb
-content:: In October 2025 TSMC's factory in Arizona began making chips for Nvidia's Blackwell line, its newest AI chips at the time. As of December 2026, how far had the Arizona factory reduced the supply chain's reliance on Taiwan?
+content:: In October 2025 TSMC's Arizona factory made its first wafer of Blackwell chips, Nvidia's newest AI chips at the time. As of December 2026, how far had the Arizona factory reduced the supply chain's reliance on Taiwan?
 options::
 - [x] A little: it made about a tenth of TSMC's supply, and its chips were still packaged in Taiwan
 - Largely: Nvidia's chips for US customers were by then made and packaged entirely in Arizona

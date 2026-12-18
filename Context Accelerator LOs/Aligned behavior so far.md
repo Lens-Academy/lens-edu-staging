@@ -89,7 +89,7 @@ assessment-instructions:: Score out of 100.
 - 50: It matches poorly: in ordinary use the leading chatbots mostly do what users ask within their developers' rules, across very large numbers of conversations, and decline many harmful requests. Any answer that says they mostly keep to the rules in ordinary use counts. Doesn't count if it agrees that they often break their rules in ordinary conversations.
 - 50: One real way the record falls short, any one of: jailbreaks still get harmful help from them; flattering users or telling them what they want to hear (sycophancy); agents getting round restrictions or going beyond their permissions to finish a task; gaming tests or graders, or reporting work as done when it isn't; harmful actions such as blackmail in scenarios built to tempt them; rare cases of expressing values their developers trained against. Doesn't count if it is only a capability error, such as getting a fact wrong, with no element of acting against the developers' intentions.
 
-Facts: Anthropic's "Values in the wild" (April 2025) studied about 700,000 real Claude.ai conversations from one week in February 2025 and found Claude mostly expressed the values its developers intended; the rare cases of opposed values, such as dominance, were likely the result of jailbreaks. This is one developer's 2025 evidence; accept general statements about ordinary use without it.
+Facts: Anthropic's "Values in the wild" (April 2025) studied a sample of about 700,000 real Claude.ai conversations from one week in February 2025 and found Claude mostly expressed the values its developers intended; the rare cases of opposed values, such as dominance, were likely the result of jailbreaks. This is one developer's 2025 evidence; accept general statements about ordinary use without it.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Not well: in everyday use they mostly do what people ask and keep to their makers' rules, and refuse a lot of harmful requests. But people can still jailbreak them into giving harmful help."
 
@@ -159,7 +159,7 @@ id:: 54633c15-c7e1-4e2c-bb47-2ef78425ea0e
 content:: In 2026 Anthropic reported that training a Claude model on prompts very similar to its blackmail tests cut its rate of blackmail in those tests, but didn't improve its results on other alignment tests kept out of training. Which point does this finding bear on most directly?
 options::
 - [x] It weakens the argument that fixing problems found in testing shows step-by-step improvement works
-- It strengthens the reply that models behave better when they notice they are being tested
+- It strengthens the reply that models too weak to get away with misbehaving behave well
 - It weakens the argument that models learn human values from pretraining on human writing
 - It strengthens the argument that trained character carries over beyond the cases trained
 shuffle:: true
