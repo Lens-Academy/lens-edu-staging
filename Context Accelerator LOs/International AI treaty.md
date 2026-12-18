@@ -67,3 +67,23 @@ How well could you judge a proposal for a binding international agreement on adv
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Many plans for slowing AI assume the leading countries could agree on limits and check they're kept. Start with a draft agreement from MIRI's Technical Governance Team, who argue for halting progress toward superintelligence. Read "The strategic situation" and the first section headed "The Agreement", stopping at "Why this plan in particular?". Notice what it limits, what it sets up and how it would be checked.
+
+- [[../Lenses/scher-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence-abs|An International Agreement to Prevent the Premature Creation of Artificial Superintelligence (MIRI)]]
+
+Akash Wasil and colleagues survey ten ways to check compliance, grouped differently from the five ways in the list above. Read "Verification methods", stopping at "Limitations and discussion", and notice what each method could catch.
+
+- [Verification methods for international AI agreements (Wasil et al.)](https://arxiv.org/abs/2408.16074)
+
+Most proposals borrow from nuclear arms control. If you don't know how nuclear treaties were checked, read the Executive Summary of Mauricio Baker's report, which also asks how far that experience carries over to AI chips.
+
+- Optional: [Nuclear Arms Control Verification and Lessons for AI Treaties (Mauricio Baker)](https://arxiv.org/abs/2304.04123)
+
+Both core readings come from researchers who want an agreement to work. The cards add a critic of the nuclear analogy, a plan led by the US and its allies, models for a joint project, and the Council of Europe's treaty.
+
+- Going further: [Nuclear Non-Proliferation Is the Wrong Framework for AI Governance (AI Frontiers)](https://ai-frontiers.org/articles/nuclear-non-proliferation-is-the-wrong-framework-for-ai-governance): a June 2025 critique of the nuclear model for governing AI, including calls for an "IAEA for AI", by Michael Horowitz and Lauren Kahn, scholars of international security.
+- Going further: [[../Lenses/okeefe-chips-for-peace-how-the-u-s-and-its-allies-can-lead-on-safe-and-beneficial-ai|Chips for Peace (Lawfare)]]: Cullen O'Keefe's 2024 proposal for an agreement led by the US and its allies, a different design from a US–China halt. Read from "Chips for Peace: Three Commitments for Three Grand Challenges" to the end.
+- Going further: [[../Lenses/AI Safety Atlas (Google Docs)/Atlas - Strategies - ASI Safety Strategies|ASI Safety Strategies (AI Safety Atlas)]]: a short survey of plans for world coordination, including a global moratorium and several versions of a "CERN for AI". Read only "World Coordination".
+- Going further: [The Framework Convention on Artificial Intelligence (Council of Europe)](https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence): the Council of Europe's own overview of its 2024 treaty, including what it doesn't cover.

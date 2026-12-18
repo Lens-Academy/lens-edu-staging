@@ -50,3 +50,23 @@ How well could you explain whether today's AI safety methods are likely to keep 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Safety methods are built and tested on today's models, but they matter most for systems far more capable than the people checking them. Start with Leopold Aschenbrenner, formerly of OpenAI's Superalignment team; you read the opening of this essay in Module 1's first level. Read "The superalignment problem" and "The intelligence explosion makes this all incredibly tense", for what it means for a method to scale, with RLHF as his example.
+
+- [IIIc. Superalignment (Situational Awareness)](https://situational-awareness.ai/superalignment/)
+
+Next, Oliver Habryka of Lightcone Infrastructure and Adam Gleave of FAR.AI debate whether finding and fixing problems in each new model can keep up. They often mention the July 2026 Hugging Face hack, when OpenAI models broke out of a test sandbox. Watch from 29:02 ("I agree that that would be valuable information") to 44:37 ("let's go to some questions"). If you watched the earlier part for prosaic alignment, this carries on from it.
+
+- [Are Current AI Safety Techniques Enough? (FAR.AI)](https://www.youtube.com/watch?v=znH5lGr3Qxc&t=1742s)
+
+One of Gleave's layers of defence is control. Ryan Greenblatt and Buck Shlegeris of Redwood Research make the case for it; read them if you're unsure which AIs control is meant for, and for how long. Read the start of "Control is likely achievable for early transformatively useful AIs", up to "The first transformatively useful AIs will probably be very dangerous", then "For how long will we have controllable and transformatively useful AI?".
+
+- Optional: [The case for ensuring that powerful AIs are controlled (AI Alignment Forum)](https://www.alignmentforum.org/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled)
+
+The cards add the rest of Aschenbrenner's plan, a critique of fixing only the problems you can see, and two findings from tests of current models.
+
+- Going further: [IIIc. Superalignment (Situational Awareness)](https://situational-awareness.ai/superalignment/): Aschenbrenner's "default plan" for aligning systems somewhat smarter than us and then handing alignment research to them, with a view on how far each method might go. Read "The default plan: how we can muddle through" through "Automating alignment research".
+- Going further: [[../Lenses/Wentworth - Worlds where iterative design fails (hiding problems)|Worlds Where Iterative Design Fails (AI Alignment Forum)]]: John Wentworth's 2022 argument about what training away visible problems does to the ones left, with RLHF as his main case. The lens shows the introduction and "Basics: Hiding Problems".
+- Going further: [[../Lenses/Apollo Research - Anti-scheming training, motivation to situational awareness|Stress Testing Deliberative Alignment for Anti-Scheming Training (Apollo Research)]]: a 2025 study with OpenAI of training meant to reduce covert behaviour. Read "Situational awareness increases with training" and the section after it.
+- Going further: [What affects chain-of-thought monitorability across the model lifecycle? (OpenAI)](https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/): OpenAI's November 2026 research on how training and scale affect how well a model's chain of thought can be monitored. Read the "Summary" and "Looking ahead".
