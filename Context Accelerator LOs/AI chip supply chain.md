@@ -41,3 +41,25 @@ How well do you know where AI chips come from, and why that gives governments a 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. Read "Lithography", "Memory and HBM" and "Advanced Packaging" to the end of each chokepoint card, and "Foundries and Fabs" up to "Key evaluation criteria". At each stage, notice what stops a rival catching up.
+
+- [[../Lenses/Chip Supply Chain - How AI Chips Are Made|How AI Chips Are Made (Chip Supply Chain)]]
+
+The guide's "Geopolitics" chapter turns to what governments do with the chain. Read from its start up to "The US export-control campaign, 2018 to today", for why it matters which countries hold each stage.
+
+- [[../Lenses/Chip Supply Chain - How AI Chips Are Made|Geopolitics, from How AI Chips Are Made (Chip Supply Chain)]]
+
+The guide says little about why AI developers stick with Nvidia. If that's new to you, read "Software Ecosystem Gaps" in this July 2025 Epoch AI piece; "Manufacturing Limitations and Export Controls" covers making chips without the newest machines.
+
+- Optional: [[../Lenses/blablov-why-china-isnt-about-to-leap-ahead-of-the-west-on-compute|Why China Isn't About to Leap Ahead of the West on Compute (Epoch AI)]]
+
+If you want to know how far TSMC's Arizona factory has reduced the reliance on Taiwan, read this December 2026 report.
+
+- Optional: [Taiwan Chip Giant's US Factory in the Spotlight Amid Global AI Contest (The New York Times)](https://www.hawaiitribune-herald.com/2026/12/05/nation-world-news/taiwan-chip-giants-us-factory-in-the-spotlight-amid-global-ai-contest/)
+
+The cards add two chapters of the guide that the path skips.
+
+- Going further: [[../Lenses/Chip Supply Chain - How AI Chips Are Made|Chip Design, from How AI Chips Are Made (Chip Supply Chain)]]: the design stage, including the software only three firms sell and the custom chips that large AI developers now design, mostly with Broadcom. Read "Chip Design, EDA and IP" up to "Key evaluation criteria".
+- Going further: [[../Lenses/Chip Supply Chain - How AI Chips Are Made|Economics, from How AI Chips Are Made (Chip Supply Chain)]]: what each part of one Nvidia chip costs to make, and which firms along the chain earn most. Read "The Economics of AI Chips" up to "Key evaluation criteria".
