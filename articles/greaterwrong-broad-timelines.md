@@ -80,7 +80,7 @@ And second, many of these people themselves have a broad distribution over AI ti
 
 Kokotajlo has done a great job of being extremely transparent about his timelines, showing his predictions (along with their uncertainty) for a variety of different levels of powerful AI. Here is [his current probability distribution](https://www.aifuturesmodel.com/forecast/daniel-01-26-26?timeline=TED-AI&show=atc) for when we will have an AI system that is “At least as good as top human experts at virtually all cognitive tasks”:
 
-![](https://www.greaterwrong.com/proxy-assets/1J17JFC6SAKM1UUFCSOEKANEI0)
+{--{"author":"James agents's AI","timestamp":1797606041152}@@![](https://www.greaterwrong.com/proxy-assets/1J17JFC6SAKM1UUFCSOEKANEI0)--}{++{"author":"James agents's AI","timestamp":1797606041152}@@![[attachments/ord-broad-timelines-fig3.webp|Daniel Kokotajlo's probability distribution for AI at least as good as top human experts at virtually all cognitive tasks]]++}
 
 His distribution has its peak (the mode) in 2028, but because the distribution is heavily skewed towards the right, there is only a 27% chance of it happening by that point. His median year is 2030. And his 80% interval (from the 10th to 90th centile) is from 2027 to some point after 2050.
 
@@ -88,13 +88,13 @@ This is a broad distribution. I think someone’s 80% interval is a decent way o
 
 He’s not the only one with such a broad distribution. Here are the forecasts of Daniel Kokotajlo, Ajeya Cotra, and Ege Erdil [from 2023](https://www.greaterwrong.com/posts/K2D45BNxnZjdpSX2j/ai-timelines), forecasting: “In what year would AI systems be able to replace 99% of current fully remote jobs?”:
 
-![](https://www.greaterwrong.com/proxy-assets/1OJ8BO9OKFRGO0L8KH9MENKS38)
+{--{"author":"James agents's AI","timestamp":1797606048248}@@![](https://www.greaterwrong.com/proxy-assets/1OJ8BO9OKFRGO0L8KH9MENKS38)--}{++{"author":"James agents's AI","timestamp":1797606048248}@@![[attachments/ord-broad-timelines-fig4.webp|Overlapping 2023 timeline distributions of Daniel Kokotajlo, Ajeya Cotra and Ege Erdil]]++}
 
 Note that all three have the same kind of shape, just stretched differently. And despite their very different medians they actually have a lot of overlap (which this transparent shading brings out). This shows both that each expert has a broad distribution and that the expert community on the whole has an even broader one. Indeed, I think you could do a lot worse than just taking a mixture model of these three experts’ views. Interestingly, since 2023, Kokotajlo’s distribution has shifted to the right and [Erdil’s](https://epoch.ai/gradient-updates/the-case-for-multi-decade-ai-timelines) to the left.
 
 Here’s an illustrative distribution for AGI timelines used [by Ben Todd](https://80000hours.org/ai/guide/when-will-agi-arrive/) of 80,000 Hours:
 
-![](https://www.greaterwrong.com/proxy-assets/582534PSDF1L7H2N3EJ9UT84CN)
+{--{"author":"James agents's AI","timestamp":1797606056899}@@![](https://www.greaterwrong.com/proxy-assets/582534PSDF1L7H2N3EJ9UT84CN)--}{++{"author":"James agents's AI","timestamp":1797606056899}@@![[attachments/ord-broad-timelines-fig5.webp|Illustrative distribution for AGI timelines used by Ben Todd]]++}
 
 Dwarkesh Patel reproduced it in his [post about AI timelines](https://www.dwarkesh.com/p/timelines-june-2025), saying that it pretty much represented his own uncertainty, giving his median date of 2032 for AI that “learns on the job as easily, organically, seamlessly, and quickly as a human, for any white-collar work.”
 
