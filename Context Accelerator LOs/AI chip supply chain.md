@@ -125,7 +125,7 @@ A passing answer could be: "Almost all leading AI chips are made and packaged by
 
 #### Question: Choice
 id:: dc495b07-8f83-4159-896c-0962d4cf74cb
-content:: In October 2025 TSMC's factory in Arizona began making wafers for Nvidia's Blackwell AI chips. As of December 2026, how far had the Arizona factory reduced the supply chain's reliance on Taiwan?
+content:: In October 2025 TSMC's factory in Arizona began making chips for Nvidia's Blackwell line, its newest AI chips at the time. As of December 2026, how far had the Arizona factory reduced the supply chain's reliance on Taiwan?
 options::
 - [x] A little: it made about a tenth of TSMC's supply, and its chips were still packaged in Taiwan
 - Largely: Nvidia's chips for US customers were by then made and packaged entirely in Arizona
