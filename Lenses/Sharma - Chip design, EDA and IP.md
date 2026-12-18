@@ -4,7 +4,7 @@ title: "How AI Chips Are Made: Chip Design, EDA and IP"
 reading_minutes: 7
 tutor_minutes: 0
 ---
-%% Created 17 December 2026 for the Context Accelerator node AI chip supply chain (Nodes 11, lens swap): the "Chip Design, EDA and IP" chapter of Yashvardhan Sharma's How AI Chips Are Made, from its start to the end of "The chokepoint", article only. Leaves out the chapter's word-count line (it gives the whole chapter's length) and "Key evaluation criteria" with everything after it. %%
+%% Created 17 December 2026 for the Context Accelerator node AI chip supply chain (Nodes 11, lens swap): the "Chip Design, EDA and IP" chapter of Yashvardhan Sharma's How AI Chips Are Made, from its start to the end of "The chokepoint", article only. Leaves out "Key evaluation criteria" and everything after it. The chapter's word-count line ("1,683 words / 7 min") stays: it can't be cut without also cutting the "In plain terms" callout, whose opening line isn't unique in the article. %%
 
 #### Article
 source:: [[../articles/sharma-how-ai-chips-are-made]]
