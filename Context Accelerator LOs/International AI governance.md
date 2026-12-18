@@ -1,0 +1,47 @@
+---
+id: 09c4de3c-2a59-40d7-9d3d-b53d7e8f7377
+priority: medium
+courses:
+  - "[[../courses/in-development/Context Accelerator]]"
+---
+Have a picture of where international cooperation on AI stands, as of December 2026, and of what it has and hasn't delivered. The main efforts are the summits that began at Bletchley Park in 2023, the International AI Safety Report, the UN's scientific panel and global dialogue, and the network of government AI institutes. They have produced shared assessments of the risks, declarations and voluntary commitments, but no binding limits on developing frontier AI. Meanwhile, countries are lining up in rival US-led and China-led groupings.
+
+Many plans for getting through advanced AI safely depend, at some point, on countries agreeing to something together. Knowing what cooperation has delivered so far helps you judge how far such plans have to go, and read the next summit declaration for what it actually commits anyone to.
+
+**What you'll be able to do:**
+- Given one of the **international efforts**, or a news item that mentions one, say in a sentence or two what it is and who takes part, including whether the US and China do.
+- Given one of the **international efforts**, say which of the **kinds of outcome** it has produced, and whether any of them binds governments or companies.
+- Given a claim about what international efforts on AI have achieved, such as "the summits produced nothing" or "there's already a global treaty on AI", say what is right and wrong in it, drawing on the **kinds of outcome**.
+- Given a new international declaration, agreement or body on AI, say which of the **kinds of outcome** it offers, whether it includes the countries and companies that lead in AI, and whether anyone can check that it is followed.
+- When asked, say how the focus of the AI summits has changed since Bletchley Park, and give one reason suggested for the change.
+- Given the Pax Silica declaration, WAICO, or a statement on AI that the US and China haven't joined, say what it shows about how countries are lining up on AI, and how that bears on the chances of an agreement that includes both the US and China.
+
+**International efforts:**
+- the AI summits: Bletchley Park (2023), Seoul (2024), Paris (2025) and New Delhi (2026), with Geneva next, in June 2027
+- the International AI Safety Report, written by independent experts and backed by over 30 countries and organisations
+- the UN's Independent International Scientific Panel on AI and its Global Dialogue on AI Governance, both first meeting in 2026
+- the international network of government AI safety institutes
+- the G7's Hiroshima code of conduct for developers of advanced AI, with a reporting framework run by the OECD
+- the Council of Europe's convention on AI, a treaty on AI and human rights, democracy and the rule of law
+- joint statements in 2026 by groups of countries calling for control of frontier AI, which neither the US nor China joined
+- the US-led Pax Silica declaration on securing supply chains for chips and AI (from December 2025)
+- the China-led World AI Cooperation Organization (WAICO), set up in Shanghai in July 2026
+- the US–China channel for communicating about serious AI incidents (agreed September 2026)
+
+**Kinds of outcome:**
+- shared scientific assessments of AI's capabilities and risks
+- declarations of shared principles by governments
+- voluntary commitments by companies
+- channels for governments to share information and talk, including in a crisis
+- common standards, testing methods and reporting frameworks
+- coordinated policies on chips and AI supply chains among partner countries
+- help for countries to build their own AI capacity
+- binding treaties
+
+%% Not covered here: proposals for binding agreements on advanced AI and how they could be verified ([[International AI treaty]]); what national institutes do and how they test models ([[AI safety institutes]]); companies' safety frameworks and the commitments made at Seoul ([[Frontier safety frameworks]]); the state of play between the US and China (US–China AI competition). %%
+
+%% Why this node, and why these parts: Almost every end-to-end plan for AI risk needs countries to cooperate at some point, and people working on the problem keep meeting news of summits, UN bodies and declarations. This node gives the existing record so that they can tell what has actually been agreed from what has been announced, without overclaiming ("there's a global framework") or underclaiming ("nothing has happened"). The efforts list is the set a well-informed person would expect to recognise; we added the G7 code, the Council of Europe convention and the 2026 statements by groups of countries, which the scope note doesn't name, because the first two are the usual answers to "is there any binding or official international rule?", and the statements are the main 2026 moves toward frontier control, made without the US or China. The kinds of outcome are what turns the list into something to reason with: they let a learner sort what an effort produced and see that nothing binding reaches frontier development (the Council of Europe convention binds its parties on human rights, not on building frontier models). The summits' shift of focus gets an ability because it's the clearest trend in the record and comes up whenever the next summit is discussed. Blocs and the US–China channel are one item each, as the scope note asks: enough to read news about them and see why an agreement including both countries is hard. We left out membership counts and signatory lists (they change monthly), the obstacles to a binding treaty and how one could be verified (International AI treaty), the institutes' work and renamings (AI safety institutes), and Trump's November 2026 remark about "joint guardrails", which has no text behind it yet. %%
+
+## Requires
+
+## Helpful first

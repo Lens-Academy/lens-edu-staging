@@ -6,7 +6,7 @@ courses:
 ---
 Understand situational awareness in AI models: a model's knowledge of what it is and of the situation it is in, such as whether it is being trained, tested or used for real, and its ability to act on that knowledge. Know what it includes, what has been found about current models noticing when they are being tested, and why it matters for safety.
 
-A model that can tell a test from real use may not behave in tests as it would in real use. Knowing how far current models do this, and what evaluators are trying about it, helps you judge how much a system card or a safety study tells you about the model people actually use, and why some expect tests to tell us less as models improve.
+A model that can tell a test from real use may not behave in tests as it would in real use. Knowing how far current models do this, and what evaluators are doing about it, helps you judge how much a system card or a safety study tells you about the model people actually use, and why some expect tests to tell us less as models improve.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what situational awareness is, and give an example of a model acting on it. (The term is also the title of Leopold Aschenbrenner's 2024 essay on the race to AGI, which is about something else.)
@@ -49,6 +49,13 @@ A model that can tell a test from real use may not behave in tests as it would i
 %% Not covered here: hidden goals, faking alignment and sandbagging ([[Scheming]]); testing in general and its other limits ([[AI evaluations]]); how to read a particular safety finding ([[Interpreting safety findings]]); catching misbehavior through a model's visible reasoning ([[Chain-of-thought monitoring]]); what a model's statements about itself show ([[Personas and simulators]]). %%
 
 %% Why this node, and why these parts: Evaluation awareness has become the caveat attached to almost every 2026 system card and outside evaluation, and Scheming, AI evaluations and Misalignment in current models all leave the phenomenon and its evidence here, so learners need to know what it is, what has been found and why it undercuts behavioral testing. The parts list follows the usual breakdown in the research (Berglund et al. 2023; the Situational Awareness Dataset, 2024): knowing what it is, knowing itself, knowing its stage, and knowing how its actions feed back on it; we drew the line between the third (where it is) and the fourth (what follows from what it does). Where the knowledge comes from is one ability rather than a list, because its main point, that models learn about tests from training data, matters more than the classification. The findings list follows the scope note (system-card awareness; anti-scheming training raising it) and adds what a well-informed reader would expect: models classifying tests when asked, internal signs found with interpretability, and the causal experiments. The causal item is worded as mixed because it is: Anthropic's suppression results and the November 2026 honeypot result point one way, OpenAI's eval-production study and the reward-seeker audit another. The reasons list is the scope note's three. The responses list is added because "so what can evaluators do?" is the obvious next question and the answers are now active research; the ability asks what makes each hard, not whether it works. The confusions cover over-reading (consciousness; awareness as proof of hidden goals) and under-reading (no mention means no awareness). Left out: Aschenbrenner's essay beyond one parenthesis, as the scope note asks; introspection research (Anthropic, 2025), which is about whether models can report their internal states rather than their situation; out-of-context reasoning as a technical topic; specific rates, which date fast and vary by test. %%
+
+## Self-check
+How well could you explain what situational awareness in AI models is, and what has been found about models noticing when they're being tested?
+- I could explain what it includes, sum up the evidence on test awareness, and judge how much it weakens a given test result. → mastered
+- I know models sometimes notice they're being tested, but I couldn't say much about the evidence or what follows from it. → check
+- I've met the term, perhaps as the title of an essay on AGI, but I couldn't say what it means for a model. → prime
+- It's new to me. → learn
 
 ## Requires
 

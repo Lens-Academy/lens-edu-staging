@@ -18,7 +18,7 @@ Well-behaved chatbots are often the first thing people point to when they doubt 
 **Kinds of good behavior (as of December 2026):**
 - doing what users ask, within the rules, across very large numbers of ordinary conversations
 - declining requests that break their developers' rules, such as requests for help with serious harm
-- behaving well in tests built to tempt misbehavior, as when recent models stopped choosing blackmail in tests where earlier models often did
+- behaving well in tests built to tempt misbehavior, as when recent Claude models stopped choosing blackmail in tests where earlier models often did
 
 **Arguments that good behavior is evidence:**
 - that models learn human concepts and values from pretraining on human writing, so training only has to point them at values they already represent
@@ -39,6 +39,13 @@ Well-behaved chatbots are often the first thing people point to when they doubt 
 %% Not covered here: the record of misbehavior in current models ([[Misalignment in current models]]); the overall debate on how hard alignment is ([[Alignment difficulty debate]]); whether alignment methods will keep working for much more capable systems ([[Will safety methods scale?]]); models noticing they are being tested, in detail ([[Situational awareness]]). %%
 
 %% Why this node, and why these parts: "Today's chatbots are nice, so why worry?" is one of the commonest reasons people give for doubting misalignment risk, and among researchers the same evidence is the main ground for optimism (Pope and Belrose, Barnett; Anthropic's work on character training), so learners need to know what the good behavior is and to state both readings fairly; Alignment difficulty debate lists it as evidence and leaves it to this node. The kinds list is short and dated, kept to three behaviors that don't overlap (complying, declining, behaving well under temptation), because the node is about what the behavior shows, not a catalogue of it; the third is there because the "notice tests" reply bears on it most directly. The arguments are the two the scope note names (values from pretraining; character training generalizing) plus one the scope note doesn't name, that problems found have been fixed by iterating (blackmail rates falling to zero), which a well-informed reader would expect and which is the empirical core of the optimist case; whether iteration keeps working for much stronger systems is left to Will safety methods scale?. The replies are the scope note's four, with the first two drawn apart (strategic restraint by a model that could have other goals vs. a proxy goal that coincides with good behavior in training), plus one it doesn't name, that averages say little about rare catastrophic failures, which is a standard reply and distinct from the others. The response half of the replies ability and the finding-sorting ability keep the node set out as positions without a last word for either side. The confusions are overreadings in each direction that both sides would call mistakes; we avoided repeating Alignment difficulty debate's "alignment is solved" confusion. We left out: model-by-model rates (date fast); the misbehavior record itself (Misalignment in current models); local vs. global alignment as a concept (Prosaic alignment teaches it; the replies use it without the terms); whether moral knowledge brings motivation (Understanding vs. caring, which this node applies rather than reteaches); and the persona "mask" debate (Personas and simulators). %%
+
+## Self-check
+When someone says today's chatbots behave well, so aligning advanced AI may be easier than feared, how well could you weigh that claim?
+- I could make the case each way to someone who disagrees, and say how a new finding about model behavior bears on it. → mastered
+- I know how current models behave and why some find it reassuring, but I couldn't fairly give the replies. → check
+- I've heard the argument, but I couldn't say what it rests on or how people answer it. → prime
+- It's new to me. → learn
 
 ## Requires
 

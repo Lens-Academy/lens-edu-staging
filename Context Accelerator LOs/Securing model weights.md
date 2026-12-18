@@ -1,0 +1,51 @@
+---
+id: 7d9d8660-14c9-470c-94e8-43c7a910f834
+priority: medium
+courses:
+  - "[[../courses/in-development/Context Accelerator]]"
+---
+Understand why AI developers try to keep their models' weights from being stolen, and how far their security falls short. Whoever steals the weights has the model itself, without its developer's safeguards. Security is often described in levels, each meant to stop a more capable kind of attacker, from amateur hackers up to the most capable states; as of December 2026, no frontier developer says it can stop the strongest of these.
+
+Many plans for reducing AI risk assume that a developer decides who runs its most capable model: safeguards against misuse, export controls on chips, agreements to slow down. Knowing how weights could be stolen, and how hard that is to prevent, helps you judge which of those plans would hold up against a determined state, and why some people rank weight security among the most urgent problems in AI safety.
+
+**What you'll be able to do:**
+- Given one of the **things a theft would undercut**, say in a sentence or two how stolen weights would undercut it.
+- When asked, say what it means to describe security in levels, as in RAND's widely used scheme of five security levels (SL1 to SL5, 2024): each level is defined by the most capable kind of attacker it should stop.
+- Given a description of an attacker, say which of the **kinds of attacker** it is closest to, and why stopping it takes more than stopping the kinds before it.
+- Given one of the **routes to the weights**, or a description of an attempt, say which route it uses and name one kind of measure that would make that route harder.
+- When asked, say roughly which of the **kinds of attacker** frontier developers could stop as of December 2026 and which they couldn't, and what the evidence for that is (developers' own statements, reported outside reviews).
+- When asked, give two reasons why protecting weights against the most capable states is much harder than protecting them against criminals.
+- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
+
+**Things a theft would undercut:**
+- the developer's control over who uses the model and how: its safeguards against misuse, and its ability to withdraw or fix the model
+- a leading company's or country's head start, which some plans count on to buy time for safety work
+- export controls on AI chips, which aim to slow rivals' training
+- agreements to slow or pace development, and checks on them that work by tracking chips
+
+**Kinds of attacker, from least to most capable:**
+- amateur hackers and untargeted attacks
+- individual professional hackers and small groups
+- well-resourced criminal groups and terrorist organizations
+- routine operations by state-backed hacking groups and intelligence agencies
+- top-priority operations by the most capable states
+
+**Routes to the weights:**
+- hacking the developer's systems, for example through software flaws or phishing
+- compromising a supplier the developer relies on, such as a software package, a cloud provider or a hardware maker
+- insiders: staff or contractors with access, acting alone or recruited, pressured or tricked by others
+- physical access to the data centers or hardware where the weights are stored or run
+- the model itself copying its weights out
+
+**Common confusions:**
+- "The model hasn't been released, so only its developer can use it."
+- "If the weights are well protected, rivals can't catch up."
+- "A large tech company's security will stop any attacker, state hackers included."
+
+%% Not covered here: a model copying itself out in detail ([[Self-exfiltration]]); releasing weights on purpose ([[Open vs. closed weights]]); the safeguards a stolen copy leaves behind ([[Preventing misuse]]); AI's own hacking abilities (AI and cybersecurity). %%
+
+%% Why this node, and why these parts: We're including this node because a large share of AI safety and policy plans quietly assume the developer keeps sole control of its model, and theft breaks that assumption in one step; Anthropic's December 2026 risk update made security the main reason it could no longer call the risk from automated AI R&D low. Machine learning (Module 2) already teaches that whoever holds the weights holds the model, and Preventing misuse and Defense in depth already ask which safeguards survive a theft, so the first list stays at the level of plans and policies (misuse control, a lead, export controls, pacing agreements), which is what the scope note names and what makes the topic strategic rather than an IT matter. The attacker list follows RAND's five security levels, because "SL3", "SL4" and "SL5" are now how labs, frameworks and the press talk about this, and the idea of levels defined by the attacker is the scope note's core; insiders are moved from RAND's third level to the routes list, so each list holds one kind of thing. The routes list gives insiders and the model itself their line each, as the scope note asks, alongside the main routes RAND names; measures appear only as "one kind of measure" in an ability, since the scope note doesn't ask for a list of them and they would make the node a security checklist. The current-state ability tests which kinds of attacker labs can stop, not the precise level, because the evidence is a developer's statement plus a press report from anonymous sources and will move. The "harder against states" ability leaves the reasons to readings (many routes, insiders and suppliers, research needing broad access, cost and speed, the need for government help). The confusions are mistakes people on all sides would accept; the second covers the main limit of weight security (rivals can still catch up through distillation, ideas spreading and their own training) without a separate list. We left out the debate over government involvement in lab security (nationalization, "lock down the labs" arguments tied to racing China), which is contested and leans on US–China AI competition (Module 5); rules that require weight security (SB 53, the 2023 White House commitments), which a line in the readings can cover; and technical measures such as confidential computing. %%
+
+## Requires
+
+## Helpful first

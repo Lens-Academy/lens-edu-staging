@@ -47,6 +47,13 @@ Visible reasoning is one of the few ways to see what a model intends rather than
 
 %% Why this node, and why these parts: The chain of thought is the main place where today's models state their intentions in plain language, and labs' monitoring of internal agents, OpenAI's pacing proposal (monitorability as the first threshold's criterion) and much of control rely on it; the fact sheet says "CoT monitoring works well on current frontier models" is now out of date, so learners need both why it works and why it is slipping. The necessity-versus-propensity ability carries the main idea from the 2025 multi-lab position paper: monitoring is sturdier where the task forces the reasoning into text, and most of the threats list is about that condition eroding. The threats list follows the scope note (obfuscation under training pressure, unfaithful reasoning, reasoning without words) and splits "reasoning without words" into more capable internal reasoning in ordinary models and new designs that reason in vectors, since both are separately in the evidence, and adds illegible drift and deliberate control, which the 2026 AISI and OpenAI findings name. The developer-choice ability replaces a separate list of proposals: the real decisions (don't train against the chain of thought; weigh monitorability when choosing architectures) are where the monitorability cost shows, and an example-based ability tests them without a catalogue. The evidence list is dated and mostly from the fact sheet; the AISI and Anthropic items are sourced in the notes file; the Axios item is worded as a report. Confusions cover over-trusting a clean chain of thought, the tempting wrong fix, and the opposite mistake of dismissing monitoring because of unfaithfulness. Left out: technical detail on monitor design and evaluation metrics, specific evasion rates, the encoded-reasoning (steganography) literature beyond the threats list, and Anthropic's December 2026 account of cover-up behavior in Model 7, which is about actions rather than reasoning (Misalignment in current models, Scheming). %%
 
+## Self-check
+How well could you explain how reading a model's chain of thought can catch misbehavior, and why that might stop working?
+- I follow the research: I could explain why it works now, how it could fail, and what the latest results show about frontier models. → mastered
+- I know models can be monitored through their reasoning and that the reasoning isn't always faithful, but couldn't say much more. → check
+- I know reasoning models write out their thinking, but haven't thought about using it to catch misbehavior. → prime
+- It's new to me. → learn
+
 ## Requires
 
 ## Helpful first

@@ -40,6 +40,13 @@ Safety methods are developed and tested on models weaker than the ones they will
 
 %% Why this node, and why these parts: Nearly every safety plan relies on methods developed on weaker models, and the question of whether they carry over is where optimists and pessimists about alignment most often part ways (Alignment difficulty debate's crux on learning from weaker systems points here). Each Level 2 method node ends on its own limits; this node pulls them together into the general question and the shared reasons behind them, so the methods list is names only and the ability asks for one line each, as the scope note says, rather than reteaching the methods. The arguments that methods won't scale are the scope note's five (gaming oversight, noticing tests, hiding reasoning, new capabilities, the sharp left turn) plus a change in how systems are trained, which a well-informed reader would expect given the move toward heavy reinforcement learning; we kept each a separate mechanism so one answer can't count for two, and framed "gaming oversight" as oversight falling behind so it doesn't overlap noticing tests. The arguments for improving step by step are the scope note's three, each with "what has to hold" rather than a built-in reply, so neither side gets the last word; the reply ability on the other list does the same in reverse. The findings ability is where recent evidence comes in, tested as kinds of finding rather than as a dated list, since Situational awareness, Misalignment in current models and Chain-of-thought monitoring own the findings themselves. We left out misuse safeguards (their scaling problem, jailbreaks, is a different question and belongs to Preventing misuse), the "current models have little reason to misbehave" point (Aligned behavior so far), and the lack of retries and takeoff speed, which are First critical try and Takeoff speed debate; the sharp left turn is one item, with its argument left to its own node. %%
 
+## Self-check
+How well could you explain whether today's AI safety methods are likely to keep working on AI far more capable than us?
+- I could say how each main method might break, argue both sides, and use that to judge how much weight a real safety plan can bear. → mastered
+- I know some reasons people expect methods to break, but couldn't go through the main methods or give the case for improving them step by step. → check
+- I've heard the worry that safety methods won't scale, but couldn't say much about why. → prime
+- I haven't thought about whether safety methods would keep working on stronger AI. → learn
+
 ## Requires
 
 ## Helpful first
