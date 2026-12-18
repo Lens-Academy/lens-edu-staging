@@ -10,7 +10,7 @@ Many plans for reducing AI risk assume that a developer decides who runs its mos
 
 **What you'll be able to do:**
 - Given one of the **things a theft would undercut**, say in a sentence or two how stolen weights would undercut it.
-- Given a description of an attacker, say which of the **kinds of attacker** it is closest to, and why stopping it takes more than stopping the kinds before it.
+- Given a description of an attacker, say which of the **kinds of attacker** it is closest to, and why stopping it takes more than stopping the kinds before it. (The five kinds are the attackers that RAND's widely used five security levels, SL1 to SL5, are each meant to stop.)
 - Given one of the **routes to the weights**, or a description of an attempt, say which route it uses and name one kind of measure that would make that route harder.
 - When asked, say roughly which of the **kinds of attacker** frontier developers could stop as of December 2026 and which they couldn't, and what the evidence for that is (developers' own statements, reported outside reviews).
 - When asked, give two reasons why protecting weights against the most capable states is much harder than protecting them against criminals.
@@ -44,6 +44,13 @@ Many plans for reducing AI risk assume that a developer decides who runs its mos
 %% Not covered here: a model copying itself out in detail ([[Self-exfiltration]]); releasing weights on purpose ([[Open vs. closed weights]]); the safeguards a stolen copy leaves behind ([[Preventing misuse]]); AI's own hacking abilities (AI and cybersecurity). %%
 
 %% Why this node, and why these parts: We're including this node because a large share of AI safety and policy plans quietly assume the developer keeps sole control of its model, and theft breaks that assumption in one step; Anthropic's December 2026 risk update made security the main reason it could no longer call the risk from automated AI R&D low. Machine learning (Module 2) already teaches that whoever holds the weights holds the model, and Preventing misuse and Defense in depth already ask which safeguards survive a theft, so the first list stays at the level of plans and policies (misuse control, a lead, export controls, pacing agreements), which is what the scope note names and what makes the topic strategic rather than an IT matter. The attacker list follows RAND's five security levels, because "SL3", "SL4" and "SL5" are now how labs, frameworks and the press talk about this, and the idea of levels defined by the attacker is the scope note's core; insiders are moved from RAND's third level to the routes list, so each list holds one kind of thing. The routes list gives insiders and the model itself their line each, as the scope note asks, alongside the main routes RAND names; measures appear only as "one kind of measure" in an ability, since the scope note doesn't ask for a list of them and they would make the node a security checklist. The current-state ability tests which kinds of attacker labs can stop, not the precise level, because the evidence is a developer's statement plus a press report from anonymous sources and will move. The "harder against states" ability leaves the reasons to readings (many routes, insiders and suppliers, research needing broad access, cost and speed, the need for government help). The confusions are mistakes people on all sides would accept; the second covers the main limit of weight security (rivals can still catch up through distillation, ideas spreading and their own training) without a separate list. We left out the debate over government involvement in lab security (nationalization, "lock down the labs" arguments tied to racing China), which is contested and leans on US–China AI competition (Module 5); rules that require weight security (SB 53, the 2023 White House commitments), which a line in the readings can cover; and technical measures such as confidential computing. %%
+
+## Self-check
+How well could you explain why AI model weights need protecting from theft, and how well developers can protect them?
+- I could brief a policymaker on which attackers developers can and can't stop today, and on what a theft would mean for plans to govern AI. → mastered
+- I know why stolen weights matter, but couldn't say how weights get stolen or which attackers developers can stop. → check
+- I know weights can be stolen, but not much about why it matters or how it's prevented. → prime
+- I hadn't thought about it before. → learn
 
 ## Requires
 
