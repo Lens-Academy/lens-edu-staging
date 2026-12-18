@@ -64,3 +64,31 @@ How well do you know what government AI safety institutes do, and on what terms 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Since 2023, governments have set up institutes with their own experts to test frontier models. Start with a primer from the Institute for AI Policy and Strategy, a think tank, on the first three (UK, US and Japan). Read the "Executive Summary" for what these bodies are and do. It dates from October 2024, before the renamings below.
+
+- [Understanding the First Wave of AI Safety Institutes (IAPS)](https://arxiv.org/pdf/2410.09219)
+
+In 2025 the UK and US institutes were renamed. The UK government's announcement gives its reasons; notice what the new focus leaves out and what it keeps.
+
+- [[../Lenses/technology-tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change|AI Safety Institute becomes AI Security Institute (UK government)]]
+
+Four months later the US Commerce Secretary announced the American change. Compare its stated priorities with the UK's.
+
+- [Statement on transforming the US AI Safety Institute (US Department of Commerce)](https://www.commerce.gov/node/7172)
+
+In September 2026 the White House reportedly asked US companies to hold new models back from the UK institute, then reversed course a few weeks later. If you missed this, read this news report up to "Burnham's pitch at the UN", and notice who could withhold access.
+
+- Optional: [White House asks OpenAI and Anthropic to hold AI models from UK testers (TNW)](https://thenextweb.com/news/white-house-openai-anthropic-uk-ai-security-institute-models)
+
+In November 2026 the UK institute's directors wrote to the Prime Minister. Read the letter as an example of an institute advising its own government, and notice what it says about which models it gets to test.
+
+- [Letter to the Prime Minister from the AI Security Institute, 29 November 2026 (UK government)](https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026)
+
+The cards add the UK institute's own testing and proposals, the EU's legal powers for contrast, and criticisms of the institutes.
+
+- Going further: [[../Lenses/AISI - Frontier AI Trends Report Executive Summary|Frontier AI Trends Report (UK AI Security Institute)]]: the institute's December 2025 summary of two years of testing, as an example of what a government tester reports. The lens shows the "Executive Summary"; its figures are dated.
+- Going further: [Towards technical best practice for frontier AI development (UK AI Security Institute)](https://www.aisi.gov.uk/blog/towards-technical-best-practice-for-frontier-ai-development): the institute's October 2026 post on where testing before release falls short and which voluntary practices it wants from developers. The whole post is short.
+- Going further: [The Commission's enforcement powers over providers of the most advanced models (European Commission)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models): a short official FAQ on what the EU AI Office can require from August 2026, for contrast with the voluntary arrangements above.
+- Going further: [Understanding the First Wave of AI Safety Institutes (IAPS)](https://arxiv.org/pdf/2410.09219): the primer from the first stop. Read "4.3 Relationship with industry" for concerns about the institutes' ties to the companies whose models they test.
