@@ -51,3 +51,21 @@ How well do you know the international efforts on AI so far, and what they have 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+International cooperation on AI runs through summits, UN bodies, expert reports and rival groupings of countries, and it's easy to lose track of what each has actually produced.
+
+Start with this September 2026 report from CSIS, a Washington think tank. Read the "Introduction", "Global Uptake: Who Is Joining What?" and "Other Global AI Frameworks". Use it to place most of the **international efforts** and to see which countries have joined which. It was written days before the US–China summit that agreed the incident channel.
+
+- [The State of AI Global Governance and Its Implications for the U.S.-China Summit (CSIS)](https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit)
+
+The AI summits have changed course since Bletchley Park. If you haven't followed them, read this short piece by Cameron Kerry and Elham Tabassi of Brookings on the New Delhi summit, which they compare with the earlier ones. It's here for how the focus has changed and what the authors think drove the change.
+
+- Optional: [Takeaways from the India AI Impact Summit (Brookings)](https://www.brookings.edu/articles/takeaways-from-the-india-ai-impact-summit)
+
+The cards give the text of one of the 2026 statements, the main shared scientific assessment, a closer look at the UN's dialogue, and a 2025 overview of what international AI bodies could do.
+
+- Going further: [A Call for Control of Frontier AI Models (Government of the Netherlands)](https://www.government.nl/documents/diplomatic-statements/2026/09/22/a-call-for-control-of-frontier-ai-models): the September 2026 statement by leaders of a group of countries and the European Commission, which neither the US nor China joined. It's short enough to read in full.
+- Going further: [[../Lenses/international-ai-safety-report-2026-report-executive-summary|2026 Report: Executive Summary (International AI Safety Report)]]: the summary of the report's second edition. Read the opening paragraphs, up to "Capabilities are improving rapidly but unevenly", for what the report is and who wrote it; skim the rest for what it found.
+- Going further: [Between the Plenaries and the Corridors (Stimson Center)](https://www.stimson.org/2026/between-the-plenaries-and-the-corridors-what-really-happened-at-the-first-un-global-dialogue-on-ai-governance/): Branka Panic on the first UN Global Dialogue in Geneva, July 2026, and the scientific panel's preliminary report. Read the introduction, "The Floor, Not the Ceiling" and "From Geneva to New York, What Does Success Look Like?".
+- Going further: [[../Lenses/AI Safety Atlas - Governance - Governance Architectures|Governance Architectures (AI Safety Atlas)]]: if you read the opening of this section for AI governance, carry on from "How does international technology governance typically evolve?" to the end of "Policy Options", on the functions an international AI body could serve. Its functions aren't the same as the kinds of outcome above, though they overlap. Written in 2025.
