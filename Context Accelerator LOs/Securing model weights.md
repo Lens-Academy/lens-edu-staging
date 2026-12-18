@@ -10,7 +10,6 @@ Many plans for reducing AI risk assume that a developer decides who runs its mos
 
 **What you'll be able to do:**
 - Given one of the **things a theft would undercut**, say in a sentence or two how stolen weights would undercut it.
-- When asked, say what it means to describe security in levels, as in RAND's widely used scheme of five security levels (SL1 to SL5, 2024): each level is defined by the most capable kind of attacker it should stop.
 - Given a description of an attacker, say which of the **kinds of attacker** it is closest to, and why stopping it takes more than stopping the kinds before it.
 - Given one of the **routes to the weights**, or a description of an attempt, say which route it uses and name one kind of measure that would make that route harder.
 - When asked, say roughly which of the **kinds of attacker** frontier developers could stop as of December 2026 and which they couldn't, and what the evidence for that is (developers' own statements, reported outside reviews).
