@@ -6,13 +6,13 @@ courses:
 ---
 Understand chain-of-thought monitoring: reading the reasoning that a reasoning model writes out, usually with another AI model, to catch it planning to misbehave. Know why this works on current models, and the ways the written reasoning can stop showing what really drives a model, including training that teaches the model to hide its intent. Know the evidence, as of December 2026, that frontier models are getting harder to monitor this way.
 
-Visible reasoning is one of the few ways to see what a model intends rather than only what it does, and some companies' safety plans lean on it. Knowing how fragile it is helps you judge claims that a model has been checked this way, and decisions that give up some capability to keep reasoning readable.
+Visible reasoning is one of the few ways to see what a model intends, not only what it does, and some AI companies' safety plans lean on it. If you know how fragile it is, you can judge claims that a model has been checked this way, and decisions to give up some capability to keep the reasoning readable.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what chain-of-thought monitoring is, and give an example of one of the **things monitors look for**.
-- When asked, say in two or three sentences why reading the chain of thought catches misbehavior in current models, telling apart two reasons: some tasks are too hard to do without writing the reasoning out, and models often write out what they are doing even when they don't need to. Say which reason is likely to hold up longer, and why.
+- When asked, say in two or three sentences why reading the chain of thought catches misbehavior in current models, and tell apart two reasons: some tasks are too hard to do without writing the reasoning out, and models often write out what they are doing even when they don't need to. Say which reason is likely to hold up longer, and why.
 - Given one of the **ways the chain of thought can stop showing what drives a model**, say in a sentence or two what it is and how it would weaken monitoring.
-- Given a choice a developer faces, say how it could make chain-of-thought monitoring more or less useful, and what the developer gives up by protecting it. For example, penalising a model whenever its reasoning mentions getting around the tests, or switching to a design that reasons without words because it is faster.
+- Given a choice that an AI developer faces, say how it could make chain-of-thought monitoring more or less useful, and what the developer gives up to protect monitoring. Examples of such choices: penalising a model whenever its reasoning mentions getting around the tests, or switching to a faster design that reasons without words.
 - Given a claim about how well chain-of-thought monitoring works today (for example, "we can read what frontier models are thinking"), say whether it fits **the evidence as of December 2026**, and what it gets right or wrong.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -59,15 +59,15 @@ How well could you explain how reading a model's chain of thought can catch misb
 ## Helpful first
 
 ## Lenses
-Reasoning models write out their thinking before they act, and another model can read it for plans to misbehave. Start with OpenAI's March 2025 post on monitoring a frontier reasoning model during training: what the monitor caught, and what changed when the model was penalised for what the monitor flagged. Open one or two of the folded examples.
+Reasoning models write out their thinking before they act, and another model can read it to look for plans to misbehave. Start with OpenAI's March 2025 post on monitoring a frontier reasoning model during training. Notice what the monitor caught, and what changed when the model was penalised for whatever the monitor flagged. Open one or two of the folded examples.
 
 - [[../Lenses/OpenAI - Detecting misbehavior in frontier reasoning models|Detecting misbehavior in frontier reasoning models (OpenAI)]]
 
-Next, a December 2026 post from the UK AI Security Institute on whether this still works for the newest models. "Why visible reasoning matters" explains why a monitor can see misbehavior at all, and which basis for that the institute trusts more; "What is changing" sets out the evidence from the institute's own tests and from developers.
+Next, a December 2026 post from the UK AI Security Institute on whether this still works for the newest models. The section "Why visible reasoning matters" explains why a monitor can see misbehavior at all, and which of the two reasons for this the institute trusts more. "What is changing" sets out the evidence from the institute's own tests and from developers.
 
 - [[../Lenses/UK AISI - How AI systems are becoming harder to monitor|How AI systems are becoming harder to monitor (UK AI Security Institute)]]
 
-If you want the ways monitoring could fail set out in one place, read the 2025 position paper on chain-of-thought monitorability, written by researchers from several AI companies and safety groups. The lens shows the abstract and "Chain of Thought Monitorability May be Fragile".
+If you want to see the ways that monitoring could fail, set out in one place, read the 2025 position paper on chain-of-thought monitorability, written by researchers from several AI companies and safety groups. The lens shows the abstract and the section "Chain of Thought Monitorability May be Fragile".
 
 - Optional: [[../Lenses/korbak-chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety|Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety]]
 

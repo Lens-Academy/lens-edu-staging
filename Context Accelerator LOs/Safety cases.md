@@ -4,17 +4,17 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what a safety case is: a structured argument, backed by evidence, that an AI system is safe enough to train, deploy or use in a stated setting. The idea is borrowed from industries such as nuclear power, aviation and offshore oil. Know the three main kinds of argument a safety case for advanced AI can rest on, why each gets harder to make as models grow more capable, and who writes and checks these cases.
+Understand what a safety case is: a structured argument, backed by evidence, that an AI system is safe enough to train, deploy or use in a stated setting. The idea is borrowed from industries such as nuclear power, aviation and offshore oil. Know the three main kinds of argument that a safety case for advanced AI can rest on, why each gets harder to make as models grow more capable, and who writes and checks these cases.
 
-AI companies now point to safety cases, or documents like them, when deciding whether to release a more capable model or keep training it. Knowing what each kind of argument needs shows you what a claim that a model is safe enough really rests on, and where today's evidence will stop being enough.
+AI companies now point to safety cases, or documents like them, when deciding whether to release a more capable model or keep training it. If you know what each kind of argument needs, then when someone claims a model is safe enough, you can see what the claim really rests on, and where today's evidence will stop being enough.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what a safety case is: a top-level claim that a system is safe enough for a stated use, broken down into smaller claims that each rest on evidence. Say how it differs from a passed test and from a company's safety framework. For example, a framework says what a company will do once a model crosses a capability threshold; a safety case is the argument, for one model in one setting, that the risk that remains is acceptable.
 - Given one of the **kinds of safety argument**, say in a sentence or two what it claims and what evidence it rests on.
 - Given a description of an argument that a model is safe enough, say which of the **kinds of safety argument** it uses, and name a weak point in its evidence. For example, "the model failed our bioweapons tests" is an inability argument, and it is only as strong as the testers' effort to draw out what the model can do.
-- Given one of the **kinds of safety argument**, say why it gets harder to make as models become more capable, and which kind a developer would need instead once it can no longer be made. For example, once tests show a model could give real help with a cyberattack, an inability argument for that risk no longer works, and the case has to show that the model would be stopped or wouldn't try.
-- Given one of the roles under **who writes and checks a safety case**, say what it adds and how independent it is of the company that wants to go ahead.
-- Given one of the **limits of safety cases**, or a remark that alludes to one, say in a sentence or two what it is and one change that would reduce it. For example, a regulator able to reject the case would answer the worry that a company can go ahead without a strong one.
+- Given one of the **kinds of safety argument**, say why it gets harder to make as models become more capable, and which kind a developer would need instead once that argument can no longer be made. For example, once tests show a model could give real help with a cyberattack, an inability argument for that risk no longer works, and the case has to show that the model would be stopped or wouldn't try.
+- Given one of the roles under **who writes and checks a safety case**, say what that role adds and how independent it is of the company that wants to go ahead.
+- Given one of the **limits of safety cases**, or a remark that alludes to one, say in a sentence or two what it is, and name one change that would reduce it. For example, a regulator that could reject the case would answer the worry that a company can go ahead without a strong one.
 - Given a claim about how companies or governments use safety cases (for example, "a frontier model can't be released until a regulator accepts its safety case"), say whether it fits **safety cases in practice, as of December 2026**, and what it gets right or wrong.
 
 **Kinds of safety argument:**
@@ -61,11 +61,11 @@ Before a company trains or releases a more capable model, someone has to argue t
 
 - [[../Lenses/Buhl et al - Safety cases for frontier AI, executive summary and what a safety case is|Safety cases for frontier AI (GovAI)]]
 
-Clymer and colleagues sort the arguments a case can rest on. The lens shows "Safety argument categories" from their Executive Summary: notice what each kind depends on as AI grows more capable. Their fourth kind, deference to AI advisers, is left out above. It then shows "Recommendations for Institutions Using Safety Cases", on reviewing cases.
+Clymer and colleagues sort the arguments that a case can rest on into kinds. The lens shows "Safety argument categories" from their Executive Summary: notice what each kind depends on as AI grows more capable. Their fourth kind, deference to AI advisers, is left out above. The lens then shows "Recommendations for Institutions Using Safety Cases", on reviewing cases.
 
 - [[../Lenses/Clymer et al - Safety argument categories and recommendations for institutions|Safety Cases: How to Justify the Safety of Advanced AI Systems (Clymer et al.)]]
 
-Ryan Greenblatt, of Redwood Research, doubts companies will make strong cases in time. If you want this sceptical view, the lens shows his opening claims and "Companies likely won't unilaterally slow down if they are unable to make high-assurance safety cases". He wrote in January 2025, about AI that outdoes top human experts arriving by the end of 2028.
+Ryan Greenblatt, of Redwood Research, doubts that companies will make strong cases in time. If you want this sceptical view, the lens shows his opening claims and "Companies likely won't unilaterally slow down if they are unable to make high-assurance safety cases". He wrote in January 2025, about what happens if AI that outdoes top human experts arrives by the end of 2028.
 
 - Optional: [[../Lenses/Greenblatt - High-assurance safety cases, opening and why companies won't slow down|AI companies are unlikely to make high-assurance safety cases if timelines are short (LessWrong)]]
 

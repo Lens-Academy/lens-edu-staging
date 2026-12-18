@@ -12,8 +12,8 @@ These institutes are among the few outside checks on what frontier companies rel
 - When asked, say in two or three sentences how a government AI safety institute is meant to reduce risk. For example, it gives a government its own expertise to test frontier models, so the government learns of dangerous capabilities before release and has a capable tester ready if it later makes rules.
 - Given the name of one of the **main institutes**, say which government or body it belongs to and what sets it apart, if anything. For example, the EU AI Office can require access to the most capable general-purpose models, which most institutes can't.
 - Given one of the **activities**, say in a sentence or two what it involves and give an example of an institute doing it.
-- Given one of the **terms of access**, say how it usually stands for the UK and US institutes, and what that means for how much a government test can establish.
-- Given one of the **changes since 2025**, say what changed and the reason given for it, and what it does and doesn't change about the institute's work on catastrophic risks. For example, the UK institute's 2025 renaming dropped bias and freedom of speech from its focus but kept weapons and cyberattacks.
+- Given one of the **terms of access**, say what the usual arrangement is for the UK and US institutes, and what that means for how much a government test can establish.
+- Given one of the **changes since 2025**, say what changed, the reason given for it, and what the change does and doesn't alter about the institute's work on catastrophic risks. For example, the UK institute's 2025 renaming dropped bias and freedom of speech from its focus but kept weapons and cyberattacks.
 - Given one of the **limits**, say in a sentence or two how it constrains what an institute can do, and one change that has been proposed or discussed to address it.
 - Given a claim about an institute (for example, "the model was tested by the UK AI Security Institute before release", or "the US got rid of its AI safety institute"), say what it does and doesn't show, using the **terms of access** and the **limits**.
 
@@ -67,7 +67,7 @@ How well do you know what government AI safety institutes do, and on what terms 
 ## Helpful first
 
 ## Lenses
-Since 2023, governments have set up institutes with their own experts to test frontier models. Start with a primer from the Institute for AI Policy and Strategy, a think tank, on the first three (UK, US and Japan). The lens shows its "Executive Summary", on what these bodies are and do. It dates from October 2024, before the renamings below.
+Since 2023, governments have set up institutes with their own experts to test frontier models. Start with a primer on the first three (UK, US and Japan) from the Institute for AI Policy and Strategy, a think tank. The lens shows its "Executive Summary", on what these bodies are and do. The primer dates from October 2024, before the renamings below.
 
 - [[../Lenses/Araujo, Fort and Guest - First wave of AI safety institutes (executive summary)|Understanding the First Wave of AI Safety Institutes (IAPS)]]
 
@@ -79,11 +79,11 @@ The US followed in June 2025; compare its stated priorities with the UK's.
 
 - [Statement on transforming the US AI Safety Institute (US Department of Commerce)](https://www.commerce.gov/node/7172)
 
-In September 2026 the White House reportedly asked US companies to hold new models back from the UK institute, then reversed course weeks later. If you missed this, the lens shows the report's account of the request and the UK's response; notice who could withhold access.
+In September 2026 the White House reportedly asked US companies to hold new models back from the UK institute, then reversed course weeks later. If you missed this news, read the lens below: it shows the report's account of the request and the UK's response. Notice who could withhold access.
 
 - Optional: [[../Lenses/Stan - White House request to hold models from the UK institute|White House asks OpenAI and Anthropic to hold AI models from UK testers (TNW)]]
 
-In November 2026 the UK institute's directors wrote to the Prime Minister. It shows an institute advising its own government; notice what it says about which models it can test.
+In November 2026 the UK institute's directors wrote to the Prime Minister. The letter shows an institute advising its own government; notice what it says about which models the institute can test.
 
 - [[../Lenses/AISI - Letter to the Prime Minister (29 November 2026)|Letter to the Prime Minister from the AI Security Institute, 29 November 2026 (UK government)]]
 
