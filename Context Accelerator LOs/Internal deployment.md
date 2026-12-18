@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand that AI companies use their most capable models inside the company, for testing and for their own work, including AI research, before they release them or without releasing them at all. Know why that is where the most capable models do their most autonomous work, why rules that start at public release can miss it, and what has been proposed to cover it, as of December 2026.
+Understand that AI companies use their most capable models inside the company, for testing and for their own work, including AI research. They do this before they release the models, or without releasing them at all. Know why internal use is where the most capable models do their most autonomous work, why rules that take effect only at public release can miss it, and what has been proposed to cover it, as of December 2026.
 
-Debates about AI safety rules often focus on what companies release to the public. Knowing how much happens before release lets you ask of any law, company framework or pledge whether it reaches what a company does with models nobody outside has seen.
+Debates about AI safety rules often focus on what companies release to the public. If you know how much happens before release, you can ask of any law, company framework or pledge: does it reach what a company does with models that nobody outside has seen?
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what internal deployment is, and give two kinds of work AI companies use their own models for internally.
