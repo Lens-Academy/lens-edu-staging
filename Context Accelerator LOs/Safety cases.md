@@ -87,7 +87,8 @@ assessment-instructions:: Target mental model: A safety case is a structured arg
 id:: a1443751-b01f-4fb3-bb12-4dad1f9072a1
 content:: A developer argues that its model can't give real help with making a biological weapon. Testers fine-tuned the model on tasks standing in for the key steps, to draw out its best performance, and it failed them all. What does this kind of argument need to establish about the model's goals?
 options::
-- [x] Nothing: it rests on what the model can do, not on what it wants
+- [x] Nothing about its goals: it rests only on what the model can do
+- Only that it was trained to refuse requests for weapons help
 - That it has no wish to help anyone cause mass harm
 - That it would refuse requests for help with weapons
 - That its goals will stay the same while it is deployed

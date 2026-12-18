@@ -70,9 +70,9 @@ For a reply from people who expect alignment to be very hard, read the first two
 
 The cards add the evidence from ordinary use and two recent critiques of how developers test their models.
 
-- Going further: [Values in the wild (Anthropic)](https://www.anthropic.com/research/values-wild): Anthropic's 2025 study of the values Claude expressed in a large sample of real conversations, one developer's evidence on ordinary use. Read "Observing values in the wild" and "Caveats and conclusions".
+- Going further: [[../Lenses/Anthropic - Values in the wild (observing values, caveats)|Values in the wild (Anthropic)]]: Anthropic's 2025 study of the values Claude expressed in a large sample of real conversations, one developer's evidence on ordinary use. The lens shows "Observing values in the wild" and "Caveats and conclusions".
 - Going further: [[../Lenses/Cheng - Eval awareness remains an unsolved problem (intro)|Eval awareness remains an unsolved problem (LessWrong)]]: the short introduction to Vincent Cheng's post, quoting what recent system cards say about models noticing they're being tested.
-- Going further: [Our Most Aligned Model Yet (LessWrong)](https://www.lesswrong.com/posts/Zu5wmhtxJCfrXQY8H/our-most-aligned-model-yet): Edward James Young's short critique (November 2026) of how developers check models for misalignment before release, with examples from 2026 models. Read all of it.
+- Going further: [[../Lenses/Young - Our Most Aligned Model Yet|Our Most Aligned Model Yet (LessWrong)]]: Edward James Young's short critique (November 2026) of how developers check models for misalignment before release, with examples from 2026 models. Read all of it.
 
 ## Tests
 #### Question: Open
