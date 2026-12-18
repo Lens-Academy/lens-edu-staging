@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what people mean by prosaic alignment: work that assumes advanced AI will come from scaling up today's methods, and so tries to align today's models with today's training methods. Know the methods people refer to by name, what each is meant to fix, and why each mainly shapes behavior in situations like those trained on, rather than settling what a model aims at. Know how this approach differs from work meant to apply however advanced AI is built.
+Understand what people mean by prosaic alignment: work that assumes advanced AI will come from scaling up today's methods, and so tries to align today's models with today's training methods. Know the methods that people refer to by name and what each is meant to fix. Know why each one mainly shapes how a model behaves in situations like those it was trained on, rather than settling what the model aims at. Know how this approach differs from work meant to apply however advanced AI is built.
 
-Much of the alignment work at AI companies is of this kind, and claims that a model is aligned usually rest on it. Knowing what the methods leave open helps you judge such claims, and see when a disagreement over research priorities is really about whether today's methods will still matter.
+Much of the alignment work at AI companies is of this kind, and claims that a model is aligned usually rest on it. If you know what the methods leave open, you can judge such claims, and see when a disagreement over research priorities is really about whether today's methods will still matter.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what prosaic alignment assumes about how advanced AI will be built, and what kind of research follows from that assumption.

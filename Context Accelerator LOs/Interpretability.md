@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what interpretability research tries to do: look inside an AI model to see how it arrives at what it does, rather than judging it only by its behavior. Know the basic ideas it works with and roughly how far it had got by December 2026. Understand how it could help catch a model whose real goals differ from what it shows, and why researchers disagree about how much safety can rest on it.
+Understand what interpretability research tries to do: look inside an AI model to see how it arrives at what it does, rather than judging it only by its behavior. Know its basic ideas and roughly how far the field had got by December 2026. Understand how it could help catch a model whose real goals differ from the ones it appears to have, and why researchers disagree about how much AI safety can rely on it.
 
-Many plans for making advanced AI safe assume that we'll eventually be able to check what a model is doing, instead of trusting how it behaves in tests. Knowing what interpretability can and can't do yet helps you judge how much weight such plans can bear, and read news of breakthroughs without over- or underrating them.
+Many plans for making advanced AI safe assume that we'll eventually be able to check what a model is doing, instead of trusting how it behaves in tests. If you know what interpretability can and can't do yet, you can judge how much weight such plans can bear, and read news of breakthroughs without over- or underrating them.
 
 **What you'll be able to do:**
 - Given one of the **basic ideas**, say in a sentence what it is and what it lets researchers do with a model.
