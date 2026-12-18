@@ -10,7 +10,7 @@ tutor_minutes: 0
 %% Separate feedback for Option B. Questions match the original Automating Your Networking feedback survey. Unique page and question IDs keep responses separate between sessions. %%
 
 #### Text
-content:: Thanks for coming to Automating Your Networking, Option B (19 December, 21:10 UTC)! Five short questions, about two minutes. All written responses are optional.
+content::  Thanks for coming! Five short questions, about two minutes. All written responses are optional.
 
 #### Question: Rating
 id:: 5b7a1d76-a4bf-42a0-a15c-d974791d9338
