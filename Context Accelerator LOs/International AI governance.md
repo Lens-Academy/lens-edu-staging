@@ -19,7 +19,7 @@ Many plans for getting through advanced AI safely depend, at some point, on coun
 **International efforts:**
 - the AI summits: Bletchley Park (2023), Seoul (2024), Paris (2025) and New Delhi (2026), with Geneva next, in June 2027
 - the International AI Safety Report, written by independent experts and backed by over 30 countries and organisations
-- the UN's Independent International Scientific Panel on AI and its Global Dialogue on AI Governance, both first meeting in 2026
+- the UN's Independent International Scientific Panel on AI and its Global Dialogue on AI Governance, set up in 2025 (the panel's first report and the first dialogue came in July 2026)
 - the international network of government AI safety institutes
 - the G7's Hiroshima code of conduct for developers of advanced AI, with a reporting framework run by the OECD
 - joint statements in 2026 by groups of countries calling for control of frontier AI, which neither the US nor China joined
