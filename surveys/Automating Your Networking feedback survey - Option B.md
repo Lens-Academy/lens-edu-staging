@@ -1,10 +1,6 @@
 ---
 id: 'd2040c64-81e8-4bf6-9966-e8a1607c8415'
 title: "Automating Your Networking: quick feedback (Option B)"
-tldr: "Five short questions about Option B of Automating Your Networking, 19 December at 21:10 UTC."
-summary_for_tutor: "Feedback survey for Automating Your Networking with Arina Bogoed, Option B, 19 December 2026 at 21:10 UTC. Learners answer five short questions. Do not grade or coach. If asked, help them put their feedback into words."
-reading_minutes: 2
-tutor_minutes: 0
 ---
 
 %% Separate feedback for Option B. Questions match the original Automating Your Networking feedback survey. Unique page and question IDs keep responses separate between sessions. %%
