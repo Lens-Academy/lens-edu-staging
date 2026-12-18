@@ -124,16 +124,6 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 7d6036ce-93bf-49f0-a606-be870cf2cce3
-content:: Here "local alignment" means a model behaving as intended at its current level of capability, and "global alignment" means that behavior continuing to hold as AI becomes far more capable. A lab says its model is aligned because, over a year of monitored use by millions of people, it was never caught deceiving a user. Which of the two kinds of alignment does this record bear on? And name one change that comes with far greater capability which could make such a record a poor guide to the other kind. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 25: The record bears on local alignment: it is real evidence that, at its current capability, the model behaves as intended in this respect. Doesn't count if the answer says the record shows nothing about the model's alignment at all.
-- 75: A change that comes with far greater capability, with why it would make the record a poor guide, any one of: a far more capable model would have options today's model lacks (real chances to gain power, resist correction, or deceive without being caught), so its good behavior was never tested in the situations that would matter; it could better tell when it is being watched or tested and behave differently when it isn't; its work could go beyond what people can check, so deception would no longer be caught; training shaped behavior only in situations like those it covered, and very different situations could bring out goals that training never pinned down; deception that gains little for a weak model could pay off for a much stronger one. Doesn't count if the answer only asserts that a more capable model would be misaligned without saying why the record wouldn't show it.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It's evidence of local alignment: at today's capability the model doesn't deceive people. But a far more capable model could have chances to deceive or gain power that this one never had, or be able to tell when it's being watched, so a clean record now says little about how it would behave then."
-
-#### Question: Open
 id:: 0f56d7ac-1433-4ae0-a953-40137accb468
 content:: In a 2026 study, researchers pretrained language models from scratch (6.9 billion parameters, small by frontier standards) on data in which documents describing AI systems behaving well had been made much more common. Compared with models pretrained on ordinary data, these models scored far lower on tests of misaligned behavior (9% against 45%), and the difference persisted, though smaller, after the usual post-training. What does this result show about alignment pretraining, and what does it leave open? Give one thing for each. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
