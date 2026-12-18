@@ -15,6 +15,8 @@ to:: We’ll call all of these views together the _natural abstractions agenda_.
 source:: [[../articles/lawrencec-natural-abstractions-key-claims-theorems-and-critiques]]
 from:: ## What do we mean by abstractions? ^what-do-we-mean
 to:: [human chess concepts in AlphaZero](https://arxiv.org/abs/2111.09259)).
+
+#### Article
 source:: [[../articles/lawrencec-natural-abstractions-key-claims-theorems-and-critiques]]
 from:: One conceptualization of the alignment problem is to ensure that AI systems are
 to:: figuring out whether the universality hypothesis is true has strategic implications.
