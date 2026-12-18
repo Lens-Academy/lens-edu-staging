@@ -9,7 +9,7 @@ Understand the main ways a government could regulate the companies building the 
 Calls to "regulate AI" can mean anything from asking companies to publish their safety plans to requiring a government licence before a model is trained. Knowing the tools lets you see what a bill, or a company's call for legislation, would actually require, and whether it would reach the risks from the most capable models.
 
 **What you'll be able to do:**
-- Given a description of a bill, a law or a proposal, such as one of the **laws in force**, say which of the **regulatory tools** it uses (often more than one) and what it would require developers to do.
+- Given a description of a bill, a law or a proposal, such as one of the **laws passed**, say which of the **regulatory tools** it uses (often more than one) and what it would require developers to do.
 - Given one of the **regulatory tools**, say in a sentence or two how it is meant to reduce risk from frontier AI.
 - Given one of the **objections**, or a remark that alludes to one, say in a sentence or two what it claims, which of the **regulatory tools** it bears on most, and what supporters of those tools reply.
 - Given two of the **regulatory tools**, say what one adds that the other lacks. For example, transparency rules show what a company says it does, and whistleblower protections make it easier to learn whether it does it.

@@ -61,7 +61,7 @@ Next, a METR researcher, writing for himself in April 2026, asks what happens to
 
 - [[../Lenses/lawrencec-were-actually-running-out-of-benchmarks-to-upper-bound-ai-capabilities|We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)]]
 
-If you'd like a worked case of a widely used benchmark going wrong, read OpenAI's explanation of why it stopped reporting scores on a coding benchmark. The lens starts at "Too narrow and too wide tests" and runs to the end: the flawed tests, "Contamination" with its examples, and OpenAI's closing discussion.
+If you'd like a worked case of a widely used benchmark going wrong, read OpenAI's explanation of why it stopped reporting scores on SWE-bench Verified, a coding benchmark in which a model fixes real bugs from open-source Python projects and a fix counts only if hidden tests pass. The lens starts at "Too narrow and too wide tests" and runs to the end: the flawed tests, "Contamination" with its examples, and OpenAI's closing discussion.
 
 - Optional: [[../Lenses/OpenAI - SWE-bench Verified flawed tests and contamination|Why we no longer evaluate SWE-bench Verified (OpenAI)]]
 
