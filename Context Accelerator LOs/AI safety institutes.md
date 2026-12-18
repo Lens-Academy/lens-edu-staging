@@ -42,8 +42,8 @@ These institutes are among the few outside checks on what frontier companies rel
 - June 2025: the US renames its AI Safety Institute the Center for AI Standards and Innovation, focused on national security, standards and assessing rival countries' AI
 - December 2025: the international network of AI safety institutes renames itself the International Network for Advanced AI Measurement, Evaluation and Science, with the UK as coordinator
 - May 2026: the US institute signs agreements to test models from more companies before release
-- September–October 2026: the White House asks US companies to hold new models back from the UK institute until the US has tested them, then reverses after two to three weeks
-- November–December 2026: the UK plans voluntary standards for frontier developers and offers its testing expertise to other countries, without deciding whether to give the institute legal powers
+- September–October 2026: the White House reportedly asks US companies to hold new models back from the UK institute until the US has tested them, then reverses after two to three weeks
+- November–December 2026: the UK has its institute draft voluntary standards for frontier developers (first drafts published in December) and offers its testing expertise to other countries, without deciding whether to give the institute legal powers
 
 **Limits:**
 - small technical staffs compared with the companies whose models they test
