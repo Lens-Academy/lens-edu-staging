@@ -155,17 +155,6 @@ The UK government's announcement (14 February 2025) said the institute would foc
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Mostly not: it still tests models for help with biological and chemical weapons and cyberattacks; what it dropped was bias and free speech. But framing everything as security might pull attention toward misuse by criminals and states and away from risks from the AI's own goals."
 
-#### Question: Open
-id:: 33074cde-86a5-4ed9-882c-9bea9cbc5c15
-content:: In November 2026 the UK AI Security Institute told the Prime Minister that it can test only the models developers choose to give it, and that the most capable models are increasingly kept inside the companies. Give one risk that testing models before their public release would miss, and one change that has been proposed or discussed to address it. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: A risk testing before release would miss, any one of: a model used only inside the company (for example to speed up its own AI research, or as an agent with broad permissions) could have dangerous capabilities or misbehave without any outside tester seeing it; a model that is never released is never tested; dangerous capabilities that appear during training, before any test; theft of an untested model's weights; by the time a model is released, it may already have been used for months to build the next one.
-- 50: A change, any one of: giving the institute or other government testers access to models during development or before internal use (the institute's letter asks for greater access); a legal power to require access; required risk assessments or testing before a model is used inside the company (part of Anthropic's November 2026 proposal for legislation); voluntary standards or best practices for developers that cover development and internal use (in December 2026 the UK institute published draft best practices, including on monitoring high-risk internal deployments); a waiting period before a much more capable model is used to help build the next one.
-
-The UK AI Security Institute's letter to the Prime Minister (29 November 2026) says the institute can test only models developers give it, that the most capable models are increasingly kept internal, and asks for greater access; it says the institute is drafting voluntary standards and doesn't discuss legal powers. On 10 December 2026 the institute published three draft best practices for developers: monitoring of high-risk internal deployments, transparency on AI R&D automation, and risk documentation. On 30 November 2026 Anthropic proposed legislation including risk assessments before a new frontier model is used internally and testing by government or licensed third parties.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "A model used only inside the company, say to speed up its own AI research, could be dangerous and no outside tester would ever see it. The institute has asked for access earlier, including to models used internally, and some have proposed making that a legal requirement."
-
 #### Question: Choice
 id:: 790919b6-5f00-40b3-b903-e79cbeddeffc
 content:: In June 2025 the US renamed its AI Safety Institute the Center for AI Standards and Innovation, with a new focus on national security and standards. What became of the body's testing of frontier models from US companies?

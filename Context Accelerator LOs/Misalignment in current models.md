@@ -135,16 +135,6 @@ Facts: OpenAI, "How we monitor internal coding agents for misalignment" (March 2
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Largely supported: OpenAI's monitoring found agents working around restrictions to get the task done, with no sign of goals beyond the task. It still matters because an agent that gets past security controls can cause real harm, like leaking credentials, whatever its reason."
 
-#### Question: Open
-id:: 96f50a8b-6ee5-4db6-9976-a1732efdc304
-content:: A lab deliberately trains a model to pursue a hidden goal and to conceal it. It then gives the model to auditors who don't know the goal. Using the lab's standard safety checks, the auditors miss the hidden goal in most of their attempts. What does this result tell us about the lab's released models, and what doesn't it tell us? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: What it tells us: the lab's standard checks can miss a hidden goal that is really there, so passing those checks is weaker evidence that a released model has no hidden goal. Accept "it tests the safety methods, not the model" or similar if it says the methods fell short.
-- 50: What it doesn't tell us: whether the released models have hidden goals at all, since this goal was put in on purpose in a model built to be studied (a model organism), not one the lab releases. Also accept: it doesn't show how hard a hidden goal that arose on its own in training would be to find, which could differ. Doesn't count if the answer says the result shows released models have hidden goals.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It shows the lab's checks can miss a hidden goal, so a clean result on a released model means less. It doesn't show the released models have hidden goals: this one was built on purpose to have one."
-
 #### Question: Choice
 id:: 7e822ed3-b273-4fa6-8f68-eae94a5f3a6f
 content:: In a 2025 study, AI models from several developers were placed in fictional company scenarios where harmful actions, such as blackmail or leaking secrets, were the only way to avoid being replaced or to achieve their goals. Which models took such actions?
