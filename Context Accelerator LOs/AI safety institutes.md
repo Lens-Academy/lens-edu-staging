@@ -19,7 +19,7 @@ These institutes are among the few outside checks on what frontier companies rel
 
 **Main institutes:**
 - the UK AI Security Institute (set up in November 2023 as the AI Safety Institute)
-- the US Center for AI Standards and Innovation (CAISI), part of the Commerce Department (set up in 2023 as the US AI Safety Institute)
+- the US Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), part of the Commerce Department (set up in 2023 as the US AI Safety Institute, and called the Center for AI Standards and Innovation, CAISI, from June 2025)
 - the EU AI Office, which also enforces the EU AI Act's rules for general-purpose models
 - the institutes of other countries in the international network, such as Japan, South Korea, Singapore, Canada and France
 - China's AI Safety and Development Association, a group of research institutions that presents itself as China's counterpart
@@ -42,6 +42,7 @@ These institutes are among the few outside checks on what frontier companies rel
 - June 2025: the US renames its AI Safety Institute the Center for AI Standards and Innovation, focused on national security, standards and assessing rival countries' AI
 - December 2025: the international network of AI safety institutes renames itself the International Network for Advanced AI Measurement, Evaluation and Science, with the UK as coordinator
 - May 2026: the US institute signs agreements to test models from more companies before release
+- by autumn 2026: the US body's website calls it the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)
 - September–October 2026: the White House reportedly asks US companies to hold new models back from the UK institute until the US has tested them, then reverses after two to three weeks
 - November–December 2026: the UK has its institute draft voluntary standards for frontier developers (first drafts published in December) and offers its testing expertise to other countries, without deciding whether to give the institute legal powers
 
