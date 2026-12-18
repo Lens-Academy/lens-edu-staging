@@ -61,13 +61,13 @@ How well could you explain how training a model on one narrow behavior can chang
 ## Lenses
 The open-problems post by Betley and Tan in this module's first level introduced the insecure-code result and the questions it raised. The readings here cover what was found next, the explanation many researchers give, and the fixes being tried.
 
-Start with Anthropic's account of its 2025 study of reward hacking in real coding environments. Read the "Blog post" section; the abstract and Twitter thread above it cover the same ground more briefly.
+Start with Anthropic's account of its 2025 study of reward hacking in real coding environments. The lens shows the blog post.
 
-- [[../Lenses/evhub-natural-emergent-misalignment-from-reward-hacking-in-production-rl|Natural emergent misalignment from reward hacking (Anthropic)]]
+- [[../Lenses/Anthropic - Natural emergent misalignment from reward hacking (blog post)|Natural emergent misalignment from reward hacking (Anthropic)]]
 
 OpenAI's post widens the range of findings and looks inside the model for a cause. Read all of it, and notice which fixes it tries.
 
-- [Toward understanding and preventing misalignment generalization (OpenAI)](https://openai.com/index/emergent-misalignment/)
+- [[../Lenses/OpenAI - Toward understanding and preventing misalignment generalization|Toward understanding and preventing misalignment generalization (OpenAI)]]
 
 If the persona explanation is new to you, this short Anthropic post sets it out, with emergent misalignment as one of its examples.
 
