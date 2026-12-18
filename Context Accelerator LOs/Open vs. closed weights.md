@@ -48,27 +48,27 @@ How well could you lay out the debate over releasing AI models' weights openly?
 ## Helpful first
 
 ## Lenses
-Releasing a capable model's weights is one of the few AI decisions a developer can't take back. Start with the AI Safety Atlas, which lists the arguments on each side. Read only two folded boxes: "Ensuring a positive offense-defense balance in an open-source world", and "The impossible challenge of creating tamper-resistant safeguards", which is on whether safeguards can survive fine-tuning.
+Releasing a capable model's weights is one of the few AI decisions a developer can't take back. Start with the AI Safety Atlas, which lists the arguments on each side. The lens shows only two folded boxes: "Ensuring a positive offense-defense balance in an open-source world", and "The impossible challenge of creating tamper-resistant safeguards", which is on whether safeguards can survive fine-tuning.
 
-- [[../Lenses/AI Safety Atlas (Google Docs)/Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]
+- [[../Lenses/Atlas - Open-weight models (offense-defense and tamper-resistant safeguards boxes)|Misuse Prevention Strategies (AI Safety Atlas)]]
 
-Next, the case for caution, from a 2023 report by Elizabeth Seger and colleagues, written before today's open models. Read the Executive Summary and the Introduction, and notice which models they think should stay closed, and what could change that.
+Next, the case for caution, from a 2023 report by Elizabeth Seger and colleagues, written before today's open models. The lens shows the Executive Summary and most of the Introduction. Notice which models they think should stay closed, and what could change that.
 
-- [[../Lenses/seger-open-sourcing-highly-capable-foundation-models-an-evaluation-of-risks-benefits-and-alternative-methods-for-pursuing-open-source-objectives|Open-Sourcing Highly Capable Foundation Models (Seger et al.)]]
+- [[../Lenses/Seger - Open-sourcing highly capable foundation models, executive summary and introduction|Open-Sourcing Highly Capable Foundation Models (Seger et al.)]]
 
-For the other side, Arvind Narayanan and Sayash Kapoor argue against limiting who can have capable AI. Read only the section "Nonproliferation is infeasible to enforce and leads to single points of failure", and notice which costs of restriction they count besides misuse.
+For the other side, Arvind Narayanan and Sayash Kapoor argue against limiting who can have capable AI. The lens shows only the section "Nonproliferation is infeasible to enforce and leads to single points of failure". Notice which costs of restriction they count besides misuse.
 
-- [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology (Narayanan and Kapoor)]]
+- [[../Lenses/Narayanan and Kapoor - Nonproliferation is infeasible to enforce|AI as Normal Technology (Narayanan and Kapoor)]]
 
 How far open models trail the frontier bears on most of these arguments. If you'd like to see how the gap is measured, read this short Epoch AI page.
 
-- Optional: [Open models lag state-of-the-art closed models by 4 months (Epoch AI)](https://epoch.ai/data-insights/open-closed-eci-gap)
+- Optional: [[../Lenses/Edwards and Emberson - Open models lag closed models by 4 months|Open models lag state-of-the-art closed models by 4 months (Epoch AI)]]
 
 The cards below add the evidence behind two of the arguments, and a view from between the two sides.
 
-- Going further: [On the Societal Impact of Open Foundation Models (Kapoor et al.)](https://arxiv.org/abs/2403.07918): a 2024 paper by Kapoor and 24 co-authors that sets out a way to judge how much risk an open model adds beyond what is already available. Read sections 3 to 5.
-- Going further: [LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B (Lermen et al.)](https://arxiv.org/abs/2310.20624): the 2023 experiment on an open-weight model that the Atlas box on tamper-resistant safeguards cites. The abstract is enough.
-- Going further: [Twitter thread on open-source AI (Richard Ngo)](https://www.lesswrong.com/posts/xWDyJw4y9vE6HE25y/twitter-thread-on-open-source-ai): twelve short points from 2024 in which an AI safety researcher looks for a position between the two sides. Read it all.
+- Going further: [[../Lenses/Kapoor et al. - Open foundation models, properties, benefits and risks|On the Societal Impact of Open Foundation Models (Kapoor et al.)]]: a 2024 paper by Kapoor and 24 co-authors that sets out a way to judge how much risk an open model adds beyond what is already available. The lens shows sections 3 to 5, on the distinctive properties, benefits and risks of open models.
+- Going further: [[../Lenses/Lermen et al. - LoRA fine-tuning undoes safety training (abstract)|LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B (Lermen et al.)]]: the 2023 experiment on an open-weight model that the Atlas box on tamper-resistant safeguards cites. The lens shows the abstract.
+- Going further: [[../Lenses/Ngo - Twitter thread on open-source AI|Twitter thread on open-source AI (Richard Ngo)]]: twelve short points from 2024 in which an AI safety researcher looks for a position between the two sides. Read it all.
 
 ## Tests
 

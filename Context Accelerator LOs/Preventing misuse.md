@@ -67,9 +67,9 @@ How well could you explain what AI developers do to stop their models being misu
 ## Helpful first
 
 ## Lenses
-Developers rarely rest on one measure to keep a model from helping with an attack; they stack several, at different points between the training data and the user. The Atlas section below is the survey: read it for where each safeguard sits and which ones depend on the developer keeping control of the model. Read "External Access Controls" and "Technical Safeguards", stopping at "Socio-technical Strategies"; the collapsed callouts are optional, and so is "Internal Access Controls", which is about protecting weights from theft.
+Developers rarely rest on one measure to keep a model from helping with an attack; they stack several, at different points between the training data and the user. The Atlas section below is the survey: read it for where each safeguard sits and which ones depend on the developer keeping control of the model. The lens shows "External Access Controls" and "Technical Safeguards"; the collapsed callouts are optional. It leaves out "Internal Access Controls", which is about protecting weights from theft.
 
-- [[../Lenses/AI Safety Atlas - Strategies - Misuse Prevention Strategies|Misuse Prevention Strategies (AI Safety Atlas)]]
+- [[../Lenses/AI Safety Atlas - External access controls and technical safeguards|Misuse Prevention Strategies (AI Safety Atlas)]]
 
 How well those measures hold up is a separate question. The UK AI Security Institute stress-tests safeguards together with developers; its trends report (December 2025) sets out what that testing has found and what the Institute thinks safeguards can still buy. Read Section 4, "Safeguards".
 

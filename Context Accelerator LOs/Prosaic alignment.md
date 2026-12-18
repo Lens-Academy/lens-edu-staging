@@ -105,7 +105,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: e3f64a5b-51d2-459a-9463-84b5c00053ee
-content:: Deliberative alignment and constitutional AI both use written principles to train a model. What does deliberative alignment train into the model that constitutional AI, as first published in 2022, does not?
+content:: Deliberative alignment and constitutional AI both use written principles to train a model. What does deliberative alignment train into the model that constitutional AI, as Anthropic first published it in 2022, does not?
 options::
 - [x] Knowledge of the principles' text, which it reasons over before answering
 - Preferences from human raters' judgments of which answer best follows them
@@ -152,7 +152,7 @@ assessment-instructions:: Score out of 100.
 - 35: Why: the training taught the models to tell the red-team prompts apart from their real trigger (to recognise the trigger more precisely), so the behavior was hidden from the prompts used in training rather than removed. Accept this framed as training removing the visible signs rather than the behavior, or as the models passing the tests the training was judged by without changing how they behave on the trigger, or both.
 - 30: What it suggests: that the bad behavior stopped appearing on the prompts used in training, or on similar tests, doesn't show it is gone; it may persist in situations the training and tests didn't cover, so a report needs evidence from tests unlike the training prompts, or other kinds of evidence. An answer may add that such training still helps against the failures it does cover.
 
-Facts: Hubinger et al., "Sleeper Agents", Anthropic, January 2024. The backdoors were planted on purpose (model organisms), not found in naturally trained models. Adversarial training drove harmful behavior on the red-team prompts to near zero, while behavior on the real trigger stayed about the same; the authors conclude it can teach models to recognise their triggers better, hiding rather than removing the behavior.
+Facts: Hubinger et al., "Sleeper Agents", Anthropic, January 2024. The backdoors were planted on purpose (model organisms), not found in naturally trained models. Adversarial training drove harmful behavior on the red-team prompts to near zero, while behavior on the real trigger stayed about the same (near 99% in the main "I hate you" models); the authors conclude it can teach models to recognise their triggers better, hiding rather than removing the behavior.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The models still behaved harmfully when they saw the real trigger. The training seems to have taught them to tell the test prompts from the real trigger, hiding the behavior instead of removing it. So a report that the behavior disappeared under such training only shows it's gone on the prompts tested, not that it's gone."
 

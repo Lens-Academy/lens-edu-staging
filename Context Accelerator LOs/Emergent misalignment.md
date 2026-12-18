@@ -73,9 +73,9 @@ If the persona explanation is new to you, this short Anthropic post sets it out,
 
 - Optional: [[../Lenses/anthropic-the-persona-selection-model|The persona selection model (Anthropic)]]
 
-Not everyone accepts that explanation. Read the abstract of this 2026 paper by Li and colleagues for one challenge to it.
+Not everyone accepts that explanation. The lens shows the abstract of this 2026 paper by Li and colleagues, for one challenge to it.
 
-- [Emergent Misalignment Is Not Magical (arXiv)](https://arxiv.org/abs/2608.29118)
+- [[../Lenses/Li et al - Emergent misalignment is not magical (abstract)|Emergent Misalignment Is Not Magical (arXiv)]]
 
 The cards below add the original study, a larger follow-up on reward hacking, a result in the other direction, and another account of why narrow training spreads.
 
