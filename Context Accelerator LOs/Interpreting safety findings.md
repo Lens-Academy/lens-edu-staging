@@ -1,6 +1,6 @@
 ---
 id: e4d845cd-499c-4b73-a5e1-48aa7ce78f7f
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -41,8 +41,12 @@ When you read that an AI model blackmailed someone, cheated or "tried to escape"
 - I haven't paid much attention to them. → learn
 
 ## Requires
+- [[Misalignment in current models]]
 
 ## Helpful first
+- [[Self-exfiltration]]
+- [[Scheming]]
+- [[Anthropomorphism]]
 
 ## Lenses
 Much of the evidence of AI misbehavior comes from tests built to draw it out. The core readings give the case for such tests and a critique of how they are run and read.

@@ -55,8 +55,12 @@ How well could you explain how training a model on one narrow behavior can chang
 - It's new to me. → learn
 
 ## Requires
+- [[Post-training]]
 
 ## Helpful first
+- [[Personas and simulators]]
+- [[Specification gaming]]
+- [[Goal misgeneralization]]
 
 ## Lenses
 In this module's first level, the open-problems post by Betley and Tan introduced the insecure-code result and the questions it raised. The readings here cover what was found next, the explanation many researchers give, and the fixes being tried.

@@ -50,6 +50,11 @@ When someone says today's chatbots behave well, so aligning advanced AI may be e
 ## Requires
 
 ## Helpful first
+- [[Alignment difficulty debate]]
+- [[Understanding vs. caring]]
+- [[Value complexity and fragility]]
+- [[Personas and simulators]]
+- [[Misalignment in current models]]
 
 ## Lenses
 Today's models mostly behave well; the question is what that tells us about aligning more capable AI. Start with Anthropic researchers describing how they fixed a failure that testing found in their Claude models. The lens shows the Introduction, then "Limitations" and "Discussion": notice what they think carries over beyond the cases trained, and what they say their results don't show.

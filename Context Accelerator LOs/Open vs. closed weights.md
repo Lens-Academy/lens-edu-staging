@@ -45,6 +45,9 @@ How well could you lay out the debate over releasing AI models' weights openly?
 ## Requires
 
 ## Helpful first
+- [[Machine learning]]
+- [[Preventing misuse]]
+- [[Power concentration]]
 
 ## Lenses
 Releasing a capable model's weights is one of the few AI decisions that a developer can't take back. Start with the AI Safety Atlas, which lists the arguments on each side. The lens shows only two folded boxes: "Ensuring a positive offense-defense balance in an open-source world", and "The impossible challenge of creating tamper-resistant safeguards", which is on whether safeguards can survive fine-tuning.
