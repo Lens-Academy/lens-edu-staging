@@ -62,10 +62,9 @@ Most AI safety plans stack several imperfect safeguards instead of trusting one.
 
 - [[../Lenses/AI Safety Atlas - Socio-Technical Strategies, up to Defensive Acceleration|Socio-Technical Strategies (AI Safety Atlas)]]
 
-If you haven't seen a company's safeguards set out layer by layer, read Anthropic's plan against misuse from October 2024 (the lens shows its planned deployment safeguards), or Google DeepMind's plan against both misuse and misalignment from April 2025 (read from "Misuse" to the end of "Defending against a misaligned model"). Try placing each layer in the lists above.
+If you haven't seen a company's safeguards set out layer by layer, read Anthropic's plan against misuse from October 2024 (the lens shows its planned deployment safeguards). Try placing each layer in the lists above.
 
 - Optional: [[../Lenses/Anthropic - RSP, planned ASL-3 deployment safeguards (October 2024)|Responsible Scaling Policy (Anthropic)]]
-- Optional: [[../Lenses/Shah - Google DeepMind's approach, from Misuse to Limitations|An Approach to Technical AGI Safety and Security (Google DeepMind)]]
 
 Ryan Greenblatt and Buck Shlegeris of Redwood Research describe two lines of defense against a model that may be hiding misaligned goals. Read it for what each line has to assume about the model.
 
