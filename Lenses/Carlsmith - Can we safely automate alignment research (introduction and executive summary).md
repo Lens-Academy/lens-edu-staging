@@ -9,4 +9,4 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/carlsmith-can-we-safely-automate-alignment-research]]
 from:: # 1\. Introduction ^1-introduction
-to:: I think we should be trying extremely hard to make it work.
+to:: So despite the many ways that automating alignment research could fail, I think we should be trying extremely hard to make it work.

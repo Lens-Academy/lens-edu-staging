@@ -58,11 +58,11 @@ How well could you judge a plan to have AI do much of the work of aligning more 
 ## Helpful first
 
 ## Lenses
-Several AI companies hope that AI can do much of the work of aligning the AI that comes after it. Start with the case for this plan from Jan Leike, who led OpenAI's alignment team when he wrote it in 2022. Read the list of five reasons at the top, then "2. A more modest goal" and "3. Evaluation is easier than generation".
+Several AI companies hope that AI can do much of the work of aligning the AI that comes after it. Start with the case for this plan from Jan Leike, who led OpenAI's alignment team when he wrote it in 2022. The lens shows his list of five reasons from the top of the post, then "2. A more modest goal" and "3. Evaluation is easier than generation".
 
-- [[../Lenses/leike-why-im-optimistic-about-our-alignment-approach|Why I'm optimistic about our alignment approach (Jan Leike)]]
+- [[../Lenses/Leike - Five reasons for optimism, a more modest goal, and evaluation is easier than generation|Why I'm optimistic about our alignment approach (Jan Leike)]]
 
-Joe Carlsmith's essay maps the ways the plan could fail and what might be done about each. Read "1. Introduction" and "1.1 Executive summary", stopping at "2. Why is automating alignment research so important?". Notice which kinds of alignment research he thinks are easier to check, and what changes if the AI is scheming.
+Joe Carlsmith's essay maps the ways the plan could fail and what might be done about each. The lens shows "1. Introduction" and "1.1 Executive summary". Notice which kinds of alignment research he thinks are easier to check, and what changes if the AI is scheming.
 
 - [Can we safely automate alignment research? (Joe Carlsmith, LessWrong)](https://www.lesswrong.com/posts/nJcuj4rtuefeTRFHp/can-we-safely-automate-alignment-research)
 
