@@ -84,7 +84,7 @@ The cards below show the plan being tried, and Leike's answer to one more object
 id:: a51b511b-8075-465c-8d97-82a43b9a7077
 level:: basic
 content:: What is the plan to have AI do much of the work of aligning more capable AI, and what question do most of the arguments over whether it can work turn on?
-example-answer:: The plan is to use AI systems, before they are far more capable than people, to do much of the alignment research needed to make the next, more capable systems safe, so that safety work can keep pace as AI speeds up AI progress. Most of the debate turns on whether people can check alignment research the AI does that they couldn't have done themselves: if they can't, research that is subtly wrong, by mistake or on purpose, could be relied on.
+example-answer:: The plan is to use AI systems to do much of the alignment research needed to make the next, more capable systems safe, so that safety work can keep pace as AI speeds up AI progress. Most of the debate turns on whether people can check alignment research the AI does that they couldn't have done themselves: if they can't, research that is subtly wrong, by mistake or on purpose, could be relied on.
 assessment-instructions:: Target mental model: The plan is to have AI systems do much of the research needed to align later, more capable AI, so that people don't have to solve the whole problem themselves and safety work can keep up with AI-driven progress. Most arguments over it turn on whether people can check the AI's research, especially where there is no clear test of success: if they can't, research that looks right but is wrong, through honest error or sabotage, could be relied on for systems where mistakes are very costly.
 
 #### Question: Open
