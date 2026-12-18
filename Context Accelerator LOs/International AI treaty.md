@@ -87,3 +87,120 @@ Both core readings come from researchers who want an agreement to work. The card
 - Going further: [[../Lenses/okeefe-chips-for-peace-how-the-u-s-and-its-allies-can-lead-on-safe-and-beneficial-ai|Chips for Peace (Lawfare)]]: Cullen O'Keefe's 2024 proposal for an agreement led by the US and its allies, a different design from a US–China halt. Read from "Chips for Peace: Three Commitments for Three Grand Challenges" to the end.
 - Going further: [[../Lenses/AI Safety Atlas (Google Docs)/Atlas - Strategies - ASI Safety Strategies|ASI Safety Strategies (AI Safety Atlas)]]: a short survey of plans for world coordination, including a global moratorium and several versions of a "CERN for AI". Read only "World Coordination".
 - Going further: [The Framework Convention on Artificial Intelligence (Council of Europe)](https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence): the Council of Europe's own overview of its 2024 treaty, including what it doesn't cover.
+
+## Tests
+#### Question: Open
+id:: c8c344f3-f3b5-4910-a3aa-d1f5d0d1429c
+level:: basic
+content:: A binding international agreement to limit frontier AI has to say what it limits and how compliance would be checked. Give one kind of limit such agreements propose, and explain why checking compliance is often seen as the crux.
+example-answer:: One proposal is a cap on the compute used to train a model; others ban particular dangerous AI behaviors or halt work on superintelligence. Checking is the crux because a lead in AI could be decisive, so each side, above all the US and China, fears the other would cheat in secret. With reliable ways to check, neither has to take the other's word.
+assessment-instructions:: Target mental model: Proposed agreements limit frontier AI in a few ways: red lines (bans on particular dangerous uses or behaviors, such as AI that copies itself without human approval), caps on the compute used to train a model, or a halt on developing superintelligence until it can be built safely. Because a lead in AI could be decisive, each party (above all the US and China) fears the others would secretly break the agreement, and won't hold back unless it can confirm that the others do too. Ways to check compliance let the parties rely on evidence rather than trust. One kind of limit plus this reasoning is enough.
+
+#### Question: Open
+id:: 14e9192a-f88b-4f47-a2f6-ebe5806f79c7
+content:: Some propose a "CERN for AI": countries pool money and researchers in one joint project where the most advanced AI is developed. How could such a project reduce risk from advanced AI, and what is one main objection to it? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How it could reduce risk, any one of: frontier work happens in one place, so fewer developers and countries race each other and cut corners on safety; many countries oversee the work together, so it is more open to scrutiny; it can afford to spend heavily on safety and apply one set of safety standards; it shares the benefits, so countries have less reason to build their own; if rivals such as the US and China both join, it takes the place of a race between them.
+- 50: One main objection, any one of: it doesn't stop countries or companies outside it from building their own advanced AI unless it comes with limits on them and a way to check those limits; it concentrates enormous power in whoever controls it, or makes one target for theft or sabotage; pooling resources could speed up progress toward dangerous AI; rivals would struggle to agree on who controls it, or wouldn't share their best people and secrets with each other; leading companies might not join or hand over their work.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "With frontier work in one shared lab there's no race between countries, so the lab can afford to put safety first. But unless everyone else is barred from building their own, it's just one more developer, and it would put huge power in the hands of whoever runs it."
+
+#### Question: Open
+id:: c4b65dd0-99cb-48eb-8f9e-a5b2a50eb86b
+content:: Under some US–Russian nuclear treaties, each side could send inspectors to the other's declared sites a limited number of times a year, to count missiles and warheads. Suppose an AI agreement allowed the same kind of visits to each country's declared data centers. Name one thing such visits could confirm, and one kind of violation they would likely miss. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: Something the visits could confirm at the declared sites, any one of: that the number and kind of advanced chips match what was declared (for example by checking chip serial numbers); that chips haven't been tampered with; that the site's total computing power is within agreed limits; from activity logs or training records, that no training run broke the limits; that required security measures or approved chip models are in place.
+- 50: A violation the visits would likely miss, any one of: a secret data center that was never declared (including one disguised as another kind of facility or split across many small sites); a training run done between visits, with its traces removed or its software changed before inspectors arrive; chips moved out before a visit and back afterwards; model weights copied and used elsewhere; uses of the chips that leave no record the inspectors can read. Doesn't count if the answer says the visits couldn't check the chips at the declared sites themselves.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Inspectors could check that the chips in each data center match the declared list, but they wouldn't find a secret data center the country never declared."
+
+#### Question: Choice
+id:: 514814cd-16ad-4375-843c-bf00acb5962b
+content:: Suppose the US and China agree to limit very large AI training runs. Which of these ways of checking China's compliance could the US use without anything being done by China's government or by the companies that make AI chips?
+options::
+- [x] Rewarding insiders at Chinese labs who report hidden training runs
+- Reading the activity logs of chips in Chinese data centers
+- Having chips sold to Chinese firms report their own location
+- Auditing a register of the advanced chips held by Chinese firms
+shuffle:: true
+
+#### Question: Open
+id:: 0f5bf619-86a5-4a76-8549-00a9af9992fd
+content:: Suppose an agreement required every new advanced AI chip to have built-in features that report where the chip is and signal when many chips are linked for a very large training run. Beyond the countries that sign, whose cooperation would this need? And name one way a country set on cheating might get around it. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Whose cooperation: the companies that design and make advanced chips (such as Nvidia and TSMC), or the countries where chips are made, since the features have to be built in when chips are designed and manufactured. Accept "chipmakers" or "the chip industry".
+- 50: A way around it, any one of: using advanced chips already made without the features ("legacy" chips already in circulation); making its own chips without the features in its own factories; tampering with the chips or their firmware or drivers, or running its own software to bypass the checks; spoofing the location reports; smuggling chips or keeping them out of reach of the reporting system; splitting the work into runs or clusters small enough not to set off the signal. Doesn't count: simply refusing to sign, since the question is about a country that has signed and wants to cheat.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It needs the chipmakers, such as Nvidia and TSMC, to build the features in. A cheater could train on older chips that were made before the rule and don't have them."
+
+#### Question: Choice
+id:: e6f4fe35-6ce7-4acc-8750-f7ab6f04ea1c
+content:: Could the US and China check each other's compliance with an AI agreement without setting up any international agency to do it?
+options::
+- [x] Yes: US–Soviet arms treaties were checked by each side's own means
+- No: only a neutral agency could judge compliance fairly for both sides
+- No: governments can't inspect each other's data centers directly
+- Only if a central body kept a register of every advanced chip
+shuffle:: true
+
+#### Question: Open
+id:: 9cc6fc9e-80f0-49ee-85dd-54141f1ed8c8
+content:: Some argue that an "IAEA for AI", modeled on the agency that inspects countries' nuclear programs, fits AI poorly. Give one way AI differs from nuclear technology that supports this view, and one feature of frontier AI that supporters of such an agency say makes it workable anyway. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A difference that supports the critics, any one of: there is no scarce material like enriched uranium or plutonium to account for, since algorithms and trained models are software that can be copied and hidden; AI is mostly built by private companies rather than governments; AI chips are far more numerous than nuclear facilities and have many ordinary uses, and AI is spreading through the whole economy, so controls are costlier and harder to draw; AI progresses so fast that rules and thresholds go stale; countries won't accept a deal where a few keep advanced AI and the rest give it up, because AI's benefits are so broad.
+- 50: A feature supporters point to, any one of: training a frontier model needs huge numbers of specialized chips, made by a handful of companies, so chips can be counted and tracked much as nuclear material is; frontier training needs large data centers that draw a lot of power and are hard to hide; only a few developers work at the frontier; the IAEA already inspects a civilian industry with legitimate uses (nuclear power), so dual use needn't rule it out; chips could carry built-in mechanisms that help verification. Doesn't count if the feature given is a property of AI in general that doesn't help checking (such as "AI is dangerous too").
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Unlike uranium, a trained model is just a file that can be copied. But training one at the frontier needs huge numbers of chips from a few makers, and those can be counted and tracked."
+
+#### Question: Choice
+id:: 6d02f647-329f-43f2-96a8-5dfb66717aac
+content:: Which of these weapons treaties has no inspection system for checking that its members comply?
+options::
+- [x] Biological Weapons Convention
+- Chemical Weapons Convention
+- Nuclear Non-Proliferation Treaty
+shuffle:: true
+
+#### Question: Open
+id:: 5f622244-0630-4255-b6d8-39bc1897d021
+content:: Some propose "red lines": bans on particular dangerous AI behaviors, such as AI that can copy itself onto other computers without human approval. How would checking compliance with such a ban differ from checking a cap on the compute used to train a model? And what is one main objection to red lines? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The difference: a compute cap can be checked through physical things (counting chips, watching data centers and power use, inspecting training records), before or during training; a ban on a behavior can't be read off the compute used, so it needs testing the models themselves for the ability (dangerous-capability evaluations), which needs access to the models or developers and comes only once a model is trained. Accept either half if the contrast is clear.
+- 50: One main objection, any one of: the behaviors are hard to define precisely enough for countries to agree on them; tests can miss an ability or be gamed, so compliance can't be shown with confidence; the ban bites only once a dangerous model exists, which may be too late (for example if its weights leak); checking needs intrusive access to secret models; it doesn't limit progress towards the ability, only having it; without verification and enforcement it is only a statement of intent.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A compute cap can be checked by counting chips, but a ban on self-copying AI means testing each model for that ability, after it's trained. And tests can miss abilities, so no one can be sure the ban is kept."
+
+#### Question: Open
+id:: 1fc3c748-29f6-4f53-a4d6-51e452c2c4a7
+content:: Suppose an agreement capped the number of advanced AI chips each country may hold. Why would the fact that these chips are dual use (they serve both civilian and military purposes) make such a cap hard to agree and enforce? And what is one way an agreement could limit dangerous AI development at lower cost to countries? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why dual use makes it hard: the same chips run ordinary AI services, the wider economy, science and military systems, so a cap costs countries growth and power and they will resist it; and allowed and forbidden uses run on the same hardware, so it is hard to draw the line or tell whether chips are being used for something banned.
+- 50: A cheaper way, any one of: limit what chips are used for rather than how many a country holds, for example by capping the size of individual training runs or the largest clusters; allow chips for declared uses and monitor their use (by inspections, activity logs or built-in mechanisms); ban only particular dangerous capabilities or behaviors (red lines); share the benefits of advanced AI with countries that accept limits, so the cost to them is smaller. Doesn't count: dropping limits altogether.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The same chips run everything from chatbots to science to weapons, so no country wants to give them up, and you can't tell from a chip what it's being used for. It would cost less to cap only the size of training runs and leave ordinary use alone."
+
+#### Question: Open
+id:: d8e0786c-6563-40d9-9161-d63acde99bc8
+content:: A proposed agreement would ban training AI models above a set size for ten years. It would be checked by keeping a register of where every advanced AI chip is, which an international agency's inspectors audit. What gap in this checking would a country set on cheating most likely exploit, and what other way of checking compliance could help close it? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The gap: chips that never enter the register or leave it, any one of: chips smuggled or diverted; chips made in the country's own factories and not declared; chips made before the register began; a secret data center whose chips aren't declared. Also accept: the register shows where chips are but not what they are used for, so declared chips could run a banned training run between audits.
+- 50: Another way of checking that addresses the gap given, any one of: watching from outside (satellite images, power use, trade or financial records) to find undeclared data centers or chip purchases; rewarding and protecting whistleblowers; inspecting chip factories to count what they make; built-in hardware features that report chips' location or use; inspecting data centers' activity logs and training records, or continuous monitoring. The method must plausibly help with the gap the answer gives.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A cheater could make chips in its own factories and never declare them. Satellite images and power-use data could help find the undeclared data center they'd end up in."
+
+#### Question: Choice
+id:: 63e4f5b5-9b4a-479f-98f5-f973e6865581
+content:: The Council of Europe's Framework Convention on AI, opened for signature in 2024, is the first legally binding international treaty on AI. What limits does it set on training frontier AI models?
+options::
+- [x] None: it covers AI's effects on human rights and democracy
+- A cap on the compute used to train any single model
+- A licence before training any model above a set size
+- Reporting each large training run to a treaty body
+shuffle:: true

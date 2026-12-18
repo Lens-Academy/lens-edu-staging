@@ -52,9 +52,9 @@ When someone says today's chatbots behave well, so aligning advanced AI may be e
 ## Helpful first
 
 ## Lenses
-Today's models mostly behave well; the question is what that tells us about aligning more capable AI. Start with Anthropic researchers on fixing a failure that testing found in their Claude models. Read the Introduction, then "Limitations" and "Discussion": notice what they think carries over beyond the cases trained, and what they say their results don't show.
+Today's models mostly behave well; the question is what that tells us about aligning more capable AI. Start with Anthropic researchers on fixing a failure that testing found in their Claude models. The lens shows the Introduction, then "Limitations" and "Discussion": notice what they think carries over beyond the cases trained, and what they say their results don't show.
 
-- [[../Lenses/kutasov-teaching-claude-why|Teaching Claude Why (Anthropic)]]
+- [[../Lenses/Kutasov and Jermyn - Teaching Claude why (introduction, limitations, discussion)|Teaching Claude Why (Anthropic)]]
 
 Evan Hubinger, an alignment researcher at Anthropic, explains why he is fairly positive about today's models and still worried about future ones. Notice which reasons for difficulty he thinks we haven't yet run into.
 
