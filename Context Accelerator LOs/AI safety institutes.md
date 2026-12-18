@@ -74,7 +74,7 @@ In 2025 the UK and US institutes were renamed. The UK government's announcement 
 
 - [[../Lenses/technology-tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change|AI Safety Institute becomes AI Security Institute (UK government)]]
 
-Four months later the US Commerce Secretary announced the American change. Compare its stated priorities with the UK's.
+The US followed in June 2025; compare its stated priorities with the UK's.
 
 - [Statement on transforming the US AI Safety Institute (US Department of Commerce)](https://www.commerce.gov/node/7172)
 

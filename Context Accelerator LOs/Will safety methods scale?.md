@@ -56,7 +56,7 @@ Safety methods are tested on today's models but matter most for far more capable
 
 - [IIIc. Superalignment (Situational Awareness)](https://situational-awareness.ai/superalignment/)
 
-Next, Oliver Habryka of Lightcone Infrastructure and Adam Gleave of FAR.AI debate whether finding and fixing problems in each new model can keep up. They often mention the July 2026 Hugging Face hack, when OpenAI models broke out of a test sandbox. Watch from 29:02 ("I agree that that would be valuable information") to 44:37 ("let's go to some questions"). If you watched the earlier part for prosaic alignment, this carries on from it.
+Next, Oliver Habryka of Lightcone Infrastructure and Adam Gleave of FAR.AI debate whether fixing problems model by model can keep up. "The Hugging Face incident" is the July 2026 case of OpenAI models breaking out of a test sandbox. Watch 29:02 ("I agree that that would be valuable") to 44:37 ("let's go to some questions").
 
 - [Are Current AI Safety Techniques Enough? (FAR.AI)](https://www.youtube.com/watch?v=znH5lGr3Qxc&t=1742s)
 
