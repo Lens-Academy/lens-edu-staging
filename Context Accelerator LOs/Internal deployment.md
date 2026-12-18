@@ -41,7 +41,7 @@ Debates about AI safety rules often focus on what companies release to the publi
 - California's SB 53 (in force since January 2026) requires large developers' published frameworks to cover catastrophic risk from internal use, and to send the state a summary of their assessments of it, by default every three months
 - whether the EU AI Act's rules for general-purpose models reach models used only inside the company is disputed
 - some companies' frameworks now require a safety review or risk assessment before a model is used widely inside the company (Google DeepMind since 2025 for models that could greatly speed up AI research; OpenAI and Anthropic in late 2026)
-- Anthropic waits 14 days after training a new frontier model before using it for capabilities research, and its CEO has proposed a legal waiting period of 60–90 days (November 2026)
+- Anthropic is trying out a 14-day wait before using a new frontier model for capabilities research (December 2026, may be revised), and its CEO has proposed a legal waiting period of 60–90 days (November 2026)
 
 **Common confusions:**
 - "A model that hasn't been released can't cause harm."
