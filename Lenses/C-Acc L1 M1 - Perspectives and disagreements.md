@@ -266,6 +266,7 @@ from:: # 3. Extinction doctrine
 to:: at the very least, the permanent disempowerment of humanity.[^cite-58]
 
 #### Article
+source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
 from:: While the extinction doctrine largely agrees
 to:: permanent subjugation of all of humanity.
 
