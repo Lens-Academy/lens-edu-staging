@@ -1,6 +1,6 @@
 ---
 id: 52a476dc-b1f6-4509-abab-4a9e8dc9df80
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -50,6 +50,10 @@ When you read that an AI model resisted shutdown, blackmailed someone or cheated
 ## Requires
 
 ## Helpful first
+- [[Specification gaming]]
+- [[Reasoning models]]
+- [[Instrumental convergence]]
+- [[Sycophancy]]
 
 ## Lenses
 Reports of AI models cheating, blackmailing or resisting shutdown come from very different settings. The two core readings show one setting built to provoke misbehavior and one from everyday use.

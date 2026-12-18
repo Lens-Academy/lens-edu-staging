@@ -56,6 +56,10 @@ How well could you judge whether a set of AI safeguards really adds up to layere
 ## Requires
 
 ## Helpful first
+- [[Endgame strategies]]
+- [[Threat models]]
+- [[AI control]]
+- [[Preventing misuse]]
 
 ## Lenses
 Most AI safety plans stack several imperfect safeguards instead of trusting one. The question is when stacking really multiplies protection. The AI Safety Atlas lens shows the opening of its page on socio-technical strategies and its "Defense-in-Depth" section: it sets out the Swiss cheese idea and what the idea depends on.
