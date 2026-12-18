@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what people are proposing when they call for a binding international agreement on advanced AI, and what it would take to make one work. Proposals range from an international agency modeled on the one that inspects nuclear programs to a halt on building superintelligence. Know the precedents they draw on, mainly nuclear arms control, the main obstacles, such as distrust between the US and China, and the ways compliance could be checked, from tracking chips to whistleblowers.
+Understand what people propose when they call for a binding international agreement on advanced AI, and what it would take to make one work. Proposals range from an agency modeled on the one that inspects nuclear programs to a halt on building superintelligence. Know the precedents they draw on, mainly nuclear arms control, the main obstacles, such as distrust between the US and China, and how compliance could be checked, from tracking chips to whistleblowers.
 
-Many plans for getting safely through the arrival of advanced AI, such as slowing down together with China or stopping the race to superintelligence, rely on the leading countries agreeing on limits and checking that they're kept. Knowing what such an agreement would involve helps you judge how realistic a plan that depends on one is, and what work, technical or diplomatic, would make it more so.
+Many plans for getting safely through the arrival of advanced AI, such as slowing down together with China, rely on the leading countries agreeing on limits and checking that they're kept. Knowing what such an agreement would involve helps you judge how realistic those plans are, and what technical or diplomatic work would make them more so.
 
 **What you'll be able to do:**
 - Given a proposal for an international agreement on AI, say which of the **limits an agreement could set** and the **bodies an agreement could create** it includes, and what it leaves open, such as who has to join or how compliance is checked.

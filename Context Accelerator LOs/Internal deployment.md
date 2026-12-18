@@ -14,7 +14,7 @@ Debates about AI safety rules often focus on what companies release to the publi
 - When asked, say how internal deployment differs from a rogue internal deployment, in which a model runs on its developer's computers without the usual monitoring and safeguards.
 - Given a rule, law or company commitment, say whether it would cover a model used only inside the company and, if it might not, which of the **ways rules can miss internal use** applies.
 - Given one of the **proposals for governing internal use**, say what it is meant to prevent and one difficulty or cost it faces. For example, a waiting period gives time to test a model before it speeds up work on its successor, but a company that waits may fall behind rivals that don't, unless all of them have to.
-- Given one of the **steps taken so far**, say which of the **proposals for governing internal use** it puts into practice, and whether it is a legal requirement or a company's own rule.
+- Given one of the items under **where things stand**, say which of the **proposals for governing internal use** it puts into practice, if any, and whether it is a legal requirement or a company's own rule.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Features of internal use that bear on risk:**
@@ -31,13 +31,13 @@ Debates about AI safety rules often focus on what companies release to the publi
 - regulators and the public depend on the company to tell them which models it runs internally and how
 
 **Proposals for governing internal use:**
-- risk assessments before internal deployment, not only before release, with the safeguards a company's framework requires applying to internal use too
+- risk assessments before a model is used inside the company, not only before release, signed off by someone other than the team that wants to use it
 - a waiting period between finishing a much more capable model and using it to work on future models
 - control measures for internal agents: monitoring what they do, running them in sandboxes and giving them only the permissions their task needs
 - internal usage rules: who in the company may use the most capable models, and for what
 - reporting to a government body which models are in internal use, what tests found and any serious incidents
 
-**Steps taken so far (as of December 2026):**
+**Where things stand (as of December 2026):**
 - California's SB 53 (in force since January 2026) requires large developers' published frameworks to cover catastrophic risk from internal use, and to send the state a summary of their assessments of it, by default every three months
 - whether the EU AI Act's rules for general-purpose models reach models used only inside the company is disputed
 - some companies' frameworks now require a safety review or risk assessment before a model is used widely inside the company (Google DeepMind since 2025 for models that could greatly speed up AI research; OpenAI and Anthropic in late 2026)
