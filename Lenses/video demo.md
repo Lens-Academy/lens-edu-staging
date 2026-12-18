@@ -12,7 +12,7 @@ This lens shows how to embed a timestamped video excerpt from a transcript file.
 #### Video
 source:: [[../video_transcripts/kurzgesagt-ai-humanitys-final-invention]]
 show:: 0:00-0:45
-%% The {--{"author":"Iris show-switch's AI","timestamp":1797592035443}@@from:: and to:: fields are--}{++{"author":"Iris show-switch's AI","timestamp":1797592035443}@@show:: field is++} optional. Without {--{"author":"Iris show-switch's AI","timestamp":1797592035443}@@them,--}{++{"author":"Iris show-switch's AI","timestamp":1797592035443}@@it,++} the {++{"author":"Iris show-switch's AI","timestamp":1797592035443}@@whole ++}video {--{"author":"Iris show-switch's AI","timestamp":1797592035443}@@will just play from the start / until the end.--}{++{"author":"Iris show-switch's AI","timestamp":1797592035443}@@plays.++} %%
+%% The show:: field is optional. Without it, the whole video plays. %%
 #### Chat
 instructions::
 This is a demo chat after a video segment. Ask what the learner noticed about the video player, transcript, and timestamp range.
