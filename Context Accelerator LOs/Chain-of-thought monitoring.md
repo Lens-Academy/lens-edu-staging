@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand chain-of-thought monitoring: reading a reasoning model's written-out reasoning, usually with another model, to catch it planning to misbehave. Know why this works on current models, and the ways the reasoning can stop showing what really drives a model, including training that teaches it to hide its intent. Know the evidence, as of December 2026, that frontier models are getting harder to monitor this way.
+Understand chain-of-thought monitoring: reading the reasoning that a reasoning model writes out, usually with another AI model, to catch it planning to misbehave. Know why this works on current models, and the ways the written reasoning can stop showing what really drives a model, including training that teaches the model to hide its intent. Know the evidence, as of December 2026, that frontier models are getting harder to monitor this way.
 
 Visible reasoning is one of the few ways to see what a model intends rather than only what it does, and some companies' safety plans lean on it. Knowing how fragile it is helps you judge claims that a model has been checked this way, and decisions that give up some capability to keep reasoning readable.
 

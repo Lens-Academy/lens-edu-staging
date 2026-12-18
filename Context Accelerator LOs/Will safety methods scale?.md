@@ -56,11 +56,11 @@ Safety methods are tested on today's models but matter most for far more capable
 
 - [[../Lenses/Aschenbrenner - The superalignment problem and the intelligence explosion|IIIc. Superalignment (Situational Awareness)]]
 
-Next, Oliver Habryka of Lightcone Infrastructure and Adam Gleave of FAR.AI debate whether fixing problems model by model can keep up. "The Hugging Face incident" is the July 2026 case of OpenAI models breaking out of a test sandbox. The lens runs from 29:02 ("I agree that that would be valuable") to 44:37, just before "let's go to some questions".
+Next, Oliver Habryka of Lightcone Infrastructure and Adam Gleave of FAR.AI debate whether fixing problems model by model can keep up with more capable models. When they mention "the Hugging Face incident", they mean the July 2026 case of OpenAI models breaking out of a test sandbox. The lens runs from 29:02 ("I agree that that would be valuable") to 44:37, just before "let's go to some questions".
 
 - [[../Lenses/Habryka and Gleave - Are current safety techniques enough, 29.02 to 44.37 (video only)|Are Current AI Safety Techniques Enough? (FAR.AI)]]
 
-One of Gleave's layers of defence is control. If you're unsure which AIs Redwood Research means it for, and for how long, the lens shows the start of "Control is likely achievable for early transformatively useful AIs", up to its first subheading, and "For how long will we have controllable and transformatively useful AI?".
+One of Gleave's layers of defence is AI control. If you're unsure which AI systems Redwood Research means control to cover, and for how long, the lens shows the start of "Control is likely achievable for early transformatively useful AIs", up to its first subheading, and "For how long will we have controllable and transformatively useful AI?".
 
 - Optional: [[../Lenses/Greenblatt and Shlegeris - Control for early transformatively useful AIs, and for how long|The case for ensuring that powerful AIs are controlled (AI Alignment Forum)]]
 

@@ -6,12 +6,12 @@ courses:
 ---
 Understand why the chips that frontier AI runs on pass through so few hands, and why that gives governments a grip on AI. A leading AI chip is typically designed by Nvidia or one of a handful of others, and made by TSMC, mostly in Taiwan, using machines, some of which only ASML can build. Know what keeps each step so hard to enter, and what has to stay true for the chain to work as a lever.
 
-Export controls, chip tracking and plans for checking an international agreement all rely on a few points in this chain that governments can reach. Knowing where those points are, and how hard they would be to route around, helps you judge how much such measures can achieve, and for how long.
+Export controls, chip tracking and plans for checking an international agreement all rely on a few points in this chain that governments can reach. If you know where those points are, and how hard they would be to route around, you can judge how much such measures can achieve, and for how long.
 
 **What you'll be able to do:**
 - Given one of the **stages of the supply chain**, name the firm or firms that lead it (as of late 2026) and say in a sentence what that stage contributes to a finished AI chip.
 - Given one of the **reasons for concentration**, say in a sentence or two how it keeps a stage in few hands, and name a stage where it matters most.
-- When asked, say in two or three sentences why a supply chain held by a few firms, most of them based in the US or allied countries, lets governments influence who can build frontier AI, and what has to stay true for that to keep working.
+- When asked, say in two or three sentences why it matters that the supply chain is held by a few firms, most of them based in the US or allied countries: why that lets governments influence who can build frontier AI, and what has to stay true for that to keep working.
 - Given a measure that works through chips, such as a ban on selling chipmaking machines to a country or a requirement that exported chips report their location, say which **stage of the supply chain** it relies on and which governments or firms have to go along with it.
 - When asked, say in a sentence or two why Taiwan matters to the supply chain, and what a disruption there, such as a blockade, would mean for the supply of AI chips.
 - Given a development, such as a new chip factory outside Taiwan, a Chinese firm making advanced chips without the newest machines, or an AI developer switching to chips it designs itself, say which **stage of the supply chain** it affects and whether it makes that stage more or less concentrated, or easier or harder for governments to reach.
@@ -43,15 +43,15 @@ How well do you know where AI chips come from, and why that gives governments a 
 ## Helpful first
 
 ## Lenses
-A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. The lens starts with the opening of the lithography chapter, shown without its title, then gives "Foundries and Fabs" up to "Key evaluation criteria" and the openings of "Memory and HBM" and "Advanced Packaging"; each opening runs to just after its chokepoint card. At each stage, notice what stops a rival catching up.
+A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. The lens starts with the opening of the lithography chapter, shown without its title, then gives "Foundries and Fabs" up to "Key evaluation criteria" and the openings of "Memory and HBM" and "Advanced Packaging". Each opening runs to just after its chokepoint card. At each stage, notice what stops a rival catching up.
 
 - [[../Lenses/Sharma - Lithography, foundries, memory and packaging|How AI Chips Are Made (Chip Supply Chain)]]
 
-The guide's "Geopolitics" chapter turns to what governments do with the chain. The lens shows the chapter's opening, up to its account of the US export-control campaign, for why it matters which countries hold each stage.
+The guide's "Geopolitics" chapter turns to what governments do with the chain. The lens shows the chapter's opening, up to its account of the US export-control campaign. Read it for why it matters which countries hold each stage.
 
 - [[../Lenses/Sharma - Geopolitics, chokepoints and who holds them|Geopolitics, from How AI Chips Are Made (Chip Supply Chain)]]
 
-The guide says little about why AI developers stick with Nvidia. If that's new to you, read "Software Ecosystem Gaps" in this July 2025 Epoch AI piece; "Manufacturing Limitations and Export Controls" covers making chips without the newest machines.
+The guide says little about why AI developers stick with Nvidia. If the reasons are new to you, read "Software Ecosystem Gaps" in this July 2025 Epoch AI piece. Its section "Manufacturing Limitations and Export Controls" covers making chips without the newest machines.
 
 - Optional: [[../Lenses/blablov-why-china-isnt-about-to-leap-ahead-of-the-west-on-compute|Why China Isn't About to Leap Ahead of the West on Compute (Epoch AI)]]
 
@@ -61,8 +61,8 @@ If you want to know how far TSMC's Arizona factory has reduced the reliance on T
 
 The cards add two chapters of the guide that the path skips.
 
-- Going further: [[../Lenses/Sharma - Chip design, EDA and IP|Chip Design, from How AI Chips Are Made (Chip Supply Chain)]]: the design stage, including the software only three firms sell and the custom chips that large AI developers now design, mostly with Broadcom. The lens shows "Chip Design, EDA and IP" up to "Key evaluation criteria".
-- Going further: [[../Lenses/Sharma - The economics of AI chips|Economics, from How AI Chips Are Made (Chip Supply Chain)]]: what each part of one Nvidia chip costs to make, and which firms along the chain earn most. The lens shows "The Economics of AI Chips" up to "Key evaluation criteria".
+- Going further: [[../Lenses/Sharma - Chip design, EDA and IP|Chip Design, from How AI Chips Are Made (Chip Supply Chain)]]: the design stage, including the design software that only three firms sell and the custom chips that large AI developers now design, mostly with Broadcom. The lens shows "Chip Design, EDA and IP" up to "Key evaluation criteria".
+- Going further: [[../Lenses/Sharma - The economics of AI chips|Economics, from How AI Chips Are Made (Chip Supply Chain)]]: what each part of one Nvidia chip costs to make, and which firms along the chain earn the most. The lens shows "The Economics of AI Chips" up to "Key evaluation criteria".
 
 ## Tests
 #### Question: Open

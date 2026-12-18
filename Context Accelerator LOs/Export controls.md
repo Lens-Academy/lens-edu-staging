@@ -6,7 +6,7 @@ courses:
 ---
 Understand how the US and its allies have tried to slow China's AI progress by limiting its access to advanced chips, and why people disagree about whether these export controls work. The controls cover the chips themselves, the machines needed to make them and, since November 2026, renting chips in data centers abroad. Each round of rules has met workarounds, and the debate turns on whether the controls buy lasting time or mainly push China to build its own chip industry.
 
-Export controls are among the few measures in force that limit who can build frontier AI, and arguments about racing China often rest on how well they work. Knowing what they can and can't do helps you weigh claims about how far ahead the US is, and plans that depend on controlling chips.
+Export controls are among the few measures in force that limit who can build frontier AI, and arguments about racing China often rest on how well they work. If you know what the controls can and can't do, you can weigh claims about how far ahead the US is, and plans that depend on controlling chips.
 
 **What you'll be able to do:**
 - Given one of the routes in **What the controls restrict**, say how the controls try to close it and one way it has been got around. For example, Chinese companies rented chips in data centers in Southeast Asia until the November 2026 rule.
@@ -52,7 +52,7 @@ Export controls are among the few measures in force that limit who can build fro
 How well do you know US chip export controls on China and the debate over whether they work?
 - I follow the rules as they change, and could give the strongest case for and against them and what each rests on. → mastered
 - I know roughly what they restrict and some arguments about them, but not how they've changed or what the arguments assume. → check
-- I know the US limits chip sales to China, but not much more. → prime
+- I know the US restricts chip sales to China, but not much more. → prime
 - This is new to me. → learn
 
 ## Requires
@@ -60,19 +60,19 @@ How well do you know US chip export controls on China and the debate over whethe
 ## Helpful first
 
 ## Lenses
-The controls have been tightened, worked around and partly loosened since 2022, and the same evidence is read both ways. Start with Chris Miller, author of *Chip War*, writing in July 2025. Read all of it, and notice which effects he finds and which he doesn't.
+The controls have been tightened, worked around and partly loosened since 2022, and the same evidence is read both ways. Start with a July 2025 piece by Chris Miller, author of *Chip War*. Read all of it, and notice which effects of the controls he finds and which he doesn't.
 
 - [[../Lenses/Miller - How US export controls have and havent curbed Chinese AI|How US Export Controls Have (and Haven't) Curbed Chinese AI (AI Frontiers)]]
 
-Dario Amodei, Anthropic's CEO, wrote the next piece just after DeepSeek's models surprised many in January 2025. The lens shows "DeepSeek's Models" and "Export Controls", his case for the controls; notice what he thinks a strong Chinese model does and doesn't show.
+Dario Amodei, Anthropic's CEO, wrote the next piece just after DeepSeek's models surprised many in January 2025. The lens shows "DeepSeek's Models" and "Export Controls", where he makes his case for the controls. Notice what he thinks a strong Chinese model does and doesn't show.
 
 - [[../Lenses/Amodei - On DeepSeek and export controls, models and controls sections|On DeepSeek and Export Controls (Dario Amodei)]]
 
-Zilan Qian looks at what the controls do to AI safety work with Chinese researchers. Read it if that link is new to you; the lens shows only "An Impossible Pair: Export Control and China Engagement" and "The 'AI Safety' that Harms AI Safety in China".
+Zilan Qian looks at what the controls do to AI safety work with Chinese researchers. Read it if this effect of the controls is new to you; the lens shows only "An Impossible Pair: Export Control and China Engagement" and "The 'AI Safety' that Harms AI Safety in China".
 
 - Optional: [[../Lenses/Qian - Export controls, China engagement and AI safety in China|Why We Shouldn't Call Export Controls 'AI Safety' (Zilan Qian)]]
 
-These were all written before the November 2026 remote-access rule. If you haven't followed it, this December 2026 piece looks at Malaysia, a hub for chips rented to Chinese firms, and at what the rule reaches.
+The readings so far were all written before the November 2026 remote-access rule. If you haven't followed that rule, read this December 2026 piece. It looks at Malaysia, a hub for chips rented to Chinese firms, and at what the rule reaches.
 
 - Optional: [[../Lenses/Duncan and Sharma - Malaysia shows where chip export controls fall short|Malaysia Shows Where Chip Export Controls Fall Short (CNAS)]]
 

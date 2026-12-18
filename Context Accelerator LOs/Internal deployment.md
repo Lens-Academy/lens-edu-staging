@@ -10,7 +10,7 @@ Debates about AI safety rules often focus on what companies release to the publi
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what internal deployment is, and give two kinds of work AI companies use their own models for internally.
-- Given one of the **features of internal use that bear on risk**, say in a sentence or two how it could make internal use more dangerous, or harder to oversee, than public use. For example, a model doing AI research that has goals its developers didn't intend could influence how its successors are trained and tested.
+- Given one of the **features of internal use that bear on risk**, say in a sentence or two how it could make internal use more dangerous, or harder to oversee, than public use. For example, if a model doing AI research has goals that its developers didn't intend, it could influence how its successors are trained and tested.
 - When asked, say how internal deployment differs from a rogue internal deployment, in which a model runs on its developer's computers without the usual monitoring and safeguards.
 - Given a rule, law or company commitment, say whether it would cover a model used only inside the company and, if it might not, which of the **ways rules can miss internal use** applies.
 - Given one of the **proposals for governing internal use**, say what it is meant to prevent and one difficulty or cost it faces. For example, a waiting period gives time to test a model before it speeds up work on its successor, but a company that waits may fall behind rivals that don't, unless all of them have to.

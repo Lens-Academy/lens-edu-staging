@@ -13,7 +13,7 @@ Many plans for getting through advanced AI safely depend, at some point, on coun
 - Given one of the **international efforts**, say which of the **kinds of outcome** it has produced, and whether any of them binds governments or companies.
 - Given a claim about what international efforts on AI have achieved, such as "the summits produced nothing" or "the world has agreed on how to handle AI risk", say what is right and wrong in it, drawing on the **kinds of outcome**.
 - Given a new international declaration, agreement or body on AI, say which of the **kinds of outcome** it offers, whether it includes the countries and companies that lead in AI, and whether anyone can check that it is followed.
-- When asked, say how the focus of the AI summits has changed since Bletchley Park, and give one reason suggested for the change.
+- When asked, say how the focus of the AI summits has changed since Bletchley Park, and give one reason that has been suggested for the change.
 - Given the Pax Silica declaration, WAICO, or a statement on AI that the US and China haven't joined, say what it shows about how countries are lining up on AI, and how that bears on the chances of an agreement that includes both the US and China.
 
 **International efforts:**
@@ -59,7 +59,7 @@ Start with this September 2026 report from CSIS, a Washington think tank. The le
 
 - [[../Lenses/Collins and Mehta - Global AI governance frameworks and who joins them|The State of AI Global Governance and Its Implications for the U.S.-China Summit (CSIS)]]
 
-The AI summits have changed course since Bletchley Park. If you haven't followed them, read this short piece by Cameron Kerry and Elham Tabassi of Brookings on the New Delhi summit, which they compare with the earlier ones. It's here for how the focus has changed and what the authors think drove the change.
+The AI summits have changed course since Bletchley Park. If you haven't followed them, read this short piece by Cameron Kerry and Elham Tabassi of Brookings on the New Delhi summit, which they compare with the earlier ones. Read it for how the summits' focus has changed and what the authors think drove the change.
 
 - Optional: [[../Lenses/Kerry and Tabassi - Takeaways from the India AI Impact Summit|Takeaways from the India AI Impact Summit (Brookings)]]
 

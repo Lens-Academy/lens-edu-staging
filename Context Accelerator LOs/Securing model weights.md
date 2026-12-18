@@ -10,9 +10,9 @@ Many plans for reducing AI risk quietly assume that a developer decides who runs
 
 **What you'll be able to do:**
 - Given one of the **things a theft would undercut**, say in a sentence or two how stolen weights would undercut it.
-- Given a description of an attacker, say which of the **kinds of attacker** it is closest to, and why stopping it takes more than stopping the kinds before it. (The five kinds are the attackers that RAND's widely used five security levels, SL1 to SL5, are each meant to stop.)
-- Given one of the **routes to the weights**, or a description of an attempt, say which route it uses and name one kind of measure that would make that route harder.
-- When asked, say roughly which of the **kinds of attacker** frontier developers could stop as of December 2026 and which they couldn't, and what the evidence for that is (developers' own statements, reported outside reviews).
+- Given a description of an attacker, say which of the **kinds of attacker** it is closest to, and why stopping it takes more than stopping the less capable kinds. (RAND's widely used five security levels, SL1 to SL5, are each meant to stop one of these five kinds.)
+- Given one of the **routes to the weights**, or a description of an attempt to steal them, say which route it uses and name one kind of measure that would make that route harder.
+- When asked, say roughly which of the **kinds of attacker** frontier developers could stop as of December 2026 and which they couldn't. Say what the evidence for this is: developers' own statements and reported outside reviews.
 - When asked, give two reasons why protecting weights against the most capable states is much harder than protecting them against criminals.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
