@@ -156,7 +156,6 @@ options::
 - Showing one standard refusal message whenever any part blocks a request
 - Having the two filters built by separate teams that don't share their methods
 - Letting the output filter see the user's request as well as the model's answer
-- Retraining both filters every week on newly reported jailbreaks
 shuffle:: true
 
 #### Question: Open
