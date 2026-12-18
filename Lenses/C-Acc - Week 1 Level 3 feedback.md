@@ -12,18 +12,9 @@ tags:
 
 #### Question: Rating
 id:: 87eb7395-0880-4383-850d-84d280e1771e
-content:: How would you rate this week so far?
+content:: How would you rate this week?
 low-label:: Poor
 high-label:: Excellent
-
-#### Question: Choice
-id:: fe146e08-d429-4357-bae7-620abb374f13
-content:: Which levels did you do?
-options::
-- Level 1
-- Level 2
-- Level 3
-multi:: true
 
 #### Question: Open
 id:: 53da5b5a-bc29-40e3-b0ca-608c5d54b039
