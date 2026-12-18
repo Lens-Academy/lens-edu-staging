@@ -76,8 +76,8 @@ If you'd like the checking problem made concrete, John Wentworth puts it through
 
 The cards below show the plan being tried, and Leike's answer to one more objection.
 
-- Going further: [Automated alignment researchers (Anthropic)](https://www.anthropic.com/news/automated-alignment-researchers): Anthropic's April 2026 report of copies of Claude working on an alignment research problem, with the authors' caveats. Read it all.
-- Going further: [[../Lenses/leike-why-im-optimistic-about-our-alignment-approach|Why I'm optimistic about our alignment approach (Jan Leike)]]: the same post as above, for his reply to the worry that automating alignment research also speeds up AI capabilities. Read "Automating alignment research is too similar to automating ML research".
+- Going further: [[../Lenses/Anthropic - Automated alignment researchers|Automated alignment researchers (Anthropic)]]: Anthropic's April 2026 report of copies of Claude working on an alignment research problem, with the authors' caveats. The lens shows the whole post.
+- Going further: [[../Lenses/Leike - Automating alignment research is too similar to automating ML research|Why I'm optimistic about our alignment approach (Jan Leike)]]: the same post as above, for his reply to the worry that automating alignment research also speeds up AI capabilities. The lens shows only the section "Automating alignment research is too similar to automating ML research".
 
 ## Tests
 #### Question: Open
