@@ -51,22 +51,22 @@ How well could you explain the proposals to keep AI safe by limiting it instead 
 
 Next, the other side: alignment researcher Steven Byrnes defends AI that only answers questions, and replies to the competition objection. He has since noted that this 2019 post no longer reflects his thinking, but people still make these replies.
 
-- [In defense of Oracle ("Tool") AI research (Steven Byrnes, LessWrong)](https://www.lesswrong.com/posts/AKtn6reGFm5NBCgnd/in-defense-of-oracle-tool-ai-research)
+- [[../Lenses/Byrnes - In defense of Oracle (Tool) AI research|In defense of Oracle ("Tool") AI research (Steven Byrnes, LessWrong)]]
 
-If satisficing is new to you, watch Robert Miles explain it, from 6:44 ("It seems like whatever we try to maximize") to 9:31 ("in the next video").
+If satisficing is new to you, watch Robert Miles explain it. The lens shows the part of his video from 6:44 ("It seems like whatever we try to maximize") to 9:31 ("in the next video").
 
-- Optional: [AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles, YouTube)](https://www.youtube.com/watch?v=Ao4jwLwT36M)
+- Optional: [[../Lenses/Miles - Maximizers and Satisficers, 6.44 to 9.31 (video only)|AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles, YouTube)]]
 
-Last, AI control, in the case Ryan Greenblatt and Buck Shlegeris of Redwood Research make for it. Read the opening, up to the heading "The control property", and notice how they set control apart from earlier proposals and which AIs they expect it to work for.
+Last, AI control, in the case Ryan Greenblatt and Buck Shlegeris of Redwood Research make for it. The lens shows the opening of the post, without its last few paragraphs. Notice how they set control apart from earlier proposals and which AIs they expect it to work for.
 
-- [[../Lenses/shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
+- [[../Lenses/Greenblatt and Shlegeris - The case for ensuring that powerful AIs are controlled (opening)|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
 
 The cards go further into three of the ways, and a recent design for AI without goals.
 
-- Going further: [[../Lenses/U2 - The Parable of Predict-O-Matic|The Parable of Predict-O-Matic (Abram Demski, Alignment Forum)]]: a 2019 story about a machine built only to make predictions, in a world that acts on them. Read parts 1 and 2.
-- Going further: [MONA: Managed Myopia with Approval Feedback (Google DeepMind, Alignment Forum)](https://www.alignmentforum.org/posts/zWySWKuXnhMDhgwc3/mona-managed-myopia-with-approval-feedback-2): Sebastian Farquhar, David Lindner and Rohin Shah's January 2025 post on a way of training AI agents not to plan for the long term. Read up to "Experimental evidence".
-- Going further: [[../Lenses/lesswrong-low-impact|Low impact (LessWrong wiki)]]: the idea of an AI that avoids large side effects of any kind, rather than a list of bad ones. Read the opening, up to "Introduction: Formalizing low impact seems nontrivial".
-- Going further: [[../Lenses/bengio-safety-from-honesty-in-a-disinterested-ai-predictor|Safety from Honesty in a Disinterested AI Predictor (Yoshua Bengio and others)]]: a technical 2026 paper on Scientist AI, an AI trained to predict rather than to act. Read only the Introduction, up to "Sketch of the Scientist AI".
+- Going further: [[../Lenses/Demski - The Parable of Predict-O-Matic, parts 1 and 2|The Parable of Predict-O-Matic (Abram Demski, Alignment Forum)]]: a 2019 story about a machine built only to make predictions, in a world that acts on them. The lens shows parts 1 and 2.
+- Going further: [[../Lenses/Farquhar, Lindner and Shah - MONA, the approach (before the experiments)|MONA: Managed Myopia with Approval Feedback (Google DeepMind, Alignment Forum)]]: Sebastian Farquhar, David Lindner and Rohin Shah's January 2025 post on a way of training AI agents not to plan for the long term. The lens shows the post up to "Experimental evidence".
+- Going further: [[../Lenses/LessWrong wiki - Low impact (opening)|Low impact (LessWrong wiki)]]: the idea of an AI that avoids large side effects of any kind, rather than a list of bad ones. The lens shows the opening, up to "Introduction: Formalizing low impact seems nontrivial".
+- Going further: [[../Lenses/Bengio and others - Safety from Honesty in a Disinterested AI Predictor (introduction)|Safety from Honesty in a Disinterested AI Predictor (Yoshua Bengio and others)]]: a technical 2026 paper on Scientist AI, an AI trained to predict rather than to act. The lens shows only the Introduction, without its closing outline of the paper.
 
 ## Tests
 
