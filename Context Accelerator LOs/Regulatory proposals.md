@@ -51,9 +51,9 @@ How well do you know the main ways governments could regulate frontier AI develo
 ## Helpful first
 
 ## Lenses
-Calls to "regulate AI" can mean very different rules. Start with a survey of the tools, written in 2024 for newcomers to AI governance. Read "Licensing", "Third-party auditing", "Transparency requirements" and "Whistleblowing". For each, look for what it asks of developers and what can go wrong with it.
+Calls to "regulate AI" can mean very different rules. Start with a survey of the tools, written in 2024 for newcomers to AI governance. The lens shows its sections "Licensing", "Third-party auditing", "Transparency requirements" and "Whistleblowing". For each, look for what it asks of developers and what can go wrong with it.
 
-- [The AI regulator's toolbox (LessWrong)](https://www.lesswrong.com/posts/EyEeznwJuQEgYERAk/the-ai-regulator-s-toolbox-a-list-of-concrete-ai-governance)
+- [[../Lenses/Jones - The AI regulator's toolbox (licensing, auditing, transparency, whistleblowing)|The AI regulator's toolbox (LessWrong)]]
 
 The survey leaves out liability. Gabriel Weil, a law professor and a leading proponent of it, argues that it should come before rules set by regulators. Read it for how he would deal with a catastrophe too large to pay for, and for the limits he concedes.
 
@@ -65,9 +65,9 @@ Little of this is law yet. If you don't know what California's SB 53 and New Yor
 
 The cards add a critique of licensing, whole proposals broken into their parts, and one view of what lighter rules can achieve.
 
-- Going further: [Licensing is neither feasible nor effective for addressing AI risks (Narayanan and Kapoor)](https://www.normaltech.ai/p/licensing-is-neither-feasible-nor): two computer scientists, critics of many AI safety arguments, on why they oppose licensing (June 2023). The whole post is short.
+- Going further: [[../Lenses/Kapoor - Licensing is neither feasible nor effective|Licensing is neither feasible nor effective for addressing AI risks (Narayanan and Kapoor)]]: two computer scientists, critics of many AI safety arguments, on why they oppose licensing (June 2023). The whole post is short.
 - Going further: [[../Lenses/security-cset-ai-governance-at-the-frontier|AI Governance at the Frontier (CSET)]]: a 2025 report setting out who would do what under five US proposals. For practice, read the case studies "Academia: Frontier AI Regulation: Managing Emerging Risks to Public Safety", "State Government: California's Safe and Secure Innovation for Frontier Artificial Intelligence Models Act" (a bill vetoed in 2024) and "Federal Government: Framework to Mitigate AI-Enabled Extreme Risks".
-- Going further: [How valuable are weak AI safety regulations? (LessWrong)](https://www.lesswrong.com/posts/peHyxRozoQbcMSzxm/how-valuable-are-weak-ai-safety-regulations): Michael Dickens, who wants an international ban on superintelligent AI, on what lighter rules such as mandatory testing, transparency and whistleblower protections can and can't do (June 2026). Read part III, "Specific policies, and how they might reduce extinction risk".
+- Going further: [[../Lenses/Dickens - How valuable are weak AI safety regulations, part III|How valuable are weak AI safety regulations? (LessWrong)]]: Michael Dickens, who wants an international ban on superintelligent AI, on what lighter rules such as mandatory testing, transparency and whistleblower protections can and can't do (June 2026). The lens shows part III, "Specific policies, and how they might reduce extinction risk".
 
 ## Tests
 #### Question: Open
