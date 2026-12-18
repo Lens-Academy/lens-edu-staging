@@ -154,7 +154,7 @@ source:: [[../Lenses/Same-lens links demo]]
 # Lens:
 source:: [[../Lenses/video demo]]
 
-%% A Video segment's `show::` lists the parts of the video that play, comma-separated: `show:: 1:05-7:24, 16:25-24:10, 44:16-end`. The player jumps over the gaps, and the transcript and the time estimate leave them out. `start` and `end` stand for the start and end of the video. Parts must be in order and must not overlap. To note why a part is left out, write a %%-comment on the line after `show::`. %%
+%% A Video segment's `show::` lists the parts of the video that play, comma-separated: `show:: 1:05-7:24, 16:25-24:10, 44:16-end`. The player jumps over the gaps, and the transcript and the time estimate leave them out. `start` and `end` stand for where the video's transcript says the video starts and ends. Parts must not overlap. To note why a part is left out, write a comment in double percent signs on the line after `show::`, as below. %%
 # Lens: Skipping part of a video
 id:: 1329d873-7c92-4137-9a18-3d02782ab164
 tldr:: Shows show:: on a Video segment: one player plays three parts of a video, from 4:41 to 12:58, and jumps over the coding-puzzle tour and the odd-number example.
