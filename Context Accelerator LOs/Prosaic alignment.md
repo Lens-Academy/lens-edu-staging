@@ -53,9 +53,9 @@ How well could you explain the alignment methods AI companies use today, and wha
 ## Helpful first
 
 ## Lenses
-Prosaic alignment tries to align today's models with today's training methods, betting that advanced AI will grow out of them. Paul Christiano named the idea in 2016, before today's language models. Read "1. Prosaic AGI" for what he assumes, and "3. Priorities" for why he thinks the bet is worth making.
+Prosaic alignment tries to align today's models with today's training methods, betting that advanced AI will grow out of them. Paul Christiano named the idea in 2016, before today's language models. The lens shows "1. Prosaic AGI", for what he assumes, and "3. Priorities", for why he thinks the bet is worth making.
 
-- [Prosaic AI Alignment (Paul Christiano, AI Alignment Forum)](https://www.alignmentforum.org/posts/YTq4X6inEudiHkHDF/prosaic-ai-alignment)
+- [[../Lenses/Christiano - Prosaic AI alignment, sections 1 and 3|Prosaic AI Alignment (Paul Christiano, AI Alignment Forum)]]
 
 Next, one of the methods in the list above, in the words of the company that uses it. Read it for what character training trains in, and why Anthropic counts character as part of alignment.
 
@@ -65,9 +65,9 @@ If deliberative alignment is new to you, read OpenAI's short post on it.
 
 - Optional: [[../Lenses/openai-deliberative-alignment-reasoning-enables-safer-language-models|Deliberative Alignment (OpenAI)]]
 
-Whether such methods are enough is disputed. In this 2026 debate after the Hugging Face hack, Oliver Habryka (Lightcone) and Adam Gleave (FAR.AI) take opposite sides. Watch from 16:12 ("Then I want to make a broader point") to 29:02 ("if the safety cases fail"); notice where each thinks today's methods stop working.
+Whether such methods are enough is disputed. In this 2026 debate after the Hugging Face hack, Oliver Habryka (Lightcone) and Adam Gleave (FAR.AI) take opposite sides. The lens shows 16:12 ("Then I want to make a broader point") to 29:02 ("rather than just us being worried about what might happen"); notice where each thinks today's methods stop working.
 
-- [Are Current AI Safety Techniques Enough? (FAR.AI)](https://www.youtube.com/watch?v=znH5lGr3Qxc&t=972s)
+- [[../Lenses/Habryka and Gleave - Are current safety techniques enough, 16.12 to 29.02 (video only)|Are Current AI Safety Techniques Enough? (FAR.AI)]]
 
 The cards add a post on local versus global alignment, an Anthropic researcher on how aligned current models are, and two more methods up close.
 
