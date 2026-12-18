@@ -101,7 +101,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: c226fe0d-e840-4c7f-9a97-6acfada49262
-content:: The International AI Safety Report is written by over a hundred independent experts and backed by over 30 countries and organisations. What does it give the governments that back it?
+content:: The International AI Safety Report is written with input from over a hundred independent experts and backed by over 30 countries and organisations. What does it give the governments that back it?
 options::
 - [x] A summary of the scientific evidence on AI's capabilities and risks, without policy advice
 - Safety standards for frontier models that each backing government undertakes to apply
