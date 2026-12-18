@@ -8,5 +8,4 @@ tutor_minutes: 0
 
 #### Video
 source:: [[../video_transcripts/robert-miles-ai-safety-using-dangerous-ai-but-safely]]
-to:: 29:39.2
-skip:: 5:12.3-8:34.7 "Sample problems from the dataset"
+show:: start-5:12.3, 8:34.7-29:39.2
