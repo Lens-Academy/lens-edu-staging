@@ -64,7 +64,7 @@ One of Gleave's layers of defence is control. If you're unsure which AIs Redwood
 
 - Optional: [The case for ensuring that powerful AIs are controlled (AI Alignment Forum)](https://www.alignmentforum.org/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled)
 
-The cards add the rest of Aschenbrenner's plan, a critique of fixing only the problems you can see, and two findings from tests of current models.
+The cards add the rest of Aschenbrenner's plan, a critique of fixing only visible problems, and two findings from tests of current models.
 
 - Going further: [IIIc. Superalignment (Situational Awareness)](https://situational-awareness.ai/superalignment/): Aschenbrenner's "default plan" for aligning systems somewhat smarter than us and then handing alignment research to them, with a view on how far each method might go. Read "The default plan: how we can muddle through" through "Automating alignment research".
 - Going further: [[../Lenses/Wentworth - Worlds where iterative design fails (hiding problems)|Worlds Where Iterative Design Fails (AI Alignment Forum)]]: John Wentworth's 2022 argument about what training away visible problems does to the ones left, with RLHF as his main case. The lens shows the introduction and "Basics: Hiding Problems".
