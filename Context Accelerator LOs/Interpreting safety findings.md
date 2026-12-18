@@ -59,7 +59,7 @@ If you haven't read it already, Apollo Research's summary of its 2024 scheming t
 
 - Optional: [[../Lenses/Hobbhahn - In-context scheming, findings and what is not claimed|Frontier Models are Capable of In-context Scheming (Apollo Research, LessWrong)]]
 
-The cards give more findings to practise on: a close reading of one test result, a news report, and a company's account of an incident during its own tests.
+The cards give more to practise on: a close reading of one result, a news report, and a company's account of an incident in its own tests.
 
 - Going further: [Takes on "Alignment Faking in Large Language Models" (Joe Carlsmith, Alignment Forum)](https://www.alignmentforum.org/posts/mnFEWfB9FbdLvLbvD/takes-on-alignment-faking-in-large-language-models): a researcher who has written at length on scheming weighs what Anthropic's 2024 alignment-faking result does and doesn't show, including the objection that the model was role-playing. Read the "Condensed list of takes".
 - Going further: [Anthropic's new AI model threatened to reveal engineer's affair to avoid being shut down (Fortune)](https://fortune.com/2025/05/23/anthropic-ai-claude-opus-4-blackmail-engineers-aviod-shut-down/): a May 2025 news report on a blackmail test from Anthropic's system card for Claude Opus 4, for practising setting a headline beside the study it reports. Read all of it.
