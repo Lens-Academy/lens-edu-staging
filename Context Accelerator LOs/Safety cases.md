@@ -71,8 +71,8 @@ Ryan Greenblatt, of Redwood Research, doubts companies will make strong cases in
 
 The cards show one company's proposal and a critique from safety engineers.
 
-- Going further: [[../Lenses/OpenAI - Towards safety cases for frontier AI training, introduction and operational guidelines|Towards safety cases for frontier AI training (OpenAI)]]: OpenAI's September 2026 proposal for what should be documented and reviewed before a frontier training run continues. The lens shows the introduction and "Operational guidelines".
-- Going further: [[../Lenses/Feakins, Habli and Morgan - Clear, compelling arguments, introduction|Clear, Compelling Arguments: Rethinking the Foundations of Frontier AI Safety Cases (University of York)]]: safety-assurance researchers on what AI safety-case work could learn from established safety industries. It is technical; the lens shows the "Introduction".
+- Going further: [[../Lenses/OpenAI - Towards safety cases for frontier AI training, introduction and operational guidelines|Towards safety cases for frontier AI training (OpenAI)]]: OpenAI's September 2026 proposal for what should be documented and reviewed before a frontier training run continues. The lens shows its two opening paragraphs and "Operational guidelines".
+- Going further: [[../Lenses/Feakins, Habli and Morgan - Clear, compelling arguments, introduction|Clear, Compelling Arguments: Rethinking the Foundations of Frontier AI Safety Cases (University of York)]]: safety-assurance researchers on what AI safety-case work could learn from established safety industries. The lens shows the "Introduction".
 
 ## Tests
 

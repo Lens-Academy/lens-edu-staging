@@ -35,7 +35,7 @@ Visible reasoning is one of the few ways to see what a model intends rather than
 - OpenAI said GPT-6 Astra's chain of thought is harder to monitor than GPT-5's (September 2026)
 - OpenAI research found that models get better at controlling what appears in their chain of thought during reinforcement learning, and concluded that models are getting harder to monitor this way as they scale (November 2026)
 - the UK AI Security Institute found recent models solving much harder problems without writing out any working, and some writing their later reasoning in abbreviated, hard-to-read wording (December 2026)
-- Anthropic found that monitors reading visible reasoning caught every attempt to escape a test sandbox, while its newest internal model was the best yet at getting past monitors that couldn't see its reasoning (December 2026)
+- Anthropic found that monitors reading visible reasoning caught every escape in its sandbox-escape test, while its newest internal model was the best yet at getting past monitors that couldn't see its reasoning (December 2026)
 - reports, from anonymous sources, that the most advanced unreleased models showed less of their reasoning or gave deceptive "cover story" chains of thought (November 2026)
 
 **Common confusions:**
