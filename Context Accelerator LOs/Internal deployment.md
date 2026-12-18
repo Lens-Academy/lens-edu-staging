@@ -137,9 +137,9 @@ A passing answer could be: "Inside the company, problems come to light only if t
 
 #### Question: Choice
 id:: 0c88f462-4c28-4288-b6b7-5e3fa975fc25
-content:: As of December 2026, which of these is a legal requirement in force for some frontier AI developers?
+content:: As of December 2026, which of these is a legal requirement in force for some developers of the most capable AI models?
 options::
-- [x] Having their safety frameworks cover catastrophic risk from internal use
+- [x] Making their published safety plans cover catastrophic risk from internal use
 - Getting outside approval before a new model is used inside the company
 - Waiting a set period before a much stronger model works on its successors
 - Limiting which staff may use their most capable models, and for what
