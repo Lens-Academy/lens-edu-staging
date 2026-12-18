@@ -71,7 +71,7 @@ Why do so few companies keep up at the frontier? Anson Ho of Epoch AI asks, in A
 
 - [[../Lenses/Ho - Keeping up with the GPTs, to Approach 1 and the conclusions|Keeping up with the GPTs (Epoch AI)]]
 
-If how AI companies earn money is new to you, read this October 2026 piece; the lens shows its key takeaways, most of its overview and its summary. The piece which compares Chinese companies with OpenAI and Anthropic. Its five sources of revenue overlap with the four in **Ways frontier companies make money**, but aren't the same.
+If how AI companies earn money is new to you, read this October 2026 piece, which compares Chinese companies with OpenAI and Anthropic. The lens shows its key takeaways, most of its overview and its summary. Its five sources of revenue overlap with the four in **Ways frontier companies make money**, but aren't the same.
 
 - Optional: [How do Chinese AI companies make money? (Epoch AI)](https://epoch.ai/publications/how-do-chinese-ai-companies-make-money)
 

@@ -55,7 +55,7 @@ A company's own safety plan is a good place to see the research families side by
 
 The lens runs from "Misuse" to the end of "Limitations", leaving out one short paragraph; if you read its "Risk areas" section in an earlier module, this picks up where that left off. As you go, place each technique in one of the families above. Its names don't always match ours: "amplified oversight" is its name for scalable oversight.
 
-- [An Approach to Technical AGI Safety and Security (Google DeepMind, LessWrong)](https://www.lesswrong.com/posts/3ki4mt4BA6eTx56Tc/google-deepmind-an-approach-to-technical-agi-safety-and)
+- [[../Lenses/Shah - Google DeepMind's approach, from Misuse to Limitations|An Approach to Technical AGI Safety and Security (Google DeepMind, LessWrong)]]
 
 Ryan Greenblatt and Buck Shlegeris of Redwood Research wrote the best-known case for planning around a model that may already be misaligned. Read it if that idea is new to you.
 
@@ -64,8 +64,8 @@ Ryan Greenblatt and Buck Shlegeris of Redwood Research wrote the best-known case
 The cards sort the whole field in other ways, and show one of the foundational agendas up close.
 
 - Going further: [Shallow Review of Technical AI Safety 2026](https://2026.shallowreview.ai/): the 2026 edition of the map from this module's first level, with about fifty agendas in six groups. Pick a few agendas you don't know and place each in one of the families above.
-- Going further: [The 2026 Singapore Consensus on Global AI Safety Research Priorities (arXiv)](https://arxiv.org/abs/2608.14611): a long report by over 100 researchers from 13 countries that sorts safety research into broad areas close to the three aims above. Read the "Executive summary" and the "Structure" part of the "Introduction".
-- Going further: [[../Lenses/hilton-a-birds-eye-view-of-arcs-research-blog|A bird's eye view of ARC's research (Jacob Hilton)]]: a 2024 overview from the Alignment Research Center of its theoretical agenda, the problems it aims at and how. Somewhat technical; read up to "Zoom level 4". The interactive diagram the text mentions isn't shown.
+- Going further: [[../Lenses/Singapore Consensus 2026 - Executive summary and structure|The 2026 Singapore Consensus on Global AI Safety Research Priorities (arXiv)]]: a long report by over 100 researchers from 13 countries that sorts safety research into broad areas close to the three aims above. The lens shows the "Executive summary" and the "Structure" part of the "Introduction".
+- Going further: [[../Lenses/Hilton - A bird's eye view of ARC's research, zoom levels 1 to 3|A bird's eye view of ARC's research (Jacob Hilton)]]: a 2024 overview from the Alignment Research Center of its theoretical agenda, the problems it aims at and how. Somewhat technical; the lens runs up to "Zoom level 4". The zoom levels were steps through an interactive diagram, which isn't shown.
 
 ## Tests
 #### Question: Open
