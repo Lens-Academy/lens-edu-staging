@@ -6,7 +6,7 @@ summary_for_tutor: Feedback page at the end of Level 3 of Week 5 (AI Safety ecos
 reading_minutes: 2
 tutor_minutes: 0
 ---
-%% Feedback page at the end of Week 5 Level 3, about Levels 2 and 3 (Elias, 2026-12-18). Two questions only: content rating and one change (Elias, 18 Dec review). %%
+%% Feedback page at the end of Week 5 Level 3, about Levels 2 and 3 (Elias, 2026-12-18). Three questions: content rating, one change, anything else (Elias, 18 Dec). %%
 
 #### Text
 content:: Tell us how Levels 2 and 3 went. We read your answers and use them to improve the course.
