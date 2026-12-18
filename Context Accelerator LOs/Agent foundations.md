@@ -124,7 +124,7 @@ A passing answer could be: "A very capable AI would optimize hard for whatever l
 id:: 17e55032-ea55-4829-9735-92ef72f6ea1c
 content:: Which of these findings would most strengthen the "realism about rationality" critique of agent foundations?
 options::
-- [x] Each more capable AI turns out to run on many special-purpose tricks with no unifying principle
+- [x] Each more capable AI runs on many special-purpose tricks with no unifying principle
 - Few results from agent foundations turn out to be used in building today's AI systems
 - AI capabilities keep advancing faster than most researchers expected a decade earlier
 - The most capable AI systems keep being trained on data rather than designed around a goal
