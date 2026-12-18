@@ -74,7 +74,7 @@ If you'd like more examples, the AI Safety Atlas section "Situational Awareness"
 
 Vincent Cheng's post from November 2026 gathers the studies on whether noticing a test changes what models do, and what recent system cards report. Read the "Intro", "Prior Work", "Eval awareness on recent models" and "Concluding thoughts". For each study, look at what it measured, not only its headline.
 
-- [[../Lenses/Cheng - Eval awareness remains an unsolved problem (intro)|Eval awareness remains an unsolved problem (Vincent Cheng, LessWrong)]]
+- [Eval awareness remains an unsolved problem (Vincent Cheng, LessWrong)](https://www.lesswrong.com/posts/sgJrCMqguWoJqegbN/eval-awareness-remains-an-unsolved-problem)
 
 The cards show how researchers measure whether models can tell tests apart, a critique of that measure, and one way round the problem: testing on real use.
 

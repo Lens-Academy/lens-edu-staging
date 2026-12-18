@@ -62,3 +62,18 @@ How well do you know how AI companies use their models before public release, an
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Most safety rules and pledges are written around the moment a company releases a model, but companies use their best models themselves first. Start with Apollo Research's summary of its April 2025 report on governing that internal use. Read the whole page: it covers why internal use is risky and what could be done about it.
+
+- [AI Behind Closed Doors (Apollo Research)](https://www.apolloresearch.ai/research/ai-behind-closed-doors-a-primer-on-the-governance-of-internal-deployment)
+
+Joe Kwon and Stephen Casper ask whether laws such as California's SB 53 and the EU AI Act reach models used only inside a company. Read the Introduction and "2.1 Distinctive Characteristics". They wrote in early 2026, before OpenAI and Anthropic announced their own rules for internal use.
+
+- [Internal Deployment Gaps in AI Regulation (Kwon and Casper)](https://arxiv.org/abs/2601.08005)
+
+Companies have since begun to set such rules. The cards show two of them, and a short post from an organisation that tests models before release.
+
+- Going further: [Updating the alignment and AI R&D risk assessments (Anthropic)](https://www.anthropic.com/news/risk-report-updates): Anthropic's 10 December 2026 update to its risk report. Read "Our risk mitigations", on the steps it now takes with new models used inside the company.
+- Going further: [Managing frontier AI risk: From training to deployment (OpenAI)](https://openai.com/index/managing-frontier-ai-risk/): OpenAI's 18 November 2026 account of its safeguards at each stage of a model's life. Read "Internal deployment: test alignment, closely monitor behavior".
+- Going further: [AI models can be dangerous before public deployment (METR)](https://metr.org/blog/2025-01-17-ai-models-dangerous-before-public-deployment/): a short January 2025 post by Lawrence Chan of METR on risks from models that haven't been released. Read all of it.

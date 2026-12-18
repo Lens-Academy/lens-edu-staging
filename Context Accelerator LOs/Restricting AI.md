@@ -45,7 +45,7 @@ How well could you explain the proposals to keep AI safe by limiting it instead 
 ## Helpful first
 
 ## Lenses
-"Just keep it in a box" is one of the oldest replies to AI risk. Start with a Q&A by Eliezer Yudkowsky and Nate Soares from the online resources for their 2025 book, for the standard objections to boxing; most apply to the other ways in the list above too.
+"Just keep it in a box" is one of the oldest replies to AI risk. Eliezer Yudkowsky and Nate Soares give the standard objections to boxing in a Q&A for their 2025 book; most apply to the other ways in the list above too.
 
 - [[../Lenses/IABIED - QA - Keep AI in a Box|Can developers just keep the AI in a box? (If Anyone Builds It, Everyone Dies)]]
 
@@ -53,7 +53,7 @@ Next, the other side: alignment researcher Steven Byrnes defends AI that only an
 
 - [In defense of Oracle ("Tool") AI research (Steven Byrnes, LessWrong)](https://www.lesswrong.com/posts/AKtn6reGFm5NBCgnd/in-defense-of-oracle-tool-ai-research)
 
-If satisficing is new to you, Robert Miles explains it and a problem with it. Watch from 6:44 ("It seems like whatever we try to maximize") to 9:31 ("we'll talk about some of those in the next video").
+If satisficing is new to you, watch Robert Miles explain it, from 6:44 ("It seems like whatever we try to maximize") to 9:31 ("in the next video").
 
 - Optional: [AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles, YouTube)](https://www.youtube.com/watch?v=Ao4jwLwT36M)
 
@@ -61,7 +61,7 @@ Last, AI control, in the case Ryan Greenblatt and Buck Shlegeris of Redwood Rese
 
 - [[../Lenses/shlegeris-the-case-for-ensuring-that-powerful-ais-are-controlled|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
 
-The cards take three of the ways further, and add a recent design for AI without goals of its own.
+The cards go further into three of the ways, and a recent design for AI without goals.
 
 - Going further: [[../Lenses/U2 - The Parable of Predict-O-Matic|The Parable of Predict-O-Matic (Abram Demski, Alignment Forum)]]: a 2019 story about a machine built only to make predictions, in a world that acts on them. Read parts 1 and 2.
 - Going further: [MONA: Managed Myopia with Approval Feedback (Google DeepMind, Alignment Forum)](https://www.alignmentforum.org/posts/zWySWKuXnhMDhgwc3/mona-managed-myopia-with-approval-feedback-2): Sebastian Farquhar, David Lindner and Rohin Shah's January 2025 post on a way of training AI agents not to plan for the long term. Read up to "Experimental evidence".

@@ -49,7 +49,7 @@ Much of the evidence of AI misbehavior comes from tests built to draw it out. Th
 
 Evan Hubinger and colleagues at Anthropic set out the research programme behind many such tests in 2023. Read up to the heading "Techniques for developing good demonstrations"; look for how they rank demonstrations by how realistic they are.
 
-- [[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model Organisms of Misalignment (Alignment Forum)]]
+- [[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model Organisms of Misalignment (Anthropic, LessWrong)]]
 
 Researchers at the UK AI Security Institute compare such studies with 1970s research on whether apes could learn language. The lens shows the Abstract and "A critique of current methods used to measure AI scheming"; read it for what they think the studies often fail to rule out.
 

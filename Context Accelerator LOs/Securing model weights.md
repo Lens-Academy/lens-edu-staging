@@ -55,3 +55,17 @@ How well could you explain why AI model weights need protecting from theft, and 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Labs, frameworks and the press now talk about weight security in RAND's terms. This brief (November 2024) is the short version of the RAND report that set those terms. Read from the start up to "How Can *Securing AI Model Weights* Be Used by Stakeholders?", for how weights get stolen, which attacker each security level is meant to stop, and what moving up a level takes. Its table of five attack vectors is a sample, not the same as the routes above, and RAND puts insiders in with criminal groups.
+
+- [A Playbook for Securing AI Model Weights (RAND)](https://www.rand.org/pubs/research_briefs/RBA2849-1.html)
+
+For where developers stand today, Anthropic's December 2026 risk update gives one developer's own account. Read from "Automated R&D" to the end, for what it says about the industry's security and what it is changing in its own work because of it.
+
+- [Updating the alignment and AI R&D risk assessments (Anthropic)](https://www.anthropic.com/news/risk-report-updates)
+
+The cards take two sides on how much weight security can achieve: whether it decides who leads, or whether leads leak away regardless.
+
+- Going further: [IIIb. Lock Down the Labs: Security for AGI (Leopold Aschenbrenner)](https://situational-awareness.ai/lock-down-the-labs/): the best-known case for treating lab security as urgent, written in 2024 with China in mind; it also argues for government help, a question Module 5 takes up. Read from "Underrate state actors at your peril" through "What 'supersecurity' will require".
+- Going further: [[../Lenses/arbel-the-ai-race-isnt-real|The AI Race Isn't Real (Arbel and Tokson, Lawfare)]]: two legal scholars on why they doubt an AI lead lasts, with espionage as one channel among several. Read "The Descriptive Failure of the AI Arms Race Concept" (May 2026).
