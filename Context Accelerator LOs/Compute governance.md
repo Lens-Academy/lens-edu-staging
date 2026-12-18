@@ -60,7 +60,7 @@ Chips and data centers are physical, countable and made by a few firms, which is
 
 - [[../Lenses/AI Safety Atlas - Governance - Compute Governance|Compute Governance (AI Safety Atlas)]]
 
-Next, go back to the paper by Sastry, Heim and colleagues whose abstract is in this module's first level. The lens shows its section "Risks of Compute Governance and Possible Mitigations". It's here for the risks of the lever and the guardrails the authors propose; written in early 2024, it also treats that executive order as current.
+Next, go back to the paper by Sastry, Heim and colleagues that this module's first level excerpts. The lens shows its section "Risks of Compute Governance and Possible Mitigations". It's here for the risks of the lever and the guardrails the authors propose; written in early 2024, it also treats that executive order as current.
 
 - [[../Lenses/Sastry et al - Risks of compute governance and guardrails|Computing Power and the Governance of Artificial Intelligence (Sastry et al.)]]
 
