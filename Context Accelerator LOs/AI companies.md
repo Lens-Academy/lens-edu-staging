@@ -67,11 +67,11 @@ How well do you know the companies that build the most capable AI: who they are,
 ## Helpful first
 
 ## Lenses
-Why do so few companies keep up at the frontier? Anson Ho of Epoch AI asks, in April 2026, whether labs with much less compute can catch up. Read to the end of "Approach 1: Innovate faster than the compute-rich labs", then "Putting things together" and "The bottom line". Notice which other advantages he names.
+Why do so few companies keep up at the frontier? Anson Ho of Epoch AI asks, in April 2026, whether labs with much less compute can catch up. The lens shows his essay to the end of "Approach 1: Innovate faster than the compute-rich labs", then "Putting things together" and "The bottom line". Notice which other advantages he names.
 
-- [Keeping up with the GPTs (Epoch AI)](https://epoch.ai/gradient-updates/keeping-up-with-the-gpts/)
+- [[../Lenses/Ho - Keeping up with the GPTs, to Approach 1 and the conclusions|Keeping up with the GPTs (Epoch AI)]]
 
-If how AI companies earn money is new to you, read "Key takeaways", "Overview" and "Summary" of this October 2026 piece, which compares Chinese companies with OpenAI and Anthropic. Its five sources of revenue overlap with the four in **Ways frontier companies make money**, but aren't the same.
+If how AI companies earn money is new to you, read this October 2026 piece; the lens shows its key takeaways, most of its overview and its summary. The piece which compares Chinese companies with OpenAI and Anthropic. Its five sources of revenue overlap with the four in **Ways frontier companies make money**, but aren't the same.
 
 - Optional: [How do Chinese AI companies make money? (Epoch AI)](https://epoch.ai/publications/how-do-chinese-ai-companies-make-money)
 

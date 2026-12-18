@@ -59,21 +59,21 @@ How well could you explain what AI scheming is, and what experiments on current 
 ## Helpful first
 
 ## Lenses
-A model that schemes would try to hide it, which makes scheming hard to study. Start with what scheming is and what a model would need to do it: read the AI Safety Atlas section up to "Dimensions".
+A model that schemes would try to hide it, which makes scheming hard to study. Start with what scheming is and what a model would need to do it: the lens shows the AI Safety Atlas section up to "Dimensions".
 
-- [[../Lenses/AI Safety Atlas - Goal Misgeneralization - Scheming|Scheming (AI Safety Atlas)]]
+- [[../Lenses/AI Safety Atlas - Scheming, definition and prerequisites|Scheming (AI Safety Atlas)]]
 
-Module 3's first level covered Anthropic's alignment-faking experiment. Apollo Research's 2024 in-context scheming tests are the other main early result. Read up to "Takeaways", noticing what the authors say they did not show.
+Module 3's first level covered Anthropic's alignment-faking experiment. Apollo Research's 2024 in-context scheming tests are the other main early result. The lens shows the post up to "Takeaways"; notice what the authors say they did not show.
 
-- [Frontier Models are Capable of In-context Scheming (Apollo Research, LessWrong)](https://www.lesswrong.com/posts/8gy7c8GAPkuu6wTiX/frontier-models-are-capable-of-in-context-scheming)
+- [[../Lenses/Hobbhahn - In-context scheming, findings and what is not claimed|Frontier Models are Capable of In-context Scheming (Apollo Research, LessWrong)]]
 
-In 2025 Apollo and OpenAI tried to train scheming out of two OpenAI models. Read to the end of "Situational awareness causally influences covert behavior", noticing why the results are hard to interpret.
+In 2025 Apollo and OpenAI tried to train scheming out of two OpenAI models. The lens runs to the end of "Situational awareness causally influences covert behavior"; notice why the results are hard to interpret.
 
-- [Stress Testing Deliberative Alignment for Anti-Scheming Training (Apollo Research)](https://www.apolloresearch.ai/research/stress-testing-deliberative-alignment-for-anti-scheming-training)
+- [[../Lenses/Apollo Research - Anti-scheming training, motivation to situational awareness|Stress Testing Deliberative Alignment for Anti-Scheming Training (Apollo Research)]]
 
-A 2026 LASR Labs study asks a different question: how often agents scheme in set-ups closer to real use. Read the post up to the comments.
+A 2026 LASR Labs study asks a different question: how often agents scheme in set-ups closer to real use. The lens shows the whole post.
 
-- [Understanding when and why agents scheme (LASR Labs, LessWrong)](https://www.lesswrong.com/posts/amYmcwCuyuCEZcrRm/understanding-when-and-why-agents-scheme)
+- [[../Lenses/Hopman - Understanding when and why agents scheme|Understanding when and why agents scheme (LASR Labs, LessWrong)]]
 
 Whether training would produce schemers is disputed. If the arguments are new to you, read the Abstract and Introduction of Joe Carlsmith's report, stopping at "0.1 Preliminaries".
 

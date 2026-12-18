@@ -75,7 +75,7 @@ If you haven't followed recent system cards, this post shows one of these limits
 The cards show two ways of auditing a model, and an outside evaluator's account of its access.
 
 - Going further: [[../Lenses/Anthropic - Auditing language models for hidden objectives (blind auditing game and conclusion)|Auditing language models for hidden objectives (Anthropic)]]: a 2025 experiment in which teams who didn't know how a model had been trained tried to find the goal it was given. The lens shows the post up to the end of "A blind auditing game", then the "Conclusion".
-- Going further: [[../Lenses/anthropic-petri-an-open-source-ai-auditing-tool|Petri: an open-source auditing tool (Anthropic)]]: Anthropic's 2025 tool in which one model runs test scenarios on another and a judge model scores the transcripts. Read up to "Case study: Whistleblowing behavior".
+- Going further: [[../Lenses/Anthropic - Petri, up to the whistleblowing case study|Petri: an open-source auditing tool (Anthropic)]]: Anthropic's 2025 tool in which one model runs test scenarios on another and a judge model scores the transcripts. The lens shows the post up to "Case study: Whistleblowing behavior".
 - Going further: [[../Lenses/METR - Summary of predeployment evaluation of Claude Opus 5.5|Summary of METR's predeployment evaluation of Claude Opus 5.5 (METR)]]: an independent evaluator's report from September 2026. The opening note and "Summary of evidence" say what access METR had and who could edit the text.
 
 ## Tests
