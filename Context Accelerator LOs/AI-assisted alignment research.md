@@ -56,3 +56,25 @@ How well could you judge a plan to have AI do much of the work of aligning more 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Several AI companies hope that AI can do much of the work of aligning the AI that comes after it. Start with the case for this plan from Jan Leike, who led OpenAI's alignment team when he wrote it in 2022. Read the list of five reasons at the top, then "2. A more modest goal" and "3. Evaluation is easier than generation".
+
+- [[../Lenses/leike-why-im-optimistic-about-our-alignment-approach|Why I'm optimistic about our alignment approach (Jan Leike)]]
+
+Joe Carlsmith's essay maps the ways the plan could fail and what might be done about each. Read "1. Introduction" and "1.1 Executive summary", stopping at "2. Why is automating alignment research so important?". Notice which kinds of alignment research he thinks are easier to check, and what changes if the AI is scheming.
+
+- [Can we safely automate alignment research? (Joe Carlsmith, LessWrong)](https://www.lesswrong.com/posts/nJcuj4rtuefeTRFHp/can-we-safely-automate-alignment-research)
+
+This abstract of a 2026 paper by researchers at the UK AI Security Institute puts the sceptical side. Notice why they think AI-written alignment research is harder to check than human work.
+
+- [[../Lenses/bowkis-automated-alignment-is-harder-than-you-think|Automated alignment is harder than you think (UK AI Security Institute)]]
+
+If you'd like the checking problem made concrete, John Wentworth puts it through a short comedy sketch.
+
+- Optional: [[../Lenses/johnswentworth-why-not-just-outsource-alignment-research-to-an-ai|Why not just outsource alignment research to an AI? (John Wentworth)]]
+
+The cards below show the plan being tried, and Leike's answer to one more objection.
+
+- Going further: [Automated alignment researchers (Anthropic)](https://www.anthropic.com/news/automated-alignment-researchers): Anthropic's April 2026 report of copies of Claude working on an alignment research problem, with the authors' caveats. Read it all.
+- Going further: [[../Lenses/leike-why-im-optimistic-about-our-alignment-approach|Why I'm optimistic about our alignment approach (Jan Leike)]]: the same post as above, for his reply to the worry that automating alignment research also speeds up AI capabilities. Read "Automating alignment research is too similar to automating ML research".
