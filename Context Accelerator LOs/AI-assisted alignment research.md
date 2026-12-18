@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the plan, now part of the safety strategies of OpenAI and Anthropic, to have AI systems do much of the research needed to align more capable AI, and why its supporters find it appealing. Know the main arguments over whether it can work, most of which turn on whether people can check research they couldn't have done themselves, and the replies supporters make.
+Understand the plan to have AI systems do much of the research needed to align more capable AI, and why its supporters find it appealing; the plan is now part of the safety strategies of OpenAI and Anthropic. Know the main arguments over whether it can work, and the replies that supporters make. Most of the arguments turn on whether people can check research that they couldn't have done themselves.
 
-Some companies' safety plans count on AI doing alignment research as fast as it speeds up AI progress. Knowing the arguments on both sides helps you judge how much a company's plan rests on that bet, and which safety work would make the bet safer to rely on.
+Some companies' safety plans count on AI to speed up alignment research as much as it speeds up AI progress. If you know the arguments on both sides, you can judge how much a company's plan rests on that bet, and which safety work would make the bet safer to rely on.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what the plan is.

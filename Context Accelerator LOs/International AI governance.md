@@ -6,7 +6,7 @@ courses:
 ---
 Have a picture of where international cooperation on AI stands as of December 2026, and what it has and hasn't delivered. The main efforts are the summits that began at Bletchley Park in 2023, the International AI Safety Report, the UN's scientific panel and global dialogue, and the network of government AI institutes. They have produced shared assessments of the risks, declarations and voluntary commitments, but no binding limits on developing frontier AI. Countries are also lining up in rival US-led and China-led groupings.
 
-Many plans for getting through advanced AI safely depend, at some point, on countries agreeing to something together. Knowing what cooperation has delivered so far helps you judge how far such plans have to go, and read the next summit declaration for what it actually commits anyone to.
+Many plans for getting through advanced AI safely depend, at some point, on countries agreeing to something together. If you know what cooperation has delivered so far, you can judge how far such plans have to go, and you can read the next summit declaration for what it actually commits anyone to.
 
 **What you'll be able to do:**
 - Given one of the **international efforts**, or a news item that mentions one, say in a sentence or two what it is and who takes part, including whether the US and China do.

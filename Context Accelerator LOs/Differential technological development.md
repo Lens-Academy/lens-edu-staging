@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the idea of differential technological development: rather than speeding all technology up or slowing it all down, try to change the order in which technologies arrive, so that protective ones come before the dangers they guard against. Know how the offense-defense balance bears on what to speed up, the kinds of protective technology, defensive acceleration (d/acc) as a well-known version of the idea, and why many think it's hard to apply.
+Understand the idea of differential technological development: rather than speeding all technology up or slowing it all down, try to change the order in which technologies arrive, so that protective ones come before the dangers they guard against. Know how the offense-defense balance bears on what to speed up. Know also the kinds of protective technology, defensive acceleration (d/acc) as a well-known version of the idea, and why many think it's hard to apply.
 
 Many projects, from pathogen detection to safety research, are justified as getting protection in place before a danger arrives, and some people argue the same about building advanced AI itself. This idea helps you judge such claims: whether a project helps defenders more than attackers, and whether it might speed up the danger it guards against.
 
