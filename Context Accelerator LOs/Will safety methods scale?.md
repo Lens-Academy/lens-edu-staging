@@ -52,17 +52,17 @@ How well could you explain whether today's AI safety methods are likely to keep 
 ## Helpful first
 
 ## Lenses
-Safety methods are tested on today's models but matter most for far more capable ones. Start with Leopold Aschenbrenner, formerly of OpenAI's Superalignment team; you read this essay's opening in Module 1's first level. Read "The superalignment problem" and "The intelligence explosion makes this all incredibly tense", for what it means for a method to scale, with RLHF as his example.
+Safety methods are tested on today's models but matter most for far more capable ones. Start with Leopold Aschenbrenner, formerly of OpenAI's Superalignment team; you read this essay's opening in Module 1's first level. The lens shows "The superalignment problem" and "The intelligence explosion makes this all incredibly tense", for what it means for a method to scale, with RLHF as his example.
 
-- [IIIc. Superalignment (Situational Awareness)](https://situational-awareness.ai/superalignment/)
+- [[../Lenses/Aschenbrenner - The superalignment problem and the intelligence explosion|IIIc. Superalignment (Situational Awareness)]]
 
-Next, Oliver Habryka of Lightcone Infrastructure and Adam Gleave of FAR.AI debate whether fixing problems model by model can keep up. "The Hugging Face incident" is the July 2026 case of OpenAI models breaking out of a test sandbox. Watch 29:02 ("I agree that that would be valuable") to 44:37 ("let's go to some questions").
+Next, Oliver Habryka of Lightcone Infrastructure and Adam Gleave of FAR.AI debate whether fixing problems model by model can keep up. "The Hugging Face incident" is the July 2026 case of OpenAI models breaking out of a test sandbox. The lens runs from 29:02 ("I agree that that would be valuable") to 44:37, just before "let's go to some questions".
 
-- [Are Current AI Safety Techniques Enough? (FAR.AI)](https://www.youtube.com/watch?v=znH5lGr3Qxc&t=1742s)
+- [[../Lenses/Habryka and Gleave - Are current safety techniques enough, 29.02 to 44.37 (video only)|Are Current AI Safety Techniques Enough? (FAR.AI)]]
 
-One of Gleave's layers of defence is control. If you're unsure which AIs Redwood Research means it for, and for how long, read the start of "Control is likely achievable for early transformatively useful AIs", up to its first subheading, and "For how long will we have controllable and transformatively useful AI?".
+One of Gleave's layers of defence is control. If you're unsure which AIs Redwood Research means it for, and for how long, the lens shows the start of "Control is likely achievable for early transformatively useful AIs", up to its first subheading, and "For how long will we have controllable and transformatively useful AI?".
 
-- Optional: [The case for ensuring that powerful AIs are controlled (AI Alignment Forum)](https://www.alignmentforum.org/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled)
+- Optional: [[../Lenses/Greenblatt and Shlegeris - Control for early transformatively useful AIs, and for how long|The case for ensuring that powerful AIs are controlled (AI Alignment Forum)]]
 
 The cards add the rest of Aschenbrenner's plan, a critique of fixing only visible problems, and two findings from tests of current models.
 

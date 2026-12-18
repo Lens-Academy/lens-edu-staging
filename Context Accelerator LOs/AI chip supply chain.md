@@ -104,10 +104,10 @@ A passing answer could be: "Most AI code is written for Nvidia's CUDA software, 
 
 #### Question: Open
 id:: 73524495-fc1a-4f6b-88de-5f3e9895533d
-content:: Suppose a US law required every advanced AI chip exported from the US to report its location. Which stage of the supply chain would the law work through, and which firms would have to go along with it? And name one kind of advanced AI chip the law would miss. Answer in two or three sentences.
+content:: Suppose a US law required every advanced AI chip that a US company sells abroad to report its location. Which stage of the supply chain would the law work through, and which firms would have to go along with it? And name one kind of advanced AI chip the law would miss. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The design stage: the firms that design and sell the chips (Nvidia, AMD and the US developers or partners designing custom chips) would have to build the reporting feature into their chips or the software that runs them, and they are within US reach. Accept "the chip companies such as Nvidia" without the word "design". Doesn't count if the answer says the law works mainly through TSMC or ASML, since a manufacturer or toolmaker makes the chip to the designer's plan and isn't the one exporting it from the US.
-- 50: A kind of chip it would miss, any one of: chips designed and sold outside US reach, such as Huawei's chips made in China; chips exported before the law took effect; chips that are never exported from the US but are used there by or for foreign customers (for example rented remotely); chips whose reporting has been disabled or faked, for example by smugglers.
+- 50: A kind of chip it would miss, any one of: chips designed and sold outside US reach, such as Huawei's chips made in China; chips exported before the law took effect; chips that are never sold abroad but are used by or for foreign customers (for example rented remotely from data centers outside the buyer's country); chips whose reporting has been disabled or faked, for example by smugglers.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It works through the design stage: Nvidia, AMD and other US chip designers would have to build the reporting into their chips. It would miss chips that aren't designed by US firms, such as Huawei's."
@@ -125,7 +125,7 @@ A passing answer could be: "Almost all leading AI chips are made and packaged by
 
 #### Question: Choice
 id:: dc495b07-8f83-4159-896c-0962d4cf74cb
-content:: In October 2025 TSMC's Arizona factory made its first wafer of Blackwell chips, Nvidia's newest AI chips at the time. As of December 2026, how far had the Arizona factory reduced the supply chain's reliance on Taiwan?
+content:: In October 2025 TSMC, the firm that makes almost all leading AI chips, began making Blackwell chips, Nvidia's newest AI chips at the time, at its factory in Arizona. As of December 2026, how far had the Arizona factory reduced the supply chain's reliance on Taiwan?
 options::
 - [x] A little: it made about a tenth of TSMC's supply, and its chips were still packaged in Taiwan
 - Largely: Nvidia's chips for US customers were by then made and packaged entirely in Arizona
@@ -147,7 +147,7 @@ id:: 67e32ef2-80da-4adc-b865-02e0668c83a6
 content:: Why does each new generation of leading-edge chipmaking tend to leave fewer firms able to keep up? And name one stage of the AI chip supply chain other than manufacturing the chips where the same pressure keeps the number of firms small. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: Why, any one of: each new generation of factory (and its machines) costs more, now tens of billions of dollars, so only the firm or firms with the largest sales can pay for it; a firm that falls a generation behind loses customers and revenue, so it can afford even less of the next one, and the gap feeds on itself; each generation is harder to run well, and the leader's accumulated know-how (yields, experience) compounds, so laggards fall further behind. Doesn't count if the answer says only that the technology is "complicated", without saying why that leaves fewer firms.
-- 40: Another stage where the same pressure applies, with a few words on how, any one of: chipmaking machines (developing EUV lithography took decades and billions, and only ASML succeeded); high-bandwidth memory (expensive memory factories and hard stacking, leaving three makers); chip design (designing a leading AI chip and the software around it costs so much that only firms with large sales, or developers with huge needs of their own, can do it).
+- 40: Another stage where the same pressure applies, with a few words on how, any one of: chipmaking machines (developing EUV lithography took decades and billions, and only ASML succeeded); high-bandwidth memory (expensive memory factories and hard stacking, leaving three makers); chip design (design and mask costs rise with each generation, and the software around a leading AI chip takes years to build, so few firms beyond those with the largest sales, or developers with huge needs of their own, keep up).
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Each new factory costs tens of billions, so only the firm with the biggest sales can pay for the next one, and anyone who falls behind loses customers and falls further behind. The same goes for lithography machines, where only ASML managed to fund EUV."
