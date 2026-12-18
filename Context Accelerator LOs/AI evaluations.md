@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand how AI models are tested for danger, and how much the tests can show. Tests ask what a model is able to do in dangerous areas such as cyberattacks or biological weapons, what it chooses to do when it has a reason and a chance to misbehave, and whether it has goals it keeps hidden. Know who runs these tests and how their results feed into decisions about releasing a model.
+Understand how AI models are tested for danger, and how much the tests can show. The tests ask what a model is able to do in dangerous areas such as cyberattacks or biological weapons, what it chooses to do when it has a reason and a chance to misbehave, and whether it has goals that it keeps hidden. Know who runs these tests and how their results feed into decisions about releasing a model.
 
-Many of the safety commitments AI companies make, and their claims that a model is safe enough to release, rest on these tests. Knowing what a test can and can't establish lets you read a system card or an outside evaluator's report for what it actually shows, rather than taking a passed test to mean a safe model.
+Many of the safety commitments that AI companies make rest on these tests, and so do their claims that a model is safe enough to release. If you know what a test can and can't establish, you can read a system card or an outside evaluator's report for what it actually shows, rather than taking a passed test to mean a safe model.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how evaluations are meant to reduce risk, and where their results go. For example, they are meant to detect dangerous capabilities or behavior early enough for a developer to add safeguards, restrict a release or hold a model back, and their results are reported in a model's system card and checked against the thresholds in the company's safety framework.

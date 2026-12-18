@@ -14,7 +14,7 @@ Many proposals for governing frontier AI are aimed at this handful of companies,
 - Given one of the things in **what keeps the leaders ahead**, say in a sentence or two why a newcomer finds it hard to match.
 - Given a description of a new or smaller developer, say which of the things in **what keeps the leaders ahead** it has and which it lacks. For example, a new lab founded by well-known researchers may have the talent and investors' money but no products or users.
 - Given one of the points in **why the small number of leaders matters for governance**, say in a sentence or two what it means for governing frontier AI.
-- Given a proposal for governing frontier AI, such as a law that applies only to the largest developers or a pledge signed by the leading companies, say which of the points in **why the small number of leaders matters for governance** bear on it, and how. For example, a rule that applies only above a size threshold reaches few companies, which makes it easier to oversee, but it can miss a developer that catches up from below.
+- Given a proposal for governing frontier AI, such as a law that applies only to the largest developers or a pledge signed by the leading companies, say which of the points in **why the small number of leaders matters for governance** bear on it, and how. For example, a rule that applies only above a size threshold covers few companies, so they are easier to oversee, but the rule can miss a developer that catches up from below.
 
 **Frontier developers, as of December 2026:**
 - OpenAI

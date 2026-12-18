@@ -10,7 +10,7 @@ Model announcements, forecasts of AI progress and companies' safety commitments 
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what a benchmark is, and why fixed, automatically scored tasks make models easy to compare but limit what a score can show.
-- Given one of the **kinds of benchmark**, or a short description of a benchmark, say what ability it measures and name a kind of real-world work that a high score on it wouldn't show.
+- Given one of the **kinds of benchmark**, or a short description of a benchmark, say what ability it measures and name a kind of real-world work that a high score on it wouldn't show the model can do.
 - Given one of the **ways a score can mislead**, say in a sentence or two what it is and how it can make a score overstate or misrepresent a model's ability.
 - Given a claim based on benchmark results, such as one from a model announcement, say which of the **ways a score can mislead** most apply to it and what other evidence would make it more or less convincing. For example, a claim that a new model beats human experts on a set of science questions published years earlier raises the question of whether those questions were in its training data.
 - Given one of the **common misreadings**, or a new remark that makes the same mistake, say in a sentence or two what is wrong with it.

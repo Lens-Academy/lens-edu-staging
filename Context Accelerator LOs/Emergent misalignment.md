@@ -11,7 +11,7 @@ AI models go through many narrow training tasks, and developers can't check that
 **What you'll be able to do:**
 - When asked, say in two or three sentences what emergent misalignment is, and why researchers found it surprising.
 - Given one of the **findings**, say in a sentence or two what the model was trained on and what wider behavior followed.
-- When asked, say in two or three sentences what the persona explanation of emergent misalignment claims, as researchers at OpenAI and Anthropic put it, and give one reason some researchers doubt it is the whole story.
+- When asked, say in two or three sentences what the persona explanation of emergent misalignment claims, as researchers at OpenAI and Anthropic put it, and give one reason why some researchers doubt that it is the whole story.
 - Given a change to how a narrow behavior is presented in training, such as the user asking for insecure code for a security class, say what the persona explanation predicts about the model's wider behavior, and why.
 - Given one of the **ways of reducing it**, say in a sentence or two what it does and one limit or open question about it.
 - Given a description of an AI system's failure, say whether it is better described as emergent misalignment or as one of the **similar failures**, and give the reason in a sentence.

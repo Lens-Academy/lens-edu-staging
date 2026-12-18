@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what AI developers do to stop people using their models to cause serious harm, such as getting help with a cyberattack or a biological weapon. Know the main safeguards, from what a model learns in training to who is allowed to use it, and what each one does. Know how jailbreaks get around them, and why releasing a model's weights lets anyone strip most of them away.
+Understand what AI developers do to stop people using their models to cause serious harm, such as getting help with a cyberattack or a biological weapon. Know the main safeguards and what each one does, from what a model learns in training to who is allowed to use it. Know how jailbreaks get around them, and why releasing a model's weights lets anyone strip most of them away.
 
 When a company says a model is safe to release, much of its case against misuse rests on these safeguards. Knowing what each one does and how it can fail helps you judge that case, and follow decisions about whether a model should be released, to whom and in what form.
 

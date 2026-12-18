@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what it means to release a model's weights openly, and why people disagree about whether the most capable models should be released that way. Anyone who downloads open weights can run, fine-tune and change the model on their own computers, and the developer can't take it back. The disagreement turns on misuse, on who ends up holding power, and on what openness does for research and access; how far open models trail the frontier bears on each of these.
+Understand what it means to release a model's weights openly, and why people disagree about whether the most capable models should be released that way. Anyone who downloads open weights can run, fine-tune and change the model on their own computers, and the developer can't take the release back. The disagreement turns on misuse, on who ends up holding power, and on what openness does for research and access. Each of these is affected by how far open models trail the frontier.
 
-Every open release of a capable model is a decision that can't be reversed, and companies, governments and researchers take different sides on it. Knowing the strongest arguments on each side, and what each depends on, helps you weigh calls to restrict open release or to protect it.
+Every open release of a capable model is a decision that can't be reversed, and companies, governments and researchers take different sides on it. If you know the strongest arguments on each side, and what each one depends on, you can weigh calls to restrict open release or to protect it.
 
 **What you'll be able to do:**
 - Given one of the **kinds of release**, or a description of how a model was released, say what people outside the developer can and can't do with the model.

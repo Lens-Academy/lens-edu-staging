@@ -12,7 +12,7 @@ Calls to "regulate AI" can mean anything from asking companies to publish their 
 - Given a description of a bill, a law or a proposal, such as one of the **laws passed**, say which of the **regulatory tools** it uses (often more than one) and what it would require developers to do.
 - Given one of the **regulatory tools**, say in a sentence or two how it is meant to reduce risk from frontier AI.
 - Given one of the **objections**, or a remark that alludes to one, say in a sentence or two what it claims, which of the **regulatory tools** it bears on most, and what supporters of those tools reply.
-- Given two of the **regulatory tools**, say what one adds that the other lacks. For example, transparency rules show what a company says it does, and whistleblower protections make it easier to learn whether it does it.
+- Given two of the **regulatory tools**, say what one adds that the other lacks. For example, transparency rules show what a company says it does, and whistleblower protections make it easier to find out whether it actually does it.
 - Given a voluntary commitment or a company's safety framework, say which of the **regulatory tools** would make something like it binding, and what would still be left to the company.
 
 **Regulatory tools:**
