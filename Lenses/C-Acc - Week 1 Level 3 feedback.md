@@ -6,14 +6,14 @@ summary_for_tutor: Feedback page at the end of Level 3 of Week 1 (Views on AI an
 reading_minutes: 2
 tutor_minutes: 0
 ---
-%% Feedback page at the end of Week 1 Level 3 (Elias, 2026-12-18). Same questions as the XLab Control unit feedback modules, which take theirs from the Lens Post-Meeting Impact Survey v2. %%
+%% Feedback page at the end of Week 1 Level 3, about Levels 2 and 3 (Elias, 2026-12-18). Two questions only: content rating and one change (Elias, 18 Dec review). %%
 
 #### Text
-content:: Tell us how Level 3 went. We read your answers and use them to improve the course.
+content:: Tell us how Levels 2 and 3 went. We read your answers and use them to improve the course.
 
 #### Question: Rating
 id:: d4e8474f-8dd8-4956-b9e8-d0018c82a45e
-content:: How would you rate the content of Level 3?
+content:: How would you rate the content of Levels 2 and 3?
 scale:: 10
 labels::
 - Extremely poor
@@ -45,7 +45,7 @@ labels::
 
 #### Question: Open
 id:: 17737675-548b-4b5c-acb9-6ef079717417
-content:: If you could change one thing about Level 3, what would it be?
+content:: If you could change one thing about Levels 2 and 3, what would it be?
 optional:: true
 
 #### Question: Open
