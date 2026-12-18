@@ -50,6 +50,9 @@ How well do you know the main ways governments could regulate frontier AI develo
 ## Requires
 
 ## Helpful first
+- [[AI governance]]
+- [[Frontier safety frameworks]]
+- [[AI evaluations]]
 
 ## Lenses
 Calls to "regulate AI" can mean very different rules. Start with a survey of the tools, written in 2024 for newcomers to AI governance. The lens shows its sections "Licensing", "Third-party auditing", "Transparency requirements" and "Whistleblowing". For each tool, look for what it asks of developers and, where the section gives one, what can go wrong with it.

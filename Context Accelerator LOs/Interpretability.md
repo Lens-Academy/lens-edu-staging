@@ -1,6 +1,6 @@
 ---
 id: 11e548a0-c9fb-434e-b826-0d9dd0542da4
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -64,6 +64,11 @@ How well could you explain what interpretability can and can't yet tell us about
 ## Requires
 
 ## Helpful first
+- [[Built vs. grown]]
+- [[Neural networks]]
+- [[Inner and outer alignment]]
+- [[Goal misgeneralization]]
+- [[Personas and simulators]]
 
 ## Lenses
 Interpretability tries to see how a model reaches its outputs by looking inside it. This module's first level told the Golden Gate Claude story; these readings go further.

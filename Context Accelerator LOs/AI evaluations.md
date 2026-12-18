@@ -1,6 +1,6 @@
 ---
 id: 12a4037c-7008-4a9a-b4d9-b32296df8be9
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -54,6 +54,10 @@ How well could you say what safety testing of an AI model involves, and what its
 ## Requires
 
 ## Helpful first
+- [[Benchmarks]]
+- [[Threat models]]
+- [[AI agents]]
+- [[Self-exfiltration]]
 
 ## Lenses
 Most safety commitments rest on tests of AI models, so it matters what kinds of test exist and how much a passed test shows. Start with this short guide by Marius Hobbhahn and colleagues at Apollo Research, an independent evaluator. Read the lens for the difference between testing what a model can do and testing what it tends to do. Apollo's "red-teaming" is wider than the red-teaming of safeguards in the list above.

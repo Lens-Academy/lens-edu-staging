@@ -44,6 +44,9 @@ How well could you explain how people might supervise AI on tasks they can't che
 ## Requires
 
 ## Helpful first
+- [[Post-training]]
+- [[Sycophancy]]
+- [[Inner and outer alignment]]
 
 ## Lenses
 Training AI on people's ratings works only while the raters can tell good answers from bad. These readings cover proposals for keeping it that way as AI overtakes its overseers, and the doubts about them.
