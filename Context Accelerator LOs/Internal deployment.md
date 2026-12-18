@@ -62,6 +62,11 @@ How well do you know how AI companies use their models before public release, an
 ## Requires
 
 ## Helpful first
+- [[AI agents]]
+- [[Automated AI research]]
+- [[Self-exfiltration]]
+- [[AI control]]
+- [[Frontier safety frameworks]]
 
 ## Lenses
 Most safety rules and pledges are written around the moment a company releases a model, but companies use their best models themselves first. Start with Apollo Research's summary of its April 2025 report on governing that internal use. Read the whole page: it covers why internal use is risky and what could be done about it.
