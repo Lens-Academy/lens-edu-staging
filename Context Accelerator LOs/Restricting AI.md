@@ -6,7 +6,7 @@ courses:
 ---
 Understand the proposals to make AI safe by limiting it rather than by giving it the right goals: cutting it off from the world, letting it only answer questions, giving it no goals of its own, or making it short-sighted or content with "good enough". Know the main arguments that such limits won't hold against a superintelligence, and how AI control takes up the idea again for less capable systems.
 
-Versions of this idea keep coming back, from "just keep it in a box" to recent designs for AI with no goals. Knowing the standard objections lets you ask of any new proposal what would stop a capable system, or the people using it, from getting round the limit, and whether the limit has to hold indefinitely or only for a while.
+The idea keeps coming back, from "just keep it in a box" to recent designs for AI with no goals. Knowing the standard objections lets you ask of any new proposal what would stop a capable system, or the people using it, from getting round the limit, and whether the limit has to hold indefinitely or only for a while.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how restricting an AI differs from aligning it, and why the approach appeals: it doesn't depend on first solving the problem of giving an AI the right goals. Some writers put this as controlling what an AI can do rather than what it wants.
