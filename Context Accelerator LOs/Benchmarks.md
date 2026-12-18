@@ -51,6 +51,9 @@ How well could you read a benchmark result, such as a score in a model announcem
 ## Requires
 
 ## Helpful first
+- [[Jagged capabilities]]
+- [[AI time horizons]]
+- [[Goodhart's law]]
 
 ## Lenses
 Benchmark scores are the evidence people cite most often about how capable AI is. Start with this section of the AI Safety Atlas, by Markov Grey and Charbel-Raphaël Segerie, for what a benchmark is, some well-known examples, and the limits the authors see. Its examples stop in early 2025. The collapsed boxes of example benchmarks are optional.

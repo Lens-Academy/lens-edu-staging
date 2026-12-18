@@ -49,8 +49,13 @@ How well could you explain the alignment methods that AI companies use today, an
 - It's new to me. → learn
 
 ## Requires
+- [[Post-training]]
 
 ## Helpful first
+- [[Case for alignment difficulty]]
+- [[Personas and simulators]]
+- [[Corrigibility]]
+- [[Inner and outer alignment]]
 
 ## Lenses
 Prosaic alignment tries to align today's models with today's training methods, betting that advanced AI will grow out of them. Paul Christiano named the idea in 2016, before today's language models. The lens shows "1. Prosaic AGI", for what he assumes, and "3. Priorities", for why he thinks the bet is worth making.
