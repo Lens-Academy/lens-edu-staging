@@ -74,9 +74,9 @@ Joe Kwon and Stephen Casper ask whether laws such as California's SB 53 and the 
 
 Companies have since begun to set such rules. The cards show two of them, and a short post from an organisation that tests models before release.
 
-- Going further: [Updating the alignment and AI R&D risk assessments (Anthropic)](https://www.anthropic.com/news/risk-report-updates): Anthropic's 10 December 2026 update to its risk report. Read "Our risk mitigations", on the steps it now takes with new models used inside the company.
-- Going further: [Managing frontier AI risk: From training to deployment (OpenAI)](https://openai.com/index/managing-frontier-ai-risk/): OpenAI's 18 November 2026 account of its safeguards at each stage of a model's life. Read "Internal deployment: test alignment, closely monitor behavior".
-- Going further: [AI models can be dangerous before public deployment (METR)](https://metr.org/blog/2025-01-17-ai-models-dangerous-before-public-deployment/): a short January 2025 post by Lawrence Chan of METR on risks from models that haven't been released. Read all of it.
+- Going further: [[../Lenses/Anthropic - Risk report updates, our risk mitigations|Updating the alignment and AI R&D risk assessments (Anthropic)]]: Anthropic's 10 December 2026 update to its risk report. The lens shows "Our risk mitigations", on the steps it takes, or is trying out, with new models used inside the company.
+- Going further: [[../Lenses/OpenAI - Managing frontier AI risk, internal deployment|Managing frontier AI risk: From training to deployment (OpenAI)]]: OpenAI's 18 November 2026 account of its safeguards at each stage of a model's life. The lens shows its section "Internal deployment: test alignment, closely monitor behavior".
+- Going further: [[../Lenses/Chan - AI models can be dangerous before public deployment|AI models can be dangerous before public deployment (METR)]]: a short January 2025 post by Lawrence Chan of METR on risks from models that haven't been released. Read all of it.
 
 ## Tests
 #### Question: Open
