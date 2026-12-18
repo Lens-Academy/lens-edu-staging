@@ -309,6 +309,7 @@ from:: # 4. Replacement doctrine
 to:: allowing these tasks to be performed at greater speed and scale while reducing costs.
 
 #### Article
+source:: [[../articles/arxiv-the-three-main-doctrines-on-the-future-of-ai]]
 from:: There is disagreement within this school of thought
 to:: even if only as capital holders and consumers.
 
