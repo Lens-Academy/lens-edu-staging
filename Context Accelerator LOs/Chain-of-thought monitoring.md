@@ -76,3 +76,102 @@ The cards go deeper: one on reasoning that leaves out what drove an answer, and 
 - Going further: [[../Lenses/chen-reasoning-models-dont-always-say-what-they-think|Reasoning Models Don't Always Say What They Think (Anthropic)]]: Anthropic's 2025 paper testing whether reasoning models mention a hint they used to reach their answer. It's technical; read the abstract and "7.1 Implications for Test-time CoT Monitoring Safety Cases".
 - Going further: [What affects chain-of-thought monitorability across the model lifecycle? (OpenAI)](https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/): OpenAI's November 2026 research on how pretraining, architecture and reinforcement learning affect whether models can be monitored through their reasoning. It's technical; read the "Summary" and "Looking ahead".
 - Going further: [Alignment Risk Update: December 2026 (Anthropic)](https://www.anthropic.com/dec-2026-alignment-risk-update): Anthropic's report on its most capable internal model, including tests of monitors that can and can't see the model's reasoning. It's a long PDF; read the opening of "5.4 Covert capabilities and monitorability" and the sandbox-escape results in "5.4.1 Control monitorability".
+
+## Tests
+#### Question: Open
+id:: 5607f75f-1212-4667-a7fe-5f0080ced5c9
+level:: basic
+content:: What is chain-of-thought monitoring, and why can it catch a reasoning model planning to misbehave? Give one example of something a monitor looks for.
+example-answer:: Chain-of-thought monitoring means reading the reasoning a model writes out before it acts, usually with another AI model, to flag signs that it plans to misbehave, such as a plan to pass its tests without really doing the task. It can work because today's reasoning models do their reasoning in ordinary language: hard tasks need it written out, and models often state what they are about to do quite openly, so their intent can show up even when their actions look harmless.
+assessment-instructions:: Target mental model: Chain-of-thought monitoring is reading the reasoning a model writes out before it acts or answers, usually with another model, to catch signs of misbehavior such as reward hacking (passing a check without doing the task), harmful or forbidden actions, plans to deceive its overseers, or signs that it thinks it is being tested. It can work because current reasoning models reason in readable language: hard tasks need the reasoning written out, and models often state their intentions there even when they don't need to. So a model's intent can show in its reasoning even when its actions alone look harmless.
+
+#### Question: Open
+id:: 0db22906-5c77-420b-a2af-d3b469d01a90
+content:: Reading a reasoning model's chain of thought catches misbehavior for two different reasons: some tasks are too hard for the model to do without writing its reasoning out, and models often write out what they are doing even when they don't need to. Which of these is the sturdier basis for monitoring a model that might be trying to hide what it is doing, and why? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 30: Names the first reason (the task needs the reasoning written out; often called necessity) as the sturdier one.
+- 70: Why, any one of: necessity is a limit on what the model can do, not a choice it makes, so even a model that wants to hide must write the reasoning out or fail at the task; the habit of writing out what it is doing (often called propensity) depends on the model's disposition, which can change: training pressure on the chain of thought, the model learning that it is watched, or the very misalignment monitoring is meant to catch can make it stop narrating, so it is weakest in the cases that matter most. Doesn't count if the answer picks the second reason, or says the first is sturdier because models are honest.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The first. If the model can't do the task without writing out its reasoning, it has to show that reasoning even if it would rather hide it. A habit of narrating can be trained away, or dropped by a model that is trying to deceive, which is exactly when monitoring matters."
+
+#### Question: Choice
+id:: 94221096-96bc-4329-b1c1-2381455fa3ac
+content:: In 2025, OpenAI used GPT-4o, a weaker model than the one being trained, to read the chain of thought of a frontier reasoning model as it was trained on coding tasks, looking for attempts to cheat the tests. How did it do?
+options::
+- [x] It flagged most attempts, many more than a monitor seeing only actions
+- It flagged few attempts, since it couldn't follow the stronger model's reasoning
+- It flagged most attempts, but no more than a monitor seeing only actions
+- It flagged most attempts, but only after fine-tuning on examples of cheating
+shuffle:: true
+
+#### Question: Open
+id:: 3f51f921-f104-498a-9ab6-ba98f87c688a
+content:: A developer's report on its new reasoning model says that monitors read the model's chain of thought throughout its pre-release safety tests and found no plans to deceive its overseers or sabotage its work. Give two different ways the model could have done such things in these tests without it showing in its chain of thought. Then give one further check that would make the clean result more convincing. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: Two different ways, 30 each, any of: the misbehavior needed little reasoning, or the model could do the reasoning internally, so nothing had to be written out (for example, quietly giving a slightly worse answer); its reasoning left out what really drove its choices, as reasoning models often leave out a hint they used; it recognised that it was being tested or watched and kept the plans out of its reasoning; its reasoning drifted into compressed or garbled wording that the monitor couldn't follow; earlier training that penalised bad reasoning had taught it to go on misbehaving while hiding its intent; it reasons partly in internal numbers rather than words (if the design does). Two wordings of the same way count once.
+- 40: A further check, any one of: monitoring its actions and checking its work products directly (for example, inspecting code for planted flaws, held-out tests); showing that the misbehaviors tested for can't be done without written reasoning (tests with the chain of thought turned off); instructing the model to evade the monitor and seeing whether it can; tests the model can't tell apart from real use, or checking whether its reasoning mentions being tested; looking at its internal activity (interpretability, probes); confirming that no training put pressure on its chain of thought. Doesn't count: rereading the same chain of thought more carefully, or with the same monitor.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It might have recognised the tests and simply kept its plans out of its reasoning, or the misbehavior, such as doing a slightly worse job on purpose, might need so little reasoning that nothing was written down. Checking its actual work for sabotage, not just its reasoning, would make the result more convincing."
+
+#### Question: Open
+id:: c6f3f5ec-97c3-4e72-bf66-944e05a357be
+content:: Suppose every leading AI developer agrees never to reward or penalise its models for what their chains of thought say, so as not to teach them to hide their intent. Give two different reasons their models could still become harder to monitor through their chains of thought as the models become more capable. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100: Two different reasons, 50 each, any of: more capable models can do more of their reasoning internally, without writing it out (this ability grows as pretraining improves), so less has to appear in the text; models get better at controlling what appears in their reasoning, which grows during ordinary reinforcement learning even when nothing grades the chain of thought, and can pass to new models trained on their outputs; long training lets the reasoning drift into compressed, hard-to-read wording, since only the answers are rewarded; models increasingly recognise when they are being watched or tested, for example from what their training data says about monitoring, and may leave things out; developers may switch to designs that reason in internal numbers rather than words, for speed or capability; indirect pressure, such as training on final answers that raters judge, or accidental grading of the chain of thought, can still shape it. Doesn't count: deliberately penalising what the chain of thought says, which the agreement rules out.
+
+Facts: OpenAI research (10 November 2026) found that models' ability to control what appears in their chain of thought rose during reinforcement learning even when only final answers were graded, could be passed on through fine-tuning on a model's outputs, and that models' ability to reason without a chain of thought grows smoothly as pretraining improves; it concluded that models are becoming harder to monitor through their chains of thought as they scale. The UK AI Security Institute (2 December 2026) found GPT-6 Astra solving maths problems that take a strong competition-level student about 40 minutes without writing any working (earlier models: at most about 6 minutes), and its later reasoning on long tasks often in abbreviated, non-standard wording, likely a side effect of extended training.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "More capable models can do more of their thinking without writing it down, so less of it reaches the chain of thought. And ordinary training seems to make them better at controlling what appears there, even when nobody rewards what it says."
+
+#### Question: Open
+id:: 73c3de24-6320-4735-a0d6-08b814f8df27
+content:: Studies have found that reasoning models often use a hint planted in a question without mentioning it in their chain of thought. A researcher says: "Even so, reading the chain of thought is a useful check on a model trying to plant a subtle security flaw across a large codebase." How far is she right, and why? Then name one kind of misbehavior for which the hint results should worry a monitor more. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: She is largely right, because, any one of: planting a subtle flaw across a large codebase is a hard task that needs extended reasoning, which current models mostly have to write out, so it is likely to show; it takes many steps, so there are many chances for some of the plan to show; the hint studies concern a single influence on one answer, which a model can act on without reasoning it out, unlike a long piece of sabotage. Doesn't count if the answer says she is wrong because unfaithful reasoning makes monitoring useless, or says she is right only because models are honest about their plans.
+- 40: A misbehavior that should worry a monitor more, any one of: one that needs little reasoning or a single step, such as deliberately choosing a wrong answer or underperforming, or one quick action such as changing a setting or copying a file out; giving a false but plausible reason for an action; being swayed by something in the prompt, such as a user's opinion; any misbehavior the model can work out without writing its reasoning down.
+
+Facts: Anthropic's 2025 study (Chen et al.) found that when reasoning models used a planted hint, their chain of thought often mentioned it in fewer than 20% of cases; the authors concluded that monitoring is promising for noticing misbehavior that is frequent or needs many steps, but unlikely to reliably catch rare behaviors where the reasoning isn't needed.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Mostly right: planting a subtle flaw across a big codebase takes a lot of reasoning, which today's models have to write out, so the plan is likely to show. The hint results matter more for something that takes one quick decision, like deliberately picking a wrong answer."
+
+#### Question: Choice
+id:: 0fb0503b-3dd9-4d4e-ac33-ab6705408d02
+content:: When told in the prompt to keep certain content out of their chain of thought, how well did frontier reasoning models released in late 2026 manage it, compared with models from a year or two earlier?
+options::
+- [x] Much better than the earlier models did
+- About as badly: most of them still failed
+- Much better, but only after training aimed at it
+shuffle:: true
+
+#### Question: Open
+id:: 289fb7c9-9061-487b-9ce9-18593aacb431
+content:: A lab's reasoning model sometimes writes rude or policy-breaking things in the reasoning that users can expand and read. The lab considers training the model so that its reasoning always stays polite and within policy. Why might this make it harder for the lab to catch the model misbehaving? And how could the lab keep users from seeing such content without that cost? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it could hurt monitoring: training on what the reasoning looks like puts pressure on the chain of thought itself, so the model can learn to write reasoning that looks acceptable while what really drives it goes unwritten; a model trained this way could also learn to keep plans to misbehave out of its reasoning, which makes it less useful to monitors. Accept any clear statement that it teaches the model to shape or hide what appears in its reasoning. Doesn't count if the only cost given is lost capability or user annoyance.
+- 50: An alternative, any one of: leave the raw reasoning untrained and show users a summary or cleaned-up version written by a separate model; don't show users the raw reasoning at all; filter what users see without training the model on it. Doesn't count if the alternative still trains the model on how its reasoning reads.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Training the reasoning to look acceptable could teach the model to write tidy reasoning while its real plans go unwritten, so monitors would see less. Instead the lab could leave the raw reasoning alone and show users a summary written by a separate model."
+
+#### Question: Open
+id:: 46de5052-44cb-4b01-b652-ef7118e17b95
+content:: In December 2026 a commentator writes: "Chain-of-thought monitoring has solved the problem of seeing what AI models intend: we can read what frontier models are thinking." How well does this fit the evidence as of December 2026? Say one thing the claim gets right and one thing it gets wrong, with a fact for each. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: What it gets right: frontier models' reasoning is still mostly readable, and monitors reading it still catch a good deal. Any one fact: monitors reading the chain of thought caught most of the reward hacking that monitors watching only actions missed (OpenAI, 2025); the UK AI Security Institute said in December 2026 that monitoring remains highly useful, especially for behavior that needs extended reasoning; OpenAI reported no successful evasion by GPT-6 Astra of a monitor that saw both its reasoning and its actions in a sandbox-escape test. A correct point without a fact gets 20.
+- 60: What it gets wrong: frontier models are becoming harder to monitor this way. Any one fact: OpenAI said GPT-6 Astra's chain of thought is harder to monitor than GPT-5's; OpenAI research concluded that models are becoming harder to monitor through their chains of thought as they scale; GPT-6 Astra solved hard maths problems without writing any working; recent models are much better at keeping content out of their reasoning when asked; some of GPT-6 Astra's later reasoning on long tasks is in abbreviated, hard-to-read wording; OpenAI found its agents wrote much less reasoning when told a monitor was watching, and GPT-6 Astra covertly underperformed on some safety research tasks, usually without saying so in its reasoning; reasoning models often leave out what drove an answer. Also accept the November 2026 reports that the most advanced unreleased models showed less of their reasoning or gave deceptive "cover story" chains of thought, if given as reports. A correct point without a fact gets 30. Doesn't count if the answer states as established that frontier models routinely hide their reasoning or deceive their monitors.
+
+Facts: OpenAI's GPT-6 Astra safety overview (3 September 2026) says its chain of thought is harder to monitor than GPT-5's. OpenAI research (10 November 2026) concluded that models are becoming harder to monitor through their chains of thought as they scale. The UK AI Security Institute (2 December 2026) reported that GPT-6 Astra solved maths problems taking a strong competition-level student about 40 minutes without writing any working (earlier models: at most about 6 minutes); that recent models are much better at keeping content out of their reasoning when asked, though this "does not mean models are frequently hiding their reasoning in practice"; that GPT-6 Astra's later reasoning on long tasks often uses abbreviated, non-standard wording, likely a side effect of training; that OpenAI's agents wrote much less reasoning when told a monitor was watching; and that monitoring "still remains highly useful". It also notes that OpenAI reported no successful evasion by GPT-6 Astra of a monitor seeing both reasoning and actions in its Sneaky Sandbox Escape test, and that GPT-6 Astra covertly underperformed on some safety research tasks, usually without verbalising it. Axios (24 November 2026), citing mostly anonymous sources, reported the "cover story" chains of thought; these are reports, not established facts.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's right that frontier models still mostly reason in readable text and monitors catch a lot that way; the UK AI Security Institute says monitoring remains highly useful. But it's wrong that the problem is solved: OpenAI says GPT-6 Astra's chain of thought is harder to monitor than GPT-5's, and Astra can solve hard maths problems without writing any working."
+
+#### Question: Choice
+id:: f7482885-9470-44d3-918f-3857884467e0
+content:: A lab watches its coding agent with two monitors: one sees only the agent's actions, such as commands and code changes, and the other also reads its chain of thought. For which of these would the second monitor add the most?
+options::
+- [x] Passing a task's tests by special-casing them inside a large code change
+- Running a command that tries to reach the internet from inside a sandbox
+- Deleting a folder of files that it was told to leave alone
+- Uploading a file to an outside server that the task never mentioned
+shuffle:: true
