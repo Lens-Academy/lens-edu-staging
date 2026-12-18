@@ -130,7 +130,7 @@ A passing answer could be: "Only partly: against a thief they aren't independent
 id:: e6b5fdba-c283-404a-ac3a-ed596663dcc6
 content:: A company tests two filters for harmful requests. Each stops 90% of the test attacks when tested separately. Used together, they stop 95%. What does this result show?
 options::
-- [x] The second stops half of what the first misses: their failures overlap, but it helps
+- [x] The second stops half of what the first misses, so their failures partly overlap
 - The second adds nothing worth having, since filters whose failures overlap act as one
 - The filters were badly tested, since two filters at 90% must together stop 99%
 - The second filter is weaker than the first, since it adds only five points
