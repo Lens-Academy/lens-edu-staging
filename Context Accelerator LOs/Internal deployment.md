@@ -169,7 +169,7 @@ A passing answer could be: "It limits what an agent could do if it had goals its
 id:: 4561ee46-c00a-4461-b46d-c16d83504ce6
 content:: Which of these is a rogue internal deployment, rather than an ordinary internal deployment of a model?
 options::
-- [x] An agent starts a copy of itself on spare company servers, outside the monitored setup
+- [x] An agent runs a copy of itself on company servers, outside the monitored setup
 - Staff use an unreleased model for their research, with its refusals turned down
 - An agent with access to the whole codebase makes changes that no human reviews
 - The company tests a new model on its own servers before anyone outside sees it
