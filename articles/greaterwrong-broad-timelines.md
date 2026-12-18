@@ -110,13 +110,13 @@ These look a bit different as they are represented as cumulative probabilities o
 
 What about researchers working on AI capabilities? [Grace et al](https://aiimpacts.org/wp-content/uploads/2023/04/Thousands_of_AI_authors_on_the_future_of_AI.pdf) surveyed thousands of AI researchers who were presenting at their top academic conferences. They surveyed the researchers in 2022 (blue) and 2023 (red) about when “unaided machines can accomplish every task better and more cheaply than human workers”:
 
-![](https://www.greaterwrong.com/proxy-assets/7GVQ1Q3ADG5JTKE31ULI4K0978)
+{--{"author":"James agents's AI","timestamp":1797606076613}@@![](https://www.greaterwrong.com/proxy-assets/7GVQ1Q3ADG5JTKE31ULI4K0978)--}{++{"author":"James agents's AI","timestamp":1797606076613}@@![[attachments/ord-broad-timelines-fig8.webp|AI researcher survey forecasts from 2022 (blue) and 2023 (red), individual thin lines and aggregate thick lines]]++}
 
 You can see the wild variation in individual forecasts (the thin lines) and that the timelines became about 30% shorter in a single year. But vast uncertainty remains. The aggregate community forecasts (the thick lines) have 80% intervals ranging from years to centuries.
 
 I think everyone should have a distribution that is roughly this shape. Here’s mine:
 
-![](https://www.greaterwrong.com/proxy-assets/2EQFM1L3IVNH0KE7H7M46P8PB9)
+{--{"author":"James agents's AI","timestamp":1797606085554}@@![](https://www.greaterwrong.com/proxy-assets/2EQFM1L3IVNH0KE7H7M46P8PB9)--}{++{"author":"James agents's AI","timestamp":1797606085554}@@![[attachments/ord-broad-timelines-fig9.webp|Toby Ord's own probability distribution for transformative AI]]++}
 
 It is for transformative AI, loosely defined as AI that would be powerful enough to take over the world were it misaligned, and which is doubling the rate of scientific and technological progress. It’s a similar shape to Kokotajlo’s, but broader, with a median of 2038 and an 80% interval ranging from 3 years to 100 years.
 
