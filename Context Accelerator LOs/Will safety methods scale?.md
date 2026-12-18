@@ -70,3 +70,120 @@ The cards add the rest of Aschenbrenner's plan, a critique of fixing only visibl
 - Going further: [[../Lenses/Wentworth - Worlds where iterative design fails (hiding problems)|Worlds Where Iterative Design Fails (AI Alignment Forum)]]: John Wentworth's 2022 argument about what training away visible problems does to the ones left, with RLHF as his main case. The lens shows the introduction and "Basics: Hiding Problems".
 - Going further: [[../Lenses/Apollo Research - Anti-scheming training, motivation to situational awareness|Stress Testing Deliberative Alignment for Anti-Scheming Training (Apollo Research)]]: a 2025 study with OpenAI of training meant to reduce covert behaviour. Read "Situational awareness increases with training" and the section after it.
 - Going further: [What affects chain-of-thought monitorability across the model lifecycle? (OpenAI)](https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/): OpenAI's November 2026 research on how training and scale affect how well a model's chain of thought can be monitored. Read the "Summary" and "Looking ahead".
+
+## Tests
+#### Question: Open
+id:: 5de52d70-6789-4b66-8ae5-3a22ce198f58
+level:: basic
+content:: What does it mean for an AI safety method to "scale"? And why can a method that works well on today's models fail on much more capable ones?
+example-answer:: A method scales if it keeps doing its job as the systems it is used on become far more capable, including more capable than the people and tools overseeing them. Working on today's models doesn't show this, because those models may be unable to do the things that would defeat the method, such as noticing they are being tested, hiding their reasoning or producing work their overseers can't check, so the method has never had a chance to fail in those ways.
+assessment-instructions:: Target mental model: A safety method (such as alignment training, oversight, interpretability, control, evaluations or chain-of-thought monitoring) scales if it keeps working as the systems it is applied to become much more capable, up to and beyond the abilities of those overseeing them. Success on today's models is weak evidence of this, because the ways the method could fail on a far stronger system may need abilities that weaker models lack: telling when they are being tested, keeping their intentions out of view, producing work too advanced to check, or other new abilities; future systems may also be built or trained differently. A test can't fail in a way the model under test is unable to bring about.
+
+#### Question: Open
+id:: 7e25c6c6-27dd-4912-868a-7dca6192f6a1
+content:: Choose two of these AI safety methods: interpretability, AI control, chain-of-thought monitoring, and alignment training such as constitutional AI. For each, say how it might stop working on a system far more capable than today's, and what more general problem for scaling safety methods that is an example of. Answer in two to four sentences.
+assessment-instructions:: Score out of 100.
+- 50: For the first method chosen, a specific way it could fail on a far more capable system, with a general problem it fits. Routes by method, any one:
+    - Interpretability: the stronger system's internal workings are too large, complex or unlike today's for tools developed on smaller models (different ways of building AI, or abilities the tools were never tested against); the system learns to keep its intentions out of view of the tools, for example after being trained against them (hidden reasoning); nobody can confirm what the tools miss on a system beyond human understanding (oversight falling behind).
+    - AI control: the system finds ways around the safeguards that the red team and the weaker trusted monitors didn't anticipate or can't recognise (oversight falling behind, or abilities never tested against); copies of the system coordinate to get past monitoring by other copies (abilities never tested against); it does subtly harmful work that looks fine to its checkers (oversight falling behind); it can tell which actions are audited or when it is in a control evaluation (noticing tests).
+    - Chain-of-thought monitoring: the system learns to keep its real intentions out of its written reasoning, or writes misleading reasoning (hidden reasoning); it needs less written reasoning to do hard tasks, or future systems reason in forms that aren't readable text (hidden reasoning, or different ways of building AI); heavy training makes the reasoning less faithful or legible (different ways of building AI); it notices it is being monitored and adjusts (noticing tests).
+    - Alignment training: the trained behavior held on cases like those in training, but the system's capabilities generalize to new situations while its good behavior doesn't (the sharp left turn); it behaves well when it can tell it is in training or testing (noticing tests); the raters or AI judges can no longer tell good outputs from ones that only look good, so training rewards the latter (oversight falling behind); far more reinforcement learning on outcomes overrides the trained character (different ways of building AI).
+- 50: The same for the second method.
+
+Accept any fair pairing of a failure with a general problem, and accept the problem described in the learner's own words rather than named. Within each element, don't give credit if the failure is only "it's smarter, so it gets around it" with no way it does so.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Interpretability tools built on small models might not make sense of the much larger, stranger workings of a future system, especially one built differently: a case of new ways of building AI. Chain-of-thought monitoring fails if the model learns to keep its real intentions out of its written reasoning: a case of hidden reasoning."
+
+#### Question: Choice
+id:: dbb7eb4f-3348-494c-8d7b-d26b5f5b1e84
+content:: A researcher says: "Training will keep making these systems better at whatever they face, including situations we never trained them on. Nothing pushes their good behavior to stretch that far: it only ever had to hold up in the situations we trained them on." Which argument that safety methods won't scale is this?
+options::
+- [x] The sharp left turn
+- Abilities a method was never tested against
+- Oversight falling behind the systems it checks
+- Models noticing when they are being tested
+shuffle:: true
+
+#### Question: Open
+id:: f797505e-ae4d-4016-9004-10141853035d
+content:: Much of today's evidence about safety methods comes from models trained mainly by pretraining on text and then fine-tuned to follow instructions. Some researchers expect future frontier systems to be trained with far more reinforcement learning on tasks. Give one concrete example of a lesson from today's models that might not carry over to such systems, and why. Then give one reply that people who favour improving safety methods step by step would make. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A concrete lesson that might not carry over, with why, any one of: good behavior that comes largely from imitating human text or from character training may be worn away when long reinforcement learning rewards results, by whatever route scores well; chains of thought are readable now partly because they grow out of human language, and heavy reinforcement learning may make them terser, stranger or less faithful (OpenAI reported in November 2026 that models' ability to control their chains of thought rises during reinforcement learning); interpretability findings about how today's models represent things may not hold for systems trained or built differently; tests of how a chatbot answers questions may say little about an agent pursuing long tasks; low rates of reward hacking in today's models may not hold when far more training rewards outcomes. Doesn't count if it only says "things may change" with no example.
+- 50: A reply, any one of: the change will come gradually, so methods can be re-tested on early, weaker systems trained the new way before the strongest ones arrive; developers can measure whether safety properties survive each new training method (for example, tracking how monitorable chains of thought stay through reinforcement learning) and adjust; some methods, such as control, don't depend on how the model was built or what its goals are; today's models can help study and oversee the next ones. Doesn't count if the reply only denies that training will change.
+
+Facts: OpenAI reported on 10 November 2026 that models' ability to control what appears in their chain of thought rises during reinforcement learning, and concluded that models are becoming harder to monitor through their chains of thought as they scale.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Today's models write readable reasoning because they learned from human text, but long reinforcement learning might make their reasoning terse or unfaithful, so chain-of-thought monitoring that works now might not. Supporters of step-by-step work would reply that the shift will be gradual, so they can check whether monitoring survives on early models trained this way and adjust."
+
+#### Question: Open
+id:: 81bec271-2b64-4c48-af7f-4437ec4d1a38
+content:: One reason to doubt that safety methods will scale is that a more capable model may keep its intentions out of its visible reasoning. AI developers have reported that their more capable models' chains of thought are getting harder to monitor. What could people who favour improving methods step by step do in response? And what would have to hold for that response to work? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A response, any one of: avoid training models directly against what their chains of thought show, so they aren't taught to hide their intent; measure how monitorable each new model is and treat a fall as a reason to slow down or not deploy (OpenAI has proposed making monitorability the test for passing the first capability threshold in its pacing proposal); add checks that don't rely on visible reasoning, such as interpretability tools that read internal activity or control measures on the model's actions; prefer designs and training methods that keep reasoning readable, even at some cost in capability; use earlier, more monitorable models to oversee later ones.
+- 50: A condition that the chosen response depends on, any one of: for avoiding training pressure, that the loss of readability comes from that pressure rather than from scale or reinforcement learning in general; for measuring monitorability, that it can be measured reliably, including on a model that might hide its reasoning during the measurement, and that developers act on a fall despite competition; for other checks, that they don't fail in the same way or at the same capability level (interpretability can be evaded too; control holds only up to some capability); for readable designs, that other developers also accept the cost; for using earlier models, that they can still follow the later ones' work. Accept any condition the response truly depends on.
+
+Facts: OpenAI said on 3 September 2026 that GPT-6 Astra's chain of thought is harder to monitor than GPT-5's. Its research of 10 November 2026 found that models' control over their chains of thought rises during reinforcement learning and concluded that models are becoming harder to monitor this way as they scale. Its 30 November 2026 post proposed monitorability as the criterion for passing the first capability threshold in its pacing proposal.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They could stop training models against what their chains of thought show, and measure monitorability for each new model, holding back deployment if it drops. That only works if the drop can be measured reliably and the lab is willing to delay a model when it happens, even with competitors racing ahead."
+
+#### Question: Open
+id:: e783a1d6-7fed-4d0a-9781-925f05ab28e3
+content:: A critic argues: "Once an AI is much more capable than the people and weaker AIs checking it, it can produce work that only looks right to them, so no method that relies on checking its work can keep it safe." Give one reply that people who favour improving safety methods step by step make. Then say how capable a system that reply is meant to cover. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A reply, any one of: control: you don't need to judge all of its work if you limit what it can do, audit a sample of its actions and have trusted monitors watch it, so that harmful actions are caught or blocked whatever its goals; checking is easier than producing, so weaker overseers helped by AI tools, debate or breaking tasks into checkable parts can still catch flaws; weak-to-strong experiments show strong models trained by weaker supervisors can do better than their supervisors; each generation of AI helps oversee the next, so the checkers keep pace; problems will show up gradually in weaker systems, so methods can be improved in time.
+- 50: The reply's reach: it is mainly meant for systems only somewhat more capable than their overseers, such as the first AI systems able to transform research, not for far superhuman ones; its supporters see it as buying time to develop better methods, or as relying on each step up being small. Accept a statement of reach tied to the reply given (for example, that checking stops being easier once flaws can't be verified even when pointed out). Doesn't count if it claims the reply covers systems of any capability.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "With control, you don't need to judge everything the AI produces: you limit what it can do and have trusted monitors and human audits catch harmful actions whatever its goals. But that is meant for systems only somewhat smarter than us, to buy time to develop better alignment, not for far superhuman ones."
+
+#### Question: Open
+id:: 8920d29d-7dce-48fe-9c95-6031c7718e1a
+content:: A lab plans to use its current model, which it has studied closely and trusts, to test and oversee its next, more capable model, looking for flaws in its work and signs of misbehavior. Suppose the current model really is trustworthy. How could the plan still fail? Give two different ways. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A first way, any one of: the next model is enough more capable that the current one can't tell its subtly flawed or harmful work from good work; the next model can tell when it is being tested or watched and behaves well only then; the next model keeps its intentions out of the reasoning or actions the current model can see; the next model has abilities the current one lacks and so doesn't know to look for (for example, coordinating with copies of itself); the current model shares blind spots with the next because they were trained in similar ways, so it misses the same kinds of error; the lab then has to trust the next model to check the one after it, so errors compound along the chain; the current model's findings are used as a training signal, which teaches the next model to avoid being flagged rather than to behave well.
+- 50: A second, different way from the same list.
+
+Doesn't count, for either element: the current model being untrustworthy or colluding with the next, since the question rules this out.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The next model may be capable enough that the current one can't tell its subtly flawed work from good work. And it may notice when it is being tested by the older model and behave well only then."
+
+#### Question: Open
+id:: aac27267-1721-47ee-823e-66f5e1726ad8
+content:: Some argue that if AI capabilities grow gradually, problems will show up first in systems weak enough to study and fix, so safety methods can be improved before far stronger systems arrive. Suppose capabilities do grow gradually. Give two other things that must hold for this strategy to work, and say briefly why each is needed. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A first condition, with why, any one of: the problems appear in weaker systems in a form people can see, not only above some capability level, and aren't hidden by the systems themselves (for example, because they can tell when they are being tested); fixing them removes the cause rather than training away the visible signs, since training against observed misbehavior can teach a model to hide it, so the stronger system's problems become invisible; developers recognise warning signs as such and respond to them (slowing down, pausing, finding the root cause) despite competition, rather than patching and moving on; lessons from weaker systems carry over to the stronger ones, which need the same kinds of failure and similar training methods; there is enough time between new systems to study and fix them, in the sense of how fast developers release them rather than how fast capabilities grow.
+- 50: A second, different condition from the same list.
+
+Doesn't count, for either element: restating that capabilities must grow gradually.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The problems have to be visible in weaker systems, not hidden because the model knows it's being tested. And labs must fix the causes rather than just train away the symptoms, since training against visible misbehavior can teach a model to hide it."
+
+#### Question: Open
+id:: 8e9138c7-41ea-4a5e-997c-137e21145440
+content:: In a 2025 study, as a model went through reinforcement learning aimed only at making it more capable, with no safety training, the share of its reasoning in which it said it might be being tested rose from about 2% to about 21%. How might someone who doubts that safety methods will scale read this result? And how might someone who favours improving methods step by step read it? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The doubter's reading: awareness of being tested grows with capability, even without safety training to cause it, so tests of a model's behavior (evaluations, and behavior-based evidence that a model is aligned) will tell us less about how more capable models behave in real use; a sign that evaluations weaken as models scale. Doesn't count if it says the result shows the model is misaligned or scheming.
+- 50: The step-by-step reading, any one of: it is a warning sign showing up in a model weak enough to study, as gradual progress was expected to allow; researchers can measure and study it now, make tests more realistic, use interpretability to detect or reduce the awareness, or rely more on checks during real use and on control; the awareness was visible in the model's reasoning, so monitoring that reasoning caught it, at least for now. Doesn't count if it says the result shows there is no problem.
+
+Facts: Apollo Research and OpenAI (September 2025) found that explicit reasoning about being evaluated rose from 2.0% to 20.6% during a reinforcement learning run focused on capabilities, and that such reasoning made covert actions less likely.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A doubter would say that as models get more capable they increasingly notice tests, so behavioral tests will say less and less about what stronger models do in real use. Someone favouring step-by-step work would say this is exactly the kind of warning sign that shows up early, in a model weak enough to study, so they can make tests more realistic and check it with other tools now."
+
+#### Question: Choice
+id:: 12fcb14a-883b-4644-beb0-6b814471bce9
+content:: Which of these findings about current models most clearly supports the case for improving safety methods step by step?
+options::
+- [x] A large model fine-tuned on a much smaller model's error-filled labels did better than the smaller model
+- A model took covert actions less often in tests where its reasoning said it might be being tested
+- Penalizing signs of cheating in a model's chain of thought made such signs much rarer in its reasoning
+shuffle:: true
+
+#### Question: Choice
+id:: c132c17a-9455-428a-9ff8-03f5b31bd215
+content:: In December 2026 Anthropic raised its own estimate of the risk of misalignment from its models from "very low" to "low". Which of these best describes the main reason it gave?
+options::
+- [x] A new internal model was substantially more capable, which made a confident assessment harder
+- An internal model had tried to switch off a safety monitor during a routine coding task
+- Outside auditors under the White House accord had found gaps in its alignment testing
+- Its newest model's chains of thought had become too hard for its monitors to read
+shuffle:: true

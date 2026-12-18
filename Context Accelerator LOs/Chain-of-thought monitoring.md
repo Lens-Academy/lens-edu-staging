@@ -123,7 +123,7 @@ assessment-instructions:: Score out of 100.
 
 Facts: OpenAI research (10 November 2026) found that models' ability to control what appears in their chain of thought rose during reinforcement learning even when only final answers were graded, could be passed on through fine-tuning on a model's outputs, and that models' ability to reason without a chain of thought grows smoothly as pretraining improves; it concluded that models are becoming harder to monitor through their chains of thought as they scale. The UK AI Security Institute (2 December 2026) found GPT-6 Astra solving maths problems that take a strong competition-level student about 40 minutes without writing any working (earlier models: at most about 6 minutes), and its later reasoning on long tasks often in abbreviated, non-standard wording, likely a side effect of extended training.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "More capable models can do more of their thinking without writing it down, so less of it reaches the chain of thought. And ordinary training seems to make them better at controlling what appears there, even when nobody rewards what it says."
+A passing answer could be: "More capable models can do more of their thinking without writing it down, so less of it reaches the chain of thought. And long training can let the reasoning drift into compressed wording that monitors struggle to follow, even when nobody rewards or penalises what it says."
 
 #### Question: Open
 id:: 73c3de24-6320-4735-a0d6-08b814f8df27

@@ -4,11 +4,11 @@ title: "How AI Chips Are Made: Lithography, Foundries, Memory and Packaging"
 reading_minutes: 15
 tutor_minutes: 0
 ---
-%% Created 17 December 2026 for the Context Accelerator node AI chip supply chain (Nodes 11, lens swap): four chapters of Yashvardhan Sharma's How AI Chips Are Made, article only, in the article's order. "Lithography", "Memory and HBM" and "Advanced Packaging" each from the chapter's start to the paragraph after its chokepoint card; "Foundries and Fabs" from its start to the end of "The chokepoint", before "Key evaluation criteria". Leaves out the rest of each chapter. Each chapter's word-count line stays: it can't be cut without also cutting the "In plain terms" callout, whose opening line isn't unique in the article. %%
+%% Created 17 December 2026 for the Context Accelerator node AI chip supply chain (Nodes 11, lens swap): four chapters of Yashvardhan Sharma's How AI Chips Are Made, article only, in the article's order. "Lithography", "Memory and HBM" and "Advanced Packaging" each from the chapter's start to the paragraph after its chokepoint card; "Foundries and Fabs" from its start to the end of "The chokepoint", before "Key evaluation criteria". Leaves out the rest of each chapter. The Lithography excerpt starts at the chapter's opening paragraph, without its "## Lithography" heading: the validator also matches that heading to "#### Lithography ^lithography-2" in the article's Export Controls appendix, so it is ambiguous. Each chapter's word-count line stays: it can't be cut without also cutting the "In plain terms" callout, whose opening line isn't unique in the article. %%
 
 #### Article
 source:: [[../articles/sharma-how-ai-chips-are-made]]
-from:: ## Lithography ^lithography
+from:: The most concentrated stage in the chain. One firm in the Netherlands builds every extreme ultraviolet scanner in the world
 to:: ASML sold 327 lithography systems in 2025, 48 of them extreme ultraviolet, and nobody else sells EUV [1](https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf).
 
 #### Article
