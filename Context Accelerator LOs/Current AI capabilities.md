@@ -58,7 +58,7 @@ How up to date is your picture of what the most capable AI systems can do?
 ## Helpful first
 - [[Large language models]]
 - [[AI agents]]
-- [[../_deprecated/Context Accelerator LOs/Benchmarks]]
+- {--{"author":"Steven's AI","timestamp":1797562523191}@@[[../_deprecated/Context Accelerator LOs/Benchmarks]]--}{++{"author":"Steven's AI","timestamp":1797562523191}@@[[Benchmarks]]++}
 
 ## Lenses
 To get a sense of what AI can do now, start with this episode of the 80,000 Hours video podcast, in which Rob Wiblin goes through the evidence of 2026, from coding agents that work alone for many hours to where agents still struggle to run a business. Watch from 1:17 to 23:02. It was recorded in July 2026, and at the pace it describes, a few months make a big difference. As you watch, ask what has probably changed since then. The lenses below give some newer examples, such as the Lean-verified proof of the Riemann hypothesis that an Anthropic mathematician and Claude announced in November 2026.
