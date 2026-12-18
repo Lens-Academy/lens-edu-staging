@@ -65,7 +65,7 @@ Reasoning models write out their thinking before they act, and another model can
 
 Next, a December 2026 post from the UK AI Security Institute on whether this still works for the newest models. "Why visible reasoning matters" explains why a monitor can see misbehavior at all; "What is changing" sets out the evidence from the institute's own tests and from developers.
 
-- [How AI systems are becoming harder to monitor (UK AI Security Institute)](https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor)
+- [[../Lenses/UK AISI - How AI systems are becoming harder to monitor|How AI systems are becoming harder to monitor (UK AI Security Institute)]]
 
 If you want the ways monitoring could fail set out in one place, read the 2025 position paper on chain-of-thought monitorability, written by researchers from several AI companies and safety groups. The lens shows the abstract and "Chain of Thought Monitorability May be Fragile".
 

@@ -66,10 +66,10 @@ One of Gleave's layers of defence is control. If you're unsure which AIs Redwood
 
 The cards add the rest of Aschenbrenner's plan, a critique of fixing only visible problems, and two findings from tests of current models.
 
-- Going further: [IIIc. Superalignment (Situational Awareness)](https://situational-awareness.ai/superalignment/): Aschenbrenner's "default plan" for aligning systems somewhat smarter than us and then handing alignment research to them, with a view on how far each method might go. Read "The default plan: how we can muddle through" through "Automating alignment research".
+- Going further: [[../Lenses/Aschenbrenner - The default plan for superalignment|IIIc. Superalignment (Situational Awareness)]]: Aschenbrenner's "default plan" for aligning systems somewhat smarter than us and then handing alignment research to them, with a view on how far each method might go. The lens shows "The default plan: how we can muddle through", through the end of "Automating alignment research".
 - Going further: [[../Lenses/Wentworth - Worlds where iterative design fails (hiding problems)|Worlds Where Iterative Design Fails (AI Alignment Forum)]]: John Wentworth's 2022 argument about what training away visible problems does to the ones left, with RLHF as his main case. The lens shows the introduction and "Basics: Hiding Problems".
 - Going further: [[../Lenses/Apollo Research - Anti-scheming training, motivation to situational awareness|Stress Testing Deliberative Alignment for Anti-Scheming Training (Apollo Research)]]: a 2025 study with OpenAI of training meant to reduce covert behaviour. Read "Situational awareness increases with training" and the section after it.
-- Going further: [What affects chain-of-thought monitorability across the model lifecycle? (OpenAI)](https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/): OpenAI's November 2026 research on how training and scale affect how well a model's chain of thought can be monitored. Read the "Summary" and "Looking ahead".
+- Going further: [[../Lenses/OpenAI - CoT monitorability across the model lifecycle (summary and looking ahead)|What affects chain-of-thought monitorability across the model lifecycle? (OpenAI)]]: OpenAI's November 2026 research on how training and scale affect how well a model's chain of thought can be monitored. The lens shows the "Summary" and the first two paragraphs of "Looking ahead".
 
 ## Tests
 #### Question: Open
