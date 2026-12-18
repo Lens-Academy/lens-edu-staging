@@ -44,7 +44,7 @@ Many plans for getting through advanced AI safely depend, at some point, on coun
 
 ## Self-check
 How well do you know the international efforts on AI so far, and what they have produced?
-- I follow them closely: I could say what each main summit, UN body and grouping has produced, who's in it, and how it could go further. → mastered
+- I follow them closely, and could say who's in each main summit, UN body and grouping, what it has produced and how it could go further. → mastered
 - I know the main ones, such as the summits and the International AI Safety Report, but not what each has produced or how they're changing. → check
 - I've heard of the AI summits or UN talks on AI, but I couldn't say much about them. → prime
 - This is new to me. → learn

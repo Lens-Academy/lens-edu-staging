@@ -57,6 +57,13 @@ Many plans for getting safely through the arrival of advanced AI, such as slowin
 
 %% Why this node, and why these parts: An international agreement is the thing several major plans quietly assume: slowing down together with China, MIRI's halt, labs' talk of shared limits among countries, the red-lines campaign. Learners need to see what such an agreement would actually contain and what stands in its way, so they can judge plans that lean on one. We split the proposals into what an agreement limits and what bodies it creates, because real proposals combine both (MIRI's draft has a compute cap, a halt and an IAEA-like technical body), and a single list of "kinds of treaty" would mix the two. Precedents are there because nearly every proposal argues from nuclear arms control, and the Biological Weapons Convention is the standard example of a ban without inspections; we keep them to what a treaty could borrow and leave the general lessons to Technology governance precedents (Module 5). Verification gets the most weight, as in the scope note: whether an agreement can be checked is the crux in China and slowing down and Pause debate, and both leave the methods to this node. We added "watching from outside" (satellites, power, trade records) to the scope note's four methods, because the verification literature leads with methods that need no one's permission, and "harder to check" and "political will" to the obstacles, because a well-informed reader would expect them. The "where things stand" list is short and dated so learners don't mistake summit statements or the Council of Europe's human-rights treaty for limits on development. We left out specific thresholds and treaty articles, which date and aren't worth memorising, and the question of whether an agreement is worth pursuing, which is contested and belongs to the readings and the pause debate. %%
 
+## Self-check
+How well could you judge a proposal for a binding international agreement on advanced AI?
+- I could sketch how an agreement to limit frontier AI might be set up and checked, and say where it would be weakest. → mastered
+- I know the main proposals, such as an agency like the IAEA, but I couldn't say how compliance would be checked or what stands in the way. → check
+- I've heard calls for an AI treaty, but I couldn't say what one would contain. → prime
+- It's new to me. → learn
+
 ## Requires
 
 ## Helpful first
