@@ -103,7 +103,7 @@ shuffle:: true
 id:: c226fe0d-e840-4c7f-9a97-6acfada49262
 content:: The International AI Safety Report is written with input from over a hundred independent experts and backed by over 30 countries and organisations. What does it give the governments that back it?
 options::
-- [x] A summary of the scientific evidence on AI's capabilities and risks, without policy advice
+- [x] A summary of the scientific evidence on AI's capabilities and risks
 - Safety standards for frontier models that each backing government undertakes to apply
 - Results of joint government tests of the leading companies' newest models
 - Recommended policies, ranked by how much experts expect each to reduce risk
@@ -136,7 +136,7 @@ id:: 0eb332f6-671e-404d-9e97-b6ddf4e57d58
 content:: A commentator writes: "With the US-led Pax Silica declaration on one side and the China-led World AI Cooperation Organization on the other, countries are lining up in rival camps on AI, and that makes an agreement on frontier AI that includes both the US and China harder to reach." How far is that right? Give one way the split could make such an agreement harder, and one sign that the two countries haven't stopped cooperating on AI altogether. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A way the split makes agreement harder, any one of: each camp builds its own supply chains, standards and institutions, so there are fewer shared forums in which to negotiate limits; Pax Silica treats chips and AI as a matter of security against China, which deepens distrust and the sense of a race; other countries are pushed to pick a side, leaving no broad neutral coalition to press both; the rival bodies compete for members and legitimacy instead of building one framework.
-- 50: A sign of continued cooperation, any one of: in September 2026 the US and China agreed to set up a channel for serious AI incidents and a dialogue on AI risks; both signed the New Delhi summit declaration in 2026; in November 2026 Trump said he and Xi had agreed "some joint guardrails" on superintelligence (accept as a stated intention, not an agreement); some countries belong to both groupings. Doesn't count if it says the US and China have agreed limits on developing AI.
+- 50: A sign of continued cooperation, any one of: in September 2026 the US and China agreed to set up a channel for serious AI incidents and a dialogue on AI risks; both signed the New Delhi summit declaration in 2026; in November 2026 Trump said he and Xi had agreed "some joint guardrails" on superintelligence (accept as a stated intention, not an agreement). Doesn't count if it says the US and China have agreed limits on developing AI.
 
 The US–China incident channel and AI dialogue were agreed at a Washington summit on 25 September 2026; they are crisis communication, not limits on development. Trump's "joint guardrails" remark (20 November 2026) has no published text as of December 2026.
 If the answer is correct by a route these elements don't list, give it full marks.
