@@ -183,7 +183,7 @@ A passing answer could be: "Because the situations are real, there's nothing abo
 
 #### Question: Choice
 id:: d47c2e20-6902-4aa7-a551-2807e5f102c8
-content:: Researchers use interpretability tools to find the pattern of activity inside a model that tracks whether it thinks it is being tested. During safety tests, they dampen that pattern and compare the model's behavior with and without it. What is this mainly meant to estimate?
+content:: Researchers use interpretability tools, which read what goes on inside a model's computations, to find the pattern of activity inside a model that tracks whether it thinks it is being tested. During safety tests, they dampen that pattern and compare the model's behavior with and without it. What is this mainly meant to estimate?
 options::
 - [x] How the model would behave in such tests if it didn't think it was being tested
 - How often the model notices that it is being tested during such tests
