@@ -69,3 +69,91 @@ The cards take opposite sides on how much a country's lead in AI rides on keepin
 
 - Going further: [IIIb. Lock Down the Labs: Security for AGI (Leopold Aschenbrenner)](https://situational-awareness.ai/lock-down-the-labs/): the best-known case for treating lab security as urgent, written in 2024 with China in mind; it also argues for government help, a question Module 5 takes up. Read from "Underrate state actors at your peril" through "What 'supersecurity' will require".
 - Going further: [[../Lenses/arbel-the-ai-race-isnt-real|The AI Race Isn't Real (Arbel and Tokson, Lawfare)]]: two legal scholars on why they doubt an AI lead lasts, with espionage as one channel among several. Read "The Descriptive Failure of the AI Arms Race Concept" (May 2026).
+
+## Tests
+
+#### Question: Open
+id:: d1aafc9a-6a6b-4107-8295-8da1ef5fddfd
+level:: basic
+content:: Why does it matter if an AI developer's model weights are stolen? And what is each of the security levels used to describe the protection of weights defined by?
+example-answer:: Whoever has the weights has the model itself: they can run it without the developer's safeguards, and the developer can no longer control, fix or withdraw that copy, so its abilities pass to rivals or criminals. The security levels (RAND's SL1 to SL5) are each defined by the kind of attacker they are meant to stop, from amateur hackers up to top-priority operations by the most capable states.
+assessment-instructions:: Target mental model: Stolen weights are the model itself, so the thief can run and modify it outside the developer's control, without its safeguards, and the developer can't withdraw or fix that copy; this hands the model's abilities to rivals or criminals and undercuts plans that assume the developer decides who uses its most capable model, such as keeping a lead or controlling misuse. Security levels are defined by the attacker they are meant to stop, rising from amateur and untargeted attacks through professional hackers, criminal groups and routine state operations up to top-priority operations by the most capable states. An answer that names the levels differently but makes clear each is defined by a more capable kind of attacker has it.
+
+#### Question: Open
+id:: c2fcaf60-15a3-41c8-b3a4-370bbcaf1f59
+content:: Some plans for reducing AI risk count on the leading AI developer staying a year or so ahead of its rivals, so that it can spend that time on safety work before anyone else reaches the same level. Suppose a rival state stole the weights of the leader's newest model. How would that affect the plan? And how might it change what the leader does next? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The rival gets the leader's newest model at once, without the training run, compute or time it would otherwise need, so the head start the plan relied on largely disappears (and the rival could build on the model to go further). Accept "the lead is gone overnight" or "the rival is level immediately". Doesn't count if it says the rival would still need to train the model or rebuild it before using it.
+- 50: How the leader might respond, any one of: it loses the time the plan meant to spend on safety and comes under pressure to push ahead faster rather than slow down (racing); its government may push it to speed up; it may stop sharing or slow nothing, since holding back no longer protects a lead; it may have to treat the rival as at the frontier and plan for that. Also accept that it might spend more on security before training the next model, if the answer also says the safety buffer is lost.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The rival would have the leader's best model straight away, without training it, so the year meant for safety work is gone. The leader would then be under pressure to race ahead rather than slow down."
+
+#### Question: Open
+id:: a21b8ce2-348a-4cfd-bd73-60914190f0a0
+content:: Some proposals would have countries agree to pace AI development by limiting how large their training runs get, and would check this by tracking where the most powerful AI chips are and what they are used for. Explain how the theft of a frontier model's weights would undercut such a check. And why might the possibility of theft make a leading country less willing to sign up to the limits? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The check rests on the idea that reaching frontier capability takes a large training run on many chips, which tracking can see. A thief gets the capability without any training run, so a country (or a group outside the agreement) could reach or pass the limit without the chip tracking showing anything. Accept "it skips the step the check watches". A note that running many copies of a stolen model still takes many chips is fine but not needed.
+- 50: Why a leading country might hold back from the limits, any one of: if it slows down while its models (or others') can be stolen, a rival could gain the frontier capability without visibly breaking the agreement, so it can't be sure the limits bind everyone; it can't verify that others aren't getting ahead through theft, which the check doesn't see; its lead is its main protection, and agreeing to slow while its security is weak could leave it behind a rival who steals instead of trains. Doesn't count if it says theft makes chip tracking unnecessary or the agreement impossible to sign.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Chip tracking only sees big training runs; a stolen model gives the same capability with no run to see. So a country might refuse to slow down, fearing a rival could get ahead by stealing models while appearing to keep the limits."
+
+#### Question: Choice
+id:: 31caa6c1-d7cf-4cc4-b4bf-80aadbe79755
+content:: A rival company opens thousands of accounts on an AI lab's chatbot service and has the lab's model answer millions of questions. Suppose the lab's weight security is so strong that no attacker could steal its weights. What can the rival get this way?
+options::
+- [x] Training data for a model of its own that copies some of the lab's model's abilities
+- Nothing of much use, since all of the model's abilities are stored in its weights
+- An exact copy of the lab's model, worked out from the patterns in its answers
+- The lab's model with its safety training removed, running on the rival's own servers
+shuffle:: true
+
+#### Question: Choice
+id:: 1837751f-0d94-4b9c-84ae-943fce5a72c1
+content:: In December 2026 the Financial Times reported, citing two anonymous sources, how outside security reviews rated the frontier AI labs' protection of their model weights. Roughly which attackers did the reviews reportedly find the labs could stop?
+options::
+- [x] Up to well-resourced criminal groups, but not state-backed hacking operations
+- Up to routine state-backed operations, but not top-priority ones by the most capable states
+- Amateur and untargeted attacks, but not professional hackers
+shuffle:: true
+
+#### Question: Open
+id:: 53527118-fbcc-46ce-a643-186b020bc4c6
+content:: Someone says: "The leading AI labs work closely with companies like Google, Microsoft and Amazon, whose security teams are among the best in the world, so state hackers won't get their weights." Give two reasons why protecting model weights against the most capable states is much harder than protecting them against even well-resourced criminal groups. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100 (50 each): Two different reasons, any two of: states can spend far more money, people and time, over years, and keep trying after failures; they have capabilities criminals rarely have, such as undisclosed software flaws, tools that break encryption or other security systems, or tampering with hardware; they can recruit, pressure or plant insiders, using their intelligence services; they can compromise suppliers (software, cloud, hardware makers) or get physical access; there are many routes in, and the defender must close all of them while the attacker needs only one; the lab's own research needs many people with broad access to the weights, so locking them down costs productivity; the strongest defenses take years to build and may need government help. Also accept as one reason: even the best-defended companies and government agencies, large tech companies among them, have been breached by state hackers, and most state attacks never become public. Doesn't count if it says large tech companies' security can stop the most capable states.
+
+Facts: As of December 2026, Anthropic says no frontier developer, itself included, can stop the most sophisticated, well-resourced attackers from stealing model weights. RAND (2024) estimated that the highest security level, meant to stop top-priority operations by the most capable states, could take at least five years and the national security community's help to reach.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "States can spend years and huge budgets, using unknown software flaws that criminals don't have. And they can recruit insiders or tamper with suppliers' hardware, routes that a company's own security team can't fully close."
+
+#### Question: Open
+id:: 61ad4db0-9d56-40ce-957c-59da6b06218d
+content:: An attacker that has made tens of millions of dollars from ransomware decides to steal a frontier lab's model weights to sell. It can buy stolen logins and software flaws on the black market, and offer the lab's staff large bribes. Of the kinds of attacker that security levels are defined by (from amateur hackers up to top-priority operations by the most capable states), which is it closest to? And why does stopping it take more than stopping an individual professional hacker who targets the lab when an easy opening appears? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 20: Well-resourced criminal groups (cybercrime syndicates, the level that also covers terrorist organizations). Accept "organised criminal hackers".
+- 80: Why it takes more, any one of: it targets this lab on purpose and keeps at it, rather than taking easy openings, so covering the common attacks (good passwords, multi-factor sign-in, patching) isn't enough; it can buy flaws and logins and pay insiders, so the lab must guard against its own staff too, for example by reducing how many people can copy the weights, limiting what they can do with them and watching for unusual access; it can attack through suppliers, so the lab must secure its supply chain as well. Doesn't count if it says the measures that stop professional hackers are enough.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A well-resourced criminal group. It targets the lab on purpose and can bribe staff, so basic defenses aren't enough: the lab also has to limit who can copy the weights and watch for insiders."
+
+#### Question: Choice
+id:: dfc43f71-ed1e-45b5-b0ad-f8e2a11c34ca
+content:: At an AI lab, about a thousand researchers can read the full weights of its most capable model, because their work uses the model. Which change would do most to reduce the risk that one of them copies the weights out of the lab?
+options::
+- [x] Let most of them use the model only through tools that run it without exposing the weights
+- Require every researcher to use multi-factor sign-in when logging in to the lab's systems
+- Move the weights to a major cloud provider whose network defenses are stronger than the lab's
+- Give every researcher yearly training in spotting phishing emails and other scams
+shuffle:: true
+
+#### Question: Open
+id:: 696bb87b-e857-4878-a4d2-187a5094f223
+content:: Attackers who can't get into an AI lab's own network instead break into a small company whose software the lab's training servers install automatically, and hide code in its next update. Why are routes like this hard to defend against, even for a lab with strong security of its own? And name one kind of measure that would make this route harder. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it is hard, any one of: the lab depends on many outside suppliers (software packages, cloud providers, hardware makers, even building systems), many with weaker security than its own, so its security is only as strong as the weakest of them; it trusts and runs what they ship, so the attack arrives through a channel the lab has let in; AI software depends on many fast-changing outside packages, too many to check fully.
+- 50: One kind of measure, any one of: vetting and monitoring suppliers; checking or reviewing software and updates before installing them, or fixing which versions are used; keeping systems that hold the weights separate, so outside software installed elsewhere can't reach them; limiting and watching the data that can leave the lab's systems, so weights can't be sent out; keeping the weights encrypted except inside secure hardware (confidential computing); using fewer outside packages on the systems that hold the weights.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The lab relies on many outside suppliers, and its security is only as good as theirs, since it installs what they send. Checking updates before installing them, and keeping the weights on separate systems the software can't reach, would help."
