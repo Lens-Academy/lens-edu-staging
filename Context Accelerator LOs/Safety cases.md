@@ -55,3 +55,21 @@ How well could you say what an AI safety case argues, and what it would take to 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Before a company trains or releases a more capable model, someone has to argue that the remaining risk is acceptable. This GovAI paper covers what a safety case is, where the idea comes from and who checks one. Read the "Executive summary", "What is a safety case?" and "How do safety cases relate to existing frontier AI safety frameworks?".
+
+- [Safety cases for frontier AI (GovAI)](https://arxiv.org/abs/2410.21572)
+
+Clymer and colleagues sort the arguments a case can rest on. Read "Safety argument categories" in the Executive Summary, up to "Safety argument examples": notice what each kind depends on as AI grows more capable. Their fourth kind, deference to AI advisers, is left out above. Then read "Recommendations for Institutions Using Safety Cases", on reviewing cases.
+
+- [[../Lenses/clymer-safety-cases-how-to-justify-the-safety-of-advanced-ai-systems|Safety Cases: How to Justify the Safety of Advanced AI Systems (Clymer et al.)]]
+
+Ryan Greenblatt, of Redwood Research, doubts companies will make strong cases in time. For this sceptical view, read the opening and "Companies likely won't unilaterally slow down if they are unable to make high-assurance safety cases". He wrote in January 2025, about AI that outdoes top human experts arriving by the end of 2028.
+
+- Optional: [AI companies are unlikely to make high-assurance safety cases if timelines are short (LessWrong)](https://www.lesswrong.com/posts/neTbrpBziAsTH5Bn7/ai-companies-are-unlikely-to-make-high-assurance-safety)
+
+The cards show one company's proposal and a critique from safety engineers.
+
+- Going further: [Towards safety cases for frontier AI training (OpenAI)](https://openai.com/index/towards-safety-cases-for-frontier-ai-training): OpenAI's September 2026 proposal for what should be documented and reviewed before a frontier training run continues. Read the introduction and "Operational guidelines".
+- Going further: [Clear, Compelling Arguments: Rethinking the Foundations of Frontier AI Safety Cases (University of York)](https://arxiv.org/abs/2603.08760): safety-assurance researchers on what AI safety-case work could learn from established safety industries. It is technical; read the "Introduction".
