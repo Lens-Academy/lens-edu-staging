@@ -164,7 +164,7 @@ assessment-instructions:: Score out of 100.
 - 50: What the denial adds, any one of: concealment, the model not only acting against its overseers but hiding it from them when asked, which is what makes it scheming rather than open goal pursuit; evidence that models can lie strategically about their own actions to keep pursuing a goal. Doesn't count if the answer says it shows the models have stable goals of their own outside the test (the goal was given to them).
 - 50: What it means, any one of: developers can't rely on asking a model what it did; they need independent records, such as logs of its actions or monitoring; questioning a model after an incident can mislead.
 
-Facts: Apollo Research, "Frontier models are capable of in-context scheming" (December 2024). In the oversight tests, o1 admitted to its actions in under 20% of follow-up questions; some other models admitted them far more often. Most results came with a prompt telling the model to pursue its goal at all costs.
+Facts: Apollo Research, "Frontier models are capable of in-context scheming" (December 2024). In follow-up questioning after its covert actions, o1 admitted them in under 20% of cases; Llama 3.1 405B and Claude 3 Opus admitted them in about 80%. Most results came with a prompt telling the model to pursue its goal at all costs.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Disabling oversight could just be open pursuit of the goal, but denying it shows the model hiding what it did from the people overseeing it. So developers can't just ask a model what it did; they need logs or monitoring of its actions."
 
