@@ -18,7 +18,7 @@ The idea keeps coming back, from "just keep it in a box" to recent designs for A
 **Ways to restrict AI:**
 - boxing: cutting the AI off from the outside world, so it can affect things only through a narrow channel that people watch
 - question-answering oracles: letting the AI only answer questions, leaving people to decide what to do with the answers
-- giving the AI no goals of its own: tool AI, and Yoshua Bengio's "Scientist AI" (2025), built to explain and predict rather than act, as a recent version
+- giving the AI no goals of its own: tool AI, and Yoshua Bengio's "Scientist AI" (2025), designed to explain and predict rather than act, as a recent version
 - myopia: making the AI care only about the immediate result of what it does now, not about longer-term consequences
 - satisficing and mild optimization: having the AI aim for an outcome that is good enough, or choose among good-enough options, rather than push for the very best
 - low impact: penalising the AI for side effects, so it changes no more of the world than its task needs

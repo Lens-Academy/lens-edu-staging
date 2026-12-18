@@ -19,8 +19,8 @@ AI companies now point to safety cases, or documents like them, when deciding wh
 
 **Kinds of safety argument:**
 - inability: the model can't do the dangerous thing, even when testers try hard to draw the ability out
-- control: even if the model tried to cause harm, the safeguards around it would stop it or catch it in time
-- trustworthiness: the model could cause harm and isn't fully contained, but wouldn't try, because its goals are acceptable (sometimes called an alignment or propensity argument)
+- control: even if the model, or someone misusing it, tried to cause harm, the safeguards around it would stop it or catch it in time
+- trustworthiness: the model could cause harm and isn't fully contained, but wouldn't, because it reliably behaves as intended: for example, its goals are acceptable, or it keeps refusing harmful requests even when users try to trick it (sometimes called an alignment or propensity argument)
 
 **Who writes and checks a safety case:**
 - the developer's own safety team, which writes the case

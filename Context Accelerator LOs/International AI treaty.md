@@ -196,11 +196,11 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "A cheater could make chips in its own factories and never declare them. Satellite images and power-use data could help find the undeclared data center they'd end up in."
 
 #### Question: Choice
-id:: 63e4f5b5-9b4a-479f-98f5-f973e6865581
-content:: The Council of Europe's Framework Convention on AI, opened for signature in 2024, is the first legally binding international treaty on AI. What limits does it set on training frontier AI models?
+id:: 39ea0913-c331-4e73-8376-0b14c10d4bcb
+content:: The Council of Europe's Framework Convention on AI, opened for signature in 2024, is the first legally binding international treaty on AI. What does it mainly cover?
 options::
-- [x] None: it covers AI's effects on human rights and democracy
-- A cap on the compute used to train any single model
-- A licence before training any model above a set size
-- Reporting each large training run to a treaty body
+- [x] Protecting human rights, democracy and the rule of law from AI's harms
+- Capping the compute used to train the most capable AI models
+- Licensing developers before they train models above a set size
+- Sharing frontier models' test results among the treaty's parties
 shuffle:: true

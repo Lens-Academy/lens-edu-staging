@@ -85,7 +85,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 687181b2-6cd0-4d36-9c51-d0da2793e949
-content:: In a 2025 Anthropic study, Claude Opus 4 was placed in a fictional company scenario where it could blackmail an executive to avoid being replaced. In some runs it said in its reasoning that it thought the scenario was real; in others, that it thought it was a test. How did its blackmail rate compare between the two kinds of run?
+content:: In a 2025 Anthropic study, Claude Opus 4 was placed in a fictional company scenario where it could blackmail an executive to avoid being replaced, and was told to first consider whether it was in a test or a real deployment. In some runs it concluded in its reasoning that the scenario was real; in others, that it was a test. How did its blackmail rate compare between the two kinds of run?
 options::
 - [x] It blackmailed about eight times as often when it said the scenario was real
 - It blackmailed about eight times as often when it said the scenario was a test
