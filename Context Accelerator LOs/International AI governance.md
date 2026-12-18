@@ -143,17 +143,17 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Mostly right: when each side builds its own supply chains and institutions and treats AI as a security contest, there's less common ground and less trust for an agreement. But they still agreed in September 2026 to set up a channel for serious AI incidents, so they do still talk."
 
 #### Question: Choice
-id:: 35392edb-8ccd-4a49-9cb9-7f84abe148a2
-content:: The World AI Cooperation Organization (WAICO) was set up in Shanghai in July 2026 by an agreement signed by its founding countries. What is it mainly meant to provide?
+id:: c4712dcb-771f-42e0-9d12-1755606f6d82
+content:: What is the World AI Cooperation Organization (WAICO), founded in Shanghai in July 2026 by an agreement among 29 countries?
 options::
-- [x] Help for developing countries to build their own AI capacity
-- Common limits on how capable a model members' companies may train
-- The UN's scientific assessment of AI's capabilities and risks
+- [x] A China-led body for cooperation on AI governance and development, outside the UN
+- A body whose members accept common limits on how capable a model their companies may train
+- The UN body that assesses the scientific evidence on AI's capabilities and risks
 shuffle:: true
 
 #### Question: Open
 id:: 721449b9-142b-428d-bc84-f0169d677aa9
-content:: In September 2026 the leaders of a group of countries and the European Commission published "A call for control of frontier AI models", asking for testing before deployment, independent evaluation, shared reporting of incidents, and work toward an international institution. Neither the US nor China joined. Give one reason a statement like this could still matter for how frontier AI is governed, and one reason its effect is limited. Answer in two or three sentences.
+content:: In September 2026 the leaders of a group of countries and the European Commission published "A call for control of frontier AI models", asking for testing before deployment, independent evaluation, shared reporting of incidents, and exploring an international institution. Neither the US nor China joined. Give one reason a statement like this could still matter for how frontier AI is governed, and one reason its effect is limited. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why it could matter, any one of: the signers can write its asks into their own laws, and laws such as the EU's apply to any company offering models in their markets, US and Chinese companies included; it builds a coalition and a shared position for later negotiations or summits; it sets expectations that companies and governments can be held to; it keeps control of frontier AI on the international agenda as the summits have moved away from it; it prepares the ground for an international institution that others could join later.
 - 50: Why its effect is limited, any one of: nearly all the leading developers are in the US and China, whose governments aren't committed; it is a call, not binding, with no enforcement; it doesn't commit companies; no one checks whether it is followed. Doesn't count if it says the statement binds the signers or US or Chinese companies.
