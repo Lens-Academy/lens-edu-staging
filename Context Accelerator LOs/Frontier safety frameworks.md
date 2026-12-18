@@ -35,7 +35,7 @@ As of late 2026, no major country limits or licenses the training of frontier mo
 - the White House Accord on Super Intelligence (September 2026)
 
 **Criticisms of frameworks and commitments:**
-- not binding: a company can loosen or drop its own rules, and no one enforces them (though some laws now require large developers to publish a framework)
+- not binding: a company can loosen or drop its own rules, and no one enforces them (though some laws now require large developers to publish a framework and follow it)
 - checked by the company itself: it runs most of the tests and judges whether a threshold has been crossed
 - vague terms: thresholds and required safeguards defined too loosely to tell whether they were met
 - reliance on tests that can miss what a model is able to do
@@ -182,10 +182,10 @@ A passing answer could be: "It's the same if-then idea: passing each capability 
 
 #### Question: Open
 id:: 358bb7e8-9e74-4b94-ae80-396a5662f76f
-content:: Companies' safety frameworks are voluntary, and no one enforces them. Supporters argue they can still help bring about binding rules later. Give one way they could do that. Answer in a sentence or two.
+content:: Companies' safety frameworks began as voluntary policies that no law enforced. Supporters argued they could help bring about binding rules later. Give one way they could do that. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 100: Any one of: they show which thresholds, tests and safeguards are workable and what they cost, giving lawmakers and standards bodies a tested template to make mandatory; once leading companies have them, a law can require every large developer to have and publish one (some laws now require large developers to publish a framework); they set a norm that makes companies without one stand out and builds public and political support for rules; they build up testing practice and outside evaluators that regulators can later rely on; companies already following such rules have less reason to oppose a law that makes them mandatory. Doesn't count if it says the frameworks are already binding.
+- 100: Any one of: they show which thresholds, tests and safeguards are workable and what they cost, giving lawmakers and standards bodies a tested template to make mandatory; once leading companies have them, a law can require every large developer to have, publish and follow one (some laws now do); they set a norm that makes companies without one stand out and builds public and political support for rules; they build up testing practice and outside evaluators that regulators can later rely on; companies already following such rules have less reason to oppose a law that makes them mandatory. Doesn't count if the only point is that frameworks are binding, with no way they lead to binding rules.
 
-California's SB 53 (signed September 2025) requires large frontier developers to publish a frontier AI framework. Don't require the answer to name it.
+California's SB 53 (in force since January 2026) requires large frontier developers to publish a frontier AI framework and comply with it, with civil penalties enforced by the attorney general. An answer may give it as an example; don't require it.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They work out in practice what tests and safeguards are feasible, so lawmakers can later turn them into requirements for everyone instead of starting from scratch."
