@@ -163,11 +163,11 @@ A passing answer could be: "It can still bite through markets: the EU and others
 
 #### Question: Choice
 id:: 24cbf4cd-fe78-487f-b548-669c4571866b
-content:: Developers of advanced AI can sign up to the Hiroshima code of conduct agreed by the G7 (seven large democracies, including the US and Japan) and its reporting framework, run by the OECD (an organisation of mostly wealthy countries that works on economic policy). What does a developer that signs up agree to do?
+content:: Developers of advanced AI can take part in the reporting framework for the Hiroshima code of conduct, agreed by the G7 (seven large democracies, including the US and Japan); the framework is run by the OECD (an organisation of mostly wealthy countries that works on economic policy). What does a developer that takes part agree to do?
 options::
 - [x] Report publicly on how it assesses and manages its models' risks
 - Give G7 governments' institutes access to test each model before release
-- Keep its training runs below a compute limit agreed by the G7 countries
+- State its support for the code, without disclosing any of its practices
 - Have each model certified by an OECD-approved auditor before release
 shuffle:: true
 
