@@ -90,14 +90,14 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The rival would have the leader's best model straight away, without training it, so the year meant for safety work is gone. The leader would then be under pressure to race ahead rather than slow down."
 
 #### Question: Open
-id:: a21b8ce2-348a-4cfd-bd73-60914190f0a0
-content:: Some proposals would have countries agree to pace AI development by limiting how large their training runs get, and would check this by tracking where the most powerful AI chips are and what they are used for. Explain how the theft of a frontier model's weights would undercut such a check. And why might the possibility of theft make a leading country less willing to sign up to the limits? Answer in two or three sentences.
+id:: 46a08d08-c7e8-4506-8f12-88aa6ecd3bac
+content:: Some proposals would have countries agree to pace AI development by limiting how large their training runs get, and would check this by tracking where the most powerful AI chips are and what they are used for. What does such a check assume about how a country reaches frontier AI capability? And how would the theft of a frontier model's weights get around it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: The check rests on the idea that reaching frontier capability takes a large training run on many chips, which tracking can see. A thief gets the capability without any training run, so a country (or a group outside the agreement) could reach or pass the limit without the chip tracking showing anything. Accept "it skips the step the check watches". A note that running many copies of a stolen model still takes many chips is fine but not needed.
-- 50: Why a leading country might hold back from the limits, any one of: if it slows down while its models (or others') can be stolen, a rival could gain the frontier capability without visibly breaking the agreement, so it can't be sure the limits bind everyone; it can't verify that others aren't getting ahead through theft, which the check doesn't see; its lead is its main protection, and agreeing to slow while its security is weak could leave it behind a rival who steals instead of trains. Doesn't count if it says theft makes chip tracking unnecessary or the agreement impossible to sign.
+- 40: The check assumes that reaching frontier capability takes a large training run on many advanced chips, which tracking the chips can see. Accept "you need huge amounts of compute to train a frontier model, and that compute can be watched".
+- 60: A thief gets the capability without any training run, so a country (or a group outside the agreement) could reach or pass the limit without the chip tracking showing anything. Accept "it skips the step the check watches". A note that running many copies of a stolen model still takes many chips is fine but not needed. Doesn't count if it says the thief would still need a large training run before it could use the model.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Chip tracking only sees big training runs; a stolen model gives the same capability with no run to see. So a country might refuse to slow down, fearing a rival could get ahead by stealing models while appearing to keep the limits."
+A passing answer could be: "It assumes reaching the frontier needs a huge training run on many chips that can be tracked. A stolen model gives the same capability with no training run, so the tracking would show nothing."
 
 #### Question: Choice
 id:: 31caa6c1-d7cf-4cc4-b4bf-80aadbe79755
