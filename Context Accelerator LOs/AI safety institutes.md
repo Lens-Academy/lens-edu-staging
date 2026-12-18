@@ -66,9 +66,9 @@ How well do you know what government AI safety institutes do, and on what terms 
 ## Helpful first
 
 ## Lenses
-Since 2023, governments have set up institutes with their own experts to test frontier models. Start with a primer from the Institute for AI Policy and Strategy, a think tank, on the first three (UK, US and Japan). Read the "Executive Summary" for what these bodies are and do. It dates from October 2024, before the renamings below.
+Since 2023, governments have set up institutes with their own experts to test frontier models. Start with a primer from the Institute for AI Policy and Strategy, a think tank, on the first three (UK, US and Japan). The lens shows its "Executive Summary", on what these bodies are and do. It dates from October 2024, before the renamings below.
 
-- [Understanding the First Wave of AI Safety Institutes (IAPS)](https://arxiv.org/pdf/2410.09219)
+- [[../Lenses/Araujo, Fort and Guest - First wave of AI safety institutes (executive summary)|Understanding the First Wave of AI Safety Institutes (IAPS)]]
 
 In 2025 the UK and US institutes were renamed. The UK government's announcement gives its reasons; notice what the new focus leaves out and what it keeps.
 
@@ -91,7 +91,7 @@ The cards add the UK institute's own testing and proposals, the EU's legal power
 - Going further: [[../Lenses/AISI - Frontier AI Trends Report Executive Summary|Frontier AI Trends Report (UK AI Security Institute)]]: the institute's December 2025 summary of two years of testing, as an example of what a government tester reports. The lens shows the "Executive Summary"; its figures are dated.
 - Going further: [[../Lenses/AISI - Towards technical best practice for frontier AI development|Towards technical best practice for frontier AI development (UK AI Security Institute)]]: the institute's October 2026 post on where testing before release falls short and which voluntary practices it wants from developers. The whole post is short.
 - Going further: [The Commission's enforcement powers over providers of the most advanced models (European Commission)](https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models): a short official FAQ on what the EU AI Office can require from August 2026, for contrast with the voluntary arrangements above.
-- Going further: [Understanding the First Wave of AI Safety Institutes (IAPS)](https://arxiv.org/pdf/2410.09219): the primer from the first stop. Read "4.3 Relationship with industry" for concerns about the institutes' ties to the companies whose models they test.
+- Going further: [[../Lenses/Araujo, Fort and Guest - First wave of AI safety institutes (relationship with industry)|Understanding the First Wave of AI Safety Institutes (IAPS)]]: the primer from the first stop. The lens shows "4.3 Relationship with industry", on concerns about the institutes' ties to the companies whose models they test.
 
 ## Tests
 #### Question: Open
