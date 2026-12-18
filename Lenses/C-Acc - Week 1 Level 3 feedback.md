@@ -32,10 +32,10 @@ optional:: true
 
 #### Question: Open
 id:: f0aef0e2-06d0-4d13-873e-325a6c3e1e13
-content:: What was unclear, or not worth your time?
+content:: What was confusing or could be better?
 optional:: true
 
 #### Question: Open
-id:: ed689706-935f-4016-83f2-374cf09d3a68
+id:: 73f48559-2917-40fe-ad65-2dbf582e5c4c
 content:: Anything else?
 optional:: true
