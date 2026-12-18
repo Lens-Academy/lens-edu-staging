@@ -111,7 +111,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 1837751f-0d94-4b9c-84ae-943fce5a72c1
-content:: In December 2026 the Financial Times reported, citing two anonymous sources, how outside security reviews rated the frontier AI labs' protection of their model weights. Roughly which attackers did the reviews reportedly find the labs could stop?
+content:: In December 2026 the Financial Times reported, citing two anonymous sources, how outside security reviews rated the protection of model weights at two leading AI labs, Anthropic and OpenAI. Roughly which attackers did the reviews reportedly find the labs could stop?
 options::
 - [x] Up to well-resourced criminal groups, but not state-backed hacking operations
 - Up to routine state operations, but not the strongest states' top priorities
