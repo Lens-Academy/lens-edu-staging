@@ -53,7 +53,7 @@ How well could you map the main kinds of technical AI safety research and say wh
 ## Lenses
 A company's own safety plan is a good place to see the research families side by side. In 2025, Google DeepMind's safety team set out how it means to deal with misuse and misalignment.
 
-Read from "Misuse" to the end of "Limitations"; if you read its "Risk areas" section in an earlier module, this picks up where that left off. As you go, place each technique in one of the families above. Its names don't always match ours: "amplified oversight" is its name for scalable oversight.
+The lens runs from "Misuse" to the end of "Limitations", leaving out one short paragraph; if you read its "Risk areas" section in an earlier module, this picks up where that left off. As you go, place each technique in one of the families above. Its names don't always match ours: "amplified oversight" is its name for scalable oversight.
 
 - [An Approach to Technical AGI Safety and Security (Google DeepMind, LessWrong)](https://www.lesswrong.com/posts/3ki4mt4BA6eTx56Tc/google-deepmind-an-approach-to-technical-agi-safety-and)
 
