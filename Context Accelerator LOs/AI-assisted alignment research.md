@@ -56,6 +56,12 @@ How well could you judge a plan to have AI do much of the work of aligning more 
 ## Requires
 
 ## Helpful first
+- [[Automated AI research]]
+- [[Scalable oversight]]
+- [[AI control]]
+- [[Sycophancy]]
+- [[Scheming]]
+- [[Pre-paradigmatic alignment]]
 
 ## Lenses
 OpenAI and Anthropic hope that AI can do much of the work of aligning the AI that comes after it. Start with Jan Leike's case for this plan, written in 2022 when he led OpenAI's alignment team. The lens shows his list of five reasons from the top of the post, then "2. A more modest goal" and "3. Evaluation is easier than generation".

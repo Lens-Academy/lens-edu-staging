@@ -55,8 +55,12 @@ How well could you explain how reading a model's chain of thought can catch misb
 - It's new to me. → learn
 
 ## Requires
+- [[Reasoning models]]
 
 ## Helpful first
+- [[Specification gaming]]
+- [[Scheming]]
+- [[AI control]]
 
 ## Lenses
 Reasoning models write out their thinking before they act, and another model can read it to look for plans to misbehave. Start with OpenAI's March 2025 post on monitoring a frontier reasoning model during training. Notice what the monitor caught, and what changed when the model was penalised for whatever the monitor flagged. Open one or two of the folded examples.
