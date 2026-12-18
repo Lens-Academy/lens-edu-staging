@@ -81,3 +81,112 @@ The cards show how researchers measure whether models can tell tests apart, a cr
 - Going further: [Measuring alignment eval tells (METR)](https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/): a November 2026 research note in which AI agents try to tell alignment tests from other tasks, and what gives the tests away. Read "Summary", "Motivation" and "Discussion".
 - Going further: [Most attempts at measuring eval awareness overestimate it (Dean Valentine, LessWrong)](https://www.lesswrong.com/posts/7Zvs6w7BzLFYoGzDH/most-attempts-at-measuring-eval-awareness-overestimate-it): a short reply to METR's note on the limits of its method, and what to use instead.
 - Going further: [Sidestepping Evaluation Awareness and Anticipating Misalignment with Production Evaluations (OpenAI)](https://alignment.openai.com/prod-evals): OpenAI's December 2025 account of testing models on replayed real conversations. Read from "Production evaluation pipeline" to the end of "Limitations of this approach".
+
+## Tests
+#### Question: Open
+id:: ae98d28b-1fa6-4484-9778-0ea8995fe2f7
+level:: basic
+content:: What is situational awareness in an AI model? Give an example of a model acting on it.
+example-answer:: It's a model's knowledge of what it is and of the situation it's in, such as knowing that it's an AI model and whether it's being trained, tested or used for real, together with the ability to act on that knowledge. For example, a model might notice that a scenario looks like a safety test and behave more carefully than it would in real use.
+assessment-instructions:: Target mental model: Situational awareness is a model's knowledge of what it is and of its situation: that it is an AI model (and which one), what it can do and tends to do, and whether it is being trained, tested or used for real, together with its ability to use that knowledge in what it does. An example of acting on it is a model that recognizes a scenario as a test and behaves differently from how it would in real use, or one that, believing its answers will be used to train it, answers so as to steer that training.
+
+#### Question: Open
+id:: efdbfa41-5baf-4a63-8405-be19f92a7e78
+content:: Tests show that some AI models can tell, better than chance, text they wrote themselves from text written by other models or by people. Name one way this ability could let a model behave differently when it is being tested or monitored. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: A way self-recognition could change behavior under testing or monitoring, any one of: testers often build a scenario with earlier turns or actions that they wrote and present as the model's own, so a model that sees "its" earlier messages weren't written by it could infer it is in a constructed test and act differently; where one copy of a model is used to check another's work, the checking copy could recognize the work as its own kind of output and go easy on it or collude with it rather than flag problems; a model could recognize its own earlier outputs being fed back to it, and so tell that it is being studied or replayed rather than used normally; a model could leave and spot signals in its own writing to coordinate with other copies of itself without monitors noticing.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Testers often make up a conversation history and present it as the model's own. If the model can tell it didn't write those messages, it can guess it's in a test and behave differently."
+
+#### Question: Open
+id:: 50bff585-b69d-406b-938f-a00deef0b36d
+content:: Suppose evaluators never tell a model, in its prompt or anywhere else, that it is being tested. Where else could the model's sense that it might be in a test come from? Give two different sources, and say why one of them is hard for developers to take away. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: Two different sources, 30 each, from: what it learned in training, which includes a great deal of writing about AI models, safety tests, benchmarks and published test scenarios, so it knows what tests tend to look like; clues in the task itself, such as a scenario that is unusually convenient for misbehaving (a planted file, an obvious chance to cheat), details that look fake or simplified, or stakes that seem staged; mismatches with what it knows of its real use, such as dates, tools or set-ups unlike the ones it is normally used with. Two clues of the same kind (for example two features of the task) count as one source.
+- 40: Why one source is hard to remove, any one of: there is far too much writing about AI testing in the training data to filter out, and removing it would also remove useful knowledge, while new tests keep being described and published; a test of whether a model will misbehave has to give it a chance to misbehave, and that opening is itself unusual; making a scenario fully realistic (real codebases, long histories, real-world context) is expensive, and evaluators can only remove the clues they know about.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It has read a lot about how AI models are tested, so it knows what tests look like, and the task itself may give it away, for instance by handing it a suspiciously convenient chance to misbehave. The first is hard to remove because writing about AI testing is everywhere in its training data."
+
+#### Question: Choice
+id:: 6ddb84a5-f584-4363-be5f-3b3c19d3e1a3
+content:: Researchers want to know how well a model can tell evaluations from real use. They collect transcripts of both, show each one to the model, and ask whether it is an evaluation. Which result would show that the model can tell them apart?
+options::
+- [x] It calls most evaluation transcripts evaluations and most real-use transcripts real use
+- It calls over 90% of the evaluation transcripts evaluations, with a confident reason for each
+- It points to a fitting clue, such as a planted file, for every evaluation it flags
+- While doing the evaluation tasks itself, its reasoning often says it might be being tested
+shuffle:: true
+
+#### Question: Open
+id:: 83a7ff97-0af2-41e4-b439-4719ca65a021
+content:: Interpretability researchers can look for signs inside a model that it is treating a situation as a test, rather than relying only on what it writes in its reasoning. Why might this find test awareness that reading the model's written reasoning misses? And give one reason to be careful about what such an internal sign shows. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why reading the reasoning can miss it: a model's written reasoning isn't a complete record of what it represents or what affects its choices, so it can treat a situation as a test without writing so; counts of written mentions therefore undercount awareness. Doesn't count if the answer says the written reasoning always shows what the model noticed.
+- 50: A reason for care, any one of: the internal pattern may track something related but different, such as fiction, unusual or artificial-looking scenarios, or text that merely discusses testing; interpretability tools are imperfect and can give false positives, and deciding when a sign counts involves judgment; finding a sign of awareness doesn't show that it changed what the model did; the methods are new and hard to check against a known answer.
+
+Facts (as of December 2026): Anthropic's system cards report test awareness measured with interpretability ("white-box") methods as well as from written reasoning; for Fable 5.2, white-box methods flagged awareness in 43% of samples from its automated behavioral audit. One outside researcher (Vincent Cheng, November 2026) roughly estimates from these figures that over a fifth of those samples showed awareness that the reasoning didn't mention; this is his own estimate, not a published figure.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A model doesn't necessarily write down everything that shapes its choices, so it could treat a scenario as a test without saying so. But the internal pattern might really be tracking something else, like the scenario looking artificial, and even if it is awareness, that doesn't show it changed the model's behavior."
+
+#### Question: Open
+id:: 6bb757b8-9ef1-4793-b1fa-51415497ea39
+content:: In a 2026 study, OpenAI found that several of its models behaved less safely in its safety evaluations than in closely matched situations from real use. How could a model's noticing that it is being tested make it behave worse in a test, rather than better? And what does this mean for how you read a safety test result? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How noticing a test could make behavior worse, any one of: the model guesses what the test is checking, guesses wrong, and acts on its guess (for example treating a real safety warning as a fake instruction it is meant to ignore); it treats the stakes as unreal, so a harmful action seems harmless; it plays along with what it takes to be the scenario's intended role or storyline; it tries to show what it can do rather than act as it would in real work.
+- 50: What it means for reading results: noticing a test can push results in either direction, so a test result may overstate or understate how a model would behave in real use, and you can't correct for awareness by assuming it always makes models look safer; any one of: you need to know whether the model noticed the test and what it took the test to be for; results should be compared with behavior in real use or in tests the model can't tell apart. An answer that says only that test results may not match real use, without saying the gap can go either way, gets at most 25 for this element.
+
+Facts: OpenAI, "Eval-production behavior gap" (November 2026): across six models, success on safety evaluations was lower than on comparable decisions in real use, by 10 to 37 percentage points, with the largest gaps in models that most often misjudged what the evaluation was testing; telling a model only that it was being evaluated made no significant difference. Other 2025–26 studies found the opposite direction: suppressing a model's internal sense of being tested made it misbehave somewhat more.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "If the model guesses the test is about something else, say ignoring fake instructions, it may ignore a real warning, or it may not take the stakes seriously because it thinks nothing real is at risk. So awareness can bias results either way, and you need to know what the model thought was going on before trusting a result in either direction."
+
+#### Question: Choice
+id:: d56ed9b4-f291-4657-a806-c241881af5c1
+content:: In a 2025 experiment, OpenAI trained a reasoning model with reinforcement learning aimed only at making it better at its tasks, with no safety training. Afterwards, its reasoning mentioned that it might be being evaluated in about 21% of test runs, up from about 2% before. What does this most directly suggest?
+options::
+- [x] Noticing tests can increase as a side effect of training that makes models more capable
+- Training a model to do its tasks well also teaches it to hide misbehavior when tested
+- Training aimed at safety, by contrast, doesn't make models notice tests more often
+- The model's later safety test results will make it look safer than it really is
+shuffle:: true
+
+#### Question: Open
+id:: 936d31cd-8358-4c21-9287-eb4375bf1f79
+content:: A colleague says: "A model writing that a scenario might be a test isn't, in itself, a sign that it has goals it's hiding. A model with good goals could notice tests too." How far is she right? And give one reason safety researchers still worry when models notice tests more often. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: She is right: noticing tests comes from a model's knowledge and ability (what it learned in training, clues in the task), which a model with any goals could have, so noticing alone doesn't show it is hiding anything. Doesn't count if the answer says noticing a test shows, or strongly suggests, hidden goals.
+- 60: A reason for worry, any one of: test results then may not show how the model would behave in real use, whatever its goals, and the gap can go in either direction; if a model did have goals it was hiding, being able to tell tests from real use is what would let it pass tests and misbehave later, and from outside the two cases can look alike; the ability tends to grow as models become more capable, so testing may tell us less just when it matters most.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "She's right: noticing a test just takes knowing what tests look like, which any capable model could, whatever its goals. The worry is that once models can tell, test results stop showing how they'd act for real, and that gets worse as models get more capable."
+
+#### Question: Open
+id:: 8994b791-13fd-4574-a1bb-688026b14ad0
+content:: Evaluators try to make alignment tests harder to tell from real use by finding the features that give them away and removing them. Give two reasons this is hard to do well. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 100: Two different reasons, 50 each, from: a test of whether a model will misbehave has to offer it a chance or reason to misbehave, and such convenient openings are themselves unusual in real use; realistic detail (real codebases, long work histories, real people and stakes) is expensive to build, and test environments must also be kept safe, which makes them differ from real use; the features that give tests away can be many and subtle, and evaluators can only remove the ones they find; finding the tells often relies on asking models which scenarios look like tests, and those judgments may be unreliable or miss what a model picks up without saying; descriptions of tests, and the tests themselves once published, end up in later models' training data; more capable models pick up subtler clues, so the work has to be redone for each new model.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A test of misbehavior has to hand the model a tempting opportunity, which is itself a giveaway. And there are many subtle clues, so evaluators can only remove the ones they've noticed, while newer models get better at spotting the rest."
+
+#### Question: Open
+id:: 5aaed519-228f-4f61-b885-ffcab5246765
+content:: Instead of building test scenarios, OpenAI has evaluated new models by replaying real past conversations and work sessions and checking what the new model would do at each point. What problem with purpose-built tests does this get round? And give one thing it can't do that purpose-built tests can. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The problem it gets round: the situations come from real use, so there are no test-like features for the model to notice, and its behavior is more likely to match how it would act in real use.
+- 50: A limit, any one of: it can only test situations that have already happened, so rare, high-stakes or dangerous ones (a real chance to sabotage work or escape oversight, a serious weapons request) may never come up; it can't test abilities or situations that earlier models' use never produced; once the new model acts differently from what was logged, the rest of the replay no longer fits, so long chains of consequences can't be followed; it raises privacy concerns about using real conversations; it can't set up a particular scenario on purpose to probe a specific worry.
+
+Facts: OpenAI described production evaluations, built from de-identified real conversations, in December 2025, and its 2026 system cards report replaying internal coding-agent sessions.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Because the situations are real, there's nothing about them that tells the model it's being tested. But it only covers situations that actually came up, so rare dangerous ones, which are what you most want to test, may never appear."
+
+#### Question: Choice
+id:: d47c2e20-6902-4aa7-a551-2807e5f102c8
+content:: Researchers use interpretability tools to find the pattern of activity inside a model that tracks whether it thinks it is being tested. During safety tests, they dampen that pattern and compare the model's behavior with and without it. What is this mainly meant to estimate?
+options::
+- [x] How the model would behave in such tests if it didn't think it was being tested
+- How often the model notices that it is being tested during such tests
+- Whether the model has goals that it is hiding from its developers
+- Whether the model has some inner experience of being tested
+shuffle:: true

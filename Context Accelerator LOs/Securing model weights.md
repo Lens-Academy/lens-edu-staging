@@ -114,8 +114,8 @@ id:: 1837751f-0d94-4b9c-84ae-943fce5a72c1
 content:: In December 2026 the Financial Times reported, citing two anonymous sources, how outside security reviews rated the frontier AI labs' protection of their model weights. Roughly which attackers did the reviews reportedly find the labs could stop?
 options::
 - [x] Up to well-resourced criminal groups, but not state-backed hacking operations
-- Up to routine state-backed operations, but not top-priority ones by the most capable states
-- Amateur and untargeted attacks, but not professional hackers
+- Up to routine state operations, but not the strongest states' top priorities
+- Amateur and untargeted attacks, but not individual professional hackers
 shuffle:: true
 
 #### Question: Open
