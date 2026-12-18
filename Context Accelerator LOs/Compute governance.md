@@ -62,7 +62,7 @@ Chips and data centers are physical, countable and made by a few firms, which is
 
 Next, go back to the paper by Sastry, Heim and colleagues whose abstract is in this module's first level. The lens shows its section "Risks of Compute Governance and Possible Mitigations". It's here for the risks of the lever and the guardrails the authors propose; written in early 2024, it also treats that executive order as current.
 
-- [[../Lenses/sastry-computing-power-and-the-governance-of-artificial-intelligence|Computing Power and the Governance of Artificial Intelligence (Sastry et al.)]]
+- [[../Lenses/Sastry et al - Risks of compute governance and guardrails|Computing Power and the Governance of Artificial Intelligence (Sastry et al.)]]
 
 Neither reading covers the US state laws passed since. If you want to know which laws use compute thresholds as of 2026, read this short piece from ITIF, a pro-innovation think tank, and notice what it would put in place of a fixed threshold.
 
@@ -70,9 +70,9 @@ Neither reading covers the US state laws passed since. If you want to know which
 
 The cards add Toby Ord on what the shift to inference does to thresholds, a critic of thresholds, and recent news on tracking chips.
 
-- Going further: [Inference Scaling Reshapes AI Governance (Toby Ord, Forethought)](https://www.forethought.org/research/inference-scaling-reshapes-ai-governance): a February 2025 essay on how spending more compute while running models changes AI governance. Read "Breaking the strategy of AI governance via compute thresholds".
+- Going further: [[../Lenses/Ord - Breaking the strategy of AI governance via compute thresholds|Inference Scaling Reshapes AI Governance (Toby Ord, Forethought)]]: a February 2025 essay on how spending more compute while running models changes AI governance. The lens shows its section "Breaking the strategy of AI governance via compute thresholds".
 - Going further: [On the Limitations of Compute Thresholds as a Governance Strategy (Sara Hooker)](https://arxiv.org/abs/2407.05694): a 2024 critique of compute thresholds by a machine-learning researcher. Read section 3, "Avoiding a FLOP FLOP", and section 5, "The Way Forward".
-- Going further: [Nvidia Privately Confirmed It Could Track Chips (MIT Technology Review)](https://technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking): short November 2026 news on the Chip Security Act, a US bill that would require location checks on exported AI chips, and on what such tracking could and couldn't do.
+- Going further: [[../Lenses/ODonnell - Nvidia privately confirmed it could track chips|Nvidia Privately Confirmed It Could Track Chips (MIT Technology Review)]]: short November 2026 news on the Chip Security Act, a US bill that would require location checks on exported AI chips, and on what such tracking could and couldn't do.
 
 ## Tests
 #### Question: Open
