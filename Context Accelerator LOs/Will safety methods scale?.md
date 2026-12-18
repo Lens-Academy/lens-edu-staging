@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the debate over whether today's AI safety methods, and the evidence from testing today's models, will still hold for systems far more capable than the people overseeing them. Know the reasons many researchers expect the methods to break down, such as models noticing when they're being tested, and the case others make for improving them step by step as AI advances. Be able to say how each of the main methods might stop working.
+Understand the debate over whether today's AI safety methods will still hold for systems far more capable than the people overseeing them, and whether the evidence from testing today's models will still apply. Know the reasons many researchers expect the methods to break down, such as models noticing when they're being tested, and the case that others make for improving the methods step by step as AI advances. Be able to say how each of the main methods might stop working.
 
-Safety methods are developed and tested on models weaker than the ones they will most need to work on. Knowing where that gap could matter helps you judge how much a reported success tells you, and how much weight a plan can put on fixing its methods as AI improves.
+Safety methods are developed and tested on AI models weaker than the ones they will most need to work on. If you know where that gap could matter, you can judge how much a reported success tells you, and how far a plan can rely on fixing its methods as AI improves.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what it means for a safety method to scale, and why success on today's models doesn't by itself show that it will. For example, a model too weak to deceive its testers gives a test no chance to fail in that way.
