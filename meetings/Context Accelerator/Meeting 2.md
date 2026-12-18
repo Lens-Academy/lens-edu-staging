@@ -48,7 +48,7 @@ Reflect on the readings for this week and write a few brief notes in the table b
 
 **What to do:**
 - Review the intended results for today's session and consider them in light of your interests.
-- Set one or two personal learning goals for this session.
+- Set one or two personal learning goals for this session based on the shared ones.
 
 ⌛5:00
 
