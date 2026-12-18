@@ -58,13 +58,14 @@ How well could you judge whether a set of AI safeguards really adds up to layere
 ## Helpful first
 
 ## Lenses
-Most AI safety plans stack several imperfect safeguards instead of trusting one. The question is when stacking really multiplies protection. Read the AI Safety Atlas from the top of the page up to "Defensive Acceleration (d/acc)": it sets out the Swiss cheese idea and what the idea depends on.
+Most AI safety plans stack several imperfect safeguards instead of trusting one. The question is when stacking really multiplies protection. The AI Safety Atlas lens shows the opening of its page on socio-technical strategies and its "Defense-in-Depth" section: it sets out the Swiss cheese idea and what the idea depends on.
 
-- [[../Lenses/AI Safety Atlas - Strategies - Socio-Technical Strategies|Socio-Technical Strategies (AI Safety Atlas)]]
+- [[../Lenses/AI Safety Atlas - Socio-Technical Strategies, up to Defensive Acceleration|Socio-Technical Strategies (AI Safety Atlas)]]
 
-If you haven't seen a company's safeguards against misuse set out layer by layer, read Anthropic's plan from October 2024: find "Deployment Safeguards" and stop at "Security Safeguards". Try placing each layer in the lists above.
+If you haven't seen a company's safeguards set out layer by layer, read Anthropic's plan against misuse from October 2024 (the lens shows its planned deployment safeguards), or Google DeepMind's plan against both misuse and misalignment from April 2025 (read from "Misuse" to the end of "Defending against a misaligned model"). Try placing each layer in the lists above.
 
-- Optional: [[../Lenses/anthropic-responsible-scaling-policy|Responsible Scaling Policy (Anthropic)]]
+- Optional: [[../Lenses/Anthropic - RSP, planned ASL-3 deployment safeguards (October 2024)|Responsible Scaling Policy (Anthropic)]]
+- Optional: [[../Lenses/Shah - Google DeepMind's approach, from Misuse to Limitations|An Approach to Technical AGI Safety and Security (Google DeepMind)]]
 
 Ryan Greenblatt and Buck Shlegeris of Redwood Research describe two lines of defense against a model that may be hiding misaligned goals. Read it for what each line has to assume about the model.
 
@@ -72,10 +73,10 @@ Ryan Greenblatt and Buck Shlegeris of Redwood Research describe two lines of def
 
 The cards add a company's plan against misalignment, a test that broke a layered defense, and two critiques of relying on many weak layers.
 
-- Going further: [Securing the future of AI agents (Google DeepMind)](https://deepmind.google/blog/securing-the-future-of-ai-agents/): Google DeepMind's June 2026 summary of how it layers control on top of alignment for the AI agents it uses internally. Read from the start through "Scaling security as AI gets smarter".
-- Going further: [Layered AI Defenses Have Holes (FAR.AI)](https://far.ai/news/defense-in-depth): FAR.AI and the UK AI Security Institute test an attack built for a pipeline of input filter, model and output filter, and make recommendations. Short; read it all.
-- Going further: [When is defense in depth unhelpful? (Oscar Delaney, EA Forum)](https://forum.effectivealtruism.org/posts/pqgw7kwrhtBRS4B6A/when-is-defense-in-depth-unhelpful): a short post weighing the case for and against spreading effort over many layers, with a section on AI safety. Read it all.
-- Going further: [[../Lenses/Security Mindset and Ordinary Paranoia|Security Mindset and Ordinary Paranoia (Eliezer Yudkowsky)]]: a dialogue about computer security, one passage of which questions piling up weak defenses. Read from Coral's "Okay, so... you thought of putting the encrypted password file" to her reply ending "putting out risk-fires".
+- Going further: [[../Lenses/Shah and Flynn - Google DeepMind's AI Control Roadmap|Securing the future of AI agents (Google DeepMind)]]: Google DeepMind's June 2026 summary of how it layers control on top of alignment for the AI agents it uses internally. The lens shows the post from the start through "Scaling security as AI gets smarter".
+- Going further: [[../Lenses/FAR.AI - Layered AI defenses have holes|Layered AI Defenses Have Holes (FAR.AI)]]: FAR.AI and the UK AI Security Institute test an attack built for a pipeline of input filter, model and output filter, and make recommendations. Short; read it all.
+- Going further: [[../Lenses/Delaney - When is defense in depth unhelpful|When is defense in depth unhelpful? (Oscar Delaney, EA Forum)]]: a short post weighing the case for and against spreading effort over many layers, with a section on AI safety. Read it all.
+- Going further: [[../Lenses/Yudkowsky - Security mindset, hashing passwords and seven hidden keys|Security Mindset and Ordinary Paranoia (Eliezer Yudkowsky)]]: a dialogue about computer security, one passage of which questions piling up weak defenses. The lens shows Coral's password-file example and that passage, from "Okay, so... you thought of putting the encrypted password file" to her reply ending "putting out risk-fires".
 
 ## Tests
 

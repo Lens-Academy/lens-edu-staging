@@ -71,9 +71,9 @@ Developers rarely rest on one measure to keep a model from helping with an attac
 
 - [[../Lenses/AI Safety Atlas - External access controls and technical safeguards|Misuse Prevention Strategies (AI Safety Atlas)]]
 
-How well those measures hold up is a separate question. The UK AI Security Institute stress-tests safeguards together with developers; its trends report (December 2025) sets out what that testing has found and what the Institute thinks safeguards can still buy. Read Section 4, "Safeguards".
+How well those measures hold up is a separate question. The UK AI Security Institute stress-tests safeguards together with developers; its trends report (December 2025) sets out what that testing has found and what the Institute thinks safeguards can still buy. The lens shows Section 4, "Safeguards".
 
-- [Frontier AI Trends Report, Section 4 (UK AI Security Institute)](https://www.aisi.gov.uk/frontier-ai-trends-report)
+- [[../Lenses/AISI - Frontier AI Trends Report Section 4 Safeguards|Frontier AI Trends Report, Section 4 (UK AI Security Institute)]]
 
 If you'd like one safeguard close up, Anthropic describes the classifier system it runs today: what it screens, what it costs in wrongly blocked requests, and the kinds of attack that defeated the previous version.
 
@@ -81,7 +81,7 @@ If you'd like one safeguard close up, Anthropic describes the classifier system 
 
 The cards go further into single safeguards, and into why safety training can be talked around at all.
 
-- Going further: [[../Lenses/anthropic-enhancing-model-safety-through-pretraining-data-filtering|Pretraining Data Filtering (Anthropic)]]: an experiment in removing weapons-related material from the training data before training, which is the one safeguard here that changes what the model knows rather than how it behaves. Read the Introduction and "Conclusions and future directions" (August 2025).
+- Going further: [[../Lenses/Anthropic - Pretraining data filtering (introduction and conclusions)|Pretraining Data Filtering (Anthropic)]]: an experiment in removing weapons-related material from the training data before training, which is the one safeguard here that changes what the model knows rather than how it behaves. The lens shows the Introduction and "Conclusions and future directions" (August 2025).
 - Going further: [[../Lenses/anthropic-countering-misuse-of-ai-september-2026|Countering misuse of AI (Anthropic)]]: a threat-intelligence report, for what account monitoring and bans look like in practice and where the company says classifiers alone cannot decide. Read the introduction to "Detecting and countering biological misuse of AI", "A note on dual use", and the "Conclusions" after the five case studies.
 - Going further: [Jailbroken: How Does LLM Safety Training Fail? (Wei, Haghtalab and Steinhardt)](https://arxiv.org/abs/2307.02483): the standard account of why jailbreaks work at all, with a set of attacks built from it. Technical, and the oldest reading here; Sections 1 to 3 (July 2023).
 
