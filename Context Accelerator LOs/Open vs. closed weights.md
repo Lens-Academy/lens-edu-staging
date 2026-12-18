@@ -66,7 +66,7 @@ How far open models trail the frontier bears on most of these arguments. If you'
 
 The cards below add the evidence behind two of the arguments, and a view from between the two sides.
 
-- Going further: [[../Lenses/Kapoor et al. - Open foundation models, properties, benefits and risks|On the Societal Impact of Open Foundation Models (Kapoor et al.)]]: a 2024 paper by Kapoor and 24 co-authors that sets out a way to judge how much risk an open model adds beyond what is already available. The lens shows sections 3 to 5, on the distinctive properties, benefits and risks of open models.
+- Going further: [[../Lenses/Kapoor et al. - Open foundation models, properties, benefits and risks|On the Societal Impact of Open Foundation Models (Kapoor et al.)]]: a 2024 paper by Kapoor and 24 co-authors that sets out a way to judge how much risk an open model adds beyond what is already available. The lens shows its sections on the distinctive properties, benefits and risks of open models.
 - Going further: [[../Lenses/Lermen et al. - LoRA fine-tuning undoes safety training (abstract)|LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B (Lermen et al.)]]: the 2023 experiment on an open-weight model that the Atlas box on tamper-resistant safeguards cites. The lens shows the abstract.
 - Going further: [[../Lenses/Ngo - Twitter thread on open-source AI|Twitter thread on open-source AI (Richard Ngo)]]: twelve short points from 2024 in which an AI safety researcher looks for a position between the two sides. Read it all.
 
