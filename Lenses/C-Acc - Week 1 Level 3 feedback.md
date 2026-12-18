@@ -23,7 +23,7 @@ optional:: true
 
 #### Question: Open
 id:: f0aef0e2-06d0-4d13-873e-325a6c3e1e13
-content:: What was confusing or could be better?
+content:: What was confusing or too long?
 optional:: true
 
 #### Question: Open
