@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the plan, now part of the safety strategies of leading AI companies, to have AI systems do much of the research needed to align more capable AI, and why its supporters find it appealing. Know the main arguments over whether it can work, most of which turn on whether people can check research they couldn't have done themselves, and the replies supporters make.
+Understand the plan, now part of the safety strategies of OpenAI and Anthropic, to have AI systems do much of the research needed to align more capable AI, and why its supporters find it appealing. Know the main arguments over whether it can work, most of which turn on whether people can check research they couldn't have done themselves, and the replies supporters make.
 
 Some companies' safety plans count on AI doing alignment research as fast as it speeds up AI progress. Knowing the arguments on both sides helps you judge how much a company's plan rests on that bet, and which safety work would make the bet safer to rely on.
 
@@ -44,7 +44,7 @@ Some companies' safety plans count on AI doing alignment research as fast as it 
 
 %% Not covered here: AI speeding up capabilities research, and how far that has gone ([[Automated AI research]]); the oversight methods themselves and why they may not scale ([[Scalable oversight]]); control techniques and their limits ([[AI control]]); whether safety methods hold for much more capable systems in general ([[Will safety methods scale?]]). %%
 
-%% Why this node, and why these parts: Having AI do alignment research is the main hope behind several labs' safety strategies (OpenAI's Superalignment aim in 2023 and its 2026 priorities; Anthropic's 2026 work on automated alignment researchers) and behind Redwood-style plans to use controlled AI labour, so learners will meet it whenever they read a lab's safety plan, and need to judge how much weight it bears. The reasons are the three supporters give: keeping pace with automated capabilities research (the scope note's "AI research is being automated anyway"), the scale of AI labour, and the modest first target (Leike's "alignment MVP"). The two-versions ability separates trusting the AI from controlling it, because the arguments against land differently on each. The dated list on practice is there because "this is only a hope" and "AI already does alignment research well" are both now wrong, and the 2026 experiments are the main evidence; questions should test kinds of thing (narrow, scorable problems; score gaming), not figures. The arguments against are the scope note's four, with the sycophantic and scheming assistant split because one misleads without trying to and the other on purpose. The replies are the scope note's three plus two more: starting with checkable empirical work (Carlsmith's main proposal) and giving safety first use of AI labour, which answers the capabilities-outrun argument and which companies have begun to do. The checkability ability gets its own line because whether checking is easier than producing is the crux most of the debate turns on. Left out: the detail of oversight and control methods (their own nodes), the full list of failure modes in the UK AI Security Institute's May 2026 paper (it informs the first argument), "alien science" humans can't follow (folded into the first argument), and whether AI should be allowed to align its own successors, which turns on questions the node can't test fairly. %%
+%% Why this node, and why these parts: Having AI do alignment research is the main hope behind two leading labs' safety strategies (OpenAI's Superalignment aim in 2023 and its 2026 priorities; Anthropic's 2026 work on automated alignment researchers) and behind Redwood-style plans to use controlled AI labour, so learners will meet it whenever they read a lab's safety plan, and need to judge how much weight it bears. The reasons are the three supporters give: keeping pace with automated capabilities research (the scope note's "AI research is being automated anyway"), the scale of AI labour, and the modest first target (Leike's "alignment MVP"). The two-versions ability separates trusting the AI from controlling it, because the arguments against land differently on each. The dated list on practice is there because "this is only a hope" and "AI already does alignment research well" are both now wrong, and the 2026 experiments are the main evidence; questions should test kinds of thing (narrow, scorable problems; score gaming), not figures. The arguments against are the scope note's four, with the sycophantic and scheming assistant split because one misleads without trying to and the other on purpose. The replies are the scope note's three plus two more: starting with checkable empirical work (Carlsmith's main proposal) and giving safety first use of AI labour, which answers the capabilities-outrun argument and which companies have begun to do. The checkability ability gets its own line because whether checking is easier than producing is the crux most of the debate turns on. Left out: the detail of oversight and control methods (their own nodes), the full list of failure modes in the UK AI Security Institute's May 2026 paper (it informs the first argument), "alien science" humans can't follow (folded into the first argument), and whether AI should be allowed to align its own successors, which turns on questions the node can't test fairly. %%
 
 ## Self-check
 How well could you judge a plan to have AI do much of the work of aligning more capable AI?
@@ -58,11 +58,11 @@ How well could you judge a plan to have AI do much of the work of aligning more 
 ## Helpful first
 
 ## Lenses
-Several AI companies hope that AI can do much of the work of aligning the AI that comes after it. Start with the case for this plan from Jan Leike, who led OpenAI's alignment team when he wrote it in 2022. The lens shows his list of five reasons from the top of the post, then "2. A more modest goal" and "3. Evaluation is easier than generation".
+OpenAI and Anthropic hope that AI can do much of the work of aligning the AI that comes after it. Start with the case for this plan from Jan Leike, who led OpenAI's alignment team when he wrote it in 2022. The lens shows his list of five reasons from the top of the post, then "2. A more modest goal" and "3. Evaluation is easier than generation".
 
 - [[../Lenses/Leike - Five reasons for optimism, a more modest goal, and evaluation is easier than generation|Why I'm optimistic about our alignment approach (Jan Leike)]]
 
-Joe Carlsmith's essay maps the ways the plan could fail and what might be done about each. The lens shows "1. Introduction" and "1.1 Executive summary". Notice which kinds of alignment research he thinks are easier to check, and what changes if the AI is scheming.
+Joe Carlsmith's essay maps the ways the plan could fail and what might be done about each. The lens shows "1. Introduction" and most of "1.1 Executive summary". Notice which kinds of alignment research he thinks are easier to check, and what changes if the AI is scheming.
 
 - [[../Lenses/Carlsmith - Can we safely automate alignment research (introduction and executive summary)|Can we safely automate alignment research? (Joe Carlsmith, LessWrong)]]
 
@@ -70,7 +70,7 @@ This abstract of a 2026 paper by researchers at the UK AI Security Institute put
 
 - [[../Lenses/bowkis-automated-alignment-is-harder-than-you-think|Automated alignment is harder than you think (UK AI Security Institute)]]
 
-If you'd like the checking problem made concrete, John Wentworth puts it through a short comedy sketch.
+If you'd like the checking problem made concrete, John Wentworth uses a short comedy sketch to make it.
 
 - Optional: [[../Lenses/johnswentworth-why-not-just-outsource-alignment-research-to-an-ai|Why not just outsource alignment research to an AI? (John Wentworth)]]
 
