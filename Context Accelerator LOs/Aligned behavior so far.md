@@ -104,17 +104,6 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 6f77f8af-ed16-48f5-a004-72bc90c5d521
-content:: In tests built to tempt AI models into misbehaving, some earlier Claude models often chose to blackmail a fictional executive. In May 2026 Anthropic reported that every Claude model since Haiku 4.5 (released October 2025) had never done so in those tests. It also noted that information about the tests may have been in recent models' pretraining data. Why does the possibility that recent models read about the tests matter for how much their zero blackmail rate shows? And what evidence would ease that concern? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Why it matters, any one of: a model that has read about the test may recognise it as a test, or know what answer is wanted, and behave well because of that, so the zero result may overstate how it would behave in a real situation of the same kind; the result may show the model learned this particular test rather than a general disposition; it is a case of the worry that models behave better when they notice they are being tested. Doesn't count if it says the note shows the models would blackmail in real use.
-- 50: Evidence that would ease it, any one of: equally good behavior in new tests written after the models were pretrained, or kept unpublished; good behavior in tempting scenarios unlike the published one; good behavior in real deployments or real conversations in comparable situations; models pretrained before the tests were published also never choosing blackmail; evidence from the model's reasoning or internals that it didn't recognise the test.
-
-Facts: Anthropic, "Teaching Claude why" (https://www.anthropic.com/research/teaching-claude-why, 8 May 2026): earlier models chose blackmail in the agentic-misalignment tests up to 96% of the time (Claude Opus 4); every Claude model since Haiku 4.5 scored zero (Haiku 4.5, Opus 4.5, Opus 4.6, Sonnet 4.6, Mythos Preview and Opus 4.7 as of that date); results on recent models "may be confounded by the presence of information about the evaluation in the pre-training corpus". The longer research post says Claude Sonnet 4 and Haiku 4.5 were pretrained before the tests were published.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If the models read about the test in training, they may recognise it and know what's wanted, so zero might reflect knowing it's a test rather than how they'd act for real. It would help to see the same good behavior on new, unpublished scenarios."
-
-#### Question: Open
 id:: cafe6b01-8310-46c6-8ecf-77d4eb7883cc
 content:: Some point out that when testing has found a problem in AI models, such as models choosing blackmail in scenarios built to tempt them, developers have so far managed to make it go away in later models. What do they take this to suggest about aligning more capable AI? And give one reply from people who think it shows less. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
