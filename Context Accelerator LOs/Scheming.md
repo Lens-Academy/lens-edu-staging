@@ -1,6 +1,6 @@
 ---
 id: 6c75d3a3-013b-4363-816d-87cc0d97198e
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -57,6 +57,11 @@ How well could you explain what AI scheming is, and what experiments on current 
 ## Requires
 
 ## Helpful first
+- [[Instrumental convergence]]
+- [[Goal misgeneralization]]
+- [[Inner and outer alignment]]
+- [[AI takeover]]
+- [[Personas and simulators]]
 
 ## Lenses
 A model that schemes would try to hide it, which makes scheming hard to study. Start with what scheming is and what a model would need to do it: the lens shows the AI Safety Atlas section up to "Dimensions".

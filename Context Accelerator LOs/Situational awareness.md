@@ -60,6 +60,10 @@ How well could you explain what situational awareness in AI models is, and what 
 ## Requires
 
 ## Helpful first
+- [[Scheming]]
+- [[AI evaluations]]
+- [[Personas and simulators]]
+- [[Reasoning models]]
 
 ## Lenses
 A model that can tell a test from real use may not act the same in both. So two things matter: what a model would need to know to tell them apart, and how often today's models notice tests.

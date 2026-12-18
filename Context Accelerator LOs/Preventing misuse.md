@@ -65,6 +65,10 @@ How well could you explain what AI developers do to stop their models being misu
 ## Requires
 
 ## Helpful first
+- [[Post-training]]
+- [[Sources of AI catastrophe]]
+- [[Risk argument structure]]
+- [[Machine learning]]
 
 ## Lenses
 Developers rarely rest on one measure to keep a model from helping with an attack; they stack several, at different points between the training data and the user. The Atlas section below is the survey: read it for where each safeguard sits and which ones depend on the developer keeping control of the model. The lens shows "External Access Controls" and "Technical Safeguards"; the collapsed callouts are optional. It leaves out "Internal Access Controls", which is about protecting weights from theft.

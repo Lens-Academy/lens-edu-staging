@@ -1,6 +1,6 @@
 ---
 id: 2ff0aba0-fb46-4509-bcac-865e530b2d3f
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -54,6 +54,11 @@ How well do you know the case for governing AI through chips and data centers, a
 ## Requires
 
 ## Helpful first
+- [[AI governance]]
+- [[Compute]]
+- [[Algorithmic progress]]
+- [[Training vs. inference]]
+- [[Pause debate]]
 
 ## Lenses
 Chips and data centers are physical, countable and made by a few firms, which is why many people working on AI governance treat compute as a handle on frontier AI. Start with the AI Safety Atlas section on compute governance, which sets out the case, the main measures and the limits. Its example of a US threshold comes from a 2023 executive order that was revoked in January 2025.

@@ -1,6 +1,6 @@
 ---
 id: 29f7880b-42c5-4046-8993-4f52414a8665
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -55,6 +55,9 @@ How well do you know how AI companies' safety frameworks and voluntary safety pl
 ## Requires
 
 ## Helpful first
+- [[AI governance]]
+- [[AI evaluations]]
+- [[AI race dynamics]]
 
 ## Lenses
 Frontier AI companies set themselves rules for when their models become dangerous, and the rules take an if-then form. Holden Karnofsky helped develop this idea in 2023, and here he explains it. The lens shows his "Introduction", "The Example If-Then Commitment", "Potential Benefits of This If-Then Commitment" and "Limitations and Common Concerns About If-Then Commitments". He wrote in 2024, so he describes the companies' first frameworks.

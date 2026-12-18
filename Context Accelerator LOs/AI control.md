@@ -57,6 +57,11 @@ How well could you explain how AI control tries to stop a possibly misaligned AI
 ## Requires
 
 ## Helpful first
+- [[AI agents]]
+- [[Corrigibility]]
+- [[AI takeover]]
+- [[Self-exfiltration]]
+- [[Scheming]]
 
 ## Lenses
 AI control asks how to get useful work out of a model that might be working against you. Start with Robert Miles's walk-through, from late 2024, of the experiment that started the field. The lens plays it to 29:39 and skips the stretch where he reads out sample problems. Notice how each protocol fares once the red team responds.

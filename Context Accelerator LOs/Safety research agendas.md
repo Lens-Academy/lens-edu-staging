@@ -1,6 +1,6 @@
 ---
 id: 2dff1941-c58c-4779-befa-0a01e405526f
-priority: medium
+priority: high
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
@@ -49,6 +49,9 @@ How well could you map the main kinds of technical AI safety research and say wh
 ## Requires
 
 ## Helpful first
+- [[Theory of change]]
+- [[Threat models]]
+- [[Pre-paradigmatic alignment]]
 
 ## Lenses
 A company's own safety plan is a good place to see the research families side by side. In 2025, Google DeepMind's safety team set out how it plans to deal with misuse and misalignment.
