@@ -52,7 +52,7 @@ How well could you explain whether today's AI safety methods are likely to keep 
 ## Helpful first
 
 ## Lenses
-Safety methods are built and tested on today's models, but they matter most for systems far more capable than the people checking them. Start with Leopold Aschenbrenner, formerly of OpenAI's Superalignment team; you read the opening of this essay in Module 1's first level. Read "The superalignment problem" and "The intelligence explosion makes this all incredibly tense", for what it means for a method to scale, with RLHF as his example.
+Safety methods are tested on today's models but matter most for far more capable ones. Start with Leopold Aschenbrenner, formerly of OpenAI's Superalignment team; you read this essay's opening in Module 1's first level. Read "The superalignment problem" and "The intelligence explosion makes this all incredibly tense", for what it means for a method to scale, with RLHF as his example.
 
 - [IIIc. Superalignment (Situational Awareness)](https://situational-awareness.ai/superalignment/)
 
