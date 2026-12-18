@@ -62,3 +62,9 @@ source:: [[../Lenses/C-Acc L1 M4 - Engage with AI safety discussions]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Writing sample week 4]]
 optional:: true
+
+# Submodule: 4.6 Your feedback
+slug:: m4-6-feedback
+
+## Lens:
+source:: [[../Lenses/C-Acc - Week 4 Level 1 feedback]]
