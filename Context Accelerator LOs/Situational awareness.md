@@ -121,7 +121,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 83a7ff97-0af2-41e4-b439-4719ca65a021
-content:: Interpretability researchers can look for signs inside a model that it is treating a situation as a test, rather than relying only on what it writes in its reasoning. Why might this find test awareness that reading the model's written reasoning misses? And give one reason to be careful about what such an internal sign shows. Answer in two or three sentences.
+content:: Interpretability researchers, who study what goes on inside a model's computations, can look for signs inside a model that it is treating a situation as a test, rather than relying only on what it writes in its reasoning. Why might this find test awareness that reading the model's written reasoning misses? And give one reason to be careful about what such an internal sign shows. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why reading the reasoning can miss it: a model's written reasoning isn't a complete record of what it represents or what affects its choices, so it can treat a situation as a test without writing so; counts of written mentions therefore undercount awareness. Doesn't count if the answer says the written reasoning always shows what the model noticed.
 - 50: A reason for care, any one of: the internal pattern may track something related but different, such as fiction, unusual or artificial-looking scenarios, or text that merely discusses testing; interpretability tools are imperfect and can give false positives, and deciding when a sign counts involves judgment; finding a sign of awareness doesn't show that it changed what the model did; the methods are new and hard to check against a known answer.
@@ -143,7 +143,7 @@ A passing answer could be: "If the model guesses the test is about something els
 
 #### Question: Choice
 id:: d56ed9b4-f291-4657-a806-c241881af5c1
-content:: In a 2025 experiment, OpenAI trained a reasoning model with reinforcement learning aimed only at making it better at its tasks, with no safety training. Afterwards, its reasoning mentioned that it might be being evaluated in about 21% of test runs, up from about 2% before. What does this most directly suggest?
+content:: In a 2025 experiment, OpenAI trained a reasoning model with reinforcement learning (training by rewarding successful attempts) aimed only at making it better at its tasks, with no safety training. Afterwards, its reasoning mentioned that it might be being evaluated in about 21% of test runs, up from about 2% before. What does this most directly suggest?
 options::
 - [x] Noticing tests can increase as a side effect of training that makes models more capable
 - Training a model to do its tasks well also teaches it to hide misbehavior when tested
