@@ -57,3 +57,22 @@ How well could you explain how reading a model's chain of thought can catch misb
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Reasoning models write out their thinking before they act, and another model can read it for plans to misbehave. Start with OpenAI's March 2025 post on monitoring a frontier reasoning model during training: what the monitor caught, and what changed when the model was penalised for what the monitor flagged. Open one or two of the folded examples.
+
+- [[../Lenses/OpenAI - Detecting misbehavior in frontier reasoning models|Detecting misbehavior in frontier reasoning models (OpenAI)]]
+
+Next, a December 2026 post from the UK AI Security Institute on whether this still works for the newest models. "Why visible reasoning matters" explains why a monitor can see misbehavior at all; "What is changing" sets out the evidence from the institute's own tests and from developers.
+
+- [How AI systems are becoming harder to monitor (UK AI Security Institute)](https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor)
+
+If you want the ways monitoring could fail set out in one place, read the 2025 position paper on chain-of-thought monitorability, written by researchers from several AI companies and safety groups. The lens shows the abstract and "Chain of Thought Monitorability May be Fragile".
+
+- Optional: [[../Lenses/korbak-chain-of-thought-monitorability-a-new-and-fragile-opportunity-for-ai-safety|Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety]]
+
+The cards go deeper: one on reasoning that leaves out what drove an answer, and two late-2026 reports from AI companies on their own models.
+
+- Going further: [[../Lenses/chen-reasoning-models-dont-always-say-what-they-think|Reasoning Models Don't Always Say What They Think (Anthropic)]]: Anthropic's 2025 paper testing whether reasoning models mention a hint they used to reach their answer. It's technical; read the abstract and "7.1 Implications for Test-time CoT Monitoring Safety Cases".
+- Going further: [What affects chain-of-thought monitorability across the model lifecycle? (OpenAI)](https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/): OpenAI's November 2026 research on how pretraining, architecture and reinforcement learning affect whether models can be monitored through their reasoning. It's technical; read the "Summary" and "Looking ahead".
+- Going further: [Alignment Risk Update: December 2026 (Anthropic)](https://www.anthropic.com/dec-2026-alignment-risk-update): Anthropic's report on its most capable internal model, including tests of monitors that can and can't see the model's reasoning. It's a long PDF; read the opening of "5.4 Covert capabilities and monitorability" and the sandbox-escape results in "5.4.1 Control monitorability".

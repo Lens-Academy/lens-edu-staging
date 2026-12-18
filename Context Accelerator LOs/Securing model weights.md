@@ -65,7 +65,7 @@ For where developers stand today, Anthropic's December 2026 risk update gives on
 
 - [Updating the alignment and AI R&D risk assessments (Anthropic)](https://www.anthropic.com/news/risk-report-updates)
 
-The cards take two sides on how much weight security can achieve: whether it decides who leads, or whether leads leak away regardless.
+The cards take opposite sides on how much a country's lead in AI rides on keeping its labs secure.
 
 - Going further: [IIIb. Lock Down the Labs: Security for AGI (Leopold Aschenbrenner)](https://situational-awareness.ai/lock-down-the-labs/): the best-known case for treating lab security as urgent, written in 2024 with China in mind; it also argues for government help, a question Module 5 takes up. Read from "Underrate state actors at your peril" through "What 'supersecurity' will require".
 - Going further: [[../Lenses/arbel-the-ai-race-isnt-real|The AI Race Isn't Real (Arbel and Tokson, Lawfare)]]: two legal scholars on why they doubt an AI lead lasts, with espionage as one channel among several. Read "The Descriptive Failure of the AI Arms Race Concept" (May 2026).
