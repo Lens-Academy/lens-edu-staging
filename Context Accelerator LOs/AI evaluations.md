@@ -9,12 +9,12 @@ Understand how AI models are tested for danger, and how much the tests can show.
 Many of the safety commitments that AI companies make rest on these tests, and so do their claims that a model is safe enough to release. If you know what a test can and can't establish, you can read a system card or an outside evaluator's report for what it actually shows, rather than taking a passed test to mean a safe model.
 
 **What you'll be able to do:**
-- When asked, say in two or three sentences how evaluations are meant to reduce risk, and where their results go. For example, they are meant to detect dangerous capabilities or behavior early enough for a developer to add safeguards, restrict a release or hold a model back, and their results are reported in a model's system card and checked against the thresholds in the company's safety framework.
+- When asked, say in two or three sentences how evaluations are meant to reduce risk, and where their results go. For example, they are meant to detect dangerous capabilities or behavior early enough for a developer to add safeguards, restrict a release or hold a model back. Their results are reported in a model's system card and checked against the thresholds in the company's safety framework.
 - Given one of the **kinds of evaluation**, say in a sentence or two what question it asks about a model, and describe a test of that kind.
 - Given a description of a test, say which of the **kinds of evaluation** it is and, if it tests a capability, which of the **dangerous capabilities tested** it bears on.
 - Given one of the **dangerous capabilities tested**, say in a sentence or two what a test for it checks and what harm it is meant to give warning of.
-- Given one of the groups under **who runs evaluations**, say what access to a model it usually has, and how that affects how far its results work as an outside check.
-- Given one of the **limits of testing**, say in a sentence or two what it is and what it means for how much a passed test shows. For example, in 2026 government and independent evaluators reported that some frontier models often reasoned about whether they were in a test, which made low rates of misbehavior hard to read.
+- Given one of the groups under **who runs evaluations**, say what access to a model it usually has, and how that access affects how far its results can serve as an outside check.
+- Given one of the **limits of testing**, say in a sentence or two what it is and what it means for how much a passed test shows. For example, government and independent evaluators reported in 2026 that some frontier models often reasoned about whether they were in a test. That made low rates of misbehavior hard to read.
 - Given a claim that rests on a test result (for example, "the system card shows the model can't help anyone make a biological weapon", or "the model never tried to deceive its testers"), say which of the **limits of testing** apply to it and what further evidence would make it stronger.
 
 **Kinds of evaluation:**
@@ -46,7 +46,7 @@ Many of the safety commitments that AI companies make rest on these tests, and s
 
 ## Self-check
 How well could you say what safety testing of an AI model involves, and what its results can and can't show?
-- I could explain what kinds of test system cards and evaluators' reports rely on, and what their results don't show. → mastered
+- I could explain the kinds of test that system cards and evaluators' reports rely on, and what the results of those tests don't show. → mastered
 - I know models are tested for dangerous capabilities before release, but I couldn't say much about the tests' limits. → check
 - I've heard of AI evaluations or system cards, but I couldn't say what they test. → prime
 - It's new to me. → learn
@@ -56,7 +56,7 @@ How well could you say what safety testing of an AI model involves, and what its
 ## Helpful first
 
 ## Lenses
-Most safety commitments rest on testing models, so it matters what kinds of test exist and how much a passed test shows. Start with this short guide by Marius Hobbhahn and colleagues at Apollo Research, an independent evaluator. Read the lens for the difference between testing what a model can do and what it tends to do. Their "red-teaming" is wider than the red-teaming of safeguards in the list above.
+Most safety commitments rest on tests of AI models, so it matters what kinds of test exist and how much a passed test shows. Start with this short guide by Marius Hobbhahn and colleagues at Apollo Research, an independent evaluator. Read the lens for the difference between testing what a model can do and testing what it tends to do. Apollo's "red-teaming" is wider than the red-teaming of safeguards in the list above.
 
 - [[../Lenses/A starter guide for evals|A starter guide for evals (Apollo Research)]]
 

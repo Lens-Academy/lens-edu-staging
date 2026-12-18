@@ -12,7 +12,7 @@ Most technical safety papers and projects fall within one or more of these famil
 - Given one of the **research families**, or a remark that alludes to one, say in a sentence what it works on and which of the **problems** it mainly addresses.
 - Given a short description of a research project, say which of the **research families** it belongs to, or which ones it draws on if it spans more than one.
 - Given one of the **research families**, say which of the **three aims** it mainly serves, and what would still be needed even if it worked fully. For example, evaluations that reliably found a dangerous capability would not by themselves make the model safe.
-- When asked, say in two or three sentences why researchers work both on making models safe and on staying safe with models that may not be, rather than relying on either alone.
+- When asked, say in two or three sentences why researchers work both on making models safe and on staying safe with models that may not be safe, rather than relying on either approach alone.
 - Given a way AI could go wrong, such as a model hiding misaligned goals during testing, say what work in two or more of the **research families** would try to do about it.
 
 **Research families:**
@@ -51,9 +51,9 @@ How well could you map the main kinds of technical AI safety research and say wh
 ## Helpful first
 
 ## Lenses
-A company's own safety plan is a good place to see the research families side by side. In 2025, Google DeepMind's safety team set out how it means to deal with misuse and misalignment.
+A company's own safety plan is a good place to see the research families side by side. In 2025, Google DeepMind's safety team set out how it plans to deal with misuse and misalignment.
 
-The lens runs from "Misuse" to the end of "Limitations", leaving out one short paragraph; if you read its "Risk areas" section in an earlier module, this picks up where that left off. As you go, place each technique in one of the families above. Its names don't always match ours: "amplified oversight" is its name for scalable oversight.
+The lens runs from "Misuse" to the end of "Limitations", leaving out one short paragraph; if you read its "Risk areas" section in an earlier module, the lens picks up where that section left off. As you go, place each technique in one of the families above. DeepMind's names don't always match ours: "amplified oversight" is its name for scalable oversight.
 
 - [[../Lenses/Shah - Google DeepMind's approach, from Misuse to Limitations|An Approach to Technical AGI Safety and Security (Google DeepMind, LessWrong)]]
 
@@ -64,8 +64,8 @@ Ryan Greenblatt and Buck Shlegeris of Redwood Research wrote the best-known case
 The cards sort the whole field in other ways, and show one of the foundational agendas up close.
 
 - Going further: [Shallow Review of Technical AI Safety 2026](https://2026.shallowreview.ai/): the 2026 edition of the map from this module's first level, with about fifty agendas in six groups. Pick a few agendas you don't know and place each in one of the families above.
-- Going further: [[../Lenses/Singapore Consensus 2026 - Executive summary and structure|The 2026 Singapore Consensus on Global AI Safety Research Priorities (arXiv)]]: a long report by over 100 contributors from 13 countries that sorts safety research into four broad areas, three of them close to the three aims above. The lens shows the "Executive summary" and the "Structure" part of the "Introduction".
-- Going further: [[../Lenses/Hilton - A bird's eye view of ARC's research, zoom levels 1 to 3|A bird's eye view of ARC's research (Jacob Hilton)]]: a 2024 overview from the Alignment Research Center of its theoretical agenda, the problems it aims at and how. Somewhat technical; the lens covers "Zoom level 1" to "Zoom level 3", which were steps through an interactive diagram that isn't shown.
+- Going further: [[../Lenses/Singapore Consensus 2026 - Executive summary and structure|The 2026 Singapore Consensus on Global AI Safety Research Priorities (arXiv)]]: a long report, by over 100 contributors from 13 countries, that sorts safety research into four broad areas, three of them close to the three aims above. The lens shows the "Executive summary" and the "Structure" part of the "Introduction".
+- Going further: [[../Lenses/Hilton - A bird's eye view of ARC's research, zoom levels 1 to 3|A bird's eye view of ARC's research (Jacob Hilton)]]: a 2024 overview from the Alignment Research Center of its theoretical agenda: the problems it aims at, and how it tackles them. Somewhat technical; the lens covers "Zoom level 1" to "Zoom level 3", which were steps through an interactive diagram that isn't shown.
 
 ## Tests
 #### Question: Open

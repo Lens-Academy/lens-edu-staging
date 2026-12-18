@@ -4,16 +4,16 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand why many people working on AI governance see compute, the chips and data centers AI runs on, as an unusually practical handle on frontier AI, and where that handle slips. Unlike data and algorithms, compute is physical, measurable and made by very few firms, so it can be used to see who is building large models, shape who gets compute, and enforce rules. Know the main ways it is weakening, and the risks of using it.
+Understand why many people working on AI governance see compute (the chips and data centers that AI runs on) as an unusually practical handle on frontier AI, and where that handle slips. Unlike data and algorithms, compute is physical, measurable and made by very few firms, so it can be used to see who is building large models, shape who gets compute, and enforce rules. Know the main ways this handle is weakening, and the risks of using it.
 
-Many proposals for governing the most capable models, including ways of checking a pause or a treaty, assume that compute stays a good guide to who can build what. Knowing where that assumption holds and where it is wearing thin helps you judge how much such a proposal could control.
+Many proposals for governing the most capable AI models, including ways of checking a pause or a treaty, assume that compute stays a good guide to who can build what. If you know where that assumption holds and where it is wearing thin, you can judge how much such a proposal could control.
 
 **What you'll be able to do:**
 - Given one of the **properties of compute**, say in a sentence what it means and why data or algorithms lack it.
-- When asked, say in two or three sentences why rules often use the compute spent training a model as a stand-in for how capable it is, and what that relies on. For example, as of late 2026 the EU AI Act and California's SB 53 use training-compute thresholds to decide which models or developers their rules for the most capable models cover.
+- When asked, say in two or three sentences why rules often use the compute spent training a model as a stand-in for how capable it is, and what that approach relies on. For example, as of late 2026 the EU AI Act and California's SB 53 use training-compute thresholds to decide which models or developers fall under their rules for the most capable models.
 - Given a measure that governs AI through compute, such as one of the examples under **Uses of compute governance**, say which use or uses it serves, and what it would let a government learn or do.
-- Given one of the **weaknesses of the lever**, say in a sentence or two how it weakens rules or checks based on compute, and which measures it affects most. For example, distillation can give a small model much of a larger model's ability while its training stays below a compute threshold.
-- Given one of the **risks of the lever**, say in a sentence or two what the worry is, and which choices in how a measure is designed make it larger or smaller. For example, rules that reach only the largest training runs touch far fewer people's privacy than monitoring all use of cloud computing.
+- Given one of the **weaknesses of the lever**, say in a sentence or two how it weakens rules or checks based on compute, and which measures it affects most. For example, distillation can give a small model much of a larger model's ability while the small model's training stays below a compute threshold.
+- Given one of the **risks of the lever**, say in a sentence or two what the worry is, and which choices in a measure's design make that risk larger or smaller. For example, rules that reach only the largest training runs affect the privacy of far fewer people than monitoring all use of cloud computing would.
 - Given a proposal that relies on compute, such as checking an agreement to slow down by tracking chips, say which **properties of compute** it depends on and which **weaknesses of the lever** bear on it most.
 
 **Properties of compute:**
@@ -56,11 +56,11 @@ How well do you know the case for governing AI through chips and data centers, a
 ## Helpful first
 
 ## Lenses
-Chips and data centers are physical, countable and made by a few firms, which is why many working on AI governance treat compute as a handle on frontier AI. Start with the AI Safety Atlas section on it, which sets out the case, the main measures and the limits. Its US threshold example comes from a 2023 executive order that was revoked in January 2025.
+Chips and data centers are physical, countable and made by a few firms, which is why many people working on AI governance treat compute as a handle on frontier AI. Start with the AI Safety Atlas section on compute governance, which sets out the case, the main measures and the limits. Its example of a US threshold comes from a 2023 executive order that was revoked in January 2025.
 
 - [[../Lenses/AI Safety Atlas - Governance - Compute Governance|Compute Governance (AI Safety Atlas)]]
 
-Next, go back to the paper by Sastry, Heim and colleagues that this module's first level excerpts. The lens shows its section "Risks of Compute Governance and Possible Mitigations". It's here for the risks of the lever and the guardrails the authors propose; written in early 2024, it also treats that executive order as current.
+Next, go back to the paper by Sastry, Heim and colleagues, part of which is in this module's first level. The lens shows its section "Risks of Compute Governance and Possible Mitigations". It's here for the risks of the lever and the guardrails the authors propose. Written in early 2024, it too treats that executive order as current.
 
 - [[../Lenses/Sastry et al - Risks of compute governance and guardrails|Computing Power and the Governance of Artificial Intelligence (Sastry et al.)]]
 
@@ -68,11 +68,11 @@ Neither reading covers the US state laws passed since. If you want to know which
 
 - Optional: [AI's Frontier Is Moving. Its Legal Definition Should Too (ITIF)](https://itif.org/publications/2026/08/28/ais-frontier-is-moving-its-legal-definition-should-too/)
 
-The cards add Toby Ord on what the shift to inference does to thresholds, a critic of thresholds, and recent news on tracking chips.
+The cards add Toby Ord on what the shift to inference does to thresholds, Sara Hooker's critique of thresholds, and recent news on tracking chips.
 
 - Going further: [[../Lenses/Ord - Breaking the strategy of AI governance via compute thresholds|Inference Scaling Reshapes AI Governance (Toby Ord, Forethought)]]: a February 2025 essay on how spending more compute while running models changes AI governance. The lens shows its section "Breaking the strategy of AI governance via compute thresholds".
 - Going further: [On the Limitations of Compute Thresholds as a Governance Strategy (Sara Hooker)](https://arxiv.org/abs/2407.05694): a 2024 critique of compute thresholds by a machine-learning researcher. Read section 3, "Avoiding a FLOP FLOP", and section 5, "The Way Forward".
-- Going further: [[../Lenses/ODonnell - Nvidia privately confirmed it could track chips|Nvidia Privately Confirmed It Could Track Chips (MIT Technology Review)]]: short November 2026 news on the Chip Security Act, a US bill that would require location checks on exported AI chips, and on what such tracking could and couldn't do.
+- Going further: [[../Lenses/ODonnell - Nvidia privately confirmed it could track chips|Nvidia Privately Confirmed It Could Track Chips (MIT Technology Review)]]: a short November 2026 news story on the Chip Security Act, a US bill that would require location checks on exported AI chips, and on what such tracking could and couldn't do.
 
 ## Tests
 #### Question: Open

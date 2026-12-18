@@ -12,9 +12,9 @@ As of late 2026, no major country limits or licenses the training of frontier mo
 - When asked, say in two or three sentences how an if-then commitment is meant to reduce risk, and why it ties safeguards to capabilities that tests can detect rather than requiring every safeguard from the start.
 - Given a clause from a company's framework, or a description of one, say which of the **parts of a framework** it belongs to and what it would require the company to do.
 - Given the name of one of the **main frameworks**, say which company published it.
-- Given one of the **government-brokered commitments**, say in a sentence or two who took part, roughly what companies promised, and how it differs from a company's own framework.
-- Given one of the **criticisms of frameworks and commitments**, say in a sentence or two what it points to, and name one kind of change that would answer it. For example, outside auditors would answer the worry that a company checks itself.
-- Given a news item about a company's safety plans, such as a revised framework or a new pledge, say what it commits the company to and which of the **criticisms of frameworks and commitments** apply to it. For example, the November 2026 proposals by Anthropic and OpenAI to pace frontier development are plans to slow progress and tie further steps to safeguards, not a pause on all development, and nothing yet makes them binding.
+- Given one of the **government-brokered commitments**, say in a sentence or two who took part, roughly what the companies promised, and how it differs from a company's own framework.
+- Given one of the **criticisms of frameworks and commitments**, say in a sentence or two what weakness it points to, and name one kind of change that would answer it. For example, outside auditors would answer the worry that a company checks itself.
+- Given a news item about a company's safety plans, such as a revised framework or a new pledge, say what it commits the company to and which of the **criticisms of frameworks and commitments** apply to it. For example, in November 2026 Anthropic and OpenAI proposed pacing frontier development. Their proposals are plans to slow progress and tie further steps to safeguards; they aren't a pause on all development, and nothing yet makes them binding.
 
 **Parts of a framework:**
 - capability thresholds: the dangerous capabilities that call for stronger safeguards (such as helping to make biological weapons, carrying out cyberattacks, automating AI research or, in some frameworks, undermining its developers' control)
@@ -57,15 +57,15 @@ How well do you know how AI companies' safety frameworks and voluntary safety pl
 ## Helpful first
 
 ## Lenses
-Frontier AI companies set themselves rules for when their models become dangerous. Holden Karnofsky, who helped develop the idea in 2023, explains the if-then form these rules take. The lens shows his "Introduction", "The Example If-Then Commitment", "Potential Benefits of This If-Then Commitment" and "Limitations and Common Concerns About If-Then Commitments". He wrote in 2024, so he describes the companies' first frameworks.
+Frontier AI companies set themselves rules for when their models become dangerous, and the rules take an if-then form. Holden Karnofsky helped develop this idea in 2023, and here he explains it. The lens shows his "Introduction", "The Example If-Then Commitment", "Potential Benefits of This If-Then Commitment" and "Limitations and Common Concerns About If-Then Commitments". He wrote in 2024, so he describes the companies' first frameworks.
 
 - [[../Lenses/Karnofsky - If-then commitments, example and limitations|If-Then Commitments for AI Risk Reduction (Carnegie)]]
 
-METR compares the frameworks twelve companies had published by late 2025. Read "Summary" and "Introduction" for the parts most share (grouped differently from the six parts above), then "Conditions for Halting Development Plans" for how real clauses are worded. Some clauses it quotes have changed since.
+METR compares the frameworks that twelve companies had published by late 2025. Read "Summary" and "Introduction" for the parts that most frameworks share (METR groups them differently from the six parts above), then "Conditions for Halting Development Plans" for how real clauses are worded. Some clauses it quotes have changed since.
 
 - [[../Lenses/metr-common-elements-of-frontier-ai-safety-policies|Common Elements of Frontier AI Safety Policies (METR)]]
 
-In February 2026 Anthropic rewrote its framework. Researchers at GovAI, a governance research institute, set out what changed and weigh it. The lens shows their "Summary", "Reasons to be concerned" and "Reasons to be more positive".
+In February 2026 Anthropic rewrote its framework. Researchers at GovAI, a governance research institute, set out what changed and weigh up the new version. The lens shows their "Summary", "Reasons to be concerned" and "Reasons to be more positive".
 
 - [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 

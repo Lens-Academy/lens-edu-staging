@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand situational awareness in AI models: a model's knowledge of what it is and of the situation it is in, together with its ability to act on that knowledge. The situation includes, for example, whether the model is being trained, tested or used for real. Know what it includes, what has been found about current models noticing when they are being tested, and why it matters for safety.
+Understand situational awareness in AI models: a model's knowledge of what it is and of the situation it is in, together with its ability to act on that knowledge. The situation includes, for example, whether the model is being trained, tested or used for real. Know what situational awareness includes, what has been found about current models noticing when they are being tested, and why it matters for safety.
 
 A model that can tell a test from real use may not behave in tests as it would in real use. If you know how far current models do this, and what evaluators are doing about it, you can judge how much a system card or a safety study tells you about the model that people actually use. You can also see why some expect tests to tell us less as models improve.
 
@@ -79,7 +79,7 @@ Vincent Cheng's post from November 2026 gathers the studies on whether noticing 
 The cards cover how researchers measure whether models can tell tests apart, a critique of that measure, and one way round the problem: testing on real use.
 
 - Going further: [[../Lenses/METR - Measuring alignment eval tells (summary, motivation, discussion)|Measuring alignment eval tells (METR)]]: a November 2026 research note in which AI agents try to tell alignment tests from other tasks, and which looks at what gives the tests away. The lens shows "Summary", "Motivation" and "Discussion".
-- Going further: [[../Lenses/Valentine - Most attempts at measuring eval awareness overestimate it (whole post)|Most attempts at measuring eval awareness overestimate it (Dean Valentine, LessWrong)]]: a short reply to METR's note on the limits of its method, and what to use instead.
+- Going further: [[../Lenses/Valentine - Most attempts at measuring eval awareness overestimate it (whole post)|Most attempts at measuring eval awareness overestimate it (Dean Valentine, LessWrong)]]: a short reply to METR's note, on the limits of its method and what to use instead.
 - Going further: [[../Lenses/OpenAI - Production evaluations (pipeline to limitations)|Sidestepping Evaluation Awareness and Anticipating Misalignment with Production Evaluations (OpenAI)]]: OpenAI's December 2025 account of testing models on replayed real conversations. The lens shows the post from "Our production evaluation pipeline" to the end of "Limitations of this approach".
 
 ## Tests
