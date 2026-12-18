@@ -82,7 +82,7 @@ The cards below add the original study, a larger follow-up on reward hacking, a 
 - Going further: [[../Lenses/Betley et al - Emergent misalignment (abstract)|Emergent Misalignment (Betley et al.)]]: the original insecure-code study, with its control experiments and a version with a hidden trigger. The lens shows the abstract from its project page.
 - Going further: [[../Lenses/Anthropic - Training a misaligned reward seeker (summary and related work)|Training a misaligned reward seeker (Anthropic)]]: Anthropic's August 2026 study of reward hacking at larger scale, in a model trained on purpose to hack. The lens shows the tl;dr, the text of "Summary of Results" (without its charts), and "Related Work", on how its results compare with the 2025 study's.
 - Going further: [[../Lenses/Jagadeesh et al - Broadly and persistently beneficial models (abstract)|Reinforcement Learning Towards Broadly and Persistently Beneficial Models (arXiv)]]: a 2026 paper by OpenAI researchers on whether training for good behavior in some areas spreads to others. The lens shows the abstract.
-- Going further: [[../Lenses/Soligo et al - Emergent misalignment is easy (abstract and introduction)|Emergent Misalignment is Easy, Narrow Misalignment is Hard]]: a technical paper asking why training finds the broad change rather than the narrow one. The lens shows the Abstract and Introduction.
+- Going further: [[../Lenses/Soligo et al - Emergent misalignment is easy (abstract and introduction)|Emergent Misalignment is Easy, Narrow Misalignment is Hard]]: a technical paper asking why training finds the broad change rather than the narrow one. The lens shows the Abstract and the Introduction, up to its list of contributions.
 
 ## Tests
 #### Question: Open
