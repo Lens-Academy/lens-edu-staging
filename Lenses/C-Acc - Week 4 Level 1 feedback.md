@@ -27,29 +27,7 @@ labels::
 - Excellent
 - Outstanding
 
-#### Question: Rating
-id:: ea4dce91-a6a1-4c89-8474-8265f7d7f8e5
-content:: How useful was the AI Tutor in Level 1?
-scale:: 10
-labels::
-- Not useful at all
-- Very unhelpful
-- Unhelpful
-- Slightly unhelpful
-- Neutral
-- Slightly useful
-- Useful
-- Very useful
-- Extremely useful
-- Essential
-
 #### Question: Open
 id:: 803e83bf-c845-4868-92e0-fca8bc6bb13b
 content:: If you could change one thing about Level 1, what would it be?
-optional:: true
-
-#### Question: Open
-id:: 8d64deec-6e3c-4e19-96ae-20bd5ab3bb33
-content:: Anything else you want to share?
-placeholder:: For example: what was most useful, or what was confusing, too long, or not worth your time.
 optional:: true
