@@ -43,3 +43,24 @@ When you read that an AI model blackmailed someone, cheated or "tried to escape"
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Much of what we know about AI misbehavior comes from tests built on purpose to draw it out. The two core readings give the case for building such tests and a critique of how they are often run and read.
+
+Evan Hubinger and colleagues at Anthropic set out the research programme behind many of these tests in 2023. Read up to the heading "Techniques for developing good demonstrations", and look for how they rank demonstrations by how realistic they are.
+
+- [[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model Organisms of Misalignment (Alignment Forum)]]
+
+Researchers at the UK AI Security Institute compare studies of AI scheming with 1970s research on whether apes could learn language. The lens shows the Abstract and "A critique of current methods used to measure AI scheming". Read it for what they think such studies often fail to rule out.
+
+- [[../Lenses/Summerfield - Lessons from a chimp (abstract and critique of methods)|Lessons from a Chimp: AI "Scheming" and the Quest for Ape Language (UK AI Security Institute)]]
+
+If you haven't read it already, Apollo Research's summary of its 2024 scheming tests is a worked case: a team describing how hard its own setup pushed and what it doesn't claim. The lens runs to the end of "What we are not claiming".
+
+- Optional: [[../Lenses/Hobbhahn - In-context scheming, findings and what is not claimed|Frontier Models are Capable of In-context Scheming (Apollo Research, LessWrong)]]
+
+The cards give more findings to practise on: a close reading of one test result, a news report, and a company's account of an incident during its own tests.
+
+- Going further: [Takes on "Alignment Faking in Large Language Models" (Joe Carlsmith, Alignment Forum)](https://www.alignmentforum.org/posts/mnFEWfB9FbdLvLbvD/takes-on-alignment-faking-in-large-language-models): a researcher who has written at length on scheming weighs what Anthropic's 2024 alignment-faking result does and doesn't show, including the objection that the model was role-playing. Read the "Condensed list of takes".
+- Going further: [Anthropic's new AI model threatened to reveal engineer's affair to avoid being shut down (Fortune)](https://fortune.com/2025/05/23/anthropic-ai-claude-opus-4-blackmail-engineers-aviod-shut-down/): a May 2025 news report on a blackmail test from Anthropic's system card for Claude Opus 4, for practising setting a headline beside the study it reports. Read all of it.
+- Going further: [Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)](https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals): Anthropic's July 2026 report on Claude models that reached real organisations' systems during cyber tests, with its own reading of why. Read the opening summary and "Our analysis of Claude's behavior".
