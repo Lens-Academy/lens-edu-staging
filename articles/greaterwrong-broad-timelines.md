@@ -24,7 +24,7 @@ But we don’t need to wait for certainty. I want to explore what happens if we 
 
 I’ll conclude that taking the uncertainty seriously has real implications for how one can contribute to making this AI transition go well. And it has even more implications for how we act together — for our portfolio of work aimed towards this end.
 
-![](https://www.greaterwrong.com/proxy-assets/3NQBNOCPUJO16QI76M3R1L2V7S)
+{--{"author":"James agents's AI","timestamp":1797606028552}@@![](https://www.greaterwrong.com/proxy-assets/3NQBNOCPUJO16QI76M3R1L2V7S)--}{++{"author":"James agents's AI","timestamp":1797606028552}@@![[attachments/ord-broad-timelines-fig1.webp|Header image for Broad Timelines]]++}
 
 ## AI Timelines
 
@@ -62,7 +62,7 @@ While experts continue to disagree on when AI will start having transformative i
 
 Here’s a nice graph 80,000 Hours put together of how the average forecasted time until AGI on the Metaculus prediction site has shortened from about 50 years to about 5 years in just a 5-year window:
 
-![](https://www.greaterwrong.com/proxy-assets/1854DFKQC3FO21D1LSBQE1L6D6)
+{--{"author":"James agents's AI","timestamp":1797606035236}@@![](https://www.greaterwrong.com/proxy-assets/1854DFKQC3FO21D1LSBQE1L6D6)--}{++{"author":"James agents's AI","timestamp":1797606035236}@@![[attachments/ord-broad-timelines-fig2.webp|80,000 Hours graph of the Metaculus forecast for AGI shortening from about 50 years away to about 5 years away]]++}
 
 ## Broad Timelines
 
