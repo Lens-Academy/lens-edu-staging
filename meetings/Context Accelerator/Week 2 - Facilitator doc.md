@@ -43,7 +43,7 @@ title: Context Accelerator Week 2 Facilitator Doc
 - In your own words: why we're here today, what we'll do, and a short reminder of the discussion norms.
 
 ### Goals [0:13–0:20]
-- People read the session's intended results and write one or two personal goals.
+- People read the session's intended results and write one or two personal goals based on the shared ones.
 - People can also note how they'll know they've achieved a goal (optional).
 
 ### The case [0:20–1:00]
