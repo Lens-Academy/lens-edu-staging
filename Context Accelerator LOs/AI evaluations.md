@@ -46,7 +46,7 @@ Many of the safety commitments AI companies make, and their claims that a model 
 
 ## Self-check
 How well could you say what safety testing of an AI model involves, and what its results can and can't show?
-- I've read system cards or evaluators' reports, and could explain what kinds of test they rely on and what the results don't show. → mastered
+- I could explain what kinds of test system cards and evaluators' reports rely on, and what their results don't show. → mastered
 - I know models are tested for dangerous capabilities before release, but I couldn't say much about the tests' limits. → check
 - I've heard of AI evaluations or system cards, but I couldn't say what they test. → prime
 - It's new to me. → learn
@@ -112,7 +112,7 @@ A passing answer could be: "It may behave well because it thinks it's being watc
 id:: 7b30302b-7c62-4962-ba67-08162358991c
 content:: Before a model's release, an outside evaluator spends several weeks trying to get it to carry out a cyberattack on a realistic test network, giving it tools and trying many prompts. In the end the model completes most of the attack's steps on its own. What does this result show most directly?
 options::
-- [x] The model can do this, at least when equipped and prompted as well as the testers did
+- [x] The model can do at least this much, when equipped and prompted as the testers did
 - The model would try attacks like this if it were given access to real networks
 - The developer's safety framework requires it to keep the model from release
 - Little about the released model, since weeks of expert effort went into drawing it out
@@ -154,7 +154,7 @@ assessment-instructions:: Score out of 100.
 - 50: Mostly right, because the developer has fuller access: the weights, versions without safeguards, the ability to fine-tune, earlier checkpoints, more time and computing power, and knowledge of how the model was trained; outside evaluators often get a limited version through an interface for days or weeks. Also accept "partly right" with these reasons, noting that outsiders sometimes get deep access or bring skills the developer lacks. Doesn't count if it says outside evaluators usually have equal or fuller access.
 - 50: What outsiders add, any one of: independence, since they don't share the developer's commercial interest in a passing result, so their findings are a check on the developer's own claims; different methods or expertise that may find what the developer missed; accountability to the public or to governments (for a government institute, results that can inform policy). Accept, but don't require, the point that the developer may review what they publish.
 
-In September 2026 METR, an independent evaluator, had about ten working days of access to Claude Opus 5.5 through an interface before release, tested only its AI research abilities, and Anthropic could review and edit METR's summary before it was published. In November 2026 METR's assessment of AI research at Anthropic had no access to unreleased models, and Anthropic redacted most of the evidence METR found most informative.
+In September 2026 METR, an independent evaluator, had about ten working days of access to Claude Opus 5.5 through an interface before release, tested only its AI research abilities, and Anthropic could review and edit METR's summary before it was published. In November 2026 METR's assessment of how far AI was speeding up research at Anthropic had no query access to unreleased models, and Anthropic redacted a majority of the evidence METR found most informative.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Mostly right: the developer has the weights, can fine-tune and remove safeguards, and has far more time, while outsiders often get days of limited access. But outsiders are independent of the developer's interest in passing, so their results check its claims."
 

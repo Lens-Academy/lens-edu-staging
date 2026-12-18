@@ -109,14 +109,14 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Liability doesn't need regulators to guess in advance which safeguards will work; the company has to figure that out itself or pay, and that keeps up as the technology moves. But rules like licensing can stop a dangerous model before anyone is hurt, which matters when the harm would be too big to pay for."
 
-#### Question: Choice
-id:: 62a0e21f-d28a-46ac-887f-8fdc77e313d8
-content:: Some liability proposals would also require frontier AI developers to carry insurance against the harms their models could cause. Under such a rule, who would in effect assess each developer's safety practices while it is still developing its models?
-options::
-- [x] Insurers, in setting the price of each developer's cover
-- A government regulator, in approving each new model
-- Outside auditors appointed by the government to inspect it
-shuffle:: true
+#### Question: Open
+id:: 3c90a297-927a-468d-af45-efe0766c2713
+content:: Some liability proposals would also require frontier AI developers to carry insurance against the harms their models could cause. How could such a requirement change what developers do before any harm happens? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: How it changes behaviour beforehand, any one of: insurers charge more for, or refuse to cover, developers with riskier models or weaker safety practices, so developers have a reason to make their models safer to get affordable cover; insurers have a commercial reason to look closely at each developer's safety practices and capabilities, acting as a more cautious outside assessor; a developer that can't get cover (or the capital to cover itself) can't deploy the model; developers bear a cost for the risk as soon as they deploy, not only after someone is harmed. Doesn't count if the only point is that victims get paid after a harm.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Insurers would charge a developer more, or refuse cover, if its models looked dangerous or its safety practices were weak, so it would have a reason to be careful from the start. Without cover it couldn't deploy at all."
 
 #### Question: Open
 id:: 9b03bd6c-f1a3-4583-a3fc-1c3ebc7136f1
