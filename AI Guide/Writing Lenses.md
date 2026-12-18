@@ -194,7 +194,7 @@ A bare `#### Question` is legacy syntax. Do not write it in new or edited conten
 
 **Showing an article as the lens's own text:** `render-as-non-article-text:: true` on an `#### Article` segment shows the excerpt like a `#### Text` segment. There is no title, author, date, "Read original" link, `[...]` collapsed part or excerpt marker, and the lens is not shown as an article in the navigation. Read-aloud credits the course's partner (or the site that owns the course). Use it only for text that the course's own site or partner publishes, such as the AI Safety Atlas chapters on the Atlas course. A third party's article keeps its byline.
 
-**Video**: same idea for `video_transcripts/` files; `from::`/`to::` are timestamps (`M:SS` or `H:MM:SS`), `from::` defaults to `0:00`, `to::` to the end.
+**Video**: embeds a `video_transcripts/` file. `show::` lists the parts that play, comma-separated, as timestamp ranges (`M:SS` or `H:MM:SS`): `show:: start-7:24, 16:25-24:10, 44:16-end`. `start` and `end` are where the video's transcript says the video starts and ends. Without `show::` the whole video plays. One segment keeps one player: it jumps over the gaps, and the transcript and the time estimate leave them out.
 
 Where to cut a video:
 - **Use real word times.** The word times in an imported `.timestamps.json` are evenly spread estimates and can be 15 to 25 seconds off late in a video. Auto-caption lines are stamped when they scroll, 2 to 3 seconds after the words are spoken. Take cuts from per-word caption times (for example `yt-transcript --words`), and check them by watching.
