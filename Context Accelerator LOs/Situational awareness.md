@@ -60,3 +60,24 @@ How well could you explain what situational awareness in AI models is, and what 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+A model that can tell a test from real use may not act the same in both. So two things matter: what a model would need to know to tell them apart, and how often today's models notice tests.
+
+Richard Ngo and colleagues set out what situational awareness is and where a model's knowledge of itself could come from. Read only the section "Situational Awareness" of their paper, stopping at "Situationally-Aware Reward Hacking". Its three kinds of knowledge overlap with the parts above but aren't the same list.
+
+- [[../Lenses/ngo-the-alignment-problem-from-a-deep-learning-perspective|The Alignment Problem from a Deep Learning Perspective (Ngo, Chan and Mindermann)]]
+
+If you'd like more examples, the AI Safety Atlas section "Situational Awareness" adds some, with a box on how it differs from consciousness. Stop at "Power Seeking".
+
+- Optional: [[../Lenses/AI Safety Atlas - Risks - Dangerous Capabilities|Dangerous Capabilities (AI Safety Atlas)]]
+
+Vincent Cheng's post from November 2026 gathers the studies on whether noticing a test changes what models do, and what recent system cards report. Read the "Intro", "Prior Work", "Eval awareness on recent models" and "Concluding thoughts". For each study, look at what it measured, not only its headline.
+
+- [[../Lenses/Cheng - Eval awareness remains an unsolved problem (intro)|Eval awareness remains an unsolved problem (Vincent Cheng, LessWrong)]]
+
+The cards show how researchers measure whether models can tell tests apart, a critique of that measure, and one way round the problem: testing on real use.
+
+- Going further: [Measuring alignment eval tells (METR)](https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/): a November 2026 research note in which AI agents try to tell alignment tests from other tasks, and what gives the tests away. Read "Summary", "Motivation" and "Discussion".
+- Going further: [Most attempts at measuring eval awareness overestimate it (Dean Valentine, LessWrong)](https://www.lesswrong.com/posts/7Zvs6w7BzLFYoGzDH/most-attempts-at-measuring-eval-awareness-overestimate-it): a short reply to METR's note on the limits of its method, and what to use instead.
+- Going further: [Sidestepping Evaluation Awareness and Anticipating Misalignment with Production Evaluations (OpenAI)](https://alignment.openai.com/prod-evals): OpenAI's December 2025 account of testing models on replayed real conversations. Read from "Production evaluation pipeline" to the end of "Limitations of this approach".

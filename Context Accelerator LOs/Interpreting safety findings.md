@@ -45,17 +45,17 @@ When you read that an AI model blackmailed someone, cheated or "tried to escape"
 ## Helpful first
 
 ## Lenses
-Much of what we know about AI misbehavior comes from tests built on purpose to draw it out. The two core readings give the case for building such tests and a critique of how they are often run and read.
+Much of the evidence of AI misbehavior comes from tests built to draw it out. The core readings give the case for such tests and a critique of how they are run and read.
 
-Evan Hubinger and colleagues at Anthropic set out the research programme behind many of these tests in 2023. Read up to the heading "Techniques for developing good demonstrations", and look for how they rank demonstrations by how realistic they are.
+Evan Hubinger and colleagues at Anthropic set out the research programme behind many such tests in 2023. Read up to the heading "Techniques for developing good demonstrations"; look for how they rank demonstrations by how realistic they are.
 
 - [[../Lenses/evhub-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research|Model Organisms of Misalignment (Alignment Forum)]]
 
-Researchers at the UK AI Security Institute compare studies of AI scheming with 1970s research on whether apes could learn language. The lens shows the Abstract and "A critique of current methods used to measure AI scheming". Read it for what they think such studies often fail to rule out.
+Researchers at the UK AI Security Institute compare such studies with 1970s research on whether apes could learn language. The lens shows the Abstract and "A critique of current methods used to measure AI scheming"; read it for what they think the studies often fail to rule out.
 
 - [[../Lenses/Summerfield - Lessons from a chimp (abstract and critique of methods)|Lessons from a Chimp: AI "Scheming" and the Quest for Ape Language (UK AI Security Institute)]]
 
-If you haven't read it already, Apollo Research's summary of its 2024 scheming tests is a worked case: a team describing how hard its own setup pushed and what it doesn't claim. The lens runs to the end of "What we are not claiming".
+If you haven't read it already, Apollo Research's summary of its 2024 scheming tests shows a team describing how hard its own setup pushed and what it doesn't claim. The lens runs to the end of "What we are not claiming".
 
 - Optional: [[../Lenses/Hobbhahn - In-context scheming, findings and what is not claimed|Frontier Models are Capable of In-context Scheming (Apollo Research, LessWrong)]]
 
