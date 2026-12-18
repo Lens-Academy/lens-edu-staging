@@ -9,10 +9,10 @@ Understand the proposals to make AI safe by limiting it rather than by giving it
 The idea keeps coming back, from "just keep it in a box" to recent designs for AI with no goals. With the standard objections in mind, you can ask two things about any new proposal: what would stop a capable system, or the people using it, from getting round the limit; and whether the limit has to hold indefinitely or only for a while.
 
 **What you'll be able to do:**
-- When asked, say in two or three sentences how restricting an AI differs from aligning it, and why the approach appeals: it doesn't depend on first solving the problem of giving an AI the right goals. Some writers put this as controlling what an AI can do rather than what it wants.
+- When asked, say in two or three sentences how restricting an AI differs from aligning it, and why restriction is appealing: it doesn't depend on first solving the problem of giving an AI the right goals. Some writers describe the difference as controlling what an AI can do rather than what it wants.
 - Given one of the **ways to restrict AI**, or a proposal that uses one, say in a sentence or two what it limits and how that is meant to make the AI safer.
 - Given one of the **objections to restricting AI**, or a remark that alludes to one, say in a sentence or two what it claims, and give one reply that supporters of restriction make.
-- Given one of the **ways to restrict AI**, or a new proposal of the same kind, say which of the **objections to restricting AI** bear on it most, and what would have to hold for the limit to keep the AI safe as it grows more capable. For example, a model with no internet access stays contained only if nothing it writes leads the people reading it to give it more access.
+- Given one of the **ways to restrict AI**, or a new proposal of the same kind, say which of the **objections to restricting AI** bear on it most, and what would have to be true for the limit to keep the AI safe as it grows more capable. For example, a model with no internet access stays contained only if nothing it writes leads the people reading it to give it more access.
 - When asked, say in two or three sentences how AI control takes up the idea of restricting AI, how it differs from the older proposals, and why its proponents think it can be useful even though they don't expect it to work against superintelligence.
 
 **Ways to restrict AI:**
@@ -45,7 +45,7 @@ How well could you explain the proposals to keep AI safe by limiting it instead 
 ## Helpful first
 
 ## Lenses
-"Just keep it in a box" is one of the oldest replies to AI risk. Eliezer Yudkowsky and Nate Soares give the standard objections to boxing in a Q&A for their 2025 book; most apply to the other ways in the list above too.
+"Just keep it in a box" is one of the oldest replies to AI risk. Eliezer Yudkowsky and Nate Soares give the standard objections to boxing in a Q&A for their 2025 book. Most of these objections apply to the other ways to restrict AI listed above too.
 
 - [[../Lenses/Yudkowsky and Soares - Can developers just keep the AI in a box (article only)|Can developers just keep the AI in a box? (If Anyone Builds It, Everyone Dies)]]
 
@@ -57,15 +57,15 @@ If satisficing is new to you, watch Robert Miles explain it. The lens shows the 
 
 - Optional: [[../Lenses/Miles - Maximizers and Satisficers, 6.44 to 9.31 (video only)|AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles, YouTube)]]
 
-Last, AI control, in the case Ryan Greenblatt and Buck Shlegeris of Redwood Research make for it. The lens shows the opening of the post, without its last few paragraphs. Notice how they set control apart from earlier proposals and which AIs they expect it to work for.
+Last, AI control: Ryan Greenblatt and Buck Shlegeris of Redwood Research make the case for it. The lens shows the opening of the post, without its last few paragraphs. Notice how they set control apart from earlier proposals and which AIs they expect it to work for.
 
 - [[../Lenses/Greenblatt and Shlegeris - The case for ensuring that powerful AIs are controlled (opening)|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
 
-The cards go further into three of the ways, and a recent design for AI without goals.
+The cards go further into three of the ways to restrict AI, and into a recent design for AI without goals.
 
 - Going further: [[../Lenses/Demski - The Parable of Predict-O-Matic, parts 1 and 2|The Parable of Predict-O-Matic (Abram Demski, Alignment Forum)]]: a 2019 story about a machine built only to make predictions, in a world that acts on them. The lens shows parts 1 and 2.
 - Going further: [[../Lenses/Farquhar, Lindner and Shah - MONA, the approach (before the experiments)|MONA: Managed Myopia with Approval Feedback (Google DeepMind, Alignment Forum)]]: Sebastian Farquhar, David Lindner and Rohin Shah's January 2025 post on a way of training AI agents not to plan for the long term. The lens shows the post up to "Experimental evidence".
-- Going further: [[../Lenses/LessWrong wiki - Low impact (opening)|Low impact (LessWrong wiki)]]: the idea of an AI that avoids large side effects of any kind, rather than a list of bad ones. The lens shows the opening, up to "Introduction: Formalizing low impact seems nontrivial".
+- Going further: [[../Lenses/LessWrong wiki - Low impact (opening)|Low impact (LessWrong wiki)]]: the idea of an AI that avoids large side effects of any kind, rather than just those on a list of bad ones. The lens shows the opening, up to "Introduction: Formalizing low impact seems nontrivial".
 - Going further: [[../Lenses/Bengio and others - Safety from Honesty in a Disinterested AI Predictor (introduction)|Safety from Honesty in a Disinterested AI Predictor (Yoshua Bengio and others)]]: a technical 2026 paper on Scientist AI, a proposed AI that would be trained to predict rather than to act. The lens shows the first four paragraphs of the Introduction, up to the outline of the paper.
 
 ## Tests

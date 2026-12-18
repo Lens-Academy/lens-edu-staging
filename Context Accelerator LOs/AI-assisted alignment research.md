@@ -11,11 +11,11 @@ Some companies' safety plans count on AI to speed up alignment research as much 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what the plan is.
 - Given one of the **reasons given for the plan**, say in a sentence or two what it claims.
-- When asked, say how two versions of the plan differ: relying on AI that is aligned enough to be trusted with the research, so that each generation helps align the next, or getting research out of AI that may be misaligned by keeping it under AI control measures. Say which of the **arguments against the plan** the second version is meant to answer.
+- When asked, say how two versions of the plan differ: relying on AI that is aligned enough to be trusted with the research, so that each generation helps align the next, or keeping AI that may be misaligned under AI control measures and getting research out of it that way. Say which of the **arguments against the plan** the second version is meant to answer.
 - Given a claim about what AI companies have done toward the plan, say whether it fits **the plan in practice, as of late 2026**, and what it gets right or wrong. Given a reported result of AI doing alignment research, say what it shows and what it leaves open.
 - Given one of the **arguments against the plan**, or a remark that alludes to one, say in a sentence or two what it claims, and which of the **replies** bears on it most.
 - Given one of the **replies**, say what has to be true for it to work, and one reason critics doubt that it will. For example, AI control helps only if monitors and reviewers can spot sabotage, and critics point out that deliberately weak research can look like honest mistakes.
-- Given a kind of alignment research task, say how easy it would be to check an AI's work on it, and why that matters for the plan. For example, whether a training method reduces sycophancy on a benchmark can be measured; whether a proposed approach would align a far more capable system can't yet be.
+- Given a kind of alignment research task, say how easy it would be to check an AI's work on it, and why that matters for the plan. For example, you can measure whether a training method reduces sycophancy on a benchmark, but you can't yet measure whether a proposed approach would align a far more capable system.
 
 **Reasons given for the plan:**
 - AI is already speeding up AI research, so safety research may have to be sped up the same way to keep pace
@@ -58,7 +58,7 @@ How well could you judge a plan to have AI do much of the work of aligning more 
 ## Helpful first
 
 ## Lenses
-OpenAI and Anthropic hope that AI can do much of the work of aligning the AI that comes after it. Start with the case for this plan from Jan Leike, who led OpenAI's alignment team when he wrote it in 2022. The lens shows his list of five reasons from the top of the post, then "2. A more modest goal" and "3. Evaluation is easier than generation".
+OpenAI and Anthropic hope that AI can do much of the work of aligning the AI that comes after it. Start with Jan Leike's case for this plan, written in 2022 when he led OpenAI's alignment team. The lens shows his list of five reasons from the top of the post, then "2. A more modest goal" and "3. Evaluation is easier than generation".
 
 - [[../Lenses/Leike - Five reasons for optimism, a more modest goal, and evaluation is easier than generation|Why I'm optimistic about our alignment approach (Jan Leike)]]
 
@@ -70,7 +70,7 @@ This abstract of a 2026 paper by researchers at the UK AI Security Institute put
 
 - [[../Lenses/bowkis-automated-alignment-is-harder-than-you-think|Automated alignment is harder than you think (UK AI Security Institute)]]
 
-If you'd like the checking problem made concrete, John Wentworth uses a short comedy sketch to make it.
+If you'd like the checking problem made concrete, John Wentworth does that with a short comedy sketch.
 
 - Optional: [[../Lenses/johnswentworth-why-not-just-outsource-alignment-research-to-an-ai|Why not just outsource alignment research to an AI? (John Wentworth)]]
 

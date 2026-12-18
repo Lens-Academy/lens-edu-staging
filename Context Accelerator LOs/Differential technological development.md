@@ -6,15 +6,15 @@ courses:
 ---
 Understand the idea of differential technological development: rather than speeding all technology up or slowing it all down, try to change the order in which technologies arrive, so that protective ones come before the dangers they guard against. Know how the offense-defense balance bears on what to speed up. Know also the kinds of protective technology, defensive acceleration (d/acc) as a well-known version of the idea, and why many think it's hard to apply.
 
-Many projects, from pathogen detection to safety research, are justified as getting protection in place before a danger arrives, and some people argue the same about building advanced AI itself. This idea helps you judge such claims: whether a project helps defenders more than attackers, and whether it might speed up the danger it guards against.
+Many projects, from pathogen detection to safety research, are justified as getting protection in place before a danger arrives, and some people argue the same about building advanced AI itself. If you know this idea, you can test such claims by asking whether a project helps defenders more than attackers, and whether it might speed up the danger it guards against.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what differential technological development proposes, and why the order in which technologies arrive can matter even if all of them are eventually built. Also say that it can mean slowing a dangerous technology as well as speeding up a protective one.
-- When asked, say in a sentence what the offense-defense balance of a technology is. Given a technology, say whether it seems to help attackers or defenders more, or why that is unclear, and what that suggests should be sped up. For example, if AI makes software flaws much cheaper to find, the worry is that attackers benefit first, which suggests getting such tools to defenders and fixing flaws faster.
+- When asked, say in a sentence what the offense-defense balance of a technology is. Given a technology, say whether it seems to help attackers or defenders more, or why that is unclear, and what your answer suggests should be sped up. For example, if AI makes software flaws much cheaper to find, the worry is that attackers benefit first, which suggests getting such tools to defenders and fixing flaws faster.
 - Given one of the **kinds of protective technology**, say in a sentence what it is; given one of the **examples**, say which kind of protective technology it involves and what danger it is meant to get ahead of.
 - When asked, say in a sentence or two what defensive acceleration (d/acc) proposes, how it differs from speeding up technology in general, and why its supporters prefer defenses that don't depend on central control.
 - Given one of the **difficulties in applying it**, say in a sentence or two what it is, with an example from AI or biotechnology.
-- Given an argument that speeding up some technology is protective, such as that a safety-focused developer should build the most capable AI so that it gets there first, say what the argument assumes and which of the **difficulties in applying it** bear most on it.
+- Given an argument that speeding up some technology is protective, such as the claim that a safety-focused developer should build the most capable AI so that it gets there first, say what the argument assumes and which of the **difficulties in applying it** bear most on it.
 
 **Kinds of protective technology:**
 - safety technologies, which make a risky technology itself less dangerous

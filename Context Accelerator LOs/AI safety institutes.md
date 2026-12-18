@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Know what government AI safety institutes are and what they do. Bodies such as the UK's AI Security Institute and the US Center for Advancing Innovation and Standards for Super Intelligence test frontier models, do research, help write standards and fund outside work, and they cooperate through an international network. Understand that most get access to models only by agreement with the companies, and how their names and mandates have shifted since they were set up in 2023, as of December 2026.
+Know what government AI safety institutes are and what they do. These bodies test frontier models, do research, help write standards and fund outside work, and they cooperate through an international network. Examples are the UK's AI Security Institute and the US Center for Advancing Innovation and Standards for Super Intelligence. Understand that most of them get access to models only by agreement with the companies. Understand too how their names and mandates have shifted between 2023, when they were set up, and December 2026.
 
-These institutes are among the few outside checks on what frontier companies release, and many proposals for laws or international agreements would build on them. Knowing their terms and limits helps you judge what "tested by the government" tells you, and what it would take for them to do more.
+These institutes are among the few outside checks on what frontier companies release, and many proposals for laws or international agreements would build on them. If you know their terms and limits, you can judge what "tested by the government" tells you, and what it would take for the institutes to do more.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how a government AI safety institute is meant to reduce risk. For example, it gives a government its own expertise to test frontier models, so the government learns of dangerous capabilities before release and has a capable tester ready if it later makes rules.

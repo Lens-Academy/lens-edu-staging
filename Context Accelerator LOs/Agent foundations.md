@@ -4,16 +4,16 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand what agent foundations research is: an attempt to work out the mathematics of agency, such as how an agent should make decisions and how it can reason about a world it is part of. Know why some researchers think alignment can't succeed without this groundwork, and the main criticism, that it has little contact with the AI systems actually being built. MIRI, whose research agenda gave the field its name, stopped its own agent foundations research in 2024; a small number of researchers continue it.
+Understand what agent foundations research is: an attempt to work out the mathematics of agency, such as how an agent should make decisions and how it can reason about a world it is part of. Know why some researchers think alignment can't succeed without this groundwork, and know the main criticism of it: that it has little contact with the AI systems actually being built. MIRI, whose research agenda gave the field its name, stopped its own agent foundations research in 2024; a small number of researchers continue it.
 
-Agent foundations is a bet that a young, still vague science will supply concepts alignment needs. Knowing what the bet involves helps you weigh theoretical safety work against empirical work on today's models, and judge what progress to expect from it.
+Agent foundations is a bet that a young, still vague science will supply concepts that alignment needs. If you know what the bet involves, you can weigh theoretical safety work against empirical work on today's models, and judge what progress to expect from agent foundations.
 
 **What you'll be able to do:**
-- When asked, say in a sentence or two what agent foundations research tries to do, and how it differs from empirical alignment research on current models (and, despite the name, from building AI agents as products).
+- When asked, say in a sentence or two what agent foundations research tries to do, and how it differs both from empirical alignment research on current models and, despite its name, from building AI agents as products.
 - Given one of the **research questions**, or a remark that alludes to one, say in a sentence or two what it asks and why someone might think the answer matters for aligning advanced AI.
 - Given one of the **reasons given for the research**, or a remark that alludes to one, say in a sentence or two what it claims.
 - Given one of the **criticisms**, say in a sentence or two what it claims, and how a supporter of the research might reply.
-- When asked, say in two or three sentences why agent foundations is hard to state precisely and hard to judge, and why its supporters think it can still be useful as a young science. Give one comparison they draw with the early history of another science or field of engineering.
+- When asked, say in two or three sentences why it's hard to say precisely what agent foundations is working on and hard to judge its progress, and why its supporters think it can still be useful as a young science. Give one comparison they draw with the early history of another science or field of engineering.
 
 **Research questions:**
 - decision theory: how an agent should choose, including when other agents can predict or copy its choices
@@ -47,11 +47,11 @@ How well could you explain what agent foundations research studies, and why rese
 ## Helpful first
 
 ## Lenses
-Agent foundations research tries to work out the mathematics of agency. Start with John Wentworth, one of its researchers, on why some think alignment needs it. Look for which concepts he wants exact definitions of, and why.
+Agent foundations research tries to work out the mathematics of agency. Start with John Wentworth, one of its researchers, who explains why some think alignment needs it. Look for which concepts he wants exact definitions of, and why.
 
 - [[../Lenses/johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why Agent Foundations? An Overly Abstract Explanation (LessWrong)]]
 
-If the research questions in the list above are new to you, read the opening section of Scott Garrabrant and Abram Demski's "Embedded Agency"; skip the formula in "1.1. Dualistic agents". Its four subproblems aren't the four questions above: there, decision theory is part of embedded agency.
+If the research questions in the list above are new to you, read the opening section of Scott Garrabrant and Abram Demski's "Embedded Agency"; skip the formula in "1.1. Dualistic agents". The essay's four subproblems aren't the four questions above: in the essay, decision theory is part of embedded agency.
 
 - Optional: [[../Lenses/Embedded agents|Embedded Agency, section 1 (Garrabrant and Demski)]]
 
@@ -59,11 +59,11 @@ Richard Ngo wrote the next essay in 2018 as a sceptic of the field; he has since
 
 - [[../Lenses/Realism about rationality|Realism about rationality (Alignment Forum)]]
 
-Last, Alex Altair, another agent foundations researcher, on what kind of research it is and why it doesn't use experiments. Read it as one supporter's answer to the charge that the field is out of touch with the AI systems being built.
+Last, Alex Altair, another agent foundations researcher, writes about what kind of research it is and why it doesn't use experiments. Read it as one supporter's answer to the charge that the field is out of touch with the AI systems being built.
 
 - [[../Lenses/AF not really math not really science|Agent foundations: not really math, not really science (LessWrong)]]
 
-The cards below add the field's best-known analogy, a funder's critique, two research programmes up close, and a 2026 announcement of a new team.
+The cards below add the field's best-known analogy, a funder's critique, a close look at two research programmes, and a 2026 announcement of a new team.
 
 - Going further: [[../Lenses/yudkowsky-the-rocket-alignment-problem|The Rocket Alignment Problem (MIRI)]]: Eliezer Yudkowsky's 2018 dialogue, the best-known comparison MIRI used to explain why it worked on theory first. Read it all.
 - Going further: [[../Lenses/Dewey - Low credence that HRAD will be applicable|My current thoughts on MIRI's "highly reliable agent design" work (EA Forum)]]: Daniel Dewey, then at Open Philanthropy, on why in 2017 he doubted the part of MIRI's agent foundations work that he calls "HRAD". The lens shows section "3a. Low credence that HRAD will be applicable (25%?)".

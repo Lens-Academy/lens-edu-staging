@@ -13,7 +13,7 @@ Debates about AI safety rules often focus on what companies release to the publi
 - Given one of the **features of internal use that bear on risk**, say in a sentence or two how it could make internal use more dangerous, or harder to oversee, than public use. For example, if a model doing AI research has goals that its developers didn't intend, it could influence how its successors are trained and tested.
 - When asked, say how internal deployment differs from a rogue internal deployment, in which a model runs on its developer's computers without the usual monitoring and safeguards.
 - Given a rule, law or company commitment, say whether it would cover a model used only inside the company and, if it might not, which of the **ways rules can miss internal use** applies.
-- Given one of the **proposals for governing internal use**, say what it is meant to prevent and one difficulty or cost it faces. For example, a waiting period gives time to test a model before it speeds up work on its successor, but a company that waits may fall behind rivals that don't, unless all of them have to.
+- Given one of the **proposals for governing internal use**, say what it is meant to prevent and one difficulty or cost it faces. For example, a waiting period gives time to test a model before it speeds up work on its successor, but a company that waits may fall behind rivals that don't, unless every company is required to wait.
 - Given one of the items under **where things stand**, say which of the **proposals for governing internal use** it puts into practice, if any, and whether it is a legal requirement or a company's own rule.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -72,9 +72,9 @@ Joe Kwon and Stephen Casper ask whether laws such as California's SB 53 and the 
 
 - [[../Lenses/Kwon and Casper - Internal deployment gaps (introduction and distinctive characteristics)|Internal Deployment Gaps in AI Regulation (Kwon and Casper)]]
 
-Companies have since begun to set such rules. The cards show two of them, and a short post from an organisation that tests models before release.
+Companies have since begun to set such rules. The cards show two companies' rules, and a short post from an organisation that tests models before release.
 
-- Going further: [[../Lenses/Anthropic - Risk report updates, our risk mitigations|Updating the alignment and AI R&D risk assessments (Anthropic)]]: Anthropic's 10 December 2026 update to its risk report. The lens shows "Our risk mitigations", on the steps it takes, or is trying out, with new models used inside the company.
+- Going further: [[../Lenses/Anthropic - Risk report updates, our risk mitigations|Updating the alignment and AI R&D risk assessments (Anthropic)]]: Anthropic's 10 December 2026 update to its risk report. The lens shows "Our risk mitigations", on the steps that Anthropic takes, or is trying out, with new models used inside the company.
 - Going further: [[../Lenses/OpenAI - Managing frontier AI risk, internal deployment|Managing frontier AI risk: From training to deployment (OpenAI)]]: OpenAI's 18 November 2026 account of its safeguards at each stage of a model's life. The lens shows its section "Internal deployment: test alignment, closely monitor behavior".
 - Going further: [[../Lenses/Chan - AI models can be dangerous before public deployment|AI models can be dangerous before public deployment (METR)]]: a short January 2025 post by Lawrence Chan of METR on risks from models that haven't been released. Read all of it.
 
