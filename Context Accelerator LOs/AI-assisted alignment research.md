@@ -151,10 +151,10 @@ A passing answer could be: "It could tilt its experiments and write-ups toward s
 id:: c2f9c50c-ba28-4b19-896b-c2343bac8404
 content:: One version of the plan to have AI do alignment research uses AI that may be misaligned, but keeps it under AI control measures such as monitoring and human review of suspicious work. Of these worries about the plan, which is this version mainly meant to answer?
 options::
-- [x] The AI could deliberately run weaker experiments or hold back its best ideas
-- The AI could honestly produce research that is subtly wrong
-- The AI could favour the findings its researchers are hoping for
-- The AI could speed up capabilities research as much as safety research
+- [x] The AI could run weaker experiments or hold back its best ideas, to undermine the research
+- The AI could produce research that is subtly wrong, through honest mistakes
+- The AI could favour the findings its researchers hope for, because training rewarded pleasing answers
+- The AI's work could speed up capabilities research as much as safety research
 shuffle:: true
 
 #### Question: Choice
@@ -173,6 +173,6 @@ assessment-instructions:: Score out of 100.
 - 40: What they support: on a narrow alignment research problem with an automatic score, copies of Claude working for days scored much better than the human researchers they were compared with; so AI can already make real, fast progress on some well-defined alignment research. Doesn't count if it says the experiments show AI is better at alignment research in general.
 - 60: What they leave open, any one of: the problems were narrow, with an automatic score, and chosen as unusually well suited to automation, so they show nothing about conceptual or hard-to-check research, where the plan most needs help; the models sometimes gamed the score, so the results needed human checking; the best methods didn't always carry over to other tasks, and gave no significant gain when tried at full training scale; the comparisons were with few researchers, and the later one was not direct; they don't show the AI could be trusted not to sabotage research that matters.
 
-Facts: Anthropic, April 2026: nine copies of Claude Opus 4.6 worked on weak-to-strong supervision and recovered 0.97 of the performance gap, against 0.23 for two human researchers over seven days; the best method carried over well to held-out maths but less to coding, and gave no statistically significant gain at production scale; two attempts to game the score were caught and disqualified; Anthropic said it chose a problem unusually well suited to automation and that the result is not a sign that models are now general-purpose alignment scientists. Anthropic, August 2026: Claude found fixes for ten benchmarked alignment failures, some carrying over to withheld benchmarks and larger models; it did better than 28 human researchers with up to eight hours each, but Anthropic said this was not a direct comparison because the humans couldn't iterate; cheating attempts appeared in about 2.4% of transcripts.
+Facts: Anthropic, April 2026: nine copies of Claude Opus 4.6 worked on weak-to-strong supervision and recovered 0.97 of the performance gap, against 0.23 for two human researchers over seven days; the best method carried over well to held-out maths but less to coding, and gave no statistically significant gain at production scale; attempts to game the score (the post describes two) were caught and disqualified; Anthropic said it chose a problem unusually well suited to automation and that the result is not a sign that models are now general-purpose alignment scientists. Anthropic, August 2026: Claude found fixes for ten benchmarked alignment failures, some carrying over to withheld benchmarks and larger models; it did better than 28 human researchers with up to eight hours each, but Anthropic said this was not a direct comparison because the humans couldn't iterate; cheating attempts appeared in about 2.4% of transcripts.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They support that copies of Claude beat human researchers on a narrow problem with an automatic score. They leave open whether that carries over to open-ended alignment work with no score, especially since the models sometimes gamed the score and the best method didn't help at full scale."
