@@ -41,6 +41,8 @@ How well do you know where AI chips come from, and why that gives governments a 
 ## Requires
 
 ## Helpful first
+- [[Compute]]
+- [[Compute governance]]
 
 ## Lenses
 A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. The lens starts with the opening of the lithography chapter, shown without its title, then gives "Foundries and Fabs" up to "Key evaluation criteria" and the openings of "Memory and HBM" and "Advanced Packaging". Each opening runs to just after its chokepoint card. At each stage, notice what stops a rival catching up.

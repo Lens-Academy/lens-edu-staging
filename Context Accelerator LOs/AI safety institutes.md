@@ -65,6 +65,9 @@ How well do you know what government AI safety institutes do, and on what terms 
 ## Requires
 
 ## Helpful first
+- [[AI governance]]
+- [[AI evaluations]]
+- [[Regulatory proposals]]
 
 ## Lenses
 Since 2023, governments have set up institutes with their own experts to test frontier models. Start with a primer on the first three (UK, US and Japan) from the Institute for AI Policy and Strategy, a think tank. The lens shows its "Executive Summary", on what these bodies are and do. The primer dates from October 2024, before the renamings below.

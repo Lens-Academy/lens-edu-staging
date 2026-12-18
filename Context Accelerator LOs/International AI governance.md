@@ -51,6 +51,8 @@ How well do you know the international efforts on AI so far, and what they have 
 ## Requires
 
 ## Helpful first
+- [[AI governance]]
+- [[China and slowing down]]
 
 ## Lenses
 International cooperation on AI runs through summits, UN bodies, expert reports and rival groupings of countries, and it's easy to lose track of what each has actually produced.
