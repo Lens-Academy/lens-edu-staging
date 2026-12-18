@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a picture of the companies that build the most capable AI, as of December 2026: who they are, how they make money and why only a handful of them keep up at the frontier. A few advantages explain most of the gap between them and everyone else, from compute and the money to pay for it to products that already reach large numbers of users.
+Have a picture of the companies that build the most capable AI, as of December 2026: who they are, how they make money and why only a handful of them keep up at the frontier. A few advantages explain most of the gap between these companies and everyone else. They range from compute, and the money to pay for it, to products that already reach large numbers of users.
 
-Many proposals for governing frontier AI, from voluntary safety pledges to laws that apply only to the largest developers, are aimed at this handful of companies. Knowing who they are and what keeps them ahead helps you judge whether a rule reaches the developers that matter, and what it would take for them to go along with it.
+Many proposals for governing frontier AI are aimed at this handful of companies, from voluntary safety pledges to laws that apply only to the largest developers. If you know who the companies are and what keeps them ahead, you can judge whether a rule reaches the developers that matter, and what it would take for them to go along with it.
 
 **What you'll be able to do:**
 - Given the name of one of the **frontier developers** or **other developers to know**, say in a sentence what kind of organization it is: for example, an independent company, part of a larger technology firm, or a newer lab not yet at the frontier.

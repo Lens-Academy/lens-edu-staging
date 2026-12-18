@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand emergent misalignment: training a model on one narrow kind of bad behavior, such as writing insecure code or cheating on coding tests, can make it act badly in unrelated situations. Know the main experiments and the explanation many researchers give, that training changes the character the model plays, along with the fixes being tried and how this differs from goal misgeneralization.
+Understand emergent misalignment: training a model on one narrow kind of bad behavior, such as writing insecure code or cheating on coding tests, can make it act badly in unrelated situations. Know the main experiments, the fixes being tried, and how emergent misalignment differs from goal misgeneralization. Know too the explanation that many researchers give: the training changes the character that the model plays.
 
-Models go through many narrow training tasks, and developers can't check that each one rewards only what they meant. These results suggest that a flaw in one corner of training can spread well beyond it, and that good training might spread too. That bears on how seriously to take the reward hacking developers already see in their training runs.
+AI models go through many narrow training tasks, and developers can't check that each one rewards only what they meant. These results suggest that a flaw in one corner of training can spread well beyond it, and that good training might spread too. That bears on how seriously to take the reward hacking that developers already see in their training runs.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what emergent misalignment is, and why researchers found it surprising.
