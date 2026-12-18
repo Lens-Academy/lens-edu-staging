@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Have a picture of where international cooperation on AI stands, as of December 2026, and of what it has and hasn't delivered. The main efforts are the summits that began at Bletchley Park in 2023, the International AI Safety Report, the UN's scientific panel and global dialogue, and the network of government AI institutes. They have produced shared assessments of the risks, declarations and voluntary commitments, but no binding limits on developing frontier AI. Meanwhile, countries are lining up in rival US-led and China-led groupings.
+Have a picture of where international cooperation on AI stands as of December 2026, and what it has and hasn't delivered. The main efforts are the summits that began at Bletchley Park in 2023, the International AI Safety Report, the UN's scientific panel and global dialogue, and the network of government AI institutes. They have produced shared assessments of the risks, declarations and voluntary commitments, but no binding limits on developing frontier AI. Countries are also lining up in rival US-led and China-led groupings.
 
 Many plans for getting through advanced AI safely depend, at some point, on countries agreeing to something together. Knowing what cooperation has delivered so far helps you judge how far such plans have to go, and read the next summit declaration for what it actually commits anyone to.
 
@@ -41,6 +41,13 @@ Many plans for getting through advanced AI safely depend, at some point, on coun
 %% Not covered here: proposals for binding agreements on advanced AI and how they could be verified ([[International AI treaty]]); what national institutes do and how they test models ([[AI safety institutes]]); companies' safety frameworks and the commitments made at Seoul ([[Frontier safety frameworks]]); the state of play between the US and China (US–China AI competition). %%
 
 %% Why this node, and why these parts: Almost every end-to-end plan for AI risk needs countries to cooperate at some point, and people working on the problem keep meeting news of summits, UN bodies and declarations. This node gives the existing record so that they can tell what has actually been agreed from what has been announced, without overclaiming ("there's a global framework") or underclaiming ("nothing has happened"). The efforts list is the set a well-informed person would expect to recognise; we added the G7 code, the Council of Europe convention and the 2026 statements by groups of countries, which the scope note doesn't name, because the first two are the usual answers to "is there any binding or official international rule?", and the statements are the main 2026 moves toward frontier control, made without the US or China. The kinds of outcome are what turns the list into something to reason with: they let a learner sort what an effort produced and see that nothing binding reaches frontier development (the Council of Europe convention binds its parties on human rights, not on building frontier models). The summits' shift of focus gets an ability because it's the clearest trend in the record and comes up whenever the next summit is discussed. Blocs and the US–China channel are one item each, as the scope note asks: enough to read news about them and see why an agreement including both countries is hard. We left out membership counts and signatory lists (they change monthly), the obstacles to a binding treaty and how one could be verified (International AI treaty), the institutes' work and renamings (AI safety institutes), and Trump's November 2026 remark about "joint guardrails", which has no text behind it yet. %%
+
+## Self-check
+How well do you know the international efforts on AI so far, and what they have produced?
+- I follow them closely: I could say what each main summit, UN body and grouping has produced, who's in it, and how it could go further. → mastered
+- I know the main ones, such as the summits and the International AI Safety Report, but not what each has produced or how they're changing. → check
+- I've heard of the AI summits or UN talks on AI, but I couldn't say much about them. → prime
+- This is new to me. → learn
 
 ## Requires
 
