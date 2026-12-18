@@ -31,6 +31,13 @@ Export controls, chip tracking and plans for checking an international agreement
 
 %% Why this node, and why these parts: Compute governance lists "a concentrated supply chain" as one of compute's four properties but doesn't explain it; Export controls, chip tracking and treaty verification all assume it. People working on AI governance hear "Nvidia, TSMC, ASML" constantly and need to know what each does and why it can't easily be replaced, because that is what decides how long a chip-based measure can hold. The stages list is the chain at the level of firms a reader will meet in the news; we added high-bandwidth memory and packaging, which the scope note doesn't name, because a well-informed reader would expect them (memory is under export controls, and packaging and memory have been the bottlenecks on AI chip supply), and put the non-lithography toolmakers into the machines item because they are why US rules reach chipmaking at all. The reasons list gives three distinct mechanisms (money, know-how, customer lock-in) so learners can say which stages are hardest to route around; lock-in mainly protects Nvidia, which is why custom chips matter. The lever ability ties it back to governance without reteaching Compute governance's uses and weaknesses; the measure ability is where the chain meets policy (which chokepoint, whose cooperation). Taiwan is one ability, as the scope note asks: why it matters and what disruption would mean, not cross-strait politics. The developments ability is the Level 3 payoff: reading news (Arizona fabs, Chinese chips, custom chips) for what it does to the chokepoints. We left out executives (scope note), chip design software and raw materials (real chokepoints, below the inclusion bar), process-node detail, market shares as figures (they date fast; questions should test who leads, not percentages), and whether China can build its own chips, which Export controls covers as an argument. %%
 
+## Self-check
+How well do you know where AI chips come from, and why that gives governments a handle on AI?
+- I could walk through each step of the chain, say why each is hard to replace, and judge how far a rival could get around it. → mastered
+- I know the main firms involved, but couldn't say why so few can do each step or what that means for governance. → check
+- I know most AI chips come from a few companies, but not much more. → prime
+- It's new to me. → learn
+
 ## Requires
 
 ## Helpful first
