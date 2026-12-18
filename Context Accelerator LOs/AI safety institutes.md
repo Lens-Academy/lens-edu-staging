@@ -140,7 +140,7 @@ content:: As of December 2026, which of these bodies has a legal power to requir
 options::
 - [x] The EU AI Office
 - The UK AI Security Institute
-- The US Center for AI Standards and Innovation
+- The US Center for Advancing Innovation and Standards for Super Intelligence
 - The international network of AI safety institutes
 shuffle:: true
 
