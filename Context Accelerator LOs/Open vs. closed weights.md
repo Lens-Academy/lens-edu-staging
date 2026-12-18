@@ -9,9 +9,9 @@ Understand what it means to release a model's weights openly, and why people dis
 Every open release of a capable model is a decision that can't be reversed, and companies, governments and researchers take different sides on it. If you know the strongest arguments on each side, and what each one depends on, you can weigh calls to restrict open release or to protect it.
 
 **What you'll be able to do:**
-- Given one of the **kinds of release**, or a description of how a model was released, say what people outside the developer can and can't do with the model.
+- Given one of the **kinds of release**, or a description of how a model was released, say what people other than the developer can and can't do with the model.
 - Given one of the **arguments for releasing weights openly** or **arguments for keeping weights closed**, or a remark that alludes to one, say in a sentence or two what it claims.
-- Given one of those arguments, say what it depends on, or the main reply to it. For example, the argument that a release adds little to what's already available depends on how capable the model is compared with the models and information already out there.
+- Given one of those arguments, say what it depends on, or give the main reply to it. For example, take the argument that a release adds little to what's already available: it depends on how capable the model is, compared with the models and information already out there.
 - When asked, say roughly how far the best open-weight models trail the best closed models (a few months, as of 2026), why the gap is larger if you count models that haven't been released, and how the size of the gap bears on the arguments above.
 
 **Kinds of release:**
@@ -40,14 +40,14 @@ How well could you lay out the debate over releasing AI models' weights openly?
 - I could argue either side to someone who holds the other, and say which facts would change my mind. → mastered
 - I know what open weights are and the main arguments on each side, but not what each argument rests on. → check
 - I know what open weights are, but I couldn't lay out the arguments. → prime
-- I've heard the term, but I couldn't say what it means. → learn
+- I've heard of open weights, but I couldn't say what they are. → learn
 
 ## Requires
 
 ## Helpful first
 
 ## Lenses
-Releasing a capable model's weights is one of the few AI decisions a developer can't take back. Start with the AI Safety Atlas, which lists the arguments on each side. The lens shows only two folded boxes: "Ensuring a positive offense-defense balance in an open-source world", and "The impossible challenge of creating tamper-resistant safeguards", which is on whether safeguards can survive fine-tuning.
+Releasing a capable model's weights is one of the few AI decisions that a developer can't take back. Start with the AI Safety Atlas, which lists the arguments on each side. The lens shows only two folded boxes: "Ensuring a positive offense-defense balance in an open-source world", and "The impossible challenge of creating tamper-resistant safeguards", which is on whether safeguards can survive fine-tuning.
 
 - [[../Lenses/Atlas - Open-weight models (offense-defense and tamper-resistant safeguards boxes)|Misuse Prevention Strategies (AI Safety Atlas)]]
 
@@ -59,7 +59,7 @@ For the other side, Arvind Narayanan and Sayash Kapoor argue against limiting wh
 
 - [[../Lenses/Narayanan and Kapoor - Nonproliferation is infeasible to enforce|AI as Normal Technology (Narayanan and Kapoor)]]
 
-How far open models trail the frontier bears on most of these arguments. If you'd like to see how the gap is measured, read this short Epoch AI page.
+Most of these arguments are affected by how far open models trail the frontier. If you'd like to see how the gap is measured, read this short Epoch AI page.
 
 - Optional: [[../Lenses/Edwards and Emberson - Open models lag closed models by 4 months|Open models lag state-of-the-art closed models by 4 months (Epoch AI)]]
 

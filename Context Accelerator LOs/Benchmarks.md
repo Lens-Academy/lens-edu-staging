@@ -12,9 +12,9 @@ Model announcements, forecasts of AI progress and companies' safety commitments 
 - When asked, say in two or three sentences what a benchmark is, and why fixed, automatically scored tasks make models easy to compare but limit what a score can show.
 - Given one of the **kinds of benchmark**, or a short description of a benchmark, say what ability it measures and name a kind of real-world work that a high score on it wouldn't show the model can do.
 - Given one of the **ways a score can mislead**, say in a sentence or two what it is and how it can make a score overstate or misrepresent a model's ability.
-- Given a claim based on benchmark results, such as one from a model announcement, say which of the **ways a score can mislead** most apply to it and what other evidence would make it more or less convincing. For example, a claim that a new model beats human experts on a set of science questions published years earlier raises the question of whether those questions were in its training data.
+- Given a claim based on benchmark results, such as one from a model announcement, say which of the **ways a score can mislead** most apply to it and what other evidence would make it more or less convincing. For example, if a new model is claimed to beat human experts on a set of science questions that were published years earlier, it's worth asking whether those questions were in its training data.
 - Given one of the **common misreadings**, or a new remark that makes the same mistake, say in a sentence or two what is wrong with it.
-- When asked, say why it matters for AI safety that the hardest benchmarks are being saturated within a year or two of release: for tracking and forecasting progress, and for showing that a model can't yet do something dangerous. For example, ARC-AGI-3 went from frontier models scoring under 1% at its launch in March 2026 to about 100% by that autumn.
+- When asked, say why it matters for AI safety that the hardest benchmarks are being saturated within a year or two of release: for tracking and forecasting progress, and for showing that a model can't yet do something dangerous. For example, on ARC-AGI-3, frontier models scored under 1% at its launch in March 2026 and about 100% by that autumn.
 
 **Kinds of benchmark:**
 - knowledge: questions on facts across many subjects (such as MMLU)
@@ -61,11 +61,11 @@ Next, a METR researcher, writing for himself in April 2026, asks what happens to
 
 - [[../Lenses/lawrencec-were-actually-running-out-of-benchmarks-to-upper-bound-ai-capabilities|We're actually running out of benchmarks to upper bound AI capabilities (LessWrong)]]
 
-If you'd like a worked case of a widely used benchmark going wrong, read OpenAI's explanation of why it stopped reporting scores on SWE-bench Verified, a coding benchmark in which a model fixes real bugs from open-source Python projects and a fix counts only if hidden tests pass. The lens starts at "Too narrow and too wide tests" and runs to the end: the flawed tests, "Contamination" with its examples, and OpenAI's closing discussion.
+If you'd like a worked case of a widely used benchmark going wrong, read OpenAI's explanation of why it stopped reporting scores on SWE-bench Verified. In this coding benchmark, a model fixes real bugs from open-source Python projects, and a fix counts only if hidden tests pass. The lens starts at "Too narrow and too wide tests" and runs to the end: the flawed tests, "Contamination" with its examples, and OpenAI's closing discussion.
 
 - Optional: [[../Lenses/OpenAI - SWE-bench Verified flawed tests and contamination|Why we no longer evaluate SWE-bench Verified (OpenAI)]]
 
-The cards below cover limits these readings say little about: test setups that change scores, selective reporting, and the gap between benchmark tasks and real work.
+The cards below cover limits that these readings say little about: test setups that change scores, selective reporting, and the gap between benchmark tasks and real work.
 
 - Going further: [[../Lenses/Brand - Why benchmarking is hard, takeaways and scaffolds|Why benchmarking is hard (Epoch AI)]]: two Epoch researchers on how the setup around a model, such as its prompts, agent software and API provider, affects its score on the same benchmark (December 2025). The lens shows "Main takeaways" and "Scaffolds continue to have an outsized impact" and leaves out the more technical rest.
 - Going further: [[../Lenses/Singh - Leaderboard Illusion introduction and main findings|The Leaderboard Illusion (arXiv)]]: a 2025 study of private testing and the publishing of scores on Chatbot Arena, a leaderboard ranked by human votes rather than fixed tasks. The lens shows the first part of section 1, "Introduction", through its four main findings.

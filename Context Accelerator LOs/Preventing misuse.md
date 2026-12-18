@@ -6,11 +6,11 @@ courses:
 ---
 Understand what AI developers do to stop people using their models to cause serious harm, such as getting help with a cyberattack or a biological weapon. Know the main safeguards and what each one does, from what a model learns in training to who is allowed to use it. Know how jailbreaks get around them, and why releasing a model's weights lets anyone strip most of them away.
 
-When a company says a model is safe to release, much of its case against misuse rests on these safeguards. Knowing what each one does and how it can fail helps you judge that case, and follow decisions about whether a model should be released, to whom and in what form.
+When a company says a model is safe to release, much of its case against misuse rests on these safeguards. If you know what each one does and how it can fail, you can judge that case, and follow decisions about whether a model should be released, to whom and in what form.
 
 **What you'll be able to do:**
 - Given one of the **safeguards**, say in a sentence what it does and whether it acts on what the model knows, on how it responds, on what goes in and out while it is used, or on who can use it.
-- Given one of the **safeguards**, say whether it would still work after the model's weights were released or stolen, and why. For example, a classifier that runs on the developer's servers does nothing for someone running their own copy.
+- Given one of the **safeguards**, say whether it would still work after the model's weights were released or stolen, and why. For example, a classifier that runs on the developer's servers does nothing to stop someone who runs their own copy.
 - When asked, say in two or three sentences how these safeguards are meant to reduce the risk of catastrophic misuse, and which kinds of attacker they do least against.
 - Given one of the **kinds of jailbreak**, or a description of an attempt that uses one, say in a sentence or two how it gets the model to answer, and which **safeguards** could still catch it.
 - Given one of the **limits of safeguards**, say in a sentence or two what it is and which **safeguards** it affects most.
@@ -57,7 +57,7 @@ When a company says a model is safe to release, much of its case against misuse 
 
 ## Self-check
 How well could you explain what AI developers do to stop their models being misused, and how those measures get bypassed?
-- I could explain how each main safeguard works and gets bypassed, which survive an open-weights release, and what recent cases showed. → mastered
+- I could explain how each main safeguard works and gets bypassed, which safeguards survive an open-weights release, and what recent cases showed. → mastered
 - I know models are trained to refuse and can be jailbroken, but couldn't say much about other safeguards or their limits. → check
 - I've heard of jailbreaks, but couldn't say how developers try to prevent misuse. → prime
 - It's new to me. → learn
@@ -75,14 +75,14 @@ How well those measures hold up is a separate question. The UK AI Security Insti
 
 - [[../Lenses/AISI - Frontier AI Trends Report Section 4 Safeguards|Frontier AI Trends Report, Section 4 (UK AI Security Institute)]]
 
-If you'd like one safeguard close up, Anthropic describes the classifier system it introduced in January 2026: what it screens, what it costs in wrongly blocked requests, and the kinds of attack that defeated the previous version.
+If you'd like to see one safeguard close up, Anthropic describes the classifier system it introduced in January 2026: what it screens, what it costs in wrongly blocked requests, and the kinds of attack that defeated the previous version.
 
 - Optional: [[../Lenses/anthropic-next-generation-constitutional-classifiers|Next-generation Constitutional Classifiers (Anthropic)]]
 
 The cards go further into single safeguards, and into why safety training can be talked around at all.
 
-- Going further: [[../Lenses/Anthropic - Pretraining data filtering (introduction and conclusions)|Pretraining Data Filtering (Anthropic)]]: an experiment in removing weapons-related material from the training data before training, which, like unlearning, changes what the model knows rather than how it behaves; the introduction says why removing that knowledge after training is harder. The lens shows the Introduction and "Conclusions and future directions" (August 2025).
-- Going further: [[../Lenses/Anthropic - Countering biological misuse (introduction, dual use, conclusions)|Countering misuse of AI (Anthropic)]]: a threat-intelligence report, for what account monitoring and bans look like in practice and where the company says classifiers alone cannot decide. The lens shows the introduction to "Detecting and countering biological misuse of AI", "A note on dual use", and the "Conclusions" that follow the five case studies, which it leaves out.
+- Going further: [[../Lenses/Anthropic - Pretraining data filtering (introduction and conclusions)|Pretraining Data Filtering (Anthropic)]]: an experiment in removing weapons-related material from the training data before training. Like unlearning, this changes what the model knows rather than how it behaves; the introduction says why removing that knowledge after training is harder. The lens shows the Introduction and "Conclusions and future directions" (August 2025).
+- Going further: [[../Lenses/Anthropic - Countering biological misuse (introduction, dual use, conclusions)|Countering misuse of AI (Anthropic)]]: a threat-intelligence report, for what account monitoring and bans look like in practice and where the company says classifiers alone cannot decide whether a request is harmful. The lens shows the introduction to "Detecting and countering biological misuse of AI", "A note on dual use", and the "Conclusions" that follow the five case studies, which it leaves out.
 - Going further: [Jailbroken: How Does LLM Safety Training Fail? (Wei, Haghtalab and Steinhardt)](https://arxiv.org/abs/2307.02483): the standard account of why jailbreaks work at all, with a set of attacks built from it. Technical, and the oldest reading here; Sections 1 to 3 (July 2023).
 
 ## Tests

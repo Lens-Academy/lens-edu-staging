@@ -67,15 +67,15 @@ How well do you know the companies that build the most capable AI: who they are,
 ## Helpful first
 
 ## Lenses
-Why do so few companies keep up at the frontier? Anson Ho of Epoch AI asks, in April 2026, whether labs with much less compute can catch up. The lens shows his essay to the end of "Approach 1: Innovate faster than the compute-rich labs", then "Putting things together" and "The bottom line". Notice which other advantages he names.
+Why do so few companies keep up at the frontier? In an April 2026 essay, Anson Ho of Epoch AI asks whether labs with much less compute can catch up. The lens shows his essay to the end of "Approach 1: Innovate faster than the compute-rich labs", then "Putting things together" and "The bottom line". Notice which advantages besides compute he names.
 
 - [[../Lenses/Ho - Keeping up with the GPTs, to Approach 1 and the conclusions|Keeping up with the GPTs (Epoch AI)]]
 
-If how AI companies earn money is new to you, read this October 2026 piece, which compares Chinese companies with OpenAI and Anthropic. The lens shows its key takeaways, most of its overview and its summary. Its five sources of revenue overlap with the four in **Ways frontier companies make money**, but aren't the same.
+If you're new to how AI companies earn money, read this October 2026 piece, which compares Chinese companies with OpenAI and Anthropic. The lens shows its key takeaways, most of its overview and its summary. Its five sources of revenue overlap with the four in **Ways frontier companies make money**, but aren't the same.
 
 - Optional: [[../Lenses/Wu and Ho - How Chinese AI companies make money, takeaways, overview and summary|How do Chinese AI companies make money? (Epoch AI)]]
 
-Next, Jai Vipra and the economist Anton Korinek, in 2023, on what a market with few leading developers means for regulators. The lens shows their Brookings page, which summarises a longer paper; notice how they weigh concentration's risks against its possible benefits for safety.
+Next, in 2023, Jai Vipra and the economist Anton Korinek look at what a market with only a few leading developers means for regulators. The lens shows their Brookings page, which summarises a longer paper. Notice how they weigh the risks of such a concentrated market against its possible benefits for safety.
 
 - [[../Lenses/Vipra and Korinek - Market concentration implications of foundation models|Market concentration implications of foundation models: The Invisible Hand of ChatGPT (Brookings)]]
 
@@ -83,7 +83,7 @@ Dario Amodei's essay, a core reading in Module 2, sets out how the leading compa
 
 - Optional: [[../Lenses/Amodei - We must pace the frontier, Pacing within democracies|We Must Pace the Frontier (Dario Amodei)]]
 
-The cards look further at the legal challenge to such agreements and at the power that could come with leading.
+The cards look further at the legal challenge to such agreements and at the power that could come with being the leading company.
 
 - Going further: [[../Lenses/Benton - Big Tech sued for agreeing to slow AI|For once, Big Tech agreed on something — now it's being sued for it (Euronews)]]: a short September 2026 report on a proposed class action claiming that four leading companies broke antitrust law by agreeing to slow down. It reports the claim, not a ruling.
 - Going further: [[../Lenses/Cotra - Could a company overpower nations|Could a company overpower nations? (Planned Obsolescence)]]: Ajeya Cotra's short June 2026 essay on how far the leading company could pull ahead of its rivals, and two rules she proposes in response.

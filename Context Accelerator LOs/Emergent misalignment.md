@@ -15,7 +15,7 @@ AI models go through many narrow training tasks, and developers can't check that
 - Given a change to how a narrow behavior is presented in training, such as the user asking for insecure code for a security class, say what the persona explanation predicts about the model's wider behavior, and why.
 - Given one of the **ways of reducing it**, say in a sentence or two what it does and one limit or open question about it.
 - Given a description of an AI system's failure, say whether it is better described as emergent misalignment or as one of the **similar failures**, and give the reason in a sentence.
-- When asked, say what emergent misalignment would imply for safety if narrow flaws in training, such as reward hacking, often spread to other behavior, and what it would imply if good traits trained in a few areas spread too.
+- When asked, say what emergent misalignment would imply for AI safety if narrow flaws in training, such as reward hacking, often spread to other behavior. Say also what it would imply if good traits that were trained in a few areas spread too.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Findings (as of December 2026):**
@@ -59,7 +59,7 @@ How well could you explain how training a model on one narrow behavior can chang
 ## Helpful first
 
 ## Lenses
-The open-problems post by Betley and Tan in this module's first level introduced the insecure-code result and the questions it raised. The readings here cover what was found next, the explanation many researchers give, and the fixes being tried.
+In this module's first level, the open-problems post by Betley and Tan introduced the insecure-code result and the questions it raised. The readings here cover what was found next, the explanation many researchers give, and the fixes being tried.
 
 Start with Anthropic's account of its 2025 study of reward hacking in real coding environments. The lens shows the blog post.
 
@@ -73,7 +73,7 @@ If the persona explanation is new to you, this short Anthropic post sets it out,
 
 - Optional: [[../Lenses/anthropic-the-persona-selection-model|The persona selection model (Anthropic)]]
 
-Not everyone accepts that explanation. The lens shows the abstract of this 2026 paper by Li and colleagues, for one challenge to it.
+Not everyone accepts that explanation. For one challenge to it, see this 2026 paper by Li and colleagues. The lens shows its abstract.
 
 - [[../Lenses/Li et al - Emergent misalignment is not magical (abstract)|Emergent Misalignment Is Not Magical (arXiv)]]
 

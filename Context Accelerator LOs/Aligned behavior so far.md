@@ -11,7 +11,7 @@ Well-behaved chatbots are often the first thing people point to when they doubt 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how current models mostly behave, as of December 2026, drawing on the **kinds of good behavior**, and name one way their record falls short, such as jailbreaks that still get harmful help from a model.
 - Given one of the **arguments that good behavior is evidence**, or a remark that makes it, say in a sentence or two what it claims, in terms that its holders would accept, and what it implies about aligning more capable AI.
-- Given one of the **replies that it shows less**, or a remark that makes it, say in a sentence or two what it claims and give one response to it from people who take good behavior as evidence. For example, to the reply that models may notice they are being tested, they can point out that developers also study how models behave in very large numbers of real conversations, not only in tests.
+- Given one of the **replies that it shows less**, or a remark that makes it, say in a sentence or two what it claims and give one response to it from people who take good behavior as evidence. For example, to the reply that models may notice they are being tested, those people can point out that developers also study how models behave in very large numbers of real conversations, not only in tests.
 - Given a new finding about how a model behaves, say which of the **arguments that good behavior is evidence** or **replies that it shows less** it bears on, and whether it strengthens or weakens that point. For example, if a model behaves just as well when nothing suggests a test as when something does, that weakens the reply that models behave better because they notice tests.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -52,7 +52,7 @@ When someone says today's chatbots behave well, so aligning advanced AI may be e
 ## Helpful first
 
 ## Lenses
-Today's models mostly behave well; the question is what that tells us about aligning more capable AI. Start with Anthropic researchers on fixing a failure that testing found in their Claude models. The lens shows the Introduction, then "Limitations" and "Discussion": notice what they think carries over beyond the cases trained, and what they say their results don't show.
+Today's models mostly behave well; the question is what that tells us about aligning more capable AI. Start with Anthropic researchers describing how they fixed a failure that testing found in their Claude models. The lens shows the Introduction, then "Limitations" and "Discussion": notice what they think carries over beyond the cases trained, and what they say their results don't show.
 
 - [[../Lenses/Kutasov and Jermyn - Teaching Claude why (introduction, limitations, discussion)|Teaching Claude Why (Anthropic)]]
 

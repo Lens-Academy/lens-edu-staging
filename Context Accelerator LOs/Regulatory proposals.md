@@ -52,15 +52,15 @@ How well do you know the main ways governments could regulate frontier AI develo
 ## Helpful first
 
 ## Lenses
-Calls to "regulate AI" can mean very different rules. Start with a survey of the tools, written in 2024 for newcomers to AI governance. The lens shows its sections "Licensing", "Third-party auditing", "Transparency requirements" and "Whistleblowing". For each, look for what it asks of developers and, where the section gives one, what can go wrong with it.
+Calls to "regulate AI" can mean very different rules. Start with a survey of the tools, written in 2024 for newcomers to AI governance. The lens shows its sections "Licensing", "Third-party auditing", "Transparency requirements" and "Whistleblowing". For each tool, look for what it asks of developers and, where the section gives one, what can go wrong with it.
 
 - [[../Lenses/Jones - The AI regulator's toolbox (licensing, auditing, transparency, whistleblowing)|The AI regulator's toolbox (LessWrong)]]
 
-The survey leaves out liability. Gabriel Weil, a law professor and a leading proponent of it, argues that it should come before rules set by regulators. Read it for how he would deal with a catastrophe too large to pay for, and for the limits he concedes.
+The survey leaves out liability. Gabriel Weil, a law professor and a leading proponent of liability, argues that it should come before rules set by regulators. Read his piece for how he would deal with a catastrophe too large to pay for, and for the limits he concedes.
 
 - [[../Lenses/weil-tort-law-should-be-the-centerpiece-of-ai-governance|Tort Law Should Be the Centerpiece of AI Governance (Lawfare)]]
 
-Little of this is law yet. If you don't know what California's SB 53 and New York's RAISE Act require, this February 2026 piece compares them. Read it for what developers must do, and for what is still unclear about enforcing it.
+Little of this is law yet. If you don't know what California's SB 53 and New York's RAISE Act require, this February 2026 piece compares them. Read it for what developers must do, and for what is still unclear about enforcing them.
 
 - Optional: [[../Lenses/phillips-robins-with-the-raise-act-new-york-aligns-with-california-on-frontier-ai-laws|With the RAISE Act, New York Aligns With California on Frontier AI Laws (Carnegie)]]
 
