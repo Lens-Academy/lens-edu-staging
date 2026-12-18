@@ -122,7 +122,7 @@ It is for transformative AI, loosely defined as AI that would be powerful enough
 
 Let’s return to where we started, with Daniel Kokotajlo’s distribution for AI that is “At least as good as top human experts at virtually all cognitive tasks”:
 
-![](https://www.greaterwrong.com/proxy-assets/4I65U8BIQSLDP0R80PET2EO6R8)
+{--{"author":"James agents's AI","timestamp":1797606093670}@@![](https://www.greaterwrong.com/proxy-assets/4I65U8BIQSLDP0R80PET2EO6R8)--}{++{"author":"James agents's AI","timestamp":1797606093670}@@![[attachments/ord-broad-timelines-fig3.webp|Daniel Kokotajlo's probability distribution for AI at least as good as top human experts at virtually all cognitive tasks]]++}
 
 While we often express our timelines as single numbers (such as the mode or the median), I don’t think that’s a helpful approach here. Look at that graph. What number sums it up? Its only real feature is the peak, but Kokotajlo is saying it is unlikely to happen by then (just a 27% chance). The median is often a better number to give, but here it is at a relatively undistinguished point on the graph (in 4 years’ time) and saying ‘4 years’ would obscure his point that he thinks there is a 10% chance it is within 1 year and a 10% chance it is beyond 25 years.
 
