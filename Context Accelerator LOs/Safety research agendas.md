@@ -95,16 +95,6 @@ options::
 - None: blocking requests is a usage policy, not technical safety work
 shuffle:: true
 
-#### Question: Choice
-id:: 87377042-03e9-4a7c-ae6e-8459f8c4f524
-content:: A lab's safety measures for a new model are meant to stop it causing harm even if it tries to. To test them, a team of people takes the model's place and does its best to slip harmful actions past the measures, and the measures catch every attempt. What does this result mainly tell the lab?
-options::
-- [x] That the measures would likely stop a model no better at evading them than the team
-- That the model is unlikely to have goals that would lead it to try to cause harm
-- That the model is unlikely to be able to carry out such harmful actions unaided
-- Little of use, since a misaligned model would use tactics the team never tried
-shuffle:: true
-
 #### Question: Open
 id:: 438958f9-e84b-4dbe-b3e9-ff341f9be106
 content:: Suppose interpretability research succeeded fully, so that researchers could reliably read from a model's internals what goals it has. Name one important safety problem that would still need other research, and say which research family would work on it. Answer in a sentence or two.
