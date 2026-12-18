@@ -45,6 +45,10 @@ How well could you explain what agent foundations research studies, and why rese
 ## Requires
 
 ## Helpful first
+- [[Pre-paradigmatic alignment]]
+- [[Safety research agendas]]
+- [[Utility maximization]]
+- [[Inner and outer alignment]]
 
 ## Lenses
 Agent foundations research tries to work out the mathematics of agency. Start with John Wentworth, one of its researchers, who explains why some think alignment needs it. Look for which concepts he wants exact definitions of, and why.
