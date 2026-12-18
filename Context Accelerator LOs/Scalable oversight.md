@@ -48,7 +48,7 @@ How well could you explain how people might supervise AI on tasks they can't che
 ## Lenses
 Training on people's ratings works only while they can tell good answers from bad. These readings cover proposals for keeping it that way as AI overtakes its overseers, and the doubts about them.
 
-Adam Jones's introduction for BlueDot Impact sets out the problem, the main proposals and the weak points of each. The lens leaves out its part on constitutional AI, which comes up elsewhere in this module.
+Adam Jones's introduction, written for BlueDot Impact's AI Alignment course (which it mentions in passing), sets out the problem, the main proposals and the weak points of each. The lens leaves out its part on constitutional AI, which comes up elsewhere in this module.
 
 - [[../Lenses/Jones - Intro to scalable oversight (without constitutional AI)|Can we scale human feedback for complex AI tasks? (BlueDot Impact)]]
 

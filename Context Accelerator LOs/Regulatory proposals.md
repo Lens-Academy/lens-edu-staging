@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/in-development/Context Accelerator]]"
 ---
-Understand the main ways a government could regulate the companies building the most capable AI models by law, and what each kind of rule is meant to achieve. The tools most often proposed are licensing, liability for harms, transparency and safety-reporting requirements, mandatory testing or auditing, and protection for whistleblowers. Know the main objection to each, and roughly how much of this is already law.
+Understand the main ways a government could regulate the companies building the most capable AI models by law, and what each kind of rule is meant to achieve. The tools most often proposed are licensing, liability for harms, transparency and safety-reporting requirements, mandatory testing or auditing, and protection for whistleblowers. Know the main objection to each, and roughly how much of this is already law: as of December 2026, mainly transparency and safety reporting, and no major jurisdiction licenses frontier training runs.
 
-Calls to "regulate AI" can mean anything from asking companies to publish their safety plans to requiring a government license before a model is trained. Knowing the tools lets you see what a bill, or a company's call for legislation, would actually require, and whether it would reach the risks from the most capable models.
+Calls to "regulate AI" can mean anything from asking companies to publish their safety plans to requiring a government licence before a model is trained. Knowing the tools lets you see what a bill, or a company's call for legislation, would actually require, and whether it would reach the risks from the most capable models.
 
 **What you'll be able to do:**
 - Given a description of a bill, a law or a proposal, such as one of the **laws in force**, say which of the **regulatory tools** it uses (often more than one) and what it would require developers to do.
