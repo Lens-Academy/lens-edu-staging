@@ -50,3 +50,26 @@ When someone says today's chatbots behave well, so aligning advanced AI may be e
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Today's models mostly behave well; the question is what that tells us about aligning more capable AI. Start with Anthropic researchers on how they fixed a failure that testing found in their Claude models. Read the Introduction, then "Limitations" and "Discussion". This is the developer's side: notice what they think carries over beyond the cases trained, and what they say their results don't show.
+
+- [[../Lenses/kutasov-teaching-claude-why|Teaching Claude Why (Anthropic)]]
+
+Evan Hubinger, an alignment researcher at Anthropic, explains why he is fairly positive about today's models and still worried about future ones. Notice which reasons for difficulty he thinks we haven't yet run into.
+
+- [[../Lenses/Hubinger - Alignment remains hard (opening and inner alignment)|Alignment remains a hard, unsolved problem (AI Alignment Forum)]]
+
+If you haven't met the argument that models pick up human values from the text they're trained on, Nora Belrose and Quintin Pope make it in one short section of their essay.
+
+- Optional: [[../Lenses/Belrose and Pope - Values are easy to learn|AI is easy to control: Values are easy to learn (AI Optimism)]]
+
+For a reply from people who expect alignment to be very hard, read the first two sections of this Q&A by Eliezer Yudkowsky and Nate Soares, on what Claude's behavior does and doesn't show about what it wants.
+
+- Optional: [[../Lenses/Yudkowsky and Soares - Claude and alignment (first two sections)|Doesn't the Claude chatbot show signs of being aligned? (If Anyone Builds It, Everyone Dies)]]
+
+The cards add the evidence from ordinary use and two recent critiques of how developers test their models.
+
+- Going further: [Values in the wild (Anthropic)](https://www.anthropic.com/research/values-wild): Anthropic's 2025 study of the values Claude expressed in a large sample of real conversations, one developer's evidence on ordinary use. Read "Observing values in the wild" and "Caveats and conclusions".
+- Going further: [[../Lenses/Cheng - Eval awareness remains an unsolved problem (intro)|Eval awareness remains an unsolved problem (LessWrong)]]: the short introduction to Vincent Cheng's post, quoting what recent system cards say about models noticing they're being tested.
+- Going further: [Our Most Aligned Model Yet (LessWrong)](https://www.lesswrong.com/posts/Zu5wmhtxJCfrXQY8H/our-most-aligned-model-yet): Edward James Young's short critique (November 2026) of how developers check models for misalignment before release, with examples from 2026 models. Read all of it.
