@@ -10,7 +10,6 @@ Every open release of a capable model is a decision that can't be reversed, and 
 
 **What you'll be able to do:**
 - Given one of the **kinds of release**, or a description of how a model was released, say what people outside the developer can and can't do with the model.
-- Given a safeguard a developer uses against misuse, such as refusal training, filters on what users send and receive, watching how the model is used, or withdrawing a model, say whether it still works once the weights are public, and why.
 - Given one of the **arguments for releasing weights openly** or **arguments for keeping weights closed**, or a remark that alludes to one, say in a sentence or two what it claims.
 - Given one of those arguments, say what it depends on, or the main reply to it. For example, the argument that a release adds little to what's already available depends on how capable the model is compared with the models and information already out there.
 - When asked, say roughly how far the best open-weight models trail the best closed models (a few months, as of 2026), why the gap is larger if you count models that haven't been released, and how the size of the gap bears on the arguments above.

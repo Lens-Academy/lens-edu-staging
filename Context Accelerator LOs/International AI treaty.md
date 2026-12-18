@@ -51,7 +51,6 @@ Many plans for getting safely through the arrival of advanced AI, such as slowin
 **Where things stand:**
 - whether any binding international agreement limits the development of frontier AI
 - what the Council of Europe's convention on AI (2024), the first binding international treaty on AI, covers
-- what leaders' statements on international limits so far amount to, such as the "joint guardrails" on superintelligence that Trump said he and Xi agreed in November 2026
 
 %% Not covered here: what other technologies' governance teaches about AI in general (Technology governance precedents); existing summits, reports and UN processes ([[International AI governance]]); deterrence through Mutual Assured AI Malfunction ([[Endgame strategies]]); the arguments for and against pausing in general ([[Pause debate]]). %%
 

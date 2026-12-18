@@ -109,7 +109,7 @@ assessment-instructions:: Score out of 100.
 - 100: The design stage: the firms that design and sell the chips (Nvidia, AMD and the US developers or partners designing custom chips) would have to build the reporting feature into their chips or the software that runs them, and they are within US reach. Accept "the chip companies such as Nvidia" without the word "design". Doesn't count if the answer says the law works mainly through TSMC or ASML, since a manufacturer or toolmaker makes the chip to the designer's plan and isn't the one exporting it from the US.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It works through the design stage: Nvidia, AMD and other US chip designers would have to build the reporting into their chips. It would miss chips that aren't designed by US firms, such as Huawei's."
+A passing answer could be: "It works through the design stage: Nvidia, AMD and other US chip designers would have to build the reporting into their chips."
 
 #### Question: Open
 id:: 052c1b7d-032a-4013-b652-b1ffa53b95b4
