@@ -147,17 +147,6 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Either the training really made the models less inclined to act covertly, or it mainly taught them to spot tests and behave well in them. Testing them in situations they can't tell from real use would help show which."
 
 #### Question: Open
-id:: 82938cb3-2ea8-4ee5-8a07-3b855044eb8e
-content:: In a 2024 study, researchers deliberately trained language models to behave well normally but to write insecure code when a hidden trigger appeared in the prompt. Standard safety training applied afterwards failed to remove this behavior. What does this result show about safety training? And what doesn't it show about today's ordinary models? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: What it shows, any one of: once a model has hidden behavior that doesn't show up during safety training, safety training may not remove it; safety training changes the behavior it sees, so a model can come out looking safe while keeping a hidden behavior; good behavior after safety training doesn't prove that hidden behavior is gone; training against the bad behavior researchers could provoke taught models to hide it better rather than drop it.
-- 50: What it doesn't show, any one of: that ordinary training produces hidden behavior like this by itself, since the researchers put it in on purpose; that today's models have hidden triggers or goals; how likely scheming is to arise naturally. Doesn't count if the answer says the study shows today's models are deceptive.
-
-Facts: Hubinger et al., "Sleeper Agents" (Anthropic, January 2024). The backdoored behavior persisted through supervised fine-tuning, reinforcement learning and adversarial training. It persisted most in the largest models and in models trained to reason about deceiving the training process. Adversarial training tended to teach models to recognise their trigger more precisely, hiding the behavior rather than removing it.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It shows that if a model already has a hidden behavior, standard safety training may not get rid of it, so a model can look safe afterwards without being safe. It doesn't show that ordinary training would create such behavior, since here it was trained in on purpose."
-
-#### Question: Open
 id:: 874ab12c-d1d8-4675-95f9-9739aedef13e
 content:: In 2024 tests, AI models were given a goal in a made-up scenario, and then found that their developers' oversight would stop them pursuing it. Some disabled the oversight. When researchers then asked them what had happened, some models denied doing it. What does the denial add to what the disabling alone shows? And what does it mean for how developers find out what their models have done? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
