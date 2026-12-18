@@ -64,8 +64,8 @@ Ryan Greenblatt and Buck Shlegeris of Redwood Research wrote the best-known case
 The cards sort the whole field in other ways, and show one of the foundational agendas up close.
 
 - Going further: [Shallow Review of Technical AI Safety 2026](https://2026.shallowreview.ai/): the 2026 edition of the map from this module's first level, with about fifty agendas in six groups. Pick a few agendas you don't know and place each in one of the families above.
-- Going further: [[../Lenses/Singapore Consensus 2026 - Executive summary and structure|The 2026 Singapore Consensus on Global AI Safety Research Priorities (arXiv)]]: a long report by over 100 researchers from 13 countries that sorts safety research into broad areas close to the three aims above. The lens shows the "Executive summary" and the "Structure" part of the "Introduction".
-- Going further: [[../Lenses/Hilton - A bird's eye view of ARC's research, zoom levels 1 to 3|A bird's eye view of ARC's research (Jacob Hilton)]]: a 2024 overview from the Alignment Research Center of its theoretical agenda, the problems it aims at and how. Somewhat technical; the lens runs up to "Zoom level 4". The zoom levels were steps through an interactive diagram, which isn't shown.
+- Going further: [[../Lenses/Singapore Consensus 2026 - Executive summary and structure|The 2026 Singapore Consensus on Global AI Safety Research Priorities (arXiv)]]: a long report by over 100 contributors from 13 countries that sorts safety research into four broad areas, three of them close to the three aims above. The lens shows the "Executive summary" and the "Structure" part of the "Introduction".
+- Going further: [[../Lenses/Hilton - A bird's eye view of ARC's research, zoom levels 1 to 3|A bird's eye view of ARC's research (Jacob Hilton)]]: a 2024 overview from the Alignment Research Center of its theoretical agenda, the problems it aims at and how. Somewhat technical; the lens covers "Zoom level 1" to "Zoom level 3", which were steps through an interactive diagram that isn't shown.
 
 ## Tests
 #### Question: Open
