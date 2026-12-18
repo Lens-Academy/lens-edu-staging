@@ -43,13 +43,13 @@ How well do you know where AI chips come from, and why that gives governments a 
 ## Helpful first
 
 ## Lenses
-A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. Read "Lithography", "Memory and HBM" and "Advanced Packaging" to the end of each chokepoint card, and "Foundries and Fabs" up to "Key evaluation criteria". At each stage, notice what stops a rival catching up.
+A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. The lens shows the openings of "Lithography", "Memory and HBM" and "Advanced Packaging", each to just after its chokepoint card, and "Foundries and Fabs" up to "Key evaluation criteria". At each stage, notice what stops a rival catching up.
 
-- [[../Lenses/Chip Supply Chain - How AI Chips Are Made|How AI Chips Are Made (Chip Supply Chain)]]
+- [[../Lenses/Sharma - Lithography, foundries, memory and packaging|How AI Chips Are Made (Chip Supply Chain)]]
 
-The guide's "Geopolitics" chapter turns to what governments do with the chain. Read from its start up to "The US export-control campaign, 2018 to today", for why it matters which countries hold each stage.
+The guide's "Geopolitics" chapter turns to what governments do with the chain. The lens shows the chapter's opening, up to its account of the US export-control campaign, for why it matters which countries hold each stage.
 
-- [[../Lenses/Chip Supply Chain - How AI Chips Are Made|Geopolitics, from How AI Chips Are Made (Chip Supply Chain)]]
+- [[../Lenses/Sharma - Geopolitics, chokepoints and who holds them|Geopolitics, from How AI Chips Are Made (Chip Supply Chain)]]
 
 The guide says little about why AI developers stick with Nvidia. If that's new to you, read "Software Ecosystem Gaps" in this July 2025 Epoch AI piece; "Manufacturing Limitations and Export Controls" covers making chips without the newest machines.
 
