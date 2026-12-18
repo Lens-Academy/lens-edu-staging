@@ -38,7 +38,7 @@ Time horizons have become an important part of how people talk about progress in
 - "The graph shows AI getting better at everything."
 - "The line is straight, so the horizon grows by the same number of hours each year."
 
-%% Not covered here: what frontier systems can do now ([[Current AI capabilities]]); how benchmarks work and their general limits (Benchmarks); using the trend to argue AGI is near ([[Arguments for short timelines]]). %%
+%% Not covered here: what frontier systems can do now ([[Current AI capabilities]]); how benchmarks work and their general limits {--{"author":"Steven's AI","timestamp":1797562518345}@@(Benchmarks);--}{++{"author":"Steven's AI","timestamp":1797562518345}@@([[Benchmarks]]);++} using the trend to argue AGI is near ([[Arguments for short timelines]]). %%
 
 %% Why this node, and why these parts: We're including this node because METR's time-horizon graph has become one of the most cited pieces of evidence in arguments about how soon AI agents could do long, autonomous work, including AI research, and it's often misread in both directions. We focus on reading the graph and its limits rather than current numbers, because the numbers date within months while the reading doesn't; the one ability on current figures is there so learners don't carry around an out-of-date "about an hour". The reasons for caution and the misreadings are what separate a fair use of the trend from overclaims and dismissals. We left out the timeline arguments built on the trend, which belong to the timelines and automated-research nodes, and general benchmark limits, which belong to Benchmarks. %%
 
@@ -52,7 +52,7 @@ If someone showed you METR's graph of the length of tasks AI can do, could you s
 
 ## Helpful first
 - [[AI agents]]
-- [[../_deprecated/Context Accelerator LOs/Benchmarks]]
+- {--{"author":"Steven's AI","timestamp":1797562513217}@@[[../_deprecated/Context Accelerator LOs/Benchmarks]]--}{++{"author":"Steven's AI","timestamp":1797562513217}@@[[Benchmarks]]++}
 
 ## Lenses
 One way to measure AI progress is by how long the tasks are that AI agents can complete: their time horizon. METR's time-horizon graph is the main example. If time horizons are new to you, start with AI Digest's short explainer of what a time horizon is and how fast AI time horizons have been doubling.
