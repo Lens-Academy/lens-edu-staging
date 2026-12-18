@@ -90,7 +90,6 @@ options::
 - [x] Nothing about its goals: it rests only on what the model can do
 - Only that it was trained to refuse requests for weapons help
 - That it has no wish to help anyone cause mass harm
-- That it would refuse requests for help with weapons
 - That its goals will stay the same while it is deployed
 shuffle:: true
 
