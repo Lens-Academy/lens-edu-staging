@@ -22,7 +22,6 @@ Many plans for getting through advanced AI safely depend, at some point, on coun
 - the UN's Independent International Scientific Panel on AI and its Global Dialogue on AI Governance, both first meeting in 2026
 - the international network of government AI safety institutes
 - the G7's Hiroshima code of conduct for developers of advanced AI, with a reporting framework run by the OECD
-- the Council of Europe's convention on AI, a treaty on AI and human rights, democracy and the rule of law
 - joint statements in 2026 by groups of countries calling for control of frontier AI, which neither the US nor China joined
 - the US-led Pax Silica declaration on securing supply chains for chips and AI (from December 2025)
 - the China-led World AI Cooperation Organization (WAICO), set up in Shanghai in July 2026

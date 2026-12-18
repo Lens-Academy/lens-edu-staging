@@ -6,7 +6,7 @@ courses:
 ---
 Understand why AI developers try to keep their models' weights from being stolen, and how far their security falls short. Whoever steals the weights has the model itself, without its developer's safeguards. Security is often described in levels, each meant to stop a more capable kind of attacker, from amateur hackers up to the most capable states; as of December 2026, no frontier developer says it can stop the strongest of these.
 
-Many plans for reducing AI risk assume that a developer decides who runs its most capable model: safeguards against misuse, export controls on chips, agreements to slow down. Knowing how weights could be stolen, and how hard that is to prevent, helps you judge which of those plans would hold up against a determined state, and why some people rank weight security among the most urgent problems in AI safety.
+Many plans for reducing AI risk quietly assume that a developer decides who runs its most capable model. Knowing how weights could be stolen, and how hard that is to prevent, helps you judge which plans would hold up against a determined state, and why some people rank weight security among the most urgent problems in AI safety.
 
 **What you'll be able to do:**
 - Given one of the **things a theft would undercut**, say in a sentence or two how stolen weights would undercut it.
