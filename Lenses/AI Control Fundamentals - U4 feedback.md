@@ -23,7 +23,7 @@ optional:: true
 
 #### Question: Open
 id:: 4c09b63a-8f46-4f17-9fbe-8beafe659b36
-content:: What was unclear, or not worth your time?
+content:: What was confusing or too long?
 optional:: true
 
 #### Question: Open
