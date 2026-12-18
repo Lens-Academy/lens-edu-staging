@@ -26,7 +26,7 @@ Many proposals for governing frontier AI, from voluntary safety pledges to laws 
 
 **Other developers to know:**
 - Microsoft, a major investor in OpenAI, which also builds its own models
-- Amazon, a major investor in Anthropic and supplier of its compute, which is also building its own frontier model
+- Amazon, a major investor in Anthropic and supplier of its compute, which released its own open-weight model, Ergo, in December 2026
 - Mistral, Europe's best-known developer
 - new labs founded by researchers who left the leaders, such as Safe Superintelligence, Thinking Machines Lab and AMI Labs
 
@@ -144,7 +144,7 @@ assessment-instructions:: Score out of 100.
 - 50: Why the gap could widen: a better model speeds up the work of building the next one, so whoever has the best model can improve fastest and the advantage compounds, while followers do their research with weaker models. Also accept: the leaders use their newest models internally before anyone else can, so they get the speed-up first.
 - 50: One way followers benefit, any one of: training their own models on the leaders' models' outputs (distillation); using the leaders' models through their API or products for their own coding and research; building on open-weight models; learning from what the leaders publish.
 
-As of December 2026, Anthropic says its Claude models write over 90% of its code.
+In June 2026, Anthropic said its Claude models write over 90% of its code.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Each better model makes building the next one faster, so the company with the best model speeds ahead and the lead compounds. But followers can train on the leaders' models' outputs, or just use them through the API to speed up their own work."
 
