@@ -47,7 +47,7 @@ How well could you explain the proposals to keep AI safe by limiting it instead 
 ## Lenses
 "Just keep it in a box" is one of the oldest replies to AI risk. Eliezer Yudkowsky and Nate Soares give the standard objections to boxing in a Q&A for their 2025 book; most apply to the other ways in the list above too.
 
-- [[../Lenses/IABIED - QA - Keep AI in a Box|Can developers just keep the AI in a box? (If Anyone Builds It, Everyone Dies)]]
+- [[../Lenses/Yudkowsky and Soares - Can developers just keep the AI in a box (article only)|Can developers just keep the AI in a box? (If Anyone Builds It, Everyone Dies)]]
 
 Next, the other side: alignment researcher Steven Byrnes defends AI that only answers questions, and replies to the competition objection. He has since noted that this 2019 post no longer reflects his thinking, but people still make these replies.
 
