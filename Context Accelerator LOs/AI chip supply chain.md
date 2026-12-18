@@ -57,7 +57,7 @@ The guide says little about why AI developers stick with Nvidia. If that's new t
 
 If you want to know how far TSMC's Arizona factory has reduced the reliance on Taiwan, read this December 2026 report.
 
-- Optional: [Taiwan Chip Giant's US Factory in the Spotlight Amid Global AI Contest (The New York Times)](https://www.hawaiitribune-herald.com/2026/12/05/nation-world-news/taiwan-chip-giants-us-factory-in-the-spotlight-amid-global-ai-contest/)
+- Optional: [[../Lenses/New York Times - TSMC's Arizona factory and the reliance on Taiwan|Taiwan Chip Giant's US Factory in the Spotlight Amid Global AI Contest (The New York Times)]]
 
 The cards add two chapters of the guide that the path skips.
 
