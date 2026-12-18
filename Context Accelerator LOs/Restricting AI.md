@@ -43,6 +43,11 @@ How well could you explain the proposals to keep AI safe by limiting it instead 
 ## Requires
 
 ## Helpful first
+- [[Will AI be agentic?]]
+- [[AI control]]
+- [[Corrigibility]]
+- [[Goodhart's law]]
+- [[Utility maximization]]
 
 ## Lenses
 "Just keep it in a box" is one of the oldest replies to AI risk. Eliezer Yudkowsky and Nate Soares give the standard objections to boxing in a Q&A for their 2025 book. Most of these objections apply to the other ways to restrict AI listed above too.

@@ -55,6 +55,11 @@ How well could you say what an AI safety case argues, and what it would take to 
 ## Requires
 
 ## Helpful first
+- [[AI evaluations]]
+- [[AI control]]
+- [[Frontier safety frameworks]]
+- [[Scheming]]
+- [[First critical try]]
 
 ## Lenses
 Before a company trains or releases a more capable model, someone has to argue that the remaining risk is acceptable. This GovAI paper covers what a safety case is, where the idea comes from and who checks one. The lens shows its "Executive summary", "What is a safety case?" (with the table of a safety case's four components) and "How do safety cases relate to existing frontier AI safety frameworks?".

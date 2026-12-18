@@ -55,6 +55,10 @@ How well could you explain why AI model weights need protecting from theft, and 
 ## Requires
 
 ## Helpful first
+- [[Machine learning]]
+- [[Open vs. closed weights]]
+- [[Self-exfiltration]]
+- [[Compute governance]]
 
 ## Lenses
 Labs, frameworks and the press now talk about weight security in RAND's terms. This brief (November 2024) is the short version of the RAND report that set those terms. The lens shows the brief up to "How Can *Securing AI Model Weights* Be Used by Stakeholders?". Read it for how weights get stolen, which attacker each security level is meant to stop, and what it takes to move up a level. Its table of five attack vectors is a sample, not the same as the routes above, and RAND puts insiders in with criminal groups.
