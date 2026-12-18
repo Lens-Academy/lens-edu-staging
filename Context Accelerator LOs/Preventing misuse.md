@@ -42,7 +42,7 @@ When a company says a model is safe to release, much of its case against misuse 
 
 **Recent examples:**
 - Anthropic giving its Mythos Preview model, which is strong at finding software flaws, only to selected partners who use it to fix them (April 2026)
-- Anthropic withdrawing its Fable 5 model for over two weeks in June 2026 after a US government order over a reported jailbreak, and bringing it back with a classifier that blocks the technique
+- Anthropic suspending access to its Fable 5 model for all users from 12 June to 1 July 2026, to comply with a US export-control directive barring foreign nationals that the government linked to a reported jailbreak, and bringing it back with a classifier that blocks the technique
 - UK government testers building a jailbreak that worked across many cyber requests against a pre-release OpenAI model with about half the effort needed for its predecessor (November 2026)
 - Anthropic pausing general release of new frontier models until its misuse classifiers improve, while updates to existing models continue (announced 30 November 2026)
 

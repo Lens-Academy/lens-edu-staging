@@ -119,7 +119,7 @@ assessment-instructions:: Score out of 100.
 - 60: Mostly or fully right, because the test conditions differ: taking the best of several attempts, and different agent software, can each raise a model's score by many points, so a 7-point gap under different conditions doesn't show which model is better at coding. Also accept "partly right: A might be better, but these numbers can't show it." Doesn't count if it says the numbers show A is better, or that they tell you nothing about either model's ability at all.
 - 40: A fair comparison, any one of: run both models under the same conditions (same agent software, same number of attempts, same time or thinking budget); compare both on the standard single-attempt setup; have one independent evaluator test both the same way.
 
-On SWE-bench Verified, a widely used coding benchmark, switching only the agent software changed GPT-5's score by up to about 11 points and Kimi K2 Thinking's by about 15 (Epoch AI, December 2025).
+On SWE-bench Verified, a widely used coding benchmark, switching only the agent software made a difference of up to 11% in GPT-5's score and up to 15% in Kimi K2 Thinking's (Epoch AI, December 2025).
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Mostly right: best-of-10 and custom agent software can add many points on their own, so a 7-point gap under different setups doesn't show A is better. Run both with the same software and one attempt each."
 

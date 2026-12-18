@@ -22,10 +22,11 @@ Calls to "regulate AI" can mean anything from asking companies to publish their 
 - mandatory testing or auditing: having models checked for dangerous capabilities before release, by a government body or approved outside auditors
 - whistleblower protections: legal protection for employees who report safety risks or broken rules to the authorities
 
-**Laws in force (as of December 2026):**
-- the EU AI Act's obligations for general-purpose AI models (since August 2025)
-- California's SB 53 (since January 2026)
-- New York's RAISE Act (passed in 2025, in force from January 2027)
+**Laws passed (as of December 2026):**
+- the EU AI Act's obligations for general-purpose AI models (in force since August 2025)
+- California's SB 53 (in force since January 2026)
+- New York's RAISE Act (signed in December 2025; takes effect in January 2027)
+- Illinois's Artificial Intelligence Safety Measures Act (signed in July 2026; takes effect in January 2027, and also requires annual independent audits from 2028)
 
 **Objections:**
 - that rules written for a few large companies protect those companies from competitors (regulatory capture)
@@ -35,7 +36,7 @@ Calls to "regulate AI" can mean anything from asking companies to publish their 
 - that it works only if insiders know about a problem and are willing to speak up
 - that the costs fall on careful developers and slow them down, or push development elsewhere, for little gain in safety
 
-%% Not covered here: what specific laws say in detail (EU AI Act; US AI policy); companies' own safety rules and voluntary commitments ([[Frontier safety frameworks]]); rules on chips and data centers ([[Compute governance]]); proposals to pause or stop frontier development ([[Pause debate]]); the claim that calls for regulation serve the companies (AI risk as hype). %%
+%% Not covered here: what specific laws say in detail (EU AI Act; US AI policy); companies' own safety rules and voluntary commitments ([[Frontier safety frameworks]]); rules on chips and data centres ([[Compute governance]]); proposals to pause or stop frontier development ([[Pause debate]]); the claim that calls for regulation serve the companies (AI risk as hype). %%
 
 %% Why this node, and why these parts: We're including this node because binding law is the step most people in AI safety policy argue for beyond voluntary commitments, and "we need regulation" is said so often that it helps to know what the options actually are. AI governance (Module 2) gives the levers in outline; this node takes the domestic legal tools in detail. The five tools are the ones that recur in bills and policy proposals since 2023 (licensing and an oversight body in the 2023 Blumenthal–Hawley framework; liability bills; the transparency laws now in force; mandatory pre-release testing; whistleblower bills), and between them they cover the main choices: permission in advance, payment afterwards, disclosure, checking, and inside information. Each tool has a main objection that people on most sides recognise, given as a separate list so questions can ask which objection bears on which tool; the last objection (cost for little gain) applies to all of them and is how much of the opposition to regulation is put. The laws-in-force list is short and dated, because the scope note asks for a line and the point to take away is that what exists is mostly transparency and reporting, and that no major jurisdiction licenses frontier training runs. The last ability connects to Frontier safety frameworks, since several of these laws turn a voluntary framework into a published, enforceable one. We left out rules on how models must be built or secured (such as cybersecurity for model weights or the ability to shut a model down), which appear inside some of these laws and belong with Securing model weights; the fight over whether federal law should override US state laws, which belongs to US AI policy; and any verdict on which tool is best, which is contested. %%
 
