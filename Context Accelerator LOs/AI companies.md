@@ -73,20 +73,20 @@ Why do so few companies keep up at the frontier? Anson Ho of Epoch AI asks, in A
 
 If how AI companies earn money is new to you, read this October 2026 piece, which compares Chinese companies with OpenAI and Anthropic. The lens shows its key takeaways, most of its overview and its summary. Its five sources of revenue overlap with the four in **Ways frontier companies make money**, but aren't the same.
 
-- Optional: [How do Chinese AI companies make money? (Epoch AI)](https://epoch.ai/publications/how-do-chinese-ai-companies-make-money)
+- Optional: [[../Lenses/Wu and Ho - How Chinese AI companies make money, takeaways, overview and summary|How do Chinese AI companies make money? (Epoch AI)]]
 
-Next, Jai Vipra and the economist Anton Korinek, in 2023, on what a market with few leading developers means for regulators. Read only the page, which summarises a longer paper, and notice how they weigh concentration's risks against its possible benefits for safety.
+Next, Jai Vipra and the economist Anton Korinek, in 2023, on what a market with few leading developers means for regulators. The lens shows their Brookings page, which summarises a longer paper; notice how they weigh concentration's risks against its possible benefits for safety.
 
-- [Market concentration implications of foundation models: The Invisible Hand of ChatGPT (Brookings)](https://www.brookings.edu/articles/market-concentration-implications-of-foundation-models-the-invisible-hand-of-chatgpt/)
+- [[../Lenses/Vipra and Korinek - Market concentration implications of foundation models|Market concentration implications of foundation models: The Invisible Hand of ChatGPT (Brookings)]]
 
-Dario Amodei's essay, a core reading in Module 2, sets out how the leading companies could act together. If you haven't read "Pacing Within Democracies", read it now.
+Dario Amodei's essay, a core reading in Module 2, sets out how the leading companies could act together. If you haven't read "Pacing Within Democracies", read it now; the lens shows only that section.
 
-- Optional: [[../Lenses/darioamodei-dario-amodei-we-must-pace-the-frontier|We Must Pace the Frontier (Dario Amodei)]]
+- Optional: [[../Lenses/Amodei - We must pace the frontier, Pacing within democracies|We Must Pace the Frontier (Dario Amodei)]]
 
 The cards look further at the legal challenge to such agreements and at the power that could come with leading.
 
-- Going further: [For once, Big Tech agreed on something — now it's being sued for it (Euronews)](https://www.euronews.com/next/2026/09/21/for-once-big-tech-agreed-on-something-now-its-being-sued-for-it): a short September 2026 report on a proposed class action claiming that four leading companies broke antitrust law by agreeing to slow down. It reports the claim, not a ruling.
-- Going further: [Could a company overpower nations? (Planned Obsolescence)](https://www.planned-obsolescence.org/p/could-a-company-overpower-nations): Ajeya Cotra's short June 2026 essay on how far the leading company could pull ahead of its rivals, and two rules she proposes in response.
+- Going further: [[../Lenses/Benton - Big Tech sued for agreeing to slow AI|For once, Big Tech agreed on something — now it's being sued for it (Euronews)]]: a short September 2026 report on a proposed class action claiming that four leading companies broke antitrust law by agreeing to slow down. It reports the claim, not a ruling.
+- Going further: [[../Lenses/Cotra - Could a company overpower nations|Could a company overpower nations? (Planned Obsolescence)]]: Ajeya Cotra's short June 2026 essay on how far the leading company could pull ahead of its rivals, and two rules she proposes in response.
 
 ## Tests
 
