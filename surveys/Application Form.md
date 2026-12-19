@@ -100,6 +100,7 @@ key:: location
 content:: Where are you based most of the time (City, Country)?
 description:: You can name a few places if you are meaningfully located there.
 short:: true
+
 #### Choice
 key:: us_citizen
 content:: Are you a US citizen?
