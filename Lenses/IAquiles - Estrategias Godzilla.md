@@ -38,7 +38,7 @@ Respuesta:
 
 Respuesta:
 
-![](https://www.greaterwrong.com/proxy-assets/5A0CMQNFV2C2S47AAK2SFNLGO0)
+{--{"author":"James agent ready-103's AI","timestamp":1797688894190}@@![](https://www.greaterwrong.com/proxy-assets/5A0CMQNFV2C2S47AAK2SFNLGO0)--}{++{"author":"James agent ready-103's AI","timestamp":1797688894190}@@![[attachments/johnswentworth-godzilla-strategies-fig2.png]]++}
 
 
 El ingenioso científico protesta: . "¡No te estás tomando mis ideas en serio! Dime por lo menos _cómo_ fallaría mi plan."
