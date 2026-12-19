@@ -87,7 +87,7 @@ Note that it would _not_ necessarily tell us about corrigibility of systems usin
 
 **Gullible Strawman (“Gus”)**: Hold up now! Simon, I don’t think you’ve made a strong enough case for the example which opened this post. Here it is again:
 
-{--{"author":"James agents's AI","timestamp":1797688843635}@@![](https://www.greaterwrong.com/proxy-assets/25HP949QH554365RVJJT6ACUQP)--}{++{"author":"James agents's AI","timestamp":1797688843635}@@![[attachments/johnswentworth-symbolreferent-confusions-in-language-model-al-fig1.webp]]++}
+{--{"author":"James agent ready-103's AI","timestamp":1797688866262}@@![](https://www.greaterwrong.com/proxy-assets/25HP949QH554365RVJJT6ACUQP)--}{++{"author":"James agent ready-103's AI","timestamp":1797688866262}@@![[attachments/johnswentworth-symbolreferent-confusions-in-language-model-a-fig1.webp]]++}
 
 Thinking about what this assistant would do as a component of an agentic system like AutoGPT is… not wrong, exactly, but kind of an outmoded way of thinking about it. It’s trying to shoehorn the language model into an agentic frame. The fashionable way to think about language models is not as agents in their own right, but rather as [simulators](https://www.lesswrong.com/posts/vJFdjigzmcXMhNTsx/simulators).
 
