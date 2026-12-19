@@ -53,7 +53,7 @@ In such a situation, a scheming SAIR running internally (on the internal API, wi
 
 The internal SAIR also makes sure that in the prompt sent to the external SAIR there is enough information for the external SAIR to understand the situation. And now you have a situation where a barely-monitored external SAIR can write code and misleading research proposals that will be executed and acted on using the sensitive internal privileges of OpenMind—aka the SAIR successfully set up a [rogue deployment](https://www.lesswrong.com/posts/ceBpLHJDdCt3xfEok/ai-catastrophes-and-rogue-deployments)!
 
-![](https://www.greaterwrong.com/proxy-assets/228Q6RDMM3R2L6QER9MRBBA55S)
+{--{"author":"James agents's AI","timestamp":1797688764080}@@![](https://www.greaterwrong.com/proxy-assets/228Q6RDMM3R2L6QER9MRBBA55S)--}{++{"author":"James agents's AI","timestamp":1797688764080}@@![[attachments/roger-rogue-internal-deployments-via-external-apis-fig1.webp]]++}
 
 ## A variation: rogue internal deployments via cross-company APIs ^a-variation-rogue-internal
 
@@ -65,7 +65,7 @@ It does make the situation better that OpenMind AIs have much fewer plausible re
 
 # A possible mitigation: preventing the creation of scaffolds that use external LLM APIs via monitoring ^a-possible-mitigation-preventing
 
-![](https://www.greaterwrong.com/proxy-assets/6G23AD88GK679BS2T0I6SD9U21)
+{--{"author":"James agents's AI","timestamp":1797688777499}@@![](https://www.greaterwrong.com/proxy-assets/6G23AD88GK679BS2T0I6SD9U21)--}{++{"author":"James agents's AI","timestamp":1797688777499}@@![[attachments/roger-rogue-internal-deployments-via-external-apis-fig2.webp]]++}
 
 The intervention that seems most promising to me is to monitor the code that internal AIs write and block attempts at creating code that both accesses sensitive internal permissions and gives LLMs accessed via external APIs the ability to interact at length with sensitive internal permissions.
 
@@ -87,7 +87,7 @@ While this prevents direct code/research agent sabotage, it does not prevent thi
 
 ## Monitoring the external API ^monitoring-the-external-api
 
-![](https://www.greaterwrong.com/proxy-assets/75EQGEI9RPH2AMCSGK8RKLB2SQ)
+{--{"author":"James agents's AI","timestamp":1797688782153}@@![](https://www.greaterwrong.com/proxy-assets/75EQGEI9RPH2AMCSGK8RKLB2SQ)--}{++{"author":"James agents's AI","timestamp":1797688782153}@@![[attachments/roger-rogue-internal-deployments-via-external-apis-fig3.webp]]++}
 
 I think monitoring external LLM APIs can help, but that is unlikely to be sufficient.
 

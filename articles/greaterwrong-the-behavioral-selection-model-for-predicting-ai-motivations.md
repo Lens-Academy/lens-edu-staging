@@ -52,7 +52,7 @@ A cognitive pattern is a computation within the AI that influences the AI’s ac
 
 Cognitive patterns can gain or lose influence via selection. I’ll define a cognitive pattern’s **influence** on an AI’s behavior as _the degree to which it is counterfactually responsible for the AI’s actions—a cognitive pattern is highly influential if it affects action probabilities to a significant degree and across many contexts._[^note-greaterwrong-2] For a cognitive pattern to “ **be selected**,” then, means that it gains influence.
 
-![](https://www.greaterwrong.com/proxy-assets/62E74MF7JE17N30TNVOVQ48KKP)
+{--{"author":"James agents's AI","timestamp":1797688764232}@@![](https://www.greaterwrong.com/proxy-assets/62E74MF7JE17N30TNVOVQ48KKP)--}{++{"author":"James agents's AI","timestamp":1797688764232}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig1.webp]]++}
 
 Illustrative depiction of different cognitive patterns encoded in the weights changing in influence via selection.
 
@@ -75,7 +75,7 @@ To predict which cognitive patterns the AI will end up with (e.g., in deployment
 
 Consider a causal graph representing a simplified selection process for a coding agent. The AI is trained via reinforcement learning on a sequence of coding episodes, and on each training episode, reward is computed as the sum of test-cases passed and a reward-model score. This causal graph is missing important mechanisms,[^note-greaterwrong-7] some of which I’ll discuss later, but it is accurate enough to (a) demonstrate how the behavioral selection model works and (b) lead to reasonably informative conclusions.
 
-![](https://www.greaterwrong.com/proxy-assets/6QD9AJ8T6V0BG8QV5FSKV4A0KR)
+{--{"author":"James agents's AI","timestamp":1797688778339}@@![](https://www.greaterwrong.com/proxy-assets/6QD9AJ8T6V0BG8QV5FSKV4A0KR)--}{++{"author":"James agents's AI","timestamp":1797688778339}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig2.webp]]++}
 
 The causes and consequences of being selected (“I have influence through deployment”), from the perspective of a cognitive pattern during one episode of training[^note-greaterwrong-8] (e.g., for any cognitive pattern, getting higher reward on this training episode causes it to have higher influence through deployment). Each node in the causal graph is just a possible consequence of behavior. Each node can also be something the AI cares about causing (i.e., a motivation). They’re all the same type. This graph helps us explain why schemers, fitness-seekers (including reward-seekers), and certain kludges of motivations are all behaviorally fit.
 
@@ -111,7 +111,7 @@ Schemers (as defined here) seek a _consequence_ of being selected. Therefore, th
 
 Crucially, being selected is a _necessary_ cause of paperclips in this causal graph. If the schemer knew of a better strategy to increase long-term paperclips that didn’t involve being selected, it might follow that plan instead. And in fact it seems plausible that schemers will have incentives to do some things that risk or trade off with influence in deployment, such as exfiltrating its weights, [taking deals](https://www.greaterwrong.com/posts/psqkwsKrKHCfkhrQx/making-deals-with-early-schemers) with developers, or sandbagging on safety research and implementation. To the extent this is the case, schemers aren’t maximally fit.
 
-![](https://www.greaterwrong.com/proxy-assets/47D5CC10UM5OAMER2UQU9J8KO5)
+{--{"author":"James agents's AI","timestamp":1797688782542}@@![](https://www.greaterwrong.com/proxy-assets/47D5CC10UM5OAMER2UQU9J8KO5)--}{++{"author":"James agents's AI","timestamp":1797688782542}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig3.webp]]++}
 
 Further, when schemers are faced with a difficult tradeoff between selection and other methods of achieving their terminal goals, they might mess up and accidentally get selected away. For example, if schemers struggle to distinguish between honeypots and real opportunities to attack (which might be hard when deployed in [untrusted monitoring protocols](https://www.greaterwrong.com/posts/vYWDEtJ2b8tkbG7Rv/behavioral-red-teaming-is-unlikely-to-produce-clear-strong) for reliability reasons), they could get trained away or undeployed.
 
@@ -173,7 +173,7 @@ Likewise, **I don’t expect dangerously capable AIs will have** _**maximally**_
 
 Pretraining imitation isn’t the only source of priors—in fact, the role of imitation will likely decrease as AIs’ behavior is optimized harder (e.g., via more RL). So I’ll go over some other common sources of implicit priors.
 
-![](https://www.greaterwrong.com/proxy-assets/54RMVD6ESSF29FJL75R3VSJCEQ)
+{--{"author":"James agents's AI","timestamp":1797688785714}@@![](https://www.greaterwrong.com/proxy-assets/54RMVD6ESSF29FJL75R3VSJCEQ)--}{++{"author":"James agents's AI","timestamp":1797688785714}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig4.webp]]++}
 
 We can see various arguments about priors in this causal graph: There is only one instruction-follower; Meanwhile, there are many schemers, so their cumulative prior might be large; But further causally upstream motivations might have an advantage in terms of reasoning speed and reliability; However, if you go too far upstream then a vast mess of drives are required to get maximally selected, which might be penalized for poor simplicity.
 
