@@ -199,7 +199,7 @@ We have implicitly assumed that the process of developing a model is to run RL o
 
 Developers will likely have some held-out signal, like eval results, interpretability techniques, or just interacting with the model,[^cite-greaterwrong-20] about how desirable their AI is. It’s standard to use these observations to decide whether to deploy the model.
 
-![](https://www.greaterwrong.com/proxy-assets/42OLLLS4R7KE7N76UERR9D4475)
+{--{"author":"James agents's AI","timestamp":1797688798850}@@![](https://www.greaterwrong.com/proxy-assets/42OLLLS4R7KE7N76UERR9D4475)--}{++{"author":"James agents's AI","timestamp":1797688798850}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig5.webp]]++}
 
 Developers noticing hacking can prevent a cognitive pattern from having influence in deployment.
 
@@ -240,7 +240,7 @@ In future posts, I’ll use the ideas in this post to explore some important hyp
 
 ## Process-based supervision
 
-![](https://www.greaterwrong.com/proxy-assets/2QLSLTT5VBO3GQEJF5P0CIDVJJ)
+{--{"author":"James agents's AI","timestamp":1797688801658}@@![](https://www.greaterwrong.com/proxy-assets/2QLSLTT5VBO3GQEJF5P0CIDVJJ)--}{++{"author":"James agents's AI","timestamp":1797688801658}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig6.webp]]++}
 
 [Process-based](https://www.greaterwrong.com/posts/pYcFPMBtQveAjcSfH/supervise-process-not-outcomes) [supervision](https://www.greaterwrong.com/posts/zWySWKuXnhMDhgwc3/mona-managed-myopia-with-approval-feedback-2) tries to reduce the likelihood of potentially dangerous outcome-oriented motivations by reducing the correlation between outcomes and being selected. This is achieved by making it so that selection isn’t caused by outcomes (which comes at the expense of measured quality of outcomes). But notice that, in this model, process-based supervision doesn’t affect how selected-for schemers are whatsoever.
 
@@ -250,7 +250,7 @@ Depending on how fine-grained the feedback is, process-based supervision might b
 
 ## White-box selection of cognitive patterns
 
-![](https://www.greaterwrong.com/proxy-assets/5TJE9SDHRU83FE3OG49Q5KP9JD)
+{--{"author":"James agents's AI","timestamp":1797688804918}@@![](https://www.greaterwrong.com/proxy-assets/5TJE9SDHRU83FE3OG49Q5KP9JD)--}{++{"author":"James agents's AI","timestamp":1797688804918}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig7.webp]]++}
 
 Some AI safety research agendas like interpretability and [chain of thought monitorability](https://arxiv.org/abs/2507.11473) aim to more directly measure and possibly intervene on the cognitive patterns in an AI. Methods of directly discriminating between different cognitive patterns might not be robust enough to optimization to be used to substantially shape AI motivations. But to the extent developers can directly select between cognitive patterns, unintended motivations seem less likely.
 
@@ -258,7 +258,7 @@ A key difference between white box selection and process-based supervision (whic
 
 ## Cultural selection of memes
 
-![](https://www.greaterwrong.com/proxy-assets/49DJB1TVHBTEAMV50IFVG824P4)
+{--{"author":"James agents's AI","timestamp":1797688808142}@@![](https://www.greaterwrong.com/proxy-assets/49DJB1TVHBTEAMV50IFVG824P4)--}{++{"author":"James agents's AI","timestamp":1797688808142}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig8.webp]]++}
 
 Sometimes behaviors are best explained by cultural/memetic selection pressures. For example, an AI might have a persistent vector memory store that every instance in the deployment can read and write to. The “memes” stored in it affect the AI’s behavior, so we need to model the selection of those memes to predict behavior throughout deployment. Accounting for cultural selection pressures helps us explain phenomena like [Grok’s MechaHitler persona](https://x.com/xai/status/1945039609840185489).
 

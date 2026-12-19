@@ -69,7 +69,7 @@ Has she learned that it’s made out of subjective well-being, or out of amount 
 
 And to show how the individual differences work:
 
-![](https://www.greaterwrong.com/proxy-assets/692M97B44GTC6V8MCLMH4EFGVE)
+{--{"author":"James agents's AI","timestamp":1797688799462}@@![](https://www.greaterwrong.com/proxy-assets/692M97B44GTC6V8MCLMH4EFGVE)--}{++{"author":"James agents's AI","timestamp":1797688799462}@@![[attachments/alexander-the-tails-coming-apart-as-metaphor-for-life-fig4.png]]++}
 
 I am sorry about this graph, I really am. But imagine that one person, presented with the scatter plot and asked to understand the concept “happiness” from it, draws it as the thick red line (further towards the top right part of the line = more happiness), and a second person trying to the same task generates the thick green line. Ask the first person whether Finland or Costa Rica is happier, and they’ll say Finland: on the red coordinate system, Finland is at 5, but Costa Rica is at 4. Ask the second person, and they’ll say Costa Rica: on the green coordinate system, Costa Rica is at 5, and Finland is at 4 and a half. Did I mention I’m sorry about the graph?
 
@@ -81,7 +81,7 @@ In most real-world situations Mr. Red and Ms. Green will give the same answers t
 
 Perhaps I am also reinventing the model of categorization discussed in [How An Algorithm Feels From The Inside](https://www.lesswrong.com/posts/yA4gF5KrboK2m2Xu7/how-an-algorithm-feels-from-inside), [Dissolving Questions About Disease](https://www.lesswrong.com/posts/895quRDaK6gR2rM82/diseased-thinking-dissolving-questions-about-disease), and [The Categories Were Made For Man, Not Man For The Categories](http://slatestarcodex.com/2014/11/21/the-categories-were-made-for-man-not-man-for-the-categories/).
 
-![](https://www.greaterwrong.com/proxy-assets/1Q9E69NO377FDIEKMFL00SNA00)
+{--{"author":"James agents's AI","timestamp":1797688801995}@@![](https://www.greaterwrong.com/proxy-assets/1Q9E69NO377FDIEKMFL00SNA00)--}{++{"author":"James agents's AI","timestamp":1797688801995}@@![[attachments/yudkowsky-how-an-algorithm-feels-from-inside-img1-ea9ef2ca.png]]++}
 
 But I think there’s another interpretation. It’s not just that “quality of life”, “positive emotions”, and “meaningfulness” are three contributors which each give 33% of the activation to our central node of “happiness”. It’s that we got some training data – the prisoner is unhappy, the millionaire is happy – and used it to build a classifier that told us what happiness was. The training data was ambiguous enough that different people built different classifiers. Maybe one person built a classifier that was based entirely on quality-of-life, and a second person built a classifier based entirely around positive emotions. Then we loaded that with all the social valence of the word “happiness”, which we [naively expected to transfer across paradigms](https://samzdat.com/2018/08/03/slightly-less-than-truths-iv-v/).
 
@@ -91,11 +91,11 @@ The morality of Mediocristan is mostly uncontroversial. It doesn’t matter what
 
 The further we go toward the tails, the more extreme the divergences become. Utilitarianism agrees that we should give to charity and shouldn’t steal from the poor, because Utility, but take it far enough to the tails and we should tile the universe with rats on heroin. Religious morality agrees that we should give to charity and shouldn’t steal from the poor, because God, but take it far enough to the tails and we should spend all our time in giant cubes made of semiprecious stones singing songs of praise. Deontology agrees that we should give to charity and shouldn’t steal from the poor, because Rules, but take it far enough to the tails and we all have to be libertarians.
 
-![](https://www.greaterwrong.com/proxy-assets/6HSMJTB9L025LO56HNRG18VPM)
+{--{"author":"James agents's AI","timestamp":1797688805609}@@![](https://www.greaterwrong.com/proxy-assets/6HSMJTB9L025LO56HNRG18VPM)--}{++{"author":"James agents's AI","timestamp":1797688805609}@@![[attachments/alexander-the-tails-coming-apart-as-metaphor-for-life-fig6.png]]++}
 
 I have to admit, I don’t know if the tails coming apart is even the right metaphor anymore. People with great grip strength still had _pretty_ good arm strength. But I doubt these moral systems form an ellipse; converting the mass of the universe into nervous tissue experiencing euphoria isn’t just the _second-best_ outcome from a religious perspective, it’s completely abominable. I don’t know how to describe this mathematically, but the terrain looks less like tails coming apart and more like the Bay Area transit system:
 
-![](https://www.greaterwrong.com/proxy-assets/3E7UJ6AFSHBRJ98PN4UUDC629S)
+{--{"author":"James agents's AI","timestamp":1797688809982}@@![](https://www.greaterwrong.com/proxy-assets/3E7UJ6AFSHBRJ98PN4UUDC629S)--}{++{"author":"James agents's AI","timestamp":1797688809982}@@![[attachments/alexander-the-tails-coming-apart-as-metaphor-for-life-fig7.gif]]++}
 
 Mediocristan is like the route from Balboa Park to West Oakland, where it doesn’t matter what line you’re on because they’re all going to the same place. Then suddenly you enter Extremistan, where if you took the Red Line you’ll end up in Richmond, and if you took the Green Line you’ll end up in Warm Springs, on totally opposite sides of the map.
 
