@@ -31,7 +31,7 @@ Lo que me gusta de la analogía de Godzilla es que ofrece una intuición muy aju
 
 Respuesta:
 
-![](https://www.greaterwrong.com/proxy-assets/5PSBG1ND5EPTMBOGUECD4CV136)
+{--{"author":"James agent ready-103's AI","timestamp":1797688883284}@@![](https://www.greaterwrong.com/proxy-assets/5PSBG1ND5EPTMBOGUECD4CV136)--}{++{"author":"James agent ready-103's AI","timestamp":1797688883284}@@![[attachments/johnswentworth-godzilla-strategies-fig1.png]]++}
 
 
 "Vale, pero ¿y si lo implementáramos realmente bien?", insiste el ingenioso científico. 
