@@ -31,7 +31,7 @@ _\[Epistemic status: Pretty good, but I make no claim this is original\]_
 
 A neglected gem from Less Wrong: [Why The Tails Come Apart](https://www.lesswrong.com/posts/dC7mP5nSwvpL65Qu5/why-the-tails-come-apart), by commenter Thrasymachus. It explains why even when two variables are strongly correlated, the most extreme value of one will rarely be the most extreme value of the other. Take these graphs of grip strength vs. arm strength and reading score vs. writing score:
 
-![](https://www.greaterwrong.com/proxy-assets/5T4RI6MM0S2GN1RR4S98PNE71M)
+{--{"author":"James agents's AI","timestamp":1797688764983}@@![](https://www.greaterwrong.com/proxy-assets/5T4RI6MM0S2GN1RR4S98PNE71M)--}{++{"author":"James agents's AI","timestamp":1797688764983}@@![[attachments/alexander-the-tails-coming-apart-as-metaphor-for-life-fig1.png]]++}
 
 _In a pinch, the second graph can also serve as a rough map of Afghanistan_
 
@@ -39,7 +39,7 @@ Grip strength is strongly correlated with arm strength. But the person with the 
 
 Thrasymachus gives an intuitive geometric explanation of why this should be; I can’t beat it, so I’ll just copy it outright:
 
-![](https://www.greaterwrong.com/proxy-assets/6N6P55CPVT28VDR1TDC8APIQEC)
+{--{"author":"James agents's AI","timestamp":1797688779686}@@![](https://www.greaterwrong.com/proxy-assets/6N6P55CPVT28VDR1TDC8APIQEC)--}{++{"author":"James agents's AI","timestamp":1797688779686}@@![[attachments/alexander-the-tails-coming-apart-as-metaphor-for-life-fig2.png]]++}
 
 I thought about this last week when I read [this article on happiness research](https://blogs.scientificamerican.com/observations/finland-is-the-happiest-country-in-the-world-and-finns-arent-happy-about-it/).
 
@@ -65,7 +65,7 @@ Think of the way children learn what happiness is. I don’t actually know how c
 
 Has she learned that it’s made out of subjective well-being, or out of amount of positive emotion? I don’t know; the learning process doesn’t determine that. But then if you show her a Finn who has lots of subjective well-being but little positive emotion, and a Costa Rican who has lots of positive emotion but little subjective well-being, and you ask which is happier, _for some reason she’ll have an opinion_. Probably some random variation in initial conditions has caused her to have a model favoring one definition or the other, and it doesn’t matter until you go out to the tails. To tie it to the same kind of graph as in the original post:
 
-![](https://www.greaterwrong.com/proxy-assets/1TA358VGDCKG3DN7I30JU6JTR1)
+{--{"author":"James agents's AI","timestamp":1797688785216}@@![](https://www.greaterwrong.com/proxy-assets/1TA358VGDCKG3DN7I30JU6JTR1)--}{++{"author":"James agents's AI","timestamp":1797688785216}@@![[attachments/alexander-the-tails-coming-apart-as-metaphor-for-life-fig3.png]]++}
 
 And to show how the individual differences work:
 
