@@ -27,7 +27,7 @@ Add discussion note here:
 
 **Simon Strawman**: Here’s an example shamelessly ripped off from [Zack’s recent post](https://www.lesswrong.com/posts/pYWA7hYJmXnuyby33/alignment-implications-of-llm-successes-a-debate-in-one-act), showing corrigibility in a language model:
 
-![](https://www.greaterwrong.com/proxy-assets/25HP949QH554365RVJJT6ACUQP)
+{--{"author":"James agents's AI","timestamp":1797688832781}@@![](https://www.greaterwrong.com/proxy-assets/25HP949QH554365RVJJT6ACUQP)--}{++{"author":"James agents's AI","timestamp":1797688832781}@@![[attachments/johnswentworth-symbolreferent-confusions-in-language-model-al-fig1.webp]]++}
 
 **Me**: … what is this example supposed to show exactly?
 
