@@ -106,7 +106,7 @@ The main way I can see it as being sufficient is if all actors carefully monitor
 
 ## Preventing access to external APIs ^preventing-access-to-external
 
-![](https://www.greaterwrong.com/proxy-assets/5DKG91MSQ1AL7SU6P90TANSVCI)
+{--{"author":"James agents's AI","timestamp":1797688786019}@@![](https://www.greaterwrong.com/proxy-assets/5DKG91MSQ1AL7SU6P90TANSVCI)--}{++{"author":"James agents's AI","timestamp":1797688786019}@@![[attachments/roger-rogue-internal-deployments-via-external-apis-fig4.webp]]++}
 
 I think blocking access to external APIs is something that can help reduce the amount of code that is run that has the security permissions to access both the internet and sensitive internal permissions, but I would be surprised if it could drive it to something negligible.
 
@@ -121,7 +121,7 @@ Why not just block internet access or block access to the relevant websites?
 
 ## Monitoring access to sensitive permissions ^monitoring-access-to-sensitive
 
-![](https://www.greaterwrong.com/proxy-assets/1VKMNI07HLTU8KRFFULJK21QC4)
+{--{"author":"James agents's AI","timestamp":1797688798909}@@![](https://www.greaterwrong.com/proxy-assets/1VKMNI07HLTU8KRFFULJK21QC4)--}{++{"author":"James agents's AI","timestamp":1797688798909}@@![[attachments/roger-rogue-internal-deployments-via-external-apis-fig5.webp]]++}
 
 One last way you can prevent a catastrophe from happening is monitoring the usage of sensitive permissions. I think this is a valid way to reduce risk, and would probably be hard to bypass—which makes this “rogue” internal deployment via external APIs not totally rogue. But I’d still be surprised if it enabled reducing risk by more than 50%.
 
