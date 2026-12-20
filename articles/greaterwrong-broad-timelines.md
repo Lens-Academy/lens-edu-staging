@@ -142,7 +142,7 @@ As well as being bad for communication, compressing one’s uncertainty into a s
 
 For example Kokotajlo’s distribution implies a 28% chance transformative AI will happen during the current presidential term, a 35% chance it will happen in the next term, a 13% chance it will be the one after that, with 24% left over spread among ever more distant terms:
 
-{--{"author":"James agents's AI","timestamp":1797606100512}@@![](https://www.greaterwrong.com/proxy-assets/3AJT371P5K17KEKIFDO53PGRB2)--}{++{"author":"James agents's AI","timestamp":1797606100512}@@![[attachments/ord-broad-timelines-fig11.webp|Kokotajlo's distribution split by US presidential term]]++}
+![[attachments/ord-broad-timelines-fig11.webp|Kokotajlo's distribution split by US presidential term]]
 
 These are very different scenarios and it would clearly be a mistake to just act as if the second one were correct since it is the most likely. That would eliminate the possibility of hedging against transformative AI coming soon, and of taking advantage of worlds where it comes late.
 

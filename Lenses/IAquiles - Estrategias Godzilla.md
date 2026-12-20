@@ -31,14 +31,14 @@ Lo que me gusta de la analogía de Godzilla es que ofrece una intuición muy aju
 
 Respuesta:
 
-{--{"author":"James agent ready-103's AI","timestamp":1797688883284}@@![](https://www.greaterwrong.com/proxy-assets/5PSBG1ND5EPTMBOGUECD4CV136)--}{++{"author":"James agent ready-103's AI","timestamp":1797688883284}@@![[attachments/johnswentworth-godzilla-strategies-fig1.png]]++}
+![[attachments/johnswentworth-godzilla-strategies-fig1.png]]
 
 
 "Vale, pero ¿y si lo implementáramos realmente bien?", insiste el ingenioso científico. 
 
 Respuesta:
 
-{--{"author":"James agent ready-103's AI","timestamp":1797688894190}@@![](https://www.greaterwrong.com/proxy-assets/5A0CMQNFV2C2S47AAK2SFNLGO0)--}{++{"author":"James agent ready-103's AI","timestamp":1797688894190}@@![[attachments/johnswentworth-godzilla-strategies-fig2.png]]++}
+![[attachments/johnswentworth-godzilla-strategies-fig2.png]]
 
 
 El ingenioso científico protesta: . "¡No te estás tomando mis ideas en serio! Dime por lo menos _cómo_ fallaría mi plan."
