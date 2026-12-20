@@ -8,4 +8,4 @@ content:: You likely arrived here from one learning outcome, but this video help
 
 #### Video
 source:: [[../video_transcripts/80-000-hours-what-the-hell-happened-with-agi-timelines-in-2026]]
-show:: 1:17-33:48, 44:26-48:00
+show:: 1:17-33:48.9, 44:26-48:01
