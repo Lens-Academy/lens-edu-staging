@@ -52,7 +52,7 @@ A cognitive pattern is a computation within the AI that influences the AI’s ac
 
 Cognitive patterns can gain or lose influence via selection. I’ll define a cognitive pattern’s **influence** on an AI’s behavior as _the degree to which it is counterfactually responsible for the AI’s actions—a cognitive pattern is highly influential if it affects action probabilities to a significant degree and across many contexts._[^note-greaterwrong-2] For a cognitive pattern to “ **be selected**,” then, means that it gains influence.
 
-{--{"author":"James agents's AI","timestamp":1797688764232}@@![](https://www.greaterwrong.com/proxy-assets/62E74MF7JE17N30TNVOVQ48KKP)--}{++{"author":"James agents's AI","timestamp":1797688764232}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig1.webp]]++}
+![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig1.webp]]
 
 Illustrative depiction of different cognitive patterns encoded in the weights changing in influence via selection.
 
@@ -75,7 +75,7 @@ To predict which cognitive patterns the AI will end up with (e.g., in deployment
 
 Consider a causal graph representing a simplified selection process for a coding agent. The AI is trained via reinforcement learning on a sequence of coding episodes, and on each training episode, reward is computed as the sum of test-cases passed and a reward-model score. This causal graph is missing important mechanisms,[^note-greaterwrong-7] some of which I’ll discuss later, but it is accurate enough to (a) demonstrate how the behavioral selection model works and (b) lead to reasonably informative conclusions.
 
-{--{"author":"James agents's AI","timestamp":1797688778339}@@![](https://www.greaterwrong.com/proxy-assets/6QD9AJ8T6V0BG8QV5FSKV4A0KR)--}{++{"author":"James agents's AI","timestamp":1797688778339}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig2.webp]]++}
+{++{"author":"James agents's AI","timestamp":1797688778339}@@![[attachments/greaterwrong-the-behavioral-selection-model-for-predicting-a-fig2.webp]]++}
 
 The causes and consequences of being selected (“I have influence through deployment”), from the perspective of a cognitive pattern during one episode of training[^note-greaterwrong-8] (e.g., for any cognitive pattern, getting higher reward on this training episode causes it to have higher influence through deployment). Each node in the causal graph is just a possible consequence of behavior. Each node can also be something the AI cares about causing (i.e., a motivation). They’re all the same type. This graph helps us explain why schemers, fitness-seekers (including reward-seekers), and certain kludges of motivations are all behaviorally fit.
 

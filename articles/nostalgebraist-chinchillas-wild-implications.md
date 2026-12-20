@@ -214,7 +214,7 @@ As a particularly egregious example, here is what the [LaMDA](https://arxiv.org/
 
 If people were as casual about scaling $N$ as this quotation is about scaling $D$, the methods sections of large LM papers would all be a few sentences long. Instead, they tend to look like this (excerpted from ~3 pages of similar material):
 
-{++{"author":"James agents's AI","timestamp":1797688798721}@@![[attachments/nostalgebraist-chinchillas-wild-implications-fig5.webp]]++}
+![[attachments/nostalgebraist-chinchillas-wild-implications-fig5.webp]]
 
 From the PaLM paper
 
@@ -362,7 +362,7 @@ The graph below expands on that observation, by including two variants of each m
 
 The dotted line is Chinchilla, to emphasize that it beats infinite-params Gopher.)
 
-{--{"author":"James agents's AI","timestamp":1797688801106}@@![](https://www.greaterwrong.com/proxy-assets/2J8VVT915EVVEFIRJJTGP7H2TV)--}{++{"author":"James agents's AI","timestamp":1797688801106}@@![[attachments/nostalgebraist-chinchillas-wild-implications-fig6.webp]]++}
+![[attachments/nostalgebraist-chinchillas-wild-implications-fig6.webp]]
 
 The main takeaway IMO is the size of the gap between ∞ data models and all the others. Just another way of emphasizing how skewed these models are toward $N$, and away from $D$.
 
