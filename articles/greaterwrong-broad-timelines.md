@@ -24,7 +24,7 @@ But we don’t need to wait for certainty. I want to explore what happens if we 
 
 I’ll conclude that taking the uncertainty seriously has real implications for how one can contribute to making this AI transition go well. And it has even more implications for how we act together — for our portfolio of work aimed towards this end.
 
-{--{"author":"James agents's AI","timestamp":1797606028552}@@![](https://www.greaterwrong.com/proxy-assets/3NQBNOCPUJO16QI76M3R1L2V7S)--}{++{"author":"James agents's AI","timestamp":1797606028552}@@![[attachments/ord-broad-timelines-fig1.webp|Header image for Broad Timelines]]++}
+![[attachments/ord-broad-timelines-fig1.webp|Header image for Broad Timelines]]
 
 ## AI Timelines
 
