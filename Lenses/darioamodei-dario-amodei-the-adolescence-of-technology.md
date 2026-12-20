@@ -7,3 +7,5 @@ title: "Dario Amodei — The Adolescence of Technology"
 
 #### Article
 source:: [[../articles/darioamodei-dario-amodei-the-adolescence-of-technology]]
+from:: ## Humanity’s test
+to:: We have no time to lose.
