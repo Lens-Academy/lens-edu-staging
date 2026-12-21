@@ -2,7 +2,7 @@
 id: e1332f79-b5e9-4353-a3b9-c42f98ef3e69
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how competition among many actors can push each of them to sacrifice values none of them want to lose, and describe how AI could strengthen these traps and what kinds of coordination can escape them.
 

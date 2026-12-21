@@ -2,7 +2,7 @@
 id: a8aa0cb7-ccca-4c06-a297-81894bae83ac
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what an AI safety case is, the main kinds of argument it can rest on (inability, control, trustworthiness), the evidence each needs, and where safety cases can fall short.
 

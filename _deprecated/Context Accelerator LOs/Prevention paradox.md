@@ -2,7 +2,7 @@
 id: a12c5ac8-b536-431b-bb17-7169f2fd0f07
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why a danger that was successfully prevented can look as if it was never real, and judge when "the warnings were overblown" is a fair conclusion.
 

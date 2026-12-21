@@ -2,7 +2,7 @@
 id: 863bcd18-07b0-4f84-9b88-223473fc6efb
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Judge an action's impact by the difference it makes: compare what happens with it against what would have happened without it, often called its "counterfactual impact", considering who would act in your place, diminishing returns and effects on others' work.
 

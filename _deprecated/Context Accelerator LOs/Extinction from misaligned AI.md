@@ -2,7 +2,7 @@
 id: 60d6f64f-d754-461c-817d-82386ba919ab
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how a misaligned AI could cause human extinction through indifference rather than hatred, and assess claims that some humans would survive such a takeover.
 

@@ -2,7 +2,7 @@
 id: 8cd2347d-db3f-4176-8665-08c5334e3aa6
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the plan to have AI systems do much of the alignment research, and describe the main arguments that it can work and the main arguments that it will fail or come too late.
 
