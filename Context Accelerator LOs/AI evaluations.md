@@ -2,7 +2,7 @@
 id: 12a4037c-7008-4a9a-b4d9-b32296df8be9
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how AI models are tested for danger, and how much the tests can show. The tests ask what a model is able to do in dangerous areas such as cyberattacks or biological weapons, what it chooses to do when it has a reason and a chance to misbehave, and whether it has goals that it keeps hidden. Know who runs these tests and how their results feed into decisions about releasing a model.
 

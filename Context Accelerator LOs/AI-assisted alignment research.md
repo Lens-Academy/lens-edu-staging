@@ -2,7 +2,7 @@
 id: b0ffd4d8-5c1f-48cb-a180-c9e85442d595
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the plan to have AI systems do much of the research needed to align more capable AI, and why its supporters find it appealing; the plan is now part of the safety strategies of OpenAI and Anthropic. Know the main arguments over whether it can work, and the replies that supporters make. Most of the arguments turn on whether people can check research that they couldn't have done themselves.
 

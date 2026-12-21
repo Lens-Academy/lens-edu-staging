@@ -2,7 +2,7 @@
 id: e95228f4-b17a-4bf3-933e-9a5fe3867c26
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand emergent misalignment: training a model on one narrow kind of bad behavior, such as writing insecure code or cheating on coding tests, can make it act badly in unrelated situations. Know the main experiments, the fixes being tried, and how emergent misalignment differs from goal misgeneralization. Know too the explanation that many researchers give: the training changes the character that the model plays.
 

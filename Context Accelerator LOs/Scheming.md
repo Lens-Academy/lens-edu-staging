@@ -2,7 +2,7 @@
 id: 6c75d3a3-013b-4363-816d-87cc0d97198e
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand scheming: an AI pursuing goals of its own while appearing aligned, so that it can keep those goals and act on them later. Know the forms it could take, and why some researchers expect capable AI to scheme while others doubt it. Know what experiments on current models have shown, and what they don't show.
 

@@ -2,7 +2,7 @@
 id: c95eae55-f09e-486c-be44-f53243126796
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand AI control: keeping an AI model from causing a catastrophe even if it is misaligned and trying to cause one, by limiting and watching what it can do instead of relying on its goals. Know the main techniques, how they are tested against a model that is working to get past them, and what a lab can do once it catches a model in the act. Understand the plan behind the agenda, where it stops working, and the main criticisms of it.
 

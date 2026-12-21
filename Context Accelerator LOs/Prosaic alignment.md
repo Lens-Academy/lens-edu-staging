@@ -2,7 +2,7 @@
 id: 7f7bac72-afae-46c6-98d3-bb5f96f87601
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what people mean by prosaic alignment: work that assumes advanced AI will come from scaling up today's methods, and so tries to align today's models with today's training methods. Know the methods that people refer to by name and what each is meant to fix. Know why each one mainly shapes how a model behaves in situations like those it was trained on, rather than settling what the model aims at. Know how this approach differs from work meant to apply however advanced AI is built.
 

@@ -2,7 +2,7 @@
 id: fddec4f2-de19-4915-895a-32b0401839e0
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a picture of the companies that build the most capable AI, as of December 2026: who they are, how they make money and why only a handful of them keep up at the frontier. A few advantages explain most of the gap between these companies and everyone else. They range from compute, and the money to pay for it, to products that already reach large numbers of users.
 

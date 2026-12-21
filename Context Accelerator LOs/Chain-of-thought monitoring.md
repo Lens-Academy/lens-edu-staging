@@ -2,7 +2,7 @@
 id: 44296e25-d91f-45db-888e-4ff31264c774
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand chain-of-thought monitoring: reading the reasoning that a reasoning model writes out, usually with another AI model, to catch it planning to misbehave. Know why this works on current models, and the ways the written reasoning can stop showing what really drives a model, including training that teaches the model to hide its intent. Know the evidence, as of December 2026, that frontier models are getting harder to monitor this way.
 

@@ -2,7 +2,7 @@
 id: 4e3106f5-2efb-405f-9d83-cc83a1cf61bf
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the proposals to make AI safe by limiting it rather than by giving it the right goals: cutting it off from the world, letting it only answer questions, giving it no goals of its own, or making it short-sighted or content with "good enough". Know the main arguments that such limits won't hold against a superintelligence, and how AI control takes up the idea for less capable systems.
 

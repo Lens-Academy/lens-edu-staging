@@ -2,7 +2,7 @@
 id: c5122ddb-b902-43bc-b354-056dbf6848b2
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what AI developers do to stop people using their models to cause serious harm, such as getting help with a cyberattack or a biological weapon. Know the main safeguards and what each one does, from what a model learns in training to who is allowed to use it. Know how jailbreaks get around them, and why releasing a model's weights lets anyone strip most of them away.
 
