@@ -2,7 +2,7 @@
 id: 2e5c1d61-65c4-47d3-a28c-315bef9950a1
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why companies and governments build advanced AI despite its risks, covering profit, competitive pressure, ideology and expected benefits, and how these motives reinforce each other.
 

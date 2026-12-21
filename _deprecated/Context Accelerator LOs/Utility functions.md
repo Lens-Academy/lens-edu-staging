@@ -2,7 +2,7 @@
 id: 7db21092-f07c-4498-b1cc-21a0e8ad136c
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how a utility function represents an agent's preferences as numbers that rank outcomes, which preferences can be represented this way, and what it means for an agent to maximize one.
 

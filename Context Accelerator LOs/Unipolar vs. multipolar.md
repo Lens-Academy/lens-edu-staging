@@ -2,7 +2,7 @@
 id: 182beead-9b49-4c73-8640-c37c88611d2e
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the difference between unipolar and multipolar futures. In a unipolar future, a single AI or other actor ends up dominant; in a multipolar future, power remains in the hands of many competing actors.
 

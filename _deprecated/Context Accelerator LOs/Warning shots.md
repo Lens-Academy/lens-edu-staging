@@ -2,7 +2,7 @@
 id: 8e8b2836-5fba-4358-9b3b-8425b3a4c637
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what an AI warning shot is, why some strategies count on one prompting action before a catastrophe, and the main reasons we might not get one or might not respond well to it.
 

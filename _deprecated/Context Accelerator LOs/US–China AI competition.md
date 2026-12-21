@@ -2,7 +2,7 @@
 id: 3d3abb1d-5b96-40a3-9afd-9f68f7ff2357
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe where the US and China each stand in AI as of November 2026: who leads on chips and computing power, where the talent comes from, how far behind Chinese models are, and what each government is aiming for.
 

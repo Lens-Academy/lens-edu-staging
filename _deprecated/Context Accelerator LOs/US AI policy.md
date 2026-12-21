@@ -2,7 +2,7 @@
 id: 0e7ac152-2499-4f9a-bf5e-a46efec3807b
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main federal US approaches to AI since 2025, including recent executive orders and the White House frontier accord, and explain the main arguments for and against federal preemption of state AI laws.
 

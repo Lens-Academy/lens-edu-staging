@@ -2,7 +2,7 @@
 id: ab520501-c8f8-4628-9060-7aafca07ecdd
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how disclosure rules and whistleblower protections help outsiders learn about risks inside AI companies, give examples of each, and describe their main limits.
 

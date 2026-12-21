@@ -2,7 +2,7 @@
 id: bdad0b11-904c-476e-b783-78f01c769f94
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Distinguish training a model from running it (inference), and compare their costs, hardware and roles, including why the compute used to train a model can afterwards run very many copies of it.
 

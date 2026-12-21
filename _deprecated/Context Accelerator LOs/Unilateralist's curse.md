@@ -2,7 +2,7 @@
 id: 8bdf4ad7-90a2-4ea8-bdd6-d6048e13afa6
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why a risky action that any one of many well-meaning actors can take alone gets taken too often, and describe norms that reduce this, such as deciding jointly and treating others' restraint as evidence.
 
