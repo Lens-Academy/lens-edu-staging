@@ -2,7 +2,7 @@
 id: 476cdd4d-bb92-4d50-bd19-4f38d7b636d6
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the case that society and the AI safety field may be unable to judge which AI safety plans will work before it's too late, the main replies to it, and the view that political will matters more than research.
 

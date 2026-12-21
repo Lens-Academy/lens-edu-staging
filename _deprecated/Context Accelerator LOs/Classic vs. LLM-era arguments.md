@@ -2,7 +2,7 @@
 id: c1727311-6efa-4f4a-9297-20552d400c94
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how classic AI risk arguments built on idealized goal-directed optimizers apply to systems made by pretraining and reinforcement learning, and the main views on which of their steps still hold.
 

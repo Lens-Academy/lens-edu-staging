@@ -2,7 +2,7 @@
 id: 622c00c9-a943-4c6e-828e-7c7407ee6b8a
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how developers can shape a model's values and knowledge during pretraining by filtering or adding training data, what early experiments found, and how this differs from safety training done after pretraining.
 

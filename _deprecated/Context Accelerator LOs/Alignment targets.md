@@ -2,7 +2,7 @@
 id: 68ac2308-4550-4029-a4c6-9f63bb6c25ed
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Compare proposals for what advanced AI should be aligned to, from following its operators' intentions or accepting correction to pursuing idealized human values, and explain the main risk each one leaves open.
 

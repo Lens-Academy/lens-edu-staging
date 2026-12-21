@@ -2,7 +2,7 @@
 id: fdb612cc-e0b1-43f0-8f48-aa131145fef0
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how researchers hope to supervise AI systems on tasks too hard for people to check, and why those methods might stop working once AI far exceeds its overseers.
 

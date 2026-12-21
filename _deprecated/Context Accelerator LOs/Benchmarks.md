@@ -2,7 +2,7 @@
 id: f19a40ad-d405-4501-a6c9-2e3ab9f0e676
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how benchmarks are used to measure AI capabilities, and judge what a benchmark score does and doesn't tell you about a model's abilities in real use.
 

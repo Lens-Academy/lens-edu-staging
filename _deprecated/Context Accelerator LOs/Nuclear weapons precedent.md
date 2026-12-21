@@ -2,7 +2,7 @@
 id: f15dc589-e960-4868-8c38-fafe2fa75573
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how nuclear weapons were built and then governed, from the Manhattan Project to arms control and nonproliferation, and explain which lessons carry over to AI and where the comparison breaks down.
 

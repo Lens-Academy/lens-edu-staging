@@ -2,7 +2,7 @@
 id: 87a8586f-dd72-427d-8171-31696d67e8f9
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main proposals for government-led and international AGI projects, and explain the main arguments for and against each.
 

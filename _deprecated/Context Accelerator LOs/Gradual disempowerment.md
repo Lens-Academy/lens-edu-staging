@@ -2,7 +2,7 @@
 id: 3106f1d9-fe1f-437c-9740-cb325d32797c
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how AI replacing human labor and decision-making could steadily erode people's influence over economies, states and culture without any takeover, and describe the main objections to this argument.
 
