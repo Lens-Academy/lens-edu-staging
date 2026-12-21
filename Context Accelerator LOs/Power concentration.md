@@ -2,7 +2,7 @@
 id: ca8e57db-6484-4b0d-9676-9b7b24cacff9
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the risk of a small group using advanced AI to concentrate power in themselves. This power could be more extreme than anyone has held before: historically, power has always depended on the cooperation of many people, but advanced AI could make that cooperation unnecessary. Be able to describe routes and scenarios by which power concentration could happen, and distinguish power concentration risks from AI takeover.
 

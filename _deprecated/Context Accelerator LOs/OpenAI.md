@@ -2,7 +2,7 @@
 id: 23752e57-47f9-427b-b7e2-b6f8a4b85e89
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how OpenAI went from a nonprofit research lab to a leading AI company with a for-profit arm, who leads it, and what it says about AI risk and how to manage it.
 

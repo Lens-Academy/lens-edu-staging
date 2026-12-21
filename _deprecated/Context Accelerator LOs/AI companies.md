@@ -2,7 +2,7 @@
 id: 1a25c232-aca6-4c42-a468-48c5c06f0038
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what makes an AI company a frontier AI company, describe the main ways such companies earn money, and explain why the cost of compute and other advantages keep the frontier concentrated in a few companies.
 

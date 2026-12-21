@@ -2,7 +2,7 @@
 id: 149a3442-e920-45f7-b4f6-7f09f19c0a92
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why stolen model weights undo other safeguards, describe the main ways weights could be stolen, and judge how far frontier AI companies' security is from stopping a top nation-state attacker.
 

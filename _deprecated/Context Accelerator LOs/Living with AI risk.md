@@ -2,7 +2,7 @@
 id: 46e327c2-fede-4bed-86d9-9866b81c6531
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Recognise common unhelpful reactions to taking AI risk seriously, such as panic, burnout, despair and reckless action, and choose responses that keep you effective and well over years of uncertainty.
 

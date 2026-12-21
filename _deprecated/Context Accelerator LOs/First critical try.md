@@ -2,7 +2,7 @@
 id: c348cdbc-f6c5-46e0-982e-f33c350a2a63
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the first-critical-try argument for why trial and error can't be relied on to align powerful AI, tell it apart from common misreadings, and describe where critics such as Paul Christiano disagree.
 

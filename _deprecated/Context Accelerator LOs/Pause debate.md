@@ -2,7 +2,7 @@
 id: 67a61c7f-9602-413f-8586-5e6f38faf29a
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main kinds of proposed pause or slowdown on frontier AI development, what each would need in order to work, and the strongest arguments for and against them.
 
