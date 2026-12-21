@@ -66,6 +66,7 @@ source:: [[../Lenses/C-Acc L1 M4 - The limitations of maps]]
 slug:: m4-4-thinking-about-research-agendas
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - Thinking about research agendas - In this submodule]]
 source:: [[../Lenses/C-Acc L1 M4 - Thinking About Research Agendas]]
 
 # Submodule: 4.5 Exercises
