@@ -53,6 +53,8 @@ slug:: m6-4-difficult-career-decisions
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - Making difficult career decisions - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - When AI safety work can do harm]]
 
 ## Lens:
