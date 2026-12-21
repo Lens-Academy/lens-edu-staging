@@ -31,6 +31,9 @@ source:: [[../Lenses/C-Acc L1 M6 - Opportunities beyond existing background]]
 slug:: m6-2-pathways-into-ai-safety
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M6 - Pathways into AI Safety - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - Pathways into AI safety]]
 
 ## Lens:
