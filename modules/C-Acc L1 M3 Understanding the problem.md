@@ -11,8 +11,11 @@ slug:: m3-in-this-module
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Introduction]]
 
-# Submodule: 3.1 Cognitive superpowers
-slug:: m3-1-cognitive-superpowers
+# Submodule: 3.1 Asymmetries in capabilities and risks
+slug:: m3-1-asymmetries-in-capabilities-and-risks
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Asymmetries in capabilities and risks - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Sources of advantage for digital agents over biological agents]]
