@@ -80,6 +80,7 @@ slug:: m1-4-ai-timelines
 source:: [[../Learning Outcomes/Preparing for short timelines]]
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M1 - AI timelines - In this submodule]]
 source:: [[../Lenses/C-Acc L1 M1 - AI timelines]]
 
 # Submodule: 1.5 Exercises
