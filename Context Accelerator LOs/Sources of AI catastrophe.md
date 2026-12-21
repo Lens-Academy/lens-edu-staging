@@ -2,7 +2,7 @@
 id: bb91e155-3265-48b1-b004-c9a4db484055
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a picture of the main places an AI catastrophe could come from. An AI could competently pursue goals that nobody intended; people could give an AI harmful goals; competition and other pressures could push many actors toward an outcome none of them wanted; or an AI could make a serious mistake because it isn't capable enough. Know how the familiar labels (misalignment, misuse, structural risk and accident) map onto these four sources, and why mistakes count even when the concern is existential risk.
 

@@ -2,7 +2,7 @@
 id: 832f8406-e37d-4535-b782-9b6505578cb9
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how competition between AI companies, and between countries, can push each of them to move faster and cut corners on safety, even when many of them would rather be careful. Part of the pressure comes from the alignment tax: the extra cost of making AI safe compared with a less careful alternative (the term is used loosely, and is sometimes called a "safety tax"). Simple game theory shows when actors in a race could still slow down together, and racing is one case of a wider pattern, sometimes called Moloch, in which competition produces outcomes nobody wants.
 

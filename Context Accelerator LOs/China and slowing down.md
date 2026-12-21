@@ -2,7 +2,7 @@
 id: 97c40eb4-cca2-4913-89d1-62dffb882152
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the debate over whether slowing down AI development in the US would hand the lead to China. Some people argue that the US and its allies must stay ahead of an authoritarian rival. Others argue that the greater danger is racing to build AI that nobody can yet control, and that the two countries might slow down together. Know the main arguments on each side, and the questions of fact and judgment that the arguments turn on.
 

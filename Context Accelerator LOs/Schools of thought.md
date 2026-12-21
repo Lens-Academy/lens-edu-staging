@@ -2,7 +2,7 @@
 id: cbb0c20a-985a-4bc5-b7ad-532bf8fee13b
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what clusters of views exist among those who have thought seriously about AI safety. Well-informed people disagree about AI timelines, takeoff speed, the difficulty of alignment, and the feasibility of coordination. Observers have identified different schools of thought in the field, like "uniformitarians" and "catastrophists", or different strategic camps.
 

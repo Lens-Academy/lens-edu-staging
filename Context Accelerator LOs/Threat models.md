@@ -2,7 +2,7 @@
 id: 6bf357a2-0cba-4fd8-ab6b-6b2fb52f5696
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what people in AI safety mean by a threat model: a concrete story of how AI could lead to harm, specific enough to show where the path to harm could be stopped. Know how a threat model differs from naming a broad kind of risk, such as "misuse" or "misalignment". Be able to tell a well-specified threat model from a vague one by breaking it into the steps that it depends on.
 

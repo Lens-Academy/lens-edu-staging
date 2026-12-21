@@ -2,7 +2,7 @@
 id: 8c1ae841-e6c4-4631-99d6-8049f61f10b4
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why companies and governments keep building advanced AI, even though many of the people doing it say it could go catastrophically wrong. Know the main forces behind it: profit and the money already invested, competition between companies, national power, the benefits people expect, and beliefs about progress and the future. Know, too, the reasons builders give for going ahead despite the risks, and what each one assumes.
 
