@@ -2,7 +2,7 @@
 id: 7a50575c-5193-40b5-a9fb-9dcfe806ae47
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how RLHF trains a model toward outputs people rate highly, using a reward model learned from human comparisons, and why this can reward outputs that look good rather than outputs that are good.
 

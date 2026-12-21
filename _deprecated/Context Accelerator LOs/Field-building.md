@@ -2,7 +2,7 @@
 id: c71b51da-6b55-48e0-8900-4b93b66d5f00
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how courses, fellowships, student groups and organizations grow the AI safety field, describe the case for a wide funnel and the case for careful selection, and name ways field-building can go wrong.
 

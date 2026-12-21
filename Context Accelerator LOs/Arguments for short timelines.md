@@ -2,7 +2,7 @@
 id: f56e9a5b-e6f3-484b-b17a-134ddb04f126
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the case for AGI arriving in the next couple of years. People with short timelines cite a few lines of evidence: trends in AI capabilities and the inputs that go into them, the idea that AI could speed up its own progress, and data about AI companies that suggests it's already starting to do so. Understand these arguments and what assumptions they rely on to work.
 

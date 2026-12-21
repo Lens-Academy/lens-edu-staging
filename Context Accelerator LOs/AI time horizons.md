@@ -2,7 +2,7 @@
 id: 3eb9931c-50f1-4247-8fd6-58eb07318b8a
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the idea of AI systems having time horizons, measured by the length of tasks they can do. Task length is defined in terms of how much time the task takes for human experts.
 

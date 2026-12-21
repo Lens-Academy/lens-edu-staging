@@ -2,7 +2,7 @@
 id: efae4049-b552-484c-9f64-d0f1adf07e0a
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the scale of the AI data center buildout and its electricity needs, explain why power has become a key constraint, and outline the main controversies around it.
 

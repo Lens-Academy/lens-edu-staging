@@ -2,7 +2,7 @@
 id: eff426bc-25b8-4a97-b49d-fee4d7d5c7d5
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what an AI model is in the mathematical sense, and why a trained model amounts to its weights, so that anyone with a copy of the weights can run the model without repeating its training.
 

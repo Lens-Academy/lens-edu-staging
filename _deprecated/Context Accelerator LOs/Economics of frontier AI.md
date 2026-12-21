@@ -2,7 +2,7 @@
 id: 83bb647b-186e-4ab3-ad9b-ca6ba5fbe3ca
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the rough scale of money going into frontier AI, what it is spent on, where revenue comes from, and who carries the cost of spending far ahead of revenue.
 

@@ -2,7 +2,7 @@
 id: 8131f27c-91eb-433a-b834-7fa142f4950a
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what it means for a field to be "pre-paradigmatic", and the argument that AI alignment is a pre-paradigmatic field. On this view, AI alignment has not yet settled on its core concepts, problems and methods. Researchers disagree not only about the answers, but about what would even count as progress.
 
