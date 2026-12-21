@@ -2,7 +2,7 @@
 id: 89f0c5b8-e557-47ea-bc24-988f431067a8
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what scheming is and how it relates to deceptive alignment, alignment faking, sandbagging and the treacherous turn, what a model would need in order to scheme, and what experiments on current models have and haven't shown.
 

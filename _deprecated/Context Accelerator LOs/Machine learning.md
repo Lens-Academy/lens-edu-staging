@@ -2,7 +2,7 @@
 id: d668aae7-4278-4bdb-b771-5931b1178f5a
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how training turns examples and an objective into a system's behavior, and explain why the result reflects what scored well in training, which can differ from what its developers meant.
 

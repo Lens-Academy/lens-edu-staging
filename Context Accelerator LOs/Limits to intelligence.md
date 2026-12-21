@@ -2,7 +2,7 @@
 id: a4ff8b66-505f-4b43-b38b-d7cdb2c48aae
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the debate over how far beyond human intelligence it's possible for an AI to go, and how much that helps it achieve real-world goals. Intelligence has limits, but by itself, that doesn't mean those limits are anywhere near the human range.
 

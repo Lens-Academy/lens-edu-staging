@@ -2,7 +2,7 @@
 id: 2a7291e2-d25c-4710-baf1-f62a6e3fb824
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main schools of thought within AI safety, including catastrophist and uniformitarian views of how AI will go and the main strategic camps, what each believes, and the disagreements that divide them.
 

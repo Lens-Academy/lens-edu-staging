@@ -2,7 +2,7 @@
 id: e9fd7b7f-9385-424d-b2f3-b94c2bf10afd
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main positions on how hard aligning advanced AI will be, from fairly easy through hard but solvable to extremely hard, and the arguments and evidence each side uses, including how each reads current models' behavior.
 

@@ -2,7 +2,7 @@
 id: 2175ef5c-a9b0-4bcc-bd1f-82061209b3ca
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how AI is changing scientific research, and what still limits it. Know about the main examples of what AI has done, from predicting the structure of proteins to solving major open problems in mathematics.
 

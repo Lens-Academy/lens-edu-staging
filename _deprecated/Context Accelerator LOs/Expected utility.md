@@ -2,7 +2,7 @@
 id: ce0a030b-ff20-4d50-af4d-8819dddbe94c
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Calculate an option's expected utility, explain how an expected utility maximizer chooses between gambles, and describe what the von Neumann–Morgenstern theorem and coherence arguments do and don't show about AI systems.
 

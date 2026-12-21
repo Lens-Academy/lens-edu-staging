@@ -2,7 +2,7 @@
 id: e97d3565-c56e-429f-b4de-060700724267
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how Google DeepMind became Google's main AI lab, its major results from AlphaGo to Gemini, how being part of Google shapes it, and what it and its leaders say about AI risk.
 
