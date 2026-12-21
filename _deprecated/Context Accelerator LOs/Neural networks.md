@@ -2,7 +2,7 @@
 id: a07ab054-ce17-4da7-8735-cf2a6eec8a7d
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain in plain terms what a neural network is, how it relates to deep learning, and why neural networks went from a niche approach to the basis of modern AI once enough data and compute became available.
 

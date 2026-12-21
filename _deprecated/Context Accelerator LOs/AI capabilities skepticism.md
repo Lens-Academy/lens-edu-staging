@@ -2,7 +2,7 @@
 id: f83592ed-a504-4126-a38e-c20028d3d7b9
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main views that current AI is overhyped, the arguments behind each, and the confusions in common versions such as "it just predicts the next token".
 

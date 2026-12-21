@@ -2,7 +2,7 @@
 id: 07e4ac75-5653-455f-b063-31ae1a73ecf3
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what a large language model is and what it does when it generates text, how prompts and context steer its output, and why LLMs became the main route toward general-purpose AI.
 

@@ -2,7 +2,7 @@
 id: 40fb186f-62f5-45b5-b090-55721176fe5f
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the sharp left turn hypothesis, including the argument that many tasks reward the same general capabilities while nothing comparable pulls a system toward its intended values, and the main reasons critics doubt it.
 

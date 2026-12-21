@@ -2,7 +2,7 @@
 id: f3957079-f915-41f6-85d7-c6283ab677f1
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe what a misaligned AI takeover short of human extinction could look like, and explain the main arguments for and against expecting such an AI to keep humans alive.
 

@@ -2,7 +2,7 @@
 id: 32e71ba2-328e-455a-a407-671f24e9aed4
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how reading a model's chain of thought can catch misbehaviour, why that reasoning may be unfaithful or become illegible, and which training and design choices could preserve or destroy this window.
 

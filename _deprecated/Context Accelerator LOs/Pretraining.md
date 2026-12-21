@@ -2,7 +2,7 @@
 id: 52964a4d-6603-4bd5-92b8-a874cfcb09e0
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how training a model to predict the next token across huge amounts of text gives it broad knowledge and skills, and describe what a pretrained base model can and can't do before further training.
 

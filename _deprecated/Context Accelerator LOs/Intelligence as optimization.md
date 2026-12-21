@@ -2,7 +2,7 @@
 id: d19b0c3a-3883-4478-b7d6-8cf7f0741c9b
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe intelligence as the ability to steer the world into narrow target states across many domains, contrast it with other definitions, and explain why differences between humans may be a poor guide to how capable AI could be.
 

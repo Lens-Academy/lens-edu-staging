@@ -2,7 +2,7 @@
 id: 6058af34-4e68-47f4-958e-d99595406394
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Judge what a reported AI safety demo or finding does and doesn't show: how the behavior was produced, how realistic the setup was, whether the model knew it was tested, what news coverage changed, and how far the result generalizes.
 
