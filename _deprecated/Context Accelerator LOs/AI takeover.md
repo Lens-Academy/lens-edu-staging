@@ -2,7 +2,7 @@
 id: c4ff11c1-dbb7-4567-af96-4bd2d921ed48
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what AI takeover, loss of control and human disempowerment mean, how they differ from extinction and from human misuse of AI, and what successionists believe about AI replacing humans.
 

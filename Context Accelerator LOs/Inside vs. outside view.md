@@ -2,7 +2,7 @@
 id: d9843cba-dbcd-4e01-80a4-332754b77060
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand two approaches to forecasting: the inside view, which reasons from the details of the case itself, and the outside view, which reasons from how comparable cases turned out. Be aware that the outside view reaches different conclusions depending on your choice of reference class. Know about some reference classes people use for AI risk, such as earlier technological revolutions and humans meeting less intelligent species. Also distinguish this sense of "inside view" from the sense of "having your own model as opposed to deferring to others".
 

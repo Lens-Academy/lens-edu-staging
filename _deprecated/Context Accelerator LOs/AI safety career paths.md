@@ -2,7 +2,7 @@
 id: 8adda02f-5fea-4216-b98c-dbbde3b0d3fc
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Compare the main ways to work on AI safety, inside and outside safety organizations, and explain what employers currently look for, how people typically get in, and which skills the field is shortest of.
 

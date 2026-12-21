@@ -2,7 +2,7 @@
 id: c7703871-26db-4f68-aa95-aed264fb2cdc
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why a safe long-term future needs existential risk to fall and stay low, not just each danger to be survived in turn, and what kinds of change could achieve this (what Toby Ord calls existential security).
 

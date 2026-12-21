@@ -2,7 +2,7 @@
 id: a384150b-0ffb-4409-aaf2-818da62d5577
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Name the main technical AI safety agendas, such as alignment training, scalable oversight, interpretability, evaluations and AI control, and say which problem each one tries to solve.
 

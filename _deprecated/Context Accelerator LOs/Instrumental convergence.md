@@ -2,7 +2,7 @@
 id: 314f41b8-35c9-4d40-848d-2f7ed0e19c5a
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why agents with very different final goals would tend to pursue the same subgoals, such as staying switched on, gaining resources and keeping their goals, and what this implies for misaligned AI.
 

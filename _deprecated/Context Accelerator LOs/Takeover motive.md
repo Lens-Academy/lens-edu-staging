@@ -2,7 +2,7 @@
 id: 4c5b1187-4363-480f-9ab9-362f78b0253a
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why an AI pursuing goals different from ours could have reasons to take control away from humans without any hostility, and what makes those reasons stronger or weaker.
 
