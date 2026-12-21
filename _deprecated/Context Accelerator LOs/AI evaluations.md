@@ -2,7 +2,7 @@
 id: 3a1b4ca8-ee34-4993-b7d7-c22f5691a701
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how AI models are tested for dangerous capabilities and misaligned behavior, and judge what a passed or failed test does and doesn't show about a model's risk.
 

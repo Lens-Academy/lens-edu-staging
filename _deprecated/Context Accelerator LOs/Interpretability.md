@@ -2,7 +2,7 @@
 id: c5928a87-923e-46e7-82ca-8149a56573c6
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how researchers try to read what a model is computing from its internal activations, what current methods can and can't yet show, and why this could catch misalignment that testing behaviour would miss.
 

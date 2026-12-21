@@ -2,7 +2,7 @@
 id: 3e8695a1-730e-4a38-b08b-865230d9ec12
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what it means for an AI system to be corrigible, why instrumental convergence gives a goal-directed AI reasons to resist correction or shutdown, and how corrigibility differs from alignment.
 

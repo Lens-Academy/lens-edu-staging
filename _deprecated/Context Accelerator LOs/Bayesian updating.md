@@ -2,7 +2,7 @@
 id: 30efcd3b-06f1-4c65-903b-e7344facb17b
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Update your confidence in a claim by asking how much more likely the evidence is if the claim is true than if it is false, and combine this with how plausible the claim was beforehand.
 

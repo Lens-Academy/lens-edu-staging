@@ -2,7 +2,7 @@
 id: bfbd0019-554f-41d1-9731-0bc79c54a64e
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how the capability of an AI model relates to variables like its size and how long it was trained. Scaling laws underlie spending on AI and many predictions of fast AI advancement. Understand what can and can't be predicted from scaling laws, and know about two broader ideas: the scaling hypothesis and the bitter lesson.
 

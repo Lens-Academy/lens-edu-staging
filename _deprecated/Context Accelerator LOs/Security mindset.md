@@ -2,7 +2,7 @@
 id: 9d62a0ab-40f2-4404-8dee-1f6ae3e618ac
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the security mindset: asking how a plan could fail or be defeated, and resting safety on a few well-checked assumptions rather than on patching failures you happen to imagine. Use premortems and red-teaming to apply it.
 

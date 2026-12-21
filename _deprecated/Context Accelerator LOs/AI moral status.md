@@ -2,7 +2,7 @@
 id: eafa34b5-b9b8-4ef5-9b19-b35e701c5dab
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main views on whether AI systems could be conscious or have interests that matter morally, the arguments for each, and the risks of both over- and under-attributing moral status.
 

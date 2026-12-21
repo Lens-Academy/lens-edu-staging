@@ -2,7 +2,7 @@
 id: 362ec654-0ed3-4094-bacb-a7f97cda028f
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe what US and allied export controls on AI chips and chipmaking tools to China cover, how they have changed since 2022, and the main ways they have been worked around.
 

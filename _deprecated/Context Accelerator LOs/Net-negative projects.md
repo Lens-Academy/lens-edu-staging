@@ -2,7 +2,7 @@
 id: 468b78b6-4534-4265-b45f-7e9aefc172f7
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Spot the main ways a well-intended AI safety project can do more harm than good, and judge when holding back is the better choice.
 

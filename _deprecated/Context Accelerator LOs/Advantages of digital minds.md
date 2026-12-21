@@ -2,7 +2,7 @@
 id: 42e483f9-9c1c-45c7-bdc7-2174bba35e86
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how AI systems could outcompete humans even at human-level intelligence, by running faster, being copied in large numbers, sharing what each copy learns, and escaping biological limits such as brain size and sleep.
 
