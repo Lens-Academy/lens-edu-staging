@@ -2,7 +2,7 @@
 id: 39dc8aae-7be0-48f5-b208-5ec8dd36e727
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main arguments for and against people concerned about AI risk working at frontier AI companies, including the "build it safely first" case, the "ten people on the inside" case, and worries about racing and incentives.
 

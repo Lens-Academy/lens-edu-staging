@@ -2,7 +2,7 @@
 id: 722a7a90-b122-4ca8-a21e-7a4124adb64c
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know what current forecasts say about when advanced AI will arrive, as of late 2026. Be aware of who's making these predictions, and conscious of which different milestones they're framing their predictions around.
 

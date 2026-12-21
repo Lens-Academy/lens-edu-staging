@@ -2,7 +2,7 @@
 id: 77cd685a-4009-406e-a9fe-5a2d40c707ca
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Tell apart the main kinds of work on AI risk, from research and policy to operations, say what each involves and depends on to succeed, and name ways to contribute without a full-time safety job.
 

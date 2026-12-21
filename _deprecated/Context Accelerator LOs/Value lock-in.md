@@ -2,7 +2,7 @@
 id: ba993ed6-39bd-40b5-b7bf-6e36607cb928
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how advanced AI could make values or power structures effectively permanent, give the main arguments for and against this happening, and say why lock-in is a concern even if AI is aligned.
 

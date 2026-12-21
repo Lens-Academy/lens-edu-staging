@@ -2,7 +2,7 @@
 id: 317b80e4-0eda-435f-97b4-2b9f5de0ea28
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Be familiar with the detailed scenarios people have written about how advanced AI could play out. Understand why such scenarios are useful, but also what their limitations are. The most influential is AI 2027. You should know its general storyline, how it compares with other scenarios, and how it's been criticised and defended.
 

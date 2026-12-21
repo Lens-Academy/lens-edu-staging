@@ -2,7 +2,7 @@
 id: c06b7c77-b6ff-49fe-a287-7862e60e4454
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what people mean by existential risk, how it's different from major or even catastrophic risks in general, and why some people treat it as an important category. An existential disaster is one that permanently ruins humanity's long-term potential, without the possibility of recovery. Understand that existential risk isn't synonymous with human extinction, and be able to name non-extinction existential disasters. Understand how existential risks from AI fit in with other AI concerns.
 

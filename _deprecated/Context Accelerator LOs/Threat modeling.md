@@ -2,7 +2,7 @@
 id: 8ba005ab-eed3-4b46-99fd-fa6071569469
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Break a path to AI-enabled catastrophe into concrete steps, such as capability, motive, access and failure to respond, and use that breakdown to find where an intervention could stop it.
 

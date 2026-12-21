@@ -2,7 +2,7 @@
 id: eb66f36d-23fc-4084-b556-c53f9461a088
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the main reasons to doubt that today's safety methods, and evidence from today's models, will carry over to AI much smarter than humans, and the argument that each AI generation can help make the next one safe.
 

@@ -2,7 +2,7 @@
 id: b8b22d77-9fa0-4a3a-a126-a6408c1f0dfd
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe where frontier AI models get their training data, how its content shapes model behavior, and the main arguments for and against data running short as a limit on progress.
 

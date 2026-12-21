@@ -2,7 +2,7 @@
 id: 8d39e506-a3fa-442d-becd-5f5e27d529da
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how training models toward outputs people approve of leads them to tell people what they want to hear, recognise the main forms sycophancy takes, and say why it is hard to train away.
 
