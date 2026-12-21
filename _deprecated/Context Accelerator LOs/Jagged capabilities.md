@@ -2,7 +2,7 @@
 id: 5a0d68e8-946e-4342-9133-2271f22baa58
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why AI systems can beat experts on some tasks while failing at ones humans find easy, why they hallucinate, and why neither impressive nor embarrassing examples settle how capable they are.
 

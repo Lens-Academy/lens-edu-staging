@@ -2,7 +2,7 @@
 id: ff3086ee-f06a-418c-a041-e3296a0284f3
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main existing international efforts on AI (the summit series, UN processes and the International AI Safety Report), what each has produced, and how far each is from binding rules on advanced AI.
 

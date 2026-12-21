@@ -2,7 +2,7 @@
 id: 216eab50-8798-42f2-ad47-ba45ff251e0e
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how militaries use AI, from targeting support to autonomous weapons, and explain how military AI could cause unintended escalation and feed a race that makes safe AI development harder.
 

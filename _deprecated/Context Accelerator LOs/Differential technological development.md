@@ -2,7 +2,7 @@
 id: 3a5b32e8-0099-4956-895b-90de6d7a0877
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain differential technological development and defensive acceleration (d/acc), give examples of protective technologies they would speed up, and describe why many think the idea is hard to apply in practice.
 

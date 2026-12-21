@@ -2,7 +2,7 @@
 id: a349659c-6c53-449a-b038-60b3f990b23a
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Outline the main stages in the history of AI safety, from early warnings through the rationalist and effective altruist years to mainstream attention after 2022, and explain how each stage shaped today's organisations, research and disputes.
 

@@ -2,7 +2,7 @@
 id: ea064760-3f30-4be9-9ba4-e45795fe1fda
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how a reinforcement learning system improves by taking actions and receiving rewards, how this differs from learning from labelled examples, and why it can find strategies that no human showed it.
 

@@ -2,7 +2,7 @@
 id: 577a2e74-46d6-46f4-b621-144293a8bce3
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how competition between AI companies and between countries rewards speed over safety, what the alignment tax is and how its size affects racing, and why racing can persist when every actor would prefer to slow down.
 

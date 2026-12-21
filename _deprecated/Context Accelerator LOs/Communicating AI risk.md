@@ -2,7 +2,7 @@
 id: 4bb9f0d5-4ec7-4323-b891-ea6d0371ff77
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain AI risk to different audiences: find the step a listener doubts and answer that, ask questions and listen one to one, say how confident you are without overstating certainty, and judge how framing affects who joins a coalition.
 

@@ -2,7 +2,7 @@
 id: 4d258518-42dc-4ac6-bf4c-b5f8dc904e35
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Distinguish AI safety, alignment, AI ethics, responsible AI and AI security, explain where they overlap, and recognise which communities tend to use each term.
 
