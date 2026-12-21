@@ -2,7 +2,7 @@
 id: 059c4a0a-fc45-4f28-8699-5cf24b90763b
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Be able to apply the basic concept of "AI alignment" and the distinction between alignment and capability. An aligned AI is one that is trying to do what its developers intend, even if it's causing harm by making mistakes. A misaligned AI is one that has unintended goals or values. Making such an AI more capable doesn't necessarily make it safer, because it may competently pursue the wrong goal.
 

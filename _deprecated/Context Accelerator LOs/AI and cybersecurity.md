@@ -2,7 +2,7 @@
 id: a4183781-90e5-46af-882c-8d7186a9b54a
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how AI can scale up both cyberattacks and cyber defense, whether directed by people or by a misaligned AI, and summarise what current models can and can't yet do in real attacks.
 

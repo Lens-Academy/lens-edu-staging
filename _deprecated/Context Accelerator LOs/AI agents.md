@@ -2,7 +2,7 @@
 id: a4ac5e90-cd4e-493f-b8df-6601117eddb3
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how scaffolding turns a language model into an AI agent that uses tools, memory and a loop to carry out multistep tasks, and tell this sense of "agent" apart from the decision-theoretic one.
 

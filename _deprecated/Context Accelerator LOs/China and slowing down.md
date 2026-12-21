@@ -2,7 +2,7 @@
 id: e8e4932c-0ec0-4e68-bcb2-60eaf342ef5d
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the argument that slowing AI development would hand the lead to China, the main replies to it, and the assumptions about China, verification and loss of control on which the two sides disagree.
 

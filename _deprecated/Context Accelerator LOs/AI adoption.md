@@ -2,7 +2,7 @@
 id: e875e7c3-8148-41e5-aede-8ebc47dcef70
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe roughly how many people and businesses use AI as of late 2026, what they mainly use it for, how use differs between countries, firms and people, and why the speed of adoption matters.
 

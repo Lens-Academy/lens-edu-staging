@@ -2,7 +2,7 @@
 id: 758d4e06-8fb2-4f55-8b26-9c57a0e597e5
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why biological misuse is among the most-discussed catastrophic AI risks, how evaluations and lab safeguards try to manage it, what the main wider defences are, and the main arguments for and against prioritising it.
 

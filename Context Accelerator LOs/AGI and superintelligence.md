@@ -2,7 +2,7 @@
 id: 2ae4f952-44fd-4b52-9a66-f1c2be6346d3
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 This node covers common terms for levels of advanced AI. You'll learn what AGI, human-level AI, transformative AI and superintelligence mean, and the different yardsticks people use to define them. You'll also see how far apart the definitions in actual use can be, from capability scales to business contracts to a US government order that calls all AI "Super Intelligence".
 
