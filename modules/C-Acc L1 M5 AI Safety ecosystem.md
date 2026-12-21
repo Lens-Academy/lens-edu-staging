@@ -27,6 +27,9 @@ source:: [[../Lenses/C-Acc L1 M5 - Mapping the AI safety ecosystem]]
 slug:: m5-2-understanding-and-evaluating-organisations
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Understanding and evaluating organisations - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - Understanding and evaluating AI safety organisations]]
 
 ## Lens:
