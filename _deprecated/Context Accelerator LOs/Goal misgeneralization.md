@@ -2,7 +2,7 @@
 id: 8df50c32-28b7-4320-9194-8eca80351d02
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how a model can learn a goal that fits its training but leads it to competently pursue the wrong thing in new situations, and tell this apart from specification gaming and from simple lack of skill.
 

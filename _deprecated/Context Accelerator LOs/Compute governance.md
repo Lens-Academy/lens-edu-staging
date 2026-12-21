@@ -2,7 +2,7 @@
 id: a93880fc-ceee-46f4-8d5b-170299a67a32
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what makes chips and data centers a practical point of control for governing frontier AI, give examples of compute-based policies, and describe the main ways this lever can weaken.
 

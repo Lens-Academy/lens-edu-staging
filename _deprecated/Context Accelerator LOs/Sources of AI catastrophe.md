@@ -2,7 +2,7 @@
 id: 699b8f72-225c-411f-99c9-5f197a0e4801
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Sort AI catastrophe scenarios by their source (misalignment, misuse, structural dynamics or mistakes from lack of capability), and explain why a solution aimed at one source often leaves the others open.
 

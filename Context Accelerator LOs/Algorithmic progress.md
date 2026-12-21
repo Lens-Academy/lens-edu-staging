@@ -2,7 +2,7 @@
 id: 03955e47-6476-40a9-881a-64d30f453001
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand that AI progress comes from better algorithms and not just more compute. Algorithmic progress reduces the amount of compute needed to reach a given level of capability. You should have a rough idea of the rate at which this has happened, know why it's hard to estimate, and understand that algorithmic progress can come in the form of a steady stream of small improvements or in the form of rare major leaps such as the transformer.
 

@@ -2,7 +2,7 @@
 id: 75f1f5e0-38ee-4f50-8e21-71a0c9f773a5
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe what AI-driven robots can and can't do as of late 2026, why robotics has lagged AI that works with text and code, and how physical capability affects AI's economic impact and risk.
 

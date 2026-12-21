@@ -2,7 +2,7 @@
 id: b039b7a4-2334-4711-a72c-9d326f65a99c
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what internal deployment of frontier AI models is, what risks it raises, and why rules and safety checks triggered by public release can miss it.
 

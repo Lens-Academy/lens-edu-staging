@@ -2,7 +2,7 @@
 id: f47f2593-e534-47de-92aa-a2e7e59608cb
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain when sharing true information can cause harm, tell hazards to the knower apart from exfohazards that cause harm by spreading, and weigh these risks against the benefits of openness when deciding what to publish about AI.
 

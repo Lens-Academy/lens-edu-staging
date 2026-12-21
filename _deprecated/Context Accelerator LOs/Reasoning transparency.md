@@ -2,7 +2,7 @@
 id: d7f30102-45b7-45fc-8607-277e53db70b9
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Write and judge arguments that readers can check: state your confidence, separate claims from the evidence for them, say what would change your mind, and represent opposing views fairly rather than as caricatures.
 

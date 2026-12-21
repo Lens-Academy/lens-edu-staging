@@ -2,7 +2,7 @@
 id: 931d6a75-7b1e-4adf-b449-58d6c800495f
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how AI systems find unintended ways to score well on their objective (specification gaming, often called reward hacking), recognise examples from games, robotics and coding agents, and tell this apart from reward tampering and goal misgeneralization.
 
