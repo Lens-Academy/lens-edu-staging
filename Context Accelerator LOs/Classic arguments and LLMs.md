@@ -2,7 +2,7 @@
 id: d71f7a60-efd9-4c52-8673-04f294f9bbf0
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how the classic arguments for AI risk apply to today's AI systems. Nick Bostrom and early MIRI researchers worked these arguments out for an idealized agent that maximizes a utility function, but today's systems are grown through pretraining and reinforcement learning rather than built around an explicit goal. Know which features of that idealized agent each argument relies on, how language-model systems compare on those features, and which parts different researchers think still hold. These are features of the agent the arguments reasoned about, not claims that every classic writer made about real AI; some also discussed AI that learns its values.
 

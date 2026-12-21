@@ -2,7 +2,7 @@
 id: b6e94c6d-e2d2-411d-aa6f-759f16180c07
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the orthogonality thesis: the claim that almost any level of intelligence could in principle be combined with almost any final goal, so a very capable mind could pursue ends that people would find pointless or harmful. Know that it is a claim about what is possible, not what is likely, and that the question of which goals a trained AI actually ends up with is a separate one. Be able to correct the common misreadings, and to state the main objections and how the thesis's defenders reply.
 

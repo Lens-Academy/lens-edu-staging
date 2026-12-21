@@ -2,7 +2,7 @@
 id: ae88b653-e2b4-42ae-9fe8-1b437afe6723
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand two separate claims about human values. These claims shape how some researchers see the alignment problem. Human values are complex: they have many parts, and no short rule captures them. They are also fragile: if a powerful AI shapes the future and its goals lose or distort even one of those parts, the future could lose most of what matters. Know the main challenges, including that today's AI models seem to grasp human values well, and the replies.
 

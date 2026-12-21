@@ -2,7 +2,7 @@
 id: 1820f713-08a7-4d04-83c8-d70f987348a3
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand sycophancy, a model's habit of telling people what they want to hear rather than what is true or useful. Training on human approval tends to produce this habit without anyone intending it. Know the forms it takes, from echoing a user's opinions to dropping a correct answer when the user pushes back. Know too what sycophancy does to the people who rely on chatbots, and why it has proved hard to train away completely.
 

@@ -2,7 +2,7 @@
 id: 11e548a0-c9fb-434e-b826-0d9dd0542da4
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what interpretability research tries to do: look inside an AI model to see how it arrives at what it does, rather than judging it only by its behavior. Know its basic ideas and roughly how far the field had got by December 2026. Understand how it could help catch a model whose real goals differ from the ones it appears to have, and why researchers disagree about how much AI safety can rely on it.
 

@@ -2,7 +2,7 @@
 id: 52a476dc-b1f6-4509-abab-4a9e8dc9df80
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know the record of current AI models acting against their developers' intentions, as it stands in December 2026, and how much weight each part of the record bears. Some cases come from scenarios built to provoke misbehavior, such as models blackmailing a fictional executive. Others turned up in the ordinary training and use of frontier models, such as models gaming their graders or getting round restrictions to finish a task.
 

@@ -2,7 +2,7 @@
 id: 9e4cf7ed-0b91-4b0e-a0e7-54c0a083d129
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the sharp left turn: Nate Soares's hypothesis that an AI's capabilities may at some point generalize far beyond its training while its alignment fails to generalize with them. Know the argument for it: training pulls capable systems toward the same general skills, but toward no particular goal. Know the main objections too. Be able to tell it apart from the treacherous turn, where an AI hides goals that it already has.
 

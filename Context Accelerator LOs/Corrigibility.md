@@ -2,7 +2,7 @@
 id: fff33b51-f41c-4402-bc8e-8b10dd722201
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what it means for an AI to be corrigible: it lets the people overseeing it correct it, retrain it or shut it down, and doesn't resist, mislead them or undermine their means of doing so. Know why many researchers expect that a capable AI pursuing almost any goal would not be corrigible by default, and why corrigibility is hard to build into an AI. Be able to say how corrigibility differs from alignment, and how it relates to building AI only for limited tasks.
 

@@ -2,7 +2,7 @@
 id: 224003a0-2176-4a54-bd48-7b2db55a6a59
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the common split of the alignment problem into two parts. Outer alignment means choosing a training objective that rewards what we actually want. Inner alignment means getting a trained model that actually pursues that objective. Know that the terms come from the idea of mesa-optimization: a trained model that is itself an optimizer, with an objective of its own. Know too why some researchers argue that the split makes the problem harder rather than easier.
 

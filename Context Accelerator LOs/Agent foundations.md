@@ -2,7 +2,7 @@
 id: 13987850-ce8e-4aed-8dd6-105a1f24d58f
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what agent foundations research is: an attempt to work out the mathematics of agency, such as how an agent should make decisions and how it can reason about a world it is part of. Know why some researchers think alignment can't succeed without this groundwork, and know the main criticism of it: that it has little contact with the AI systems actually being built. MIRI, whose research agenda gave the field its name, stopped its own agent foundations research in 2024; a small number of researchers continue it.
 
