@@ -57,6 +57,7 @@ source:: [[../Lenses/C-Acc L1 M3 - Sharp left turn]]
 slug:: m3-3-challenges-we-face
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Challenges we face - In this submodule]]
 source:: [[../Lenses/C-Acc L1 M3 - Alignment faking]]
 
 ## Lens:
