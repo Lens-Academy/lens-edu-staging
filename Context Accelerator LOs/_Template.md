@@ -2,7 +2,7 @@
 id: <new uuid>
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 %%
 How this file works
