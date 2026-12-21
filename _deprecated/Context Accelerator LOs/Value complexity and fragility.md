@@ -2,7 +2,7 @@
 id: b35768a1-d02a-4186-a141-17bc04d3ec04
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why human values may be too complex to write down and too fragile to get mostly right, and weigh the objection that today's language models already understand human values.
 
