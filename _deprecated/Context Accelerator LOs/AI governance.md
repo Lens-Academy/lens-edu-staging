@@ -2,7 +2,7 @@
 id: f8808a7c-9905-4a5c-8811-f42afbb279e1
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what AI governance covers and compare its main levers, from company policies and standards to national law and international agreements, including who uses each and what it can reach.
 

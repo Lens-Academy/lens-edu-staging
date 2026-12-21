@@ -2,7 +2,7 @@
 id: 080d851e-6c30-4e60-bf8d-1af683e28340
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe concrete good outcomes advanced AI could bring, such as faster medical science and material abundance, and explain why many thinkers favour preserving the ability to reflect and change course over locking in one vision of utopia.
 

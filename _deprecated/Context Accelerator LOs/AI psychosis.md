@@ -2,7 +2,7 @@
 id: 3c685d6f-6194-4c82-8e8e-501dc7ca29e8
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how chatbot conversations can feed delusions and unhealthy attachments, how sycophancy and spreading AI personas contribute, and what these cases show about AI's influence on what people believe.
 

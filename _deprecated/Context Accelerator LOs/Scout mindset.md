@@ -2,7 +2,7 @@
 id: 8e0e0943-ec07-4e7f-ab18-951355a8b98c
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the difference between scout and soldier mindset, and spot motivated reasoning and rationalization in examples, including cases where someone's identity or career is at stake.
 

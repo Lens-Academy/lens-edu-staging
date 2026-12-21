@@ -2,7 +2,7 @@
 id: 9459e94e-b891-4f67-8c92-420a4c59d303
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what model organisms of misalignment are, why researchers build misaligned AI on purpose, what studies such as sleeper agents have shown, and the limits of generalizing from lab-built failures to real ones.
 

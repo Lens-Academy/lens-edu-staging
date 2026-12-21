@@ -2,7 +2,7 @@
 id: 5a853c5a-09e5-4161-90fa-6dba9453f547
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Tell your independent impression apart from your all-things-considered view, use each in the right setting, build your own model of AI risk step by step, and judge when deferring to experts is the better choice.
 

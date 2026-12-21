@@ -2,7 +2,7 @@
 id: c71ea371-5587-449e-bd94-0f8ce429a4fa
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how licensing and liability would each govern frontier AI developers, what each aims to achieve, and the main objections to each, including why liability struggles with catastrophic harms.
 

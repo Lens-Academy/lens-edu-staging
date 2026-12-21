@@ -2,7 +2,7 @@
 id: b5f63c4d-8f03-49eb-8be5-181d88e2b810
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the debate about how fast AI will go from roughly human-level to far beyond. Both "fast", "hard", or "discontinuous" takeoff, and "slow", "soft", or "continuous" takeoff have informed advocates whose arguments you should understand. (Be aware that what gets called "slow" in this context can still be fast by ordinary standards, and that speed and continuity aren't the same thing.)
 

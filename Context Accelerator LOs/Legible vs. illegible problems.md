@@ -2,7 +2,7 @@
 id: 13258d8f-2aa6-40bc-9aad-d26fed71b0db
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what it means for problems to be "legible" or "illegible" in the AI safety context. Some problems are easy for leaders, funders and researchers to see, and it's easy to recognize when progress is made on them. Other problems matter just as much, but are hard to see or measure. Be able to explain why research tends to drift toward legible problems. 
 
