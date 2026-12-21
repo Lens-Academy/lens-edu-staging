@@ -2,7 +2,7 @@
 id: 435f5c6f-21e2-4a70-b347-c4e1cc0c79b4
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what a safety case is: a structured argument, backed by evidence, that an AI system is safe enough to train, deploy or use in a stated setting. The idea is borrowed from industries such as nuclear power, aviation and offshore oil. Know the three main kinds of argument that a safety case for advanced AI can rest on, why each gets harder to make as models grow more capable, and who writes and checks these cases.
 
