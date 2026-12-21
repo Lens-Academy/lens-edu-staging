@@ -2,7 +2,7 @@
 id: 125ab56b-4364-45ff-87e9-0c93c2c4fd5d
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the view called "AI as normal technology", an influential alternative to the superintelligence picture. Its originators, Arvind Narayanan and Sayash Kapoor, see AI as a general-purpose technology similar to electricity or the internet. On this view, AI's effects will come gradually with increasing adoption, and we can handle them with the same tools we've used to handle other powerful technology.
 

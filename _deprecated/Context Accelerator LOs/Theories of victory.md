@@ -2,7 +2,7 @@
 id: 52bb66a8-853b-4208-b0b4-a0c1c6fe1d31
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main stories of how humanity could get safely through the transition to advanced AI, tell delaying dangerous AI apart from making AI safe, and say what each published plan needs to go right.
 

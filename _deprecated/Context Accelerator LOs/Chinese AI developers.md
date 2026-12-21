@@ -2,7 +2,7 @@
 id: aa8da453-c1c1-4042-8992-c39cff24957f
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Name the leading Chinese AI developers, describe how far their best models trail the US frontier and what holds them back, and explain how their habit of releasing open weights differs from the leading US companies.
 

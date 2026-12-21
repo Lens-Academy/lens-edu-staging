@@ -2,7 +2,7 @@
 id: 37165c5a-1b40-4db3-a5d9-667a17059aa5
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how AI control aims to use possibly misaligned AI safely, describe protocols such as trusted monitoring, and say how control evaluations test them and where the approach stops working.
 

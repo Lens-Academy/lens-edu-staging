@@ -2,7 +2,7 @@
 id: 5a2fc9cc-09b0-43d5-be8c-26ed2e3c0a69
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Set out the objection that concern about AI risk is a Pascal's mugging, and the main replies to it, and judge whether a given argument really rests on a tiny probability.
 

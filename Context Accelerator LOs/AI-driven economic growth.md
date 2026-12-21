@@ -2,7 +2,7 @@
 id: fd80c9de-baf2-4da4-a7d7-1a59906ebd1f
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a picture of what economic growth might look like in a world with advanced AI, and understand the case that such growth could be explosive. Human economic growth has been limited by population, but when AI and robots do the work, they can run more AIs and build more robots. These physical processes take time, but growth can be exponential with fast doubling. On the other hand, some argue that factors like regulation and hard-to-automate jobs would become bottlenecks.
 

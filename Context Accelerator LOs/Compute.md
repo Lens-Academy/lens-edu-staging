@@ -2,7 +2,7 @@
 id: a8861980-abef-4063-b372-3bfe08972de2
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what compute is and how it's a key input to AI progress. Know the basic vocabulary of computing hardware, chips, and data centers. Know how computing power is quantified, what the units mean, and the difference between total amounts and rates of computation.
 

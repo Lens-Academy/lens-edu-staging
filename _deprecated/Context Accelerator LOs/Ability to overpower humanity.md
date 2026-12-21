@@ -2,7 +2,7 @@
 id: 70264806-ea0d-40ad-8c72-c83206520bfb
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how advanced AI could defeat humanity even without needing superweapons or superintelligence, through numbers, copying and ordinary means, and why a much stronger player's win can be predicted without predicting its strategy.
 
