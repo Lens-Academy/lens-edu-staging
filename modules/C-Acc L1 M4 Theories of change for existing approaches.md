@@ -71,6 +71,12 @@ source:: [[../Lenses/C-Acc L1 M4 - Thinking about research agendas - In this sub
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Thinking About Research Agendas]]
 
+# Submodule: What we want you to take away
+slug:: m4-what-we-want-you-to-take-away
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - What we want you to take away]]
+
 # Submodule: 4.5 Exercises
 slug:: m4-5-exercises
 
