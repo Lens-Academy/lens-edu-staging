@@ -2,7 +2,7 @@
 id: 8c9a8696-53b6-486f-b52e-0f3d5a0dcb07
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the difference between a terminal goal, which an agent pursues for its own sake, and an instrumental goal, which it pursues as a means to something else. Be able to tell them apart in examples, and know why the evidence doesn't always settle which one a goal is. Whether a goal is terminal depends on the agent, not the goal: the same goal can be an end for one agent and a means for another.
 

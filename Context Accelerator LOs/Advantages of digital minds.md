@@ -2,7 +2,7 @@
 id: acc31322-1562-4a30-b68d-4e2af8f869fb
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why AI systems could hold large advantages over humans without being any smarter than us, just because they are digital. They can run faster than brains, be copied as many times as there are chips to run them, work without rest, and pool what their copies learn. Know Holden Karnofsky's argument that these advantages could let a population of human-level AIs rival all of humanity. Also know what the advantages depend on.
 

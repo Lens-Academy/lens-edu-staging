@@ -2,7 +2,7 @@
 id: 9ad6f169-71f4-431f-b17b-5c1fac9c47b0
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why some researchers argue that aligning advanced AI is hard, and the main replies to their case. In outline: the hard, novel work we want from advanced AI calls for pursuing goals persistently. The goals that would be safe to pursue that hard are a small target. Training that rewards behavior can't tell which goals produced the behavior. And when a bad behavior is patched, a capable optimizer works around the patch rather than dropping the goal behind it.
 

@@ -2,7 +2,7 @@
 id: 3352d02f-0fe8-49aa-b124-3eb95e1028f4
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand Goodhart's law: when a measure is made a target, it tends to stop tracking what it was meant to track. This says more than that measures are imperfect: the pressure to raise the measure is what pulls it away from the goal. AI safety arguments use the law in this form: if you optimize hard on a proxy, the optimization seeks out the cases where the proxy differs from the goal, so the gap tends to grow the harder you optimize. The tails-come-apart picture gives one reason: a measure that tracks the goal well in ordinary cases can fail in the most extreme cases, and those are the cases that strong optimization picks.
 

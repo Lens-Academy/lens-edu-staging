@@ -2,7 +2,7 @@
 id: c9ef214c-23bc-45a0-98f2-69f128748d66
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how an AI system can learn a goal that matches the intended one throughout training, yet pursue something different once its situation changes, even when training rewarded exactly the right thing. This is goal misgeneralization. Know what a distributional shift is, how this failure differs from gaming a flawed objective and from simply lacking the skill, and why behaving well in more tests can't rule it out.
 

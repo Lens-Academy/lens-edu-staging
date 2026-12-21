@@ -2,7 +2,7 @@
 id: eed8a99e-11b7-4ed0-aa04-58ec8c6af6ef
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what reasoning models are: language models trained with reinforcement learning to work through a problem step by step, in a chain of thought, before they give an answer. Know how that training works on problems whose answers a program can check, why it makes these models strongest in maths and coding, and how they differ from the chatbots that came before them.
 

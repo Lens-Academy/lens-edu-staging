@@ -2,7 +2,7 @@
 id: d90c4df2-27f7-4842-adb7-b4a76336ad36
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a working picture of what an AI agent is in the engineering and product sense: a language model that is given tools, memory and permission to act, and is run in a loop so that it can work through a multistep task. Know what kinds of work agents were doing as of December 2026, such as coding, web research and operating websites and apps, and why they still tend to go wrong as tasks get longer.
 

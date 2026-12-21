@@ -2,7 +2,7 @@
 id: abb56265-f7dc-4084-9157-aadf6707cf6d
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand reinforcement learning: training a system by letting it try things and rewarding what works, instead of showing it examples to copy (supervised learning). Know how game-playing systems learned this way to go past human level: AlphaGo beat one of the world's best Go players, and AlphaZero then beat AlphaGo and the top chess and shogi programs. Also know where the rewards come from when language models are trained this way, and why the reward used in training isn't necessarily the goal that the trained system ends up with.
 
