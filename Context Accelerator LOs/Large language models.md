@@ -2,7 +2,7 @@
 id: 27bf231d-359f-4f21-a31e-6a7ec81332fa
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a working picture of what a large language model is: a neural network trained on vast amounts of text to predict what comes next. It writes by predicting one small chunk of text after another. What it writes is steered by what you give it: the prompt and everything else in its context. Know, in outline, how these models went from autocomplete curiosities to the main route by which companies are trying to build general AI.
 

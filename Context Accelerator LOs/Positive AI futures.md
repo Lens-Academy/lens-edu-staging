@@ -2,7 +2,7 @@
 id: a892cac7-f4e2-4500-81f3-4fed94645d60
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a concrete picture of what a good future after advanced AI could look like: cures for most diseases, material abundance, much faster scientific progress, and futures where many ways of life coexist. Know how advanced AI is supposed to make each possible, and what could stop it happening or reaching everyone. Be aware of a debate about how to aim for such a future: some people argue that rather than picking one picture and building it, we should keep options open until we know more about what is good.
 

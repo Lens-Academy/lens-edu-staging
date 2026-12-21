@@ -2,7 +2,7 @@
 id: a870343f-bd51-455a-8ecb-9988a941b3f0
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a non-technical picture of what a neural network is: many simple units arranged in layers, each passing numbers to the next through connections whose strengths are set by training. The design is loosely inspired by the brain, but it isn't a copy of one. Know that "deep learning" means using networks with many layers. And know why neural networks, a decades-old idea, only took over AI once there was enough compute and data to train large ones.
 

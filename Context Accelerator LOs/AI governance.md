@@ -2,7 +2,7 @@
 id: d84d81d2-c59e-40a2-9af3-ec387ad799a2
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know what people mean by AI governance: the norms, rules and institutions that shape how AI is developed and used. These are set not only by governments, but also by companies and by agreements between countries. Have a rough map of the main levers, from a company's own safety policies to national law and international agreements. Be able to tell which levers reach the development of the most capable models: that is where most concern about existential risk lies.
 

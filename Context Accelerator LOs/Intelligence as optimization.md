@@ -2,7 +2,7 @@
 id: a00dfa89-a67a-490c-8b05-8d294d7cbac2
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand one influential way of thinking about intelligence, from Eliezer Yudkowsky and the Machine Intelligence Research Institute: intelligence is the ability to steer the world toward outcomes that would be very unlikely by chance, across many different domains, using limited resources. Know how this differs from other common definitions. Understand what its proponents conclude from it: the whole span of human ability may be a small slice of what minds can do, so intuitions that come from comparing people may mislead us about AI.
 

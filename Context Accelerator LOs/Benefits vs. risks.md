@@ -2,7 +2,7 @@
 id: b8b961b8-5bb4-4d5d-a928-e95cf664cbbc
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the basic tradeoff between getting AI's benefits sooner and reducing its risks, and why people who look at the same tradeoff reach opposite conclusions. Faster AI development could bring things like new medicines earlier, so delay costs lives. Slower development could leave more time to make AI safe. Much of the disagreement is about how likely a catastrophe is and how much caution would reduce it, but some is about values, such as how much future generations count.
 

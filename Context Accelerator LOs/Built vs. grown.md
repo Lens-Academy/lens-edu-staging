@@ -2,7 +2,7 @@
 id: 409790be-2b4f-4a96-938f-091266922728
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why people say modern AI systems are grown rather than built. Developers choose a system's design, the data it learns from and what it's scored on. But its skills and behavior come out of training; nobody writes them. Know which parts developers set directly and which they don't, and why this means nobody can fully say how or why a model does what it does.
 

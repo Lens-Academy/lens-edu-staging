@@ -2,7 +2,7 @@
 id: b2201de3-5b30-497c-a729-98142d302e26
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a picture of the end-to-end strategies people have proposed for getting humanity safely through the transition to advanced AI: stories that run from where we are now to a safe and stable end state. Some writers call such a strategy a "theory of victory": an endgame (the end state you're aiming for) plus a way of reaching it. Know the broad kinds of strategy, and what some published plans and proposals involve and assume.
 

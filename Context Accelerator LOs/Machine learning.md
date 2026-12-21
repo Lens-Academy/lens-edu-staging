@@ -2,7 +2,7 @@
 id: 95d58fee-6763-44e1-8418-a9a645e77ef3
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the basic idea of machine learning: instead of following rules that someone wrote, a system is shown data, and its parameters are adjusted over and over until it does better on an objective. Know that the result is called a model, in the mathematical sense rather than the product sense, and that the values its parameters end up with are called its weights. Whoever has a copy of the weights has the model itself.
 

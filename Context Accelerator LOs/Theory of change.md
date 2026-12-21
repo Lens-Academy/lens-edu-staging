@@ -2,7 +2,7 @@
 id: 039a4d90-4b69-45cf-9616-4307d3659f8d
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what a theory of change is: the chain of steps that is supposed to lead from an action to the outcome it aims at, with the assumption behind each step spelled out. Be able to read one critically and find the links that are missing, or that rest on an assumption nobody has checked. Know the usual way to build one, which is to work backward from the goal, and when it's better to work forward from what you can do now.
 

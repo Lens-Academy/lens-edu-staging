@@ -2,7 +2,7 @@
 id: 73511ab0-4b32-47bf-8d93-9f52a605cb60
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the main proposals to pause or stop frontier AI development, and why people disagree about them. The proposals range from a short moratorium on the largest training runs to an indefinite international halt, and from a company stopping voluntarily to binding law. Each has to answer the same practical questions: what stops, who has to comply, how anyone checks that it's kept, and when it ends. Be able to set out the main arguments on both sides, from enforcement and rival countries to the benefits given up.
 
