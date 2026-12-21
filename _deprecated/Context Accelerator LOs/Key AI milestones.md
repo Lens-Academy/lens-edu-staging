@@ -2,7 +2,7 @@
 id: b13ccb6a-812f-4808-9be9-92d707c0b8bc
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe about ten key AI developments, from AlexNet in 2012 to the reasoning models and coding agents of the mid-2020s, say what new ability each showed, and recognise that recent progress came largely from training with more compute.
 

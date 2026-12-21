@@ -2,7 +2,7 @@
 id: deab1c43-a455-42b1-b95f-9f23c882e601
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what it means for an AI model to know it is an AI being trained, tested or deployed, describe evidence that current models notice evaluations, and explain how this can make safety tests misleading.
 

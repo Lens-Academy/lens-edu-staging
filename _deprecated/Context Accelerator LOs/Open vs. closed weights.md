@@ -2,7 +2,7 @@
 id: f965e9d5-b5e6-4412-883d-919a55bc652a
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what releasing a model's weights openly means, including running models on your own computer, and describe the main arguments for open release (innovation, research access, spreading power) and against it (misuse, irreversibility, removable safeguards).
 

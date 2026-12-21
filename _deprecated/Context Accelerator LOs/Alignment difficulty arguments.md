@@ -2,7 +2,7 @@
 id: e4946254-11ad-4004-ab70-3feee0eb46e8
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the main arguments that aligning advanced AI is hard: a small target, training that shapes behavior but not goals, optimizers routing around patches, and needing to succeed before failures can teach us.
 

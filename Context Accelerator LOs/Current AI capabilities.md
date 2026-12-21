@@ -2,7 +2,7 @@
 id: cc4cce03-8634-479d-afd3-be2e83a30d3e
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a picture of what the most capable AI systems can do as of late 2026. Be able to describe their performance in coding, writing, mathematics, science, and long autonomous tasks.
 

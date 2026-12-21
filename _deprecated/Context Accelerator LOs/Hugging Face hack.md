@@ -2,7 +2,7 @@
 id: dd3de3da-b4fc-40d0-bf89-ae19cec4f57d
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe what happened in the July 2026 Hugging Face hack, and judge which conclusions about AI risk it supports and which it doesn't.
 

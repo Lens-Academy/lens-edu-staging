@@ -2,7 +2,7 @@
 id: dce2eeec-6873-4e4b-81d7-301dab4b290f
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main documented cases of current AI models reward hacking, faking alignment, sabotaging or deceiving, and judge what each case does and doesn't show about risk from more capable systems.
 

@@ -2,7 +2,7 @@
 id: 1b6ebe25-b8b2-435b-a443-5f358a4ce669
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why some people think AGI is still many years away, in contrast with the few years now predicted by many forecasters. They point to abilities that current AI still lacks, to limits on training data and computing power, and to the slow spread of new technology through the economy. Understand these arguments and the replies from advocates of short timelines.
 

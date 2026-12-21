@@ -2,7 +2,7 @@
 id: f5cbe7dc-8818-4723-b835-402302dc6309
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how layering several independent safeguards reduces the chance of catastrophe, why the benefit depends on layers failing independently, and how this applies to combining alignment, control, monitoring and governance for AI.
 
