@@ -2,7 +2,7 @@
 id: 97ca660a-605b-4031-9de6-9feb78c79ece
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand situational awareness in AI models: a model's knowledge of what it is and of the situation it is in, together with its ability to act on that knowledge. The situation includes whether the model is being trained, tested or used for real. Know what situational awareness includes, what has been found about current models noticing when they are being tested, and why it matters for safety.
 

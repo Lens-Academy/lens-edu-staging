@@ -2,7 +2,7 @@
 id: 5b9bbf8f-c246-4662-b7a8-3c926c5f5aaf
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know what government AI safety institutes are and what they do. These bodies test frontier models, do research, help write standards and fund outside work, and they cooperate through an international network. Examples are the UK's AI Security Institute and the US Center for Advancing Innovation and Standards for Super Intelligence. Understand that most of them get access to models only by agreement with the companies. Understand too how their names and mandates have shifted between 2023, when they were set up, and December 2026.
 

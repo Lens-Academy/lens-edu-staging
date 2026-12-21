@@ -2,7 +2,7 @@
 id: 4ef38aad-77a9-43bb-b4b6-f1f6d9d7c188
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the debate over whether today's AI safety methods will still hold for systems far more capable than the people overseeing them, and whether the evidence from testing today's models will still apply. Know the reasons many researchers expect the methods to break down, such as models noticing when they're being tested, and the case that others make for improving the methods step by step as AI advances. Be able to say how each of the main methods might stop working.
 

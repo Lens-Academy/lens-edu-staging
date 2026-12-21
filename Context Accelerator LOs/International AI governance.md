@@ -2,7 +2,7 @@
 id: 09c4de3c-2a59-40d7-9d3d-b53d7e8f7377
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a picture of where international cooperation on AI stands as of December 2026, and what it has and hasn't delivered. The main efforts are the summits that began at Bletchley Park in 2023, the International AI Safety Report, the UN's scientific panel and global dialogue, and the network of government AI institutes. They have produced shared assessments of the risks, declarations and voluntary commitments, but no binding limits on developing frontier AI. Countries are also lining up in rival US-led and China-led groupings.
 

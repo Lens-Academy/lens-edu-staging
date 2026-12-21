@@ -2,7 +2,7 @@
 id: 8f2909bb-cee5-4dbc-b9fc-90315ee0893e
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know how today's AI models behave in practice, as of December 2026: they mostly do what users ask, keep to their developers' rules and refuse many harmful requests. Understand the debate over how much that shows about aligning more capable AI: why some people take it as real evidence that alignment will be easier than feared, and the replies from people who think it shows less than it seems.
 

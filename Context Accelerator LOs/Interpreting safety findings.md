@@ -2,7 +2,7 @@
 id: e4d845cd-499c-4b73-a5e1-48aa7ce78f7f
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Be able to read a safety demo, paper or news report about AI misbehavior and say how much it really shows, without overclaiming or waving it away. That comes down to a handful of questions: how the behavior came about, what kind of model was tested, what else could explain it, how solid the result is and how far it carries over, and how the coverage compares with the study.
 

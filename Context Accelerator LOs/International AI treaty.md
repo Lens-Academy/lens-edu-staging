@@ -2,7 +2,7 @@
 id: 0acbc627-6932-462b-a704-1c5678314258
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what people propose when they call for a binding international agreement on advanced AI, and what it would take to make one work. Proposals range from an agency modeled on the one that inspects nuclear programs to a halt on building superintelligence. Know the precedents that proposals draw on, mainly nuclear arms control. Know the main obstacles, such as distrust between the US and China, and how compliance could be checked, from tracking chips to whistleblowers.
 

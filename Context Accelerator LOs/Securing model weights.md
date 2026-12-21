@@ -2,7 +2,7 @@
 id: 7d9d8660-14c9-470c-94e8-43c7a910f834
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why AI developers try to keep their models' weights from being stolen, and how far their security falls short. Whoever steals the weights has the model itself, without its developer's safeguards. Security is often described in levels, each meant to stop a more capable kind of attacker, from amateur hackers up to the most capable states. As of December 2026, no frontier developer says it can stop the strongest of these attackers.
 

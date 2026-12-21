@@ -2,7 +2,7 @@
 id: 2adf13aa-ce1b-4762-9935-3cab46b2f678
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand that AI companies use their most capable models inside the company, for testing and for their own work, including AI research. They do this before they release the models, or without releasing them at all. Know why internal use is where the most capable models do their most autonomous work, why rules that take effect only at public release can miss it, and what has been proposed to cover it, as of December 2026.
 
