@@ -2,7 +2,7 @@
 id: ee2c6c6e-c226-43fa-9296-8b205cef5bc5
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe what happened in notable AI incidents, from Bing's Sydney in 2023 to the Hugging Face hack in 2026, identify what went wrong in each, and judge what each does and doesn't show about risks from more capable AI.
 

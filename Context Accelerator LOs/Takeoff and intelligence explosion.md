@@ -2,7 +2,7 @@
 id: b33e7f55-ea22-4cfd-b2df-613ef59a408f
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 When AI can do AI research, that may lead to extremely rapid AI progress. Understand the basic argument for this idea, what assumptions it relies on, and why it would make dangers from AI harder to address. Know relevant terms like takeoff, intelligence explosion, recursive self-improvement, and the singularity.
 

@@ -2,7 +2,7 @@
 id: 01c47b21-8b2b-451d-aba5-894d37a1cfbf
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the view that language models can play many characters, with post-training selecting a default assistant persona, and judge how much the assistant's statements about itself reveal about the underlying network.
 

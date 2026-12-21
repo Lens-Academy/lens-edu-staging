@@ -2,7 +2,7 @@
 id: f1e2fd13-34b7-4b19-970e-d323dcb7134d
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why aligning AI raises the question of whose goals it should serve (a user, its developer, a government or humanity), and give examples of how these parties' goals can conflict.
 

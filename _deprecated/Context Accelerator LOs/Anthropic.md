@@ -2,7 +2,7 @@
 id: f44dee39-8c1f-4d0c-8800-42025f7d25b9
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how Anthropic was founded and how it approaches safety, explain the case for safety-focused companies building frontier AI, and give the main criticisms of that role.
 

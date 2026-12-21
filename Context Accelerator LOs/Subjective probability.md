@@ -2,7 +2,7 @@
 id: c535b9f8-6e13-437e-b9de-df37235b713a
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the idea of probabilities as degrees of belief. Be able to explain what people mean by "a 10% risk of AI catastrophe", and be aware of ways such a claim could be misread.
 

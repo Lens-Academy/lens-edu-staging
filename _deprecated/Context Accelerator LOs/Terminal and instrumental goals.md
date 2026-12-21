@@ -2,7 +2,7 @@
 id: 6d0841d3-3c0a-41e1-8a93-c04fc580f01d
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Tell apart terminal goals, pursued for their own sake, from instrumental goals, pursued as means to other goals, and explain why an agent's instrumental goals depend on its beliefs and circumstances.
 
