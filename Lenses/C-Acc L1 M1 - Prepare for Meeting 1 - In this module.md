@@ -11,7 +11,7 @@ tags:
 
 #### Text
 content::
-In this section, you will find the cases you will be working on during the meeting dedicated to this module.
+In this submodule, you will find the cases you will be working on during the meeting dedicated to this module.
 
 As you may have already noticed, readings, exercises, and cases serve different purposes:
 
