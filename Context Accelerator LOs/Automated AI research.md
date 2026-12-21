@@ -2,7 +2,7 @@
 id: 96484954-526b-4a10-bcf5-388e9e448d9c
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand that AI could take over the work of AI research, speeding up its own progress. Understand the arguments about how close that is to happening, and what could slow the feedback loop down. AI already does a lot of the coding in AI companies, and coding is part of AI research, but AI research also requires judgment about which approaches to try, and compute to experiment with them.
 

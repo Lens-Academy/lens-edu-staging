@@ -2,7 +2,7 @@
 id: 92696a32-196c-4f45-8d1a-e170f2f1a68d
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Lay out a theory of change as a chain of steps from an action to the outcome it aims at, and spot weak ones: missing links, merged steps, unnamed actors, unstated assumptions and goals that stop short of impact.
 

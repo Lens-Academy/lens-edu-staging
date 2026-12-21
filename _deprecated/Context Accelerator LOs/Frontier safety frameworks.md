@@ -2,7 +2,7 @@
 id: ad77f7eb-84b7-4932-add3-24c9a525af14
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how AI companies' safety frameworks link required safeguards to dangerous-capability thresholds, describe the voluntary commitments governments have brokered since 2023, and assess the main weaknesses of relying on them.
 

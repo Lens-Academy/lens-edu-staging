@@ -2,7 +2,7 @@
 id: 6d69684e-07b5-4c18-886d-0be05340092e
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know what experts have said about AI risk: for example, in surveys, open letters, and statements. Be aware of where experts agree and disagree. Be able to reason about how much weight to give to different kinds of expert opinion.
 

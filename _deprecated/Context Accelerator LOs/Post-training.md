@@ -2,7 +2,7 @@
 id: 72cd89b6-aa0d-4694-9c10-89eb0691eafe
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how a pretrained base model is turned into an assistant through supervised fine-tuning, feedback-based training (including reinforcement learning on tasks with checkable answers) and safety training, and explain what post-training can and cannot change about a model.
 

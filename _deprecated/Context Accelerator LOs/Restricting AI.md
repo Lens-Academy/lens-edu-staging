@@ -2,7 +2,7 @@
 id: 76fe1d81-daae-46f8-ac40-e8532e5afc1d
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how boxing, oracles, tool AI and myopia try to make AI safe without aligning it, why critics argue each breaks down against a much smarter system, and what AI control keeps from these ideas.
 

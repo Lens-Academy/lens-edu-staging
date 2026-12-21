@@ -2,7 +2,7 @@
 id: ba0c4ae2-0fa1-477c-8e27-95e8ee677f96
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Recognise the main alignment training methods by name (RLHF, RLAIF and constitutional AI, deliberative alignment, adversarial training, character training), say roughly how each works, and explain why none of them guarantees that a model has good goals.
 

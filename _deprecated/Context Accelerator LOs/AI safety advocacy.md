@@ -2,7 +2,7 @@
 id: d8c5a50d-c0dc-40a0-b2ec-12e714c96b2b
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main groups campaigning on AI risk, such as PauseAI, ControlAI and Stop AI: what each demands, which tactics each uses, and how they differ.
 

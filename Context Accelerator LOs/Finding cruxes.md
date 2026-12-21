@@ -2,7 +2,7 @@
 id: b017eb2d-1cfb-4036-83e5-aff5f65abc91
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what a crux is: a point that a disagreement turns on, so that convincing someone of the crux would also change their mind about the whole topic. Learn how to find cruxes in conversations. Know the concept of "double crux", a crux for both participants.
 
