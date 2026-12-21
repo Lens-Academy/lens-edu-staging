@@ -68,6 +68,12 @@ source:: [[../Lenses/C-Acc L1 M3 - Emergent misalignment]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Goal misgeneralisation]]
 
+# Submodule: What we want you to take away
+slug:: m3-what-we-want-you-to-take-away
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - What we want you to take away]]
+
 # Submodule: 3.4 Exercises
 slug:: m3-4-exercises
 
