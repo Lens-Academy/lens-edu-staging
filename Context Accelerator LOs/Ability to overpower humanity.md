@@ -2,7 +2,7 @@
 id: 5534d0c5-63d2-4a3f-a920-f99069c89ef6
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why many people concerned about AI risk think that an advanced AI working against humanity could defeat it. Some of the means they point to exist today, such as hacking, money, persuasion and control of robots. Others involve such an AI developing weapons and technologies nobody has yet, though the case doesn't depend on them. Know the chess example used to make a general point: you can predict that a much stronger player, such as a chess engine, will win without predicting its moves, because it finds options you can't foresee. Know too the analogy's limits.
 

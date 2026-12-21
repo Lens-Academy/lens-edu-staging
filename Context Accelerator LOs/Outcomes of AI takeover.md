@@ -2,7 +2,7 @@
 id: 89367cc5-b97d-445d-ac3f-808a5d6b0f5c
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why some people expect a takeover by misaligned AI to end in human extinction, and why others think humans might survive one. On one side, people could be a threat that the AI removes, or could die as a side effect of the AI reshaping the world. On the other, keeping humans alive would cost such an AI very little, so even a weak reason to do so might be enough. These are arguments, not forecasts.
 

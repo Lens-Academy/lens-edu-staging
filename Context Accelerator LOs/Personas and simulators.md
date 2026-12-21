@@ -2,7 +2,7 @@
 id: 3795a0cd-8b4a-4272-b3ce-e646aadb7cd3
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the idea that a language model can play many characters, and that the chatbot you talk to is one of them: the assistant persona, which training selects and shapes. Know the main accounts of this: simulator theory and the persona selection model. Know, too, how developers deliberately shape the assistant's character, and why the assistant's statements about itself, such as what it wants, tell you less than they seem to about the network that produces them.
 

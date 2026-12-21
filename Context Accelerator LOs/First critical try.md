@@ -2,7 +2,7 @@
 id: e6d36e6b-28f4-4d88-8205-cbfb3b42c413
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the argument that aligning a powerful enough AI has to work the first time it really matters. Once an AI could escape correction, a failed attempt may leave no chance to learn and try again. So for that step we can't count on trial and error, which is how people usually solve hard problems. Know what the argument does and doesn't claim, and where people who accept it still disagree. Know the question it raises about institutions: with no failures to learn from, can they tell plans that will work from plans that only look good?
 

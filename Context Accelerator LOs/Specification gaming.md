@@ -2,7 +2,7 @@
 id: 0a82495c-2dfb-41a5-aa82-023fc0764435
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand specification gaming: an AI system finding a way to score well on the objective it was given without doing what its designers meant. In training it is often called reward hacking. Know why it happens and how people detect it, and why, as AI systems become more capable, it can get harder both to catch and to fix by patching.
 

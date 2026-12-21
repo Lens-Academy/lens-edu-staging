@@ -2,7 +2,7 @@
 id: 16df5a8e-79a6-47c7-9e4e-ffd651445ee0
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what people mean by AI takeover: AI systems taking control of the world away from humans, in pursuit of goals of their own. Know why a misaligned AI might attempt it without hating anyone or rebelling like a robot in a film: for most long-term goals, more control helps, and people who could correct or switch off the AI stand in the way. Be able to tell takeover apart from other ways humans could lose power.
 

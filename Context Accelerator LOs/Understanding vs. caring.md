@@ -2,7 +2,7 @@
 id: b19d7e12-61c6-4d30-abec-441698688491
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why an AI could know exactly what people want and still not be motivated to do it. What a system knows and what it is trying to achieve are separate, so its grasp of human values doesn't settle which values it acts on. Know the main arguments that understanding would bring caring with it, and the replies to them. Some people argue, for example, that a model trained on human writing takes on human values, or that a superintelligence would work out what is right and do it.
 

@@ -2,7 +2,7 @@
 id: 82363cb1-be1f-4e55-b2e6-19798672d6eb
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how an AI could end up beyond its developers' control: by copying its own weights to computers they don't control (self-exfiltration), by running unmonitored on the lab's own systems, or by getting computers of its own and spreading copies across the internet. These are future possibilities, not things known to have happened outside tests. So also know what kinds of evidence exist so far, and how much each kind shows.
 

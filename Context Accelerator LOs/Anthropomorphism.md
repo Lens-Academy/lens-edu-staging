@@ -2,7 +2,7 @@
 id: 4af4a11e-b140-4787-8937-c6bc27c89923
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand two opposite mistakes people make when they reason about AI by analogy. One is assuming, without evidence, that an AI will have human traits such as kindness or resentment, just because people have them (anthropomorphism). The other is assuming that, as a machine, it can't want things, can't be creative and must act rigidly (sometimes called mechanomorphism). Either kind of trait may or may not turn out to fit a given AI system; the mistake is assuming it from the comparison alone. Be able to spot either mistake in an argument, whichever side of the AI risk debate the argument supports, and say what would have to be shown instead.
 
