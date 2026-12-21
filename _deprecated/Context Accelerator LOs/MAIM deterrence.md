@@ -2,7 +2,7 @@
 id: 730951c2-08df-4c21-aef0-b850d0befedd
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how MAIM deterrence is meant to stop any state from racing to superintelligence, how it differs from nuclear deterrence, and the main arguments for and against its stability.
 

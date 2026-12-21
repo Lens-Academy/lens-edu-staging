@@ -2,7 +2,7 @@
 id: 7078843f-0fe1-4e3b-b7dd-106b846beece
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main stages of the AI chip supply chain, from chip design and manufacturing to lithography machines and memory, name the companies that dominate each stage, and explain why that concentration matters for governing AI.
 

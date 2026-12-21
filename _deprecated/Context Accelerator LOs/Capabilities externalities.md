@@ -2,7 +2,7 @@
 id: 74b80cab-0e5b-4c3e-91d4-9f50634105a5
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how safety research and safety-motivated AI companies can also speed up AI capabilities, and describe the main arguments for and against accepting that cost.
 

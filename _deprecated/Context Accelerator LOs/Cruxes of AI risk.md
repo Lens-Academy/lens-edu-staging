@@ -2,7 +2,7 @@
 id: 309e22ae-b941-47f1-8543-a936a025643c
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why informed people reach very different estimates of AI risk by naming the main questions they disagree on and showing how each answer pushes an estimate up or down.
 

@@ -2,7 +2,7 @@
 id: 4ff6e31a-2875-40fa-84f2-cbd961484cc3
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what s-risks are, how advanced AI could bring them about, and why some people rank them alongside or above extinction risk.
 

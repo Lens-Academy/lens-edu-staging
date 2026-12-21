@@ -2,7 +2,7 @@
 id: cef70ef8-5ebf-4a7f-8bd2-1e9a82b7f214
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main kinds of organization working on AI safety (independent research groups, company safety teams, government institutes, funders and advocacy groups), what each does, and where the field's main hubs are.
 

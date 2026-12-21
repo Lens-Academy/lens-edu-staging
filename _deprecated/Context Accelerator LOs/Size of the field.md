@@ -2,7 +2,7 @@
 id: 5de7bb6a-be6b-46e9-bd5d-70c8b12d3920
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Give a rough, dated estimate of how many people work on AI safety and in which areas, say why such estimates are uncertain, and compare them with the AI capabilities workforce and its funding.
 

@@ -2,7 +2,7 @@
 id: 3e909763-ad0e-410a-8b63-2e70c735eddd
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Compare past efforts to govern dangerous technologies, such as nuclear arms control, the bioweapons and chemical weapons bans, the Asilomar recombinant DNA guidelines and the Montreal Protocol, and explain what made them work or fail and how AI differs.
 
