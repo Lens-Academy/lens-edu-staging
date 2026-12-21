@@ -5,8 +5,17 @@ title: "Level 1: What success looks like"
 tags:
   - wip
 ---
+# Submodule: In this module
+slug:: m2-in-this-module
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - Introduction]]
+
 # Submodule: 2.1 What do we mean by intelligence?
 slug:: m2-1-underlying-process
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M2 - What do we mean by intelligence - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - What Do We Mean by Intelligence]]
