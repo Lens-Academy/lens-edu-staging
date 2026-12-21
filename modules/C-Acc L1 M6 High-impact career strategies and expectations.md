@@ -44,6 +44,8 @@ slug:: m6-3-making-the-most-of-programmes
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - Making the most of AI Safety programmes - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - Making the most of AI safety programmes]]
 
 # Submodule: 6.4 Making difficult career decisions
