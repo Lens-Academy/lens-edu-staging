@@ -2,7 +2,7 @@
 id: 912c6942-aac9-4a91-abc7-82a4cd63eba4
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the main ways people get language models to drop their refusals, and why this makes safety training on its own weak protection against misuse, especially for models whose weights are public.
 

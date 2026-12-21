@@ -2,7 +2,7 @@
 id: eb84d500-464b-4eba-b5b1-b2b9a2b8bb3d
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe what the US-led Pax Silica declaration and the China-led World AI Cooperation Organization (WAICO) each aim to do, and explain what their memberships, both rival and overlapping, suggest about how far AI governance is splitting into blocs.
 

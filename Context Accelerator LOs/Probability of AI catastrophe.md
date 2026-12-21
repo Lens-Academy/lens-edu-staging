@@ -2,7 +2,7 @@
 id: 28ee55c9-799c-4808-880c-2947e46efa9d
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know what estimates are out there of the probability that AI will cause an existential catastrophe. Be aware of who the various estimates come from, how widely they vary, and how they depend on the way the question is specified.
 

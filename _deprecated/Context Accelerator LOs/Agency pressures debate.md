@@ -2,7 +2,7 @@
 id: 727f4e7b-ff7c-479d-8634-ceb0b526d8f6
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main positions on whether advanced AI will be, and should be, autonomous and goal-directed, and the arguments for each, now that companies are already deploying AI agents.
 

@@ -2,7 +2,7 @@
 id: e440749a-1921-445c-82e1-29e81d70a6be
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what it means for a system to pursue goals, including why reaching the same outcome despite obstacles is a common sign, and tell apart senses of "agent": intentional stance, decision-theoretic, learning and planning systems, LLM-based AI agents.
 

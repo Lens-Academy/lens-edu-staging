@@ -2,7 +2,7 @@
 id: 885c97d1-c9b5-4761-ab74-f3738b3491d9
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Choose practical first steps into AI safety work and explain why doing and sharing work, meeting people and finding mentors often gets you further than sending applications and waiting.
 

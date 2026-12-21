@@ -2,7 +2,7 @@
 id: d4283c28-fd30-4869-bb1c-6ade002b2bc1
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe China's main AI regulations and national AI strategy, and explain its stated positions on AI safety and international cooperation, including where they could help or hinder an international agreement on AI risk.
 

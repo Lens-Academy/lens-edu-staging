@@ -2,7 +2,7 @@
 id: 57147668-7642-40dc-b43b-86243364a76c
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe what the MATS fellowship offers, who it is designed for, how its mentored research works, and why it is one of the main routes into AI safety research.
 
