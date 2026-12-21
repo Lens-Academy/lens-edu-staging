@@ -2,7 +2,7 @@
 id: 77b20cd7-b7dd-4d7f-b986-43862a04eff7
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why AI capabilities are often called "jagged": the same AI system can be superhuman at some tasks and fail at others that look much easier. Know the main explanations people give for this unevenness, how much progress has been made on hallucinations, and the kinds of task that frontier AI systems still struggle with as of December 2026.
 

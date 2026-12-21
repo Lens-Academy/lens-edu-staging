@@ -2,7 +2,7 @@
 id: 73ed07c1-f1b1-4b05-a893-029392ff16bc
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why some researchers worry that humans could lose control of their future step by step, as AI takes over more of the work and decisions that run the economy, governments and culture, without any single takeover. Their core argument is that these systems have served people partly because the systems needed people: their work, their taxes, their votes. Know how AI could remove that need, why each step might look reasonable at the time, and what the main objections are.
 

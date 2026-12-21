@@ -2,7 +2,7 @@
 id: cbb8a803-e28b-47d0-a906-626f44cddab7
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand that calling an AI "aligned" leaves two questions open: whose goals it should serve, and what exactly it should aim at for them. It could serve anyone from a single user, through the company that makes it or a government, to humanity as a whole, and it could aim at anything from their literal instructions to their deeper interests or moral values. Know the main proposals for what a very powerful AI should aim at, and how aiming for corrigibility, an AI that accepts correction from its overseers, differs from aiming at values.
 

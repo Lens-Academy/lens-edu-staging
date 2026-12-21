@@ -2,7 +2,7 @@
 id: f8d715f6-47f3-449a-9625-2bc3f073149c
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand longtermism, the view that positively influencing the long-term future is a key moral priority, and the simple argument that its supporters give for it: future people count, there could be vast numbers of them, and what we do now can shape their world. Know why longtermists see reducing existential risk as one of the best ways to influence the long-term future, and what Holden Karnofsky means by saying ours could be "the most important century".
 

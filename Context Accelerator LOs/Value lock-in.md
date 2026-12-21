@@ -2,7 +2,7 @@
 id: aa63973f-8f69-471b-85fb-68613f663e34
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why some researchers argue that advanced AI could make a set of values, or a particular distribution of power, effectively permanent. The future would then no longer be open to correction. Know how AI could remove the things that have always made such arrangements change, such as rulers dying and institutions depending on people's cooperation. Also know the main reasons to doubt that lock-in would happen, or that it would be complete.
 

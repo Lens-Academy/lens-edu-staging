@@ -2,7 +2,7 @@
 id: aa4c9c20-652e-495d-bdfb-e6b98f661421
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what it means to describe an AI system as an agent pursuing goals, and that people use "agent" in several senses. The word can mean a system that acts as if it chooses whatever gets it the outcomes that it prefers, one that finds a new route to the same end when the usual one is blocked, a program that plans and acts in a loop, or an AI product that carries out tasks for you. None of these is the agreed definition, and a system can fit some senses and not others.
 

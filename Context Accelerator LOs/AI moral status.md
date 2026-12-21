@@ -2,7 +2,7 @@
 id: 3af1998e-dc72-403e-a514-a7cad2fe8a66
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the debate over whether AI systems could have experiences or interests that matter morally, and what would follow if they did. Know what "moral status", "consciousness" and "sentience" mean, and why they shouldn't be swapped for one another. Know also why a model's statements about its own feelings settle little, and why many researchers think the question can't yet be answered either way.
 

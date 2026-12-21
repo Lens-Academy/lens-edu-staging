@@ -2,7 +2,7 @@
 id: 96086c37-2337-4f69-be49-9d9b79ad23ad
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know the senses in which people use "alignment", and be able to tell which one a speaker means. The senses differ in three ways: whether they ask what an AI is trying to do or what its actions lead to; whether they're about today's AI products or much more capable systems; and whether the AI serves its operator or humanity's values. Understand one subtlety: an AI can try to do what its operator wants and still pursue something they don't want, because it has misjudged their wishes.
 

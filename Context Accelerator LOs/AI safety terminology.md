@@ -2,7 +2,7 @@
 id: b541fbc3-b221-46bc-9782-3cb067fa3d25
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know how the main labels for work on harms from AI differ and overlap, and which communities tend to use each. AI safety, AI alignment, AI ethics, responsible AI and AI security come from different, overlapping groups, each with its own concerns. "AI safety" itself can mean anything from preventing a global catastrophe to stopping a chatbot from giving harmful answers, and "AI security" can mean protecting AI systems from attack or guarding against AI being used for attacks.
 
