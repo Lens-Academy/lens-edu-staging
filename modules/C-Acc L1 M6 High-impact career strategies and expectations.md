@@ -63,6 +63,15 @@ source:: [[../Lenses/C-Acc L1 M6 - Career decisions under uncertainty]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - Choosing a realistic next step]]
 
+# Submodule: Looking back at the course
+slug:: m6-looking-back-at-the-course
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M6 - A few things we would like you to remember after this course]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M6 - Looking back at the course]]
+
 # Submodule: 6.5 Exercises
 slug:: m6-5-exercises
 
