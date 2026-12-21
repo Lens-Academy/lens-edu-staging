@@ -2,7 +2,7 @@
 id: 24a1ab69-4b6e-48fd-ab74-bfc7438c4a86
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what current evidence shows about AI's power to change beliefs, how deepfakes and sycophancy shape what people believe, and why strong persuasive ability would give misusers or a misaligned AI influence.
 

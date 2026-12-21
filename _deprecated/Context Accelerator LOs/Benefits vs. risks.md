@@ -2,7 +2,7 @@
 id: 605758ea-5967-49df-8f6f-a4d1d23fc4e2
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Weigh AI's benefits against its risks: explain the main arguments that faster development saves lives and that slower development lowers existential risk, and what each argument depends on.
 

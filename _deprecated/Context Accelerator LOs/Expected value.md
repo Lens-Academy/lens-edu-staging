@@ -2,7 +2,7 @@
 id: e84dc325-299a-4297-94e3-282739c37c20
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Compare uncertain options by expected value, explain why a bet that will probably fail can still be worth taking, and recognise the main ways expected-value reasoning goes wrong.
 

@@ -2,7 +2,7 @@
 id: 496fe432-f7b4-4bea-905f-c350b7755bcc
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Lay out the main steps of the case that AI could cause an existential catastrophe, explain how chained steps and separate routes affect its overall probability, and say which step a given objection attacks.
 

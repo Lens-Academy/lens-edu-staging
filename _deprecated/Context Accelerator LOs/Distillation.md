@@ -2,7 +2,7 @@
 id: 5b1070c8-7ece-481d-8b5e-044def739c90
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how distillation trains a smaller student model on the outputs of a larger teacher model, and why this spreads capabilities quickly and cheaply, even to developers who never get the teacher's weights.
 

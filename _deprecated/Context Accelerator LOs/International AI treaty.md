@@ -2,7 +2,7 @@
 id: b2b1385c-469e-455e-9a8e-2f8cf558f6e3
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what a binding international agreement on advanced AI could require, which past arms-control regimes it could learn from, why one is hard to reach, and how countries could check each other's compliance, mainly through AI chips.
 

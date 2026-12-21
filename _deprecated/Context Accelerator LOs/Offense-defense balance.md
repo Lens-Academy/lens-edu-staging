@@ -2,7 +2,7 @@
 id: 2c501ec9-2af3-44c9-a75a-474cde4273af
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what makes a technology favor attackers or defenders in a given domain, and use this to judge how AI could change risks in areas such as cybersecurity and biology.
 

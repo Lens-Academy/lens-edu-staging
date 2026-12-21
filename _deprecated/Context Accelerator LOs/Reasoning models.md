@@ -2,7 +2,7 @@
 id: 848844f0-e168-498b-9ab0-2baf6f78d19a
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain how reasoning models are trained with reinforcement learning to write out a chain of thought before answering, and how this changes what they can do and how they scale, compared with earlier chatbots.
 
