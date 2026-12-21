@@ -52,6 +52,7 @@ optional:: true
 slug:: m5-4-events-and-networking-culture
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Events and networking culture - In this submodule]]
 source:: [[../Lenses/C-Acc L1 M5 - The role of networking in AI safety]]
 
 ## Lens:
