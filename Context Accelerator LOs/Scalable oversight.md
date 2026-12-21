@@ -2,7 +2,7 @@
 id: c8b714f5-130f-4192-957c-e5a8725da59b
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the problem of scalable oversight: how to keep training and checking AI systems on tasks where people can no longer tell a good answer from a bad one. Know the main proposals, which use AI to help people judge AI, and the idea each one relies on. Above all, understand why many researchers doubt that these proposals will keep working once AI is far more capable than the people overseeing it.
 

@@ -2,7 +2,7 @@
 id: 91965ff4-ea8e-4367-8982-c13564efb255
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how the US and its allies have tried to slow China's AI progress by limiting its access to advanced chips, and why people disagree about whether these export controls work. The controls cover the chips themselves, the machines needed to make them and, since November 2026, renting chips in data centers abroad. Each round of rules has met workarounds, and the debate turns on whether the controls buy lasting time or mainly push China to build its own chip industry.
 

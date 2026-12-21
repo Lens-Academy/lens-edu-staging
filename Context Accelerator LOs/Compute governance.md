@@ -2,7 +2,7 @@
 id: 2ff0aba0-fb46-4509-bcac-865e530b2d3f
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why many people working on AI governance see compute (the chips and data centers that AI runs on) as an unusually practical handle on frontier AI, and where that handle slips. Unlike data and algorithms, compute is physical, measurable and made by very few firms, so it can be used to see who is building large models, shape who gets compute, and enforce rules. Know the main ways this handle is weakening, and the risks of using it.
 

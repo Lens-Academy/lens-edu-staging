@@ -2,7 +2,7 @@
 id: 499b7aa6-a77e-4390-a092-81fb017da952
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand defense in depth: guarding against AI catastrophe with several imperfect safeguards, stacked so that harm gets through only if all of them fail. It's often pictured as slices of Swiss cheese whose holes rarely line up. Know what the layers look like against misalignment and against misuse. Know too why stacking layers helps only as far as they fail independently, and the worry that a capable adversary, such as a model hiding its goals, could get through several layers at once.
 

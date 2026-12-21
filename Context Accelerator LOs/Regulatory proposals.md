@@ -2,7 +2,7 @@
 id: f9364774-5ffa-4450-ae7b-716c946b808a
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the main ways a government could use the law to regulate the companies that build the most capable AI models, and what each kind of rule is meant to achieve. The tools most often proposed are licensing, liability for harms, transparency and safety-reporting requirements, mandatory testing or auditing, and protection for whistleblowers. Know the main objection to each, and roughly how much of this is already law. As of December 2026, the laws passed are mainly about transparency and safety reporting, and no major jurisdiction licenses frontier training runs.
 

@@ -2,7 +2,7 @@
 id: 15434182-0dae-4c5f-b535-8c092f6e8d4b
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the idea of differential technological development: rather than speeding all technology up or slowing it all down, try to change the order in which technologies arrive, so that protective ones come before the dangers they guard against. Know how the offense-defense balance bears on what to speed up. Know also the kinds of protective technology, defensive acceleration (d/acc) as a well-known version of the idea, and why many think it's hard to apply.
 

@@ -2,7 +2,7 @@
 id: c3d07b9d-d558-48ec-8e06-21a0e9104f82
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how AI capabilities are measured with benchmarks: fixed sets of tasks, scored automatically, so that different models can be compared on the same test. Know the main kinds of benchmark, from knowledge and reasoning tests to coding and agentic tasks, and the ways a score can mislead, such as test questions leaking into training data or a test becoming so easy that it can no longer tell the best models apart.
 

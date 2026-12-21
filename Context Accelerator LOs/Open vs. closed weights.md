@@ -2,7 +2,7 @@
 id: 452ecb1e-d00a-45e0-aeb8-1486194f8cd1
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand what it means to release a model's weights openly, and why people disagree about whether the most capable models should be released that way. Anyone who downloads open weights can run, fine-tune and change the model on their own computers, and the developer can't take the release back. The disagreement turns on misuse, on who ends up holding power, and on what openness does for research and access. Each of these is affected by how far open models trail the frontier.
 

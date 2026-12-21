@@ -2,7 +2,7 @@
 id: 2dff1941-c58c-4779-befa-0a01e405526f
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Have a picture of the main families of technical AI safety research, and of the problem that each is trying to solve: a model that ends up with the wrong goals, supervisors who can't check a model's work, not knowing what a model can do, or people using a model to cause harm. Know the basic split between work that tries to make a model safe and work that aims to keep things safe even if the model isn't. Work that tests models or looks inside them informs both.
 
