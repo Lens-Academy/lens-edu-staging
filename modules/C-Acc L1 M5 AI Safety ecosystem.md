@@ -5,8 +5,17 @@ title: "Level 1: AI Safety ecosystem"
 tags:
   - wip
 ---
+# Submodule: In this module
+slug:: m5-in-this-module
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Introduction]]
+
 # Submodule: 5.1 The organisational landscape
 slug:: m5-1-organisational-landscape
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - The organisational landscape - In this submodule]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - The size and growth of the field]]
