@@ -5,6 +5,12 @@ title: "Level 1: Understanding the problem"
 tags:
   - wip
 ---
+# Submodule: In this module
+slug:: m3-in-this-module
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Introduction]]
+
 # Submodule: 3.1 Cognitive superpowers
 slug:: m3-1-cognitive-superpowers
 
