@@ -404,5 +404,5 @@ The excerpts use terms that the Week 1 readings do not explain. This is by desig
 
 ### After the meeting
 
-- Fill in the facilitator survey: [https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator&group=GROUPID](https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator&group=GROUPID). %%GROUPID: each group doc's own group id%%
+- Fill in the facilitator survey: [https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator](https://lensacademy.org/courses/context-accelerator/survey/1?audience=facilitator).
 - Post in #facil-team what worked and what didn't, especially anything about the timings or the cases.
