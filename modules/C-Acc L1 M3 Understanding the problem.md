@@ -33,6 +33,9 @@ source:: [[../Lenses/C-Acc L1 M3 - Asymmetric risks]]
 slug:: m3-2-fundamental-difficulties
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M3 - Fundamental difficulties - In this submodule]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI]]
 
 ## Lens:
