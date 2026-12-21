@@ -2,7 +2,7 @@
 id: 6f3432a4-9c3a-4174-8ec6-a21476e5bbe6
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand that the AI systems that matter most for risk may not be built mainly from large language models, and which risk arguments depend on whether they are. Some researchers expect LLMs to be overtaken by new architectures, more brain-like ways of learning, or far more efficient methods. Steven Byrnes's work on brain-like AGI is the worked example: he argues that if that happens, the risk gets worse, not better.
 

@@ -2,7 +2,7 @@
 id: c4ff5102-e01b-4365-a59f-e8f746f6adf2
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the main reasons some people give for thinking current AI is overhyped, such as "it just predicts the next token" or "it's a bubble", as the people who hold them would put them. Know what is fair in each, where the common versions go too far, and how much each, if it were true, would weaken the case for concern about future AI.
 

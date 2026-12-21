@@ -2,7 +2,7 @@
 id: 14e8a1a9-088c-4e5d-8236-6269688d3993
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how a pretrained model, which only continues text, becomes an assistant that follows instructions and turns down some requests. Know the main methods, above all reinforcement learning from human feedback (RLHF), which trains the model toward answers that people rate highly. Know where safety training, such as training a model to refuse, fits in, and know RLHF's main known limits, such as rewarding answers that only look good to the raters.
 

@@ -2,7 +2,7 @@
 id: 4de7ee48-c83c-4e3f-adc3-dd4325d8ac56
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the debate over whether advanced AI will be agentic: whether it will act on its own in the world and steer towards goals, or can stay a tool that does what people ask. Know why some people expect economic pressure, competition and the nature of hard tasks to push AI development towards agents, and why others argue that "tool AI" could give us most of AI's benefits without autonomous agents.
 

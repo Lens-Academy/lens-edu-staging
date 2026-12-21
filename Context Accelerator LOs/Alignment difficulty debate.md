@@ -2,7 +2,7 @@
 id: 9b7fcf63-57a4-4934-a978-5dbb113bfb7e
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know the range of views on how hard it will be to give advanced AI the goals we intend. Some people expect today's methods, with modest changes, to work for advanced AI; others think success needs fundamental advances that we don't yet have. Understand the few questions that these views turn on, and how people on each side read the same evidence from today's models.
 

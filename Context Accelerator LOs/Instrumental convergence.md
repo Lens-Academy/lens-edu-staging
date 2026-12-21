@@ -2,7 +2,7 @@
 id: 63784200-a19f-44f4-9eec-c46763e52d7b
 priority: high
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand why many researchers expect agents with very different final goals to pursue some of the same subgoals, such as staying in operation, keeping their goals and gaining resources: these subgoals help with almost any goal. This argument is called instrumental convergence. Know what it does and doesn't claim: it describes a tendency of strongly goal-directed agents, not a law, and the tendency is weaker when a goal can be fully met or when a system doesn't consistently pursue goals.
 

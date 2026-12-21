@@ -2,7 +2,7 @@
 id: 3cfce38a-c59f-4eaa-99da-0c44ac02e0af
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand the model of a rational agent that many arguments about AI risk use: an agent that ranks outcomes and, when unsure where its actions lead, picks the action with the highest expected utility. Keep its two parts apart. A utility function gives each outcome a number, higher for outcomes the agent prefers. Expected utility weights the utility of each possible outcome by its probability. A utility function can rank outcomes by many things at once, not just one goal.
 

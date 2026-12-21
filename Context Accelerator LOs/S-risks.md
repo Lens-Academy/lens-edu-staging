@@ -2,7 +2,7 @@
 id: cd118368-5e05-4abe-8d61-ff6d43a0cbc0
 priority: low
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Know what people mean by s-risks, or risks of astronomical suffering: risks of futures that contain far more suffering than there has ever been on Earth. Understand how s-risks fit among the outcomes that people worry about from AI: how they differ from extinction, how advanced AI could bring one about even if nobody wants suffering, and why some people make reducing them their priority.
 

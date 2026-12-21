@@ -2,7 +2,7 @@
 id: d339e3f2-e0c8-41cc-89f2-3c0874373222
 priority: medium
 courses:
-  - "[[../courses/in-development/Context Accelerator]]"
+  - "[[../courses/user-facing/Context Accelerator]]"
 ---
 Understand how training a model to predict the next token in huge amounts of text gives it broad knowledge and skills. Predicting text well can require modelling the people and processes that produced it, so a model can learn far more than which words tend to follow which. Know what the resulting base model is like, which abilities appear without anyone training for them, and what pretraining alone doesn't give, such as an assistant that follows instructions or reliable honesty.
 
