@@ -2,7 +2,7 @@
 id: 1109e213-56b3-45c8-bca4-56a21b91e26c
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Compare problems or interventions by their importance, tractability and neglectedness, explain why the factors are combined and why neglectedness matters, and recognise when the framework is misused.
 

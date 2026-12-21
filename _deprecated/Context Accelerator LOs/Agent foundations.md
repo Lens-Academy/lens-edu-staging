@@ -2,7 +2,7 @@
 id: c185f6a7-055e-4e3f-9d59-7a3043255fe0
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe what agent foundations research studies, why its supporters think alignment needs this kind of theory first, and why critics doubt it will pay off in time.
 

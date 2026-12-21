@@ -2,7 +2,7 @@
 id: 01528900-af7d-43fe-b757-620a755d6da5
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main views that technology, including AI, should be sped up, from broad techno-optimism and e/acc to the more selective d/acc, and the main arguments each gives for moving faster.
 

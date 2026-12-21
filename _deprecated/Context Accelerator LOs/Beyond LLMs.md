@@ -2,7 +2,7 @@
 id: 163c82c7-4838-4aa8-9650-3dc25c845685
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why future AI might not be built mainly from large language models, and say which AI-risk arguments and safety approaches depend on features of LLMs and which would still apply to other designs.
 

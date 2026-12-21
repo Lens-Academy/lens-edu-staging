@@ -2,7 +2,7 @@
 id: 7606a7cf-138c-46c1-80f1-e63fa81a1a4d
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what the orthogonality thesis claims about intelligence and goals, and what it does and does not imply about how likely misaligned AI is.
 

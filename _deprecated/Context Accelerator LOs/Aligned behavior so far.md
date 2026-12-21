@@ -2,7 +2,7 @@
 id: 3bd2b4c9-b0c4-4955-98d7-646deb2e9e03
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe how well current AI models behave in everyday use, and explain the main arguments that this shows alignment is easier than feared, and that it shows less than it seems.
 

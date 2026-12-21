@@ -2,7 +2,7 @@
 id: 1655d89e-46d2-42e3-a865-d11f0a453f2b
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe Meta's and xAI's main AI efforts, explain Meta's case for releasing model weights openly, the risks critics see in it and Meta's 2026 move to a closed frontier model, and give the main criticisms of xAI's safety practices.
 

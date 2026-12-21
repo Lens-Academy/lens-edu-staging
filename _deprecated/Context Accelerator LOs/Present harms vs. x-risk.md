@@ -2,7 +2,7 @@
 id: ddff54e0-3fd3-4dce-a712-da8944996f9d
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe the main positions on whether attention to existential risk from AI distracts from or conflicts with work on AI's current harms, the arguments for each, and where the two concerns share goals.
 
