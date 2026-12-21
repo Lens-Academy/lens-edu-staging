@@ -2,7 +2,7 @@
 id: e00498ef-ea18-4387-bc1f-93a0dce7e866
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Disagree to find the truth, not to win: state a view as its holders would (an ideological Turing test), know when steelmanning helps and how it can mislead, ask what a belief rests on, and separate factual from value disagreements.
 

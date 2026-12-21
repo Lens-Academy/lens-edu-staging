@@ -2,7 +2,7 @@
 id: 7cf27f93-c438-4cee-b3c7-a882a4c0f45a
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Plan work by starting from an outcome you want and reasoning backward to what must happen first, and judge when working forward from what you can do now is the better approach.
 

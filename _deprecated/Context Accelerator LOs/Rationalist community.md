@@ -2,7 +2,7 @@
 id: 617962f1-0b8e-43c0-8ccd-caf4478efbf4
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain where the rationalist community came from, which AI risk ideas and terms it first developed or spread, and which habits of thought and criticisms shape how its writing is received.
 

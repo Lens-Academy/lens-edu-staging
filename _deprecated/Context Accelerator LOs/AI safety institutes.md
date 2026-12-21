@@ -2,7 +2,7 @@
 id: dd13ce6c-5a55-450a-aab5-ac6f0f5927c1
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Describe what government AI safety institutes such as the UK AI Security Institute and the US CAISI do, what powers they lack, and how their mandates shifted toward national security in 2025.
 

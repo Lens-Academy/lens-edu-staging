@@ -2,7 +2,7 @@
 id: a742e134-bf1a-480f-83e3-9581c61b76a8
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what prosaic alignment assumes about how AGI will be built, give the main arguments for and against focusing on it rather than paradigm-independent theory, and tell it apart from the empirical vs. theoretical and local vs. global distinctions.
 

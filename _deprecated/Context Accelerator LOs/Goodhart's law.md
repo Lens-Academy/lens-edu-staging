@@ -2,7 +2,7 @@
 id: 50104fba-77bf-43de-af02-1229b206ac8f
 priority: high
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain why a measurable stand-in for a goal that works under light pressure tends to break under heavy optimization, and recognize this pattern in AI training and in human institutions.
 

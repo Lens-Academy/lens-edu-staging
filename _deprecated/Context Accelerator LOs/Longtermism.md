@@ -2,7 +2,7 @@
 id: d5d2e96d-0dcf-4081-92da-6815053e1ce4
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain the longtermist view that influencing the long-term future is a key moral priority, how it links to reducing existential risk, the main objections to it, and which parts of the case for reducing AI risk rest on it.
 

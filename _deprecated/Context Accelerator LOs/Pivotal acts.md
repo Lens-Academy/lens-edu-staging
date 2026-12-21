@@ -2,7 +2,7 @@
 id: 695988a7-9939-471f-8306-bfae00aad899
 priority: low
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what a pivotal act is, why some alignment researchers argued one would be needed once aligned AI exists, and the main criticisms of the idea, including Andrew Critch's case for pivotal processes instead.
 

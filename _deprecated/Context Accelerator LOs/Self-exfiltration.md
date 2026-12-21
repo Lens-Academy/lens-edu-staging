@@ -2,7 +2,7 @@
 id: 42755a2e-f99f-4909-a143-836ab76b7dd8
 priority: medium
 courses:
-  - "[[../../courses/in-development/Context Accelerator]]"
+  - "[[../../courses/user-facing/Context Accelerator]]"
 ---
 Explain what self-exfiltration is, how an AI could copy its weights out of a lab or otherwise escape its developers' control, what stands in its way, and what experiments have and haven't shown.
 
