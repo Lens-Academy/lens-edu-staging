@@ -68,6 +68,7 @@ optional:: true
 slug:: m5-5-staying-informed
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M5 - Staying informed about AI Safety - In this submodule]]
 source:: [[../Lenses/C-Acc L1 M5 - Online forums - LessWrong, the EA Forum and the Alignment Forum]]
 
 ## Lens:
