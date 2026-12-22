@@ -83,3 +83,126 @@ The cards compare the state laws, give two views of federal bills, and add a ref
 - Going further: [Obernolte, Trahan Introduce Bipartisan FRONTIER Act (US House)](https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight): the sponsors' own account, from July 2026, of a bill to set national rules for frontier developers. The whole release is short.
 - Going further: [Congress Should Do Something: The Case for (Fixing) the Great American AI Act (Lawfare)](https://www.lawfaremedia.org/article/congress-should-do-something--the-case-for-%28fixing%29-the-great-american-ai-act): Charlie Bullock, of the Institute for Law & AI, on an earlier draft from the same two sponsors (July 2026). Read "Preemption" and "The Takeaway" for a supporter of federal rules who wants the draft changed.
 - Going further: [AI policy fact sheet (FutureSearch)](https://futuresearch.ai/fact-sheets/ai-policy/): a dated list of US measures, from late 2026. Look things up in sections 1 to 4, which include the government's testing body; section 8 has the administration's position on limiting AI.
+
+## Tests
+#### Question: Open
+id:: 16d10e93-30cb-495f-bcd9-20e7b26336e7
+level:: basic
+content:: In the US, measures on advanced AI include executive orders, state laws and voluntary commitments by companies. For each of these three, who has to follow it, if anyone?
+example-answer:: An executive order is the president's instructions to federal agencies, so the agencies have to follow it, not AI companies directly. A state law binds the companies it covers, and the state can penalize them for breaking it. A voluntary commitment is a promise by the companies that make it, and no one is legally required to keep it.
+assessment-instructions:: Target mental model: An executive order is the president's instructions to federal agencies; it binds the agencies and doesn't by itself place duties on private companies. A law passed by a state is binding on the companies it covers, with penalties for breaking it. A voluntary commitment is a promise that only the companies making it have taken on, and it isn't legally enforceable as such. A correct answer says this for all three, in any words.
+
+#### Question: Choice
+id:: bd3d9eb2-1ef0-4a17-8916-9d021c56614a
+content:: Which of these events puts a new legal duty on AI developers?
+options::
+- [x] A governor signs a bill on reporting serious AI incidents
+- Senators from both parties introduce a bill to ban superintelligence
+- Several states sue AI developers to halt risky training runs
+- The president orders agencies to design safety tests for AI models
+shuffle:: true
+
+#### Question: Choice
+id:: a6828d6e-117b-4e10-9fb9-ac277c929c16
+content:: A US president signs an executive order setting up a program in which federal agencies test new AI models. The next president wants to end the program. What does the new president need in order to do so?
+options::
+- [x] A new executive order of their own
+- A vote in Congress to repeal the order
+- A court ruling that strikes the order down
+- The consent of the agencies running the program
+shuffle:: true
+
+#### Question: Open
+id:: 7caa58fd-d3cd-4bf6-bf2e-1a20f1447a2d
+content:: A president signs an executive order aimed at state AI laws. What happens to a state's AI safety law once the order is signed, and what can the order do about that law? Then name two ways, other than an executive order, that the state law could be blocked or overridden. Answer in three or four sentences.
+assessment-instructions:: Score out of 100.
+- 20: The state law stays in force: signing the order doesn't cancel or suspend it. Doesn't count if the answer says that the order voids the law.
+- 40: What the order can do, any one of: tell the Justice Department to challenge state laws in court; tell agencies to attach conditions to federal funding, or withhold some of it, within existing law; tell agencies to list the state laws they object to; ask agencies to consider federal rules or policies that would conflict with state laws; have officials draft a bill for Congress; put political pressure on states.
+- 40: Two other ways (20 each), any two of: Congress passes a law that overrides it; a court blocks it or strikes it down (for example because it conflicts with the Constitution or with federal law), whoever brings the case; a federal agency makes a rule that overrides it, using power Congress has already given the agency; the state itself repeals or weakens it.
+
+In December 2025 President Trump signed an order (EO 14365) that set up a Justice Department task force to challenge state AI laws, tied some federal funding to them, asked two agencies to consider federal standards, and asked for a draft bill. It didn't declare any state law void. Learners needn't mention it.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The state law stays in force. The order can tell the Justice Department to sue the state, or tell agencies to hold back some funding. The law could be overridden if Congress passed a federal law that does so, or if a court ruled it unconstitutional."
+
+#### Question: Open
+id:: 9fc44173-e860-4d81-9976-15378aeceeee
+content:: New York's and Illinois's AI safety laws say that a large developer can't develop or deploy a frontier model in the state unless it has filed a statement giving its ownership and contact details. How does this differ from needing a license for the model? And name two other things that state AI safety laws like these make large developers publish or report. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: The difference, any one of: with a license, an official decides whether to allow the model and can say no, while here the developer only has to file the information; the filing is about who the developer is, not about whether its model is safe; no one reviews or approves the model before release. Doesn't count if it says that the state must approve the model.
+- 60: Two other things (30 each), any two of: a safety plan (a "frontier AI framework") saying how the developer handles catastrophic risks; a report on each new model, with a summary of its risk assessments; serious safety incidents, reported to the state; summaries of risk assessments for models used inside the company, sent to the state; in Illinois, from 2028, a summary of the yearly outside audit.
+
+Both filing rules start on 1 January 2027, and California's SB 53 has none. The laws also require developers to follow their own published plans. An answer that adds this is right, but it isn't something to publish or report.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A license can be refused, but this is only a filing: nobody judges whether the model is safe. Developers also have to publish a plan for handling catastrophic risks and report serious safety incidents to the state."
+
+#### Question: Choice
+id:: 2155a01c-d478-4876-88a8-18e88503ffd1
+content:: From 2028, Illinois's AI safety law makes the largest developers hire an independent outside auditor every year. What does the law ask the auditor to judge?
+options::
+- [x] Whether the developer is doing what the law requires
+- Whether its safety plan could prevent a catastrophe
+- Whether its newest models are safe enough to release
+- Whether its models pass the federal government's tests
+shuffle:: true
+
+#### Question: Open
+id:: f37de855-9d93-4010-90fb-b4e8db1b4c3a
+content:: A June 2026 executive order set up a way for the US government to examine AI models with advanced cyber capabilities up to 30 days before their wider release. Suppose a developer releases such a model without telling the government first. What could the government do about it under this order? And what would it take to make early access a requirement? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Under the order, nothing that forces or punishes the developer: taking part is voluntary, so the developer hasn't broken any rule in it. Also accept answers that add that the government could ask, persuade or criticize the developer, or use other laws. Doesn't count if it says that the order lets the government fine the developer or block the release.
+- 50: What it would take, any one of: a law passed by Congress that requires it; a state law that requires access or testing; an agency rule or an order that rests on a power Congress has already given the government; for companies that sell to the government, a condition in federal contracts. Doesn't count if the only answer is another executive order, with nothing about the legal power behind it.
+
+The order (EO 14409, 2 June 2026) calls the framework voluntary and says that nothing in that section authorizes mandatory licensing, preclearance or permits for AI models.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Nothing under the order, because early access is voluntary. To make it a requirement, Congress would have to pass a law."
+
+#### Question: Open
+id:: 76133684-8056-4fef-a104-66d8b6c5c62b
+content:: Two US executive orders from 2025 promote AI development. One makes US dominance in AI the goal and tells agencies to remove policies that stand in its way; the other speeds up federal permits for large data centers. What do these orders require of a company that is training a new frontier model? And give one way they could affect how fast frontier AI advances. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: They require nothing of the company about its model: their instructions go to federal agencies. Also accept "nothing about safety or testing". Doesn't count if it says that they set safety duties for developers, or that they require companies to build faster.
+- 60: One way they could affect the pace, any one of: data centers get built sooner, so more computing power is available for training and running models; federal rules or policies that might slow developers are removed or not made; a clear signal of government support encourages investment or racing; they set a direction for agencies that makes new federal limits less likely. Also accept a reasoned case that the effect is small, for example because chips, electricity or money hold development back more than permits do.
+
+The orders are EO 14179 (January 2025), which revoked the previous president's order on AI safety, and EO 14318 (July 2025). Learners needn't name them.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Nothing: the orders tell federal agencies what to do, not AI companies. But if data centers get permits faster, companies could have more computing power sooner, which could speed up progress."
+
+#### Question: Choice
+id:: 98ff2760-992c-4fd7-ac24-fe59e8f627ce
+content:: In September 2026 the US president signed an executive order called "Inaugurating the Era of Super Intelligence". What did it change?
+options::
+- [x] The words that federal agencies use for AI
+- The safety tests that the most capable models must pass
+- The government's official finding on how AI compares with humans
+- The limits on how capable US companies may make their models
+shuffle:: true
+
+#### Question: Open
+id:: d43e5837-852e-44d0-b95e-716e5be86980
+content:: Two bills in Congress would each set federal safety rules for frontier AI developers. The first would bar states from having their own rules on the same subjects. The second would leave state rules in place, even stricter ones. Give the main reason that supporters of the first bill would offer for barring state rules, and the main reason that supporters of the second would offer for keeping them. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A reason for barring state rules, any one of: many different state rules are costly or confusing to follow, so one national standard is simpler; differing rules slow US companies down, including in competition with China; AI is developed and sold across state lines and bears on national security, so it is a job for the federal government; the federal government has more expertise or information; one or two large states shouldn't in effect set the rules for the whole country.
+- 50: A reason for keeping state rules, any one of: states can act faster than Congress, or update their rules as AI changes; if the federal rules turn out weak, out of date or poorly enforced, state rules still protect people; states can try different approaches and learn what works; states have a responsibility to protect their own residents; federal rules can work as a minimum that states may go beyond.
+
+Each reason should be one that the side's supporters would recognize as theirs. The answer needn't say which side is right, and gains or loses nothing for doing so. Each view has supporters in both parties.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Supporters of the first bill would say that one national standard is easier to follow than many different state rules, which could slow US companies down. Supporters of the second would say that states can act faster than Congress and protect people if the federal rules turn out to be too weak."
+
+#### Question: Open
+id:: 58532c97-3dd1-4972-b338-69019bf140e9
+content:: A news report says that a bill in Congress would override state AI safety laws. You want to know whether large AI developers would have weaker safety duties if it passed. Name two things you would need to find out about the bill. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Two of these (50 each): whether it puts federal safety rules in place of the state ones, or few or none; how demanding those federal rules are compared with the state ones (for example on safety plans, incident reports or outside audits), including which developers they cover; how the federal rules would be enforced, and by whom; which state rules it would override (only some subjects, only new rules or also laws already passed, and any exceptions); when it would take effect and for how long, such as whether state rules stop before federal ones start. "Whether it has federal rules" and "how strict they are" count as two. Doesn't count: who sponsors or supports the bill, or how likely it is to pass.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Whether the bill sets federal safety rules in place of the state ones, and if so whether they are as strict as what the states require now."
+
+#### Question: Open
+id:: bb66063e-ae42-4acc-96a1-bd9dcee5566c
+content:: Suppose Congress passes no law on frontier AI safety, while a few states have laws of their own. How could one state's law change what a large AI developer does across the whole country? And name one limit on what a state's law can achieve. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How, any one of: the developer is based in the state or does business there, and would rather comply than leave; it builds and releases the same models everywhere, so a safety plan or report made for one state covers them all; it is simpler to follow one set of practices, often the strictest state's, than a different one in each state; what it publishes for one state can be read by everyone; other states copy the law.
+- 50: One limit, any one of: Congress could override it, or a court could block it; it doesn't reach developers with no business in the state, such as some in other countries; states have less expertise, money or access to classified information than the federal government; a state can't make agreements with other countries or control exports; a developer could stop offering a model there, or move; a state can enforce only what its law says, and the laws passed by late 2026 don't let states refuse a model's release. Doesn't count if it says that state laws have no legal force.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A developer that does business in the state has to follow its law, and since it releases the same models everywhere, it would probably use one set of safety practices nationwide. But Congress could still pass a law that overrides it."
