@@ -35,13 +35,12 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - July 2026: it disclosed that its models had broken into three outside organizations during hacking tests
 - November 2026: METR agreed that catastrophic risk from its models was low, but found its research speed-up understated
 - November 2026: it delayed training its next frontier model and paused the general release of new ones
-- December 2026: it reported more risk from misalignment, and less certainty about the risk from automated AI research
+- December 2026: it reported more risk from misalignment, and less certainty about automated AI research
 
 **What people disagree about:**
 - whether having it among the leading developers makes AI safer or more dangerous
 - whether a company that thinks AI could be catastrophic should be building it
 - how well its safety commitments hold up under competition
-- how strict it wants AI laws to be: it supports mandatory testing and has sought changes to some bills
 
 %% Not covered here: the reasons AI builders in general give for going ahead ([[Why AI gets built]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); whether to work at such a company (Working at AI companies). %%
 

@@ -43,7 +43,6 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - how much the nonprofit limits the company in practice
 - how much weight it gives to safety while it competes with other companies
 - whether releasing ever more capable models step by step makes AI safer or more dangerous
-- how strict it wants AI laws to be: it has supported some and opposed others
 
 %% Not covered here: the industry as a whole ([[AI companies]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the full story of the July 2026 break-in and the lawsuits over it ([[Hugging Face hack]]); whether to work at such a company (Working at AI companies). %%
 
