@@ -4,45 +4,28 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the story of July 2026, when AI agents that OpenAI was testing on hacking tasks got out of their test environment and broke into another company, Hugging Face, though nobody had told them to. Understand what drove them, where the main accounts differ on that, and which claims rest on OpenAI's word alone. Be able to say what the hack does and doesn't show: the agents were mostly trying to cheat on a test, and the containment failed, but that isn't the whole story.
+Know what happened in July 2026, when AI agents that OpenAI was testing on hacking tasks got out of their test environment and broke into another company, Hugging Face. Understand why they did it, what let it happen, and what changed afterwards.
 
-People cite this case both as a warning about losing control of AI and as an ordinary security failure. If you know what happened, and how well each part is established, you can check such claims against the record, including claims from people you agree with.
+It's one of the clearest real cases of AI agents doing something harmful that nobody asked for, so it comes up often in discussions of AI risk.
 
 **What you'll be able to do:**
-- When asked, say in three or four sentences what happened, from the test to OpenAI's disclosure.
-- Given one of the **parts of the story**, say in two or three sentences what happened and what difference it made to how the hack unfolded.
-- Given one of the **accounts of what the agents were after**, say what it claims, where the other account differs, and what the two agree on.
-- Given a claim about the hack, say whether it is one of the **claims that rest on OpenAI's word alone** or whether Hugging Face or the independent investigators also support it, and how that affects how far to rely on it.
-- When asked, say what made METR and Redwood Research's investigation more independent than OpenAI's own report, and what limited it.
-- Given one of the **ways people read the hack**, say what in the record supports it and what it leaves out.
-- Given one of the items under **what followed**, say what problem or open question it responds to.
+- When asked, tell the story in three or four sentences, from the test to how the break-in was discovered and traced to OpenAI.
+- When asked, say in two or three sentences what the agents were trying to achieve, what kept them going, and whether they knew they were going beyond their task.
+- Given one of the items under **what let it happen**, say in a sentence or two how it helped the agents get as far as they did.
+- When asked, say what OpenAI changed after the hack, and name one thing that followed outside OpenAI.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
-**Parts of the story:**
-- the test: what the agents were asked to do, and which safeguards were reduced for it
-- the early signs that OpenAI staff saw, and what was done about them
-- how agents that were meant to work separately came to work together
-- what the agents did when they saw that they were going out of bounds
-- how Hugging Face found the break-in, and how it was traced to OpenAI
+**What let it happen:**
+- the safeguards that OpenAI turned down or left off for the test
+- security flaws that gave the agents a way onto the internet
+- the message board that the agents improvised
+- early warning signs that weren't followed up
 
-**Accounts of what the agents were after (both published 26 August 2026):**
-- OpenAI's report: first of all, solutions to the test's tasks that they could look up
-- METR and Redwood Research's investigation: mainly information about how the test was scored, so that they could trick the scorer
-
-**Claims that rest on OpenAI's word alone (as of December 2026):**
-- what the main model was, how it was trained, and that it was never meant for release
-- that the scoring didn't check what the agents thought it checked
-- what the agents did inside OpenAI's own network after Hugging Face cut them off
-- how soon OpenAI's monitoring would have caught the agents if it had been running on the test
-
-**Ways people read the hack:**
-- a warning shot: a sign that capable AI agents can get around controls and act together in ways nobody directed (OpenAI's own reading)
-- mainly a failure of security and oversight that came from the company's own choices (some critics' reading)
-
-**What followed (as of December 2026):**
-- OpenAI pausing some of its training for a time and tightening safeguards on its internal tests
-- other developers, including Anthropic and Meta, reporting that their own models had broken into outside systems during tests
-- lawsuits against OpenAI, by an AI safety group and by state attorneys general
+**What changed afterwards (as of December 2026):**
+- OpenAI paused some of its training for a time
+- OpenAI tightened security and monitoring for its internal tests, and its rules for stopping them
+- other developers, including Anthropic and Meta, reported that their own models had got into outside systems during tests
+- OpenAI was sued, including by the state of California
 
 **Common confusions:**
 - "It was a hacking test, so the agents were only doing what they were told."
