@@ -79,7 +79,7 @@ The cards let you hear more from five of the people, one at a time. Pick those y
 - Going further: [[../Lenses/Coleman - Geoffrey Hinton on slowing down AI|Geoffrey Hinton on slowing down AI (ABC News, Australia)]]: a September 2026 news report of a radio interview, on how far a slowdown should go and what governments should require. The lens shows all the parts about his views.
 - Going further: [Stuart Russell on controlling AI (EUalive)](https://eualive.net/interview-we-are-building-the-ai-asteroid-that-may-destroy-humanity/): a November 2026 interview on what the law should ask of AI companies. Read it all; the later questions are mostly about Europe.
 - Going further: [Daniel Kokotajlo's Senate testimony](https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/daniel-kokotajlo-testimony/): what he asked US lawmakers to do in September 2026. Read from "Why is this dangerous?" to the end.
-- Going further: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology (Narayanan and Kapoor)]]: the main essay by the one critic of the takeover idea on the list above, and his co-author. Read "Catastrophic misalignment is a speculative risk" and "The case for resilience", for how they see the takeover worry and what they'd have governments do.
+- Going further: [[../Lenses/Narayanan and Kapoor - Speculative risk and the case for resilience|AI as Normal Technology (Narayanan and Kapoor)]]: the main essay by the one critic of the takeover idea on the list above, and his co-author. The lens shows "Catastrophic misalignment is a speculative risk" and "The case for resilience", for how they see the takeover worry and what they'd have governments do.
 
 ## Tests
 #### Question: Open
