@@ -55,7 +55,7 @@ Start with the movement's own introduction. The lens shows what effective altrui
 
 - [[../Lenses/EA Handbook - Introduction to effective altruism (AI, factory farming and values)|Introduction to Effective Altruism]]
 
-This part of a Fortune article covers how AI became one of the movement's causes, and two of the main funders of AI safety work. Open Philanthropy is now called Coefficient Giving.
+This part of a Fortune article covers how AI became one of the movement's causes, and two funders of AI safety work with ties to it. Open Philanthropy is now called Coefficient Giving.
 
 - [[../Lenses/Nolan - How AI became an effective altruism cause|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
@@ -109,7 +109,7 @@ A passing answer could be: "There are far more animals on farms than in shelters
 
 #### Question: Open
 id:: 86376597-216f-478e-a9da-459ca4a8c1f8
-content:: Effective altruism is known for giving money to charities that hand out malaria nets. Why did many people in the movement come to see risk from advanced AI as a priority too? Give two reasons. Answer in two or three sentences.
+content:: Effective altruism didn't start out as a movement about AI. Why did many people in it come to see risk from advanced AI as a priority? Give two reasons. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: One reason, any one of: an AI catastrophe could harm or kill a huge number of people; it could cut off the lives of future generations, who many in the movement think matter as much as people alive now; few people were working on the problem, so extra money or effort could go further; they expected AI to become very powerful, so steering it well could do a great deal of good; early work might change how things turn out; books and arguments by people such as Nick Bostrom persuaded them that advanced AI could be a threat to humanity.
 - 50: A second, different reason from the same list.
