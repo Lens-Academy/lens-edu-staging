@@ -6,7 +6,7 @@ courses:
 ---
 Know who pays for AI safety work, how concentrated the money is, and how it compares with what is spent on building AI. Know how grants work: what kinds there are, and how the people who give them decide. Understand how the source of money can affect which work gets done and how independent it is.
 
-Many AI safety organizations and researchers depend on grants, so decisions by funders affect who works in the field and on what. Knowing how the money flows helps you understand why the field looks the way it does, and what it can mean when a report says who paid for it.
+Many AI safety organizations and researchers depend on grants, so decisions by funders affect who works in the field and on what. This gives you useful context when you read about an AI safety organization, or see in a report who paid for the work.
 
 **What you'll be able to do:**
 - When asked, name the main **kinds of funder**, and say how concentrated the philanthropic money is.
