@@ -128,12 +128,12 @@ id:: db774e14-47e5-4eea-a4c6-164d5b9191a1
 content:: In November 2023 OpenAI's board removed the company's CEO, Sam Altman. Nearly all of the staff threatened to leave, and he was back within a week. Why did the board have the power to remove him, even against the wishes of the company's investors? And what does his return suggest about the limits of that power? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why it had the power, any one of: it was the board of the nonprofit that controlled the company; it didn't answer to the investors, who had no right to choose or remove its members. "The nonprofit was in charge" is enough.
-- 50: What brought him back, any one of: nearly all of the staff threatened to leave; investors, Microsoft above all, pressed for his return or offered to hire him and the staff. It's enough to say that the staff or the investors backed him.
+- 50: What his return suggests, any one of: the right to remove a CEO isn't enough in practice if the staff or investors won't accept it; the company depends on its staff, who can leave together; it depends on its investors' money or computing power, which gives them influence without a vote. Repeating that the staff threatened to leave gets 25, unless the answer says what that means for the board's power.
 
-Facts: The board said that Altman had not been "consistently candid" with it. Three of the four directors who had voted to remove him then left the board.
+Facts: Investors, Microsoft above all, also pressed for his return, and Microsoft offered to hire him and the staff. The board said that Altman had not been "consistently candid" with it. Three of the four directors who had voted to remove him then left the board.
 The answer isn't marked up or down for whether it thinks the board was right.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "OpenAI was controlled by a nonprofit board that didn't answer to the investors, so it could fire him. But almost all the staff said they would quit, so he came back."
+A passing answer could be: "OpenAI was controlled by a nonprofit board that didn't answer to the investors, so it could fire him. But a company can't run without its staff, so when they sided with him the board couldn't make its decision stick."
 
 #### Question: Open
 id:: 3c4a2fad-73f0-47fb-9a3b-d38a57f5f28d
