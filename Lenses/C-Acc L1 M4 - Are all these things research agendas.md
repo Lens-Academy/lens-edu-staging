@@ -69,7 +69,7 @@ For example, a researcher might study the feasibility of using cloud providers t
 
 What connects these activities is a shared interest in computational resources as a potential lever for governing AI.
 
-**Example 2. AI forecasting**
+**AI forecasting**
 
 Consider a government deciding how much to invest in developing its capacity to regulate advanced AI. Its decision will depend, among other things, on how soon it expects particular AI capabilities to become available, how rapidly they might improve and how widely they might be adopted.
 
