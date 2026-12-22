@@ -68,7 +68,8 @@ Next, does it matter if one funder is much larger than the rest? Jack Lewars arg
 
 - [[../Lenses/Lewars - One dominant funder or several|Two Coefficient Givings beat one twice as big (LessWrong)]]
 
-The last three stops are about money linked to AI companies. In this 2026 post, OpenAI announces a grant to a research fund run by a UK government institute. Look for its reasons, and for who chooses the projects.
+The last three stops are about money linked to AI companies. Coefficient Giving's main donors have such a link too: they were early investors in Anthropic. In 2025 they moved their shares to a nonprofit, and a spokesman says that they won't profit from a sale.
+
 
 - [[../Lenses/OpenAI - Funding independent alignment research|Advancing independent research on AI alignment (OpenAI)]]
 

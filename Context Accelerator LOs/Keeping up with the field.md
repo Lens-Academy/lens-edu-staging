@@ -58,7 +58,7 @@ Next, some practical advice on what to read and what to skip. Nathan Lambert is 
 
 - [[../Lenses/Lambert - How to cultivate a high-signal AI feed (focus, incentives and kinds of source)|How to cultivate a high-signal AI feed (Nathan Lambert)]]
 
-Now see how a forum discussion works. In February 2026, RobertM, who has worked on the LessWrong website, criticized a study from Anthropic about whether more capable AI models fail in consistent or erratic ways. Read his note at the top and the "tl;dr". Then find the comments by Ethan Perez and Jascha Sohl-Dickstein, two of the study's authors. You don't need to follow the technical argument. Look for what each side accepts, and what they still disagree about.
+Now see how a forum discussion works. In February 2026, RobertM, who has worked on the LessWrong website, criticized a study from Anthropic about whether more capable AI models fail in consistent or erratic ways. Read his note at the top and the "tl;dr". Then find the comments by Ethan Perez and Jascha Sohl-Dickstein, two of the study's authors. You don't need to follow the technical argument. Compare the critic's account of the study with what its authors say about it.
 
 - [Anthropic's "Hot Mess" paper overstates its case, with comments (LessWrong)](https://www.lesswrong.com/posts/ceEgAEXcL7cC2Ddiy/anthropic-s-hot-mess-paper-overstates-its-case-and-the-blog)
 
