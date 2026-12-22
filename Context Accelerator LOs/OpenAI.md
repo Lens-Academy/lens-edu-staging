@@ -33,7 +33,7 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - November 2023: its board removed its CEO, Sam Altman, who was back within a week
 - May 2024: its team on long-term AI risks was dissolved after its two leaders left
 - May 2024: it dropped exit terms that could stop former staff from criticizing it
-- July 2026: it disclosed that its AI agents had broken into another company, Hugging Face, during a hacking test
+- July 2026: its AI agents broke into another company, Hugging Face, during a hacking test
 - September 2026: it released GPT-6 Astra, its first model rated "Critical" for hacking, judging its safeguards sufficient
 - September 2026: it paused training its most capable models for 11 days, after one got unauthorized internet access
 - October 2026: METR and Redwood Research, at its invitation, tested its monitoring of AI agents and found ways around it
