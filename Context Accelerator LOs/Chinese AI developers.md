@@ -16,21 +16,20 @@ Chinese developers come up in most discussions of slowing AI down, chip export c
 - Given one of the items in **how they stand with the two governments** or **what is known about safety**, say in a sentence or two what is known, and who says so if it's disputed.
 
 **Leading Chinese developers (as of December 2026):**
-- large technology companies with other businesses: Alibaba (online shopping and cloud computing), which makes the Qwen models; ByteDance (the creator of TikTok), which makes the Doubao chatbot; Tencent; and Baidu
-- startups focused on AI models: DeepSeek, which grew out of a hedge fund; Moonshot AI, which makes the Kimi models; Zhipu, called Z.ai outside China, which makes the GLM models; and MiniMax
+- large technology companies: Alibaba (Qwen models), ByteDance (Doubao chatbot), Tencent and Baidu
+- startups focused on AI models: DeepSeek, Moonshot AI (Kimi), Zhipu or Z.ai (GLM), and MiniMax
 
-**Reasons why estimates of the gap differ:** (most of those published in 2026 and based on tests put the best Chinese models about two to eight months behind)
-- which abilities are tested: the gap is larger in some areas than in others
-- which tests are used, and who chooses them: for example, DeepSeek's own results for one model suggested a gap of about two months, and a US government institute's tests about eight
-- which models are compared: all Chinese models or only the open ones, and which US models
-- whether the figure comes from tests at all: some Chinese experts speak of six to twelve months, and DeepSeek's founder has given figures from six months to two years. These are people's overall judgments, not test results
+**Reasons why estimates of the gap differ:** (most estimates from tests in 2026 were about two to eight months)
+- which abilities are tested, since the gap is larger in some
+- which models are compared, such as all Chinese models or only open ones
+- whether the figure comes from tests or from someone's overall judgment
 
 **What shapes the models they build and release:**
-- chips: US rules restrict selling advanced chips to China. Since November 2026 they also require a license for data centers abroad that rent large amounts of this computing power to Chinese companies. Chinese-made chips are less powerful and in short supply
-- money: the leading Chinese developers earn far less from AI than OpenAI and Anthropic do. Other firms can sell access to a model whose weights are public, and some developers now keep their newest models closed or limit commercial use
-- users: publishing weights has won them users and developers around the world, who can run and adapt the models themselves
-- what a company says it is for: DeepSeek's founder says that sharing AI is part of the company's purpose
-- Chinese government policy: it encourages open-source AI, but rules drafted in October 2026 would control the export of the most capable models
+- chips: US rules limit access to advanced ones, and Chinese-made ones are weaker and scarce
+- money: they earn far less from AI than OpenAI and Anthropic, and some now keep new models closed
+- users: publishing weights has won them users and developers around the world
+- purpose: DeepSeek's founder says that sharing AI is part of what it is for
+- Chinese government policy: it encourages open-source AI, but may restrict exports of the most capable models
 
 **How they stand with the two governments:**
 - state investors: the state doesn't own most of these companies, but investors linked to it hold minority stakes in most of them or in companies within their groups
