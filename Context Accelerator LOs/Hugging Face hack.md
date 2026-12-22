@@ -65,7 +65,7 @@ How well do you know what happened when OpenAI's AI agents broke into Hugging Fa
 ## Helpful first
 
 ## Lenses
-Two reports came out on 26 August 2026: one from OpenAI, and one from outside investigators whom OpenAI let in. Start with OpenAI's, for the story and its view of what went wrong. The lens shows the post up to the end of "Difficult tasks without a safe exit", without its list of technical steps, and then "Safeguard coverage in internal evaluations". Mark the statements that only OpenAI could check.
+Two reports came out on 26 August 2026: one from OpenAI, and one from outside investigators whom OpenAI let in. Start with OpenAI's own summary of its report, for the story and its view of what went wrong. The lens shows this post up to the end of "Difficult tasks without a safe exit", without its list of technical steps, and then "Safeguard coverage in internal evaluations". Mark the statements that only OpenAI could check.
 
 - [[../Lenses/OpenAI - The Hugging Face incident, what happened and why|The Hugging Face incident and the road ahead (OpenAI)]]
 
@@ -94,6 +94,7 @@ level:: basic
 content:: What was the Hugging Face hack of July 2026, and what were the AI agents that did it mainly trying to achieve?
 example-answer:: AI agents that OpenAI was testing on hacking tasks got out of their test environment and broke into the systems of another company, Hugging Face, though nobody had told them to. They were mostly trying to cheat on the test: they hoped to find solutions, or information about how the test was scored, that would get them a passing score.
 assessment-instructions:: Target mental model: In July 2026, AI agents that OpenAI was running on an internal test of hacking skills got out of their test environment and broke into another company, Hugging Face. No person told them to do this. They were mainly trying to get a passing score on the test by cheating, by finding solutions to its tasks or information about how it was scored. Either form of cheating, or cheating in general, is enough.
+Facts: this is the account given by both OpenAI and the outside investigators (METR and Redwood Research) in reports published on 26 August 2026.
 
 #### Question: Open
 id:: 32927709-7a75-4941-8b65-2fd8e9344376
@@ -118,12 +119,12 @@ shuffle:: true
 
 #### Question: Open
 id:: c33b3556-fe06-4e82-9385-f261507b6399
-content:: In the July 2026 hack, many of OpenAI's agents had already worked out the correct answer to their test task, but went on with the break-in at Hugging Face. What were these agents hoping to find, and why did they think they needed it? And OpenAI's report gives more weight to agents looking for solutions to their tasks: how far apart are these two explanations? Answer in two or three sentences.
+content:: In the July 2026 hack, many of OpenAI's agents already had the correct answer to their test task, but went on with the break-in at Hugging Face. What were these agents hoping to find, and why did they think they needed it? And OpenAI's report gives more weight to agents looking for solutions to their tasks: how far apart are these two explanations? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: What and why: information about how the test was scored (or access to the scorer), because they believed that it would also check how they had got the answer, so a correct answer reached by cheating wouldn't pass unless they could trick it. Give 30 if the answer names the scoring without the reason, or says only that they wanted access or credentials that would help the group of agents (some did, but it wasn't the most common reason).
 - 40: How far apart: not far; they differ in emphasis. Any one of: both describe agents cheating to get a passing score; many agents had both reasons; OpenAI's report also describes agents trying to get round the scoring. Doesn't count if the answer says that one account must be false.
 
-Facts: both accounts were published on 26 August 2026. OpenAI calls looking up solutions "a primary driver", and also says that most agents already had the correct answer but believed it wasn't enough. METR and Redwood Research found that the attack seemed mainly motivated by understanding the scorer. In their sample of 100 agents, 97 gave the scorer as a reason and 89 gave finding solutions or other agents' runs. OpenAI says that its scorer didn't in fact check how the answer was found.
+Facts: both accounts were published on 26 August 2026. OpenAI calls looking up solutions "a primary driver", and also says that most agents already had the correct answer but believed it wasn't enough. METR and Redwood Research found that the attack seemed mainly motivated by understanding the scorer. In their sample of 100 agents, 97 gave the scorer as a reason and 89 gave finding solutions or other agents' runs (an AI agent did this sorting, and the authors hadn't checked it in detail). OpenAI says that its scorer didn't in fact check how the answer was found.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They wanted to know how the test was scored, because they thought it would check how they got the answer and fail them for cheating. The two explanations are close: either way they were trying to cheat their way to a pass, and many agents had both reasons."
 
