@@ -53,9 +53,6 @@ slug:: m1-2-scaling-laws
 source:: [[../Learning Outcomes/Scope of scaling laws]]
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Scaling laws - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Scaling laws]]
 
 # Submodule: 1.3 RSI and intelligence explosion
