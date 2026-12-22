@@ -192,7 +192,7 @@ shuffle:: true
 id:: ca68102b-514a-4a3b-99b0-21d64763562c
 content:: In autumn 2026 OpenAI dismissed three of its safety researchers. How do the researchers' and the company's accounts of the reason differ? And why might people outside the company care which account is right? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: The two accounts (25 each): the researchers say that they were punished for speaking up about safety, or for working with outside safety groups; OpenAI says that they mishandled sensitive or confidential information, or broke its rules on it.
+- 50: The two accounts (25 each): the researchers say that they were punished for speaking up about safety, or for working with outside safety groups, or that they didn't leak or mishandle confidential information; OpenAI says that they mishandled sensitive or confidential information, or broke its rules on it.
 - 50: Why outsiders might care, any one of: if staff can be dismissed for raising safety concerns, others may keep quiet, and outsiders may not learn about problems; it affects whether outside evaluators can work openly with the company's staff; it bears on how far the company's statements about safety can be trusted; if the researchers did leak sensitive information, that could itself be a security problem, or make companies less willing to let outsiders in.
 
 Facts: As of December 2026, the two accounts still conflicted. The answer isn't marked up or down for which one it believes, but doesn't get the first 50 in full if it gives only one of them.
