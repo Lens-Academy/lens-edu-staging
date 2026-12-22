@@ -70,3 +70,31 @@ How well could you explain effective altruism, and its connection to AI safety, 
 ## Requires
 
 ## Helpful first
+
+## Lenses
+Members, reporters and critics describe effective altruism differently, so the readings below include all three. Start with the movement's own introduction. Read "What is effective altruism?", "Helping to create the field of AI alignment research" and "What values unite effective altruism?". Its four values overlap with the core ideas above, but aren't the same four.
+
+- [[../Lenses/EA Intro - Introduction to Effective Altruism|Introduction to Effective Altruism]]
+
+Next, two Fortune reporters cover how EA became linked to AI safety, and why the label now comes up in US politics. Read "EA's overlap with AI safety" and "EA-aligned groups fund safety causes", and notice who is speaking for each view.
+
+- [How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)](https://fortune.com/2026/09/23/effective-altruism-went-from-fringe-philosophy-to-trumps-ai-villain/)
+
+This critical feature by Rebecca Ackermann is from October 2022, a month before FTX collapsed. Read "Criticism and change" for objections from people in philanthropy and AI ethics, and some responses from EA.
+
+- [Inside effective altruism (MIT Technology Review)](https://www.technologyreview.com/2022/10/17/1060967/effective-altruism-growth/)
+
+If you're unsure what FTX has to do with EA's ideas, read this short essay by the philosopher Jeff Dunn, written days after the bankruptcy.
+
+- Optional: [FTX, Effective Altruism, and Ends Justifying Means (The Prindle Post)](https://www.prindleinstitute.org/2022/11/ftx-effective-altruism-and-ends-justifying-means/)
+
+If you don't know the story of Sam Altman's firing, read parts I and II of Casey Newton's commentary, written while it was still unfolding.
+
+- Optional: [OpenAI's alignment problem (Platformer)](https://www.platformer.news/openais-alignment-problem/)
+
+The cards below add primary sources and longer treatments of the criticisms.
+
+- Going further: [Potential Risks from Advanced Artificial Intelligence: The Philanthropic Opportunity (Open Philanthropy)](https://coefficientgiving.org/research/potential-risks-from-advanced-artificial-intelligence-the-philanthropic-opportunity/): Holden Karnofsky's 2016 case for making AI risk a priority at the funder now called Coefficient Giving. Read the opening, up to "Importance".
+- Going further: [How a billionaire-backed network of AI advisers took over Washington (Politico)](https://www.yahoo.com/news/billionaire-backed-network-ai-advisers-090000786.html): a 2023 investigation of an EA-aligned funder's role in AI policy, with comments from critics and from the groups concerned. Read up to "A focus on existential threats".
+- Going further: [Questioning the analytical methods of Effective Altruism (Carleton University)](https://carleton.ca/panl/2023/part-4-of-5-what-can-the-philanthropic-sector-take-from-the-downfall-of-samuel-bankman-fried-and-his-ties-to-effective-altruism/): Calum Carmichael sets objections to EA's use of numbers beside the replies. Read "Criticism 3" and "Rejoinders to criticism #3".
+- Going further: [On my relation to effective altruism (Isabel Dahlgren)](https://isabeldahlgren.github.io/on-my-relation-to-effective-altruism/): a short personal essay by someone focused on AI safety, weighing whether to count herself part of the EA community.
