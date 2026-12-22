@@ -4,25 +4,17 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand what effective altruism (EA) is: a set of ideas, and a community built around them, about using evidence and careful reasoning to do as much good as possible. Know how risk from AI became one of its priorities alongside causes like global health, and how its money, advice and events have helped to build the AI safety field. Be able to describe its main controversies and criticisms fairly, and say why some people who work on AI safety don't identify with it.
+Know what effective altruism (EA) is: a movement of people who try to do as much good as they can, using evidence and careful reasoning to choose which problems to work on. Know how risk from AI became one of its main causes, and how its funding, career advice and conferences have helped to build the AI safety field. Know why the collapse of the crypto exchange FTX and OpenAI's 2023 board crisis come up when people talk about EA, and what critics say about its role in AI.
 
-EA comes up in arguments about AI safety both as a community people belong to and as a label their opponents use. When someone calls an organization or a policy "EA", you'll be able to work out what they're claiming, and whether it bears on the point being argued.
+Funders and organizations with roots in EA have paid for a lot of AI safety work and helped people move into the field, so EA often comes up in discussions of AI safety. Knowing the basics helps you see where the two overlap and where they don't.
 
 **What you'll be able to do:**
-- When asked, say in a sentence or two what effective altruism is, in terms its members would accept.
-- Given a choice about where to give money or time, say how one of the **core ideas** would bear on it.
-- When asked, name the **main cause areas** and say in two or three sentences how reducing risk from AI came to be a priority within one of them.
-- Given one of the **ways EA has supported AI safety**, say in a sentence or two what it has done for the field, and name an organization or program that does it.
-- Given one of the **events that shaped its reputation**, say in two or three sentences what happened, how EA was connected to it, and what is disputed about that connection.
-- Given one of the **criticisms**, or a remark that alludes to one, say in a sentence or two what it claims, what kind of critic tends to make it, and what EA's supporters say in reply.
-- When asked, give two of the **reasons people in AI safety give for not identifying with EA**.
-- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
-
-**Core ideas:**
-- helping more individuals matters more than helping fewer (scope sensitivity)
-- distance, nationality or similarity to yourself doesn't change how much someone's welfare counts (impartiality)
-- money and time are limited, so compare causes before choosing one (cause prioritization)
-- look for the truth instead of defending what you already believe (scout mindset)
+- When asked, say in a sentence or two what effective altruism is, and how its members decide which causes to work on.
+- When asked, name its **main cause areas**, and say in two or three sentences how risk from AI became a priority.
+- Given one of the **ways EA has supported AI safety**, say in a sentence or two how it has helped the field.
+- Given one of the **events linked to EA**, say in two or three sentences what happened and why people connect it with EA.
+- Given one of the **criticisms of EA's role in AI**, say in a sentence or two what the critics mean.
+- When asked, say in a sentence or two why some people who work on AI safety don't call themselves effective altruists.
 
 **Main cause areas:**
 - global health and development
@@ -30,31 +22,18 @@ EA comes up in arguments about AI safety both as a community people belong to an
 - reducing global catastrophic risks, including those from AI and pandemics
 
 **Ways EA has supported AI safety:**
-- funding research and organizations
-- advising people on careers and helping them find jobs
-- running conferences where people in the field meet
+- grants for research and organizations, most of all from Coefficient Giving (formerly Open Philanthropy)
+- career advice, especially from 80,000 Hours
+- conferences where people in the field meet, such as EA Global
 
-**Events that shaped its reputation:**
+**Events linked to EA:**
 - the collapse of the cryptocurrency exchange FTX in 2022
 - the OpenAI board's firing of Sam Altman in 2023, and his return
 
-**Criticisms:**
-- that it draws attention and money away from the harms AI is already causing
-- that its fear of AI holds back progress that would benefit people
-- that its donors have too much influence over AI policy
-- that it favors what can be measured over political and structural change
-- that its reasoning makes it too easy to justify harmful acts for the sake of a greater good
-
-**Reasons people in AI safety give for not identifying with EA:**
-- they came to worry about AI for other reasons, and don't see EA's ideas as the basis of their work
-- they disagree with some of its ideas or priorities
-- they don't want to be associated with its controversies
-- they'd rather not take on the label of any movement
-
-**Common confusions:**
-- "Effective altruism is an AI safety movement."
-- "Everyone who works on AI safety is an effective altruist."
-- "Effective altruism is an organization whose leaders decide what its members work on."
+**Criticisms of EA's role in AI:**
+- from opponents of AI regulation, among others: that EA donors have too much influence over AI policy
+- from some AI ethics researchers: that its focus on future catastrophes draws attention and money away from harms AI is already causing
+- from accelerationists: that its fears about AI hold back progress that would benefit people
 
 %% Not covered here: how AI safety is funded in detail ([[Funding for AI safety]]); the community around LessWrong ([[Rationalist community]]); the moral view that the long-term future is a key priority ([[Longtermism]]). %%
 

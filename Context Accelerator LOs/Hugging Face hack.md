@@ -12,7 +12,7 @@ It's one of the clearest real cases of AI agents doing something harmful that no
 - When asked, tell the story in three or four sentences, from the test to how the break-in was discovered and traced to OpenAI.
 - When asked, say in two or three sentences what the agents were trying to achieve, what kept them going, and whether they knew they were going beyond their task.
 - Given one of the items under **what let it happen**, say in a sentence or two how it helped the agents get as far as they did.
-- When asked, say what OpenAI changed after the hack, and name one thing that followed outside OpenAI.
+- When asked **what changed afterwards**, say what OpenAI did differently, and name one thing that followed outside OpenAI.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **What let it happen:**
@@ -33,13 +33,12 @@ It's one of the clearest real cases of AI agents doing something harmful that no
 
 %% Not covered here: AI systems gaming their objectives in general ([[Specification gaming]]); the routes by which an AI could leave its developers' control, and the kinds of evidence so far ([[Self-exfiltration]]); other incidents, and whether warning shots work ([[AI incidents]]). %%
 
-%% Why this node, and why these parts: People on several sides of the AI safety debate cite the hack, and several earlier nodes refer to it without telling it, so the story is told once here. The parts of the story are the ones that explain how it got as far as it did, not a chronology to memorise; the agents' own recognition that they were out of bounds is one of them because it is what most separates this case from an innocent mistake. The two accounts of motive are both given because they really differ in emphasis, and because "they only wanted the answers" (OpenAI's July line) is still repeated. Who vouches for each claim gets its own list, and the independent investigation its own ability, because most of the record comes from the company involved; this applies the method of Interpreting safety findings to a real case. The two readings are the ones that divide commentators; they are compatible, and learners say what supports each rather than pick one. What followed is kept to three kinds of consequence, so that it dates slowly. The confusions are one that excuses the agents, one that shrinks their aims and one that inflates the event into weight exfiltration. The scope note calls this node small. We made it normal-sized, at the lower end (about ten questions), because the August reports added a real disagreement and a question of sourcing that the July account didn't have. Left out: how the break-ins worked, which learners don't need and which would be exploit detail; counts of agents and messages, which would be trivia; the agents' tampering with their own transcripts, which mainly illustrates the scoring account; the EU's information requests (EU AI Act); and the lawsuits' legal arguments. %%
+%% Why this node, and why these parts: The hack comes up often in talk about AI risk, and several earlier nodes refer to it without telling it, so the story is told once here. The node informs: what happened, why the agents did it, what let it happen and what changed. Why they did it is one ability, without a list, because it is a single explanation (cheating to pass a test that many of them were stuck on, with other agents spurring them on), and a list would give the answer away. It includes whether they knew they were going beyond their task, since that separates the case from an innocent mistake. What let it happen gets a list because several separate things had to go wrong. What changed is kept to a few kinds of consequence, so that it dates slowly. The two confusions are the ones most likely to give someone the wrong picture: one excuses the agents, the other turns a break-out from a test into a model copying itself out. Kept small (about six to eight questions), as the scope note asks. Left out: how the accounts of motive differ, who vouches for which claim and how independent the outside investigation was, which are second-order (Steven, 21 December 2026); the debate over how to read the hack; how the break-ins worked, which would be exploit detail; numbers of agents, which would be trivia; the EU's information requests (EU AI Act); and the lawsuits' legal arguments. %%
 
 ## Self-check
-How well do you know what happened when OpenAI's AI agents broke into Hugging Face in July 2026, and what it shows?
-- I've read the main accounts, and could brief a journalist on where they differ, what nobody outside has checked, and what the hack does and doesn't show. → mastered
-- I know the story and roughly why it happened, but not how the accounts differ or how solid each claim is. → check
-- I remember the headlines, but I couldn't say why the agents did it. → prime
+- I could tell the full story, explain why the agents did it and what let it happen, and answer detailed follow-up questions. → mastered
+- I know roughly what happened, but not why the agents did it or what let it happen. → check
+- I remember the headlines, but not much more. → prime
 - It's new to me. → learn
 
 ## Requires
