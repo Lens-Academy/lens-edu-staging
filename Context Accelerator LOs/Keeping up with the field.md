@@ -69,7 +69,7 @@ If you don't follow any source yet, this April 2026 list by a newsletter writer 
 The cards below add an argument about journalism as a source, and the study that the LessWrong discussion is about.
 
 - Going further: [[../Lenses/utilistrutil - Read more news|Read More News (LessWrong)]]: a 2025 post that argues that people in AI safety should follow the news more closely, and suggests how to read reporting that rests on anonymous sources.
-- Going further: [The Hot Mess of AI (Anthropic)](https://alignment.anthropic.com/2026/hot-mess-of-ai/): the authors' own blog post about their study, for comparing with what the critic and the commenters say about it. It is fairly technical.
+- Going further: [The Hot Mess of AI (Anthropic)](https://alignment.anthropic.com/2026/hot-mess-of-ai/): the authors' own blog post about their study. Sohl-Dickstein says in his comment that they revised it after the criticism, so it may differ from what the critic describes. It is fairly technical.
 
 ## Tests
 #### Question: Open
@@ -80,13 +80,13 @@ example-answer:: Forums such as LessWrong are good for new ideas and for seeing 
 assessment-instructions:: Target mental model: Forums are good for new or early ideas, arguments and informal research, and for open discussion and criticism of them. Papers are good for the details and evidence behind a result, such as the methods, data and limits. Newsletters are good for an overview of recent developments that someone has selected and summarized, which saves time. One correct use for each is enough. The learner doesn't need to name particular forums or newsletters.
 
 #### Question: Choice
-id:: c73fa3a4-b5ef-4faa-b9b2-e41dfcfd74a3
-content:: Priya has about half an hour a week, and wants to know the main developments in both AI safety research and AI policy. Which of these suits her purpose best?
+id:: 05a06a15-c55c-492c-8442-3acb1315d698
+content:: Priya reads about a new AI safety study in a newsletter, and has checked that the newsletter describes it accurately. She has time for one more step. Which would tell her most about whether the study's result is likely to hold up?
 options::
-- [x] A weekly newsletter that picks out and summarizes recent developments
-- The newest posts on the Alignment Forum, read in the order they appear
-- The week's new machine learning papers on arXiv, skimmed by their titles
-- A feed on X made up of researchers who work on understanding models' insides
+- [x] Reading detailed comments on it by researchers who weren't involved
+- Reading the authors' own blog post, which explains the result in more depth
+- Seeing how many votes and shares it has had from people in the field
+- Finding out whether its authors work for a well-known organization
 shuffle:: true
 
 #### Question: Open
@@ -99,15 +99,17 @@ assessment-instructions:: Score out of 100. Each change needs a word on how it h
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Sam could keep one or two newsletters on AI policy and drop the rest, because most of the others aren't about policy. Sam could also check the news once a week, since hardly anything needs a reaction the same day."
 
-#### Question: Choice
-id:: e25b414b-dd46-48c9-8422-0309db2f8528
-content:: Tomas wants to read a debate about how donors should divide their money between AI safety and other causes, such as global health. Where is he most likely to find one?
-options::
-- [x] The EA Forum
-- The Alignment Forum
-- New papers on arXiv
-- AI companies' blogs
-shuffle:: true
+#### Question: Open
+id:: 604d0347-b63f-44ef-81b8-6a1e2d463a08
+content:: Tomas is a programmer who wants to follow technical research on AI alignment. He has time for one forum, and is choosing between LessWrong and the Alignment Forum. Give one advantage of each for him. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: An advantage of the Alignment Forum, any one of: it is only about technical alignment research, so more of it fits his purpose; there are fewer posts to sort through; only approved members can post directly, so posts have been through some selection.
+- 50: An advantage of LessWrong, any one of: it has more posts and a wider range of views, including from newcomers and people outside the field; it also covers other sides of AI, such as policy, forecasts and news; many Alignment Forum posts appear there too, so he would miss little; anyone with an account can take part, so he could ask questions or comment himself.
+
+Facts: Posts on the Alignment Forum also appear on LessWrong. People who aren't members of the Alignment Forum can submit posts to it for review, or post on LessWrong, where members can promote a post to the Alignment Forum.
+Approval to post isn't peer review. Don't mark an answer down for not saying so, but the first element doesn't count if its only reason is that posts there have been peer-reviewed.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The Alignment Forum sticks to technical alignment, so he'd have less to sort through. LessWrong has more posts and people, and he could join in the comments himself."
 
 #### Question: Open
 id:: acfa83cf-3b99-4f13-af00-04b292e02c12
