@@ -51,3 +51,32 @@ When someone cites a well-known AI safety figure, such as Bengio, Yudkowsky or C
 ## Requires
 
 ## Helpful first
+
+## Lenses
+The quickest way to see what sets these people apart is to read them side by side. In this 2025 essay, Daniel Kokotajlo and Arvind Narayanan ("Daniel" and "Arvind" in the text) and their co-authors compare their views. Read the opening and points 2, 6, 8 and 11.
+
+- [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common Ground between AI 2027 and AI as Normal Technology]]
+
+If you want a more hopeful view on alignment, read Jan Leike, who works at Anthropic. Start at "But what about superalignment?"; it's somewhat technical.
+
+- Optional: [Alignment is not solved (Jan Leike)](https://aligned.substack.com/p/alignment-is-not-solved-but-increasingly-looks-solvable)
+
+Next, whether to stop. Nick Bostrom answers Eliezer Yudkowsky's call for a ban. Read the "Introduction" and the last two paragraphs of "Conclusions".
+
+- [[../Lenses/bostrom-optimal-timing-for-superintelligence|Optimal Timing for Superintelligence (Nick Bostrom)]]
+
+If you haven't read Yudkowsky on this in his own words, here he and Nate Soares respond to a softer alternative to a ban.
+
+- Optional: [[../Lenses/IABIED - QA - Cooperate to Build Safely|Why not use international cooperation to build AI safely? (Yudkowsky and Soares)]]
+
+Paul Christiano sits on the OpenAI Foundation's board, but speaks for himself in these November 2026 lectures. In the transcript, read the last two sections, from "We need more time"; notice what he wants slowed.
+
+- [Paul Christiano's Hinton Lectures (80,000 Hours)](https://80000hours.org/podcast/episodes/paul-christiano-hinton-lectures/)
+
+The cards let you hear more from five of the people, one at a time. Pick those you know least.
+
+- Going further: [Yoshua Bengio on the dangers of AI (CBS News)](https://www.cbsnews.com/news/ai-yoshua-bengio-warns-dangers-artificial-intelligence/): a November 2026 interview on how his views have changed, what AI researchers should ask themselves, and how society can prepare. Read it all.
+- Going further: [Geoffrey Hinton on slowing down AI (ABC News, Australia)](https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010): a September 2026 news report of a radio interview, on how far a slowdown should go and what governments should require. Read it all.
+- Going further: [Stuart Russell on controlling AI (EUalive)](https://eualive.net/interview-we-are-building-the-ai-asteroid-that-may-destroy-humanity/): a November 2026 interview on what the law should ask of AI companies. Read it all; the later questions are mostly about Europe.
+- Going further: [Daniel Kokotajlo's Senate testimony](https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/daniel-kokotajlo-testimony/): what he asked US lawmakers to do in September 2026. Read from "Why is this dangerous?" to the end.
+- Going further: [[../Lenses/kapoor-ai-as-normal-technology|AI as Normal Technology (Narayanan and Kapoor)]]: the main essay by the one critic of the takeover idea on the list above, and his co-author. Read "Catastrophic misalignment is a speculative risk" and "The case for resilience", for how they see the takeover worry and what they'd have governments do.
