@@ -73,11 +73,7 @@ Next, a December 2026 report by Rhodium Group, a US research firm. The lens show
 
 - [[../Lenses/Qi and Tian - Winter is coming (openness and the performance gap)|Winter Is Coming: The Diminishing Edge of Chinese AI Models (Rhodium Group)]]
 
-These are the words of DeepSeek's founder, Liang Wenfeng, to investors in 2026, translated from a transcript published in China. Look for his reasons for open source, and what he thinks holds his company back. He puts the gap with the US at more months than most published estimates do.
-
-- [[../Lenses/Liang Wenfeng - DeepSeek's investor call (open source and compute)|DeepSeek Founder Liang Wenfeng in His Own Words (Geopolitechs)]]
-
-This May 2026 news report looks at one estimate of the gap, by a US government institute, and at the questions people raised about it. Look for what the estimate depends on.
+This May 2026 news report looks at one estimate of the gap, by a US government institute, and at the questions people raised about it. Look for what the estimate depends on. The report doesn't mention that the institute says it chose its tests before seeing the results.
 
 - [[../Lenses/Lanz - US government says China's best AI models lag behind|US Government Says China's Best AI Models Lag Behind. Experts Aren't So Sure (Decrypt)]]
 
@@ -85,16 +81,15 @@ The next report is from July 2026, when the US accused Moonshot AI of distillati
 
 - [[../Lenses/Stan - China accuses the US of AI hegemonism|China accuses the US of "AI hegemonism" and threatens countermeasures (The Next Web)]]
 
-Two law professors who study Chinese companies looked at who owns them. The lens shows three paragraphs of their December 2026 commentary, which argues for changing how the US screens these companies.
-
-- [[../Lenses/Milhaupt and Lin - State ties of Chinese AI companies|Beijing Is Woven into China's AI Ecosystem, Even Without State Ownership (Stanford FSI)]]
-
-Last, a news report on DeepSeek's safety policy. Look for what decides whether a model's weights are published.
+Last, a news report on DeepSeek's safety policy of December 2026. Look for what decides whether a model's weights are published.
 
 - [[../Lenses/Constantin - DeepSeek may stop releasing its most powerful models|DeepSeek may stop releasing its most powerful AI models as open weights (The Next Web)]]
 
-The cards add how the companies earn money, and more on safety.
+If you want to know more about state investors, two law professors who study Chinese companies looked at company records. The lens shows three paragraphs of their December 2026 commentary, which argues for changing how the US screens these companies.
 
+- Optional: [[../Lenses/Milhaupt and Lin - State ties of Chinese AI companies|Beijing Is Woven into China's AI Ecosystem, Even Without State Ownership (Stanford FSI)]]
+The cards add a founder's own account, how the companies earn money, and more on safety.
+- Going further: [[../Lenses/Liang Wenfeng - DeepSeek's investor call (open source and compute)|DeepSeek Founder Liang Wenfeng in His Own Words (Geopolitechs)]]: what DeepSeek's founder told investors in 2026, translated from a transcript published in China. The lens shows his reasons for open source, and what he says about chips and the gap with the US.
 - Going further: [[../Lenses/Wu and Ho - How Chinese AI companies make money, takeaways, overview and summary|How do Chinese AI companies make money? (Epoch AI)]]: a research group's October 2026 report, if you didn't read it in Module 4. The lens shows the takeaways, overview and summary.
 - Going further: [[../Lenses/AISI - Kimi K3.1 Pro on cyber ranges (findings, limits and the gap)|Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (UK AI Security Institute)]]: the UK government's test of Moonshot AI's model from December 2026, with the limits of the test.
 - Going further: [[../Lenses/Stan - Z.ai and Concordia AI on managing open-weight risk|Z.ai and Concordia AI propose six stages for managing open-weight AI risk (The Next Web)]]: a short report on a framework that Zhipu wrote with a safety consultancy in Beijing.
