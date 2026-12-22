@@ -163,6 +163,7 @@ A passing answer could be: "It's easy for groups to share ideas and to meet peop
 #### Question: Open
 id:: 7d2f4c1e-93ab-4e58-a6c7-1f0b8e5d3a94
 content:: A researcher estimates how many people work full-time on AI safety. He lists the organizations he knows of, and guesses each one's staff from public information, such as its website. Give two reasons why another careful researcher could arrive at a very different number. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
 - 100: Two different reasons (50 each), any two of: they define AI safety work differently, for example on whether to include security, preventing misuse or AI ethics; they treat people who do safety work for only part of their time differently; they differ on whether to count managers, support staff or students; one of them knows of organizations or independent researchers that the other missed; AI companies often don't publish how many of their staff work on safety, so both have to guess; websites are incomplete or out of date; the field changes quickly, so counts made at different times differ.
 
 If the answer is correct by a route this element doesn't list, give it full marks.
