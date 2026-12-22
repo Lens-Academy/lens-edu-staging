@@ -18,19 +18,23 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - Given one of the items in **what people disagree about**, say in a sentence or two what the disagreement is.
 
 **Parts of Anthropic's control structure:**
+- a public benefit corporation, whose directors must weigh its mission alongside shareholders' interests
 - the Long-Term Benefit Trust, which elects most of the board; its trustees have no financial stake
+- the founders' special share, with just over half of the votes on most matters
 
 **What the Responsible Scaling Policy says (as of December 2026):**
 - models with more dangerous capabilities need stronger safeguards
 - Anthropic reports on its models' risks every three to six months
-- it promises to delay a model not yet shown to be safe enough, but only in some situations
+- it promises to delay a model not yet shown safe enough, but only in some situations
 
 **Main safety news about Anthropic:**
-- 2024: it said it was dropping exit terms that could stop former staff from criticizing it
-- February 2026: it dropped its promise to pause whenever the required safeguards weren't in place
+- 2024: it said it was dropping exit terms that could stop former staff criticizing it
+- February 2026: it dropped its promise to pause whenever required safeguards weren't in place
 - June 2026: it said it would probably slow or pause if other leading developers verifiably did
 - February–July 2026: it gave $40 million to Public First Action, a political group favoring AI regulation
 - July–September 2026: it disclosed four break-ins by its models at outside organizations during tests, one initially missed
+- September 2026: a researcher, Jacob Coxon, resigned, saying Anthropic and OpenAI put competition ahead of safety
+- November 2026: METR found its risk report understated its AI research speed-up, but agreed catastrophic risk was low
 - November 2026: it delayed training its next frontier model and paused general release of new ones
 - December 2026: it reported more misalignment risk, and less certainty about automated AI research
 
