@@ -51,7 +51,7 @@ Start with this explainer from the news agency AFP, published in October 2026. I
 
 - [[../Lenses/AFP - Facts about effective altruism|Effective Altruism: the philosophy behind Silicon Valley's AI fears (AFP)]]
 
-These parts of a Fortune article from September 2026 go into the movement's connections with AI safety, AI companies and AI policy, and the arguments about them. The people quoted include US officials who criticize the movement, and people who work on AI safety, one of whom is part of it. Open Philanthropy is now called Coefficient Giving.
+These parts of a Fortune article from September 2026 go into the movement's connections with AI safety, AI companies and AI policy, and the arguments about them. The people quoted include US officials who criticize the movement, two academics, and two people from AI safety organizations, one of whom is part of the movement. Open Philanthropy is now called Coefficient Giving.
 
 - [[../Lenses/Nolan - Effective altruism, AI safety and AI policy|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
