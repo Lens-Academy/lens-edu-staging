@@ -15,9 +15,6 @@ source:: [[../Lenses/C-Acc L1 M3 - In this module]]
 slug:: m3-1-asymmetries-in-capabilities-and-risks
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M3 - Asymmetries in capabilities and risks - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M3 - Sources of advantage for digital agents over biological agents]]
 
 ## Lens:
