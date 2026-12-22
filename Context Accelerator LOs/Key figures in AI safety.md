@@ -105,7 +105,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 5f0783a6-db76-426a-9cb0-28f76a615243
-content:: "We should get to the point of being able to build superintelligence fairly quickly, and then slow down for the last steps before it is fully put to use. That is when a short pause would do the most good." Whose view does this most resemble?
+content:: Whose view does this short summary most resemble? It may be best to get to the point of being able to build superintelligence fairly quickly, and then be ready to slow down for the last steps before it is fully put to use. That is when a short pause would do the most good.
 options::
 - [x] Nick Bostrom
 - Paul Christiano
