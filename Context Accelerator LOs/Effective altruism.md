@@ -51,25 +51,25 @@ How well do you know what effective altruism is and what part it has played in A
 ## Helpful first
 
 ## Lenses
-Start with the movement's own introduction. Read "What is effective altruism?", "Helping to create the field of AI alignment research" and "What values unite effective altruism?". It dates from 2022, so its number of alignment researchers is out of date.
+Start with the movement's own introduction. The lens shows what effective altruism is, two of its causes (AI alignment and factory farming) and its values. It dates from 2022, so its figures are out of date.
 
-- [[../Lenses/EA Intro - Introduction to Effective Altruism|Introduction to Effective Altruism]]
+- [[../Lenses/EA Handbook - Introduction to effective altruism (AI, factory farming and values)|Introduction to Effective Altruism]]
 
-This Fortune article covers how AI became one of the movement's causes, and who paid for early AI safety work. Read "EA's overlap with AI safety", up to and including the paragraph that introduces Sam Bankman-Fried. Open Philanthropy is now called Coefficient Giving.
+This part of a Fortune article covers how AI became one of the movement's causes, and two of the main funders of AI safety work. Open Philanthropy is now called Coefficient Giving.
 
-- [[../Lenses/Nolan - Effective altruism's overlap with AI safety|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
+- [[../Lenses/Nolan - How AI became an effective altruism cause|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
-The next post covers how people came to work on AI safety. Its author, Asya Bergal, works at Coefficient Giving, which funds many of the groups she mentions. Read the paragraph that starts "I work on the capacity-building team", then "Surveys", then the stories of Neel Nanda and Catherine Brewer under "Testimonials". "EAG" and "EAGx" are effective altruism conferences.
+The next post covers how people came to work on AI safety. Its author, Asya Bergal, works at Coefficient Giving, which funds many of the groups she mentions, and she says that the survey results may be skewed. "EAG" and "EAGx" are effective altruism conferences.
 
-- [The case for AI safety capacity-building work (EA Forum)](https://forum.effectivealtruism.org/posts/rAqKSSXankvys2Fzu/the-case-for-ai-safety-capacity-building-work)
+- [[../Lenses/Bergal - How people came to work on AI safety|The case for AI safety capacity-building work (EA Forum)]]
 
-If you don't know what happened at FTX, read this short news report from June 2026.
+If you don't know what happened at FTX, this short news report from June 2026 says what its founder was convicted of.
 
-- Optional: [Sam Bankman-Fried loses appeal of fraud conviction in FTX case (ABC News)](https://www.goodmorningamerica.com/news/story/sam-bankman-fried-loses-appeal-fraud-conviction-ftx-133817346)
+- Optional: [[../Lenses/ABC News - Sam Bankman-Fried loses appeal of fraud conviction|Sam Bankman-Fried loses appeal of fraud conviction in FTX case (ABC News)]]
 
-If you don't know the story of Sam Altman's firing, read this column, written while it was still unfolding. Start at "By now I assume you have caught up" and stop after Emmett Shear's statement. Then read the two paragraphs in part II on who sat on the board.
+If you don't know the story of Sam Altman's firing, read these parts of a column written before he returned to OpenAI. The "Toner" it mentions is Helen Toner, a board member.
 
-- Optional: [[../Lenses/Newton - OpenAI's alignment problem (parts I and II)|OpenAI's alignment problem (Platformer)]]
+- Optional: [[../Lenses/Newton - The firing of Sam Altman and who sat on the board|OpenAI's alignment problem (Platformer)]]
 
 The cards below add a funder's reasons, a personal view and news reports.
 
