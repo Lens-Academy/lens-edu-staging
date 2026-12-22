@@ -93,3 +93,122 @@ The cards take Anthropic's 2026 safety record in order.
 - Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: the company's own account of the break-ins it disclosed in July. The lens shows its summary and "Our analysis of Claude's behavior".
 - Going further: [Anthropic is pausing the release of advanced AI models to improve safety (CNN)](https://keyt.com/news/money-and-business/cnn-business-consumer/2026/11/30/anthropic-is-pausing-the-release-of-advanced-ai-models-to-improve-safety/): a short news report on the November steps.
 - Going further: [Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)](https://www.anthropic.com/news/risk-report-updates): the company's own summary of its December risk update. For the misalignment estimate, read from the start to "Automated R&D."
+
+## Tests
+#### Question: Open
+id:: 0f20add5-f98b-4e99-9e7f-426e0fb6c1f3
+level:: basic
+content:: Anthropic says that advanced AI could be very dangerous, and it also builds some of the most capable AI models. As the company explains it, how is building them supposed to reduce the risk?
+example-answer:: Anthropic is betting that powerful AI will be built whether or not it takes part, so it's better to have a developer that worries about the dangers among the leaders. From there it says that it can do safety research on the most capable models, set an example that other companies follow, and influence the rules for AI.
+assessment-instructions:: Target mental model: Anthropic's strategy, as it describes it, is a bet that a company worried about the dangers of AI can make things go better by building it at the frontier than by staying out. The bet rests on powerful AI probably being built anyway. Being at the frontier is supposed to help by letting the company do safety research on the most capable models, set an example for other developers, or inform and influence policy. A correct answer gives the idea that taking part at the frontier is meant to be safer than leaving it to others, with at least one way it is supposed to help. The answer doesn't need to say whether the bet is a good one, and isn't marked up or down for a view on that.
+
+#### Question: Open
+id:: 5c58c554-334e-4775-bfb3-94bb730534ef
+content:: Some critics accept that Anthropic is more careful than its rivals, and still think that it shouldn't be building ever more capable AI. What reason could they give? And how might a supporter of Anthropic reply? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A critic's reason that holds even if Anthropic is the most careful developer, any one of: no company yet has a credible plan for controlling superintelligence, so building towards it is an unacceptable risk whoever does it; another strong competitor speeds up the race, whatever its intentions; its reputation for safety brings talent, money or trust to building the dangerous thing; competition and commercial pressure will wear its care down over time. Doesn't count if the reason is only that Anthropic is no more careful than others, which the question sets aside.
+- 50: A supporter's reply that answers the reason given, any one of: powerful AI is coming anyway, so if Anthropic stopped, less careful developers would lead; some of the safety research needed to control such systems can only be done on models near the frontier; a leading company can pull others towards safer practices or help get rules passed that bind everyone. Doesn't count if the reply is only that the critics are wrong or that the risk isn't real.
+
+The answer isn't marked up or down for which side it prefers.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They could say that nobody knows how to control superintelligence yet, so even the most careful company is taking a risk it has no right to take. A supporter might reply that others will build it anyway, so it's better if a careful company is among the leaders."
+
+#### Question: Choice
+id:: 76c643cc-92c3-452d-ba9b-71b93b4fb74e
+content:: Suppose Anthropic has a model past its threshold for automating AI research, and can't yet argue strongly that the risk of catastrophe is contained. A rival with weaker safeguards is about to release a similar model. As of December 2026, what does Anthropic's Responsible Scaling Policy commit it to do about delaying its own model?
+options::
+- [x] Nothing firm: it says it would strongly consider pausing
+- To delay until it can argue strongly that the risk is contained
+- To delay until the rival has strong safeguards in place too
+- To go ahead without delay, so that the rival doesn't lead
+shuffle:: true
+
+#### Question: Choice
+id:: af78ece8-0ec8-46f1-bec7-b8342a9585a0
+content:: Suppose Anthropic has a model past its threshold for automating AI research, and clear evidence that no competitor will have one like it soon. It can't yet argue strongly that the risk of catastrophe is contained. As of December 2026, what does its Responsible Scaling Policy commit it to do?
+options::
+- [x] Delay the model until it can argue that, or until its lead is gone
+- Delay the model until it can argue that, even if its lead is gone
+- Delay the model's public release, but carry on developing it
+- Consider a delay, but decide each case on its merits
+shuffle:: true
+
+#### Question: Open
+id:: c3a8ace1-ba99-4be1-9e57-19d7012f6969
+content:: In February 2026 Anthropic rewrote its Responsible Scaling Policy and dropped a promise about what it would do if its safeguards weren't ready in time. What had it promised, what reason did it give for the change, and what is one concern that critics raised? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 30: The promise: to pause (stop, hold back) developing or deploying more capable models until the required safeguards were in place.
+- 35: Anthropic's reason, any wording of: some commitments only make sense if other companies match them; if it stopped alone while others carried on, the world might be no safer, or less safe.
+- 35: A critic's concern, any one of: it shows that voluntary promises give way when competition or commercial pressure grows; it removes a brake that would have worked whatever rivals did; it makes the company's other promises harder to trust; other companies may weaken theirs too; it leaves more to the company's own judgment, with less for outsiders to hold it to. Doesn't count if the concern rests on the claim that the policy no longer commits Anthropic to delay in any case.
+
+Facts: Version 3.0 of the policy took effect in February 2026. Version 3.4, current in December 2026, still commits Anthropic to delay in some cases that depend on what its competitors are doing.
+The answer isn't marked up or down for whether it finds the reason or the concern convincing.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It had promised to pause if the safeguards it needed weren't ready. It said that kind of promise only makes sense if other companies do the same, while critics said it showed that voluntary promises don't survive competition."
+
+#### Question: Open
+id:: fefb8d60-8749-40d3-bbe0-6b3da6fec3ad
+content:: Suppose most of the investors who have bought Anthropic's shares since it went public in November 2026 want it to spend less on safety and release models faster. Name two features of how the company is set up that limit their power to make it do this. And name one way that the pressure to make money could still affect its decisions. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: Two features (30 each), any two of: the Long-Term Benefit Trust, whose trustees have no financial stake in the company, elects most of the board; the founders hold a special share with just over half of the votes on most matters put to stockholders; the shares sold to the public carry less than half of those votes; it is a public benefit corporation, so its directors must weigh its public mission and the people it affects as well as shareholders' profits. The Trust's and the share's exact names aren't needed.
+- 40: How the pressure could still act, any one of: it needs large revenues or investment to stay at the frontier; rivals' releases push it to keep up; the founders, directors or staff may own shares or want the company to grow; a falling share price makes it harder to raise money or keep staff; the directors must still weigh shareholders' interests; the Trust and the founders could themselves choose the commercial course, or the arrangements could be changed. Doesn't count if the answer says that the public shareholders can simply outvote everyone else.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Most of the board is chosen by a trust with no money in the company, and the founders' special share outvotes the public shareholders. But it still needs huge revenues to keep up with its rivals, so it could feel pushed to release faster anyway."
+
+#### Question: Choice
+id:: 799102b3-6f9a-48a0-9bf8-8ebdd4543915
+content:: In June 2026 Anthropic published a statement about slowing down or pausing the development of frontier AI. What did it say that it would probably do?
+options::
+- [x] Slow or pause if other leading developers verifiably did the same
+- Slow or pause first, to set an example for other leading developers
+- Slow or pause once a law required it of all leading developers
+- Keep its pace, so that less careful developers didn't take the lead
+shuffle:: true
+
+#### Question: Open
+id:: 5cc1ed44-7c7f-4853-be03-ac0c55e1f4d0
+content:: In December 2026 Anthropic raised its own published estimate of misalignment risk from its models, the risk that they act on aims nobody intended, from "very low" to "low". What could someone who thinks that Anthropic makes AI safer take from this? And what could someone who thinks that it adds to the risk take from it? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What a supporter could take, any one of: the company publishes assessments that don't flatter it, which lets others judge the risk; it changes its assessment when its models change; its process for checking risk can lead to an unwelcome result; it sets a standard of openness that others could follow; by its own estimate, the risk is still low.
+- 50: What a critic could take, any one of: by its own account the risk is growing as its models get more capable, yet it goes on building them; it's less able than before to be confident that its models are safe; the estimate is the company's own judgment of itself, so the risk could be higher than it says; being open about a risk doesn't reduce it.
+
+Doesn't count for either element if it rests on the claim that Anthropic had found one of its models to be misaligned.
+Facts: Anthropic published the update on 10 December 2026. It said that the main reason was a more capable internal model, which made a confident assessment harder, and not any incident or sign of misalignment. It also said that the estimate rests partly on subjective judgment. It paused the wider rollout of that model inside the company, but kept existing uses.
+The answer isn't marked up or down for which side it prefers.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A supporter could say it shows the company is honest about risk even when that looks bad. A critic could say that it admits its models are getting riskier and keeps building them anyway."
+
+#### Question: Open
+id:: a1790d3a-affe-46b4-9f24-9db766be1fb8
+content:: Supporters of Anthropic say that a safety-focused company among the leaders can start a "race to the top". How is that supposed to work? And why do critics think that having another strong company at the frontier makes things more dangerous instead? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How a race to the top is supposed to work: the company's safety practices push other developers to adopt similar ones. It's enough to say that others follow its example, with one reason or route, any one of: customers, staff or the public come to expect it; rivals don't want to look less responsible; the company publishes methods that others can use; it shows that the practice is affordable; its practice becomes a model for shared standards or law. Give 30 if the answer says that others follow, with no reason or route. Doesn't count if it describes only a race to build better models.
+- 50: Why critics think it makes things more dangerous, any one of: one more strong competitor puts pressure on the others to move faster, whatever its intentions; its advances show others what is possible, or are copied; faster progress leaves less time for safety work or for governments to act; to stay among the leaders it has to match its rivals' pace, which wears down its own care.
+
+The answer isn't marked up or down for which side it prefers.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "If one leading company adopts good safety practices, the others come under pressure to match them so they don't look careless. Critics say that one more strong competitor mostly makes everyone go faster, which leaves less time for safety."
+
+#### Question: Open
+id:: 6f85a6b8-d354-4a6b-a798-e051074a7e79
+content:: Some critics say that Anthropic's reputation for taking safety seriously is itself part of the problem. How could such a reputation add to the risk from AI? And what might a supporter of the company reply? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How it could add to the risk, any one of: it draws talented people, investment or customers to a company that is building the very thing it warns about; people who worry about AI risk join or support it when they might otherwise have worked against the race, or outside it; it wins trust from the public or lawmakers, who then ask fewer questions or see less need for rules; it makes building ever more capable AI look responsible or acceptable. An answer that says only that the reputation is undeserved gets 20.
+- 50: A supporter's reply that answers the point made, any one of: the talent and money would otherwise go to less careful developers; the people it draws do safety work that wouldn't be done elsewhere; a reputation for safety that pays off gives rivals a reason to compete on safety; it rests on things that outsiders can look at, such as published research and risk reports; a company known for taking the risks seriously makes warnings about them more credible. An answer that says only that the reputation is deserved gets 20.
+
+The answer isn't marked up or down for which side it prefers.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It attracts brilliant people who care about safety and puts them to work making AI more powerful. A supporter might say that those people would otherwise go to companies that care less."
+
+#### Question: Open
+id:: 0412820d-fd4d-4896-87ee-8ce4e22338b7
+content:: Anthropic says that it wants AI to be regulated, and it lobbies lawmakers about the rules. Why might it help to have a frontier developer that wants regulation taking part in making the rules? And why do critics worry about its influence? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it might help, any one of: it knows what the most capable models can do and which safeguards are workable, and can tell lawmakers; a leading company asking for rules makes it harder for others to say that rules would be unworkable or would ruin the industry; its support, money or standing can help get a law passed; it can try out practices that a law later requires of everyone.
+- 50: Why critics worry, any one of: it has an interest in rules that suit it, so it may work to weaken, delay or block the ones that would bind it; it may back weaker rules in place of stricter ones, such as a federal law that overrides stricter state laws; it may favour rules that burden smaller rivals more; its reputation for safety, its money or its expertise can give its view more weight than those of people with no stake.
+
+Facts: Anthropic endorsed California's SB 53 in September 2025. In October 2026 a leaked draft of a federal bill that it had written was criticised by safety advocates for overriding state laws; its CEO later said that those terms were too broad. The answer needs none of these examples.
+The answer isn't marked up or down for which side it prefers.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It knows better than lawmakers what these models can do and what safeguards are realistic. But it also has a business to protect, so critics worry that it will push for rules that go easy on it."
