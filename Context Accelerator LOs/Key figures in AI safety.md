@@ -53,13 +53,13 @@ When someone cites a well-known AI safety figure, such as Bengio, Yudkowsky or C
 ## Helpful first
 
 ## Lenses
-The quickest way to see what sets these people apart is to read them side by side. In this 2025 essay, Daniel Kokotajlo and Arvind Narayanan ("Daniel" and "Arvind" in the text) and their co-authors compare their views. Read the opening and points 2, 6, 8 and 11.
+The quickest way to see what sets these people apart is to read them side by side. In this 2025 essay, Daniel Kokotajlo and Arvind Narayanan ("Daniel" and "Arvind" in the text) and their co-authors compare their views. The lens shows the opening and points 1, 2, 6, 8 and 11.
 
-- [[../Lenses/kapoor-common-ground-between-ai-2027-ai-as-normal-technology|Common Ground between AI 2027 and AI as Normal Technology]]
+- [[../Lenses/Kapoor et al - Common Ground, points 1, 2, 6, 8 and 11|Common Ground between AI 2027 and AI as Normal Technology]]
 
-If you want a more hopeful view on alignment, read Jan Leike, who works at Anthropic. Start at "But what about superalignment?"; it's somewhat technical.
+If you want a more hopeful view on alignment, read Jan Leike, who works at Anthropic. The lens starts after his evidence that recent models are better aligned; it's somewhat technical.
 
-- Optional: [Alignment is not solved (Jan Leike)](https://aligned.substack.com/p/alignment-is-not-solved-but-increasingly-looks-solvable)
+- Optional: [[../Lenses/Leike - Alignment is not solved (from superalignment on)|Alignment is not solved (Jan Leike)]]
 
 Next, whether to stop. Nick Bostrom answers Eliezer Yudkowsky's call for a ban. Read the "Introduction" and the last two paragraphs of "Conclusions".
 
