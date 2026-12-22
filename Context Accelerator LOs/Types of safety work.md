@@ -61,7 +61,7 @@ People who want to reduce AI risk disagree about which kinds of work need more m
 
 - [[../Lenses/Herd and cousin_it - Aligning AI or slowing it down|How should we split focus between aligning AI vs. slowing it down? (LessWrong)]]
 
-As a rough guide to size, one estimate from September 2025 counted about 600 people working full-time on technical AI safety, and about 500 on everything else; later estimates of the total are higher. The card below adds more views from people in the field.
+As a rough guide to size, one estimate from September 2025 put about 600 people in full-time work on technical AI safety, and about 500 in all the other kinds together. A later estimate of the total is higher. The card below adds more views from people in the field.
 
 - Going further: [[../Lenses/McLean - Mistakes in AI safety, research, companies and policy|What mistakes has the AI safety movement made? (LessWrong)]]: Euan McLean's summary of what 17 people working on AI safety told him in interviews, published in May 2024. The lens shows the parts on research, on ties to AI companies, and on policy and public outreach.
 
