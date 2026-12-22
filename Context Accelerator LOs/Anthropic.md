@@ -201,15 +201,15 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "They stop people who have left from criticizing the company. Former staff may be the only ones who know about a safety problem, so outsiders might never hear about it."
 
 #### Question: Open
-id:: a1790d3a-affe-46b4-9f24-9db766be1fb8
-content:: People disagree about how Anthropic's being one of the leading AI developers affects what other companies do. What does Anthropic say that its position leads them to do, and what do critics say that it leads them to do? Answer in two sentences.
+id:: cd053103-e92c-4c48-9c87-91bfc70e9b50
+content:: What does Anthropic say its strategy is? Say what it aims to do as an AI developer, and one way it says that this could reduce the risks from AI. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: Anthropic's view: other developers adopt better safety practices, following or matching its own. A reason isn't needed. "A race to the top" alone gets 25, unless the answer says that the race is about safety practices. Doesn't count if it describes only a race to build better models, or to build safe AI before anyone else.
-- 50: Critics' view: other developers move faster, take more risks or put more money into building capable models, because they have another strong competitor to keep up with. "It speeds up the race" is enough.
+- 40: What it aims to do: build advanced AI itself, or stay among the leading developers. It counts if this is clear from the rest of the answer.
+- 60: One way it says that this could reduce the risks, any one of: other developers adopt better safety practices, following or matching its own; it can do safety research on the most capable models; it can help to shape laws, or inform the public and lawmakers about the risks; if powerful AI is coming anyway, it's better to have developers focused on safety among the leaders. "A race to the top" alone gets 30, unless the answer says that the race is about safety practices. Doesn't count if the only way given is building safe AI before anyone else builds unsafe AI.
 
-The answer isn't marked up or down for which view it finds convincing. Anthropic's CEO accepts that being ahead also speeds up the field, so don't mark down an answer that says so.
+The answer isn't marked up or down for whether it finds the strategy convincing, or for adding that others dispute it.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Anthropic says that others copy its safety practices so they don't look careless next to it. Critics say that having another strong rival makes them race faster."
+A passing answer could be: "It says that it wants to be one of the leading AI developers, so that other companies copy its safety practices."
 
 #### Question: Open
 id:: 5c58c554-334e-4775-bfb3-94bb730534ef
