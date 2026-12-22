@@ -15,9 +15,6 @@ source:: [[../Lenses/C-Acc L1 M5 - In this module]]
 slug:: m5-1-organisational-landscape
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M5 - The organisational landscape - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - The size and growth of the field]]
 
 ## Lens:
