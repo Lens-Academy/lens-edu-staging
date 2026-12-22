@@ -17,7 +17,7 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 
 **Connections with AI safety:**
 - ideas: LessWrong's founder, Eliezer Yudkowsky, wrote some of the early arguments about AI risk
-- organizations: he co-founded the Machine Intelligence Research Institute (MIRI), an early AI safety group
+- organizations: he co-founded the Machine Intelligence Research Institute (MIRI), one of the first AI safety organizations
 - people: some AI safety researchers found the field through the community
 - forums: much AI safety work is posted on LessWrong and the linked Alignment Forum
 
@@ -64,7 +64,7 @@ Next, how the community describes itself. This guide for new users is by Ruby, w
 
 - [New User's Guide to LessWrong](https://www.lesswrong.com/posts/LbbrnRvc9QwjJeics/new-user-s-guide-to-lesswrong)
 
-What happens when these habits meet other ways of working? Jenn, a blogger who counts herself as a rationalist, wrote this in August 2026 about a shared office for people in AI safety. Look for what she thinks each group does differently.
+The next reading is about rationalists working alongside other people in AI safety. Jenn, a blogger who counts herself as a rationalist, wrote it in August 2026 about the regulars at a shared office. Look for what she thinks each group does differently.
 
 - [[../Lenses/Jenn - Rationalists and professionals in AI safety|AI safety acculturation is neglected (Jenn)]]
 
@@ -76,7 +76,7 @@ The second is about the charge that the community is like a cult. Ozy Brennan, a
 
 - [[../Lenses/Brennan - Why some rationalist groups go wrong|Why are there so many rationalist cults? (Asterisk)]]
 
-You may also come across news about violence. In 2025, six deaths were linked to a small group whose members had met through the community and then broken away from it; a warning about the group had been shared on LessWrong in 2023.
+You may also come across news about violence: in 2025, news reports linked six deaths to a small group that grew out of the community but had fallen out with it, and that a post on LessWrong had warned about in 2023.
 
 If you'd like the view of a reader who never joined, these parts of a 2024 essay by the journalist Sheon Han cover the community's writing, reputation and politics.
 
