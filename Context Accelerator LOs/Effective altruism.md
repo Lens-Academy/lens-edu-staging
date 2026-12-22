@@ -86,18 +86,18 @@ This critical feature by Rebecca Ackermann is from October 2022, a month before 
 
 If you're unsure what FTX has to do with EA's ideas, read this short essay by the philosopher Jeff Dunn, written days after the bankruptcy.
 
-- Optional: [FTX, Effective Altruism, and Ends Justifying Means (The Prindle Post)](https://www.prindleinstitute.org/2022/11/ftx-effective-altruism-and-ends-justifying-means/)
+- Optional: [[../Lenses/Dunn - FTX, Effective Altruism, and Ends Justifying Means|FTX, Effective Altruism, and Ends Justifying Means (The Prindle Post)]]
 
-If you don't know the story of Sam Altman's firing, read parts I and II of Casey Newton's commentary, written while it was still unfolding.
+If you don't know the story of Sam Altman's firing, read Casey Newton's commentary, written while it was still unfolding. The lens shows parts I and II.
 
-- Optional: [OpenAI's alignment problem (Platformer)](https://www.platformer.news/openais-alignment-problem/)
+- Optional: [[../Lenses/Newton - OpenAI's alignment problem (parts I and II)|OpenAI's alignment problem (Platformer)]]
 
 The cards below add primary sources and longer treatments of the criticisms.
 
-- Going further: [Potential Risks from Advanced Artificial Intelligence: The Philanthropic Opportunity (Open Philanthropy)](https://coefficientgiving.org/research/potential-risks-from-advanced-artificial-intelligence-the-philanthropic-opportunity/): Holden Karnofsky's 2016 case for making AI risk a priority at the funder now called Coefficient Giving. Read the opening, up to "Importance".
-- Going further: [How a billionaire-backed network of AI advisers took over Washington (Politico)](https://www.yahoo.com/news/billionaire-backed-network-ai-advisers-090000786.html): a 2023 investigation of an EA-aligned funder's role in AI policy, with comments from critics and from the groups concerned. Read up to "A focus on existential threats".
-- Going further: [Questioning the analytical methods of Effective Altruism (Carleton University)](https://carleton.ca/panl/2023/part-4-of-5-what-can-the-philanthropic-sector-take-from-the-downfall-of-samuel-bankman-fried-and-his-ties-to-effective-altruism/): Calum Carmichael sets objections to EA's use of numbers beside the replies. Read "Criticism 3" and "Rejoinders to criticism #3".
-- Going further: [On my relation to effective altruism (Isabel Dahlgren)](https://isabeldahlgren.github.io/on-my-relation-to-effective-altruism/): a short personal essay by someone focused on AI safety, weighing whether to count herself part of the EA community.
+- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential Risks from Advanced Artificial Intelligence: The Philanthropic Opportunity (Open Philanthropy)]]: Holden Karnofsky's 2016 case for making AI risk a priority at the funder now called Coefficient Giving. The lens shows the opening, without its outline of the later sections.
+- Going further: [[../Lenses/Bordelon - Open Philanthropy and AI fellows in Washington|How a billionaire-backed network of AI advisers took over Washington (Politico)]]: a 2023 investigation of an EA-aligned funder's role in AI policy, with comments from critics and from the groups concerned. The lens shows the opening part.
+- Going further: [[../Lenses/Carmichael - Effective altruism's use of numbers|Questioning the analytical methods of Effective Altruism (Carleton University)]]: Calum Carmichael sets objections to EA's use of numbers beside the replies. The lens shows "Criticism 3" and "Rejoinders to criticism #3".
+- Going further: [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]: a short personal essay by someone focused on AI safety, weighing whether to count herself part of the EA community.
 
 ## Tests
 #### Question: Open

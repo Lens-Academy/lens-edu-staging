@@ -73,26 +73,26 @@ Nate Soares, president of the Machine Intelligence Research Institute, puts a cr
 If you couldn't yet explain the two lists of arguments above, read a shorter piece from each side: Anthropic's own 2023 account, then a November 2026 announcement by its critics.
 
 - Optional: [[../Lenses/Anthropic - The role of frontier models in empirical safety|The role of frontier models in empirical safety (Anthropic)]]
-- Optional: [Anthropic is Not a Safe AI Company (Center for AI Safety)](https://safe.ai/news/anthropic-is-not-a-safe-ai-company)
+- Optional: [[../Lenses/Center for AI Safety - Anthropic is not a safe AI company|Anthropic is Not a Safe AI Company (Center for AI Safety)]]
 
 Who could make Anthropic change course? In this October 2026 news report, notice who can overrule whom.
 
-- [Who's really in charge at Anthropic after the IPO? (TechCrunch)](https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/)
+- [[../Lenses/Fernholz - Who's really in charge at Anthropic after the IPO|Who's really in charge at Anthropic after the IPO? (TechCrunch)]]
 
 Two researchers at GovAI weigh up the February 2026 rewrite of the scaling policy. If you read this in Module 4, reread only the two sections of reasons, for and against.
 
 - [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
-For when the policy commits Anthropic to delay, read its own text: Appendix A, on page 17. "Highly capable" there means past its threshold for automating AI research.
+For when the policy commits Anthropic to delay, read its own text. The lens shows Appendix A. "Highly capable" there means past its threshold for automating AI research.
 
-- [Responsible Scaling Policy, version 3.4 (Anthropic)](https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf)
+- [[../Lenses/Anthropic - RSP v3.4, commitments related to competitors|Responsible Scaling Policy, version 3.4 (Anthropic)]]
 
 The cards take Anthropic's 2026 safety record in order.
 
-- Going further: [Anthropic did not call for a pause on AI (Andrea Miotti and Gabriel Alfour)](https://www.lesswrong.com/posts/zgi6RijdKSpQPYemB/anthropic-did-not-call-for-a-pause-on-ai): a critical reading of the June statement from ControlAI, a nonprofit that campaigns for a ban on superintelligence. Read the whole post.
+- Going further: [[../Lenses/Miotti and Alfour - Anthropic did not call for a pause on AI|Anthropic did not call for a pause on AI (Andrea Miotti and Gabriel Alfour)]]: a critical reading of the June statement from ControlAI, a nonprofit that campaigns for a ban on superintelligence. Read the whole post.
 - Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: the company's own account of the break-ins it disclosed in July. The lens shows its summary and "Our analysis of Claude's behavior".
-- Going further: [Anthropic is pausing the release of advanced AI models to improve safety (CNN)](https://keyt.com/news/money-and-business/cnn-business-consumer/2026/11/30/anthropic-is-pausing-the-release-of-advanced-ai-models-to-improve-safety/): a short news report on the November steps.
-- Going further: [Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)](https://www.anthropic.com/news/risk-report-updates): the company's own summary of its December risk update. For the misalignment estimate, read from the start to "Automated R&D."
+- Going further: [[../Lenses/CNN - Anthropic is pausing the release of advanced AI models|Anthropic is pausing the release of advanced AI models to improve safety (CNN)]]: a short news report on the November steps.
+- Going further: [[../Lenses/Anthropic - December 2026 risk update (whole post)|Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)]]: the company's own summary of its December risk update. For the misalignment estimate, read from the start to "Automated R&D."
 
 ## Tests
 #### Question: Open
