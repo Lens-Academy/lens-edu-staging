@@ -89,10 +89,10 @@ Last, a short news report on the steps that Anthropic announced later that month
 
 The cards cover the other main safety news of 2026, and what going public could mean for the company.
 
-- Going further: [Anthropic Wants a Global AI Pause If Everyone Else Does (PYMNTS)](https://pymnts.com/artificial-intelligence-2/2026/anthropic-wants-a-global-ai-pause-if-everyone-else-does): a news report on the June statement, with some outside reactions.
-- Going further: [Anthropic says its AI models hacked 3 organizations during testing (AP, on PBS News)](https://www.pbs.org/newshour/science/anthropic-says-its-ai-models-hacked-3-organizations-during-testing): a short news report on the break-ins that Anthropic disclosed in July.
+- Going further: [[../Lenses/PYMNTS - Anthropic wants a global AI pause if everyone else does|Anthropic Wants a Global AI Pause If Everyone Else Does (PYMNTS)]]: a news report on the June statement, the figures on AI-written code published with it, and why a pause would be hard to enforce.
+- Going further: [[../Lenses/AP - Anthropic says its AI models hacked 3 organizations|Anthropic says its AI models hacked 3 organizations during testing (AP, on PBS News)]]: a short news report on the break-ins that Anthropic disclosed in July.
 - Going further: [[../Lenses/Anthropic - December 2026 risk update (whole post)|Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)]]: the company's own summary of its December risk ratings and why they changed. Read from the start to "Our risk mitigations".
-- Going further: [Anthropic says it will put humanity first. Will its IPO change that? (NPR, on KNPR)](https://knpr.org/npr/2026-11-21/anthropic-says-it-will-put-humanity-first-will-its-ipo-change-that): a November 2026 report on the commercial pressures that come with being a public company, with views from legal and policy scholars.
+- Going further: [[../Lenses/McQue - Anthropic says it will put humanity first|Anthropic says it will put humanity first. Will its IPO change that? (NPR, on KNPR)]]: a November 2026 report on the commercial pressures that come with being a public company, with views from legal and policy scholars.
 
 ## Tests
 #### Question: Open

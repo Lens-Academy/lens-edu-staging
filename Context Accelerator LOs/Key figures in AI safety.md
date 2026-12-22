@@ -47,31 +47,29 @@ Here is one short piece on each of the six, mostly in their own words. In each, 
 
 - [[../Lenses/Coleman - Geoffrey Hinton on slowing down AI|Geoffrey Hinton on slowing down AI (ABC News, Australia)]]
 
-In the next interview, read Stuart Russell's answers to the two questions on safety concerns and on policies. The rest is about the history of AI and his other work.
+In the next interview, Stuart Russell answers questions about the dangers of large language models and about how AI should be regulated.
 
-- [Stuart Russell on safe and ethical AI (Rockefeller Foundation)](https://www.rockefellerfoundation.org/bellagio-breakthroughs/how-to-make-a-safe-ethical-ai/)
+- [[../Lenses/Russell - Safety concerns and policies (Rockefeller Foundation)|Stuart Russell on safe and ethical AI (Rockefeller Foundation)]]
 
-Yoshua Bengio spoke to CBS News in November 2026. Read three of his answers: on his shift to AI safety, on what AI researchers should think about, and on how society can prepare.
+Yoshua Bengio spoke to CBS News in November 2026. These three answers are about his shift to AI safety, what AI researchers should think about, and how society can prepare.
 
-- [[../Lenses/Raviv - Yoshua Bengio on the dangers of AI|Yoshua Bengio on the dangers of AI (CBS News)]]
+- [[../Lenses/Raviv - Yoshua Bengio on the dangers of AI, three answers|Yoshua Bengio on the dangers of AI (CBS News)]]
 
-Eliezer Yudkowsky gave this short TED talk in 2023. Watch up to 5:46, where the talk ends and the questions begin.
+Eliezer Yudkowsky gave this short TED talk in 2023.
 
-- [Will superintelligent AI end the world? (Eliezer Yudkowsky, TED)](https://www.youtube.com/watch?v=Yd0yQ9yxSYY)
+- [[../Lenses/Yudkowsky - Will superintelligent AI end the world, the talk (video only)|Will superintelligent AI end the world? (Eliezer Yudkowsky, TED)]]
 
-Paul Christiano gave three lectures on AI risk in November 2026. Read the end of the last one, "We should slow down now", for what he'd have AI companies and governments do.
+Paul Christiano gave three lectures on AI risk in November 2026. The lens shows an introduction by 80,000 Hours, which sums up why he is worried, and then the end of the last lecture, on what he thinks should be done.
 
-- [[../Lenses/Christiano - Hinton Lectures, why we should slow down now|Paul Christiano's Hinton Lectures (80,000 Hours)]]
+- [[../Lenses/Christiano - Hinton Lectures, introduction and why we should slow down now|Paul Christiano's Hinton Lectures (80,000 Hours)]]
 
-Nick Bostrom's 2026 paper is about when to build superintelligence, considering the interests of people alive today. Start at "In short, if the transition to the era of superintelligence goes well". The last two paragraphs are from the paper's conclusions, and the models they mention aren't shown.
+Nick Bostrom's 2026 paper is about when to build superintelligence, considering the interests of people alive today. The lens shows the end of the introduction and the last two paragraphs of the conclusions. The models that they mention aren't shown.
 
-- [[../Lenses/Bostrom - Optimal timing (introduction and closing paragraphs)|Optimal Timing for Superintelligence (Nick Bostrom)]]
+- [[../Lenses/Bostrom - Optimal timing (choice between risks and closing paragraphs)|Optimal Timing for Superintelligence (Nick Bostrom)]]
 
 The cards cover specific proposals by three of the six.
 
-- Going further: [The catastrophic risks of AI, and a safer path (Yoshua Bengio, TED)](https://www.youtube.com/watch?v=qe9QSCF-d88): a 2025 talk. Watch from 10:39 ("I'm not a doomer") to 13:04 for "Scientist AI", the kind of AI that he is trying to build.
-- Going further: [[../Lenses/Russell - Should We Fear Supersmart Robots|Should We Fear Supersmart Robots? (Stuart Russell, Scientific American)]]: a 2016 essay on how AI could be designed so that its goals don't conflict with ours. Read it all.
-- Going further: [[../Lenses/Yudkowsky and Soares - Cooperate to build AI safely (article only)|Why not use international cooperation to build AI safely? (Yudkowsky and Soares)]]: a short answer to a common question about their proposal for a worldwide ban, from the website of their 2025 book. Read it all.
+- Going further: [[../Lenses/Bengio - Scientist AI, TED talk from 10.39 to 13.04 (video only)|The catastrophic risks of AI, and a safer path (Yoshua Bengio, TED)]]: the part of a 2025 talk about "Scientist AI", the kind of AI that he is trying to build.
 
 ## Tests
 #### Question: Open
