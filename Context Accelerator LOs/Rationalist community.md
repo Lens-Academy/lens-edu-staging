@@ -39,6 +39,7 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 - insularity: relying on its own writers and paying too little attention to other fields
 - jargon that is hard for outsiders to follow
 - cult-like dynamics, such as deference to a few leaders and some closed, high-pressure groups
+- giving a hearing to views that many people find offensive, for example on race
 
 %% Not covered here: the forums as sources ([[Keeping up with the field]]); effective altruism itself ([[Effective altruism]]); how the field of AI safety developed ([[History of AI safety]]). %%
 
