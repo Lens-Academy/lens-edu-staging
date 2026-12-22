@@ -9,9 +9,11 @@ accessed: 2026-07-26
 description: "The cause of AI safety is losing. Consider asking: how can we win?"
 tags:
   - "article-importer"
----
+---{--{"author":"James's AI","timestamp":1797938570640}@@
 ata
-%%
+--}{++{"author":"James's AI","timestamp":1797938570640}@@
+
+++}%%
 
 Initial thoughts, 2026-07-26:
 - Possible intermediate material for Theory of change and impact pathways.
