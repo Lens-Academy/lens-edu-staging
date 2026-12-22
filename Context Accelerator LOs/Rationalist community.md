@@ -32,7 +32,7 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 **Compared with effective altruism:**
 - focus: thinking and deciding well, where effective altruism's is doing good
 - activities: mostly writing, discussion and meetups, where effective altruism also directs donations and careers
-- overlap: each has influenced the other, and some people belong to both
+- overlap: rationalists influenced effective altruism early on, and some people belong to both
 
 **Common criticisms:**
 - overconfidence in long, abstract arguments with little evidence behind them
