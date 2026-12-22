@@ -18,7 +18,7 @@ If you look through their collection, you'll notice that people use the same wor
 
 #### Article
 source:: [[../articles/legg-universal-intelligence-a-definition-of-machine-intelligence]]
-from:: A fundamental problem in artificial intelligence is that nobody really knows
+from:: ## Abstract
 to:: significantly different to humans.
 
 #### Article
