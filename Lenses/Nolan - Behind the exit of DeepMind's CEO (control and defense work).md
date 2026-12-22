@@ -20,8 +20,3 @@ to:: a reallocation of compute and priorities to try and fix it.”
 source:: [[../articles/nolan-behind-the-exit-of-deepminds-ceo-low-morale-a-talent-exodus-and-model-delays]]
 from:: However, not winning on pure model performance
 to:: that could well offset weaker performance at the cutting edge of raw model intelligence.
-
-#### Article
-source:: [[../articles/nolan-behind-the-exit-of-deepminds-ceo-low-morale-a-talent-exodus-and-model-delays]]
-from:: ## A union battle and contentious defense deals ^a-union-battle-and
-to:: without the two figures most closely associated with its scientific identity.
