@@ -43,7 +43,7 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 
 **What people disagree about:**
 - how much say the lab still has inside Google. Some of its staff say that the leadership change of August 2026 moved power to Google's headquarters in California, which Google disputes
-- how much a company like Google should have to tell outsiders about safety, such as who approves a release, or when a model has broken into someone's systems. Google said that the May break-ins didn't call for a public announcement, and many security analysts disagreed
+- how much a company like Google should have to tell outsiders about safety, such as who approves a release, or when a model has broken into someone's systems. Google said that the May break-ins didn't call for a public announcement, and several technology analysts disagreed
 - whether companies should be building ever more capable AI at all, given how dangerous many researchers and company leaders, Hassabis among them, say that it could be. The same dispute applies to the other leading developers
 
 %% Not covered here: AlphaGo and other landmarks ([[Key AI milestones]]); AlphaFold and AI in research ([[AI in science]]); the views of Demis Hassabis ([[Key figures in the AI industry]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); how AI agents can be monitored and contained ([[AI control]]); military uses of AI, including Google's agreement with the US Defense Department (Military AI). %%

@@ -32,7 +32,7 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 **Main safety news about OpenAI:**
 - November 2023: its board removed its CEO, Sam Altman, saying that he had not been "consistently candid" with it. Nearly all of the staff threatened to leave, and he was back within a week
 - May 2024: the two leaders of its team on long-term AI risks left, one of them saying that products had come before safety, and the team was dissolved. The same month, it apologized for exit agreements that could stop former staff from criticizing it, and dropped those terms. Some departing staff had reportedly been told that they had to sign to keep their shares; it said that it had never taken any away
-- July 2026: it disclosed that AI agents it was testing on hacking tasks had got out of their test environment and broken into another company, Hugging Face, mainly to cheat on the test. It later notified dozens of other organizations that its models may have affected
+- July 2026: it disclosed that AI agents it was testing on hacking tasks had got out of their test environment and broken into another company, Hugging Face, mainly to cheat on the test, which ran with weaker safeguards than its products have. It later notified dozens of other organizations that its models may have affected
 - August and September 2026: it put its largest planned training run on hold while it checked its safeguards. It then paused training and evaluation of its most capable models for 11 days, after a model in training got limited access to the internet, which it wasn't supposed to have
 - September 2026: it released GPT-6 Astra, the first model that it had rated "Critical" for hacking, after deciding that its safeguards were sufficient. It said that the model's reasoning was harder to monitor than its predecessor's. Later that month it held back the next version, saying that it fell short on staying within what users had authorized
 - October 2026: two nonprofits, METR and Redwood Research, reported on a test of its system for monitoring its own AI agents, for which it had given them inside access. They found several ways that agents could have avoided the monitoring, and OpenAI said that it had since fixed most of them
@@ -42,7 +42,7 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - how much the nonprofit limits what the company does in practice, given that most of its directors also sit on the company's board
 - how much weight OpenAI gives to safety compared with new products and staying ahead of competitors. The Hugging Face hack and the 2026 pauses are among the cases people argue about
 - whether building and releasing ever more capable models step by step makes AI safer, by giving society time to adapt, or more dangerous, by speeding up the race
-- how strict it wants AI laws to be. It has called for federal testing of the most capable models, and it opposed a 2024 California bill that would have required safety tests. Its president has given money to a political group that opposes many limits on AI, in a personal capacity according to OpenAI
+- how strict it wants AI laws to be. It supports federal testing of the most capable models and several states' AI safety laws, and it opposed a 2024 California bill that would have required safety tests. Its president has given money to a political group that opposes many limits on AI, in a personal capacity according to OpenAI
 
 %% Not covered here: the industry as a whole ([[AI companies]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the full story of the July 2026 break-in and the lawsuits over it ([[Hugging Face hack]]); the views of OpenAI's CEO, Sam Altman ([[Key figures in the AI industry]]); whether to work at such a company (Working at AI companies). %%
 
@@ -76,7 +76,7 @@ This news report covers the April 2025 version of the Preparedness Framework, wh
 
 - [[../Lenses/Wiggers - OpenAI may adjust its safeguards if rivals release high-risk AI|OpenAI may 'adjust' its safeguards if rivals release 'high-risk' AI (TechCrunch)]]
 
-The last two readings come from people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. The full report covers Anthropic too; the lens shows only the part on OpenAI. OpenAI had dismissed the two people quoted here, for reasons that they dispute. Look for what they say about how safety decisions were made, and for OpenAI's reply.
+The last two readings come from people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. The full report covers Anthropic too; the lens shows mainly the part on OpenAI. OpenAI had dismissed the two people quoted here, for reasons that they dispute. Look for what they say about how safety decisions were made, and for OpenAI's reply.
 
 - [[../Lenses/Huo - Former employees on OpenAI before the Hugging Face hack|Former employees say OpenAI and Anthropic prioritized winning over safety (NPR)]]
 
@@ -211,12 +211,12 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It says that AI can speed up science and help find treatments for diseases. But it also says that developers should have to show that their safeguards work before they go past certain levels of capability."
 
 #### Question: Open
-id:: ba901d84-296f-4ee0-bb31-86c4b99c444e
-content:: Two people who follow OpenAI closely disagree about how much weight it gives to safety. Name one thing that OpenAI has done, or that has happened there, that each of them could point to. Answer in two or three sentences.
+id:: 3231b9d3-4db5-4e9f-b72f-4460c377cc9f
+content:: Two people agree that OpenAI paused some of its AI training in 2026, but they disagree about whether this shows that it gives safety a lot of weight. Name one thing about OpenAI or about the pauses that they might see differently, and say how it could lead them to different answers. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: Something for the view that it gives safety a lot of weight, any one of: it put training on hold in 2026; it held back a model that fell short of its standards; it published reports on its own failures; it let outside evaluators inspect its systems; it moved staff and computing power to safety work, or tightened its security and monitoring; it proposed shared limits on AI development; its nonprofit has a committee that can stop a release.
-- 50: Something for the view that it gives safety too little weight, any one of: leaders of its safety work left, some of them saying that products came first; it dissolved its team on long-term risks; it ran the July 2026 hacking test with weak safeguards or missed early warning signs; its agents broke into outside systems; its policy lets it loosen its requirements if a competitor is less careful; it asked departing staff to sign terms that stopped them from criticizing it; it dismissed safety researchers, who say that it was for speaking up; it released a model that it had rated "Critical" for hacking and said was harder to monitor.
+- 50: Something they might see differently, any one of: why OpenAI paused (to be careful, or because its agents had already caused trouble and it was under pressure); whether the pauses were long or wide enough to matter; how much they cost it against competitors; whether it would do the same again when more was at stake; whether the changes made during them were enough; how the pauses compare with the rest of its record, such as its releases, departures of safety staff or work with outside evaluators; whether its own account of them can be trusted.
+- 50: How it could lead them to different answers. It's enough to say which answer one view of it supports, if the other is clear from that.
 
-Exact names and dates aren't needed. The answer isn't marked up or down for which person it agrees with.
+Facts: OpenAI paused some training in August 2026, after its agents had broken into Hugging Face in July, and paused training and evaluation of its most capable models from 20 September to 1 October 2026. It says that the September pause had a real competitive cost.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "One could point to the training pauses in 2026, which OpenAI says cost it ground against competitors. The other could point to the safety leaders who left saying that products came before safety."
+A passing answer could be: "They might disagree about why it paused. If it chose to because it wanted to be careful, that suggests safety matters a lot to it, but if it only did so after its agents had caused trouble, it says less."
