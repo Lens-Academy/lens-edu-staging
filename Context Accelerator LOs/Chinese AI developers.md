@@ -4,54 +4,45 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know who the leading Chinese AI developers are: large technology companies such as Alibaba and ByteDance, and startups such as DeepSeek and Moonshot AI. Know roughly how far their best models are behind the leading US ones, and why estimates differ. Know why many of them publish their models' weights, what holds them back, what is known about their ties to the Chinese government, and what they have said and done about safety.
+Know who the leading Chinese AI developers are: large technology companies such as Alibaba and ByteDance, and startups such as DeepSeek and Moonshot AI. Know roughly how far their best models are behind the leading US ones, and why estimates differ. Know what shapes the models they build, and why several of them publish their models' weights. Know how they stand with the Chinese and US governments, and what they have said and done about safety.
 
 Chinese developers come up in most discussions of slowing AI down, chip export controls and open models. Knowing the basics makes those discussions easier to follow.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences who the leading Chinese AI developers are, and roughly how far their best models are behind the leading US ones.
 - Given one of the **reasons why estimates of the gap differ**, say in a sentence or two how it can make the gap look larger or smaller.
-- Given one of the **reasons given for publishing weights**, say in a sentence or two how it works.
-- When asked, say why some Chinese developers now keep their newest models closed or limit how others may use them.
-- Given one of the **limits on what they can build**, say in a sentence or two how it affects a Chinese developer.
-- When asked, say what distillation is, who has accused Chinese developers of it, and how Moonshot AI and the Chinese government have answered.
-- Given one of the items in **ties to the Chinese government** or **what is known about safety**, say in a sentence or two what is known, and who says so if it's disputed.
+- Given one of the items in **what shapes the models they build and release**, say in a sentence or two how it affects a Chinese developer.
+- When asked, say why several Chinese developers publish their models' weights, and why some now hold back.
+- Given one of the items in **how they stand with the two governments** or **what is known about safety**, say in a sentence or two what is known, and who says so if it's disputed.
 
 **Leading Chinese developers (as of December 2026):**
-- Alibaba, an online shopping and cloud computing company, which makes the Qwen models
-- ByteDance, the company that created TikTok, which makes Doubao, the most used AI chatbot in China
-- Tencent and Baidu, two other large internet companies
-- DeepSeek, a startup that grew out of a hedge fund
-- Moonshot AI, a startup that makes the Kimi models
-- Zhipu, called Z.ai outside China, a startup that came out of Tsinghua University and makes the GLM models
-- MiniMax, a startup that earns most of its money outside China
+- large technology companies with other businesses: Alibaba (online shopping and cloud computing), which makes the Qwen models; ByteDance (the creator of TikTok), which makes the Doubao chatbot; Tencent; and Baidu
+- startups focused on AI models: DeepSeek, which grew out of a hedge fund; Moonshot AI, which makes the Kimi models; Zhipu, called Z.ai outside China, which makes the GLM models; and MiniMax
 
-**Reasons why estimates of the gap differ:** (most of those published in 2026 put the best Chinese models about two to eight months behind)
+**Reasons why estimates of the gap differ:** (most of those published in 2026 and based on tests put the best Chinese models about two to eight months behind)
 - which abilities are tested: the gap is larger in some areas than in others
-- which tests are used, and who chooses them: a developer's own results often show a smaller gap than outside tests do
-- which models are compared: all Chinese models or only the open ones, and whether US models that haven't been released are counted
+- which tests are used, and who chooses them: for example, DeepSeek's own results for one model suggested a gap of about two months, and a US government institute's tests about eight
+- which models are compared: all Chinese models or only the open ones, and which US models
+- whether the figure comes from tests at all: some Chinese experts speak of six to twelve months, and DeepSeek's founder has given figures from six months to two years. These are people's overall judgments, not test results
 
-**Reasons given for publishing weights:**
-- it wins users and developers around the world, who can run and adapt the models themselves
-- it fits what a company says it is for: DeepSeek's founder says that no single company should try to keep AI for itself
-- the Chinese government encourages open-source AI
+**What shapes the models they build and release:**
+- chips: US rules restrict selling advanced chips to China. Since November 2026 they also require a license for data centers abroad that rent large amounts of this computing power to Chinese companies. Chinese-made chips are less powerful and in short supply
+- money: the leading Chinese developers earn far less from AI than OpenAI and Anthropic do. Other firms can sell access to a model whose weights are public, and some developers now keep their newest models closed or limit commercial use
+- users: publishing weights has won them users and developers around the world, who can run and adapt the models themselves
+- what a company says it is for: DeepSeek's founder says that sharing AI is part of the company's purpose
+- Chinese government policy: it encourages open-source AI, but rules drafted in October 2026 would control the export of the most capable models
 
-**Limits on what they can build:**
-- advanced chips: US rules restrict selling these to China and, since November 2026, renting them to Chinese companies in data centers abroad
-- Chinese-made chips, which are less powerful and in short supply
-- money: the leading Chinese developers earn far less from AI than OpenAI and Anthropic do
-- rules in China: AI services for the public have to pass a security assessment, which includes rules on political content, and a draft from October 2026 would control the export of the most capable models
-
-**Ties to the Chinese government:**
-- ownership: the state doesn't own most of these companies, but investors linked to it hold minority stakes in most of the leading ones. They reportedly put in about 27% of the money in DeepSeek's latest funding round, and its founder still controls it
-- the law: China's National Intelligence Law says that all organizations must support state intelligence work. Experts disagree about how much it obliges companies to do
-- the US government's claims: the Pentagon lists Alibaba, Baidu and Tencent as companies tied to China's military. All three reject this, and Alibaba is suing to be taken off the list. In 2025 a US official said that DeepSeek supports China's military and intelligence services; DeepSeek didn't respond to reporters' questions
+**How they stand with the two governments:**
+- state investors: the state doesn't own most of these companies, but investors linked to it hold minority stakes in most of them or in companies within their groups
+- Chinese law: chatbots for the public have to pass a security assessment and follow rules on political content. The National Intelligence Law says that all organizations must support state intelligence work, and experts disagree about how much it obliges companies to do
+- the Pentagon's list: the US military lists Alibaba, Baidu and Tencent as companies tied to China's military. All three reject this, and Alibaba is suing to be taken off the list
+- distillation, which means training a model on another model's answers: US agencies, Anthropic and OpenAI have accused several of these companies of doing this with US models without permission. Moonshot AI denies that this explains its model's gains. China's government calls the accusations unfounded and says that companies everywhere use the technique. Estimates of how much it has helped Chinese developers vary widely
 
 **What is known about safety:**
-- pledges: Zhipu signed the Frontier AI Safety Commitments at the 2024 Seoul summit, and in December 2024 DeepSeek and sixteen other Chinese companies signed a similar set of voluntary commitments in China
+- pledges: Zhipu and later MiniMax signed the international Frontier AI Safety Commitments, first agreed at the 2024 Seoul summit. In December 2024 DeepSeek and sixteen other Chinese companies signed a similar set of voluntary commitments in China
 - DeepSeek's policy of December 2026: if a model matches the world's leading systems in one of four risk areas, including cyberattacks and loss of control, its weights stay closed unless the company has documented a margin of safety
-- hacking skills: in late 2026 Alibaba, Tencent and Moonshot AI said that they had limited these in their newest models. In December the UK's AI Security Institute found that Moonshot's was about as good at attacking test networks as a leading US model released about four months before it, and that it refused none of the tasks
-- outside ratings: the Future of Life Institute, a nonprofit that calls for stricter limits on AI, rated five Chinese developers in December 2026. All five got a D or D-minus, and none of the companies it rated got more than a C. SemiAnalysis, a US research firm, looked at 857 releases by nine Chinese developers since 2021 and found that about 1% had safety results published by the time of release
+- hacking skills: in late 2026 Moonshot AI said that it had limited these in its newest model, and Alibaba and Tencent reportedly did the same. In December the UK's AI Security Institute found Moonshot's model about as good at attacking its test networks as a leading US model released four and a half months earlier
+- an outside rating: in December 2026 the Future of Life Institute, a nonprofit that calls for stricter limits on AI, gave five Chinese developers a D or D-minus for safety. The six US and European companies it rated got grades from C to F. The rating doesn't take in DeepSeek's new policy
 
 %% Not covered here: the state of play between the two countries in chips, talent and models ([[US–China AI competition]]); the Chinese government's own rules and strategy ([[China's AI policy]]); how US chip controls work and whether they do ([[Export controls]]); whether the US should race China or slow down ([[China and slowing down]]); the arguments for and against publishing weights ([[Open vs. closed weights]]). %%
 
