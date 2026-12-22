@@ -36,9 +36,9 @@ EA often comes up in discussions of AI risk, because many people and organizatio
 %% Why this node, and why these parts: We're including this node because EA and AI safety are connected through money, organizations and people, so learners keep meeting the movement's name and organizations and need to know what it is. The whole node is meant to read as one neutral narrator's account: every sentence should be one that both a member and a critic of EA would accept as accurate. The cause areas are listed because they show that EA is about more than AI. The connections are described without saying whether they have been good or bad for the field, and name the main organizations because learners will come across them. The controversies are in one list, two events and two disagreements, each described once with who holds which view, because the case for and against EA isn't the subject. The last ability is there because people often assume that everyone in AI safety is an EA; it asks both why some people consider themselves part of EA and why others don't. We left out criticisms that have little to do with AI (such as favoring what can be measured), EA's principles as a separate list, the ITN framework and counterfactual impact (Module 6), funding amounts (Funding for AI safety) and objections to longtermism (Longtermism). %%
 
 ## Self-check
-How well do you know what effective altruism is and what part it has played in AI safety?
-- I could tell someone new to it what it is, how AI became one of its causes, what it has done for AI safety and what its critics say, with examples. → mastered
-- I know the basic idea and that it's linked to AI safety, but not much about what it has done for the field. → check
+How well do you know what effective altruism is and how it's connected to AI safety?
+- I could tell someone new to it what it is, how AI risk became one of its causes, how it's connected to AI safety and what the main controversies are. → mastered
+- I know the basic idea and that it's connected to AI safety, but not much about how, or about the controversies. → check
 - I've come across the name, but I couldn't say what the movement is about. → prime
 - It's new to me. → learn
 
