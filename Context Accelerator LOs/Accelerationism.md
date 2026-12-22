@@ -102,12 +102,12 @@ A passing answer could be: "They'd probably oppose the rules. They think AI shou
 
 #### Question: Choice
 id:: f942a566-8be7-4cfb-8888-3c14413231d8
-content:: Who do supporters of effective accelerationism (e/acc) mostly want to be in charge of how AI develops?
+content:: How do supporters of effective accelerationism (e/acc) mostly want the direction of AI development to be decided?
 options::
-- [x] No one in particular: many developers competing freely
-- A few leading companies with a good safety record
-- A national project run by the US government
-- An international body that all major countries join
+- [x] By free competition among many developers
+- By a few leading companies with good safety records
+- By a national project under the US government
+- By an international body that sets shared limits
 shuffle:: true
 
 #### Question: Open
