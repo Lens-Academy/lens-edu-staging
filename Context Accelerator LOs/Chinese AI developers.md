@@ -21,6 +21,7 @@ Chinese developers come up in most discussions of slowing AI down, chip export c
 
 **Reasons why estimates of the gap differ:** (most estimates from tests in 2026 were about two to eight months)
 - which abilities are tested, since the gap is larger in some
+- which tests are used, and who chooses them
 - which models are compared, such as all Chinese models or only open ones
 - whether the figure comes from tests or from someone's overall judgment
 
