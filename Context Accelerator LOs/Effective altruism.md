@@ -109,7 +109,7 @@ assessment-instructions:: Target mental model: Effective altruism is both a set 
 
 #### Question: Choice
 id:: 91ec11c9-77e8-40dd-8ae7-73e3bf43b37f
-content:: In 2025, which cause received the most money from the main organizations that direct donations on effective altruist principles?
+content:: By one published estimate, which cause received the most money in 2025 from the main organizations that direct donations on effective altruist principles?
 options::
 - [x] Global health and development
 - Reducing risks from advanced AI
@@ -151,12 +151,12 @@ A passing answer could be: "It gives career advice: 80,000 Hours encourages peop
 
 #### Question: Choice
 id:: e12b3855-c577-4ea2-9bc8-74ce0f27b05d
-content:: How are priorities set across the effective altruism movement?
+content:: Who has the authority to set priorities for the whole effective altruism movement?
 options::
-- [x] Each group, donor and individual chooses, influenced by shared ideas
-- The Centre for Effective Altruism sets them, and other groups follow
-- The largest funder sets them, and the groups it supports follow
-- Members vote on them, and the main organizations follow the result
+- [x] No one: groups, donors and individuals each choose their own
+- The Centre for Effective Altruism, which other groups answer to
+- The movement's largest funder, which other groups answer to
+- The movement's members, who vote on what the groups should do
 shuffle:: true
 
 #### Question: Open
@@ -164,7 +164,7 @@ id:: f8e34fbb-2535-4ccf-afb1-29b3b4f0e626
 content:: The cryptocurrency exchange FTX collapsed in 2022, and its founder, Sam Bankman-Fried, was later convicted of fraud. How was he connected to effective altruism, and what do critics and supporters of effective altruism disagree about in this case? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 40: The connection, any one of: he was a prominent supporter of effective altruism; he was one of its major donors; he or his foundation funded effective altruist causes, including AI safety work.
-- 60: The disagreement, with both sides: critics say that its reasoning (doing the most good, or judging acts by their expected results) helped him to justify the fraud, or makes harmful acts too easy to justify; supporters say that the fraud went against its principles, which don't allow harming or deceiving people for a greater good. Give 30 if only one side is given.
+- 60: The disagreement, with both sides: critics say that its reasoning (doing the most good, or judging acts by their expected results) helped him to justify the fraud, or makes harmful acts too easy to justify; supporters say that the fraud went against its principles, which don't allow harming or deceiving people for a greater good, or that breaking such rules usually does more harm than good, or that his recklessness can't be blamed on the movement (any one of these). Give 30 if only one side is given.
 
 Don't reward or penalize a verdict on which side is right. An answer that states one side as settled fact, without saying that it is disputed, gets at most 30 for the second element.
 If the answer is correct by a route these elements don't list, give it full marks.
