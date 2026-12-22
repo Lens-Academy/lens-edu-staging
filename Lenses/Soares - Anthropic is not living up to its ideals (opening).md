@@ -22,7 +22,7 @@ to:: the companies as a whole sure aren’t acting like it.
 
 #### Article
 source:: [[../articles/so8res-anthropic-is-not-living-up-to-its-ideals]]
-from:: To everyone else, I’d say: Anthropic is
+from:: Anthropic is [trying]
 to:: This is insanely dangerous.
 
 #### Article
