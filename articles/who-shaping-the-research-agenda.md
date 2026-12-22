@@ -3,7 +3,7 @@ title: "Shaping the research agenda"
 author:
   - "World Health Organization"
 source_url: "https://www.who.int/our-work/science-division/research-for-health/optimizing-research-processes/shaping-the-research-agenda"
-published: 2026-12-22
+published:{--{"author":"James's AI","timestamp":1797973395312}@@ 2026-12-22--}
 created: 2026-12-22
 accessed: 2026-12-22
 llm-review:
