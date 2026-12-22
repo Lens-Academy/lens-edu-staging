@@ -3,7 +3,7 @@ title: "Research Agendas"
 author:
   - "LessWrong"
 source_url: "https://www.lesswrong.com/w/research-agendas"
-published:{--{"author":"James's AI","timestamp":1797973406428}@@ 2026-12-22--}
+published:
 created: 2026-12-22
 accessed: 2026-12-22
 llm-review:
