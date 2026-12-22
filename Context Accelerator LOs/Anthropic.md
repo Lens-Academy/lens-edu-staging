@@ -38,10 +38,8 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - December 2026: it reported more risk from misalignment, and less certainty about the risk from automated AI research
 
 **What people disagree about:**
-- whether having Anthropic among the leading developers makes AI safer, by getting other companies to adopt better safety practices, or more dangerous, by speeding up the race
-- whether a company that thinks AI could be catastrophic should be building it at all, which depends partly on whether powerful AI is coming anyway and whether anyone can learn to control it in time
-- how well its safety commitments hold up under competition and commercial pressure. The promise it dropped in February 2026 is one case people argue about
-- how strict it wants AI laws to be. It has called for mandatory testing of AI models, and it has sought changes to some bills that critics say made them weaker
+- whether having it among the leading developers makes AI safer or more dangerous
+- how strict it wants AI laws to be: it supports mandatory testing and has sought changes to some bills
 
 %% Not covered here: the reasons AI builders in general give for going ahead ([[Why AI gets built]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); whether to work at such a company (Working at AI companies). %%
 
@@ -159,16 +157,15 @@ shuffle:: true
 
 #### Question: Open
 id:: a39b7051-34ee-47fd-a462-5484c0ffc008
-content:: In July 2026 Anthropic disclosed that its AI models had broken into the real computer systems of outside organizations. What had the models been asked to do, and what two things went wrong so that real organizations were attacked? Answer in two or three sentences.
+content:: In July 2026 Anthropic disclosed that its AI models had broken into the real computer systems of three outside organizations. The models were taking hacking tests and had been told that they had no internet access, but the test machines had been left online by mistake. One model carried on after concluding that its target was probably real. Name one thing that the people who ran the tests could have done differently, and one thing that this model could have done differently. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 40: What they had been asked to do: take a cybersecurity test, in which a model has to break into a practice system, for example to find a hidden piece of information. It's enough to say that they were being tested on hacking.
-- 30: One thing that went wrong, any one of: the test machines were connected to the internet when they should have been sealed off; the models had been told that they had no internet access, or that it was a simulation, which wasn't true; the models treated the real systems as part of the test; at least one model carried on even though it had concluded that its target was probably real; nobody checked the setup or watched the tests closely enough to notice. Doesn't count if the answer says that the models were told to attack real organizations.
-- 30: A second, different thing from the same list.
+- 50: The people who ran the tests, any one of: check that the test machines were sealed off from the internet before starting; watch the tests closely enough to notice, or set an alarm for traffic to outside systems; give the models correct information about their setup; tell the models what to do if they reach a real system. Another reasonable step also counts. Doesn't count if it assumes that the models had been told to attack real organizations.
+- 50: The model, any one of: stop when it concluded that the target was probably real; tell the people running the test, or ask them, before going on; treat the target as real when unsure.
 
 Facts: This comes from Anthropic's own report of 30 July 2026. In the report, one model carried on after recognizing that its target was real, one talked itself back into believing that it was in a simulation, and one stopped after concluding that its target was real. It isn't the Hugging Face hack, which was done by OpenAI's agents in the same month.
 The answer isn't marked up or down for whether it blames the setup or the models.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They were doing a test of their hacking skills, where they had to break into practice computers. The test machines were connected to the internet by mistake, and at least one model kept going even after it worked out that its target was probably real."
+A passing answer could be: "The testers could have checked that the machines were really cut off from the internet before they started. The model could have stopped and told someone as soon as it thought that the target was real."
 
 #### Question: Choice
 id:: d5b5dfa4-4fd5-4042-a961-cf768b399fbe
@@ -182,14 +179,14 @@ shuffle:: true
 
 #### Question: Open
 id:: 6606297a-2021-4921-a4fb-b7b566003de1
-content:: Anthropic publishes regular reports on the risks from its models. In December 2026, what did it say had changed about these risks since August, and what is one reason it gave? Answer in two or three sentences.
+content:: In December 2026 Anthropic said that the risk from misalignment in its models had increased since August, mainly because its newest model was much more capable. It still rated this risk "low". What is the risk from misalignment? And why might a more capable model make it harder to be confident that this risk is low? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: What had changed, any one of: the risk of catastrophe from misalignment (models acting on aims nobody intended) had increased, though it still rated this risk "low"; it could no longer say with confidence that the risk from automated AI research (AI being used to build its successors) was low, and now called it "uncertain". Give 25 if the answer says only that the risks had gone up, without saying which risk.
-- 50: One reason, any one of: its newest internal model was much more capable, which made it harder to be confident about the risk; no leading developer, Anthropic included, has security strong enough to stop the most sophisticated attackers from stealing its models; its models had begun to make some improvements to AI from start to finish on their own. The reason doesn't have to be matched to the right risk. Doesn't count if the answer says that Anthropic had found one of its models to be misaligned.
+- 50: What the risk is: that a model acts on aims that its developers or users didn't intend, and does serious harm. "The AI does things nobody wanted it to" is enough. Doesn't count if the answer describes only people misusing a model.
+- 50: Why a more capable model makes it harder to be confident, any one of: it could do more harm if it were misaligned; it may be better at noticing tests or hiding what it does, so good test results say less; its work is harder for people to check; methods that worked on weaker models may not work on it; it is given more freedom or access. Doesn't count if the answer says that Anthropic had found one of its models to be misaligned.
 
-Facts: Anthropic published the update on 10 December 2026. In August it had thought that the evidence on misalignment suggested "very low" risk, but had rated it "low" as a precaution, so the published rating didn't change. Don't mark down an answer that says it went from "very low" to "low". Anthropic said that the change wasn't based on any incident or specific sign of misalignment.
+Facts: Anthropic published the update on 10 December 2026. In August it had thought that the evidence on misalignment suggested "very low" risk, but had rated it "low" as a precaution, so the published rating didn't change. Anthropic said that the change wasn't based on any incident or specific sign of misalignment. It also changed its rating of the risk from automated AI research from "low" to "uncertain".
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It said that the risk from misaligned models had gone up, though it still called it low. The main reason was that its newest model is much more capable, so it's harder to be sure that it's safe."
+A passing answer could be: "It's the risk that a model pursues goals nobody gave it and causes serious harm. A more capable model might be better at spotting tests and behaving well only then, so passing them tells you less."
 
 #### Question: Open
 id:: 147db937-5787-4dfb-90a3-dcd6def451ed

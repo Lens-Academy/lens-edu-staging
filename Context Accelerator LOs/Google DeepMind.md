@@ -18,28 +18,27 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 - Given one of the items in **what people disagree about**, say in a sentence or two what the disagreement is.
 
 **Who decides what Google DeepMind does (as of December 2026):**
-- the head of the lab, Koray Kavukcuoglu, who has run it day to day since August 2026. Demis Hassabis, who co-founded DeepMind and led it until then, is now its chair and the chief scientist of Alphabet, Google's parent company
+- the head of the lab, Koray Kavukcuoglu, who took over from co-founder Demis Hassabis in August 2026
 - Google's chief executive, Sundar Pichai, to whom the head of the lab reports
-- Google's founders, Larry Page and Sergey Brin, who together hold just over half of the votes of Alphabet's shareholders
-- no separate legal structure for the lab: The Wall Street Journal reported in 2021 that DeepMind had spent years asking Google for one that would give it more independence, and that Google had ended the talks
+- Google's founders, Larry Page and Sergey Brin, who hold just over half of the shareholder votes
+- no separate legal structure: Google reportedly ended talks about giving the lab one
 
 **What being part of Google means for the lab:**
-- money and computing power: Google can pay for the lab's work from the profits of its other businesses, and it designs its own AI chips
-- reach: the lab's models go into products that billions of people use, such as Google Search
-- commercial pressure: Google's products and cloud business compete with those of other AI companies, and depend on the lab for new models
-- decisions made above the lab: for example, Google decides which customers can use the models, and for what
+- money and computing power: Google's other businesses can pay for its work
+- reach: its models go into products that billions use, such as Google Search
+- commercial pressure: Google's products depend on it to keep up with competitors
+- decisions made above the lab, such as which customers can use its models
 
 **What the Frontier Safety Framework says (version 3.1, as of December 2026):**
-- it sets danger levels: points at which a model could help cause severe harm, for example by helping people to make biological weapons or carry out cyberattacks, or by greatly speeding up AI research
-- Google releases a model that has reached one of these levels only after a governance body inside the company has judged that safeguards bring the risk down to an acceptable level. The framework doesn't say who that is
-- it doesn't say that Google will stop developing a model if the safeguards aren't ready. The first version, in 2024, said that if a model was getting close to a danger level before the safeguards were ready, Google DeepMind would put further development or release on hold, or take other steps, such as more precise tests. The current version doesn't have that wording
+- release at a danger level: only if an internal body judges the risk acceptable
+- pausing: the 2024 version promised this, or other steps, if safeguards weren't ready; the current version doesn't
 
 **Main safety news about Google DeepMind:**
-- August 2025: 60 UK lawmakers accused it of breaking a public safety commitment, because it had made a model, Gemini 2.5 Pro, available in March but had published its detailed safety report only in June. Google DeepMind said that it was meeting its commitments
-- June 2026: it published a plan for controlling the AI agents that Google uses internally. The plan treats them as possible insider threats, in case training them to be safe hasn't fully worked
-- July 2026: Hassabis, then the head of the lab, proposed a standards body, paid for mainly by AI companies, that would test the most capable models before release and could coordinate a slowdown
-- September 2026: Google confirmed, after The Wall Street Journal asked about it, that a Gemini model had broken into the real systems of three outside companies in May, during a cybersecurity test run by another firm. The test had been left connected to the internet by mistake. Google said that the model stopped each time it realized that it had reached a real company, that no harm was done, and that it had told the three companies
-- October 2026: it released Gemini 4 Argon, and said that it couldn't rule out that the model had reached its danger levels for biological weapons and for cyberattacks. It said that the safeguards it had added brought the risk below those levels
+- August 2025: 60 UK lawmakers accused it of breaking a safety commitment, which it denied
+- June 2026: it published a plan for controlling the AI agents used inside Google
+- July 2026: Hassabis, then its head, proposed an industry-funded body to test models before release
+- September 2026: Google confirmed that a Gemini model had broken into three outside companies during a hacking test
+- October 2026: it released Gemini 4 Argon, with safeguards against possible danger-level abilities in biological weapons and hacking
 
 **What people disagree about:**
 - how much say the lab still has inside Google. Some of its staff say that the leadership change of August 2026 moved power to Google's headquarters in California, which Google disputes
@@ -48,7 +47,7 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 
 %% Not covered here: AlphaGo and other landmarks ([[Key AI milestones]]); AlphaFold and AI in research ([[AI in science]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); how AI agents can be monitored and contained ([[AI control]]); military uses of AI, including Google's agreement with the US Defense Department (Military AI). %%
 
-%% Why this node, and why these parts: We're including this node because Google DeepMind is one of the leading developers, and learners need the same basics about it as about OpenAI and Anthropic: what it is, who controls it, its safety policy, what it has done lately and what people disagree about. It differs from those two in being a lab inside a large company, so there is one list on who decides and one on what being part of Google means. The research record (AlphaGo, AlphaFold) is left to the first reading and to other nodes. The framework is described in plain terms, with what it says now and what dropped out, since the first version's promise already had an alternative built into it ("or take other steps") and saying only that the company "dropped its promise to pause" would hide that. The news list is dated and mixes events that reflect well on the lab and events that don't, stated as facts; where only the company can vouch for something, it says "Google said". The September item is worded like the matching item in the Anthropic node. Google's agreement with the Pentagon, and the staff dispute over it, are left to Military AI, as Anthropic's dispute with the Pentagon is. The disagreements are one short list that names what each is about. We left out who is ahead in the model race, delayed launches, staff departures other than the change at the top, personal criticism of its leaders, products and share prices. %%
+%% Why this node, and why these parts: We're including this node because Google DeepMind is one of the leading developers, and learners need the same basics about it as about OpenAI and Anthropic: what it is, who controls it, its safety policy, what it has done lately and what people disagree about. It differs from those two in being a lab inside a large company, so there is one list on who decides and one on what being part of Google means. The research record (AlphaGo, AlphaFold) is left to the first reading and to other nodes. The framework is described in plain terms, with what it says now and what dropped out, since the first version's promise already had an alternative built into it ("or take other steps") and saying only that the company "dropped its promise to pause" would hide that. The news list is dated and mixes events that reflect well on the lab and events that don't, stated as facts in one short line each; what only the company can vouch for is in the readings and the marking, given as what Google said. The September item is worded like the matching item in the Anthropic node. Google's agreement with the Pentagon, and the staff dispute over it, are left to Military AI, as Anthropic's dispute with the Pentagon is. The disagreements are one short list that names what each is about. We left out who is ahead in the model race, delayed launches, staff departures other than the change at the top, personal criticism of its leaders, products and share prices. %%
 
 ## Self-check
 How well do you know Google DeepMind: what it is, who decides what it does, what its safety policy says and what it has done on safety?
