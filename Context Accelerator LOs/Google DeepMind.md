@@ -31,6 +31,7 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 
 **What the Frontier Safety Framework says (version 3.1, as of December 2026):**
 - it sets danger levels: points at which a model could help cause severe harm, for example by helping people to make biological weapons or carry out cyberattacks, or by greatly speeding up AI research
+- Google releases a model that has reached one of these levels only after a governance body inside the company has judged that safeguards bring the risk down to an acceptable level. The framework doesn't say who that is
 - it doesn't say that Google will stop developing a model if the safeguards aren't ready. The first version, in 2024, said that if a model was getting close to a danger level before the safeguards were ready, Google DeepMind would put further development or release on hold, or take other steps, such as more precise tests. The current version doesn't have that wording
 
 **Main safety news about Google DeepMind:**
