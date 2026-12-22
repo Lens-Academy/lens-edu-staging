@@ -55,9 +55,13 @@ These parts of a Fortune article from September 2026 go into the movement's conn
 
 - [[../Lenses/Nolan - Effective altruism, AI safety and AI policy|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
-The next lens is a short part of a 2024 paper by academics who study the AI safety community. It covers 80,000 Hours and other groups that advise or train people who want to work on AI risk.
+The next lens is a short part of a 2024 paper by academics who study the AI safety community. It covers 80,000 Hours and other groups that advise or train people who want to work on AI risk. The "ITN framework" it mentions is a method for comparing problems.
 
 - [[../Lenses/Ahmed - Career advising and AI safety|Field-building and the epistemic culture of AI safety: career advising]]
+
+The next piece is a personal essay by Isabel Dahlgren, who was a master's student interested in AI safety when she wrote it. She takes part in the movement's events, and asks whether she counts as part of it. Notice her reasons for answering yes and for answering no.
+
+- [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]
 
 If you don't know what happened at FTX, this 2024 news report tells the story of its founder.
 
@@ -71,14 +75,14 @@ If the argument about future catastrophes and present harms is new to you, these
 
 - Optional: [[../Lenses/McQue - Accelerationists, safetyists and AI ethics|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
 
-Two people in AI safety have written about whether they count themselves part of effective altruism. Read both if you'd like to hear it first-hand: a short post by Neel Nanda, a researcher at Google DeepMind, and an essay by Isabel Dahlgren, who was a student when she wrote it.
+If you'd like to hear from someone else in AI safety about identifying with the movement, this is a short post by Neel Nanda, a researcher at Google DeepMind who considers himself an effective altruist.
 
 - Optional: [[../Lenses/Nanda - On identifying as an effective altruist|On identifying as an effective altruist (Neel Nanda)]]
 - Optional: [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]
 
 The cards below add more reporting, and two pieces by people with a stake in the movement or its funders.
 
-- Going further: [[../Lenses/Urbain - Effective altruism under fire over AI|Under fire over AI, effective altruism wants to tell its own story (AFP)]]: a November 2026 news report on the attention that the movement is getting because of AI, with comments from members and critics.
+- Going further: [[../Lenses/Urbain - Effective altruism under fire over AI|Under fire over AI, effective altruism wants to tell its own story (AFP)]]: a November 2026 news report on the attention that the movement is getting because of AI. It reports what critics have said, and most of the people it interviews are members.
 - Going further: [[../Lenses/Bordelon - Open Philanthropy and AI fellows in Washington|How a billionaire-backed network of AI advisers took over Washington (Politico)]]: a 2023 report on Open Philanthropy's part in US AI policy, with comments from critics and from the groups involved. The lens shows the opening part.
 - Going further: [[../Lenses/EA Handbook - Introduction to effective altruism (AI, factory farming and values)|Introduction to Effective Altruism]]: the movement's own account of its aims and values, with two of the causes it describes. It dates from 2022, so its figures are out of date.
 - Going further: [[../Lenses/Bergal - How people came to work on AI safety|The case for AI safety capacity-building work (EA Forum)]]: survey results and personal stories about how people came to work on AI safety. The author works at Coefficient Giving, which funds many of the groups she mentions, and says that the survey results may be skewed.
@@ -114,25 +118,25 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "They thought that an AI catastrophe could affect everyone, including future generations. They also thought that few people were working to prevent it, so extra money or effort would go further."
 
 #### Question: Choice
-id:: b8ca10af-f705-4911-83ae-9d8259586c04
-content:: Many AI safety groups get grants from Coefficient Giving, formerly called Open Philanthropy. What is it?
+id:: 3f0b7c52-6e1d-4a98-b7c4-91d25ae8f063
+content:: How is Coefficient Giving, formerly called Open Philanthropy, connected to effective altruism and to AI safety?
 options::
-- [x] A private funder whose causes include AI risk
-- A joint fund that AI companies set up for safety
-- A public agency that pays for research on AI risk
-- A membership body that runs effective altruism
+- [x] It has ties to the movement, and funds AI safety among other causes
+- It runs the movement, and decides which AI safety work members support
+- It was set up by AI companies, and pays the movement for safety work
+- It advises the movement's members on careers, including in AI safety
 shuffle:: true
 
 #### Question: Open
 id:: ccb3f51b-b5fd-4680-9e74-b825aff5c607
 content:: Apart from grants, how is effective altruism connected to the field of AI safety? Describe two connections. Answer in two or three sentences.
 assessment-instructions:: Score out of 100. Each connection must say what links the two; give 25 for one that is only named (such as "conferences").
-- 50: One connection other than grants, any one of: career advice or job listings from groups that grew out of the movement encourage people to work on AI risk or point them to jobs in it; people in AI safety meet at the movement's conferences; local or student groups, courses or reading groups introduce people to AI risk; AI risk is discussed on the movement's online forum; some people who work in AI safety, at AI companies or on AI policy are part of the movement or came to the subject through it; the movement and the field share ideas, such as that preventing human extinction should be a priority.
+- 50: One connection other than grants, any one of: career advice or job listings from groups with roots in the movement encourage people to work on AI risk or point them to jobs in it; people in AI safety meet at the movement's conferences; local or student groups, courses or reading groups introduce people to AI risk; AI risk is discussed on the movement's online forum; some people who work in AI safety, at AI companies or on AI policy are part of the movement or came to the subject through it; the movement and the field share ideas, such as that preventing human extinction should be a priority.
 - 50: A second, different connection from the same list.
 
 The learner doesn't need to name an organization, or to say whether the connections are good or bad for the field.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "A career-advice group that grew out of the movement encourages people to work on AI risk. Some AI safety researchers are also part of the movement and meet at its conferences."
+A passing answer could be: "A career-advice group with roots in the movement encourages people to work on AI risk. Some AI safety researchers are also part of the movement and meet at its conferences."
 
 #### Question: Open
 id:: adc35fe8-d39b-473b-a46d-416ecef033f2
@@ -185,6 +189,6 @@ assessment-instructions:: Score out of 100.
 - 50: A reason to identify with the movement, any one of: she agrees with its central ideas, such as comparing causes and acting on the answer; those ideas are why she chose to work on AI safety; she values or respects the people in it, or takes part in its events or groups; she also supports its other causes, or gives money in the way it recommends.
 - 50: A reason not to, any one of: he came to worry about AI in another way, such as concern for people alive today or an interest in the technical problem; he cares about AI safety but not the movement's other causes; he disagrees with some of its ideas or priorities, or sees problems in its community; he doesn't want to be associated with its controversies, such as FTX, or with how the label is used in politics; he would rather not take on the label of any movement.
 
-Having had a grant isn't a reason for either, since both have had one. Don't reward or penalize a view on whose reason is better.
+Working on AI safety isn't a reason for either, since both do. Don't reward or penalize a view on whose reason is better.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Maya may agree with the movement's idea of comparing causes, and have chosen AI safety because of it. Leo may have come to AI safety out of technical interest, and not share the movement's other priorities."
