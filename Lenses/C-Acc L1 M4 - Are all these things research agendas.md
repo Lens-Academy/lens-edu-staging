@@ -78,6 +78,7 @@ Similar uncertainties affect decisions made by AI developers, safety researchers
 Obtaining more reliable answers to these questions is itself a substantial research endeavour.
 
 What connects this work is a shared question: when will particular AI capabilities arrive, and how quickly will they spread? Researchers who work on it may use different methods and disagree about the answer.
+
 **Research supporting a particular governance strategy: AI 2040**
 
 Both compute governance and AI forecasting encompass research that could inform a wide range of governance strategies. There are also research programmes in which the choice of research questions is guided by a much more specific vision of what should happen.
