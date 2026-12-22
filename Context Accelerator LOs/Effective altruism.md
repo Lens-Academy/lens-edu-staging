@@ -111,39 +111,39 @@ assessment-instructions:: Score out of 100.
 
 The learner may give the reasons as the movement's or state them directly. They don't need to name longtermism. Don't reward or penalize a view on whether effective altruists are right about AI.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They look for the causes where they can do the most good. An AI catastrophe could affect everyone, and few people were working to prevent it, so they thought that extra help would go a long way."
+A passing answer could be: "They thought that an AI catastrophe could affect everyone, including future generations. They also thought that few people were working to prevent it, so extra money or effort would go further."
 
-#### Question: Open
-id:: 4cd317b8-c0de-45eb-9569-6c92911f8bc8
-content:: Funders with roots in effective altruism began giving grants for AI safety when the field was very small. Give two ways in which grants can help a small research field like this to grow. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: One way, any one of: they pay people to work on the problem full-time, including people whom universities or companies wouldn't have paid to do it; they help new research groups and organizations to start or to hire; they pay for training, fellowships or courses that bring new people in, or give people time to change careers; they pay for work that companies or governments have little reason to fund; they pay for places or events where people in the field can work together or meet; they make the field look more serious, so that others join or fund it.
-- 50: A second, different way from the same list.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They let researchers work full-time on a problem that few others would pay for. They also pay for training programs, so more people can enter the field."
+#### Question: Choice
+id:: b8ca10af-f705-4911-83ae-9d8259586c04
+content:: Many AI safety groups get grants from Coefficient Giving, formerly called Open Philanthropy. What is it?
+options::
+- [x] A private funder whose causes include AI risk
+- A joint fund that AI companies set up for safety
+- A public agency that pays for research on AI risk
+- A membership body that runs effective altruism
+shuffle:: true
 
 #### Question: Open
 id:: ccb3f51b-b5fd-4680-9e74-b825aff5c607
-content:: Apart from giving grants, how has effective altruism helped to build the AI safety field? Give two ways, and say how each one helps. Answer in two or three sentences.
-assessment-instructions:: Score out of 100. Each way must come with how it helps the field; give 25 for one that is only named.
-- 50: One way other than funding, any one of: career advice or job listings, which encourage people to work on AI safety or help them find jobs in it; conferences, where people in the field meet, find collaborators or jobs, and share ideas; local or student groups, courses or reading groups, which introduce people to the problem; online forums and writing, which spread ideas and let people discuss them.
-- 50: A second, different way from the same list.
+content:: Apart from grants, how is effective altruism connected to the field of AI safety? Describe two connections. Answer in two or three sentences.
+assessment-instructions:: Score out of 100. Each connection must say what links the two; give 25 for one that is only named (such as "conferences").
+- 50: One connection other than grants, any one of: career advice or job listings from groups that grew out of the movement encourage people to work on AI risk or point them to jobs in it; people in AI safety meet at the movement's conferences; local or student groups, courses or reading groups introduce people to AI risk; AI risk is discussed on the movement's online forum; some people who work in AI safety, at AI companies or on AI policy are part of the movement or came to the subject through it; the movement and the field share ideas, such as that preventing human extinction should be a priority.
+- 50: A second, different connection from the same list.
 
-The learner doesn't need to name an organization.
+The learner doesn't need to name an organization, or to say whether the connections are good or bad for the field.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It gives career advice that encourages people to work on AI risk and helps them find jobs. It also runs conferences, where newcomers meet people who already work in the field."
+A passing answer could be: "A career-advice group that grew out of the movement encourages people to work on AI risk. Some AI safety researchers are also part of the movement and meet at its conferences."
 
 #### Question: Open
 id:: adc35fe8-d39b-473b-a46d-416ecef033f2
 content:: What happened to the cryptocurrency exchange FTX, and why does it come up when people talk about effective altruism? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What happened, any one of: it collapsed or went bankrupt in 2022; it turned out that billions of dollars of its customers' money had been misused; its founder, Sam Bankman-Fried, was convicted of fraud.
-- 50: The connection, any one of: its founder was a well-known effective altruist; he was one of the movement's biggest donors; he set out to get rich in order to give the money away; he or his foundation paid for effective altruist causes, including AI safety work.
+- 50: The connection, any one of: its founder was a well-known supporter of effective altruism; he was one of the movement's biggest donors; he said that he wanted to get rich in order to give the money away; he or his foundation paid for causes that the movement supports, including AI safety work; people disagree about whether the movement's ideas had anything to do with what he did.
 
-The learner doesn't need to remember the founder's name or the year.
+The learner doesn't need to remember the founder's name or the year. Don't reward or penalize a view on whether the movement was to blame.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "FTX collapsed, and its founder was convicted of fraud for misusing customers' money. He was a well-known effective altruist and one of the movement's biggest donors."
+A passing answer could be: "FTX collapsed, and its founder was convicted of fraud for misusing customers' money. He was a well-known supporter of effective altruism and one of the movement's biggest donors."
 
 #### Question: Choice
 id:: 05e228fc-9fa8-4382-9b73-886c30a32974
@@ -157,32 +157,34 @@ shuffle:: true
 
 #### Question: Open
 id:: 85817325-aacc-4cbc-945c-45b59c3acdf9
-content:: Some AI ethics researchers and accelerationists (who want AI developed faster) both object to effective altruism's focus on catastrophic risks from AI, for different reasons. What does each group say is lost because of that focus? Answer in two sentences.
+content:: People disagree about how much attention possible future catastrophes from AI should get. What do many effective altruists, some AI ethics researchers, and accelerationists (who want AI developed faster) each say about this? Answer in one sentence for each.
 assessment-instructions:: Score out of 100.
-- 50: AI ethics researchers: attention, money or talent is drawn away from harms that AI is already causing, such as bias, surveillance or the treatment of workers. A general mention of present harms is enough.
-- 50: Accelerationists: progress that would benefit people is held back, such as medical advances, economic growth or new technology.
+- 34: Effective altruists: preventing such a catastrophe should be a priority, for example because it could affect a huge number of people, including future generations, or because few people work on it. Saying that they want it to get a lot of attention is enough.
+- 33: AI ethics researchers: this focus draws attention, money or talent away from harms that AI is already causing, such as bias, surveillance or the treatment of workers. A general mention of present harms is enough.
+- 33: Accelerationists: this focus, or the caution it leads to, holds back progress that they say would benefit people, such as medical advances or economic growth; or they say that the fears are exaggerated.
 
 Don't reward or penalize a view on who is right.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "AI ethics researchers say that it takes attention and money from harms happening now, like biased systems. Accelerationists say that it delays benefits such as new medicines."
+A passing answer could be: "Many effective altruists say that preventing an AI catastrophe should be a priority, because so many lives could be at stake. Some AI ethics researchers say that this takes attention from harms happening now, like biased systems. Accelerationists say that it delays benefits such as new medicines."
 
-#### Question: Choice
-id:: c3132611-0d62-4ae2-8beb-a6284b005218
-content:: Some opponents of AI regulation criticize effective altruism's part in AI policy. What do they mainly object to?
-options::
-- [x] How much say its donors have over the rules for AI
-- How much its groups help AI companies avoid new rules
-- How closely its groups focus on harms AI causes today
-- How little its donors spend on policy work about AI
-shuffle:: true
+#### Question: Open
+id:: e0517106-7345-4a52-8107-83d2e73ba92a
+content:: Some funders with ties to effective altruism pay for work on AI policy, and people disagree about whether this is a problem. What do those who object worry about, and what do those who defend it say? Give one point for each. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A worry, any one of: a few donors or a small network get too much say over the rules for AI; the funding or the ties behind the work aren't clear enough to the public or to lawmakers; the funders have links to AI companies that could gain from the rules; the work pushes policy towards future catastrophes and away from present harms; it pushes for rules that would slow AI down.
+- 50: A defense, any one of: the funders also pay people who don't share their views; they say that they don't tell the people they fund what to conclude; they say that they aren't acting for financial gain; worry about AI risk, and support for rules, reach far beyond effective altruism; other groups and companies pay for policy work or lobby too; governments lack people with technical knowledge, and the funding helps to fill the gap.
+
+Don't reward or penalize a view on who is right.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Those who object say that a small group of donors gets too much influence over the rules for AI. Those who defend it say that the funders support people with a range of views and don't tell them what to conclude."
 
 #### Question: Open
 id:: 48ffc637-0b56-442e-9ed9-549ebdf7f982
-content:: Leo works full-time on AI safety, has had a grant from a funder linked to effective altruism, and has friends in the movement, but doesn't call himself an effective altruist. Give two different reasons that people in his position give for this. Answer in a sentence or two.
+content:: Maya and Leo both work full-time on AI safety, and both have had grants from a funder with ties to effective altruism. Maya considers herself an effective altruist and Leo doesn't. Give one reason that someone like Maya might have, and one that someone like Leo might have. Answer in two sentences.
 assessment-instructions:: Score out of 100.
-- 50: One reason, any one of: he came to worry about AI for other reasons, such as concern for people alive today or an interest in the technical problem, and doesn't base his work on effective altruism's ideas; he disagrees with some of its ideas or priorities; he doesn't want to be associated with its controversies, such as FTX, or with how the label is used in politics; he would rather not take on the label of any movement.
-- 50: A second, different reason from the same list.
+- 50: A reason to identify with the movement, any one of: she agrees with its central ideas, such as comparing causes and acting on the answer; those ideas are why she chose to work on AI safety; she values or respects the people in it, or takes part in its events or groups; she also supports its other causes, or gives money in the way it recommends.
+- 50: A reason not to, any one of: he came to worry about AI in another way, such as concern for people alive today or an interest in the technical problem; he cares about AI safety but not the movement's other causes; he disagrees with some of its ideas or priorities, or sees problems in its community; he doesn't want to be associated with its controversies, such as FTX, or with how the label is used in politics; he would rather not take on the label of any movement.
 
-Two examples of the same reason, such as two controversies, count once. Don't reward or penalize a view on whether these are good reasons.
+Having had a grant isn't a reason for either, since both have had one. Don't reward or penalize a view on whose reason is better.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "He may worry about AI for his own reasons and not share the movement's other priorities, or he may not want to be linked to scandals like FTX."
+A passing answer could be: "Maya may agree with the movement's idea of comparing causes, and have chosen AI safety because of it. Leo may have come to AI safety out of technical interest, and not share the movement's other priorities."
