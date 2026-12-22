@@ -33,16 +33,15 @@ Chinese developers come up in most discussions of slowing AI down, chip export c
 - Chinese government policy: it encourages open-source AI, but may restrict exports of the most capable models
 
 **How they stand with the two governments:**
-- state investors: the state doesn't own most of these companies, but investors linked to it hold minority stakes in most of them or in companies within their groups
-- Chinese law: chatbots for the public have to pass a security assessment and follow rules on political content. The National Intelligence Law says that all organizations must support state intelligence work, and experts disagree about how much it obliges companies to do
-- the Pentagon's list: the US military lists Alibaba, Baidu and Tencent as companies tied to China's military. All three reject this, and Alibaba is suing to be taken off the list
-- distillation, which means training a model on another model's answers: US agencies, Anthropic and OpenAI have accused several of these companies of doing this with US models without permission. Moonshot AI denies that this explains its model's gains. China's government calls the accusations unfounded and says that companies everywhere use the technique. Estimates of how much it has helped Chinese developers vary widely
+- state investors: investors linked to the state hold minority stakes in most of them
+- Chinese law: public chatbots must pass a security assessment and follow rules on political content
+- the Pentagon's list: it names Alibaba, Baidu and Tencent as tied to China's military, which they reject
+- distillation: US companies and agencies accuse several of training on US models' answers without permission, which China's government rejects
 
 **What is known about safety:**
-- pledges: Zhipu and later MiniMax signed the international Frontier AI Safety Commitments, first agreed at the 2024 Seoul summit. In December 2024 DeepSeek and sixteen other Chinese companies signed a similar set of voluntary commitments in China
-- DeepSeek's policy of December 2026: if a model matches the world's leading systems in one of four risk areas, including cyberattacks and loss of control, its weights stay closed unless the company has documented a margin of safety
-- hacking skills: in late 2026 Moonshot AI said that it had limited these in its newest model, and Alibaba and Tencent reportedly did the same. In December the UK's AI Security Institute found Moonshot's model about as good at attacking its test networks as a leading US model released four and a half months earlier
-- an outside rating: in December 2026 the Future of Life Institute, a nonprofit that calls for stricter limits on AI, gave five Chinese developers a D or D-minus for safety. The six US and European companies it rated got grades from C to F. The rating doesn't take in DeepSeek's new policy
+- pledges: Zhipu and MiniMax signed the international Frontier AI Safety Commitments, and DeepSeek and others similar Chinese ones
+- DeepSeek's policy of December 2026: models that lead in dangerous abilities stay closed without a documented margin of safety
+- an outside rating: the Future of Life Institute gave five of them D or D-minus, and US and European companies C to F
 
 %% Not covered here: the state of play between the two countries in chips, talent and models ([[US–China AI competition]]); the Chinese government's own rules and strategy ([[China's AI policy]]); how US chip controls work and whether they do ([[Export controls]]); whether the US should race China or slow down ([[China and slowing down]]); the arguments for and against publishing weights ([[Open vs. closed weights]]). %%
 
