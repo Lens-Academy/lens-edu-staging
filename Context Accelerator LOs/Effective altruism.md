@@ -51,7 +51,7 @@ How well do you know what effective altruism is and what part it has played in A
 ## Helpful first
 
 ## Lenses
-Start with the movement's own introduction. The lens shows what effective altruism is, two of its causes (AI alignment and factory farming) and its values. It dates from 2022, so its figures are out of date.
+Start with the movement's own introduction. The lens shows what effective altruism is, two of the five causes it describes (AI alignment and factory farming) and its values. It dates from 2022, so its figures are out of date.
 
 - [[../Lenses/EA Handbook - Introduction to effective altruism (AI, factory farming and values)|Introduction to Effective Altruism]]
 
