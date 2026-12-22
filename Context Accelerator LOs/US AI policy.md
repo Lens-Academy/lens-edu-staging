@@ -13,7 +13,7 @@ An announcement from Washington can be a law, an order to federal agencies, a pr
 - Given one of the **federal measures on frontier AI**, say in a sentence or two what it does and what it leaves up to the companies.
 - Given one of the **state safety laws**, or a claim about one, say what it requires of the largest developers: what they must publish, what they must report, and who, if anyone, has to check their compliance. Say also whether they need permission to release a model.
 - When asked whether the president can cancel a state's AI law by executive order, say what such an order can and can't do, and name two other ways a state law could be blocked or overridden.
-- Given a bill or proposal in Congress, say which of the **options for state laws** it would choose, and give the main reason its supporters offer and the main reason its opponents offer. For example, a bill can set federal safety rules and still leave stricter state rules standing.
+- Given a bill or proposal in Congress, say which of the **options for state laws** it would choose, and give the main reason its supporters offer and the main reason its opponents offer.
 
 **Kinds of US measure:**
 - a law passed by a state
