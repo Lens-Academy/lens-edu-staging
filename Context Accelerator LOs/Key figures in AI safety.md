@@ -78,7 +78,7 @@ The cards let you hear more from five of the people, one at a time. Pick those y
 - Going further: [[../Lenses/Raviv - Yoshua Bengio on the dangers of AI|Yoshua Bengio on the dangers of AI (CBS News)]]: a November 2026 interview on how his views have changed, what AI researchers should ask themselves, and how society can prepare. The lens shows all of it.
 - Going further: [[../Lenses/Coleman - Geoffrey Hinton on slowing down AI|Geoffrey Hinton on slowing down AI (ABC News, Australia)]]: a September 2026 news report of a radio interview, on how far a slowdown should go and what governments should require. The lens shows all the parts about his views.
 - Going further: [Stuart Russell on controlling AI (EUalive)](https://eualive.net/interview-we-are-building-the-ai-asteroid-that-may-destroy-humanity/): a November 2026 interview on what the law should ask of AI companies. Read it all; the later questions are mostly about Europe.
-- Going further: [Daniel Kokotajlo's Senate testimony](https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/daniel-kokotajlo-testimony/): what he asked US lawmakers to do in September 2026. Read from "Why is this dangerous?" to the end.
+- Going further: [Daniel Kokotajlo's Senate testimony](https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/daniel-kokotajlo-testimony/): what he asked US lawmakers to do in September 2026 (a PDF). Read from "Why is this dangerous?" on page 4 to the end; "RSI" there is short for recursive self-improvement, AI systems building better AI systems.
 - Going further: [[../Lenses/Narayanan and Kapoor - Speculative risk and the case for resilience|AI as Normal Technology (Narayanan and Kapoor)]]: the main essay by the one critic of the takeover idea on the list above, and his co-author. The lens shows "Catastrophic misalignment is a speculative risk" and "The case for resilience", for how they see the takeover worry and what they'd have governments do.
 
 ## Tests
@@ -97,13 +97,13 @@ assessment-instructions:: Score out of 100.
 - 50: Yudkowsky would probably find it far from enough, with a reason that fits his views, any one of: it is voluntary and covers only some developers, while he wants a binding international treaty; it is short, and alignment won't be solved in six months; a partial measure only delays the outcome. Accept that he might welcome it as a first step, if the answer says that he'd find it inadequate.
 - 50: Christiano would probably want the time used to make it possible to slow or stop later, when it matters most, any one of: ways to notice and measure danger; ways to verify what companies are doing; rules or agreements that let companies and countries slow down together; security strong enough to prevent the theft of models and algorithms. Also accept safety research, or using today's AI to help society prepare.
 
-Facts: neither is known to have commented on this exact plan, so accept "probably". Yudkowsky's view is from June 2026, Christiano's from his November 2026 lectures.
+Facts: neither is known to have commented on this exact plan, so accept "probably". In 2023 Yudkowsky said that a proposed six-month pause was better than none but asked for too little, and he didn't sign the letter calling for it. In June 2026 he still wanted a treaty that halts progress worldwide. Christiano's view is from his November 2026 lectures.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Yudkowsky would say it's nowhere near enough: it's voluntary and short, and he wants a treaty that halts development everywhere. Christiano would want the time spent on building the ability to stop later, such as ways to check on companies and better security."
 
 #### Question: Choice
 id:: 5b6c9bea-3977-47c2-b59b-e01a86fcbdac
-content:: Someone proposes a worldwide ban on building superintelligence, except at one international institute that would develop it under strict safety rules. How would Eliezer Yudkowsky most likely respond?
+content:: Someone proposes a worldwide ban on building superintelligence, except at one international institute that would develop it under strict safety rules. How would Eliezer Yudkowsky most likely respond to the exception?
 options::
 - [x] Oppose it: nobody knows how to make superintelligence safe, whoever is in charge
 - Oppose it: one institute would hold too much power over every other country
