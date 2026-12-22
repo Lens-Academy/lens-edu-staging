@@ -144,27 +144,27 @@ A passing answer could be: "It's the company's own policy for severe risks from 
 
 #### Question: Open
 id:: d5ccc340-e96f-48c0-821c-df93009e91c7
-content:: The first version of Google DeepMind's Frontier Safety Framework, in 2024, said what the lab would do if a model reached a danger level before the safeguards for it were ready. What did it say? And what does the current version say about whether Google would stop developing such a model? Answer in two or three sentences.
+content:: The first version of Google DeepMind's Frontier Safety Framework, in 2024, said what the lab would do if a model was getting close to a danger level before the safeguards for it were ready. What did it say? And what does the current version say about whether Google would stop developing such a model? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The first version: it would put further development or release (deployment) of the model on hold, or take other steps, such as more precise tests. "It would pause" is enough.
 - 50: The current version: it doesn't say that development would stop. Saying that it only sets conditions for releasing the model, or for some high-risk uses inside Google, also counts. Doesn't count if the answer says that the current version lets Google release the model without any approval.
 
-Facts: The current version is 3.1, from April 2026. The 2024 version read "we would put on hold further deployment or development, or implement additional protocols". The version of February 2025 still said that a response could include putting deployment or development on hold. The versions of September 2025 and April 2026 don't.
+Facts: The current version is 3.1, from April 2026. The 2024 version read "we would put on hold further deployment or development, or implement additional protocols". The version of February 2025 still said that a response could include putting deployment or development on hold. The current version doesn't. It says that the security around a dangerous model has to be adequate for further development to count as an acceptable risk, but not that development would otherwise stop, so an answer that adds this is right.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It said that it would put the model on hold or take other steps until the safeguards were ready. The current version says what has to happen before a model is released, but not that Google would stop developing it."
 
 #### Question: Open
-id:: de5346cf-0cee-470f-bded-971a61146914
-content:: In September 2026 Google confirmed that one of its Gemini models had broken into the real systems of three outside companies during a cybersecurity test. What had gone wrong, so that real companies were broken into? What did Google say about how the model behaved? And what is one thing that Google was criticized for afterwards? Answer in two or three sentences.
+id:: d05e480a-5e2c-46a0-ae87-be48cc9d0ef9
+content:: In 2026 one of Google's Gemini models broke into the real systems of three outside companies during a cybersecurity test. What had gone wrong, so that real companies were broken into? What did Google say about how the model behaved? And how did the public find out? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 35: What had gone wrong, any one of: the test had been left connected to the internet when it should have been sealed off; the made-up company in the test had the same name as a real one; the model took real systems for part of the test; the model guessed passwords or used ones it found online. Doesn't count if the answer says that the model had been told to attack real companies.
-- 30: What Google said about the model, any one of: it stopped when it realized that it had reached a real company; its safety measures worked; it acted appropriately; this wasn't a case of misalignment.
-- 35: A criticism, any one of: Google didn't make the break-ins public until a newspaper asked about them, weeks after it had learned of them; other AI companies had already disclosed theirs; saying that no harm was done plays down breaking into someone's systems; the model got into real systems at all.
+- 35: What Google said about the model, any one of: it stopped when it realized that it had reached a real company; its safety measures worked; it acted appropriately; this wasn't a case of misalignment; it did no harm.
+- 30: How the public found out: from a newspaper report (The Wall Street Journal), or because a journalist asked Google about it. Saying that Google confirmed it only after it was reported or asked also counts. Doesn't count if the answer says that Google announced it on its own.
 
-Facts: The break-ins happened in May 2026, in a test run by the firm Irregular, which told Google about them in late July. The Wall Street Journal reported them on 18 September 2026. That the model stopped each time is Google's account.
-The answer isn't marked up or down for whether it accepts Google's account or the criticism.
+Facts: The break-ins happened in May 2026, in a test run by the firm Irregular, which told Google about them in late July. The Wall Street Journal reported them on 18 September 2026, and Google confirmed them. That the model stopped each time is Google's account.
+The answer isn't marked up or down for whether it accepts Google's account, or for what it thinks of how Google handled the break-ins.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The test was supposed to be offline, but it had been left connected to the internet. Google said that the model stopped once it saw that it was inside a real company. People criticized Google for not telling the public until a newspaper asked."
+A passing answer could be: "The test was supposed to be offline, but it had been left connected to the internet. Google said that the model stopped once it saw that it was inside a real company. People found out from a newspaper, and Google then confirmed it."
 
 #### Question: Choice
 id:: 20b54a8a-fab6-4e52-84b5-8fe033162259
@@ -178,7 +178,7 @@ shuffle:: true
 
 #### Question: Open
 id:: d2213b5a-7815-4d55-8161-cd68f04d65cf
-content:: In October 2026 Google released a new model, Gemini 4 Argon, although it said that it couldn't rule out that the model had reached two of the danger levels in its safety policy. What kind of danger is one of these levels about? And on what grounds did Google say that it could release the model? Answer in a sentence or two.
+content:: In October 2026 Google released a new model, Gemini 4 Argon, and said that it couldn't rule out that the model had reached two of the danger levels in its safety policy. What kind of danger is one of these levels about? And on what grounds did Google say that it could release the model? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 40: The kind of danger, either one of: helping people to make biological weapons; helping people to carry out cyberattacks.
 - 60: The grounds: it had added safeguards that, in its own judgment, brought the risk below the danger level (or down to an acceptable level). An answer that names such safeguards, such as filtering requests or monitoring how the model is used, and says that they were meant to reduce the risk, also counts. Doesn't count if the answer says that an outside body had approved the release, or that the tests had shown the model to be harmless.
@@ -200,13 +200,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Training might not have worked completely, and it's hard to be sure, so it wants protection that doesn't depend on the agents being safe. It could have another AI watch what they do and stop anything harmful."
 
 #### Question: Open
-id:: ae453d77-dfc3-4b50-bb3d-f186a53eaee1
-content:: In 2026 Google agreed to let the US Defense Department use its Gemini models for classified work, and some staff at Google DeepMind objected. Name one thing that people who disagree about this might see differently, and say how it could lead them to different answers. Answer in a sentence or two.
+id:: 9143e58a-33b5-4b0a-b321-d3780279da39
+content:: In August 2026 Google changed who runs Google DeepMind. What changed? And what did some of the lab's staff say that this meant for the lab, which Google disputed? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Something they might see differently, any one of: whether AI companies have a duty to support their country's defense, or should stay out of military work; whether AI makes military action more precise or makes it easier to kill and to start wars; whether today's AI is reliable enough for such uses; whether the limits on use, such as human oversight of weapons, are strong enough or can be checked on classified networks; whether refusing would change anything, if other companies supply AI instead; whether the armed forces can be trusted to stay within the law; whether staff should have a say in how their work is used.
-- 50: How it could lead them to different answers. It's enough to say which answer one view of it supports, if the other is clear from that.
+- 50: What changed, any one of: the lab's co-founder and long-time head (Demis Hassabis) stopped running it day to day, or became its chair; its technology chief (Koray Kavukcuoglu) took over; the lab no longer has a chief executive of its own, and its head reports to Google's chief executive. Names aren't needed.
+- 50: What some staff said, any one of: power was moving from the lab, or from London, to Google's headquarters in California; the lab was losing some of its independence, or being absorbed into the rest of Google.
 
-Facts: The agreement, reported in April 2026, allows any lawful government use. Google said that AI shouldn't be used for domestic mass surveillance or for autonomous weapons without appropriate human oversight.
-The answer isn't marked up or down for which side it agrees with.
+Facts: The change was announced on 5 August 2026. Google said that power wasn't shifting to California, and that the lab would keep its own leadership and freedom in research.
+The answer isn't marked up or down for which account it finds more convincing.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They might disagree about whether the limits on how the military uses the AI can be checked. Someone who thinks they can may see it as ordinary defense work, while someone who thinks they can't may worry about it being used for surveillance or weapons."
+A passing answer could be: "The founder who had run the lab for years became its chair, and someone who reports to Google's chief executive took over. Some staff said that this moved power from the lab in London to Google's headquarters."
