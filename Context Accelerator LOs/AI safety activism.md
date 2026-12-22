@@ -16,7 +16,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 - Given one of the **main risks**, say in a sentence or two how activism could lead to it, and what activists could do about it.
 
 **Kinds of action:**
-- protests, marches and hunger strikes, often outside AI companies' offices
+- protests, marches and hunger strikes
 - civil disobedience: peacefully breaking the law, for example by blocking a company's doors
 - petitions, and mass messages to lawmakers
 - lobbying: meeting lawmakers to ask for particular measures
