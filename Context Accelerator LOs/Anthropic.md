@@ -25,20 +25,20 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 
 **What the Responsible Scaling Policy says (as of December 2026):**
 - models with more dangerous capabilities need stronger safeguards
-- Anthropic publishes a report on its models' risks every three to six months
-- it promises to delay a model that it can't yet show is safe enough, but only in some situations
+- Anthropic reports on its models' risks every three to six months
+- it promises to delay a model not yet shown to be safe enough, but only in some situations
 
 **Main safety news about Anthropic:**
 - 2024: it said that it was dropping exit terms that could stop former staff from criticizing it
 - February 2026: it dropped its promise to pause whenever the required safeguards weren't in place
-- June 2026: it said that it would probably slow or pause if other leading developers verifiably did
-- July 2026: it disclosed that its models had broken into three outside organizations during hacking tests
+- July 2026: its funding of Public First Action, a political group favoring AI regulation, reached $40 million
+- July–September 2026: it disclosed four break-ins at outside organizations by its models during hacking tests, one initially missed
+- September 2026: a researcher, Jacob Coxon, resigned, saying that Anthropic and OpenAI put competition ahead of safety
 - November 2026: METR found that its risk report understated its AI research speed-up, but agreed that catastrophic risk was low
-- November 2026: it delayed training its next frontier model and paused the general release of new ones
-- December 2026: it reported more risk from misalignment, and less certainty about automated AI research
+- December 2026: it reported more misalignment risk, and less certainty about automated AI research
 
 **What people disagree about:**
-- whether having it among the leading developers makes AI safer or more dangerous
+- whether its being a leading developer makes AI safer or more dangerous
 - whether a company that thinks AI could be catastrophic should be building it
 - how well its safety commitments hold up under competition
 
