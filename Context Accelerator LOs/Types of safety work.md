@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the main kinds of work that people do with the aim of reducing risks from AI: technical research, governance and policy, activism and advocacy, communication, and field-building. For each, know what it tries to change, what would have to be true for it to help, and what doubts people have about it.
+Know the main kinds of work that people do with the aim of reducing risks from AI: technical research, governance and policy, activism and advocacy, communication, and field-building. Know what each one tries to change and how that is meant to reduce risk, and understand the most common doubts about each.
 
 "AI safety work" can mean things as different as testing a model in a lab and organizing a protest. Knowing the kinds helps you see what a project or organization is trying to do, and what people disagree about when they discuss where money and effort should go.
 
