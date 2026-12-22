@@ -71,7 +71,7 @@ If the argument about future catastrophes and present harms is new to you, these
 
 - Optional: [[../Lenses/McQue - Accelerationists, safetyists and AI ethics|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
 
-Two people who work on AI safety have written about whether they count themselves part of effective altruism. Read both if you'd like to hear it first-hand: a short post by Neel Nanda, a researcher at Google DeepMind, and an essay by Isabel Dahlgren, who was a student when she wrote it.
+Two people in AI safety have written about whether they count themselves part of effective altruism. Read both if you'd like to hear it first-hand: a short post by Neel Nanda, a researcher at Google DeepMind, and an essay by Isabel Dahlgren, who was a student when she wrote it.
 
 - Optional: [[../Lenses/Nanda - On identifying as an effective altruist|On identifying as an effective altruist (Neel Nanda)]]
 - Optional: [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]

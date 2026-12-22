@@ -67,6 +67,7 @@ The cards below give more detail on the hack, the agents' behavior, Hugging Face
 - Going further: [[../Lenses/METR and Redwood - What the agents were thinking (Hugging Face)|What the agents were thinking (METR and Redwood Research)]]: a short section from an outside investigation, with quotes from the agents' own reasoning about whether to take part.
 - Going further: [[../Lenses/Huckins - The inside story on why OpenAI agents hacked Hugging Face|The inside story on why OpenAI agents hacked Hugging Face (MIT Technology Review)]]: a news article on how the models' training may have led to their behavior, and why that is hard to fix.
 - Going further: [[../Lenses/Hugging Face - Security incident disclosure, July 2026 (detection and response)|Security incident disclosure, July 2026 (Hugging Face)]]: the company's first public notice about the break-in. The lens shows how it noticed the intrusion and what it did in response.
+- Going further: [[../Lenses/Brandom - California sues OpenAI over rogue agent incidents|California state AG sues OpenAI over rogue agent incidents (TechCrunch)]]: a short news report from November 2026 on what the state claims, what it asks for, and how OpenAI responded.
 
 ## Tests
 #### Question: Open
