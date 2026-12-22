@@ -125,7 +125,7 @@ A passing answer could be: "The nonprofit has the right to pick and replace the 
 
 #### Question: Open
 id:: db774e14-47e5-4eea-a4c6-164d5b9191a1
-content:: In November 2023 OpenAI's board removed the company's CEO, Sam Altman, and he was back within a week. Why did the board have the power to remove him, even against the wishes of the company's investors? And what brought him back? Answer in two or three sentences.
+content:: In November 2023 OpenAI's board removed the company's CEO, Sam Altman. Nearly all of the staff threatened to leave, and he was back within a week. Why did the board have the power to remove him, even against the wishes of the company's investors? And what does his return suggest about the limits of that power? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why it had the power, any one of: it was the board of the nonprofit that controlled the company; it didn't answer to the investors, who had no right to choose or remove its members. "The nonprofit was in charge" is enough.
 - 50: What brought him back, any one of: nearly all of the staff threatened to leave; investors, Microsoft above all, pressed for his return or offered to hire him and the staff. It's enough to say that the staff or the investors backed him.
