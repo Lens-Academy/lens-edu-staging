@@ -17,17 +17,16 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - Given one of the items in **what people disagree about**, say in a sentence or two what the disagreement is.
 
 **Parts of OpenAI's control structure (as of December 2026):**
-- the nonprofit OpenAI Foundation, which appoints the company's directors and can replace them at any time. Most of the Foundation's own directors also sit on the company's board
-- the company's legal form, a public benefit corporation. Under an agreement with the state of Delaware, its directors must consider only its mission, and not profits, when they decide on safety and security
-- the Foundation's Safety and Security Committee, which can require the company to hold back a model's release
-- the investors and staff, who together owned about three quarters of the company when it was restructured in October 2025, but who don't choose its directors. The shares aren't publicly traded yet
+- the nonprofit OpenAI Foundation, which appoints and can replace the company's directors
+- its legal form: a public benefit corporation, whose directors must consider only its mission in safety decisions
+- investors and staff, who own most of the company but don't choose its directors
 
 **What the Preparedness Framework says (as of December 2026):**
-- it covers three kinds of dangerous capability: biological and chemical weapons, hacking, and AI that improves itself. A model that reaches the "High" level in one of these needs sufficient safeguards before it is released
-- a model that reaches the "Critical" level needs them during development too, and OpenAI must halt further development until it has specified safeguards that meet the standard for that level
-- the company's leadership decides whether the safeguards are sufficient, and the board can overrule it
-- since a change in April 2025, OpenAI may loosen its requirements if another developer releases a high-risk model without similar safeguards. It has to say so publicly, judge that this doesn't meaningfully raise the overall risk, and still be more careful than that developer
-- in 2026, reviewers for the Future of Life Institute, a nonprofit that campaigns for limits on advanced AI, said that OpenAI, Anthropic and Google DeepMind had all retreated from earlier promises to pause. OpenAI said in August that it would extend the policy to cover training, but it hadn't published a new version by mid-December
+- dangers covered: biological and chemical weapons, hacking, and AI that improves itself
+- "High" level: a model needs sufficient safeguards before release
+- "Critical" level: it also needs them during development, which halts until they are specified
+- who decides if safeguards are sufficient: the company's leadership, which the board can overrule
+- since April 2025: OpenAI may loosen its requirements if another developer releases a high-risk model without similar safeguards
 
 **Main safety news about OpenAI:**
 - November 2023: its board removed its CEO, Sam Altman, saying that he had not been "consistently candid" with it. Nearly all of the staff threatened to leave, and he was back within a week
