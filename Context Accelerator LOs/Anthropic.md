@@ -10,7 +10,7 @@ Anthropic is cited both as evidence that a company can take AI risk seriously wh
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what Anthropic's strategy is, and how building the technology it warns about is supposed to reduce the risk.
-- Given one of the **parts of Anthropic's control structure**, say in a sentence or two what power it has, and one limit on that power.
+- Given one of the **parts of Anthropic's control structure**, say in a sentence or two how it affects who decides what Anthropic does, and name one limit on its influence.
 - When asked, say what promise Anthropic's Responsible Scaling Policy dropped in February 2026, what reason Anthropic gave, and how critics read the change.
 - Given one of the **cases the scaling policy treats differently**, or a scenario that fits one, say whether the policy (as of December 2026) commits Anthropic to delay a model that has crossed its threshold for automating AI research. For example, a scenario might say that a rival with weaker safeguards is about to release a similar model.
 - Given one of the items in **Anthropic's safety record in 2026**, say in a sentence or two what happened, and what someone on each side of the debate over Anthropic's role could take from it.
