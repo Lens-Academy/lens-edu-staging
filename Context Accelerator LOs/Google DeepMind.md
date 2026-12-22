@@ -86,10 +86,9 @@ Last, a July 2026 piece on Hassabis's proposal for a standards body, from when h
 
 - [[../Lenses/Kahn - A FINRA for AI, Hassabis's proposal and its critics|A FINRA for AI? (Fortune)]]
 
-The cards go further into the September break-ins, the Pentagon agreement, the October release and the lab's safety research.
+The cards go further into the break-ins, the October release and the lab's safety research.
 
 - Going further: [[../Lenses/Schuman - Gemini broke into 3 companies, but Google kept it quiet|Gemini broke into 3 companies, but Google kept it quiet (CIO)]]: what security and technology analysts, most of them critical, said about how Google handled the break-ins.
-- Going further: [[../Lenses/NBC News - Pentagon inks deal with Google for AI services|Pentagon inks deal with Google for AI services (NBC News)]]: a report from April 2026 on the agreement, and on how other AI companies dealt with the same request.
 - Going further: [Google can't rule out Gemini 4 Argon hit its bio and cyber danger thresholds (Implicator)](https://www.implicator.ai/google-cant-rule-out-gemini-4-argon-hit-its-bio-and-cyber-danger-thresholds/): an October 2026 report on Google's tests of the model and its safeguards. Most of its figures come from Google.
 - Going further: [[../Lenses/Shah and Farquhar - Google DeepMind's safety team, highlights and frontier safety|AGI safety and alignment at Google DeepMind (Google DeepMind)]]: two of the safety team's leaders on what the team has worked on since 2024. The lens shows the highlights and the section on the Frontier Safety Framework.
 
