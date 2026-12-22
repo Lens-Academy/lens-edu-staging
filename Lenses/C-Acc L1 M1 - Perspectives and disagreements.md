@@ -17,8 +17,6 @@ glossary_terms:
   - "[[../glossary/Sam Altman]]"
   - "[[../glossary/Geoffrey Hinton]]"
   - "[[../glossary/Pre-paradigmatic]]"
-tags:
-  - wip
 ---
 #### Text
 content::
