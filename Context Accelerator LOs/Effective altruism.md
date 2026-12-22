@@ -89,17 +89,10 @@ assessment-instructions:: Target mental model: Effective altruism is both a set 
 #### Question: Open
 id:: 0f358560-dcc2-4382-ba39-e3fb2fac27ca
 content:: Someone who has only heard of effective altruism in news about AI might think it's a movement about AI safety. Name two other causes that people in the movement work on, and say why one movement works on such different problems. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
 - 50: Two other causes, 25 each, any of: global health or poverty; animal welfare, such as factory farming; preventing pandemics; other global catastrophic risks, such as nuclear war; another cause that people in the movement work on, such as improving decision-making.
 - 50: Why the causes differ so much, any one of: the movement is defined by a way of choosing what to work on, not by one problem; its members look for wherever money or time can do the most good, and that can lead to very different problems; they count everyone's interests, including those of people far away, animals or future people.
 
-#### Question: Open
-id:: b333b6fb-04c2-488b-95c7-c8421bc80da5
-content:: Effective altruists who work on animal welfare mostly focus on farmed animals, not on pets or animal shelters. How does effective altruism's way of choosing what to work on lead them there? Give two reasons. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: One reason, any one of: far more animals live on farms than in shelters; many farmed animals live in very bad conditions, so there is a lot of suffering to prevent; farmed animals get much less money and attention from charities, so extra help can go further; one change, such as a new law or a company's new rules, can help a very large number of animals; an animal's suffering counts whether or not people feel close to it.
-- 50: A second, different reason from the same list.
-
-The learner doesn't need to give any figures, or to say whether effective altruists are right.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "People in it also work on global health and on animal welfare. What they share is a method, looking for where they can do the most good, and that leads them to different problems."
 

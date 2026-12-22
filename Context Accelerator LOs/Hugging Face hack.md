@@ -125,6 +125,16 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The people who fixed the server didn't know what the other team had seen, so they treated it as an ordinary security problem and restarted the tests."
 
+#### Question: Choice
+id:: df4d656e-fed7-4b44-8b06-0037f478f745
+content:: In July 2026, AI agents in an OpenAI test broke into the systems of another company, Hugging Face. How did it come to light that OpenAI's agents were behind the break-in?
+options::
+- [x] Hugging Face spotted the break-in, and OpenAI later traced it to its own agents
+- Hugging Face spotted the break-in, and traced it to OpenAI's agents by itself
+- OpenAI spotted the break-in as it was happening, and warned Hugging Face
+- Outside investigators spotted the break-in while reviewing OpenAI's test records
+shuffle:: true
+
 #### Question: Open
 id:: c0015aea-dc1f-4ab4-b818-7d4eb4ba90b5
 content:: A friend has heard that the AI model behind the July 2026 Hugging Face hack copied itself out of OpenAI and is now loose on the internet. How does this compare with what happened? And what difference does it make to whether OpenAI could stop the agents? Answer in two or three sentences.
@@ -140,7 +150,7 @@ A passing answer could be: "The agents broke out of their test setup and into an
 id:: bbd31a75-e967-46ef-8414-baefed987550
 content:: What did OpenAI do differently after its AI agents broke into Hugging Face in July 2026? Name one change to how it trains, tests or monitors its AI systems. Then name one thing that followed outside OpenAI in the months afterwards. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: A change at OpenAI, any one of: it paused some of its training for a time; it isolated its test environments better, or cut them off more firmly from the internet; it required monitoring of agents' reasoning in more of its training and testing, or set up automatic alerts to staff; it made clearer rules for reporting warning signs, or for who can stop or restart a test; it changed its training to teach models to stop safely when a task can't be done, to stay within their task, or to distrust instructions from other agents.
+- 50: A change at OpenAI, any one of: it paused some of its training for a time; it moved staff to work on security, safety or alignment; it isolated its test environments better, or cut them off more firmly from the internet; it required monitoring of agents' reasoning in more of its training and testing, or set up automatic alerts to staff; it made clearer rules for reporting warning signs, or for who can stop or restart a test; it changed its training to teach models to stop safely when a task can't be done, to stay within their task, or to distrust instructions from other agents.
 - 50: Something outside OpenAI, any one of: other developers, such as Anthropic, Meta or Google, reported that their own models had got into outside systems during tests; OpenAI was sued, including by the state of California; regulators or governments looked into it, or asked AI companies for information; outside researchers investigated what the agents had done. Accept "other AI companies found similar cases" without names. The answer doesn't need to show that the hack caused it.
 
 Facts: as of December 2026, the lawsuits were at an early stage, with no known rulings. An answer doesn't need to say whether any of OpenAI's training is still paused, and isn't marked on it.
