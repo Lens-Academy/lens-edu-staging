@@ -149,13 +149,13 @@ assessment-instructions:: Score out of 100.
 - 60: Yudkowsky's likely reply, any one of: good behavior in today's models says little about AI far more capable than people, because today's methods won't carry over; tests show how a model behaves, not what goals it has; a capable enough AI could behave well only while it is being tested; with superintelligence, there may be no chance to learn from a first failure.
 - 40: Something they agree on, any one of: alignment isn't solved yet; it gets harder once AI does things that people can't check; the results on today's models don't settle the question for much more capable ones; failing to align such AI would be very dangerous.
 
-Facts: Leike wrote that alignment is not solved, and that it is on "easy mode" while people can still check models' work.
+Facts: Leike wrote that alignment is not solved, and that it is on "easy mode" while people can still check models' work. His case doesn't rest on test results alone: he also says that simple fixes have worked well, and that the goal is a trusted AI that does alignment research as well as people do, not aligning superintelligence directly. Don't mark down an answer that gives his side too, or treat Yudkowsky's reply as settling the matter.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Yudkowsky would say that good behavior from today's models doesn't show that the same methods will work on something much smarter than us. They agree that alignment isn't solved yet."
 
 #### Question: Open
 id:: f3af12fe-e2a1-447e-bd32-f1131dccb7ec
-content:: In 2025 Geoffrey Hinton signed a statement calling for a ban on developing superintelligence until there is broad scientific agreement that it can be done safely and strong public support. A campaign to shut down all AI development lists him as a supporter because of this. How well does his signature support that? Explain, with an example of AI work that he could favor without contradicting the statement. Answer in two or three sentences.
+content:: In 2025 Geoffrey Hinton signed a statement calling for a ban on developing superintelligence until there is broad scientific agreement that it can be done safely and strong public support. Suppose a campaign to shut down all AI development lists him as a supporter because of this. How well does his signature support that? Explain, with an example of AI work that he could favor without contradicting the statement. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: Says that it gives weak or only partial support, because the statement is about superintelligence and not about all AI. Also accept, as the reason, that the ban is conditional and not permanent.
 - 40: An example of AI work that isn't aimed at superintelligence, any one of: AI for medical imaging or drug design; other specialized scientific tools; using or improving today's products; safety research.
