@@ -23,6 +23,7 @@ tags:
   - existential-risk
   - moral-philosophy{--{"author":"James's AI","timestamp":1797950609608}@@
   - work-in-progress--}
+  - work-in-progress
 ---
 
 %%
