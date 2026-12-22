@@ -27,6 +27,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 - PauseAI: volunteers in many countries who want a global pause on frontier AI; lawful protests and lobbying
 - ControlAI: a nonprofit that lobbies and campaigns for a ban on superintelligence
 - Stop AI: wants a permanent global ban on frontier AI development; uses civil disobedience
+- newer groups, such as Stop the AI Race, which organizes marches
 
 **Findings from other movements:**
 - Protests can draw attention to an issue; direct effects on laws are harder to show.
