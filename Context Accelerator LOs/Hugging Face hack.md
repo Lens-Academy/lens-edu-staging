@@ -161,7 +161,7 @@ A passing answer could be: "No one: it's only OpenAI's word. It could well be ri
 
 #### Question: Open
 id:: f0c8c13e-dce3-4024-b6ac-456458d0e45d
-content:: After the July 2026 hack, researchers from METR and Redwood Research investigated what OpenAI's agents had done and why. Name one thing that made their investigation more independent than OpenAI's own report, and one thing that limited what it could establish. Answer in a sentence or two.
+content:: After the July 2026 Hugging Face hack, researchers from two AI safety organisations, METR and Redwood Research, investigated what OpenAI's agents had done and why. Name one thing that made their investigation more independent than OpenAI's own report, and one thing that limited what it could establish. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 50: More independent, any one of: the investigators didn't work for OpenAI and drew their own conclusions; they took no payment for it; they read a large number of the agents' full records themselves instead of relying on OpenAI's summary; they published their own report, and said openly what its limits were.
 - 50: A limit, any one of: OpenAI decided which dates and questions were covered, supplied the data, or could remove non-public information from the report; they had only a few days on site; they couldn't run the main model themselves; there were so many records that they relied on AI agents for much of the analysis, including one of the models involved in the hack; they didn't check OpenAI's own report, or look at how well its safeguards worked; some of the agents' activity was missing from the data. Accepting free use of OpenAI's models for the analysis also counts, as a limit on independence.
