@@ -26,6 +26,7 @@ EA often comes up in discussions of AI risk, because many people and organizatio
 - people: some researchers, funders and staff at AI companies and policy groups are part of the movement, or first heard about AI risk through it
 
 **Main controversies about EA:**
+- the collapse of the cryptocurrency exchange FTX in 2022: its founder, Sam Bankman-Fried, was one of EA's best-known supporters and biggest donors, and was later convicted of fraud
 - the firing of Sam Altman by OpenAI's board in 2023: the board said that he hadn't been consistently candid with it, some of its members had ties to EA, and people disagree about whether those ties played a part
 - influence on AI policy: funders with ties to EA pay for work on AI policy, and people disagree about whether this gives a small network too much say
 - how much attention to give possible AI catastrophes: many in EA want preventing them to be a priority, while some AI ethics researchers think this distracts from harms AI is already causing, and accelerationists think it holds back progress
