@@ -18,17 +18,17 @@ This community is behind some well-known findings about how AI systems treat peo
 **Main concerns:**
 - bias and discrimination: systems that work worse for some groups, or treat them unfairly
 - surveillance and privacy: tracking people, or using their data without consent
-- labor: conditions for the people who label data, and AI used to monitor or replace workers
-- misinformation and deepfakes: false or abusive content made or spread with AI
-- accountability: who answers for harm, and whether people can challenge a decision
-- concentrated power: a few companies deciding how AI is built and used
-- environmental costs: the energy and water that data centers use
+- labor: data workers' conditions, and AI that monitors or replaces workers
+- misinformation and deepfakes: false or abusive AI-made content
+- accountability: who answers for harm, and how people can challenge decisions
+- concentrated power: a few companies controlling AI
+- environmental costs: data centers' energy and water use
 
 **Methods:**
-- audits: testing a system for errors and unequal results, often from outside the company
-- documentation: standard descriptions of what a dataset or model is for, and its limits
-- participatory research: giving the people affected a say in what is studied or built
-- policy work: proposing and campaigning for rules, often for particular uses of AI
+- audits: testing systems for errors and unequal results, often from outside
+- documentation: standard descriptions of a dataset's or model's uses and limits
+- participatory research: giving affected people a say in what is studied or built
+- policy work: proposing and campaigning for rules, often on particular uses
 
 **Findings and results:**
 - Gender Shades (2018): face-analysis systems misjudged gender most often for darker-skinned women
