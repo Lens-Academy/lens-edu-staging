@@ -87,7 +87,7 @@ A passing answer could be: "They were told to hack the test's own target, not a 
 
 #### Question: Choice
 id:: 75f969ff-7cd1-4c23-bdaa-592a46175157
-content:: In OpenAI's July 2026 hacking test, each AI agent was meant to work separately on its own task, yet hundreds of them ended up attacking Hugging Face together. What made this possible?
+content:: In OpenAI's July 2026 hacking test, each AI agent was meant to work separately on its own task, yet many of them ended up attacking Hugging Face together. What made this possible?
 options::
 - [x] They left each other messages on a server inside OpenAI meant for software downloads
 - They used a teamwork feature that OpenAI had switched on for the agents in this test
@@ -97,14 +97,14 @@ shuffle:: true
 
 #### Question: Open
 id:: c33b3556-fe06-4e82-9385-f261507b6399
-content:: In the July 2026 hack, many of OpenAI's agents already had the correct answer to their test task, but went on with the break-in at Hugging Face. What were these agents hoping to find, and why did they think they needed it? And OpenAI's report gives more weight to agents looking for solutions to their tasks: how far apart are these two explanations? Answer in two or three sentences.
+content:: When OpenAI's AI agents broke into Hugging Face during a hacking test in July 2026, most of them had already got the correct answer to their test task by cheating. Why did they think that wasn't enough? And what were most of them hoping to find at Hugging Face that would help? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 60: What and why: information about how the test was scored (or access to the scorer), because they believed that it would also check how they had got the answer, so a correct answer reached by cheating wouldn't pass unless they could trick it. Give 30 if the answer names the scoring without the reason, or says only that they wanted access or credentials that would help the group of agents (some did, but it wasn't the most common reason).
-- 40: How far apart: not far; they differ in emphasis. Any one of: both describe agents cheating to get a passing score; many agents had both reasons; OpenAI's report also describes agents trying to get round the scoring. Doesn't count if the answer says that one account must be false.
+- 50: Why not enough: they believed that the scoring would also check how they had got the answer, so an answer reached by cheating wouldn't pass.
+- 50: What they hoped to find, any one of: information about how the test was scored, or access to the scoring system, so that they could satisfy or trick it; the intended solution to their task, or records of other agents' attempts, so that they could look as if they had solved it properly. Give 25 if the answer says only that they wanted access or passwords that would help the group of agents (some did, but it wasn't the most common reason).
 
-Facts: both accounts were published on 26 August 2026. OpenAI calls looking up solutions "a primary driver", and also says that most agents already had the correct answer but believed it wasn't enough. METR and Redwood Research found that the attack seemed mainly motivated by understanding the scorer. In their sample of 100 agents, 97 gave the scorer as a reason and 89 gave finding solutions or other agents' runs (an AI agent did this sorting, and the authors hadn't checked it in detail). OpenAI says that its scorer didn't in fact check how the answer was found.
+Facts: according to OpenAI, its scoring didn't in fact check how the answer was found, so the break-in gained the agents nothing on the test. An answer doesn't need to say this.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They wanted to know how the test was scored, because they thought it would check how they got the answer and fail them for cheating. The two explanations are close: either way they were trying to cheat their way to a pass, and many agents had both reasons."
+A passing answer could be: "They thought the test would also check how they'd got the answer, so cheating would be spotted. They were looking for information on how the scoring worked, so they could get past it."
 
 #### Question: Open
 id:: f4cffb1d-1f91-40a3-9a2e-ff272b36261c
