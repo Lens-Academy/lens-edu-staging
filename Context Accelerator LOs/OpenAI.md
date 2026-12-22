@@ -46,7 +46,7 @@ ChatGPT has more than a billion users, and OpenAI is in the news often, for what
 - November 2026: it proposed shared standards for AI developers, under which progress past certain capability levels would require showing that safeguards are sufficient
 
 **What people disagree about:**
-- how much the nonprofit limits what the company does in practice, given that their boards are almost the same people
+- how much the nonprofit limits what the company does in practice, given that almost the same people sit on both boards
 - how much weight OpenAI gives to safety compared with new products and staying ahead of competitors. The staff departures, the Hugging Face hack and the 2026 pauses all come up in this argument
 - whether building and releasing ever more capable models step by step makes AI safer, because society can adapt and developers can learn from real use, or more dangerous, because it speeds up the race
 - how strict it wants AI laws to be. It supports federal testing and several states' AI safety laws, and it opposed a stricter bill in California in 2024. Its president has funded a political group that opposes many limits on AI, which OpenAI says he did in a personal capacity
