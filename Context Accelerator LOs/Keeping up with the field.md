@@ -58,7 +58,7 @@ Next, some practical advice on what to read and what to skip. Nathan Lambert is 
 
 - [[../Lenses/Lambert - How to cultivate a high-signal AI feed (focus, incentives and kinds of source)|How to cultivate a high-signal AI feed (Nathan Lambert)]]
 
-Now see how a forum discussion works. METR, a nonprofit that tests AI models, publishes a chart of how long the tasks are that AI models can complete, measured by the time they take people. In April 2026, two LessWrong users, Eye You and frmsaul, criticized it. Read the opening of their post, up to the first heading, and skip the statistics after that. Then go to the comments. StanislavKrym points out a mistake in the post; see how Eye You responds. Last, read the longer comment by LawrenceC, who works at METR, and look for what he accepts and what he disputes.
+Now see how a forum discussion works. METR, a nonprofit that tests AI models, publishes a chart of the longest tasks that AI models can usually complete, measured by how long they take people. In April 2026, two LessWrong users, Eye You and frmsaul, criticized it. Read the opening of their post, up to the first heading, and skip the statistics after that. Then go to the comments. StanislavKrym points out a mistake in the post; see how Eye You responds. Last, read the longer comment by LawrenceC, who works at METR, and look for what he accepts and what he disputes.
 
 - [You're gonna need a bigger boat (benchmark), METR, with comments (LessWrong)](https://www.lesswrong.com/posts/3SywPAjGQWCtQFafb/you-re-gonna-need-a-bigger-boat-benchmark-metr)
 
