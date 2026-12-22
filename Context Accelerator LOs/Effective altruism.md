@@ -97,15 +97,15 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: bd0f5c58-12d2-48fb-8d40-de2d1e8bcf11
-content:: Dana wants to give $5,000 to a hospital in her home city, because it treated her father well. Name two things that effective altruism would ask her to consider before deciding, and say how each could change her choice. Answer in two or three sentences.
-assessment-instructions:: Score out of 100. Each consideration must come with how it could change her choice; give 25 for one that is only named.
-- 50: One consideration. Any one of: whether the same money would help more people, or help them more, somewhere else; whether people far away or unlike her count as much as people in her city; how this cause compares with others, since money given here can't be given there; what the evidence says about how much good the hospital would do with it, and whether she would change her mind if it pointed elsewhere.
-- 50: A second, different consideration from the same list.
+id:: b333b6fb-04c2-488b-95c7-c8421bc80da5
+content:: Effective altruists who work on animal welfare mostly focus on farmed animals, not on pets or animal shelters. How does effective altruism's way of choosing what to work on lead them there? Give two reasons. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: One reason, any one of: far more animals live on farms than in shelters; many farmed animals live in very bad conditions, so there is a lot of suffering to prevent; farmed animals get much less money and attention from charities, so extra help can go further; one change, such as a new law or a company's new rules, can help a very large number of animals; an animal's suffering counts whether or not people feel close to it.
+- 50: A second, different reason from the same list.
 
-An answer doesn't have to say that she must give elsewhere: she might weigh these things and still choose the hospital. Don't mark the learner's own opinion of effective altruism, for or against.
+The learner doesn't need to give any figures, or to say whether effective altruists are right.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It would ask whether $5,000 would help more people somewhere else, which might point her to a charity in a poorer country. It would also ask her to count strangers' welfare as much as her neighbors', so her tie to the hospital wouldn't be a reason to prefer it."
+A passing answer could be: "There are far more animals on farms than in shelters, so there is more suffering to prevent. Farmed animals also get less attention from other donors, so the same money can do more."
 
 #### Question: Open
 id:: 86376597-216f-478e-a9da-459ca4a8c1f8

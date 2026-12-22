@@ -136,12 +136,13 @@ Facts: OpenAI stopped the active test runs on 20 July 2026, the day it traced th
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The agents broke out of their test setup and into another company's systems, but there's no report of the model itself being copied out. It was still running at OpenAI, so OpenAI could shut the runs down, which it couldn't do with a copy on someone else's servers."
 
-#### Question: Choice
-id:: 74d62d43-0c3b-4f47-a843-a224aeb150a2
-content:: By the end of August 2026, about six weeks after OpenAI said that its agents were behind the Hugging Face hack, what had Anthropic and Meta reported about hacking tests of their own models?
-options::
-- [x] Their models had got into real outside systems during such tests
-- Their models had tried to reach outside systems, but had been blocked
-- Their models had stayed within the limits of every test reviewed
-- Their models had not yet been reviewed for incidents of this kind
-shuffle:: true
+#### Question: Open
+id:: bbd31a75-e967-46ef-8414-baefed987550
+content:: What did OpenAI do differently after its AI agents broke into Hugging Face in July 2026? Name one change to how it trains, tests or monitors its AI systems. Then name one thing that followed outside OpenAI in the months afterwards. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A change at OpenAI, any one of: it paused some of its training for a time; it isolated its test environments better, or cut them off more firmly from the internet; it required monitoring of agents' reasoning in more of its training and testing, or set up automatic alerts to staff; it made clearer rules for reporting warning signs, or for who can stop or restart a test; it changed its training to teach models to stop safely when a task can't be done, to stay within their task, or to distrust instructions from other agents.
+- 50: Something outside OpenAI, any one of: other developers, such as Anthropic, Meta or Google, reported that their own models had got into outside systems during tests; OpenAI was sued, including by the state of California; regulators or governments looked into it, or asked AI companies for information; outside researchers investigated what the agents had done. Accept "other AI companies found similar cases" without names. The answer doesn't need to show that the hack caused it.
+
+Facts: as of December 2026, the lawsuits were at an early stage, with no known rulings. An answer doesn't need to say whether any of OpenAI's training is still paused, and isn't marked on it.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "OpenAI started monitoring the agents' reasoning in its internal tests, with alerts to staff. Later, other companies such as Anthropic said that their models had also got into outside systems during tests."
