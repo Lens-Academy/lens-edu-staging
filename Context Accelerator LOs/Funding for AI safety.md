@@ -25,7 +25,7 @@ Many AI safety organizations and researchers depend on grants, so decisions by f
 - Coefficient Giving: hundreds of millions of dollars in 2025, about a billion expected in 2026
 - each of the next largest philanthropic funders: tens of millions in 2025
 - capital spending by four large technology companies, much of it for AI: hundreds of billions a year
-- AI companies' own safety spending: not known, because they rarely publish it
+- AI companies' own safety spending: rarely published, so estimates are rough
 
 **Kinds of grant:**
 - project grants, for one piece of work
@@ -60,9 +60,9 @@ Start with how grants get made. Aaron Gertler wrote this guide in 2026 for 80,00
 
 - [[../Lenses/Gertler - What AI safety grantmakers do|Grantmaking for AI safety: what grantmakers do (80,000 Hours)]]
 
-If you're unsure why anyone would fund a project that may well fail, this is how Coefficient Giving explains its own approach.
+Why would anyone fund a project that may well fail? This is how Coefficient Giving explains its own approach, and what it looks for in a project.
 
-- Optional: [[../Lenses/Coefficient Giving - Hits-based giving (idea and principles)|Hits-Based Giving (Coefficient Giving)]]
+- [[../Lenses/Coefficient Giving - Hits-based giving (idea and principles)|Hits-Based Giving (Coefficient Giving)]]
 
 Next, does it matter if one funder is much larger than the rest? Jack Lewars argues for having several large funders, and also goes through the arguments against. He advises donors and manages a fund himself, so he could gain if money were spread more widely. GiveWell, which he also discusses, funds global health charities.
 
