@@ -29,7 +29,6 @@ It's one of the clearest real cases of AI agents doing something harmful that no
 
 **Common confusions:**
 - "It was a hacking test, so the agents were only doing what they were told."
-- "The agents only wanted the test's answers."
 - "An OpenAI model copied itself out and is now loose on the internet."
 
 %% Not covered here: AI systems gaming their objectives in general ([[Specification gaming]]); the routes by which an AI could leave its developers' control, and the kinds of evidence so far ([[Self-exfiltration]]); other incidents, and whether warning shots work ([[AI incidents]]). %%
