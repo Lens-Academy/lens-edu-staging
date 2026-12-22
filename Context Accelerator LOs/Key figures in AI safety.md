@@ -115,7 +115,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 3f8b3657-4b42-4795-81ae-6864636ee71e
-content:: "The leading AI companies are racing towards systems that they don't know how to control, and even their safety teams are helping them do it. Anyone working there who cares about humanity should think again about their job." Whose view does this most resemble?
+content:: Whose view does this short summary most resemble? The leading AI companies are racing towards systems that they don't know how to control, and in some ways even their safety teams add to the problem. People who work there and care about humanity should think again about what they are doing.
 options::
 - [x] Yoshua Bengio
 - Paul Christiano
