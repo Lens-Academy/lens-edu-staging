@@ -68,7 +68,7 @@ In these sections of a 2023 essay, the venture capitalist Marc Andreessen gives 
 
 - [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]
 
-Matthew Barnett helped launch Mechanize, a company that aims to automate work with AI. He wrote this in January 2026 on a forum where many readers worry about AI risk. Look for how he weighs delay against risk, and for what he thinks makes technology safer. The lens leaves out his argument about the far future.
+Matthew Barnett helped launch Mechanize, a company that aims to automate work with AI. He wrote this in January 2026 on a forum where many readers worry about AI risk. Look for how he weighs delay against risk. The lens leaves out his argument about the far future.
 
 - [[../Lenses/Barnett - Why delay is costly and AI gets safer through use|Why I reject the longtermist argument against accelerating AI (Matthew Barnett)]]
 
