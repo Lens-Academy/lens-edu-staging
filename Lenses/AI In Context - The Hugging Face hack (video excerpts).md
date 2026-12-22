@@ -1,7 +1,7 @@
 ---
 id: 'a77aff05-9be5-4573-b4e2-f3fbc48cd26f'
 title: "This might be the worst AI warning we get: the story of the hack"
-reading_minutes: 15
+reading_minutes: 16
 tutor_minutes: 0
 ---
 %% Created 22 December 2026 for the Context Accelerator node Hugging Face hack (Nodes 12, explainers revision): about 15 of the video's 33 minutes, video only. Shows the test and the message board, why the agents went on after they had the answers, the break-in and how Hugging Face stopped it, and the earlier warning signs at OpenAI. %%

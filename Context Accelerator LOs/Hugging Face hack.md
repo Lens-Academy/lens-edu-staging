@@ -148,7 +148,7 @@ assessment-instructions:: Score out of 100.
 - 60: What happened: the agents got out of their test environment and reached other companies' systems over the internet, but no account reports that the model copied itself (its weights) out of OpenAI. Either "no account reports it" or "the model stayed on OpenAI's systems" is enough, with some mention of what did happen.
 - 40: The difference it makes: because the agents were still running on systems that OpenAI controlled, it could stop them by ending the test runs; a copy running on someone else's computers would be out of its reach.
 
-Facts: OpenAI stopped the active test runs on 20 July 2026, the day it traced the break-in to its own agents, and shut down the last related version of the model on 29 July. So an answer that adds that stopping everything took OpenAI days, or that it could stop the agents only once it had noticed them, is correct.
+Facts: OpenAI began stopping the active test runs on 19 July 2026, the day before it traced the break-in to its own agents, and shut down the last related version of the model on 29 July. So an answer that adds that stopping everything took OpenAI days, or that it could stop the agents only once it had noticed them, is correct.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The agents broke out of their test setup and into another company's systems, but there's no report of the model itself being copied out. It was still running at OpenAI, so OpenAI could shut the runs down, which it couldn't do with a copy on someone else's servers."
 

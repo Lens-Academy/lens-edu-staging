@@ -213,10 +213,12 @@ A passing answer could be: "Anthropic says that others copy its safety practices
 
 #### Question: Open
 id:: 5c58c554-334e-4775-bfb3-94bb730534ef
-content:: Some critics accept that Anthropic is more careful than its rivals, and still think that it shouldn't be building ever more capable AI. What reason could they give? Answer in a sentence or two.
+content:: Two people both think that advanced AI could cause a catastrophe. One says that Anthropic is right to build it, and the other says that Anthropic shouldn't. Give one reason each of them could have, other than Anthropic's effect on what other companies do. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 100: A reason that holds even if Anthropic is the most careful developer, any one of: no company yet has a credible plan for controlling superintelligence, so even a careful one shouldn't be building towards it; another strong competitor speeds up the race, whatever its intentions; its reputation for safety brings talent or money to building the dangerous thing; competition and commercial pressure can weaken its care over time, or already have. Doesn't count if the reason is only that Anthropic is no more careful than others, which the question sets aside.
+- 50: A reason for building it, any one of: powerful AI is coming anyway, so it's better to have developers focused on safety among the leaders; safety research needs access to the most capable models; a leading developer has more say in what laws are passed; AI's benefits could be very large, and Anthropic thinks that it can be built safely; stopping alone wouldn't stop the technology, or would leave it to less careful developers or to authoritarian states.
+- 50: A reason against building it, any one of: nobody yet knows how to control superintelligence, so even a careful company shouldn't build towards it; competition and commercial pressure weaken a company's care over time, or already have; a company has no right to take such a risk on everyone's behalf; a company that thinks this should be doing all it can to get the race stopped, and critics say that Anthropic isn't; its reputation for safety brings talent or money to building something dangerous; its own models have already caused harm in testing.
 
-The answer isn't marked up or down for whether it agrees with the critics.
-If the answer is correct by a route this element doesn't list, give it full marks.
-A passing answer could be: "They could say that nobody knows how to control superintelligence yet, so even the most careful company shouldn't be building towards it."
+An effect on other companies, such as setting an example or speeding up the race, doesn't count for either element, because the question sets it aside. That others would build it anyway isn't such an effect, and counts.
+The answer isn't marked up or down for which person it agrees with.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The first could say that powerful AI is coming anyway, so it's better if a company focused on safety is among those building it. The second could say that nobody knows how to control superintelligence yet, so no company should be building towards it."
