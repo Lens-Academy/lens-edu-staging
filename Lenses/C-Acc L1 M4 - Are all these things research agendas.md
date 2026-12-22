@@ -15,7 +15,7 @@ However, when people attempt to describe the AI safety research landscape, they 
 
 Should we think of these as the same kind of thing?
 
-Let's move away from technical alignment research for a moment and look at some examples from AI governance (we can do that because the same patterns exist in both areas). We define AI governance as the processes and structures through which decisions related to AI are made, implemented, and enforced
+Let's move away from technical alignment research for a moment and look at some examples from AI governance (we can do that because the same patterns exist in both areas). We define AI governance as the processes and structures through which decisions related to AI are made, implemented, and enforced.
 
 In May 2025, Peter Barnett and Aaron Scher from MIRI's Technical Governance Team published [AI Governance to Avoid Extinction: The Strategic Landscape and Actionable Research Questions](https://arxiv.org/html/2505.04592v1). The authors organise their research agenda around four possible scenarios for AI development and the geopolitical response to it.
 
