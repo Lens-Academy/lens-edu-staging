@@ -65,7 +65,7 @@ The overview leaves out the December 2025 order on state AI laws. Four Carnegie 
 
 - [The Most Likely Outcomes of Trump's Order Targeting State AI Laws (Carnegie)](https://carnegieendowment.org/emissary/2025/12/ai-trump-order-state-law-what-to-know?lang=en)
 
-The next two readings take opposite sides on overriding state laws. Daniel Castro, of the technology think tank ITIF, puts the case for it in answers to common objections. Read questions 1 to 8. He wrote in November 2025, before the order and the current bills.
+The next two readings take opposite sides on overriding state laws. Daniel Castro, of the technology think tank ITIF, puts the case for it. Read questions 1 to 8. He wrote in November 2025, before the order.
 
 - [Why Objections to Federal Preemption of State AI Laws Are Wrong (ITIF)](https://itif.org/publications/2025/11/24/why-objections-to-federal-preemption-of-state-ai-laws-are-wrong/)
 
