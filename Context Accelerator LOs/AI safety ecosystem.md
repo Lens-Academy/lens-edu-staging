@@ -16,7 +16,7 @@ News and debates about AI risk often quote one of these organizations. Knowing w
 - When asked, say roughly how many people work on AI safety, and why the counts are uncertain.
 
 **Kinds of organization:**
-- safety teams inside AI companies, such as those at Anthropic and Google DeepMind
+- safety teams inside AI companies, such as those at Google DeepMind and OpenAI
 - research nonprofits, such as METR and Redwood Research
 - university research groups, such as Berkeley's Center for Human-Compatible AI
 - government institutes, such as the UK AI Security Institute
@@ -29,7 +29,7 @@ News and debates about AI risk often quote one of these organizations. Knowing w
 - access to unreleased models, internal information and large amounts of compute
 - independence from AI companies
 - freedom to choose what to study, publish or campaign for
-- legal authority, such as the power to make or enforce rules
+- legal authority to make or enforce rules, which only some government bodies have
 - money to give to others
 
 **Main hubs:**
