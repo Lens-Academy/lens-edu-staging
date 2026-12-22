@@ -61,9 +61,9 @@ If you want a more hopeful view on alignment, read Jan Leike, who works at Anthr
 
 - Optional: [[../Lenses/Leike - Alignment is not solved (from superalignment on)|Alignment is not solved (Jan Leike)]]
 
-Next, whether to stop. Nick Bostrom answers Eliezer Yudkowsky's call for a ban. Read the "Introduction" and the last two paragraphs of "Conclusions".
+Next, whether to stop. Nick Bostrom answers Eliezer Yudkowsky's call for a ban. The lens shows the introduction and the last two paragraphs of the conclusions, without the models in between.
 
-- [[../Lenses/bostrom-optimal-timing-for-superintelligence|Optimal Timing for Superintelligence (Nick Bostrom)]]
+- [[../Lenses/Bostrom - Optimal timing (introduction and closing paragraphs)|Optimal Timing for Superintelligence (Nick Bostrom)]]
 
 If you haven't read Yudkowsky on this in his own words, here he and Nate Soares respond to a softer alternative to a ban.
 
