@@ -6,7 +6,7 @@ courses:
 ---
 Know what AI safety activism is: organized efforts to get governments and AI companies to act on risks from advanced AI, for example through protests, petitions, lobbying and lawsuits. Know what the best-known groups ask for and how their methods differ. Understand what research on other movements suggests about which methods work, and how activism could harm its own cause.
 
-AI protests and campaigns appear in the news more and more, and people who worry about AI risk disagree about whether they help. Knowing the groups, their demands and the research helps you follow that discussion, and decide what you think of a particular campaign.
+Protests about AI risk have grown, and people who worry about AI disagree about whether they help. Knowing the groups, their demands and the research helps you follow that discussion, and decide what you think of a particular campaign.
 
 **What you'll be able to do:**
 - Given one of the **kinds of action**, say in a sentence or two who it puts pressure on, and how activists expect that to reduce risk from AI.
@@ -24,7 +24,7 @@ AI protests and campaigns appear in the news more and more, and people who worry
 - media work, such as interviews, videos and social media posts
 
 **Main groups (December 2026):**
-- PauseAI: volunteers in many countries who want a global pause; lawful protests and lobbying
+- PauseAI: volunteers in many countries who want a global pause on frontier AI; lawful protests and lobbying
 - ControlAI: a nonprofit that lobbies and campaigns for a ban on superintelligence
 - Stop AI: wants a permanent global ban on developing frontier AI; uses civil disobedience
 - smaller or newer groups, such as Stop the AI Race, which organizes marches
@@ -66,7 +66,7 @@ Next, PauseAI explains its own work. The lens shows parts of the group's page on
 
 - [[../Lenses/PauseAI - How PauseAI campaigns|Theory of Change (PauseAI)]]
 
-What works in other movements? This summary comes from Social Change Lab, a nonprofit that studies protest. Most of the studies are about climate protests, and none is about AI. Look for which effects are well supported and which are disputed. The motorway protest it dates to 2024 took place in November 2022.
+What works in other movements? This summary comes from Social Change Lab, a nonprofit that studies protest. Many of the studies are about climate protests, and none is about AI. Look for which effects are well supported and which are disputed. The motorway protest it dates to 2024 took place in November 2022.
 
 - [[../Lenses/Nadel - Research on disruptive protest|Disruptive Protest Tactics: Helpful or Harmful? (Social Change Lab)]]
 
@@ -76,7 +76,7 @@ Protests have grown since Key's article. If you'd like a more recent example, th
 
 The cards below are arguments about whether AI safety should have a mass movement, and what kind.
 
-- Going further: [[../Lenses/Elmore - Working inside and outside the system|The Case for AI Safety Advocacy to the Public (EA Forum)]]: Holly Elmore, who leads PauseAI US, on how work inside and outside the system can support each other, and on common worries about advocacy. From September 2023.
+- Going further: [[../Lenses/Elmore - Working inside and outside the system|The Case for AI Safety Advocacy to the Public (EA Forum)]]: Holly Elmore, the founder of PauseAI US, on how work inside and outside the system can support each other, and on common worries about advocacy. From September 2023.
 - Going further: [[../Lenses/Leicht - Changing demands and radical flanks|Don't Build An AI Safety Movement (Anton Leicht)]]: a policy researcher's case against a mass movement, from September 2025. The lens shows the parts on changing demands and on harm to quieter groups.
 - Going further: [[../Lenses/Tadepalli - Welcome to AI safety's mass movement era|Welcome to AI safety's mass movement era (LessWrong)]]: Karthik Tadepalli compares AI safety with the climate movement, and suggests what organizers could do differently. From November 2026.
 
