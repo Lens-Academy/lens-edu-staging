@@ -129,13 +129,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The people who fixed the server didn't know what the other team had seen, so they treated it as an ordinary security problem and restarted the tests."
 
 #### Question: Choice
-id:: df4d656e-fed7-4b44-8b06-0037f478f745
-content:: In July 2026, AI agents in an OpenAI test broke into the systems of another company, Hugging Face. How did it come to light that OpenAI's agents were behind the break-in?
+id:: 633d9cb7-501d-42f7-a30c-2bb61d53170c
+content:: Hugging Face had noticed and blocked the July 2026 break-in by 13 July, but it took another week to establish that AI agents from an OpenAI test were behind it. Why did it take that long?
 options::
-- [x] Hugging Face spotted the break-in, and OpenAI later traced it to its own agents
-- Hugging Face spotted the break-in, and traced it to OpenAI's agents by itself
-- OpenAI spotted the break-in as it was happening, and warned Hugging Face
-- Outside investigators spotted the break-in while reviewing OpenAI's test records
+- [x] Hugging Face couldn't tell whose agents they were, and OpenAI hadn't noticed what its own were doing
+- Hugging Face took it for a fault in its own software, and OpenAI had no reason to look into it
+- Hugging Face named OpenAI straight away, but OpenAI denied it until outside investigators proved it
+- Hugging Face asked for help in public, but OpenAI waited to finish its own report before replying
 shuffle:: true
 
 #### Question: Open
