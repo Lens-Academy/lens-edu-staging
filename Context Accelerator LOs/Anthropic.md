@@ -101,6 +101,7 @@ level:: basic
 content:: Anthropic says that advanced AI could be very dangerous, and it also builds some of the most capable AI models. As the company explains it, how is building them supposed to reduce the risk?
 example-answer:: Anthropic thinks that powerful AI is probably coming whether or not it takes part, so it's better to have safety-focused developers among the leaders. As one of them, it says that it can do safety research on the most capable models, set an example that other companies follow, and help bring about good rules for AI.
 assessment-instructions:: Target mental model: Anthropic's strategy, as it describes it, is to be one of the leading developers and use that position to make AI safer, because powerful AI is probably coming anyway. Being at the frontier is supposed to help by letting the company do safety research on the most capable models, set an example for other developers, or inform and influence policy. A correct answer gives at least one way that being a leading developer is supposed to help. It doesn't need to say whether the strategy works, and isn't marked up or down for a view on that.
+
 #### Question: Choice
 id:: 2abdc8ee-a448-4909-9b6d-939eaf8e8585
 content:: Anthropic is a public benefit corporation. What does this legal form ask of the company's directors?
