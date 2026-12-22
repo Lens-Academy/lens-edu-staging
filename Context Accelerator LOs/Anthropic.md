@@ -62,13 +62,13 @@ How well do you know Anthropic: who controls it, what its safety policy commits 
 ## Helpful first
 
 ## Lenses
-Does a safety-focused company at the frontier lower the risk from AI or add to it? Start with Anthropic's own case, from its CEO. Read up to "Proposed Principles for AI Legislation", and notice what he thinks a leading company can change.
+Does a safety-focused company at the frontier lower the risk from AI or add to it? Start with Anthropic's own case, from its CEO. The lens shows the opening of his essay. Notice what he thinks a leading company can change.
 
-- [We Must Pace the Frontier, Part 2 (Dario Amodei)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+- [[../Lenses/Amodei - We must pace the frontier, part 2 (opening)|We Must Pace the Frontier, Part 2 (Dario Amodei)]]
 
-Nate Soares, president of the Machine Intelligence Research Institute, puts a critic's case. Read up to the bold line beginning "This is not what it would look like", and notice what he thinks such a company has to do.
+Nate Soares, president of the Machine Intelligence Research Institute, puts a critic's case. The lens shows the opening of his post. Notice what he thinks such a company has to do.
 
-- [Anthropic is not living up to its ideals (Nate Soares)](https://so8res.substack.com/p/anthropic-is-not-living-up-to-its)
+- [[../Lenses/Soares - Anthropic is not living up to its ideals (opening)|Anthropic is not living up to its ideals (Nate Soares)]]
 
 If you couldn't yet explain the two lists of arguments above, read a shorter piece from each side: Anthropic's own 2023 account, then a November 2026 announcement by its critics.
 

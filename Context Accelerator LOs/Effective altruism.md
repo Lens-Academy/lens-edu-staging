@@ -76,13 +76,13 @@ Members, reporters and critics each describe effective altruism differently. Sta
 
 - [[../Lenses/EA Intro - Introduction to Effective Altruism|Introduction to Effective Altruism]]
 
-Next, two Fortune reporters cover how EA became linked to AI safety, and why the label now comes up in US politics. Read "EA's overlap with AI safety" and "EA-aligned groups fund safety causes", and notice who is speaking for each view.
+Next, two Fortune reporters cover how EA became linked to AI safety, and why the label now comes up in US politics. The lens shows "EA's overlap with AI safety" and "EA-aligned groups fund safety causes". Notice who is speaking for each view.
 
-- [How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)](https://fortune.com/2026/09/23/effective-altruism-went-from-fringe-philosophy-to-trumps-ai-villain/)
+- [[../Lenses/Nolan - Effective altruism's overlap with AI safety|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
-This critical feature by Rebecca Ackermann is from October 2022, a month before FTX collapsed. Read "Criticism and change" for objections from people in philanthropy and AI ethics, and some responses from EA.
+This critical feature by Rebecca Ackermann is from October 2022, a month before FTX collapsed. The lens shows the section "Criticism and change", with objections from people in philanthropy and AI ethics, and some responses from EA.
 
-- [Inside effective altruism (MIT Technology Review)](https://www.technologyreview.com/2022/10/17/1060967/effective-altruism-growth/)
+- [[../Lenses/Ackermann - Criticism of effective altruism|Inside effective altruism (MIT Technology Review)]]
 
 If you're unsure what FTX has to do with EA's ideas, read this short essay by the philosopher Jeff Dunn, written days after the bankruptcy.
 
