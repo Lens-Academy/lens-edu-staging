@@ -8,8 +8,8 @@ created: 2026-12-22
 accessed: 2026-12-22
 description: "Developmental interpretability is a new alignment research agenda that studies how structure forms in neural networks. Developmental interpretability is grounded in Singular Learning Theory (SLT) and aims to build tools for detecting, locating, interpreting, and preventing the sudden onset of (dangerous) capabilities."
 tags:
-  - "article-stub"
-  - "validator-ignore"
+  - {--{"author":"Aleksandra's AI","timestamp":1797963279816}@@"article-stub"
+  - --}"validator-ignore"
 ---
 
 %%
