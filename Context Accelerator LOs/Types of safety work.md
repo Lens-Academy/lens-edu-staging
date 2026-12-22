@@ -62,6 +62,7 @@ Last, two parts of another 80,000 Hours career guide, by Matt Beard, on advocacy
 - [[../Lenses/Beard - What advocates do and how advocacy can backfire|AI safety advocacy (80,000 Hours)]]
 
 If you want to see why people have doubts about technical research, read this exchange from November 2026. Two writers on the forum LessWrong, cousin_it and Seth Herd, compare alignment research with work to slow AI down. The lens shows all of cousin_it's statement and parts of Herd's. "ASI" means artificial superintelligence.
+
 - Optional: [[../Lenses/Herd and cousin_it - Aligning AI or slowing it down|How should we split focus between aligning AI vs. slowing it down? (LessWrong)]]
 
 As a rough guide to size, one estimate from September 2025 put about 600 people in full-time work on technical AI safety, and about 500 in all the other kinds together. A later estimate of the total is higher. The card below adds more views from people in the field.
