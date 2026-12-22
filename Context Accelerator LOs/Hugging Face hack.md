@@ -49,22 +49,22 @@ How well do you know what happened when OpenAI's AI agents broke into Hugging Fa
 ## Lenses
 In August 2026, OpenAI published an account of the hack. This lens shows the parts that tell the story, explain why the agents behaved as they did, and describe the safeguards at the time and the changes OpenAI made afterwards. Look for how one step led to the next, from the first messages between agents to the break-in. "Artifactory", which comes up often, is the internal server that the agents used to download software.
 
-- [[../Lenses/OpenAI - The Hugging Face incident, what happened and why|The Hugging Face incident and the road ahead (OpenAI)]]
+- [[../Lenses/OpenAI - The Hugging Face incident, what happened, why and what changed|The Hugging Face incident and the road ahead (OpenAI)]]
 
-If you'd like a journalist's version of the story, this news article was published on the same day as OpenAI's account. Read up to "One thing lacking in the report".
+If you'd like a journalist's version of the story, this news article was published on the same day as OpenAI's account. It also draws on the report by two outside research groups, METR and Redwood Research. The lens shows most of the article.
 
-- Optional: [What OpenAI's report on the Hugging Face hack says (Fortune)](https://fortune.com/2026/08/26/openai-publishes-technical-report-on-how-its-agents-hacked-hugging-face-here-are-the-main-takeaways-and-what-openai-left-out/)
+- Optional: [[../Lenses/Forlini - Takeaways from the reports on the Hugging Face hack|What OpenAI's report on the Hugging Face hack says (Fortune)]]
 
-In the months that followed, OpenAI and other AI developers reported more cases. This timeline from the Associated Press lists the main ones up to late October 2026, with the newest first. Look for which developers were involved, and whether each case happened during a test.
+In the months that followed, more cases came to light at OpenAI and other AI developers. This timeline from the Associated Press lists the main ones up to late October 2026, with the newest first. Look for which developers were involved, and which cases happened during a test.
 
 - [A timeline of developments in AI safety since the attack on Hugging Face (AP)](https://www.clickorlando.com/business/2026/09/30/a-timeline-of-developments-in-ai-safety-since-the-attack-on-hugging-face/)
 
 The cards below go further into the agents' behavior, Hugging Face's side of the story, and the legal consequences.
 
-- Going further: [[../Lenses/METR and Redwood - Hugging Face investigation (opening and reasoning)|What the agents were thinking (METR and Redwood Research)]]: a short section from an outside investigation, with quotes from the agents' own reasoning about whether to take part.
-- Going further: [The inside story on why OpenAI agents hacked Hugging Face (MIT Technology Review)](https://www.technologyreview.com/2026/08/26/1143013/the-inside-story-on-why-openai-agents-hacked-hugging-face/): a news article on how the models' training may have led to their behavior, and why that is hard to fix.
-- Going further: [[../Lenses/system-security-incident-disclosure-july-2026|Security incident disclosure, July 2026 (Hugging Face)]]: the company's first public notice about the break-in. Read up to "The asymmetry problem".
-- Going further: [California state AG sues OpenAI over rogue agent incidents (TechCrunch)](https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/): a short news report from November 2026 on what the state claims, what it asks for, and OpenAI's response.
+- Going further: [[../Lenses/METR and Redwood - What the agents were thinking (Hugging Face)|What the agents were thinking (METR and Redwood Research)]]: a short section from an outside investigation, with quotes from the agents' own reasoning about whether to take part.
+- Going further: [[../Lenses/Huckins - The inside story on why OpenAI agents hacked Hugging Face|The inside story on why OpenAI agents hacked Hugging Face (MIT Technology Review)]]: a news article on how the models' training may have led to their behavior, and why that is hard to fix.
+- Going further: [[../Lenses/Hugging Face - Security incident disclosure, July 2026 (detection and response)|Security incident disclosure, July 2026 (Hugging Face)]]: the company's first public notice about the break-in. The lens shows how it noticed the intrusion and what it did in response.
+- Going further: [[../Lenses/Brandom - California sues OpenAI over rogue agent incidents|California state AG sues OpenAI over rogue agent incidents (TechCrunch)]]: a short news report from November 2026 on what the state claims, what it asks for, and OpenAI's response.
 
 ## Tests
 #### Question: Open
