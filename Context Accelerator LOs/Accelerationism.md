@@ -6,7 +6,7 @@ courses:
 ---
 Know what accelerationism is: the view that technological progress, and AI in particular, should be sped up and not slowed down. Know the range of views it covers, from broad optimism about technology to the movement called effective accelerationism (e/acc), the main reasons people give for them, and where people who worry about AI risk disagree. Know how much influence these views had in late 2026, and that AI safety measures are also opposed for other reasons.
 
-These views come up in most arguments about AI rules and about slowing AI down, and some people close to the US government hold them. Knowing what supporters think, and why, helps you follow those arguments and talk with people who want AI to move faster.
+These views often come up in arguments about AI rules and about slowing AI down, and some people close to the US government hold them. Knowing what supporters think, and why, helps you follow those arguments and talk with people who want AI to move faster.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what accelerationism is, and how effective accelerationism differs from general optimism about technology.
@@ -79,7 +79,7 @@ Last, a short section of an NPR guide from September 2026 on who holds these vie
 The cards below add a founding text of e/acc and a closer look at the politics.
 
 - Going further: [[../Lenses/Jezos and bayes - Notes on e-acc principles and tenets|Notes on e/acc principles and tenets (Beff Jezos and bayes)]]: two of the founders set out the ideas behind the movement in 2022, drawing on physics and evolution. They include the view that intelligence needn't stay biological, which not all supporters of faster AI share.
-- Going further: [[../Lenses/Leicht - Accelerationists in US politics|Failing the Future (Anton Leicht)]]: a policy writer who wants supporters of AI progress to succeed argues, in April 2026, that their political strategy isn't working. The lens shows the opening and the first section.
+- Going further: [[../Lenses/Leicht - Accelerationists in US politics|Failing the Future (Anton Leicht)]]: a policy writer argues, in April 2026, that accelerationists' political strategy isn't working and that they should become more moderate. The lens shows the opening and the first section.
 
 ## Tests
 #### Question: Open
