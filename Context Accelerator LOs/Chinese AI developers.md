@@ -93,9 +93,9 @@ The cards add a founder's own account, how the companies earn money, and more on
 
 - Going further: [[../Lenses/Liang Wenfeng - DeepSeek's investor call (open source and compute)|DeepSeek Founder Liang Wenfeng in His Own Words (Geopolitechs)]]: what DeepSeek's founder told investors in 2026, translated from a transcript published in China. The lens shows his reasons for open source, and what he says about chips and the gap with the US.
 - Going further: [[../Lenses/Wu and Ho - How Chinese AI companies make money, takeaways, overview and summary|How do Chinese AI companies make money? (Epoch AI)]]: a research group's October 2026 report, if you didn't read it in Module 4. The lens shows the takeaways, overview and summary.
-- Going further: [[../Lenses/AISI - Kimi K3.1 Pro on cyber ranges (findings, limits and the gap)|Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (UK AI Security Institute)]]: the UK government's test of Moonshot AI's model from December 2026, with the limits of the test.
+- Going further: [[../Lenses/AISI - Kimi K3.1 Pro on cyber ranges (findings, limits and the gap)|Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (UK AI Security Institute)]]: the UK government's test of Moonshot AI's model from December 2026, with the limits of the test. It reports that the model refused none of the tasks; the US model was tested with its safeguards turned off, so the two can't be compared on this.
 - Going further: [[../Lenses/Stan - Z.ai and Concordia AI on managing open-weight risk|Z.ai and Concordia AI propose six stages for managing open-weight AI risk (The Next Web)]]: a short report on a framework that Zhipu wrote with a safety consultancy in Beijing.
-- Going further: [Beijing Will Not Pace the Frontier (SemiAnalysis)](https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier): a critical October 2026 review, by a US research firm, of what Chinese developers publish about safety and what their leaders say. The end is for paying readers.
+- Going further: [Beijing Will Not Pace the Frontier (SemiAnalysis)](https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier): a critical October 2026 review, by a US research firm, of what Chinese developers publish about safety and what their leaders say. It gives no matching figures for Western developers. The end is for paying readers.
 
 ## Tests
 #### Question: Open
@@ -104,7 +104,7 @@ level:: basic
 content:: What kinds of company are the leading Chinese AI developers, and how do their best models compare with the leading US ones?
 example-answer:: Some are large technology companies, such as Alibaba and ByteDance, and others are startups that focus on AI models, such as DeepSeek and Moonshot AI. Their best models are behind the leading US ones by some months, not years. Estimates differ, because they use different tests and compare different models.
 assessment-instructions:: Target mental model: The leading Chinese developers are several separate companies of different kinds: large technology companies with other businesses (such as Alibaba, ByteDance, Tencent and Baidu) and startups focused on AI models (such as DeepSeek, Moonshot AI, Zhipu and MiniMax). Their best models trail the leading US models by months, not years. A correct answer gives both kinds of company, with or without names, and says that the models are behind by some months. It doesn't need an exact figure or the reasons why estimates differ.
-Facts: Most estimates published in 2026 put the best Chinese models about two to eight months behind the best US ones.
+Facts: Most estimates published in 2026 and based on tests put the best Chinese models about two to eight months behind the best US ones. Some people in the field give longer figures, such as six to twelve months, as their own judgment. Accept these too.
 
 #### Question: Open
 id:: d9e07676-d005-4d12-9cc0-f0a510fbb48a
@@ -112,7 +112,7 @@ content:: In spring 2026 a Chinese company released a new AI model. The company'
 assessment-instructions:: Score out of 100.
 - 50 for each of two different reasons, any two of: they used different tests, or different mixes of tests; they tested different abilities, and the model may be close in some (such as math) and further behind in others (such as hacking); the institute used some private tests, which a model can't have been trained on or tuned for, while public tests can leak into training data; each side chose which tests to report or count, and developers tend to report the ones their model does well on; they compared it with different US models; they ran the tests differently (for example the tools, settings or time the model was given); they turned scores into months in different ways.
 
-Facts: The model is DeepSeek V4 Pro, and the institute is CAISI (May 2026). It used nine tests, two of them not public, and said that it had fixed the set in advance. The gap was widest on the non-public tests it built.
+Facts: The model is DeepSeek V4 Pro, and the institute is CAISI (May 2026). It used nine tests, two of them not public, and said that it had fixed the set in advance. The gap to the best US model was widest on a hacking test and a coding test that it had built itself, and on a non-public test of abstract reasoning. It was small in math.
 Give 25 for a reason that only says that one side is biased, without saying how that could change the result.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They probably used different tests, and the model could be close on math but further behind on hacking. The institute also used private tests, which the model couldn't have been prepared for."
@@ -141,7 +141,7 @@ shuffle:: true
 id:: 2f96a905-d928-4bb3-aae6-a2c44dacde16
 content:: What stake do investors linked to the Chinese state have in the companies that build China's leading AI models, as of December 2026?
 options::
-- [x] Minority stakes in most of them, alongside private owners
+- [x] Minority stakes in most of them, or in companies within their groups
 - Majority stakes in most of them, with private owners in the minority
 - Majority stakes in the startups, but none in the large technology companies
 - No stakes in any of them, since the state funds only chipmakers
