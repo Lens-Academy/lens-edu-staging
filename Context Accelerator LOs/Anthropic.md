@@ -38,7 +38,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 
 **What people disagree about:**
 - Does having Anthropic among the leading developers make AI development safer or more dangerous? Anthropic says that it can lead other companies to adopt better safety practices, which it calls a "race to the top", though it accepts that being ahead also speeds up the field. Critics say that another strong competitor makes the race faster and more dangerous.
-- Should a company that thinks AI could be catastrophic be building it? Some critics say no, because nobody yet knows how to control superintelligence, however careful the company is. Anthropic says that if powerful AI is coming anyway, it's better to have developers focused on safety at the frontier, where they can do safety research on the most capable models.
+- Should a company that thinks AI could be catastrophic be building it? Some critics say that it shouldn't, however careful it is, because in their view nobody yet knows how to control superintelligence. Anthropic says that if powerful AI is coming anyway, it's better to have developers focused on safety at the frontier, where they can do safety research on the most capable models.
 - Do competition and commercial pressure weaken its safety commitments? Critics say that they do, and point to the promise it dropped in February 2026. Anthropic says that pausing alone while others carried on wouldn't have made the world safer, and that it won't give in to business pressure.
 - Does it push for strong AI laws? Anthropic says that it does, and has called for mandatory testing and risk assessments. Critics say that it has also lobbied to weaken particular bills.
 
@@ -58,7 +58,7 @@ How well do you know Anthropic: what it is, who controls it, what it has done on
 ## Helpful first
 
 ## Lenses
-Start with this news report, published when Anthropic went public in November 2026. It covers what the company is and why people argue about it. Look for what its leaders say about building AI that they call dangerous, and what others say.
+Start with this news report, published when Anthropic went public in November 2026. It covers what the company is and why people argue about it. Look for what its leaders say about building AI when they think that it could be dangerous, and what others say.
 
 - [[../Lenses/ITV News - Anthropic's IPO caps an explosive growth period|Anthropic's IPO caps an explosive growth period for the AI startup, filled with contradictions (ITV News)]]
 
@@ -115,14 +115,14 @@ shuffle:: true
 
 #### Question: Open
 id:: 9a4716ba-701b-41eb-80cf-b0f345a6c4fe
-content:: What is Anthropic's Responsible Scaling Policy for? And as of December 2026, what does it say that Anthropic will do if it can't yet show that one of its most capable models is safe enough? Answer in two or three sentences.
+content:: What does Anthropic's Responsible Scaling Policy cover? And as of December 2026, what does it say that Anthropic will do if it can't yet show that one of its most capable models is safe enough? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: What it's for, any one of: managing the risk of catastrophe from the company's models; making safeguards stronger as models become more dangerous; setting out how the company assesses risks and decides whether to develop or release a model.
+- 50: What it covers, any one of: how the company says it will manage the risk of catastrophe from its models; which stronger safeguards it calls for as models become more dangerous; how the company assesses and reports risks, or decides whether to develop or release a model.
 - 50: What it says Anthropic will do: it promises to delay the model in some situations but not in all of them. Any one of these is enough: it promises a delay only in some situations; whether it promises a delay depends on where its competitors stand; outside the situations it names, it would strongly consider pausing but doesn't promise to. The answer doesn't need to say which situations. Give 25 if the answer says only that it will delay or pause, or only that it will consider doing so.
 
 Facts: This is version 3.4 of the policy, current in December 2026. Until February 2026 the policy promised a pause whenever the required safeguards weren't in place.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It's the company's own policy for keeping the risk of catastrophe down as its models get more powerful. It promises to delay a model in some situations, depending on what competitors are doing, and otherwise says that it would seriously consider pausing."
+A passing answer could be: "It's the company's own policy on the risk of catastrophe from its models, and it calls for stronger safeguards as they get more dangerous. It promises to delay a model in some situations, depending on what competitors are doing, and otherwise says that it would seriously consider pausing."
 
 #### Question: Open
 id:: c3a8ace1-ba99-4be1-9e57-19d7012f6969
