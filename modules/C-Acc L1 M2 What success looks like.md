@@ -30,9 +30,6 @@ source:: [[../Lenses/C-Acc L1 M2 - The Two Cultures of AI Safety]]
 slug:: m2-3-main-goals
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M2 - What makes the world safe - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - What Makes the World Safe]]
 
 # Submodule: 2.4 Instruments we have
