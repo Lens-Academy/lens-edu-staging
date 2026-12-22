@@ -123,10 +123,7 @@ to:: "thousand blind windows!)*"
 
 #### Article
 from:: "Remember: Moloch can’t agree even to this 99.99999% victory."
-to:: "victory and not ours."
 
-#### Article
-from:: "“Gnon” is [Nick Land"
 to:: "Gnon-intentional)."
 
 #### Article
