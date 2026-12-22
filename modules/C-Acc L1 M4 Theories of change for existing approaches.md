@@ -30,6 +30,9 @@ source:: [[../Lenses/C-Acc L1 M4 - Example 1. The Learning-Theoretic Agenda]]
 source:: [[../Lenses/C-Acc L1 M4 - Example 2. Emergent Misalignment]]
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - Example 3. Developmental Interpretability]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Example 4. UK AISI Alignment Team research agenda]]
 
 ## Lens:
