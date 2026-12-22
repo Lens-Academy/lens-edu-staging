@@ -73,18 +73,6 @@ source:: [[../Learning Outcomes/Preparing for short timelines]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - AI timelines]]
 
-# Submodule: A note on the examples we use throughout this course
-slug:: m1-note-on-the-examples
-
-## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - A note on the examples we use throughout this course]]
-
-# Submodule: What we want you to take away
-slug:: m1-what-we-want-you-to-take-away
-
-## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - What we want you to take away]]
-
 # Submodule: 1.5 Exercises
 slug:: m1-5-exercises
 
