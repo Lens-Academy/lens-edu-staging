@@ -45,9 +45,6 @@ source:: [[../Lenses/C-Acc L1 M4 - Different responses to the same problem]]
 slug:: m4-3-maps-of-the-landscape
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M4 - Maps of the AI Safety research landscape - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - The difficulties of classifying agendas]]
 
 ## Lens:
