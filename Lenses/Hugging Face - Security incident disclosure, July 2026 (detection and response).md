@@ -4,7 +4,7 @@ title: "Security incident disclosure, July 2026: detection and response"
 reading_minutes: 2
 tutor_minutes: 0
 ---
-%% Created 22 December 2026 for the Context Accelerator node Hugging Face hack (Nodes 12, redo, lens swap): Hugging Face's first public notice, July 2026, article only. Shows the opening, "What we did" (without its last section on advice to users) and "Analyzing an AI-driven intrusion" up to its last paragraph. Leaves out "What happened" (exploit detail), "For our community", "The asymmetry problem" and what follows it. %%
+%% Created 22 December 2026 for the Context Accelerator node Hugging Face hack (Nodes 12, redo, lens swap): Hugging Face's first public notice, July 2026, article only. Shows the opening, "What we did", and "Analyzing an AI-driven intrusion" up to its last paragraph. Leaves out "What happened" (exploit detail), "For our community", "The asymmetry problem" and what follows it. %%
 
 #### Article
 source:: [[../articles/system-security-incident-disclosure-july-2026]]
