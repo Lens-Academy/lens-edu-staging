@@ -61,17 +61,17 @@ Who sets the rules for frontier AI in the US? Start with a law firm's overview f
 
 - [Emerging Frontier AI Safety Requirements (Baker McKenzie)](https://www.bakermckenzie.com/en/insight/publications/2026/11/united-states-emerging-frontier-ai-safety-requirements)
 
-The overview leaves out the December 2025 order on state AI laws. Four Carnegie researchers, mostly skeptical of it, discussed it days later. Read "What does this EO do?" and "What motivated it?".
+The overview leaves out the December 2025 order on state AI laws. Carnegie researchers, mostly skeptical of it, discussed it days later. The lens shows "What does this EO do?" and "What motivated it?", where three of them speak.
 
-- [The Most Likely Outcomes of Trump's Order Targeting State AI Laws (Carnegie)](https://carnegieendowment.org/emissary/2025/12/ai-trump-order-state-law-what-to-know?lang=en)
+- [[../Lenses/Bateman et al - What Trump's order on state AI laws does|The Most Likely Outcomes of Trump's Order Targeting State AI Laws (Carnegie)]]
 
-The next two readings take opposite sides on overriding state laws. Daniel Castro, of the technology think tank ITIF, puts the case for it. Read questions 1 to 8. He wrote in November 2025, before the order.
+The next two readings take opposite sides on overriding state laws. Daniel Castro, of the technology think tank ITIF, puts the case for it. The lens shows his opening paragraph and questions 1 to 8. He wrote in November 2025, before the order.
 
-- [Why Objections to Federal Preemption of State AI Laws Are Wrong (ITIF)](https://itif.org/publications/2025/11/24/why-objections-to-federal-preemption-of-state-ai-laws-are-wrong/)
+- [[../Lenses/Castro - The case for overriding state AI laws|Why Objections to Federal Preemption of State AI Laws Are Wrong (ITIF)]]
 
-Noah Knapp puts the case against (October 2026). Stop where he turns to who pays for duties placed on states. His two kinds of preemption don't match the four options above one for one.
+Noah Knapp puts the case against (October 2026). The lens stops before he turns to who pays for duties placed on states. His two kinds of preemption, a ceiling and a floor, don't match the four options above one for one.
 
-- [The Hidden Costs of AI Preemption (The Regulatory Review)](https://www.theregreview.org/2026/10/07/knapp-the-hidden-costs-of-ai-preemption/)
+- [[../Lenses/Knapp - The case for a federal floor on AI rules|The Hidden Costs of AI Preemption (The Regulatory Review)]]
 
 If you're unsure what the September 2026 White House accord covers, read this short explainer.
 
@@ -79,8 +79,8 @@ If you're unsure what the September 2026 White House accord covers, read this sh
 
 The cards compare the state laws, give two views of federal bills, and add a reference page.
 
-- Going further: [State AI Safety Laws: California, New York, and Illinois (KPMG)](https://kpmg.com/us/en/articles/2026/state-ai-safety-laws-il-ca-and-ny-reg-alert.html): an August 2026 comparison of the three laws. Read the table under "Key Provisions & Comparison of CA, NY, and IL Laws".
-- Going further: [Obernolte, Trahan Introduce Bipartisan FRONTIER Act (US House)](https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight): the sponsors' own account, from July 2026, of a bill to set national rules for frontier developers. The whole release is short.
+- Going further: [State AI Safety Laws: California, New York, and Illinois (KPMG)](https://kpmg.com/us/en/articles/2026/state-ai-safety-laws-il-ca-and-ny-reg-alert.html): an August 2026 comparison of the three laws. Read the table under "Key Provisions & Comparison of CA, NY, and IL Laws". It marks the disclosure statement, the administration fee and the $1,000-a-day penalty as Illinois only, but New York's final law has them too.
+- Going further: [[../Lenses/Obernolte - The FRONTIER Act press release|Obernolte, Trahan Introduce Bipartisan FRONTIER Act (US House)]]: the sponsors' own account, from July 2026, of a bill to set national rules for frontier developers. The whole release is short.
 - Going further: [Congress Should Do Something: The Case for (Fixing) the Great American AI Act (Lawfare)](https://www.lawfaremedia.org/article/congress-should-do-something--the-case-for-%28fixing%29-the-great-american-ai-act): Charlie Bullock, of the Institute for Law & AI, on an earlier draft from the same two sponsors (July 2026). Read "Preemption" and "The Takeaway" for a supporter of federal rules who wants the draft changed.
 - Going further: [AI policy fact sheet (FutureSearch)](https://futuresearch.ai/fact-sheets/ai-policy/): a dated list of US measures, from late 2026. Look things up in sections 1 to 4, which include the government's testing body; section 8 has the administration's position on limiting AI.
 
