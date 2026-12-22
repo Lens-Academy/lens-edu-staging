@@ -18,10 +18,19 @@ slug:: m4-1-what-is-a-research-agenda
 source:: [[../Lenses/C-Acc L1 M4 - Two broad kinds of interventions]]
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - What researchers mean by a research agenda]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - How scientific knowledge accumulates]]
 
 ## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - Example 1. The Learning-Theoretic Agenda]]
+
+## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Example 2. Emergent Misalignment]]
+
+## Lens:
+source:: [[../Lenses/C-Acc L1 M4 - Example 4. UK AISI Alignment Team research agenda]]
 
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Are all these things research agendas]]
