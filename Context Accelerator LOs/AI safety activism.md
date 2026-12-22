@@ -20,8 +20,8 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 - civil disobedience: peacefully breaking the law, for example by blocking a company's doors
 - petitions, and mass messages to lawmakers
 - lobbying: meeting lawmakers to ask for particular measures
-- lawsuits, such as one from November 2026 that seeks a freeze on more capable AI
-- media work, such as interviews, videos and social media posts
+- lawsuits, such as one from November 2026 seeking a freeze on more capable AI
+- media work, such as interviews and videos
 
 **Main groups (December 2026):**
 - PauseAI: volunteers in many countries who want a global pause on frontier AI; lawful protests and lobbying
