@@ -19,6 +19,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 
 **Parts of Anthropic's control structure:**
 - its legal form: a public benefit corporation, whose directors must weigh its mission alongside shareholders' interests
+- the Long-Term Benefit Trust, which elects most of the board and whose trustees have no financial stake
 - the founders' special share, with just over half of the votes on most shareholder matters
 - the public shareholders, who together have less than half of those votes
 
