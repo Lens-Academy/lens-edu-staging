@@ -21,8 +21,8 @@ EA often comes up in discussions of AI risk, because many people and organizatio
 - reducing global catastrophic risks, including those from AI and pandemics
 
 **Connections between EA and AI safety:**
-- money: funders with roots in EA, above all Coefficient Giving (formerly Open Philanthropy), give grants for AI safety research and organizations
-- organizations: groups that grew out of EA, such as the career-advice organization 80,000 Hours and the EA Global conferences, encourage people to work on AI risk and bring them together
+- money: funders with ties to EA, above all Coefficient Giving (formerly Open Philanthropy), give grants for AI safety research and organizations
+- organizations: 80,000 Hours, a career-advice organization with roots in EA, encourages people to work on AI risk, and people in the field meet at the EA Global conferences
 - people: some researchers, funders and staff at AI companies and policy groups are part of the movement, or first heard about AI risk through it
 
 **Main controversies about EA:**
