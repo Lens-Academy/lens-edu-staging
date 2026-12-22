@@ -79,13 +79,13 @@ If you want to see what the company that was broken into knew before OpenAI came
 
 If you've mostly seen the hack described as AI "going rogue", read this critique by four technology policy specialists, who put the other reading in the list above.
 
-- Optional: [Don't Let 'Misaligned' and 'Rogue' Agents Obscure Corporate Accountability (Tech Policy Press)](https://techpolicy.press/dont-let-misaligned-and-rogue-agents-obscure-corporate-accountability-in-openai-hugging-face-probes)
+- Optional: [[../Lenses/Nguyen et al - Corporate accountability in the OpenAI-Hugging Face probes|Don't Let 'Misaligned' and 'Rogue' Agents Obscure Corporate Accountability (Tech Policy Press)]]
 
 The cards below cover doubts about the investigations, and what came after them.
 
-- Going further: [OpenAI's rogue-hacking investigation leaves major questions unanswered (Steven Adler)](https://www.clear-eyed.ai/p/openais-rogue-hacking-investigation): the former head of OpenAI's dangerous capability evaluations assesses both August reports. Read "The inadequacy of OpenAI's investigation".
-- Going further: [Here's all the times AI has gone rogue and hacked other companies (TechCrunch)](https://techcrunch.com/2026/08/27/heres-all-the-times-ai-has-gone-rogue-and-hacked-other-companies/): a short news round-up of similar cases at other developers and testers, as of late August 2026.
-- Going further: [Former employees say OpenAI and Anthropic prioritized winning over safety (NPR, on OPB)](https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/): a December 2026 report on sworn statements in the states' lawsuit. These are allegations that no court has ruled on. Read "Declaration reveals another OpenAI failure preceding Hugging Face hack".
+- Going further: [[../Lenses/Adler - The inadequacy of OpenAI's investigation|OpenAI's rogue-hacking investigation leaves major questions unanswered (Steven Adler)]]: the former head of OpenAI's dangerous capability evaluations assesses both August reports. The lens shows the section "The inadequacy of OpenAI's investigation" and its footnotes.
+- Going further: [[../Lenses/Franceschi-Bicchierai - Times AI has gone rogue and hacked other companies|Here's all the times AI has gone rogue and hacked other companies (TechCrunch)]]: a short news round-up of this and similar cases, most of them during tests of models from OpenAI, Anthropic and Meta, as of late August 2026.
+- Going further: [[../Lenses/Huo - Former employees on OpenAI before the Hugging Face hack|Former employees say OpenAI and Anthropic prioritized winning over safety (NPR, on OPB)]]: a December 2026 report on sworn statements in the states' lawsuit. These are allegations that no court has ruled on. The lens shows some background on the lawsuit, the section "Declaration reveals another OpenAI failure preceding Hugging Face hack" and OpenAI's reply. It leaves out the parts on Anthropic.
 
 ## Tests
 #### Question: Open
