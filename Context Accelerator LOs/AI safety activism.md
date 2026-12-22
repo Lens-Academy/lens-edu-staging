@@ -26,8 +26,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 **Main groups (December 2026):**
 - PauseAI: volunteers in many countries who want a global pause on frontier AI; lawful protests and lobbying
 - ControlAI: a nonprofit that lobbies and campaigns for a ban on superintelligence
-- Stop AI: wants a permanent global ban on developing frontier AI; uses civil disobedience
-- smaller or newer groups, such as Stop the AI Race, which organizes marches
+- Stop AI: wants a permanent global ban on frontier AI development; uses civil disobedience
 
 **Findings from other movements:**
 - Protests can draw attention to an issue; direct effects on laws are harder to show.
@@ -38,7 +37,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 **Main risks:**
 - backlash: people who dislike the tactics turn against the cause
 - polarization: AI safety becomes tied to one political side
-- lost credibility: warnings that prove exaggerated make later ones easier to dismiss
+- lost credibility: exaggerated warnings make later ones easier to dismiss
 - harm to insiders: officials or companies stop listening to quieter groups too
 - loss of focus: the movement drifts to other issues, or keeps outdated demands
 
@@ -132,7 +131,7 @@ shuffle:: true
 
 #### Question: Open
 id:: f1fd4261-b7a3-4004-a9b0-9dfb147dd652
-content:: Activists who want all advanced AI development to stop block the entrance of an AI company. A more moderate group is asking lawmakers for safety tests. How could the blockade make lawmakers more willing to work with the moderate group, and how could it make them less willing? Answer in two or three sentences.
+content:: A group that wants all advanced AI development to stop blocks the entrance of an AI company. A more moderate group is asking lawmakers for safety tests. How could the blockade make lawmakers more willing to work with the moderate group, and how could it make them less willing? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: More willing, any one of: the moderate group and its proposal look reasonable next to the activists and their demand; the blockade puts the issue in the news, so lawmakers feel that they should do something; lawmakers would rather act on a modest proposal than face more protests or stricter demands; it shows that some people care strongly.
 - 50: Less willing, any one of: lawmakers see the two groups as one movement, so the moderate group loses trust; the public turns against the cause, so supporting it becomes less attractive; the issue becomes tied to one political side; lawmakers don't want to seem to give in to people who break the law; attention goes to the blockade and not to the proposal.
@@ -174,7 +173,7 @@ A passing answer could be: "Politicians from both parties can back the group wit
 
 #### Question: Open
 id:: 6c20b119-3527-4481-8469-7a5ce74b38c4
-content:: An activist group is choosing its main slogan. One option says that AI will kill everyone within five years. The other says that experts think there is a real chance of a catastrophe. What could the group gain from the first slogan, and what could it lose? Answer in two or three sentences.
+content:: An activist group is choosing its main slogan. One option says that AI will kill everyone within five years. The other says that many experts see a real chance of a catastrophe. What could the group gain from the first slogan, and what could it lose? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it could gain, any one of: more attention from the news or on social media; a message that is easier to remember or repeat; a stronger sense of urgency, so that more people act now; support from people who already believe it.
 - 50: What it could lose, any one of: trust in later warnings, from this group or others, if five years pass and it hasn't happened; support from experts who don't agree that it's certain; credibility with officials or journalists who check the claim; people who find it too extreme to believe, or who feel hopeless and don't act.
