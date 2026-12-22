@@ -9,7 +9,7 @@ tags:
 slug:: m6-in-this-module
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M6 - Introduction]]
+source:: [[../Lenses/C-Acc L1 M6 - In this module]]
 
 # Submodule: 6.1 Career options and talent needs
 slug:: m6-1-career-options-and-talent-needs
