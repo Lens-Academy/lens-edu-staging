@@ -115,12 +115,12 @@ A passing answer could be: "They could say that nobody knows how to control supe
 
 #### Question: Choice
 id:: 76c643cc-92c3-452d-ba9b-71b93b4fb74e
-content:: Suppose Anthropic has a model past its threshold for automating AI research, and can't yet argue strongly that the risk of catastrophe is contained. A rival with weaker safeguards is about to release a similar model. As of December 2026, what does Anthropic's Responsible Scaling Policy commit it to do about delaying its own model?
+content:: Suppose Anthropic has a model past its threshold for automating AI research, and can't yet argue strongly that the risk of catastrophe is contained. A rival with weaker safeguards is about to release a similar model. As of December 2026, what does Anthropic's Responsible Scaling Policy say that it would do about its own model?
 options::
-- [x] Nothing firm: it says it would strongly consider pausing
-- To delay until it can argue strongly that the risk is contained
-- To delay until the rival has strong safeguards in place too
-- To go ahead without delay, so that the rival doesn't lead
+- [x] Strongly consider pausing, without promising to do so
+- Delay it until it can argue strongly that the risk is contained
+- Delay it until the rival has strong safeguards in place too
+- Go ahead without a delay, so that the rival doesn't lead
 shuffle:: true
 
 #### Question: Choice
@@ -139,7 +139,7 @@ content:: In February 2026 Anthropic rewrote its Responsible Scaling Policy and 
 assessment-instructions:: Score out of 100.
 - 30: The promise: to pause (stop, hold back) developing or deploying more capable models until the required safeguards were in place.
 - 35: Anthropic's reason, any one of: some commitments only make sense if other companies match them; if it stopped alone while others carried on, less careful developers would lead and the world might be no safer; falling behind would cost it its ability to do safety research; the old rule gave it a reason not to admit that a model had crossed a threshold.
-- 35: A critic's concern, any one of: it shows that voluntary promises give way when competition or commercial pressure grows; it makes it more likely that models with unacceptable risks are built or released; it makes the company's other promises harder to trust; other companies may weaken theirs too; it leaves more to the company's own judgment, with less for outsiders to hold it to. Doesn't count if the concern rests on the claim that the policy no longer commits Anthropic to delay in any case.
+- 35: A critic's concern, any one of: it shows that voluntary promises give way when competition or commercial pressure grows; it makes it more likely that models with unacceptable risks are built or released; it makes the company's other promises harder to trust; other companies may weaken theirs too; it leaves more to the company's own judgment, with less for outsiders to hold it to. Doesn't count if the concern rests on the claim that the policy no longer commits Anthropic to delay in any case. Saying that Anthropic dropped its unilateral or unconditional promise to pause is correct, and counts.
 
 Facts: Version 3.0 of the policy took effect in February 2026. Version 3.4, current in December 2026, still commits Anthropic to delay in some cases that depend on what its competitors are doing.
 The answer isn't marked up or down for whether it finds the reason or the concern convincing.
