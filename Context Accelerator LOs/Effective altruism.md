@@ -4,36 +4,32 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what effective altruism (EA) is: a movement of people who try to do as much good as they can, using evidence and careful reasoning to choose which problems to work on. Know how risk from AI became one of its main causes, and how its funding, career advice and conferences have helped to build the AI safety field. Know why the collapse of the crypto exchange FTX and OpenAI's 2023 board crisis come up when people talk about EA, and what critics say about its role in AI.
+Know what effective altruism (EA) is: a movement whose stated aim is to use evidence and reasoning to find the ways of doing the most good. Know which causes its members and donors focus on, how AI risk became one of them, and how the movement is connected to AI safety through money, organizations and people. Know what the main controversies about it are.
 
-Funders and organizations with roots in EA have paid for a lot of AI safety work and helped people move into the field, so EA often comes up in discussions of AI safety. Knowing the basics helps you see where the two overlap and where they don't.
+EA often comes up in discussions of AI risk, because many people and organizations in AI safety have ties to it, and because it's part of the political argument about AI. Knowing the basics helps you follow what people mean when they mention it, and see where the movement and the field overlap and where they don't.
 
 **What you'll be able to do:**
-- When asked, say in a sentence or two what effective altruism is, and how its members decide which causes to work on.
-- When asked, name EA's **main cause areas**, and say in two or three sentences how risk from AI became one of its priorities.
-- Given one of the **ways EA has supported AI safety**, say in a sentence or two how it has helped the field.
-- Given one of the **events linked to EA**, say in two or three sentences what happened and why people connect it with EA.
-- Given one of the **criticisms of EA's role in AI**, say in a sentence or two what the critics mean.
-- When asked, say in a sentence or two why some people who work on AI safety don't call themselves effective altruists.
+- When asked, say in a sentence or two what effective altruism is, and how its members say they choose causes.
+- When asked, name the **main cause areas** of EA, and say in two or three sentences how AI risk became one of them.
+- Given one of the **connections between EA and AI safety**, say in a sentence or two what the connection is.
+- Given one of the **main controversies about EA**, say in two or three sentences what happened or what people disagree about, and how EA comes into it.
+- When asked, say in two or three sentences why some people who work on AI safety consider themselves part of EA and why others don't.
 
 **Main cause areas:**
 - global health and development
 - animal welfare
 - reducing global catastrophic risks, including those from AI and pandemics
 
-**Ways EA has supported AI safety:**
-- grants for research and organizations, most of all from Coefficient Giving (formerly Open Philanthropy)
-- career advice, especially from 80,000 Hours
-- conferences where people in the field meet, such as EA Global
+**Connections between EA and AI safety:**
+- money: funders with roots in EA, above all Coefficient Giving (formerly Open Philanthropy), give grants for AI safety research and organizations
+- organizations: groups that grew out of EA, such as the career-advice organization 80,000 Hours and the EA Global conferences, encourage people to work on AI risk and bring them together
+- people: some researchers, funders and staff at AI companies and policy groups are part of the movement, or first heard about AI risk through it
 
-**Events linked to EA:**
-- the collapse of the cryptocurrency exchange FTX in 2022
-- the OpenAI board's firing of Sam Altman in 2023, and his return
-
-**Criticisms of EA's role in AI:**
-- from opponents of AI regulation, among others: that EA donors have too much influence over AI policy
-- from some AI ethics researchers: that its focus on future catastrophes draws attention and money away from harms AI is already causing
-- from accelerationists: that its fears about AI hold back progress that would benefit people
+**Main controversies about EA:**
+- the collapse of the cryptocurrency exchange FTX in 2022: its founder, Sam Bankman-Fried, was one of EA's best-known supporters and biggest donors, and was later convicted of fraud over the use of customers' money
+- the OpenAI board's firing of Sam Altman in 2023: he was back within days, and people disagree about whether some board members' ties to EA had anything to do with it
+- influence on AI policy: funders with ties to EA pay for work on AI policy, and people disagree about whether this gives a small network too much say over the rules for AI
+- the focus on future catastrophes: many in EA say that preventing an AI catastrophe should be a priority, some AI ethics researchers say that this draws attention from harms AI is already causing, and accelerationists say that it holds back useful progress
 
 %% Not covered here: how AI safety is funded in detail ([[Funding for AI safety]]); the community around LessWrong ([[Rationalist community]]); the moral view that the long-term future is a key priority ([[Longtermism]]). %%
 
