@@ -66,7 +66,7 @@ Start with this two-minute explainer from July 2026, which says what the lab is 
 
 - [What is Google DeepMind? (Quartz)](https://qz.com/what-is-google-deepmind)
 
-The next report, from August 2026, covers the change at the top of the lab and the dispute over Google's defense work. The lens leaves out the parts on delayed models and staff morale. Look for who now reports to whom, and what the staff and Google each say about it. Many of the staff are quoted anonymously. Micah Hill-Smith, quoted in the middle, runs a company that compares AI models.
+The next report, from August 2026, covers the change at the top of the lab. Look for who now reports to whom, and what the staff and Google each say about it. The staff are quoted anonymously. Micah Hill-Smith, quoted near the end, runs a company that compares AI models. Stop at the heading "A union battle and contentious defense deals": the rest is mostly about Google's military work, which this topic doesn't cover.
 
 - [[../Lenses/Nolan - Behind the exit of DeepMind's CEO (control and defense work)|Behind the exit of DeepMind's CEO (Fortune)]]
 
@@ -103,7 +103,7 @@ assessment-instructions:: Target mental model: Google DeepMind is Google's main 
 
 #### Question: Choice
 id:: e095a587-6cc9-4979-9714-db8006a2027a
-content:: After Google bought DeepMind, the lab's founders spent years asking for a legal structure that would give it more independence. What came of this?
+content:: After Google bought DeepMind, the lab spent years asking for a legal structure that would give it more independence, according to a 2021 news report. What did the report say came of this?
 options::
 - [x] Google ended the talks without agreeing to one
 - Google set up a nonprofit board that can block its decisions
@@ -127,7 +127,7 @@ id:: df2efe1c-dead-4e5b-a68e-cab6ec2d7457
 content:: Compare Google DeepMind with an independent AI company that earns nearly all of its money from AI models. Name one advantage that Google DeepMind has from being part of Google, and one thing that it can't decide for itself because of it. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: An advantage, any one of: Google's other businesses, such as advertising, can pay for its work, so it depends less on outside investors or on AI making money soon; computing power, including chips that Google designs itself; products with billions of users to put its models into; data from Google's products; a cloud business through which to sell its models.
-- 50: Something it can't decide for itself, any one of: who leads it; its budget or share of Google's computing power; which customers can use its models, and for what (for example, the agreement with the US Defense Department); which products its models go into; when its models are released, if Google's leaders disagree. Accept any reasonable example of a decision that Google's leaders can make over the lab's head.
+- 50: Something it can't decide for itself, any one of: who leads it; its budget or share of Google's computing power; which customers can use its models, and for what (for example, whether armed forces can); which products its models go into; when its models are released, if Google's leaders disagree. Accept any reasonable example of a decision that Google's leaders can make over the lab's head.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Google can pay for its research out of its advertising profits, so it doesn't have to keep finding investors. But Google's leaders decide who can buy its models, even if people in the lab object."
