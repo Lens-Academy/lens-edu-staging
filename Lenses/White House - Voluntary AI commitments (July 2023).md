@@ -8,5 +8,5 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/house-fact-sheet-biden-harris-administration-secures-voluntary-commitments-from-leading-artificial-intelligence-companies-to-manage-the-risks-posed-by-ai]]
-from:: Since taking office, President Biden, Vice President Harris
+from:: _Voluntary commitments – underscoring safety, security, and trust
 to:: AI—if properly managed—can contribute enormously to the prosperity, equality, and security of all.
