@@ -94,25 +94,26 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Lawmakers could use the results as evidence when they write rules for AI companies. For that, the tests have to catch the real dangers, and lawmakers have to take them seriously."
 
 #### Question: Open
-id:: 4c6ed88f-fafd-4f16-990a-1360b897c479
-content:: A YouTube channel makes videos about AI risk that millions of people watch. Few of its viewers work on AI. How could the videos still reduce risk from AI? And how could they make things worse? Answer in two or three sentences.
+id:: 1c632ba2-8b6b-4dad-8e3f-a12f746888b7
+content:: A YouTube channel makes videos about AI risk that millions of people watch. Few of its viewers work on AI. Give two different ways the videos could reduce risk from AI. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: How they could help, any one of: more voters care about AI risk, so politicians have more reason to act; public concern puts pressure on AI companies; some viewers go on to work on AI risk, give money or join a campaign; it becomes easier to discuss AI risk seriously in politics or the media; people are better prepared to judge claims about AI.
-- 50: How they could make things worse, any one of: exaggerated or mistaken claims, or predictions that don't come true, make people trust later warnings less; the subject becomes tied to one political side, so agreement gets harder; people feel hopeless or tune out; people get a wrong picture and support measures that don't help; videos about how powerful AI will be encourage people, investors or governments to build it faster. An answer that only says the videos might have no effect doesn't count for this element.
+- 50: One way, any one of: more voters care about AI risk, so politicians have more reason to act; public concern puts pressure on AI companies; some viewers go on to work on AI risk; some give money or join a campaign; it becomes easier to discuss AI risk seriously in politics or the media; people are better prepared to judge claims about AI, or to use it carefully.
+- 50: A second, different way from the same list.
 
+An answer that says only that the videos raise awareness, without saying what that could lead to, gets 25.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If more voters worry about AI risk, politicians have more reason to pass rules. But if the videos exaggerate and their predictions don't come true, people may stop listening to warnings about AI."
+A passing answer could be: "If more voters worry about AI risk, politicians have more reason to pass rules. And even if most viewers don't work on AI, a few might decide to."
 
 #### Question: Open
-id:: 16d2ac69-bfae-406a-859e-22f57cf9f853
-content:: Some people who worry about AI risk think that much of today's technical safety research does little good, or even harm. Others think it's among the most useful work there is. Give one reason for each view. Answer in two or three sentences.
+id:: 86315a93-a662-483d-a027-5a5c9355b298
+content:: Some people worry that technical AI safety research can speed up AI progress. How could research meant to make AI safer do that? And why might a researcher who shares this worry do the research anyway? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: A reason to think it does little good or harm, any one of: methods that make AI more controllable or useful can also help companies build and sell more capable AI, so progress speeds up; methods that work on today's models may not work on much more powerful ones; it can hide or patch visible problems without removing the danger, so people become less careful; companies may not use the results, or would do the same work anyway; it can give companies a safer image than they deserve; people trained in it may move on to making AI more capable.
-- 50: A reason to think it's among the most useful, any one of: if powerful AI gets built, someone has to know how to make it safe; stopping or slowing AI may not succeed, so methods need to be ready; its effect on the speed of AI progress is small compared with all the other work that makes AI more capable; it finds problems early, before they cause serious harm; it gives governments and the public evidence about the risks; work on today's models can help with later ones.
+- 50: How it could speed up progress, any one of: methods that make AI follow instructions or behave reliably also make it more useful, so companies can sell more and invest more; a better understanding of how models work helps people build more capable ones; solving a safety problem removes a reason to hold back a model; people trained in safety research may move on to making AI more capable.
+- 50: Why do it anyway, any one of: if powerful AI gets built, someone has to know how to make it safe; slowing AI down may not succeed, so methods need to be ready; the effect on the speed of progress may be small compared with all the other work on making AI more capable; the research can find problems before they cause serious harm, or give governments and the public evidence about the risks; some kinds of safety research add little to what AI can do, so the researcher can choose those.
 
-Don't reward or penalize a view on who is right.
+Don't reward or penalize a view on whether the research is worth doing.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Making AI easier to control also makes it a better product, so the research may help companies move faster. On the other hand, if powerful AI gets built anyway, we'll need to know how to make it safe."
+A passing answer could be: "AI that follows instructions better is also a better product, so companies earn more and move faster. But the researcher may think that powerful AI will be built anyway, and that someone has to work out how to make it safe."
 
 #### Question: Open
 id:: b1179b9f-c4eb-42a8-b0fe-169c10ce7c63
