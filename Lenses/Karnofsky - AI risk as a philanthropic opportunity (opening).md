@@ -12,5 +12,5 @@ to:: In about a year, we’ll formally review our progress and reconsider how se
 
 #### Article
 source:: [[../articles/giving-potential-risks-from-advanced-artificial-intelligence-the-philanthropic-opportunity]]
-from:: In brief:
+from:: -   It seems to me that artificial intelligence is currently on a very short list of the most dynamic, unpredictable, and potentially world-changing areas of science.
 to:: but this post focuses on the case for prioritizing this cause today.

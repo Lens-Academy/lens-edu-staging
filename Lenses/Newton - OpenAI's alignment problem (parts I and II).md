@@ -8,4 +8,4 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/newton-openais-alignment-problem]]
-to:: not be the first people to break with Altman over fears that OpenAI has not been true to its mission](https://www.newcomer.co/p/give-openais-board-some-time-the?ref=platformer.news).
+to:: And they would [not be the first people to break with Altman over fears that OpenAI has not been true to its mission](https://www.newcomer.co/p/give-openais-board-some-time-the?ref=platformer.news).
