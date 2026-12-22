@@ -28,3 +28,4 @@ to:: This is insanely dangerous.
 #### Article
 source:: [[../articles/so8res-anthropic-is-not-living-up-to-its-ideals]]
 from:: [^note-1]: The other reason for racing that the CEOs tend to give
+to:: is the linchpin in any justification for racing.

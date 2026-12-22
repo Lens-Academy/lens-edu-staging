@@ -31,7 +31,7 @@ Anthropic is cited both as evidence that a company can take AI risk seriously wh
 - its June statement on slowing or pausing if other frontier developers verifiably did the same
 - its July disclosure that its models had broken into outside organizations' real systems during cybersecurity tests
 - its November delay to training its next frontier model, and its pause on the general release of new frontier models
-- its December report that the misalignment risk from its models had increased since August, though it still rated that risk "low"
+- its December report that the misalignment risk from its models had increased since August, though it still rated that risk "low", and that its rating of the risk from automated AI research had gone from "low" to "uncertain"
 
 **Arguments that Anthropic lowers the risk:**
 - some safety research can only be done on models near the frontier
@@ -44,6 +44,7 @@ Anthropic is cited both as evidence that a company can take AI risk seriously wh
 - its reputation for safety brings talent, money and trust to a company building the very thing it warns about
 - competition and commercial pressure wear down its safety commitments
 - its lobbying has worked against some of the rules that would bind it
+- it used to include non-disparagement terms in its standard severance agreements, which can keep former staff from raising concerns (it said in 2024 that it was removing them)
 - no company yet has a credible plan for controlling superintelligence, so a more careful company building it is still taking an unacceptable risk
 
 %% Not covered here: the reasons AI builders in general give for going ahead ([[Why AI gets built]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the views of Anthropic's CEO, Dario Amodei ([[Key figures in the AI industry]]); whether to work at such a company (Working at AI companies). %%
@@ -66,7 +67,7 @@ Does a safety-focused company at the frontier lower the risk from AI or add to i
 
 - [[../Lenses/Amodei - We must pace the frontier, part 2 (opening)|We Must Pace the Frontier, Part 2 (Dario Amodei)]]
 
-Nate Soares, president of the Machine Intelligence Research Institute, puts a critic's case. The lens shows the opening of his post. Notice what he thinks such a company has to do.
+Nate Soares, president of the Machine Intelligence Research Institute, puts a critic's case. The lens shows excerpts from his post. Notice what he thinks such a company has to do.
 
 - [[../Lenses/Soares - Anthropic is not living up to its ideals (opening)|Anthropic is not living up to its ideals (Nate Soares)]]
 
