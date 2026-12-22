@@ -57,9 +57,12 @@ Field-building works on AI risk through other people. These two sections of a ca
 
 - [[../Lenses/Gertler - What field-builders do and how it can backfire|AI safety fieldbuilding (80,000 Hours)]]
 
-People who want to reduce AI risk disagree about which kinds of work need more money and effort. In this exchange from November 2026, two writers on the forum LessWrong, cousin_it and Seth Herd, compare alignment research with work to slow AI down. Look for the side effects that they think each kind of work has. The lens shows all of cousin_it's statement and parts of Herd's. "ASI" means artificial superintelligence.
+Last, two parts of another 80,000 Hours career guide, by Matt Beard, on advocacy. Look for how the four kinds of job differ, and for how advocacy can harm its own cause.
 
-- [[../Lenses/Herd and cousin_it - Aligning AI or slowing it down|How should we split focus between aligning AI vs. slowing it down? (LessWrong)]]
+- [[../Lenses/Beard - What advocates do and how advocacy can backfire|AI safety advocacy (80,000 Hours)]]
+
+If you want to see why people have doubts about technical research, read this exchange from November 2026. Two writers on the forum LessWrong, cousin_it and Seth Herd, compare alignment research with work to slow AI down. The lens shows all of cousin_it's statement and parts of Herd's. "ASI" means artificial superintelligence.
+- Optional: [[../Lenses/Herd and cousin_it - Aligning AI or slowing it down|How should we split focus between aligning AI vs. slowing it down? (LessWrong)]]
 
 As a rough guide to size, one estimate from September 2025 put about 600 people in full-time work on technical AI safety, and about 500 in all the other kinds together. A later estimate of the total is higher. The card below adds more views from people in the field.
 
