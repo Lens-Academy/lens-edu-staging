@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what AI safety activism is: organized efforts to get governments and AI companies to act on risks from advanced AI, for example through protests, petitions, lobbying and lawsuits. Know what the best-known groups ask for and how their methods differ. Understand what research on other movements suggests about which methods work, and how activism could harm its own cause.
+Know what AI safety activism is: organized efforts to get governments and AI companies to act on risks from advanced AI, for example through protests, petitions, lobbying and lawsuits. Know what the best-known groups ask for and how their methods differ. Understand what research on other movements suggests about which methods work, and the main ways that activism could backfire.
 
 Protests about AI risk have grown, and people who worry about AI disagree about whether they help. Knowing the groups, their demands and the research helps you follow that discussion, and decide what you think of a particular campaign.
 
