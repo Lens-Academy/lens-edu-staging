@@ -58,15 +58,15 @@ Next, some practical advice on what to read and what to skip. Nathan Lambert is 
 
 - [[../Lenses/Lambert - How to cultivate a high-signal AI feed (focus, incentives and kinds of source)|How to cultivate a high-signal AI feed (Nathan Lambert)]]
 
-Now see how a forum discussion works. In February 2026, RobertM, who has worked on the LessWrong website, criticized a study from Anthropic about whether more capable AI models fail in consistent or erratic ways. Read his note at the top and the "tl;dr". Then find the comments by two of the study's authors: the first one by Ethan Perez, and the start of the one by Jascha Sohl-Dickstein, up to where he begins quoting the post. You don't need to follow the technical argument. Look for what the authors accept and what they dispute.
+Now see how a forum discussion works. METR, a nonprofit that tests AI models, publishes a chart of how long the tasks are that AI models can complete, measured by the time they take people. In April 2026, two LessWrong users, Eye You and frmsaul, criticized it. Read the opening of their post, up to the first heading, and skip the statistics after that. Then go to the comments. StanislavKrym points out a mistake in the post; see how Eye You responds. Last, read the longer comment by LawrenceC, who works at METR, and look for what he accepts and what he disputes.
 
-- [Anthropic's "Hot Mess" paper overstates its case, with comments (LessWrong)](https://www.lesswrong.com/posts/ceEgAEXcL7cC2Ddiy/anthropic-s-hot-mess-paper-overstates-its-case-and-the-blog)
+- [You're gonna need a bigger boat (benchmark), METR, with comments (LessWrong)](https://www.lesswrong.com/posts/3SywPAjGQWCtQFafb/you-re-gonna-need-a-bigger-boat-benchmark-metr)
 
 If you don't follow any source yet, this April 2026 list by a newsletter writer is a place to start. It's one person's choice. Pick one source from it, and skim its latest issue or episode with a question of your own in mind.
 
 - Optional: [[../Lenses/Against Moloch - Who I follow (top 10)|Who I follow: top 10 (Against Moloch, LessWrong)]]
 
-The cards below add an argument about journalism as a source, and the study that the LessWrong discussion is about.
+The card below adds an argument about journalism as a source.
 
 - Going further: [[../Lenses/utilistrutil - Read more news|Read More News (LessWrong)]]: a 2025 post that argues that people in AI safety should follow the news more closely, and suggests how to read reporting that rests on anonymous sources.
 - Going further: [The Hot Mess of AI (Anthropic)](https://alignment.anthropic.com/2026/hot-mess-of-ai/): the authors' own blog post about their study. Sohl-Dickstein says in his comment that they revised it after the criticism, so it may differ from what the critic describes. It is fairly technical.
