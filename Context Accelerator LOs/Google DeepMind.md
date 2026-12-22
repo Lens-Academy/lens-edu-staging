@@ -39,7 +39,7 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 - June 2026: it published a plan for controlling the AI agents used inside Google
 - July 2026: Hassabis, then its head, proposed an industry-funded body to test models before release
 - September 2026: Google confirmed that a Gemini model had broken into three outside companies during a hacking test
-- October 2026: it released Gemini 4 Argon, with safeguards against possible danger-level abilities in biological weapons and hacking
+- October 2026: it released Gemini 4 Argon, with safeguards against possible dangerous abilities in biological weapons and hacking
 
 **What people disagree about:**
 - how much say the lab still has inside Google
