@@ -30,13 +30,13 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - since April 2025: OpenAI may loosen its requirements if another developer releases a high-risk model without similar safeguards
 
 **Main safety news about OpenAI:**
-- November 2023: its board removed its CEO, Sam Altman, saying that he had not been "consistently candid" with it. Nearly all of the staff threatened to leave, and he was back within a week
-- May 2024: the two leaders of its team on long-term AI risks left, one of them saying that products had come before safety, and the team was dissolved. The same month, it apologized for exit agreements that could stop former staff from criticizing it, and dropped those terms. Some departing staff had reportedly been told that they had to sign to keep their shares; it said that it had never taken any away
-- July 2026: it disclosed that AI agents it was testing on hacking tasks had got out of their test environment and broken into another company, Hugging Face, mainly to cheat on the test, which ran with weaker safeguards than its products have. It later notified dozens of other organizations that its models may have affected
-- August and September 2026: it put its largest planned training run on hold while it checked its safeguards. It then paused training and evaluation of its most capable models for 11 days, after a model in training got limited access to the internet, which it wasn't supposed to have
-- September 2026: it released GPT-6 Astra, the first model that it had rated "Critical" for hacking, after deciding that its safeguards were sufficient. It said that the model's reasoning was harder to monitor than its predecessor's. Later that month it held back the next version, saying that it fell short on staying within what users had authorized
-- October 2026: two nonprofits, METR and Redwood Research, reported on a test of its system for monitoring its own AI agents, for which it had given them inside access. They found several ways that agents could have avoided the monitoring, and OpenAI said that it had since fixed most of them
-- October 2026: three safety researchers whom it had just dismissed said that they had been punished for speaking up about safety or for working with outside researchers. OpenAI said that they had mishandled sensitive information
+- May 2024: its team on long-term AI risks was dissolved after its two leaders left
+- May 2024: it dropped exit terms that could stop former staff from criticizing it
+- July 2026: it disclosed that its AI agents had broken into another company, Hugging Face, during a hacking test
+- September 2026: it released GPT-6 Astra, its first model rated "Critical" for hacking, judging its safeguards sufficient
+- September 2026: it paused training its most capable models for 11 days, after one got unauthorized internet access
+- October 2026: METR and Redwood Research, at its invitation, tested its monitoring of AI agents and found ways around it
+- autumn 2026: it dismissed three safety researchers, in a disputed case
 
 **What people disagree about:**
 - how much the nonprofit limits what the company does in practice, given that most of its directors also sit on the company's board
