@@ -30,9 +30,6 @@ source:: [[../Lenses/C-Acc L1 M4 - Are all these things research agendas]]
 slug:: m4-2-where-agendas-come-from
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M4 - Where do different agendas come from - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Two notes on history]]
 
 ## Lens:
