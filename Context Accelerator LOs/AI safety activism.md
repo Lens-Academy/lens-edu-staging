@@ -13,6 +13,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 - Given one of the **main groups**, say in a sentence or two what it asks for and how it campaigns.
 - When asked, say how campaigning from outside differs from working inside companies or governments.
 - Given one of the **findings from other movements**, say in a sentence or two whether you'd expect it to hold for AI safety too, and why.
+- Given one of the **main risks**, say in a sentence or two how activism could lead to it.
 
 **Kinds of action:**
 - protests, marches and hunger strikes

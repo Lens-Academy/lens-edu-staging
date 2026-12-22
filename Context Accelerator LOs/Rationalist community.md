@@ -68,7 +68,7 @@ The next reading is about rationalists working alongside other people in AI safe
 
 - [[../Lenses/Jenn - Rationalists and professionals in AI safety|AI safety acculturation is neglected (Jenn)]]
 
-The next two readings cover the common criticisms. In the first, Euan McLean sums up what 17 people working on AI safety told him in 2024. They were asked about AI safety as a whole, so not every point is about rationalists. "The Sequences" are Yudkowsky's early posts about reasoning.
+The next two readings cover the common criticisms. In the first, Euan McLean sums up what 17 people working on AI safety told him in 2024. They were asked about AI safety as a whole, so not every point is about rationalists.
 
 - [[../Lenses/McLean - Abstract arguments and insularity in AI safety|What mistakes has the AI safety movement made? Abstract arguments and insularity (LessWrong)]]
 
