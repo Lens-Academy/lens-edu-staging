@@ -40,7 +40,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - for: a leading company can set an example that others follow, and help bring about good rules
 - for: if powerful AI is coming anyway, it's better to have safety-focused developers at the frontier
 - against: another strong competitor speeds up the race, and Anthropic's reputation for safety helps it attract the talent and money to do so
-- against: commercial pressure can weaken its safety commitments and shape what it lobbies for
+- against: commercial pressure has weakened its safety commitments and shapes what it lobbies for
 - against: no company yet has a credible plan for controlling superintelligence, so even a careful one shouldn't be building towards it
 
 %% Not covered here: the reasons AI builders in general give for going ahead ([[Why AI gets built]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the views of Anthropic's CEO, Dario Amodei ([[Key figures in the AI industry]]); whether to work at such a company (Working at AI companies). %%
@@ -211,7 +211,7 @@ A passing answer could be: "If one leading company adopts good safety practices,
 id:: 5c58c554-334e-4775-bfb3-94bb730534ef
 content:: Some critics accept that Anthropic is more careful than its rivals, and still think that it shouldn't be building ever more capable AI. What reason could they give? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 100: A reason that holds even if Anthropic is the most careful developer, any one of: no company yet has a credible plan for controlling superintelligence, so even a careful one shouldn't be building towards it; another strong competitor speeds up the race, whatever its intentions; its reputation for safety brings talent or money to building the dangerous thing; competition and commercial pressure can weaken its care over time. Doesn't count if the reason is only that Anthropic is no more careful than others, which the question sets aside.
+- 100: A reason that holds even if Anthropic is the most careful developer, any one of: no company yet has a credible plan for controlling superintelligence, so even a careful one shouldn't be building towards it; another strong competitor speeds up the race, whatever its intentions; its reputation for safety brings talent or money to building the dangerous thing; competition and commercial pressure can weaken its care over time, or already have. Doesn't count if the reason is only that Anthropic is no more careful than others, which the question sets aside.
 
 The answer isn't marked up or down for whether it agrees with the critics.
 If the answer is correct by a route this element doesn't list, give it full marks.
