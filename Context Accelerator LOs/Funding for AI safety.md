@@ -68,22 +68,17 @@ Next, does it matter if one funder is much larger than the rest? Jack Lewars arg
 
 - [[../Lenses/Lewars - One dominant funder or several|Two Coefficient Givings beat one twice as big (LessWrong)]]
 
-The last three stops are about money linked to AI companies. Coefficient Giving's main donors have such a link too: they were early investors in Anthropic. In 2025 they moved their shares to a nonprofit, and a spokesman says that they won't profit from a sale.
-
-In this 2026 post, OpenAI announces a grant to a research fund run by a UK government institute. Look for its reasons, and for who chooses the projects.
+The last two stops are about money linked to AI companies. In this 2026 post, OpenAI announces a grant to a research fund created by a UK government institute. Look for its reasons, and for what it says about how projects are chosen.
 
 - [[../Lenses/OpenAI - Funding independent alignment research|Advancing independent research on AI alignment (OpenAI)]]
 
-Jeff Kaufman works at SecureBio, a nonprofit that tests AI models and, in a separate division, works on detecting pandemics early. Here he discusses accepting a grant from the OpenAI Foundation, the nonprofit that controls OpenAI. Look for what he worries it could change.
+Jeff Kaufman works on detecting pandemics early at SecureBio, a nonprofit with a separate division that tests AI models. Here he discusses his team's grant from the OpenAI Foundation, the nonprofit that controls OpenAI. Look for what he worries it could change.
 
 - [[../Lenses/Kaufman - Taking OpenAI Foundation funding|Thoughts on Taking OpenAI Foundation Funding (LessWrong)]]
 
-METR, another nonprofit that tests AI models, has different rules. This is the funding section of its website. "Tokens" here means free use of companies' models.
+The cards below add another nonprofit's rules on funding, the largest funder's own view of its position, a journalist's report on money from AI company staff, and a list of funders.
 
-- [[../Lenses/METR - How METR is funded|About METR: funding (METR)]]
-
-The cards below add the largest funder's own view of its position, a journalist's report on money from AI company staff, and a list of funders.
-
+- Going further: [[../Lenses/METR - How METR is funded|About METR: funding (METR)]]: who gives money to METR, a nonprofit that tests AI models, and which money it doesn't take. "Tokens" here means free use of companies' models.
 - Going further: [[../Lenses/Berger and Givens - Why AI safety needs more funders|AI Safety and Security Need More Funders (Coefficient Giving)]]: two leaders of Coefficient Giving, then called Open Philanthropy, on what other funders could do that it can't or doesn't. Written in October 2025 to attract new donors. The lens shows three of their reasons.
 - Going further: [[../Lenses/Ford - Anthropic employees' giving and independence|Anthropic employees say they'll give away billions. Where will it go? (Transformer)]]: a March 2026 report on what donations from Anthropic's staff could mean for groups that check AI companies, with critics' views. Transformer's main funder is Coefficient Giving. The lens shows one section.
 - Going further: [AI Safety Funder Bulletin (Manifund)](https://manifund.org/ais-funder-bulletin): a regularly updated guide to AI safety funders, by an organization that is one of them. The table at the top compares their size. This module's first level uses its figures.
@@ -99,12 +94,12 @@ Facts: Coefficient Giving, called Open Philanthropy until November 2025, was the
 
 #### Question: Choice
 id:: 5c2d8c41-bff3-40d3-908e-f538fe2a6e71
-content:: Compare two amounts for 2026: what the largest philanthropic funder of AI safety expected to give for it, and the capital spending of four of the largest technology companies, much of it on data centers and chips for AI. Roughly how large was the first compared with the second?
+content:: Compare two amounts for 2026: what the largest philanthropic funder of AI safety expected to give for it, and the capital spending of four of the largest technology companies, much of it on data centers and chips for AI. Roughly how do they compare?
 options::
-- [x] About a thousandth
-- About a hundredth
-- About a tenth
-- About a third
+- [x] The companies' spending was hundreds of times larger
+- The companies' spending was about ten times larger
+- The two amounts were about the same size
+- The funder's giving was about ten times larger
 shuffle:: true
 
 #### Question: Choice

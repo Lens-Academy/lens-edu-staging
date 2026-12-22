@@ -17,7 +17,7 @@ Much of the discussion is in forum posts, blog posts and preprints, which often 
 **Forums:**
 - LessWrong: AI, reasoning and many other topics; home of the rationalist community
 - the Alignment Forum: technical AI alignment research; only approved members post directly
-- the EA Forum: effective altruism, including AI safety
+- the EA Forum: effective altruism and the causes its members work on, such as AI safety
 
 **Other sources:**
 - papers and preprints, often on arXiv, which doesn't peer-review them
@@ -54,11 +54,11 @@ Where does research on AI safety appear, and who checks it? This short part of a
 
 - [[../Lenses/Ahmed - Where AI safety research is published and discussed|Field-building and the epistemic culture of AI safety: where research is published and discussed]]
 
-Next, some practical advice on what to read and what to skip. Nathan Lambert is an AI researcher who writes the newsletter Interconnects. He wrote this in 2024 about AI news in general, and the lens shows four of his ten tips. Look for how he limits what he follows, and what he wants to know about the people he reads.
+Next, some practical advice on what to read and what to skip. Nathan Lambert is an AI researcher who writes the newsletter Interconnects. He wrote this in 2024 about AI news in general, and the lens shows four of his ten tips. Look for how he limits what he follows, and what he wants to know about the people he reads. His examples come from machine learning research; you can skip any you don't recognize.
 
 - [[../Lenses/Lambert - How to cultivate a high-signal AI feed (focus, incentives and kinds of source)|How to cultivate a high-signal AI feed (Nathan Lambert)]]
 
-Now see how a forum discussion works. In February 2026, RobertM, who has worked on the LessWrong website, criticized a study from Anthropic about whether more capable AI models fail in consistent or erratic ways. Read his note at the top and the "tl;dr". Then find the comments by Ethan Perez and Jascha Sohl-Dickstein, two of the study's authors. You don't need to follow the technical argument. Compare the critic's account of the study with what its authors say about it.
+Now see how a forum discussion works. In February 2026, RobertM, who has worked on the LessWrong website, criticized a study from Anthropic about whether more capable AI models fail in consistent or erratic ways. Read his note at the top and the "tl;dr". Then find the comments by two of the study's authors: the first one by Ethan Perez, and the start of the one by Jascha Sohl-Dickstein, up to where he begins quoting the post. You don't need to follow the technical argument. Look for what the authors accept and what they dispute.
 
 - [Anthropic's "Hot Mess" paper overstates its case, with comments (LessWrong)](https://www.lesswrong.com/posts/ceEgAEXcL7cC2Ddiy/anthropic-s-hot-mess-paper-overstates-its-case-and-the-blog)
 
