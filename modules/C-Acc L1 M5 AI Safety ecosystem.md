@@ -9,7 +9,7 @@ tags:
 slug:: m5-in-this-module
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M5 - Introduction]]
+source:: [[../Lenses/C-Acc L1 M5 - In this module]]
 
 # Submodule: 5.1 The organisational landscape
 slug:: m5-1-organisational-landscape
