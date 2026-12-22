@@ -9,7 +9,7 @@ tags:
 slug:: m4-in-this-module
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M4 - Introduction]]
+source:: [[../Lenses/C-Acc L1 M4 - In this module]]
 
 # Submodule: 4.1 What even is a research agenda?
 slug:: m4-1-what-is-a-research-agenda
