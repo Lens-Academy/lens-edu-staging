@@ -15,9 +15,6 @@ source:: [[../Lenses/C-Acc L1 M2 - In this module]]
 slug:: m2-1-underlying-process
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M2 - What do we mean by intelligence - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - What Do We Mean by Intelligence]]
 
 # Submodule: 2.2 Why people disagree
