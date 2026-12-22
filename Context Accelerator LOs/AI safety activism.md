@@ -73,8 +73,9 @@ Protests have grown since Key's article. If you'd like a more recent example, th
 
 - Optional: [[../Lenses/Pho - Disagreement over civil disobedience|Is the AI-safety movement ready for drastic measures? (Mission Local)]]
 
-The cards below are arguments about whether AI safety should have a mass movement, and what kind.
+The first card below goes further into the research. The others are arguments about whether AI safety should have a mass movement, and what kind.
 
+- Going further: [Do Disruptive or Violent Protests Work? (Michael Dickens)](https://buttondown.com/mdickens/archive/do-disruptive-or-violent-protests-work/): a November 2025 review of the studies, by a writer who has donated to PauseAI US. It gets technical; the conclusion sums it up.
 - Going further: [[../Lenses/Elmore - Working inside and outside the system|The Case for AI Safety Advocacy to the Public (EA Forum)]]: Holly Elmore, the founder of PauseAI US, on how work inside and outside the system can support each other, and on common worries about advocacy. From September 2023.
 - Going further: [[../Lenses/Leicht - Changing demands and radical flanks|Don't Build An AI Safety Movement (Anton Leicht)]]: a policy researcher's case against a mass movement, from September 2025. The lens shows the parts on changing demands and on harm to quieter groups.
 - Going further: [[../Lenses/Tadepalli - Welcome to AI safety's mass movement era|Welcome to AI safety's mass movement era (LessWrong)]]: Karthik Tadepalli compares AI safety with the climate movement, and suggests what organizers could do differently. From November 2026.
