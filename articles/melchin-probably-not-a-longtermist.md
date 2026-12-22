@@ -14,7 +14,6 @@ tags:
   - moral-uncertainty
   - cause-prioritization
   - population-ethics
-  - work-in-progress
 llm-review:
   date: 2026-09-03
   model: "sonnet"

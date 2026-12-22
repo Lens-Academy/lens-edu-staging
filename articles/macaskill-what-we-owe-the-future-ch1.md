@@ -21,8 +21,8 @@ tags:
   - longtermism
   - population-ethics
   - existential-risk
-  - moral-philosophy
-  - work-in-progress
+  - moral-philosophy{--{"author":"James's AI","timestamp":1797950609608}@@
+  - work-in-progress--}
 ---
 
 %%
