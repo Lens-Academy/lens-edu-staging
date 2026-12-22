@@ -9,11 +9,10 @@ Know what AI safety activism is: organized efforts to get governments and AI com
 Protests about AI risk have grown, and people who worry about AI disagree about whether they help. Knowing the groups, their demands and the research helps you follow that discussion, and decide what you think of a particular campaign.
 
 **What you'll be able to do:**
-- Given one of the **kinds of action**, say in a sentence or two who it puts pressure on, and how activists expect that to reduce risk from AI.
+- Given one of the **kinds of action**, say in a sentence or two how it's meant to get governments or AI companies to act.
 - Given one of the **main groups**, say in a sentence or two what it asks for and how it campaigns.
-- When asked, say how working from outside, such as protesting, differs from working from inside, such as advising officials, and how each can help or hinder the other.
-- Given one of the **findings from other movements**, say in a sentence or two what it suggests for AI safety activism, and why it might not carry over.
-- Given one of the **main risks**, say in a sentence or two how activism could lead to it, and what activists could do about it.
+- When asked, say how campaigning from outside differs from working inside companies or governments.
+- Given one of the **findings from other movements**, say in a sentence or two whether you'd expect it to hold for AI safety too, and why.
 
 **Kinds of action:**
 - protests, marches and hunger strikes

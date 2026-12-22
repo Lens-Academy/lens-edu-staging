@@ -60,9 +60,9 @@ This short guide describes the community, and effective altruism next to it. Sam
 
 - [[../Lenses/Bowman - The rationalist community and effective altruism|AI safety and neighboring communities: the rationalists and effective altruism (LessWrong)]]
 
-Next, how the community describes itself. This guide for new users is by Ruby, who helps run LessWrong. Read "What LessWrong is about", the examples of what makes LessWrong different, and "Artificial Intelligence". You can skip the rest.
+Next, how LessWrong describes itself. These parts of its 2023 guide for new users are by Ruby, who was its lead moderator. Look for which of the habits listed above it mentions, and for why the site has so much about AI.
 
-- [New User's Guide to LessWrong](https://www.lesswrong.com/posts/LbbrnRvc9QwjJeics/new-user-s-guide-to-lesswrong)
+- [[../Lenses/Ruby - What LessWrong is about|New User's Guide to LessWrong]]
 
 The next reading is about rationalists working alongside other people in AI safety. Jenn, a blogger who counts herself as a rationalist, wrote it in August 2026 about the regulars at a shared office. Look for what she thinks each group does differently.
 
