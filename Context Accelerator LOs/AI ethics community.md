@@ -37,7 +37,7 @@ This community is behind some well-known findings about how AI systems treat peo
 - model cards (proposed in 2018): short documents on a model's uses, limits and test results
 
 **AI ethics and AI safety:**
-- shared ground: transparency about AI systems, independent testing, and holding companies responsible
+- shared ground: transparency, independent testing, and holding companies responsible
 - priorities: which harms should get the most attention and money
 - mutual criticism: some in each call the other's concerns overstated or less important
 - cooperation: a 2024 open letter asking AI companies to protect outside testers
