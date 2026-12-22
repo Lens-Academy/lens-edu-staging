@@ -87,7 +87,7 @@ For when the policy commits Anthropic to delay, read its own text: Appendix A, o
 
 - [Responsible Scaling Policy, version 3.4 (Anthropic)](https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf)
 
-The cards take the four items in Anthropic's 2026 safety record in order.
+The cards take Anthropic's 2026 safety record in order.
 
 - Going further: [Anthropic did not call for a pause on AI (Andrea Miotti and Gabriel Alfour)](https://www.lesswrong.com/posts/zgi6RijdKSpQPYemB/anthropic-did-not-call-for-a-pause-on-ai): a critical reading of the June statement from ControlAI, a nonprofit that campaigns for a ban on superintelligence. Read the whole post.
 - Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: the company's own account of the break-ins it disclosed in July. The lens shows its summary and "Our analysis of Claude's behavior".
