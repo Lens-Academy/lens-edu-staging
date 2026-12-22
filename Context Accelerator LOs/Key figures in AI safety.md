@@ -65,7 +65,7 @@ Next, whether to stop. Nick Bostrom answers Eliezer Yudkowsky's call for a ban. 
 
 - [[../Lenses/Bostrom - Optimal timing (introduction and closing paragraphs)|Optimal Timing for Superintelligence (Nick Bostrom)]]
 
-If you haven't read Yudkowsky on this in his own words, here he and Nate Soares respond to a softer alternative to a ban.
+If you haven't read Yudkowsky on this in his own words, here he and Nate Soares respond to a softer alternative: a ban with one international project exempt.
 
 - Optional: [[../Lenses/Yudkowsky and Soares - Cooperate to build AI safely (article only)|Why not use international cooperation to build AI safely? (Yudkowsky and Soares)]]
 
