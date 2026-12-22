@@ -33,7 +33,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 - Protests can draw attention to an issue; direct effects on laws are harder to show.
 - Peaceful protests tend to win more public support than violent ones.
 - Disruptive protests raised support for the cause in some studies and lowered it in others.
-- Radical tactics by one group can raise support for moderate groups (the "radical flank effect").
+- Radical tactics by one group slightly raised support for moderate groups in some studies (the "radical flank effect").
 
 **Main risks:**
 - backlash: people who dislike the tactics turn against the cause
@@ -44,7 +44,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 
 %% Not covered here: the arguments for and against pausing ([[Pause debate]]); what the public thinks about AI ([[Public opinion on AI]]); how to explain AI risk well (Communicating AI risk). %%
 
-%% Why this node, and why these parts: Activism is the most visible kind of AI safety work, and people inside the field disagree about whether it helps, so learners need to know who the groups are, what they want and what the disagreement rests on. The kinds of action are listed by method, because each puts pressure on different people. Only three groups are named with their demands, because their demands and methods differ in ways that explain the arguments between them; the fourth item says that there are others. The findings are in the list, unlike most lists here, because knowing them is itself the ability; each is worded no more strongly than the studies allow, and two of the four cut both ways. The ability asks why a finding might not carry over because nearly all the studies are of other causes. The risks are ones that activists and their critics both discuss, so the ability asks what activists could do about each. Working from inside or outside has an ability and no list, since it is one contrast. Left out: the arguments for a pause (Pause debate), polls (Public opinion on AI), corporate campaigns and boycotts, protests against data centers (Data centers and energy, Politics of AI), attendance figures, the names of activists, and one-off acts of violence, which the groups condemn and which don't help explain what activists do. %%
+%% Why this node, and why these parts: Activism is the most visible kind of AI safety work, and people inside the field disagree about whether it helps, so learners need to know who the groups are, what they want and what the disagreement rests on. The kinds of action are listed by method, because each puts pressure on different people. Four groups are named, because their demands and methods differ in ways that explain the arguments between them. The findings are in the list, unlike most lists here, because knowing them is what the node is for; each is worded no more strongly than the studies allow. The ability asks whether a finding would hold for AI safety because nearly all the studies are of other causes. The risks are ones that activists and their critics both discuss. Working from inside or outside has an ability and no list, since it is one contrast. Left out: movements losing focus or keeping outdated demands (one optional reading), the arguments for a pause (Pause debate), polls (Public opinion on AI), corporate campaigns and boycotts, protests against data centers (Data centers and energy, Politics of AI), attendance figures, the names of activists, and one-off acts of violence, which the groups condemn and which don't help explain what activists do. %%
 
 ## Self-check
 How well do you know what AI safety activists do, and what could make their work succeed or backfire?
@@ -105,7 +105,7 @@ assessment-instructions:: Score out of 100.
 - 50: What a lawsuit could achieve, any one of: a court order that the companies have to obey; a legal ruling that affects later cases or other companies; making companies hand over documents or answer questions under oath; making companies spend money on their defense or face damages.
 - 50: How it might help even if they lose, any one of: news coverage or public attention; information about the companies that comes out during the case; showing lawmakers that current law doesn't cover the problem, so that new laws are needed; delay, cost or bad publicity that makes companies more careful; arguments, allies or experience that help with a later case or campaign.
 
-Facts: as of December 2026, no ruling in this case was known.
+Facts: in mid-December 2026 the nonprofits asked the court for an early order while the case continues. As of 22 December 2026, no ruling was known.
 Don't reward or penalize a view on whether the lawsuit is a good idea.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "A court can order the companies to stop, and they would have to obey, while a march can only ask. Even if the nonprofits lose, the case could get news coverage and show lawmakers that a new law is needed."
@@ -174,22 +174,11 @@ A passing answer could be: "Politicians from both parties can back the group wit
 
 #### Question: Open
 id:: 6c20b119-3527-4481-8469-7a5ce74b38c4
-content:: An activist group is choosing its main slogan. One option says that AI will kill everyone within five years. The other says that many experts see a real chance of a catastrophe. What could the group gain from the first slogan, and what could it lose? Answer in two or three sentences.
+content:: A group campaigning on AI risk is choosing its main message. One option says that a catastrophe is certain unless AI development stops. The other says that many experts see a real chance of a catastrophe. What could the group gain from choosing the first message, and what could it lose? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it could gain, any one of: more attention from the news or on social media; a message that is easier to remember or repeat; a stronger sense of urgency, so that more people act now; support from people who already believe it.
 - 50: What it could lose, any one of: trust in later warnings, from this group or others, if five years pass and it hasn't happened; support from experts who don't agree that it's certain; credibility with officials or journalists who check the claim; people who find it too extreme to believe, or who feel hopeless and don't act.
 
 Don't reward or penalize a view on how likely a catastrophe is.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The first slogan is more striking, so it may get more attention. But if five years pass and nothing happens, people may ignore the next warning."
-
-#### Question: Open
-id:: 7e9e97ca-dff9-4ada-8fa9-56220f31c29a
-content:: A mass movement usually has one simple demand, such as "Pause AI". Policy experts often change their proposals as AI develops. Why might a movement keep to one simple demand, and what problem could that cause later? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Why keep to one demand, any one of: it's easy to understand, remember and repeat; people with different concerns can unite behind it; politicians and the public know what the movement wants; it's harder to twist or misunderstand than a complicated proposal; supporters can tell whether it has been met; changing it could divide the movement or feel like a betrayal.
-- 50: What problem it could cause, any one of: the demand may no longer fit how AI is built or what the main risks are; the movement may reject, or fail to support, other measures that would help; lawmakers may dismiss the demand as unrealistic or too vague to act on; lawmakers may do something that meets the slogan but doesn't lower the risk; members may leave or split when leaders try to change it.
-
-Don't reward or penalize a view on whether AI should be paused.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "A short demand is easy to remember, and people with different worries can agree on it. But if AI changes, the demand may no longer be the best way to lower the risk, and it's hard to get thousands of people to switch."
+A passing answer could be: "The first message is more striking, so it may get more attention. But if years pass and nothing happens, people may ignore the next warning."

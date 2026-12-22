@@ -186,7 +186,7 @@ A passing answer could be: "Testing a model's weaknesses can break a company's r
 
 #### Question: Open
 id:: 81ac6358-1d9f-4686-95ad-c9e821a74a11
-content:: A foundation can fund only one of two projects. One checks whether AI tools used in hiring and lending discriminate. The other studies how to keep control of AI systems much more capable than today's. Give the best reason you can for funding each one. Answer in two or three sentences.
+content:: A foundation is thinking about funding two projects. One checks whether AI tools used in hiring and lending discriminate. The other studies how to keep control of AI systems much more capable than today's. Give the best reason you can for funding each one. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A reason for the first, any one of: people are being harmed now; the harm can be measured, and there are known ways to find and reduce it; it often falls on people who already face discrimination, or who can't easily challenge a decision; results can be used right away by courts, regulators or companies; what is learned about holding companies responsible will also help with later systems.
 - 50: A reason for the second, any one of: if it goes wrong, the harm could be far larger, affect everyone or be impossible to undo; the work may take a long time, so it has to start before such systems exist; few people work on it; AI is improving fast, so there may be little time.
