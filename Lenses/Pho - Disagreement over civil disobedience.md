@@ -13,5 +13,5 @@ to:: sitting against the building’s front doors and refusing to leave.
 
 #### Article
 source:: [[../articles/pho-from-hunger-strikes-to-human-barricades-is-the-ai-safety-movement-ready-for-drastic-measures]]
-from:: At the same time, Stop AI — which Thomas Sorgen is involved with
+from:: Other AI-safety advocates and researchers have, in lieu of civil disobedience
 to:: Blocking the doors of Anthropic — it doesn’t seem like that works.”

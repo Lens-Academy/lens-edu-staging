@@ -94,7 +94,7 @@ content:: PauseAI and Stop AI both campaign to halt the development of the most 
 options::
 - [x] Whether their protests may break the law
 - Whether their protests may use violence
-- Whether AI could threaten humanity's survival
+- Whether the halt should apply worldwide
 - Whether to try to influence lawmakers
 shuffle:: true
 
