@@ -132,10 +132,7 @@ to:: "Orthogonality_thesis)."
 
 #### Article
 from:: "As far as I can tell"
-to:: "NEVER DO THAT."
 
-#### Article
-from:: "Warg Franklin analyzes"
 to:: "talked about above."
 
 #### Article
@@ -160,10 +157,7 @@ to:: "unconstrained by natural law."
 
 #### Article
 from:: "To expect God to care"
-to:: "to try to kill God."
 
-#### Article
-from:: "The Universe is a dark and foreboding place"
 to:: "is a god of humans."
 
 #### Article
