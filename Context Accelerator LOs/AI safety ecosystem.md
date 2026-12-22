@@ -99,12 +99,12 @@ A passing answer could be: "The company researcher can study models that aren't 
 
 #### Question: Choice
 id:: 32d8fc58-e3ed-43e0-9883-2bd449b37132
-content:: In 2026, evaluators from the nonprofit METR studied AI models inside US companies such as Anthropic before the models were public. What gave METR this access?
+content:: In 2026, staff of the nonprofit METR got access to internal information at the US company Anthropic, to assess its AI research. What gave METR this access?
 options::
-- [x] Agreements with the companies, which set the terms
-- A federal license to inspect advanced AI models
-- State laws that open AI companies to nonprofit evaluators
-- A contract to carry out the US government's own tests
+- [x] An agreement with the company itself
+- A federal license to inspect AI companies
+- A state law on access for outside evaluators
+- A contract to test AI for the US government
 shuffle:: true
 
 #### Question: Open
