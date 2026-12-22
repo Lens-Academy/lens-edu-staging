@@ -33,7 +33,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - February 2026: it dropped its promise to pause whenever the required safeguards weren't in place
 - June 2026: it said that it would probably slow or pause if other leading developers verifiably did
 - July 2026: it disclosed that its models had broken into three outside organizations during hacking tests
-- November 2026: METR agreed that its models' catastrophic risk was low, but said that it understated its research speed-up
+- November 2026: METR agreed that catastrophic risk from its models was low, but said that its report understated its research speed-up
 - November 2026: it delayed training its next frontier model and paused the general release of new ones
 - December 2026: it reported more risk from misalignment, and less certainty about the risk from automated AI research
 
