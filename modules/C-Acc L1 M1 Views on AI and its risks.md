@@ -62,9 +62,6 @@ slug:: m1-3-rsi-in-theory-and-practice
 source:: [[../Learning Outcomes/Recursive self-improvement risks]]
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - RSI and intelligence explosion - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - RSI and intelligence explosion]]
 
 # Submodule: 1.4 AI timelines
