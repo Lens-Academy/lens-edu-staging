@@ -8,5 +8,5 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/ai-security-institute-frontier-ai-trends-report]]
-from:: ## Executive Summary ^executive-summary
+from:: ## Frontier AI Trends Report ^frontier-ai-trends-report
 to:: Per domain, these tasks are representative subsets of our full suite.
