@@ -90,8 +90,10 @@ The cards cover the other main safety news of 2026, what going public could mean
 
 - Going further: [[../Lenses/PYMNTS - Anthropic wants a global AI pause if everyone else does|Anthropic Wants a Global AI Pause If Everyone Else Does (PYMNTS)]]: a news report on the June statement, the figures on AI-written code published with it, and why a pause would be hard to enforce.
 - Going further: [[../Lenses/AP - Anthropic says its AI models hacked 3 organizations|Anthropic says its AI models hacked 3 organizations during testing (AP, on PBS News)]]: a short news report on the break-ins that Anthropic disclosed in July.
+- Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: the company's own report on the same break-ins, with more on what each model did and how Anthropic explains it.
 - Going further: [[../Lenses/Anthropic - December 2026 risk update (whole post)|Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)]]: the company's own summary of its December risk ratings and why they changed. Read from the start to "Our risk mitigations".
-- Going further: [[../Lenses/McQue - Anthropic says it will put humanity first|Anthropic says it will put humanity first. Will its IPO change that? (NPR, on KNPR)]]: a November 2026 report on the commercial pressures that come with being a public company, with views from legal and policy scholars.
+- Going further: [[../Lenses/McQue - Anthropic says it will put humanity first|Anthropic says it will put humanity first. Will its IPO change that? (NPR, on KNPR)]]: a November 2026 report on the commercial pressures that come with being a public company, with views from legal and policy scholars. NPR says that Anthropic supports it financially.
+- Going further: [[../Lenses/Anthropic - The role of frontier models in empirical safety|The role of frontier models in empirical safety (Anthropic)]]: a section of a 2023 company post, on why it thinks that safety research needs the most capable models.
 
 ## Tests
 #### Question: Open
