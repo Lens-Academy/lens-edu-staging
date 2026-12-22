@@ -129,9 +129,10 @@ content:: Nick Bostrom thinks that the risk of catastrophe from superintelligenc
 assessment-instructions:: Score out of 100.
 - 100: Not building it isn't safe for people alive today either: they will all die of aging, disease or other causes, and superintelligence might greatly extend or improve their lives. Accept "delay costs lives", or that the choice is between two risky paths, not between risk and safety. Doesn't count if the answer says that he thinks the risk from AI is small.
 
-Facts: the paper is "Optimal Timing for Superintelligence". It leaves the interests of future generations for later work, says that it supports no particular policy by itself, and often favors a short pause just before full deployment.
+Facts: the paper is "Optimal Timing for Superintelligence". It says that it supports no particular policy by itself.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Without a breakthrough, everyone alive today will die anyway, and superintelligence might prevent that. So waiting has a real cost too."
+
 #### Question: Choice
 id:: fb72c5b6-ab6d-4c14-9ef1-a65d816d2ed7
 content:: "With enough time and enough attempts, people could learn to make superintelligence safe. But the first serious failure would kill everyone, so there won't be more attempts. Large AI training runs should be banned in every country." Whose view does this most resemble?
