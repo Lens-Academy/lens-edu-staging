@@ -39,8 +39,8 @@ This community is behind some well-known findings about how AI systems treat peo
 **AI ethics and AI safety:**
 - shared ground: transparency about AI systems, independent testing, and holding companies responsible
 - priorities: which harms should get the most attention and money
-- mutual criticism: some in each say that the other's concerns are overstated or matter less
-- cooperation: a 2024 open letter asking AI companies to protect outside researchers who test models
+- mutual criticism: some in each call the other's concerns overstated or less important
+- cooperation: a 2024 open letter asking AI companies to protect outside testers
 
 %% Not covered here: whether attention to existential risk distracts from present harms ([[Present harms vs. x-risk]]); what "AI ethics" and "responsible AI" mean as labels ([[AI safety terminology]]); the claim that talk of AI risk is hype ([[AI risk as hype]]). %%
 
