@@ -12,7 +12,7 @@ By the way, anything in-between double percentage marks is treated as a comment 
 In this course file, we define modules and meetings.%%
 # Module: [[../../modules/main-demo-module]]
 # Module: [[../../modules/min-chat-messages-demo|Interaction requirements demo]]
-# Meeting: Name of the first demo meeting
+# Meeting: Name of the first meeting
 survey:: [[../../surveys/Demo Survey]]
 
 %% `unit-label::` under a meeting replaces the automatic "Unit 1" for the unit this meeting closes, e.g. when a course continues another. %%
