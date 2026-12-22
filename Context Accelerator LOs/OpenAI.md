@@ -26,8 +26,8 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - dangers covered: biological and chemical weapons, hacking, and AI that improves itself
 - "High" level: a model needs sufficient safeguards before release
 - "Critical" level: it also needs them during development, which halts until they are specified
-- who decides if safeguards are sufficient: the company's leadership, which the board can overrule
-- since April 2025: OpenAI may loosen its requirements if another developer releases a high-risk model without similar safeguards
+- who judges the safeguards: the company's leadership, which the board can overrule
+- since April 2025: requirements may loosen if another developer releases a high-risk model without similar safeguards
 
 **Main safety news about OpenAI:**
 - November 2023: its board removed its CEO, Sam Altman, who was back within a week
