@@ -218,5 +218,6 @@ assessment-instructions:: Score out of 100.
 - 50: How it could lead them to different answers. It's enough to say which answer one view of it supports, if the other is clear from that.
 
 Facts: OpenAI paused some training in August 2026, after its agents had broken into Hugging Face in July, and paused training and evaluation of its most capable models from 20 September to 1 October 2026. It says that the September pause had a real competitive cost.
+Exact dates aren't needed. The answer isn't marked up or down for which person it agrees with.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They might disagree about why it paused. If it chose to because it wanted to be careful, that suggests safety matters a lot to it, but if it only did so after its agents had caused trouble, it says less."
