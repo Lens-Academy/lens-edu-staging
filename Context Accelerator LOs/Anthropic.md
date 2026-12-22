@@ -71,7 +71,7 @@ The next reading, a news report from just before Anthropic went public, explains
 
 - [[../Lenses/Fernholz - Who's really in charge at Anthropic after the IPO|Who's really in charge at Anthropic after the IPO? (TechCrunch)]]
 
-This news report covers the February 2026 rewrite of the Responsible Scaling Policy. Look for what the policy used to promise, what replaced it, and how Anthropic and an outside expert see the change.
+This news report covers the February 2026 rewrite of the Responsible Scaling Policy. Look for what the policy used to promise, what replaced it, and how Anthropic and an outside expert see the change. It describes the policy as it stood in February; the list above says what the current version promises.
 
 - [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]
 
