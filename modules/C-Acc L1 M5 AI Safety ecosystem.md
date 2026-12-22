@@ -36,9 +36,6 @@ source:: [[../Lenses/C-Acc L1 M5 - A few useful habits]]
 slug:: m5-3-funding-and-resource-allocation
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M5 - Funding and resource allocation - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M5 - Funding and resource allocation]]
 optional:: true
 
