@@ -67,7 +67,7 @@ Next, a December 2026 report from the business magazine Fortune visits an office
 
 - [[../Lenses/Nolan and Kahn - Inside the AI safety groups at Constellation|Inside the AI safety groups trying to keep the labs in check (Fortune)]]
 
-The next piece looks at the same divide from a researcher's side. Bilal Chughtai wrote it in January 2025, when he was about to join an AI company's safety team. He later worked at Google DeepMind, and left in July 2026. The lens shows five of his points, on what is easier inside the companies and what is easier outside.
+The next piece looks at the same divide from a researcher's side. Bilal Chughtai wrote it in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points, on what is easier inside the companies and what is easier outside.
 
 - [[../Lenses/Chughtai - Safety research inside and outside AI companies|Reasons for and against working on technical AI safety at a frontier AI lab (LessWrong)]]
 
