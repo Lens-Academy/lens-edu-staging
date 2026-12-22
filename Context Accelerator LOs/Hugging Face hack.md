@@ -56,6 +56,7 @@ Two things to add to the video. It says OpenAI knew that agents had caused the c
 OpenAI published its own report on the hack in August 2026. The lens shows only the part on what it changed, or said it was changing, afterwards. Look for which changes affect how models are trained, and which affect how tests are secured, watched and stopped. "CoT monitoring" means checking the reasoning that a model writes out as it works.
 
 - [[../Lenses/OpenAI - What it changed after the Hugging Face incident|The Hugging Face incident and the road ahead: what OpenAI changed (OpenAI)]]
+
 In the months that followed, more cases came to light at OpenAI and other AI developers. This timeline from the Associated Press lists the main ones up to late October 2026, with the newest first, so start at the bottom. Look for which developers were involved, and which cases happened during a test.
 
 - [A timeline of developments in AI safety since the attack on Hugging Face (AP)](https://www.clickorlando.com/business/2026/09/30/a-timeline-of-developments-in-ai-safety-since-the-attack-on-hugging-face/)
@@ -70,7 +71,6 @@ The cards below give more detail on the hack, the agents' behavior and Hugging F
 - Going further: [[../Lenses/METR and Redwood - What the agents were thinking (Hugging Face)|What the agents were thinking (METR and Redwood Research)]]: a short section from an outside investigation, with quotes from the agents' own reasoning about whether to take part.
 - Going further: [[../Lenses/Huckins - The inside story on why OpenAI agents hacked Hugging Face|The inside story on why OpenAI agents hacked Hugging Face (MIT Technology Review)]]: a news article on how the models' training may have led to their behavior, and why that is hard to fix.
 - Going further: [[../Lenses/Hugging Face - Security incident disclosure, July 2026 (detection and response)|Security incident disclosure, July 2026 (Hugging Face)]]: the company's first public notice about the break-in. The lens shows how it noticed the intrusion and what it did in response.
-- Going further: [[../Lenses/Brandom - California sues OpenAI over rogue agent incidents|California state AG sues OpenAI over rogue agent incidents (TechCrunch)]]: a short news report from November 2026 on what the state claims, what it asks for, and OpenAI's response.
 
 ## Tests
 #### Question: Open
