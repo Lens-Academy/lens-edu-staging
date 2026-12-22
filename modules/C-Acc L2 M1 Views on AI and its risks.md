@@ -28,4 +28,3 @@ slug:: 2-3-how-soon-and-how-fast
 ## LO: [[../Context Accelerator LOs/Timeline forecasts]]
 ## LO: [[../Context Accelerator LOs/Takeoff and intelligence explosion]]
 ## LO: [[../Context Accelerator LOs/Automated AI research]]
-## LO: [[../Context Accelerator LOs/AI as normal technology]]
