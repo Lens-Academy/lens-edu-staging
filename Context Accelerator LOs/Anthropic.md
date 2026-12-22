@@ -143,7 +143,7 @@ assessment-instructions:: Score out of 100.
 - 50 for each of two features, with how it limits the investors, any two of: the Long-Term Benefit Trust, whose trustees have no financial stake in the company, elects most of the board, so the investors can't replace the board's majority; the founders hold a special share with just over half of the votes on most matters put to shareholders, so the investors can't outvote them (that the public's shares carry less than half of the votes is the same feature, so count the two once); it is a public benefit corporation, so its directors must weigh its public mission as well as shareholders' interests, and needn't simply do what pays best. Give 25 for a feature named without how it limits the investors. Exact names aren't needed.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Most of the board is chosen by a trust whose members have no money in the company, so the investors can't put in directors of their own. And the founders have a special share with over half of the votes, so they can outvote the investors."
+A passing answer could be: "Most of the board is chosen by a trust whose members have no money in the company, so the investors can't take over the board. And the founders have a special share with over half of the votes, so they can outvote the investors."
 
 #### Question: Choice
 id:: 799102b3-6f9a-48a0-9bf8-8ebdd4543915
