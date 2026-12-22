@@ -51,32 +51,32 @@ How well do you know what effective altruism is and what part it has played in A
 ## Helpful first
 
 ## Lenses
-Members, reporters and critics each describe effective altruism differently. Start with the movement's own introduction. Read "What is effective altruism?", "Helping to create the field of AI alignment research" and "What values unite effective altruism?". Its four values overlap with the core ideas above, but aren't the same four. It dates from 2022, so its count of AI safety researchers is out of date.
+Start with the movement's own introduction. Read "What is effective altruism?", "Helping to create the field of AI alignment research" and "What values unite effective altruism?". It dates from 2022, so its number of alignment researchers is out of date.
 
 - [[../Lenses/EA Intro - Introduction to Effective Altruism|Introduction to Effective Altruism]]
 
-Next, two Fortune reporters cover how EA became linked to AI safety, and why the label now comes up in US politics. The lens shows "EA's overlap with AI safety" and "EA-aligned groups fund safety causes". Notice who is speaking for each view. What the reporters say in their own words about FTX is one reading, which EA's supporters dispute. "Earn to give" means taking a well-paid job in order to donate much of the pay.
+This Fortune article covers how AI became one of the movement's causes, and who paid for early AI safety work. Read "EA's overlap with AI safety", up to and including the paragraph that introduces Sam Bankman-Fried. Open Philanthropy is now called Coefficient Giving.
 
 - [[../Lenses/Nolan - Effective altruism's overlap with AI safety|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
-This critical feature by Rebecca Ackermann is from October 2022, a month before FTX collapsed. The lens shows the section "Criticism and change", with objections from people in philanthropy and AI ethics, and some responses from EA. The Future Fund it mentions was the FTX foundation's fund for long-term causes.
+The next post covers how people came to work on AI safety. Its author, Asya Bergal, works at Coefficient Giving, which funds many of the groups she mentions. Read the paragraph that starts "I work on the capacity-building team", then "Surveys", then the stories of Neel Nanda and Catherine Brewer under "Testimonials". "EAG" and "EAGx" are effective altruism conferences.
 
-- [[../Lenses/Ackermann - Criticism of effective altruism|Inside effective altruism (MIT Technology Review)]]
+- [The case for AI safety capacity-building work (EA Forum)](https://forum.effectivealtruism.org/posts/rAqKSSXankvys2Fzu/the-case-for-ai-safety-capacity-building-work)
 
-If you're unsure what FTX has to do with EA's ideas, read this short essay by the philosopher Jeff Dunn, written days after the bankruptcy.
+If you don't know what happened at FTX, read this short news report from June 2026.
 
-- Optional: [[../Lenses/Dunn - FTX, Effective Altruism, and Ends Justifying Means|FTX, Effective Altruism, and Ends Justifying Means (The Prindle Post)]]
+- Optional: [Sam Bankman-Fried loses appeal of fraud conviction in FTX case (ABC News)](https://www.goodmorningamerica.com/news/story/sam-bankman-fried-loses-appeal-fraud-conviction-ftx-133817346)
 
-If you don't know the story of Sam Altman's firing, read Casey Newton's commentary, written while it was still unfolding. The lens shows parts I and II.
+If you don't know the story of Sam Altman's firing, read this column, written while it was still unfolding. Start at "By now I assume you have caught up" and stop after Emmett Shear's statement. Then read the two paragraphs in part II on who sat on the board.
 
 - Optional: [[../Lenses/Newton - OpenAI's alignment problem (parts I and II)|OpenAI's alignment problem (Platformer)]]
 
-The cards below add primary sources and longer treatments of the criticisms.
+The cards below add a funder's reasons, a personal view and news reports.
 
-- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential Risks from Advanced Artificial Intelligence: The Philanthropic Opportunity (Open Philanthropy)]]: Holden Karnofsky's 2016 case for making AI risk a priority at the funder now called Coefficient Giving. The lens shows the opening, without its outline of the later sections.
-- Going further: [[../Lenses/Bordelon - Open Philanthropy and AI fellows in Washington|How a billionaire-backed network of AI advisers took over Washington (Politico)]]: a 2023 investigation of an EA-aligned funder's role in AI policy, with comments from critics and from the groups concerned. The lens shows the opening part.
-- Going further: [[../Lenses/Carmichael - Effective altruism's use of numbers|Questioning the analytical methods of Effective Altruism (Carleton University)]]: Calum Carmichael sets objections to EA's use of numbers beside the replies. The lens shows "Criticism 3" and "Rejoinders to criticism #3".
-- Going further: [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]: a short personal essay by someone focused on AI safety, weighing whether to count herself part of the EA community.
+- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential Risks from Advanced Artificial Intelligence: The Philanthropic Opportunity (Open Philanthropy)]]: Holden Karnofsky's 2016 explanation of why the funder now called Coefficient Giving made AI risk a priority. The lens shows the opening.
+- Going further: [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]: a short personal essay by someone focused on AI safety, on whether she counts herself part of the movement.
+- Going further: [Effective altruism wants to tell its own story (AFP)](https://www.malaymail.com/news/life/2026/11/10/wacky-cult-or-ai-doomsday-cartel-under-fire-over-ai-effective-altruism-wants-to-tell-its-own-story/242570): a November 2026 news report on the attention the movement is getting because of AI, with comments from its members and critics.
+- Going further: [[../Lenses/Bordelon - Open Philanthropy and AI fellows in Washington|How a billionaire-backed network of AI advisers took over Washington (Politico)]]: a 2023 report on Open Philanthropy's part in US AI policy, with critics' concerns and replies from the groups involved. The lens shows the opening part.
 
 ## Tests
 #### Question: Open
