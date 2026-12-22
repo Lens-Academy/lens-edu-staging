@@ -30,6 +30,7 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - since April 2025: OpenAI may loosen its requirements if another developer releases a high-risk model without similar safeguards
 
 **Main safety news about OpenAI:**
+- November 2023: its board removed its CEO, Sam Altman, who was back within a week
 - May 2024: its team on long-term AI risks was dissolved after its two leaders left
 - May 2024: it dropped exit terms that could stop former staff from criticizing it
 - July 2026: it disclosed that its AI agents had broken into another company, Hugging Face, during a hacking test
