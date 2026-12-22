@@ -160,24 +160,10 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It's easy for groups to share ideas and to meet people from the AI companies. But people who can't move there are left out, and everyone may end up thinking alike."
 
-#### Question: Choice
-id:: 426aba21-397d-4462-bdde-aff2f2acdb8f
-content:: Roughly how many people in the world worked full-time on AI safety in 2026, going by estimates from people in the field?
-options::
-- [x] A few thousand
-- A few hundred
-- About twenty thousand
-- About a hundred thousand
-shuffle:: true
-
 #### Question: Open
-id:: 6c33436b-600a-46d7-93b7-2b649f1c7060
-content:: In March 2026 a business intelligence firm estimated that about 375 people worked full-time on safety at four leading AI companies, out of more than 11,000 staff. Give one reason why the true number could be higher, and one reason why the share of staff may be a poor measure of how much these companies do on safety. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Why it could be higher, any one of: outsiders have to work from incomplete information, such as public profiles or team pages, and can miss people; staff who do safety work for part of their time aren't counted; people whose job titles don't mention safety are missed; "safety" can be defined more broadly, for example to include security or preventing misuse; companies may have moved or hired more people since.
-- 50: Why the share may be a poor measure, any one of: it leaves out other resources, such as compute or money spent on safety; it says nothing about how good the work is, or whether the company acts on it; many of the other staff work in areas such as sales or support, so the share doesn't compare safety with work on more capable AI; a fast-growing company's share can fall while its safety work grows; what counts as safety work varies, and some of it may mainly serve the product.
+id:: 7d2f4c1e-93ab-4e58-a6c7-1f0b8e5d3a94
+content:: A researcher estimates how many people work full-time on AI safety. He lists the organizations he knows of, and guesses each one's staff from public information, such as its website. Give two reasons why another careful researcher could arrive at a very different number. Answer in two or three sentences.
+- 100: Two different reasons (50 each), any two of: they define AI safety work differently, for example on whether to include security, preventing misuse or AI ethics; they treat people who do safety work for only part of their time differently; they differ on whether to count managers, support staff or students; one of them knows of organizations or independent researchers that the other missed; AI companies often don't publish how many of their staff work on safety, so both have to guess; websites are incomplete or out of date; the field changes quickly, so counts made at different times differ.
 
-Facts: Anthropic said that the firm's figure for it was too low, and that it had since moved more than 100 other technical staff to safety-related research.
-Don't reward or penalize a view on whether the companies do enough.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The firm can't see who does safety work part of the time, so the real number could be higher. And the share of staff doesn't show how much computing power goes to safety, or whether the company acts on what the team finds."
+If the answer is correct by a route this element doesn't list, give it full marks.
+A passing answer could be: "They might disagree about what counts as AI safety, for example whether to include people who stop AI from being misused. And AI companies often don't say how many people work on safety, so both researchers have to guess."
