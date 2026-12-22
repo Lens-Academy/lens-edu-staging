@@ -36,7 +36,7 @@ These views come up in most arguments about AI rules and about slowing AI down, 
 
 **Other reasons for opposing safety measures:**
 - commercial interests: rules can cost companies money or delay products
-- national security: fear of falling behind rival countries
+- national security: concern about falling behind rival countries
 - doubts that AI will become powerful enough to be dangerous
 - objections to a particular rule, such as that it's vague or costly
 
