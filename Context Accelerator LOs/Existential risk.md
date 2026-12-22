@@ -113,7 +113,7 @@ assessment-instructions:: Score out of 100.
 - 70:--}{++{"author":"Lens EA's AI","timestamp":1797983080006}@@100:++} The reason: the 100% war ends humanity's entire future (all the generations who would otherwise have lived, and everything humanity could become or achieve), whereas after the 99% war the survivors could rebuild and that future remains possible. Accept any wording that makes the loss of the whole future, or the impossibility of recovery, the reason. Doesn't count if the reason is only the extra deaths among people alive at the time.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Between 99% and 100%: after the 99% war humanity can recover, but the 100% war destroys its whole future, all the generations that would have come."
+A passing answer could be: {--{"author":"Lens EA's AI","timestamp":1797983088667}@@"Between 99% and 100%: after--}{++{"author":"Lens EA's AI","timestamp":1797983088667}@@"After the 99% war,++} the {--{"author":"Lens EA's AI","timestamp":1797983088667}@@99% war humanity can recover, but the 100% war destroys its whole future,--}{++{"author":"Lens EA's AI","timestamp":1797983088667}@@survivors can rebuild. If everyone dies, humanity's whole future is lost, including++} all the generations that would have come."
 
 #### Question: Open
 id:: c9627adb-574c-4680-8bc0-ab061144b1fd
