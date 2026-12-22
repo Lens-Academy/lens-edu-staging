@@ -147,7 +147,7 @@ shuffle:: true
 
 #### Question: Open
 id:: f37de855-9d93-4010-90fb-b4e8db1b4c3a
-content:: A June 2026 executive order set up a way for the US government to examine AI models with advanced cyber capabilities up to 30 days before their wider release. Suppose a developer releases such a model without telling the government first. What could the government do about it under this order? And what would it take to make early access a requirement? Answer in two or three sentences.
+content:: A June 2026 executive order set up a way for the US government to get early access to AI models with advanced cyber capabilities, before their wider release. Suppose a developer releases such a model without telling the government first. What could the government do about it under this order? And what would it take to make early access a requirement? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Under the order, nothing that forces or punishes the developer: taking part is voluntary, so the developer hasn't broken any rule in it. Also accept answers that add that the government could ask, persuade or criticize the developer, or use other laws. Doesn't count if it says that the order lets the government fine the developer or block the release.
 - 50: What it would take, any one of: a law passed by Congress that requires it; a state law that requires access or testing; an agency rule or an order that rests on a power Congress has already given the government; for companies that sell to the government, a condition in federal contracts. Doesn't count if the only answer is another executive order, with nothing about the legal power behind it.
