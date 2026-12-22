@@ -8,7 +8,7 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/karnofsky-if-then-commitments-for-ai-risk-reduction]]
-from:: ### Introduction ^introduction
+from:: ![If-Then Commitments for AI Risk Reduction]
 to:: the faster progress we can expect toward a mature framework for reducing risks from AI.
 
 #### Article
