@@ -25,7 +25,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 **What the Responsible Scaling Policy says (as of December 2026):**
 - the more dangerous a model's capabilities are, the stronger the safeguards the policy calls for
 - Anthropic publishes a report on the risks from its models every three to six months
-- if Anthropic can't yet make a strong case that the risk of catastrophe from one of its most capable models is contained, it promises to delay the model in some situations, depending on where its competitors stand; otherwise it would "strongly consider" pausing
+- if Anthropic can't yet show that the risk of catastrophe from one of its most capable models is contained, it promises to delay the model in some situations, depending on where its competitors stand; in others it only says that it would strongly consider pausing
 
 **Main safety news about Anthropic:**
 - 2024: it said that it was removing non-disparagement terms, which can stop former staff from criticizing a company, from its standard severance agreements
@@ -39,7 +39,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - for: some safety research can only be done on models near the frontier
 - for: a leading company can set an example that others follow, and help bring about good rules
 - for: if powerful AI is coming anyway, it's better to have safety-focused developers at the frontier
-- against: another strong competitor speeds up the race, and a reputation for safety helps it attract talent and money
+- against: another strong competitor speeds up the race, and Anthropic's reputation for safety helps it attract the talent and money to do so
 - against: commercial pressure can weaken its safety commitments and shape what it lobbies for
 - against: no company yet has a credible plan for controlling superintelligence, so even a careful one shouldn't be building towards it
 
