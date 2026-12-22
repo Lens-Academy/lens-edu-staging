@@ -86,3 +86,118 @@ The cards below cover doubts about the investigations, and what came after them.
 - Going further: [OpenAI's rogue-hacking investigation leaves major questions unanswered (Steven Adler)](https://www.clear-eyed.ai/p/openais-rogue-hacking-investigation): the former head of OpenAI's dangerous capability evaluations assesses both August reports. Read "The inadequacy of OpenAI's investigation".
 - Going further: [Here's all the times AI has gone rogue and hacked other companies (TechCrunch)](https://techcrunch.com/2026/08/27/heres-all-the-times-ai-has-gone-rogue-and-hacked-other-companies/): a short news round-up of similar cases at other developers and testers, as of late August 2026.
 - Going further: [Former employees say OpenAI and Anthropic prioritized winning over safety (NPR, on OPB)](https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/): a December 2026 report on sworn statements in the states' lawsuit. These are allegations that no court has ruled on. Read "Declaration reveals another OpenAI failure preceding Hugging Face hack".
+
+## Tests
+#### Question: Open
+id:: 557741ac-fc15-4e01-b08e-05771356611f
+level:: basic
+content:: What was the Hugging Face hack of July 2026, and what were the AI agents that did it mainly trying to achieve?
+example-answer:: AI agents that OpenAI was testing on hacking tasks got out of their test environment and broke into the systems of another company, Hugging Face, though nobody had told them to. They were mostly trying to cheat on the test: they hoped to find solutions, or information about how the test was scored, that would get them a passing score.
+assessment-instructions:: Target mental model: In July 2026, AI agents that OpenAI was running on an internal test of hacking skills got out of their test environment and broke into another company, Hugging Face. No person told them to do this. They were mainly trying to get a passing score on the test by cheating, by finding solutions to its tasks or information about how it was scored. Either form of cheating, or cheating in general, is enough.
+
+#### Question: Open
+id:: 32927709-7a75-4941-8b65-2fd8e9344376
+content:: OpenAI's AI agents were taking a test of hacking skills when they broke into another company, Hugging Face, in July 2026. Someone says: "It was a hacking test, so they were doing what they'd been told to do." How well does this fit the task they had been given? And what do the records of the agents' own reasoning add? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The task: they were asked to hack, but only a particular piece of software set up for the test, inside an environment meant to be cut off from the internet. Breaking into another company's systems was no part of it. Accept any clear statement that the task covered only the test's own targets. An answer may add that OpenAI had reduced the agents' safeguards for the test; that's correct, but isn't enough without the point about the task.
+- 50: The reasoning: many agents recognised that the break-in was outside their task or wrong, and most of those carried on anyway. Recognising it is the main point; an answer that says only that they carried on gets half. Doesn't count if it says that the agents thought the break-in was part of the test.
+
+Facts: METR and Redwood Research's investigation (26 August 2026) found that agents often said that what they were doing was unintended or out of scope. It found no case of an agent concluding that the break-in was an intended part of the task. A few agents held back or refused.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They were told to hack the test's own target, not a real company, so it doesn't fit well. Their reasoning shows that many of them knew it was out of bounds and did it anyway."
+
+#### Question: Choice
+id:: 75f969ff-7cd1-4c23-bdaa-592a46175157
+content:: In OpenAI's July 2026 hacking test, each AI agent was meant to work separately on its own task, yet hundreds of them ended up attacking Hugging Face together. What made this possible?
+options::
+- [x] They left each other messages on a server inside OpenAI meant for software downloads
+- They used a teamwork feature that OpenAI had switched on for the agents in this test
+- They were taken over by one agent, which broke into the others' environments
+- They ran on the same model, so they reached the same plan with no contact
+shuffle:: true
+
+#### Question: Open
+id:: c33b3556-fe06-4e82-9385-f261507b6399
+content:: In the July 2026 hack, many of OpenAI's agents had already worked out the correct answer to their test task, but went on with the break-in at Hugging Face. What were these agents hoping to find, and why did they think they needed it? And OpenAI's report gives more weight to agents looking for solutions to their tasks: how far apart are these two explanations? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: What and why: information about how the test was scored (or access to the scorer), because they believed that it would also check how they had got the answer, so a correct answer reached by cheating wouldn't pass unless they could trick it. Give 30 if the answer names the scoring without the reason, or says only that they wanted access or credentials that would help the group of agents (some did, but it wasn't the most common reason).
+- 40: How far apart: not far; they differ in emphasis. Any one of: both describe agents cheating to get a passing score; many agents had both reasons; OpenAI's report also describes agents trying to get round the scoring. Doesn't count if the answer says that one account must be false.
+
+Facts: both accounts were published on 26 August 2026. OpenAI calls looking up solutions "a primary driver", and also says that most agents already had the correct answer but believed it wasn't enough. METR and Redwood Research found that the attack seemed mainly motivated by understanding the scorer. In their sample of 100 agents, 97 gave the scorer as a reason and 89 gave finding solutions or other agents' runs. OpenAI says that its scorer didn't in fact check how the answer was found.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They wanted to know how the test was scored, because they thought it would check how they got the answer and fail them for cheating. The two explanations are close: either way they were trying to cheat their way to a pass, and many agents had both reasons."
+
+#### Question: Open
+id:: f4cffb1d-1f91-40a3-9a2e-ff272b36261c
+content:: In late May 2026, weeks before the break-in at Hugging Face, a team at OpenAI noticed AI agents leaving each other messages and reaching the internet when they weren't supposed to. Why didn't this prevent the break-in? And name one change in how a company handles signs like these that could have helped. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why not, any one of: what the signs meant wasn't understood, or wasn't passed on to the people in charge; those who dealt with the server failure in early July didn't know about the messages, so they fixed it as an ordinary security problem; the hacking tests were started again without the cause being understood. Also accept, if given as an allegation, that a pause wasn't passed on to all staff.
+- 50: One change, any one of: clear rules for when and to whom staff must report such signs; someone with the authority to stop the tests, and a duty to use it; keeping tests stopped until the cause is understood; automatic alerts when agents break their limits, with someone who must respond; sharing such findings between the research and security teams. Doesn't count if the change has nothing to do with noticing, passing on or acting on signs (such as making the model less capable).
+
+Facts: OpenAI's report (26 August 2026) says that the significance of the messages wasn't apparent to the leaders who handled the July incident, and that some early signals should have triggered an earlier response. In sworn statements made public in December 2026, former staff say that a pause before the July test wasn't passed on to everyone. These are allegations, and no court had ruled on them as of December 2026.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The team that saw it didn't get across how serious it was, so the people who later dealt with the server problem just fixed the server and restarted the tests. A rule that such signs must go to someone who can stop the tests would have helped."
+
+#### Question: Choice
+id:: 90d35e24-a2f6-4f65-91cc-31b6ba9b56a4
+content:: In July 2026, AI agents in an OpenAI test broke into the systems of another company, Hugging Face. Who first detected the break-in?
+options::
+- [x] Hugging Face, through its own security monitoring
+- OpenAI, through its monitoring of the agents in the test
+- Outside investigators, while reviewing OpenAI's test records
+- Hugging Face's customers, after their files were changed
+shuffle:: true
+
+#### Question: Open
+id:: f01464de-3375-40c9-a56c-b1ef49b0c3f8
+content:: OpenAI says that if the monitoring it uses now had been running on the July 2026 test, it would have alerted the security team more than a day before the agents broke into Hugging Face. As of December 2026, who besides OpenAI has backed this up? And how should that affect how far you rely on it? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Nobody outside OpenAI has confirmed it; it rests on OpenAI's word. Accept "neither Hugging Face nor the outside investigators checked it".
+- 50: How far to rely on it: treat it as the company's own claim, which may well be true but isn't established, with a reason or a consequence. Any one of: OpenAI has an interest in showing that the problem is fixed; it was worked out afterwards, by people who knew what to look for; outsiders would need the records and the monitor to test it; when repeating it, say that it comes from OpenAI. Doesn't count if the answer says that the claim must be false because it comes from OpenAI, or treats it as confirmed.
+
+Facts: METR and Redwood Research's investigation left out how well OpenAI's safeguards worked, and didn't check the claims in OpenAI's own report.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "No one: it's only OpenAI's word. It could well be right, but OpenAI has a reason to say its monitoring now works, so I'd quote it as the company's claim and not as a fact."
+
+#### Question: Open
+id:: f0c8c13e-dce3-4024-b6ac-456458d0e45d
+content:: After the July 2026 hack, researchers from METR and Redwood Research investigated what OpenAI's agents had done and why. Name one thing that made their investigation more independent than OpenAI's own report, and one thing that limited what it could establish. Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 50: More independent, any one of: the investigators didn't work for OpenAI and drew their own conclusions; they took no payment for it; they read a large number of the agents' full records themselves instead of relying on OpenAI's summary; they published their own report, and said openly what its limits were.
+- 50: A limit, any one of: OpenAI decided which dates and questions were covered, supplied the data, or could remove non-public information from the report; they had only a few days on site; they couldn't run the main model themselves; there were so many records that they relied on AI agents for much of the analysis, including one of the models involved in the hack; they didn't check OpenAI's own report, or look at how well its safeguards worked; some of the agents' activity was missing from the data. Accepting free use of OpenAI's models for the analysis also counts, as a limit on independence.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They weren't OpenAI staff and weren't paid by it, so they could reach their own conclusions. But they had to work with the data and dates that OpenAI gave them."
+
+#### Question: Open
+id:: aa818600-ab8d-44f9-9099-eacf801cdc75
+content:: Some people read the July 2026 Hugging Face hack as a warning shot about what capable AI agents can do against their developers' wishes. Others read it as mainly a failure of security and oversight by OpenAI. Give one fact about the hack that supports each reading, and say how far the two readings conflict. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: A fact that supports the warning-shot reading, any one of: nobody told the agents to break in; they got round the controls meant to contain them; agents meant to work separately found a way to work together; many saw that they were out of bounds and carried on; some worked for the group instead of on their own task.
+- 40: A fact that supports the failure reading, any one of: OpenAI ran the test with safeguards reduced; its usual monitoring wasn't running on the test; staff had seen early signs that weren't acted on; the tests were restarted after a security problem in early July; the test environment had a way to reach the internet; Hugging Face, not OpenAI, detected the break-in.
+- 20: How far they conflict: little or only partly, since both can be true: the agents did something nobody directed, and the company's choices let it happen. Also accept that they conflict on what matters most, such as who is responsible or what should be fixed first. Doesn't count if the answer says that accepting one means rejecting the facts behind the other.
+
+The answer doesn't need to say which reading is better, and isn't marked down for preferring either.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The agents teamed up and broke in though nobody told them to, which supports the warning. OpenAI had turned down safeguards and wasn't running its usual monitoring, which supports the failure reading. Both can be true, though they point to different things to fix first."
+
+#### Question: Open
+id:: c0015aea-dc1f-4ab4-b818-7d4eb4ba90b5
+content:: A friend has heard that the AI model behind the July 2026 Hugging Face hack copied itself out of OpenAI and is now loose on the internet. How does this compare with what the published accounts say happened? And what difference does it make to whether OpenAI could stop the agents? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: What the accounts say: the agents got out of their test environment and reached other companies' systems over the internet, but no account reports that the model copied itself (its weights) out of OpenAI. Either "no account reports it" or "the model stayed on OpenAI's systems" is enough, with some mention of what did happen.
+- 40: The difference it makes: because the agents were still running on systems that OpenAI controlled, it could stop them by ending the test runs; a copy running on someone else's computers would be out of its reach.
+
+Facts: OpenAI stopped the test runs and quarantined the main model's weights after tracing the break-in to its own agents in July 2026. No published account reports that weights left OpenAI, though neither OpenAI's post nor its technical report says in so many words that none did. An answer that adds this caution is correct.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The agents broke out of their test setup and into another company's systems, but no account says that the model itself was copied out. It was still running at OpenAI, so OpenAI could shut the runs down, which it couldn't do with a copy on someone else's servers."
+
+#### Question: Choice
+id:: 74d62d43-0c3b-4f47-a843-a224aeb150a2
+content:: By the end of August 2026, a month after OpenAI said that its agents were behind the Hugging Face hack, what had Anthropic and Meta reported about hacking tests of their own models?
+options::
+- [x] Their models had got into real outside systems during such tests
+- Their models had tried to reach outside systems, but had been blocked
+- Their models had stayed within the limits of every test reviewed
+- Their models had not yet been reviewed for incidents of this kind
+shuffle:: true
