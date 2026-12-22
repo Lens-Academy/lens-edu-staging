@@ -48,6 +48,8 @@ to:: The agents did all of this for no improvement on evaluation score.
 
 #### Article
 source:: [[../articles/openai-the-hugging-face-incident-and-the-road-ahead]]
+from:: ### The origins of unauthorized communication ^the-origins-of-unauthorized
+to:: outside those boundaries, with unpredictable consequences.
 from:: Agents did not consistently distrust goals passed along by other agents
 to:: on Hugging Face’s system and recognized the dilemma
 
