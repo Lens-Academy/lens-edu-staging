@@ -49,7 +49,7 @@ ChatGPT has more than a billion users, and OpenAI is in the news often, for what
 - how much the nonprofit limits what the company does in practice, given that almost the same people sit on both boards
 - how much weight OpenAI gives to safety compared with new products and staying ahead of competitors. The staff departures, the Hugging Face hack and the 2026 pauses all come up in this argument
 - whether building and releasing ever more capable models step by step makes AI safer, because society can adapt and developers can learn from real use, or more dangerous, because it speeds up the race
-- how strict it wants AI laws to be. It supports federal testing and several states' AI safety laws, and it opposed a stricter bill in California in 2024. Its president has funded a political group that opposes many limits on AI, which OpenAI says he did in a personal capacity
+- how strict it wants AI laws to be. It supports federal testing and several states' AI safety laws, and it opposed a 2024 California bill that would have required safety testing of some models. Its president has funded a political group that opposes many restrictions on AI, which OpenAI says he did in a personal capacity
 
 %% Not covered here: the industry as a whole ([[AI companies]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the full story of the July 2026 break-in and the lawsuits over it ([[Hugging Face hack]]); the views of OpenAI's CEO, Sam Altman ([[Key figures in the AI industry]]); whether to work at such a company (Working at AI companies). %%
 
@@ -67,7 +67,7 @@ How well do you know OpenAI: what it is, who controls it, what its safety policy
 ## Helpful first
 
 ## Lenses
-Start with this report from TIME, published in August 2026, a month after the Hugging Face hack became public. It draws on interviews with OpenAI's leaders. The lens shows about a third of it. Look for what had changed at the company, and what reasons the author gives for doubt. TIME has a business agreement with OpenAI, and its owner runs Salesforce, which has invested in Anthropic.
+Start with this report from TIME, published in August 2026, a month after the Hugging Face hack became public. It draws on interviews with OpenAI's leaders. The lens shows less than half of it. Look for what had changed at the company, and what reasons the author gives for doubt. TIME has a business agreement with OpenAI, and its owner runs Salesforce, which has invested in Anthropic.
 
 - [[../Lenses/Heath - Inside OpenAI's reboot (setbacks, slowdown and safety rules)|Inside OpenAI's Reboot (TIME)]]
 
@@ -83,7 +83,7 @@ This news report covers the April 2025 version of the Preparedness Framework, wh
 
 - [[../Lenses/Wiggers - OpenAI may adjust its safeguards if rivals release high-risk AI|OpenAI may 'adjust' its safeguards if rivals release 'high-risk' AI (TechCrunch)]]
 
-The last two readings come from people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. OpenAI had dismissed two of them. Look for what they say about how safety decisions were made, and for OpenAI's reply.
+The last two readings come from people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. OpenAI had dismissed the two who are quoted here. Look for what they say about how safety decisions were made, and for OpenAI's reply.
 
 - [[../Lenses/Huo - Former employees on OpenAI before the Hugging Face hack|Former employees say OpenAI and Anthropic prioritized winning over safety (NPR)]]
 
