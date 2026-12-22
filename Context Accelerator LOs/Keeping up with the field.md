@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know where AI safety is discussed and what each kind of source is good for: online forums, papers, organizations' own websites, newsletters, podcasts, social media and events. Know how to follow the field in a limited amount of time, and how to judge how far you can rely on what you read there.
+Know where AI safety is discussed, from online forums and papers to newsletters and podcasts, and what each kind of source is good for. Know how to follow the field in a limited amount of time, and how to judge how far you can rely on what you read.
 
-Much of the discussion takes place in forum posts, blog posts and preprints, which haven't been through formal peer review. That makes new ideas quick to publish and easy to comment on, and it leaves more of the checking to readers. If you know how the sources differ, you can choose a few that fit your purpose and decide how much weight to give what you find.
+Much of the discussion is in forum posts, blog posts and preprints, which often haven't been peer-reviewed. New ideas appear there quickly, but readers have to do more of the checking themselves.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what the **forums** are for and how they differ.

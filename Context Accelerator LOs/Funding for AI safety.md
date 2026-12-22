@@ -64,7 +64,7 @@ Why would anyone fund a project that may well fail? This is how Coefficient Givi
 
 - [[../Lenses/Coefficient Giving - Hits-based giving (idea and principles)|Hits-Based Giving (Coefficient Giving)]]
 
-Next, does it matter if one funder is much larger than the rest? Jack Lewars argues for having several large funders, and also goes through the arguments against. He advises donors and manages a fund himself, so he could gain if money were spread more widely. GiveWell, which he also discusses, funds global health charities.
+Next, does it matter if one funder is much larger than the rest? Jack Lewars argues for having several large funders, and also goes through the arguments against. He advises donors and manages a fund, and says in the full post that this gives him a conflict of interest. GiveWell, which he also discusses, funds global health charities.
 
 - [[../Lenses/Lewars - One dominant funder or several|Two Coefficient Givings beat one twice as big (LessWrong)]]
 
