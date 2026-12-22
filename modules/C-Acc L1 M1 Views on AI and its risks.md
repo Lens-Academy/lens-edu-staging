@@ -21,9 +21,6 @@ source:: [[../Learning Outcomes/Three doctrines on AI's future]]
 source:: [[../Learning Outcomes/Disagreement in a pre-paradigmatic field]]
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M1 - Perspectives and disagreements - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M1 - Perspectives and disagreements]]
 
 ## Lens:
