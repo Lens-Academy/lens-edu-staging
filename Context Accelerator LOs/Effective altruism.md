@@ -78,7 +78,6 @@ If the argument about future catastrophes and present harms is new to you, these
 If you'd like to hear from someone else in AI safety about identifying with the movement, this is a short post by Neel Nanda, a researcher at Google DeepMind who considers himself an effective altruist.
 
 - Optional: [[../Lenses/Nanda - On identifying as an effective altruist|On identifying as an effective altruist (Neel Nanda)]]
-- Optional: [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]
 
 The cards below add more reporting, and two pieces by people with a stake in the movement or its funders.
 
@@ -184,7 +183,7 @@ A passing answer could be: "Those who object say that a small group of donors ge
 
 #### Question: Open
 id:: 48ffc637-0b56-442e-9ed9-549ebdf7f982
-content:: Maya and Leo both work full-time on AI safety, and both have had grants from a funder with ties to effective altruism. Maya considers herself an effective altruist and Leo doesn't. Give one reason that someone like Maya might have, and one that someone like Leo might have. Answer in two sentences.
+content:: Maya and Leo both work full-time on AI safety. Maya considers herself an effective altruist and Leo doesn't. Give one reason that someone like Maya might have, and one that someone like Leo might have. Answer in two sentences.
 assessment-instructions:: Score out of 100.
 - 50: A reason to identify with the movement, any one of: she agrees with its central ideas, such as comparing causes and acting on the answer; those ideas are why she chose to work on AI safety; she values or respects the people in it, or takes part in its events or groups; she also supports its other causes, or gives money in the way it recommends.
 - 50: A reason not to, any one of: he came to worry about AI in another way, such as concern for people alive today or an interest in the technical problem; he cares about AI safety but not the movement's other causes; he disagrees with some of its ideas or priorities, or sees problems in its community; he doesn't want to be associated with its controversies, such as FTX, or with how the label is used in politics; he would rather not take on the label of any movement.
