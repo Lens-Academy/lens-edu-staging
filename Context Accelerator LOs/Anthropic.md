@@ -75,7 +75,7 @@ This news report covers the February 2026 rewrite of the Responsible Scaling Pol
 
 - [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]
 
-If you want more detail on the rewrite and didn't read this assessment by two researchers in Module 4, read it here.
+If you want more detail on the February version and didn't read this assessment by two researchers in Module 4, read it here.
 
 - Optional: [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
