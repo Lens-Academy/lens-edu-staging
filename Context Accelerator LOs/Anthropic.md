@@ -99,39 +99,28 @@ The cards cover the other main safety news of 2026, and what going public could 
 id:: 0f20add5-f98b-4e99-9e7f-426e0fb6c1f3
 level:: basic
 content:: Anthropic says that advanced AI could be very dangerous, and it also builds some of the most capable AI models. As the company explains it, how is building them supposed to reduce the risk?
-example-answer:: Anthropic is betting that powerful AI will be built whether or not it takes part, so it's better to have a developer that worries about the dangers among the leaders. From there it says that it can do safety research on the most capable models, set an example that other companies follow, and influence the rules for AI.
-assessment-instructions:: Target mental model: Anthropic's strategy, as it describes it, is a bet that a company worried about the dangers of AI can make things go better by building it at the frontier than by staying out. The bet rests on powerful AI probably being built anyway. Being at the frontier is supposed to help by letting the company do safety research on the most capable models, set an example for other developers, or inform and influence policy. A correct answer gives the idea that taking part at the frontier is meant to be safer than leaving it to others, with at least one way it is supposed to help. The answer doesn't need to say whether the bet is a good one, and isn't marked up or down for a view on that.
+example-answer:: Anthropic thinks that powerful AI is probably coming whether or not it takes part, so it's better to have safety-focused developers among the leaders. As one of them, it says that it can do safety research on the most capable models, set an example that other companies follow, and help bring about good rules for AI.
+assessment-instructions:: Target mental model: Anthropic's strategy, as it describes it, is to be one of the leading developers and use that position to make AI safer, because powerful AI is probably coming anyway. Being at the frontier is supposed to help by letting the company do safety research on the most capable models, set an example for other developers, or inform and influence policy. A correct answer gives at least one way that being a leading developer is supposed to help. It doesn't need to say whether the strategy works, and isn't marked up or down for a view on that.
+#### Question: Choice
+id:: 2abdc8ee-a448-4909-9b6d-939eaf8e8585
+content:: Anthropic is a public benefit corporation. What does this legal form ask of the company's directors?
+options::
+- [x] To weigh its public mission as well as its shareholders' interests
+- To put its public mission first whenever shareholders would lose out
+- To spend a set share of its profits on projects that serve the public
+- To get a regulator's approval for decisions that affect the public
+shuffle:: true
 
 #### Question: Open
-id:: 5c58c554-334e-4775-bfb3-94bb730534ef
-content:: Some critics accept that Anthropic is more careful than its rivals, and still think that it shouldn't be building ever more capable AI. What reason could they give? And how might a supporter of Anthropic reply? Answer in two or three sentences.
+id:: 9a4716ba-701b-41eb-80cf-b0f345a6c4fe
+content:: What is Anthropic's Responsible Scaling Policy for? And as of December 2026, what does it say that Anthropic will do if it can't yet show that one of its most capable models is safe enough? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: A critic's reason that holds even if Anthropic is the most careful developer, any one of: no company yet has a credible plan for controlling superintelligence, so building towards it is an unacceptable risk whoever does it; another strong competitor speeds up the race, whatever its intentions; its reputation for safety brings talent, money or trust to building the dangerous thing; competition and commercial pressure will wear its care down over time. Doesn't count if the reason is only that Anthropic is no more careful than others, which the question sets aside.
-- 50: A supporter's reply that answers the reason given, any one of: powerful AI is coming anyway, so if Anthropic stopped, less careful developers would lead; some of the safety research needed to control such systems can only be done on models near the frontier; a leading company can pull others towards safer practices or help get rules passed that bind everyone. Doesn't count if the reply is only that the critics are wrong or that the risk isn't real.
+- 50: What it's for, any one of: managing the risk of catastrophe from the company's models; making safeguards stronger as models become more dangerous; setting out how the company assesses risks and decides whether to develop or release a model.
+- 50: What it says Anthropic will do: it promises to delay the model in some situations but not in all of them. Any one of these is enough: it promises a delay only in some situations; whether it promises a delay depends on where its competitors stand; outside the situations it names, it would strongly consider pausing but doesn't promise to. The answer doesn't need to say which situations. Give 25 if the answer says only that it will delay or pause, or only that it will consider doing so.
 
-The answer isn't marked up or down for which side it prefers.
+Facts: This is version 3.4 of the policy, current in December 2026. Until February 2026 the policy promised a pause whenever the required safeguards weren't in place.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They could say that nobody knows how to control superintelligence yet, so even the most careful company is taking a risk it has no right to take. A supporter might reply that others will build it anyway, so it's better if a careful company is among the leaders."
-
-#### Question: Choice
-id:: 76c643cc-92c3-452d-ba9b-71b93b4fb74e
-content:: Suppose Anthropic has a model past its threshold for automating AI research, and can't yet argue strongly that the risk of catastrophe is contained. A rival with weaker safeguards is about to release a similar model. As of December 2026, what does Anthropic's Responsible Scaling Policy say that it would do about its own model?
-options::
-- [x] Strongly consider pausing, without promising to do so
-- Delay it until it can argue strongly that the risk is contained
-- Delay it until the rival has strong safeguards in place too
-- Go ahead without a delay, so that the rival doesn't lead
-shuffle:: true
-
-#### Question: Choice
-id:: af78ece8-0ec8-46f1-bec7-b8342a9585a0
-content:: Suppose Anthropic has a model past its threshold for automating AI research, and clear evidence that no competitor will have one like it soon. It can't yet argue strongly that the risk of catastrophe is contained. As of December 2026, what does its Responsible Scaling Policy commit it to do?
-options::
-- [x] Delay the model until it can argue that, or until its lead is gone
-- Delay the model until it can argue that, even if its lead is gone
-- Delay the model's public release, but carry on developing it
-- Consider a delay, but decide each case on its merits
-shuffle:: true
+A passing answer could be: "It's the company's own policy for keeping the risk of catastrophe down as its models get more powerful. It promises to delay a model in some situations, depending on what competitors are doing, and otherwise says that it would seriously consider pausing."
 
 #### Question: Open
 id:: c3a8ace1-ba99-4be1-9e57-19d7012f6969

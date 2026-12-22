@@ -84,14 +84,14 @@ Facts: views as stated from 2023 to 2026. Accept another view that the person ha
 
 #### Question: Open
 id:: c3e58a01-0491-48ff-af6b-f08cb0915291
-content:: Suppose the leading AI companies agree among themselves to stop training more capable models for six months. How would Eliezer Yudkowsky probably judge this plan, and what would Paul Christiano probably most want the six months to be used for? Answer in two or three sentences.
+content:: Suppose the leading AI companies agree to stop training more capable models for six months. What would Paul Christiano probably most want the time to be used for, and why? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: Yudkowsky would probably find it far from enough, with a reason that fits his views, any one of: it is voluntary and covers only some developers, while he wants a binding international treaty; it is short, and alignment won't be solved in six months; a partial measure only delays the outcome. Accept that he might welcome it as a first step, if the answer says that he'd find it inadequate.
-- 50: Christiano would probably want the time used to make it possible to slow or stop later, when it matters most, any one of: ways to notice and measure danger; ways to verify what companies are doing; rules or agreements that let companies and countries slow down together; security strong enough to prevent the theft of models and algorithms. Also accept safety research, or using today's AI to help society prepare.
+- 60: What he'd want it used for, any one of: building the ability to slow down later, when it matters most; ways to notice and measure danger; ways to check what companies are doing; rules or agreements that let companies and countries slow down together; security that prevents the theft of models and algorithms; safety research; using today's AI to help society prepare.
+- 40: A reason that fits his views and the use given, any one of: further progress may soon look too risky, and we couldn't slow down effectively if we needed to; companies would race each other, or a rival could use stolen models; today's safety methods can't be relied on yet; society hasn't had time to adapt.
 
-Facts: neither is known to have commented on this exact plan, so accept "probably". In 2023 Yudkowsky said that a proposed six-month pause was better than none but asked for too little, and he didn't sign the letter calling for it. In June 2026 he still wanted a treaty that halts progress worldwide. Christiano's view is from his November 2026 lectures.
+Facts: he gave these views in lectures in November 2026. He isn't known to have commented on this exact plan, so accept "probably".
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Yudkowsky would say it's nowhere near enough: it's voluntary and short, and he wants a treaty that halts development everywhere. Christiano would want the time spent on building the ability to slow down later, such as ways to check on companies and better security."
+A passing answer could be: "He'd want it spent on building the ability to slow down later, such as ways to measure danger and better security, because at the moment we couldn't slow down even if AI clearly became too risky."
 
 #### Question: Choice
 id:: 5b6c9bea-3977-47c2-b59b-e01a86fcbdac
