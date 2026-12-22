@@ -22,6 +22,7 @@ This community is behind some well-known findings about how AI systems treat peo
 - misinformation and deepfakes: false or abusive content made or spread with AI
 - accountability: who answers for harm, and whether people can challenge a decision
 - concentrated power: a few companies deciding how AI is built and used
+- environmental costs: the energy and water that data centers use
 
 **Methods:**
 - audits: testing a system for errors and unequal results, often from outside the company
@@ -36,14 +37,14 @@ This community is behind some well-known findings about how AI systems treat peo
 - model cards (proposed in 2018): short documents on a model's uses, limits and test results
 
 **AI ethics and AI safety:**
-- shared ground: openness about AI systems, independent testing, and holding companies responsible
+- shared ground: transparency about AI systems, independent testing, and holding companies responsible
 - priorities: which harms should get the most attention and money
 - mutual criticism: some in each say that the other's concerns are overstated or matter less
 - cooperation: a 2024 open letter asking AI companies to protect outside researchers who test models
 
 %% Not covered here: whether attention to existential risk distracts from present harms ([[Present harms vs. x-risk]]); what "AI ethics" and "responsible AI" mean as labels ([[AI safety terminology]]); the claim that talk of AI risk is hype ([[AI risk as hype]]). %%
 
-%% Why this node, and why these parts: Learners in AI safety hear about the AI ethics community mostly through its arguments with AI safety, and often know little about what it does. So three of the four lists are about its own work: what it is concerned about, how it works, and results that people in it often cite. The results include things that changed, not only problems found. The relationship is one short list with shared ground first, one point each on priorities and mutual criticism, and one real example of cooperation. The argument about distraction belongs to Present harms vs. x-risk. The course is made by people in AI safety, so the text says what both sides criticize and doesn't rank present and future harms. Few names: Gender Shades is the only study named, because people refer to it by name, and no person or organization is on a list. Left out: Timnit Gebru's departure from Google and the "stochastic parrots" paper (the first is a dispute about an employer, the second is in AI capabilities skepticism), the TESCREAL critique, and environmental costs as a list item, though the marking accepts them. %%
+%% Why this node, and why these parts: Learners who come to AI through AI safety may hear about the AI ethics community mainly through its arguments with AI safety, and not know what it does. So three of the four lists are about its own work: what it is concerned about, how it works, and results that people in it often cite. The results include things that changed, not only problems found. The relationship is one short list with shared ground first, one point each on priorities and mutual criticism, and one real example of cooperation. The argument about distraction belongs to Present harms vs. x-risk. The course is made by people in AI safety, so the text says what both sides criticize and doesn't rank present and future harms. Few names: Gender Shades is the only study named, because people refer to it by name, and no person or organization is on a list. Left out: Timnit Gebru's departure from Google and the "stochastic parrots" paper (the first is a dispute about an employer, the second is in AI capabilities skepticism), and the TESCREAL critique. %%
 
 ## Self-check
 How well do you know what the AI ethics community works on and how?
@@ -61,11 +62,11 @@ Start with one well-known finding. This article from the University of Californi
 
 - [[../Lenses/Manke - Racial bias in a health care algorithm|Widely used health care prediction algorithm biased against black people (UC Berkeley)]]
 
-Next, two methods: auditing systems from outside, and documenting datasets and models. Rachel Thomas, a data ethics researcher, wrote this in 2020 in praise of Timnit Gebru, who worked on all the projects it describes. The first of them, Gender Shades, tested software that guesses a person's gender from a photo.
+Next, two methods: auditing systems from outside, and documenting datasets and models. Rachel Thomas, a data ethics researcher, wrote this in 2020 in praise of Timnit Gebru, who worked on most of the projects it describes. The first of them, Gender Shades, tested software that guesses a person's gender from a photo.
 
 - [[../Lenses/Thomas - Audits, datasheets and model cards|Audits, datasheets and model cards (The Gradient)]]
 
-These parts of a 2022 essay are about labor. The authors are a former Amazon driver and two researchers, and they argue that their own field should pay more attention to the workers behind AI. The last part covers how researchers can work together with them.
+These parts of a 2022 essay are about labor. The authors are a former Amazon driver and two researchers, and they argue that AI ethics should pay more attention to the workers behind AI. The last part covers how researchers can work together with them.
 
 - [[../Lenses/Williams, Miceli and Gebru - Labor behind AI|The Exploited Labor Behind Artificial Intelligence (Noema)]]
 
@@ -114,7 +115,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: ac48bb78-7602-4d2e-8e84-111b14e2e960
-content:: Researchers published the error rates of three companies' face-analysis software, which worked much better for some groups of people than for others. When they tested the companies' new versions about a year later, what did they find?
+content:: Researchers published the error rates of three companies' face-analysis software, which worked much better for some groups of people than for others. When they later tested the companies' new versions, what did they find?
 options::
 - [x] The gaps between groups had become smaller
 - The gaps between groups had stayed the same
