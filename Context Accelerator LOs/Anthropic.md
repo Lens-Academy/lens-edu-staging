@@ -62,24 +62,24 @@ How well do you know Anthropic: who controls it, what its safety policy commits 
 ## Helpful first
 
 ## Lenses
-Does a safety-focused company at the frontier lower the risk from AI or add to it? Start with Anthropic's own case, put by its CEO, Dario Amodei, in November 2026. Read from the start to the heading "Proposed Principles for AI Legislation". Notice what he thinks a leading company can change, and what drawbacks he sees.
+Does a safety-focused company at the frontier lower the risk from AI or add to it? Start with Anthropic's own case, from its CEO. Read up to "Proposed Principles for AI Legislation", and notice what he thinks a leading company can change, and what drawbacks he sees.
 
 - [We Must Pace the Frontier, Part 2 (Dario Amodei)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 
-Next, a critic's case, from Nate Soares, president of the Machine Intelligence Research Institute. Read from the start to the bold line that begins "This is not what it would look like". Notice what he thinks a company in this position has to do, and how he judges Anthropic by that.
+Nate Soares, president of the Machine Intelligence Research Institute, puts a critic's case. Read up to the bold line beginning "This is not what it would look like", and notice what he thinks such a company has to do.
 
 - [Anthropic is not living up to its ideals (Nate Soares)](https://so8res.substack.com/p/anthropic-is-not-living-up-to-its)
 
-Each side also has a shorter piece on points these two leave out. Read both if you couldn't yet explain the two lists of arguments above. The first is Anthropic's own account, from 2023; the second is a critical statement released the day before its shares began trading.
+If you couldn't yet explain the two lists of arguments above, read one more short piece from each side: Anthropic's own account from 2023, then a November 2026 announcement by its critics.
 
 - Optional: [[../Lenses/Anthropic - The role of frontier models in empirical safety|The role of frontier models in empirical safety (Anthropic)]]
 - Optional: [Anthropic is Not a Safe AI Company (Center for AI Safety)](https://safe.ai/news/anthropic-is-not-a-safe-ai-company)
 
-Who could make Anthropic change course? This news report from October 2026 covers each part of its control structure. Notice who can overrule whom.
+Who could make Anthropic change course? In this October 2026 news report, notice who can overrule whom.
 
 - [Who's really in charge at Anthropic after the IPO? (TechCrunch)](https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/)
 
-Researchers at GovAI, a governance research institute, weigh up the February 2026 rewrite of the scaling policy. If you read this in Module 4, go back only to "Reasons to be concerned" and "Reasons to be more positive".
+Two researchers at GovAI weigh up the February 2026 rewrite of the scaling policy. If you read this in Module 4, reread only the two sections of reasons, for and against.
 
 - [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
@@ -89,7 +89,7 @@ For when the policy commits Anthropic to delay, read its own text: Appendix A, o
 
 The cards take the four items in Anthropic's 2026 safety record in order.
 
-- Going further: [Anthropic did not call for a pause on AI (Andrea Miotti and Gabriel Alfour)](https://www.lesswrong.com/posts/zgi6RijdKSpQPYemB/anthropic-did-not-call-for-a-pause-on-ai): two campaigners from ControlAI, which works to prevent superintelligence, give a critical reading of the June statement. Read the whole post.
+- Going further: [Anthropic did not call for a pause on AI (Andrea Miotti and Gabriel Alfour)](https://www.lesswrong.com/posts/zgi6RijdKSpQPYemB/anthropic-did-not-call-for-a-pause-on-ai): a critical reading of the June statement from ControlAI, a nonprofit that campaigns for a ban on superintelligence. Read the whole post.
 - Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: the company's own account of the break-ins it disclosed in July. The lens shows its summary and "Our analysis of Claude's behavior".
 - Going further: [Anthropic is pausing the release of advanced AI models to improve safety (CNN)](https://keyt.com/news/money-and-business/cnn-business-consumer/2026/11/30/anthropic-is-pausing-the-release-of-advanced-ai-models-to-improve-safety/): a short news report on the November steps.
 - Going further: [Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)](https://www.anthropic.com/news/risk-report-updates): the company's own summary of its December risk update. For the misalignment estimate, read from the start to "Automated R&D."
