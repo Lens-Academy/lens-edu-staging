@@ -68,7 +68,7 @@ Marc Andreessen is a venture capitalist and one of the best-known supporters of 
 
 - [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]
 
-Matthew Barnett, who has worked as an AI researcher, wrote this in January 2026 for readers who mostly worry about AI risk. Look for how he weighs delay against risk, and for what he thinks makes technology safer. The lens leaves out his argument about the far future.
+Matthew Barnett helped launch Mechanize, a company that aims to automate work with AI. He wrote this in January 2026 on a forum where many readers worry about AI risk. Look for how he weighs delay against risk, and for what he thinks makes technology safer. The lens leaves out his argument about the far future.
 
 - [[../Lenses/Barnett - Why delay is costly and AI gets safer through use|Why I reject the longtermist argument against accelerating AI (Matthew Barnett)]]
 
