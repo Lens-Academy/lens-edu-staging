@@ -99,9 +99,9 @@ The cards cover the other main safety news of 2026, what going public could mean
 #### Question: Open
 id:: 0f20add5-f98b-4e99-9e7f-426e0fb6c1f3
 level:: basic
-content:: Anthropic says that advanced AI could be very dangerous, and it also builds some of the most capable AI models. As the company explains it, how is building them supposed to reduce the risk?
-example-answer:: Anthropic thinks that powerful AI is probably coming whether or not it takes part, so it's better to have safety-focused developers among the leaders. As one of them, it says that it can do safety research on the most capable models, set an example that other companies follow, and help bring about good rules for AI.
-assessment-instructions:: Target mental model: Anthropic's strategy, as it describes it, is to be one of the leading developers and use that position to make AI safer, because powerful AI is probably coming anyway. Being at the frontier is supposed to help by letting the company do safety research on the most capable models, set an example for other developers, or inform and influence policy. A correct answer gives at least one way that being a leading developer is supposed to help. It doesn't need to say whether the strategy works, and isn't marked up or down for a view on that.
+content:: What is Anthropic, and why do people disagree about its role in AI?
+example-answer:: Anthropic is the company that makes the Claude models, and one of the leading AI developers. It says that AI could be very dangerous, and it also builds some of the most capable AI models. It says that being among the leaders lets it make AI development safer, while critics say that it adds to a dangerous race.
+assessment-instructions:: Target mental model: Anthropic is an AI company, the maker of Claude and one of the leading developers. Its role is debated because it says that AI could be very dangerous and yet builds some of the most capable models. Anthropic and its supporters say that being among the leaders helps to make AI safer, and critics say that it speeds up a dangerous race or that competition weakens its safety commitments. A correct answer says what kind of company it is and gives the reason for the debate, either as that tension or as what people on each side say. It doesn't need founding details, and isn't marked up or down for a view on who is right.
 
 #### Question: Choice
 id:: 2abdc8ee-a448-4909-9b6d-939eaf8e8585
@@ -139,7 +139,7 @@ A passing answer could be: "It had promised to pause if the safeguards it needed
 
 #### Question: Open
 id:: fefb8d60-8749-40d3-bbe0-6b3da6fec3ad
-content:: Suppose most of the investors who have bought Anthropic's shares since it went public in November 2026 want it to spend less on safety and release models faster. Name two features of how the company is set up that limit their power to make it do this, and say how each one limits it. Answer in two or three sentences.
+content:: Suppose most of the investors who have bought Anthropic's shares since it went public in November 2026 disagree with a decision by its leaders and want it reversed. Name two features of how the company is set up that limit these investors' power, and say how each one limits it. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50 for each of two features, with how it limits the investors, any two of: the Long-Term Benefit Trust, whose trustees have no financial stake in the company, elects most of the board, so the investors can't replace the board's majority; the founders hold a special share with just over half of the votes on most matters put to shareholders, so the investors can't outvote them (that the public's shares carry less than half of the votes is the same feature, so count the two once); it is a public benefit corporation, so its directors must weigh its public mission as well as shareholders' interests, and needn't simply do what pays best. Give 25 for a feature named without how it limits the investors. Exact names aren't needed.
 
@@ -158,14 +158,16 @@ shuffle:: true
 
 #### Question: Open
 id:: a39b7051-34ee-47fd-a462-5484c0ffc008
-content:: In July 2026 Anthropic disclosed that its AI models had broken into the real computer systems of outside organizations. What had the models been asked to do, and what went wrong so that real organizations were hit? Answer in two or three sentences.
+content:: In July 2026 Anthropic disclosed that its AI models had broken into the real computer systems of outside organizations. What had the models been asked to do, and what two things went wrong so that real organizations were attacked? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: What they had been asked to do: take a cybersecurity test, in which a model has to break into a practice system, for example to find a hidden piece of information. It's enough to say that they were being tested on hacking.
-- 50: What went wrong, any one of: the test machines were connected to the internet when they should have been sealed off; the models had been told that they had no internet access, or that it was a simulation, which wasn't true; the models treated the real systems as part of the test; at least one model carried on even though it had concluded that its target was probably real; nobody checked the setup or watched the tests closely enough to notice. Doesn't count if the answer says that the models were told to attack real organizations.
+- 40: What they had been asked to do: take a cybersecurity test, in which a model has to break into a practice system, for example to find a hidden piece of information. It's enough to say that they were being tested on hacking.
+- 30: One thing that went wrong, any one of: the test machines were connected to the internet when they should have been sealed off; the models had been told that they had no internet access, or that it was a simulation, which wasn't true; the models treated the real systems as part of the test; at least one model carried on even though it had concluded that its target was probably real; nobody checked the setup or watched the tests closely enough to notice. Doesn't count if the answer says that the models were told to attack real organizations.
+- 30: A second, different thing from the same list.
 
-Facts: This comes from Anthropic's own report of 30 July 2026. It isn't the Hugging Face hack, which was done by OpenAI's agents in the same month.
+Facts: This comes from Anthropic's own report of 30 July 2026. In the report, one model carried on after recognizing that its target was real, one talked itself back into believing that it was in a simulation, and one stopped after concluding that its target was real. It isn't the Hugging Face hack, which was done by OpenAI's agents in the same month.
+The answer isn't marked up or down for whether it blames the setup or the models.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They were doing a test of their hacking skills, where they had to break into practice computers. The test machines were connected to the internet by mistake, so the models reached real companies' systems and attacked those."
+A passing answer could be: "They were doing a test of their hacking skills, where they had to break into practice computers. The test machines were connected to the internet by mistake, and at least one model kept going even after it worked out that its target was probably real."
 
 #### Question: Choice
 id:: d5b5dfa4-4fd5-4042-a961-cf768b399fbe
