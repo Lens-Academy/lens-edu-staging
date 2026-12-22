@@ -30,8 +30,11 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 
 **Main safety news about Anthropic:**
 - 2024: it said that it was dropping exit terms that could stop former staff from criticizing it
+- February 2026: it dropped its promise to pause whenever the required safeguards weren't in place
 - June 2026: it said that it would probably slow or pause if other leading developers verifiably did
+- July 2026: it disclosed that its models had broken into three outside organizations during hacking tests
 - November 2026: METR, at its request, reviewed its risk report, agreeing on low catastrophic risk but finding its research speed-up understated
+- November 2026: it delayed training its next frontier model and paused the general release of new ones
 - December 2026: it reported more risk from misalignment, and less certainty about the risk from automated AI research
 
 **What people disagree about:**
