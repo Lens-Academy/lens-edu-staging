@@ -9,4 +9,4 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/claude-rsp-v3-4-clean-google-docs]]
 from:: ### Appendix A: Commitments Related to Competitors ^appendix-a-commitments-related
-to:: However, we will not necessarily delay AI development and deployment in this scenario. |
+to:: However, we will not necessarily delay AI development and deployment in this scenario.
