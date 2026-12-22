@@ -21,9 +21,6 @@ source:: [[../Lenses/C-Acc L1 M2 - What Do We Mean by Intelligence]]
 slug:: m2-2-why-people-disagree
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M2 - Why people disagree - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - The Three AI Pills]]
 
 ## Lens:
