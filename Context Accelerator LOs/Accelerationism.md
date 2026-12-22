@@ -60,7 +60,7 @@ Many people who want AI to move faster start from optimism about technology in g
 
 - [[../Lenses/Buterin - The case for technology and why AI may differ|My techno-optimism (Vitalik Buterin)]]
 
-Effective accelerationism is the best-known movement for speeding up AI. These parts of an essay from early 2024 by the writer Nadia Asparouhova, who is sympathetic to it, cover how it began, what it's for and against, and what its founders say about risk.
+These parts of an essay from early 2024 cover how effective accelerationism began, what it's for and against, and what its founders say about risk. The writer, Nadia Asparouhova, is sympathetic to it.
 
 - [[../Lenses/Asparouhova - What effective accelerationism is|Tech Strikes Back (The New Atlantis)]]
 
