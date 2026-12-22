@@ -1,0 +1,186 @@
+---
+id: cb0ab06e-ac84-47c1-997a-20fa3bb385e1
+priority: medium
+courses:
+  - "[[../courses/user-facing/Context Accelerator]]"
+---
+Know what accelerationism is: the view that technological progress, and AI in particular, should be sped up and not slowed down. Know the range of views it covers, from broad optimism about technology to the movement called effective accelerationism (e/acc), the main reasons people give for them, and where people who worry about AI risk disagree. Know how much influence these views had in late 2026, and that AI safety measures are also opposed for other reasons.
+
+These views come up in most arguments about AI rules and about slowing AI down, and some people close to the US government hold them. Knowing what supporters think, and why, helps you follow those arguments and talk with people who want AI to move faster.
+
+**What you'll be able to do:**
+- When asked, say in a sentence or two what accelerationism is, and how effective accelerationism differs from general optimism about technology.
+- Given one of the **reasons supporters give**, explain it in two or three sentences, in a way that a supporter would accept.
+- Given one of the **points of disagreement**, say in a sentence or two what each side thinks.
+- Given someone's objection to an AI safety measure, say whether it's an accelerationist reason, one of the **other reasons for opposing safety measures**, or both.
+- When asked, say in a sentence or two how much influence accelerationist views had in the US in late 2026.
+
+**Views that call for faster progress:**
+- techno-optimism: technology is the main source of human progress, so we need more of it
+- effective accelerationism (e/acc): a movement, started online in 2022, for growing technology and AI as fast as possible
+- the "tech right": people in US politics who want fast, lightly regulated AI and American leadership
+
+**Reasons supporters give:**
+- faster AI would bring cures and prosperity sooner, so delay costs lives
+- technology has done far more good than harm, and most past fears proved wrong
+- technologies become safer through use, not by being held back
+- AI is unlikely to cause a catastrophe
+- strict rules protect big companies, and give a few people control over AI
+- if the US slows down, China could take the lead
+
+**Points of disagreement:**
+- whether past technologies are a good guide to AI, which might escape human control
+- whether delay mainly costs lives, or could prevent a catastrophe that can't be undone
+- whether safety rules mostly protect big companies, or can be written so that they don't
+- whether slowing down means falling behind China, or can be agreed with it
+
+**Other reasons for opposing safety measures:**
+- commercial interests: rules can cost companies money or delay products
+- national security: fear of falling behind rival countries
+- doubts that AI will become powerful enough to be dangerous
+- objections to a particular rule, such as that it's vague or costly
+
+%% Not covered here: speeding up protective technologies first, or defensive acceleration ([[Differential technological development]]); whether slowing down would hand the lead to China ([[China and slowing down]]); the claim that talk of AI risk serves AI companies ([[AI risk as hype]]). %%
+
+%% Why this node, and why these parts: Learners keep meeting people who want AI to move faster, and often know the view only through its critics or its memes. The node says what the views are and why people hold them, in words that supporters would use, because that is what learners are least likely to have heard. The list of views runs from broad to specific, so that e/acc isn't taken for the whole. "AI is unlikely to cause a catastrophe" is a separate reason because some supporters rely on it and others don't. Replies are kept to one short list of disagreements that gives both sides at once, since Benefits vs. risks, Pause debate and China and slowing down cover the arguments in full. The last list is there because people often take all opposition to safety measures for accelerationism. It overlaps with the reasons on China, which the fourth ability allows for. How influential the views are goes in the readings and one ability, because it dates fast. We left out e/acc's ideas about thermodynamics and the view that AI could rightly succeed humanity, except for a line in a card, because many supporters don't hold them, and Why AI gets built covers the second. We also left out the older political and philosophical meanings of "accelerationism". %%
+
+## Self-check
+How well do you know what people who want AI to be developed faster think, and why?
+- I could explain their main reasons so that they'd agree with my account, say how the views differ from each other, and say who opposes AI safety measures for other reasons. → mastered
+- I know one or two of their reasons, but not the range of views or how influential they are. → check
+- I've come across the word "accelerationist" or "e/acc", but I couldn't say what these people think. → prime
+- It's new to me. → learn
+
+## Requires
+
+## Helpful first
+
+## Lenses
+Many people who want AI to move faster start from optimism about technology in general. Vitalik Buterin, who co-founded the cryptocurrency platform Ethereum, explains that optimism in this part of a 2023 essay. He then says why he makes an exception for AI, which many accelerationists don't.
+
+- [[../Lenses/Buterin - The case for technology and why AI may differ|My techno-optimism (Vitalik Buterin)]]
+
+Effective accelerationism is the best-known movement for speeding up AI. These parts of an essay from early 2024 by the writer Nadia Asparouhova, who is sympathetic to it, cover how it began, what it's for and against, and what its founders say about risk.
+
+- [[../Lenses/Asparouhova - What effective accelerationism is|Tech Strikes Back (The New Atlantis)]]
+
+Marc Andreessen is a venture capitalist and one of the best-known supporters of faster AI. In these sections of a 2023 essay he gives his view of who gains from AI rules, of China, and of what governments should do. He writes to persuade, and is blunt about people he disagrees with.
+
+- [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]
+
+Matthew Barnett, who has worked as an AI researcher, wrote this in January 2026 for readers who mostly worry about AI risk. Look for how he weighs delay against risk, and for what he thinks makes technology safer. The lens leaves out his argument about the far future.
+
+- [[../Lenses/Barnett - Why delay is costly and AI gets safer through use|Why I reject the longtermist argument against accelerating AI (Matthew Barnett)]]
+
+Last, a short section of an NPR guide from September 2026 on who holds these views in US politics. Since then, President Trump has repeated that he opposes slowing AI down. Leading the Future, the political group it mentions, was outspent in the November elections by groups that support AI safety rules. In a September poll by Quinnipiac University, 5% of US adults wanted powerful AI to be developed faster, and 77% wanted it slowed or stopped until its safety can be evaluated.
+
+- [[../Lenses/McQue - Effective accelerationists and the tech right|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
+
+The cards below add a founding text of e/acc and a closer look at the politics.
+
+- Going further: [[../Lenses/Jezos and bayes - Notes on e-acc principles and tenets|Notes on e/acc principles and tenets (Beff Jezos and bayes)]]: two of the founders set out the ideas behind the movement in 2022, drawing on physics and evolution. They include the view that intelligence needn't stay biological, which not all supporters of faster AI share.
+- Going further: [[../Lenses/Leicht - Accelerationists in US politics|Failing the Future (Anton Leicht)]]: a policy writer who wants supporters of AI progress to succeed argues, in April 2026, that their political strategy isn't working. The lens shows the opening and the first section.
+
+## Tests
+#### Question: Open
+id:: a740c8df-44e8-4a3a-bf20-7997b6798632
+level:: basic
+content:: What do accelerationists think about how fast AI should be developed, and what are two of the main reasons they give?
+example-answer:: They think that AI should be developed faster, and that efforts to slow it down mostly do harm. They say that faster AI would bring cures and prosperity sooner, so delay costs lives, and that technologies become safer by being used and improved, not by being held back.
+assessment-instructions:: Target mental model: Accelerationists think that AI, and usually technology in general, should be developed faster and not slowed down. A correct answer says this and gives any two of their main reasons, in any words: benefits such as cures and economic growth would come sooner, so delay costs lives; technology has done far more good than harm in the past; technologies become safer through use; an AI catastrophe is unlikely; strict rules protect big companies or put control of AI in few hands; if the US or democracies slow down, China could take the lead. Don't reward or penalize a view on whether they're right.
+
+#### Question: Open
+id:: ae5c9fa0-dbc0-41d0-9c2b-7ec13d5a992f
+content:: Two people both say that technology is the main reason why life has improved over the past 200 years. One is a techno-optimist who supports some safety rules for the most powerful AI. The other is part of effective accelerationism (e/acc). What would the second person probably say about those rules, and why? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 40: The person would probably oppose the rules, or be much more doubtful about them than the first person. Accept an answer that they'd accept only very light rules.
+- 60: Why, any one of: AI and growth should go as fast as possible, and rules slow them down; delay costs lives or benefits; people learn to make technology safe by building and using it; free competition finds better solutions than central control or regulators do; rules would favor big companies or concentrate power over AI; fear shouldn't guide technology; the risks are exaggerated.
+
+An answer that they don't care about safety at all isn't a reason: the founders of e/acc have said that they support work on making AI reliable.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They'd probably oppose the rules. They think AI should advance as fast as possible, and that open competition deals with problems better than regulators can."
+
+#### Question: Choice
+id:: f942a566-8be7-4cfb-8888-3c14413231d8
+content:: Who do supporters of effective accelerationism (e/acc) mostly want to be in charge of how AI develops?
+options::
+- [x] No one in particular: many developers competing freely
+- A few leading companies with a good safety record
+- A national project run by the US government
+- An international body that all major countries join
+shuffle:: true
+
+#### Question: Open
+id:: d3bc39db-f81d-4703-b330-69b42f2e2477
+content:: Supporters of faster AI often point to cars, planes and anesthesia. What do they think these examples show about how to make AI safe? And why do people who worry about AI risk doubt that AI will follow the same pattern? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What the examples show, according to supporters: technologies become safer when people use them, see what goes wrong and fix it, so holding AI back would interrupt the process that makes it safer. Any clear statement of learning by use is enough.
+- 50: The doubt, any one of: a failure of very powerful AI could be too large to recover from, so there might be no chance to learn from it; AI might act on goals of its own, resist correction or escape human control, which cars and planes can't; AI might hide its problems, or behave well until it's powerful; AI may improve too fast for fixes to keep up; much of the safety of planes and medicines also came from rules and from testing before use.
+
+Don't reward or penalize a view on who is right.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They think it shows that technology gets safer when it's widely used and its problems are fixed. People who worry about AI say that one failure of a very powerful AI could be impossible to recover from."
+
+#### Question: Open
+id:: 21ec92d2-2335-4a79-94f7-f3d4683b2e03
+content:: Lina thinks there's a real chance that advanced AI could cause a catastrophe. She still wants AI to be developed faster. Give two different reasons that someone like her could have. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: One reason, any one of: the lives that AI could save, or the wealth it could bring, are worth the risk; she thinks slowing down wouldn't reduce the risk much; technologies become safer through use, so going on is the way to find and fix the dangers; if careful developers or democracies slow down, less careful ones or rival countries take the lead; rules strong enough to slow AI would put too much power in a few hands, which is a danger too; faster progress brings defenses against other dangers, or against dangerous AI, sooner; AI could help to prevent other catastrophes, such as pandemics.
+- 50: A second, different reason from the same list.
+
+Doesn't count: that she doesn't believe in the risk after all.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "She may think that the diseases AI could cure would kill far more people if it came later. She may also think that slowing down in one country would only let others get ahead, without making AI safer."
+
+#### Question: Open
+id:: a904c998-699e-4b98-bd16-5bae62a8dffe
+content:: Some accelerationists agree that criminals could misuse powerful AI, but they still want anyone to be able to build and use it. What danger do they see in letting only a few approved companies or agencies have it? And what do people who want tighter limits say in reply? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The danger they see, any one of: a few companies or officials would hold too much power over everyone else; that power could be used for surveillance, censorship or political control; the approved companies would be protected from competition; people outside the group couldn't defend themselves, or couldn't check what the few are doing; central control makes worse decisions than many people trying different things.
+- 50: A reply, any one of: if everyone has very powerful AI, one criminal, group or careless developer could cause great harm; attacks may be easier than defense, so spreading AI widely could help attackers more; once a model has been released to everyone, it can't be taken back; limits can apply to only the few most powerful systems, and leave the rest open; the few can be held in check by laws, courts or independent inspectors.
+
+Don't reward or penalize a view on who is right.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They worry that a small group with sole access to powerful AI could dominate everyone else. People who want limits say that some AI could be so dangerous that a single person misusing it could do enormous harm."
+
+#### Question: Open
+id:: 08aa7a37-7ffb-4805-b5e0-904adc05cf7f
+content:: An accelerationist and an AI safety researcher both hope that AI will cure many diseases, and both care about people who are ill now. The first wants AI to go faster and the second wants it to slow down. Name two things they might disagree about that would explain this. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: One disagreement, any one of: how likely AI is to cause a catastrophe; whether slowing down would make a catastrophe less likely; whether AI is like earlier technologies, or could escape human control; whether problems with AI can be fixed after they appear; how much a loss that can't be undone, or the lives of future people, should count against lives lost to delay; whether other companies or countries would go ahead anyway; whether the cures need the most powerful AI; whether governments can be trusted to make good rules.
+- 50: A second, different disagreement from the same list.
+
+Doesn't count: whether curing diseases is a good thing, or whether the other person cares.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They may disagree about how likely it is that AI causes a disaster. They may also disagree about whether slowing down would help, or would only delay the cures."
+
+#### Question: Choice
+id:: a3a689cb-3688-40bb-9693-ff7fb96f6d00
+content:: As of December 2026, how much support did developing AI faster have in the US?
+options::
+- [x] Strong support in the White House, and little in public polls
+- Strong support in the White House, and in public polls too
+- Little support in the White House, and strong support in public polls
+- Little support in the White House, or in public polls
+shuffle:: true
+
+#### Question: Open
+id:: e4462305-6b2e-47f1-a204-a2c78026cac2
+content:: When a new AI safety law is proposed, some of the people who oppose it have no general wish to see AI go faster. Give two other reasons that people have for opposing such laws, and for each, say who might have it. Answer in two or three sentences.
+assessment-instructions:: Score out of 100. For each reason, give 35 for the reason and 15 for a plausible holder.
+- 50: One reason with a holder, any one of: it would cost money or delay products (AI companies, investors, companies that use AI); it could weaken the country against its rivals (military or security officials, politicians); AI isn't, and won't soon be, powerful enough to be dangerous, so the law isn't needed (some researchers); this law is badly written, too vague, too costly or aimed at the wrong thing (lawyers, small companies, universities, or people who favor other safety rules); it draws attention from harms that AI is causing now (some AI ethics researchers or campaigners); rules should be made at another level, such as nationally and not by each state (companies, some lawmakers).
+- 50: A second, different reason with a holder, from the same list.
+
+Don't reward or penalize a view on whether the reasons are good.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "An AI company might oppose it because it would raise costs and delay its products. A researcher who thinks that today's AI is far from dangerous might see no need for it."
+
+#### Question: Choice
+id:: d92d07dd-2c9f-4951-815c-17f2e4c0ee10
+content:: A professor opposes a law on catastrophic AI risk. She says: "Language models are useful tools, but this technology won't lead to machines that could threaten humanity. The law deals with a danger that isn't coming." What is her objection mainly based on?
+options::
+- [x] Doubt about how powerful AI will become
+- The view that delay costs lives
+- Fear of losing a race with rival countries
+- Distrust of rules that favor big companies
+shuffle:: true
