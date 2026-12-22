@@ -57,11 +57,11 @@ When you see news about a US measure on AI, how well can you tell what it does a
 ## Helpful first
 
 ## Lenses
-What do US rules ask of the companies building the most capable models, and who sets them? Start with a law firm's overview from November 2026. Read "US federal AI safety measures remain limited but are evolving" and "State AI safety laws are beginning to impose mandatory obligations" for how the two levels of government compare.
+Who sets the rules for frontier AI in the US? Start with a law firm's overview from November 2026. Read "US federal AI safety measures remain limited but are evolving" and "State AI safety laws are beginning to impose mandatory obligations".
 
 - [Emerging Frontier AI Safety Requirements (Baker McKenzie)](https://www.bakermckenzie.com/en/insight/publications/2026/11/united-states-emerging-frontier-ai-safety-requirements)
 
-The overview leaves out the December 2025 order on state AI laws. Four Carnegie researchers, mostly skeptical of it, discussed it that same week. Read "What does this EO do?" and "What motivated it?" for the steps it sets in motion and what they depend on.
+The overview leaves out the December 2025 order on state AI laws. Four Carnegie researchers, mostly skeptical of it, discussed it days later. Read "What does this EO do?" and "What motivated it?".
 
 - [The Most Likely Outcomes of Trump's Order Targeting State AI Laws (Carnegie)](https://carnegieendowment.org/emissary/2025/12/ai-trump-order-state-law-what-to-know?lang=en)
 
@@ -69,7 +69,7 @@ The next two readings take opposite sides on overriding state laws. Daniel Castr
 
 - [Why Objections to Federal Preemption of State AI Laws Are Wrong (ITIF)](https://itif.org/publications/2025/11/24/why-objections-to-federal-preemption-of-state-ai-laws-are-wrong/)
 
-Noah Knapp, writing in October 2026, puts the case against, with a House bill as his example. Stop where he turns to who pays for duties placed on states. He describes two kinds of preemption; they don't match the four options above one for one.
+Noah Knapp puts the case against (October 2026). Stop where he turns to who pays for duties placed on states. His two kinds of preemption don't match the four options above one for one.
 
 - [The Hidden Costs of AI Preemption (The Regulatory Review)](https://www.theregreview.org/2026/10/07/knapp-the-hidden-costs-of-ai-preemption/)
 
