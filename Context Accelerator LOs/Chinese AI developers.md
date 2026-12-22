@@ -179,16 +179,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Most of them are privately owned and compete with each other. But funds linked to the state have bought stakes in most of them, and their chatbots have to follow the government's rules on political content."
 
-#### Question: Choice
-id:: e2e6efe0-5d49-493f-98af-1738024e1c0d
-content:: What does a company in China have to do before it offers an AI chatbot to the general public there?
-options::
-- [x] Pass a security assessment that covers political content
-- Show that the model can't escape human control
-- Publish the model's weights so that others can check it
-- Train the model only on chips that were made in China
-shuffle:: true
-
 #### Question: Open
 id:: 437160d9-9b8b-438b-9083-86393ca9bda1
 content:: In December 2026 DeepSeek published a policy on releasing its models. What does it say will happen if a new model is among the most capable in the world in a dangerous area, such as cyberattacks? And what is one reason why outsiders can't be sure how well the policy will work? Answer in two or three sentences.
@@ -199,13 +189,3 @@ assessment-instructions:: Score out of 100.
 Facts: DeepSeek itself says that its limits rest mainly on expert judgment and that there's no consensus yet on where they should be. The policy covers four areas: cyberattacks, chemical and biological threats, harmful manipulation, and loss of control. Companies elsewhere also set and judge their own safety policies.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It says that it won't publish the weights unless it has documented a margin of safety. But it's a voluntary policy, and DeepSeek decides for itself whether the margin is big enough."
-
-#### Question: Open
-id:: 340ba1e4-4da2-47a0-9e43-a3be6d0252a9
-content:: In October 2026 the Chinese company Moonshot AI said that it had removed data related to hacking from the training of its new model. In December a UK government institute found that this model was about as good at attacking test networks as a leading US model released about four months before it. How could both be true? Give one explanation. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: One explanation, any one of: hacking draws on general skills, such as coding, reasoning and working through many steps, which the model still learned; the model might have been even better at hacking without the change, so the change could have reduced its skill without removing it; the model is more capable overall than earlier ones, which outweighs the removed data; some material that helps with hacking may have remained in the training data, for example in ordinary text about computers and security; the company and the institute tested different things. Doesn't count if the only explanation is that one of them is lying.
-
-Facts: The model is Kimi K3.1 Pro. In Moonshot's own test it solved 81% of hacking tasks, against 90.5% for a version trained without the change. The UK's AI Security Institute compared it with Claude Mythos 5, on networks without active defenders.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Hacking is mostly good coding and problem-solving, and the model still learned those. Without the change it might have been even better at it."
