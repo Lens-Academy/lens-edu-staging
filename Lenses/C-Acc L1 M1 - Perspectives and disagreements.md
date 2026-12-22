@@ -115,7 +115,7 @@ content::
 
 If you'd like to explore these problems further, here are three essays with three different perspectives:
 
-<card>[[../Lenses/ojorgensen-disagreements-about-alignment-why-and-how-we-should-try-to-solve-them]]</card>
+<card allow-external>[[../Lenses/ojorgensen-disagreements-about-alignment-why-and-how-we-should-try-to-solve-them]]</card>
 > This one explores why we should not expect fundamental disagreements in AI alignment to resolve themselves through ordinary scientific progress. And what the research community could do about it.
 
 <card>[[../Lenses/dai-legible-vs-illegible-ai-safety-problems]]</card>
