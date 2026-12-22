@@ -137,12 +137,12 @@ A passing answer could be: "A license can be refused, but this is only a filing:
 
 #### Question: Choice
 id:: 2155a01c-d478-4876-88a8-18e88503ffd1
-content:: From 2028, Illinois's AI safety law makes the largest developers hire an independent outside auditor every year. What does the law ask the auditor to judge?
+content:: From 2028, Illinois's AI safety law makes the largest developers hire an independent outside auditor every year. Suppose an auditor reports no problems at a developer. What has the auditor confirmed?
 options::
-- [x] Whether the developer is doing what the law requires
-- Whether its safety plan could prevent a catastrophe
-- Whether its newest models are safe enough to release
-- Whether its models pass the federal government's tests
+- [x] The developer is doing what the law requires
+- The developer's safety plan could prevent a catastrophe
+- The developer's newest models are safe enough to release
+- The developer's models pass the federal government's tests
 shuffle:: true
 
 #### Question: Open
@@ -179,7 +179,7 @@ shuffle:: true
 
 #### Question: Open
 id:: d43e5837-852e-44d0-b95e-716e5be86980
-content:: Two bills in Congress would each set federal safety rules for frontier AI developers. The first would bar states from having their own rules on the same subjects. The second would leave state rules in place, even stricter ones. Give the main reason that supporters of the first bill would offer for barring state rules, and the main reason that supporters of the second would offer for keeping them. Answer in two or three sentences.
+content:: Suppose Congress is considering two bills, each of which would set federal safety rules for frontier AI developers. The first would bar states from having their own rules on the same subjects. The second would leave state rules in place, even stricter ones. Give the main reason that supporters of the first bill would offer for barring state rules, and the main reason that supporters of the second would offer for keeping them. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A reason for barring state rules, any one of: many different state rules are costly or confusing to follow, so one national standard is simpler; differing rules slow US companies down, including in competition with China; AI is developed and sold across state lines and bears on national security, so it is a job for the federal government; the federal government has more expertise or information; one or two large states shouldn't in effect set the rules for the whole country.
 - 50: A reason for keeping state rules, any one of: states can act faster than Congress, or update their rules as AI changes; if the federal rules turn out weak, out of date or poorly enforced, state rules still protect people; states can try different approaches and learn what works; states have a responsibility to protect their own residents; federal rules can work as a minimum that states may go beyond.

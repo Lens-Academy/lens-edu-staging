@@ -76,11 +76,11 @@ Members, reporters and critics each describe effective altruism differently. Sta
 
 - [[../Lenses/EA Intro - Introduction to Effective Altruism|Introduction to Effective Altruism]]
 
-Next, two Fortune reporters cover how EA became linked to AI safety, and why the label now comes up in US politics. The lens shows "EA's overlap with AI safety" and "EA-aligned groups fund safety causes". Notice who is speaking for each view.
+Next, two Fortune reporters cover how EA became linked to AI safety, and why the label now comes up in US politics. The lens shows "EA's overlap with AI safety" and "EA-aligned groups fund safety causes". Notice who is speaking for each view. What the reporters say in their own words about FTX is one reading, which EA's supporters dispute. "Earn to give" means taking a well-paid job in order to donate much of the pay.
 
 - [[../Lenses/Nolan - Effective altruism's overlap with AI safety|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
-This critical feature by Rebecca Ackermann is from October 2022, a month before FTX collapsed. The lens shows the section "Criticism and change", with objections from people in philanthropy and AI ethics, and some responses from EA.
+This critical feature by Rebecca Ackermann is from October 2022, a month before FTX collapsed. The lens shows the section "Criticism and change", with objections from people in philanthropy and AI ethics, and some responses from EA. The Future Fund it mentions was the FTX foundation's fund for long-term causes.
 
 - [[../Lenses/Ackermann - Criticism of effective altruism|Inside effective altruism (MIT Technology Review)]]
 
