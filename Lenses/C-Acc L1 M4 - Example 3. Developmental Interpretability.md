@@ -32,10 +32,6 @@ from:: # **Why phase transitions?**
 to:: relate to universality classes of (second-order) phase transitions in mathematical physics?
 
 #### Article
-from:: # **Why Singular Learning Theory?**
-to:: ^why-singular-learning-theory
-
-#### Article
 from:: These phase transitions can be thought of as a form of
 to:: are genuine phase transitions in the sense of SLT.
 
