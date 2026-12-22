@@ -96,7 +96,7 @@ assessment-instructions:: Target mental model: The rationalist community is a lo
 
 #### Question: Choice
 id:: 17b70bab-c45a-4a50-ae57-98278d87bb27
-content:: How did LessWrong come to be a place where people discuss risks from AI?
+content:: LessWrong is the online forum that the rationalist community grew around. How did it come to be a place where people discuss risks from AI?
 options::
 - [x] Its founder was already writing about the risks when he started it
 - AI companies helped to set it up, to get outside views on their work
