@@ -170,7 +170,7 @@ A passing answer could be: "If the foundation loses interest, the first group co
 
 #### Question: Open
 id:: 57c981c0-bd25-41b2-bf60-ad84f4dc915e
-content:: A new billionaire wants to give a large sum to AI safety. She could give it to the field's largest funder to pass on, or set up a new organization that makes its own grants. Give one reason for each choice. Answer in two or three sentences.
+content:: A new billionaire wants to give a large sum to AI safety. Among other options, she is considering giving it to the field's largest funder to pass on, and setting up a new organization that makes its own grants. Give one reason for each choice. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: For the largest funder, any one of: it already has experienced staff, contacts and a way of judging projects; the money could be put to use sooner; it costs less than building a second organization; experienced grantmakers are scarce, so a new funder might hire them away from others or make weaker choices at first; it avoids two funders paying for the same thing or working against each other; a new funder might back a harmful project that experienced ones had turned down.
 - 50: For a new organization, any one of: it can notice good projects that the largest funder misses or won't fund; groups would have somewhere else to go, so they would depend less on one funder; it brings in different views on what matters; the field wouldn't be hit as hard if the largest funder made mistakes, lost money or had a scandal; the largest funder may not be able to spend much more money well; she keeps more say over how the money is used.
