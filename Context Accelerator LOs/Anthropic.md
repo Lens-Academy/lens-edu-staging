@@ -14,6 +14,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - Given one of the **parts of Anthropic's control structure**, say in a sentence or two what it is and how it affects who decides what the company does.
 - When asked, say in two or three sentences what Anthropic's Responsible Scaling Policy covers, and what it says Anthropic will do if it can't yet show that a model is safe enough.
 - When asked, say what promise Anthropic dropped from that policy in February 2026, what reason it gave, and what critics said about the change.
+- Given one of the items in **main safety news about Anthropic**, say in a sentence or two what happened.
 - Given one of the questions in **what people disagree about**, say in two or three sentences what Anthropic or its supporters say and what critics say.
 
 **Parts of Anthropic's control structure:**
