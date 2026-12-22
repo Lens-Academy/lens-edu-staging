@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what Google DeepMind is: Google's main AI lab, which makes the Gemini AI models and is one of the leading AI developers. It was formed in 2023, when Google merged its own research team, Google Brain, with DeepMind, the London company behind AlphaGo and AlphaFold, which it had bought in 2014. Know who decides what the lab does, what being part of Google means for it, what its safety policy says and how that has changed, and what it did on safety in 2025 and 2026.
+Know what Google DeepMind is: Google's main AI lab, which makes the Gemini AI models and is one of the leading AI developers. It was formed in 2023 from Google's own AI research team and DeepMind, a London company that Google had bought in 2014. Know who decides what the lab does, what its safety policy says and how that has changed, and what it did on safety in 2025 and 2026.
 
 Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belongs to a much larger one that earns most of its money from advertising. Knowing how the two fit together makes it easier to follow news about the lab, and to see whose decisions shape how it builds AI.
 
