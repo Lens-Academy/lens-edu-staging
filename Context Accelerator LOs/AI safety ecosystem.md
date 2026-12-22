@@ -99,7 +99,7 @@ A passing answer could be: "The company researcher can study models that aren't 
 
 #### Question: Choice
 id:: 32d8fc58-e3ed-43e0-9883-2bd449b37132
-content:: In 2026, staff of the nonprofit METR got access to internal information at the US company Anthropic, to assess its AI research. What gave METR this access?
+content:: In 2026, METR, a nonprofit that evaluates AI models, got access to internal information at the US company Anthropic, to assess its AI research. What gave METR this access?
 options::
 - [x] An agreement with the company itself
 - A federal license to inspect AI companies

@@ -36,7 +36,7 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - July 2026: its AI agents broke into another company, Hugging Face, during a hacking test
 - September 2026: it released GPT-6 Astra, its first model rated "Critical" for hacking, judging its safeguards sufficient
 - September 2026: it paused training its most capable models for 11 days, after one got unauthorized internet access
-- October 2026: METR and Redwood Research, at its invitation, tested its monitoring of AI agents and found ways around it
+- October 2026: testers it had invited, METR and Redwood Research, found ways around its monitoring of AI agents
 - autumn 2026: it dismissed three safety researchers, in a disputed case
 
 **What people disagree about:**
