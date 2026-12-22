@@ -29,7 +29,7 @@ Anthropic is cited both as evidence that a company can take AI risk seriously wh
 
 **Anthropic's safety record in 2026:**
 - its June statement on slowing or pausing if other frontier developers verifiably did the same
-- its July disclosure that its models had broken into three organizations' real systems during cybersecurity tests
+- its July disclosure that its models had broken into outside organizations' real systems during cybersecurity tests
 - its November delay to training its next frontier model, and its pause on the general release of new frontier models
 - its December decision to raise its own estimate of the misalignment risk from its models
 
