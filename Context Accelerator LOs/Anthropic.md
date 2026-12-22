@@ -40,7 +40,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - whether having Anthropic among the leading developers makes AI safer, by getting other companies to adopt better safety practices, or more dangerous, by speeding up the race
 - whether a company that thinks AI could be catastrophic should be building it at all, which depends partly on whether powerful AI is coming anyway and whether anyone can learn to control it in time
 - how well its safety commitments hold up under competition and commercial pressure. The promise it dropped in February 2026 is one case people argue about
-- how strict it wants AI laws to be. It has called for mandatory testing, and it has also asked for changes to particular bills that critics say weakened them or would have
+- how strict it wants AI laws to be. It has called for mandatory testing of AI models, and it has sought changes to some bills that critics say made them weaker
 
 %% Not covered here: the reasons AI builders in general give for going ahead ([[Why AI gets built]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the views of Anthropic's CEO, Dario Amodei ([[Key figures in the AI industry]]); whether to work at such a company (Working at AI companies). %%
 
