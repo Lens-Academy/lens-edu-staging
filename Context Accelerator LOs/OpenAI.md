@@ -19,6 +19,7 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 **Parts of OpenAI's control structure (as of December 2026):**
 - the nonprofit OpenAI Foundation, which appoints and can replace the company's directors
 - its legal form: a public benefit corporation, whose directors must consider only its mission in safety decisions
+- the Foundation's Safety and Security Committee, which can hold back a model's release
 - investors and staff, who own most of the company but don't choose its directors
 
 **What the Preparedness Framework says (as of December 2026):**
