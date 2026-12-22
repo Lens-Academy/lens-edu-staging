@@ -192,7 +192,7 @@ A passing answer could be: "It said that the risk from misaligned models had gon
 
 #### Question: Open
 id:: 147db937-5787-4dfb-90a3-dcd6def451ed
-content:: In 2024 Anthropic said that it was removing non-disparagement terms from its standard severance agreements, the contracts offered to staff when they leave. What do such terms do? And why might people outside an AI company care whether its former staff are bound by them? Answer in two or three sentences.
+content:: In 2024 Anthropic said that its standard severance agreements, the contracts offered to staff when they leave, had included non-disparagement terms, and that it was removing them. What do such terms do? And why might people outside an AI company care whether its former staff are bound by them? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What they do: stop former staff from criticizing the company, or saying negative things about it. An answer that describes only a duty to keep secrets (confidentiality) doesn't count.
 - 50: Why outsiders might care, any one of: former staff may know about safety problems that nobody outside can see; the public, journalists or lawmakers can't judge the company well if critical voices are missing; staff may be pushed to choose between money and speaking up. It's fine if the answer talks about openness in general and not about safety.
@@ -202,13 +202,14 @@ A passing answer could be: "They stop people who have left from criticizing the 
 
 #### Question: Open
 id:: a1790d3a-affe-46b4-9f24-9db766be1fb8
-content:: Supporters of Anthropic say that a safety-focused company among the leaders can start a "race to the top". How is that supposed to work? Answer in a sentence or two.
+content:: People disagree about how Anthropic's being one of the leading AI developers affects what other companies do. What does Anthropic say that its position leads them to do, and what do critics say that it leads them to do? Answer in two sentences.
 assessment-instructions:: Score out of 100.
-- 100: The company's safety practices lead other developers to adopt similar ones. It's enough to say this with one reason or route, any one of: customers, staff or the public come to expect it; rivals don't want to look less responsible; the company publishes methods that others can use; it shows that the practice is affordable; its practice becomes a model for shared standards or law. Give 60 if the answer says that others follow, with no reason or route. Doesn't count if it describes only a race to build better models, or to build safe AI before anyone else.
+- 50: Anthropic's view: other developers adopt better safety practices, following or matching its own. A reason isn't needed. "A race to the top" alone gets 25, unless the answer says that the race is about safety practices. Doesn't count if it describes only a race to build better models, or to build safe AI before anyone else.
+- 50: Critics' view: other developers move faster, take more risks or put more money into building capable models, because they have another strong competitor to keep up with. "It speeds up the race" is enough.
 
-The answer isn't marked up or down for whether it finds the idea convincing.
-If the answer is correct by a route this element doesn't list, give it full marks.
-A passing answer could be: "If one leading company adopts good safety practices, the others come under pressure to match them so they don't look careless."
+The answer isn't marked up or down for which view it finds convincing. Anthropic's CEO accepts that being ahead also speeds up the field, so don't mark down an answer that says so.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Anthropic says that others copy its safety practices so they don't look careless next to it. Critics say that having another strong rival makes them race faster."
 
 #### Question: Open
 id:: 5c58c554-334e-4775-bfb3-94bb730534ef
