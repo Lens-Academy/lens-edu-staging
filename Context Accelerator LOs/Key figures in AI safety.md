@@ -67,11 +67,11 @@ Next, whether to stop. Nick Bostrom answers Eliezer Yudkowsky's call for a ban. 
 
 If you haven't read Yudkowsky on this in his own words, here he and Nate Soares respond to a softer alternative to a ban.
 
-- Optional: [[../Lenses/IABIED - QA - Cooperate to Build Safely|Why not use international cooperation to build AI safely? (Yudkowsky and Soares)]]
+- Optional: [[../Lenses/Yudkowsky and Soares - Cooperate to build AI safely (article only)|Why not use international cooperation to build AI safely? (Yudkowsky and Soares)]]
 
-Paul Christiano sits on the OpenAI Foundation's board, but speaks for himself in these November 2026 lectures. In the transcript, read the last two sections, from "We need more time"; notice what he wants slowed.
+Paul Christiano sits on the OpenAI Foundation's board, but speaks for himself in these November 2026 lectures. The lens shows the last two sections of the third lecture; notice what he wants slowed.
 
-- [Paul Christiano's Hinton Lectures (80,000 Hours)](https://80000hours.org/podcast/episodes/paul-christiano-hinton-lectures/)
+- [[../Lenses/Christiano - Hinton Lectures, why we should slow down now|Paul Christiano's Hinton Lectures (80,000 Hours)]]
 
 The cards let you hear more from five of the people, one at a time. Pick those you know least.
 
