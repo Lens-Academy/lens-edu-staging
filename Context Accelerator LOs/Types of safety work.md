@@ -61,7 +61,7 @@ People who want to reduce AI risk disagree about which kinds of work need more m
 
 - [[../Lenses/Herd and cousin_it - Aligning AI or slowing it down|How should we split focus between aligning AI vs. slowing it down? (LessWrong)]]
 
-As a rough guide to size, one estimate from September 2025 counted about 600 people working full-time on technical AI safety, and about 500 on everything else. The card below adds more views from people in the field.
+As a rough guide to size, one estimate from September 2025 counted about 600 people working full-time on technical AI safety, and about 500 on everything else; later estimates of the total are higher. The card below adds more views from people in the field.
 
 - Going further: [[../Lenses/McLean - Mistakes in AI safety, research, companies and policy|What mistakes has the AI safety movement made? (LessWrong)]]: Euan McLean's summary of what 17 people working on AI safety told him in interviews, published in May 2024. The lens shows the parts on research, on ties to AI companies, and on policy and public outreach.
 
@@ -126,12 +126,12 @@ A passing answer could be: "Countries are more likely to agree to limits if they
 
 #### Question: Choice
 id:: 9905a081-ac0b-45fa-8484-1e6a756aed21
-content:: A campaign group collects 200,000 signatures for a law that requires safety tests of AI models. A think tank publishes a study of how such a law could work. What can the petition give lawmakers that the study can't?
+content:: A nonprofit trains journalists to report on AI risk, and pays their salaries for their first year at a newspaper. Which two kinds of safety work does this combine?
 options::
-- [x] Evidence that many people want such a law
-- Evidence that such a law would make AI safer
-- A set of rules that a regulator could enforce
-- An estimate of what the law would cost companies
+- [x] Field-building and communication
+- Field-building and technical research
+- Communication and activism
+- Governance and activism
 shuffle:: true
 
 #### Question: Open
