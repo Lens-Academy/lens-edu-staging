@@ -162,24 +162,23 @@ shuffle:: true
 
 #### Question: Open
 id:: 85817325-aacc-4cbc-945c-45b59c3acdf9
-content:: Effective altruism's concern about advanced AI is criticized from two opposite directions: by some AI ethics researchers, and by accelerationists, who want AI developed faster. What does each group say is lost because of that concern? Then give a reply that supporters of effective altruism make to one of them. Answer in three or four sentences.
+content:: Some AI ethics researchers and accelerationists (who want AI developed faster) both object to effective altruism's focus on catastrophic risks from AI, for different reasons. What does each group say is lost because of that focus? Answer in two sentences.
 assessment-instructions:: Score out of 100.
-- 35: AI ethics researchers: attention, money or talent is drawn away from harms that AI is already causing, such as bias, surveillance or the treatment of workers. Naming one such harm is enough; a general mention of present harms also counts.
-- 35: Accelerationists: progress that would benefit people is held back, such as medical advances, economic growth or new technology.
-- 30: A reply that supporters make to either group. To the first, any one of: a possible catastrophe would affect so many people that it deserves attention too; the two kinds of work can both be done, and some work helps with both; much of the movement's money goes to helping people now. To the second, any one of: a catastrophe could be permanent, and would lose the benefits as well; the aim is to develop AI safely, not to give up its benefits; effective altruists hold a range of views, and many don't oppose developing AI.
+- 50: AI ethics researchers: attention, money or talent is drawn away from harms that AI is already causing, such as bias, surveillance or the treatment of workers. A general mention of present harms is enough.
+- 50: Accelerationists: progress that would benefit people is held back, such as medical advances, economic growth or new technology.
 
 Mark the criticisms and the reply as descriptions of what each side says. Don't reward or penalize a view on who is right.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "AI ethics researchers say that it takes attention and money from harms happening now, like biased systems. Accelerationists say that it delays benefits such as new medicines. Supporters reply to the accelerationists that they want those benefits too, but a catastrophe could be permanent, so it's worth taking care."
 
 #### Question: Choice
-id:: 2f47b977-e093-4adf-ada2-b4f8c070921c
-content:: Some critics say that effective altruism's methods lead it to neglect structural change. Which choice by a donor would best illustrate their point?
+id:: c3132611-0d62-4ae2-8beb-a6284b005218
+content:: Some opponents of AI regulation criticize effective altruism's part in AI policy. What do they mainly object to?
 options::
-- [x] Buying malaria nets instead of backing a farmworkers' union
-- Paying for eye surgery abroad instead of at a local hospital
-- Funding pandemic research instead of a clinic for the poor
-- Backing a campaign for prison reform instead of a food bank
+- [x] How much say its donors have over the rules for AI
+- How much its groups help AI companies avoid new rules
+- How closely its groups focus on harms AI causes today
+- How little its donors spend on policy work about AI
 shuffle:: true
 
 #### Question: Open
