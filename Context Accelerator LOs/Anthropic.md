@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what Anthropic is: one of the leading AI developers, founded by people worried about AI risk, and the maker of Claude. Know its strategy, who controls it, what its safety policy says, and the main things it did on safety in 2026.
+Know what Anthropic is: the company that makes the Claude AI models, founded in 2021 by former OpenAI employees, and one of the leading AI developers. Know who controls it, what its safety policy says and how that has changed, and what it did on safety in 2026. Know why its role is debated: it says that AI could be very dangerous, and it builds some of the most capable AI models.
 
 Anthropic comes up often in discussions of AI safety, and its decisions affect how frontier AI is built. Knowing the basics makes news and arguments about it easier to follow.
 
