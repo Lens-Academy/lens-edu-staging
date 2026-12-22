@@ -6,7 +6,7 @@ courses:
 ---
 Know who pays for AI safety work, how concentrated the money is, and how it compares with what is spent on building AI. Know how grants work: what kinds there are, and how the people who give them decide. Understand how the source of money can affect which work gets done and how independent it is.
 
-Many AI safety organizations and researchers depend on grants, so decisions by funders affect who works in the field and on what. This gives you useful context when you read about an AI safety organization, or see in a report who paid for the work.
+Many AI safety organizations and researchers depend on grants, so decisions by funders affect who works in the field and on what. Knowing how this works gives you useful context when you read about an AI safety organization, or see in a report who paid for the work.
 
 **What you'll be able to do:**
 - When asked, name the main **kinds of funder**, and say how concentrated the philanthropic money is.
@@ -94,7 +94,7 @@ Facts: Coefficient Giving, called Open Philanthropy until November 2025, was the
 
 #### Question: Choice
 id:: 5c2d8c41-bff3-40d3-908e-f538fe2a6e71
-content:: Compare two amounts for 2026: what the largest philanthropic funder of AI safety expected to give for it, and the capital spending of four of the largest technology companies, much of it on data centers and chips for AI. Roughly how do they compare?
+content:: Here are two amounts for 2026: what the largest philanthropic funder of AI safety expected to give for it, and the capital spending of four of the largest technology companies, much of it on data centers and chips for AI. Roughly how do they compare?
 options::
 - [x] The companies' spending was hundreds of times larger
 - The companies' spending was about ten times larger
