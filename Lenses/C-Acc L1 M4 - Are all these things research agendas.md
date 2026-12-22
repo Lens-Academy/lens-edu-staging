@@ -46,7 +46,7 @@ The answer depends partly on what we are trying to understand about the research
 
 Let's look at three examples from AI governance. This time, we will pay particular attention to what connects individual pieces of research into something we might call an agenda.
 
-**Example 1. Compute governance**
+**Compute governance**
 
 In the first module, we discussed the relationship between computational resources and AI capabilities. This relationship has implications beyond our ability to predict technological progress. It also creates opportunities to influence that progress.
 
