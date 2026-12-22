@@ -164,12 +164,3 @@ assessment-instructions:: Score out of 100.
 Don't reward or penalize a view on whether the protests are a good idea.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The protests could put AI safety in the news and make the first group's rules look moderate. But lawmakers might lump the two groups together and stop taking the first one seriously."
-
-#### Question: Open
-id:: 70f756a4-6cfb-4ce8-a140-06d6af91a1cd
-content:: Suppose that you had to split a large sum between research on making AI safe and campaigns to slow AI development down. You think that one of them is somewhat more likely to work. Why might it still make sense to give money to both? Give one reason. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: Any one reason, for example: it's very uncertain which will work, so backing both means that not everything depends on one guess; each extra dollar does less good once the best projects of a kind have been paid for, so the first money for the other kind may do more; the two help each other, since a slowdown gives research more time, and research can produce evidence that campaigns use; they need people with different skills, so money can't simply move people from one to the other; each guards against a different failure, such as campaigns failing to slow AI down, or research not being finished in time. An answer that says only that both are important, with no reason, doesn't count.
-
-If the answer is correct by a route this element doesn't list, give it full marks.
-A passing answer could be: "I could easily be wrong about which one works. And if campaigns do slow AI down, that gives the research more time, so they help each other."
