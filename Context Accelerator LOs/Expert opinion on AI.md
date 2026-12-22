@@ -47,7 +47,7 @@ Experts aren't always right, and it's not totally clear what makes someone an ex
 - "The survey median is the expert consensus."
 - "Experts disagree, so their views tell us nothing."
 
-%% Not covered here: the survey figures for timelines and risk ([[Timeline forecasts]], [[Probability of AI catastrophe]]); what {--{"author":"Steven's AI","timestamp":1797969651363}@@individual researchers and --}{++{"author":"Steven's AI","timestamp":1797969651363}@@industry ++}leaders hold (Key{--{"author":"Steven's AI","timestamp":1797969651363}@@ figures in AI safety, Key--} figures in the AI industry); polls of the public (Public opinion on AI). %%
+%% Not covered here: the survey figures for timelines and risk ([[Timeline forecasts]], [[Probability of AI catastrophe]]); what industry leaders hold (Key figures in the AI industry); polls of the public (Public opinion on AI). %%
 
 %% Why this node, and why these parts: We're including this node because "what do experts think?" is one of the first things people ask about AI risk, and it gets both overstated ("experts say we're doomed") and dismissed ("no serious researcher believes this"). The surveys and statements are the evidence people actually cite, so learners should recognise them; the limits of surveys are there so learners can weigh that evidence instead of treating a median as a verdict; the lines of disagreement show that expert concern is real but not uniform, and on what. We left the actual numbers to the timelines and p(doom) nodes, and individual people's views to the key-figures nodes, to avoid teaching them twice. We kept the statements to five that are widely referenced, and left out older ones such as the Asilomar principles. %%
 
