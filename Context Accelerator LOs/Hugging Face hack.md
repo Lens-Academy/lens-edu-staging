@@ -47,7 +47,7 @@ How well do you know what happened when OpenAI's AI agents broke into Hugging Fa
 ## Helpful first
 
 ## Lenses
-This video tells the story of the hack. It was made by 80,000 Hours, a nonprofit that gives career advice and focuses mainly on risks from AI. The lens shows about 15 of its 33 minutes, and leaves out most of its general argument about AI risk. Look for what kept the agents going, and where they themselves were running the whole time. "Artifactory", mentioned near the end, is the shared file library.
+This video tells the story of the hack. It was made by 80,000 Hours, a nonprofit that gives career advice and focuses mainly on risks from AI. The lens shows about 15 of its 33 minutes, and leaves out most of its general argument about AI risk. Look for what kept the agents going after they had found a way to cheat, and what they thought about joining the break-in. The last minute goes back to warning signs from before the hack. "Artifactory", mentioned there, is the shared file library.
 
 - [[../Lenses/AI In Context - The Hugging Face hack (video excerpts)|This might be the worst AI warning we get (AI In Context)]]
 
