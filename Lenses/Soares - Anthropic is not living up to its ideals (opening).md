@@ -17,7 +17,7 @@ to:: that tells you a thing or two about their real priorities.
 
 #### Article
 source:: [[../articles/so8res-anthropic-is-not-living-up-to-its-ideals]]
-from:: AI companies haven’t done any of this stuff.
+from:: It _might_ be okay to gamble with everyone’s life
 to:: the companies as a whole sure aren’t acting like it.
 
 #### Article
