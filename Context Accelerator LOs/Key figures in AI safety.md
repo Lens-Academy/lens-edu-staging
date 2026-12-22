@@ -43,33 +43,35 @@ How well do you know what Bengio, Hinton, Russell, Bostrom, Yudkowsky and Christ
 ## Helpful first
 
 ## Lenses
-The quickest way to see what sets these people apart is to read them side by side. In this 2025 essay, Daniel Kokotajlo and Arvind Narayanan ("Daniel" and "Arvind" in the text) and their co-authors compare their views. The lens shows the opening and points 1, 2, 6, 8 and 11.
+Here is one short piece on each of the six, mostly in their own words. In each, look for what worries them about AI and what they think should be done. Start with a news report of a radio interview that Geoffrey Hinton gave in September 2026.
 
-- [[../Lenses/Kapoor et al - Common Ground, points 1, 2, 6, 8 and 11|Common Ground between AI 2027 and AI as Normal Technology]]
+- [[../Lenses/Coleman - Geoffrey Hinton on slowing down AI|Geoffrey Hinton on slowing down AI (ABC News, Australia)]]
 
-If you want a more hopeful view on alignment, read Jan Leike, who works at Anthropic. The lens starts after his evidence that recent models are better aligned; it's somewhat technical.
+In the next interview, read Stuart Russell's answers to the two questions on safety concerns and on policies. The rest is about the history of AI and his other work.
 
-- Optional: [[../Lenses/Leike - Alignment is not solved (from superalignment on)|Alignment is not solved (Jan Leike)]]
+- [Stuart Russell on safe and ethical AI (Rockefeller Foundation)](https://www.rockefellerfoundation.org/bellagio-breakthroughs/how-to-make-a-safe-ethical-ai/)
 
-Next, whether to stop. Nick Bostrom answers Eliezer Yudkowsky's call for a ban. The lens shows the introduction and the last two paragraphs of the conclusions, without the models in between.
+Yoshua Bengio spoke to CBS News in November 2026. Read three of his answers: on his shift to AI safety, on what AI researchers should think about, and on how society can prepare.
 
-- [[../Lenses/Bostrom - Optimal timing (introduction and closing paragraphs)|Optimal Timing for Superintelligence (Nick Bostrom)]]
+- [[../Lenses/Raviv - Yoshua Bengio on the dangers of AI|Yoshua Bengio on the dangers of AI (CBS News)]]
 
-If you haven't read Yudkowsky on this in his own words, here he and Nate Soares respond to a softer alternative: a ban with one international project exempt.
+Eliezer Yudkowsky gave this short TED talk in 2023. Watch up to 5:46, where the talk ends and the questions begin.
 
-- Optional: [[../Lenses/Yudkowsky and Soares - Cooperate to build AI safely (article only)|Why not use international cooperation to build AI safely? (Yudkowsky and Soares)]]
+- [Will superintelligent AI end the world? (Eliezer Yudkowsky, TED)](https://www.youtube.com/watch?v=Yd0yQ9yxSYY)
 
-Paul Christiano sits on the OpenAI Foundation's board, but speaks for himself in these November 2026 lectures. The lens shows the last two sections of the third lecture; notice what he wants slowed.
+Paul Christiano gave three lectures on AI risk in November 2026. Read the end of the last one, "We should slow down now", for what he'd have AI companies and governments do.
 
 - [[../Lenses/Christiano - Hinton Lectures, why we should slow down now|Paul Christiano's Hinton Lectures (80,000 Hours)]]
 
-The cards let you hear more from five of the people, one at a time. Pick those you know least.
+Nick Bostrom's 2026 paper is about when to build superintelligence, considering the interests of people alive today. Start at "In short, if the transition to the era of superintelligence goes well". The last two paragraphs are from the paper's conclusions, and the models they mention aren't shown.
 
-- Going further: [[../Lenses/Raviv - Yoshua Bengio on the dangers of AI|Yoshua Bengio on the dangers of AI (CBS News)]]: a November 2026 interview on how his views have changed, what AI researchers should ask themselves, and how society can prepare. The lens shows all of it.
-- Going further: [[../Lenses/Coleman - Geoffrey Hinton on slowing down AI|Geoffrey Hinton on slowing down AI (ABC News, Australia)]]: a September 2026 news report of a radio interview, on how far a slowdown should go and what governments should require. The lens shows all the parts about his views.
-- Going further: [Stuart Russell on controlling AI (EUalive)](https://eualive.net/interview-we-are-building-the-ai-asteroid-that-may-destroy-humanity/): a November 2026 interview on what the law should ask of AI companies. Read it all; the later questions are mostly about Europe.
-- Going further: [Daniel Kokotajlo's Senate testimony](https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/daniel-kokotajlo-testimony/): what he asked US lawmakers to do in September 2026 (a PDF). Read from "Why is this dangerous?" on page 4 to the end; "RSI" there is short for recursive self-improvement, AI systems building better AI systems.
-- Going further: [[../Lenses/Narayanan and Kapoor - Speculative risk and the case for resilience|AI as Normal Technology (Narayanan and Kapoor)]]: the main essay by the one critic of the takeover idea on the list above, and his co-author. The lens shows "Catastrophic misalignment is a speculative risk" and "The case for resilience", for how they see the takeover worry and what they'd have governments do.
+- [[../Lenses/Bostrom - Optimal timing (introduction and closing paragraphs)|Optimal Timing for Superintelligence (Nick Bostrom)]]
+
+The cards cover specific proposals by three of the six.
+
+- Going further: [The catastrophic risks of AI, and a safer path (Yoshua Bengio, TED)](https://www.youtube.com/watch?v=qe9QSCF-d88): a 2025 talk. Watch from 10:39 ("I'm not a doomer") to 13:04 for "Scientist AI", the kind of AI that he is trying to build.
+- Going further: [[../Lenses/Russell - Should We Fear Supersmart Robots|Should We Fear Supersmart Robots? (Stuart Russell, Scientific American)]]: a 2016 essay on how AI could be designed so that its goals don't conflict with ours. Read it all.
+- Going further: [[../Lenses/Yudkowsky and Soares - Cooperate to build AI safely (article only)|Why not use international cooperation to build AI safely? (Yudkowsky and Soares)]]: a short answer to a common question about their proposal for a worldwide ban, from the website of their 2025 book. Read it all.
 
 ## Tests
 #### Question: Open
