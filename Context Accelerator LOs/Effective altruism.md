@@ -167,9 +167,9 @@ assessment-instructions:: Score out of 100.
 - 50: AI ethics researchers: attention, money or talent is drawn away from harms that AI is already causing, such as bias, surveillance or the treatment of workers. A general mention of present harms is enough.
 - 50: Accelerationists: progress that would benefit people is held back, such as medical advances, economic growth or new technology.
 
-Mark the criticisms and the reply as descriptions of what each side says. Don't reward or penalize a view on who is right.
+Don't reward or penalize a view on who is right.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "AI ethics researchers say that it takes attention and money from harms happening now, like biased systems. Accelerationists say that it delays benefits such as new medicines. Supporters reply to the accelerationists that they want those benefits too, but a catastrophe could be permanent, so it's worth taking care."
+A passing answer could be: "AI ethics researchers say that it takes attention and money from harms happening now, like biased systems. Accelerationists say that it delays benefits such as new medicines."
 
 #### Question: Choice
 id:: c3132611-0d62-4ae2-8beb-a6284b005218
@@ -180,17 +180,6 @@ options::
 - How closely its groups focus on harms AI causes today
 - How little its donors spend on policy work about AI
 shuffle:: true
-
-#### Question: Open
-id:: 92e6e159-4d02-424a-b921-deaf7ca85a2d
-content:: A bill would require independent safety tests for the most powerful AI models. An opponent says: "This is an effective altruist bill." Suppose that donors linked to effective altruism did fund the group that drafted it. What reasonable concern could that raise, and what would you still need to find out to judge the bill? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: A concern about influence, any one of: a few wealthy donors may have too much say over public policy; the donors' priorities may have shaped what the bill covers or leaves out; the public or lawmakers may not have been told who was behind it; other groups may have had less of a hearing.
-- 50: What is still needed, any one of: whether the tests would work or reduce the risk; what they would cost, or whom they would burden; what the bill's text requires; whether there are better options; what independent experts, or people with no link to the donors, think of it. Anything about the bill's own merits counts. Finding out more about the donors doesn't count here.
-
-Don't reward or penalize a view on whether the bill is good, or on whether the donors' influence is acceptable.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It could mean that a few rich donors have too much influence over the law. But I'd still need to know whether the tests would catch real dangers, and at what cost."
 
 #### Question: Open
 id:: 48ffc637-0b56-442e-9ed9-549ebdf7f982
