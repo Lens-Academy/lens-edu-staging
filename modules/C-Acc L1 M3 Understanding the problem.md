@@ -9,7 +9,7 @@ tags:
 slug:: m3-in-this-module
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M3 - Introduction]]
+source:: [[../Lenses/C-Acc L1 M3 - In this module]]
 
 # Submodule: 3.1 Asymmetries in capabilities and risks
 slug:: m3-1-asymmetries-in-capabilities-and-risks
