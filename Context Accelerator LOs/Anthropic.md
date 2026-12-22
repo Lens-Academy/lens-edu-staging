@@ -18,10 +18,9 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - Given one of the items in **what people disagree about**, say in a sentence or two what the disagreement is.
 
 **Parts of Anthropic's control structure:**
-- its legal form, a public benefit corporation, whose directors must weigh its public mission as well as its shareholders' interests
-- the Long-Term Benefit Trust, which elects most of the board and whose trustees have no financial stake in the company
-- the founders' special share, which carries just over half of the votes on most matters put to shareholders
-- the public shareholders, who have been able to buy in since the company went public in November 2026, and who together have less than half of the votes on those matters
+- its legal form: a public benefit corporation, whose directors must weigh its mission alongside shareholders' interests
+- the founders' special share, with just over half of the votes on most shareholder matters
+- the public shareholders, who together have less than half of those votes
 
 **What the Responsible Scaling Policy says (as of December 2026):**
 - the more dangerous a model's capabilities are, the stronger the safeguards the policy calls for
