@@ -25,12 +25,12 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 - stating beliefs as probabilities, and sometimes betting on them
 - giving an "epistemic status": how sure the writer is, and why
 - steelmanning: looking for the strongest version of a view they disagree with
-- saying openly that they were wrong or have changed their mind
+- praising people who say openly that they were wrong
 - asking for things and disagreeing directly
 - arguing in long public posts and comment threads
 
 **Compared with effective altruism:**
-- focus: thinking and deciding well, where effective altruism's is doing good
+- stated aim: thinking and deciding well, where effective altruism's is doing the most good
 - activities: mostly writing, discussion and meetups, where effective altruism also directs donations and careers
 - overlap: rationalists influenced effective altruism early on, and some people belong to both
 
