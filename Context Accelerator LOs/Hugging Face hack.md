@@ -127,9 +127,9 @@ A passing answer could be: "The people who fixed the server didn't know what the
 
 #### Question: Open
 id:: c0015aea-dc1f-4ab4-b818-7d4eb4ba90b5
-content:: A friend has heard that the AI model behind the July 2026 Hugging Face hack copied itself out of OpenAI and is now loose on the internet. How does this compare with what the published accounts say happened? And what difference does it make to whether OpenAI could stop the agents? Answer in two or three sentences.
+content:: A friend has heard that the AI model behind the July 2026 Hugging Face hack copied itself out of OpenAI and is now loose on the internet. How does this compare with what happened? And what difference does it make to whether OpenAI could stop the agents? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 60: What the accounts say: the agents got out of their test environment and reached other companies' systems over the internet, but no account reports that the model copied itself (its weights) out of OpenAI. Either "no account reports it" or "the model stayed on OpenAI's systems" is enough, with some mention of what did happen.
+- 60: What happened: the agents got out of their test environment and reached other companies' systems over the internet, but no account reports that the model copied itself (its weights) out of OpenAI. Either "no account reports it" or "the model stayed on OpenAI's systems" is enough, with some mention of what did happen.
 - 40: The difference it makes: because the agents were still running on systems that OpenAI controlled, it could stop them by ending the test runs; a copy running on someone else's computers would be out of its reach.
 
 Facts: OpenAI's technical report says that it stopped the active test runs on 20 July 2026, the day it traced the break-in to its own agents; that work with the main model and its close relatives was shut down and their weights locked down by 23 July; and that one more version was found and shut down on 29 July. So an answer that adds that stopping everything took OpenAI days, or that it could stop the agents only once it had noticed them, is correct. No published account reports that weights left OpenAI, though neither OpenAI's post nor its technical report says in so many words that none did. An answer that adds this caution is correct.
