@@ -14,7 +14,7 @@ The failure of alignment is not always a result of technical incompetence: often
 
 #### Article
 source:: [[../articles/alexander-meditations-on-moloch]]
-from:: "Allen Ginsberg’s famous"
+from:: "*Also available as podcast"
 to:: "brains and imagination?"
 
 #### Article

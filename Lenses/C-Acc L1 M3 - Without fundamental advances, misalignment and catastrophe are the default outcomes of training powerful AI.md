@@ -10,7 +10,7 @@ tags:
 
 #### Article
 source:: [[../articles/gillen+barnett-without-fundamental-advances,-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai]]
-from:: "In this report we argue that AI systems capable"
+from:: "A pdf version of this report is available"
 to:: "current trajectory of AI development."
 
 #### Article
