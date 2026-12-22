@@ -55,7 +55,7 @@ If you'd like a journalist's version of the story, this news article was publish
 
 - Optional: [[../Lenses/Forlini - Takeaways from the reports on the Hugging Face hack|What OpenAI's report on the Hugging Face hack says (Fortune)]]
 
-In the months that followed, more cases came to light at OpenAI and other AI developers. This timeline from the Associated Press lists the main ones up to late October 2026, with the newest first. Look for which developers were involved, and which cases happened during a test.
+In the months that followed, more cases came to light at OpenAI and other AI developers. This timeline from the Associated Press lists the main ones up to late October 2026, with the newest first, so start at the bottom. The entry there is on the hack itself, and covers how the break-in was first noticed. In the others, look for which developers were involved, and which cases happened during a test.
 
 - [A timeline of developments in AI safety since the attack on Hugging Face (AP)](https://www.clickorlando.com/business/2026/09/30/a-timeline-of-developments-in-ai-safety-since-the-attack-on-hugging-face/)
 
