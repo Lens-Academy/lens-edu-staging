@@ -212,13 +212,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It says that it wants to be one of the leading AI developers, so that other companies copy its safety practices."
 
 #### Question: Open
-id:: 5c58c554-334e-4775-bfb3-94bb730534ef
-content:: Two people both think that advanced AI could cause a catastrophe. One says that Anthropic is right to build it, and the other says that Anthropic shouldn't. Give one reason each of them could have, other than Anthropic's effect on what other companies do. Answer in two or three sentences.
+id:: 56f7ec36-0d93-4b7a-80fb-c55a68aecf37
+content:: Two people both think that advanced AI could cause a catastrophe, but they disagree about whether Anthropic should be building it. Name one thing about AI or about Anthropic that they might see differently, and say how it could lead them to different answers. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: A reason for building it, any one of: powerful AI is coming anyway, so it's better to have developers focused on safety among the leaders; safety research needs access to the most capable models; a leading developer has more say in what laws are passed; AI's benefits could be very large, and Anthropic thinks that it can be built safely; stopping alone wouldn't stop the technology, or would leave it to less careful developers or to authoritarian states.
-- 50: A reason against building it, any one of: nobody yet knows how to control superintelligence, so even a careful company shouldn't build towards it; competition and commercial pressure weaken a company's care over time, or already have; a company has no right to take such a risk on everyone's behalf; a company that thinks this should be doing all it can to get the race stopped, and critics say that Anthropic isn't; its reputation for safety brings talent or money to building something dangerous; its own models have already caused harm in testing.
+- 50: Something they might see differently, any one of: whether powerful AI is coming anyway; whether anyone can learn to control it in time; whether Anthropic's being a leading developer improves other companies' safety practices or speeds up the race; whether its safety commitments will hold up under competition and commercial pressure; whether safety research needs the most capable models; how large AI's benefits are compared with its risks; whether a company may take such a risk on everyone's behalf; whether it does enough to get the race slowed or stopped.
+- 50: How it could lead them to different answers. It's enough to say which answer one view of it supports, if the other is clear from that.
 
-An effect on other companies, such as setting an example or speeding up the race, doesn't count for either element, because the question sets it aside. That others would build it anyway isn't such an effect, and counts.
+"One thinks that the risk is bigger" counts for the first element only if the answer says what makes it bigger.
 The answer isn't marked up or down for which person it agrees with.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The first could say that powerful AI is coming anyway, so it's better if a company focused on safety is among those building it. The second could say that nobody knows how to control superintelligence yet, so no company should be building towards it."
+A passing answer could be: "They might disagree about whether powerful AI is coming anyway. If it is, it may be better to have a careful company among those building it, but if it can still be stopped, building it only adds to the danger."
