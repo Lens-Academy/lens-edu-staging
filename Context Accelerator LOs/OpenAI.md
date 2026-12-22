@@ -32,6 +32,7 @@ ChatGPT has more than a billion users, and OpenAI is in the news often, for what
 - the first version (December 2023) said that a model could be developed further only if safeguards kept its risk below the "critical" level
 - the second version (April 2025) set the rules above. It also says that OpenAI may loosen its requirements if another developer releases a high-risk model without similar safeguards, as long as it says so publicly and judges that this doesn't meaningfully raise the overall risk
 - in August 2026 OpenAI said that it would extend the policy to cover safeguards throughout training, but it hadn't published a new version by mid-December
+- in 2026, expert reviewers for the Future of Life Institute, a nonprofit that campaigns for limits on advanced AI, said that OpenAI, like Anthropic, Google DeepMind and Meta, had weakened or dropped earlier promises to pause
 
 **Main safety news about OpenAI:**
 - November 2023: its board removed its CEO, Sam Altman, saying that he had not been "consistently candid" with it. Nearly all of the staff threatened to leave, and he was back within a week. Three of the four directors who had voted to remove him left the board
