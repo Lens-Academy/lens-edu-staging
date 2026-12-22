@@ -15,9 +15,6 @@ source:: [[../Lenses/C-Acc L1 M6 - In this module]]
 slug:: m6-1-career-options-and-talent-needs
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M6 - Career options and talent needs - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M6 - What working in AI safety looks like]]
 optional:: true
 
