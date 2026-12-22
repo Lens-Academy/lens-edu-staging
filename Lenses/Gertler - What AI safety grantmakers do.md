@@ -1,7 +1,7 @@
 ---
 id: '4a23c278-adb0-4ccd-87f5-cc305fc469ba'
 title: "Grantmaking for AI safety: what grantmakers do"
-reading_minutes: 4
+reading_minutes: 3
 tutor_minutes: 0
 ---
 %% Created 22 December 2026 for the Context Accelerator node Funding for AI safety (Nodes 12, lens swap): "What do grantmakers actually do?" without its last paragraph, and the last two downsides (limits set by funders; how money affects honest communication) with their footnote, article only. Leaves out the case for becoming a grantmaker, the career advice, the list of organisations and the other downsides. %%

@@ -101,12 +101,12 @@ A passing answer could be: "Sam could keep one or two newsletters on AI policy a
 
 #### Question: Choice
 id:: e25b414b-dd46-48c9-8422-0309db2f8528
-content:: Readers of LessWrong vote posts up or down. A post that reports a new AI safety result has one of the highest scores of the month. Where does that score come from?
+content:: Tomas wants to read a debate about how donors should divide their money between AI safety and other causes, such as global health. Where is he most likely to find one?
 options::
-- [x] Readers who voted for it, some of whose votes count for more than others'
-- Moderators who checked its main claims before it was shown to readers
-- Researchers on the topic who were asked to review it once it was posted
-- Later posts and papers that link to it or cite it as a source
+- [x] The EA Forum
+- The Alignment Forum
+- New papers on arXiv
+- AI companies' blogs
 shuffle:: true
 
 #### Question: Open
