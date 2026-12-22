@@ -216,7 +216,7 @@ A passing answer could be: "It could mean that a few rich donors have too much i
 
 #### Question: Open
 id:: 48ffc637-0b56-442e-9ed9-549ebdf7f982
-content:: Sam works full-time on AI safety, has had a grant from a funder linked to effective altruism, and has friends in the movement, but doesn't call himself an effective altruist. Give two different reasons that people in his position give for this. Answer in a sentence or two.
+content:: Leo works full-time on AI safety, has had a grant from a funder linked to effective altruism, and has friends in the movement, but doesn't call himself an effective altruist. Give two different reasons that people in his position give for this. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 50: One reason, any one of: he came to worry about AI for other reasons, such as concern for people alive today or an interest in the technical problem, and doesn't base his work on effective altruism's ideas; he disagrees with some of its ideas or priorities; he doesn't want to be associated with its controversies, such as FTX, or with how the label is used in politics; he would rather not take on the label of any movement.
 - 50: A second, different reason from the same list.

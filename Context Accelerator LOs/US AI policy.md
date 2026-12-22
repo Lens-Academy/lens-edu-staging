@@ -190,7 +190,7 @@ A passing answer could be: "Supporters of the first bill would say that one nati
 
 #### Question: Open
 id:: 58532c97-3dd1-4972-b338-69019bf140e9
-content:: A news report says that a bill in Congress would override state AI safety laws. You want to know whether large AI developers would have weaker safety duties if it passed. Name two things you would need to find out about the bill. Answer in a sentence or two.
+content:: A news report says that a bill in Congress would override state AI safety laws. You want to know whether large AI developers would end up with weaker or stronger safety duties if it passed. Name two things you would need to find out about the bill. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Two of these (50 each): whether it puts federal safety rules in place of the state ones, or few or none; how demanding those federal rules are compared with the state ones (for example on safety plans, incident reports or outside audits), including which developers they cover; how the federal rules would be enforced, and by whom; which state rules it would override (only some subjects, only new rules or also laws already passed, and any exceptions); when it would take effect and for how long, such as whether state rules stop before federal ones start. "Whether it has federal rules" and "how strict they are" count as two. Doesn't count: who sponsors or supports the bill, or how likely it is to pass.
 
