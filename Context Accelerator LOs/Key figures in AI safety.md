@@ -135,7 +135,7 @@ A passing answer could be: "Without a breakthrough, everyone alive today will di
 
 #### Question: Choice
 id:: fb72c5b6-ab6d-4c14-9ef1-a65d816d2ed7
-content:: "With enough time and enough attempts, people could learn to make superintelligence safe. But the first serious failure would kill everyone, so there won't be more attempts. Large AI training runs should be banned in every country." Whose view does this most resemble?
+content:: Whose view does this short summary most resemble? With enough time and enough attempts, people could learn to make superintelligence safe. But the first serious failure would kill everyone, so there won't be more attempts. Large AI training runs should be banned in every country.
 options::
 - [x] Eliezer Yudkowsky
 - Stuart Russell
