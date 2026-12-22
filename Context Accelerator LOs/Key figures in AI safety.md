@@ -104,76 +104,73 @@ options::
 shuffle:: true
 
 #### Question: Choice
-id:: b384cd83-95b6-4522-aaa2-c0a1be234306
-content:: "Once AI can do AI research, progress could outrun our control within a few years. So the law should make companies spend much less of their computing power on automating that research." Whose views does this most resemble?
+id:: 5f0783a6-db76-426a-9cb0-28f76a615243
+content:: "We should get to the point of being able to build superintelligence fairly quickly, and then slow down for the last steps before it is fully put to use. That is when a short pause would do the most good." Whose view does this most resemble?
 options::
-- [x] Daniel Kokotajlo
-- Eliezer Yudkowsky
-- Arvind Narayanan
-- Nick Bostrom
+- [x] Nick Bostrom
+- Paul Christiano
+- Geoffrey Hinton
+- Stuart Russell
 shuffle:: true
 
 #### Question: Choice
-id:: 2b58528a-06f7-4186-b747-154960718315
-content:: A bill would require AI companies to publish their safety measures and let independent auditors check their models. How would Arvind Narayanan, a critic of the idea that AI will take over, most likely respond?
+id:: 3f8b3657-4b42-4795-81ae-6864636ee71e
+content:: "The leading AI companies are racing towards systems that they don't know how to control, and even their safety teams are helping them do it. Anyone working there who cares about humanity should think again about their job." Whose view does this most resemble?
 options::
-- [x] Support it, since openness and outside checks help whether or not takeover is likely
-- Support it, but only once AI gets close to outperforming people at most kinds of work
-- Oppose it, since rules aimed at a speculative danger slow down the useful spread of AI
-- Oppose it, since companies already have commercial reasons to make their products safe
+- [x] Yoshua Bengio
+- Paul Christiano
+- Nick Bostrom
+- Stuart Russell
 shuffle:: true
 
 #### Question: Open
 id:: cd756836-6f94-432b-89f8-af7dd9b57367
-content:: Nick Bostrom thinks that the risk of catastrophe from superintelligence is substantial. Yet in a 2026 paper that counts only the interests of people alive today, he argues that it can be worth building fairly soon. What is his main reason? And how could counting future generations as well change the conclusion? Answer in two or three sentences.
+content:: Nick Bostrom thinks that the risk of catastrophe from superintelligence is substantial. Yet in a 2026 paper that counts only the interests of people alive today, he argues that it can be worth building fairly soon. What is his main reason? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: The reason: not building it isn't safe for people alive today either, because they will all die of aging, disease or other causes, and superintelligence might greatly extend or improve their lives. Accept "delay costs lives". Doesn't count if the answer says that he thinks the risk is small.
-- 50: How counting future generations could change it: extinction would also cost everyone who might have lived later, so there is far more to lose, and it becomes worth waiting longer to lower the risk even at a cost to people alive now. Also accept a reasoned argument that it might not change the conclusion, for example because delay also postpones or endangers a good long-term future.
+- 100: Not building it isn't safe for people alive today either: they will all die of aging, disease or other causes, and superintelligence might greatly extend or improve their lives. Accept "delay costs lives", or that the choice is between two risky paths, not between risk and safety. Doesn't count if the answer says that he thinks the risk from AI is small.
 
 Facts: the paper is "Optimal Timing for Superintelligence". It leaves the interests of future generations for later work, says that it supports no particular policy by itself, and often favors a short pause just before full deployment.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Everyone alive today will die anyway without a breakthrough, and superintelligence might prevent that, so waiting has a real cost. If future generations count too, extinction loses vastly more, so it makes sense to wait longer to make it safer."
+A passing answer could be: "Without a breakthrough, everyone alive today will die anyway, and superintelligence might prevent that. So waiting has a real cost too."
+#### Question: Choice
+id:: fb72c5b6-ab6d-4c14-9ef1-a65d816d2ed7
+content:: "With enough time and enough attempts, people could learn to make superintelligence safe. But the first serious failure would kill everyone, so there won't be more attempts. Large AI training runs should be banned in every country." Whose view does this most resemble?
+options::
+- [x] Eliezer Yudkowsky
+- Stuart Russell
+- Paul Christiano
+- Nick Bostrom
+shuffle:: true
 
 #### Question: Open
-id:: a9b07fff-1282-4433-8733-605432b1b53c
-content:: Jan Leike, an alignment researcher, argued in January 2026 that aligning advanced AI increasingly looks solvable. Part of his case is that newer models do better on safety tests. How would Eliezer Yudkowsky probably reply to that evidence, and what do the two agree on about alignment? Answer in two or three sentences.
+id:: bdbdc9d0-3e47-4ccf-b0bb-0b986bdd1ac9
+content:: A campaign group says: "AI smarter than people could escape our control, so all AI development should end, for good." What would Geoffrey Hinton probably agree with here, what would he probably disagree with, and why? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 60: Yudkowsky's likely reply, any one of: good behavior in today's models says little about AI far more capable than people, because today's methods won't carry over; tests show how a model behaves, not what goals it has; a capable enough AI could behave well only while it is being tested; with superintelligence, there may be no chance to learn from a first failure.
-- 40: Something they agree on, any one of: alignment isn't solved yet; it gets harder once AI does things that people can't check; the results on today's models don't settle the question for much more capable ones; failing to align such AI would be very dangerous.
+- 50: What he'd agree with, any one of: AI smarter than people could escape our control; nobody knows yet how to keep such AI under control; it would be foolish to build it until we do; AI development should be slower or more tightly regulated than it is.
+- 50: What he'd disagree with, and why: he doesn't want all AI development to end, because AI also does a lot of good, for example in medicine. Also accept, as the reason, that his concern is AI smarter than people and not all AI, or that building it could be acceptable once the control problem is solved.
 
-Facts: Leike wrote that alignment is not solved, and that it is on "easy mode" while people can still check models' work. His case doesn't rest on test results alone: he also says that simple fixes have worked well, and that the goal is a trusted AI that does alignment research as well as people do, not aligning superintelligence directly. Don't mark down an answer that gives his side too, or treat Yudkowsky's reply as settling the matter.
+Facts: in September 2026 he told ABC radio in Australia that he backed slowing AI down but not stopping its development altogether, and mentioned radiology and drug design. In 2025 he signed a statement calling for a ban on superintelligence until it can be built safely and with public support.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Yudkowsky would say that good behavior from today's models doesn't show that the same methods will work on something much smarter than us. They agree that alignment isn't solved yet."
+A passing answer could be: "He'd agree that AI smarter than us could get out of our control. But he wants to slow AI down, not end it, because it also does a lot of good, such as helping doctors."
 
 #### Question: Open
-id:: f3af12fe-e2a1-447e-bd32-f1131dccb7ec
-content:: In 2025 Geoffrey Hinton signed a statement calling for a ban on developing superintelligence until there is broad scientific agreement that it can be done safely and strong public support. Suppose a campaign to shut down all AI development lists him as a supporter because of this. How well does his signature support that? Explain, with an example of AI work that he could favor without contradicting the statement. Answer in two or three sentences.
+id:: 82275d54-c25f-4361-ba74-ecb15584ec38
+content:: An AI company says: "We're putting most of our computing power into training a more capable model, because that's how AI will do the most good." How would Yoshua Bengio probably respond, and what would he probably rather see the computing power used for? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 60: Says that it gives weak or only partial support, because the statement is about superintelligence and not about all AI. Also accept, as the reason, that the ban is conditional and not permanent.
-- 40: An example of AI work that isn't aimed at superintelligence, any one of: AI for medical imaging or drug design; other specialized scientific tools; using or improving today's products; safety research.
+- 50: He'd object, with a reason that fits his views, any one of: companies don't know how to control or align such systems; the danger grows as AI becomes more capable; more capable AI could be used for bad goals, whether people's or its own; society isn't ready; models can leak or be copied.
+- 50: What he'd rather see it used for, any one of: using the AI we already have for the benefit of society, for example in medicine or education; safety research, or developing kinds of AI that can be trusted.
 
-Facts: in September 2026 Hinton backed slowing AI down, but said that he didn't think its development should stop altogether, and pointed to uses in medicine. Learners needn't know this.
+Facts: these views are from a CBS News interview in November 2026. He isn't against AI being useful, only against the push towards ever more capable systems that nobody is sure how to control.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Only partly: the statement is about superintelligence, not all AI. He could sign it and still want better AI for reading medical scans."
+A passing answer could be: "He'd say that it's dangerous to push ahead with more capable systems when nobody knows how to control them. He'd rather see the computing power go into putting the AI we already have to good use."
 
 #### Question: Open
-id:: cff37a5b-c4cc-4fbb-aef1-a6c6177f58aa
-content:: In November 2026 Yoshua Bengio said that people who work at leading AI companies should reconsider what they're doing. Other researchers who also think that advanced AI could be catastrophic have chosen to do safety work at these companies, or to sit on the boards that oversee them. Give one good reason for each side. Answer in two or three sentences.
+id:: 36d790bd-e4da-4e9a-a607-71334ba3b76f
+content:: An AI company plans to release a powerful new model. It says that its own tests found nothing alarming, and that it will fix any problems that turn up after release. What would Stuart Russell probably want the law to require instead, and why does he think AI systems like this are dangerous? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: A reason to stay away or leave, any one of: the work helps the company build more capable AI faster, even when it is safety work; it lends the company credibility or makes it look safer than it is; pay, loyalty or company pressure can weaken someone's judgment or stop them speaking out; staff who leave or refuse can put pressure on companies to change course.
-- 50: A reason to work with the companies, any one of: the most capable AI will be built there anyway, so safety work there matters most; it gives access to the newest models; people inside can influence decisions about safety; if they left, less careful people would take their place. Doesn't count if the only reason is money or status, or that they must think the risk is small.
+- 60: What the law should require, any one of: a license or permission before the model may operate; evidence, before release, that the risk is below a level that society or regulators have set; evidence that it won't do things ruled out in advance, such as breaking into computer systems or helping to make biological weapons. Accept a comparison with how cars, planes or medicines are approved. Doesn't count if the answer asks only for more testing by the company, with no one else to satisfy.
+- 40: Why he thinks they are dangerous, any one of: nobody can reliably predict what they will do, or stop them from doing things we don't want; nobody has a plan to control them; we don't know what goals they have; they may pick up human-like goals from text written by people, such as wanting to survive, and pursue them.
 
-Facts: Bengio's remark was reported by CBS News on 24 November 2026. The question asks for good reasons, not for what any one person has said.
+Facts: these views are from an interview published by the Rockefeller Foundation in late 2026. In November 2026 he also said that the law should bar systems above a set capability until they are proven safe; accept that too.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Working there, even on safety, can help a company race ahead and look more responsible than it is. But if these companies will build the most capable AI anyway, it helps to have careful people inside who can influence how it's done."
-
-#### Question: Open
-id:: 8dfeac8d-b42d-4d3f-a092-462ed7e1d410
-content:: Stuart Russell wants laws that forbid building AI systems above a set level of capability until their developers prove that they are safe. What would Arvind Narayanan, co-author of "AI as Normal Technology", probably say against this, and what would he rather rely on to keep AI under control? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: A likely objection, any one of: danger depends on how AI is used and what power people give it, not on crossing a level of capability; the law rests on a speculative risk of losing control; limiting who may build such systems would concentrate power in a few companies, or be hard to enforce; it would hold back benefits or open models.
-- 50: What he would rather rely on, any one of: safeguards around the model, such as monitoring, sandboxing and fail-safes; limits on what AI systems are allowed to do or decide; transparency, audits and incident reporting; rules on particular uses; making society more resilient, for example with better cyber defenses. Doesn't count if the answer says that he wants no regulation.
-
-Facts: Russell's proposal is from an interview in November 2026. Narayanan isn't known to have answered it directly, so accept "probably". In October 2026 he called himself "pro-regulation".
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "He'd say that the danger comes from what we let AI do, not from how capable it is, so a capability limit targets the wrong thing. He'd rather rely on monitoring, audits and limits on the powers we give AI systems."
+A passing answer could be: "He'd want the company to have to show a regulator that the risk is acceptably low before release, as with planes. He thinks these systems are dangerous because we can't predict or control them and don't know what goals they have."
