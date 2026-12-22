@@ -30,6 +30,7 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 - decisions made above the lab, such as which customers can use its models
 
 **What the Frontier Safety Framework says (version 3.1, as of December 2026):**
+- danger levels: points at which a model could help cause severe harm
 - release at a danger level: only if an internal body judges the risk acceptable
 - pausing: the 2024 version promised this, or other steps, if safeguards weren't ready; the current version doesn't
 
@@ -41,9 +42,9 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 - October 2026: it released Gemini 4 Argon, with safeguards against possible danger-level abilities in biological weapons and hacking
 
 **What people disagree about:**
-- how much say the lab still has inside Google. Some of its staff say that the leadership change of August 2026 moved power to Google's headquarters in California, which Google disputes
-- how much a company like Google should have to tell outsiders about safety, such as who approves a release, or when a model has broken into someone's systems. Google said that the May break-ins didn't call for a public announcement, and several technology analysts disagreed
-- whether companies should be building ever more capable AI at all, given how dangerous many researchers and company leaders, Hassabis among them, say that it could be. The same dispute applies to the other leading developers
+- how much say the lab still has inside Google
+- how much Google should have to tell outsiders about safety problems
+- whether companies should be building ever more capable AI at all
 
 %% Not covered here: AlphaGo and other landmarks ([[Key AI milestones]]); AlphaFold and AI in research ([[AI in science]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); how AI agents can be monitored and contained ([[AI control]]); military uses of AI, including Google's agreement with the US Defense Department (Military AI). %%
 

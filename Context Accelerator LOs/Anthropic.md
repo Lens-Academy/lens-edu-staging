@@ -39,6 +39,8 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 
 **What people disagree about:**
 - whether having it among the leading developers makes AI safer or more dangerous
+- whether a company that thinks AI could be catastrophic should be building it
+- how well its safety commitments hold up under competition
 - how strict it wants AI laws to be: it supports mandatory testing and has sought changes to some bills
 
 %% Not covered here: the reasons AI builders in general give for going ahead ([[Why AI gets built]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); whether to work at such a company (Working at AI companies). %%
