@@ -117,10 +117,10 @@ assessment-instructions:: Score out of 100.
 - 50: How it controls the company: it has special rights to appoint and replace the company's directors. "It chooses the board" is enough.
 - 50: A reason for doubt, any one of: most of the nonprofit's directors also sit on the company's board, so the same people would have to check themselves; the nonprofit's own wealth depends on the company's success, because it holds a large stake; some directors have business ties to the company; the nonprofit has few staff of its own; the law on public benefit corporations leaves directors a lot of room to choose profit; when the board removed the CEO in 2023, pressure from staff and investors brought him back; much of what the nonprofit does or decides isn't public.
 
-Facts: As of December 2026, all but one of the Foundation's directors were also directors of the company. The agreements with the states of California and Delaware called for a second director who sits only on the Foundation's board.
+Facts: As of December 2026, most of the Foundation's directors were also directors of the company. At least two, Zico Kolter and Paul Christiano, sat only on the Foundation's board and were non-voting observers on the company's.
 The answer isn't marked up or down for whether it finds the reason convincing.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The nonprofit has the right to pick and replace the company's directors, however few shares it owns. Critics point out that nearly the same people sit on both boards, so it isn't much of an outside check."
+A passing answer could be: "The nonprofit has the right to pick and replace the company's directors, however few shares it owns. Critics point out that mostly the same people sit on both boards, so it isn't much of an outside check."
 
 #### Question: Open
 id:: db774e14-47e5-4eea-a4c6-164d5b9191a1
