@@ -8,7 +8,22 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/so8res-anthropic-is-not-living-up-to-its-ideals]]
-to:: Regardless, let’s step back from the specifics.
+to:: I think they’ve done more to downplay the dangers than they’ve done to stop this reckless race.
+
+#### Article
+source:: [[../articles/so8res-anthropic-is-not-living-up-to-its-ideals]]
+from:: **This is not what it would look like if the companies were actually trying to stop the reckless race.**
+to:: that tells you a thing or two about their real priorities.
+
+#### Article
+source:: [[../articles/so8res-anthropic-is-not-living-up-to-its-ideals]]
+from:: AI companies haven’t done any of this stuff.
+to:: the companies as a whole sure aren’t acting like it.
+
+#### Article
+source:: [[../articles/so8res-anthropic-is-not-living-up-to-its-ideals]]
+from:: To everyone else, I’d say: Anthropic is
+to:: This is insanely dangerous.
 
 #### Article
 source:: [[../articles/so8res-anthropic-is-not-living-up-to-its-ideals]]
