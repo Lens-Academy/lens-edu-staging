@@ -198,7 +198,7 @@ assessment-instructions:: Score out of 100.
 - 50: Why outsiders might care, any one of: former staff may know about safety problems that nobody outside can see; the public, journalists or lawmakers can't judge the company well if critical voices are missing; staff may be pushed to choose between money and speaking up. It's fine if the answer talks about openness in general and not about safety.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They stop people who have left from criticizing the company. Former staff may be the only ones who know about a safety problem, so outsiders would never hear about it."
+A passing answer could be: "They stop people who have left from criticizing the company. Former staff may be the only ones who know about a safety problem, so outsiders might never hear about it."
 
 #### Question: Open
 id:: a1790d3a-affe-46b4-9f24-9db766be1fb8
