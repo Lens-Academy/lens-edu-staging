@@ -109,33 +109,53 @@ A passing answer could be: "There are far more animals on farms than in shelters
 
 #### Question: Open
 id:: 86376597-216f-478e-a9da-459ca4a8c1f8
-content:: A friend says: "Effective altruists who pay for malaria nets and those who work on risks from advanced AI got there by the same kind of reasoning." How far is this right? Explain how that reasoning can lead to AI risk, and give one way in which the evidence for the two causes differs. Answer in two or three sentences.
+content:: Effective altruism is known for giving money to charities that hand out malaria nets. Why did many people in the movement come to see risk from advanced AI as a priority too? Give two reasons. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 60: How the shared reasoning leads to AI risk: both come from comparing causes by how much good can be done with limited money or time, and AI risk can come out high for a reason such as any one of: a catastrophe could harm or kill a huge number of people, including people alive now, future generations or both; few people were working on it, so extra effort could go further; early work might still change how things turn out. Give 30 if the answer gives such a reason but doesn't connect it to comparing causes or doing the most good.
-- 40: How the evidence differs, any one of: the effect of nets has been measured in trials, while the case for AI risk rests on arguments and forecasts; nets prevent a harm that happens every year, while an AI catastrophe hasn't happened; it is easy to check whether nets worked and hard to check whether AI safety work did.
+- 50: One reason, any one of: an AI catastrophe could harm or kill a huge number of people; it could cut off the lives of future generations, who many in the movement think matter as much as people alive now; few people were working on the problem, so extra money or effort could go further; they expected AI to become very powerful, so steering it well could do a great deal of good; early work might change how things turn out; books and arguments by people such as Nick Bostrom persuaded them that advanced AI could be a threat to humanity.
+- 50: A second, different reason from the same list.
 
 The claim is mostly right. An answer that disagrees with it can still get full marks if it explains the reasoning and the difference. The learner doesn't need to name longtermism, or to say whether effective altruists are right about AI.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Mostly right: both ask where limited money can do the most good, and AI could rank high because a disaster would affect everyone and few people were working on it. But nets have been tested in trials, while the case for AI risk depends on arguments about something that hasn't happened yet."
+A passing answer could be: "They look for the causes where they can do the most good. An AI catastrophe could affect everyone, and few people were working to prevent it, so they thought that extra help would go a long way."
+id:: 4cd317b8-c0de-45eb-9569-6c92911f8bc8
+content:: Funders with roots in effective altruism began giving grants for AI safety when the field was very small. Give two ways in which grants can help a small research field like this to grow. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: One way, any one of: they pay people to work on the problem full-time, including people whom universities or companies wouldn't have paid to do it; they help new research groups and organizations to start or to hire; they pay for training, fellowships or courses that bring new people in, or give people time to change careers; they pay for work that companies or governments have little reason to fund; they pay for places or events where people in the field can work together or meet; they make the field look more serious, so that others join or fund it.
+- 50: A second, different way from the same list.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They let researchers work full-time on a problem that few others would pay for. They also pay for training programs, so more people can enter the field."
 
 #### Question: Open
 id:: ccb3f51b-b5fd-4680-9e74-b825aff5c607
-content:: Apart from paying for research and organizations, name one way in which effective altruism has helped to build the AI safety field. Give an organization or program that does it, and say how it helps the field. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 70: A way other than funding, with how it helps the field. Any one of: career advice or job listings, which steer people into AI safety work or help them find jobs in it; conferences, where people in the field meet, find collaborators or jobs, and share ideas; local or student groups, courses or online forums, which introduce people to the problem or let them discuss it. Give 35 if the way is named without how it helps.
-- 30: An organization or program that does it, such as 80,000 Hours (career advice), EA Global or EAGx (conferences), a university effective altruism group, or the EA Forum. Any real example that fits the way named counts.
+content:: Apart from giving grants, how has effective altruism helped to build the AI safety field? Give two ways, and say how each one helps. Answer in two or three sentences.
+assessment-instructions:: Score out of 100. Each way must come with how it helps the field; give 25 for one that is only named.
+- 50: One way other than funding, any one of: career advice or job listings, which encourage people to work on AI safety or help them find jobs in it; conferences, where people in the field meet, find collaborators or jobs, and share ideas; local or student groups, courses or reading groups, which introduce people to the problem; online forums and writing, which spread ideas and let people discuss them.
+- 50: A second, different way from the same list.
 
+The learner doesn't need to name an organization.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It gives career advice: 80,000 Hours encourages people to work on AI risk and helps them find jobs, so more people join the field."
+A passing answer could be: "It gives career advice that encourages people to work on AI risk and helps them find jobs. It also runs conferences, where newcomers meet people who already work in the field."
+
+#### Question: Open
+id:: adc35fe8-d39b-473b-a46d-416ecef033f2
+content:: What happened to the cryptocurrency exchange FTX, and why does it come up when people talk about effective altruism? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What happened, any one of: it collapsed or went bankrupt in 2022; it turned out that billions of dollars of its customers' money had been misused; its founder, Sam Bankman-Fried, was convicted of fraud.
+- 50: The connection, any one of: its founder was a well-known effective altruist; he was one of the movement's biggest donors; he set out to get rich in order to give the money away; he or his foundation paid for effective altruist causes, including AI safety work.
+
+The learner doesn't need to remember the founder's name or the year.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "FTX collapsed, and its founder was convicted of fraud for misusing customers' money. He was a well-known effective altruist and one of the movement's biggest donors."
 
 #### Question: Choice
-id:: e12b3855-c577-4ea2-9bc8-74ce0f27b05d
-content:: Who has the authority to set priorities for the whole effective altruism movement?
+id:: 05e228fc-9fa8-4382-9b73-886c30a32974
+content:: In November 2023 OpenAI's board fired its CEO, Sam Altman, who was back within days. Why does effective altruism come up when people tell this story?
 options::
-- [x] No one: groups, donors and individuals each choose their own
-- The Centre for Effective Altruism, which other groups answer to
-- The movement's largest funder, which other groups answer to
-- The movement's members, who vote on what the groups should do
+- [x] Some of the board members had ties to the movement
+- Altman had been one of the movement's biggest donors
+- The board gave the movement's ideas as its reason
+- The movement's main funder asked the board to act
 shuffle:: true
 
 #### Question: Open
