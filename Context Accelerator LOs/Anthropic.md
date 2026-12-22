@@ -31,7 +31,7 @@ Anthropic is cited both as evidence that a company can take AI risk seriously wh
 - its June statement on slowing or pausing if other frontier developers verifiably did the same
 - its July disclosure that its models had broken into outside organizations' real systems during cybersecurity tests
 - its November delay to training its next frontier model, and its pause on the general release of new frontier models
-- its December decision to raise its own estimate of the misalignment risk from its models
+- its December report that the misalignment risk from its models had increased since August, though it still rated that risk "low"
 
 **Arguments that Anthropic lowers the risk:**
 - some safety research can only be done on models near the frontier
@@ -54,7 +54,7 @@ Anthropic is cited both as evidence that a company can take AI risk seriously wh
 How well do you know Anthropic: who controls it, what its safety policy commits it to, and the debate over its role?
 - I could brief someone on all three, including how its safety policy has changed, and argue both sides of the debate in detail. → mastered
 - I know its basic strategy and the main criticism, but not how it's controlled or what its policy now commits it to. → check
-- I know it's an AI company that talks a lot about safety, but not much more. → prime
+- I know it's an AI company that presents itself as focused on safety, but not much more. → prime
 - I've barely heard of it. → learn
 
 ## Requires
@@ -79,7 +79,7 @@ Who could make Anthropic change course? In this October 2026 news report, notice
 
 - [[../Lenses/Fernholz - Who's really in charge at Anthropic after the IPO|Who's really in charge at Anthropic after the IPO? (TechCrunch)]]
 
-Two researchers at GovAI weigh up the February 2026 rewrite of the scaling policy. If you read this in Module 4, reread only the two sections of reasons, for and against.
+Two researchers at GovAI weigh up the February 2026 rewrite of the scaling policy. If you read this in Module 4, reread only "Reasons to be concerned" and "Reasons to be more positive".
 
 - [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
