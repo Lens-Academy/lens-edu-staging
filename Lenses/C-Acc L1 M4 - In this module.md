@@ -35,7 +35,7 @@ When there are hundreds of things to make sense of, it would be nice to have a f
 
 We did something similar in Unit 1, when we grouped different views on AI development into three categories, and in Unit 2, when we introduced four categories of success. Remember that some interventions contributed to several definitions of success? We knew this would happen. We wanted a frame that was easy to remember and useful to think with.
 
-We start this section with two short, two-minute readings, followed by four examples of research agendas and a discussion of what counts as one.
+We start this section with three readings: two short ones, and a ten-minute one on what researchers mean by a research agenda. Then come four examples of research agendas and a discussion of what counts as one.
 
 The first reading introduces a very simple frame. There are two broad things we can do in AI safety: we can try to delay or prevent the development of dangerous AI, and we can try to figure out how to build safe AI.
 
