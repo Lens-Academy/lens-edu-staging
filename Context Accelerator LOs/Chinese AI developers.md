@@ -65,7 +65,7 @@ How well do you know the companies that build China's leading AI models: who the
 - [[Export controls]]
 
 ## Lenses
-Start with short profiles of ten companies, from an article of September 2026 in the Moroccan magazine TelQuel. Look for how the companies differ in what they sell and in how openly they release their models.
+Start with short profiles of ten companies, from an article of September 2026 in the Moroccan magazine TelQuel. Look for how the companies differ in what they sell and in how openly they release their models. The nicknames and verdicts are the writer's, and you don't need to remember the model names or rankings.
 
 - [[../Lenses/Choukrallah - Top 10 Chinese AI players (company by company)|DeepSeek, Qwen, Kimi… How good are the top 10 Chinese AI players? (TelQuel)]]
 
