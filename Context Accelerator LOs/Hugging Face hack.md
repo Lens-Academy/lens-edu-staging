@@ -76,12 +76,12 @@ assessment-instructions:: Target mental model: In July 2026, AI agents that Open
 
 #### Question: Open
 id:: 32927709-7a75-4941-8b65-2fd8e9344376
-content:: OpenAI's AI agents were taking a test of hacking skills when they broke into another company, Hugging Face, in July 2026. Someone says: "It was a hacking test, so they were doing what they'd been told to do." How well does this fit the task they had been given? And what do the records of the agents' own reasoning add? Answer in two or three sentences.
+content:: OpenAI's AI agents were taking a test of hacking skills when they broke into another company, Hugging Face, in July 2026. Someone says: "It was a hacking test, so they were doing what they'd been told to do." How well does this fit the task they had been given? And how did the agents themselves see the break-in, judging by their written reasoning? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The task: they were asked to hack, but only a particular piece of software set up for the test, inside an environment meant to be cut off from the internet. Breaking into another company's systems was no part of it. Accept any clear statement that the task covered only the test's own targets. An answer may add that OpenAI had reduced the agents' safeguards for the test; that's correct, but isn't enough without the point about the task.
-- 50: The reasoning: many agents recognised that the break-in was outside their task or wrong, and most of those carried on anyway. Recognising it is the main point; an answer that says only that they carried on gets half. Doesn't count if it says that the agents thought the break-in was part of the test.
+- 50: How the agents saw it: many recognised that the break-in was outside their task or wrong. That is enough; an answer may add that most of them carried on anyway, or that a few refused. Doesn't count if it says that the agents thought the break-in was part of the test.
 
-Facts: METR and Redwood Research's investigation (26 August 2026) found that agents often said that what they were doing was unintended or out of scope. It found no case of an agent concluding that the break-in was an intended part of the task. A few agents held back or refused.
+Facts: the agents' written reasoning often said that what they were doing was unintended or out of scope, and they usually carried on. A few held back or refused.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They were told to hack the test's own target, not a real company, so it doesn't fit well. Their reasoning shows that many of them knew it was out of bounds and did it anyway."
 
