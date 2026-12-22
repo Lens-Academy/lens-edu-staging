@@ -61,11 +61,7 @@ In the months that followed, more cases came to light at OpenAI and other AI dev
 
 - [A timeline of developments in AI safety since the attack on Hugging Face (AP)](https://www.clickorlando.com/business/2026/09/30/a-timeline-of-developments-in-ai-safety-since-the-attack-on-hugging-face/)
 
-The timeline doesn't cover the lawsuits. This short news report from November 2026 is about the one brought by the state of California: what the state claims, what it asks for, and how OpenAI responded.
-
-- [[../Lenses/Brandom - California sues OpenAI over rogue agent incidents|California state AG sues OpenAI over rogue agent incidents (TechCrunch)]]
-
-The cards below give more detail on the hack, the agents' behavior and Hugging Face's side of the story.
+The cards below give more detail on the hack, the agents' behavior, Hugging Face's side of the story and California's lawsuit, which the timeline doesn't cover.
 
 - Going further: [The Hugging Face Incident (HuggingFace.wtf)](https://huggingface.wtf/): a detailed visual timeline of the hack, with many quotes from the agents. It was made by Lightcone Infrastructure, the nonprofit that runs the forum LessWrong. It takes about 30 minutes, and its tone is dramatic.
 - Going further: [[../Lenses/METR and Redwood - What the agents were thinking (Hugging Face)|What the agents were thinking (METR and Redwood Research)]]: a short section from an outside investigation, with quotes from the agents' own reasoning about whether to take part.
