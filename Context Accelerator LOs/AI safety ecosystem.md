@@ -10,7 +10,7 @@ News and debates about AI risk often quote one of these organizations. Knowing w
 
 **What you'll be able to do:**
 - Given one of the **kinds of organization**, say in a sentence or two what such organizations do.
-- Given two of the **kinds of organization**, use the **ways they differ** to say what each can do that the other can't, or can't easily do.
+- Given one of the **kinds of organization**, use the **ways they differ** to name something it can do more easily than others, and something that's harder for it.
 - When asked, say in two or three sentences what independent groups depend on AI companies and funders for, and how that can affect their work.
 - When asked, name the **main hubs**, and give a benefit and a drawback of the field being concentrated there.
 - When asked, say roughly how many people work on AI safety, and why the counts are uncertain.
@@ -38,8 +38,9 @@ News and debates about AI risk often quote one of these organizations. Knowing w
 - Washington, DC: US government bodies and policy organizations
 - smaller hubs elsewhere, such as Oxford, Boston and Singapore
 
-**Size of the field (estimates from 2025 and 2026):**
-- roughly 1,000 to 3,000 people working full-time
+**Size of the field:**
+- about 1,100 people working full-time, by one estimate from September 2025
+- probably more by now, since the field has been growing
 - a small share of the staff at leading AI companies
 
 %% Not covered here: what each kind of work is meant to achieve ([[Types of safety work]]); where the money comes from and how grants work ([[Funding for AI safety]]); what government institutes do and on what terms ([[AI safety institutes]]). %%
