@@ -72,7 +72,7 @@ In these parts of a post from April 2025, OpenAI describes the version of its Pr
 
 - [[../Lenses/OpenAI - Updated Preparedness Framework (dangers, levels and rivals)|Our updated Preparedness Framework (OpenAI)]]
 
-The last two readings come from people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. The full report covers Anthropic too; the lens shows mainly the part on OpenAI. OpenAI had dismissed the two people quoted here, for reasons that they dispute. Look for what they say about how safety decisions were made, and for OpenAI's reply.
+The last two readings also come from people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. The full report covers Anthropic too; the lens shows mainly the part on OpenAI. OpenAI had dismissed the two people quoted here, for reasons that they dispute. Look for what they say about how safety decisions were made, and for OpenAI's reply.
 
 - [[../Lenses/Huo - Former employees on OpenAI before the Hugging Face hack|Former employees say OpenAI and Anthropic prioritized winning over safety (NPR)]]
 
