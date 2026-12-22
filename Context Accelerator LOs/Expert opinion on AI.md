@@ -83,10 +83,10 @@ So letters, surveys and forecasts each tell you a different part of what experts
 - Going further: [[../Lenses/international-ai-safety-report-2026-report-executive-summary|International AI Safety Report 2026: Executive Summary]]: the three-page summary of the government-backed expert assessment chaired by Yoshua Bengio, with its uncertainty about the pace of progress and its "evidence dilemma" for policymakers.
 - Going further: [[../Lenses/narayanan-ai-existential-risk-probabilities-are-too-unreliable-to-inform-policy|AI existential risk probabilities are too unreliable to inform policy (AI as Normal Technology)]]: a sceptical view. Narayanan and Kapoor argue that surveys, forecasts and personal estimates of AI extinction risk can't carry much weight.
 - Going further: [[../Lenses/Wikipedia Existential Risk|Existential risk from AI (Wikipedia)]]: who has endorsed the concern, and the main sceptical arguments, from Ng, LeCun, and Gebru, Bender and Mitchell. Read only the Perspectives section: Endorsement and Skepticism.
-{++{"author":"Steven's AI","timestamp":1797969659271}@@- Going further: [[../Lenses/Coleman - Geoffrey Hinton on slowing down AI|Geoffrey Hinton on slowing down AI (ABC News, Australia)]]: a September 2026 news report on what worries Hinton, a pioneer of deep learning, and how far he thinks a slowdown should go.
+- Going further: [[../Lenses/Coleman - Geoffrey Hinton on slowing down AI|Geoffrey Hinton on slowing down AI (ABC News, Australia)]]: a September 2026 news report on what worries Hinton, a pioneer of deep learning, and how far he thinks a slowdown should go.
 - Going further: [[../Lenses/Raviv - Yoshua Bengio on the dangers of AI, three answers|Yoshua Bengio on the dangers of AI (CBS News)]]: three answers from a November 2026 interview with Bengio, another pioneer of deep learning, on why he moved to AI safety and what he thinks should be done.
 - Going further: [[../Lenses/Russell - Safety concerns and policies (Rockefeller Foundation)|Stuart Russell on safe and ethical AI (Rockefeller Foundation)]]: an interview with Russell, co-author of the standard AI textbook, on the dangers of large language models and how AI should be regulated.
-++}
+
 ## Tests
 #### Question: Open
 id:: 801c98a6-b8ef-407a-8948-fc6c8e4172cb
