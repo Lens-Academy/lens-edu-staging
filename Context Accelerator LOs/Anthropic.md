@@ -23,7 +23,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - the public shareholders, who have been able to buy in since the company went public in November 2026
 
 **What the Responsible Scaling Policy says (as of December 2026):**
-- the more dangerous a model's capabilities are, the stronger the safeguards it calls for
+- the more dangerous a model's capabilities are, the stronger the safeguards the policy calls for
 - Anthropic publishes a report on the risks from its models every three to six months
 - if Anthropic can't yet make a strong case that the risk of catastrophe from one of its most capable models is contained, it promises to delay the model in some situations, depending on where its competitors stand; otherwise it would "strongly consider" pausing
 
