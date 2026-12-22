@@ -47,59 +47,69 @@ How well do you know what effective altruism is and how it's connected to AI saf
 ## Helpful first
 
 ## Lenses
-Start with the movement's own introduction. The lens shows what effective altruism is, two of the five causes it describes (AI alignment and factory farming) and its values. It dates from 2022, so its figures are out of date.
+Start with this explainer from the news agency AFP, published in October 2026. It covers where effective altruism came from, which causes it focuses on and how AI became one of them.
 
-- [[../Lenses/EA Handbook - Introduction to effective altruism (AI, factory farming and values)|Introduction to Effective Altruism]]
+- [[../Lenses/AFP - Facts about effective altruism|Effective Altruism: the philosophy behind Silicon Valley's AI fears (AFP)]]
 
-This part of a Fortune article covers how AI became one of the movement's causes, and two funders of AI safety work with ties to it. Open Philanthropy is now called Coefficient Giving.
+These parts of a Fortune article from September 2026 go into the movement's connections with AI safety, AI companies and AI policy, and the arguments about them. The people quoted include US officials, researchers and a member of the movement. Open Philanthropy is now called Coefficient Giving.
 
-- [[../Lenses/Nolan - How AI became an effective altruism cause|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
+- [[../Lenses/Nolan - Effective altruism, AI safety and AI policy|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
-The next post covers how people came to work on AI safety. Its author, Asya Bergal, works at Coefficient Giving, which funds many of the groups she mentions, and she says that the survey results may be skewed. "EAG" and "EAGx" are effective altruism conferences.
+The next lens is a short part of a 2024 paper by academics who study the AI safety community. It covers 80,000 Hours and other groups that advise or train people who want to work on AI risk.
 
-- [[../Lenses/Bergal - How people came to work on AI safety|The case for AI safety capacity-building work (EA Forum)]]
+- [[../Lenses/Ahmed - Career advising and AI safety|Field-building and the epistemic culture of AI safety: career advising]]
 
-If you don't know what happened at FTX, this short news report from June 2026 says what its founder was convicted of.
+If you don't know what happened at FTX, this 2024 news report tells the story of its founder.
 
-- Optional: [[../Lenses/ABC News - Sam Bankman-Fried loses appeal of fraud conviction|Sam Bankman-Fried loses appeal of fraud conviction in FTX case (ABC News)]]
+- Optional: [[../Lenses/SBS News - Who is Sam Bankman-Fried|Who is Sam Bankman-Fried? (SBS News)]]
 
-If you don't know the story of Sam Altman's firing, read these parts of a column written before he returned to OpenAI. The "Toner" it mentions is Helen Toner, a board member.
+If you don't know the story of Sam Altman's firing, read these parts of a column by the technology journalist Casey Newton, written before Altman returned to OpenAI. The "Toner" it mentions is Helen Toner, a board member.
 
 - Optional: [[../Lenses/Newton - The firing of Sam Altman and who sat on the board|OpenAI's alignment problem (Platformer)]]
 
-The cards below add a funder's reasons, a personal view and news reports.
+If the argument about future catastrophes and present harms is new to you, these parts of an NPR guide describe three of the groups in it. The reporter's work is supported by a journalism center that gets money from Coefficient Giving.
 
-- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential Risks from Advanced Artificial Intelligence: The Philanthropic Opportunity (Open Philanthropy)]]: Holden Karnofsky's 2016 explanation of why the funder now called Coefficient Giving made AI risk a priority. The lens shows the opening.
-- Going further: [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]: a short personal essay by someone focused on AI safety, on whether she counts herself part of the movement.
-- Going further: [Effective altruism wants to tell its own story (AFP)](https://www.malaymail.com/news/life/2026/11/10/wacky-cult-or-ai-doomsday-cartel-under-fire-over-ai-effective-altruism-wants-to-tell-its-own-story/242570): a November 2026 news report on the attention the movement is getting because of AI, with comments from its members and critics.
-- Going further: [[../Lenses/Bordelon - Open Philanthropy and AI fellows in Washington|How a billionaire-backed network of AI advisers took over Washington (Politico)]]: a 2023 report on Open Philanthropy's part in US AI policy, with critics' concerns and replies from the groups involved. The lens shows the opening part.
+- Optional: [[../Lenses/McQue - Accelerationists, safetyists and AI ethics|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
+
+Two people who work on AI safety have written about whether they count themselves part of effective altruism. Read both if you'd like to hear it first-hand: a short post by Neel Nanda, a researcher at Google DeepMind, and an essay by Isabel Dahlgren, who was a student when she wrote it.
+
+- Optional: [[../Lenses/Nanda - On identifying as an effective altruist|On identifying as an effective altruist (Neel Nanda)]]
+- Optional: [[../Lenses/Dahlgren - On my relation to effective altruism|On my relation to effective altruism (Isabel Dahlgren)]]
+
+The cards below add more reporting, and two pieces by people with a stake in the movement or its funders.
+
+- Going further: [[../Lenses/Urbain - Effective altruism under fire over AI|Under fire over AI, effective altruism wants to tell its own story (AFP)]]: a November 2026 news report on the attention that the movement is getting because of AI, with comments from members and critics.
+- Going further: [[../Lenses/Bordelon - Open Philanthropy and AI fellows in Washington|How a billionaire-backed network of AI advisers took over Washington (Politico)]]: a 2023 report on Open Philanthropy's part in US AI policy, with comments from critics and from the groups involved. The lens shows the opening part.
+- Going further: [[../Lenses/EA Handbook - Introduction to effective altruism (AI, factory farming and values)|Introduction to Effective Altruism]]: the movement's own account of its aims and values, with two of the causes it describes. It dates from 2022, so its figures are out of date.
+- Going further: [[../Lenses/Bergal - How people came to work on AI safety|The case for AI safety capacity-building work (EA Forum)]]: survey results and personal stories about how people came to work on AI safety. The author works at Coefficient Giving, which funds many of the groups she mentions, and says that the survey results may be skewed.
 
 ## Tests
 #### Question: Open
 id:: dbccf62b-81ca-40d6-8b5d-73a690a2026f
 level:: basic
-content:: What is effective altruism, and how does its approach differ from simply giving to causes you care about?
-example-answer:: Effective altruism is a set of ideas, and a community built around them, about using evidence and careful reasoning to do as much good as possible. Instead of starting from a cause that feels close to you, it asks you to compare causes and ways of helping, and to put your money or time where it would help the most, whoever benefits.
-assessment-instructions:: Target mental model: Effective altruism is both a set of ideas and a community of people who try to act on them. The aim is to do as much good as possible with limited money and time, using evidence and careful reasoning. What sets it apart from giving to whatever you care about is that it compares causes and ways of helping before choosing, and counts people's welfare equally whether or not they are close to the giver.
+content:: What is effective altruism, and how do its members say people should choose which causes to support?
+example-answer:: Effective altruism is a movement whose stated aim is to use evidence and reasoning to find the ways of doing the most good. Its members say that people should compare causes and ways of helping, and put their money or time where they expect it to do the most good, instead of starting from a cause that feels close to them.
+assessment-instructions:: Target mental model: Effective altruism is a movement, or a set of ideas and the community around them. Its stated aim is to use evidence and reasoning to find the ways of doing the most good with money or time. Its members say that people should compare causes and ways of helping before choosing, and not simply pick a cause that they feel close to. The learner may describe this as the movement's aim or in their own words, and doesn't need to say whether the movement succeeds. Don't reward or penalize a view of the movement.
 
 #### Question: Open
 id:: 0f358560-dcc2-4382-ba39-e3fb2fac27ca
 content:: Someone who has only heard of effective altruism in news about AI might think it's a movement about AI safety. Name two other causes that people in the movement work on, and say why one movement works on such different problems. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Two other causes, 25 each, any of: global health or poverty; animal welfare, such as factory farming; preventing pandemics; other global catastrophic risks, such as nuclear war; another cause that people in the movement work on, such as improving decision-making.
-- 50: Why the causes differ so much, any one of: the movement is defined by a way of choosing what to work on, not by one problem; its members look for wherever money or time can do the most good, and that can lead to very different problems; they count everyone's interests, including those of people far away, animals or future people.
+- 50: Why the causes differ so much, any one of: what members share is an aim or a way of choosing causes, not one problem; they look for where they think money or time would do the most good, and reach different answers; many of them say that the interests of people far away, animals or future people should count too.
 
+Don't reward or penalize a view on whether the movement chooses well.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "People in it also work on global health and on animal welfare. What they share is a method, looking for where they can do the most good, and that leads them to different problems."
+A passing answer could be: "People in it also work on global health and on animal welfare. What they share is the aim of finding where money or time would do the most good, and they come to different answers."
 
 #### Question: Open
 id:: 86376597-216f-478e-a9da-459ca4a8c1f8
-content:: Effective altruism didn't start out as a movement about AI. Why did many people in it come to see risk from advanced AI as a priority? Give two reasons. Answer in two or three sentences.
+content:: Effective altruism didn't start out as a movement about AI. Why did many people in it come to see risk from advanced AI as a priority? Give two of their reasons. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: One reason, any one of: an AI catastrophe could harm or kill a huge number of people; it could cut off the lives of future generations, who many in the movement think matter as much as people alive now; few people were working on the problem, so extra money or effort could go further; they expected AI to become very powerful, so steering it well could do a great deal of good; early work might change how things turn out; books and arguments by people such as Nick Bostrom persuaded them that advanced AI could be a threat to humanity.
+- 50: One reason, any one of: they thought that an AI catastrophe could harm or kill a huge number of people; they thought that it could cut off the lives of future generations, who many of them say matter as much as people alive now; they thought that few people were working on the problem, so extra money or effort would go further; they expected AI to become very powerful, so that influencing how it develops would matter a lot; they thought that early work could change how things turn out; books and arguments by people such as Nick Bostrom, or by people in the neighboring rationalist movement, persuaded them that advanced AI could be a threat to humanity.
 - 50: A second, different reason from the same list.
 
-The learner doesn't need to name longtermism, or to say whether effective altruists are right about AI.
+The learner may give the reasons as the movement's or state them directly. They don't need to name longtermism. Don't reward or penalize a view on whether effective altruists are right about AI.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They look for the causes where they can do the most good. An AI catastrophe could affect everyone, and few people were working to prevent it, so they thought that extra help would go a long way."
 
