@@ -157,14 +157,3 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They hope that some members will choose careers in AI safety, so more people work on the problem. That only helps if there's enough time for students to get trained before AI becomes very powerful."
-
-#### Question: Open
-id:: fb907c0b-3848-48ce-98ec-75046da1843a
-content:: One group works quietly with lawmakers on safety rules for AI. Another group, which wants AI development to stop, starts holding loud protests outside AI companies. How could the protests help the first group's work, and how could they hurt it? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: How they could help, any one of: they get attention for the issue, so lawmakers feel more pressure to act; they show that some people care strongly; the first group's proposals look moderate next to a demand to stop; companies become readier to accept rules in order to avoid something stricter or bad publicity.
-- 50: How they could hurt, any one of: lawmakers or the public may see both groups as the same, so the first group loses credibility; people who dislike the protests may turn against the cause; the issue may become tied to one political side; companies or lawmakers may become less willing to talk; attention may go to the demand to stop and away from the rules that the first group is working on.
-
-Don't reward or penalize a view on whether the protests are a good idea.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The protests could put AI safety in the news and make the first group's rules look moderate. But lawmakers might lump the two groups together and stop taking the first one seriously."
