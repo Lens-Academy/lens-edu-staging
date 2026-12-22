@@ -88,7 +88,9 @@ Last, a news report on DeepSeek's safety policy of December 2026. Look for what 
 If you want to know more about state investors, two law professors who study Chinese companies looked at company records. The lens shows three paragraphs of their December 2026 commentary, which argues for changing how the US screens these companies.
 
 - Optional: [[../Lenses/Milhaupt and Lin - State ties of Chinese AI companies|Beijing Is Woven into China's AI Ecosystem, Even Without State Ownership (Stanford FSI)]]
+
 The cards add a founder's own account, how the companies earn money, and more on safety.
+
 - Going further: [[../Lenses/Liang Wenfeng - DeepSeek's investor call (open source and compute)|DeepSeek Founder Liang Wenfeng in His Own Words (Geopolitechs)]]: what DeepSeek's founder told investors in 2026, translated from a transcript published in China. The lens shows his reasons for open source, and what he says about chips and the gap with the US.
 - Going further: [[../Lenses/Wu and Ho - How Chinese AI companies make money, takeaways, overview and summary|How do Chinese AI companies make money? (Epoch AI)]]: a research group's October 2026 report, if you didn't read it in Module 4. The lens shows the takeaways, overview and summary.
 - Going further: [[../Lenses/AISI - Kimi K3.1 Pro on cyber ranges (findings, limits and the gap)|Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (UK AI Security Institute)]]: the UK government's test of Moonshot AI's model from December 2026, with the limits of the test.
