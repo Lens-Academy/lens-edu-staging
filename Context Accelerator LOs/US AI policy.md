@@ -73,11 +73,11 @@ Noah Knapp puts the case against (October 2026). Stop where he turns to who pays
 
 - [The Hidden Costs of AI Preemption (The Regulatory Review)](https://www.theregreview.org/2026/10/07/knapp-the-hidden-costs-of-ai-preemption/)
 
-If you're unsure what the September 2026 White House accord covers, this short news explainer sets it out.
+If you're unsure what the September 2026 White House accord covers, read this short explainer.
 
 - Optional: [[../Lenses/Hirschfeld - What the White House AI accord does|How does Trump's White House AI accord work? (Al Jazeera)]]
 
-The cards add the state laws side by side, two views of federal bills, and a reference page for checking the news.
+The cards compare the state laws, give two views of federal bills, and add a reference page.
 
 - Going further: [State AI Safety Laws: California, New York, and Illinois (KPMG)](https://kpmg.com/us/en/articles/2026/state-ai-safety-laws-il-ca-and-ny-reg-alert.html): an August 2026 comparison of the three laws. Read the table under "Key Provisions & Comparison of CA, NY, and IL Laws".
 - Going further: [Obernolte, Trahan Introduce Bipartisan FRONTIER Act (US House)](https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight): the sponsors' own account, from July 2026, of a bill to set national rules for frontier developers. The whole release is short.

@@ -65,11 +65,11 @@ How well do you know what happened when OpenAI's AI agents broke into Hugging Fa
 ## Helpful first
 
 ## Lenses
-Two reports came out on 26 August 2026: one from OpenAI, and one from outside investigators whom OpenAI let in. Start with OpenAI's summary of its own report, for the story and for its view of what went wrong. Read from the start to the end of "Difficult tasks without a safe exit", then "Safeguard coverage in internal evaluations". You can skim the dated list of technical steps. As you read, mark the statements that only OpenAI could check.
+Two reports came out on 26 August 2026: one from OpenAI, and one from outside investigators whom OpenAI let in. Start with OpenAI's, for the story and its view of what went wrong. Read up to the end of "Difficult tasks without a safe exit" (skim the list of technical steps), then "Safeguard coverage in internal evaluations". Mark the statements that only OpenAI could check.
 
 - [[../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead (OpenAI)]]
 
-Next, the outside investigation, by two METR researchers and one from Redwood Research. It's very long, so read only the opening, up to "Core takeaways about this incident", and the first and third parts of "Reasoning for joining the attack despite ethical constraints". Read it for how the investigators worked, and for how their emphasis on motive compares with OpenAI's.
+The outside report is very long. Read only the opening, up to "Core takeaways about this incident", and the first and third parts of "Reasoning for joining the attack despite ethical constraints". Read it for how the investigators worked, and for how their emphasis on motive compares with OpenAI's.
 
 - [[../Lenses/metr-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the-openai-hugging-face-hacking-incident|Independent investigation of the incident (METR and Redwood Research)]]
 
@@ -83,6 +83,6 @@ If you've mostly seen the hack described as AI "going rogue", read this critique
 
 The cards below cover doubts about the investigations, and what came after them.
 
-- Going further: [OpenAI's rogue-hacking investigation leaves major questions unanswered (Steven Adler)](https://www.clear-eyed.ai/p/openais-rogue-hacking-investigation): a former OpenAI safety lead assesses both August reports. Read "The inadequacy of OpenAI's investigation".
+- Going further: [OpenAI's rogue-hacking investigation leaves major questions unanswered (Steven Adler)](https://www.clear-eyed.ai/p/openais-rogue-hacking-investigation): the former head of OpenAI's dangerous capability evaluations assesses both August reports. Read "The inadequacy of OpenAI's investigation".
 - Going further: [Here's all the times AI has gone rogue and hacked other companies (TechCrunch)](https://techcrunch.com/2026/08/27/heres-all-the-times-ai-has-gone-rogue-and-hacked-other-companies/): a short news round-up of similar cases at other developers and testers, as of late August 2026.
 - Going further: [Former employees say OpenAI and Anthropic prioritized winning over safety (NPR, on OPB)](https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/): a December 2026 report on sworn statements in the states' lawsuit. These are allegations that no court has ruled on. Read "Declaration reveals another OpenAI failure preceding Hugging Face hack".
