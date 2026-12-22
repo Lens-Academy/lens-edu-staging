@@ -69,11 +69,7 @@ The next report, from October 2026, explains who controls the company. Look for 
 
 This assessment covers the February 2026 rewrite of the Responsible Scaling Policy (RSP). It's by two researchers at GovAI, a nonprofit that takes no donations from companies. Look for what the policy used to promise, what reason Anthropic gave for the change, and what worries and reassures the authors. The "escape clause" they mention let Anthropic lower its safeguards if competitors didn't have similar ones. They describe the policy as it stood in February, and the list above says what the current version promises. If you read this in Module 4, you could read TIME's report on the same change instead (the first card below).
 
-- [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]
-
-If you want more detail on the February version and didn't read this assessment by two researchers in Module 4, read it here.
-
-- Optional: [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
+- [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
 The authors of the next two readings, both from November 2026, have a stake in the disagreement about Anthropic's role. Nate Soares is president of the Machine Intelligence Research Institute, a nonprofit that wants work towards superintelligence halted. Look for what he says a company that builds dangerous AI has to do.
 
