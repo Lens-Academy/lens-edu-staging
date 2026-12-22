@@ -4,8 +4,6 @@ title: "What makes the world safe?"
 tldr: "Safety can come from how AI is designed, from controlling it, from society's ability to recover, or from not building some systems at all. Which work seems most valuable depends on the future you want and on how you expect the field to reach a solution."
 reading_minutes: 15
 tutor_minutes: 0
-tags:
-  - wip
 ---
 #### Text
 content::
