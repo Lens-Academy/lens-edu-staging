@@ -1,6 +1,6 @@
 ---
 id: '9dd182d4-7157-41f7-8e8a-9afab2b3c9ab'
-title: "Anthropic is not living up to its ideals: opening"
+title: "Anthropic is not living up to its ideals: excerpts"
 reading_minutes: 7
 tutor_minutes: 0
 ---
