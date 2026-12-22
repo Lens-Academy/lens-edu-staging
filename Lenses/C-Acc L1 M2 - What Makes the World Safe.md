@@ -44,7 +44,7 @@ One possibility is that we are missing a handful of fundamental insights. Once d
 
 #### Article
 source:: [[../articles/ngo-intuitions-about-solving-hard-problems]]
-from:: Here’s a heuristic which plays an important role in my reasoning about solving hard scientific problems
+from:: **Solving hard scientific problems usually requires compelling insights**
 to:: or formal logic, where I’m not sure if there were any big insights that could be grasped in advance of actually seeing the formalisms in action.
 
 #### Text
