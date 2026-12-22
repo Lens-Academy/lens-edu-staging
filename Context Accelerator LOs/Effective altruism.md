@@ -114,9 +114,11 @@ assessment-instructions:: Score out of 100.
 - 50: One reason, any one of: an AI catastrophe could harm or kill a huge number of people; it could cut off the lives of future generations, who many in the movement think matter as much as people alive now; few people were working on the problem, so extra money or effort could go further; they expected AI to become very powerful, so steering it well could do a great deal of good; early work might change how things turn out; books and arguments by people such as Nick Bostrom persuaded them that advanced AI could be a threat to humanity.
 - 50: A second, different reason from the same list.
 
-The claim is mostly right. An answer that disagrees with it can still get full marks if it explains the reasoning and the difference. The learner doesn't need to name longtermism, or to say whether effective altruists are right about AI.
+The learner doesn't need to name longtermism, or to say whether effective altruists are right about AI.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They look for the causes where they can do the most good. An AI catastrophe could affect everyone, and few people were working to prevent it, so they thought that extra help would go a long way."
+
+#### Question: Open
 id:: 4cd317b8-c0de-45eb-9569-6c92911f8bc8
 content:: Funders with roots in effective altruism began giving grants for AI safety when the field was very small. Give two ways in which grants can help a small research field like this to grow. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -157,28 +159,6 @@ options::
 - The board gave the movement's ideas as its reason
 - The movement's main funder asked the board to act
 shuffle:: true
-
-#### Question: Open
-id:: f8e34fbb-2535-4ccf-afb1-29b3b4f0e626
-content:: The cryptocurrency exchange FTX collapsed in 2022, and its founder, Sam Bankman-Fried, was later convicted of fraud. How was he connected to effective altruism, and what do critics and supporters of effective altruism disagree about in this case? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 40: The connection, any one of: he was a prominent supporter of effective altruism; he was one of its major donors; he or his foundation funded effective altruist causes, including AI safety work.
-- 60: The disagreement, with both sides: critics say that its reasoning (doing the most good, or judging acts by their expected results) helped him to justify the fraud, or makes harmful acts too easy to justify; supporters say that the fraud went against its principles, which don't allow harming or deceiving people for a greater good, or that breaking such rules usually does more harm than good, or that his recklessness can't be blamed on the movement (any one of these). Give 30 if only one side is given.
-
-Don't reward or penalize a verdict on which side is right. An answer that states one side as settled fact, without saying that it is disputed, gets at most 30 for the second element.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "He was one of the movement's best-known donors. Critics say that its focus on the greater good made it easier to excuse the fraud, while supporters say that fraud goes against what it stands for."
-
-#### Question: Open
-id:: eda8bafe-59ec-4f8c-84c2-87cb9b675311
-content:: In November 2023 OpenAI's board fired its CEO, Sam Altman, who returned within days. Some people describe this as effective altruists on the board acting on their fears about AI. Give one fact or report that supports this account, and one that counts against it. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Something that supports it, any one of: press reports linked some of the board members to effective altruism; some board members were reported to be worried that the company's commercial success was at odds with building AI safely.
-- 50: Something that counts against it, any one of: the board's own public reason was that Altman had not been consistently candid with it; the review that OpenAI commissioned put the firing down to a breakdown of trust, not to concerns about product safety or the pace of development; OpenAI executives said at the time that safety was not the reason; board members were reported to have other complaints about how he dealt with them.
-
-Facts: the link between effective altruism and the firing is disputed. The review's findings (March 2024) are known from OpenAI's own summary. Don't reward or penalize a view on whether the board was right, or on which account is correct.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Some of the board members were reported to have ties to effective altruism. But the board said that the problem was Altman's lack of candor, and a later review blamed a loss of trust, not safety concerns."
 
 #### Question: Open
 id:: 85817325-aacc-4cbc-945c-45b59c3acdf9
