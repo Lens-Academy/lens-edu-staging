@@ -55,3 +55,31 @@ When you see news about a US measure on AI, how well can you tell what it does a
 ## Requires
 
 ## Helpful first
+
+## Lenses
+What do US rules ask of the companies building the most capable models, and who sets them? Start with a law firm's overview from November 2026. Read "US federal AI safety measures remain limited but are evolving" and "State AI safety laws are beginning to impose mandatory obligations" for how the two levels of government compare.
+
+- [Emerging Frontier AI Safety Requirements (Baker McKenzie)](https://www.bakermckenzie.com/en/insight/publications/2026/11/united-states-emerging-frontier-ai-safety-requirements)
+
+The overview leaves out the December 2025 order on state AI laws. Four Carnegie researchers, mostly skeptical of it, discussed it that same week. Read "What does this EO do?" and "What motivated it?" for the steps it sets in motion and what they depend on.
+
+- [The Most Likely Outcomes of Trump's Order Targeting State AI Laws (Carnegie)](https://carnegieendowment.org/emissary/2025/12/ai-trump-order-state-law-what-to-know?lang=en)
+
+The next two readings take opposite sides on overriding state laws. Daniel Castro, of the technology think tank ITIF, puts the case for it in answers to common objections. Read questions 1 to 8. He wrote in November 2025, before the order and the current bills.
+
+- [Why Objections to Federal Preemption of State AI Laws Are Wrong (ITIF)](https://itif.org/publications/2025/11/24/why-objections-to-federal-preemption-of-state-ai-laws-are-wrong/)
+
+Noah Knapp, writing in October 2026, puts the case against, with a House bill as his example. Stop where he turns to who pays for duties placed on states. He describes two kinds of preemption; they don't match the four options above one for one.
+
+- [The Hidden Costs of AI Preemption (The Regulatory Review)](https://www.theregreview.org/2026/10/07/knapp-the-hidden-costs-of-ai-preemption/)
+
+If you're unsure what the September 2026 White House accord covers, this short news explainer sets it out.
+
+- Optional: [[../Lenses/Hirschfeld - What the White House AI accord does|How does Trump's White House AI accord work? (Al Jazeera)]]
+
+The cards add the state laws side by side, two views of federal bills, and a reference page for checking the news.
+
+- Going further: [State AI Safety Laws: California, New York, and Illinois (KPMG)](https://kpmg.com/us/en/articles/2026/state-ai-safety-laws-il-ca-and-ny-reg-alert.html): an August 2026 comparison of the three laws. Read the table under "Key Provisions & Comparison of CA, NY, and IL Laws".
+- Going further: [Obernolte, Trahan Introduce Bipartisan FRONTIER Act (US House)](https://obernolte.house.gov/media/press-releases/obernolte-trahan-introduce-bipartisan-frontier-act-strengthen-oversight): the sponsors' own account, from July 2026, of a bill to set national rules for frontier developers. The whole release is short.
+- Going further: [Congress Should Do Something: The Case for (Fixing) the Great American AI Act (Lawfare)](https://www.lawfaremedia.org/article/congress-should-do-something--the-case-for-%28fixing%29-the-great-american-ai-act): Charlie Bullock, of the Institute for Law & AI, on an earlier draft from the same two sponsors (July 2026). Read "Preemption" and "The Takeaway" for a supporter of federal rules who wants the draft changed.
+- Going further: [AI policy fact sheet (FutureSearch)](https://futuresearch.ai/fact-sheets/ai-policy/): a dated list of US measures, from late 2026. Look things up in sections 1 to 4, which include the government's testing body; section 8 has the administration's position on limiting AI.
