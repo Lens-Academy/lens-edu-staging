@@ -64,17 +64,13 @@ Start with this report from TIME, published in August 2026, a month after the Hu
 
 - [[../Lenses/Heath - Inside OpenAI's reboot (setbacks, slowdown and safety rules)|Inside OpenAI's Reboot (TIME)]]
 
-The next report explains the structure that OpenAI adopted in October 2025. Look for what the nonprofit controls even though it owns less than Microsoft. The ownership shares are from that time. The lens leaves out a part about Microsoft's agreement with OpenAI, which has changed since.
+The next article explains the structure that OpenAI adopted in October 2025. It's from Transformer, a nonprofit publication about AI, mostly funded by Coefficient Giving, which also funds much AI safety work. A public benefit corporation (PBC) is a for-profit company that also has a public mission. Look for what the nonprofit controls even though it owns only about a quarter of the company, what its safety committee can do, and what the author finds doubtful. The ownership shares and board members are from that time. The lens leaves out a part about Microsoft's agreement with OpenAI, which has changed since.
 
-- [[../Lenses/Perlo and Wu - How OpenAI's new structure works|A nonprofit on top, billions below: Inside OpenAI's new corporate balancing act (NBC News)]]
+- [[../Lenses/Ford - OpenAI's restructure (control, committee and returns)|What you need to know about the OpenAI restructure (Transformer)]]
 
-This one, from the same weeks, is about the committee that oversees safety. Look for what it can do, and what was still unclear.
+In these parts of a post from April 2025, OpenAI describes the version of its Preparedness Framework that is still in force. Look for the dangers it covers, the two levels, who decides, and what OpenAI says it may do if a competitor is less careful.
 
-- [[../Lenses/AP - OpenAI's safety panel and its power to halt releases|Who is Zico Kolter? A professor leads OpenAI safety panel with power to halt unsafe AI releases (AP)]]
-
-This news report covers the April 2025 version of the Preparedness Framework, which is still in force. Look for the two levels, and for what OpenAI says it may do if a competitor is less careful.
-
-- [[../Lenses/Wiggers - OpenAI may adjust its safeguards if rivals release high-risk AI|OpenAI may 'adjust' its safeguards if rivals release 'high-risk' AI (TechCrunch)]]
+- [[../Lenses/OpenAI - Updated Preparedness Framework (dangers, levels and rivals)|Our updated Preparedness Framework (OpenAI)]]
 
 The last two readings come from people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. The full report covers Anthropic too; the lens shows mainly the part on OpenAI. OpenAI had dismissed the two people quoted here, for reasons that they dispute. Look for what they say about how safety decisions were made, and for OpenAI's reply.
 
