@@ -65,13 +65,13 @@ How well do you know what happened when OpenAI's AI agents broke into Hugging Fa
 ## Helpful first
 
 ## Lenses
-Two reports came out on 26 August 2026: one from OpenAI, and one from outside investigators whom OpenAI let in. Start with OpenAI's, for the story and its view of what went wrong. Read up to the end of "Difficult tasks without a safe exit" (skim the list of technical steps), then "Safeguard coverage in internal evaluations". Mark the statements that only OpenAI could check.
+Two reports came out on 26 August 2026: one from OpenAI, and one from outside investigators whom OpenAI let in. Start with OpenAI's, for the story and its view of what went wrong. The lens shows the post up to the end of "Difficult tasks without a safe exit", without its list of technical steps, and then "Safeguard coverage in internal evaluations". Mark the statements that only OpenAI could check.
 
-- [[../Lenses/openai-the-hugging-face-incident-and-the-road-ahead|The Hugging Face incident and the road ahead (OpenAI)]]
+- [[../Lenses/OpenAI - The Hugging Face incident, what happened and why|The Hugging Face incident and the road ahead (OpenAI)]]
 
-The outside report is very long. Read only the opening, up to "Core takeaways about this incident", and the first and third parts of "Reasoning for joining the attack despite ethical constraints". Read it for how the investigators worked, and for how their emphasis on motive compares with OpenAI's.
+The outside report is very long. The lens shows only the opening and two parts of "Reasoning for joining the attack despite ethical constraints", with the opening's footnotes at the end. Read it for how the investigators worked, and for how their emphasis on motive compares with OpenAI's.
 
-- [[../Lenses/metr-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the-openai-hugging-face-hacking-incident|Independent investigation of the incident (METR and Redwood Research)]]
+- [[../Lenses/METR and Redwood - Hugging Face investigation (opening and reasoning)|Independent investigation of the incident (METR and Redwood Research)]]
 
 If you want to see what the company that was broken into knew before OpenAI came forward, read Hugging Face's first public notice, up to "The asymmetry problem".
 
