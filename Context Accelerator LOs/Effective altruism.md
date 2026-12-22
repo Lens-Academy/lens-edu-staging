@@ -29,7 +29,7 @@ EA often comes up in discussions of AI risk, because many people and organizatio
 - the 2022 collapse of FTX, a cryptocurrency exchange whose founder, a major EA donor, was convicted of fraud
 - the 2023 firing of Sam Altman by OpenAI's board, some of whose members had ties to EA
 - influence on AI policy: whether funders with ties to EA give a small network too much say
-- attention to AI catastrophes: a priority for many in EA, while some AI ethics researchers stress present harms and accelerationists stress progress
+- AI catastrophes: a priority for many in EA, while some AI ethics researchers stress present harms and accelerationists progress
 
 %% Not covered here: how AI safety is funded in detail ([[Funding for AI safety]]); the community around LessWrong ([[Rationalist community]]); the moral view that the long-term future is a key priority ([[Longtermism]]). %%
 
