@@ -9,7 +9,7 @@ tags:
 slug:: m2-in-this-module
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M2 - Introduction]]
+source:: [[../Lenses/C-Acc L1 M2 - In this module]]
 
 # Submodule: 2.1 What do we mean by intelligence?
 slug:: m2-1-underlying-process
