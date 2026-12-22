@@ -63,9 +63,9 @@ Anthropic is the company that makes the Claude models. Start with its strategy, 
 
 - [[../Lenses/Anthropic - The role of frontier models in empirical safety|The role of frontier models in empirical safety (Anthropic)]]
 
-In this November 2026 essay, CEO Dario Amodei describes how the company hopes to influence the rest of the industry. Start at "This view suggested to me a theory of change" and stop after "slow down enough to navigate it safely." Look for what he means by a "Race to the Top".
+In this excerpt from a November 2026 essay, CEO Dario Amodei describes how the company hopes to influence the rest of the industry. The "view" in its first line is that the size of AI's risks depends on how people build and govern it. Look for what he means by a "Race to the Top".
 
-- [[../Lenses/Amodei - We must pace the frontier, part 2 (opening)|We Must Pace the Frontier, Part 2 (Dario Amodei)]]
+- [[../Lenses/Amodei - We must pace the frontier, part 2 (Race to the Top)|We Must Pace the Frontier, Part 2 (Dario Amodei)]]
 
 The next reading, a news report from just before Anthropic went public, explains who controls the company. Look for what each group can decide.
 
@@ -73,7 +73,7 @@ The next reading, a news report from just before Anthropic went public, explains
 
 This news report covers the February 2026 rewrite of the Responsible Scaling Policy. Look for what the policy used to promise, what replaced it, and how Anthropic and an outside expert see the change.
 
-- [Anthropic Drops Flagship Safety Pledge (TIME)](https://time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/)
+- [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]
 
 If you want more detail on the rewrite and didn't read this assessment by two researchers in Module 4, read it here.
 
