@@ -70,6 +70,8 @@ Nick Bostrom's 2026 paper is about when to build superintelligence, considering 
 The cards cover specific proposals by three of the six.
 
 - Going further: [[../Lenses/Bengio - Scientist AI, TED talk from 10.39 to 13.04 (video only)|The catastrophic risks of AI, and a safer path (Yoshua Bengio, TED)]]: the part of a 2025 talk about "Scientist AI", the kind of AI that he is trying to build.
+- Going further: [[../Lenses/Russell - Should We Fear Supersmart Robots|Should We Fear Supersmart Robots? (Stuart Russell, Scientific American)]]: a 2016 essay on how AI could be designed so that its goals don't conflict with ours.
+- Going further: [[../Lenses/Yudkowsky and Soares - Cooperate to build AI safely (article only)|Why not use international cooperation to build AI safely? (Yudkowsky and Soares)]]: a short answer to a common question about their proposal for a worldwide ban, from the website of their 2025 book.
 
 ## Tests
 #### Question: Open
