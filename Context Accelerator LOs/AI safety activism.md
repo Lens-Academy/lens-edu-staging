@@ -40,7 +40,6 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 - polarization: AI safety becomes tied to one political side
 - lost credibility: exaggerated warnings make later ones easier to dismiss
 - harm to insiders: officials or companies stop listening to quieter groups too
-- loss of focus: the movement drifts to other issues, or keeps outdated demands
 
 %% Not covered here: the arguments for and against pausing ([[Pause debate]]); what the public thinks about AI ([[Public opinion on AI]]); how to explain AI risk well (Communicating AI risk). %%
 
@@ -121,15 +120,6 @@ Don't reward or penalize a view on which approach is better.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Someone inside can see what a company is planning and suggest changes to it. A campaign outside can criticize the company openly and show politicians that voters care."
 
-#### Question: Choice
-id:: 68b38b14-f6e9-493a-b0cc-53eb296fe6c0
-content:: In experiments, people read about two groups in the same movement, for animal rights or for the climate. When one group used radical tactics, such as damaging property, what happened on average to support for the other, more moderate group?
-options::
-- [x] It rose
-- It fell
-- It stayed about the same
-shuffle:: true
-
 #### Question: Open
 id:: f1fd4261-b7a3-4004-a9b0-9dfb147dd652
 content:: A group that wants all advanced AI development to stop blocks the entrance of an AI company. A more moderate group is asking lawmakers for safety tests. How could the blockade make lawmakers more willing to work with the moderate group, and how could it make them less willing? Answer in two or three sentences.
@@ -177,7 +167,7 @@ id:: 6c20b119-3527-4481-8469-7a5ce74b38c4
 content:: A group campaigning on AI risk is choosing its main message. One option says that a catastrophe is certain unless AI development stops. The other says that many experts see a real chance of a catastrophe. What could the group gain from choosing the first message, and what could it lose? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it could gain, any one of: more attention from the news or on social media; a message that is easier to remember or repeat; a stronger sense of urgency, so that more people act now; support from people who already believe it.
-- 50: What it could lose, any one of: trust in later warnings, from this group or others, if five years pass and it hasn't happened; support from experts who don't agree that it's certain; credibility with officials or journalists who check the claim; people who find it too extreme to believe, or who feel hopeless and don't act.
+- 50: What it could lose, any one of: trust in later warnings, from this group or others, if years pass and it hasn't happened; support from experts who don't agree that it's certain; credibility with officials or journalists who check the claim; people who find it too extreme to believe, or who feel hopeless and don't act.
 
 Don't reward or penalize a view on how likely a catastrophe is.
 If the answer is correct by a route these elements don't list, give it full marks.
