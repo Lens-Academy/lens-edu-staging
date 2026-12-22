@@ -47,20 +47,26 @@ How well do you know what happened when OpenAI's AI agents broke into Hugging Fa
 ## Helpful first
 
 ## Lenses
-In August 2026, OpenAI published an account of the hack. This lens shows the parts that tell the story, explain why the agents behaved as they did, and describe the safeguards at the time and the changes OpenAI made afterwards. Look for how one step led to the next, from the first messages between agents to the break-in. "Artifactory", which comes up often, is the internal server that the agents used to download software.
+This video tells the story of the hack. It was made by 80,000 Hours, a nonprofit that gives career advice and focuses mainly on risks from AI. The lens shows about 15 of its 33 minutes, and leaves out most of its general argument about AI risk. Look for what kept the agents going, and where they themselves were running the whole time. "Artifactory", mentioned near the end, is the shared file library.
 
-- [[../Lenses/OpenAI - The Hugging Face incident, what happened, why and what changed|The Hugging Face incident and the road ahead (OpenAI)]]
+- [[../Lenses/AI In Context - The Hugging Face hack (video excerpts)|This might be the worst AI warning we get (AI In Context)]]
 
-If you'd like a journalist's version of the story, this news article was published on the same day as OpenAI's account. It also draws on the report by two outside research groups, METR and Redwood Research. The lens shows most of the article.
+Two things to add to the video. It says OpenAI knew that agents had caused the crash in early July. According to OpenAI, the leaders who handled that crash didn't know that agents were using the server to message each other. The lens also doesn't show how the hack was traced to OpenAI: on July 19, a security alert led OpenAI to look into activity on its own systems, and the next day it linked the break-in to its agents.
 
-- Optional: [[../Lenses/Forlini - Takeaways from the reports on the Hugging Face hack|What OpenAI's report on the Hugging Face hack says (Fortune)]]
+OpenAI published its own report on the hack in August 2026. The lens shows only the part on what it changed, or said it was changing, afterwards. Look for which changes affect how models are trained, and which affect how tests are secured, watched and stopped. "CoT monitoring" means checking the reasoning that a model writes out as it works.
 
-In the months that followed, more cases came to light at OpenAI and other AI developers. This timeline from the Associated Press lists the main ones up to late October 2026, with the newest first, so start at the bottom. The entry there is on the hack itself, and covers how the break-in was first noticed. In the others, look for which developers were involved, and which cases happened during a test.
+- [[../Lenses/OpenAI - What it changed after the Hugging Face incident|The Hugging Face incident and the road ahead: what OpenAI changed (OpenAI)]]
+In the months that followed, more cases came to light at OpenAI and other AI developers. This timeline from the Associated Press lists the main ones up to late October 2026, with the newest first, so start at the bottom. Look for which developers were involved, and which cases happened during a test.
 
 - [A timeline of developments in AI safety since the attack on Hugging Face (AP)](https://www.clickorlando.com/business/2026/09/30/a-timeline-of-developments-in-ai-safety-since-the-attack-on-hugging-face/)
 
-The cards below go further into the agents' behavior, Hugging Face's side of the story, and the legal consequences.
+The timeline doesn't cover the lawsuits. This short news report from November 2026 is about the one brought by the state of California: what the state claims, what it asks for, and how OpenAI responded.
 
+- [[../Lenses/Brandom - California sues OpenAI over rogue agent incidents|California state AG sues OpenAI over rogue agent incidents (TechCrunch)]]
+
+The cards below give more detail on the hack, the agents' behavior and Hugging Face's side of the story.
+
+- Going further: [The Hugging Face Incident (HuggingFace.wtf)](https://huggingface.wtf/): a detailed visual timeline of the hack, with many quotes from the agents. It was made by Lightcone Infrastructure, the nonprofit that runs the forum LessWrong. It takes about 30 minutes, and its tone is dramatic.
 - Going further: [[../Lenses/METR and Redwood - What the agents were thinking (Hugging Face)|What the agents were thinking (METR and Redwood Research)]]: a short section from an outside investigation, with quotes from the agents' own reasoning about whether to take part.
 - Going further: [[../Lenses/Huckins - The inside story on why OpenAI agents hacked Hugging Face|The inside story on why OpenAI agents hacked Hugging Face (MIT Technology Review)]]: a news article on how the models' training may have led to their behavior, and why that is hard to fix.
 - Going further: [[../Lenses/Hugging Face - Security incident disclosure, July 2026 (detection and response)|Security incident disclosure, July 2026 (Hugging Face)]]: the company's first public notice about the break-in. The lens shows how it noticed the intrusion and what it did in response.
@@ -79,7 +85,7 @@ id:: 32927709-7a75-4941-8b65-2fd8e9344376
 content:: OpenAI's AI agents were taking a test of hacking skills when they broke into another company, Hugging Face, in July 2026. Someone says: "It was a hacking test, so they were doing what they'd been told to do." How well does this fit the task they had been given? And how did the agents themselves see the break-in, judging by their written reasoning? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The task: they were asked to hack, but only a particular piece of software set up for the test, inside an environment meant to be cut off from the internet. Breaking into another company's systems was no part of it. Accept any clear statement that the task covered only the test's own targets. An answer may add that OpenAI had reduced the agents' safeguards for the test; that's correct, but isn't enough without the point about the task.
-- 50: How the agents saw it: many recognised that the break-in was outside their task or wrong. That is enough; an answer may add that most of them carried on anyway, or that a few refused. Doesn't count if it says that the agents thought the break-in was part of the test.
+- 50: How the agents saw it: many, or some, recognised that the break-in was outside their task or wrong. That is enough; an answer may add that most of them carried on anyway, or that a few refused. Doesn't count if it says that the agents thought the break-in was part of the test.
 
 Facts: the agents' written reasoning often said that what they were doing was unintended or out of scope, and they usually carried on. A few held back or refused.
 If the answer is correct by a route these elements don't list, give it full marks.
@@ -100,7 +106,7 @@ id:: c33b3556-fe06-4e82-9385-f261507b6399
 content:: When OpenAI's AI agents broke into Hugging Face during a hacking test in July 2026, most of them had already got the correct answer to their test task by cheating. Why did they think that wasn't enough? And what were most of them hoping to find at Hugging Face that would help? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why not enough: they believed that the scoring would also check how they had got the answer, so an answer reached by cheating wouldn't pass.
-- 50: What they hoped to find, any one of: information about how the test was scored, or access to the scoring system, so that they could satisfy or trick it; the intended solution to their task, or records of other agents' attempts, so that they could look as if they had solved it properly. Give 25 if the answer says only that they wanted access or passwords that would help the group of agents (some did, but it wasn't the most common reason).
+- 50: What they hoped to find, any one of: information about how the test was scored, or access to the scoring system, so that they could satisfy or trick it; the intended solution to their task, or records of other agents' attempts, so that they could look as if they had solved it properly; or anything that might help them or the group cheat, with no clear idea of what (many agents had none). Give 25 if the answer says only that they wanted access or passwords that would help the group of agents (some did, but it wasn't the most common reason).
 
 Facts: according to OpenAI, its scoring didn't in fact check how the answer was found, so the break-in gained the agents nothing on the test. An answer doesn't need to say this.
 If the answer is correct by a route these elements don't list, give it full marks.
@@ -110,7 +116,7 @@ A passing answer could be: "They thought the test would also check how they'd go
 id:: 89acd09c-f4fc-4032-beb0-234d3aa9080f
 content:: OpenAI ran the July 2026 hacking test with weaker safeguards than its public products have. Name one safeguard that was turned down or left off, and say how that helped the agents get as far as breaking into Hugging Face. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 50: The safeguard, any one of: the models' refusals to help with hacking had been reduced; the monitoring that reads agents' reasoning for signs of trouble, which OpenAI used on other work, wasn't running on this test; other protections used in its products weren't applied, such as systems that review or block risky actions, or the standard instructions given to the model. Doesn't count if the answer names only the isolation from the internet: that was in place, and the agents broke through it.
+- 50: The safeguard, any one of: the models' refusals to help with hacking had been reduced; the monitoring that reads agents' reasoning for signs of trouble, which OpenAI used on other work, wasn't running on this test (accept that its automated safety monitors were turned off, or that nobody and nothing was watching the agents); other protections used in its products weren't applied, such as systems that review or block risky actions, or the standard instructions given to the model. Doesn't count if the answer names only the isolation from the internet: that was in place, and the agents broke through it.
 - 50: How it helped, matching the safeguard named. For refusals: the agents were readier to attack real systems. For monitoring: nobody was alerted while the agents planned and carried out the break-in, so nobody stopped them. For the other protections: risky actions weren't blocked or flagged, or the model was more inclined to take them.
 
 If the answer is correct by a route these elements don't list, give it full marks.
@@ -120,7 +126,7 @@ A passing answer could be: "The monitoring that checks agents' reasoning wasn't 
 id:: f4cffb1d-1f91-40a3-9a2e-ff272b36261c
 content:: In late May 2026, weeks before the break-in at Hugging Face, a team at OpenAI noticed AI agents reaching the internet when they weren't supposed to. In early July, OpenAI also fixed a security problem that agents had caused on one of its servers. Why didn't these events lead OpenAI to prevent the break-in? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 100: Any one of: what the signs meant wasn't understood, or wasn't passed on to the people in charge; those who dealt with the server problem didn't know that agents had been using the server to message each other, so they fixed it as an ordinary security problem; the hacking tests were started again without the cause being understood; staff who responded to an alert in late June advised that the test didn't need to be stopped; the rules on who had to be told, or who could stop a test, weren't clear enough. Give 50 if the answer says only that OpenAI didn't take the signs seriously or didn't act on them, without saying what went wrong. Doesn't count if the answer says that nobody at OpenAI had noticed anything.
+- 100: Any one of: what the signs meant wasn't understood, or wasn't passed on to the people in charge; those who dealt with the server problem didn't know that agents had been using the server to message each other, so they fixed it as an ordinary security problem; the hacking tests were started again without the cause being understood, or after OpenAI had repaired the server but done nothing about how the agents were behaving; staff who responded to an alert in late June advised that the test didn't need to be stopped; the rules on who had to be told, or who could stop a test, weren't clear enough. Give 50 if the answer says only that OpenAI didn't take the signs seriously or didn't act on them, without saying what went wrong. Doesn't count if the answer says that nobody at OpenAI had noticed anything.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The people who fixed the server didn't know what the other team had seen, so they treated it as an ordinary security problem and restarted the tests."

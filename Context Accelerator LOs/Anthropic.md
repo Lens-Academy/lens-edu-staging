@@ -44,13 +44,13 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 
 %% Not covered here: the reasons AI builders in general give for going ahead ([[Why AI gets built]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the views of Anthropic's CEO, Dario Amodei ([[Key figures in the AI industry]]); whether to work at such a company (Working at AI companies). %%
 
-%% Why this node, and why these parts: We're including this node because Anthropic is one of the leading developers and comes up often when people talk about AI safety, so learners need to know the basics: what it is, who controls it, its safety policy, what it has done lately and why its role is debated. One narrator describes all of it: the strategy is given as what Anthropic says it is, and praise and criticism both have a named source. The control structure is in because news about the company often turns on who decides. The scaling policy is described in plain terms, with what it says now and what changed in February 2026, because "Anthropic dropped its promise to pause" on its own leaves out that it still promises to delay in some situations. We don't list or test those situations, which is more detail than learners need. The news list is dated and gives events that reflect well on the company and events that don't, stated as facts. The July break-ins are in because the OpenAI node covers the Hugging Face hack and the company nodes should meet the same standard. The points for and against its role get one short list and one ability, because learners will hear them, but the node isn't about that debate. We left out founding history, valuation, products, research results and the dispute with the Pentagon over military use, which belongs nearer Military AI. %%
+%% Why this node, and why these parts: We're including this node because Anthropic is one of the leading developers and comes up often when people talk about AI safety, so learners need to know the basics: what it is, who controls it, its safety policy, what it has done lately and why its role is debated. One narrator describes all of it: the strategy is given as what Anthropic says it is, and praise and criticism both have a named source. The control structure is in because news about the company often turns on who decides. The scaling policy is described in plain terms, with what it says now and what changed in February 2026, because "Anthropic dropped its promise to pause" on its own leaves out that it still promises to delay in some situations. We don't list or test those situations, which is more detail than learners need. The news list is dated and gives events that reflect well on the company and events that don't, stated as facts. Most of the items rest on what the company itself disclosed, so they say "it said" or "it reported". The July break-ins are in because the OpenAI node covers the Hugging Face hack and the company nodes should meet the same standard. The disagreements are one short list of questions, each with both answers, because learners will hear them and the outcome says that the role is debated; the order of the two answers varies so that neither side always speaks first. The node doesn't say who is right. We left out founding history beyond a line, valuation, products, research results and the dispute with the Pentagon over military use, which belongs nearer Military AI. %%
 
 ## Self-check
-How well do you know Anthropic: its strategy, who controls it, and what it has done on safety?
-- I could brief someone on all of it, including the details of its safety policy and how that has changed. → mastered
-- I know its strategy and some of the news about it, but not how it's controlled or what its safety policy says. → check
-- I know it's an AI company that says it focuses on safety, but not much more. → prime
+How well do you know Anthropic: what it is, who controls it, what it has done on safety, and why its role is debated?
+- I could brief someone on all of it, including what its safety policy says and how that has changed. → mastered
+- I know what it is, some of the news about it and roughly why people argue about it, but not how it's controlled or what its safety policy says. → check
+- I know it's the AI company that makes Claude, but not much more. → prime
 - I've barely heard of it. → learn
 
 ## Requires
@@ -58,19 +58,15 @@ How well do you know Anthropic: its strategy, who controls it, and what it has d
 ## Helpful first
 
 ## Lenses
-Anthropic is the company that makes the Claude models. Start with its strategy, as it explains it. This section of a 2023 company post gives its reasons for doing safety research on the most capable models.
+Start with this news report, published when Anthropic went public in November 2026. It covers what the company is and why people argue about it. Look for what its leaders say about building AI that they call dangerous, and what others say.
 
-- [[../Lenses/Anthropic - The role of frontier models in empirical safety|The role of frontier models in empirical safety (Anthropic)]]
+- [[../Lenses/ITV News - Anthropic's IPO caps an explosive growth period|Anthropic's IPO caps an explosive growth period for the AI startup, filled with contradictions (ITV News)]]
 
-In this excerpt from a November 2026 essay, CEO Dario Amodei describes how the company hopes to influence the rest of the industry. The "view" in its first line is that the size of AI's risks depends on how people build and govern it. Look for what he means by a "Race to the Top".
-
-- [[../Lenses/Amodei - We must pace the frontier, part 2 (Race to the Top)|We Must Pace the Frontier, Part 2 (Dario Amodei)]]
-
-The next reading, a news report from just before Anthropic went public, explains who controls the company. Look for what each group can decide.
+The next report, from October 2026, explains who controls the company. Look for what each group can decide.
 
 - [[../Lenses/Fernholz - Who's really in charge at Anthropic after the IPO|Who's really in charge at Anthropic after the IPO? (TechCrunch)]]
 
-This news report covers the February 2026 rewrite of the Responsible Scaling Policy. Look for what the policy used to promise, what replaced it, and how Anthropic and an outside expert see the change. It describes the policy as it stood in February; the list above says what the current version promises.
+This news report covers the February 2026 rewrite of the Responsible Scaling Policy. Look for what the policy used to promise, what replaced it, and how Anthropic and an outside expert see the change. It describes the policy as it stood in February, and the list above says what the current version promises. TIME's owner runs Salesforce, which has invested in Anthropic.
 
 - [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]
 
@@ -78,15 +74,19 @@ If you want more detail on the February version and didn't read this assessment 
 
 - Optional: [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
-Nate Soares is president of the Machine Intelligence Research Institute, a nonprofit that wants work towards superintelligence halted. These excerpts from a November 2026 post criticize how Anthropic and other AI companies act. Look for what he says they aren't doing.
+The authors of the next two readings, both from November 2026, have a stake in the disagreement about Anthropic's role. Nate Soares is president of the Machine Intelligence Research Institute, a nonprofit that wants work towards superintelligence halted. Look for what he says a company that builds dangerous AI has to do.
 
 - [[../Lenses/Soares - Anthropic is not living up to its ideals (opening)|Anthropic is not living up to its ideals (Nate Soares)]]
 
-Last, a short news report on the steps that Anthropic announced later that month.
+Dario Amodei is Anthropic's CEO and one of its founders, and this excerpt gives his account of its strategy. The "view" in its first line is that the size of AI's risks depends on how people build and govern it. Look for what he means by a "Race to the Top".
+
+- [[../Lenses/Amodei - We must pace the frontier, part 2 (Race to the Top)|We Must Pace the Frontier, Part 2 (Dario Amodei)]]
+
+Last, a short news report on the steps that Amodei announced in the same essay.
 
 - [[../Lenses/CNN - Anthropic is pausing the release of advanced AI models|Anthropic is pausing the release of advanced AI models to improve safety (CNN)]]
 
-The cards cover the other main safety news of 2026, and what going public could mean for the company.
+The cards cover the other main safety news of 2026, what going public could mean for the company, and its reasons for doing safety research on the most capable models.
 
 - Going further: [[../Lenses/PYMNTS - Anthropic wants a global AI pause if everyone else does|Anthropic Wants a Global AI Pause If Everyone Else Does (PYMNTS)]]: a news report on the June statement, the figures on AI-written code published with it, and why a pause would be hard to enforce.
 - Going further: [[../Lenses/AP - Anthropic says its AI models hacked 3 organizations|Anthropic says its AI models hacked 3 organizations during testing (AP, on PBS News)]]: a short news report on the break-ins that Anthropic disclosed in July.
