@@ -86,15 +86,11 @@ content:: What is effective altruism, and how does its approach differ from simp
 example-answer:: Effective altruism is a set of ideas, and a community built around them, about using evidence and careful reasoning to do as much good as possible. Instead of starting from a cause that feels close to you, it asks you to compare causes and ways of helping, and to put your money or time where it would help the most, whoever benefits.
 assessment-instructions:: Target mental model: Effective altruism is both a set of ideas and a community of people who try to act on them. The aim is to do as much good as possible with limited money and time, using evidence and careful reasoning. What sets it apart from giving to whatever you care about is that it compares causes and ways of helping before choosing, and counts people's welfare equally whether or not they are close to the giver.
 
-#### Question: Choice
-id:: 91ec11c9-77e8-40dd-8ae7-73e3bf43b37f
-content:: By one published estimate, which cause received the most money in 2025 from the main organizations that direct donations on effective altruist principles?
-options::
-- [x] Global health and development
-- Reducing risks from advanced AI
-- Improving the welfare of animals
-- Preventing the next pandemic
-shuffle:: true
+#### Question: Open
+id:: 0f358560-dcc2-4382-ba39-e3fb2fac27ca
+content:: Someone who has only heard of effective altruism in news about AI might think it's a movement about AI safety. Name two other causes that people in the movement work on, and say why one movement works on such different problems. Answer in two or three sentences.
+- 50: Two other causes, 25 each, any of: global health or poverty; animal welfare, such as factory farming; preventing pandemics; other global catastrophic risks, such as nuclear war; another cause that people in the movement work on, such as improving decision-making.
+- 50: Why the causes differ so much, any one of: the movement is defined by a way of choosing what to work on, not by one problem; its members look for wherever money or time can do the most good, and that can lead to very different problems; they count everyone's interests, including those of people far away, animals or future people.
 
 #### Question: Open
 id:: b333b6fb-04c2-488b-95c7-c8421bc80da5
@@ -105,7 +101,7 @@ assessment-instructions:: Score out of 100.
 
 The learner doesn't need to give any figures, or to say whether effective altruists are right.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "There are far more animals on farms than in shelters, so there is more suffering to prevent. Farmed animals also get less attention from other donors, so the same money can do more."
+A passing answer could be: "People in it also work on global health and on animal welfare. What they share is a method, looking for where they can do the most good, and that leads them to different problems."
 
 #### Question: Open
 id:: 86376597-216f-478e-a9da-459ca4a8c1f8
