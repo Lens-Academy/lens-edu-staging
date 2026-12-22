@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what OpenAI is: the company behind ChatGPT, which was founded as a nonprofit research lab in 2015 and is now one of the leading AI developers. Know how a nonprofit still controls it, what its safety policy says and how that has changed, and the main safety news about it. Know what people disagree about, such as how much weight it gives to safety while it competes with other companies.
+Know what OpenAI is: the company behind ChatGPT, which was founded as a nonprofit research lab in 2015 and is now one of the leading AI developers. Know what role a nonprofit plays in controlling it, what its safety policy says and how that has changed, and the main safety news about it. Know what people disagree about, such as how much weight it gives to safety while it competes with other companies.
 
 ChatGPT has more than a billion users, and OpenAI is in the news often, for what its models can do and for how it handles their risks. With the basics in place, you can tell what a new story about it adds.
 
