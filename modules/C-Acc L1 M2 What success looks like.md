@@ -41,12 +41,6 @@ source:: [[../Lenses/C-Acc L1 M2 - Theory of change]]
 ## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - Threat models]]
 
-# Submodule: What we want you to take away
-slug:: m2-what-we-want-you-to-take-away
-
-## Lens:
-source:: [[../Lenses/C-Acc L1 M2 - What we want you to take away]]
-
 # Submodule: 2.5 Exercises
 slug:: m2-5-exercises
 
