@@ -36,9 +36,6 @@ source:: [[../Lenses/C-Acc L1 M2 - What Makes the World Safe]]
 slug:: m2-4-instruments-we-have
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M2 - Instruments we have - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M2 - Theory of change]]
 
 ## Lens:
