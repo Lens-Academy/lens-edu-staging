@@ -69,7 +69,6 @@ If you don't follow any source yet, this April 2026 list by a newsletter writer 
 The card below adds an argument about journalism as a source.
 
 - Going further: [[../Lenses/utilistrutil - Read more news|Read More News (LessWrong)]]: a 2025 post that argues that people in AI safety should follow the news more closely, and suggests how to read reporting that rests on anonymous sources.
-- Going further: [The Hot Mess of AI (Anthropic)](https://alignment.anthropic.com/2026/hot-mess-of-ai/): the authors' own blog post about their study. Sohl-Dickstein says in his comment that they revised it after the criticism, so it may differ from what the critic describes. It is fairly technical.
 
 ## Tests
 #### Question: Open
