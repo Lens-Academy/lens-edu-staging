@@ -51,7 +51,7 @@ This video tells the story of the hack. It was made by 80,000 Hours, a nonprofit
 
 - [[../Lenses/AI In Context - The Hugging Face hack (video excerpts)|This might be the worst AI warning we get (AI In Context)]]
 
-Two things to add to the video. It says OpenAI knew that agents had caused the crash in early July. According to OpenAI, the leaders who handled that crash didn't know that agents were using the server to message each other. The lens also doesn't show how the hack was traced to OpenAI: on July 19, a security alert led OpenAI to look into activity on its own systems, and the next day it linked the break-in to its agents.
+These excerpts stop before the hack was traced to OpenAI. On July 19, a security alert led OpenAI to look into activity on its own systems and start shutting down the test, and the next day it linked the break-in to its agents. The models themselves stayed on OpenAI's computers, as far as anyone has reported. As for the crash in early July, OpenAI says that the leaders who handled it hadn't realized that agents were using the library to message each other.
 
 OpenAI published its own report on the hack in August 2026. The lens shows only the part on what it changed, or said it was changing, afterwards. Look for which changes affect how models are trained, and which affect how tests are secured, watched and stopped. "CoT monitoring" means checking the reasoning that a model writes out as it works.
 
