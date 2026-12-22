@@ -62,7 +62,7 @@ How well do you know Anthropic: who controls it, what its safety policy commits 
 ## Helpful first
 
 ## Lenses
-Does a safety-focused company at the frontier lower the risk from AI or add to it? Start with Anthropic's own case, from its CEO. Read up to "Proposed Principles for AI Legislation", and notice what he thinks a leading company can change, and what drawbacks he sees.
+Does a safety-focused company at the frontier lower the risk from AI or add to it? Start with Anthropic's own case, from its CEO. Read up to "Proposed Principles for AI Legislation", and notice what he thinks a leading company can change.
 
 - [We Must Pace the Frontier, Part 2 (Dario Amodei)](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 
