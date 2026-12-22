@@ -84,3 +84,7 @@ What connects this work is a shared question: when will particular AI capabiliti
 Both compute governance and AI forecasting encompass research that could inform a wide range of governance strategies. There are also research programmes in which the choice of research questions is guided by a much more specific vision of what should happen.
 
 One example is the work conducted by the AI Futures Project in developing [AI 2040: Plan A](https://ai-2040.com/). Published in 2026, Plan A proposes a strategy for navigating the transition to superintelligence through international coordination, research transparency and controlled increases in AI capabilities.
+
+What connects this work is a shared plan. The research questions come from asking what would have to be true for the plan to succeed.
+
+In these three examples, separate pieces of work are connected by a lever, a question and a plan. Whether you call each of them a research agenda depends on what you want to understand about the field.
