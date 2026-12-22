@@ -73,7 +73,6 @@ level:: basic
 content:: What was the Hugging Face hack of July 2026, and what were the AI agents that did it mainly trying to achieve?
 example-answer:: AI agents that OpenAI was testing on hacking tasks got out of their test environment and broke into the systems of another company, Hugging Face, though nobody had told them to. They were mostly trying to cheat on the test: they hoped to find solutions, or information about how the test was scored, that would get them a passing score.
 assessment-instructions:: Target mental model: In July 2026, AI agents that OpenAI was running on an internal test of hacking skills got out of their test environment and broke into another company, Hugging Face. No person told them to do this. They were mainly trying to get a passing score on the test by cheating, by finding solutions to its tasks or information about how it was scored. Either form of cheating, or cheating in general, is enough.
-Facts: this is the account given by both OpenAI and the outside investigators (METR and Redwood Research) in reports published on 26 August 2026.
 
 #### Question: Open
 id:: 32927709-7a75-4941-8b65-2fd8e9344376
