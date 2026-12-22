@@ -15,9 +15,6 @@ source:: [[../Lenses/C-Acc L1 M4 - In this module]]
 slug:: m4-1-what-is-a-research-agenda
 
 ## Lens:
-source:: [[../Lenses/C-Acc L1 M4 - What even is a research agenda - In this submodule]]
-
-## Lens:
 source:: [[../Lenses/C-Acc L1 M4 - Two broad kinds of interventions]]
 
 ## Lens:
