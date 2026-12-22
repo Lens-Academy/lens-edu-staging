@@ -72,7 +72,7 @@ How well could you explain effective altruism, and its connection to AI safety, 
 ## Helpful first
 
 ## Lenses
-Members, reporters and critics describe effective altruism differently, so the readings below include all three. Start with the movement's own introduction. Read "What is effective altruism?", "Helping to create the field of AI alignment research" and "What values unite effective altruism?". Its four values overlap with the core ideas above, but aren't the same four.
+Members, reporters and critics each describe effective altruism differently. Start with the movement's own introduction. Read "What is effective altruism?", "Helping to create the field of AI alignment research" and "What values unite effective altruism?". Its four values overlap with the core ideas above, but aren't the same four.
 
 - [[../Lenses/EA Intro - Introduction to Effective Altruism|Introduction to Effective Altruism]]
 
