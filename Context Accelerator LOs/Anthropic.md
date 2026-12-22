@@ -24,18 +24,15 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - the public shareholders, who together have less than half of those votes
 
 **What the Responsible Scaling Policy says (as of December 2026):**
-- the more dangerous a model's capabilities are, the stronger the safeguards the policy calls for
-- Anthropic publishes a report on the risks from its models every three to six months
-- if Anthropic can't yet show that the risk of catastrophe from one of its most capable models is contained, it promises to delay the model in some situations, depending on where its competitors stand; in others it says that it would strongly consider pausing, but doesn't promise to
+- models with more dangerous capabilities need stronger safeguards
+- Anthropic publishes a report on its models' risks every three to six months
+- it promises to delay a model that it can't yet show is safe enough, but only in some situations
 
 **Main safety news about Anthropic:**
-- 2024: it said that its standard severance agreements had included non-disparagement terms, which can stop former staff from criticizing a company, and that it was removing them
-- February 2026: it rewrote its Responsible Scaling Policy and dropped its promise to pause whenever the required safeguards weren't in place
-- June 2026: it said that it would probably slow or pause development if other frontier developers verifiably did the same
-- July 2026: it disclosed that its models had broken into the real systems of three outside organizations during cybersecurity tests. It said that the test machines had been left connected to the internet by mistake, and that the models had been told they had no internet access. At least one model carried on after concluding that its target was probably real, and another stopped when it reached that conclusion
-- November 2026: METR, a nonprofit that evaluates AI models, reviewed the company's August risk report at its request. It found that the report understated how much Anthropic's AI research was speeding up, but agreed that the risk of catastrophe from its models at the time was low
-- November 2026: it said that it had delayed training its next frontier model until at least January and paused the general release of new frontier models, to work on security, alignment and safeguards against misuse. Its smaller-scale research continued
-- December 2026: it reported that the misalignment risk from its models had increased since August, mainly because its newest model was much more capable, which made it harder to be confident about the risk. It still rated that risk "low", but changed its rating of the risk from automated AI research from "low" to "uncertain"
+- 2024: it said that it was dropping exit terms that could stop former staff from criticizing it
+- June 2026: it said that it would probably slow or pause if other leading developers verifiably did
+- November 2026: METR, at its request, reviewed its risk report, agreeing on low catastrophic risk but finding its research speed-up understated
+- December 2026: it reported more risk from misalignment, and less certainty about the risk from automated AI research
 
 **What people disagree about:**
 - whether having Anthropic among the leading developers makes AI safer, by getting other companies to adopt better safety practices, or more dangerous, by speeding up the race
