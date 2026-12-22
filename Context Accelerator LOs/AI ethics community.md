@@ -59,7 +59,7 @@ How well do you know what the AI ethics community works on and how?
 ## Lenses
 Start with one well-known finding. This article from the University of California, Berkeley, describes a 2019 study by health and economics researchers, who tested software that hospitals use to choose patients for extra care. Follow how the bias got in, and what could be done about it.
 
-- [[../Lenses/Manke - A biased health care algorithm and how it was fixed|Widely used health care prediction algorithm biased against black people (UC Berkeley)]]
+- [[../Lenses/Manke - Racial bias in a health care algorithm|Widely used health care prediction algorithm biased against black people (UC Berkeley)]]
 
 Next, two methods: auditing systems from outside, and documenting datasets and models. Rachel Thomas, a data ethics researcher, wrote this in 2020 in praise of Timnit Gebru, who worked on all the projects it describes. The first of them, Gender Shades, tested software that guesses a person's gender from a photo.
 
