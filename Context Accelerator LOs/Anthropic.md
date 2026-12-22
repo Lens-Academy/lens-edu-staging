@@ -70,7 +70,7 @@ Nate Soares, president of the Machine Intelligence Research Institute, puts a cr
 
 - [Anthropic is not living up to its ideals (Nate Soares)](https://so8res.substack.com/p/anthropic-is-not-living-up-to-its)
 
-If you couldn't yet explain the two lists of arguments above, read one more short piece from each side: Anthropic's own account from 2023, then a November 2026 announcement by its critics.
+If you couldn't yet explain the two lists of arguments above, read a shorter piece from each side: Anthropic's own 2023 account, then a November 2026 announcement by its critics.
 
 - Optional: [[../Lenses/Anthropic - The role of frontier models in empirical safety|The role of frontier models in empirical safety (Anthropic)]]
 - Optional: [Anthropic is Not a Safe AI Company (Center for AI Safety)](https://safe.ai/news/anthropic-is-not-a-safe-ai-company)
