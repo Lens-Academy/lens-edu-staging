@@ -84,7 +84,7 @@ Facts: views as stated from 2023 to 2026. Accept another view that the person ha
 
 #### Question: Open
 id:: c3e58a01-0491-48ff-af6b-f08cb0915291
-content:: Suppose the leading AI companies agree to stop training more capable models for six months. What would Paul Christiano probably most want the time to be used for, and why? Answer in a sentence or two.
+content:: Suppose the leading AI companies agree to stop training more capable models for six months. What would Paul Christiano probably want the time to be used for, and why? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 60: What he'd want it used for, any one of: building the ability to slow down later, when it matters most; ways to notice and measure danger; ways to check what companies are doing; rules or agreements that let companies and countries slow down together; security that prevents the theft of models and algorithms; safety research; using today's AI to help society prepare.
 - 40: A reason that fits his views and the use given, any one of: further progress may soon look too risky, and we couldn't slow down effectively if we needed to; companies would race each other, or a rival could use stolen models; today's safety methods can't be relied on yet; society hasn't had time to adapt.
