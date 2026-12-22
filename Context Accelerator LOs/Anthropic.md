@@ -6,7 +6,7 @@ courses:
 ---
 Understand the bet Anthropic says it is making: that a company worried about the dangers of AI can make things go better by building it at the frontier. Know who controls the company, what its safety policy commits it to when safeguards aren't ready, and what it said and did about safety in 2026. Be able to set out why its supporters think this lowers the risk, and why its critics think it adds to it.
 
-Anthropic is cited both as evidence that a company can take AI risk seriously while competing at the frontier, and as evidence that competition wins in the end. If you know what it has promised, what it has changed and what it has done, you can judge for yourself how much weight a frontier company's voluntary promises can bear.
+Anthropic is cited both as evidence that a company can take AI risk seriously while competing at the frontier, and as evidence that competition wins in the end. If you know what it has promised, changed and done, you can better judge how much weight a frontier company's voluntary promises can bear.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what Anthropic's strategy is, and how building the technology it warns about is supposed to reduce the risk.
