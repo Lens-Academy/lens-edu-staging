@@ -64,7 +64,7 @@ Effective accelerationism is the best-known movement for speeding up AI. These p
 
 - [[../Lenses/Asparouhova - What effective accelerationism is|Tech Strikes Back (The New Atlantis)]]
 
-Marc Andreessen is a venture capitalist and one of the best-known supporters of faster AI. In these sections of a 2023 essay he gives his view of who gains from AI rules, of China, and of what governments should do. He writes to persuade, and is blunt about people he disagrees with.
+In these sections of a 2023 essay, the venture capitalist Marc Andreessen gives his view of who gains from AI rules, of China, and of what governments should do. He is blunt about people he disagrees with.
 
 - [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]
 
