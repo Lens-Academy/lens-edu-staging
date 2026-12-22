@@ -104,7 +104,7 @@ id:: 604d0347-b63f-44ef-81b8-6a1e2d463a08
 content:: Tomas is a programmer who wants to follow technical research on AI alignment. He has time for one forum, and is choosing between LessWrong and the Alignment Forum. Give one advantage of each for him. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: An advantage of the Alignment Forum, any one of: it is only about technical alignment research, so more of it fits his purpose; there are fewer posts to sort through; only approved members can post directly, so posts have been through some selection.
-- 50: An advantage of LessWrong, any one of: it has more posts and a wider range of views, including from newcomers and people outside the field; it also covers other sides of AI, such as policy, forecasts and news; many Alignment Forum posts appear there too, so he would miss little; anyone with an account can take part, so he could ask questions or comment himself.
+- 50: An advantage of LessWrong, any one of: it has more posts and a wider range of views, including from newcomers and people outside the field; it also covers other sides of AI, such as policy, forecasts and news; Alignment Forum posts appear there too, so he would miss little; anyone with an account can take part, so he could ask questions or comment himself.
 
 Facts: Posts on the Alignment Forum also appear on LessWrong. People who aren't members of the Alignment Forum can submit posts to it for review, or post on LessWrong, where members can promote a post to the Alignment Forum.
 Approval to post isn't peer review. Don't mark an answer down for not saying so, but the first element doesn't count if its only reason is that posts there have been peer-reviewed.
