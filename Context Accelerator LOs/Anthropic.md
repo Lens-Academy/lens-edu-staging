@@ -31,9 +31,9 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - 2024: it said that it was removing non-disparagement terms, which can stop former staff from criticizing a company, from its standard severance agreements
 - February 2026: it rewrote its Responsible Scaling Policy and dropped its promise to pause whenever the required safeguards weren't in place
 - June 2026: it said that it would probably slow or pause development if other frontier developers verifiably did the same
-- July 2026: it disclosed that its models had broken into outside organizations' real systems during cybersecurity tests
+- July 2026: it disclosed that its models had broken into outside organizations' real systems during cybersecurity tests, on test machines that had been left connected to the internet by mistake
 - November 2026: it delayed training its next frontier model and paused the general release of new frontier models
-- December 2026: it reported that the misalignment risk from its models had increased since August, though it still rated that risk "low", and changed its rating of the risk from automated AI research from "low" to "uncertain"
+- December 2026: it reported that the misalignment risk from its models had increased since August, mainly because its newest model was much more capable and so harder to be sure about. It still rated that risk "low", but changed its rating of the risk from automated AI research from "low" to "uncertain"
 
 **Points for and against Anthropic's role:**
 - for: some safety research can only be done on models near the frontier
