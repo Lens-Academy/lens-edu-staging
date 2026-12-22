@@ -92,7 +92,7 @@ The cards take Anthropic's 2026 safety record in order.
 - Going further: [[../Lenses/Miotti and Alfour - Anthropic did not call for a pause on AI|Anthropic did not call for a pause on AI (Andrea Miotti and Gabriel Alfour)]]: a critical reading of the June statement from ControlAI, a nonprofit that campaigns for a ban on superintelligence. Read the whole post.
 - Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: the company's own account of the break-ins it disclosed in July. The lens shows its summary and "Our analysis of Claude's behavior".
 - Going further: [[../Lenses/CNN - Anthropic is pausing the release of advanced AI models|Anthropic is pausing the release of advanced AI models to improve safety (CNN)]]: a short news report on the November steps.
-- Going further: [[../Lenses/Anthropic - December 2026 risk update (whole post)|Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)]]: the company's own summary of its December risk update. For the misalignment estimate, read from the start to "Automated R&D."
+- Going further: [[../Lenses/Anthropic - December 2026 risk update (whole post)|Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)]]: the company's own summary of its two December risk updates, on misalignment and on automated AI research. Read from the start to "Our risk mitigations".
 
 ## Tests
 #### Question: Open
