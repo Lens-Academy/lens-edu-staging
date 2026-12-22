@@ -10,7 +10,7 @@ Funders and organizations with roots in EA have paid for a lot of AI safety work
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what effective altruism is, and how its members decide which causes to work on.
-- When asked, name its **main cause areas**, and say in two or three sentences how risk from AI became a priority.
+- When asked, name EA's **main cause areas**, and say in two or three sentences how risk from AI became one of its priorities.
 - Given one of the **ways EA has supported AI safety**, say in a sentence or two how it has helped the field.
 - Given one of the **events linked to EA**, say in two or three sentences what happened and why people connect it with EA.
 - Given one of the **criticisms of EA's role in AI**, say in a sentence or two what the critics mean.

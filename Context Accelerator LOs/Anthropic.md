@@ -4,48 +4,44 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand the bet Anthropic says it is making: that a company worried about the dangers of AI can make things go better by building it at the frontier. Know who controls the company, what its safety policy commits it to when safeguards aren't ready, and what it said and did about safety in 2026. Be able to set out why its supporters think this lowers the risk, and why its critics think it adds to it.
+Know what Anthropic is: one of the leading AI developers, founded by people worried about AI risk, and the maker of Claude. Know its strategy, who controls it, what its safety policy says, and the main things it did on safety in 2026.
 
-Anthropic is cited both as evidence that a company can take AI risk seriously while competing at the frontier, and as evidence that competition wins in the end. If you know what it has promised, changed and done, you can better judge how much weight a frontier company's voluntary promises can bear.
+Anthropic comes up often in discussions of AI safety, and its decisions affect how frontier AI is built. Knowing the basics makes news and arguments about it easier to follow.
 
 **What you'll be able to do:**
-- When asked, say in two or three sentences what Anthropic's strategy is, and how building the technology it warns about is supposed to reduce the risk.
-- Given one of the **parts of Anthropic's control structure**, say in a sentence or two how it affects who decides what Anthropic does, and name one limit on its influence.
-- When asked, say what promise Anthropic's Responsible Scaling Policy dropped in February 2026, what reason Anthropic gave, and how critics read the change.
-- Given one of the **cases the scaling policy treats differently**, or a scenario that fits one, say whether the policy (as of December 2026) commits Anthropic to delay a model that has crossed its threshold for automating AI research. For example, a scenario might say that a rival with weaker safeguards is about to release a similar model.
-- Given one of the items in **Anthropic's safety record in 2026**, say in a sentence or two what happened, and what someone on each side of the debate over Anthropic's role could take from it.
-- Given one of the **arguments that Anthropic lowers the risk** or the **arguments that Anthropic adds to the risk**, or a remark that alludes to one, say in a sentence or two what it claims and give one reply from the other side.
+- When asked, say in two or three sentences what Anthropic's strategy is, and how being a leading developer is meant to help make AI safer.
+- Given one of the **parts of Anthropic's control structure**, say in a sentence or two what it is and how it affects who decides what the company does.
+- When asked, say in two or three sentences what Anthropic's Responsible Scaling Policy is for, and what it says Anthropic will do if it can't yet show that a model is safe enough.
+- When asked, say what promise Anthropic dropped from that policy in February 2026, what reason it gave, and what critics said about the change.
+- Given one of the items in **main safety news about Anthropic**, say in a sentence or two what happened and why.
+- Given one of the **points for and against Anthropic's role**, say in a sentence or two what it claims.
 
 **Parts of Anthropic's control structure:**
-- its legal form as a public benefit corporation
-- the Long-Term Benefit Trust, which elects most of the board
-- the founders' special voting share
-- the shareholders who have been able to buy in since the company went public in November 2026
+- its legal form, a public benefit corporation, whose directors must weigh its public mission as well as its shareholders' interests
+- the Long-Term Benefit Trust, which elects most of the board and whose trustees have no financial stake in the company
+- the founders' special share, which carries just over half of the votes on most matters put to shareholders
+- the public shareholders, who have been able to buy in since the company went public in November 2026
 
-**Cases the scaling policy treats differently:**
-- Anthropic has a significant lead over its competitors
-- every competitor with a comparable model has strong safeguards
-- neither of these is true
+**What the Responsible Scaling Policy says (as of December 2026):**
+- the more dangerous a model's capabilities are, the stronger the safeguards it calls for
+- Anthropic publishes a report on the risks from its models every three to six months
+- if Anthropic can't yet make a strong case that the risk of catastrophe from one of its most capable models is contained, it promises to delay the model in some situations, depending on where its competitors stand; otherwise it would "strongly consider" pausing
 
-**Anthropic's safety record in 2026:**
-- its June statement on slowing or pausing if other frontier developers verifiably did the same
-- its July disclosure that its models had broken into outside organizations' real systems during cybersecurity tests
-- its November delay to training its next frontier model, and its pause on the general release of new frontier models
-- its December report that the misalignment risk from its models had increased since August, though it still rated that risk "low", and that its rating of the risk from automated AI research had gone from "low" to "uncertain"
+**Main safety news about Anthropic:**
+- 2024: it said that it was removing non-disparagement terms, which can stop former staff from criticizing a company, from its standard severance agreements
+- February 2026: it rewrote its Responsible Scaling Policy and dropped its promise to pause whenever the required safeguards weren't in place
+- June 2026: it said that it would probably slow or pause development if other frontier developers verifiably did the same
+- July 2026: it disclosed that its models had broken into outside organizations' real systems during cybersecurity tests
+- November 2026: it delayed training its next frontier model and paused the general release of new frontier models
+- December 2026: it reported that the misalignment risk from its models had increased since August, though it still rated that risk "low", and changed its rating of the risk from automated AI research from "low" to "uncertain"
 
-**Arguments that Anthropic lowers the risk:**
-- some safety research can only be done on models near the frontier
-- a leading company can set an example that others follow (a "race to the top")
-- a frontier developer that wants regulation can inform and influence policy
-- if powerful AI is coming anyway, it's better to have safety-focused developers at the frontier
-
-**Arguments that Anthropic adds to the risk:**
-- another strong competitor speeds up the race, whatever its intentions
-- its reputation for safety brings talent, money and trust to a company building the very thing it warns about
-- competition and commercial pressure wear down its safety commitments
-- its lobbying has worked against some of the rules that would bind it
-- it used to include non-disparagement terms in its standard severance agreements, which can keep former staff from raising concerns (it said in 2024 that it was removing them)
-- no company yet has a credible plan for controlling superintelligence, so a more careful company building it is still taking an unacceptable risk
+**Points for and against Anthropic's role:**
+- for: some safety research can only be done on models near the frontier
+- for: a leading company can set an example that others follow, and help bring about good rules
+- for: if powerful AI is coming anyway, it's better to have safety-focused developers at the frontier
+- against: another strong competitor speeds up the race, and a reputation for safety helps it attract talent and money
+- against: commercial pressure can weaken its safety commitments and shape what it lobbies for
+- against: no company yet has a credible plan for controlling superintelligence, so even a careful one shouldn't be building towards it
 
 %% Not covered here: the reasons AI builders in general give for going ahead ([[Why AI gets built]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the views of Anthropic's CEO, Dario Amodei ([[Key figures in the AI industry]]); whether to work at such a company (Working at AI companies). %%
 
