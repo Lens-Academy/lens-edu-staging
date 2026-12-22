@@ -45,7 +45,7 @@ How well do you know the different kinds of work that people do to reduce risks 
 ## Helpful first
 
 ## Lenses
-These four examples show how different the work can be, and how each project is meant to help. Brenton Mayer works at 80,000 Hours, a career-advice group focused mainly on AI risk, which runs the YouTube channel in the second example. He wrote the post to argue that AI safety work has clear plans for making a difference, so he picks successes. As you read, decide which kind of work each example is; some combine two.
+These four examples show how different the work can be, and how each project is meant to help. Brenton Mayer works at 80,000 Hours, a career-advice group focused mainly on AI risk, which runs the YouTube channel in the second example. He wrote the post to argue that AI safety work has clear plans for making a difference, so he covers what each project has achieved or could achieve, and not the doubts about it. As you read, decide which kind of work each example is; some combine two.
 
 - [[../Lenses/Mayer - Four theories of change in AI safety|Theories of change in AI safety: four examples (EA Forum)]]
 
