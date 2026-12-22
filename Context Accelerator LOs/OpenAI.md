@@ -40,10 +40,8 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - autumn 2026: it dismissed three safety researchers, in a disputed case
 
 **What people disagree about:**
-- how much the nonprofit limits what the company does in practice, given that most of its directors also sit on the company's board
-- how much weight OpenAI gives to safety compared with new products and staying ahead of competitors. The Hugging Face hack and the 2026 pauses are among the cases people argue about
-- whether building and releasing ever more capable models step by step makes AI safer, by giving society time to adapt, or more dangerous, by speeding up the race
-- how strict it wants AI laws to be. It supports federal testing of the most capable models and several states' AI safety laws, and it opposed a 2024 California bill that would have required safety tests. Its president has given money to a political group that opposes many limits on AI, in a personal capacity according to OpenAI
+- how much weight it gives to safety while it competes with other companies
+- how strict it wants AI laws to be: it has supported some and opposed others
 
 %% Not covered here: the industry as a whole ([[AI companies]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the full story of the July 2026 break-in and the lawsuits over it ([[Hugging Face hack]]); whether to work at such a company (Working at AI companies). %%
 
