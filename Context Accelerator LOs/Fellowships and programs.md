@@ -11,7 +11,7 @@ Names say little about programs: a "fellowship" can mean a few hours a week onli
 **What you'll be able to do:**
 - Given one of the **types of program**, say in a sentence or two what it's for and whom it suits.
 - Given a person's background and aims, use **what a program can add** to say which type would suit them, or why they may not need one.
-- When asked, say what a program such as a bootcamp, or a fellowship like MATS, offers that studying by yourself doesn't.
+- When asked, say what a bootcamp or a research fellowship offers that studying by yourself doesn't.
 - When asked, describe in two or three sentences how newcomers to technical research often move from one program to the next, and where many get stuck.
 - Given a program that someone is considering, say which of the **things to find out before applying** matter for them, and why.
 
