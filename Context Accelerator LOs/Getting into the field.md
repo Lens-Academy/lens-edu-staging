@@ -6,7 +6,7 @@ courses:
 ---
 Know the first steps that people are often advised to take if they want to work on AI safety, such as doing small projects, showing their work and meeting people in the field, and the reasons for each. Know how to test whether a kind of work suits you before you commit to it. Know why capable applicants are often turned down, and what someone can do when applications keep failing.
 
-Much of this advice comes from people for whom it worked, and some of it assumes that you can work unpaid or move to another city. If you know the reason for each step, you can look for a version that fits your own situation, including one that lets you keep your current job.
+This advice often comes from career advisers or from people for whom it worked, and some of it assumes that you can work unpaid or move to another city. If you know the reason for each step, you can look for a version that fits your own situation, including one that lets you keep your current job.
 
 **What you'll be able to do:**
 - Given one of the **first steps**, say in a sentence or two what it's good for.
