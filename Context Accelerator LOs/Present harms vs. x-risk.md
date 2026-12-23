@@ -29,7 +29,7 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 - regulators with enough money and expertise
 
 **Where the two can compete:**
-- money and people: a grant or a career can go to only one problem at a time
+- money and people: a fund or a researcher often has to choose one
 - political time: lawmakers and summits can take up only a few issues
 - scope of rules: covering only the most powerful AI, or everyday uses such as hiring
 
@@ -82,7 +82,7 @@ If you haven't read about policies that could suit both sides, see this 2024 art
 The cards below go further into the evidence and the arguments.
 
 - Going further: [Existential risk narratives about AI do not distract from its immediate harms (PNAS)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12037001/): the Zurich study itself. Read the results for what was asked, and for how the findings differ between its three experiments.
-- Going further: [[../Lenses/Swoboda and others - The distraction argument|Examining Popular Arguments Against AI Existential Risk: the Distraction Argument (arXiv)]]: seven academics, one of them also at the Future of Life Institute, which published the pause letter, take the argument apart step by step and judge each step.
+- Going further: [[../Lenses/Swoboda and others - The distraction argument|Examining Popular Arguments Against AI Existential Risk: the Distraction Argument (arXiv)]]: seven academics, one of them also at the Future of Life Institute, which published the pause letter, write out the argument in steps and judge each one.
 
 ## Tests
 #### Question: Open
