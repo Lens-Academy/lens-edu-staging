@@ -71,7 +71,7 @@ Matthew Mittelsteadt, a researcher at the think tank Institute for AI Policy and
 
 - [[../Lenses/Mittelsteadt - What makes a warning shot|What Makes a Warning Shot? (Digital Spirits)]]
 
-Last, an example from outside AI of the preparedness paradox: when people prevent a disaster, it can look as if there was never any danger. Computer scientist Nir Oren describes the "millennium bug", or Y2K, the work done to fix it, and what people concluded when little went wrong. He argues that the work was needed. He doesn't use the term "preparedness paradox", so look for where it appears in his story.
+Last, an example from outside AI of the preparedness paradox: when people prevent a disaster, it can look as if there was never any danger. Computer scientist Nir Oren describes the "millennium bug", or Y2K, the work done to fix it, and what people concluded when little went wrong. He argues that the work was needed. Look for why many people decided afterwards that the bug had never been a real problem. That reaction is the paradox, though he doesn't call it that.
 
 - [[../Lenses/Oren - The millennium bug and the work to prevent it|If you think the millennium bug was a hoax, here comes a history lesson (The Conversation)]]
 
