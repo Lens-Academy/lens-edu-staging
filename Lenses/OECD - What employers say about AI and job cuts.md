@@ -14,4 +14,4 @@ to:: However, this is still only 1.7% of all AI-adopting employers.
 #### Article
 source:: [[../articles/oecd-the-employment-impact-of-ai-en]]
 from:: ## What's the issue? ^whats-the-issue
-to:: rather than relying on occupation-level exposure measures.
+to:: a temporary period of adjustment or a new equilibrium.
