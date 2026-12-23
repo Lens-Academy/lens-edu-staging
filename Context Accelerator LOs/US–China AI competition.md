@@ -17,23 +17,22 @@ Many arguments about AI policy start from a claim about how the US and China com
 
 **How the two countries compare (December 2026):**
 - chips: US companies design the best ones, and Chinese-made ones are weaker and fewer
-- computing power: the US has several times as much, though estimates vary
+- computing power: data centers in the US have several times as much as those in China
 - researchers: more of the top ones work in China than in the US, by one study
-- models: the best US ones are ahead, by about two to eight months in most tests
+- models: the best US ones are about two to eight months ahead in most tests
 - power and industry: China adds more electricity supply and installs more industrial robots
 
 **Policies on each side:**
-- US limits on advanced chips for China: the US cites national security, and China calls them economic coercion
-- US priorities: staying ahead in advanced AI, with few federal rules and faster data-center building
-- China's priorities: using AI across the economy, and making its own chips
+- US aim: "global AI dominance", with few federal rules and faster data-center building
+- China's aims: world leadership in AI by 2030, wide use across the economy, and its own chips
+- US limits: on advanced chips for China, and on visas for some Chinese graduate students
 - Chinese limits: on buying some US chips and, reportedly, on foreign travel by top AI staff
 - a US government project to build AGI: proposed by a commission in 2024, but not set up
 
 **What the two governments have said about AI risk:**
 - November 2024: Presidents Biden and Xi agreed that humans should control decisions to use nuclear weapons
-- September 2026: an agreement to hold regular talks and set up a channel for AI incidents
-- November 2026: Trump said that he and Xi had agreed on "some joint guardrails", but no text was published
-- December 2026: both leaders said they were open to talks on AI, but announced no agreement on its risks
+- September 2026: an agreement to set up talks on AI and a channel for AI incidents
+- December 2026: Trump and Xi met again, but announced no agreement on AI risks
 
 %% Not covered here: whether the US should race China, slow down or cooperate ([[China and slowing down]]); how US chip controls work and whether they do ([[Export controls]]); why a few firms hold the chip supply chain ([[AI chip supply chain]]); the Chinese companies, and why estimates of the gap between models differ in detail ([[Chinese AI developers]]); China's rules for AI at home ([[China's AI policy]]); US rules ([[US AI policy]]); how races work in general ([[AI race dynamics]]); military uses (Military AI). %%
 

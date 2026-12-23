@@ -162,24 +162,25 @@ shuffle:: true
 
 #### Question: Open
 id:: cbe94c4b-6c4f-418f-a3cb-26e5fa31f3ab
-content:: In November 2026 a Chinese official said that AI developers should report safety incidents to the government. Suppose China wanted to turn this into a rule that developers have to follow. Name two things that the rule would have to spell out. Answer in one or two sentences.
+content:: China's rules limit what public chatbots may say about politics. What might a user in China notice because of this? And why does the government have such rules? Give one reason that it states or that researchers give. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: One thing, any one of: what counts as an incident, or how serious it has to be; which companies or models it covers; whether it includes models used only inside a company; whom to report to; how quickly; what the report has to say; what happens to a company that doesn't report; whether reports are published or kept secret.
-- 50: A second, different thing from the same list.
+- 50: What a user might notice, any one of: the chatbot refuses some political questions or changes the subject; it repeats the government's position, for example on Taiwan; it leaves out facts or views about sensitive events or people; an answer disappears or is cut off.
+- 50: A reason, any one of: to protect national security or the public interest, which the rules give as their purpose; to keep society stable, or stop content that calls for overthrowing the government, splitting the country or violence; to keep control over the information that people see, or to prevent challenges to the Communist Party; to apply the limits that already cover other media in China.
 
-Facts: As of 23 December 2026 no such rule had been published. It isn't known whether the draft AI law includes one.
+Facts: The 2023 rules ban content such as calls to overthrow the state or split the country, and tell providers to uphold "core socialist values". Researchers describe control over information as a main purpose of the rules.
+Don't reward or penalize a view on whether the limits are right.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It would have to say what counts as an incident, and how soon a company has to report it."
+A passing answer could be: "The chatbot might refuse to answer a question about Taiwan's status, or give only the official view. The government says that such rules protect national security, while researchers say that they also keep control over information."
 
 #### Question: Open
 id:: 78e7a8a7-cee3-4587-88eb-0fbbf8ec5b40
-content:: China's government wants AI to be used throughout the economy, and it also wants the chips that AI runs on to be made in China. Give one reason that it could have for each of these aims. Answer in two sentences.
+content:: China's government is pushing for AI to be used quickly throughout the economy. Give one benefit that it hopes for, and one problem that such a fast spread could cause. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Wide use of AI, any one of: higher productivity or economic growth; upgrading older industries such as manufacturing; making up for an aging or shrinking workforce; better public services or faster science; competing with other countries; creating demand for Chinese AI companies.
-- 50: Chinese-made chips, any one of: the US restricts sales of advanced chips and could restrict them further, so relying on them is risky; it protects against disruption of supply; it builds up China's own chip industry and jobs; security worries about foreign chips.
+- 50: A benefit, any one of: higher productivity or economic growth; upgrading older industries such as manufacturing; making up for an aging or shrinking workforce; better public services or faster science; competing with other countries; creating demand for Chinese AI companies.
+- 50: A problem, any one of: people lose their jobs, or have to retrain; accidents, security holes or misuse, when systems are used before they have been tested well enough; high demand for electricity, water or chips; money wasted on projects that don't pay off; organizations that aren't ready to use it well; people relying on AI too much; the government finds it harder to keep an eye on so many uses.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Using AI everywhere could raise productivity as the workforce ages. Making its own chips would mean that the US couldn't hold back its AI by cutting off supplies."
+A passing answer could be: "It hopes that AI will raise productivity as the workforce ages. But if companies adopt it very quickly, many people could lose their jobs before new ones appear."
 
 #### Question: Open
 id:: ecd6e8bc-a6fa-47dd-99f0-11b12b01123c
