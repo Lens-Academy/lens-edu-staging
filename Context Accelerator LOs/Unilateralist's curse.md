@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand the unilateralist's curse: when many people could each take a risky step alone, it happens as soon as one of them wrongly thinks that it's a good idea. So harmful steps are taken more often than if the group had decided together. Know why this can happen even when everyone is careful and means well. Know what can help, and when it makes sense to act even though others hold back.
+Understand the unilateralist's curse: when many people could each take a risky step alone, one person who wrongly thinks that the step is a good idea is enough for it to happen. So harmful steps are taken more often than if the group had decided together. Know why this can happen even when everyone is careful and means well. Know what can help, and when it makes sense to act even though others hold back.
 
 In AI safety, one person or group can often publish a finding, release a model or start a campaign without asking anyone. The idea helps you tell when to check with others first. People also bring it up to talk others out of acting, so it's worth knowing when it doesn't apply.
 
