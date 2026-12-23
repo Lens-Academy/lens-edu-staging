@@ -118,7 +118,6 @@ assessment-instructions:: Score out of 100.
 - 50: What it's for, any one of: it shows that the person means what they say, because being wrong would cost something; it makes both of them think about how sure they really are; it tests whether the other person really believes what they say; it makes them agree on what exactly would settle the question; it means that someone will check later who was right.
 - 50: How someone else might take it, any one of: as a challenge, or as rude or aggressive; as showing off how sure the person is; as not taking a serious subject seriously; as gambling, which some people object to; as a joke, or as a way to end the conversation.
 
-The learner may add that a precise number can sound more certain than it is. That is fine, but isn't needed.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Offering a bet shows that they mean it, and makes both people think about how sure they are. Someone who isn't used to it could hear it as a challenge, or think that they aren't taking the bill seriously."
 

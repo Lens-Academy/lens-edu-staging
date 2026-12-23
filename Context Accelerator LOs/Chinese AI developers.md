@@ -77,6 +77,7 @@ The next two readings give different estimates of the gap. The first is a US gov
 - [[../Lenses/CAISI - Evaluation of DeepSeek V4 Pro (key findings and comparison)|CAISI Evaluation of DeepSeek V4 Pro (US Center for AI Standards and Innovation)]]
 
 The second is by Nathan Lambert, an American researcher who works on open models and wants the US to invest more in them. The lens shows three paragraphs from September 2026. Look for the abilities in which he thinks the gap is smallest and largest. He also thinks that distillation matters less than Rhodium's sources do.
+
 - [[../Lenses/Lambert - How far Chinese open models are behind|The current balance of power in open models (Interconnects)]]
 
 The next report is from July 2026, when the US accused Moonshot AI of distillation. In September it accused six Chinese companies, and China's government rejected that too. Look for what each side says.

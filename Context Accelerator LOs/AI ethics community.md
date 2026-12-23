@@ -86,6 +86,7 @@ The cards below go further into methods, and into how research in the two fields
 
 - Going further: [Actionable Auditing (MIT Media Lab)](https://www.media.mit.edu/projects/actionable-auditing-coordinated-bias-disclosure-study/overview): a one-page summary of the 2019 follow-up to Gender Shades, by its authors, on what changed and what better accuracy doesn't solve.
 - Going further: [[../Lenses/Miller - Raji's proposal for third-party AI audits|Third-Party Auditor Access for AI Accountability (Stanford HAI)]]: Deborah Raji, who worked on that follow-up, on why outside audits are difficult and what laws could help. From 2021.
+- Going further: [[../Lenses/DAIR - Research philosophy|Research Philosophy (DAIR)]]: how the Distributed AI Research Institute wants to work with the communities it studies.
 - Going further: [Bridging the Gap in the Responsible AI Divides (arXiv)](https://arxiv.org/abs/2603.14495): two researchers compare about 3,500 papers from AI ethics and AI safety, to find what the fields share. An academic paper from March 2026; read the introduction.
 
 ## Tests
