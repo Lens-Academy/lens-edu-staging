@@ -34,7 +34,7 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 - scope of rules: covering only the most powerful AI, or everyday uses such as hiring
 
 **Evidence so far:**
-- public opinion: in three 2024 experiments, reading headlines about existential risk didn't consistently lower concern about present harms
+- public opinion: in three 2024 experiments, headlines about existential risk didn't consistently lower readers' concern about present harms, asked right afterwards
 - policy: in 2023, a major US order covered both, while a UK summit focused more on catastrophes
 - funding: in November 2023, ten foundations said they were funding AI work on rights, workers and accountability
 - still unknown: whether present harms would have got more money or political attention without warnings of catastrophe
@@ -63,7 +63,7 @@ Next, the view that existential risk needs more attention. This 2026 article is 
 
 - [[../Lenses/Qureshi - Present dangers and the case for prioritizing future AI risks|How AI could create the world's biggest problems (80,000 Hours)]]
 
-Does attention to one concern really reduce attention to the other? Political scientists at the University of Zurich tested part of this question. This is the university's news release about the study. Notice whose attention they measured, and how.
+Does attention to one concern really reduce attention to the other? Political scientists at the University of Zurich tested part of this question. This is the university's own news release about the study, which concludes that warnings of catastrophe don't distract. The researchers measured what members of the public said right after reading headlines. As you read, think about what this can't show about lawmakers, journalists or funders.
 
 - [[../Lenses/University of Zurich - Do warnings of AI catastrophe distract|Current AI risks more alarming than apocalyptic future scenarios (University of Zurich)]]
 

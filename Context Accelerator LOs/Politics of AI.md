@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how AI fits into party politics as of late 2026, mainly in the US: what leaders of each party propose, what divides each party, and where Republicans and Democrats want similar things. Know which issues make AI matter to voters and politicians, and who spends money to influence AI policy, and for what. Have an idea of how the politics differs in some other places.
+Know how AI fits into party politics as of late 2026, mainly in the US: what leaders of each party propose, what divides each party, and where Republicans and Democrats want similar things. Know which issues make AI matter to voters and politicians, and who spends money to influence AI policy, and for what. Know one example from outside the US: the debate in the UK about banning superintelligence.
 
 Laws about AI risk need support from politicians, and so far a politician's party often doesn't tell you what they think about AI. Knowing where people stand, and why, helps you follow news about AI laws and talk about AI risk with people whose politics differ from yours.
 
@@ -13,7 +13,7 @@ Laws about AI risk need support from politicians, and so far a politician's part
 - Given one of the **divisions within both US parties**, say in two or three sentences what each side wants and why.
 - Given one of the **issues that draw attention to AI**, say in a sentence or two why it matters to voters or politicians.
 - Given one of the **groups that try to influence US policy**, say in a sentence or two what it asks for and how it tries to get it.
-- When asked, give an example of how party politics on AI looks outside the US.
+- When asked, say in two or three sentences who supports and who opposes the 2026 UK bill to ban superintelligence, and why.
 
 **Proposals by US party leaders (2026):**
 - Republicans: one light national standard in place of state rules on AI development
@@ -49,7 +49,7 @@ Laws about AI risk need support from politicians, and so far a politician's part
 
 %% Not covered here: what US measures do once they are made ([[US AI policy]]); what polls say ([[Public opinion on AI]]); whether talk of AI risk serves AI companies ([[AI risk as hype]]). %%
 
-%% Why this node, and why these parts: Learners who want to do anything about AI policy, or just follow it, need to know where the parties stand, and many expect AI to divide them as other issues do. The proposals come from each side's own document from 2026, in the same number of items, with one item for what they share. The divisions are one list, because each of the three runs through both parties; a list per party made it look as if only Republicans disagree about state laws and safety, and only Democrats about data centers. "Republicans" in the proposals means the White House and House Republican leaders, who endorsed the White House's framework; "Democrats" means the House Democratic leadership. The issues are listed because AI reaches politics through them more than through catastrophic risk; polls are left to Public opinion on AI. AI companies are one item without names, because OpenAI, Google and Anthropic have each proposed that federal law override some state laws, on different terms; the notes have the details. The campaign groups are described and not named, since learners need the kinds and what they want; the story path names the two largest networks and gives amounts, on the same measure for both, which aren't tested. Countries outside the US are examples, since most of the politics that affects the leading developers is American. Left out: names of politicians, who won which race and whether the money worked, forecasts about the next Congress, presidential candidates, the use of AI in campaigns, federal purchasing and the dispute between the government and Anthropic, and China, where one party rules and the politics is of another kind (China's AI policy). %%
+%% Why this node, and why these parts: Learners who want to do anything about AI policy, or just follow it, need to know where the parties stand, and many expect AI to divide them as other issues do. The proposals come from each side's own document from 2026, in the same number of items, with one item for what they share. The divisions are one list, because each of the three runs through both parties; a list per party made it look as if only Republicans disagree about state laws and safety, and only Democrats about data centers. "Republicans" in the proposals means the White House and House Republican leaders, who endorsed the White House's framework; "Democrats" means the House Democratic leadership. The issues are listed because AI reaches politics through them more than through catastrophic risk; polls are left to Public opinion on AI. AI companies are one item without names, because OpenAI, Google and Anthropic have each proposed that federal law override some state laws, on different terms; the notes have the details. The campaign groups are described and not named, since learners need the kinds and what they want; the story path names the two largest networks and gives amounts, on the same measure for both, which aren't tested. Outside the US there is one example and no list, since most of the politics that affects the leading developers is American; the UK bill was chosen because it is about superintelligence itself and has supporters in several parties. Left out: the European Parliament's vote to delay AI rules (the delay is in EU AI Act), names of politicians, who won which race and whether the money worked, forecasts about the next Congress, presidential candidates, the use of AI in campaigns, federal purchasing and the dispute between the government and Anthropic, and China, where one party rules and the politics is of another kind (China's AI policy). %%
 
 ## Self-check
 How well do you know where US political parties and interest groups stand on AI?
@@ -81,9 +81,9 @@ These parts of a CNBC article from July 2026 explain what the two largest campai
 
 By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about $17 million more. Both networks also include nonprofits, which don't have to report all that they spend. The largest known gifts to Leading the Future are $50 million from the investment firm Andreessen Horowitz and its founders, and $25 million from OpenAI's president and his wife, which OpenAI calls personal. The largest known gift to Public First is $40 million from Anthropic, which says that this money can't be used to influence elections.
 
-Last, an example from Europe: a news report on the European Parliament's vote in June 2026 to delay some of the EU's AI rules. Renew is a group of liberal parties, and the EPP is the main center-right group. The largest center-left group and most Greens voted for the delay too. Most of the Left group voted against it, and most members to the right of the EPP abstained.
+Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. Look for why supporters want the ban, and why the government and a Conservative lawmaker don't. The debate planned for November was later postponed.
 
-- [[../Lenses/Soares J - European Parliament vote to delay AI rules|EU hits pause on key AI rules (EU Perspectives)]]
+- [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]
 
 If you'd like to know more about the divisions within each party, read these two short pieces. The first, from June 2026, is about Democrats who disagree over a bill, written with a Republican, that would override some state laws for three years. Its last paragraph is about Senator Bernie Sanders and data centers.
 
@@ -93,7 +93,7 @@ The second is about the president's December 2025 order against state AI laws: h
 
 - Optional: [[../Lenses/Chow - Republicans split over state AI laws|How Trump's Bid to Crush State AI Laws Splits His Own Party (TIME)]]
 
-The cards below show an alliance across parties, and a debate in the UK.
+The card below shows an alliance across parties.
 
 - Going further: [[../Lenses/Safriet - Bannon and Sanders against AI companies|The AI Bogeyman Brings Steve Bannon and Bernie Sanders Together (National Review)]]: a conservative magazine reports on a former adviser to President Trump and a left-wing senator who both want AI companies regulated, from September 2026.
 - Going further: [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]: the case for the bill, and why the government and a Conservative lawmaker oppose it, from September 2026.
