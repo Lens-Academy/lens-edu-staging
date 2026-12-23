@@ -31,6 +31,8 @@ The Act is one of the few laws in force that set safety duties for developers of
 **What the Act requires of developers of the most capable models:**
 - tell the European Commission about the model
 - test the model, and assess and reduce its risks
+- report serious incidents
+- protect the model against theft and attacks
 
 %% Not covered here: the kinds of legal tool in general and the case for and against each ([[Regulatory proposals]]); US rules ([[US AI policy]]); China's rules ([[China's AI policy]]); how use inside a company bears on risk ([[Internal deployment]]); what government testing bodies do ([[AI safety institutes]]); agreements between countries ([[International AI governance]]). %%
 
@@ -103,16 +105,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The same model can write poems or screen job applicants, so you can't say how risky it is from one use. If it can help someone carry out a cyberattack, the developer is the one who can test for that and fix it."
 
-#### Question: Open
-id:: adb8645b-713f-46cc-8226-671a43154f0c
-content:: A small company wants to build a medical advice app on top of a general-purpose AI model (one that can do many different tasks) that another company developed. The EU AI Act makes developers of such models give information about them to companies that build on them. What might the small company not know without this information? And how could having it make the app safer? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: What it might not know, any one of: what the model can and can't do well; in which situations it makes mistakes; which uses it was or wasn't designed or tested for; what kind of data it was trained on; how it was tested, and with what results; how to connect it to other software correctly.
-- 50: How having the information could make the app safer, any one of: the company can decide that the model isn't suitable, or choose another; it can add checks, limits or warnings where the model is weak; it can test the app for the known problems; it can tell users or doctors what not to rely on; it can meet its own legal duties for the app.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It might not know that the model often gets drug doses wrong, because it didn't train or test it. If it knows this, it can block questions about doses or have a doctor check the answers."
-
 #### Question: Choice
 id:: f3f6cd0e-1435-45d2-8bbd-1b569250c73e
 content:: A company wants to release a new general-purpose AI model, such as the ones behind chatbots, in the EU. The model is so capable that the EU AI Act treats it as having "systemic risk", a risk of harm on a large scale. What does the Act require before the release?
@@ -156,16 +148,6 @@ The duties for developers of general-purpose models have applied since August 20
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It postponed the rules for high-risk uses, such as AI in hiring. Developers of the most capable models weren't affected, so they still had to assess and reduce their models' risks."
 
-#### Question: Choice
-id:: 54a11c53-18d8-4c46-934f-0cb685a1d557
-content:: Who enforces the EU AI Act's rules for developers of general-purpose AI models, such as the ones behind chatbots?
-options::
-- [x] The European Commission, through its AI Office
-- The regulator of the EU country where the developer is based
-- The regulators of all EU countries, each for its own market
-- An expert body set up by the developers that signed the code
-shuffle:: true
-
 #### Question: Open
 id:: c2d36bcc-bdcb-4657-9055-2ff1d6702da7
 content:: An AI company trains a very capable model. It hasn't released the model, and uses it only inside the company, to help with its own AI research. People disagree about whether the EU AI Act's rules cover a model like this. Give one reason for thinking that they do, and one for thinking that they don't. Answer in two or three sentences.
@@ -176,14 +158,3 @@ assessment-instructions:: Score out of 100.
 Don't reward or penalize a view on who is right, or on whether the Act should cover such models. As of December 2026 no court has settled the question.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The duty to assess risks is supposed to apply from the start of training, so it could cover this model. But the Act is mostly about products on the EU market, and it exempts research done before a product is released."
-
-#### Question: Open
-id:: 17f2ebff-8b4a-492f-aa42-26b7b4a809a6
-content:: People disagree about the EU AI Act's rules for companies that develop general-purpose AI models, such as the ones behind chatbots. What is a main reason that supporters give for having these rules? And what is a main reason that companies critical of the rules give for making them lighter? Answer in two sentences.
-assessment-instructions:: Score out of 100.
-- 50: A reason that supporters give, any one of: the most capable models could cause harm on a large scale, and companies shouldn't be the only ones to decide how much risk is acceptable; voluntary promises can be dropped, while a law binds every developer; regulators and the public need information about the models; people can trust and use AI more if it has to meet safety rules; one set of rules for the whole EU gives companies clarity; people's rights or creators' work need protection.
-- 50: A reason that critical companies give, any one of: following the rules costs money and staff time that could go into building better products; the costs weigh most on small companies and startups; the rules are unclear, or go further than the law requires; they delay new models and products in Europe; they put companies in Europe behind those in the US and China; other laws already cover many of the risks.
-
-Each reason should be one that the side itself would give. Don't reward or penalize a view on who is right.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Supporters say that very capable models could cause serious harm, so their developers should be legally required to check for risks. Critical companies say that the rules cost time and money and slow down new products in Europe."

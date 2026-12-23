@@ -10,7 +10,6 @@ Many arguments about AI policy start from a claim about how the US and China com
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how the US and China compare in AI, including something that each is ahead in.
-- Given two different estimates of a country's computing power or of the gap between the two countries' models, name a reason why they could differ.
 - When asked, say in two or three sentences how Chinese companies can build models close to the best US ones with much less computing power.
 - Given one of the **policies on each side**, say in a sentence or two what it does, or would do, and what reason has been given for it, if any.
 - Given one item from **what the two governments have said about AI risk**, say in a sentence or two what was said or agreed, and what was left open.
@@ -26,6 +25,7 @@ Many arguments about AI policy start from a claim about how the US and China com
 - US aims: "global AI dominance", with few new rules and faster data-center building
 - China's aims: world leadership in AI by 2030, wide use of AI, and its own chips
 - US limits: on selling advanced chips to China
+- Chinese limits: on buying some US chips
 - a US government project to build AGI: proposed in 2024, but not set up
 
 **What the two governments have said about AI risk:**
@@ -100,17 +100,6 @@ assessment-instructions:: Target mental model: Neither country is ahead in every
 Facts: Before 2026 the most cited study of top researchers had more of them working in the US, so also accept an answer that the US is ahead in attracting or keeping them.
 
 #### Question: Open
-id:: 30c9f944-7111-41b4-85f7-c0a25e4686a1
-content:: Two research groups estimate how much AI computing power China has. One figure is twice as high as the other, and neither group has made a mistake. Name two things that they might have counted differently. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50 for each of two different things, any two of: chips in other countries that Chinese companies rent; chips that were smuggled in or not declared; chips made in China; weaker or older chips, or how to convert them into a common measure; the number of chips or their computing power; everything that China has built up or only what was added in a certain period; chips that have arrived or only those already running; planned data centers; all chips in China or only those of the leading AI companies.
-
-An answer that says only that they used different data or methods, without saying what was counted differently, gets 25 in all.
-Facts: Epoch AI estimated in October 2026 that about 10% of the AI computing power delivered since 2022 went to China and 72% to the US, counting Chinese-made chips but not chips that Chinese companies rent abroad. It gives a range of 1.9 to 4.2 million H100-equivalents for China. A December 2026 paper by Konstantin Pilz and Saif Khan put the US lead for the end of 2026 at about 11 times for data centers located in each country, and about 8 times for what each country's companies use, including chips rented abroad.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "One may have included chips that Chinese companies rent in data centers in other countries. They may also have made different guesses about how many chips were smuggled in."
-
-#### Question: Open
 id:: da7623a1-f7a6-49e7-9a68-b5756e1c734c
 content:: The US has several times as much AI computing power as China, but the best Chinese AI models are only months behind the best US ones. Give two reasons how this is possible. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -118,17 +107,6 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Chinese companies have worked hard on methods that need less computing power. They can also learn from research and models that others have already published, which is easier than being first."
-
-#### Question: Open
-id:: 545426e6-5522-424f-8d5c-800b6b4e16f5
-content:: A 2026 study of top AI researchers found that more of them work in China than in the US. It also found that for every American-educated researcher working in China, about thirty Chinese-educated ones work in the US. How can both be true? And what does the second finding mean for AI research in the US? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: How both can be true, any one of: China educates far more top AI researchers than the US, so it can have more at home even though many leave; most Chinese-educated researchers now stay in China or go back, while a smaller share works in the US; the first finding is about how many people work in each country and the second is about people who moved between them.
-- 50: What it means for the US, any one of: US research depends to a large extent on people who were educated in China or in other countries; if fewer of them came or stayed, for example because of visa rules or better jobs in China, the US would lose part of its strength; the US still attracts researchers from China, and few go the other way.
-
-Facts: Carnegie China, September 2026, counted authors at one leading conference: 41% worked in China and 34% in the US, and 57% had studied in China as undergraduates. In 2022 more of them worked in the US.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "China educates so many of them that it has more even after thousands have left. It also means that US research relies on people from China, so it would suffer if they stopped coming."
 
 #### Question: Choice
 id:: 4b9cbd5a-d32e-4cd5-8fe7-02d090260af0
@@ -161,15 +139,6 @@ assessment-instructions:: Score out of 100.
 Don't reward or penalize a view on which country gains more overall.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The US has much more computing power, so it could run far more copies of an equally good model and get more work done with it."
-
-#### Question: Choice
-id:: 64a3f1e4-2108-4b7c-90d1-fa13e60a20df
-content:: In 2024 a commission that advises the US Congress on China recommended a government program, like the Manhattan Project, to build artificial general intelligence (AGI). What had come of this by December 2026?
-options::
-- [x] No such program existed, and private companies led the work on AGI
-- Congress had paid for the program, and the US military was running it
-- The president had ordered the leading AI companies to work as one project
-shuffle:: true
 
 #### Question: Open
 id:: c44f88fb-c3de-480c-8617-5c0bc83a2909
