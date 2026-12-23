@@ -21,12 +21,15 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 - 2010: DeepMind is founded; its founders said that AI could bring great benefits and serious risks
 - 2014: Bostrom's book *Superintelligence* brings arguments about AI risk to a wider audience
 - January 2015: many AI researchers sign an open letter on research to keep AI beneficial
+- December 2015: OpenAI is founded; it said that it wanted AI to benefit all of humanity
+- 2016: the paper "Concrete Problems in AI Safety" describes practical problems in machine learning
 - 2021: former OpenAI staff found Anthropic; it said that it wanted more capable and reliable AI
 - May 2023: leading AI scientists and company heads sign a statement on extinction risk
 - November 2023: the first global AI safety summit is held; the first government institutes are announced
 - 2026: OpenAI's agents break into another company; slowing AI down is debated in Congress and in court
 
 **Changes in the field:**
+- methods: from mostly theory to mostly experiments on real AI systems
 - members: from a few nonprofits to universities, AI companies and governments too
 - standing: from a fringe topic among AI researchers to a common, still disputed one
 - politics: from a specialist subject to a public and political argument
