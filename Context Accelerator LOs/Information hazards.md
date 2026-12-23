@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand what an information hazard is: a risk that true information, by spreading, causes harm or helps someone to cause it. Know the main kinds, what to ask before you share something that might be dangerous, and which options lie between publishing everything and telling nobody. Know what secrecy costs, as well as what it can prevent.
+Understand what an information hazard is: a risk that true information, by spreading, causes harm or helps someone to cause it. Know the main kinds, what to ask before you share something that might be dangerous, and which options lie between publishing everything and telling nobody. Know what secrecy can prevent, and what it can cost.
 
 People who test AI models or study how safeguards fail sometimes learn things that could help someone to do harm. Publishing can't be undone, but keeping quiet can leave mistakes uncorrected and people unprotected. If you can think such a case through, you're less likely to publish something you regret, or to hold back something that others need.
 
