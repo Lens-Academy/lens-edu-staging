@@ -38,7 +38,7 @@ People who think about AI risk come from research, government, companies and cam
 
 %% Not covered here: finding the belief that a disagreement turns on ([[Finding cruxes]]); wanting to see what's true ([[Scout mindset]]); explaining AI risk to someone new to it ([[Communicating AI risk]]). %%
 
-%% Why this node, and why these parts: People with very different views have to reason together about AI risk, and much of that happens in conversation. The first norms are the ones that show what the other person thinks, because people often argue against a view that nobody in the room holds. The ideological Turing test is the core idea, since it gives a clear standard for having understood someone. Steelmanning gets its own short list because learners will meet it as advice and also as something to avoid, and people on both sides have reasons worth knowing. The kinds of disagreement are there because more evidence helps with only some of them. The ways that groups differ are there because these norms are mostly described by one community, and the same words can mean respect in one group and an attack in another; the list doesn't say which style is better. Left out: cruxes and double crux (Finding cruxes), offering bets and giving an epistemic status (Rationalist community), showing your reasoning in writing (Reasoning transparency), advice on persuading people or calming a quarrel, a fourth kind of disagreement about strategy (it overlaps with facts), and "charity", which people use in several senses. Practicing the norms belongs to course activities. %%
+%% Why this node, and why these parts: People with very different views have to reason together about AI risk, and much of that happens in conversation. The first norms are the ones that show what the other person thinks, because people often argue against a view that nobody in the room holds. The ideological Turing test is the core idea, since it gives a clear standard for having understood someone. Steelmanning gets its own short list because learners will meet it as advice and also as something to avoid, and people on both sides have reasons worth knowing. The kinds of disagreement are there because more evidence helps with only some of them. The ways that groups differ are there because the same words can mean respect in one group and an attack in another; the list doesn't say which style is better, or name countries. It rests on people's experience, not on studies. The norms come from several places: restating and asking are common in mediation, while the ideological Turing test and steelmanning are discussed most among rationalists. Left out: cruxes and double crux (Finding cruxes), a list of common confusions (the other lists and the questions cover them), saying when you switch arguments, offering bets and giving an epistemic status (Rationalist community), showing your reasoning in writing (Reasoning transparency), advice on persuading people or calming a quarrel, a fourth kind of disagreement about strategy (it overlaps with facts), and "charity", which people use in several senses. Practicing the norms belongs to course activities. %%
 
 ## Self-check
 How well do you know the norms that people use to disagree productively?
@@ -52,11 +52,11 @@ How well do you know the norms that people use to disagree productively?
 ## Helpful first
 
 ## Lenses
-What should you do before you argue with someone? These two short sections come from a 2024 post by Camille B., who gives advice to users of LessWrong, a forum about reasoning, on talking with people outside it. Look for what each step could tell you about the other person. A "crux" is a belief that would change someone's conclusion if it changed.
+What should you do before you argue with someone? Amanda Ripley, a journalist who wrote a book about conflict, answers two questions in this interview from 2021. One of her answers describes a method that she learned from a mediator. Look for what each answer suggests asking the other person. A "crockpot" is a slow cooker, and by "crux" she just means the main point.
 
-- [[../Lenses/Camille B. - Restate and ask before you argue|Basics of handling disagreements with people (LessWrong)]]
+- [[../Lenses/Ripley - Finding out what a disagreement is about|How to turn a toxic conflict into a good one (Greater Good Magazine)]]
 
-Next, a writer called silentbob sorts disagreements into four types. The list above calls "labels" words, and leaves out "strategy", which overlaps with facts. Compare what the post suggests doing about each type.
+Next, a writer called silentbob sorts disagreements into four types, in a post on LessWrong, a forum about reasoning. The list above calls "labels" words, and leaves out "strategy", which overlaps with facts. Compare what the post suggests doing about each type.
 
 - [[../Lenses/silentbob - Four types of disagreement|Four types of disagreement (LessWrong)]]
 
@@ -68,11 +68,11 @@ The writer jp defends steelmanning, and calls the same test the "Intellectual Tu
 
 - [[../Lenses/jp - In favor of steelmanning|In favor of steelmanning (LessWrong)]]
 
-Those four pieces come from one online community. Erin Meyer, who teaches at the business school INSEAD, writes about work across cultures. She describes whole countries, though people within a country differ too. In both of her stories, compare what the people who disagree mean by it with how others take it.
+Last, how can people misread each other when they disagree? Erin Meyer, who teaches at the business school INSEAD, writes about work across cultures. She tells two stories about particular people. They come from experience, not from a study, and don't show what everyone in a country is like. In each story, compare what the people who disagree mean by it with how others take it.
 
 - [[../Lenses/Meyer - What open disagreement means in different cultures|The most productive ways to disagree across cultures (INSEAD Knowledge)]]
 
-If you'd like an example that isn't about countries, read these parts of a post by Ruby, another LessWrong writer. They compare two styles of discussion, starting with the one at Ruby's school, and say when the blunter one works.
+If you'd like an example that isn't about countries, read these parts of a post by Ruby, a LessWrong writer who also goes by experience. They compare two styles of discussion, starting with the one at Ruby's school, and say when the blunter one works.
 
 - Optional: [[../Lenses/Ruby - Combat and nurture cultures in conversation|Conversational cultures: combat vs nurture (LessWrong)]]
 
@@ -184,7 +184,7 @@ id:: 6fdfeca3-d6e8-46de-9597-e2401d6784ba
 content:: Helen, a government official, visits an AI safety group. She hears two members say "That's just wrong" to each other, and thinks that they can't stand each other. In fact, they're good friends. Later she says of the group's plan: "One or two points might be worth another look." The group decides that she mostly likes it. In fact, she thinks that it can't work. What did Helen misread, and what did the group misread? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What Helen misread: she took blunt disagreement as a sign of dislike or hostility, when in this group it's normal, or is even a sign of trust or respect.
-- 50: What the group misread: they took her mild words as a sign of mild doubt, when where she works people express even serious objections gently or indirectly.
+- 50: What the group misread: they took her mild words as a sign of mild doubt, when she, or people where she works, express even serious objections gently or indirectly.
 
 An answer that says that one of the two styles is wrong or worse can still get full marks if it explains both misreadings.
 If the answer is correct by a route these elements don't list, give it full marks.

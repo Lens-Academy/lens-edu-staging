@@ -38,7 +38,7 @@ People who test AI models or study how safeguards fail sometimes learn things th
 - misuse: someone uses the information to do harm
 - bad timing: a danger becomes known before it's fixed
 - copying: others build something dangerous sooner
-- regret: once something is public, it can't be taken back
+- regret: what is published can't be taken back
 
 **What secrecy can cost:**
 - progress: others can't correct the work or build on it
