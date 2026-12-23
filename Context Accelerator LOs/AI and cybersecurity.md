@@ -41,7 +41,7 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 
 %% Not covered here: the July 2026 break-in by OpenAI's agents ([[Hugging Face hack]]); protecting AI models from theft ([[Securing model weights]]); an AI getting out of its developer's control ([[Self-exfiltration]]); safeguards in models ([[Preventing misuse]]); whether a technology favors attack or defense, in general ([[Differential technological development]]); the habit of asking how things could fail ([[Security mindset]]). %%
 
-%% Why this node, and why these parts: Hacking is the danger from AI that is most in the news, and several earlier nodes name it and leave the explanation to this one. The two lists of what AI changes stand side by side because the same abilities serve both sides, and learners need that to follow the disagreement. The reasons for expecting attackers or defenders to gain more aren't a list: they come from the readings, one by someone on each side, and a list would give the answers away. Judging by kind of system is there because experts on both sides agree on this much: what can be updated quickly is better placed than what can't. What AI could do is short and dated, says who tested or said it where that matters, and includes two items that temper the news. People-directed attacks and attacks that an AI starts get one ability, because the response differs and learners mix them up; what a misaligned AI would want is left to earlier nodes. Prompt injection is one item. The kinds of work close the node, as the scope note asks, without organizations or job openings. Nothing here says how an attack is done: no techniques, tools or targets, in the lists, questions, marking or readings. Left out: the Hugging Face hack (one mention in a reading), scores and model names, which date within months, cyberwar between states (Military AI), and crime statistics. %%
+%% Why this node, and why these parts: Hacking is the danger from AI that is most in the news, and several earlier nodes name it and leave the explanation to this one. The two lists of what AI changes stand side by side because the same abilities serve both sides, and learners need that to follow the disagreement. The reasons for expecting attackers or defenders to gain more aren't a list: they come from the readings, one by someone on each side, and a list would give the answers away. Judging by kind of system is there because it explains much of the disagreement: systems that can be updated quickly are better placed than systems that can't. What AI could do is short and dated, says who tested or said it where that matters, and includes two items that temper the news. People-directed attacks and attacks that an AI starts get one ability, because the response differs and learners mix them up; what a misaligned AI would want is left to earlier nodes. Prompt injection is one item. The kinds of work close the node, as the scope note asks, without organizations or job openings. Nothing here says how an attack is done: no techniques, tools or targets, in the lists, questions, marking or readings. Left out: the Hugging Face hack (one mention in a reading), scores and model names, which date within months, cyberwar between states (Military AI), and crime statistics. %%
 
 ## Self-check
 How well could you explain what AI changes for people who attack computer systems and people who defend them?
@@ -130,9 +130,9 @@ shuffle:: true
 
 #### Question: Choice
 id:: 32485de7-bb01-4e03-89b3-754ce7c59e76
-content:: By late 2026, what did the UK's cybersecurity agency and Google's researchers say was the main effect of AI on real attacks?
+content:: In November 2026, the UK's cybersecurity agency and Google's researchers each described how AI was changing real attacks. What did both say was the main change?
 options::
-- [x] Familiar kinds of attack became faster and more frequent
+- [x] Familiar kinds of attack became faster and larger in scale
 - New kinds of attack appeared that known defenses can't stop
 - AI systems replaced the people who had carried out attacks
 - Attacks stayed about the same, as few attackers used AI
