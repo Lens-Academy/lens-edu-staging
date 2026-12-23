@@ -17,6 +17,7 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Key ideas:**
+- scout mindset: wanting to see what's true, whether or not it's welcome
 - motivated reasoning: judging evidence by what you'd like to be true, usually without noticing
 - soldier mindset: Galef's name for motivated reasoning
 - rationalization: settling on a conclusion first, then looking for reasons for it
@@ -69,11 +70,11 @@ How can people look at the same evidence and be sure of opposite things? In this
 
 - [[../Lenses/Galef - Why you think you're right (video only)|Why you think you're right, even if you're wrong (Julia Galef, TED)]]
 
-Galef later wrote a book on the subject. These are notes on parts of four chapters by Rob Bensinger, who recommends the book. They list things that scouts do, and five thought experiments for noticing bias. Compare the thought experiments: what does each one change, and what does it keep the same?
+Galef later wrote a book on the subject. Rob Bensinger, who recommends the book, wrote these notes on it. The lens shows the notes on parts of four chapters. They list things that scouts do, and five thought experiments for noticing bias. Compare the thought experiments: what does each one change, and what does it keep the same?
 
 - [[../Lenses/Bensinger - Signs of a scout and noticing bias|Notes on The Scout Mindset: signs of a scout and noticing bias (LessWrong)]]
 
-What does this look like among people who think about AI? Seth Herd did research on cognitive biases before he moved to AI alignment. In these extracts from a long post from 2026, he describes motivated reasoning from the inside, and says how it affects disagreements about AI. An "ugh field" is his term for the urge to avoid an unpleasant thought.
+What does this look like among people who think about AI? Seth Herd did research on cognitive biases before he moved to AI alignment. In these extracts from a long post from 2026, he describes motivated reasoning from the inside, and says how it affects disagreements about AI. An "ugh field" is an urge to avoid an unpleasant thought.
 
 - [[../Lenses/Herd - Motivated reasoning in views about AI risk|Motivated reasoning, confirmation bias, and AI risk theory (AI Alignment Forum)]]
 
@@ -136,7 +137,7 @@ A passing answer could be: "Lena is known for her warnings, so changing her mind
 
 #### Question: Open
 id:: ac03e6a0-43c3-4211-a018-5cbb112f8adc
-content:: A writer who worries about AI goes through a report that says the risks are low. She finds two mistakes in it, and both really are mistakes. The same week, she shares a report that says the risks are high, without checking it. What does this suggest about how she's reasoning? And how should a reader treat the two mistakes that she found? Answer in two or three sentences.
+content:: A writer who worries about AI goes through a report that says the risks are low. She finds two real mistakes in it. The same week, she shares a report that says the risks are high, without checking it. What does this suggest about how she's reasoning? And how should a reader treat the two mistakes that she found? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Says that she checks evidence that she doesn't like harder than evidence that she does, which is a sign of motivated reasoning or soldier mindset. Any wording of the uneven checking counts.
 - 50: Says that the mistakes should be taken seriously anyway, because they are real whatever her reasons for looking. Accept also: weigh them for how much they affect the report's conclusion, while remembering that the other report hasn't been checked in the same way.
