@@ -35,9 +35,8 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 
 **Kinds of work:**
 - testing: measuring what new models can do before they're released
-- security at AI companies: protecting their models, and keeping AI agents within limits
 - defense: building tools and services that find and fix flaws
-- testing: measuring what new models can do before they're released
+- security at AI companies: protecting their models, and keeping AI agents within limits
 - policy: rules, funding and help for organizations that can't protect themselves
 
 %% Not covered here: the July 2026 break-in by OpenAI's agents ([[Hugging Face hack]]); protecting AI models from theft ([[Securing model weights]]); an AI getting out of its developer's control ([[Self-exfiltration]]); safeguards in models ([[Preventing misuse]]); whether a technology favors attack or defense, in general ([[Differential technological development]]); the habit of asking how things could fail ([[Security mindset]]). %%
@@ -122,15 +121,6 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The flaws were already there, and if the maker has fixed them, attackers can't use them any more. The user should check whether the fixes are out, and whether other browsers have been checked at all."
-
-#### Question: Choice
-id:: 32af884a-ed12-4601-a300-7bd1b8f0af11
-content:: AI makes it much quicker to find a flaw in a hospital's software and to write a fix for it. Which step is likely to take the most time now?
-options::
-- [x] Testing the fix and installing it on equipment that's in use
-- Working out what the fix has to change in the software's code
-- Telling the company that makes the software about the flaw
-shuffle:: true
 
 #### Question: Choice
 id:: 32485de7-bb01-4e03-89b3-754ce7c59e76
