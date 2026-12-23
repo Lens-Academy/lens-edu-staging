@@ -76,7 +76,7 @@ Last, a short section of an NPR guide from September 2026 says who holds these v
 
 - [[../Lenses/McQue - Effective accelerationists and the tech right|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
 
-The cards below add a founding text of e/acc and a closer look at the politics.
+The cards below go further.
 
 - Going further: [[../Lenses/Jezos and bayes - Notes on e-acc principles and tenets|Notes on e/acc principles and tenets (Beff Jezos and bayes)]]: two of the founders set out the ideas behind the movement in 2022, drawing on physics and evolution. They include the view that intelligence needn't stay biological, which not all supporters of faster AI share.
 - Going further: [[../Lenses/Leicht - Accelerationists in US politics|Failing the Future (Anton Leicht)]]: a policy writer argues, in April 2026, that accelerationists' political strategy isn't working and that they should become more moderate. The lens shows the opening and the first section.
