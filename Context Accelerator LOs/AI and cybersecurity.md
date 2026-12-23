@@ -187,6 +187,6 @@ assessment-instructions:: Score out of 100.
 - 50: Work that fits Lena, and how it helps, any one of: protecting an AI company's models and systems, so that attackers can't steal or misuse them; building tools that find and fix flaws, so that fewer are left for attackers; testing what new models can do, so that companies and governments know before release; limiting and monitoring what AI agents can do; securing a hospital, a power company or another organization that many people depend on.
 - 50: Work that fits Tomás, and how it helps, any one of: rules that make organizations or software makers meet basic security standards; public money or services for hospitals, schools or small firms that can't protect themselves; rules on testing powerful models or on who gets access to them; plans for keeping services running after an attack; agreements between countries, or ways to share warnings.
 
-Give 25 for a kind of work without saying how it could help.
+For each person, a kind of work without how it could help gets 25 of the 50.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Lena could test new models for hacking ability, so that defenders have warning of what's coming. Tomás could work on a program that pays for small hospitals to replace old systems, so that there are fewer easy targets."
