@@ -70,10 +70,6 @@ If you don't know the story of Sam Altman's firing, read these parts of a column
 
 - Optional: [[../Lenses/Newton - The firing of Sam Altman and who sat on the board|OpenAI's alignment problem (Platformer)]]
 
-If the argument about future catastrophes and present harms is new to you, these parts of an NPR guide describe three of the groups in it. The reporter's work is supported by a journalism center that gets money from Coefficient Giving.
-
-- Optional: [[../Lenses/McQue - Accelerationists, safetyists and AI ethics|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
-
 If you'd like to hear from someone else in AI safety about identifying with the movement, this is a short post by Neel Nanda, a researcher at Google DeepMind who considers himself an effective altruist.
 
 - Optional: [[../Lenses/Nanda - On identifying as an effective altruist|On identifying as an effective altruist (Neel Nanda)]]
@@ -156,18 +152,6 @@ options::
 - The board gave the movement's ideas as its reason
 - The movement's main funder asked the board to act
 shuffle:: true
-
-#### Question: Open
-id:: 85817325-aacc-4cbc-945c-45b59c3acdf9
-content:: People disagree about how much attention possible future catastrophes from AI should get. What do many effective altruists, some AI ethics researchers, and accelerationists (who want AI developed faster) each say about this? Answer in one sentence for each.
-assessment-instructions:: Score out of 100.
-- 34: Effective altruists: preventing such a catastrophe should be a priority, for example because it could affect a huge number of people, including future generations, or because few people work on it. Saying that they want it to get a lot of attention is enough.
-- 33: AI ethics researchers: this focus draws attention, money or talent away from harms that AI is already causing, such as bias, surveillance or the treatment of workers. A general mention of present harms is enough.
-- 33: Accelerationists: this focus, or the caution it leads to, holds back progress that they say would benefit people, such as medical advances or economic growth; or they say that the fears are exaggerated.
-
-Don't reward or penalize a view on who is right.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Many effective altruists say that preventing an AI catastrophe should be a priority, because so many lives could be at stake. Some AI ethics researchers say that this takes attention from harms happening now, like biased systems. Accelerationists say that it delays benefits such as new medicines."
 
 #### Question: Open
 id:: e0517106-7345-4a52-8107-83d2e73ba92a

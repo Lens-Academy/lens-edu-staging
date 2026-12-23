@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what accelerationism is: the view that technological progress, and AI in particular, should be sped up and not slowed down. Know the range of views it covers, from broad optimism about technology to the movement called effective accelerationism (e/acc), the main reasons people give for them, and where people who worry about AI risk disagree. Know how much influence these views had in the US in late 2026, and that AI safety measures are also opposed for other reasons.
+Know what accelerationism is: the view that technological progress, and AI in particular, should be sped up and not slowed down. Know the range of views it covers, from broad optimism about technology to the movement called effective accelerationism (e/acc), the main reasons people give for them, and where people who worry about AI risk disagree. Know that AI safety measures are also opposed for other reasons.
 
 These views often come up in arguments about AI rules and about slowing AI down, and some people close to the US government hold them. Knowing what supporters think, and why, helps you follow those arguments and talk with people who want AI to move faster.
 
@@ -13,7 +13,6 @@ These views often come up in arguments about AI rules and about slowing AI down,
 - Given one of the **reasons supporters give**, explain it in two or three sentences, in a way that a supporter would accept.
 - Given one of the **points of disagreement**, say in a sentence or two what each side thinks.
 - Given someone's objection to an AI safety measure, say whether it's an accelerationist reason, one of the **other reasons for opposing safety measures**, or both.
-- When asked, say in a sentence or two how much influence accelerationist views had in the US in late 2026.
 
 **Views that call for faster progress:**
 - techno-optimism: technology is the main source of human progress, so we need more of it
@@ -56,7 +55,7 @@ How well do you know what people who want AI to be developed faster think, and w
 ## Helpful first
 
 ## Lenses
-This section of an NPR guide from September 2026 gives an outside overview of these views and of who holds them in US politics. That month, President Trump rejected calls to slow AI down. In a Quinnipiac University poll, 5% of US adults wanted companies to develop powerful AI faster, and 77% wanted them to slow down or stop until its safety can be evaluated.
+This section of an NPR guide from September 2026 gives an outside overview of these views and of who holds them in US politics. That month, President Trump rejected calls to slow AI down.
 
 - [[../Lenses/McQue - Effective accelerationists and the tech right|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
 
@@ -151,16 +150,6 @@ assessment-instructions:: Score out of 100.
 Doesn't count: whether curing diseases is a good thing, or whether the other person cares.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They may disagree about how likely it is that AI causes a disaster. They may also disagree about whether slowing down would help, or would only delay the cures."
-
-#### Question: Choice
-id:: a3a689cb-3688-40bb-9693-ff7fb96f6d00
-content:: In late 2026, how much support did developing AI faster have in the US?
-options::
-- [x] Strong support in the White House, and little in public polls
-- Strong support in the White House, and in public polls too
-- Little support in the White House, and strong support in public polls
-- Little support in the White House, or in public polls
-shuffle:: true
 
 #### Question: Open
 id:: e4462305-6b2e-47f1-a204-a2c78026cac2
