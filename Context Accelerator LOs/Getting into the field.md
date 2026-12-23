@@ -35,7 +35,6 @@ This advice often comes from career advisers or from people for whom it worked, 
 - do useful work without being hired, if you can afford the time
 - stop applying, for now or for good, if something else seems a better use of your time
 - contribute part-time beside another job
-- stop applying, for now or for good
 
 %% Not covered here: which kinds of work there are and whom they suit ([[AI safety career paths]]); courses and fellowships ([[Fellowships and programs]]); forums, newsletters and events as sources ([[Keeping up with the field]]); grants ([[Funding for AI safety]]); why the field turns people away and is short of people at the same time ([[Field-building]]); coping with setbacks ([[Living with AI risk]]). %%
 
@@ -66,6 +65,8 @@ How can you find out whether a kind of work suits you without risking much? This
 - [[../Lenses/Probably Good - Ways to test whether a kind of work suits you|Personal fit: ways to test whether a kind of work suits you (Probably Good)]]
 
 Once you've started on a plan, when should you ask whether to go on with it? Benjamin Todd of 80,000 Hours wrote this short passage about careers in general. Look for two ways to choose the moment.
+
+- [[../Lenses/Todd - Cheap tests and review points for a career plan|Investigating your career uncertainties: review points (80,000 Hours)]]
 
 Now an attempt that didn't lead to a job. Alex Chalk, a former software developer in Canada, wrote this in September 2026, after a year of applying for work on AI policy. Look for what he had assumed about the jobs, and what he thinks was missing from his applications.
 
