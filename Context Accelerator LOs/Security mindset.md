@@ -71,7 +71,7 @@ How can you do this with a plan of your own? The psychologist Gary Klein, who de
 
 - [[../Lenses/Klein - The Pre-Mortem Method|The Pre-Mortem Method (Gary Klein, Psychology Today)]]
 
-Not everyone thinks that this way of thinking suits work on AI. Quintin Pope, an AI researcher who expects alignment to be much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Look for where he sees an opponent and where he doesn't.
+Not everyone thinks that this way of thinking suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Look for where he sees an opponent and where he doesn't.
 
 - [[../Lenses/Pope - Alignment research is not like computer security|My Objections to "We're All Gonna Die with Eliezer Yudkowsky" (LessWrong)]]
 
