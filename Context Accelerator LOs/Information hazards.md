@@ -13,7 +13,7 @@ People who test AI models or study how safeguards fail sometimes learn things th
 - Given a case, say which of the **kinds of information hazard** it involves, and how harm could follow.
 - Given something that a person wants to publish, use the **questions to ask before sharing** to say what they should find out, and how the answer would matter.
 - Given such a case, suggest one of the **options between publishing everything and telling nobody**, and say what it protects and what it gives up.
-- Given a decision to keep something secret, name one of the **costs of secrecy** that it could have, and a way to make that cost smaller.
+- Given a decision to keep something secret, say **what secrecy can prevent** and **what secrecy can cost** in that case, and suggest a way to make the cost smaller.
 
 **Kinds of information hazard:**
 - dangerous details: specifics that someone could use to cause harm
@@ -34,12 +34,17 @@ People who test AI models or study how safeguards fail sometimes learn things th
 - publish later, once the problem is fixed
 - release it in stages, and watch what happens
 
-**Costs of secrecy:**
-- fewer people can find mistakes in the work
-- others can't build on it, so safety research slows down
-- people who don't know about a danger can't prepare for it
-- "it's too dangerous to share" can't easily be checked, and can be used to avoid criticism
-- knowledge, and the power it brings, stays with a few groups
+**What secrecy can prevent:**
+- misuse: someone uses the information to do harm
+- bad timing: a danger becomes known before it's fixed
+- copying: others build something dangerous sooner
+- regret: once something is public, it can't be taken back
+
+**What secrecy can cost:**
+- progress: others can't correct the work or build on it
+- warning: people who don't know about a danger can't prepare
+- trust: "too dangerous to share" is hard to check, and can hide bad reasons
+- fairness: knowledge, and the power it brings, stays with a few
 
 %% Not covered here: why one person in a group may publish against the judgment of the rest ([[Unilateralist's curse]]); safety findings that speed up AI progress ([[Capabilities externalities]]); the biological and cyber risks themselves ([[AI and biorisk]], [[AI and cybersecurity]]); the safeguards in AI models ([[Preventing misuse]]); releasing model weights ([[Open vs. closed weights]]). %%
 
