@@ -128,7 +128,6 @@ content:: AI makes it much quicker to find a flaw in a hospital's software and t
 options::
 - [x] Testing the fix and installing it on equipment that's in use
 - Working out what the fix has to change in the software's code
-- Finding out whether the flaw is a real one or a false alarm
 - Telling the company that makes the software about the flaw
 shuffle:: true
 
