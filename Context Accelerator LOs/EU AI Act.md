@@ -164,7 +164,7 @@ A passing answer could be: "It postponed the rules for high-risk uses, such as A
 
 #### Question: Choice
 id:: 54a11c53-18d8-4c46-934f-0cb685a1d557
-content:: Who enforces the EU AI Act's rules for developers of general-purpose AI models?
+content:: Who enforces the EU AI Act's rules for developers of general-purpose AI models, such as the ones behind chatbots?
 options::
 - [x] The European Commission, through its AI Office
 - The regulator of the EU country where the developer is based
