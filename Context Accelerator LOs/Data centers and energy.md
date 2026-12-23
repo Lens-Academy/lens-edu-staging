@@ -19,11 +19,6 @@ Data centers are where the computing power behind AI physically sits, and plans 
 - the largest sites: just over 1 gigawatt for the computers alone; Seattle uses about 1 on average
 - all data centers, used for AI or not: about 1.5% of the world's electricity and 5% of US electricity
 
-**Factors in choosing a site:**
-- power: a large supply, available soon
-- land: large plots at a low price
-- permits: how quickly building is allowed
-
 **Sources of power:**
 - the electricity grid: no plant to build, but connecting a large site can take years
 - gas turbines on site: quicker, but they emit carbon dioxide and air pollutants

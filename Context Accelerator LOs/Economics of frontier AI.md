@@ -153,7 +153,7 @@ content:: In a survey of US workers from August 2025 to May 2026, which of these
 options::
 - [x] Personal financial advisor
 - Receptionist or information clerk
-- Medical secretary or assistant
+- Medical secretary
 - Licensed practical nurse
 shuffle:: true
 
