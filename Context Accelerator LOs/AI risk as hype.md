@@ -16,6 +16,7 @@ The claim often comes up in the news and in conversations about AI, and people w
 - Given a piece of evidence, say which of the **three separate questions** it helps to answer.
 
 **Ways companies could gain from talk of AI risk:**
+- attention and investment: a product that could threaten humanity sounds powerful
 - influence on rules: companies that warn can help shape rules that burden smaller rivals
 - trust: a company that warns can seem like the careful one
 - distraction: talk of future disasters can draw attention from harms happening now
