@@ -69,7 +69,7 @@ Brenton Mayer, who works at 80,000 Hours, wrote the next post in October 2026 to
 
 - [[../Lenses/Mayer - Replaceability at large AI safety organizations|Your work at a large AI safety organization is not replaceable (EA Forum)]]
 
-The same question comes up with money. In this section of a guide that encourages people to become grantmakers, Aaron Gertler, also of 80,000 Hours, asks whether good projects would find funding without them. Look for the part that time plays. Coefficient Giving, which he quotes, is the largest funder of AI safety work, and of 80,000 Hours.
+The same question comes up with money. In this section of a guide that encourages people to become grantmakers, Aaron Gertler, also of 80,000 Hours, asks whether good projects would find funding without them. Look for the part that time plays. He quotes two people from Coefficient Giving, the largest philanthropic funder of AI safety work and the main funder of 80,000 Hours.
 
 - [[../Lenses/Gertler - Would grants happen without the grantmaker|Grantmaking for AI safety: what about marginal impact? (80,000 Hours)]]
 
