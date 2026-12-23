@@ -1,7 +1,7 @@
 ---
 id: '3709f0e6-9379-4208-8b61-3f911dcee04c'
-title: "Ways people trying to do good accidentally make things worse: four parts"
-reading_minutes: 8
+title: "Ways people trying to do good accidentally make things worse: extracts"
+reading_minutes: 6
 tutor_minutes: 0
 ---
 %% Created 23 December 2026 for the Context Accelerator node Net-negative projects (Nodes 13, lens swap): four parts of Robert Wiblin and Benjamin Todd's 80,000 Hours article (2018, last updated March 2023), article only: why harm can be hard to notice, "Fragile fields", part of "Reputational harm", and "Locking in suboptimal choices" with "Crowding out". Leaves out the introduction, mistakes through lack of expertise, the unilateralist's curse, the example of a named person under "Reputational harm", resource diversion, coordination problems and the advice (part of which is in "Wiblin and Todd - Matching care to the stakes"). %%
