@@ -1,0 +1,150 @@
+---
+id: 4ba557a2-90ee-4afd-b63e-9e52f0ca5286
+priority: medium
+courses:
+  - "[[../courses/user-facing/Context Accelerator]]"
+---
+Understand the idea behind Bayesian updating, a way of deciding how far new evidence should change your mind. Ask how much more likely you'd be to see the evidence if a claim were true than if it were false, and then shift your confidence to match. Know why it also matters how likely the claim seemed before.
+
+News about AI often sounds as if it should change your mind: a striking demo, a passed safety test, a company's announcement. With these questions you can work out which news tells you a lot and which tells you little. You don't need any calculations.
+
+**What you'll be able to do:**
+- When asked, say in a sentence or two what makes something strong or weak evidence for a claim.
+- Given a claim and a piece of evidence, say whether the evidence should change your confidence a lot, a little or not at all, and in which direction.
+- Given a claim, say what you could observe that would be strong evidence for it or against it.
+- Given a claim that seemed very unlikely beforehand, say why it takes stronger evidence to make it believable.
+- Given one of the **common mistakes**, or a new example of it, say in a sentence or two what is wrong with it.
+
+**Key ideas:**
+- prior: how likely you thought the claim was before the new evidence
+- strength of evidence ("likelihood ratio"): how much more likely you'd be to see it if the claim is true than if it's false
+- evidence that's equally likely either way: it shouldn't change your mind
+- missing evidence: not finding something you'd expect to find also counts
+- expected evidence: if you're sure that future news will make you more confident, be more confident now
+
+**Common mistakes:**
+- "This fits my view, so it supports my view."
+- "It isn't proof, so it isn't evidence."
+- "The test is right 90% of the time, so a positive result is 90% certain."
+- "If the AI passes the test, it's hiding something. If it fails, it's dangerous."
+
+%% Not covered here: what a probability is ([[Subjective probability]]); checking how good someone's estimates are ([[Calibration]]); reading AI safety studies ([[Interpreting safety findings]]); wanting to see what's true ([[Scout mindset]]). %%
+
+%% Why this node, and why these parts: Learners keep meeting news about AI that is presented as important evidence, and people in the field talk about "priors" and "updating". The core is one question, how much more likely the evidence is if the claim is true than if it's false, because it does most of the work without any calculation. Priors are included because strong-looking evidence for an unlikely claim can still leave it unlikely; the example with a test that is right 90% of the time is the usual case. Missing evidence and expected evidence are one line each: they follow from the same question, and both come up in arguments about AI. The mistakes are ones that people on any side would accept as mistakes. The last one is about someone who worries about AI, and the questions have a matching case about someone who doubts it. Left out: the formula, except in an optional reading; several reports that share one source (Calibration, Keeping up with the field); how base rates are chosen (Inside vs. outside view); and why people resist evidence (Scout mindset). %%
+
+## Self-check
+How well do you know Bayesian updating, a way of deciding how far new evidence should change your mind?
+- I could teach it to someone else, and I use it when I read the news. → mastered
+- I could explain the basic idea, but I'd struggle to apply it to a real piece of news. → check
+- I've heard people talk about "priors" or "updating", but I couldn't explain what they mean. → prime
+- It's new to me. → learn
+
+## Requires
+
+## Helpful first
+
+## Lenses
+When does something count as evidence, and how strong is it? Spencer Greenberg and Travis M. answer both with a single question. They write for Clearer Thinking, a website that Greenberg founded and that makes free tools for better reasoning. Look for the questions that people often ask instead. If you don't like ratios, skip the numbers in the second half.
+
+- [[../Lenses/Greenberg - The Question of Evidence|How to sort evidence from B.S. (Clearer Thinking)]]
+
+How much should you learn from one dramatic event? In these extracts, the blogger Scott Alexander uses two cases that he followed closely as a member of the effective altruism movement: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's attempt to fire the company's CEO in 2023. The extracts end with his exceptions. Compare them with his main advice.
+
+- [[../Lenses/Alexander - How much to learn from a dramatic event|Against Learning From Dramatic Events (Astral Codex Ten)]]
+
+Last, an example about AI risk. This is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk himself. "Doom" is his word for an existential catastrophe caused by misaligned AI. Look for what he thinks is odd about people who become more worried with each new model.
+
+- [[../Lenses/Carlsmith - Predictable updating about AI risk (opening)|Predictable updating about AI risk (LessWrong)]]
+
+The card below is about evidence that you expected to find and didn't.
+
+- Going further: [[../Lenses/Yudkowsky - Absence of Evidence Is Evidence of Absence (article only)|Absence of Evidence Is Evidence of Absence (LessWrong)]]: a short essay from 2007 by Eliezer Yudkowsky, about an argument that was used to justify interning Japanese Americans during the Second World War. It uses some symbols, which you can skip.
+
+## Tests
+#### Question: Open
+id:: ac9dd754-d289-4281-b15a-d188ff865e99
+level:: basic
+content:: What makes something strong evidence for a claim, and what makes it weak evidence?
+example-answer:: Something is strong evidence for a claim if you'd be much more likely to see it if the claim were true than if it were false. It's weak evidence if you'd be only slightly more likely to see it if the claim were true. If you'd be just as likely to see it either way, it isn't evidence for the claim at all.
+assessment-instructions:: Target mental model: The strength of evidence depends on comparing two cases: how likely you'd be to see it if the claim were true, and how likely you'd be to see it if the claim were false. The bigger the difference, the stronger the evidence. If it's only slightly more likely when the claim is true, it's weak evidence. A correct answer makes this comparison in any words. Saying only that strong evidence fits the claim, or comes from a reliable source, isn't enough.
+
+#### Question: Choice
+id:: 8f2065f1-bd44-477e-a25b-f9e939a83c07
+content:: You want to know whether AI progress has sped up this year. Which of these should change your mind the least?
+options::
+- [x] A company calls its newest model its most capable one so far
+- Independent tests find that this year's models improved less than last year's
+- Models pass a hard test years before most forecasters expected it
+- Several companies cancel new models because they gained too little
+shuffle:: true
+
+#### Question: Choice
+id:: f6406513-a1b1-4d84-b576-fdffdd0643a3
+content:: Which of these is the strongest evidence that someone is unusually good at predicting what will happen in AI?
+options::
+- [x] She predicted four events that most other forecasters thought unlikely
+- She predicted twenty events that most other forecasters also expected
+- She can explain clearly why the main events of the past year happened
+- She has made more predictions about AI than most other forecasters
+shuffle:: true
+
+#### Question: Choice
+id:: b7dd5832-9e19-4dd6-87d5-81ecc8803fdd
+content:: You hear a rumor that a company trained a huge AI model at one of its data centers last month. Training like that would almost certainly have made the site's power use jump. You see reliable records, and there was no jump. What should this do to your confidence in the rumor?
+options::
+- [x] Lower it a lot, since you'd expect to see a jump if the rumor were true
+- Leave it the same, since finding nothing tells you nothing about a rumor
+- Raise it a little, since a company would want to hide a project like this
+- Lower it only slightly, since you've found no direct proof against the rumor
+shuffle:: true
+
+#### Question: Open
+id:: 649f1831-b08b-43ec-bba3-b90fb567a95c
+content:: An AI company's new model passes a safety test. Nearly every earlier model passed the same test, including several that turned out to be unsafe. How much more confident should this make you that the new model is safe, and why? Then describe a test result that would tell you more. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says only a little more confident, or hardly at all, because an unsafe model would probably have passed too. Doesn't count if the answer says that passing shows the model is unsafe.
+- 50: A result that would tell you more: any result that would be much more likely from a safe model than from an unsafe one, or the other way round. For example, passing a test that the unsafe models failed, or failing this test, which nearly every model passes. A general description is enough. Doesn't count if the answer only asks for more tests, or a harder test, without saying or implying that safe and unsafe models would do differently on it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Only slightly, because unsafe models pass this test too. It would tell me much more if the model passed a test that the unsafe ones had failed."
+
+#### Question: Open
+id:: 5a60f881-fd4e-4ca7-a8f3-d523a8a398f3
+content:: A company's monitoring tool checks every request that people send to its AI. It gives the right answer 90% of the time, for dangerous requests and for harmless ones. Even so, most of the requests that it flags as dangerous turn out to be harmless. How is that possible? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Says that harmless requests are far more common than dangerous ones, so the small share of them that gets flagged by mistake outnumbers the dangerous requests that are caught. An answer that says only that dangerous requests are rare, without connecting this to the number of false alarms, gets 70. An answer that says only that the tool makes mistakes 10% of the time gets 20.
+
+The learner doesn't need to use numbers or the word "prior".
+If the answer is correct by a route this element doesn't list, give it full marks.
+A passing answer could be: "Nearly all requests are harmless, so wrongly flagging one in ten of them produces more flags than all the dangerous requests put together."
+
+#### Question: Open
+id:: 34956238-0287-40b7-b3b8-a058bf9ccfb7
+content:: Leo thinks that AI is overhyped. Before a new model is tested on a set of hard problems, he says: "If it does badly, that shows AI is overhyped. If it does well, it must have seen the answers in training, so that shows it too." What can Leo learn from the test if he reasons like this? And what would he need to do differently to learn something from it? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says that he can't learn anything about whether AI is overhyped, because he reaches the same conclusion whatever happens. Accept also: a good and a bad result can't both be evidence for his view.
+- 50: What he'd need to do, any one of: accept that a good result should make him at least a little less confident; decide before the test which result would count against his view; check whether the model had seen the answers, or use new problems, so that a good result would mean something.
+
+An answer may add that models do sometimes see test answers in training. Don't reward or penalize a view on whether AI is overhyped.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Nothing, because he'll say he was right either way. He could make sure that the problems are new, and agree in advance that a good score would count against his view."
+
+#### Question: Open
+id:: @@ID1@@
+content:: A friend who is usually right about the news tells you two things: an AI company has released a new chatbot, and an AI has taken control of a country's power grid. You've heard nothing else about either. Why does it make sense to believe the first and to doubt the second, although both come from the same friend? Answer in a sentence or two.
+assessment-instructions:: Score out of 100.
+- 100: Says that the second claim was much less likely before the friend said anything, so the same evidence leaves it much less likely. Accept any wording of this, such as: new chatbots come out all the time, and an AI taking over a power grid would be a first; or it's more likely that the friend is mistaken this time than that it happened. Accept also: if the second were true, you'd expect to have heard it from many other sources. An answer that says only that the second claim is more serious, or matters more, gets 20.
+
+If the answer is correct by a route this element doesn't list, give it full marks.
+A passing answer could be: "New chatbots come out all the time, so my friend's word is enough. An AI taking over a power grid is so unlikely to begin with that my friend being mistaken is still the better explanation."
+
+#### Question: Open
+id:: @@ID2@@
+content:: Mia says: "I think there's about a 5% chance that AI will cause a catastrophe. But I'm sure that when I see the models that come out next year, I'll think it's far more likely than that." If she means both sentences, what should she change about her 5% now, and why? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says that she should raise her estimate now. Accept also: if she really thinks that 5% is right, she should stop being sure that she'll end up much higher.
+- 50: Explains why: if she already knows which way the evidence will move her, she already has the reason to move. Accept also: she's treating evidence that she fully expects as if it were a surprise; or a 5% estimate should already take into account what she expects next year's models to be like.
+
+Don't reward or penalize a view on whether 5% is too high or too low.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "She should raise it now. If she's sure that next year's models will convince her, she already knows enough to be more worried, and waiting to see them adds nothing."
