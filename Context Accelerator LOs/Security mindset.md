@@ -69,7 +69,7 @@ Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI 
 
 - [[../Lenses/Pope - Alignment research is not like computer security|My Objections to "We're All Gonna Die with Eliezer Yudkowsky" (LessWrong)]]
 
-The cards add a view between those two, more on applying the habit to AI, and a premortem that you can do alone.
+The cards add a view between Yudkowsky's and Pope's, more on applying the habit to AI, and a premortem that you can do alone.
 
 - Going further: [[../Lenses/Worst-Case Thinking|Worst-case thinking in AI alignment (LessWrong)]]: Buck Shlegeris, who works on AI control, separates several reasons for assuming the worst, and says when each one applies. Some of it is technical.
 - Going further: [[../Lenses/Yudkowsky - AI safety mindset, presumption of failure|AI safety mindset (LessWrong)]]: Yudkowsky on treating every safety idea, including your own, as flawed until it has been tested hard. The lens shows one section, with a little mathematical language.
