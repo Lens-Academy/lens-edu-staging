@@ -51,7 +51,7 @@ If someone objected that an AI safety project would only speed up AI, how well c
 ## Helpful first
 
 ## Lenses
-Can research that makes AI safer also bring dangerous AI closer? Start with this part of a 2024 post by Andrew Critch, an AI researcher. He argues that no kind of technical research is safe in itself. Look for how each of his three examples could help people who are building more powerful AI. "Timelines" here means how soon very powerful AI arrives.
+Can research that makes AI safer also bring dangerous AI closer? Start with this part of a 2024 post by Andrew Critch, an AI researcher. He argues that whether an advance in AI safety helps depends on how people use it. Look for how his three examples could help people who are building more powerful AI. "Timelines" here means how soon very powerful AI arrives.
 
 - [[../Lenses/Critch - Safety advances and AI timelines|Safety isn't safety without a social model (LessWrong)]]
 
@@ -73,7 +73,7 @@ If a result could speed up AI, should it be published? Nate Soares of the Machin
 
 The cards below add one more voice on each side.
 
-- Going further: [[../Lenses/Nanda - Should safety work make AI more capable|Should safety work make AI more capable? (80,000 Hours)]]: in this part of a 2025 interview, Neel Nanda, who then led a team at Google DeepMind, explains why he's suspicious of safety work that doesn't make AI more useful.
+- Going further: [[../Lenses/Nanda - Should safety work make AI more capable|Should safety work make AI more capable? (80,000 Hours)]]: in this part of a 2025 interview, Neel Nanda, who then led a team at Google DeepMind, explains why he expects good safety work to make AI more useful as well, and what he'd ask about a project instead.
 - Going further: [[../Lenses/Ngo - How the alignment field sped up AI|What just happened? A retrospective of AI alignment (LessWrong)]]: Richard Ngo, who used to work at DeepMind and OpenAI, argues in 2026 that people working on AI alignment became one of the main forces behind AI progress. The lens shows the opening of the first post in his series, which names people and companies.
 
 ## Tests
