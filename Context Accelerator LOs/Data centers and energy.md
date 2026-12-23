@@ -52,11 +52,11 @@ Start with parts of an overview by Epoch AI, a research group that tracks AI dat
 
 - [[../Lenses/Cottier and Edelman - Power, siting and visibility of AI data centers|What you need to know about AI data centers (Epoch AI)]]
 
-The next lens is part of a second Epoch AI overview, from July 2026. It covers AI's total electricity use, its share of emissions, and its effects on electricity prices and air quality. For each effect, notice whether it's local, regional or worldwide.
+The next lens is part of a second Epoch AI overview, from July 2026. It covers AI's total electricity use, data centers' share of the world's emissions, and their effects on electricity prices and air quality. For each effect, notice whether it's local, regional or worldwide.
 
 - [[../Lenses/Ostrovsky - Climate and local impacts of AI energy use|What you need to know about AI energy use (Epoch AI)]]
 
-Water is the subject of many conflicting claims. In this part of an article written for WIRED in December 2025, the journalist Molly Taft asks researchers what data centers use water for and when it becomes a problem. The Andy Masley she mentions is a writer who argues that concern about AI's water use is overblown.
+Water is the subject of many conflicting claims. In this part of an article written for WIRED in December 2025, the journalist Molly Taft asks researchers what data centers use water for and when it becomes a problem. She also mentions Andy Masley, a writer who argues that concern about AI's water use is overblown.
 
 - [[../Lenses/Taft - How data centers use water|How much water do AI data centers really use? (Undark)]]
 
@@ -114,7 +114,7 @@ assessment-instructions:: Score out of 100.
 - 50: Higher, any one of: new power plants, power lines or other equipment have to be built, and part of the cost is passed on to households; demand grows faster than supply, so electricity gets more expensive.
 - 50: Lower, any one of: there is spare capacity, and the fixed costs of the grid are shared over more electricity sold; the data center pays for its own upgrades, or pays more than it costs to serve, so other customers pay a smaller share.
 
-Recent facts (learners don't need them): from 2019 to 2025, US states where electricity use grew fastest generally saw average prices fall after inflation (Berkeley Lab, July 2026). In the PJM grid region, which covers 13 states and Washington, DC, the independent market monitor says that data center demand has added billions of dollars to capacity costs (2026).
+Recent facts (learners don't need them): from 2019 to 2025, US states where electricity use grew fastest generally saw average prices fall after inflation (Berkeley Lab, July 2026). In the PJM grid region, which covers 13 states and Washington, DC, the independent market monitor estimates that data center demand, existing and forecast, has added more than $20 billion to capacity market revenues over several yearly auctions (2026); it also says that other causes contributed.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "If new power plants and lines have to be built and households share the cost, rates go up. If the grid has room to spare, its fixed costs are spread over more sales, so rates can go down."
 
@@ -129,7 +129,7 @@ A passing answer could be: "The national total says little about one place. If t
 
 #### Question: Choice
 id:: e699be1f-85fd-41c3-b0c8-d558badf1e2d
-content:: To save water, a developer changes its plans for a data center from cooling by evaporating water to cooling with air-cooled chillers. What is the usual cost of this change?
+content:: To save water, a developer changes its plans for a data center from a cooling system that evaporates water to one that uses almost none. What is the usual cost of this change?
 options::
 - [x] The site uses more electricity
 - The chips do fewer calculations per second
