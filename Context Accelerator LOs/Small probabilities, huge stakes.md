@@ -10,8 +10,7 @@ The objection comes up in debates about how much money and effort AI risk should
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences what a Pascal's mugging is, and how people use the idea to object to work on AI risk.
-- Given one of the **forms of the objection**, say in a sentence or two what it claims.
-- Given one of the **replies**, say in a sentence or two what it claims and what it depends on.
+- Given one of the **forms of the objection** or one of the **replies**, say in a sentence or two what it claims and what it depends on.
 - Given an argument for acting on a risk, say whether it rests on a tiny probability, and what you'd need to know to tell.
 - Given one of the **common confusions**, or a new remark that makes the same mistake, say in a sentence or two what is wrong with it.
 - When asked, name one of the **unsettled questions** and say how it bears on AI risk.
