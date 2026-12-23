@@ -67,7 +67,7 @@ Bobby Holley is the technology chief for the web browser Firefox. His team had e
 
 - [[../Lenses/Holley - The zero-days are numbered|The zero-days are numbered (Mozilla)]]
 
-Both could be right about different systems. In these two passages from April 2026, the security researchers Bruce Schneier and Barath Raghavan sort systems by how easily their flaws can be checked and fixed. Think about where the systems you rely on would fit.
+Both could be right about different systems. In these two passages from April 2026, the security researchers Bruce Schneier and Barath Raghavan sort systems by how easily their flaws can be checked and fixed. "Mythos" in the title is the model that Holley's team used. Think about where the systems you rely on would fit.
 
 - [[../Lenses/Schneier and Raghavan - Which systems can be fixed in time|What Anthropic's Mythos means for the future of cybersecurity (Schneier on Security)]]
 
