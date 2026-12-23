@@ -186,16 +186,6 @@ The answer needn't name a company. Don't reward or penalize a view on whether th
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It's wrong that they want no rules: some have asked Congress for safety requirements for the most powerful models. But several have also asked for a federal law that would override state AI laws."
 
-#### Question: Choice
-id:: a6997fa3-6e49-40b7-831f-177e73491183
-content:: From January 2027, Democrats have a majority in both chambers of the US Congress, and the president is a Republican. Suppose that Congress passes an AI safety bill and the president vetoes it. What would it take for the bill to become law?
-options::
-- [x] Votes from many Republicans in both chambers
-- Another majority vote in both chambers
-- A ruling by the Supreme Court that the bill is valid
-- Approval of the bill by most of the states
-shuffle:: true
-
 #### Question: Open
 id:: 7e6417ae-9a27-47ab-a7d4-e4e8f8474489
 content:: In 2026, more than 70 members of the UK Parliament, from several parties, backed a bill to ban superintelligence. The government, led by the party of the bill's own sponsor, opposed it. How can support from several parties help such a bill? And why might it not be enough? Answer in two or three sentences.
