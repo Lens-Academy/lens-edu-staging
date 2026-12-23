@@ -6,7 +6,7 @@ courses:
 ---
 Know the "Pascal's mugging" objection to working on AI risk: that the case for it takes a tiny chance of an enormous loss and lets the size of the loss decide. Know the main replies, and which questions stay unsettled. Be able to tell whether an argument really rests on a tiny probability, or only has large stakes.
 
-The objection comes up in debates about how much money and effort AI risk should get. It also applies to only some arguments about AI risk, so it helps to look at each one: how likely is the harm, how likely is it that acting would help, and what are those numbers based on?
+The objection comes up in debates about how much money and effort AI risk should get. People disagree about which arguments for working on AI risk it applies to. To judge one, it helps to ask how likely the harm is, how likely it is that acting would help, and what those numbers are based on.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences what a Pascal's mugging is, and how people use the idea to object to work on AI risk.
@@ -65,9 +65,9 @@ Yoshua Bengio, a leading AI researcher who warns about the risks, answers the co
 
 - [[../Lenses/Bengio - Is worrying about AGI Pascal's wager|Is worrying about advanced AI falling for Pascal's wager? (Yoshua Bengio)]]
 
-How small does a chance have to be before it's Pascalian? Gregory Lewis, writing on the Effective Altruism Forum in 2022, compares risks to humanity with risks that people deal with every day. Look for where he puts the line, and for what he leaves open below it.
+How small does a chance have to be before it's Pascalian? Gregory Lewis, writing on the Effective Altruism Forum in 2022, answers with an example from flying. The lens shows the first part of his post. "10^-6" means one in a million, and "x-risk" is short for existential risk. Look for where he puts the line, and how sure he is of it.
 
-- [Most small probabilities aren't Pascalian (Gregory Lewis, EA Forum)](https://forum.effectivealtruism.org/posts/5y3vzEAXhGskBhtAD/most-small-probabilities-aren-t-pascalian)
+- [[../Lenses/Lewis - Most small probabilities aren't Pascalian|Most small probabilities aren't Pascalian (Gregory Lewis, EA Forum)]]
 
 The last piece, from 2026, is by the philosopher Elliott Thornley. He thinks that people on both sides of this argument often look at the wrong probability. "p(doom)" means the chance that AI ends in catastrophe. Look for which probability he thinks matters.
 
@@ -92,24 +92,24 @@ assessment-instructions:: Target mental model: In a Pascal's mugging, a claim th
 
 #### Question: Choice
 id:: ed9c0f38-204a-4404-b6f4-a353892ab953
-content:: A charity asks for money for a program to deflect asteroids, because a large one could kill everyone on Earth. Which fact would tell you most about whether this is a Pascal's mugging?
+content:: A charity asks for money for a program to prevent supervolcano eruptions, because a large one could kill billions of people. Which fact would tell you most about whether this is a Pascal's mugging?
 options::
-- [x] How much the program lowers the chance of an impact
-- How many people a large asteroid could kill
+- [x] How much the program lowers the chance of an eruption
+- How many people a large eruption could kill
 - How many people have already given money to it
-- How long ago the last large asteroid hit Earth
+- How long ago the last large eruption happened
 shuffle:: true
 
 #### Question: Open
 id:: 4f3eba75-b7b8-4a38-a4b2-8a1a3dd1d84c
-content:: Engineers say that a dam above a city has a 1 in 100 chance of failing in the next 20 years, and that repairs would remove most of the danger. An official calls this a Pascal's mugging, because the dam will almost certainly hold. Is the official right to call it that? Give two reasons. Answer in two or three sentences.
-assessment-instructions:: Score out of 100. The answer should say that this isn't a Pascal's mugging; an answer that says it is one gets at most 30.
-- 50: One reason, any one of: 1 in 100 isn't a tiny probability, and people often act on risks of this size or smaller; the case would stand with ordinary stakes, so it doesn't depend on making them enormous; the estimate comes from engineers who can show their evidence, unlike a mugger's claim; repairs would very probably reduce the danger, so acting has a real chance of helping; "it probably won't happen" is a different thing from a tiny chance.
+content:: Going by past power cuts in the region, a hospital has a 1 in 50 chance of losing power for a whole day in the next ten years. Backup generators would keep its patients alive. A manager calls the request for generators a Pascal's mugging, because the power cut will probably never happen. How well does the comparison fit? Give two reasons. Answer in two or three sentences.
+assessment-instructions:: Score out of 100. The answer should say that the comparison fits badly; an answer that says it fits well gets at most 30.
+- 50: One reason, any one of: 1 in 50 isn't a tiny probability, and people often act on risks of this size or smaller; the case doesn't depend on making the stakes enormous; the estimate is based on past power cuts, unlike a mugger's claim; the generators would very probably work, so acting has a real chance of helping; "it probably won't happen" is a different thing from a tiny chance.
 - 50: A second, different reason from the same list.
 
-The learner doesn't need to say that the repairs are worth their cost.
+The learner doesn't need to say that the generators are worth their cost.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "No. A 1 in 100 chance of flooding a city is the kind of risk that people normally pay to reduce. The engineers also have evidence for it, and the repairs would clearly help."
+A passing answer could be: "It fits badly. A 1 in 50 chance is the kind of risk that people normally guard against, and it's based on real power cuts, not on somebody's wild claim."
 
 #### Question: Open
 id:: 26f7d9e7-8e6c-4383-97b2-a878fb6c5d67
