@@ -87,7 +87,7 @@ If you'd like to talk through your own options, you can apply for a free call wi
 
 - Going further: [[../Lenses/Gertler - What AI safety grantmakers do|Grantmaking for AI safety: what grantmakers do (80,000 Hours)]]: how grantmakers spend their time, and two downsides of the job. The author has worked at a large funder.
 - Going further: [[../Lenses/Barnes - What AI safety organizations look for in a hire|Survey results: what AI safety orgs want in a hire (80,000 Hours)]]: what 38 leaders of organizations told 80,000 Hours in 2025 about the skills and experience they look for.
-- Going further: [[../Lenses/Heramb - AI policy work for the Global Majority|Why engaging with Global Majority AI policy matters (LessWrong)]]: a policy worker who helped to draft recommendations to governments in countries such as Chile, Lesotho and Malaysia argues, in 2025, that few people do this work and that it's easier to start than it seems. "Global Majority" means Africa, Asia, Latin America and the Middle East. The lens shows the opening and one of his four reasons.
+- Going further: [[../Lenses/Heramb - AI policy work for the Global Majority|Why engaging with Global Majority AI policy matters (LessWrong)]]: a policy worker who helped to draft recommendations to governments in countries such as Chile, Lesotho and Malaysia argues, in 2025, that few people do this work and that it's easier to start than it seems. "Global Majority" means Africa, Asia, Latin America and the Middle East. The lens shows the opening and one of the post's four reasons.
 
 ## Tests
 #### Question: Open
