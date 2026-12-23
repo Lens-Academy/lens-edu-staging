@@ -23,10 +23,10 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 - January 2015: many AI researchers sign an open letter on research to keep AI beneficial
 - December 2015: OpenAI is founded as a nonprofit; its stated aim is AI that benefits humanity
 - 2016: the paper "Concrete Problems in AI Safety" describes practical problems in machine learning
-- 2021: former OpenAI staff found Anthropic; it said that it wanted more capable and reliable AI
+- 2021: former OpenAI staff found Anthropic; its stated aim is more capable and reliable AI
 - May 2023: leading AI scientists and company heads sign a statement on extinction risk
 - November 2023: the first global AI safety summit is held; the first government institutes are announced
-- 2026: OpenAI's agents break into another company; slowing AI down is debated in Congress and in court
+- 2026: OpenAI's agents break into another company; a US bill and lawsuits seek to halt AI development
 
 **Changes in the field:**
 - methods: from mostly theory to mostly experiments on real AI systems
@@ -119,7 +119,7 @@ A passing answer could be: "AI could only do narrow things like recognizing imag
 
 #### Question: Open
 id:: a7bcb891-10fc-4d30-a5f3-6ff0a433b955
-content:: DeepMind was founded in 2010 by people who said that AI could be dangerous as well as useful, and Google bought it in 2014. In 2015 OpenAI was founded, partly out of worry about Google's lead in AI. In 2021 a group left OpenAI and founded Anthropic. What reasoning can lead people who worry about AI to start a new AI company? And how could each new company affect the risk? Answer in two or three sentences.
+content:: DeepMind was founded in 2010, and Google bought it in 2014. Its founders have since said that AI could be dangerous as well as useful. In 2015 OpenAI was founded, partly out of worry about Google's lead in AI. In 2021 a group left OpenAI and founded Anthropic. What reasoning can lead people who worry about AI to start a new AI company? And how could each new company affect the risk? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The reasoning, any one of: they think that advanced AI will be built anyway, so it's better if people who take the risks seriously are among those building it; they don't trust the existing companies to be careful enough, or to use AI for everyone's benefit; they think that safety research needs access to the most capable models; a leading company can set an example, or influence other companies and governments; they don't want one company to control advanced AI.
 - 50: An effect on the risk, in either direction, any one of: more competition puts pressure on every company to move faster or spend less time on safety; more companies make it harder to agree to slow down; the new company's work speeds up AI progress; or it adds safety research; it puts pressure on others to match its safety practices; it gives researchers who care about safety somewhere to work; it makes it less likely that one company controls the technology.
