@@ -13,8 +13,8 @@ People in AI safety often use expected value to explain why they fund a project,
 - Given two choices with simple probabilities and outcomes, say which has the higher expected value, and why.
 - When asked, say why someone who funds many projects may back some that will probably fail.
 - Given a choice, say whether one of the **reasons to look beyond the numbers** applies, and why.
-- Given one of the **common mistakes**, or a case that shows it, say in a sentence or two what goes wrong, and what the person could do instead.
-- Given a decision, say when it would be worth finding out more first.
+- Given one of the **common mistakes**, or a case in which someone makes it, say in a sentence or two what goes wrong, and what the person could do instead.
+- Given a decision, say when it would be worth finding out more before making it.
 
 **Reasons to look beyond the numbers:**
 - you couldn't afford the bad outcome, even if it's unlikely
@@ -24,7 +24,7 @@ People in AI safety often use expected value to explain why they fund a project,
 - treating guesses as if they were measurements
 - leaving out bad outcomes, or anything that is hard to put a number on
 - forgetting that the reasoning behind an estimate may be wrong
-- expecting the option with the highest estimate to do as well as estimated
+- expecting the option with the highest estimate to turn out as good as its estimate
 - letting a tiny, guessed chance of a huge payoff decide everything
 - judging a decision only by how it turned out
 
