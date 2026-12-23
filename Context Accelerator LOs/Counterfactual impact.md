@@ -17,7 +17,7 @@ The idea often comes up when people in AI safety choose jobs or decide what to f
 
 **Key terms:**
 - counterfactual impact: the real difference an action makes, though elsewhere "counterfactual" describes things that didn't happen
-- replaceability: how easily someone else could do the same work as well as you
+- replaceability: how easily someone else could do your work equally well
 - marginal impact: what one more person or dollar adds, which may differ from the average
 - leverage: influence over how other people's time or money is used
 
@@ -33,13 +33,14 @@ The idea often comes up when people in AI safety choose jobs or decide what to f
 
 **Common mistakes:**
 - "My organization achieved a lot, so I must have made a big difference."
+- "The project we paid for went well, so our grant made a big difference."
 - "Someone else would have done it, so my work made no difference."
 - "Many people applied, so whoever gets the job must be easy to replace."
 - "Work is only worth doing if nobody else would do it."
 
 %% Not covered here: comparing problems, including why extra work on a crowded problem tends to add less ([[ITN framework]]); whether to take a job at a frontier AI company ([[Working at AI companies]]); safety work that speeds up AI progress ([[Capabilities externalities]]). %%
 
-%% Why this node, and why these parts: "Would it have happened anyway?" is a standard question when people in AI safety choose jobs or give out money, and "Is that counterfactual?" is common shorthand for it. The word is confusing at first, since elsewhere a counterfactual is something that didn't happen, so the first key term says so. Replaceability gets the most space because it is easy to misjudge both ways, and because the simple version (someone else would do it, so it doesn't count) puts people off useful work. The two lists of reasons have the same length and form, so that neither direction looks like the right answer. The mistakes are ones that people on both sides would call mistakes: one overstates impact, three understate it, because the understating ones are what learners who have just met the idea tend to make. Marginal impact is there because a strong organization can have little use for one more dollar, or a weak one a lot; why returns diminish is left to ITN framework. Leverage is one term, since Field-building and Funding for AI safety show it at work. Left out: how to share credit when several people were all needed, the long-run effect of one more worker on a job market, donation matching, earning to give, whether doing harm is excused because others would do it anyway (Working at AI companies, Capabilities externalities), and any claim about how replaceable people in AI safety are on average, since we found no measurement of it. %%
+%% Why this node, and why these parts: "Would it have happened anyway?" is a standard question when people in AI safety choose jobs or give out money, and "Is that counterfactual?" is common shorthand for it. The word is confusing at first, since elsewhere a counterfactual is something that didn't happen, so the first key term says so. Replaceability gets the most space because it is easy to misjudge both ways, and because the simple version (someone else would do it, so it doesn't count) puts people off useful work. The two lists of reasons have the same length and form, so that neither direction looks like the right answer. The mistakes are ones that people on both sides would call mistakes: the first two overstate impact, and the last two understate it. Marginal impact is there because a strong organization can have little use for one more dollar, or a weak one a lot; why returns diminish is left to ITN framework. Leverage is one term, since Field-building and Funding for AI safety show it at work. Left out: how to share credit when several people were all needed, the long-run effect of one more worker on a job market, donation matching, earning to give, whether doing harm is excused because others would do it anyway (Working at AI companies, Capabilities externalities), and any claim about how replaceable people in AI safety are on average, since we found no measurement of it. %%
 
 ## Self-check
 If someone told you that a job or a grant would make a big difference, how well could you judge whether it would have happened anyway, and how much that matters?
@@ -61,7 +62,7 @@ When would nobody have taken your place? Kirsten, who writes from a career in po
 
 - [[../Lenses/Kirsten - Jobs that no one else would do|Jobs that no one else would do (EA Forum)]]
 
-But what if hundreds of people apply for the same job? Robert Wiblin of 80,000 Hours, a career-advice group, tried this out with a simple model in 2019. The lens shows his short answer. Look for what the answer depends on, and how sure he is of it.
+But what if hundreds of people apply for the same job? Robert Wiblin of 80,000 Hours, a career-advice group, tried this out with a simple model in 2019. The lens shows his short answer. Look for what the answer depends on, and how sure he is of it. "Variance" here means how much applicants differ in how well they'd do the job.
 
 - [[../Lenses/Wiblin - When top candidates are replaceable|How replaceable are the top candidates in large hiring rounds? (80,000 Hours)]]
 
@@ -89,7 +90,7 @@ assessment-instructions:: Target mental model: Counterfactual impact is the diff
 
 #### Question: Choice
 id:: 369558f2-1b11-44c8-a923-37f158de0d09
-content:: Two foundations were each ready to pay for the same AI safety project. The first one paid. The second then gave its money to another project, which nobody else would have funded. What happened because of the first foundation's grant that wouldn't have happened without it?
+content:: Two foundations were each ready to pay for the same AI safety project. The first one paid, so the second gave its money to another project instead, which nobody else would have funded. What happened because of the first foundation's grant that wouldn't have happened without it?
 options::
 - [x] The second project went ahead
 - The first project went ahead
