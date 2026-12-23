@@ -68,7 +68,7 @@ Last, a comparison of AI with nuclear weapons from 2024. Kevin Klyman and Raphae
 
 The card below adds many more cases, most of them less well known.
 
-- Going further: [Paths Untaken (Verfassungsblog)](https://verfassungsblog.de/paths-untaken): Matthijs Maas, a researcher on AI governance, on technologies that were delayed or never built, why they are easy to overlook, and what he thinks this history can and can't tell us about AI.
+- Going further: [[../Lenses/Maas - Technologies that were delayed or never built|Paths Untaken (Verfassungsblog)]]: Matthijs Maas, a researcher on AI governance, wrote this in 2022 about technologies that were delayed or never built, why they are easy to overlook, and what he thinks this history can and can't tell us about AI.
 
 ## Tests
 #### Question: Open
