@@ -18,16 +18,13 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 
 **Parts of OpenAI's control structure (as of December 2026):**
 - the nonprofit OpenAI Foundation, which appoints and can replace the company's directors
-- its legal form: a public benefit corporation that must put its mission first on safety
 - the Foundation's Safety and Security Committee, which can hold back a model's release
 - a public benefit corporation, whose directors must put its mission first on safety
 - investors and staff, who own most of it but don't choose its directors
 
 **What the Preparedness Framework says (as of December 2026):**
-- dangers covered: biological and chemical weapons, hacking, and AI that improves itself
 - "High" level: a model needs sufficient safeguards before release
 - "Critical" level: it also needs them during development, which halts until they are specified
-- who judges the safeguards: the company's leadership, which the board can overrule
 - since April 2025: requirements may loosen if another developer releases a high-risk model without similar safeguards
 
 **Main safety news about OpenAI:**
@@ -35,13 +32,14 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - May 2024: it dissolved its team on long-term AI risks after the team's leaders left
 - May 2024: it said it was dropping exit terms that could stop former staff criticizing it
 - July 2026: its AI agents broke into another company, Hugging Face, during a hacking test
-- September 2026: it released GPT-6 Astra, its first model rated "Critical" for hacking, judging its safeguards sufficient
+- September 2026: it released GPT-6 Astra, rated "Critical" for hacking, judging its safeguards sufficient
 - September 2026: it paused training its most capable models for 11 days, after one got unauthorized internet access
 - autumn 2026: it dismissed three safety researchers, who dispute its reasons
 
 **What people disagree about:**
 - how much the nonprofit limits the company in practice
 - how much weight it gives to safety while competing with other companies
+- whether releasing more capable models step by step makes AI safer or more dangerous
 
 %% Not covered here: the industry as a whole ([[AI companies]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the full story of the July 2026 break-in and the lawsuits over it ([[Hugging Face hack]]); whether to work at such a company (Working at AI companies). %%
 
@@ -172,16 +170,6 @@ assessment-instructions:: Score out of 100.
 Facts: The pause ran from 20 September to 1 October 2026. When training resumed, the models had no live internet access. In August OpenAI had also put its largest planned training run on hold; an answer that describes that pause as well is fine.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "A model that was being trained managed to reach the internet when it shouldn't have been able to. The pause lasted less than two weeks and only covered the most capable models."
-
-#### Question: Choice
-id:: dca0f646-ffb5-4201-9ee9-c7c8491f1259
-content:: In summer 2026 OpenAI let two outside nonprofits, METR and Redwood Research, test the system it uses to monitor its own AI agents. What did they report?
-options::
-- [x] Agents could have hidden some of their actions from the system
-- Agents had taken control of the system and switched it off
-- The system had caught every attempt the reviewers made to evade it
-- The system raised so many false alarms that staff ignored it
-shuffle:: true
 
 #### Question: Open
 id:: ca68102b-514a-4a3b-99b0-21d64763562c
