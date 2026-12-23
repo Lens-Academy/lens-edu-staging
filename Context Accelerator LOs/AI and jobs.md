@@ -19,7 +19,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 
 **What studies had found by late 2026:**
 - total employment: no clear fall caused by AI in the countries studied
-- young workers: less hiring or fewer jobs in the work most exposed to AI in the US, France and South Korea
+- young workers in the US, France and South Korea: less hiring or fewer jobs where AI can do much of the work
 - Norway and Denmark: no clear effect on employment (Norway) or on hours and pay (Denmark)
 - employers in about a dozen countries: few called AI a major reason for cutting staff
 
@@ -98,7 +98,7 @@ Facts: Stanford (August 2026): US workers aged 22–25 in the most exposed occup
 
 #### Question: Choice
 id:: 23296f49-4b99-46b3-b6cf-84e027b063b0
-content:: In 2026, the OECD surveyed employers in about a dozen countries. Among those that used AI and had cut staff in the past year, what did most say about AI's role in the cuts?
+content:: In 2026, the OECD, an organization of mostly richer countries, surveyed employers in about a dozen of them. Among those that used AI and had cut staff in the past year, what did most say about AI's role in the cuts?
 options::
 - [x] It played no role
 - It played a minor role
