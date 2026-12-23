@@ -4,17 +4,16 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand security mindset: the habit of asking how a plan or system could fail, or be made to fail, and not only how it's supposed to work. Know how the AI researcher Eliezer Yudkowsky separates it from ordinary paranoia, which is blocking each failure that you can think of. As he describes it, security mindset also means making a plan depend on fewer things that could turn out to be false. Know two ways to apply it to your own plans: premortems and red-teaming.
+Know what security mindset is: the habit of asking how a plan or system could fail, or be made to fail, and not only how it's supposed to work. Know the difference that the AI researcher Eliezer Yudkowsky draws between blocking each failure you can think of, which he calls ordinary paranoia, and making a plan's safety depend on fewer assumptions. Know two ways to look for weak points in your own plans: premortems and red-teaming.
 
-It's easy to check a plan by picturing it working. This habit helps you find the weak points in a safety proposal, or in a project of your own, while there's still time to change it. Know too why some people think it matters especially for AI, and why others doubt that computer security is a good model for work on AI.
+The habit helps you see what a safety proposal, or a project of your own, depends on while there's still time to change it. The idea comes from computer security, and people disagree about how well it fits work on AI.
 
 **What you'll be able to do:**
-- When asked, say in a sentence or two what security mindset is, and how it differs from ordinary paranoia.
+- When asked, say in a sentence or two what security mindset is, and what it asks for beyond ordinary paranoia.
 - Given one of the **key ideas**, say in a sentence what it means.
-- Given a short description of a plan, name an assumption that its safety depends on, such as one of the **assumptions that plans often rest on**, and say what happens if it's false.
-- Given a plan and an assumption that it rests on, suggest a change that would keep the plan safe even if the assumption were false.
+- Given a short description of a plan, name an assumption that its safety depends on, and suggest a change that would keep it safe even if the assumption were false.
 - When asked, say how a premortem or red-teaming works, and why it can turn up problems that asking for concerns doesn't.
-- Given one of the **views on security mindset and AI**, say in a sentence or two what the reasoning behind it is.
+- Given one of the **views on computer security as a model for AI**, say in a sentence or two what the reasoning behind it is.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Key ideas:**
@@ -23,19 +22,11 @@ It's easy to check a plan by picturing it working. This habit helps you find the
 - safety story: the reasons for thinking a plan is safe, with the assumptions behind them
 - removing an assumption: changing a plan so that it's safe even if the assumption is false
 - premortem: imagining that a plan has failed, then explaining why
-- red-teaming: asking people to try to make a plan or system fail
+- red-teaming: asking people, preferably not the plan's authors, to look for ways it could fail
 
-**Assumptions that plans often rest on:**
-- nobody will look for a way around the plan
-- someone will notice a problem and act in time
-- a secret will stay secret
-- what worked in tests will work in real use
-- an odd result is harmless
-
-**Views on security mindset and AI:**
-- It's needed, because a capable AI with the wrong goals could search for failures that its developers missed.
-- It's needed, because some safety measures may have to work the first time.
-- It's a poor guide to training AI, because nothing in training is trying to defeat the training method.
+**Views on computer security as a model for AI:**
+- It's a good model, because a capable AI with the wrong goals could find rare flaws that its developers missed.
+- It's a poor model for training AI to have good values, because usually nothing is searching for flaws in the training method.
 
 **Common confusions:**
 - "Security mindset means distrusting people."
@@ -45,7 +36,7 @@ It's easy to check a plan by picturing it working. This habit helps you find the
 
 %% Not covered here: capable optimizers finding ways around safeguards ([[Case for alignment difficulty]]); stacking several safeguards ([[Defense in depth]]); attacks on computer systems as a risk area ([[AI and cybersecurity]]); how projects can do harm, and what to do before launching one ([[Net-negative projects]]). %%
 
-%% Why this node, and why these parts: People who work on AI safety have to judge plans that can't be tried out first, and the phrase "security mindset" comes up often when they do. The core is the contrast with ordinary paranoia, because the easy version of the habit (listing problems and blocking each one) is what most people already know, and the harder version (needing fewer assumptions) is what they usually miss. The assumptions are listed because they give a learner somewhere to start looking; they come from the readings and from common cases, not from a standard list. Premortems and red-teaming are the two ways of applying the habit that anyone can use on a project. The views on AI are one short list, because people who disagree about how hard alignment is often disagree about whether AI is like computer security, and learners need that to follow them. The confusions guard against suspicion of people, false comfort, and giving up on every imperfect plan. All examples are everyday ones or are about safeguards in general; nothing here describes how to get past a real system. Left out: whether the skill can be taught, details of computer security, the six reasons for worst-case thinking (a card), and how to run a red team on an AI model (AI control, AI evaluations). %%
+%% Why this node, and why these parts: People who work on AI safety have to judge plans that can't be tried out first, and the phrase "security mindset" comes up often when they do. The core is the contrast with ordinary paranoia, because the easy version of the habit (listing problems and blocking each one) is what most people already know, and the harder version (needing fewer assumptions) is what they usually miss. Premortems and red-teaming are the two ways of applying the habit that anyone can use on a project. The two views on computer security as a model for AI are there because people who disagree about how hard alignment is often disagree about whether AI is like computer security, and learners need that to follow them. The confusions guard against suspicion of people, false comfort, and giving up on every imperfect plan. All examples are everyday ones or are about safeguards in general; nothing here describes how to get past a real system. Left out: whether the skill can be taught, details of computer security, the six reasons for worst-case thinking (a card), and how to run a red team on an AI model (AI control, AI evaluations). %%
 
 ## Self-check
 How well could you look for the ways a plan could fail, before it does?
