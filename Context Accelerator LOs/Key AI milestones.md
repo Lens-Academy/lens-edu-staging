@@ -49,17 +49,21 @@ How well do you know the main milestones in AI since the 1990s?
 ## Helpful first
 
 ## Lenses
-This path goes through the milestones in order. It starts with a two-minute clip from Crash Course, made in partnership with the Future of Life Institute, on early chess programs and Deep Blue. Watch it for how these programs chose their moves.
+Start with the games. This 2018 article by the science journalist Joshua Sokol goes from Deep Blue to AlphaZero. Notice how each program came to play well, and how games differ from most real situations. A "deep net" is a neural network, a kind of AI system that learns from examples or practice.
 
-- [[../Lenses/Crash Course - From early chess programs to Deep Blue (video only)|The History of AI Explained: up to Deep Blue (Crash Course)]]
+- [[../Lenses/Sokol - From Deep Blue to AlphaZero|Why Artificial Intelligence Like AlphaZero Has Trouble With the Real World (Quanta Magazine)]]
 
-Next, the technology journalist Timothy B. Lee tells how AlexNet came about and why it worked in 2012 and not earlier. The lens ends with his thoughts, from 2024, on what to conclude from it. ImageNet is a large collection of labeled photos.
+If you'd like to see how early chess programs and Deep Blue chose their moves, watch this two-minute clip from Crash Course, made in partnership with the Future of Life Institute.
+
+- Optional: [[../Lenses/Crash Course - From early chess programs to Deep Blue (video only)|The History of AI Explained: up to Deep Blue (Crash Course)]]
+
+Next, the technology journalist Timothy B. Lee tells how AlexNet came about, and why it worked in 2012 and not earlier. ImageNet is a large collection of labeled photos.
 
 - [[../Lenses/Lee - AlexNet and its lessons|Why the deep learning boom caught almost everyone by surprise (Understanding AI)]]
 
-Demis Hassabis, who co-founded DeepMind, describes how AlphaGo and AlphaZero learned to play, and the step from games to proteins. He is writing about his own company's work.
+If AlphaFold is new to you, these parts of the Nobel Prize's own account explain the problem it worked on and how its results were tested.
 
-- [[../Lenses/Hassabis - AlphaGo, AlphaZero and AlphaFold|10 years of AlphaGo's impact (Google DeepMind)]]
+- Optional: [[../Lenses/Fernholm - How AlphaFold 2 predicted protein shapes|They have revealed proteins' secrets through computing and artificial intelligence (Nobel Prize)]]
 
 This explainer from February 2023 covers the language models that led to ChatGPT, starting with the transformer. Read it for what was new at each step.
 
