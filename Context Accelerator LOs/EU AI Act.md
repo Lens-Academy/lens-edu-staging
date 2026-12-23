@@ -21,6 +21,7 @@ The Act is one of the few laws in force that set safety duties for developers of
 - rules for uses of AI: depend on the level of risk; those for high-risk uses are postponed to 2027 and 2028
 - rules for general-purpose models: apply since August 2025, enforceable since August 2026
 - guidance: a voluntary code of practice on how to follow the rules for models
+- release of a new model: the Act doesn't require a regulator's approval
 
 **Levels of risk for uses of AI:**
 - banned, such as reading employees' emotions at work, with few exceptions

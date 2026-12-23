@@ -21,6 +21,7 @@ Most of the leading AI developers are American, so US rules reach them directly.
 - executive orders: instruct federal agencies, for example to challenge state AI laws in court
 - voluntary measures: government testing of models, and the safety agreement of September 2026
 - state safety laws: in force in California, and from January 2027 in New York and Illinois
+- release of a new model: no law requires the government's approval
 
 **What the state safety laws require of the largest developers:**
 - publish a safety plan and follow it (in Illinois, from 2028)
