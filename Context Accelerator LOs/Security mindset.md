@@ -19,7 +19,6 @@ The habit helps you see what a safety proposal, or a project of your own, depend
 **Key ideas:**
 - security mindset: asking how something could fail or be made to fail
 - ordinary paranoia: blocking each failure or attack that you can think of
-- safety story: the reasons for thinking a plan is safe, with the assumptions behind them
 - removing an assumption: changing a plan so that it's safe even if the assumption is false
 - premortem: imagining that a plan has failed, then explaining why
 - red-teaming: asking people, preferably not the plan's authors, to look for ways it could fail
