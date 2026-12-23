@@ -9,7 +9,7 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/nist-caisi-evaluation-of-deepseek-v4-pro]]
 from:: ## Key Findings ^key-findings
-to:: DeepSeek V4 ranged from 53% less expensive to 41% more expensive.
+to:: On the 7 benchmarks, DeepSeek V4 ranged from 53% less expensive to 41% more expensive.
 
 #### Article
 source:: [[../articles/nist-caisi-evaluation-of-deepseek-v4-pro]]
