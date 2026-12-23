@@ -33,5 +33,5 @@ to:: in the effective altruism community from starting a similar project.
 
 #### Article
 source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
-from:: not telling you that you should only start a new project if
+from:: We’re not telling you that you should only start a new project if
 to:: but then the existing group soon becomes neglected or entirely inactive.
