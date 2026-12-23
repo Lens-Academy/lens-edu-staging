@@ -44,7 +44,7 @@ How well do you know Bayesian updating, a way of deciding how far new evidence s
 ## Helpful first
 
 ## Lenses
-When does something count as evidence, and how strong is it? Spencer Greenberg and Travis M. answer both with a single question. They write for Clearer Thinking, a website that Greenberg founded and that makes free tools for better reasoning. Look for the questions that people often ask instead. If you don't like ratios, skip the numbers in the second half.
+When does something count as evidence, and how strong is it? Spencer Greenberg and Travis M. answer both with a single question. They write for Clearer Thinking, a website that Greenberg founded and that makes free tools for better reasoning. Look for the questions that people often ask instead, and why those don't work.
 
 - [[../Lenses/Greenberg - The Question of Evidence|How to sort evidence from B.S. (Clearer Thinking)]]
 
