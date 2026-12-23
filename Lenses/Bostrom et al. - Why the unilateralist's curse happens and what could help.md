@@ -1,7 +1,7 @@
 ---
 id: 'eeb40f25-7bfd-4b8b-b6ed-881b284f4b38'
 title: "The Unilateralist's Curse and the Case for a Principle of Conformity: why it happens and what could help"
-reading_minutes: 3
+reading_minutes: 2
 tutor_minutes: 0
 ---
 %% Created 23 December 2026 for the Context Accelerator node Unilateralist's curse (Nodes 13, lens swap): six short extracts, article only. From section 2: the comparison with auctions, the first and second features (not self-interest, not bias) and the last one (one person can spoil a plan). From section 3: sharing information, and deferring to the group in action. Leaves out the introduction, the mathematical model and its figures, the other features, the voting rules, and the discussion (which has its own lens). %%

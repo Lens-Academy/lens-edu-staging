@@ -61,7 +61,7 @@ How can you do this with a plan of your own? The psychologist Gary Klein, who de
 
 - [[../Lenses/Klein - The Pre-Mortem Method|The Pre-Mortem Method (Gary Klein, Psychology Today)]]
 
-A premortem uses the people who know the plan, and they may all take the same things for granted. Red-teaming brings in people who didn't write it, and gives them the job of finding what's wrong with it. Martin Stanley, who runs a website of advice for British civil servants, sums up what a red team can and can't do.
+A premortem uses the people who know the plan, and they may all take the same things for granted. Red-teaming brings in people who didn't write it, and gives them the job of finding what's wrong with it. Martin Stanley, a former senior civil servant in the UK, sums up what a red team can and can't do.
 
 - [[../Lenses/Stanley - Red Teams|Red Teams (Martin Stanley, Understanding the Civil Service)]]
 
