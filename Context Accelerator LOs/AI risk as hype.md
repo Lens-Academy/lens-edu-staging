@@ -24,7 +24,7 @@ The claim often comes up in the news and in conversations about AI, and people w
 **What AI companies have said and lobbied for:**
 - 2023: the heads of OpenAI, Google DeepMind and Anthropic signed a statement on extinction risk
 - 2023: OpenAI's head asked US senators to consider licenses for the most powerful AI
-- 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got parts of it changed
+- 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got it changed
 - 2025–2026: OpenAI and Google, and later Anthropic, proposed overriding some state AI laws
 - 2026: Anthropic warned investors that AI could pose "existential risks to humanity"
 - 2026: Nvidia's head said there was no chance of AI ending the world by 2030
