@@ -139,25 +139,26 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "They may have seen a risk that she hasn't noticed, so she should be less sure that publishing is right. She could ask whether they decided not to publish, and what they were worried about."
 
 #### Question: Open
-id:: a8fb854d-68a3-415e-bd6a-d241d1dcd9e5
-content:: A company holds back an AI model because it worries about misuse. A student has built a copy, and thinks that the company is wrong. He announces that he'll release his copy in a month, and asks people to send him their best arguments against it. How could this make a harmful release less likely than if he had released it at once? And why could a model like this still be released by someone, even if he changes his mind? Answer in two or three sentences.
+id:: 00b866a6-3a58-4055-9440-6567c563bcce
+content:: Omar plans a big public campaign for a new law on AI. Several other groups could have started one, but haven't. He announces that he'll begin in a month, and asks people to send him their best arguments against it. If the campaign would do harm, how does this make it less likely to happen than if he had begun at once? And why might such a campaign happen anyway, even if he is persuaded to drop his? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: How it helps, any one of: he may learn about a danger, or a reason, that he didn't know; others can point out a mistake in his thinking before the release, which can't be undone; he can find out why others have held back; people have time to agree on what to do, or to prepare. It has to be clear that he could change his decision or that others could act on the warning.
-- 50: Why it could still be released: other people could build a copy too, and each of them can decide alone, so it takes only one who thinks that a release is a good idea. Accept also that someone could steal or leak his copy or the company's model.
+- 50: How it helps, any one of: he may learn about a danger, or a reason, that he didn't know; others can point out a mistake in his thinking before the campaign starts; he can find out why the other groups have held back; the groups have time to talk and decide together. It has to be clear that he could still change his plan, or that others could act on the warning.
+- 50: Why it might happen anyway: other groups could start one too, and each of them can decide alone, so it takes only one that thinks it's a good idea. Accept also that his announcement may give another group the idea.
 
+Don't reward or penalize a view on whether AI needs new laws.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Someone could tell him about a risk that he had overlooked while he can still change his mind. But other people could build the same thing, and one of them may release it without asking anyone."
+A passing answer could be: "Someone could tell him about a risk that he had overlooked while he can still change his mind. But any of the other groups could start a campaign like this, and it takes only one that thinks it's a good idea."
 
 #### Question: Open
-id:: 509bd2aa-7436-4383-8770-8a34c0d1d9ef
-content:: Twenty people at a company know that it has hidden a serious safety problem from its customers. Nobody has said anything. One of them, Priya, thinks that the public should know. A friend tells her: "Twenty people have decided to stay quiet, so you're probably wrong." How much does the others' silence tell her about whether she's wrong? And what could she do to test her judgment before she goes public? Answer in two or three sentences.
+id:: 298c3e62-b0cd-4ee5-a815-9e3265a92aea
+content:: Twenty people at a company know that it has hidden a serious safety problem from its customers. Nobody has said anything. One of them, Priya, thinks that the public should know. A friend tells her: "Nineteen others have decided to stay quiet, so you're probably wrong." Why might the others' silence tell her little about whether she's wrong? And what could she learn about the others that would make their silence count for more? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Says that the silence tells her little, or less than the friend thinks, with a reason, any one of: they may be afraid of losing their jobs or of legal trouble; each may be waiting for someone else to speak, or think that someone already has; they may never have considered it; they gain from the company doing well; they may feel loyal to the company; they haven't told her that they think it's wrong to speak up. An answer that says it tells her nothing at all, with such a reason, gets full marks too.
-- 50: Something that would test her judgment, any one of: ask one or more colleagues whom she trusts why they've said nothing; get advice from a lawyer, or from a group that helps people who report wrongdoing; raise it inside the company and see how it answers; report it to a regulator, who can check it; look for facts that would show that the problem is less serious, or already being fixed.
+- 50: Why it might tell her little, any one of: they may be afraid of losing their jobs or of legal trouble; each may be waiting for someone else to speak, or think that someone already has; they may never have considered it; they gain from the company doing well; they may feel loyal to the company; they haven't said that they think it's wrong to speak up.
+- 50: Something that would make their silence count for more, any one of: they looked into it and concluded that going public would do more harm than good; they know that the problem is less serious than she thinks, or is already being fixed; they know that a regulator has been told; they have nothing to fear or lose by speaking, and still think it unwise; they reached the same conclusion separately; they know much more about the problem than she does.
 
 Don't reward or penalize a view on whether she should go public in the end.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Not much, because they may simply be afraid for their jobs. She could ask a colleague she trusts what he thinks, or get advice from a lawyer who knows about such cases."
+A passing answer could be: "They may simply be afraid for their jobs. It would count for more if she learned that several of them had looked into it and found that the problem was already being fixed."
 
 #### Question: Open
 id:: 6c0c39f7-3b28-43bd-89bc-a623a279f019
@@ -181,7 +182,7 @@ A passing answer could be: "It needs only one yes, and one of the ten will proba
 
 #### Question: Open
 id:: 2b9121c7-49b8-464d-ba55-fcb87aacdeae
-content:: Most people in a field believe that a certain safety test for AI is reliable. Sofia finds signs that it isn't. She tells nobody, because she thinks: "If I'm the only one who sees this, I'm probably wrong." What could the field lose if she stays silent? And how could she act on the chance that she's wrong, without staying silent? Answer in two or three sentences.
+content:: Most people in a field believe that a certain safety test for AI is reliable. Sofia finds signs that it isn't. She tells nobody, because she thinks: "If I'm the only one who sees this, I'm probably wrong." What could the field lose if she stays silent? And what could she do, other than staying silent, to allow for the chance that she's wrong? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What the field could lose, any one of: it goes on using a test that doesn't work, so dangerous systems may pass it; nobody checks the test, because everyone thinks that the others are sure of it; others who have seen similar signs don't learn that they aren't alone; it misses the chance to improve the test.
 - 50: What she could do, any one of: show her evidence to people who know the test, and ask them to look for mistakes; publish it as an open question, and say how sure she is; ask others whether they've seen the same signs; ask someone else to repeat her work; share what she found, but not stop using the test or tell others to stop until it has been checked.
