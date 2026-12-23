@@ -13,21 +13,6 @@ to:: if and only if the initiative contributes positively to the common good.
 
 #### Article
 source:: [[../articles/bostrom-the-unilateralists-curse-and-the-case-for-a-principle-of-conformity-papers]]
-from:: First, in cases where the curse arises,
-to:: they simply disagree about the contribution of the initiative to the common good.
-
-#### Article
-source:: [[../articles/bostrom-the-unilateralists-curse-and-the-case-for-a-principle-of-conformity-papers]]
-from:: Second, though the curse could be described as a group-level bias
-to:: symmetric random errors in the estimates of the true value.
-
-#### Article
-source:: [[../articles/bostrom-the-unilateralists-curse-and-the-case-for-a-principle-of-conformity-papers]]
-from:: Finally, fifth, though we have thus far focused on cases
-to:: The god was forced to remain in the underworld.
-
-#### Article
-source:: [[../articles/bostrom-the-unilateralists-curse-and-the-case-for-a-principle-of-conformity-papers]]
 from:: A first line of defense against the unilateralist's curse
 to:: after having had opportunities to engage in joint deliberation.
 
