@@ -71,7 +71,7 @@ In this interview, the roboticist Benjie Holson explains how robots are trained 
 
 - [[../Lenses/Béchard - Robots learning everyday tasks faster than expected|Why humanoid robots are learning everyday tasks faster than expected (Scientific American)]]
 
-The journalist Kai Williams, who expects progress to take longer, covers what robots still find hard and how a demonstration differs from a product.
+The journalist Kai Williams covers what robots still find hard, and what lies between a demonstration and everyday use.
 
 - [[../Lenses/Williams - From robot demonstrations to useful robots|Why humanoid robots won't catch up to human workers any time soon (Understanding AI)]]
 
@@ -86,7 +86,7 @@ Last, a conversation about when AI could keep itself running without people, and
 The cards below add recent news and more on the link to AI risk.
 
 - Going further: [[../Lenses/Shao - Robotics and general AI models in December 2026|Physical Intelligence unveils a new robot brain (Fortune)]]: a news report from December 2026 on whether general AI models can control robots, with researchers and company founders who disagree about how close a breakthrough is.
-- Going further: [[../Lenses/janvi - Why robotics matters for AI risk|Understanding and tracking developments in robotics (LessWrong)]]: a short research note by a member of the AI team at Coefficient Giving, a funder of AI safety work, on why progress in robotics matters for AI takeover and for the economy.
+- Going further: [[../Lenses/janvi - Why robotics matters for AI risk|Understanding and tracking developments in robotics (LessWrong)]]: a short research note published by the AI team at Coefficient Giving, a funder of AI safety work, on why progress in robotics matters for AI takeover and for the economy.
 
 ## Tests
 #### Question: Open
