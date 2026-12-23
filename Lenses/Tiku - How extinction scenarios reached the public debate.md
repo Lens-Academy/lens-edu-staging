@@ -4,7 +4,7 @@ title: "Is this how the world ends? Extinction scenarios are taking over the AI 
 reading_minutes: 5
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node History of AI safety (Nodes 12, batch 4, lens swap): a Washington Post article by Nitasha Tiku (September 2026, as printed in the Anchorage Daily News), article only: the opening on the 2015 Puerto Rico conference and 2026, and "Fact-checking the future" to the end. Leaves out "The road to extinction", which describes typical scenarios. %%
+%% Created 23 December 2026 for the Context Accelerator node History of AI safety (Nodes 12, batch 4, lens swap): a Washington Post article by Nitasha Tiku (September 2026, as printed in the Anchorage Daily News), article only: the opening on the 2015 Puerto Rico conference and 2026, and "Fact-checking the future". Leaves out "The road to extinction", which describes typical scenarios, and the last paragraph, a quote saying that the warnings of 2015 came true. %%
 
 #### Article
 source:: [[../articles/post-is-this-how-the-world-ends-extinction-scenarios-are-taking-over-the-ai-debate]]
