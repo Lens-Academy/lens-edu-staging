@@ -19,4 +19,4 @@ to:: and updated its public system prompts.
 #### Article
 source:: [[../articles/ha-xai-and-grok-apologize-for-horrific-behavior]]
 from:: So after all that, on Saturday,
-to:: explanations are “easily falsified.”
+to:: to no avail,” [Johnston said](https://bsky.app/profile/angus.bsky.social/post/3ltrnzwzmxs2i).

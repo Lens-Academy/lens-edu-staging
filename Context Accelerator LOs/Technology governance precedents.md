@@ -16,7 +16,7 @@ These cases come up often when people discuss what could be done about AI, for e
 - Given one of the points in **how AI compares with nuclear weapons**, say in a sentence or two how it could make AI easier or harder to govern.
 
 **Cases:**
-- nuclear weapons (main case): a 1946 plan for international control failed; later treaties, inspections and alliances helped limit their spread
+- nuclear weapons (main case): a 1946 plan for international control failed and an arms race followed; later treaties, inspections and alliances helped limit their spread
 - recombinant DNA: scientists paused some experiments in 1974, then agreed on safety rules and resumed
 - biological weapons: banned by a 1972 treaty without inspections; the Soviet Union, a member, kept a large secret program
 - chemical weapons: banned by a 1993 treaty with inspections; declared stockpiles were destroyed, but Syria used them as a member
@@ -46,7 +46,7 @@ How well do you know how earlier dangerous technologies, such as nuclear weapons
 ## Helpful first
 
 ## Lenses
-Start with the main case. In this 2023 article, Carl Robichaud, who works on reducing nuclear risks at the philanthropic group Longview, describes why few countries have nuclear weapons, although many could have built them. At the end he gives his view of what this means for AI. Since he wrote it, the last treaty limiting US and Russian nuclear arsenals, New START, has expired (February 2026).
+Start with the main case. In this 2023 article, Carl Robichaud, who was then leading work on nuclear risks at Longview Philanthropy, describes why few countries have nuclear weapons, although many could have built them. At the end he gives his view of what this means for AI. Since he wrote it, the last treaty limiting US and Russian nuclear arsenals, New START, has expired (February 2026).
 
 - [[../Lenses/Robichaud - Why so few countries have nuclear weapons|The Puzzle of Non-Proliferation (Asterisk)]]
 
