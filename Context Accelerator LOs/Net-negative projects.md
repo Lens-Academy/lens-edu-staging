@@ -158,7 +158,7 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: %ID4%
+id:: 89d3dd80-34e1-452c-860a-fe4970fc1aea
 content:: The organizers of a project think that it will very probably do a little good, and that there's a small chance that it will set the whole field of AI safety back by years. Why might it be better not to start it, even though it would probably do good? And what kind of change to the plan could make it worth starting? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why it might be better not to start: the possible harm is much larger than the likely good, so even a small chance of it can outweigh the good. Accept also: the harm would fall on many people who had no say in it; the harm may be impossible to undo, while the good could be done in another way.
@@ -168,7 +168,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Setting a whole field back for years is so much worse than a little good that even a small chance of it may not be worth taking. If they could try the project with a small group first, a mistake would do much less damage."
 
 #### Question: Open
-id:: %ID5%
+id:: 48296f43-c33c-4847-b78a-595cdde69e8e
 content:: Nadia wants to start a monthly AI safety meetup in a city that has none. She worries that a bad meetup could harm the field's reputation, so for a year she has asked people for advice and hasn't started. What may the year of waiting have cost? And how could she start in a way that keeps the risk low? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What the waiting may have cost, any one of: people who would have come didn't meet each other, learn about AI safety or start working on it; she has learned less than she would have by trying; others who wanted to start a meetup may have held back because they knew of her plan; her own time and energy, or that of the people who advised her.
