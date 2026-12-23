@@ -24,4 +24,14 @@ to:: only makes a small direct contribution to the problem at hand.
 #### Article
 source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
 from:: ### 4\. Locking in suboptimal choices ^4-locking-in-suboptimal
+to:: not a very big concern in larger, more well-established fields.
+
+#### Article
+source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
+from:: ### 5\. Crowding out ^5-crowding-out
+to:: in the effective altruism community from starting a similar project.
+
+#### Article
+source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
+from:: not telling you that you should only start a new project if
 to:: but then the existing group soon becomes neglected or entirely inactive.

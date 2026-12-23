@@ -4,7 +4,7 @@ title: "AI safety undervalues founders: on caution about growth"
 reading_minutes: 2
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node Net-negative projects (Nodes 13, lens swap): three extracts from Ryan Kidd's LessWrong post of November 2025, article only: the summary with his note on his own stake, the point on "Growth-aversion", and his answer to the worry about diluting the field. Leaves out his other reasons, the other counter-arguments and the advice on becoming a founder. %%
+%% Created 23 December 2026 for the Context Accelerator node Net-negative projects (Nodes 13, lens swap): three extracts from Ryan Kidd's LessWrong post of November 2025, article only: the summary with his note on his own stake, most of the point on "Growth-aversion" (without its last sentence, which says that some named programs came too late), and his answer to the worry about diluting the field. Leaves out his other reasons, the other counter-arguments and the advice on becoming a founder. %%
 
 #### Article
 source:: [[../articles/kidd-ai-safety-undervalues-founders]]
@@ -14,7 +14,7 @@ to:: I am an AI safety org founder and field-builder.
 #### Article
 source:: [[../articles/kidd-ai-safety-undervalues-founders]]
 from:: -   **Growth-aversion:** AI safety grantmakers have
-to:: relative to research orgs they helped build.
+to:: frontier AI companies grew 2-3x/year, apparently unconcerned by dilution.
 
 #### Article
 source:: [[../articles/kidd-ai-safety-undervalues-founders]]
