@@ -70,7 +70,7 @@ What comes next is disputed. In this paper from April 2026, Teddy Tawil of the C
 
 - [[../Lenses/Tawil - Three views on AI and the future of work|The AI Labor Debate: Three Views on the Future of Work (Carnegie Endowment)]]
 
-What if AI could one day do nearly every task? The economist Pascual Restrepo has worked out what that could mean. "Compute" is computing power. Look for who would receive the income in such an economy, and for why he thinks that lower wages wouldn't always make people poorer.
+What if AI could one day do nearly every task? The economist Pascual Restrepo has worked out what that could mean. "Compute" is computing power. Look for who would receive the income in such an economy, and for when he thinks that lower wages would make people poorer, and when they wouldn't.
 
 - [[../Lenses/Strathmann - Restrepo on AI that can do nearly every task|Pascual Restrepo on AI, automation, and the future of work (Yale University)]]
 
