@@ -53,6 +53,9 @@ How well do you know the views of people who want AI to be developed faster, and
 ## Requires
 
 ## Helpful first
+- [[Why AI gets built]]
+- [[Benefits vs. risks]]
+- [[Differential technological development]]
 
 ## Lenses
 This section of a September 2026 guide by NPR, a US public radio network, gives an outsider's overview of these views and of who holds them in US politics. That month, President Trump rejected calls to slow AI down.

@@ -55,6 +55,9 @@ How well do you know what AI safety activists do, and what could make their work
 ## Requires
 
 ## Helpful first
+- [[Pause debate]]
+- [[Theory of change]]
+- [[Types of safety work]]
 
 ## Lenses
 Start with this November 2025 article by Alys Key in Transformer, a publication about AI policy. It describes how activism grew beside the field's quieter work with companies and governments, and quotes people who want a mass movement and people who don't.

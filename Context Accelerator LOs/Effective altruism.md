@@ -44,6 +44,8 @@ How well do you know what effective altruism is and how it's connected to AI saf
 ## Requires
 
 ## Helpful first
+- [[Existential risk]]
+- [[Longtermism]]
 
 ## Lenses
 Start with this short explainer from January 2023 by Jacob Bauer, who teaches philosophy at the University of Dayton. It covers where effective altruism came from and which causes its members support. Look for the questions they ask when they choose a cause, and for what divides the two groups that he describes.

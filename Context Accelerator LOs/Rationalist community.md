@@ -48,6 +48,9 @@ How well do you know what the rationalist community is and how it's connected to
 ## Requires
 
 ## Helpful first
+- [[Subjective probability]]
+- [[Finding cruxes]]
+- [[Schools of thought]]
 
 ## Lenses
 This short guide describes both the rationalist community and effective altruism. Sam Bowman, an AI researcher, wrote it in 2022 for people new to AI safety. It dates from before the collapse of the cryptocurrency exchange FTX, and lists FTX's founder, Sam Bankman-Fried, among effective altruism's influential people. Compare what each group is for, and how each is connected to AI safety.

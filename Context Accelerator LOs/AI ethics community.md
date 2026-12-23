@@ -55,6 +55,8 @@ How well do you know what the AI ethics community works on and how?
 ## Requires
 
 ## Helpful first
+- [[AI safety terminology]]
+- [[Existential risk]]
 
 ## Lenses
 Start with one well-known finding. This article from the University of California, Berkeley, describes a 2019 study by health and economics researchers, who tested software that hospitals use to choose patients for extra care. Look for how the bias got into the software, and what could be done about it.
