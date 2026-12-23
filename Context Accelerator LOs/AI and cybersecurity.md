@@ -29,9 +29,9 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 
 **What AI could do (as of December 2026):**
 - find serious flaws in widely used, well-tested software
-- break into a well-secured practice network, in UK government tests
-- make familiar kinds of real attack faster and easier, more than create new kinds
-- encryption: no immediate, widespread threat yet, according to US security agencies
+- break into a well-secured practice network that nobody was watching, in UK government tests
+- speed up familiar kinds of attack, more than create new ones
+- not yet threaten encryption immediately and widely, according to US security agencies
 
 **Kinds of work:**
 - security at AI companies: protecting their models, and keeping AI agents within limits
@@ -59,7 +59,7 @@ What were attackers doing with AI by late 2026? This part of an article from Nov
 
 - [[../Lenses/Korolov - How attackers were using AI in late 2026|Despite doom and gloom headlines, AI attacks are thin on the ground (CSO)]]
 
-The next two pieces give different views of who gains more. Dave Chismon works at the UK government's National Cyber Security Centre, which advises organizations on defense. He explains why he thinks that AI is easier to use for attack than for defense. "Agentic" means using AI agents. Look for what holds defenders back.
+The next two pieces give different views of who gains more. Dave Chismon works at the UK's National Cyber Security Centre (NCSC), a government body that advises organizations on defense and is part of the intelligence agency GCHQ. He explains why he thinks that AI is easier to use for attack than for defense. "Agentic" means using AI agents. Look for what holds defenders back.
 
 - [[../Lenses/Chismon - Why defenders can't use AI as attackers can|One does not simply defend agentically (NCSC)]]
 
@@ -71,14 +71,18 @@ Both could be right about different systems. In these two passages from April 20
 
 - [[../Lenses/Schneier and Raghavan - Which systems can be fixed in time|What Anthropic's Mythos means for the future of cybersecurity (Schneier on Security)]]
 
-Last, a test that was reported in December 2026. The UK's AI Security Institute had OpenAI's strongest models try to break into a practice network. Peter Haigh, of the National Cyber Security Centre, which worked on the test, says what the result means. Look for what he says that it doesn't show.
+The readings so far are mostly about attacks that people direct. Aaron Gertler and Ezra Hausdorff wrote this for 80,000 Hours, a nonprofit that gives career advice and focuses on risks from AI. They describe how an AI system could itself act like an attacker. "Misaligned" means pursuing goals that its developers or users didn't intend. Look for what could make it harder to stop than a person.
+
+- [[../Lenses/Gertler and Hausdorff - When the attacker is the AI itself|AI security: when the attacker is the AI itself (80,000 Hours)]]
+
+Last, a test that was reported in December 2026. The UK's AI Security Institute had OpenAI models try to break into a practice network. Peter Haigh works at the NCSC, which helped with the test, and says what the result means. Look for what he says that it doesn't show.
 
 - [[../Lenses/Haigh - What the UK's hacking tests of AI show|A major step change in AI's offensive cyber capability demands a response (NCSC)]]
 
 The cards add a wider forecast, and a look at jobs in this area.
 
 - Going further: [[../Lenses/NCSC - The impact of AI on cyber threat|The impact of AI on cyber threat (NCSC)]]: the UK agency's judgments from November 2026 on how AI will change attacks, and which organizations will be hit hardest. It uses fixed terms for how likely each one is. It came out a month before the test in the last reading.
-- Going further: [[../Lenses/Gertler and Hausdorff - Key roles in AI security|AI security: key roles (80,000 Hours)]]: a short part of a career guide on the roles that people with security skills can take. Its authors want more people to do this work because of the risks from AI.
+- Going further: [[../Lenses/Gertler and Hausdorff - Key roles in AI security|AI security: key roles (80,000 Hours)]]: another part of the career guide above, on the roles that people with security skills can take. Its authors want more people to do this work because of the risks from AI.
 
 ## Tests
 #### Question: Open
@@ -122,7 +126,7 @@ A passing answer could be: "The flaws were already there, and if the maker has f
 id:: 32af884a-ed12-4601-a300-7bd1b8f0af11
 content:: AI makes it much quicker to find a flaw in a hospital's software and to write a fix for it. Which step is likely to take the most time now?
 options::
-- [x] Checking that the fix is safe, and installing it on equipment that's in use
+- [x] Testing the fix and installing it on equipment that's in use
 - Working out what the fix has to change in the software's code
 - Finding out whether the flaw is a real one or a false alarm
 - Telling the company that makes the software about the flaw
