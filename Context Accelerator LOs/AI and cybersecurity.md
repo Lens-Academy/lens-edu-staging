@@ -6,7 +6,7 @@ courses:
 ---
 Know how AI is changing cybersecurity. It helps attackers find weak points in computer systems and use them, with less skill, time and money than before. It also helps defenders find and fix the same weak points. Understand why people disagree about which side will gain more, and why the answer may differ from one kind of system to another. Know roughly what AI could do in this area by December 2026.
 
-Banks, hospitals and power grids run on software, and nearly all software has flaws. News about AI and hacking often sounds either alarming or overblown. If you know what's behind it, you can judge what a new test result or attack means, and see what kinds of work could lower the risk.
+Banks, hospitals and power grids run on software, and nearly all software has flaws. News about AI and hacking is often alarming, and some people dismiss it as hype. If you know the basics, you can judge what a new test result or attack means, and see what kinds of work could lower the risk.
 
 **What you'll be able to do:**
 - Given one of the **ways AI helps attackers** or the **ways AI helps defenders**, say in a sentence or two what it changes.
@@ -59,7 +59,7 @@ What were attackers doing with AI by late 2026? This part of an article from Nov
 
 - [[../Lenses/Korolov - How attackers were using AI in late 2026|Despite doom and gloom headlines, AI attacks are thin on the ground (CSO)]]
 
-The next two pieces give different views of who gains more. Dave Chismon works at the UK government's National Cyber Security Centre, which advises organizations on defense. He explains why AI is easier to use for attack. "Agentic" means using AI agents. Look for what holds defenders back.
+The next two pieces give different views of who gains more. Dave Chismon works at the UK government's National Cyber Security Centre, which advises organizations on defense. He explains why he thinks that AI is easier to use for attack than for defense. "Agentic" means using AI agents. Look for what holds defenders back.
 
 - [[../Lenses/Chismon - Why defenders can't use AI as attackers can|One does not simply defend agentically (NCSC)]]
 
