@@ -58,7 +58,7 @@ When many people could each take a risky step without asking the others, how wel
 ## Lenses
 Ten people are making soup, and it already has enough salt. Each tastes it alone, and adds salt if it seems to need some. Each of them judges this correctly nine times out of ten. Even so, the chance that at least one of them adds salt is about two in three, and nobody can take the salt out again.
 
-This is the unilateralist's curse. Ben Bucknall explains it in this 2021 article for the Existential Risk Observatory, a nonprofit that informs the public about such risks. Look for the four things that make his example of a surprise party a case of the curse.
+This is the unilateralist's curse. Ben Bucknall explains it in this 2021 article for the Existential Risk Observatory, a nonprofit that informs the public about risks to humanity's survival. Look for the four things that make his example of a surprise party a case of the curse. They overlap with the four signs above, but aren't the same.
 
 - [[../Lenses/Bucknall - What the unilateralist's curse is|The Unilateralist's Curse: how altruistic intentions can cause harm (Existential Risk Observatory)]]
 
@@ -66,7 +66,7 @@ The name comes from a 2016 paper by Nick Bostrom, Thomas Douglas and Anders Sand
 
 - [[../Lenses/Bostrom et al. - Why the unilateralist's curse happens and what could help|The Unilateralist's Curse and the Case for a Principle of Conformity (Bostrom, Douglas and Sandberg)]]
 
-What can this look like in AI? In 2019, OpenAI held back the largest version of a language model called GPT-2, because it was worried about misuse. A student set out to build a copy and release it. Ben Pace, who works on the forum LessWrong, tells the story in quotes. Look for what the student did before the release date, and for which argument mattered most to him. "Nerfed" means weakened, "1.5B" is the size of the largest version, and MIRI is an AI safety research group.
+What can this look like in AI? In 2019, OpenAI held back the largest version of a language model called GPT-2, because it was worried about misuse. A student set out to build a copy and release it. Ben Pace, of the team behind the forum LessWrong, tells the story, mostly in quotes. Look for what the student did before the planned release date, and for which argument mattered most in the end. "Nerfed" means weakened, "1.5B" is the size of the largest version, and MIRI is an AI safety research group.
 
 - [[../Lenses/Pace - A student decides whether to release a copy of GPT-2|The Hacker Learns to Trust (LessWrong)]]
 
