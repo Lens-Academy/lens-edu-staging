@@ -141,7 +141,7 @@ A passing answer could be: "It still has to follow the Act, and show regulators 
 
 #### Question: Open
 id:: 6f0d3dd2-bce2-4648-9383-45b3d540d584
-content:: A company offers a very capable AI model in the EU. The EU AI Office suspects that the model gives serious help with cyberattacks and that the company hasn't dealt with this. Apart from fines, name two things that the EU can do about it under the EU AI Act. Answer in a sentence or two.
+content:: A company offers a very capable AI model in the EU. EU regulators suspect that the model gives serious help with cyberattacks and that the company hasn't dealt with this. Apart from fines, name two things that the EU can do about it under the EU AI Act. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 50: One thing, any one of: demand documents or information from the company; get access to the model and test it, or have independent experts test it; require the company to reduce the risk, for example with stronger safeguards; restrict the model in the EU, or have it withdrawn or recalled; start talks with the company and make its promises legally binding.
 - 50: A second, different thing from the same list.
