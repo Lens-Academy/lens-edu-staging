@@ -21,7 +21,7 @@ Much of what people see of robots is short videos, often made by the companies t
 - in everyday use: driverless taxis in parts of some US and Chinese cities
 - mostly in trials at work: humanoid robots that move boxes or sort parts
 - mostly in demonstrations: household chores such as tidying rooms and washing pans
-- not yet shown to work reliably: chores in any home, or long jobs with many different steps
+- not yet shown to work reliably: a range of chores in an unfamiliar home, or long jobs with many steps
 
 **What to check in a robot video:**
 - whether a person is controlling the robot remotely
