@@ -152,7 +152,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Someone could tell him about a risk that he had overlooked while he can still change his mind. But other people could build the same thing, and one of them may release it without asking anyone."
 
 #### Question: Open
-id:: %ID1%
+id:: 509bd2aa-7436-4383-8770-8a34c0d1d9ef
 content:: Twenty people at a company know that it has hidden a serious safety problem from its customers. Nobody has said anything. One of them, Priya, thinks that the public should know. A friend tells her: "Twenty people have decided to stay quiet, so you're probably wrong." How much does the others' silence tell her about whether she's wrong? And what could she do to test her judgment before she goes public? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Says that the silence tells her little, or less than the friend thinks, with a reason, any one of: they may be afraid of losing their jobs or of legal trouble; each may be waiting for someone else to speak, or think that someone already has; they may never have considered it; they gain from the company doing well; they may feel loyal to the company; they haven't told her that they think it's wrong to speak up. An answer that says it tells her nothing at all, with such a reason, gets full marks too.
@@ -163,7 +163,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Not much, because they may simply be afraid for their jobs. She could ask a colleague she trusts what he thinks, or get advice from a lawyer who knows about such cases."
 
 #### Question: Open
-id:: %ID2%
+id:: 6c0c39f7-3b28-43bd-89bc-a623a279f019
 content:: Jonas wants to put his notes on a well-known AI safety paper on his blog. A friend says: "Remember the unilateralist's curse. Ask other researchers before you post anything." How well does the friend's advice fit this case, and why? And what is one change to what Jonas plans to post that would make the advice fit much better? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Says that the advice fits badly, or that he can go ahead without asking, with a reason, any one of: notes on a well-known paper are unlikely to harm anyone; he can correct them or take them down; asking first would cost more time than it's worth; if everyone did this, little would get written. Doesn't count if the only reason is that he has a right to post what he likes.
@@ -173,7 +173,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Not well: notes on a public paper can hardly hurt anyone, and he can fix mistakes later. It would fit if he wanted to post a new way around a model's safeguards that other people had found and kept quiet about."
 
 #### Question: Open
-id:: %ID3%
+id:: 3f3fe2a6-0148-40a4-82b4-e6e4e2dd7145
 content:: Ten funders of AI safety work each decide alone which projects to support. A team asks all ten for money for a project that most of them think would do harm. Why is the team still likely to get its money? And what could the funders do about this without giving each of them the power to block a project? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why it's likely: one yes is enough, and with ten funders judging separately there's a good chance that one of them thinks better of the project than the others do.
