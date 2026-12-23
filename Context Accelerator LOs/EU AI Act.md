@@ -33,7 +33,7 @@ The Act is one of the few laws in force that set safety duties for developers of
 - models with systemic risk: protect the model against theft and attacks
 
 **Parts of the Act (as of December 2026):**
-- bans: apply since February 2025; a ban on AI that makes sexual images of people without consent was added in December 2026
+- bans: apply since February 2025; a newer ban, on AI that makes sexual images of people without consent, since December 2026
 - rules for general-purpose models: apply since August 2025, enforceable since August 2026 (models released before August 2025 have until August 2027)
 - transparency rules: apply since August 2026
 - high-risk rules: postponed in 2026, to December 2027 for most uses and August 2028 for AI built into products
@@ -62,7 +62,7 @@ Next, the journalist Luca Bertuzzi explains the rules for models, written when t
 
 - [[../Lenses/Bertuzzi - EU rules on AI models become enforceable|EU rules on AI models become enforceable. What's going to change? (Euronews)]]
 
-What does it take to "assess and reduce" the risks of a very capable model? Mia Hoffmann, of the think tank CSET, describes what the EU's code of practice asks developers to do. She wrote in July 2025, just before the rules began to apply. "FLOPs" are a measure of how much computing power went into training a model.
+What does it take to "assess and reduce" the risks of a very capable model? Mia Hoffmann, of the think tank CSET, describes what the EU's code of practice asks developers to do. She wrote in July 2025, just before the rules began to apply. "FLOPs" are a measure of how much computing power went into training a model; you don't need to remember the numbers.
 
 - [[../Lenses/Hoffmann - What the EU code of practice asks of frontier developers|AI Safety under the EU AI Code of Practice (CSET)]]
 
