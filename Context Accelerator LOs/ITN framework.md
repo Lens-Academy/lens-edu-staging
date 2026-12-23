@@ -40,6 +40,10 @@ How well do you know the importance, tractability and neglectedness (ITN) framew
 ## Requires
 
 ## Helpful first
+- [[Counterfactual impact]]
+- [[Expected value]]
+- [[Types of safety work]]
+- [[Funding for AI safety]]
 
 ## Lenses
 There are far more problems than anyone can work on, so how do people compare them? This short introduction is by Probably Good, a nonprofit that gives career advice. Look for how climate change rates on each of the three factors, and for what the framework leaves out when you choose your own work.
