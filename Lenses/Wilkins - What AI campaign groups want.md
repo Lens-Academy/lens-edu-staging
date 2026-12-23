@@ -10,6 +10,8 @@ tutor_minutes: 0
 source:: [[../articles/wilkins-what-ai-companies-want-for-the-millions-theyre-spending-on-elections]]
 from:: Brad Carson, who heads Public First Action
 to:: but it is being adopted quickly, at scale," he told CNBC.
+
+#### Article
 source:: [[../articles/wilkins-what-ai-companies-want-for-the-millions-theyre-spending-on-elections]]
 from:: ## Two AI groups spend big in politics ^two-ai-groups-spend
 to:: that set a federal standard for privacy standards as a floor.
