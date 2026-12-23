@@ -160,7 +160,7 @@ assessment-instructions:: Score out of 100.
 
 The answer isn't marked up or down for a view on what the researchers should do.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Publishing would let other safety researchers build on the discovery. But it would also let more companies train powerful models sooner. The group could share it only with safety researchers who promise to keep it private."
+A passing answer could be: "Publishing would let other safety researchers build on the discovery. But it would also let more companies train powerful models sooner."
 
 #### Question: Open
 id:: 447704ab-53b4-466a-ad7b-96fdedf0b77f

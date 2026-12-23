@@ -152,16 +152,6 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It counts the importance of all AI risk, but only the people working on one kind of test. It should say how much this test would help, or else count everyone who works on AI risk."
 
 #### Question: Open
-id:: 87666da2-fd48-40f0-8c12-f3378ced80ff
-content:: After an hour's discussion, staff at a foundation score two problems from 1 to 10 on importance, tractability and neglectedness. The first problem gets 9, 8 and 7, and the second gets 7, 6 and 6. They multiply the scores, get 504 and 252, and report that work on the first problem does twice as much good. Why is this conclusion too strong? And what could the staff learn from the scoring anyway? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Why the conclusion is too strong, any one of: the scores are quick guesses, and a point or two either way on each would change the totals a lot, or even reverse the order; multiplying makes small differences between guesses look large; a score of 8 doesn't mean twice as much as a score of 4, so "twice as much good" doesn't follow from the totals; one fact may have been counted under several factors; the scores compare whole problems, and work on one part of the second problem could do more good.
-- 50: What they could learn, any one of: where they disagree with each other, and why; which factor makes the most difference between the two problems; which facts they don't know and should look up; that the first problem may be somewhat more promising, since it scored higher on every factor; how both compare with other problems that they have scored in the same way.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The scores are guesses, and if a few of them were a point off, the totals could be much closer. But the scoring can show the staff where they disagree, and what they still need to find out."
-
-#### Question: Open
 id:: 2b485dc5-4ead-4e36-8cfc-46264699b752
 content:: Sam has worked in public health for ten years. A comparison by importance, tractability and neglectedness puts the security of AI systems a little ahead of preventing pandemics. Give one reason why Sam might still do more good by working on pandemics, and one reason why switching to AI security could make sense. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
