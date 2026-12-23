@@ -1,19 +1,24 @@
 ---
 id: '100a4ac8-e193-4806-b9f2-3cee5a859839'
 title: "The AI Labor Debate: Three Views on the Future of Work: the three views"
-reading_minutes: 8
+reading_minutes: 5
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node AI and jobs (Nodes 13, lens swap). Shows the introduction up to the two core disputes, the opening of each of the three views, the start of "Limited Opportunities", "Income Effects", and one paragraph of the conclusion, article only. Leaves out Figure 2, the detailed evidence for each view, lists of occupations, and the policy recommendations. %%
+%% Created 23 December 2026 for the Context Accelerator node AI and jobs (Nodes 13, lens swap); shortened the same day in the cluster review. Shows the three groups and the two core disputes from the introduction, the claim and the reasons of each of the three views, the start of "Limited Opportunities", "Income Effects", and one paragraph of the conclusion, article only. Leaves out the opening of the introduction, Figure 2, quotes from people who hold each view, the detailed evidence, lists of occupations, and the policy recommendations. %%
 
 #### Article
 source:: [[../articles/carnegieendowment-the-ai-labor-debate-three-views-on-the-future-of-work]]
-from:: # Introduction ^introduction
+from:: As conflicting predictions pile up
 to:: competition from AI-first businesses could accelerate layoffs.
 
 #### Article
 source:: [[../articles/carnegieendowment-the-ai-labor-debate-three-views-on-the-future-of-work]]
 from:: # The Alarmed ^the-alarmed
+to:: leading to mass unemployment.
+
+#### Article
+source:: [[../articles/carnegieendowment-the-ai-labor-debate-three-views-on-the-future-of-work]]
+from:: The argument of those who are alarmed rests on three premises:
 to:: leading to large increases in unemployment.
 
 #### Article
