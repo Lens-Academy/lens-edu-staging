@@ -83,7 +83,7 @@ Last, what do such jobs require? Weronika Żurek, a field-builder, put together 
 
 - [[../Lenses/Żurek - What policy and operations jobs need|What policy and operations jobs need (EA Forum)]]
 
-If you'd like to talk through your own options, 80,000 Hours and Probably Good, a nonprofit that gives career advice on many causes, both offer free calls, though not to everyone who applies. The cards below add another path, what employers said they look for, and policy work outside the richest countries.
+If you'd like to talk through your own options, you can apply for a free call with 80,000 Hours, or with Probably Good, a nonprofit that gives career advice on many causes. The cards below add another path, what employers said they look for, and policy work outside the richest countries.
 
 - Going further: [[../Lenses/Gertler - What AI safety grantmakers do|Grantmaking for AI safety: what grantmakers do (80,000 Hours)]]: how grantmakers spend their time, and two downsides of the job. The author has worked at a large funder.
 - Going further: [[../Lenses/Barnes - What AI safety organizations look for in a hire|Survey results: what AI safety orgs want in a hire (80,000 Hours)]]: what 38 leaders of organizations told 80,000 Hours in 2025 about the skills and experience they look for.
