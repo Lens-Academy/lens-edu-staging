@@ -1,0 +1,193 @@
+---
+id: f0305736-e0a1-4e7d-ab26-59376f17b774
+priority: medium
+courses:
+  - "[[../courses/user-facing/Context Accelerator]]"
+---
+Understand the unilateralist's curse: when many people could each take a risky step alone, it takes only one who misjudges it, so harmful steps are taken more often than if the group had decided together. Know why this can happen even when everyone is careful and means well. Know what can help, and when it makes sense to act although others hold back.
+
+In AI safety, one person or group can often publish a finding, release a model or start a campaign without asking anyone. The idea helps you tell when to check with others first. People also use it to argue against acting at all, so it's worth knowing where it stops applying.
+
+**What you'll be able to do:**
+- When asked, say what the unilateralist's curse is, and why it doesn't depend on anyone being careless, selfish or biased.
+- Given a situation, use the **signs that the curse applies** to say whether it does.
+- Given a change to such a situation, say whether it makes a harmful step more or less likely.
+- Given someone who is thinking of acting alone, suggest one of the **things that can help**, and say how.
+- Given a step that others could have taken but didn't, say what their holding back may tell you, and what else could explain it.
+- Given a person who is told not to act alone, use the **reasons to act although others hold back** to say how far the advice fits.
+- Given a group in which any one member can block a step, say how this can go wrong.
+
+**Signs that the curse applies:**
+- several people or groups could each take the step
+- one of them is enough, and the others can't stop it
+- the step affects other people too
+- nobody can be sure whether it would do good or harm
+
+**Things that can help:**
+- ask the others why they haven't done it
+- if you're the only one in favor, take that as a sign that you may be wrong
+- agree on how to decide together, such as by a vote, and stick to the result
+- wait, if the step can't be undone and waiting costs little
+
+**Reasons to act although others hold back:**
+- they hold back for reasons that have nothing to do with whether it's a good idea
+- you know something important that they don't
+- the step is small, or easy to undo
+- waiting would do serious harm
+
+**What holding back too much can cost:**
+- useful work and new ideas are delayed or lost
+- people don't speak up about mistakes or wrongdoing
+- one doubtful person can block a good plan
+
+%% Not covered here: competition that pushes everyone to move faster ([[AI race dynamics]]); what makes information dangerous, and ways to share it safely ([[Information hazards]]); other ways a project can do harm ([[Net-negative projects]]); when to rely on others' judgment about what's true ([[Forming inside views]]); why the option with the highest estimate tends to disappoint ([[Expected value]]). %%
+
+%% Why this node, and why these parts: Many choices in AI safety can be made by any one of many people, and "unilateralist's curse" is the usual name for what can go wrong. The core is the mechanism, because the common misreading is that someone must have been reckless: with enough independent judgments, honest mistakes are enough. The signs are there so that learners don't apply the idea to races, to group decisions or to anything done alone. The things that can help are reduced to four steps that a person can take. The limits get as much room as the advice (two lists, two of five core readings and at least four questions), because the idea is also used to discourage useful work and dissent, and because the authors of the original paper raise that worry themselves. The case where one person can block a plan is included because it shows that the problem is one person deciding for the group, not action as such. Left out: the mathematical model, the paper's rules for estimating how others would vote, named whistleblowers and leaks as test cases (people disagree about them), biology cases, and whether the world has had too much or too little acting alone, which can't be tested fairly. %%
+
+## Self-check
+When many people could each take a risky step without asking the others, how well could you explain what tends to go wrong?
+- I could explain why it happens, say what would make it less likely, and tell when worrying about it would do more harm than good. → mastered
+- I know the basic idea of the unilateralist's curse, but I'm not sure when it applies or what to do about it. → check
+- I've heard the name, but I couldn't explain it. → prime
+- I haven't thought about it. → learn
+
+## Requires
+
+## Helpful first
+
+## Lenses
+Ten people are making soup, and it already has enough salt. Each tastes it alone, and adds salt if it seems to need some. Each of them judges this correctly nine times out of ten. Even so, the chance that at least one of them adds salt is about two in three, and nobody can take the salt out again.
+
+This is the unilateralist's curse. Ben Bucknall explains it in this 2021 article for the Existential Risk Observatory, a nonprofit that informs the public about such risks. Look for the four things that make his example of a surprise party a case of the curse.
+
+- [[../Lenses/Bucknall - What the unilateralist's curse is|The Unilateralist's Curse: how altruistic intentions can cause harm (Existential Risk Observatory)]]
+
+The name comes from a 2016 paper by Nick Bostrom, Thomas Douglas and Anders Sandberg, who were then at the University of Oxford. The lens shows six short extracts. Look for what the curse has in common with an auction, for what happens when any one person can spoil a plan, and for two things that could help. An "initiative" is any step that someone could take.
+
+- [[../Lenses/Bostrom et al. - Why the unilateralist's curse happens and what could help|The Unilateralist's Curse and the Case for a Principle of Conformity (Bostrom, Douglas and Sandberg)]]
+
+What can this look like in AI? In 2019, OpenAI held back the largest version of a language model called GPT-2, because it was worried about misuse. A student set out to build a copy and release it. Ben Pace, who works on the forum LessWrong, tells the story in quotes. Look for what the student did before the release date, and for which argument mattered most to him. "Nerfed" means weakened, "1.5B" is the size of the largest version, and MIRI is an AI safety research group.
+
+- [[../Lenses/Pace - A student decides whether to release a copy of GPT-2|The Hacker Learns to Trust (LessWrong)]]
+
+Would it be safer if one group made all the decisions? Jack Lewars, who advises large donors, wants AI safety and other causes to have more big funders. In these extracts from July 2026, he answers people who raise the curse as an objection. Coefficient Giving is the largest philanthropic funder of AI safety.
+
+- [[../Lenses/Lewars - Several funders and the unilateralist's curse|Two Coefficient Givings beat one twice as big: the unilateralist's curse (LessWrong)]]
+
+Last, David Hornbein thinks that the idea is used too widely. In this 2020 post, "principle of conformity" is the 2016 paper's name for its advice to be slower to act alone. Look for what he says already holds people back, and for where he thinks that caution is right.
+
+- [[../Lenses/Hornbein - The unilateralist's curse is mostly good|The Unilateralist's "Curse" Is Mostly Good (LessWrong)]]
+
+The card below shows how the paper's authors deal with the same worry.
+
+- Going further: [[../Lenses/Bostrom et al. - Would less acting alone have been better|The Unilateralist's Curse: discussion (Bostrom, Douglas and Sandberg)]]: the section that Hornbein quotes, in full. It asks whether the world would have been better off if people had acted alone less often, and discusses Daniel Ellsberg, who leaked secret US government papers about the Vietnam War.
+
+## Tests
+#### Question: Open
+id:: 7e9e9870-1cd7-48cf-b826-92321a26e4ae
+level:: basic
+content:: What is the unilateralist's curse, and why can it happen even if everyone involved is careful and means well?
+example-answer:: When many people could each take a step that affects others, and one of them is enough, harmful steps get taken too often. Even careful people sometimes misjudge whether something would do good. The more people there are who could act, the more likely it is that at least one of them makes that mistake and goes ahead.
+assessment-instructions:: Target mental model: When several people or groups could each take a step alone, whether it happens depends on the one who thinks best of it, not on what the group thinks overall. Everyone's judgment is sometimes wrong, in either direction, so with enough people someone is likely to think that a harmful step is a good one, and that person acts. Harmful steps are therefore taken more often than they should be. This needs no bad motives, carelessness or shared bias, only honest mistakes and the fact that one person is enough.
+
+#### Question: Choice
+id:: 279cdf7e-b14d-4b48-b304-bda724ba8f6b
+content:: Twenty labs each have a copy of the same AI tool. Releasing it would do more harm than good. Each lab decides for itself, and has a 5% chance of wrongly concluding that a release would do good. About how likely is it that at least one lab releases the tool?
+options::
+- [x] Well over 50%, because there are twenty chances for a mistake
+- About 5%, because each of the labs is equally careful
+- Well under 5%, because nineteen other labs see the danger
+- 100%, because twenty chances of 5% add up to certainty
+shuffle:: true
+
+#### Question: Choice
+id:: 5246c501-bb6b-4bfa-bcc3-1ad5fe272f79
+content:: In which of these situations is the unilateralist's curse most likely to lead to harm?
+options::
+- [x] Thirty researchers know a secret, and each wonders whether to reveal it
+- Nine board members vote on whether their company should release a model
+- Six companies cut their safety tests to keep up with each other's releases
+- One engineer, whom nobody else could replace, decides to start a risky test
+shuffle:: true
+
+#### Question: Choice
+id:: d220ca49-9e45-4eff-a667-808693eff4a2
+content:: A fund pays for a project only if all eight members of its committee say yes. The members judge projects well, but each of them sometimes makes a mistake. Compared with a fund that decides by majority vote, what will this one do more often?
+options::
+- [x] Turn down projects that would have done good
+- Pay for projects that turn out to do harm
+- Pay for projects that only one member likes
+- Turn down projects that all the members like
+shuffle:: true
+
+#### Question: Choice
+id:: 8c0c0049-083c-4ca0-b9d6-021506d055cc
+content:: Eight AI companies have each built a model that may be too dangerous to release openly. So far, each decides alone. Which change would do most to lower the chance that a harmful model is released by mistake?
+options::
+- [x] They agree to release a model only if most of the eight think it's safe
+- They agree to tell each other about a release on the day after it happens
+- Four more companies build such models, and each of them decides carefully
+- Each keeps its doubts to itself, so that the others can judge independently
+shuffle:: true
+
+#### Question: Open
+id:: 7f9ca587-f24a-4693-80eb-0af126195d5d
+content:: Mira finds a surprising weakness in a widely used AI model, and thinks that it would do good to publish it. Then she learns that four other teams found it months ago, and that none of them has published it. What might their silence tell her about her plan? And what is another explanation, one that would say little about whether publishing is a good idea? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What the silence might tell her, any one of: the other teams may have judged that publishing would do more harm than good, so she may be the one who is wrong; they may know about a danger that she has missed; it's evidence against her plan, or a reason to be less sure of it.
+- 50: Another explanation, any one of: they were busy with something else; they thought that it wasn't interesting or new; they assumed that someone else would publish it; they weren't allowed to, or feared trouble with the company or their employer; they are still writing it up; they each believed that they were the only ones who disagreed.
+
+An answer that says that their silence proves her wrong doesn't earn the first part.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They may have seen a risk that she hasn't noticed, so she should be less sure that publishing is right. Or they may just have been too busy to write it up."
+
+#### Question: Open
+id:: a8fb854d-68a3-415e-bd6a-d241d1dcd9e5
+content:: A company holds back an AI model because it worries about misuse. A student has built a copy, and thinks that the company is wrong. He announces that he'll release his copy in a month, and asks people to send him their best arguments against it. How could this make a harmful release less likely than if he had released it at once? And why could a model like this still be released by someone, even if he changes his mind? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How it helps, any one of: he may learn about a danger, or a reason, that he didn't know; others can point out a mistake in his thinking before the release, which can't be undone; he can find out why others have held back; people have time to agree on what to do, or to prepare. It has to be clear that he could change his decision or that others could act on the warning.
+- 50: Why it could still be released: other people could build a copy too, and each of them can decide alone, so it takes only one who thinks that a release is a good idea. Accept also that someone could steal or leak his copy or the company's model.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Someone could tell him about a risk that he had overlooked while he can still change his mind. But other people could build the same thing, and one of them may release it without asking anyone."
+
+#### Question: Open
+id:: %ID1%
+content:: Twenty people at a company know that it has hidden a serious safety problem from its customers. Nobody has said anything. One of them, Priya, thinks that the public should know. A friend tells her: "Twenty people have decided to stay quiet, so you're probably wrong." How much does the others' silence tell her about whether she's wrong? And what could she do to test her judgment before she goes public? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says that the silence tells her little, or less than the friend thinks, with a reason, any one of: they may be afraid of losing their jobs or of legal trouble; each may be waiting for someone else to speak, or think that someone already has; they may never have considered it; they gain from the company doing well; they may feel loyal to the company; they haven't told her that they think it's wrong to speak up. An answer that says it tells her nothing at all, with such a reason, gets full marks too.
+- 50: Something that would test her judgment, any one of: ask one or more colleagues whom she trusts why they've said nothing; get advice from a lawyer, or from a group that helps people who report wrongdoing; raise it inside the company and see how it answers; report it to a regulator, who can check it; look for facts that would show that the problem is less serious, or already being fixed.
+
+Don't reward or penalize a view on whether she should go public in the end.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not much, because they may simply be afraid for their jobs. She could ask a colleague she trusts what he thinks, or get advice from a lawyer who knows about such cases."
+
+#### Question: Open
+id:: %ID2%
+content:: Jonas wants to put his notes on a well-known AI safety paper on his blog. A friend says: "Remember the unilateralist's curse. Ask other researchers before you post anything." How well does the friend's advice fit this case, and why? And what is one change to what Jonas plans to post that would make the advice fit much better? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says that the advice fits badly, or that he can go ahead without asking, with a reason, any one of: notes on a well-known paper are unlikely to harm anyone; he can correct them or take them down; asking first would cost more time than it's worth; if everyone did this, little would get written. Doesn't count if the only reason is that he has a right to post what he likes.
+- 50: A change that would make the advice fit, any one of: the post would reveal something that could help people do harm, such as a way around an AI model's safeguards; it would make public something that others know and have chosen to keep quiet; it would release a tool or model that can't be taken back; it would accuse someone, or announce something in the name of a whole group or field; it would reach so many people that a mistake would do damage.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Not well: notes on a public paper can hardly hurt anyone, and he can fix mistakes later. It would fit if he wanted to post a new way around a model's safeguards that other people had found and kept quiet about."
+
+#### Question: Open
+id:: %ID3%
+content:: Ten funders of AI safety work each decide alone which projects to support. A team asks all ten for money for a project that most of them think would do harm. Why is the team still likely to get its money? And what could the funders do about this without giving each of them the power to block a project? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it's likely: one yes is enough, and with ten funders judging separately there's a good chance that one of them thinks better of the project than the others do.
+- 50: What they could do, any one of: tell each other about their doubts, or ask why others said no, before they decide; vote on projects that some of them think harmful, and stick to the result; agree that such a project needs support from more than one funder; ask the same outside experts for advice; have a funder who is the only one in favor look at the project again. Doesn't count if one objection would be enough to stop a project, or if one funder would make all the decisions.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It needs only one yes, and one of the ten will probably be more optimistic than the rest. The funders could share their reasons for turning a project down, so that the last one hears them before deciding."
+
+#### Question: Open
+id:: %ID4%
+content:: Most people in a field believe that a certain safety test for AI is reliable. Sofia finds signs that it isn't. She tells nobody, because she thinks: "If I'm the only one who sees this, I'm probably wrong." What could the field lose if she stays silent? And how could she act on the chance that she's wrong, without staying silent? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What the field could lose, any one of: it goes on using a test that doesn't work, so dangerous systems may pass it; nobody checks the test, because everyone thinks that the others are sure of it; others who have seen similar signs don't learn that they aren't alone; it misses the chance to improve the test.
+- 50: What she could do, any one of: show her evidence to people who know the test, and ask them to look for mistakes; publish it as an open question, and say how sure she is; ask others whether they've seen the same signs; ask someone else to repeat her work; share what she found, but not stop using the test or tell others to stop until it has been checked.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "If she's right, people will keep trusting a test that lets dangerous systems through. She could show her results to a few experts, say that she isn't sure, and ask them to find her mistake."
