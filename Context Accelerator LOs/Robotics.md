@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what robots could do by December 2026: what they do in everyday use, what companies are trying out at work, and what has mostly been shown in demonstrations. Understand why robots lag behind AI that works with language and software, and why physical ability matters for AI's effect on the economy and for the risks from AI.
+Know what robots can do as of December 2026: what they do in everyday use, what companies are trying them out for at work, and what they have mostly done only in demonstrations. Understand why robots lag behind AI that works with language and software, and why physical ability matters for AI's effect on the economy and for the risks from AI.
 
-Much of what people see of robots is short videos, often made by the companies that build them. Knowing how robots work and what they're used for helps you tell what a video shows and what it leaves open. It also helps you follow discussions of when AI might do physical work without people. That matters for AI risk, because AI now depends on people to build, power and repair the computers it runs on.
+Most people see robots mainly in short videos, often made by the companies that build them. When you know how robots work and what they're used for, it's easier to tell what a video shows and what it leaves open. It's also easier to follow discussions of when AI might do physical work without people. That question matters for AI risk, because AI now depends on people to build, power and repair the computers that it runs on.
 
 **What you'll be able to do:**
 - Given a kind of physical work, use the list of **what robots do** to say whether robots did it in everyday use, mostly in trials or mostly in demonstrations.
-- Given a description of a video in which a robot does a task, name two things you'd need to know before concluding that it could do the task by itself in other places, and say why each matters.
+- Given a description of a video in which a robot does a task, name two things you'd need to know before concluding that the robot could do the task by itself in other places, and say why each one matters.
 - When asked, say in two or three sentences how the AI models that control robots are usually trained.
-- Given one of the **reasons robots lag**, say in a sentence or two how it slows progress.
+- Given one of the **reasons robots lag**, say in a sentence or two how it slows progress in robotics.
 - Given one of the **reasons physical ability matters**, say in a sentence or two what could change if robots could do most physical work.
 
 **What robots do (as of December 2026):**
@@ -59,7 +59,7 @@ If you'd like to see what controlling a robot remotely looks like, watch this cl
 
 - Optional: [[../Lenses/Stern - A remotely controlled home robot (video only)|I Tried the First Humanoid Home Robot. It Got Weird. (Wall Street Journal)]]
 
-Next, in a report from February 2026, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. Compare the kinds of work that are in everyday use with those that aren't.
+Next, in a report from February 2026, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. Compare the kinds of work that robots do in everyday use with the kinds that they don't.
 
 - [[../Lenses/Rivière and Denain - What robots can do in 2026|Where autonomy works: evaluating robot capabilities in 2026 (Epoch AI)]]
 
@@ -67,7 +67,7 @@ In this interview from March 2026, the roboticist Benjie Holson explains how rob
 
 - [[../Lenses/Béchard - Robots learning everyday tasks faster than expected|Why humanoid robots are learning everyday tasks faster than expected (Scientific American)]]
 
-If you'd like to go further into how fast robots could spread, these two pieces expect different things. The journalist Kai Williams explains why he thinks that useful humanoid robots will take many years. In part of a 2025 interview, Sergey Levine, a co-founder of the robotics company Physical Intelligence, gives reasons why robots could spread faster than self-driving cars did.
+If you'd like to go further into how fast robots could spread, here are two pieces whose authors expect different things. The journalist Kai Williams explains why he thinks that useful humanoid robots will take many years. In part of a 2025 interview, Sergey Levine, a co-founder of the robotics company Physical Intelligence, gives reasons why robots could spread faster than self-driving cars did.
 
 - Optional: [[../Lenses/Williams - From robot demonstrations to useful robots|Why humanoid robots won't catch up to human workers any time soon (Understanding AI)]]
 - Optional: [[../Lenses/Levine - Why robots could spread faster than self-driving cars|Fully autonomous robots are much closer than you think (Dwarkesh Podcast)]]

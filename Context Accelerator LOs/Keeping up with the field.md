@@ -31,7 +31,7 @@ Much of the discussion is in forum posts, blog posts and preprints, which often 
 - read what the original source says
 - find out who has reviewed it; votes and likes aren't a review
 - read the comments and any reply from the authors
-- consider what the writer or publisher might gain
+- consider what the writer or publisher might gain from the claim
 - look for independent evidence
 
 %% Not covered here: the communities behind the forums ([[Rationalist community]], [[Effective altruism]]); how to read a study of AI misbehavior ([[Interpreting safety findings]]); networking and first steps (Getting into the field). %%
@@ -54,11 +54,11 @@ Where does research on AI safety appear, and who checks it? This short part of a
 
 - [[../Lenses/Ahmed - Where AI safety research is published and discussed|Field-building and the epistemic culture of AI safety: where research is published and discussed]]
 
-Next, some practical advice on what to read and what to skip. Nathan Lambert is an AI researcher who writes the newsletter Interconnects. He wrote this in 2024 about AI news in general, and the lens shows four of his ten tips. Look for how he limits what he follows, and what he wants to know about the people he reads. His examples come from machine learning research; you can skip any you don't recognize.
+Next, some practical advice on what to read and what to skip. Nathan Lambert, an AI researcher who writes the newsletter Interconnects, wrote this in 2024 about AI news in general. The lens shows four of his ten tips. Look for how he limits what he follows, and what he wants to know about the people he reads. Skip any examples from machine learning research that you don't recognize.
 
 - [[../Lenses/Lambert - How to cultivate a high-signal AI feed (focus, incentives and kinds of source)|How to cultivate a high-signal AI feed (Nathan Lambert)]]
 
-Now see how a forum discussion works. METR, a nonprofit that tests AI models, publishes a chart of the longest tasks that AI models can usually complete, measured by how long they take people. In April 2026, two LessWrong users, Eye You and frmsaul, criticized it. Read the opening of their post, up to the first heading, and skip the statistics after that. Then go to the comments. StanislavKrym points out a mistake in the post; see how Eye You responds. Last, read the longer comment by LawrenceC, who works at METR, and look for what he accepts and what he disputes.
+Now see how a forum discussion works. METR, a nonprofit that tests AI models, publishes a chart of the longest tasks that AI models can usually complete, measured by how long the tasks take people. In April 2026, two LessWrong users criticized the chart. Read the opening of their post, up to the first heading, and then go to the comments. StanislavKrym points out a mistake in the post. See how Eye You, one of its authors, responds. Last, read the longer comment by LawrenceC, who works at METR. Look for what he accepts and what he disputes.
 
 - [You're gonna need a bigger boat (benchmark), METR, with comments (LessWrong)](https://www.lesswrong.com/posts/3SywPAjGQWCtQFafb/you-re-gonna-need-a-bigger-boat-benchmark-metr)
 
