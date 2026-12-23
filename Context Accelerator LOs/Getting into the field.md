@@ -56,7 +56,7 @@ Start with some common advice, by Matt Beard, who advises people on their career
 
 - [[../Lenses/Beard - Applying widely, meeting people and working in public|How to speedrun your AI safety job search and upskilling: three of the steps (EA Forum)]]
 
-What was it like for people who got in? Melanie, who worked on a project for the German AI safety group SAIGE, interviewed 14 people from Germany in 2026. Look for what many of them did before anyone hired them, and for whom this route is hard to follow. "EA" is effective altruism, and Studienstiftung is a German scholarship foundation.
+What was it like for people who got in? For a project at the German AI safety group SAIGE, a writer called Melanie interviewed 14 people who had lived in Germany and now work on AI safety. She published this in September 2026. Look for what many of them did before anyone hired them, and for whom this route is hard to follow. "EA" is effective altruism, and Studienstiftung is a German scholarship foundation.
 
 - [[../Lenses/Melanie - How 14 people got into AI safety from Germany|Germany's Got Talent: how 14 people got in, and what nearly stopped them (LessWrong)]]
 

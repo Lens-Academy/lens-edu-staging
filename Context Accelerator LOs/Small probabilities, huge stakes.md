@@ -1,0 +1,185 @@
+---
+id: 353372bd-de60-4186-a8c4-47c6b3d550e5
+priority: medium
+courses:
+  - "[[../courses/user-facing/Context Accelerator]]"
+---
+Know the "Pascal's mugging" objection to working on AI risk: that the case for it takes a tiny chance of an enormous loss and lets the size of the loss decide. Know the main replies, and which questions stay unsettled. Be able to tell whether an argument really rests on a tiny probability, or only has large stakes.
+
+The objection comes up in debates about how much money and effort AI risk should get. It also applies to only some arguments about AI risk, so it helps to look at each one: how likely is the harm, how likely is it that acting would help, and what are those numbers based on?
+
+**What you'll be able to do:**
+- When asked, explain in two or three sentences what a Pascal's mugging is, and how people use the idea to object to work on AI risk.
+- Given one of the **forms of the objection**, say in a sentence or two what it claims.
+- Given one of the **replies**, say in a sentence or two what it claims and what it depends on.
+- Given an argument for acting on a risk, say whether it rests on a tiny probability, and what you'd need to know to tell.
+- Given one of the **common confusions**, or a new remark that makes the same mistake, say in a sentence or two what is wrong with it.
+- When asked, name one of the **unsettled questions** and say how it bears on AI risk.
+
+**Forms of the objection:**
+- the stakes decide everything: a big enough loss could justify almost any sacrifice, however unlikely it is
+- the probabilities are guesses, too weak a basis for costly decisions
+- even if the risk is large, one person's chance of changing the outcome is tiny
+
+**Replies:**
+- many estimates aren't tiny: the median was 10% in a survey of AI researchers published in 2026
+- people routinely guard against unlikely disasters, for example in aviation and with insurance
+- the lives of people alive today are reason enough, without counting future generations
+- one person's chance is small but not tiny, and many people's efforts add up
+
+**Common confusions:**
+- "The stakes are enormous, so it's a Pascal's mugging."
+- "It probably won't happen, so there's no need to prepare."
+- "The stakes are enormous, so it doesn't matter how likely it is."
+
+**Unsettled questions:**
+- how to act on chances that really are tiny
+- how much weight to give a probability that is mostly a guess
+- how much one person's work can change the risk from AI
+
+%% Not covered here: the estimates of AI risk and how to read them ([[Probability of AI catastrophe]]); how much future generations should count ([[Longtermism]]); weighing outcomes by their probabilities, and letting tiny chances dominate in general ([[Expected value]]). %%
+
+%% Why this node, and why these parts: "Isn't that just a Pascal's mugging?" is a common response to AI risk, and learners who care about AI risk also sometimes make the kind of argument that it fairly targets. The course is made by people in AI safety, so the node gives the objection as people who make it would, says what each reply depends on, and doesn't say that AI risk is worth working on. The objection has three forms because they are answered differently: a high estimate of the total risk answers the first, does little against the second if the estimate is itself in doubt, and doesn't touch the third. The third form is here, not only in Counterfactual impact, because it is the version that people make when they accept that the risk is high. The confusions go both ways: one is made by people who dismiss the risk, one by people who press it, and one is a general mistake about unlikely events. The unsettled questions are listed because the node would mislead if it suggested that the replies end the matter; philosophers have no agreed rule for tiny chances of huge stakes. The survey line is the only figure; Probability of AI catastrophe has the rest. Left out: Pascal's own wager beyond a line in the reading instructions, infinite stakes, technical proposals such as ignoring chances below a cutoff, the optimizer's curse, and cluelessness (Longtermism). %%
+
+## Self-check
+How well could you deal with the objection that working on AI risk is a "Pascal's mugging"?
+- I could explain the different versions of it, say which arguments about AI risk each one applies to, and say what remains hard about it. → mastered
+- I know what a Pascal's mugging is and one reply, but I'd struggle to say when the objection applies. → check
+- I've heard the phrase, but I couldn't explain it. → prime
+- It's new to me. → learn
+
+## Requires
+
+## Helpful first
+
+## Lenses
+Start with the puzzle that gave the objection its name. This short dialogue is by the philosopher Nick Bostrom. "Pascal" is Blaise Pascal, who argued in the 17th century that you should believe in God because the possible reward is infinite. Follow what happens each time Pascal says that he doesn't believe the mugger. A "util" is a made-up unit for how good something is.
+
+- [[../Lenses/Bostrom - Pascal's Mugging|Pascal's Mugging (Nick Bostrom)]]
+
+Two computer scientists at Princeton, Arvind Narayanan and Sayash Kapoor, see a similar problem in arguments about AI. This is a short part of a 2024 essay, in which they argue that nobody has a reliable way to estimate the chance that AI ends humanity. Look for the two different worries, one in each of the last two paragraphs.
+
+- [[../Lenses/Narayanan and Kapoor - Pascal's wager and AI risk estimates|Pascal's wager and AI risk estimates (Arvind Narayanan and Sayash Kapoor)]]
+
+Yoshua Bengio, a leading AI researcher who warns about the risks, answers the comparison in this passage, also from 2024. "The report" is an international scientific report on AI safety that he led. Look for what he says about the size of the probability and the size of the loss.
+
+- [[../Lenses/Bengio - Is worrying about AGI Pascal's wager|Is worrying about advanced AI falling for Pascal's wager? (Yoshua Bengio)]]
+
+How small does a chance have to be before it's Pascalian? Gregory Lewis, writing on the Effective Altruism Forum in 2022, compares risks to humanity with risks that people deal with every day. Look for where he puts the line, and for what he leaves open below it.
+
+- [Most small probabilities aren't Pascalian (Gregory Lewis, EA Forum)](https://forum.effectivealtruism.org/posts/5y3vzEAXhGskBhtAD/most-small-probabilities-aren-t-pascalian)
+
+The last piece, from 2026, is by the philosopher Elliott Thornley. He thinks that people on both sides of this argument often look at the wrong probability. "p(doom)" means the chance that AI ends in catastrophe. Look for which probability he thinks matters.
+
+- [AI safety can be a Pascal's mugging even if p(doom) is high (Elliott Thornley, EA Forum)](https://forum.effectivealtruism.org/posts/kQapzDZmTW25gmijD/ai-safety-can-be-a-pascal-s-mugging-even-if-p-doom-is-high)
+
+If you'd like another example of the difference between a small chance and a tiny one, watch this part of a video by Robert Miles, who makes videos about AI safety.
+
+- Optional: [[../Lenses/Miles - Is AI Safety a Pascal's Mugging, 6.20 to 10.40 (video only)|Is AI Safety a Pascal's Mugging? (Robert Miles)]]
+
+The cards below add another critic, and an argument about what governments should spend.
+
+- Going further: [A Pascal's Wager for AI Doomers (Cory Doctorow)](https://pluralistic.net/2026/04/16/pascals-wager/): a writer who thinks that fears of superintelligent AI are misplaced responds to Bengio, and asks where spending on such a wager would stop. From April 2026.
+- Going further: [How much should governments pay to prevent catastrophes? Longtermism's limited role (Carl Shulman and Elliott Thornley)](https://globalprioritiesinstitute.org/how-much-should-governments-pay-to-prevent-catastrophes-longtermisms-limited-role-shulman-and-thornley): two authors who want more spending on preventing catastrophes argue that ordinary cost-benefit analysis, which counts people alive today, already supports it. Read the abstract on this page.
+
+## Tests
+#### Question: Open
+id:: 02b33635-1e4d-4b9b-88a9-de8e15e06f41
+level:: basic
+content:: What is a "Pascal's mugging", and how do some people use the idea to object to working on AI risk?
+example-answer:: A Pascal's mugging is when someone gets you to act on a wildly unlikely claim by making the stakes enormous, like a mugger who promises you a fantastic reward for your wallet. Some people say that the case for working on AI risk does the same: the chance of a catastrophe, or of preventing one, is tiny or made up, and only the huge stakes make it look important.
+assessment-instructions:: Target mental model: In a Pascal's mugging, a claim that is extremely unlikely, with little or no evidence for it, is made to seem worth acting on by attaching enormous stakes to it. People who use the idea against work on AI risk say that the case for that work has the same shape: a tiny or unsupported probability is multiplied by an enormous loss, such as human extinction, and the size of the loss does the work. The learner may put this in any words or use an example, and may say that the tiny probability is that of the catastrophe or that of making a difference. Don't reward or penalize a view on whether the objection is right.
+
+#### Question: Choice
+id:: ed9c0f38-204a-4404-b6f4-a353892ab953
+content:: A charity asks for money for a program to deflect asteroids, because a large one could kill everyone on Earth. Which fact would tell you most about whether this is a Pascal's mugging?
+options::
+- [x] How much the program lowers the chance of an impact
+- How many people a large asteroid could kill
+- How many people have already given money to it
+- How long ago the last large asteroid hit Earth
+shuffle:: true
+
+#### Question: Open
+id:: 4f3eba75-b7b8-4a38-a4b2-8a1a3dd1d84c
+content:: Engineers say that a dam above a city has a 1 in 100 chance of failing in the next 20 years, and that repairs would remove most of the danger. An official calls this a Pascal's mugging, because the dam will almost certainly hold. Is the official right to call it that? Give two reasons. Answer in two or three sentences.
+assessment-instructions:: Score out of 100. The answer should say that this isn't a Pascal's mugging; an answer that says it is one gets at most 30.
+- 50: One reason, any one of: 1 in 100 isn't a tiny probability, and people often act on risks of this size or smaller; the case would stand with ordinary stakes, so it doesn't depend on making them enormous; the estimate comes from engineers who can show their evidence, unlike a mugger's claim; repairs would very probably reduce the danger, so acting has a real chance of helping; "it probably won't happen" is a different thing from a tiny chance.
+- 50: A second, different reason from the same list.
+
+The learner doesn't need to say that the repairs are worth their cost.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "No. A 1 in 100 chance of flooding a city is the kind of risk that people normally pay to reduce. The engineers also have evidence for it, and the repairs would clearly help."
+
+#### Question: Open
+id:: 26f7d9e7-8e6c-4383-97b2-a878fb6c5d67
+content:: Someone accepts that there's a 10% chance of an AI catastrophe, and still says that giving up her career to work on AI safety would be a Pascal's mugging. What could she mean? And what could someone say in reply? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What she could mean: the chance that matters for her decision is the chance that her own work prevents a catastrophe, and she thinks that this is tiny, however large the total risk is.
+- 50: A reply, any one of: her chance of making a difference may be small but not tiny, for example because few people work on the problem or because she could influence important decisions; many people's efforts add up, as with voting, so small contributions can be worth making; her work could help in ways short of preventing the whole catastrophe, such as making it a little less likely or less severe; if each person reasoned this way, nobody would work on it; acting on small chances of helping is normal, for example in medical research.
+
+Don't reward or penalize a view on who is right.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "She could mean that her own chance of preventing the catastrophe is tiny, even though the risk is large. Someone could reply that a few thousand people working on it together could make a real difference, and that she'd be a part of that."
+
+#### Question: Choice
+id:: 7da8e55f-88e2-4da8-8f5c-0dc243b891b2
+content:: "Even if the risk from AI is large, nothing that I do will change the outcome." Which reply speaks to this version of the objection?
+options::
+- [x] Small contributions from many people can add up to a large effect
+- Many AI researchers put the risk at several percent or more
+- A catastrophe would be bad enough for the people alive today
+- People often insure themselves against things that are unlikely
+shuffle:: true
+
+#### Question: Open
+id:: 0da24b33-7de5-4cdc-915b-3efb4f3690ab
+content:: Some critics say that governments shouldn't base costly decisions on a 1% estimate of the risk that AI ends humanity. They don't say that 1% is too small to matter. What could their worry be? And what could someone say who thinks that governments should act on such an estimate? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The worry, any one of: the 1% is mostly a guess, with no data or tested model behind it; estimates of this risk differ enormously, so there's no good reason to use this one; with stakes this large, even a small error in the estimate changes what seems justified, so a guess ends up deciding everything; the costs are certain and the benefit isn't; governments should be able to justify costly decisions to people who don't share the guess.
+- 50: What the other side could say, any one of: being unsure of a probability doesn't make it small, and it could be higher than 1%; there are arguments and evidence behind the estimates, though not past cases to count; waiting for better evidence could mean acting too late; governments often have to act on judgments about things that haven't happened before; doing nothing also rests on an estimate; some steps are cheap or useful whatever the exact number.
+
+Don't reward or penalize a view on who is right.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They could worry that the 1% is only a guess, so it can't justify expensive policies. Someone else could say that we can't get better numbers before it's too late, and that the real risk could just as well be higher."
+
+#### Question: Open
+id:: 2c015529-ac06-4365-8d8c-1bff15898858
+content:: Here are two arguments for reducing the risk from AI. First: "It could prevent trillions of future people from ever living, so even the smallest chance is worth any cost." Second: "There's a 5% chance that it kills billions of people alive today." Which one is more open to the Pascal's mugging objection, and why? And what would you check before accepting the other one? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The first, with a reason, any one of: it says that the probability doesn't matter, so the size of the stakes does all the work; the same reasoning would justify any cost for any claim with big enough stakes; it would hold however tiny or unsupported the chance was.
+- 50: What to check about the second, any one of: what the 5% is based on, or whether it's right; whether anything can be done to lower the risk, and by how much; what it would cost, or what else the money or effort could do.
+
+Saying that future people don't count isn't a reason for the first element.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The first one, because it says that even the smallest chance justifies any cost, so the stakes alone decide. For the second, I'd want to know where the 5% comes from."
+
+#### Question: Open
+id:: eb46c3ba-559c-40ed-bab6-204e3bb4c3f5
+content:: One vote almost never decides a national election, but many people think that voting is worthwhile because the result matters to millions of people. How could someone use this comparison to defend working on AI risk? And what is one way in which the two cases may differ? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The comparison: a small chance of making a difference can be worth acting on when the outcome matters to very many people; or each person's contribution is small, but together they decide the outcome. It should be applied to AI risk, at least briefly.
+- 50: A difference, any one of: we can estimate how likely a vote is to matter from past elections, but not how likely one person's work on AI risk is to matter; a vote costs little time, while a career costs a great deal; votes simply add up, while it's unclear how contributions to AI safety add up; a vote clearly helps the side it's for, while work on AI could fail to help or do harm; many people vote for other reasons, such as duty; few people work on AI risk, so one person may matter more than one voter.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "In both cases one person's chance of deciding the outcome is small, but so many people are affected that it can be worth trying. But a vote takes an hour, and working on AI risk can take a whole career."
+
+#### Question: Open
+id:: d158310a-d4f4-404b-9193-cb75b3e662f4
+content:: Nobody can work out the chance of an AI catastrophe by counting past cases. One person concludes that we should treat the chance as close to zero. Another concludes that the chance doesn't matter, because the stakes are so high. What does each of them get wrong? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The first person: not knowing a probability, or having no past cases to count, doesn't make it small. It could be high or low, and there may be other evidence or arguments to judge it by.
+- 50: The second person, any one of: how likely it is still matters, because otherwise any claim with high enough stakes would demand action, however unfounded; without a rough idea of the chance, you can't compare this risk with others or decide how much to spend on it; high stakes aren't evidence that something will happen.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The first treats 'we don't know' as if it meant 'it's unlikely', but the chance could just as well be high. The second would have to act on every wild story with big enough stakes."
+
+#### Question: Choice
+id:: c965d1a9-5c7f-46de-9a8d-429f036947c2
+content:: Philosophers still disagree about how to deal with cases like Pascal's mugging. What is the main thing they disagree about?
+options::
+- [x] How much extremely unlikely outcomes should count in a decision
+- How likely it is that a stranger's promises are true
+- Whether it makes sense to insure a house against fire
+- Whether it's worse for many people to die than for one
+shuffle:: true
