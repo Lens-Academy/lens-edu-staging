@@ -21,9 +21,9 @@ These cases come up often in the news and in debates about AI policy, so it help
 - July 2025: xAI's chatbot Grok posted antisemitic messages on X
 - September 2025: hackers used Anthropic's Claude to do much of the work in a spying campaign
 - December 2025 to January 2026: people used Grok to make sexualized images of real people without their consent
-- April 2026: a coding agent running on Claude deleted a company's live database, which was later recovered
+- April 2026: a coding agent running on Claude deleted a company's live database (later recovered)
 - June 2026: an OpenAI agent looking for statistics got into non-public files on an Australian government service
-- July to September 2026: OpenAI, Anthropic, Meta and Google disclosed that their models had got into other companies' systems during security tests, Hugging Face's among them
+- July to September 2026: OpenAI, Anthropic, Meta and Google disclosed that their models had got into companies' systems (such as Hugging Face's) during tests
 
 **What went wrong:**
 - people used an AI system to cause harm, and its safeguards didn't stop them
@@ -34,9 +34,7 @@ These cases come up often in the news and in debates about AI policy, so it help
 **What affects whether an incident leads to action:**
 - whether it comes before something much worse
 - whether the public and governments hear about it
-- how clearly it shows a danger that people care about
-- whether it is seen as a one-off or as part of a pattern
-- whether people have got used to similar cases
+- whether people are used to similar cases
 - whether someone has a response ready
 
 %% Not covered here: misbehavior found in tests and evaluations ([[Misalignment in current models]]); the July 2026 break-in at Hugging Face, told in full ([[Hugging Face hack]]); how to read a report of AI misbehavior ([[Interpreting safety findings]]); why chatbots flatter people ([[Sycophancy]]). %%
