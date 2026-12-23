@@ -35,6 +35,9 @@ to:: is a messy, slow process with many bottlenecks.
 source:: [[../articles/carnegieendowment-the-ai-labor-debate-three-views-on-the-future-of-work]]
 from:: # The Excited ^the-excited
 to:: well-equipped to transition into different roles.
+
+#### Article
+source:: [[../articles/carnegieendowment-the-ai-labor-debate-three-views-on-the-future-of-work]]
 from:: Despite their differences, those who are excited generally believe
 to:: AI systems will enable the creation of new businesses that will also create many human jobs.
 
