@@ -14,4 +14,4 @@ to:: wonder if the parables could lead decision-makers astray.
 #### Article
 source:: [[../articles/post-is-this-how-the-world-ends-extinction-scenarios-are-taking-over-the-ai-debate]]
 from:: ## Fact-checking the future ^fact-checking-the-future
-to:: and they’re still racing full steam ahead.”
+to:: but the extinction scenarios presented there were “utterly ineffective.”
