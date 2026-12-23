@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand security mindset: the habit of asking how a plan or system could fail, or be made to fail, and not only how it's supposed to work. Know how it differs from what the AI researcher Eliezer Yudkowsky calls ordinary paranoia, which is blocking each failure that you can think of. Security mindset tries to make a plan depend on fewer things that could turn out to be false. Know two ways to apply it to your own plans: premortems and red-teaming.
+Understand security mindset: the habit of asking how a plan or system could fail, or be made to fail, and not only how it's supposed to work. Know how the AI researcher Eliezer Yudkowsky separates it from ordinary paranoia, which is blocking each failure that you can think of. As he describes it, security mindset also means making a plan depend on fewer things that could turn out to be false. Know two ways to apply it to your own plans: premortems and red-teaming.
 
 It's easy to check a plan by picturing it working. This habit helps you find the weak points in a safety proposal, or in a project of your own, while there's still time to change it. Know too why some people think it matters especially for AI, and why others doubt that computer security is a good model for work on AI.
 
@@ -67,7 +67,7 @@ Eliezer Yudkowsky, an AI researcher who thinks that advanced AI is very dangerou
 
 - [[../Lenses/Yudkowsky - Ordinary paranoia and removing assumptions|Security Mindset and Ordinary Paranoia (LessWrong)]]
 
-How can you do this with a plan of your own? The psychologist Gary Klein, who invented the premortem, explains how to run one with a team. Look for how it changes what people are willing to say. The study that he mentions is by his own group.
+How can you do this with a plan of your own? The psychologist Gary Klein, who developed the premortem, explains how to run one with a team. Look for how it changes what people are willing to say. The study that he mentions is by his own group.
 
 - [[../Lenses/Klein - The Pre-Mortem Method|The Pre-Mortem Method (Gary Klein, Psychology Today)]]
 
