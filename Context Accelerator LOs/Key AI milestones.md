@@ -100,7 +100,6 @@ assessment-instructions:: Score out of 100.
 - 50: A difference, any one of: a game has a clear winner or score, while success in business is harder to define; both players in Go see the whole board, while a business faces hidden information; a game can be simulated exactly on a computer, while markets and people can't; a game's rules are fixed, while a business's circumstances change.
 - 50: Why that makes the training harder to use, matching the difference named. For example: the system can't be told clearly whether it did well; it has to act on guesses about what it can't see; practice in an inaccurate simulation teaches the wrong things, and practice in the real world is slow or costly.
 
-Saying that AlphaGo also searched through moves is correct. An answer that says only that AlphaGo had a faster computer gets nothing for the second element.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Go can be simulated perfectly, so the program can practice millions of games on a computer. You can't simulate customers and competitors that well, so it couldn't get the same kind of practice."
 
