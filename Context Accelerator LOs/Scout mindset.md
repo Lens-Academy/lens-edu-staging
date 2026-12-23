@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the difference between scout mindset, which is wanting to see what's true, and soldier mindset, or motivated reasoning, which is wanting to defend what you already believe. "Scout" and "soldier" are the writer Julia Galef's terms. Be able to recognize both mindsets in examples, and know some questions that help people notice their own motivated reasoning.
+Know the difference between scout mindset, which is wanting to see what's true, and soldier mindset, or motivated reasoning, which is wanting to defend what you already believe, usually without noticing. "Scout" and "soldier" are the writer Julia Galef's terms. Be able to recognize both mindsets in examples, and know some questions that help people notice their own motivated reasoning.
 
 Many questions about AI can't be settled quickly by checking, and people with very different views have jobs, friendships or hopes that depend on the answer. It helps to be able to tell when someone is trying to find out what's true and when they're protecting a conclusion, whichever side they're on.
 
@@ -25,6 +25,7 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 - soldier: checking unwelcome evidence much harder than welcome evidence
 - soldier: stopping the search as soon as a welcome answer turns up
 - soldier: explaining away whatever doesn't fit
+- soldier: deciding first, then looking for reasons ("rationalization")
 - scout: looking for evidence that you're wrong
 - scout: telling people when they were right and you weren't
 
