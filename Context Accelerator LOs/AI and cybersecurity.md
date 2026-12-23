@@ -31,7 +31,7 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 - find serious flaws in widely used, well-tested software
 - break into a well-secured practice network that nobody was watching, in UK government tests
 - speed up familiar kinds of attack, more than create new ones
-- not yet threaten encryption immediately and widely, according to US security agencies
+- find weaknesses in some encryption, though with no immediate, widespread threat yet, according to US security agencies
 
 **Kinds of work:**
 - security at AI companies: protecting their models, and keeping AI agents within limits
