@@ -13,7 +13,7 @@ Researchers, funders and founders who worry about AI risk meet this question whe
 - Given a project, say which of the **ways safety work can speed up AI progress** could apply to it, and how.
 - Given a project, use the **questions to ask about a project** to say what you'd want to find out, and how the answer would matter.
 - Given one of the **points of disagreement**, say in a sentence or two what people on each side say.
-- Given a finding that could make AI both safer and more capable, give a reason to publish it, a reason not to, and an option in between.
+- Given a finding that could make AI both safer and more capable, give a reason to publish it and a reason not to.
 
 **Ways safety work can speed up AI progress:**
 - better products: AI that does what people want is also easier to sell

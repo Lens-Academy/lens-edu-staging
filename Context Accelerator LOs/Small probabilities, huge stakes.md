@@ -68,11 +68,11 @@ How small does a chance have to be before acting on it is like being mugged, or 
 
 - [[../Lenses/Lewis - Most small probabilities aren't Pascalian|Most small probabilities aren't Pascalian (Gregory Lewis, EA Forum)]]
 
-The objection can also be about the chance that the work succeeds. In 2012, Holden Karnofsky of the charity evaluator GiveWell explained why he wouldn't recommend the Singularity Institute (SI), an early AI safety group. He later helped to found the largest philanthropic funder of AI safety work. Look for the argument that he rejects, and who else he says rejects it.
+The objection can also be about the chance that the work succeeds. In 2012, Holden Karnofsky, then at the charity evaluator GiveWell, explained why he wouldn't recommend the Singularity Institute (SI), an early AI safety group. He later co-founded Coefficient Giving, the largest philanthropic funder of AI safety work, and now works at Anthropic, an AI company. Look for the argument that he rejects, and who else he says rejects it.
 
 - [[../Lenses/Karnofsky - But if there's even a chance|But if there's even a chance… (Holden Karnofsky)]]
 
-The last piece, from 2026, is by the philosopher Elliott Thornley. He disagrees with people who call AI safety a Pascal's mugging, and also with a common reply to them. "p(doom)" means the chance that AI ends in catastrophe. Look for which probability he thinks matters, and what his own estimate of it is based on.
+The last piece, from 2026, is by the philosopher Elliott Thornley, who works on AI safety himself. He disagrees with people who call AI safety a Pascal's mugging, and also with a common reply to them. "p(doom)" means the chance that AI ends in catastrophe. Look for which probability he thinks matters, and what his own estimate of it is based on.
 
 - [[../Lenses/Thornley - AI safety can be a Pascal's mugging|AI safety can be a Pascal's mugging even if p(doom) is high (Elliott Thornley, EA Forum)]]
 
