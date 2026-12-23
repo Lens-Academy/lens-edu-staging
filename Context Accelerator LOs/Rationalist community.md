@@ -130,36 +130,14 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 7e42e9b7-32af-4d78-9d19-16b725e458d8
-content:: Early arguments about AI risk, many of them by rationalists, were often long chains of abstract reasoning. Critics say that the authors were too confident in them. Why can a long chain of reasoning be less reliable than it seems? And why might people who worried about AI in the 2000s have relied on such arguments anyway? Answer in two or three sentences.
+id:: 52db717f-b005-405f-a996-7bfd5a943f9a
+content:: After reading a new study, a colleague who spends a lot of time on LessWrong says: "I've updated a bit towards AI agents being risky." What does your colleague mean? And how is that different from saying "I've changed my mind: AI agents are risky"? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why it can be unreliable, any one of: every step has to hold, so even small doubts about each one add up; a mistake in one step can go unnoticed and carry through to the conclusion; nothing in the chain has been tested against real systems; it may rest on analogies or assumptions that don't fit the AI that actually gets built; an argument can feel convincing because it's detailed or clever.
-- 50: Why they relied on it anyway, any one of: there were no highly capable AI systems to run experiments on; the worry was about future systems, so it had to be reasoned about in advance; waiting for evidence could mean waiting until it was too late; few people were studying the question, so there was little research to draw on.
-
-Don't reward or penalize a view on whether the arguments were right.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If each step is a bit uncertain, the conclusion is much less certain, and it's easy to miss a mistake. But in the 2000s there was no advanced AI to test, so reasoning was most of what they had."
-
-#### Question: Open
-id:: 206d89a6-baa4-4fba-b6c7-969a0b8a976c
-content:: Rationalists share many terms of their own, such as "p(doom)" for someone's estimate of the chance of an AI catastrophe, and "updating" for changing how likely you think something is. How do shared terms like these help people who know them? And how could using them cause problems for AI safety work? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: How they help, any one of: people can refer to an idea without explaining it each time; discussion goes faster; a term can name something precisely that ordinary words blur; it makes it easier to notice or remember the idea.
-- 50: How they could cause problems, any one of: newcomers or experts from other fields can't follow, or feel that they don't belong; lawmakers or the public may misunderstand or not take the message seriously; the field may miss ideas and criticism from people it puts off; people may use a term without thinking about what it means, or assume that others mean the same by it; it can make the field look like a closed group.
+- 50: What it means: the study made the colleague think it somewhat more likely than before that AI agents are risky, or somewhat more confident of it. Any wording of this counts.
+- 50: The difference, any one of: "updating" is about a change in how likely or how sure, while changing your mind means going from one view to another; the colleague may still think that agents probably aren't risky, or may have thought before that they were; it treats belief as a matter of degree, not as yes or no; it suggests that the study was one piece of evidence and didn't settle the question.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They save time, because nobody has to explain the idea again. But lawmakers or researchers from other fields may not understand them, or may decide that the field isn't for them."
-
-#### Question: Open
-id:: bfd4b4ea-f4cf-4d7c-8998-20f885c53c9d
-content:: Some people compare the rationalist community to a cult, and others say that the comparison is wrong. Give one thing that each side can point to. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Something that people who make the comparison point to, any one of: a few leaders or writers are admired and deferred to; members share founding texts, terms and beliefs that set them apart; many believe that the future of humanity is at stake and that they can help to save it; some members live, work and socialize mostly with each other; some small groups in or around the community became closed, controlling or harmful.
-- 50: Something that people who reject it point to, any one of: there is no single leader or organization in charge, and people can come and go; members openly disagree with each other and with well-known writers; most of what happens is ordinary, such as reading, discussion and social events; the harmful groups were small, and some had cut themselves off from the rest; other communities have harmful groups too; shared terms and texts are normal for any subculture.
-
-Don't reward or penalize a view on who is right.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Those who make the comparison can point to the admiration for a few leaders and to some small groups that harmed their members. Those who reject it can say that nobody is in charge and that members argue with each other in public all the time."
+A passing answer could be: "The study made them think it's a bit more likely that AI agents are risky. They haven't necessarily switched sides: they may still think that agents are probably fine, only with less confidence."
 
 #### Question: Open
 id:: c3198c3e-adbb-4b16-8780-12a7f2a38d8d
