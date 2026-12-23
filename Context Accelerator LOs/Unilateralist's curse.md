@@ -15,7 +15,7 @@ In AI safety, one person or group can often publish a finding, release a model o
 - Given someone who is thinking of acting alone, suggest one of the **things that can help**, and say how.
 - Given a step that others could have taken but didn't, say what their holding back may tell you, and what else could explain it.
 - Given a person who is told not to act alone, use the **reasons to act although others hold back** to say how far the advice fits.
-- Given a group in which any one member can block a step, say how this can go wrong.
+- When asked, say what can be lost when people hold back too easily, or when any one person can block a plan.
 
 **Signs that the curse applies:**
 - several people or groups could each take the step
@@ -31,7 +31,7 @@ In AI safety, one person or group can often publish a finding, release a model o
 
 **Reasons to act although others hold back:**
 - they hold back for reasons that have nothing to do with whether it's a good idea
-- you know something important that they don't
+- you've checked, and you know something important that they don't
 - the step is small, or easy to undo
 - waiting would do serious harm
 
