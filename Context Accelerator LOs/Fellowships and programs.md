@@ -59,7 +59,7 @@ MATS is one of the best-known full-time fellowships. This post from January 2026
 
 - [Applying to MATS: What the Program Is Like, and Who It's For (EA Forum)](https://forum.effectivealtruism.org/posts/qduQMowz9jwWExRDq/applying-to-mats-what-the-program-is-like-and-who-it-s-for)
 
-What is it like for someone who isn't technical? Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what he got from his mentor, from the staff and from the other fellows.
+What is it like for someone who isn't technical? Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what the mentor, the staff and the other fellows each contributed.
 
 - [My reflections on doing a research fellowship (EA Forum)](https://forum.effectivealtruism.org/posts/zoT8AxzEnjWruFCgE/my-reflections-on-doing-a-research-fellowship)
 

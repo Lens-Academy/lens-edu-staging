@@ -1,20 +1,9 @@
 ---
 id: '88e4d310-8bbf-4023-b367-6eaa339a9834'
-title: "How to investigate your career uncertainties: cheap tests and review points"
-reading_minutes: 3
+reading_minutes: 1
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node Getting into the field (Nodes 13, lens swap): Benjamin Todd's article for 80,000 Hours (May 2021), article only. Shows "How to investigate your key uncertainties" up to the end of the ladder of tests, "How long to spend investigating", and "Set review points". Leaves out the rest, and the lines that send readers to the workbook. %%
-
-#### Article
-source:: [[../articles/todd-how-to-investigate-your-career-uncertainties-and-make-a-judgement-call]]
-from:: ### How to investigate your key uncertainties ^how-to-investigate-your
-to:: because it means both parties will make an effort to quickly assess your fit.
-
-#### Article
-source:: [[../articles/todd-how-to-investigate-your-career-uncertainties-and-make-a-judgement-call]]
-from:: ### How long to spend investigating ^how-long-to-spend
-to:: so it could easily be worth spending months researching that decision.
+%% Created 23 December 2026 for the Context Accelerator node Getting into the field (Nodes 13, lens swap): Benjamin Todd's article for 80,000 Hours (May 2021), article only. Shows "Set review points" and what to do at one. Leaves out the rest, and the lines that send readers to the workbook. The review of the same day removed the part on cheap tests, which a Probably Good lens now covers, so the file name is broader than what it shows. %%
 
 #### Article
 source:: [[../articles/todd-how-to-investigate-your-career-uncertainties-and-make-a-judgement-call]]
