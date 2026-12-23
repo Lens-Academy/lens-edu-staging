@@ -59,7 +59,7 @@ How well do you know where US political parties and interest groups stand on AI?
 ## Helpful first
 
 ## Lenses
-In the November 2026 elections, Democrats won control of both chambers of Congress, the House of Representatives and the Senate, from January 2027. The president, Donald Trump, is a Republican. 
+In the November 2026 elections, Democrats won control of both chambers of Congress, the House of Representatives and the Senate, from January 2027. The president, Donald Trump, is a Republican.
 
 The first reading is from just before those elections. Two Newsweek reporters scored every member of Congress on AI, from 1 ("skeptic", who wants more limits) to 5 ("booster", who wants fast progress and few rules). Look for where the parties agree and where they don't. "Smith" is a pollster. The bill on electricity costs that the House passed later failed in the Senate: Republicans voted for it, and most Democrats voted against it, saying that it was too weak.
 
