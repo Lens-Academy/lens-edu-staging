@@ -68,7 +68,6 @@ If you wonder whether extra work always adds less as more people join in, read t
 
 The card below shows a funder using the framework.
 
-- Going further: [[../Lenses/Vaintrob - Pitfalls in importance, tractability and neglectedness estimates (outline)|ITN 201: pitfalls (EA Forum)]]: Lizka Vaintrob's 2025 outline of four ways in which these comparisons mislead, with advice on each. It's written for people who already use the framework. A "BOTEC" is a back-of-the-envelope calculation.
 - Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why the foundation he led, now called Coefficient Giving, would make AI risk a priority. The lens shows the opening, which sums up his reasons.
 
 ## Tests
