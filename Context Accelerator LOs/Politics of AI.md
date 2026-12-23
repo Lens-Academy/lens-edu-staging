@@ -43,10 +43,6 @@ Laws about AI risk need support from politicians, and so far a politician's part
 - groups funded by an AI company and other donors: campaign for stronger safeguards
 - unions, civil liberties and AI safety groups: often oppose overriding state laws
 
-**Examples from outside the US (2026):**
-- European Union: the largest center-right and center-left groups voted together to delay AI rules
-- United Kingdom: lawmakers from several parties want superintelligence banned; the government disagrees
-
 %% Not covered here: what US measures do once they are made ([[US AI policy]]); what polls say ([[Public opinion on AI]]); whether talk of AI risk serves AI companies ([[AI risk as hype]]). %%
 
 %% Why this node, and why these parts: Learners who want to do anything about AI policy, or just follow it, need to know where the parties stand, and many expect AI to divide them as other issues do. The proposals come from each side's own document from 2026, in the same number of items, with one item for what they share. The divisions are one list, because each of the three runs through both parties; a list per party made it look as if only Republicans disagree about state laws and safety, and only Democrats about data centers. "Republicans" in the proposals means the White House and House Republican leaders, who endorsed the White House's framework; "Democrats" means the House Democratic leadership. The issues are listed because AI reaches politics through them more than through catastrophic risk; polls are left to Public opinion on AI. AI companies are one item without names, because OpenAI, Google and Anthropic have each proposed that federal law override some state laws, on different terms; the notes have the details. The campaign groups are described and not named, since learners need the kinds and what they want; the story path names the two largest networks and gives amounts, on the same measure for both, which aren't tested. Outside the US there is one example and no list, since most of the politics that affects the leading developers is American; the UK bill was chosen because it is about superintelligence itself and has supporters in several parties. Left out: the European Parliament's vote to delay AI rules (the delay is in EU AI Act), names of politicians, who won which race and whether the money worked, forecasts about the next Congress, presidential candidates, the use of AI in campaigns, federal purchasing and the dispute between the government and Anthropic, and China, where one party rules and the politics is of another kind (China's AI policy). %%
@@ -96,7 +92,6 @@ The second is about the president's December 2025 order against state AI laws: h
 The card below shows an alliance across parties.
 
 - Going further: [[../Lenses/Safriet - Bannon and Sanders against AI companies|The AI Bogeyman Brings Steve Bannon and Bernie Sanders Together (National Review)]]: a conservative magazine reports on a former adviser to President Trump and a left-wing senator who both want AI companies regulated, from September 2026.
-- Going further: [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]: the case for the bill, and why the government and a Conservative lawmaker oppose it, from September 2026.
 
 ## Tests
 #### Question: Open
