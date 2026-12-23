@@ -1,0 +1,192 @@
+---
+id: 03390634-cd70-4c25-9141-3d47fb84a398
+priority: medium
+courses:
+  - "[[../courses/user-facing/Context Accelerator]]"
+---
+In AI safety, "having an inside view" of a question usually means that you've thought through the reasons and reached a view of your own. (In forecasting, "inside view" means something else.) Know the difference between your own impression and your all-things-considered view, which also takes into account what other people believe. Know when it makes sense to defer, which means relying on someone else's judgment, when to work a question out yourself, and how to begin.
+
+Nobody has time to check everything they believe about AI, and the experts disagree. If you keep track of what you've worked out and what you've taken from others, you can tell people what your view rests on, and choose which questions are worth your own time.
+
+**What you'll be able to do:**
+- When asked, say in a sentence or two how your own impression of a question differs from your all-things-considered view.
+- Given one of the **key ideas**, say in a sentence what it means.
+- Given a conversation or a decision, say which of the two views to share or act on, and why.
+- Given a view that many people share, say how much their agreement tells you, and what you'd ask them to find out.
+- Given a person and a question, use the **reasons to defer** and the **reasons to work it out yourself** to say how far they should rely on others.
+- Given a claim about AI, use one of the **ways to build your own view** to make a start on it.
+
+**Key ideas:**
+- inside view, in AI safety: your own view, worked out from the reasons
+- inside view, in forecasting: a prediction based on the details of a case
+- independent impression: what you'd believe if you left out what others believe, but not their reasons
+- all-things-considered view: what you believe after also weighing others' views
+- information cascade: people adopt a view because others hold it, so it looks better supported than it is
+
+**Reasons to defer:**
+- others know much more about the question than you do
+- you're new to the subject
+- you need a good answer more than a deep understanding
+- your time is better spent on something else
+
+**Reasons to work it out yourself:**
+- your work depends on understanding the question
+- new evidence keeps arriving, and you need to know what it changes
+- it's unclear whose judgment to rely on
+- the people around you all rely on the same few sources
+
+**Ways to build your own view:**
+- break a big claim into smaller ones
+- mark which parts you're taking on trust
+- make sure you understand someone's view before you judge it
+- talk to people who disagree, and find out where you differ
+- start with the questions that matter most for your work
+
+%% Not covered here: the inside view in forecasting ([[Inside vs. outside view]]); how to find what a disagreement turns on ([[Finding cruxes]]); what experts think about AI risk ([[Expert opinion on AI]]); when to hold back from a risky action because others disagree ([[Unilateralist's curse]]). %%
+
+%% Why this node, and why these parts: People who work on AI risk are often told to "form an inside view", and the phrase also has an older meaning in forecasting, so the node starts by saying which one is meant. The core is the distinction between your own impression and your all-things-considered view, because it settles a common worry: you can say what you think and still give weight to people who know more. Information cascades explain why it matters to a group. Reasons to defer and reasons to work it out yourself have four items each, on purpose: deferring is often the sensible thing, and the node shouldn't suggest that people who rely on others are thinking less well. The ways to build a view are mostly Neel Nanda's advice from 2022, reduced to steps that others would also accept. Left out: deferring to a boss or an organization, which is about coordination more than belief; formal results on disagreement between equals; which experts on AI are right; and Nanda's opinion that inside views are overrated, which is in his piece and given there as his. %%
+
+## Self-check
+How well do you know when to rely on other people's judgment about a question, and how to form a view of your own?
+- I could explain to someone else how to weigh their own impression against what others think, and for the big questions about AI I can say which of my beliefs I've worked out and which I've taken from others. → mastered
+- I know the difference between my own impression and my overall view, but I'm often unsure when to defer. → check
+- I've heard people talk about "inside views" or "deferring", but I couldn't explain what they mean. → prime
+- It's new to me. → learn
+
+## Requires
+
+## Helpful first
+
+## Lenses
+MATHESON
+
+What do you tell other people when your own thinking points one way and most of the experts point the other? This short post by Michael Aird, written in 2021 when he did research on risks to humanity's future, gives a name to each of the two views. Look for which one he shares with others and which one he uses for decisions. "Peer disagreement" means that people whose judgment you respect see it differently.
+
+- [[../Lenses/EA Intro - Independent Impressions|Independent impressions (EA Forum)]]
+
+What happens in a group that doesn't keep the two apart? Sam Clarke wrote this post in 2022 about AI timelines, which are estimates of when very advanced AI will arrive. He says that he suspects this is happening, and doesn't claim to have shown it. Look for what he asks people to say when they give a date. The survey that he mentions is over.
+
+- [[../Lenses/Clarke - Say who you're deferring to on AI timelines|When reporting AI timelines, be clear who you're deferring to (EA Forum)]]
+
+So when should you defer? In these extracts from 2022, the researcher Owen Cotton-Barratt says why it's useful and lists the situations in which he recommends it. A "paradigm" here is a subject with agreed ways to measure progress.
+
+- [[../Lenses/Cotton-Barratt - When to defer to other people's judgment|Deferring (LessWrong)]]
+
+How do you start on a view of your own? Neel Nanda, who studies how AI models work on the inside, wrote this advice in 2022 for people in AI safety. It's one researcher's opinion: he thinks that inside views are often overrated, and he links a reply that disagrees with parts of this. Look for who he thinks can do without one, and for the example at the end, where he splits one big claim into four. A "gears-level model" is an understanding detailed enough to show how the parts fit together.
+
+- [[../Lenses/Nanda - Why inside views are overrated and how to start one|Concrete Advice for Forming Inside Views on AI Safety (AI Alignment Forum)]]
+
+The cards below show one person deciding whom to trust, and give you some exercises.
+
+- Going further: [[../Lenses/englander-epistemic-modesty-and-how-i-think-about-ai-risk|Epistemic modesty and how I think about AI risk (LessWrong)]]: Aryeh Englander, who was doing a PhD on AI risk in 2022, explains why he gives other people's judgment a lot of weight, and what makes it hard to say who the experts are.
+- Going further: [[../Lenses/nanda-concrete-advice-for-forming-inside-views-on-ai-safety|Concrete Advice for Forming Inside Views, in full (AI Alignment Forum)]]: the rest of Nanda's post, with four short exercises. Start at "Exercise 1: Practice Zooming In!".
+
+## Tests
+#### Question: Open
+id:: 81bc3b7c-e1ee-44b4-83d3-2f8eb86bd331
+level:: basic
+content:: What is the difference between your own impression of a question and your all-things-considered view of it?
+example-answer:: My own impression is what I'd believe going only by the evidence and arguments that I know, including other people's arguments. My all-things-considered view also takes into account what other people believe and how good their judgment is, so it can differ from my own impression.
+assessment-instructions:: Target mental model: Your own impression (or "independent impression") is what you'd believe on the basis of the evidence and reasons you know, leaving out the fact that other people believe something else. Reasons that you learned from other people can be part of it. Your all-things-considered view also gives weight to what others believe and how far you trust their judgment on the question. The two can differ, for example when most people who know more than you disagree with you.
+
+#### Question: Choice
+id:: b0ce2491-909b-41bf-8ac4-09152cefd19a
+content:: Priya has worked through the arguments, and her own impression is that a new safety method will work. A researcher whom she respects thinks that it won't. Which of these should change her own impression, and not only her all-things-considered view?
+options::
+- [x] He shows her that one step in her argument doesn't hold
+- He says that he has studied methods like this for ten years
+- He says that nearly everyone on his team agrees with him
+- He says that he's 95% sure that the method won't work
+shuffle:: true
+
+#### Question: Choice
+id:: 7f5ff361-c2e6-418c-97d5-d9d7ec64b6fa
+content:: Four people want to know when AI will be able to do most office jobs. For whom does it make the most sense to rely on published expert estimates, without working out a view of their own?
+options::
+- [x] A city planner who needs a rough range for one line of a budget
+- A researcher who is choosing which forecasting method to improve
+- An adviser who tells ministers what each new AI result changes
+- A writer whose book is about why the experts' estimates differ
+shuffle:: true
+
+#### Question: Choice
+id:: a7f34829-7fa4-412f-8aac-eb33b8592079
+content:: Four people are asked why they think that advanced AI will be hard to control. In the sense used in AI safety, whose answer shows that they have an inside view?
+options::
+- [x] "I went through the main argument, and I think that three of its four steps hold."
+- "I work at an AI company, and people there tell me things that aren't public."
+- "I follow five leading researchers, and four of them think it will be hard."
+- "I've felt sure of it for years, and nobody has been able to change my mind."
+shuffle:: true
+
+#### Question: Open
+id:: e0977f79-039d-47aa-9652-4a5f8aef9c69
+content:: At a conference, thirty people tell you that they expect AI to match humans at most work by about 2035. Later you learn that nearly all of them took the date from the same two reports. How does this affect how much their agreement tells you? And what could you have asked them at the conference to find this out? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: Says that their agreement tells you much less than thirty separate judgments would, because it mostly repeats what two reports say. Accept also: it's closer to two opinions than to thirty. Adding that the reports may still be good evidence, or that some people may have checked them, is fine. An answer that says the agreement shows nothing at all, or that the date must be wrong, gets 30.
+- 40: A question that would bring this out, any one of: how they arrived at the date; whether they worked it out themselves or took it from someone; whose estimate they're relying on; what they think of the reasons behind it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It tells me far less, since it's really two reports being repeated and not thirty people working it out. I could have asked each of them where their date came from."
+
+#### Question: Open
+id:: 2ed15428-0bd9-400a-88f8-28552e1bdbca
+content:: Sam has studied a problem in AI safety, and to him it looks easy to solve. Most researchers who have worked on it for years think it's hard. On Monday, his study group asks what he makes of the problem. On Tuesday, he has to decide whether to spend three years on a project that will fail if the problem is hard. How should he answer the group, and what should he base his decision on? Give a reason for each. Answer in three or four sentences.
+assessment-instructions:: Score out of 100.
+- 50: The group: he should tell them his own impression, that it looks easy to him, with a reason, any one of: the group learns something it wouldn't hear if everyone repeated the experts; others can check his reasons or show him his mistake; he can find out whether he has noticed something new. It's good, but not required, to add that most researchers disagree.
+- 50: The decision: he should also give weight to what the researchers think, and so not count on the problem being easy, with a reason, any one of: they know more about it, so his impression may well be wrong; a mistake would cost him three years. Doesn't count if he should go by his own impression alone. Accept an answer in which he still takes the project after weighing their view.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "He should say that it looks easy to him and why, so that the others can test his reasons. For the decision, he should take into account that people who know the problem better think it's hard, because he could easily be the one who's wrong and lose three years."
+
+#### Question: Open
+id:: a7e8fde7-b16d-42f4-ad1b-c994e3c4ae1b
+content:: Rosa runs the finances of an AI safety charity. She says: "I haven't worked out for myself how likely an AI catastrophe is. I rely on several researchers who have studied it and who don't all agree with each other, and I get on with my job." How reasonable is this? Give one reason. Then describe a change in her work that would make it more important for her to form a view of her own. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Says that it's reasonable, or largely reasonable, with a reason, any one of: they know much more about it than she does; her work doesn't depend on understanding the question in depth; working it out would take a lot of time that she can use better; she relies on several people who disagree, so she isn't just taking one person's word. Doesn't count if it says that she shouldn't work in AI safety without a view of her own.
+- 50: A change that would make her own view matter more, any one of: she has to decide which projects or research the charity supports; she has to explain or defend the case for its work to others; she starts doing research; she has to judge what new evidence means for its plans. Any change in which her work depends on understanding the question counts.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's reasonable: they've studied it, and she can do the accounts well without settling it herself. If she had to choose which research to fund, she'd need to understand the question better."
+
+#### Question: Open
+id:: dfd2224e-5b88-4ac3-86d5-db762348febd
+content:: Dana believes that a certain way of testing AI models is reliable, because an expert whom she trusts said so. She never learned his reasons. Now a surprising result about the test is in the news, and she can't reach him. Why is it hard for her to tell whether the result should change her mind? And how would it be easier if she knew his reasons? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it's hard, any one of: she doesn't know what his judgment rests on, so she can't tell whether the result affects it; she can't tell whether he already knew about this kind of result and took it into account.
+- 50: How knowing his reasons would help: she could check whether the result contradicts one of them, or leaves them all standing. Accept also: she could see whether his reasons already allow for results like this.
+
+One answer that makes both points together gets full marks. An answer that says only that she isn't an expert gets 20.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "She doesn't know what his opinion was based on, so she can't tell if the news undermines it or if he had already allowed for it. If she knew his reasons, she could check whether the result goes against any of them."
+
+#### Question: Open
+id:: 0c465560-8a71-426e-a820-bf6a4917da8a
+content:: You want your own view on this claim: "It's worth spending more public money on making AI safe." Name three smaller claims that it depends on. Then pick one that you'd take on trust for now, and say whose judgment you'd rely on for it. Answer in three or four sentences.
+assessment-instructions:: Score out of 100.
+- 60: Three different smaller claims that the big claim plausibly depends on, 20 each. For example: AI could cause serious harm; the harm won't be prevented anyway, for example by companies; there's useful work that more money would pay for; public money is a good way to pay for it; it would do more good than spending the money on something else. A claim that only repeats the big claim in other words doesn't count.
+- 40: Names one of them and a person or group with relevant knowledge of that particular claim, such as researchers who test AI models, for a claim about what AI can do, or economists, for a claim about public spending. A general answer such as "experts" gets 20.
+
+The learner may reject the big claim; don't reward or penalize a view on it.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It depends on AI being able to cause serious harm, on companies not preventing that by themselves, and on there being good projects that need the money. I'd take the last one on trust from people who review grant applications in the field."
+
+#### Question: Open
+id:: 02e0a72f-5ae8-468c-a5fb-9ba870208823
+content:: A student wants to work on AI safety. She decides not to start on anything until she has her own well-founded view on when advanced AI will arrive, how hard it will be to make safe, and what governments should do. Give one problem with this plan, and suggest a better one. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A problem, any one of: these are very large questions, and nobody is an expert in all of them, so she may never start; people can do useful work while they rely on others for some of these questions; she'd miss what she could learn by doing the work.
+- 50: A better plan, any one of: start on something and let her views develop along the way; form a view on the question that matters most for her work, and defer on the others for now; start with rough views and improve them.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Each of those questions could take years, so she might never begin. She could start on a project, work out her own view on the part it depends on, and rely on others for the rest."
+
+#### Question: Open
+id:: 9ee4993e-0bdb-44b2-a279-e3e373660851
+content:: You need a rough answer to a question about AI, and you don't have time to study it. The people who have studied it are split into two groups that disagree, and all the ones you know personally are in the same group. Why would it be a mistake to take the answer of the people you know? And what could you do in the time you have? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it would be a mistake: knowing them has nothing to do with whether they're right, or it leaves out the other group, whose members have also studied the question. Accept also: people who know each other may share the same sources or influence each other, so their agreement counts for less.
+- 50: Something to do in the time available, any one of: use a range or a middle answer that gives weight to both groups; find out what the two groups disagree about, and see which side of that seems more plausible; look for a summary by someone outside both groups; ask someone in the other group, or ask the people you know for the best case against their view; look at which group has judged similar questions well; act in a way that works out acceptably whichever group is right.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Which group I happen to know says nothing about which one is right. I could use a range that covers both answers, or look up what exactly they disagree about."
