@@ -23,10 +23,5 @@ to:: which alignment research has been risk-reducing vs risk-increasing overall.
 
 #### Article
 source:: [[../articles/koehler-should-you-work-at-a-frontier-ai-company-career-review]]
-from:: We’ve heard the argument that because so many people apply to work at AI companies
-to:: there’s a strong common-sense moral case for avoiding doing it yourself.
-
-#### Article
-source:: [[../articles/koehler-should-you-work-at-a-frontier-ai-company-career-review]]
 from:: But for the _vast_ majority of jobs at frontier AI companies
 to:: enough to feel _awesome_ about them being a force for good.
