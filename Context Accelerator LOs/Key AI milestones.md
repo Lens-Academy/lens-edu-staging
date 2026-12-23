@@ -17,15 +17,15 @@ People often mention these events when they discuss how fast AI is moving and wh
 **Milestones:**
 - 1997, Deep Blue: IBM's chess computer beats world champion Garry Kasparov in a match
 - 2012, AlexNet: a neural network wins an image-recognition contest by a wide margin
-- 2016, AlphaGo: a DeepMind program beats Lee Sedol, one of the world's best Go players
+- 2016–17, AlphaGo and AlphaZero: DeepMind's programs beat a top Go player, then learn several games through self-play
 - 2017, the transformer: Google researchers publish the network design that most language models now use
-- 2017, AlphaZero: a DeepMind program learns chess, shogi and Go by playing against itself
 - 2020, GPT-3: a language model does many tasks after seeing a few examples in its prompt
 - 2020, AlphaFold 2: a DeepMind system predicts many proteins' shapes about as accurately as lab experiments
 - 2022, ChatGPT: OpenAI releases a chatbot that millions of people start using within weeks
-- 2024, o1: OpenAI releases a model trained to reason step by step before it answers
-- 2025–26, coding agents: AI systems start doing hours' worth of programming work on their own
-- 2026, mathematics: AI systems produce computer-checked proofs of famous open problems
+- 2023, GPT-4: OpenAI's next model does well on many professional and academic exams
+- 2024, reasoning models: starting with OpenAI's o1, models are trained to reason step by step before answering
+- 2025–26, coding agents: AI systems start completing programming tasks that take people hours
+- 2025–26, mathematics: AI systems reach gold-medal level at the olympiad, then produce computer-checked proofs of open problems
 
 **What was behind the advances:**
 - more computing power
@@ -35,7 +35,7 @@ People often mention these events when they discuss how fast AI is moving and wh
 
 %% Not covered here: what AI can do now ([[Current AI capabilities]]); why more computing power leads to better AI ([[Scaling laws]]); events in AI safety ([[History of AI safety]]). %%
 
-%% Why this node, and why these parts: Learners hear these events mentioned as if everyone knew them ("another AlphaGo moment", "since ChatGPT"), so the node gives a short dated list with plain descriptions. Knowing what each one didn't show is an ability because milestones are often used to claim too much or too little. The contrast with Deep Blue is there because it makes the change since 2012 easy to see: from rules and search designed by people to systems that learn. What was behind the advances is one short list, because the compute story belongs to Scaling laws and Growth in training compute. Its last item is there because computing power and data don't explain everything: the transformer and reinforcement learning were new ideas, and AlphaFold 2 was designed for one problem. AlphaFold 2 was added to the scope note's list, since a reader would expect it. GPT-4 (2023), image generators, DeepSeek-R1 and the 2025 olympiad results were left out to keep the list near ten: each continues something already on it. The 2026 mathematics item names no single proof, because the results differ in how well mathematicians have understood them. %%
+%% Why this node, and why these parts: Learners hear these events mentioned as if everyone knew them ("another AlphaGo moment", "since ChatGPT"), so the node gives a short dated list with plain descriptions. Knowing what each one didn't show is an ability because milestones are often used to claim too much or too little. The contrast with Deep Blue is there because it makes the change since 2012 easy to see: from rules and search designed by people to systems that learn. What was behind the advances is one short list, because the compute story belongs to Scaling laws and Growth in training compute. Its last item is there because computing power and data don't explain everything: the transformer and reinforcement learning were new ideas, and AlphaFold 2 was designed for one problem. AlphaFold 2 was added to the scope note's list, since a reader would expect it. GPT-4 is there because later models are still compared with it, and because its exam results are often used to claim too much. AlphaGo and AlphaZero share an item, as in the scope note, to make room for it. Image generators and DeepSeek-R1 were left out to keep the list near ten. OpenAI has four items because its models were the first of their kind to be widely noticed; reasoning models, coding agents and mathematics are named by kind, since several companies built them. The mathematics item names no single proof, because the results differ in how well mathematicians have understood them. %%
 
 ## Self-check
 How well do you know the main milestones in AI since the 1990s?
