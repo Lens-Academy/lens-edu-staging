@@ -55,6 +55,7 @@ You don't have to read these in one go. It's fine to skip parts, take a break or
 Start with a page on upsetting news from Mind, a mental health charity in England and Wales. Look for the feelings that it lists, what it suggests for reading the news, and what it says about taking action. You can skip the box on the cost of living and the list of places to volunteer. The services it names are in the UK, but the advice applies elsewhere too.
 
 - [How to cope with upsetting events in the news (Mind)](https://www.mind.org.uk/information-support/tips-for-everyday-living/coping-with-upsetting-events-in-the-news/)
+
 Next, a page from the NHS, the UK's public health service, on stress at work and on burnout. Look for how the two differ, and which of the suggestions are about changing the work itself. A "GP" is a family doctor.
 
 - [Work-related stress (NHS)](https://www.nhs.uk/every-mind-matters/lifes-challenges/work-related-stress/)
@@ -62,8 +63,6 @@ Next, a page from the NHS, the UK's public health service, on stress at work and
 What does this look like for someone who works on problems like AI risk? Helen Toner, who works on AI policy, gave this talk at an effective altruism conference; it was published in 2020. She describes a time when she had taken on too much, and what she changed. She is blunt about the costs of overwork, and then turns to what can help. Read up to the moderator's first question. Look for how she decides whether a way of working can last.
 
 - [Sustainable motivation (Helen Toner, EA Forum)](https://forum.effectivealtruism.org/posts/WuWDS4SmtLNd6sKtb/helen-toner-sustainable-motivation)
-
-You don't have to read these in one go. It's fine to take a break and come back later.
 
 ## Tests
 #### Question: Open
