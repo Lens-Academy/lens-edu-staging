@@ -67,7 +67,7 @@ Research managers help researchers do their work. Two people who have done this 
 
 - [[../Lenses/MATS - What research managers do|Writing about my job: research manager (EA Forum)]]
 
-Next, security. This is part of a guide by 80,000 Hours, a career-advice group focused mainly on AI risk. Look for which is easier to learn on the job: security or AI.
+Next, security. This is part of a guide by 80,000 Hours, a career-advice group focused mainly on AI risk. Look for how the work compares with other security jobs, and what the authors think is harder to pick up: security skills or knowledge of AI.
 
 - [[../Lenses/Gertler and Hausdorff - What AI security work is like|AI security: what the work is like and who it suits (80,000 Hours)]]
 
@@ -83,7 +83,7 @@ Last, what do such jobs require? Weronika Żurek, a field-builder, put together 
 
 - [[../Lenses/Żurek - What policy and operations jobs need|What policy and operations jobs need (EA Forum)]]
 
-If you'd like to talk through your own options, you can apply for a free call with 80,000 Hours, or with Probably Good, a nonprofit that gives career advice on many causes. The cards below add another path, what employers said they look for, and policy work outside the richest countries.
+If you'd like to talk through your own options, you can apply for a free call with 80,000 Hours, or with Probably Good, a nonprofit that gives career advice on many causes. Neither can speak with everyone who applies. The cards below add another path, what employers said they look for, and policy work outside the richest countries.
 
 - Going further: [[../Lenses/Gertler - What AI safety grantmakers do|Grantmaking for AI safety: what grantmakers do (80,000 Hours)]]: how grantmakers spend their time, and two downsides of the job. The author has worked at a large funder.
 - Going further: [[../Lenses/Barnes - What AI safety organizations look for in a hire|Survey results: what AI safety orgs want in a hire (80,000 Hours)]]: what 38 leaders of organizations told 80,000 Hours in 2025 about the skills and experience they look for.
@@ -98,13 +98,13 @@ example-answer:: People in operations keep an organization running: they hire st
 assessment-instructions:: Target mental model: AI safety has several career paths besides research, and they differ in what the work is like. Security: protecting AI models and systems from attack; suits people who like looking for weak points, usually with security experience. Governance and policy: studying or drafting rules, writing notes, meeting officials; suits people who are patient, write clearly and build relationships. Communication and advocacy: writing, making videos, campaigning; suits people who explain or persuade well. Field-building: running courses, fellowships or events, and advising newcomers; suits people who like teaching or helping others. Grantmaking: finding and judging projects to fund; suits people with broad knowledge and good judgment. Management and operations, including research management: hiring, planning, budgets, or supporting researchers; suits organized people, or people who like helping others do good work. A correct answer describes the everyday work of any two and gives a fitting trait, skill or preference for each. Other fitting traits count too.
 
 #### Question: Choice
-id:: 84d8dd72-bbcd-4a50-9fc9-d075b60c656a
-content:: An AI safety nonprofit needs someone to protect its AI models and data from hackers. Four people apply. Who is probably closest to being ready for the job?
+id:: ad164973-cd6d-4c81-8811-52110b1f7228
+content:: An AI safety nonprofit needs someone to keep hackers away from its AI models and data. Four people apply. Whose past work is most like the everyday work of this job?
 options::
-- [x] A security engineer at a bank who has never worked with AI
-- An AI researcher at a university who has never worked in security
-- A policy analyst at a think tank who has studied theft of AI models
-- A recent computer science graduate who has taken a course on AI risk
+- [x] Someone who has protected a bank's customer records
+- Someone who has trained AI models at a university
+- Someone who has advised officials on the theft of AI models
+- Someone who has tested whether AI models give harmful answers
 shuffle:: true
 
 #### Question: Choice

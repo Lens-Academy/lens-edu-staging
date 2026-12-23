@@ -90,7 +90,7 @@ The cards below add another critic, and an argument about what governments shoul
 id:: 02b33635-1e4d-4b9b-88a9-de8e15e06f41
 level:: basic
 content:: What is a "Pascal's mugging", and how do some people use the idea to object to working on AI risk?
-example-answer:: A Pascal's mugging is when someone gets you to act on a wildly unlikely claim by making the stakes enormous, like a mugger who promises you a fantastic reward for your wallet. Some people say that the case for working on AI risk does the same: the chance of a catastrophe, or of preventing one, is tiny or made up, and only the huge stakes make it look important.
+example-answer:: A Pascal's mugging is when someone gets you to act on a wildly unlikely claim by making the stakes enormous, like a mugger who promises you a fantastic reward for your wallet. Some people say that the case for working on AI risk does the same: the chance of a catastrophe, or of preventing one, is tiny or only a guess, and the huge stakes are what make it look important.
 assessment-instructions:: Target mental model: In a Pascal's mugging, a claim that is extremely unlikely, with little or no evidence for it, is made to seem worth acting on by attaching enormous stakes to it. People who use the idea against work on AI risk say that the case for that work has the same shape: a tiny or unsupported probability is multiplied by an enormous loss, such as human extinction, and the size of the loss does the work. The learner may put this in any words or use an example, and may say that the tiny probability is that of the catastrophe or that of making a difference. Don't reward or penalize a view on whether the objection is right.
 
 #### Question: Choice
@@ -168,21 +168,11 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "In both cases one person's chance of deciding the outcome is small, but so many people are affected that it can be worth trying. But a vote takes an hour, and working on AI risk can take a whole career."
 
 #### Question: Open
-id:: d158310a-d4f4-404b-9193-cb75b3e662f4
-content:: Nobody can work out the chance of an AI catastrophe by counting past cases. One person concludes that we should treat the chance as close to zero. Another concludes that the chance doesn't matter, because the stakes are so high. What does each of them get wrong? Answer in two or three sentences.
+id:: 47ecf07c-bcee-4bc3-914b-b47b79f85520
+content:: Suppose people followed this rule: "Ignore any chance smaller than one in a million, whatever the stakes." How would the rule protect them against Pascal's muggings? And what is one problem that it could cause? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: The first person: not knowing a probability, or having no past cases to count, doesn't make it small. It could be high or low, and there may be other evidence or arguments to judge it by.
-- 50: The second person, any one of: how likely it is still matters, because otherwise any claim with high enough stakes would demand action, however unfounded; without a rough idea of the chance, you can't compare this risk with others or decide how much to spend on it; high stakes aren't evidence that something will happen.
+- 50: How it protects them: they could dismiss a wildly unlikely claim however large the stakes were, so nobody could get them to act just by naming bigger stakes.
+- 50: A problem, any one of: the line is arbitrary, since a chance just above it counts fully and one just below it counts for nothing; many tiny chances can add up to a large one, for example when millions of people each ignore a small risk; whether a risk falls below the line can depend on how it's described, such as per day or per lifetime; people would skip even cheap precautions against an enormous disaster; chances this small are hard to estimate, so a real danger could be put below the line by mistake, or a far-fetched one above it.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The first treats 'we don't know' as if it meant 'it's unlikely', but the chance could just as well be high. The second would have to act on every wild story with big enough stakes."
-
-#### Question: Choice
-id:: c965d1a9-5c7f-46de-9a8d-429f036947c2
-content:: Philosophers still disagree about how to deal with cases like Pascal's mugging. What is the main thing they disagree about?
-options::
-- [x] How much extremely unlikely outcomes should count in a decision
-- How likely it is that a stranger's promises are true
-- Whether it makes sense to insure a house against fire
-- Whether it's worse for many people to die than for one
-shuffle:: true
+A passing answer could be: "They could ignore the mugger, because no promise is big enough to make up for such a tiny chance. But if everyone ignored one-in-a-million risks, some of those disasters would happen."
