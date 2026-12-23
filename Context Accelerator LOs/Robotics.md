@@ -6,7 +6,7 @@ courses:
 ---
 Know what robots could do by December 2026: what they do in everyday use, what companies are trying out at work, and what has mostly been shown in demonstrations. Understand why robots lag behind AI that works with language and software, and why physical ability matters for AI's effect on the economy and for the risks from AI.
 
-Much of what people see of robots is short videos, often made by the companies that build them. If you know what to check, you can tell what a video shows and what it leaves open. You can also follow discussions of when AI might do physical work without people, which many forecasts about AI depend on.
+Much of what people see of robots is short videos, often made by the companies that build them. Knowing how robots work and what they're used for helps you tell what a video shows and what it leaves open. It also helps you follow discussions of when AI might do physical work without people, which matters for many forecasts about AI.
 
 **What you'll be able to do:**
 - Given a kind of physical work, use the list of **what robots do** to say whether robots did it in everyday use, mostly in trials or mostly in demonstrations.

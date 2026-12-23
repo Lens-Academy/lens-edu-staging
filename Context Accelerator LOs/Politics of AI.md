@@ -30,21 +30,21 @@ Laws about AI risk need support from politicians, and so far a politician's part
 - whether to pause data center construction
 
 **Issues that draw attention to AI:**
-- data centers: electricity bills, water, noise and land
+- data centers: electricity bills, water, noise, land
 - jobs that AI might replace
 - children's safety
 - competition with China
 - the power of large AI companies
-- catastrophic risk, such as losing control of AI
+- catastrophes, such as losing control of AI
 
 **Groups that try to influence US policy:**
-- AI companies: lobby, often for national rules that override some state laws
+- AI companies: lobby, often for national rules overriding some state laws
 - groups funded by AI investors and executives: campaign for a single national framework
 - groups funded by an AI company and other donors: campaign for stronger safeguards
-- unions, civil liberties groups and AI safety groups: often lobby against overriding state laws
+- unions, civil liberties and AI safety groups: often oppose overriding state laws
 
 **Examples from outside the US (2026):**
-- European Union: the largest left and right groups both voted to delay some AI rules
+- European Union: the largest center-right and center-left groups voted together to delay some rules
 - United Kingdom: lawmakers from several parties want superintelligence banned; the government disagrees
 
 %% Not covered here: what US measures do once they are made ([[US AI policy]]); what polls say ([[Public opinion on AI]]); whether talk of AI risk serves AI companies ([[AI risk as hype]]). %%

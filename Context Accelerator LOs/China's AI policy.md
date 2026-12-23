@@ -37,12 +37,12 @@ China and the US are home to nearly all the leading AI developers, so most plans
 
 %% Not covered here: the Chinese companies and what they do about safety ([[Chinese AI developers]]); chips, talent and the comparison with the US ([[US–China AI competition]]); whether China would slow down ([[China and slowing down]]); China-led and UN bodies in detail ([[International AI governance]]); China's counterpart to the AI safety institutes ([[AI safety institutes]]). %%
 
-%% Why this node, and why these parts: We're including this node because China is one of the two countries where nearly all the leading developers are based, and people often say either that it ignores AI risk or that it already controls AI tightly. Both are partly wrong, and the facts are easy to state. The binding rules come first because they are what companies must follow. The list gives what each covers and requires, including political content, in the same terms as the nodes on the US and the EU. The strategy list is short: what the government is trying to do, not amounts of money. The moves of late 2026 are listed with their status, because news reports often leave out whether something is a draft, guidance or law. The stated positions are the government's own, from official texts, worded as it would put them. How practice compares is three facts, not a verdict. "Development and safety deserve equal weight" is a stated position; the outside researchers in the readings say that development comes first in practice. We left out the filing categories, agencies and penalties, which are trivia here; numbers of registered models; the May 2026 guidance on AI agents and the planned mandatory standard, which a reading covers; ethics review rules; military AI (Module 6); state use of AI in policing, which is about how a government uses AI and not how it governs developers; and DeepSeek's December 2026 policy, which is a company's (Chinese AI developers). %%
+%% Why this node, and why these parts: We're including this node because China is one of the two countries where nearly all the leading developers are based, and people often say either that it ignores AI risk or that it already controls AI tightly. Both are partly wrong, and the facts are easy to state. The binding rules come first because they are what companies must follow. The list gives what each covers and requires, including political content, in the same terms as the nodes on the US and the EU. The newer steps are listed with their status, because news reports often leave out whether something is a draft, guidance or law. The aims are the government's own, from official texts, at home and abroad in one list, worded as it would put them. How practice compares with them is one ability and some of the marking, not a list or a verdict. Giving safety as much weight as development is a stated aim; some outside researchers say that development comes first in practice. We left out the goal of leading the world in AI by 2030 (US–China AI competition); the filing categories, agencies and penalties, which are trivia here; numbers of registered models; the May 2026 guidance on AI agents and the planned mandatory standard, which a reading covers; ethics review rules; military AI (Module 6); state use of AI in policing, which is about how a government uses AI and not how it governs developers; and DeepSeek's December 2026 policy, which is a company's (Chinese AI developers). %%
 
 ## Self-check
 How well do you know what China's government requires of AI companies, and what it says about AI?
-- I could brief someone on its main rules, its strategy and its positions, and say which are in force and how they work in practice. → mastered
-- I know that China has rules for AI and some of what they cover, but not much about its strategy or its positions on safety. → check
+- I could brief someone on its main rules, what is still a draft or guidance, and what the government says it wants. → mastered
+- I know that China has rules for AI and some of what they cover, but not much about the government's aims or what it does about safety. → check
 - I've seen news about China and AI, but I couldn't say what its rules require. → prime
 - It's new to me. → learn
 
@@ -59,13 +59,13 @@ Start with an overview of China's rules from July 2026, by Concordia AI, an AI s
 
 - [[../Lenses/Wagner and Lindblad - China's domestic AI rules (State of AI Safety in China 2026)|State of AI Safety in China (2026) (Concordia AI)]]
 
-Next, parts of a guide by Zilan Qian of the Oxford China Policy Lab (January 2026). It covers the three regulations that the system began with, and the check that a public chatbot has to pass. Open the two folded boxes. Look for what regulators test, and why they focus on services with a large public. "AIGC" means AI-generated content.
+Next, parts of a guide by Zilan Qian of the Oxford China Policy Lab (January 2026). They cover the three regulations that the system began with, why regulators focus on services that reach many people, and the check that a public chatbot has to pass. Look for what the check tests, and what it doesn't mention. You don't need to remember the numbers. "AIGC" means AI-generated content.
 
 - [[../Lenses/Qian - What China checks before a chatbot launches|China's AI Services Registry System, A Complete Guide (Oxford China Policy Lab)]]
 
-For the government's strategy, read this comment by Rebecca Arcesati for MERICS, a German think tank that studies China. She wrote it in February 2026, just before the current five-year plan was adopted. Look for the two main aims, and for her doubts about whether the plan will work.
+What does the government want from AI? Alicia García-Herrero and Théo Storella, of the European think tank Bruegel, explain its goals in parts of an article from September 2026. Look for why it wants AI used across the economy, why it wants to depend less on foreign chips, and why, in the authors' view, it supports open models.
 
-- [China's next five-year bet on AI: Self-reliance, diffusion, and a lot of hype (MERICS)](https://merics.org/en/comment/chinas-next-five-year-bet-ai-self-reliance-diffusion-and-lot-hype)
+- [[../Lenses/García-Herrero and Storella - China's AI goals (adoption, self-reliance, open models)|China's artificial intelligence goals and strategic choices for Europe (Bruegel)]]
 
 The last two readings are about safety and cooperation. First, the government's own words: the central part of a speech that President Xi Jinping gave in Shanghai in July 2026, in the official translation. Look for what he says about risk, national security and the UN.
 
@@ -75,7 +75,7 @@ Then a Reuters explainer from September 2026 on how China's regulators approach 
 
 - [[../Lenses/Reuters - How China is preparing for loss of control over AI|How China is preparing for the risk of AI escaping human control (Reuters)]]
 
-If you missed the news of November 2026, this short report covers what a government official said about new AI rules. It came before the draft AI law was put on the legislature's agenda in December.
+If you missed the news of November 2026, this short report covers what a government official said about new AI rules. It came before the government sent its draft AI law to the legislature in December.
 
 - Optional: [[../Lenses/Bloomberg - China plans broad AI guardrails (November 2026)|China plans broad AI guardrails after global security lapses (Bloomberg)]]
 
@@ -83,8 +83,7 @@ The cards go further into the export controls, the history, and how official sta
 
 - Going further: [[../Lenses/Wagner and Lindblad - China's proposed AI export controls|What China's new AI export controls really mean (Concordia AI)]]: what the draft of October 2026 would control, the reasons given for it, and what it could mean for open models.
 - Going further: [[../Lenses/Singer and Sheehan - Cycles in China's AI policy (introduction)|China's AI Policy at the Crossroads (Carnegie)]]: two researchers at a US think tank on why China's AI policy has been stricter at some times than at others (July 2025). The lens shows most of the introduction.
-- Going further: [[../Lenses/sheehan-how-china-views-ai-risks-and-what-to-do-about-them|How China Views AI Risks and What to do About Them (Carnegie)]]: what version 2.0 of the AI Safety Governance Framework said, whom it was written for, and how much weight it might carry (October 2025). Version 3.0 came out in September 2026.
-- Going further: [Beijing Will Not Pace the Frontier (SemiAnalysis)](https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier): a US research firm argues that China puts speed ahead of safety (October 2026). It was written before the draft AI law was put on the legislature's agenda. The end is for paying readers.
+- Going further: [Beijing Will Not Pace the Frontier (SemiAnalysis)](https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier): a US research firm argues that China puts speed ahead of safety (October 2026). It was written before the government sent its draft AI law to the legislature. The end is for paying readers.
 
 ## Tests
 #### Question: Open
