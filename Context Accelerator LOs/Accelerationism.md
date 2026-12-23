@@ -60,7 +60,7 @@ This section of an NPR guide from September 2026 gives an outside overview of th
 
 - [[../Lenses/McQue - Effective accelerationists and the tech right|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
 
-Vitalik Buterin, who co-founded the cryptocurrency platform Ethereum, stands in between. In these parts of a 2023 essay, he explains his optimism about technology, and why he makes an exception for AI.
+Vitalik Buterin, who co-founded the cryptocurrency platform Ethereum, stands between accelerationists and people who worry about AI risk. In these parts of a 2023 essay, he explains his optimism about technology, and why he makes an exception for AI.
 
 - [[../Lenses/Buterin - The case for technology and why AI may differ|My techno-optimism (Vitalik Buterin)]]
 
