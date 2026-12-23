@@ -28,6 +28,7 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 - praising people who say openly that they were wrong
 - asking for things and disagreeing directly
 - arguing in long public posts and comment threads
+- using shared terms, such as "updating": changing how likely you think something is
 
 **Compared with effective altruism:**
 - stated aim: thinking and deciding well, where effective altruism's is doing the most good
