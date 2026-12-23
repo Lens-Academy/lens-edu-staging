@@ -61,11 +61,11 @@ Is starting a project on existential risk ("x-risk") like starting a company? Ja
 
 - [[../Lenses/Kulveit - How x-risk projects are different from startups|How x-risk projects are different from startups (EA Forum)]]
 
-What could this look like in AI safety? These short extracts are from a long catalog that Dawn Drescher published in October 2026, while she was setting up an organization to start new AI safety projects. Look for what her three examples have in common, and for what she says about her own last startup. "Labs" are AI companies.
+What could this look like in AI safety? These short extracts are from a long catalog that Dawn Drescher published in October 2026, while she was setting up an organization to start new AI safety projects. Decide which of the ways listed above fits each of her three examples, and look for what she says about her own last startup. "Labs" are AI companies.
 
 - [[../Lenses/Drescher - Three ways AI safety work can backfire|Robustness: Backfire Risks in AI Safety and Governance (LessWrong)]]
 
-Can people worry about this too much? Lizka Vaintrob helped to run conferences for the effective altruism community. In these parts of a 2022 post, she describes a decision in which she looked at only one side. Look for what she had missed, and for when she thinks that extra care is right.
+Can people worry about this too much? Lizka Vaintrob helped to run conferences for the effective altruism community. In these parts of a 2022 post, she describes a decision in which she looked at only one side. Look for what she had missed, and for when she thinks that extra care is right. The "unilateralist's curse" in her list means that when several people could each do something risky, the most optimistic one does it.
 
 - [[../Lenses/Vaintrob - What we lose by being too careful|Invisible impact loss, and why we can be too error-averse (EA Forum)]]
 

@@ -117,7 +117,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 7a3b82a4-2549-465e-a209-bb5434c68786
-content:: Here are two invented versions of a claim. A: "AI will probably hit junior programmers hard before long, and many experts are worried." B: "I think there's a 60% chance that firms will hire at least a quarter fewer junior programmers in 2030 than in 2025. My main reason is a fall in job ads this year, though high interest rates may explain part of it. I haven't looked outside the US." Name two things that a reader can do with B but not with A. Answer in two or three sentences.
+content:: Here are two invented passages. A: "AI will probably hit junior programmers hard before long, and many experts are worried. Of course, nobody can be sure about the future, and a lot could still change. Even so, we'd be wise to take the possibility seriously." B: "I think there's a 60% chance that firms will hire at least a quarter fewer junior programmers in 2030 than in 2025. My main reason is this year's fall in job ads, though high interest rates may explain part of it." Name two things that a reader can do with B but not with A. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: One thing, any one of: find out in 2030 whether the claim came true, because it says what will happen and by when; see how sure the writer is, and compare it with their own estimate; check the main reason, for example by looking up the job ads; question one step, such as how much is due to interest rates, while accepting the rest; see where the claim may not hold, such as outside the US; look for the evidence that the writer left out.
 - 50: A second, different thing from the same list.
