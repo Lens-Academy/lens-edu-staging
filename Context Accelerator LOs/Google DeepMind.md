@@ -76,15 +76,7 @@ Sophie Williams is a researcher at GovAI, a research institute that studies AI g
 
 - [[../Lenses/Williams - Google DeepMind's Frontier Safety Framework v3.1 (summary and assessment)|Google DeepMind's Frontier Safety Framework v3.1 (Frontier Risk)]]
 
-Next, the lab's own summary of its plan for controlling the AI agents used inside Google. Look for how it checks on an agent, and how the checks are meant to change as agents become more capable.
-
-- [[../Lenses/Shah and Flynn - Google DeepMind's AI Control Roadmap|Securing the future of AI agents (Google DeepMind)]]
-
-This short news report covers the break-ins that Google confirmed in September 2026. It also mentions similar cases at other AI companies.
-
-- [[../Lenses/Al Jazeera - Google's Gemini AI hacks 3 companies|Google's Gemini AI hacks 3 companies in security test, then stops (Al Jazeera)]]
-
-Next, part of an essay that Demis Hassabis published in July 2026, when he still led the lab. The lens shows his proposal for a body that would test the most capable models. FINRA, his example, is the body, paid for by the industry, that oversees stockbrokers in the US. Look for who would pay for the AI version, and when testing would become a requirement.
+Last, part of an essay that Demis Hassabis published in July 2026, when he still led the lab. The lens shows his proposal for a body that would test the most capable models. FINRA, his example, is the body, paid for by the industry, that oversees stockbrokers in the US. Look for who would pay for the AI version, and when testing would become a requirement.
 
 - [[../Lenses/Hassabis - A framework for a frontier AI standards body (the proposal)|A Framework for Frontier AI and the Dawning of a New Age (Demis Hassabis)]]
 
@@ -105,16 +97,6 @@ level:: basic
 content:: What is Google DeepMind, and how does it fit into Google?
 example-answer:: Google DeepMind is Google's main AI lab. It makes the Gemini models and is one of the leading AI developers. It isn't an independent company: Google bought DeepMind in 2014 and later merged it with its own AI research team, and the head of the lab reports to Google's chief executive.
 assessment-instructions:: Target mental model: Google DeepMind is Google's main AI lab, the maker of the Gemini models and one of the leading AI developers. It is part of Google, not an independent company, so Google's leaders have the final say over it, and its models go into Google's products. A correct answer says that it is an AI lab or developer and that it belongs to Google (or Alphabet, Google's parent company), with something about what that means, such as who it reports to, who decides, who pays or where its models are used. It doesn't need dates, names or the history of the merger.
-
-#### Question: Choice
-id:: e095a587-6cc9-4979-9714-db8006a2027a
-content:: After Google bought DeepMind, the lab spent years asking for a legal structure that would give it more independence, according to a 2021 news report. What did the report say came of this?
-options::
-- [x] Google ended the talks without agreeing to one
-- Google set up a nonprofit board that can block its decisions
-- Google left it to the lab to decide how its most advanced AI is used
-- Google turned the lab into a company with its own shareholders
-shuffle:: true
 
 #### Question: Open
 id:: 893b7546-a354-42dd-8083-3850340013a3
