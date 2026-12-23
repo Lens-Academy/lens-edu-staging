@@ -84,7 +84,7 @@ In 2026, some safety staff left Anthropic, Google DeepMind and OpenAI and critic
 
 - Going further: [[../Lenses/Nanda - How safety staff can influence an AI company|Neel Nanda on advice if you want to work at an AI company (80,000 Hours)]]: two parts of a 2025 interview, on how safety staff can affect decisions, and on who might do well at a company that cares less about safety. Nanda led a team at Google DeepMind then. He left for METR, an independent evaluator, in December 2026, saying that AI is moving too fast.
 - Going further: [[../Lenses/Kidd - Should safety researchers quit frontier labs (article only)|Should safety researchers quit frontier labs re. warning shots? (LessWrong)]]: Ryan Kidd's September 2026 reply to the argument that researchers should leave, because their work prevents smaller accidents that could build support for a pause. He runs MATS, a program that trains safety researchers, some of whom go on to work at AI companies.
-- Going further: [[../Lenses/Chandar and Frazier - Why we opted not to work at the AI labs|Why We Opted Not to Work at the AI Labs (Lawfare)]]: two academics who turned down such jobs, on what society loses when experts leave universities for AI companies.
+- Going further: [[../Lenses/Chandar and Frazier - Why we opted not to work at the AI labs|Why We Opted Not to Work at the AI Labs (Lawfare)]]: two academics who chose not to take such jobs argue that society loses independent expertise when researchers leave universities for AI companies.
 
 ## Tests
 #### Question: Open
@@ -96,7 +96,7 @@ assessment-instructions:: Target mental model: People who share the worry disagr
 
 #### Question: Choice
 id:: 719e6021-b651-4409-bcb2-cf82c87cd02b
-content:: An AI company advertises a job on a team called "Safe Superintelligence Engineering". The person hired would make training runs cheaper, so that the company's next model can be larger. Which kind of role is this?
+content:: An AI company advertises a job on a team called "Responsible AI Engineering". The person hired would make training runs cheaper, so that the company's next model can be larger. Which kind of role is this?
 options::
 - [x] A capabilities role
 - A safety role
