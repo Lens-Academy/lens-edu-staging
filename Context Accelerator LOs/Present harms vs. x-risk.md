@@ -55,11 +55,15 @@ How well do you know the disagreement over whether existential risk from AI dist
 ## Helpful first
 
 ## Lenses
-Start with a statement by people who think that attention to existential risk is a distraction. In March 2023, an open letter asked for a six-month pause in training the most powerful AI, partly because of risks to humanity. These are AI ethics researchers, known for a paper that criticized large language models, replying to it. They write to persuade, and they object to longtermism, the view that the long-term future is a key priority. Look for the harms they list, and for who they think should be held responsible.
+Start with a statement by people who think that attention to existential risk is a distraction. In March 2023, an open letter asked for a six-month pause in training the most powerful AI, partly because of risks to humanity. This reply is by the authors of a well-known 2021 paper on the risks of large language models, among them AI ethics researchers. They object to longtermism, the view that the long-term future is a key priority. Look for the harms they list, and for who they think should be held responsible.
 
 - [[../Lenses/Gebru and others - Statement on the AI pause letter|Statement on the "AI pause" letter (Timnit Gebru, Emily M. Bender and others)]]
 
-Next, a reply from the other side. Yoshua Bengio is a well-known AI scientist who works on AI safety, and he signed the pause letter. Here he answers people who asked him to stop talking about catastrophic risks. Notice what would have to be true for him to agree with them.
+AlgorithmWatch, an organization that studies how automated systems affect people, gave another reason for this view in September 2025. It says that it takes long-term risks seriously. But it objects to comparing harms by expected value, which means multiplying how bad something would be by how likely it is. Look for why it thinks that this method always puts present harms second.
+
+- [[../Lenses/AlgorithmWatch - Attention to AGI and present accountability|Focus attention on accountability for AI (AlgorithmWatch)]]
+
+Next, a reply from the other side. Yoshua Bengio is a well-known AI scientist who works on AI safety, and he signed the pause letter. Here he answers people who asked him to stop talking about catastrophic risks. His reasons don't depend on longtermism. Notice what would have to be true for him to agree with them.
 
 - [[../Lenses/Bengio - Catastrophic risks and present human-rights harms|Reasoning through arguments against taking AI safety seriously (Yoshua Bengio)]]
 
@@ -67,7 +71,7 @@ Does attention to one concern really reduce attention to the other? Political sc
 
 - [[../Lenses/University of Zurich - Do warnings of AI catastrophe distract|Current AI risks more alarming than apocalyptic future scenarios (University of Zurich)]]
 
-Last, Erich Grunewald looks at what governments and foundations did in 2023, when warnings about existential risk were spreading. He works on AI governance and says that he is closer to the AI safety side. He wrote this in December 2023, and the US executive order that he discusses has since been revoked. Look for the evidence that fits his conclusion and the evidence that doesn't.
+Last, Erich Grunewald looks at what governments and foundations did in 2023, when warnings about existential risk were spreading. He works on AI governance and says that he is closer to the AI safety side. He wrote this in December 2023, and the US executive order that he discusses has since been revoked. He concludes that these warnings probably haven't taken attention from present harms. Look for the evidence that fits this and the evidence that doesn't, and think about how much a few months of policy and grants can show.
 
 - [[../Lenses/Grunewald - Policy, funding and the distraction claim|Attention on AI x-risk likely hasn't distracted from current harms (EA Forum)]]
 
@@ -94,7 +98,7 @@ assessment-instructions:: Target mental model: People who call it a distraction 
 
 #### Question: Choice
 id:: 2a048665-549b-4492-bf00-388213410ed7
-content:: In studies published in 2025, thousands of people in the US and the UK read headlines saying that AI could threaten humanity. How did their concern about AI's present harms compare with that of people who hadn't read them?
+content:: In three experiments, researchers showed some people in the US and the UK headlines saying that AI could threaten humanity. Taking the three together, how did these people's concern about AI's present harms compare with that of people who saw no headlines?
 options::
 - [x] It was about the same
 - It was clearly lower
@@ -104,7 +108,7 @@ shuffle:: true
 
 #### Question: Open
 id:: f3c6631e-85e3-49f1-a658-a0e7ae516646
-content:: In survey experiments, reading headlines about AI catastrophe didn't make people less concerned about AI's present harms. An organization that helps people who were wrongly turned down for loans by AI fears that lawmakers will spend their time on catastrophes instead. What do the experiments suggest about this fear, and what do they leave open? What other evidence could you look for? Answer in two or three sentences.
+content:: In survey experiments, reading headlines about AI catastrophe didn't consistently make people less concerned about AI's present harms. An organization that helps people who were wrongly turned down for loans by AI fears that lawmakers will spend their time on catastrophes instead. What do the experiments suggest about this fear, and what do they leave open? What other evidence could you look for? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What the experiments suggest and leave open: they suggest that hearing about one danger doesn't by itself make people care less about the other, but they measured what members of the public said after reading headlines, not what lawmakers do or how they spend their time. Give 25 for only one of the two parts.
 - 50: Other evidence, any one of: how many bills, hearings or debates dealt with each concern, before and after warnings of catastrophe spread; whether laws on present harms were delayed or dropped, and why; what lawmakers or their staff say about how they chose their priorities; a comparison between places where such warnings got more and less attention; how much money or staff regulators give to each.
@@ -149,7 +153,7 @@ A passing answer could be: "If it happens, it may be impossible to undo, so we c
 id:: 7c2511d0-de9e-422b-84e7-d8b8a536969b
 content:: In which of these situations do work on AI's present harms and work on existential risk compete most directly?
 options::
-- [x] A fund has money for one project: testing hiring tools for bias, or controlling future AI
+- [x] A foundation divides its AI budget between testing hiring tools and controlling future AI
 - A law makes AI companies publish the results of tests for bias and for dangerous abilities
 - A regulator hires experts who can examine any AI system that a company wants to sell
 - Two groups campaign for the same rules on outside testing, each for its own reasons
