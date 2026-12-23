@@ -4,7 +4,7 @@ title: "Why the deep learning boom caught almost everyone by surprise: AlexNet a
 reading_minutes: 4
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node Key AI milestones (Nodes 12, batch 4): three parts of Timothy B. Lee's article (November 2024), article only: the short version of the story, the 2012 contest and why AlexNet worked, and the closing thoughts on scaling. Leaves out the longer histories of Hinton, Huang and Li. %%
+%% Created 23 December 2026 for the Context Accelerator node Key AI milestones (Nodes 12, batch 4): three parts of Timothy B. Lee's article (November 2024), article only: the short version of the story, the 2012 contest and why AlexNet worked, and Li's summary of what came together. Leaves out the longer histories of Hinton, Huang and Li, and the closing thoughts from 2024 on whether scaling will last. %%
 
 #### Article
 source:: [[../articles/lee-why-the-deep-learning-boom-caught-almost-everyone-by-surprise]]
