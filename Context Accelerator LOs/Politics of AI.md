@@ -57,6 +57,10 @@ How well do you know where US political parties and interest groups stand on AI?
 ## Requires
 
 ## Helpful first
+- [[Why AI gets built]]
+- [[AI race dynamics]]
+- [[Public opinion on AI]]
+- [[US AI policy]]
 
 ## Lenses
 In the November 2026 elections, Democrats won control of both chambers of Congress, the House of Representatives and the Senate, from January 2027. The president, Donald Trump, is a Republican.

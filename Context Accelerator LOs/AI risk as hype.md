@@ -50,6 +50,11 @@ How well do you know the claim that talk of AI risk is hype that serves AI compa
 ## Requires
 
 ## Helpful first
+- [[Expert opinion on AI]]
+- [[AI capabilities skepticism]]
+- [[Why AI gets built]]
+- [[Regulatory proposals]]
+- [[Present harms vs. x-risk]]
 
 ## Lenses
 Start with the claim, as people who make it put it. This September 2026 article is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity. Boyan Milanov, one of the people quoted, is a researcher at the AI Now Institute, which studies the power of tech companies. Look for how warnings could help a company with investors and with rules, and for why these critics doubt the warnings themselves.

@@ -48,6 +48,12 @@ When you see news about a US measure on AI, how well can you tell what it does a
 ## Requires
 
 ## Helpful first
+- [[AI governance]]
+- [[Why AI gets built]]
+- [[Regulatory proposals]]
+- [[Frontier safety frameworks]]
+- [[AI safety institutes]]
+- [[Export controls]]
 
 ## Lenses
 Start with the rules that companies have to follow. In these parts of an article from February 2026, two researchers at Carnegie, a US think tank, compare the safety laws of California (SB-53) and New York (the RAISE Act). Look for what a company has to publish and report, and for who chooses the safety methods. Illinois passed a similar law later in 2026.
