@@ -39,7 +39,7 @@ Research of this kind has shown how AI systems can treat people unequally, and h
 **AI ethics and AI safety:**
 - shared ground: support for transparency, independent testing and company accountability
 - priorities: AI ethics mostly puts present harms first; AI safety, possible future catastrophes
-- reasons for the difference: many in AI ethics find catastrophes too speculative; many in AI safety think they'd do far more harm
+- reasons for the difference: many in AI ethics find AI catastrophes too speculative; many in AI safety think the risk is real
 - cooperation: people from both signed a 2024 letter asking AI companies to protect outside testers
 
 %% Not covered here: whether attention to existential risk distracts from present harms ([[Present harms vs. x-risk]]); what "AI ethics" and "responsible AI" mean as labels ([[AI safety terminology]]); the claim that talk of AI risk is hype ([[AI risk as hype]]). %%
