@@ -178,7 +178,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "People in the city who care about AI risk may have spent the year without finding each other. She could invite five people to one evening, and carry on if it goes well."
 
 #### Question: Open
-id:: %ID6%
+id:: 0ef0b445-6fc5-4330-8038-57678c1947ca
 content:: Before she starts a project, Leila asks five experienced people what they think. Four say: "It probably won't achieve much." The fifth says: "It could damage trust between AI researchers and the government," and explains how. Which of the two answers is a stronger reason not to go ahead as planned, and why? And what would be a good next step for Leila? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: The fifth person's answer, because it says that the project could do harm that others would have to live with, while a project that achieves little mostly costs Leila her own time and money. Accept also that the fifth person gave a reason that she can check. An answer that picks the fifth but doesn't say why harm matters more than achieving little gets 25.
