@@ -156,7 +156,7 @@ assessment-instructions:: Score out of 100.
 - 50: Why it might tell her little, any one of: they may be afraid of losing their jobs or of legal trouble; each may be waiting for someone else to speak, or think that someone already has; they may never have considered it; they gain from the company doing well; they may feel loyal to the company; they haven't said that they think it's wrong to speak up.
 - 50: Something that would make their silence count for more, any one of: they looked into it and concluded that going public would do more harm than good; they know that the problem is less serious than she thinks, or is already being fixed; they know that a regulator has been told; they have nothing to fear or lose by speaking, and still think it unwise; they reached the same conclusion separately; they know much more about the problem than she does.
 
-Don't reward or penalize a view on whether she should go public in the end.
+Don't reward or penalize a view on whether she should go public.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "They may simply be afraid for their jobs. It would count for more if she learned that several of them had looked into it and found that the problem was already being fixed."
 
