@@ -54,7 +54,11 @@ How well could you explain AI risk to someone who has never thought about it?
 ## Helpful first
 
 ## Lenses
-What should you aim for when you explain AI risk? Jan Kulveit, an AI alignment researcher, wrote these notes in 2023 after many interviews in the Czech media. The quotes are from those interviews. By "doom memeplex" he means a set of ideas about doom that spreads from person to person. Look for what he tries to do, and for why he's wary of fear.
+What's the difference between informing people and persuading them? This text from 2020 isn't about AI. Its authors worked with the Winton Centre at the University of Cambridge, which studied how to communicate risk and evidence. Look for what someone who wants to inform has to find out, include and admit.
+
+- [[../Lenses/Blastland and others - Informing or persuading, and being open about uncertainty|Evidence communication: a different way to communicate science (Nature)]]
+
+Next, someone who tries to do this for AI risk. Jan Kulveit, an AI alignment researcher, wrote these notes in 2023, after many interviews in the Czech media. The quotes are from those interviews. By "doom memeplex" he means a set of ideas about doom that spreads from person to person. Look for how he answers a doubt, and for why he's wary of fear.
 
 - [[../Lenses/Kulveit - Explaining AI risk without persuading or spreading doom|Talking publicly about AI risk (LessWrong)]]
 
