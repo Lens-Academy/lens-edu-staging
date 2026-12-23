@@ -59,7 +59,7 @@ Start with a statement by people who think that attention to existential risk is
 
 - [[../Lenses/Gebru and others - Statement on the AI pause letter|Statement on the "AI pause" letter (Timnit Gebru, Emily M. Bender and others)]]
 
-AlgorithmWatch, an organization that studies how automated systems affect people, gave another reason for this view in September 2025. It says that it takes long-term risks seriously. But it objects to comparing harms by expected value, which means multiplying how bad something would be by how likely it is. Look for why it thinks that this method always puts present harms second.
+AlgorithmWatch, an organization that studies how automated systems affect people, gave another reason for this view in September 2025. It says that it takes long-term risks seriously. But it objects to comparing harms by expected value, which means multiplying how bad something would be by how likely it is. Look for why it thinks that this method puts present harms second.
 
 - [[../Lenses/AlgorithmWatch - Attention to AGI and present accountability|Focus attention on accountability for AI (AlgorithmWatch)]]
 
