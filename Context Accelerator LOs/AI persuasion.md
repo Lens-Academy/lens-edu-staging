@@ -19,6 +19,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 
 **Ways AI differs from a human persuader:**
 - scale: AI can talk with millions at once
+- trust: people may rely on an assistant they find useful
 - control: a few companies run the most used assistants
 
 **Possible dangers from far more persuasive AI:**
@@ -44,6 +45,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 - research: measuring how AI changes beliefs in everyday life
 - testing: checking new models for manipulation
 - defense: building tools to check claims and trace content
+- policy: rules on labels and on what assistants may do
 
 %% Not covered here: why chatbots tell people what they want to hear, and how that affects them ([[Sycophancy]]); the other means that an AI could use against humanity ([[Ability to overpower humanity]]); how to explain AI risk honestly ([[Communicating AI risk]]). %%
 

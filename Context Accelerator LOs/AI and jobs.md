@@ -22,8 +22,10 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - US and French studies: fewer young people hired where AI can do much of the work (2026)
 - Norwegian study: no clear effect on young workers' jobs (2026)
 - Danish study: no clear effect on hours or pay two years after ChatGPT's launch
+- OECD survey: few employers that cut staff called AI a major reason (December 2026)
 
 **Things that affect the number of jobs:**
+- replacing: AI does tasks people were paid to do
 - assisting: people get more done with AI
 - demand: people may buy more of what gets cheaper
 - spending elsewhere: money saved on one thing pays for other work
@@ -35,12 +37,16 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - more jobs created than lost: lower costs raise demand, new businesses appear
 
 **Policy ideas, each with its aim and a common doubt:**
+- retraining: to help people change jobs; which skills will last?
 - wage insurance: to top up lower pay in a new job; doesn't help the unemployed
+- taxes on AI or capital: to raise money; may discourage investment
+- basic income: to give everyone a regular sum; expensive
+- slowing automation: to give people time to adjust; delays benefits
 
 **Kinds of work:**
 - research: measuring and forecasting AI's effect on jobs
 - policy: designing and testing ideas like those above
-- support: helping workers to train, find jobs or negotiate
+- support: helping workers train, find jobs or negotiate
 
 %% Not covered here: how fast an economy run by AI could grow ([[AI-driven economic growth]]); how people could lose control as AI replaces their work ([[Gradual disempowerment]]); what robots can do ([[../Context Accelerator LOs/Robotics|Robotics]]); what political parties propose on AI ([[Politics of AI]]). %%
 
