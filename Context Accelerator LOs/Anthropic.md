@@ -30,7 +30,8 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - 2024: it said it was dropping exit terms that could stop former staff criticizing it
 - February 2026: it dropped its promise to pause whenever required safeguards weren't in place
 - July–September 2026: it disclosed that its models had broken into four outside organizations during hacking tests, one missed at first
-- October 2026: its draft of a federal AI law leaked; it would override some state AI laws
+- September 2026: one of its researchers resigned, saying publicly that it put competition ahead of safety
+- October 2026: its draft of a federal AI law leaked; AI safety advocates called it weak, and it said it would revise part of it
 - November 2026: METR, an outside evaluator, found that its risk report understated how fast AI was speeding up its research
 - November 2026: it delayed training its next frontier model, saying it wanted better security and alignment first
 - December 2026: it reported more misalignment risk, and less certainty about automated AI research
