@@ -53,6 +53,12 @@ How well could you explain what AI changes for people who attack computer system
 ## Requires
 
 ## Helpful first
+- [[AI safety terminology]]
+- [[AI agents]]
+- [[Risk argument structure]]
+- [[Ability to overpower humanity]]
+- [[Securing model weights]]
+- [[Hugging Face hack]]
 
 ## Lenses
 What were attackers doing with AI by late 2026? In this part of a November 2026 article for a security managers' magazine, the journalist Maria Korolov compares the headlines with what researchers and companies saw. Look for what had changed and what hadn't. "LLMs" are large language models, and a "zero-day" is a flaw that the software's makers don't know about yet.

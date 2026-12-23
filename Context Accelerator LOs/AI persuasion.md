@@ -61,6 +61,10 @@ How well could you explain what AI can do to change people's minds, and why some
 ## Requires
 
 ## Helpful first
+- [[Sycophancy]]
+- [[Ability to overpower humanity]]
+- [[Gradual disempowerment]]
+- [[Power concentration]]
 
 ## Lenses
 How good is AI at changing people's minds? In studies, very good. The blogger Karthik Tadepalli asks why so little of this shows up in the world outside. He looks at politics and social media, but not at fraud. The lens leaves out his part on the 2026 US elections. Look for what makes persuasion easier in a study than in everyday life.
