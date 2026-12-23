@@ -87,7 +87,7 @@ assessment-instructions:: Target mental model: Security mindset is the habit of 
 id:: f8741a2b-213b-412c-9c7e-2f7c0533c643
 content:: A school keeps its exam papers in a locked cupboard. The teachers worry that some students could see the questions before the exam. Which change comes closest to security mindset, as opposed to ordinary paranoia?
 options::
-- [x] Give everyone 200 possible questions early, and draw the exam from them on the day
+- [x] Publish 200 possible questions, and draw the exam from them on the day
 - Add a second lock to the cupboard, and give its key to a different teacher
 - Move the papers to another room, and tell only the head teacher which one
 - Put a camera near the cupboard, and check what it recorded every morning
@@ -156,7 +156,7 @@ A passing answer could be: "Wind and traffic aren't trying to break the bridge, 
 id:: 09ff26f5-3021-4cc9-9ac0-f47db0d6ecc0
 content:: A spam filter blocks 99% of new spam. A method of training AI models produces a model with good values 99% of the time. Some researchers expect the training method's figure to hold up much better over the years than the filter's. What is their reason?
 options::
-- [x] Spammers change their messages to beat the filter, but nothing in training adapts to beat the method
+- [x] Spammers adapt to beat the filter, but nothing in training adapts to beat the method
 - Training methods are tested much more carefully than spam filters are before people rely on them
 - A model that has good values helps its developers to keep the training method working well
 - New AI models are more capable than old ones, but spam filters stay about the same

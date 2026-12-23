@@ -96,7 +96,7 @@ assessment-instructions:: Target mental model: Explaining aims at understanding:
 id:: e78bf0bc-4597-4ef2-b892-c0cba0b73311
 content:: A friend says: "I'm not worried about AI. If it goes wrong, someone will switch it off." Which topic would respond most directly to the doubt that he has?
 options::
-- [x] What would make it easy or hard to notice a problem and switch an AI off
+- [x] What makes it easy or hard to spot a problem and switch an AI off
 - How an AI could end up with goals that its developers didn't intend
 - How quickly AI systems have been getting better at difficult tasks
 - What well-known researchers say about how dangerous advanced AI is

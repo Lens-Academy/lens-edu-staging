@@ -100,9 +100,9 @@ id:: 03f08b86-b7ac-4c59-bad4-e9e1733d0404
 content:: A team writes that a new AI model produces safer code than the old one. Which added sentence would tell readers most about how far to rely on this?
 options::
 - [x] "We compared the models only on short programs in one language."
-- "This is only our own view, and it's possible that we're wrong."
+- "This is just our own view, and it's possible that we're wrong."
 - "Much more research is needed before anyone can be fully sure."
-- "As with any study of AI, the results should be read with care."
+- "As with other studies of AI, the results should be read with care."
 shuffle:: true
 
 #### Question: Choice

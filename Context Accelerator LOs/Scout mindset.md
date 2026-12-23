@@ -89,7 +89,7 @@ id:: ca456902-3b8c-4f34-a792-de329ae842c2
 content:: Four people hear about a study with a conclusion that they'd hoped was false. Whose response is the clearest sign of motivated reasoning?
 options::
 - [x] Ana reads replies to it until she finds one that rejects it, then stops
-- Ben reads its methods closely, as he does for every study that he uses
+- Ben reads its methods closely, as he does for studies that he agrees with
 - Caro keeps her view, because five larger studies found the opposite
 - Dev is upset by it for days, and then becomes less sure of his view
 shuffle:: true
