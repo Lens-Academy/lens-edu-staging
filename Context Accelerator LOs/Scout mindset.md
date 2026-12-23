@@ -18,23 +18,19 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 
 **Key ideas:**
 - scout mindset: wanting to see what's true, whether or not it's welcome
-- motivated reasoning: judging evidence by what you'd like to be true, usually without noticing
-- soldier mindset: Galef's name for motivated reasoning
+- soldier mindset, or motivated reasoning: judging evidence by what you'd like to be true, usually without noticing
 - rationalization: settling on a conclusion first, then looking for reasons for it
 
-**Signs of motivated reasoning:**
-- checking unwelcome evidence much harder than welcome evidence
-- stopping the search as soon as a welcome answer turns up
-- explaining away whatever doesn't fit
+**Signs of each mindset:**
+- soldier: checking unwelcome evidence much harder than welcome evidence
+- soldier: stopping the search as soon as a welcome answer turns up
+- soldier: explaining away whatever doesn't fit
+- scout: looking for evidence that you're wrong
+- scout: telling people when they were right and you weren't
+- scout: being curious about things that don't fit
 
-**Signs of scout mindset:**
-- looking for evidence that you're wrong
-- telling people when they were right and you weren't
-- being curious about things that don't fit
-- holding your identity lightly: not treating a view as part of who you are
-
-**Things that make an answer welcome:**
-- identity: being known as someone who warns about AI, or who's excited about it
+**Common sources of motivated reasoning:**
+- identity: being known for a view, or seeing it as part of who you are
 - work and money: a job, a grant or shares in a company
 - belonging: agreeing with friends and colleagues
 - feelings: hope, fear, or not wanting past work to be wasted
