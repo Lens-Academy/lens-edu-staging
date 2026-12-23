@@ -18,7 +18,7 @@ Data centers are where the computing power behind AI physically sits, and many p
 **Scale, as of late 2026:**
 - the largest sites: just over 1 gigawatt, about the average electricity use of Seattle
 - sites under construction: several are planned to reach around 2 gigawatts by about 2030
-- all data centers, including those not used for AI: about 1.5% of the world's electricity and 5% of US electricity
+- all data centers, used for AI or not: about 1.5% of the world's electricity and 5% of US electricity
 
 **Factors in choosing a site:**
 - power: a large supply, available soon
@@ -35,13 +35,13 @@ Data centers are where the computing power behind AI physically sits, and many p
 - electricity prices: can rise or fall, depending on spare supply and who pays for upgrades
 - water: a small share nationally, but can strain supplies in dry places
 - emissions: under 1% of the world's carbon dioxide, and expected to grow
-- noise and air pollution: from turbines, generators and cooling equipment
+- noise and air pollution: at some sites, mostly from turbines and generators
 - jobs and taxes: few permanent jobs, but sometimes large tax payments
 
 **Disagreements over new data centers:**
-- electricity bills: whether households will end up paying for new power lines and plants
-- water: whether to judge a site by local supply or by comparison with other industries
-- local benefit: whether taxes and investment make up for noise, land use and few jobs
+- electricity bills: opponents expect households to pay for new lines and plants; developers say they'll cover their own costs
+- water: opponents say dry areas can't spare it; supporters say many other industries use more
+- local benefit: supporters point to taxes and investment; opponents to noise, lost land and few jobs
 
 %% Not covered here: what a data center is ([[Compute]]); governing AI through chips and data centers ([[Compute governance]]); where the chips come from ([[AI chip supply chain]]); spending on data centers (Economics of frontier AI); elections and party politics over data centers (Politics of AI). %%
 
