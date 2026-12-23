@@ -49,6 +49,11 @@ If someone objected that an AI safety project would only speed up AI, how well c
 ## Requires
 
 ## Helpful first
+- [[Post-training]]
+- [[Legible vs. illegible problems]]
+- [[Why AI gets built]]
+- [[Counterfactual impact]]
+- [[Differential technological development]]
 
 ## Lenses
 Did people who worried about AI risk help to bring powerful AI closer? Start with this part of a July 2026 post by Henry Stanley, a tech founder and longtime member of the effective altruism movement (its members are "EAs"). Look for the ways in which he thinks that they did, and for what he says nobody knows. RLHF, reinforcement learning from human feedback, trains a model to give answers that people rate highly.
