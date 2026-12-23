@@ -4,7 +4,7 @@ title: "The Unilateralist's Curse and the Case for a Principle of Conformity: wh
 reading_minutes: 2
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node Unilateralist's curse (Nodes 13, lens swap): six short extracts, article only. From section 2: the comparison with auctions, the first and second features (not self-interest, not bias) and the last one (one person can spoil a plan). From section 3: sharing information, and deferring to the group in action. Leaves out the introduction, the mathematical model and its figures, the other features, the voting rules, and the discussion (which has its own lens). %%
+%% Created 23 December 2026 for the Context Accelerator node Unilateralist's curse (Nodes 13, lens swap): three short extracts, article only (cut from six in review). From section 2: the comparison with auctions. From section 3: sharing information, and leaving the decision to the group. Leaves out the introduction, the mathematical model and its figures, the features of the curse, the second of the three models, the voting rules, and the discussion (which has its own lens). %%
 
 #### Article
 source:: [[../articles/bostrom-the-unilateralists-curse-and-the-case-for-a-principle-of-conformity-papers]]
