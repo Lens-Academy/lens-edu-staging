@@ -56,6 +56,11 @@ How well do you know when to rely on other people's judgment about a question, a
 ## Requires
 
 ## Helpful first
+- [[Inside vs. outside view]]
+- [[Finding cruxes]]
+- [[Schools of thought]]
+- [[Scout mindset]]
+- [[Calibration]]
 
 ## Lenses
 If experts know more than you do, why think about a question yourself? Jonathan Matheson, a philosopher who studies disagreement, compares this choice with deciding whether to call a plumber. "Intellectual autonomy" is his term for thinking for yourself. Look for what he says you can get only by thinking a question through yourself.

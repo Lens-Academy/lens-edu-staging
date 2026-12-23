@@ -47,6 +47,10 @@ How well could you look for the ways a plan could fail, before it does?
 ## Requires
 
 ## Helpful first
+- [[Case for alignment difficulty]]
+- [[First critical try]]
+- [[Goodhart's law]]
+- [[Defense in depth]]
 
 ## Lenses
 What do some people notice about an ordinary system that others miss? In this short essay from 2008, Bruce Schneier, a computer security expert, describes how people in his field look at everyday things. Look for the question that they ask but engineers often don't.

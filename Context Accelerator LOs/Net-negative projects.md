@@ -51,6 +51,11 @@ If a friend told you about a plan for an AI safety project, how well could you s
 ## Requires
 
 ## Helpful first
+- [[Theory of change]]
+- [[Counterfactual impact]]
+- [[Capabilities externalities]]
+- [[Information hazards]]
+- [[Unilateralist's curse]]
 
 ## Lenses
 How can a project that helps people leave the world worse off? Robert Wiblin and Benjamin Todd wrote this article for 80,000 Hours, a career-advice group, partly from their own mistakes. The lens shows parts of it. Look for what they compare a project with when they ask whether it did harm, and for the fields in which they think one project can do the most damage.
