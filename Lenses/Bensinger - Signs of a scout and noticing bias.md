@@ -4,7 +4,7 @@ title: "Outline of Galef's \"Scout Mindset\": signs of a scout and noticing bias
 reading_minutes: 5
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node Scout mindset (Nodes 13, lens swap): the notes on chapters 4 and 5 in full, the first point on chapter 11 and the first point on chapter 14. Leaves out the introduction and the other chapters. %%
+%% Created 23 December 2026 for the Context Accelerator node Scout mindset (Nodes 13, lens swap): the notes on chapters 4 and 5 in full and the first point on chapter 14. Leaves out the introduction and the other chapters. %%
 
 #### Article
 source:: [[../articles/bensinger-outline-of-galefs-scout-mindset]]
