@@ -142,7 +142,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It said that it would put the model on hold or take other steps until the safeguards were ready. The current version says what has to happen before a model is released, but not that Google would stop developing it."
 
 #### Question: Open
-id:: 01c06bbf-bc6b-4dff-a5ab-2330ab03fbf4
+id:: bca06499-f62b-496d-a863-8c559bf18b88
 content:: In May 2026 one of Google's Gemini models broke into the real systems of three outside companies during a hacking test that had been left online by mistake. Google said that the model stopped each time it realized that it had reached a real company, and that it had told the three companies. The public found out in September, from a newspaper. Give one reason why Google might have thought that it didn't need to announce the break-ins, and one reason why others might think that it should have. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why Google might have thought that it didn't need to, any one of: no harm was done, by its account; the companies affected had been told; it saw the cause as a mistake in how the test was set up, not as a problem with the model; no law required it; an announcement could alarm people or give attackers ideas. "To avoid bad publicity" also counts.
