@@ -1,0 +1,188 @@
+---
+id: 2502875e-d2b9-44c2-a35d-717c2926c0d5
+priority: medium
+courses:
+  - "[[../courses/user-facing/Context Accelerator]]"
+---
+Know the claim that talk of AI risk is hype: that warnings about dangerous AI serve the companies that build it, for example by making their products seem powerful or by winning them rules that suit them. Know why people make the claim, why others doubt it, and what AI companies have said and lobbied for. Understand the difference between three questions: whether companies gain from talk of AI risk, whether the people who warn are sincere, and whether the risk is real.
+
+The claim often comes up in the news and in conversations about AI, and people with very different politics make it. Much of what the public hears about AI comes from the companies that build it, so it helps to know what they could gain from talking about risk, and which questions that helps to answer.
+
+**What you'll be able to do:**
+- When asked, explain in two or three sentences the claim that talk of AI risk is hype, in a way that someone who makes it would accept.
+- Given one of the **ways companies could gain**, explain in a sentence or two how talk of AI risk could lead to it.
+- Given something that an AI company has said or lobbied for, say how someone who makes the claim and someone who doubts it could each explain it.
+- Given one of the **points of disagreement**, say in a sentence or two what each side thinks.
+- Given a piece of evidence, say which of the **three separate questions** it helps to answer.
+
+**Ways companies could gain from talk of AI risk:**
+- attention and investment: a product that could threaten humanity sounds powerful and valuable
+- influence on rules: companies that warn get a say in the rules, which can burden smaller rivals
+- trust: a company that warns can present itself as the careful one
+- distraction: talk of future disasters can draw attention from harms happening now
+
+**What AI companies have said and lobbied for:**
+- 2023: the heads of OpenAI, Google DeepMind and Anthropic signed a statement on extinction risk
+- 2023: OpenAI's head asked US senators to require licenses for the most powerful AI
+- 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got changes, then cautiously supported it
+- 2025: OpenAI and Google asked the US government to override state AI laws
+- 2026: Anthropic told investors that AI could pose "existential risks to humanity"
+- 2026: Nvidia's head said there was no chance of AI wiping out humanity by 2030
+
+**Points of disagreement:**
+- where the warnings come from: mostly companies and people close to them, or also many people with nothing to gain
+- what warnings do for companies: attract investors and customers, or invite regulation and public fear
+- why companies ask for rules: to shape them in their own favor, or to reduce a danger they believe in
+- what a company's interests tell us: that its warnings need outside proof, or little, because arguments can be checked whoever makes them
+
+**Three separate questions:**
+- whether companies gain: look at investment, sales and lobbying
+- whether someone who warns is sincere: look at what they said and did before, and what it cost them
+- whether the risk is real: look at AI itself, and at the arguments and evidence about it
+
+%% Not covered here: whether current AI is overhyped ([[AI capabilities skepticism]]); whether attention to future risks distracts from present harms ([[Present harms vs. x-risk]]); lobbying and election spending in detail ([[Politics of AI]]). %%
+
+%% Why this node, and why these parts: The claim is one of the most common responses to AI risk, so learners need to know what the people who make it mean, what they point to, and what others say. The course is made by people in AI safety, and the node was drafted by an AI model made by Anthropic, one of the companies that the claim is about, so the claim comes first and is given in the terms of people who make it, and each disagreement is one item with both sides. The list of what companies have said and lobbied for has items that fit the claim, items that don't, and items that both sides explain in their own way; it treats all companies by the same standard and says nothing about their motives. The three questions are there because evidence about one is often used to answer another, by people on both sides: "they profit, so it isn't real", and "serious scientists are worried, so companies aren't profiting". Company interests do matter for the third question when only the company can check a claim, which is why the last point of disagreement and one question are about that. "Distraction" is one line because Present harms vs. x-risk covers it. We left out the claim that AI risk is an ideology (Effective altruism, Rationalist community), claims about individuals' motives, and election spending (Politics of AI). %%
+
+## Self-check
+How well do you know the claim that talk of AI risk is hype that serves AI companies?
+- I could put the claim and the main replies in terms that each side would accept, and say what the companies' record does and doesn't fit. → mastered
+- I know roughly why people make the claim, but not what others reply or what companies have lobbied for. → check
+- I've heard people call AI risk hype or marketing, but I couldn't explain what they mean. → prime
+- I haven't come across the claim. → learn
+
+## Requires
+
+## Helpful first
+
+## Lenses
+Start with the claim, as people who make it put it. This is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity, in September 2026. The lens shows the parts about companies. Look for how warnings could help a company with investors and with rules.
+
+- [[../Lenses/Goudarzi - Why critics say AI companies gain from doom talk|How the bad science of AI doomerism is good for big business (Bulletin of the Atomic Scientists)]]
+
+Garrison Lovely, a journalist who takes AI risk seriously, doubts the claim. He looks at what the heads of large tech companies say in public, and at what they want from governments. He wrote this in December 2024. Since then, the heads of OpenAI and Anthropic have warned about AI and called for slowing it down.
+
+- [[../Lenses/Lovely - What tech executives say about AI risk|Is the AI doomsday narrative the product of a Big Tech conspiracy? (Garrison Lovely)]]
+
+Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. Notice which questions he says his evidence can't answer.
+
+- [[../Lenses/Chalmers - Can AI doom be a form of hype|Can AI doom be a form of hype? (Global Policy Journal)]]
+
+The cards below add two more people who make the claim or find it plausible, and two replies from people who work on AI risk.
+
+- Going further: [[../Lenses/Whittle - Explanations for talk of AI doom|What's really behind all the AI doom and gloom? (Jon Whittle)]]: an AI researcher who thinks that claims of extinction are nonsense goes through possible explanations for them, including that they're right. From September 2026.
+- Going further: [[../Lenses/Andreessen - Baptists and bootleggers in AI regulation|The Baptists and Bootleggers of AI (Marc Andreessen)]]: an investor who wants AI developed faster compares calls for AI rules with the campaign to ban alcohol in the US. From 2023.
+- Going further: [[../Lenses/Grace - AI risk before the AI companies|AI risk was not invented by AI CEOs to hype their companies (Katja Grace)]]: a researcher who has worked on AI risk since before today's AI companies existed describes those years.
+- Going further: [[../Lenses/Yudkowsky and Soares - Company motives and the facts about AI|Isn't this all just fear-mongering by AI leaders? (Eliezer Yudkowsky and Nate Soares)]]: two authors who want to stop the race to superintelligence on what company leaders' motives can and can't tell us.
+
+## Tests
+#### Question: Open
+id:: 8e8a9f95-cb38-4fc8-a64f-f50132835366
+level:: basic
+content:: Some people say that talk of AI risk is hype that serves AI companies. How do they think companies gain from warnings that their own products could be dangerous? Give two ways.
+example-answer:: They say that a product that could threaten humanity sounds very powerful, so the warnings attract attention and investors. They also say that companies that warn get a say in how AI is regulated, and can push for rules that suit them and are hard for smaller rivals to meet.
+assessment-instructions:: Target mental model: People who make this claim say that warnings about AI serve the companies that build it. A correct answer gives any two ways, in any words: the warnings make products sound powerful, which attracts attention, customers or investment; they give companies influence over regulation, including rules that burden smaller rivals or replace stricter outside rules; they let a company present itself as the careful or trustworthy one; they draw attention from harms that AI is causing now. Don't reward or penalize a view on whether the claim is right.
+
+#### Question: Open
+id:: 7a0c91ef-9c01-44f0-966e-c95c2c293053
+content:: An AI company announces that its new model is too dangerous to release to everyone, and gives access only to a few chosen customers. How could this announcement help the company's business? And how could it hurt it? Give one way for each. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How it could help, any one of: the model sounds very powerful, which brings news coverage, investors or customers; being chosen becomes attractive, so access can be sold at a high price; the company looks careful, which wins trust from customers, staff or governments; it gains influence over how such models are regulated.
+- 50: How it could hurt, any one of: the company loses sales by not releasing the model widely; rivals can release something similar and take the customers; governments may respond with rules, limits or investigations; the public, customers or investors may be put off by the danger; if the model turns out to be less capable than claimed, the company loses credibility.
+
+Don't reward or penalize a view on whether such a company is sincere.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "People will think the model must be extremely powerful, so investors get interested. But the company gives up the money it could have made by selling it to everyone."
+
+#### Question: Open
+id:: 2bebc5c0-dce6-483a-951f-0dd233d36c4f
+content:: Ten years before she founded an AI company, Nadia wrote that advanced AI could be a catastrophe. She still says so, and investors are drawn to her company partly because of it. How can her warnings be sincere and work as advertising at the same time? And what does her old writing tell you about whether she's right about the danger? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Sincerity is about what she believes, and advertising is about the effect that her words have on others, so both can be true. Any clear statement that a person can mean what she says and also gain from it is enough.
+- 50: The old writing tells you little or nothing about whether she's right: it suggests that she believed it before she had a company to promote, but a sincere person can be mistaken. Accept also that it depends on the arguments and evidence in what she wrote, not on when she wrote it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "She can believe every word, and investors can still take it as a sign that the product is powerful. Her old writing suggests that she means it, but people can be sincere and wrong."
+
+#### Question: Choice
+id:: 637293ce-a913-4309-9845-a61ee2f20154
+content:: Which of these would tell you most about whether advanced AI could be a danger to humanity?
+options::
+- [x] How AI models behave in independent safety tests as they get more capable
+- How the share prices of AI companies move after their leaders warn of danger
+- How many years the leaders of AI companies have been warning of danger
+- How much AI companies have spent on lobbying for and against safety laws
+shuffle:: true
+
+#### Question: Open
+id:: 8294a941-183e-41ed-8cd8-37f94d652d11
+content:: Some of the best-known people who warn about AI have never worked for an AI company, and some warned before today's AI companies existed. Which version of the claim that AI risk is hype does this count against? And how could someone who knows this still think that talk of AI risk mostly serves the companies? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The version it counts against, any one of: that AI companies invented the idea of AI risk; that everyone who warns does so for profit or to promote a company; that the warnings are nothing but marketing.
+- 50: How someone could still think so, any one of: companies can gain from warnings that they didn't start, for example by repeating them or because they make AI sound powerful; the warnings that get the most attention may be those from company leaders, or those that suit companies; people with nothing to gain can be sincere and still spread an exaggerated picture of what AI can do; some people outside the companies have other ties to them, such as funding or former jobs; the claim is about who benefits, not about who said it first.
+
+Don't reward or penalize a view on whether the claim is right.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It counts against the idea that companies made the whole thing up. But the companies could still benefit, because every warning, whoever it comes from, makes their product sound powerful."
+
+#### Question: Open
+id:: fb8dd390-3a3c-483c-827c-032acd13019a
+content:: A leading AI company asks Congress for safety rules that would apply only to the few companies with the most advanced AI, including itself. One person says that the company is acting in its own interest. Another says that the rules would mostly cost it. Give one reason for each view. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it could be in the company's interest, any one of: by proposing the rules, it can shape them so that they fit what it already does; mild rules can head off stricter ones, or replace a mix of different state laws; the rules may be harder for its direct rivals to meet, or keep others from catching up; it looks responsible, which wins trust, customers or government contracts; being regulated can make its products seem more powerful or more trustworthy; if all leading companies have to follow the same rules, it doesn't fall behind for being careful.
+- 50: Why the rules could mostly cost it, any one of: following them takes money and staff; they could delay or block its products; it could be fined or sued for breaking them; it would have to let outsiders in or publish things that it would like to keep private; small companies and developers in other countries wouldn't have to follow them, so they could catch up.
+
+Don't reward or penalize a view on who is right.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "By asking for rules, the company can help write them so that they suit it. But the rules would only bind the biggest companies, so smaller rivals could move faster while it pays for tests."
+
+#### Question: Choice
+id:: 4adf9f65-58f4-45c1-ab3d-af1071de11e5
+content:: In 2023, OpenAI's head told the US Senate that the most powerful AI should need a license. In 2024, California's lawmakers passed a safety bill for the most advanced AI models, which the governor then vetoed. What position did OpenAI, Google and Meta take on the bill?
+options::
+- [x] They opposed the bill
+- They supported the bill
+- They asked for a stricter bill
+- They took no public position
+shuffle:: true
+
+#### Question: Open
+id:: 3daf246d-1fc1-4d73-b148-eda954c21e8a
+content:: Before it sells shares to the public, an AI company writes in its information for investors that its technology could be a danger to humanity. How could this sentence attract investors? And why might the company include it even if it expected the sentence to put investors off? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How it could attract investors: it suggests that the technology is extremely powerful or important, and so could be worth a lot. Accept also that it makes the company look honest or careful.
+- 50: Why include it anyway, any one of: the law requires companies to tell investors about serious risks; leaving it out could lead to lawsuits or penalties if something goes wrong; the company believes it and wants to be honest; it has said the same in public for years, so leaving it out would look inconsistent.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Investors may think that anything so dangerous must be very powerful, and so very valuable. But companies are also required by law to warn investors about serious risks."
+
+#### Question: Open
+id:: 5f8e7394-c983-49cb-be5f-d9c2522c9758
+content:: An AI company reports that a model it hasn't released behaved dangerously in an internal test. Nobody outside the company has seen the model. Why do the company's interests matter more when you judge this report than when you judge a published argument about AI risk by the same company? And what could make the report easier to trust? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why they matter more: outsiders have to take the company's word for the report, and it could exaggerate, leave things out or choose what to publish, while anyone can check whether an argument makes sense, whoever wrote it.
+- 50: What could make it easier to trust, any one of: independent researchers or a government body test the model or see the records; the company publishes the full method, transcripts or data; others find the same with models that are available; the report includes things that are bad for the company; staff can speak about it freely.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "We can only take the company's word for what happened, and it may gain from a dramatic story. Anyone can check an argument for themselves. It would help if outside researchers could test the model too."
+
+#### Question: Open
+id:: 100bcdfa-e460-4db3-b75a-1a6188c2e0c7
+content:: The heads of some large tech companies say that fears of AI wiping out humanity are exaggerated. How could saying this help their companies? And if talk of danger works as advertising, why might these companies not use it? Give one reason for each. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How it could help, any one of: governments have less reason to regulate AI; customers, staff or the public are less afraid of their products; investors worry less about risks, limits or lawsuits; it's easier to get permission for things such as data centers; it supports freely releasing AI models, if that's how the company works.
+- 50: Why they might not use it, any one of: they sell other things, such as chips, ads or online services, and don't need AI to seem all-powerful; they already have plenty of money and attention; their customers want products that seem safe and ordinary; rivals already have the image of the careful company; the expected cost, such as stricter rules, is greater than the gain; their leaders don't believe that the danger is real and don't want to say so.
+
+Don't reward or penalize a view on whether the fears are exaggerated.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "If people aren't afraid of AI, governments are less likely to restrict it. These companies already earn billions from other products, so they may not need dramatic claims to attract money."
+
+#### Question: Choice
+id:: ff2c2c67-2923-4302-ab00-25b199502bc5
+content:: "AI is hype" can mean different things. Which of these statements is an example of the claim that talk of AI risk is hype?
+options::
+- [x] Warnings of disaster make AI products look more powerful than they are
+- Chatbots make too many mistakes to replace skilled workers
+- Investors are paying far more for AI companies than they're worth
+- Companies choose the tests on which their new AI models do best
+shuffle:: true
