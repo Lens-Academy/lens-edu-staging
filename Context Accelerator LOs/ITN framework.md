@@ -54,7 +54,7 @@ The three factors can overlap. In this extract from a 2016 post, Wiblin describe
 
 - [[../Lenses/Wiblin - Counting one fact under several factors|The framework needs to be applied with care (EA Forum)]]
 
-What else can go wrong? Lizka Vaintrob, who has worked as a researcher at Forethought, finds the framework useful but often doubts the estimates that people make with it. These parts of her 2025 post use improving how institutions make decisions ("IIDM") as an example. A "BOTEC" is a back-of-the-envelope calculation. Look for how a problem can seem more neglected than it is, and for why she'd often trust her own intuition more than the final number.
+What else can go wrong? Lizka Vaintrob, who has worked as a researcher at the nonprofit Forethought, finds the framework useful but often doubts the estimates that people make with it. These parts of her 2025 post use improving how institutions make decisions ("IIDM") as an example. A "BOTEC" is a back-of-the-envelope calculation. Look for how a problem can seem more neglected than it is, and for why she'd often trust her own intuition more than the final number.
 
 - [[../Lenses/Vaintrob - How ITN estimates go wrong|How these estimates go wrong (EA Forum)]]
 
