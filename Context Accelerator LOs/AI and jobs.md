@@ -32,7 +32,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - new tasks: technology can create new work
 
 **Views on what comes next:**
-- large losses within about ten years: AI improves fast, new work appears too slowly
+- large losses within about ten years: AI improves fast, new work comes slowly
 - gradual change over decades: AI makes mistakes, organizations change slowly
 - more jobs created than lost: lower costs raise demand, new businesses appear
 
@@ -45,7 +45,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 
 **Kinds of work:**
 - research: measuring and forecasting AI's effect on jobs
-- policy: designing and testing ideas like those above
+- policy: designing and testing policy ideas
 - support: helping workers train, find jobs or negotiate
 
 %% Not covered here: how fast an economy run by AI could grow ([[AI-driven economic growth]]); how people could lose control as AI replaces their work ([[Gradual disempowerment]]); what robots can do ([[../Context Accelerator LOs/Robotics|Robotics]]); what political parties propose on AI ([[Politics of AI]]). %%
