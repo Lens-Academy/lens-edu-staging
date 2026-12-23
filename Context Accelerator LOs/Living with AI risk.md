@@ -4,11 +4,11 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know some common ways that people react when they take AI risk seriously, such as anxiety, overwork, guilt or avoiding the subject. Know what psychologists, health services and people in the field say can help, and why. Understand why the strength of a fear is a poor guide to how likely the danger is.
+Know some common ways that people react when they take AI risk seriously, such as anxiety, overwork, guilt or avoiding the subject. Know what health services, mental health charities and people in the field say can help, and why. Understand why the strength of a fear is a poor guide to how likely the danger is.
 
-If worry keeps getting in the way of your sleep, work or relationships, talking to a doctor, a therapist or someone you trust is a good step. If you ever feel unsafe, contact your local emergency number or a crisis line.
+If this subject weighs on you, you don't have to deal with it alone. You can talk to someone you trust, a doctor or a therapist at any time, and your worry doesn't have to reach a certain level first. It's an especially good step if worry is making it hard to sleep, work or be with other people. If you ever feel that you can't cope, or that you might not be safe on your own, contact a crisis line or your local emergency number right away, even if you aren't sure that it's urgent. To find a crisis line, search for "crisis line" and the name of your country.
 
-Many people find this subject hard at times, and reacting strongly to it isn't a sign of weakness. Knowing the common patterns makes them easier to notice early, in yourself or in the people you work with, while small changes can still help.
+Many people find this subject hard at times, and there's no right or wrong way to feel about it. The reactions below aren't faults or diagnoses. Knowing them makes them easier to notice, in yourself or in the people you work with, and to find something that helps.
 
 **What you'll be able to do:**
 - Given a short description of someone, say which of the **common reactions** it shows, and what in the description shows it.
@@ -22,11 +22,11 @@ Many people find this subject hard at times, and reacting strongly to it isn't a
 - overwork: pushing on without rest, which can lead to burnout
 - guilt about resting, or about not doing enough
 - avoidance or numbness: staying away from the subject, or feeling little about it
-- giving up: deciding that nothing anyone does will matter
+- feeling powerless: a sense that nothing anyone does will matter
 - rushed decisions: big, sudden changes made while very worried
 
 **Things that can help:**
-- a working pace that someone could keep up for years
+- a working pace that can be kept up for years
 - enough sleep, and time off that is really free of work
 - friends, family and interests that have nothing to do with AI
 - limits on when and how much to follow the news about AI
