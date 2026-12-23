@@ -62,6 +62,10 @@ How well could you explain what is known about AI's effect on jobs, and why peop
 ## Requires
 
 ## Helpful first
+- [[AI-driven economic growth]]
+- [[AI as normal technology]]
+- [[Gradual disempowerment]]
+- [[Power concentration]]
 
 ## Lenses
 Start with what has been measured. In this October 2026 post from France's central bank, five economists look at who gets hired. A job is "exposed" to AI if AI could do or help with many of its tasks. The authors sort occupations into five groups ("quintiles") by exposure. Look for how age changes the picture, how other countries compare, and what else could explain the change.
