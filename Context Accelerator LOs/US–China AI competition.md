@@ -32,6 +32,7 @@ Many arguments about AI policy start from a claim about how the US and China com
 **What the two governments have said about AI risk:**
 - November 2024: Presidents Biden and Xi agreed that humans should control decisions to use nuclear weapons
 - September 2026: an agreement to set up talks on AI and a channel for AI incidents
+- November 2026: Trump said that he and Xi agreed on "some joint guardrails", but no text was published
 - December 2026: Trump and Xi met again, but announced no agreement on AI risks
 
 %% Not covered here: whether the US should race China, slow down or cooperate ([[China and slowing down]]); how US chip controls work and whether they do ([[Export controls]]); why a few firms hold the chip supply chain ([[AI chip supply chain]]); the Chinese companies, and why estimates of the gap between models differ in detail ([[Chinese AI developers]]); China's rules for AI at home ([[China's AI policy]]); US rules ([[US AI policy]]); how races work in general ([[AI race dynamics]]); military uses (Military AI). %%
