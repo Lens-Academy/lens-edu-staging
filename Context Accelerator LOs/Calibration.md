@@ -151,15 +151,6 @@ Give no credit for a reason that says only that the future is uncertain. An answ
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Nothing like AI causing extinction is in her record, so her skill may not carry over. Her record also only covers questions settled within a year, not ones that take decades."
 
-#### Question: Choice
-id:: ebbbdc19-9c8a-4e42-b3d8-b36862c478ed
-content:: In a forecasting tournament held in 2022, people answered short-run questions and also estimated long-run risks to humanity. By 2025, some of the short-run answers could be checked. How did the people who had been more accurate compare with the others in their estimates of long-run risks?
-options::
-- [x] Their estimates were about as high as the others' on average
-- Their estimates were clearly higher than the others' on average
-- Their estimates were clearly lower than the others' on average
-shuffle:: true
-
 #### Question: Open
 id:: 46a37c47-1dc6-4280-9373-e26afac583c0
 content:: In 2022, a group of skilled forecasters estimated how well AI would do on four tests by certain dates. On average, they gave only about a 10% chance to the results that AI then achieved. Give one reason to see this as evidence that they expected too little of AI, and one reason why it doesn't settle how well calibrated they are. Answer in two or three sentences.
@@ -170,16 +161,6 @@ assessment-instructions:: Score out of 100.
 Facts: the group is the superforecasters in the Existential Risk Persuasion Tournament (2022); the Forecasting Research Institute reported the results in September 2025. Domain experts in the same tournament gave about 25% on average. The learner doesn't need to know any of this.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Things you call 10% likely shouldn't keep happening, and here all four did. But four results are few, and they're linked, because the same progress in AI raised all the scores."
-
-#### Question: Open
-id:: 718cbc0d-2cc2-495b-b85e-71439dbc9366
-content:: In one week, four colleagues tell you that a new AI model tried to deceive its testers. You then learn that all four read it in the same newsletter. How much surer should you be than if only one of them had told you, and what could you do to find out whether the claim is true? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Says hardly any surer, or no surer, because all four are repeating one source and add no separate evidence. Accept "slightly surer", for example because four people are unlikely to have misread it in the same way.
-- 50: A step that gets closer to the evidence, any one of: find out where the newsletter got it and read the original report; look at what the testers did and what the model did; look for a separate source that examined the model itself; ask someone who worked on the tests. Doesn't count if the step is only to ask more people whether they've heard it.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Hardly any surer, because it's really one source. I'd find the testers' own report and see what the model did."
 
 #### Question: Choice
 id:: ef58369a-42f2-48ad-8475-8fb8d8dc5d94
