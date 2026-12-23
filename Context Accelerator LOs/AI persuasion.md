@@ -32,8 +32,8 @@ Decisions about AI are made by people, including voters, officials and the staff
 - the same study, months later: most of the change in opinions was gone
 - US study on conspiracy theories: one chat cut belief by about a fifth, still so two months later (2024)
 - US study of everyday use: eight weeks of hidden persuasion changed opinions very little (2026)
-- fraud: fake voices and faces have tricked people into sending money
-- manipulation campaigns using AI: little evidence so far that they work
+- fraud: fake voices and faces have tricked people into sending money (since at least 2024)
+- International AI Safety Report: little evidence that manipulation campaigns using AI work (February 2026)
 
 **Defenses:**
 - records of where content comes from, and labels on AI-made content

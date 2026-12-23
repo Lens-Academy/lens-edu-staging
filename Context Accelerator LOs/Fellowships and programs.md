@@ -60,7 +60,7 @@ MATS is one of the best-known full-time fellowships. Three of its staff wrote th
 
 - [[../Lenses/Thimmiah - What the MATS fellowship is like and whom it suits|Applying to MATS: What the Program Is Like, and Who It's For (LessWrong)]]
 
-What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. He liked it, and recommends such fellowships. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what the mentor, the staff and the other fellows each contributed.
+What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. He writes as someone who enjoyed it. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what the mentor, the staff and the other fellows each contributed.
 
 - [My reflections on doing a research fellowship (EA Forum)](https://forum.effectivealtruism.org/posts/zoT8AxzEnjWruFCgE/my-reflections-on-doing-a-research-fellowship)
 
