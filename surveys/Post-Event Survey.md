@@ -5,6 +5,7 @@ title: "Session: quick feedback"
 
 #### Text
 content:: Thanks for coming! Five short questions. All written responses are optional.
+
 #### Question: Open
 id:: ca60bdb7-add1-48e7-811b-83293c581fe9
 content:: What part of today’s session was most valuable to you?
@@ -30,9 +31,4 @@ optional:: true
 #### Question: Open
 id:: 1e600843-0e45-4305-bb7c-508a493ecb45
 content:: What is one thing you’re taking away from today’s session?
-optional:: true
-
-#### Question: Open
-id:: ca60bdb7-add1-48e7-811b-83293c581fe9
-content:: What would you like to explore further in a future session?
 optional:: true
