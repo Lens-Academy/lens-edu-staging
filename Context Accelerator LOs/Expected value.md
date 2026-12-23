@@ -44,7 +44,7 @@ How well could you use expected value to compare two choices when you don't know
 ## Helpful first
 
 ## Lenses
-You already weigh how likely something is against how much it matters, for example when you decide whether to take an umbrella. Expected value makes this explicit. Start with these parts of an introduction by Benjamin Todd of 80,000 Hours, a career-advice group. Look for when he thinks it helps to work with numbers, and when it doesn't.
+You already weigh how likely something is against how much it matters, for example when you decide whether to take an umbrella. Expected value makes this explicit. Start with these parts of an introduction by Benjamin Todd of 80,000 Hours, a career-advice group focused mainly on AI risk. Look for when he thinks it helps to work with numbers, and when it doesn't.
 
 - [[../Lenses/Todd - What expected value is and how to use it|Expected value: what it is and how to use it (80,000 Hours)]]
 
@@ -140,7 +140,7 @@ A passing answer could be: "Probably less. With 100 rough estimates, the one at 
 
 #### Question: Open
 id:: 0972748a-e370-4e04-8314-8d5c3a600b8e
-content:: A nonprofit plans to spend $100,000 on ads in support of an AI safety law. It could first pay $5,000 to test which of two messages works better. When would the test be worth the money, and when would it be a waste? Answer in two or three sentences.
+content:: A nonprofit plans to spend $100,000 on ads for its free online course about AI. It could first pay $5,000 to test which of two messages works better. When would the test be worth the money, and when would it be a waste? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: When it is worth it: the result could change what the nonprofit does, such as which message it uses or whether it runs the ads at all, and this could improve the results by more than the $5,000 would achieve otherwise. Saying that the result could change the decision is enough.
 - 50: When it is a waste, any one of: the nonprofit would use the same message whatever the test showed; it already knows which message works better; the two messages are likely to work about equally well; the test is too small or unreliable to show which is better; the result would come too late.
