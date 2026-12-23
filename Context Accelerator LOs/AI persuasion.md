@@ -18,9 +18,9 @@ Decisions about AI are made by people, including voters, officials and the staff
 - Given one of the **defenses**, say what it's meant to do, and one way in which it can fall short.
 
 **Findings by December 2026:**
-- one chat (UK, 2026): AI changed opinions more, and raised more small donations, than skilled people did
+- one chat (UK, 2026): AI changed opinions more, and raised more money for charity, than skilled people did
 - the same chats, months later: most of the change in opinions was gone
-- conspiracy theories (US, 2024): after one chat, belief fell by about a fifth for two months
+- conspiracy theories (US, 2024): after one chat, belief fell by a fifth, and stayed lower two months later
 - everyday use (US, 2026): eight weeks of hidden persuasion by a chatbot changed opinions very little
 - fraud: fake voices and faces have tricked people into sending money
 - manipulation campaigns using AI: little evidence so far that they're widespread or work
