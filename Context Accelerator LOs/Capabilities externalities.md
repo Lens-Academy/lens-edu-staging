@@ -119,16 +119,6 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Politicians might take the risk more seriously and pass rules. But investors might hear only that extremely powerful AI is coming soon, and pay for it to be built faster."
 
-#### Question: Choice
-id:: 0e806616-e1e8-43a6-be9e-16fba74dcefa
-content:: Some safety researchers helped to develop a training method that made chatbots much more useful. They say that their work barely sped up AI, because others would soon have developed the method anyway. Which finding would weaken this defense the most?
-options::
-- [x] No other group was working on anything similar at the time
-- The method is now used by every large AI company
-- The method made chatbots safer in some ways, but not in others
-- The researchers knew that the method could speed up AI
-shuffle:: true
-
 #### Question: Open
 id:: 644d28f6-3eb2-451f-b47d-3585a65e9c7e
 content:: Each of 200 safety researchers thinks: "My work speeds up AI progress a little, but if I didn't do it, someone else soon would." How could all 200 of them together speed up AI a lot, even if each one's effect is small? And what could one of them check to find out whether the reasoning holds in her own case? Answer in two or three sentences.
