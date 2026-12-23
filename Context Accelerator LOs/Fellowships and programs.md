@@ -19,9 +19,9 @@ Names say little about programs: a "fellowship" can mean a few hours a week onli
 - introductory courses: the main ideas and debates, in days or weeks (BlueDot Impact)
 - technical bootcamps: a few weeks of intensive training in machine learning (ARENA)
 - part-time research programs: a project with a mentor, alongside work or study (SPAR, AI Safety Camp)
-- full-time research fellowships: months of paid, mentored research; some are run by AI companies (MATS, GovAI)
+- full-time research fellowships: months of paid, mentored research (MATS, GovAI); some are run by AI companies
 - policy placements: paid work in government or at a think tank (Horizon Fellowship, in the US)
-- founder programs: help with starting an organization (Catalyze Impact)
+- founder programs: help with starting an organization (Constellation's Founders Residency)
 
 **What a program can add:**
 - context: knowledge of the field's ideas, debates and organizations

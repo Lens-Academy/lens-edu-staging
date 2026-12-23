@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand expected value: a way to compare choices when you don't know how they will turn out. You weigh each possible outcome by how likely it is, and add up the results. Know why this can favor a project that will probably fail, when people have good reasons to choose something else, and which mistakes are common.
+Understand expected value: a way to compare choices when you don't know how they will turn out. You weigh each possible outcome by how likely it is, and add up the results. Know why this can favor a project that will probably fail, when there are reasons to look beyond the numbers, and which mistakes are common.
 
 People in AI safety often use expected value to explain why they fund a project, take a job or worry about a risk. If you know how it works, you can follow their reasoning and question the numbers behind it. It can also help with your own decisions, even if you never write a number down.
 
@@ -12,11 +12,11 @@ People in AI safety often use expected value to explain why they fund a project,
 - When asked, say in a sentence or two what the expected value of a choice is.
 - Given two choices with simple probabilities and outcomes, say which has the higher expected value, and why.
 - When asked, say why someone who funds many projects may back ones that will probably fail.
-- Given a choice, say whether one of the **reasons to choose something else** applies, and why.
+- Given a choice, say whether one of the **reasons to look beyond the numbers** applies, and why.
 - Given one of the **common mistakes**, or a case that shows it, say in a sentence or two what goes wrong, and what the person could do instead.
 - Given a decision, say when it would be worth finding out more first.
 
-**Reasons to choose something else:**
+**Reasons to look beyond the numbers:**
 - you couldn't afford the bad outcome, even if it's unlikely
 - the choice would break a promise, deceive people or harm someone
 
@@ -30,7 +30,7 @@ People in AI safety often use expected value to explain why they fund a project,
 
 %% Not covered here: the model of an ideal agent that maximizes expected utility ([[Utility maximization]]); what a probability means ([[Subjective probability]]); whether AI risk is a case of tiny chances and huge stakes ([[Small probabilities, huge stakes]]); what would have happened without you ([[Counterfactual impact]]); comparing problems ([[ITN framework]]). %%
 
-%% Why this node, and why these parts: Expected value is the everyday tool behind many decisions in AI safety, from grants to career changes, and other nodes in this module lean on it. The comparison of two choices comes first, because everything else depends on it, with round numbers only. Backing projects that will probably fail gets its own ability, because it's the conclusion that surprises people most and the one that funders use most. The reasons to choose something else are there so that learners don't take expected value for a rule that they must obey: one is about risk that a person can't carry, the other about limits on what they are willing to do. The mistakes are ones that both fans and critics of expected value would call mistakes; the one about tiny chances says "guessed", because philosophers disagree about tiny chances that are really known. Finding out more first is one ability without a list, since Getting into the field applies it to careers. Left out: the arguments for expected value as a theory, risk aversion and diminishing returns by name, the St Petersburg paradox, formulas for correcting estimates, and named debates such as sequence vs. cluster thinking, because a newcomer can use the tool well without them. %%
+%% Why this node, and why these parts: Expected value is the everyday tool behind many decisions in AI safety, from grants to career changes, and other nodes in this module lean on it. The comparison of two choices comes first, because everything else depends on it, with round numbers only. Backing projects that will probably fail gets its own ability, because it's the conclusion that surprises people most and the one that funders use most. The reasons to look beyond the numbers are there so that learners don't take a simple sum for a rule that they must obey: one is about risk that a person can't carry, the other about limits on what they are willing to do. The label doesn't call them reasons to reject expected value, because its supporters would say that a fuller estimate can include the first. The mistakes are ones that both fans and critics of expected value would call mistakes; the one about tiny chances says "guessed", because philosophers disagree about tiny chances that are really known. Finding out more first is one ability without a list, since Getting into the field applies it to careers. Left out: the arguments for expected value as a theory, risk aversion and diminishing returns by name, the St Petersburg paradox, formulas for correcting estimates, and named debates such as sequence vs. cluster thinking, because a newcomer can use the tool well without them. %%
 
 ## Self-check
 How well could you use expected value to compare two choices when you don't know how either will turn out?
@@ -48,7 +48,7 @@ You already weigh how likely something is against how much it matters, for examp
 
 - [[../Lenses/Todd - What expected value is and how to use it|Expected value: what it is and how to use it (80,000 Hours)]]
 
-Now an example from AI safety. One project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help nobody. Here Coefficient Giving, the largest philanthropic funder of AI safety work, explains why it backs projects like the second one. "Hits" are the few that succeed in a big way.
+Now an example from AI safety. One project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help nobody. Here Coefficient Giving, the largest philanthropic funder of AI safety work and the main funder of 80,000 Hours, explains why it backs projects like the second one. "Hits" are the few that succeed in a big way.
 
 - [[../Lenses/Coefficient Giving - Why fund projects that may fail|Hits-Based Giving: why fund projects that may fail (Coefficient Giving)]]
 
