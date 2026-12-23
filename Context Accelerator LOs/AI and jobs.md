@@ -33,7 +33,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 **Views on what comes next:**
 - large job losses within about ten years: AI improves fast, and new work appears too slowly
 - gradual change over decades: AI makes mistakes, and organizations change slowly
-- more jobs created than lost: lower costs raise demand and make new businesses possible
+- more jobs created than lost: lower costs raise demand, and new businesses appear
 
 **Policy ideas, each with its aim and a common doubt:**
 - retraining: to help people change jobs; but which skills will last?
