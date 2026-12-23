@@ -1,5 +1,6 @@
 ---
 id: '88e4d310-8bbf-4023-b367-6eaa339a9834'
+title: "How to investigate your career uncertainties: review points"
 reading_minutes: 1
 tutor_minutes: 0
 ---
