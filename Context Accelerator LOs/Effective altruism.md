@@ -72,7 +72,7 @@ If you don't know the story of Sam Altman's firing, read these parts of a column
 
 - Optional: [[../Lenses/Newton - The firing of Sam Altman and who sat on the board|OpenAI's alignment problem (Platformer)]]
 
-If you'd like to hear from someone else in AI safety about identifying with the movement, read this short post by Neel Nanda, a researcher at Google DeepMind who considers himself an effective altruist.
+If you'd like to hear from someone else in AI safety about identifying with the movement, read this short post by Neel Nanda, an AI safety researcher who considers himself an effective altruist.
 
 - Optional: [[../Lenses/Nanda - On identifying as an effective altruist|On identifying as an effective altruist (Neel Nanda)]]
 
