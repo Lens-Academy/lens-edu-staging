@@ -34,7 +34,7 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 - scope of rules: covering only the most powerful AI, or everyday uses such as hiring
 
 **Evidence so far:**
-- public opinion: in three 2024 experiments, headlines about existential risk didn't consistently lower readers' concern about present harms, asked right afterwards
+- public opinion: in three 2024 experiments, people who had just read headlines about existential risk weren't consistently less concerned about present harms
 - policy: in 2023, a major US order covered both, while a UK summit focused more on catastrophes
 - funding: in November 2023, ten foundations said they were funding AI work on rights, workers and accountability
 - still unknown: whether present harms would have got more money or political attention without warnings of catastrophe

@@ -110,7 +110,7 @@ assessment-instructions:: Score out of 100.
 - 50: Against the second claim, any one of: no federal law requires approval, and Congress has passed no law on the safety of these models; the state laws require plans and reports, but not permission; government testing before release is voluntary; the White House accord is voluntary and gives the government no power to block a model; bills that would require approval are only proposals.
 
 Doesn't count: that the White House accord or an executive order legally binds the companies to safety rules.
-Facts: California's law has been in force since January 2026. New York's takes effect in January 2027, and so do most duties in Illinois's. New York and Illinois also make the largest developers file a statement about who they are before they offer a model there; this isn't an approval.
+Facts: California's law has been in force since January 2026. New York's takes effect in January 2027, and so do most duties in Illinois's. New York and Illinois also make the largest developers file a statement about who they are before they develop or offer a model there; this isn't an approval.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "California's law makes the largest companies publish a safety plan and report serious incidents. But no law says that the government has to approve a model before it comes out."
 
