@@ -32,9 +32,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 - control: a few companies run the most used assistants
 
 **Possible dangers from far more persuasive AI:**
-- people use it to gain power, or to steer what a population believes
-- a misaligned AI talks its overseers into trusting it or giving it more access
-- people can't tell what to trust, so societies struggle to make good decisions together
+- people can't tell what to trust, and struggle to decide things together
 
 **Defenses:**
 - records of where images, video and audio come from, and labels on AI-made content
