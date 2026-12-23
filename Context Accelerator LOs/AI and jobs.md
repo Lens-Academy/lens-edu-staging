@@ -36,11 +36,10 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - more jobs created than lost: lower costs raise demand and make new businesses possible
 
 **Policy ideas, each with a common doubt:**
-- retraining: helps people move to other work; but it's hard to know which skills will last
-- wage insurance: replaces some of the pay lost in a lower-paid job; but not for people without one
+- retraining: helps people change jobs; but which skills will last?
+- wage insurance: tops up pay after a move to a lower-paid job; but doesn't help the unemployed
 - taxes on AI or capital: raise money if wages shrink; but may discourage useful investment
-- basic income: pays everyone a regular sum; but costs a lot, and some may work less
-- slowing automation: gives people time to adjust; but delays benefits, and other countries may go ahead
+- basic income: pays everyone a regular sum; but is expensive
 
 %% Not covered here: how fast an economy run by AI could grow ([[AI-driven economic growth]]); how people could lose control as AI replaces their work ([[Gradual disempowerment]]); what robots can do ([[../Context Accelerator LOs/Robotics|Robotics]]); what political parties propose on AI ([[Politics of AI]]). %%
 
