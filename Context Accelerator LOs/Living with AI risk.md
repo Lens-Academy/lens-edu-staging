@@ -50,15 +50,16 @@ How well do you know the common ways that people react to taking AI risk serious
 ## Helpful first
 
 ## Lenses
-Start with worry about the news. This 2022 article is from the magazine of the American Psychological Association. It was written for psychologists, and many of its examples are about Covid-19. Read the sections "Installing media guardrails" and "Better processing strategies", and the two short lists after them. Look for why the psychologists suggest limits on the news, and what they suggest doing besides reading it.
+You don't have to read these in one go. It's fine to skip parts, take a break or come back another day.
 
-- [Media overload is hurting our mental health (Monitor on Psychology)](https://www.apa.org/monitor/2022/11/strain-media-overload)
+Start with a page on upsetting news from Mind, a mental health charity in England and Wales. Look for the feelings that it lists, what it suggests for reading the news, and what it says about taking action. You can skip the box on the cost of living and the list of places to volunteer. The services it names are in the UK, but the advice applies elsewhere too.
 
-Next, a short page from the NHS, the UK's public health service, on stress at work and on burnout. Look for how the two differ. A "GP" is a family doctor. The services it names are in the UK, but the advice applies elsewhere too.
+- [How to cope with upsetting events in the news (Mind)](https://www.mind.org.uk/information-support/tips-for-everyday-living/coping-with-upsetting-events-in-the-news/)
+Next, a page from the NHS, the UK's public health service, on stress at work and on burnout. Look for how the two differ, and which of the suggestions are about changing the work itself. A "GP" is a family doctor.
 
 - [Work-related stress (NHS)](https://www.nhs.uk/every-mind-matters/lifes-challenges/work-related-stress/)
 
-What does this look like for someone who works on problems like AI risk? Helen Toner, who works on AI policy, gave this talk at an effective altruism conference; it was published in 2020. She describes a time when she had taken on too much, and what she changed. Read up to the moderator's first question. Look for how she decides whether a way of working can last.
+What does this look like for someone who works on problems like AI risk? Helen Toner, who works on AI policy, gave this talk at an effective altruism conference; it was published in 2020. She describes a time when she had taken on too much, and what she changed. She is blunt about the costs of overwork, and then turns to what can help. Read up to the moderator's first question. Look for how she decides whether a way of working can last.
 
 - [Sustainable motivation (Helen Toner, EA Forum)](https://forum.effectivealtruism.org/posts/WuWDS4SmtLNd6sKtb/helen-toner-sustainable-motivation)
 
@@ -69,8 +70,8 @@ You don't have to read these in one go. It's fine to take a break and come back 
 id:: d3fbf8be-d154-4963-b7d8-7c9da6e5bd02
 level:: basic
 content:: People who work on a serious, long-term problem such as AI risk are often advised to rest and keep a steady pace. Why?
-example-answer:: The work may take many years, and people who push on without rest can burn out. Then they are exhausted, do worse work and may have to stop altogether. Rest also matters for its own sake, because their health and the people close to them matter too.
-assessment-instructions:: Target mental model: Work on a problem like this may go on for years, so what counts is a pace that someone can keep up. Long periods of work without enough rest can lead to burnout: exhaustion, loss of motivation and worse work, which can take a long time to recover from. So resting doesn't show a lack of care about the problem. A correct answer says that the work may last a long time, or that overwork can lead to burnout or worse work, and links this to rest or pace. It may add that health and relationships matter in themselves, but doesn't need to.
+example-answer:: The work may take many years, and people who push on without rest can burn out. Then they are exhausted, their work gets harder, and they need time to recover. Rest also matters for its own sake, because their health and the people close to them matter too.
+assessment-instructions:: Target mental model: Work on a problem like this may go on for years, so what counts is a pace that someone can keep up. Long periods of work without enough rest can lead to burnout: exhaustion, loss of motivation and trouble getting things done, which can take time to recover from. So resting doesn't show a lack of care about the problem. A correct answer says that the work may last a long time, or that overwork can lead to burnout or worse work, and links this to rest or pace. It may add that health and relationships matter in themselves, but doesn't need to.
 
 #### Question: Open
 id:: f06a0b0b-9f25-4eca-a5a5-124ed7169931
@@ -89,7 +90,7 @@ options::
 - [x] Ana's: she planned to finish a report, kept putting it off and felt bad all day
 - Ben's: he went on a long hike with friends and came home with sore legs
 - Caro's: she spent the day cooking a complicated dinner for ten people
-- Dev's: he slept late, read a novel and didn't do anything useful
+- Dev's: he slept late, read a novel and left the dishes for Monday
 shuffle:: true
 
 #### Question: Open
@@ -126,19 +127,19 @@ A passing answer could be: "It has an end date, so people know that it won't go 
 
 #### Question: Open
 id:: 40471217-3000-45c5-aa04-85b5835e4e03
-content:: Nadia's work on AI policy is the only thing in her life that she takes pride in. Tom does the same work, and is also proud of his choir and of being a good friend. Both have a proposal turned down in the same week. Why might this be harder for Nadia? And how could Tom's other interests help him in his work? Answer in two or three sentences.
+content:: Nadia works on AI policy, and judges herself mostly by how that work goes. Tom does the same work, but he is also proud of his choir and of being a good friend. Both have a proposal turned down in the same week. Why might this be harder for Nadia? And how could Tom's other interests help him in his work? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why it might be harder for Nadia, any one of: the setback affects how she sees herself, and not only one project; she has nothing else to feel good about that week; she has fewer people or activities to turn to.
+- 50: Why it might be harder for Nadia, any one of: the setback affects how she sees herself, and not only one project; other things that go well that week may count for less with her; she may have fewer activities to take her mind off it.
 - 50: How Tom's interests could help him in his work, any one of: he can recover from the setback sooner; he gets real rest from the work; he can take criticism, or see what was wrong with the proposal, with less fear; he can keep doing the work for longer; he has people to talk to who see things from outside.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "For Nadia it can feel like a judgment on her as a person, because she has nothing else to be proud of. Tom can go to choir, get his mind off it and come back to the proposal with fresh eyes."
+A passing answer could be: "For Nadia it can feel like a judgment on her as a person, and not only on one proposal. Tom can go to choir, get his mind off it and come back to the proposal with fresh eyes."
 
 #### Question: Open
 id:: 658d4f13-093b-4c70-8db8-cef82b962720
 content:: After a week of alarming news about AI, Kofi decides to drop out of university tomorrow, a year before he finishes, and move abroad to campaign. Without judging the plan itself, why could it help him to wait a few weeks before he decides? And what could he do in that time? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why waiting could help, any one of: people who are very stressed or worried tend to decide before they have considered all the options; he can see whether he still wants this when the worry has eased; the decision is hard to undo, and little is lost by waiting; one week of news may give a one-sided picture; he may be trying to get away from the worry more than choosing the best way to help.
+- 50: Why waiting could help, any one of: people who are very stressed or worried may decide before they have considered all the options; he can see whether he still wants this when the worry has eased; the decision is hard to undo, and little is lost by waiting; one week of news may give a one-sided picture; he may be trying to get away from the worry more than choosing the best way to help.
 - 50: What he could do, any one of: talk it over with someone he trusts, or with someone who does this kind of work; try campaigning part-time or near home; ask the university whether he could take a break and come back; write down the reasons for and against; find out what the groups abroad need, or what it would cost; rest and take a break from the news.
 
 Don't reward or penalize a view on whether he should go in the end.
