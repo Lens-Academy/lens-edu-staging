@@ -5,37 +5,42 @@ title: "Level 3"
 tags:
   - wip
 ---
-# Lens:
-source:: [[../Lenses/C-Acc - Level still being created]]
+# Submodule: 3.1 History, incidents and precedents
+slug:: 3-1-history-incidents-and-precedents
 
-%% Planned submodules, restore when their content exists:
-# Submodule: 3.1 The frontier labs
-slug:: 3-1-the-frontier-labs
+## LO: [[../Context Accelerator LOs/Key AI milestones]]
+## LO: [[../Context Accelerator LOs/History of AI safety]]
+## LO: [[../Context Accelerator LOs/AI incidents]]
+## LO: [[../Context Accelerator LOs/Hugging Face hack]]
+## LO: [[../Context Accelerator LOs/Technology governance precedents]]
 
+# Submodule: 3.2 AI risk in public debate
+slug:: 3-2-ai-risk-in-public-debate
 
-# Submodule: 3.2 Money and model release
-slug:: 3-2-money-and-model-release
+## LO: [[../Context Accelerator LOs/Public opinion on AI]]
+## LO: [[../Context Accelerator LOs/Present harms vs. x-risk]]
+## LO: [[../Context Accelerator LOs/AI risk as hype]]
+## LO: [[../Context Accelerator LOs/Politics of AI]]
 
+# Submodule: 3.3 AI policy by country
+slug:: 3-3-ai-policy-by-country
 
-# Submodule: 3.3 Safety rules for companies
-slug:: 3-3-safety-rules-for-companies
+## LO: [[../Context Accelerator LOs/US–China AI competition]]
+## LO: [[../Context Accelerator LOs/US AI policy]]
+## LO: [[../Context Accelerator LOs/EU AI Act]]
+## LO: [[../Context Accelerator LOs/China's AI policy]]
 
+# Submodule: 3.4 The AI economy
+slug:: 3-4-the-ai-economy
 
-# Submodule: 3.4 National AI policy
-slug:: 3-4-national-ai-policy
+## LO: [[../Context Accelerator LOs/Economics of frontier AI]]
+## LO: [[../Context Accelerator LOs/Data centers and energy]]
+## LO: [[../Context Accelerator LOs/Robotics]]
 
+# Submodule: 3.5 Growing the field
+slug:: 3-5-growing-the-field
 
-# Submodule: 3.5 International deals
-slug:: 3-5-international-deals
-
-
-# Submodule: 3.6 Public opinion and advocacy
-slug:: 3-6-public-opinion-and-advocacy
-
-
-# Submodule: 3.7 Critics and other camps
-slug:: 3-7-critics-and-other-camps
-%%
+## LO: [[../Context Accelerator LOs/Field-building]]
 
 # Lens:
 source:: [[../Lenses/C-Acc - Week 5 Levels 2 and 3 feedback]]
