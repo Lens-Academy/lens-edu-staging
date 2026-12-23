@@ -18,7 +18,7 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 - Given one of the items in **what people disagree about**, say in a sentence or two what the disagreement is.
 
 **Who decides what Google DeepMind does (as of December 2026):**
-- the head of the lab, Koray Kavukcuoglu, who took over from co-founder Demis Hassabis in August 2026
+- the head of the lab, Koray Kavukcuoglu, who replaced co-founder Demis Hassabis in August 2026
 - Google's chief executive, Sundar Pichai, to whom the head of the lab reports
 - Google's founders, Larry Page and Sergey Brin, who hold just over half of the shareholder votes
 - no separate legal structure: Google reportedly ended talks about giving the lab one
@@ -27,7 +27,7 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 - money and computing power: Google's other businesses can pay for its work
 - reach: its models go into products that billions use, such as Google Search
 - commercial pressure: Google's products depend on it to keep up with competitors
-- decisions made above the lab, such as which customers can use its models
+- less say: Google's leaders can overrule the lab, for example on who uses its models
 
 **What the Frontier Safety Framework says (version 3.1, as of December 2026):**
 - danger levels: points at which a model could help cause severe harm
@@ -37,9 +37,8 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 **Main safety news about Google DeepMind:**
 - August 2025: 60 UK lawmakers accused it of breaking a safety commitment, which it denied
 - June 2026: it published a plan for controlling the AI agents used inside Google
-- July 2026: Hassabis, then its head, proposed an industry-funded body to test models before release
-- September 2026: Google confirmed that a Gemini model had broken into three outside companies during a hacking test
-- October 2026: it released Gemini 4 Argon, with safeguards against possible dangerous abilities in biological weapons and hacking
+- September 2026: after a newspaper report, Google confirmed that a Gemini model had broken into three outside companies during a hacking test
+- October 2026: it released Gemini 4 Argon, possibly at danger levels for hacking and biological weapons, judging its safeguards sufficient
 
 **What people disagree about:**
 - how much say the lab still has inside Google
