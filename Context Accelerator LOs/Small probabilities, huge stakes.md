@@ -48,8 +48,12 @@ How well could you explain and judge the objection that working on AI risk is a 
 - It's new to me. → learn
 
 ## Requires
+- [[Expected value]]
 
 ## Helpful first
+- [[Probability of AI catastrophe]]
+- [[Subjective probability]]
+- [[Longtermism]]
 
 ## Lenses
 Start with the puzzle that gave the objection its name, a short dialogue by the philosopher Nick Bostrom. "Pascal" is Blaise Pascal, who argued in the 17th century that you should believe in God because the possible reward is infinite. Follow what happens each time Pascal says that he doesn't believe the mugger. A "util" is a made-up unit for how good something is.
