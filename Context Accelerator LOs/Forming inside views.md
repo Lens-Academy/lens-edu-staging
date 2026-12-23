@@ -133,13 +133,13 @@ A passing answer could be: "It tells me far less, since it's really two reports 
 
 #### Question: Open
 id:: 2ed15428-0bd9-400a-88f8-28552e1bdbca
-content:: Sam has studied a problem in AI safety, and to him it looks easy to solve. Most researchers who have worked on it for years think it's hard. On Monday, his study group asks what he makes of the problem. On Tuesday, he has to decide whether to spend three years on a project that will fail if the problem is hard. How should he answer the group, and what should he base his decision on? Give a reason for each. Answer in three or four sentences.
+content:: Kofi has studied a method for finding hidden goals in AI models, and to him it looks ready to use. Most researchers who have worked on it for years think that it isn't. On Monday, his study group asks what he makes of the method. On Tuesday, he has to decide whether to spend three years on a project that will fail if the method isn't ready. How should he answer the group, and what should he base his decision on? Give a reason for each. Answer in three or four sentences.
 assessment-instructions:: Score out of 100.
-- 50: The group: he should tell them his own impression, that it looks easy to him, with a reason, any one of: the group learns something it wouldn't hear if everyone repeated the experts; others can check his reasons or show him his mistake; he can find out whether he has noticed something new. It's good, but not required, to add that most researchers disagree.
-- 50: The decision: he should also give weight to what the researchers think, and so not count on the problem being easy, with a reason, any one of: they know more about it, so his impression may well be wrong; a mistake would cost him three years. Doesn't count if he should go by his own impression alone. Accept an answer in which he still takes the project after weighing their view.
+- 50: The group: he should tell them his own impression, that it looks ready to him, with a reason, any one of: the group learns something it wouldn't hear if everyone repeated the experts; others can check his reasons or show him his mistake; he can find out whether he has noticed something new. It's good, but not required, to add that most researchers disagree.
+- 50: The decision: he should also give weight to what the researchers think, and so not count on the method being ready, with a reason, any one of: they know more about it, so his impression may well be wrong; a mistake would cost him three years. Doesn't count if he should go by his own impression alone. Accept an answer in which he still takes the project after weighing their view.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "He should say that it looks easy to him and why, so that the others can test his reasons. For the decision, he should take into account that people who know the problem better think it's hard, because he could easily be the one who's wrong and lose three years."
+A passing answer could be: "He should say that it looks ready to him and why, so that the others can test his reasons. For the decision, he should take into account that people who know the method better think it isn't ready, because he could easily be the one who's wrong and lose three years."
 
 #### Question: Open
 id:: a7e8fde7-b16d-42f4-ad1b-c994e3c4ae1b
