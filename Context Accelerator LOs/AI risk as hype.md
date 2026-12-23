@@ -136,6 +136,7 @@ A passing answer could be: "By asking for rules, the company can help write them
 #### Question: Open
 id:: 0d7e2f57-bf9b-400f-b3e9-35e4d8f70605
 content:: The head of an AI company says that the most powerful AI should need a government license. A year later, the company opposes a state bill that would set safety rules for such AI. How could someone who thinks that the company's warnings are hype explain this? And how could someone who thinks that its worry is sincere explain it? Give one explanation for each. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
 - 50: How someone who thinks it's hype could explain it, any one of: calling for licenses brought attention or made the company look responsible, and cost it nothing; the company wants rules only if it can help write them, or if they burden rivals more than itself; it likes rules in general but resists ones that would bind it soon; what it does about a real bill shows what it wants better than what it says.
 - 50: How someone who thinks the worry is sincere could explain it, any one of: the company thinks that such rules should be national, not different in each state; it thinks that this bill is badly written, or wouldn't reduce the danger; it thinks that the bill would do harm, for example by slowing useful work or helping less careful developers elsewhere; people in the company disagree, or its worry is real but business pressure won this time; it changed its mind about which rules are needed.
 
