@@ -84,7 +84,7 @@ The cards below add current figures and more detail.
 id:: 80c5433d-b2c4-4c09-942f-677f2ac5bf69
 level:: basic
 content:: Why does the supply of electricity do so much to decide where the largest AI data centers are built?
-example-answer:: The largest AI data centers hold huge numbers of chips, and each site can use as much electricity as a large city. Few places can supply that much power to one spot soon, so developers go where they can get it. Being close to users matters much less.
+example-answer:: The largest AI data centers hold huge numbers of chips, and each site can use as much electricity as a large city. Few places can supply that much power to one spot soon, so developers go where they can get it.
 assessment-instructions:: Target mental model: The largest AI data centers are filled with very large numbers of chips that need a great deal of electricity, up to about as much as a large city for one site. Few places can deliver that much power to one location, or do it quickly, so developers choose sites where the power is available or can be built soon. The learner doesn't need to give a figure, or to say that distance from users matters little.
 
 #### Question: Choice
@@ -178,13 +178,3 @@ assessment-instructions:: Score out of 100.
 Don't reward or penalize a view on whether it should be built.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "One person might support it because its taxes could pay for schools. Another might oppose it because of the noise from its cooling equipment. The town could set a noise limit and require a distance from homes."
-
-#### Question: Open
-id:: 26fdf728-4bf3-4b07-bd90-93963e4a0b2c
-content:: Suppose several countries agree to limit how much computing power they build for AI. Why would it be hard for one of them to build a very large AI data center in secret? Give two reasons. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 50: One reason, any one of: its buildings and cooling equipment are large and can be seen in satellite images; it gives off a lot of heat, which can be detected from above; it needs as much power as a large city, so new power plants, power lines or fuel deliveries would show, or the use would stand out; building it takes thousands of workers and many companies, and some of them could talk; it needs very large numbers of advanced chips, which few companies make, so the purchases could be noticed; building takes long enough for others to notice.
-- 50: A second, different reason from the same list.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Its buildings and cooling equipment are big enough to see from space. It also needs as much power as a city, so new power lines or plants would give it away."
