@@ -68,7 +68,7 @@ Once you've started on a plan, when should you ask whether to go on with it? Ben
 
 - [[../Lenses/Todd - Cheap tests and review points for a career plan|Investigating your career uncertainties: review points (80,000 Hours)]]
 
-Now an attempt that didn't lead to a job. Alex Chalk, a former software developer in Canada, wrote this in September 2026, after a year of applying for work on AI policy. Look for what he had assumed about the jobs, and what he thinks was missing from his applications.
+Now an attempt that didn't lead to a job. Alex Chalk, a former software developer in Canada, wrote this in September 2026, after a year of applying for work on AI policy. Look for what he had assumed about the jobs, and what he thinks was missing from his applications. Mila is an AI research institute in Montreal.
 
 - [[../Lenses/Chalk - A career switch that didn't work out|An AI Safety Career Switch Postmortem (EA Forum)]]
 
