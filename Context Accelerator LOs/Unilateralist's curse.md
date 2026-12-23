@@ -37,7 +37,7 @@ In AI safety, one person or group can often publish a finding, release a model o
 
 %% Not covered here: competition that pushes everyone to move faster ([[AI race dynamics]]); what makes information dangerous, and ways to share it safely ([[Information hazards]]); other ways a project can do harm ([[Net-negative projects]]); when to rely on others' judgment about what's true ([[Forming inside views]]); why the option with the highest estimate tends to disappoint ([[Expected value]]). %%
 
-%% Why this node, and why these parts: Many choices in AI safety can be made by any one of many people, and "unilateralist's curse" is the usual name for what can go wrong. The core is the mechanism, because the common misreading is that someone must have been reckless: with enough independent judgments, honest mistakes are enough. The signs are there so that learners don't apply the idea to races, to group decisions or to anything done alone. The things that can help are reduced to four steps that a person can take. The limits get as much room as the advice (two lists, two of five core readings and at least four questions), because the idea is also used to discourage useful work and dissent, and because the authors of the original paper raise that worry themselves. The case where one person can block a plan is included because it shows that the problem is one person deciding for the group, not action as such. Left out: the mathematical model, the paper's rules for estimating how others would vote, named whistleblowers and leaks as test cases (people disagree about them), biology cases, and whether the world has had too much or too little acting alone, which can't be tested fairly. %%
+%% Why this node, and why these parts: Many choices in AI safety can be made by any one of many people, and "unilateralist's curse" is the usual name for what can go wrong. The core is the mechanism, because the common misreading is that someone must have been reckless: with enough independent judgments, honest mistakes are enough. The signs are there so that learners don't apply the idea to races, to group decisions or to anything done alone. The things that can help are reduced to four steps that a person can take. The limits get as much room as the advice (a list of the same length, two of five core readings and four questions), because the idea is also used to discourage useful work and dissent, and because the authors of the original paper raise that worry themselves. The case where one person can block a plan gets half an ability, two sentences in the story path and one question, because giving everyone a veto looks like the obvious remedy and has the opposite fault. It isn't in the outcome text, so that the main idea stays simple. Left out: the mathematical model, the paper's rules for estimating how others would vote, named whistleblowers and leaks as test cases (people disagree about them), biology cases, and whether the world has had too much or too little acting alone, which can't be tested fairly. %%
 
 ## Self-check
 When many people could each take a risky step without asking the others, how well could you explain what tends to go wrong?
@@ -51,21 +51,23 @@ When many people could each take a risky step without asking the others, how wel
 ## Helpful first
 
 ## Lenses
-Ten people are making soup, and it already has enough salt. Each tastes it alone, and adds salt if it seems to need some. Each of them judges this correctly nine times out of ten. Even so, the chance that at least one of them adds salt is about two in three, and nobody can take the salt out again.
+Ten people are making soup, and it already has enough salt. Each tastes it alone, and adds salt if it seems to need some. Each of them judges this correctly nine times out of ten. Even so, the chance that at least one of them adds salt is about two in three, and nobody can take the salt out again. No one was careless. There were ten chances for an honest mistake, and one was enough to spoil the soup, however many of the others judged it correctly.
 
-This is the unilateralist's curse. Ben Bucknall explains it in this 2021 article for the Existential Risk Observatory, a nonprofit that informs the public about risks to humanity's survival. Look for the four things that make his example of a surprise party a case of the curse. They overlap with the four signs above, but aren't the same.
+This is the unilateralist's curse. Ben Bucknall explains it in this 2021 article for the Existential Risk Observatory, a nonprofit that informs the public about risks to humanity's survival. Look for the four things that make his example of a surprise party a case of the curse, and for how it could happen at an AI company.
 
 - [[../Lenses/Bucknall - What the unilateralist's curse is|The Unilateralist's Curse: how altruistic intentions can cause harm (Existential Risk Observatory)]]
 
-The name comes from a 2016 paper by Nick Bostrom, Thomas Douglas and Anders Sandberg, who were then at the University of Oxford. The lens shows six short extracts. Look for what the curse has in common with an auction, for what happens when any one person can spoil a plan, and for two things that could help. An "initiative" is any step that someone could take.
+The name comes from a 2016 paper by Nick Bostrom, Thomas Douglas and Anders Sandberg, who were then at the University of Oxford. The lens shows three short extracts. Look for what the curse has in common with an auction, and for two things that could help. An "initiative" is any step that someone could take, and an "agent" is a person or group who could take it. The last extract mentions two earlier models: the first is sharing information, and the second, which is mathematical, is left out.
 
 - [[../Lenses/Bostrom et al. - Why the unilateralist's curse happens and what could help|The Unilateralist's Curse and the Case for a Principle of Conformity (Bostrom, Douglas and Sandberg)]]
 
-What can this look like in AI? In 2019, OpenAI held back the largest version of a language model called GPT-2, because it was worried about misuse. A student set out to build a copy and release it. Ben Pace, of the team behind the forum LessWrong, tells the story, mostly in quotes. Look for what the student did before the planned release date, and for which argument mattered most in the end. "Nerfed" means weakened, "1.5B" is the size of the largest version, and MIRI is an AI safety research group.
+Would it help to let anyone in the group say no? That has the opposite fault: if a plan needs everyone's yes, one person who wrongly thinks it harmful is enough to stop a good plan.
+
+What can the curse look like in AI? In 2019, OpenAI held back the largest version of a language model called GPT-2, because it was worried about misuse. A student set out to build a copy and release it. Ben Pace, of the team behind the forum LessWrong, tells the story, mostly in quotes. Look for what the student did before the planned release date, and for which argument mattered most in the end. "Nerfed" means weakened, "1.5B" is the size of the largest version, and MIRI is an AI safety research group.
 
 - [[../Lenses/Pace - A student decides whether to release a copy of GPT-2|The Hacker Learns to Trust (LessWrong)]]
 
-Would it be safer if one group made all the decisions? Jack Lewars, who advises large donors, wants AI safety and other causes to have more big funders. In these extracts from July 2026, he answers people who raise the curse as an objection. Coefficient Giving is the largest philanthropic funder of AI safety.
+Would it be safer if one group made all the decisions? Jack Lewars, who advises large donors and runs a small fund, wants AI safety and other causes to have more big funders. In these extracts from July 2026, he answers people who raise the curse as an objection. Coefficient Giving is the largest philanthropic funder of AI safety.
 
 - [[../Lenses/Lewars - Several funders and the unilateralist's curse|Two Coefficient Givings beat one twice as big: the unilateralist's curse (LessWrong)]]
 
@@ -87,7 +89,7 @@ assessment-instructions:: Target mental model: When several people or groups cou
 
 #### Question: Choice
 id:: 279cdf7e-b14d-4b48-b304-bda724ba8f6b
-content:: Twenty labs each have a copy of the same AI tool. Releasing it would do more harm than good. Each lab decides for itself, and has a 5% chance of wrongly concluding that a release would do good. About how likely is it that at least one lab releases the tool?
+content:: Twenty labs each have a copy of the same AI tool. Releasing it would do more harm than good. Each lab decides for itself, without knowing what the others think, and has a 5% chance of wrongly concluding that a release would do good. About how likely is it that at least one lab releases the tool?
 options::
 - [x] Well over 50%, because there are twenty chances for a mistake
 - About 5%, because each of the labs is equally careful
@@ -126,15 +128,15 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 7f9ca587-f24a-4693-80eb-0af126195d5d
-content:: Mira finds a surprising weakness in a widely used AI model, and thinks that it would do good to publish it. Then she learns that four other teams found it months ago, and that none of them has published it. What might their silence tell her about her plan? And what is another explanation, one that would say little about whether publishing is a good idea? Answer in two or three sentences.
+id:: da051036-f787-401f-8798-156dc53f4847
+content:: Mira finds a surprising weakness in a widely used AI model, and thinks that it would do good to publish it. Then she learns that four other teams found it months ago, and that none of them has published it. What might their silence tell her about her plan? And what could she ask the other teams, to find out how much their silence should count? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What the silence might tell her, any one of: the other teams may have judged that publishing would do more harm than good, so she may be the one who is wrong; they may know about a danger that she has missed; it's evidence against her plan, or a reason to be less sure of it.
-- 50: Another explanation, any one of: they were busy with something else; they thought that it wasn't interesting or new; they assumed that someone else would publish it; they weren't allowed to, or feared trouble with the company or their employer; they are still writing it up; they each believed that they were the only ones who disagreed.
+- 50: A question whose answer would show whether their silence rests on a judgment about publishing, any one of: why they haven't published; whether they decided against it, or were just busy or still writing it up; what harm they think it could do; whether they've told the model's developer, and what it said; whether anyone has stopped them from publishing.
 
 An answer that says that their silence proves her wrong doesn't earn the first part.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They may have seen a risk that she hasn't noticed, so she should be less sure that publishing is right. Or they may just have been too busy to write it up."
+A passing answer could be: "They may have seen a risk that she hasn't noticed, so she should be less sure that publishing is right. She could ask whether they decided not to publish, and what they were worried about."
 
 #### Question: Open
 id:: a8fb854d-68a3-415e-bd6a-d241d1dcd9e5
