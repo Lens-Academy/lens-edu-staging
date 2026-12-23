@@ -1,7 +1,7 @@
 ---
 id: '489b59f2-263b-4adc-91d5-1c8d3c772366'
-title: "Preparing for AI-Enabled Bioweapons: readiness, planning and funding"
-reading_minutes: 4
+title: "Preparing for AI-Enabled Bioweapons: being ready for an outbreak"
+reading_minutes: 3
 tutor_minutes: 0
 ---
 %% Created 23 December 2026 for the Context Accelerator node AI and biorisk (Nodes 13, lens swap): from why the cause of an outbreak may matter little for public health to the end of the essay, article only. Leaves out the opening on the Munich Security Conference. %%
