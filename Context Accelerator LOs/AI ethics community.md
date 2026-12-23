@@ -28,6 +28,7 @@ Research of this kind has shown how AI systems can treat people unequally, and h
 - audits: testing systems for errors and unequal results, often from outside
 - documentation: standard descriptions of a dataset's or model's uses and limits
 - participatory research: giving affected people a say in research and design
+- policy work: campaigning for rules, often on particular uses
 
 **Findings and results:**
 - Gender Shades (2018): face-analysis systems misjudged gender most often for darker-skinned women
@@ -83,7 +84,7 @@ If you'd like to see a case of cooperation, this is the text of a 2024 open lett
 
 The cards below go further into methods, and into how research in the two fields compares.
 
-- Going further: [Actionable Auditing (MIT Media Lab)](https://www.media.mit.edu/projects/actionable-auditing-coordinated-bias-disclosure-study/overview): a one-page summary of the 2019 follow-up to Gender Shades, by its authors, on what changed and what better accuracy doesn't solve.
+- Going further: [Actionable Auditing (MIT Media Lab)](https://www.media.mit.edu/projects/actionable-auditing-coordinated-bias-disclosure-study/overview): a one-page summary of the 2019 follow-up to Gender Shades, on what changed and what better accuracy doesn't solve.
 - Going further: [[../Lenses/Miller - Raji's proposal for third-party AI audits|Third-Party Auditor Access for AI Accountability (Stanford HAI)]]: Deborah Raji, who worked on that follow-up, on why outside audits are difficult and what laws could help. From 2021.
 - Going further: [[../Lenses/DAIR - Research philosophy|Research Philosophy (DAIR)]]: how the Distributed AI Research Institute wants to work with the communities it studies.
 - Going further: [Bridging the Gap in the Responsible AI Divides (arXiv)](https://arxiv.org/abs/2603.14495): two researchers compare about 3,500 papers from AI ethics and AI safety, to find what the fields share. An academic paper from March 2026; read the introduction.
