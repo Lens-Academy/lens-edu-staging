@@ -10,12 +10,10 @@ Decisions about AI are made by people, including voters, officials and the staff
 
 **What you'll be able to do:**
 - Given an example, say in a sentence or two whether it's honest persuasion or manipulation, and why.
-- Given a study of AI persuasion, such as one of the **findings by December 2026**, say whether it measured opinions or actions, and how long after the conversation.
-- When asked, say in two or three sentences why AI that changes minds in experiments may change few in everyday life.
-- When asked, give a reason to expect AI persuasion to become a serious danger, and a reason to doubt it.
 - Given one of the **ways AI differs from a human persuader**, say how it could give AI more influence.
 - Given one of the **possible dangers from far more persuasive AI**, say in two or three sentences how it could happen, and what harm it could do.
 - Given one of the findings in **the evidence by December 2026**, or a similar study, say what it measured, and why everyday life may look different.
+- When asked, give a reason to expect AI persuasion to become a serious danger, and a reason to doubt it.
 - Given one of the **defenses**, say what it's meant to do, and one way in which it can fall short.
 - Given one of the **kinds of work**, say in a sentence or two how it could reduce the risk.
 
@@ -34,6 +32,9 @@ Decisions about AI are made by people, including voters, officials and the staff
 - the same study, months later: most of the change in opinions was gone
 - US study on conspiracy theories: one chat cut belief by about a fifth, still so two months later (2024)
 - US study of everyday use: eight weeks of hidden persuasion changed opinions very little (2026)
+- fraud: fake voices and faces have tricked people into sending money
+- manipulation campaigns using AI: little evidence so far that they work
+
 **Defenses:**
 - records of where content comes from, and labels on AI-made content
 - not training AI to win people over, and testing it for manipulation
