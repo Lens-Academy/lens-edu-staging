@@ -11,29 +11,29 @@ The issue comes up when researchers, funders and founders who worry about AI ris
 **What you'll be able to do:**
 - When asked, say what capabilities externalities are, and why people who worry about AI risk count them as a cost.
 - Given a project, say which of the **ways safety work can speed up AI progress** could apply to it, and how.
-- Given a project, use the **questions to ask about a project** to say what you'd want to find out, and how the answer would matter.
-- Given one of the **points of disagreement**, say in a sentence or two what people on each side say.
+- Given a project, use the **questions to ask about a project** to say what you'd want to find out, and how the answer would affect your view of the project.
+- Given one of the **points of disagreement**, say in a sentence or two what each side thinks.
 - Given a finding that could make AI both safer and more capable, give a reason to publish it and a reason not to.
 
 **Ways safety work can speed up AI progress:**
 - better products: AI that does what people want is also easier to sell
-- shared knowledge: learning how AI models work can help others to improve them
+- shared knowledge: what researchers learn about how AI models work can help others to improve them
 - targets: a test of what AI can do gives developers a score to raise
-- new companies: an AI company founded for safety reasons can add to competition
+- new companies: an AI company founded for safety reasons can add to the competition between AI companies
 - attention: warnings about powerful AI can attract money and people to building it
 
 **Questions to ask about a project:**
 - How much would it help safety, compared with how much it would speed up AI progress?
 - Could AI developers use the results, and would they want to?
-- Would someone else soon do the same work?
-- What would the people involved do instead?
+- Would someone else soon do the same work anyway?
+- What would the people involved work on instead?
 - Could the results be shared more narrowly, or later?
 
 **Points of disagreement:**
 - size: whether safety work has sped up AI a lot, or only slightly compared with everything else
-- "someone else would have done it": whether this is a good defense, or small speed-ups add up
+- "someone else would have done it": whether this is a good defense, or whether small speed-ups still add up
 - caution: whether avoiding speed-ups prevents harm, or mostly holds back useful safety work
-- motives: whether work that brings money or status needs extra proof, or the same as any other work
+- motives: whether work that brings money or status needs extra proof that it does good, or no more than other work
 
 %% Not covered here: speeding up protective technologies on purpose ([[Differential technological development]]); the reasons companies give for building AI ([[Why AI gets built]]); working out what would have happened anyway, in general ([[Counterfactual impact]]); whether to take a job at an AI company (Working at AI companies); harm from sharing true information in general, and the options between publishing and secrecy ([[Information hazards]]); other ways that projects backfire ([[Net-negative projects]]). %%
 
@@ -44,22 +44,22 @@ If someone objected that an AI safety project would only speed up AI, how well c
 - I could work through a real project, say how it might speed up AI and by how much, and argue both sides. → mastered
 - I know how safety work can speed up AI, but not how to judge whether it matters for a particular project. → check
 - I've heard the objection, but I couldn't explain it. → prime
-- I hadn't thought that safety work could do that. → learn
+- I hadn't thought that safety work could speed up AI. → learn
 
 ## Requires
 
 ## Helpful first
 
 ## Lenses
-Did people who worried about AI risk help to bring powerful AI closer? Start with this part of a July 2026 post by Henry Stanley, a tech founder and longtime member of the effective altruism movement (its members are "EAs"). RLHF, reinforcement learning from human feedback, trains a model towards answers that people rate highly. Look for the different ways in which he thinks they helped, and for what he says nobody knows.
+Did people who worried about AI risk help to bring powerful AI closer? Start with this part of a July 2026 post by Henry Stanley, a tech founder and longtime member of the effective altruism movement (its members are "EAs"). Look for the ways in which he thinks that they did, and for what he says nobody knows. RLHF, reinforcement learning from human feedback, trains a model to give answers that people rate highly.
 
 - [[../Lenses/Stanley - How people worried about AI helped to build it|Maybe it was worse to be right about AI (Henry Stanley)]]
 
-Paul Christiano worked on RLHF at OpenAI, partly to prepare for harder safety problems. Here he defends that work, in January 2023, against the charge that it sped up AI. Since September 2026 he has been on the board of the foundation that controls OpenAI. "Overdetermined" means that it would have happened for several other reasons anyway.
+Paul Christiano worked on RLHF at OpenAI, partly to prepare for harder safety problems. In this post from January 2023, he defends that work against the charge that it sped up AI. Look for how large he thinks the speed-up was. Since September 2026 he has been on the board of the foundation that controls OpenAI. "Overdetermined" means that something would have happened anyway, for several other reasons.
 
 - [[../Lenses/Christiano - Did RLHF research speed up AI|Thoughts on the impact of RLHF research (LessWrong)]]
 
-Andrea Miotti and a co-author replied to him a few weeks later. Miotti now runs ControlAI, which campaigns for a ban on superintelligence. Look for why they think that small speed-ups matter, and for why they want more proof than usual.
+Andrea Miotti and a co-author replied to him a few weeks later. Miotti now runs ControlAI, which campaigns for a ban on superintelligence. Look for why they think that small speed-ups matter, and for why they want stronger arguments than usual for work that speeds up AI.
 
 - [[../Lenses/Miotti - Don't accelerate problems you're trying to solve|Don't accelerate problems you're trying to solve (LessWrong)]]
 
@@ -67,7 +67,7 @@ Is it a bad sign if safety work makes AI more capable? In this part of a 2025 in
 
 - [[../Lenses/Nanda - Should safety work make AI more capable|Should safety work make AI more capable? (80,000 Hours)]]
 
-This stop is for you if you work on tests of AI, or on telling the public about it. METR, a nonprofit that tests AI models, publishes a well-known graph of how long the tasks are that AI can do. Lennart Finke, who made a task for METR's tests, asked in July 2026 whether the graph speeds up AI. Look for who has used it, and for what.
+This stop is for you if you work on tests of AI, or on telling the public about it. METR, a nonprofit that tests AI models, publishes a well-known graph that shows how long a task AI can complete. Lennart Finke, who made a task for METR's tests, asked in July 2026 whether the graph speeds up AI. Look for who has used the graph, and for what.
 
 - Optional: [[../Lenses/Finke - Can measuring AI progress speed it up|Measuring is not enough anymore (LessWrong)]]
 

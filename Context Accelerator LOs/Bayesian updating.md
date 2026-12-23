@@ -19,7 +19,7 @@ News about AI often sounds as if it should change your mind: a striking demo, a 
 - prior: how likely you thought the claim was before the new evidence
 - strength of evidence ("likelihood ratio"): how much more likely you'd be to see it if the claim is true than if it's false
 - evidence that's equally likely either way: it shouldn't change your mind
-- missing evidence: not finding something you'd expect to find also counts
+- missing evidence: not finding something that you'd expect to find is evidence too
 - expected evidence: if you're sure that future news will make you more confident, be more confident now
 
 **Common mistakes:**
@@ -52,15 +52,15 @@ Why does it matter how likely the claim seemed before? This short example, from 
 
 - [[../Lenses/Yudkowsky and Soares - Bayes in pictures|Frequency diagrams: A first look at Bayes (LessWrong)]]
 
-How much should you learn from one dramatic event? The blogger Scott Alexander starts with the question of whether COVID came from a lab, and says why a report of a UFO needs more support than a report of a yellow car. He then compares two crises in the effective altruism movement, which he belongs to: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's firing of its CEO in 2023, which was soon reversed. The extracts end with his exceptions. Compare those with his main advice.
+How much should you learn from one dramatic event? The blogger Scott Alexander starts with the question of whether COVID came from a lab. He then compares two crises in effective altruism, a movement that he belongs to: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's brief firing of its CEO in 2023. Look for why a report of a UFO needs more support than a report of a yellow car. At the end, compare his exceptions with his main advice.
 
 - [[../Lenses/Alexander - How much to learn from a dramatic event|Against Learning From Dramatic Events (Astral Codex Ten)]]
 
-Next, two examples about AI. In the first, Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, explains why many people came to expect AGI later than they had thought. He recorded it in January 2026; soon afterwards, new models led many to expect it sooner again. Look for what people had expected to see in 2025, and what they saw instead.
+Next, two examples about AI. In the first, recorded in January 2026, Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, explains why many people came to expect AGI later than they had thought. Soon afterwards, new AI models led many to expect AGI sooner again. Look for what people had expected to see in 2025, and what they saw instead.
 
 - [[../Lenses/Wiblin - Why AGI timelines got longer in 2025|What the hell happened with AGI timelines in 2025? (80,000 Hours)]]
 
-The second is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk himself. He now works at Anthropic, an AI company. "Doom" is his word for an existential catastrophe caused by misaligned AI. Look for when he thinks it makes sense to become more worried after trying a new model, and when it doesn't.
+The second is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk himself and now works at Anthropic, an AI company. "Doom" is his word for an existential catastrophe caused by misaligned AI. Look for when he thinks it makes sense to become more worried after trying a new AI model, and when he thinks it doesn't.
 
 - [[../Lenses/Carlsmith - Predictable updating about AI risk (opening)|Predictable updating about AI risk (LessWrong)]]
 
