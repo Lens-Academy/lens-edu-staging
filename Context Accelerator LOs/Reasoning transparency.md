@@ -51,6 +51,9 @@ How well do you know what makes a piece of writing easy for readers to check?
 ## Requires
 
 ## Helpful first
+- [[Subjective probability]]
+- [[Finding cruxes]]
+- [[Interpreting safety findings]]
 
 ## Lenses
 What would you want to know before you relied on someone's report? Luke Muehlhauser wrote this guide in 2017 for Open Philanthropy (now Coefficient Giving), a large funder of AI safety work. The lens shows about a third of it. Look for the different kinds of support that a claim can have. Many of his examples are about sleep: "CBT-I" is an insomnia treatment, and "PSG" and "actigraphy" are ways of measuring sleep.
