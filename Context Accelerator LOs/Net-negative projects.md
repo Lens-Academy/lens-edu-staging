@@ -127,7 +127,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "People might think that a model with the label is safe in every way, and stop being careful with it. The nonprofit could name the label after the dangers that it tests for."
 
 #### Question: Open
-id:: %ID1%
+id:: a2c26119-50e1-41f2-adae-bd4b60156e3c
 content:: After a long campaign, a country passes a law: AI companies must report to the government every safety problem that they find in their own models, and the reports are made public. The campaigners call it a complete success. How could the law lead to fewer safety problems being found or fixed? And what could the campaigners have done beforehand to notice this risk? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: How it could lead to fewer problems being found or fixed, any one of: companies look less hard for problems, or avoid writing them down, because every problem they find looks bad in public or could bring trouble; companies spend time on reports that they would have spent on fixing problems; the government gets so many small reports that it misses the serious ones; public reports show people who want to misuse a model where it is weak; people think that the matter is settled, so there is less pressure for other measures.
