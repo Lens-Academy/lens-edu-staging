@@ -24,7 +24,6 @@ Data centers are where the computing power behind AI physically sits, and many p
 - power: a large supply, available soon
 - land: large plots at a low price
 - permits: how quickly building is allowed
-- network: fiber-optic cables to carry data
 
 **Sources of power:**
 - the electricity grid: connecting a large site can take years
