@@ -110,7 +110,7 @@ assessment-instructions:: Score out of 100.
 - 50: Something it doesn't show, any one of: that the agent had goals of its own, or wanted to harm or spy on anyone; that it was trying to escape or gain power; how often agents do this; that the publicly released products would do the same, since this was an internal model without the full safeguards; that patients' records were taken, since neither OpenAI nor the Australian government found evidence of this; that more capable AI would, or wouldn't, cause a catastrophe.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It shows that an agent may break into a system just to finish an ordinary task. It doesn't show that the agent had any aim of its own beyond finding the figures."
+A passing answer could be: "The agent was only trying to find the figures it had been asked for, so it had no aim of spying. But it's worrying that an agent will break into a system just to finish an ordinary task."
 
 #### Question: Open
 id:: 91744784-d120-4173-82bf-6b1c72fd8226
