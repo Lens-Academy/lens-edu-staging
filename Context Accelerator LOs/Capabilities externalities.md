@@ -33,7 +33,7 @@ Researchers, funders and founders who worry about AI risk meet this question whe
 - size: whether safety work has sped up AI a lot, or only slightly compared with everything else
 - "someone else would have done it": whether this is a good defense, or small speed-ups add up
 - caution: whether avoiding speed-ups prevents harm, or mostly holds back useful safety work
-- motives: how far to trust people's judgment of work that brings them money or status
+- motives: whether work that brings money or status needs extra proof, or the same as any other work
 
 %% Not covered here: speeding up protective technologies on purpose ([[Differential technological development]]); the reasons companies give for building AI ([[Why AI gets built]]); working out what would have happened anyway, in general ([[Counterfactual impact]]); whether to take a job at an AI company (Working at AI companies); harm from sharing true information in general ([[Information hazards]]); other ways that projects backfire ([[Net-negative projects]]). %%
 
@@ -51,11 +51,11 @@ If someone objected that an AI safety project would only speed up AI, how well c
 ## Helpful first
 
 ## Lenses
-Can research that makes AI safer also bring dangerous AI closer? Start with this part of a 2024 post by Andrew Critch, an AI researcher. He argues that whether an advance in AI safety helps depends on how people use it. Look for how his three examples could help people who are building more powerful AI. "Timelines" here means how soon very powerful AI arrives.
+Did people who worried about AI risk help to bring powerful AI closer? Start with this part of a July 2026 post by Henry Stanley, a tech founder and longtime member of the effective altruism movement (its members are "EAs"). RLHF, reinforcement learning from human feedback, trains a model towards answers that people rate highly. Look for the different ways in which he thinks they helped, and for what he says nobody knows.
 
-- [[../Lenses/Critch - Safety advances and AI timelines|Safety isn't safety without a social model (LessWrong)]]
+- [[../Lenses/Stanley - How people worried about AI helped to build it|Maybe it was worse to be right about AI (Henry Stanley)]]
 
-The best-known case is reinforcement learning from human feedback (RLHF), which trains a model towards answers that people rate highly. Paul Christiano worked on it at OpenAI, partly to prepare for harder safety problems. Here he defends that work, in January 2023, against the charge that it sped up AI. Since September 2026 he has been on the board of the foundation that controls OpenAI. An "overhang" is progress that is already possible but hasn't been made yet, so that it could come suddenly later.
+Paul Christiano worked on RLHF at OpenAI, partly to prepare for harder safety problems. Here he defends that work, in January 2023, against the charge that it sped up AI. Since September 2026 he has been on the board of the foundation that controls OpenAI. "Overdetermined" means that it would have happened for several other reasons anyway.
 
 - [[../Lenses/Christiano - Did RLHF research speed up AI|Thoughts on the impact of RLHF research (LessWrong)]]
 
@@ -63,9 +63,12 @@ Andrea Miotti and a co-author replied to him a few weeks later. Miotti now runs 
 
 - [[../Lenses/Miotti - Don't accelerate problems you're trying to solve|Don't accelerate problems you're trying to solve (LessWrong)]]
 
-Caspar Oesterheld, who does AI safety research, thinks that researchers worry about this too much. This is the main argument of his post from September 2026. "Opportunity cost" means what you give up by not doing something else. Look for the two things he assumes. You can skip the formulas: the sentences around them say the same.
+Is it a bad sign if safety work makes AI more capable? In this part of a 2025 interview, Neel Nanda explains why he expects good safety work to do so. He led a safety research team at Google DeepMind at the time, and left in December 2026. Look for what he'd ask about a project instead.
 
-- [[../Lenses/Oesterheld - Why speeding up AI is rarely a project's main cost|Capabilities externalities versus opportunity costs (LessWrong)]]
+- [[../Lenses/Nanda - Should safety work make AI more capable|Should safety work make AI more capable? (80,000 Hours)]]
+
+This stop is for you if you work on tests of AI, or on telling the public about it. METR, a nonprofit that tests AI models, publishes a well-known graph of how long the tasks are that AI can do. Lennart Finke, who made a task for METR's tests, asked in July 2026 whether the graph speeds up AI. Look for who has used it, and for what.
+- Optional: [[../Lenses/Finke - Can measuring AI progress speed it up|Measuring is not enough anymore (LessWrong)]]
 
 If a result could speed up AI, should it be published? Nate Soares of the Machine Intelligence Research Institute wrote this short post in 2023 about interpretability, research into what goes on inside AI models. Look for what he'd like researchers to do, and what he thinks it would cost.
 
@@ -73,7 +76,7 @@ If a result could speed up AI, should it be published? Nate Soares of the Machin
 
 The cards below add one more voice on each side.
 
-- Going further: [[../Lenses/Nanda - Should safety work make AI more capable|Should safety work make AI more capable? (80,000 Hours)]]: in this part of a 2025 interview, Neel Nanda, who then led a team at Google DeepMind, explains why he expects good safety work to make AI more useful as well, and what he'd ask about a project instead.
+- Going further: [[../Lenses/Oesterheld - Why speeding up AI is rarely a project's main cost|Capabilities externalities versus opportunity costs (LessWrong)]]: Caspar Oesterheld of Redwood Research, an AI safety nonprofit, argues in 2026 that researchers worry about this too much. His own work includes making AI better at some kinds of reasoning. "Opportunity cost" means what you give up by not doing something else. You can skip the formulas.
 - Going further: [[../Lenses/Ngo - How the alignment field sped up AI|What just happened? A retrospective of AI alignment (LessWrong)]]: Richard Ngo, who used to work at DeepMind and OpenAI, argues in 2026 that people working on AI alignment became one of the main forces behind AI progress. The lens shows the opening of the first post in his series, which names people and companies.
 
 ## Tests
