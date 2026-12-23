@@ -20,8 +20,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 **Findings by December 2026:**
 - one chat (UK, 2026): AI changed opinions more, and raised more money for charity, than skilled people did
 - the same chats, months later: most of the change in opinions was gone
-- conspiracy theories (US, 2024): after one chat, belief fell by a fifth, and stayed lower two months later
-- everyday use (US, 2026): eight weeks of hidden persuasion by a chatbot changed opinions very little
+- conspiracy theories (US, 2024): one chat cut belief by about a fifth, still so two months later
 - fraud: fake voices and faces have tricked people into sending money
 - manipulation campaigns using AI: little evidence so far that they're widespread or work
 
