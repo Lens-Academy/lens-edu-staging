@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what studies had found by late 2026 about how well AI changes people's minds, what those studies measured, and why its effects look much smaller in everyday life. Understand why some researchers expect far more persuasive AI, how people or a misaligned AI could use it, and what is being done to defend against it.
+Know what studies had found by late 2026 about how well AI changes people's minds, what those studies measured, and why its effects look much smaller in everyday life. Understand why some researchers see far more persuasive AI as a serious danger and others doubt it, how people or a misaligned AI could use it, and how people could defend against it.
 
 Decisions about AI are made by people, including voters, officials and the staff who oversee AI systems. If AI became much better than any human at changing people's minds, whoever controls it, or the AI itself, could steer those decisions. To judge how serious this risk is, you need to keep what studies have shown apart from what people expect of future AI.
 
