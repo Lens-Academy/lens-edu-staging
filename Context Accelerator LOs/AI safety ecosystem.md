@@ -6,13 +6,13 @@ courses:
 ---
 Know what the AI safety field is made of: the kinds of organization that work on risks from advanced AI, from safety teams inside AI companies to nonprofits, universities and government institutes. Understand what each kind can do that others can't, and what they depend on each other for. Know where the field's main hubs are and roughly how many people work in it.
 
-News and debates about AI risk often quote one of these organizations. Knowing what kind it is gives you an idea of what information it can get, what it has the power to do, and what limits it works under.
+News stories and debates about AI risk often quote these organizations. If you know what kind of organization is speaking, you have an idea of what information it can get, what it has the power to do, and what limits it works under.
 
 **What you'll be able to do:**
 - Given one of the **kinds of organization**, say in a sentence or two what such organizations do.
-- Given one of the **kinds of organization**, use the **ways they differ** to name something it can do more easily than others, and something that's harder for it.
-- When asked, say in two or three sentences what independent groups depend on AI companies and funders for, and how that can affect their work.
-- When asked, name the **main hubs**, and give a benefit and a drawback of the field being concentrated there.
+- Given one of the **kinds of organization**, use the **ways they differ** to name one thing that such an organization can do more easily than others, and one thing that's harder for it.
+- When asked, say in two or three sentences what independent groups need from AI companies and from funders, and how depending on them can affect the groups' work.
+- When asked, name the **main hubs**, and give one benefit and one drawback of the field being concentrated in these places.
 - When asked, say roughly how many people work on AI safety.
 
 **Kinds of organization:**

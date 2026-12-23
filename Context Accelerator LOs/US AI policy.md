@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how the US governs AI. As of December 2026, Congress has passed no law on the safety of the most capable AI models. The president has given orders to federal agencies, and leading companies have signed a voluntary safety agreement with the White House. The binding rules made for the safety of these models come from a few states, such as California. Know what these measures do, and what the dispute over whether federal law should override state laws is about.
+Know how the US governs AI. As of December 2026, Congress has passed no law on the safety of the most capable AI models. The president has given orders to federal agencies, and leading companies have signed a voluntary safety agreement with the White House. The binding rules made for the safety of these models come from a few states, such as California. Know what these measures do. Know what the dispute over state laws is about: whether federal law should override them.
 
-Most of the leading AI developers are American, so US rules reach them directly. An announcement can be a law, an order to federal agencies, a promise by companies or a bill that may never pass. If you can tell which it is, you can work out what a company actually has to do.
+Most of the leading AI developers are American, so US rules reach them directly. When a new measure is announced, it can be a law, an order to federal agencies, a promise by companies or a bill that may never pass. Once you can tell which it is, you can work out what a company actually has to do.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how the US governs the most capable AI models, and which of its rules companies have to follow.
