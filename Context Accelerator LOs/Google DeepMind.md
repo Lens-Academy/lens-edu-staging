@@ -26,7 +26,6 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 - money and computing power: Google's other businesses can pay for its work
 - reach: its models go into products that billions use, such as Google Search
 - commercial pressure: Google's products depend on it to keep up with competitors
-- less say: Google's leaders can overrule the lab, for example on who uses its models
 
 **What the Frontier Safety Framework says (version 3.1, as of December 2026):**
 - danger levels: points at which a model could help cause severe harm
@@ -42,7 +41,6 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 **What people disagree about:**
 - how much say the lab still has inside Google
 - how much Google should have to tell outsiders about safety problems
-- whether companies should be building ever more capable AI at all
 
 %% Not covered here: AlphaGo and other landmarks ([[Key AI milestones]]); AlphaFold and AI in research ([[AI in science]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); how AI agents can be monitored and contained ([[AI control]]); military uses of AI, including Google's agreement with the US Defense Department (Military AI). %%
 

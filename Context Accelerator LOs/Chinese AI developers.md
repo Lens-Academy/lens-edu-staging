@@ -28,7 +28,7 @@ Chinese developers come up in most discussions of slowing AI down, chip export c
 - chips: US rules limit access to advanced ones, and Chinese-made ones are weaker and scarce
 - money: they earn far less from AI than OpenAI and Anthropic, and some now keep new models closed
 - users: publishing weights has won them users and developers around the world
-- Chinese government policy: it encourages open-source AI, but may restrict exports of the most capable models
+- Chinese government policy: it encourages open-source AI, but may restrict exports of top models
 
 **How they stand with the two governments:**
 - state investors: investors linked to the state hold minority stakes in most of them
