@@ -75,6 +75,9 @@ Now an attempt that didn't lead to a job. Alex Chalk, a former software develope
 If you want or need to keep your current job, or can't move, read how Steven Byrnes began studying AI safety in his free time, with a full-time job and two young children. He later became a full-time researcher. He wrote this in 2022, and it's one person's experience.
 
 - Optional: [[../Lenses/Byrnes - Working on AI safety in your free time|Changing the world through slack & hobbies: AI safety in your free time (LessWrong)]]
+If your skills aren't in research or writing, or you can't do much unpaid work, read this account from June 2026. Emily Marais, a freelance web designer, had spent six months volunteering for AI safety groups beside her paid work, and had no paid work from the field yet. Look for which common advice she doubts, and why.
+
+- Optional: [[../Lenses/Marais - A designer's move toward AI safety, and what it cost|Experience of a "generalist" transitioning into AI safety in 2026 (EA Forum)]]
 
 The cards below add practical help with writing to people you don't know, and an argument against spending your time on applications.
 
