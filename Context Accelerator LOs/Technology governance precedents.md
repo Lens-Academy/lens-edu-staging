@@ -28,7 +28,7 @@ These cases come up often when people discuss what could be done about AI, for e
 - like ozone-destroying chemicals: a few companies lead (for AI, in the most advanced models)
 - unlike recombinant DNA in the 1970s: it's built mainly by competing companies, not public institutions
 - unlike the weapons and human cloning: it's widely used across the economy
-- unlike most of them: a trained model is a file that can be copied and shared
+- unlike most of them: a trained model is a file that can be copied
 - unlike most of them: it changes fast, and experts disagree about which systems are dangerous
 
 %% Not covered here: what an AI treaty could borrow from these treaties and how it could be checked ([[International AI treaty]]); deterrence between states racing for advanced AI ([[Endgame strategies]]); military uses of AI (Military AI). %%
