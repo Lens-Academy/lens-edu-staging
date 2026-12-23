@@ -18,7 +18,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - Given one of the **kinds of work**, say in a sentence or two how it could help.
 
 **The evidence by December 2026:**
-- total employment: no clear fall caused by AI in the countries studied (2026)
+- total employment: no clear fall caused by AI in countries studied (2026)
 - US and French studies: fewer young people hired where AI can do much of the work (2026)
 - Norwegian study: no clear effect on young workers' jobs (2026)
 - Danish study: no clear effect on hours or pay two years after ChatGPT's launch
