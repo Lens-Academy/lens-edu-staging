@@ -38,10 +38,10 @@ The objection comes up in debates about how much money and effort AI risk should
 
 %% Not covered here: the estimates of AI risk and how to read them ([[Probability of AI catastrophe]]); how much future generations should count ([[Longtermism]]); weighing outcomes by their probabilities, and letting tiny chances dominate in general ([[Expected value]]). %%
 
-%% Why this node, and why these parts: "Isn't that just a Pascal's mugging?" is a common response to AI risk, and learners who care about AI risk also sometimes make the kind of argument that it fairly targets. The course is made by people in AI safety, so the node gives the objection as people who make it would, says what each reply depends on, and doesn't say that AI risk is worth working on. The objection has three forms because they are answered differently: a high estimate of the total risk answers the first, does little against the second if the estimate is itself in doubt, and doesn't touch the third. The third form is here, not only in Counterfactual impact, because it is the version that people make when they accept that the risk is high. The confusions go both ways: one is made by people who dismiss the risk, one by people who press it, and one is a general mistake about unlikely events. The unsettled questions are listed because the node would mislead if it suggested that the replies end the matter; philosophers have no agreed rule for tiny chances of huge stakes. The survey line is the only figure; Probability of AI catastrophe has the rest. Left out: Pascal's own wager beyond a line in the reading instructions, infinite stakes, technical proposals such as ignoring chances below a cutoff, the optimizer's curse, and cluelessness (Longtermism). %%
+%% Why this node, and why these parts: "Isn't that just a Pascal's mugging?" is a common response to AI risk, and learners who care about AI risk also sometimes make the kind of argument that it fairly targets. The course is made by people in AI safety, so the node gives the objection as people who make it would, says what each reply depends on, and doesn't say that AI risk is worth working on. The objection has three forms because they are answered differently: a high estimate of the total risk answers the first, does little against the second if the estimate is itself in doubt, and doesn't touch the third. The third form is here, not only in Counterfactual impact, because it still applies when someone accepts that the risk is high, and because critics have used it against giving money to AI safety groups. The confusions go both ways: one is made by people who dismiss the risk, one by people who press it, and one is a general mistake about unlikely events. The unsettled questions are listed because the node would mislead if it suggested that the replies end the matter; philosophers have no agreed rule for tiny chances of huge stakes. The survey line is the only figure; Probability of AI catastrophe has the rest. Left out: Pascal's own wager beyond a line in the reading instructions, infinite stakes, technical proposals such as ignoring chances below a cutoff, the optimizer's curse, and cluelessness (Longtermism). %%
 
 ## Self-check
-How well could you deal with the objection that working on AI risk is a "Pascal's mugging"?
+How well could you explain and judge the objection that working on AI risk is a "Pascal's mugging"?
 - I could explain the different versions of it, say which arguments about AI risk each one applies to, and say what remains hard about it. → mastered
 - I know what a Pascal's mugging is and one reply, but I'd struggle to say when the objection applies. → check
 - I've heard the phrase, but I couldn't explain it. → prime
@@ -64,13 +64,16 @@ Yoshua Bengio, a leading AI researcher who warns about the risks, answers the co
 
 - [[../Lenses/Bengio - Is worrying about AGI Pascal's wager|Is worrying about advanced AI falling for Pascal's wager? (Yoshua Bengio)]]
 
-How small does a chance have to be before it's Pascalian? Gregory Lewis, writing on the Effective Altruism Forum in 2022, answers with an example from flying. The lens shows the first part of his post. "10^-6" means one in a million, and "x-risk" is short for existential risk. Look for where he puts the line, and how sure he is of it.
+How small does a chance have to be before acting on it is like being mugged, or "Pascalian"? Gregory Lewis, who works on existential risk himself, answers with an example from flying in this first part of a 2022 post. "10^-2" means one in a hundred, "10^-10" means one in ten billion, and "x-risk" is short for existential risk. Look for where he puts the line, and how sure he is of it.
 
 - [[../Lenses/Lewis - Most small probabilities aren't Pascalian|Most small probabilities aren't Pascalian (Gregory Lewis, EA Forum)]]
 
-The last piece, from 2026, is by the philosopher Elliott Thornley. He thinks that people on both sides of this argument often look at the wrong probability. "p(doom)" means the chance that AI ends in catastrophe. Look for which probability he thinks matters.
+The objection can also be about the chance that the work succeeds. In 2012, Holden Karnofsky of the charity evaluator GiveWell explained why he wouldn't recommend the Singularity Institute (SI), an early AI safety group. He later helped to found the largest philanthropic funder of AI safety work. Look for the argument that he rejects, and who else he says rejects it.
 
-- [AI safety can be a Pascal's mugging even if p(doom) is high (Elliott Thornley, EA Forum)](https://forum.effectivealtruism.org/posts/kQapzDZmTW25gmijD/ai-safety-can-be-a-pascal-s-mugging-even-if-p-doom-is-high)
+- [[../Lenses/Karnofsky - But if there's even a chance|But if there's even a chance… (Holden Karnofsky)]]
+
+The last piece, from 2026, is by the philosopher Elliott Thornley. He disagrees with people who call AI safety a Pascal's mugging, and also with a common reply to them. "p(doom)" means the chance that AI ends in catastrophe. Look for which probability he thinks matters, and what his own estimate of it is based on.
+- [[../Lenses/Thornley - AI safety can be a Pascal's mugging|AI safety can be a Pascal's mugging even if p(doom) is high (Elliott Thornley, EA Forum)]]
 
 If you'd like another example of the difference between a small chance and a tiny one, watch this part of a video by Robert Miles, who makes videos about AI safety.
 
@@ -78,8 +81,8 @@ If you'd like another example of the difference between a small chance and a tin
 
 The cards below add another critic, and an argument about what governments should spend.
 
-- Going further: [A Pascal's Wager for AI Doomers (Cory Doctorow)](https://pluralistic.net/2026/04/16/pascals-wager/): a writer who thinks that fears of superintelligent AI are misplaced responds to Bengio, and asks where spending on such a wager would stop. From April 2026.
-- Going further: [How much should governments pay to prevent catastrophes? Longtermism's limited role (Carl Shulman and Elliott Thornley)](https://globalprioritiesinstitute.org/how-much-should-governments-pay-to-prevent-catastrophes-longtermisms-limited-role-shulman-and-thornley): two authors who want more spending on preventing catastrophes argue that ordinary cost-benefit analysis, which counts people alive today, already supports it. Read the abstract on this page.
+- Going further: [[../Lenses/Doctorow - A Pascal's Wager for AI Doomers|A Pascal's Wager for AI Doomers (Cory Doctorow)]]: a writer who worries about AI's effects on jobs and the economy, but not about superintelligent AI, responds to Bengio in April 2026. He asks how anyone would know that such a wager had been lost. His figures are for money spent on building AI, not on making it safe. The lens shows the first half of his essay.
+- Going further: [How much should governments pay to prevent catastrophes? Longtermism's limited role (Carl Shulman and Elliott Thornley)](https://globalprioritiesinstitute.org/how-much-should-governments-pay-to-prevent-catastrophes-longtermisms-limited-role-shulman-and-thornley): two authors who want more spending on preventing catastrophes argue that ordinary cost-benefit analysis already supports it, without relying on longtermism. Read the abstract on this page.
 
 ## Tests
 #### Question: Open
