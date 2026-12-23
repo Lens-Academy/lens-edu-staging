@@ -12,7 +12,7 @@ How fast AI gets more capable, and so how much time there is to prepare for its 
 - When asked, say roughly how spending on AI compares with the revenue it brings in, and where the rest of the money comes from.
 - When asked, explain in two or three sentences how an AI company can earn more from its models than it costs to run them, and still lose money.
 - Given one of the **sources of money**, say in a sentence or two what happens to those who provide it if AI earns less than expected.
-- When asked, say which kinds of workers use AI most, and what for.
+- When asked, give a reason why wide use of AI at work might not show up in figures on productivity, and say why productivity matters for whether the spending pays off.
 - Given one of the **arguments about whether the spending will pay off**, explain it in a sentence or two as the people who make it would.
 - When asked, name two ways a crash in AI investment could affect risks from AI, and say why it wouldn't settle whether AI is dangerous.
 
@@ -35,7 +35,7 @@ How fast AI gets more capable, and so how much time there is to prepare for its 
 
 %% Not covered here: how AI companies earn money, and why so few of them lead ([[AI companies]]); building and powering data centers ([[Data centers and energy]]); whether AI's abilities are overhyped ([[AI capabilities skepticism]]); what more advanced AI could do to economic growth ([[AI-driven economic growth]]); money for AI safety ([[Funding for AI safety]]); jobs (AI and jobs, Module 6). %%
 
-%% Why this node, and why these parts: Money is one of the main inputs to AI progress, and news about AI spending, losses and bubbles is hard to follow without a rough picture of the sums and who pays. The sums are there for the gap between them, not as figures to learn. OpenAI and Anthropic share one line, so that they are described in the same way. Their costs overlap with the large technology companies' spending, because they mostly rent computing power from such companies, so the two shouldn't be added up. The sources of money are listed because they decide who loses if AI disappoints. Use is an ability without a list: revenue depends on it, but the reading covers it, and a list would be survey figures that soon date. The debate is one short list with two arguments a side, each as the people who make it would put it. The last ability covers what a crash would mean for AI risk; it has no list, because the readings cover it and a list would give the answers away. Left out: share prices and valuations beyond one reading, predictions and investment advice, how each kind of product earns (AI companies), pressure on companies to keep building (Why AI gets built), and wider effects on jobs and growth. %%
+%% Why this node, and why these parts: Money is one of the main inputs to AI progress, and news about AI spending, losses and bubbles is hard to follow without a rough picture of the sums and who pays. The sums are there for the gap between them, not as figures to learn. OpenAI and Anthropic share one line, so that they are described in the same way. Their costs overlap with the large technology companies' spending, because they mostly rent computing power from such companies, so the two shouldn't be added up. The sources of money are listed because they decide who loses if AI disappoints. Who uses AI is left to one reading, because a list or a question would hold survey results that soon date; the ability asks why wide use might not show up in productivity, since customers will keep paying only if AI helps them. The debate is one short list with two arguments a side, each as the people who make it would put it. The last ability covers what a crash would mean for AI risk; it has no list, because the readings cover it and a list would give the answers away. Left out: share prices and valuations beyond one reading, predictions and investment advice, how each kind of product earns (AI companies), pressure on companies to keep building (Why AI gets built), and wider effects on jobs and growth. %%
 
 ## Self-check
 How well do you know where the money for frontier AI comes from, what it's spent on, and why people disagree about whether it will pay off?
@@ -65,16 +65,17 @@ Who uses all this? Four economists asked US workers whether they use AI in their
 
 - [[../Lenses/Bick - Who uses AI at work and for what|What Work Does Generative AI Do? (Federal Reserve Bank of St. Louis)]]
 
-Is it a bubble? In these parts of a December 2026 report, John Power of Al Jazeera asks economists, who don't all agree. Look for how today differs from the internet boom of the late 1990s, and for what could still go wrong.
+Is it a bubble? In these parts of a November 2026 explainer, Mary Kate Godfrey of the Council on Foreign Relations, a US think tank, gives reasons to think so and reasons to doubt it. Look for what "circular financing" is, and for how the companies that spend the most today differ from those in the internet boom of the late 1990s.
 
-- [[../Lenses/Power - Is AI a bubble|Fears of an AI bubble burst have waned but not gone (Al Jazeera)]]
+- [[../Lenses/Godfrey - Is the AI industry a bubble|Boom or Bubble? Understanding AI and the U.S. Economy (Council on Foreign Relations)]]
 
 Last, what would a crash mean for people who worry about AI risk? Benjamin Todd, a co-founder of the career-advice group 80,000 Hours, wrote about this in 2024, when he owned shares in AI companies. Look for three things that a crash could change. "Timelines" are estimates of when very capable AI will arrive, and Good Ventures is a foundation that funds AI safety work.
 
 - [[../Lenses/Todd - What an AI crash could mean for AI safety|AI stocks could crash: why does this matter? (Benjamin Todd)]]
 
-The cards below give more on productivity and past crashes, and more detail on costs and use.
+The cards below give more on the bubble debate, productivity and past crashes, and more detail on costs and use.
 
+- Going further: [[../Lenses/Power - Is AI a bubble|Fears of an AI bubble burst have waned but not gone (Al Jazeera)]]: a December 2026 news report in which economists say why AI shares look less overpriced than a year earlier, and what could still go wrong.
 - Going further: [[../Lenses/Rotman - Productivity and what happens after a bubble|What's at stake in AI's trillion-dollar gamble: productivity and after the bubble (MIT Technology Review)]]: two more sections of the first article, on what would have to go right for the spending to pay off, and on what followed earlier crashes.
 - Going further: [[../Lenses/You - What OpenAI and Anthropic spend on compute|What OpenAI and Anthropic spend on compute (Epoch AI)]]: a chart and a short explanation from November 2026. Anthropic's figures come from its stock market filing, and OpenAI's mostly from news reports.
 - Going further: [[../Lenses/OpenAI - What people use ChatGPT for|What people use ChatGPT for (OpenAI)]]: a short section of the company's 2025 summary of a study of its users. It doesn't cover business accounts.
