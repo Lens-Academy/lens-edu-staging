@@ -34,12 +34,3 @@ slug:: 3-4-risk-areas-to-work-on
 ## LO: [[../Context Accelerator LOs/AI persuasion]]
 ## LO: [[../Context Accelerator LOs/AI and jobs]]
 
-
-# Submodule: 3.5 Good discussion
-slug:: 3-5-good-discussion
-
-
-# Submodule: 3.6 Getting in
-slug:: 3-6-getting-in
-%%
-
