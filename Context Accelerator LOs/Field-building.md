@@ -58,7 +58,7 @@ Next, the argument for this kind of work, by Aaron Gertler of 80,000 Hours, a ca
 
 - [[../Lenses/Gertler - Why field-building could reduce risk|AI safety fieldbuilding: the case for it (80,000 Hours)]]
 
-Which people is the field short of? Weronika Żurek, a field-builder, collected what had been published about this up to spring 2026, much of it interviews and posts by a few organizations. Look for whom selective programs may miss, and for why two kinds of people are scarce. By her count, many research fellowships accept fewer than 3% of applicants. "Pipelines" are the programs that lead people into the field, and "operations" is the work of running an organization.
+Which people is the field short of? Weronika Żurek, a field-builder, collected what had been published about this up to spring 2026, much of it interviews and posts by a few organizations. Look for why selective programs may miss good people, and for which kinds of people are hard to find. By her count, many research fellowships accept fewer than 3% of applicants. "Pipelines" are the programs that lead people into the field, and "operations" is the work of running an organization.
 
 - [[../Lenses/Żurek - Which people AI safety is short of|Talent Constraints in AI Safety: What We Know and What We Don't (EA Forum)]]
 
