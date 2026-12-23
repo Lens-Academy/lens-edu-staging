@@ -13,7 +13,7 @@ News and debates about AI risk often quote one of these organizations. Knowing w
 - Given one of the **kinds of organization**, use the **ways they differ** to name something it can do more easily than others, and something that's harder for it.
 - When asked, say in two or three sentences what independent groups depend on AI companies and funders for, and how that can affect their work.
 - When asked, name the **main hubs**, and give a benefit and a drawback of the field being concentrated there.
-- When asked, say roughly how many people work on AI safety, and why the counts are uncertain.
+- When asked, say roughly how many people work on AI safety.
 
 **Kinds of organization:**
 - safety teams inside AI companies, such as those at Google DeepMind and OpenAI
