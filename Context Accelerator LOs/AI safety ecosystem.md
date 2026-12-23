@@ -41,7 +41,7 @@ News and debates about AI risk often quote one of these organizations. Knowing w
 **Size of the field:**
 - about 1,100 people working full-time, by one estimate from September 2025
 - probably more by now, since the field has been growing
-- a small share of the staff at leading AI companies
+- at leading AI companies, safety staff are a small share of all staff
 
 %% Not covered here: what each kind of work is meant to achieve ([[Types of safety work]]); where the money comes from and how grants work ([[Funding for AI safety]]); what government institutes do and on what terms ([[AI safety institutes]]). %%
 
