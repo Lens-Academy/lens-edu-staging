@@ -30,10 +30,8 @@ The claim often comes up in the news and in conversations about AI, and people w
 - 2026: Nvidia's head said there was no chance of AI wiping out humanity by 2030
 
 **Points of disagreement:**
-- where the warnings come from: mostly companies and people close to them, or also many people with nothing to gain
-- what warnings do for companies: attract investors and customers, or invite regulation and public fear
-- why companies ask for rules: to shape them in their own favor, or to reduce a danger they believe in
-- what a company's interests tell us: that its warnings need outside proof, or little about the risk itself, since anyone can check the arguments
+- why companies ask for rules: to suit themselves, or to reduce a danger
+- what companies' interests show: that their warnings need outside proof, or little about the risk itself
 
 **Three separate questions:**
 - whether companies gain: look at investment, sales and lobbying
