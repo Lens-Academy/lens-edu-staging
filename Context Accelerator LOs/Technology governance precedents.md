@@ -12,8 +12,7 @@ These cases come up often when people discuss what could be done about AI, for e
 - When asked, say in two or three sentences how the world has dealt with nuclear weapons, and what that has and hasn't achieved.
 - Given one of the **cases**, say in a sentence or two what was done and how it turned out.
 - Given one of the **cases**, say one thing it suggests for AI, and one reason that might not carry over.
-- Given a claim about AI that draws on one of the **cases**, say what in the case fits the claim and what doesn't.
-- Given one of the points in **how AI compares with nuclear weapons**, say in a sentence or two how it could make AI easier or harder to govern.
+- Given one of the points in **how AI compares**, say in a sentence or two how it could make AI easier or harder to govern.
 
 **Cases:**
 - nuclear weapons (main case): a 1946 plan for international control failed and an arms race followed; later treaties, inspections and alliances helped limit their spread
