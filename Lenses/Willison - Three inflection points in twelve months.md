@@ -1,5 +1,5 @@
 ---
-id: '14edf8d0-6d5e-4a3b-9b0a-7c1f0e6f2a11'
+id: '9f6e3c1f-0b79-4120-874a-94fd38502630'
 title: "Three LLM inflection points in twelve months"
 reading_minutes: 4
 tutor_minutes: 0

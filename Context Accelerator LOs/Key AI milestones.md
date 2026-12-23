@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the main milestones in AI since 1997, from a chess computer that beat the world champion to AI systems that prove new results in mathematics. Know what each one showed or changed, and what it didn't show. Know what most of the advances since 2012 have in common: methods that learn, given much more computing power and data than before.
+Know the main milestones in AI since 1997, from a chess computer that beat the world champion to AI systems that produce new mathematical proofs. Know what each one showed or changed, and what it didn't show. Know what most of the advances since 2012 have in common: methods that learn, given much more computing power and data than before.
 
 People often mention these events when they discuss how fast AI is moving and where it might go next. If you know what happened, you can follow the comparison and judge whether it fits.
 

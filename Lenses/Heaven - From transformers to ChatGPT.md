@@ -19,7 +19,7 @@ to:: “Internet-trained models have internet-scale biases.”
 #### Article
 source:: [[../articles/heaven-chatgpt-is-everywhere-heres-where-it-came-from]]
 from:: ### January 2022: InstructGPT ^january-2022-instructgpt
-to:: In short, InstructGPT is less of an asshole—unless it’s asked to be one.
+to:: and produced less offensive language, less misinformation, and fewer mistakes overall.
 
 #### Article
 source:: [[../articles/heaven-chatgpt-is-everywhere-heres-where-it-came-from]]
