@@ -37,6 +37,7 @@ Biological risk is one of the main reasons that AI companies give for holding ba
 **Arguments about priority:**
 - for more: a pandemic could kill millions, perhaps before misaligned AI becomes a danger
 - for more: many defenses also help against natural outbreaks and accidents
+- for more: some defenses take years to build, so waiting for proof is risky
 - for less: AI may add little while other obstacles remain
 - for less: a focus on AI may draw effort from defenses that work whatever the cause
 - for less: publicity may draw attention to the danger, and restrictions slow useful research
