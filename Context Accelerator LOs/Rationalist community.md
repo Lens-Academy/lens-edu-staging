@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what the rationalist community is: a loose community, centered on the online forum LessWrong, whose stated aim is to think more clearly and make better decisions. Know how it's connected to AI safety, which of its habits you're likely to meet there, and how it differs from effective altruism. Know what the common criticisms of it are.
+Know what the rationalist community is: a loose community, centered on the online forum LessWrong, whose stated aim is to think more clearly and make better decisions. Know how it's connected to AI safety, which of its habits you're likely to meet there, and how it differs from effective altruism.
 
 Some of the terms, arguments and ways of writing used in AI safety come from this community, though many people in the field aren't part of it. Knowing the background makes posts and conversations in the field easier to follow.
 
@@ -13,7 +13,6 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 - Given one of the **connections with AI safety**, say in a sentence or two what the connection is.
 - Given one of the **common habits**, or an example of it, say what it means and what it's for.
 - When asked, say in two or three sentences how the rationalist community differs from effective altruism, and how the two are connected.
-- Given one of the **common criticisms**, say in two or three sentences what critics point to, and what people who disagree say.
 
 **Connections with AI safety:**
 - ideas: LessWrong's founder, Eliezer Yudkowsky, wrote some of the early arguments about AI risk
