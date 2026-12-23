@@ -17,7 +17,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 - Given one of the **defenses**, say what it's meant to do, and one way in which it can fall short.
 
 **Findings by December 2026:**
-- one chat (UK, 2025–26): AI changed opinions on policies more than champion debaters and professional canvassers did
+- one chat (UK, 2025–26): AI changed opinions on policies more than champion debaters and canvassers did
 - the same chats, months later: most of the change was gone
 - small donations (UK, 2026): people gave more after chatting with AI than with canvassers
 - conspiracy theories (US, 2024): belief fell by about a fifth, and was still lower two months later
@@ -27,6 +27,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 
 **Ways AI differs from a human persuader:**
 - scale: it can talk with millions of people at once
+- fit: it can adapt to each person
 - trust: people may rely on an assistant that they find useful
 - control: a few companies run the most used assistants
 
