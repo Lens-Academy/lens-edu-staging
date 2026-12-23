@@ -75,10 +75,6 @@ Last, Erich Grunewald looks at what governments and foundations did in 2023, whe
 
 - [[../Lenses/Grunewald - Policy, funding and the distraction claim|Attention on AI x-risk likely hasn't distracted from current harms (EA Forum)]]
 
-If you'd like a more recent statement of the first view, read this. AlgorithmWatch is an organization that studies how automated systems affect people. It says that it takes long-term risks seriously, and explains why it still thinks that they get too much attention.
-
-- Optional: [[../Lenses/AlgorithmWatch - Attention to AGI and present accountability|Focus attention on accountability for AI (AlgorithmWatch)]]
-
 If you haven't read about policies that could suit both sides, see this 2024 article by two policy researchers. They call the groups "ethicists" and "doomers", labels that many people in them wouldn't choose.
 
 - Optional: [[../Lenses/Arnold and Toner - Two camps and their common ground|AI Regulation's Champions Can Seize Common Ground (Lawfare)]]
