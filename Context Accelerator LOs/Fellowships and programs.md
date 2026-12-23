@@ -71,6 +71,9 @@ Whom do these programs leave out? Chris Clay applied to one fellowship after ano
 What happens after a fellowship? This short page is from The Safety Apprentice, a website for people entering the field. David Williams-King started it; he also works at ERA, which runs a research fellowship. Look for what he says employers want, and how he thinks a fellowship can help. "Research taste" is the ability to tell which research questions are worth pursuing.
 
 - [[../Lenses/Williams-King - Why it's hard to get hired in AI safety|Why it's hard to get hired right now (The Safety Apprentice)]]
+
+The cards below add another fellow's account and a place to look for programs.
+
 - Going further: [[../Lenses/Reddy - Choosing a project and a mentor in a fellowship|LASR Retrospective and Advice (LessWrong)]]: Kaushik Reddy, a student, wrote this in September 2026 after a technical fellowship in London that he recommends. The lens shows why he thinks fellows shouldn't just pick the most popular project, and how much mentors differ.
 - Going further: [Training programs (AISafety.com)](https://aisafety.com/training): a regularly updated list of courses, bootcamps and fellowships, with dates and deadlines.
 
