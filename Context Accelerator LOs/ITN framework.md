@@ -58,7 +58,7 @@ What else can go wrong? Lizka Vaintrob, who has worked as a researcher at Foreth
 
 - [[../Lenses/Vaintrob - How ITN estimates go wrong|How these estimates go wrong (EA Forum)]]
 
-Last, here is an example from AI safety. In 2022 Dan Hendrycks, the executive director of the Center for AI Safety, and a coauthor rated research areas from one dot to three. Hendrycks had already argued in a 2021 paper that many of these areas deserve more research. The lens shows their table, and their reasons for three areas. "Transparency" is now usually called interpretability. The field has changed since, so look at how they reason, not at which areas come out on top. Is each reason really about the factor that it's listed under?
+Last, here is an example from AI safety. In 2022 Dan Hendrycks, now executive director of the Center for AI Safety, and a coauthor rated research areas from one dot to three. Hendrycks had already recommended many of these areas to researchers in a 2021 paper. The lens shows their table, and their reasons for three areas. "Transparency" is now usually called interpretability. The field has changed since, so look at how they reason, not at which areas come out on top. Is each reason really about the factor that it's listed under?
 
 - [[../Lenses/Hendrycks - Rating AI safety problems by importance, neglectedness and tractability|Open problems in AI x-risk: the ratings (LessWrong)]]
 
