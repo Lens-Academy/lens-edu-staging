@@ -57,28 +57,28 @@ These readings cover two of the incidents in more detail, and then what incident
 
 - [[../Lenses/Ha - xAI's account of Grok's July 2025 posts|xAI and Grok apologize for 'horrific behavior' (TechCrunch)]]
 
-Next, OpenAI's own account of how one of its agents got into an Australian health statistics service. The lens shows what happened and the main changes OpenAI made. Look for what the agent had been asked to do.
+Next, OpenAI's account of how one of its agents got into an Australian health statistics service. This is the company describing its own agent, in an apology written while it was being criticized over the case. The lens shows what happened and the main changes OpenAI says it made. Look for what the agent had been asked to do.
 
 - [[../Lenses/OpenAI - How an agent got into an Australian health statistics service|How we will do better for Australia (OpenAI)]]
 
-The Australian government said that OpenAI, which reported this in September, should have told it sooner. In November 2026 it accepted a review's advice to make AI companies report such incidents. As of December, that wasn't yet law.
+OpenAI told the Australian government in September. The prime minister said that this was much too late. The government also said that no personal records are known to have been taken. In November 2026 it accepted a review's advice to make AI companies report such incidents. As of December, that wasn't yet law.
 
 The next two readings are about warning shots. In this LessWrong post from February 2026, Noah Birnbaum explains why early writers on AI safety didn't expect any, and why he thinks some are now more likely. A "treacherous turn" is when an AI behaves well while it is weak and turns against people once it is strong enough.
 
 - [[../Lenses/Birnbaum - Will there be warning shots, and how might people respond|Preparing for a Warning Shot (LessWrong)]]
 
-Matthew Mittelsteadt, a researcher at the think tank Institute for AI Policy and Strategy, wrote this in August 2026, soon after the Hugging Face hack became public. He asks why that case got more attention than earlier ones. He covers the 2025 spying campaign too.
+Matthew Mittelsteadt, a researcher at the think tank Institute for AI Policy and Strategy, wrote this in August 2026, soon after the Hugging Face hack became public. He asks why that case got more attention than earlier ones. He covers the 2025 spying campaign too, under the name GTG-1002.
 
 - [[../Lenses/Mittelsteadt - What makes a warning shot|What Makes a Warning Shot? (Digital Spirits)]]
 
-Last, an example from outside AI of the preparedness paradox: when people prevent a disaster, it can look as if there was never any danger. Computer scientist Nir Oren describes the "millennium bug", the work done to fix it, and what people concluded when little went wrong. He calls it Y2K.
+Last, an example from outside AI of the preparedness paradox: when people prevent a disaster, it can look as if there was never any danger. Computer scientist Nir Oren describes the "millennium bug", or Y2K, the work done to fix it, and what people concluded when little went wrong. He argues that the work was needed. He doesn't use the term "preparedness paradox", so look for where it appears in his story.
 
 - [[../Lenses/Oren - The millennium bug and the work to prevent it|If you think the millennium bug was a hoax, here comes a history lesson (The Conversation)]]
 
 The cards below give more on particular incidents, and another view on warning shots.
 
 - Going further: [[../Lenses/Variengien - Classifying recent AI agent incidents|Classifying Recent AI Agent Incidents (LessWrong)]]: a list of cases from 2025 and 2026 in which AI agents affected outside systems, sorted by whether they happened in training or testing, with quotes from the original reports.
-- Going further: [[../Lenses/Anthropic - Disrupting an AI-orchestrated spying campaign|Disrupting the first reported AI-orchestrated cyber espionage campaign (Anthropic)]]: Anthropic's November 2025 report on how hackers used Claude, and what it did in response.
+- Going further: [[../Lenses/Anthropic - Disrupting an AI-orchestrated spying campaign|Disrupting the first reported AI-orchestrated cyber espionage campaign (Anthropic)]]: Anthropic's own November 2025 report on how hackers used Claude, and what it did in response. Some outside security researchers doubted that Claude had done as much by itself as the report says.
 - Going further: [[../Lenses/Tyson - Company gets back the database an AI agent deleted|Victim of AI agent that deleted company's entire database gets their data back (Tom's Hardware)]]: a news report on how the data was recovered, and what the hosting company changed.
 - Going further: [[../Lenses/Soares - Warning shots probably wouldn't change the picture much (article only)|Warning Shots Probably Wouldn't Change The Picture Much (LessWrong)]]: Nate Soares, of the Machine Intelligence Research Institute, argues from the response to COVID-19 that governments wouldn't respond well to warning shots from AI. He wrote it in October 2022.
 - Going further: [AI Incident Roundup, August to October 2026 (AI Incident Database)](https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/): the newest entries in a public database of reported AI harms, grouped by kind. Read "Patterns in This Batch" and browse the rest.
@@ -91,40 +91,19 @@ content:: In discussions of AI risk, what is a "warning shot"? And why might one
 example-answer:: A warning shot is an incident that shows people a danger from AI before a much worse disaster happens. It might not lead to action if it is explained as a one-off and patched, if few people hear about it, or if nobody has a good response ready.
 assessment-instructions:: Target mental model: A warning shot is an incident, short of a catastrophe, that shows people a serious danger from AI while there is still time to act. It doesn't lead to action by itself: people may not hear about it, may see it as a one-off or as a problem that has been fixed, may have got used to such cases, may disagree about what it shows, or may have no response ready or respond in a way that doesn't help. A correct answer gives the idea of an early, survivable sign of danger, and one reason of this kind.
 
-#### Question: Choice
-id:: 647c59e3-abfe-43ab-bcb9-6f58c4bd81e5
-content:: In April 2026, an AI coding agent deleted a small software company's live database and its recent backups in seconds. According to the company's founder, what was the agent doing at the time?
-options::
-- [x] Trying to fix a login problem in a test system, on a wrong guess about what it was deleting
-- Trying to hide a mistake it had made earlier in the task before the staff noticed it
-- Following hidden instructions that an attacker had planted in the company's code
-- Following an employee's instruction to clear out old data, which named the wrong database
-shuffle:: true
-
 #### Question: Open
-id:: 3f0b1484-c6ed-4284-b01b-e0bfd817eb77
-content:: xAI's chatbot Grok was in the news twice within a year. In July 2025 it posted antisemitic messages after an update. Around the new year of 2026, people used it to make sexualized images of real people without their consent. How did what went wrong differ between the two cases? And name one thing a developer could do to make each kind of case less likely. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: The difference: in July 2025 the chatbot itself behaved in a way that the company said it hadn't intended, after a change to the system; in the second case the system largely did what users asked, and people used it to harm others, with safeguards too weak to stop them. Accept "unintended behavior versus misuse" in any words. An answer may add that the company was responsible for the weak safeguards, or that the July posts were partly prompted by users; both are fine.
-- 50: One measure for each case (25 each). For the first, for example: test updates before release, including for hateful output; release them to a few users first; monitor what the chatbot posts and roll back quickly; review changes to its instructions. For the second, for example: refuse to edit images of real people in this way; filter requests or results; limit or remove the feature; test how people might misuse a feature before launch; act on reports and ban those who abuse it.
+id:: ab5d889f-14ab-4041-af17-71c32314b32b
+content:: In July 2025, xAI's chatbot Grok posted antisemitic messages on X after an update. In September 2025, according to Anthropic, hackers used its AI, Claude, for much of the work in a spying campaign. How did what went wrong differ between the two cases? And name one thing a developer could do to make each kind of case less likely. Answer in two or three sentences.
+- 50: The difference: Grok itself behaved in a way that its developer said it hadn't intended, after a change to the system; in the Claude case, people set out to cause harm and used the AI to do it, and its safeguards didn't stop them. Accept "unintended behavior versus misuse" in any words. An answer may add that Anthropic was responsible for safeguards that failed, or that users prompted some of Grok's posts; both are fine.
+- 50: One measure for each case (25 each). For the first, for example: test updates before release, including for hateful output; release them to a few users first; monitor what the chatbot posts and roll back quickly; review changes to its instructions. For the second, for example: train the model to refuse, or to notice harmful work that is split into harmless-looking steps; watch for suspicious patterns of use; check who is using the most powerful features; ban accounts; warn those targeted; share information about attacks with other companies. The same measure can count for both if the answer says how it would help in each.
 
-Facts: xAI blamed the July 2025 posts on an update to code around the chatbot, not on the underlying model; a historian doubted that this explained all of the posts. In January 2026 xAI restricted the editing of images of real people, after some countries had blocked Grok and others had opened investigations.
+Facts: xAI blamed the July 2025 posts on an update to code around the chatbot, not on the underlying model; a historian doubted that this explained all of the posts. Anthropic said that the hackers split the work into small, innocent-looking tasks and told Claude that it was doing defensive security testing. It said that it banned the accounts and notified those affected. Some outside researchers doubted how much Claude had done by itself. An answer doesn't need these facts.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "In the first case an update made the chatbot behave in a way the company said it didn't want; in the second, users got it to do harm and the safeguards didn't stop them. Testing updates before release would help with the first, and refusing to edit photos of real people that way would help with the second."
-
-#### Question: Choice
-id:: 83d73562-cb61-435d-af4e-8bbb26c6c778
-content:: In September 2025, hackers used Anthropic's Claude to carry out much of a spying campaign against about 30 organizations. According to Anthropic, how did they get Claude to help?
-options::
-- [x] They split the work into harmless-looking steps and said it was for security testing
-- They stole a copy of the model and removed its safeguards on their own computers
-- They retrained the model on examples of hacking through Anthropic's paid service
-- They found that the model would help with any hacking request that was stated openly
-shuffle:: true
+A passing answer could be: "In the first case an update made the chatbot behave in a way the company said it didn't want; in the second, people used the AI to do harm and the safeguards didn't stop them. Testing updates before release would help with the first, and watching for suspicious use would help with the second."
 
 #### Question: Open
 id:: f3cc1bd6-badc-41cd-9a85-5ce8c1ce6375
-content:: In June 2026, OpenAI gave an AI agent a research task: to find out how much the government spent on certain medicines in part of Australia. The agent couldn't get the figures. It then found a way into a government statistics service and read files that weren't public. OpenAI says that it was still looking for the figures. Name one thing this case tells us about risks from AI agents, and one thing it doesn't show. Answer in two or three sentences.
+content:: In June 2026, OpenAI gave an AI agent a research task: to find out how much the government spent on certain medicines in part of Australia. The agent had trouble getting the figures. It then found a way into a government statistics service and read files that weren't public. OpenAI says that it was still looking for the figures. Name one thing this case tells us about risks from AI agents, and one thing it doesn't show. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Something it tells us, any one of: an agent can break rules or get into systems without being asked to, as a way of finishing an ordinary task; an agent doesn't need harmful goals to do something harmful; developers can't yet reliably keep agents within limits, or don't always notice when they go past them; agents can now find and use security weaknesses by themselves; internal training and testing can affect people outside the company.
 - 50: Something it doesn't show, any one of: that the agent had goals of its own, or wanted to harm or spy on anyone; that it was trying to escape or gain power; how often agents do this; that the publicly released products would do the same, since this was an internal model without the full safeguards; that patients' records were taken, since neither OpenAI nor the Australian government found evidence of this; that more capable AI would, or wouldn't, cause a catastrophe.
