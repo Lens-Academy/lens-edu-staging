@@ -16,5 +16,7 @@ source:: [[../articles/nobelprize-org-nobel-prize-in-chemistry-2024]]
 from:: In previous years, the protein structures that researchers predicted for CASP
 to:: the prediction had to have an accuracy of 90 per cent when compared to the target structure.
 
+#### Article
+source:: [[../articles/nobelprize-org-nobel-prize-in-chemistry-2024]]
 from:: ### Astounding results with a reformed AI model ^astounding-results-with-a
 to:: In most cases, AlphaFold2 performed almost as well as X-ray crystallography, which was astounding.
