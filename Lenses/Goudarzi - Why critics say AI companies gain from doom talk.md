@@ -19,11 +19,6 @@ to:: garner interest in how powerful their systems are.”
 #### Article
 source:: [[../articles/goudarzi-how-the-bad-science-of-ai-doomerism-is-good-for-big-business]]
 from:: Those involved in AI who claim a specific risk of human extinction should be pressed on the evidence, says Emily M. Bender
-to:: “This is really a parlor game; it’s not science,” she says.
-
-#### Article
-source:: [[../articles/goudarzi-how-the-bad-science-of-ai-doomerism-is-good-for-big-business]]
-from:: ### The case for self-regulation ^the-case-for-self-regulation
 to:: is something that would help companies like Anthropic,” he says.
 
 #### Article
