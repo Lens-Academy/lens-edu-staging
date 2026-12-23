@@ -81,7 +81,7 @@ To see where the field stood in December 2026, read Jack Lindsey's update that m
 
 - [[../Lenses/Lindsey - Interpretability team priorities update|Interpretability team priorities update (Anthropic)]]
 
-Neel Nanda, who leads Google DeepMind's mechanistic interpretability team, replies to Amodei with the middle view. His reasons overlap with the limits above but aren't the same list.
+Neel Nanda, who {--{"author":"Steven's AI","timestamp":1798003483874}@@leads--}{++{"author":"Steven's AI","timestamp":1798003483874}@@led++} Google DeepMind's mechanistic interpretability {--{"author":"Steven's AI","timestamp":1798003483874}@@team,--}{++{"author":"Steven's AI","timestamp":1798003483874}@@team when he wrote this,++} replies to Amodei with the middle view. His reasons overlap with the limits above but aren't the same list.
 
 - [[../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI (Neel Nanda)]]
 
