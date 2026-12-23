@@ -9,7 +9,7 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/williams-the-exploited-labor-behind-artificial-intelligence]]
 from:: Tech companies that have branded themselves “AI first” depend on
-to:: who has faced retaliation for uncovering and communicating the harms of AI systems.
+to:: should be a priority in discussions pertaining to AI ethics.
 
 #### Article
 source:: [[../articles/williams-the-exploited-labor-behind-artificial-intelligence]]
