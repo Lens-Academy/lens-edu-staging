@@ -12,7 +12,7 @@ Friends, colleagues or readers may ask you about AI risk, and many of them can't
 - When asked, say in a sentence or two how explaining AI risk to someone differs from trying to win them over.
 - Given an explanation of AI risk, or a conversation about it, use **what helps a listener** to say what would make it easier to understand or to judge.
 - Given one of the **common mistakes**, or an example of it, say how it could mislead people or put them off.
-- Given a study of messages about AI risk, such as one of the **findings so far**, say what it measured and what it leaves open.
+- Given a study of messages, such as one behind the **findings so far**, say what it measured, and whether that shows how well people understood the messages.
 - When asked, use the **views on starting with extinction** to give a reason for mentioning it early and a reason for starting elsewhere.
 
 **What helps a listener:**
@@ -20,20 +20,19 @@ Friends, colleagues or readers may ask you about AI risk, and many of them can't
 - an explanation that starts there and skips no steps
 - everyday words, or terms that are explained
 - an answer to the doubt that they really have
-- hearing how sure you are, and that experts disagree
+- hearing how sure you are, and what people who disagree with you say
 
 **Common mistakes:**
-- presenting a possible outcome as certain
+- presenting a possible outcome, good or bad, as certain
 - adding frightening details that explain nothing
-- campaigning on one worry while hiding your main one
+- hiding your main worry and talking only about another
 - assuming that anyone who isn't worried hasn't understood
 - sounding like a closed group, with insider words and no room for doubt
 
 **Findings so far:**
-- extinction: messages about it moved people less than other AI dangers did (US 2025, UK 2026)
-- job losses: among the strongest messages in the US study, among the weaker ones in the UK study
-- uncertainty: in news stories, giving a range hurt trust in a number less than a vague caveat did (2020)
-- fear: frightening messages on other topics had small effects on average; some researchers doubt even that
+- extinction (US, 2025): messages about it came last at making people want to act; study by Seismic Foundation and others, who want public pressure for AI rules
+- extinction (UK, 2026): texts about it raised concern least; study by Social Change Lab, which advises campaigners
+- balance (UK, 2022): doubters trusted balanced messages about vaccines and nuclear power more; study by Cambridge researchers who recommend such messages
 
 **Views on starting with extinction:**
 - mention it early: if it's your main worry, leaving it out hides what you think
