@@ -170,7 +170,7 @@ shuffle:: true
 
 #### Question: Open
 id:: e8d92ecd-bd2a-42f8-8661-11a7c0185462
-content:: For most of its history, AI safety got little attention from politicians. By 2026 it was debated in the US Congress and argued over in court. How could this attention help people who want to reduce risks from AI? And how could it make their work harder? Answer in two or three sentences.
+content:: For most of its history, AI safety got little attention from politicians. By 2026 a bill in the US Congress and several lawsuits sought to halt the development of more advanced AI. How could this attention help people who want to reduce risks from AI? And how could it make their work harder? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: How it could help, any one of: laws or rules that bind companies become possible, where before there were only voluntary promises; governments can pay for research or testing; companies face more pressure to explain or change what they do; more people learn about the risks or want to work on them; governments are more likely to discuss agreements with each other.
 - 50: How it could make things harder, any one of: the subject becomes tied to one political side, so others reject it; companies and other opponents spend more on lobbying against rules; claims get simplified or exaggerated; lawmakers may pass rules that don't work well; attention may move on, or a new government may reverse what was done; people in the field spend time on political fights, or fall out over what to ask for.
