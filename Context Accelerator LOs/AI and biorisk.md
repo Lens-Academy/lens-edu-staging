@@ -93,7 +93,7 @@ Last, Sania Nishtar looks at vaccines and health systems. She leads Gavi, which 
 id:: 2472ef0d-5106-49be-bad3-aea37ab8f113
 level:: basic
 content:: Why do some people worry that AI could add to the risk of biological attacks, and why do others doubt that it adds much?
-example-answer:: People worry because AI can give expert advice to people who aren't experts, and help with planning and design, so more people might be able to cause great harm. Others doubt that it adds much, because information isn't the only thing that stands in the way, and in a careful trial beginners with AI did no better overall than beginners with only the internet.
+example-answer:: People worry because AI can give expert advice to people who aren't experts, and help with planning and design, so more people might be able to cause great harm. Others doubt that it adds much, because information isn't the only thing that stands in the way, and in a careful trial there was no clear overall difference between beginners with AI and beginners with only the internet.
 assessment-instructions:: Target mental model: The worry is that AI makes expert knowledge or skill easier to get (through advice, planning or design tools), so that more people could cause harm, or cause worse harm. The doubt is that AI may add little to what is already possible: information is available elsewhere, knowing isn't the same as being able to do it in practice, and evidence of real help is mixed. A correct answer gives one reason for the worry and one for the doubt, in general terms. It doesn't need, and shouldn't be asked for, any detail about how an attack would be carried out.
 
 #### Question: Choice
@@ -108,7 +108,7 @@ shuffle:: true
 
 #### Question: Open
 id:: fa0a1fa6-4648-45c7-9dfd-eebac2f58b64
-content:: A careful trial finds that beginners who used the AI models of 2025 did no better at laboratory tasks than beginners who used only the internet. A minister now wants to cancel all plans for safeguards on AI models. What does the trial give her good reason to believe? And give one reason why it doesn't settle the question for the coming years. Answer in two or three sentences.
+content:: A careful trial finds no clear overall difference at laboratory tasks between beginners who used the AI models of 2025 and beginners who used only the internet. A minister now wants to cancel all plans for safeguards on AI models. What does the trial give her good reason to believe? And give one reason why it doesn't settle the question for the coming years. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What the trial supports: the AI models of that time gave beginners little or no overall help with such tasks, or the risk from them was lower than people had thought from written tests. An answer that says that the trial shows nothing gets no credit for this part.
 - 50: Why it doesn't settle the question, any one of: newer models may help more; people who aren't beginners may benefit differently; people may learn to use AI better, or get better tools; one trial can miss a modest effect; other studies point in another direction; safeguards take time to build, so waiting for proof may be too late.
