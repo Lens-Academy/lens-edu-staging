@@ -18,10 +18,10 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 **Main events:**
 - 1951–1965: Alan Turing, Norbert Wiener and I. J. Good write that machines could escape human control
 - 2000 and 2005: Eliezer Yudkowsky co-founds what is now MIRI; Nick Bostrom founds the Future of Humanity Institute
-- 2010: DeepMind is founded; its founders said that AI could bring great benefits and serious risks
+- 2010: DeepMind is founded; its founders later speak of both great benefits and serious risks
 - 2014: Bostrom's book *Superintelligence* brings arguments about AI risk to a wider audience
 - January 2015: many AI researchers sign an open letter on research to keep AI beneficial
-- December 2015: OpenAI is founded; it said that it wanted AI to benefit all of humanity
+- December 2015: OpenAI is founded as a nonprofit; its stated aim is AI that benefits humanity
 - 2016: the paper "Concrete Problems in AI Safety" describes practical problems in machine learning
 - 2021: former OpenAI staff found Anthropic; it said that it wanted more capable and reliable AI
 - May 2023: leading AI scientists and company heads sign a statement on extinction risk
