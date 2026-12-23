@@ -27,12 +27,12 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - Anthropic and OpenAI: safeguards added as a precaution, without definite evidence of meaningful help (2025)
 
 **Defenses:**
-- safeguards in AI models: refusals, filters and limits on who can use them
+- safeguards in AI models, such as refusals and limits on access
 - screening: suppliers of synthetic DNA check orders and customers
 - early warning: watching for unusual outbreaks, for example in wastewater
 - medical preparation: vaccines, treatments and plans ready in advance
 - protective equipment and cleaner indoor air
-- deterrence: making it likelier that attackers are identified
+- deterrence: making attackers likelier to be identified
 
 **Arguments about priority:**
 - for more: a pandemic could kill millions, perhaps before misaligned AI becomes a danger
