@@ -57,6 +57,11 @@ How well do you know what careers in AI safety there are, and what they're like?
 ## Requires
 
 ## Helpful first
+- [[Theory of change]]
+- [[AI governance]]
+- [[Types of safety work]]
+- [[AI safety ecosystem]]
+- [[Funding for AI safety]]
 
 ## Lenses
 The best way to find out what a job is like is to hear from people who do it. Start with three researchers, interviewed around 2022 for a LessWrong post. Scott Emmons and Ethan Perez were at universities, and William Saunders was at an AI company. Look for how their days differ, and what two of them like and dislike. AI tools have since taken over some of the coding.
