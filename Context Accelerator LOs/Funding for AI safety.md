@@ -30,12 +30,10 @@ Many AI safety organizations and researchers depend on grants, so decisions by f
 - project grants, for one piece of work
 - general support, which an organization can spend as it chooses
 - grants to individuals, such as for research or a career change
-- regranting: giving other people a budget to make grants from
 
 **Ways the source of money can matter:**
 - a large funder's priorities affect which work and which views get support
 - an organization with one main funder is exposed if that funder changes course
-- some work needs other sources, such as election campaigns, which US foundations can't fund
 - AI companies' money pays for outside research, and raises questions about its independence
 - several large funders give organizations alternatives, but are harder to coordinate
 
