@@ -94,15 +94,15 @@ example-answer:: Deep Blue followed instructions that people had written: it sea
 assessment-instructions:: Target mental model: Deep Blue's ability came from its designers. It searched very many possible moves quickly and scored positions with a formula that people designed. Some of the formula's settings were adjusted using records of human games, so don't mark down an answer that says so, but it didn't learn the game from data or practice the way later systems do. The systems behind later milestones are neural networks whose abilities come mostly from training: they learn from data, such as human games or large amounts of text, or from practice with feedback, such as games against themselves. The learner doesn't need to use the term "neural network".
 
 #### Question: Open
-id:: 95a64ddb-beef-405d-a821-d1264ec0c1b4
-content:: After chess, Go was seen as the next big test for AI. A program that searched through moves the way Deep Blue did wasn't enough to beat the best Go players. Why not, and what did AlphaGo do that got around the problem? Answer in two or three sentences.
+id:: b891916d-1254-49eb-91d4-1adb06c8ad80
+content:: AlphaZero became one of the strongest players of chess and Go by playing against itself millions of times. Suppose someone concludes that the same training would soon produce an AI that can run a business. Name one way in which running a business differs from a game like Go, and say why that makes this kind of training harder to use. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why not, any one of: Go has far too many possible moves or positions to search through; it is hard to write rules that say who is ahead in a Go position, or what makes a move good.
-- 50: What AlphaGo did, any one of: it learned which moves were promising, so it only had to look at a few of them; it learned to judge positions; it learned from human games, from games against itself, or both, instead of relying on rules that people wrote.
+- 50: A difference, any one of: a game has a clear winner or score, while success in business is harder to define; both players in Go see the whole board, while a business faces hidden information; a game can be simulated exactly on a computer, while markets and people can't; a game's rules are fixed, while a business's circumstances change.
+- 50: Why that makes the training harder to use, matching the difference named. For example: the system can't be told clearly whether it did well; it has to act on guesses about what it can't see; practice in an inaccurate simulation teaches the wrong things, and practice in the real world is slow or costly.
 
 Saying that AlphaGo also searched through moves is correct. An answer that says only that AlphaGo had a faster computer gets nothing for the second element.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Go has far too many possible positions to search through. AlphaGo learned from human games and from playing itself which moves were worth considering, so it could ignore most of them."
+A passing answer could be: "Go can be simulated perfectly, so the program can practice millions of games on a computer. You can't simulate customers and competitors that well, so it couldn't get the same kind of practice."
 
 #### Question: Choice
 id:: 581bff8c-1ef8-4a13-b807-5627756768c1
