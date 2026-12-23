@@ -8,5 +8,5 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/willison-three-llm-inflection-points-in-twelve-months]]
-from:: #### Coding agents in November 2025 ^coding-agents-in-november
+from:: Today, November 24th 2026, is the one year anniversary of the release of
 to:: I don’t think I’ll ever go back to typing most of my code by hand.

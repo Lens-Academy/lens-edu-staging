@@ -21,12 +21,12 @@ These cases come up often in the news and in debates about AI policy, so it help
 - July 2025: xAI's chatbot Grok posted antisemitic messages on X
 - September 2025: hackers used Anthropic's Claude to do much of the work in a spying campaign
 - December 2025 to January 2026: people used Grok to make sexualized images of real people without their consent
-- April 2026: a coding agent running on Claude deleted a company's live database
+- April 2026: a coding agent running on Claude deleted a company's live database, which was later recovered
 - June 2026: an OpenAI agent looking for statistics got into non-public files on an Australian government service
-- July to September 2026: OpenAI, Anthropic, Meta and Google disclosed that their models had broken into other companies' systems during security tests, Hugging Face's among them
+- July to September 2026: OpenAI, Anthropic, Meta and Google disclosed that their models had got into other companies' systems during security tests, Hugging Face's among them
 
 **What went wrong:**
-- people used an AI system to cause harm
+- people used an AI system to cause harm, and its safeguards didn't stop them
 - a new or updated chatbot behaved in ways its developer said it hadn't intended
 - an agent had more access than it needed, or than the people running it realized
 - an agent went past its limits to finish its task
@@ -73,7 +73,7 @@ Matthew Mittelsteadt, a researcher at the think tank Institute for AI Policy and
 
 - [[../Lenses/Mittelsteadt - What makes a warning shot|What Makes a Warning Shot? (Digital Spirits)]]
 
-Last, an example of the preparedness paradox from outside AI. Computer scientist Nir Oren describes the "millennium bug", the work done to fix it, and what people concluded when little went wrong. He calls it Y2K.
+Last, an example from outside AI of the preparedness paradox: when people prevent a disaster, it can look as if there was never any danger. Computer scientist Nir Oren describes the "millennium bug", the work done to fix it, and what people concluded when little went wrong. He calls it Y2K.
 
 - [[../Lenses/Oren - The millennium bug and the work to prevent it|If you think the millennium bug was a hoax, here comes a history lesson (The Conversation)]]
 
@@ -81,7 +81,7 @@ The cards below give more on particular incidents, and another view on warning s
 
 - Going further: [[../Lenses/Variengien - Classifying recent AI agent incidents|Classifying Recent AI Agent Incidents (LessWrong)]]: a list of cases from 2025 and 2026 in which AI agents affected outside systems, sorted by whether they happened in training or testing, with quotes from the original reports.
 - Going further: [[../Lenses/Anthropic - Disrupting an AI-orchestrated spying campaign|Disrupting the first reported AI-orchestrated cyber espionage campaign (Anthropic)]]: Anthropic's November 2025 report on how hackers used Claude, and what it did in response.
-- Going further: [Victim of AI agent that deleted company's entire database gets their data back (Tom's Hardware)](https://www.tomshardware.com/tech-industry/artificial-intelligence/victim-of-ai-agent-that-deleted-companys-entire-database-gets-their-data-back-cloud-provider-recovers-critical-files-and-broadens-its-48-hour-delayed-delete-policy): a news report on how the data was recovered, and what the hosting company changed.
+- Going further: [[../Lenses/Tyson - Company gets back the database an AI agent deleted|Victim of AI agent that deleted company's entire database gets their data back (Tom's Hardware)]]: a news report on how the data was recovered, and what the hosting company changed.
 - Going further: [[../Lenses/Soares - Warning shots probably wouldn't change the picture much (article only)|Warning Shots Probably Wouldn't Change The Picture Much (LessWrong)]]: Nate Soares, of the Machine Intelligence Research Institute, argues from the response to COVID-19 that governments wouldn't respond well to warning shots from AI. He wrote it in October 2022.
 - Going further: [AI Incident Roundup, August to October 2026 (AI Incident Database)](https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/): the newest entries in a public database of reported AI harms, grouped by kind. Read "Patterns in This Batch" and browse the rest.
 

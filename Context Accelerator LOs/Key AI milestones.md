@@ -114,7 +114,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 85527664-84a1-499c-8d8c-d7f268ac62b5
-content:: The paper that introduced the transformer in 2017 was about translating text between languages. Why is it now on most lists of AI milestones?
+content:: The paper that introduced the transformer, a type of neural network, in 2017 was about translating text between languages. Why is it now on most lists of AI milestones?
 options::
 - [x] Most of the large language models built since then use its design
 - It described the first program that could hold a long conversation
@@ -124,7 +124,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 94a5d32d-9038-4672-9d17-4611b9ff9461
-content:: GPT-3 (2020) was built in much the same way as GPT-2 (2019), but it was about a hundred times larger and was trained on much more text. What could GPT-3 do that made people take notice? And why did this encourage companies to build even larger models? Answer in two or three sentences.
+content:: OpenAI's language model GPT-3 (2020) was built in much the same way as the model before it, GPT-2 (2019), but it was about a hundred times larger and was trained on much more text. What could GPT-3 do that made people take notice? And why did this encourage companies to build even larger models? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it could do, any one of: many different tasks, such as answering questions, summarizing and translating, with one model; tasks it hadn't been specially trained for, after an instruction or a few examples in the prompt; writing text that was hard to tell from a person's.
 - 50: Why this encouraged larger models: the improvement came mostly from making the model and its training data bigger, not from a new method, so it seemed likely that going bigger again would bring more improvement.
