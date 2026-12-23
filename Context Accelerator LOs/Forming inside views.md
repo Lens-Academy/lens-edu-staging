@@ -74,11 +74,11 @@ So when should you defer? In these extracts from 2022, the researcher Owen Cotto
 
 - [[../Lenses/Cotton-Barratt - When to defer to other people's judgment|Deferring (LessWrong)]]
 
-How do you start on a view of your own? Neel Nanda, who studies how AI models work on the inside, wrote this advice in 2022 for people in AI safety. It's one researcher's opinion: he thinks that inside views are often overrated, and he links a reply that disagrees with parts of this. Look for who he thinks can do without one, and for the example at the end, where he splits one big claim into four. A "gears-level model" is an understanding detailed enough to show how the parts fit together.
+How do you start on a view of your own? The AI safety researcher Neel Nanda wrote this advice in 2022. It's his opinion, and another researcher, Rohin Shah, wrote a reply that disagrees with parts of it. Look for who Nanda thinks can do without an inside view, and for the example at the end, where he splits up one big claim. A "gears-level model" is an understanding detailed enough to show how the parts fit together.
 
 - [[../Lenses/Nanda - Why inside views are overrated and how to start one|Concrete Advice for Forming Inside Views on AI Safety (AI Alignment Forum)]]
 
-The cards below show one person deciding whom to trust, and give you some exercises.
+In the cards below, one person says how he decides whom to trust, and Nanda suggests some exercises.
 
 - Going further: [[../Lenses/englander-epistemic-modesty-and-how-i-think-about-ai-risk|Epistemic modesty and how I think about AI risk (LessWrong)]]: Aryeh Englander, who was doing a PhD on AI risk in 2022, explains why he gives other people's judgment a lot of weight, and what makes it hard to say who the experts are.
 - Going further: [[../Lenses/nanda-concrete-advice-for-forming-inside-views-on-ai-safety|Concrete Advice for Forming Inside Views, in full (AI Alignment Forum)]]: the rest of Nanda's post, with four short exercises. Start at "Exercise 1: Practice Zooming In!".
@@ -93,7 +93,7 @@ assessment-instructions:: Target mental model: Your own impression (or "independ
 
 #### Question: Choice
 id:: b0ce2491-909b-41bf-8ac4-09152cefd19a
-content:: Priya has worked through the arguments, and her own impression is that a new safety method will work. A researcher whom she respects thinks that it won't. Which of these should change her own impression, and not only her all-things-considered view?
+content:: After working through the arguments, Meera's own impression is that a new safety method will work. A researcher whom she respects thinks that it won't. Which of these should change her own impression, and not only her all-things-considered view?
 options::
 - [x] He shows her that one step in her argument doesn't hold
 - He says that he has studied methods like this for ten years
