@@ -8,7 +8,17 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/robichaud-the-puzzle-of-non-proliferation]]
-to:: but this stricter set of rules is only in force with the 140 states that have voluntarily accepted it.
+to:: Just months later the Soviet Union tested its first weapon.[^cite-2]
+
+#### Article
+source:: [[../articles/robichaud-the-puzzle-of-non-proliferation]]
+from:: In a March 1963 press conference
+to:: might obtain military nuclear capabilities by the 1970s.
+
+#### Article
+source:: [[../articles/robichaud-the-puzzle-of-non-proliferation]]
+from:: Seeing a wave of proliferation approaching
+to:: often recoiled and sought other paths to security.
 
 #### Article
 source:: [[../articles/robichaud-the-puzzle-of-non-proliferation]]
