@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how China governs AI. Its binding rules cover particular uses, such as public chatbots, AI-generated content and companion chatbots, and regulators check public chatbots before launch, including for political content. A draft of a general AI law was due to go to the legislature at the end of December 2026. Know what the government's AI strategy is, what it says about AI safety and international cooperation, and what is known about how this works in practice.
+Know how China governs AI. Its binding rules cover particular uses, such as public chatbots, AI-generated content and companion chatbots, and regulators check public chatbots before launch, including what they say about politics. In December 2026 the government sent a draft of a general AI law to the legislature. Know what the government says it wants from AI, at home and internationally, and what it has done so far about risks such as losing control of AI.
 
 China and the US are home to nearly all the leading AI developers, so most plans for international limits on AI depend on China too. Knowing what its rules and statements say helps you follow news about China, and tell a rule in force from a draft, a piece of guidance or a stated position.
 
