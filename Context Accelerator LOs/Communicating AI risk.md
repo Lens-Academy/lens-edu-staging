@@ -74,20 +74,15 @@ Should you say it plainly if you think that AI could kill everyone? Nate Soares,
 
 - [[../Lenses/Soares - Saying plainly what you believe about AI danger|A case for courage, when speaking of AI danger (LessWrong)]]
 
-Last, a study from 2026. Social Change Lab, a nonprofit that studies protest movements, compared how people in the UK reacted to short texts about different AI dangers. It wrote this summary for campaigners. As you read, keep track of what was measured, and ask what someone who wants to explain, not to campaign, can learn from it.
+Last, a study from 2026. Social Change Lab, a nonprofit that studies protest movements, compared how people in the UK reacted to short texts about different AI dangers. It wrote this summary for campaigners, so "mobiliser" here means something that gets people to act. As you read, keep track of what was measured, and of what wasn't.
 
 - [[../Lenses/Social Change Lab - Which AI harms move people to act|Which AI harms & risks will mobilise the public to act? (Social Change Lab)]]
 
-If you worry that people will stop trusting you when you admit that you're unsure, read this summary of experiments by the University of Cambridge. They were about news stories with numbers in them, not about AI.
+The cards add an outsider's reaction to AI safety, advice on preparing an explanation, and the study on balance.
 
-- Optional: [[../Lenses/University of Cambridge - Reporting uncertainty and public trust|Uncertainty about facts can be reported without damaging public trust in news (University of Cambridge)]]
-
-The cards add a skeptic's view, the debate about extinction, advice on preparing a talk, and research on listening.
-
-- Going further: [[../Lenses/Whittle - Explanations for talk of AI doom|What's really behind all the AI doom and gloom? (Jon Whittle)]]: an AI researcher who thinks that claims of extinction are nonsense goes through possible reasons why people make them. It shows how the warnings can come across to a well-informed listener who disagrees. From September 2026.
-- Going further: [[../Lenses/Bricker - How to talk about extinction|How to talk about extinction (LessWrong)]]: Brett Bricker, who has a PhD in rhetoric, sums up the arguments for and against talking about extinction, and what hasn't been tested. He writes for people who want to win support. From October 2026.
-- Going further: [[../Lenses/Bricker - Knowing your audience and practicing out loud|AI Safety Communication Tips (LessWrong)]]: two short sections by the same author, on thinking about what your audience knows and on trying out an explanation with someone from outside the field.
-- Going further: [[../Lenses/Lempinen - What studies of deep canvassing found about listening|Want to persuade an opponent? Try listening (UC Berkeley)]]: a 2020 university article on studies in which people went door to door, asked questions and listened. They set out to change views on transgender rights and immigration. The studies weren't about AI, and the effects may not carry over.
+- Going further: [[../Lenses/Zhang - How AI safety can sound to outsiders, and explaining it simply|I told my non-EA friends I'm moving into AI safety (The Loose Ends)]]: how a move into AI safety sounded to the author's friends, and a summary of advice that the author collected. "EA" is effective altruism, and "SBF" is Sam Bankman-Fried, an EA donor convicted of fraud. From October 2026.
+- Going further: [[../Lenses/Bricker - Knowing your audience and practicing out loud|AI Safety Communication Tips (LessWrong)]]: two short sections by Brett Bricker, who has a PhD in rhetoric, on thinking about what your audience knows and on trying out an explanation with someone from outside the field. From September 2026.
+- Going further: [Transparent communication of evidence does not undermine public trust in evidence (PNAS Nexus)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9802351/): the 2022 study of balanced and persuasive messages. It tests the advice in the first reading, and shares some of its authors. It gets technical; the abstract and discussion are enough.
 
 ## Tests
 #### Question: Open
