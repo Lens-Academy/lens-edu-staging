@@ -16,15 +16,14 @@ The claim often comes up in the news and in conversations about AI, and people w
 - Given a piece of evidence, say which of the **three separate questions** it helps to answer.
 
 **Ways companies could gain from talk of AI risk:**
-- attention and investment: a product that could threaten humanity sounds powerful and valuable
-- influence on rules: companies that warn get a say in the rules, which can burden smaller rivals
-- trust: a company that warns can present itself as the careful one
+- influence on rules: companies that warn can help shape rules that burden smaller rivals
+- trust: a company that warns can seem like the careful one
 - distraction: talk of future disasters can draw attention from harms happening now
 
 **What AI companies have said and lobbied for:**
 - 2023: the heads of OpenAI, Google DeepMind and Anthropic signed a statement on extinction risk
 - 2023: OpenAI's head asked US senators to require licenses for the most powerful AI
-- 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got changes, then said its benefits likely outweighed its costs
+- 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got parts of it changed
 - 2025: OpenAI and Google asked the US government to override some state AI laws
 - 2026: Anthropic told investors about concerns that AI could pose "existential risks to humanity"
 - 2026: Nvidia's head said there was no chance of AI wiping out humanity by 2030
