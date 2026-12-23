@@ -48,7 +48,7 @@ When does something count as evidence, and how strong is it? Spencer Greenberg a
 
 - [[../Lenses/Greenberg - The Question of Evidence|How to sort evidence from B.S. (Clearer Thinking)]]
 
-How much should you learn from one dramatic event? In these extracts, the blogger Scott Alexander uses two cases that he followed closely as a member of the effective altruism movement: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's attempt to fire the company's CEO in 2023. The extracts end with his exceptions. Compare them with his main advice.
+How much should you learn from one dramatic event? The blogger Scott Alexander starts with the question of whether COVID came from a lab. He then compares two crises in the effective altruism movement, which he belongs to: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's firing of its CEO in 2023, which was soon reversed. The extracts end with his exceptions. Compare those with his main advice.
 
 - [[../Lenses/Alexander - How much to learn from a dramatic event|Against Learning From Dramatic Events (Astral Codex Ten)]]
 
@@ -139,7 +139,7 @@ If the answer is correct by a route this element doesn't list, give it full mark
 A passing answer could be: "New chatbots come out all the time, so my friend's word is enough. An AI taking over a power grid is so unlikely to begin with that my friend being mistaken is still the better explanation."
 
 #### Question: Open
-id:: @@ID2@@
+id:: e9a4a99a-b47a-476a-976d-5bf16e8760db
 content:: Mia says: "I think there's about a 5% chance that AI will cause a catastrophe. But I'm sure that when I see the models that come out next year, I'll think it's far more likely than that." If she means both sentences, what should she change about her 5% now, and why? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Says that she should raise her estimate now. Accept also: if she really thinks that 5% is right, she should stop being sure that she'll end up much higher.
