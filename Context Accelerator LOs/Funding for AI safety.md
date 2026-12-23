@@ -95,26 +95,6 @@ options::
 - The funder's giving was about ten times larger
 shuffle:: true
 
-#### Question: Choice
-id:: 1f53c2eb-1b11-4655-89be-0a5633b468db
-content:: Some funders of AI safety use "regranting". Who chooses the projects that get the money?
-options::
-- [x] People outside the funder's staff, each given a budget for it
-- Members of the funder's staff, who meet to vote on applications
-- Organizations with money left over, which pass it to others
-- Members of the public, who vote for projects on a website
-shuffle:: true
-
-#### Question: Choice
-id:: 757ba11a-78e0-4c86-b641-1bfafbb0b3f8
-content:: A charitable foundation in the US wants to reduce risks from AI. Which of these would US law keep it from funding?
-options::
-- [x] A campaign to elect a candidate who supports AI safety rules
-- A study of what a proposed AI safety law would change
-- A series of videos that explains AI risk to the public
-- A test of an AI company's model by an outside group
-shuffle:: true
-
 #### Question: Open
 id:: 242bf228-c7b5-4b9f-b7b8-1acce1bd6e65
 content:: Some funders of AI safety give money to projects that they think will probably fail. Why can this make sense to them? And what is one thing they could check to decide which of these projects to fund? Answer in two or three sentences.
@@ -166,17 +146,6 @@ assessment-instructions:: Score out of 100.
 Don't reward or penalize a view on which choice is better.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The largest funder already has people who know the field, so the money could be used well right away. A new funder could support good projects that the first one overlooks."
-
-#### Question: Open
-id:: f18512ba-4664-4ba5-ab87-8dea987e2f4b
-content:: AI companies have their own safety teams, and some also give money for safety research done elsewhere. Give one reason why a company might pay for outside research as well. Then say how the money could be given so that the company has little control over the results. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: A reason, any one of: outside researchers can try ideas or question assumptions that the company's own teams wouldn't; some research, such as theory, doesn't need the company's models or computing power; no single company can solve the problem by itself; outside results may be more trusted; it helps train or attract researchers; it may improve the company's reputation, or its standing with governments.
-- 50: How to give it, any one of: let an independent body, such as a government institute, choose the projects; put it in a shared fund with money from others; promise that researchers may publish whatever they find; pay in advance, or make payment not depend on the results; have an outside group check or manage the grants.
-
-Don't reward or penalize a view on the company's real motives.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Outside researchers may test ideas that the company's own teams wouldn't think of. The company could put the money in a fund where a government institute picks the projects."
 
 #### Question: Open
 id:: c98a0145-0e8e-4dc9-a73e-600bb1e67f78
