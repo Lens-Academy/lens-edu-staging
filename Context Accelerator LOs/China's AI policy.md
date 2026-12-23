@@ -141,12 +141,12 @@ A passing answer could be: "People could become dependent on the chatbot, so the
 
 #### Question: Choice
 id:: 4b9db8ec-a78c-4b5f-8c4f-dce356bc73d9
-content:: In September 2026 a Chinese standards body published version 3.0 of the AI Safety Governance Framework, which describes many risks from AI, including loss of human control. What did it legally require AI developers in China to do?
+content:: In September 2026 a Chinese standards body published version 3.0 of the AI Safety Governance Framework, which describes many risks from AI, including loss of human control. What did this change for AI developers in China at the time?
 options::
-- [x] Nothing, although later rules may draw on it
-- Test their models for these risks before release
-- Report cases of lost control to the government
-- Stop training a model that shows these risks
+- [x] They got guidance that later rules may draw on
+- They had to test their models for these risks before release
+- They had to report cases of lost control to the government
+- They had to stop training any model that showed these risks
 shuffle:: true
 
 #### Question: Open
@@ -178,13 +178,13 @@ assessment-instructions:: Score out of 100.
 - 50: A reason to encourage open models, any one of: companies at home can use and build on them cheaply, so AI spreads faster; they win users, developers and influence abroad; they set standards that others follow; they help the country's companies catch up with or compete against closed foreign models; other countries, including poorer ones, benefit and may see the country as a partner.
 - 50: A reason to want a say over exports, any one of: criminals, terrorists or hostile states could misuse them, for example for cyberattacks; rivals could copy or benefit from valuable technology; the models could reveal sensitive data that they were trained on; it could stop a company or its technology from being sold abroad; it gives the government something to bargain with, or a way to answer other countries' controls; it lets the government know what is leaving.
 
-Facts: The draft would add the most capable models to a list of technologies whose export needs a license. It promises "automatic licenses" for publishing models openly, and doesn't cover models that are already public. The commerce ministry gave misuse as a reason. As of 23 December 2026 no final version had been found.
+Facts: The draft would add the most capable models to a list of technologies whose export needs a license. It promises "automatic licenses" for publishing models openly, and doesn't cover models that are already public. The commerce ministry gave misuse as a reason. Since 16 October 2026 exporters have had to register technologies on the draft list. As of 23 December 2026 no final version had been found.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Open models spread quickly, so companies at home can use them and the country gains influence abroad. But a very capable model could help someone carry out cyberattacks, so the government may want to decide which ones leave."
 
 #### Question: Choice
 id:: 102590ea-5672-483d-8f0a-87657d7a9328
-content:: China's leaders often say that countries shouldn't "overstretch national security" in AI. What are they usually objecting to?
+content:: China's government often says that countries shouldn't "overstretch" national security when it comes to AI. What is it usually objecting to?
 options::
 - [x] US limits on China's access to advanced chips
 - Security checks on chatbots before they launch
@@ -207,8 +207,7 @@ A passing answer could be: "AI affects everyone, so it's fair that all countries
 id:: ce55e530-38e6-4171-b94b-943d9162fb3a
 content:: One person says, "China ignores the risks of advanced AI." Another says, "China already has advanced AI under strict control." Give one fact that counts against each claim. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Against the first claim, any one of: official documents name risks such as loss of human control or help with weapons; its leaders have said that AI must stay under human control; it is preparing a mandatory safety standard for AI agents; its draft export controls give misuse of powerful models as a reason; it has backed UN bodies on AI, or agreed to talk to the US about serious AI incidents; Chinese researchers and some companies work on or test for these risks; it has said that developers should report incidents.
-- 50: Against the second claim, any one of: its binding rules mostly cover content and services for the public, not the abilities of the most capable models; the documents on loss of control are guidance and not binding; models used only inside a company aren't covered by the rules on public services; updates to a registered model don't need a new registration; drafts and announcements of late 2026 weren't yet in force; the government encourages rapid adoption of AI and hasn't called for slowing it down; many models come out without published safety tests; once a model's weights are public, no one can control how it is used.
+- 50: Against the second claim, any one of: its binding rules mostly cover content and services for the public, not the abilities of the most capable models; the documents on loss of control are guidance and not binding; models used only inside a company aren't covered by the rules on public services; updates to a registered model don't need a new registration; as of 23 December 2026, the general AI law and the new export controls were only drafts; the government encourages rapid adoption of AI and hasn't called for slowing it down; many models come out without published safety tests; once a model's weights are public, no one can control how it is used.
 
 Doesn't count: that China has no AI rules at all, or that a general AI law was in force in 2026.
 If the answer is correct by a route these elements don't list, give it full marks.

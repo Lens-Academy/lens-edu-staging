@@ -10,7 +10,7 @@ Much of what people see of robots is short videos, often made by the companies t
 
 **What you'll be able to do:**
 - Given a kind of physical work, use the list of **what robots do** to say whether robots did it in everyday use, mostly in trials or mostly in demonstrations.
-- Given a description of a robot video, say what you'd want to check before drawing conclusions from it, and what each answer would tell you.
+- Given a description of a video in which a robot does a task, name two things you'd need to know before concluding that it could do the task by itself in other places, and say why each matters.
 - When asked, say in two or three sentences how the AI models that control robots are usually trained.
 - Given one of the **reasons robots lag**, say in a sentence or two how it slows progress.
 - Given one of the **reasons physical ability matters**, say in a sentence or two what could change if robots could do most physical work.
@@ -20,7 +20,7 @@ Much of what people see of robots is short videos, often made by the companies t
 - in everyday use: warehouse robots that carry, sort or pick goods
 - in everyday use: driverless taxis in parts of some US and Chinese cities
 - mostly in trials at work: humanoid robots that move boxes or sort parts
-- mostly in demonstrations: household chores such as tidying rooms and washing pans
+- mostly in demonstrations: household chores such as tidying rooms and washing pans, with no person controlling the robot
 - not yet shown to work reliably: a range of chores in an unfamiliar home, or long jobs with many steps
 
 **What to check in a robot video:**
@@ -31,8 +31,7 @@ Much of what people see of robots is short videos, often made by the companies t
 - who made the video, and whether anyone else has tested the robot
 
 **Reasons robots lag:**
-- data: there's no internet-sized record of physical actions to learn from
-- practice: real-world practice is slow and costly, and simulations are imperfect
+- data: there's no internet-sized record of robots' actions to learn from, and making one is slow
 - variety: a skill learned with some objects and places often fails with others
 - touch: robots' hands and sense of touch are far behind people's
 - reliability: physical mistakes can break things or hurt people
@@ -41,11 +40,11 @@ Much of what people see of robots is short videos, often made by the companies t
 **Reasons physical ability matters:**
 - the economy: much work is physical, so software alone can't automate it
 - growth: robots that build robots could multiply quickly
-- AI risk: today's AI depends on people to build, power and repair its computers
+- AI risk: AI now depends on people to build, power and repair its computers, and capable robots could change that
 
 %% Not covered here: how fast the economy could grow if robots built robots ([[AI-driven economic growth]]); how an AI could act against humanity ([[Ability to overpower humanity]]); military robots and jobs (Military AI; AI and jobs). %%
 
-%% Why this node, and why these parts: How soon AI can do physical work bears on two things learners care about: how much of the economy AI could change, and whether an AI could do without people. Learners' picture of robots comes mostly from company videos, so the first list sorts what robots do by how it has been shown (everyday use, trials, demonstrations), and the second gives a few things to check. The checks work in both directions: some impressive clips are remotely controlled, and some clumsy ones show a robot doing something new by itself. The reasons for the lag are the ones that roboticists on different sides give; they disagree about how fast these will be solved, and about whether the robots' AI or their bodies hold them back more. We left out forecasts of when capable robots will arrive, beyond what the readings say, since experts' estimates range from a few years to decades. The reasons that physical ability matters are kept to one line each, because AI-driven economic growth and Ability to overpower humanity teach what follows from them. Moravec's paradox is in Jagged capabilities. Company names, sales figures and names of AI models are left to the readings, because they date within months. %%
+%% Why this node, and why these parts: How soon AI can do physical work bears on two things learners care about: how much of the economy AI could change, and whether an AI could do without people. Learners' picture of robots comes mostly from company videos, so the first list sorts what robots do by how it has been shown (everyday use, trials, demonstrations). What to check in a robot video is an ability, not a list: the points follow from the rest of the node, and the marking of one question gives them. The checks work in both directions: some impressive clips are remotely controlled, and some clumsy ones show a robot doing something new by itself. The reasons for the lag are the ones that roboticists on different sides give; they disagree about how fast these will be solved, and about whether the robots' AI or their bodies hold them back more. We left out forecasts of when capable robots will arrive, beyond what the readings say, since experts' estimates range from a few years to decades. The reasons that physical ability matters are kept to one line each, because AI-driven economic growth and Ability to overpower humanity teach what follows from them. Moravec's paradox is in Jagged capabilities. Company names, sales figures and names of AI models are left to the readings, because they date within months. %%
 
 ## Self-check
 How well do you know what robots can and can't do, and why?
@@ -59,27 +58,26 @@ How well do you know what robots can and can't do, and why?
 ## Helpful first
 
 ## Lenses
-Start with a robot in a home. In this clip from October 2025, Joanna Stern of the Wall Street Journal spends a day with Neo, a humanoid robot made by the company 1X. Watch for who is doing the work, and why the company wants the robot in people's homes.
+Start with a robot at work in a home. In this article from November 2026, the journalist Grace Huckins hires a cleaning robot from the startup Tau Robotics. Notice who is controlling the robot, and what the company gets out of each visit. The Waymos she mentions are driverless taxis.
 
-- [[../Lenses/Stern - A remotely controlled home robot (video only)|I Tried the First Humanoid Home Robot. It Got Weird. (Wall Street Journal)]]
+- [[../Lenses/Huckins - A remotely controlled cleaning robot in customers' homes|I watched a humanoid robot clean my apartment (MIT Technology Review)]]
 
-Next, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. Compare the kinds of work that are in everyday use with those that aren't.
+If you'd like to see what controlling a robot remotely looks like, watch this clip from October 2025, in which Joanna Stern of the Wall Street Journal tries an early version of another company's home robot.
+- Optional: [[../Lenses/Stern - A remotely controlled home robot (video only)|I Tried the First Humanoid Home Robot. It Got Weird. (Wall Street Journal)]]
+Next, in a report from February 2026, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. Compare the kinds of work that are in everyday use with those that aren't.
 
 - [[../Lenses/Rivière and Denain - What robots can do in 2026|Where autonomy works: evaluating robot capabilities in 2026 (Epoch AI)]]
 
-In this interview, the roboticist Benjie Holson explains how robots are trained and what surprised him about their progress. To "teleoperate" a robot is to control it remotely.
+In this interview from March 2026, the roboticist Benjie Holson explains how robots are trained, what surprised him about their progress, and what he thinks still stands in the way of home robots. To "teleoperate" a robot is to control it remotely.
 
 - [[../Lenses/Béchard - Robots learning everyday tasks faster than expected|Why humanoid robots are learning everyday tasks faster than expected (Scientific American)]]
 
-The journalist Kai Williams covers what robots still find hard, and what lies between a demonstration and everyday use.
+If you'd like to go further into how fast robots could spread, these two pieces expect different things. The journalist Kai Williams explains why he thinks that useful humanoid robots will take many years. In part of a 2025 interview, Sergey Levine, a co-founder of the robotics company Physical Intelligence, gives reasons why robots could spread faster than self-driving cars did.
 
-- [[../Lenses/Williams - From robot demonstrations to useful robots|Why humanoid robots won't catch up to human workers any time soon (Understanding AI)]]
-
-If you'd like to hear why a developer of AI for robots expects them to spread faster than self-driving cars did, read this part of a 2025 interview with Sergey Levine, a co-founder of Physical Intelligence.
-
+- Optional: [[../Lenses/Williams - From robot demonstrations to useful robots|Why humanoid robots won't catch up to human workers any time soon (Understanding AI)]]
 - Optional: [[../Lenses/Levine - Why robots could spread faster than self-driving cars|Fully autonomous robots are much closer than you think (Dwarkesh Podcast)]]
 
-Last, a conversation about when AI could keep itself running without people, and what that has to do with AI risk. Ajeya Cotra works at METR, which tests AI models, and Timothy B. Lee is a technology journalist. The Starship that Lee mentions makes small delivery robots. The final paragraph is Cotra speaking.
+Last, a conversation about when AI could keep itself running without people, and what that has to do with AI risk. Ajeya Cotra works at METR, which tests AI models, and Timothy B. Lee is a technology journalist. Compare what each of them thinks is holding robots back. The Starship that Lee mentions makes small delivery robots. The final paragraph is Cotra speaking.
 
 - [[../Lenses/Cotra and Lee - When AI could do without people|How Long Until AI Doesn't Need Humans? (Asterisk)]]
 
@@ -95,17 +93,7 @@ level:: basic
 content:: As of December 2026, what kinds of work do robots do in everyday use? And what have they mostly done only in demonstrations?
 example-answer:: Robots are in everyday use where the setting is controlled or the job is narrow: arms in factories, robots that move goods in warehouses, and driverless taxis in parts of some cities. Household chores in ordinary homes, such as tidying a room or cleaning a kitchen, have mostly been shown in demonstrations.
 assessment-instructions:: Target mental model: In everyday use, robots do narrow jobs, or work in places set up or mapped for them: factory arms that mostly repeat fixed movements, robots that carry, sort or pick goods in warehouses, and driverless taxis in parts of some cities. General physical work in changing, unfamiliar places, above all household chores, has mostly been shown in demonstrations, and humanoid robots at work are few and mostly on trial. A correct answer gives at least one kind of everyday use and one kind of work that has mostly been demonstrated.
-Facts: As of December 2026, factories had about five million industrial robots; Waymo and several Chinese companies ran paid taxi rides with no driver in some cities (Waymo's freeway rides were paused in November 2026); humanoid robots were working at a small number of warehouses and factories, mostly on trial. Robot vacuum cleaners, lawn mowers and small delivery robots are also in everyday use, as are surgical robots controlled by surgeons, and some laundries use robots to fold towels; accept them.
-
-#### Question: Choice
-id:: 850a4597-93da-4119-9478-e92de820ccfd
-content:: As of December 2026, which of these did robots do every day for paying customers, with no person controlling them?
-options::
-- [x] Driving passengers through city streets
-- Cleaning kitchens in private homes
-- Putting together flat-pack furniture
-- Helping patients in hospitals get dressed
-shuffle:: true
+Facts: As of December 2026, factories had about five million industrial robots; Waymo and several Chinese companies ran paid taxi rides with no driver in some cities (Waymo's freeway rides were paused in November 2026); humanoid robots were working at a small number of warehouses and factories, mostly on trial. Robot vacuum cleaners, lawn mowers and small delivery robots are also in everyday use, as are surgical robots controlled by surgeons, and some laundries use robots to fold towels; accept them. In San Francisco, a startup rents out humanoid robots that clean homes, but people control them remotely for most tasks. If an answer gives this as everyday use, accept it only if it says that people control the robots.
 
 #### Question: Open
 id:: e8fd8aa3-f604-4e4f-879c-cd4b15c32a64
@@ -119,15 +107,15 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "I'd ask whether someone was steering it remotely, because then it's the person's skill I'm seeing. I'd also ask whether it had practiced in that kitchen, because it might not cope with mine."
 
 #### Question: Open
-id:: 927be1cd-f2e1-41b6-9661-0807fa793c27
-content:: Language models learned from huge amounts of text on the internet. The internet also has a huge number of videos of people doing physical work. What is missing from these videos that a robot needs to learn? And what is one other way that companies get data to train robots? Answer in two or three sentences.
+id:: 2d381d9e-653e-46e9-816c-04fd6433b186
+content:: Language models learned from huge amounts of text on the internet. The internet also has a huge number of videos of people doing physical work, such as cooking and repairing things. Name one thing that a robot would need to learn to do such work but that these videos don't show. Why would the robot do the work badly without it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: What is missing, any one of: how hard to press, grip or pull; what the objects feel like; the exact movements or motor commands that a robot would have to make; a match between a person's body and the robot's, since a human hand works differently from a gripper; feedback on what would happen if the robot itself tried.
-- 50: Another source of data, any one of: people controlling robots remotely while the robot records what it does; people wearing cameras, gloves or sensors, or using handheld grippers; practice in computer simulations; robots practicing by themselves, or collecting data while they work.
+- 50: Something the videos don't show, any one of: how hard to press, grip or pull; what the objects feel like, such as how heavy or slippery they are; the exact movements or motor commands that a robot would have to make; how to do the task with a robot's body, since a human hand works differently from a gripper; what would happen if the robot itself tried.
+- 50: Why the robot would do the work badly without it, matching the thing named. For example: it would crush or drop things; it would know what the result should look like but not how to move to get there; movements that work for a human hand might not work for a gripper; it couldn't tell when it was going wrong, or correct itself.
 
-Companies do use ordinary videos too, and an answer may say so. Doesn't count for the first element if the answer says only that the videos are too few or of poor quality.
+Companies do train robots on ordinary videos as well as on other data, and some robots judge force from camera images. An answer may say so. Doesn't count for the first element if the answer says only that the videos are too few or of poor quality.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "A video doesn't show how hard the person is gripping, or which motor commands would make a robot do the same. So companies have people steer robots through a task many times and train on the recordings."
+A passing answer could be: "A video doesn't show how hard the cook is holding the egg. A robot that had only seen the video might crush the egg or drop it."
 
 #### Question: Open
 id:: 3f764565-5a08-4c07-9647-04c11b278d5e
@@ -141,17 +129,17 @@ A passing answer could be: "The body can do the job when a person does the think
 
 #### Question: Choice
 id:: 49513650-4d59-432e-ab8e-a44de0ada2a2
-content:: Many AI models that control robots are built by taking a model already trained on images and text, and then training it on robot data. What does starting from such a model mainly give the robot?
+content:: To build the AI that controls a robot, companies often start with an AI model that has already learned from huge numbers of images and texts. They then train it further on recordings of robots doing tasks. What does the robot mainly gain from the images and texts?
 options::
 - [x] Knowledge of what objects are, so it needs fewer examples of each task
 - Knowledge of how hard to grip, from written descriptions of handling objects
-- The ability to do most new tasks without any data from robots
+- The ability to do most new tasks without any recordings of robots
 - Faster reactions, because the model has already seen many situations
 shuffle:: true
 
 #### Question: Choice
 id:: cbfd3031-f983-4227-8551-b5f26349a47e
-content:: By 2026, some humanoid robots could do backflips by themselves. Why is packing a bag of mixed groceries harder for a robot to learn?
+content:: By 2026, some humanoid robots could do backflips with nobody controlling them. Why is packing a bag of mixed groceries harder for a robot to learn?
 options::
 - [x] Groceries shift and bend when touched, in ways that are hard to predict
 - Packing groceries takes stronger motors than a backflip does
@@ -181,7 +169,7 @@ A passing answer could be: "Robots are learning new tasks faster than even exper
 
 #### Question: Open
 id:: aad190e6-78c3-4661-9644-e6c7841603fe
-content:: By one 2026 estimate, about a third of working hours in the US go to physical tasks. Suppose AI became able to do nearly all work done on a computer, while robots stayed as they were in 2026. How would this limit AI's effect on the economy? And name one way that AI could still make physical work more productive without better robots. Answer in two or three sentences.
+content:: By one 2026 estimate, nearly half of all working time in the US goes to physical tasks. Suppose AI became able to do nearly all work done on a computer, while robots stayed as they were in 2026. How would this limit AI's effect on the economy? And name one way that AI could still make physical work more productive without better robots. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The limit, any one of: physical work would still need people, so output that depends on it (such as buildings, food, care or factory goods) could grow only as fast as people can do it; physical work would become the bottleneck for the rest of the economy, including for building the data centers that AI runs on. An answer that only names jobs that people would keep, without saying that this holds back output, gets 25.
 - 50: A way without better robots, any one of: planning or scheduling work better; giving workers instructions or training as they work; designing better products, tools, materials or factories; spotting faults before machines break; cutting the paperwork that takes up physical workers' time; making better use of machines that already exist.
