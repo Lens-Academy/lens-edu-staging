@@ -22,7 +22,7 @@ These cases come up often in the news and in debates about AI policy, so it help
 - September 2025: according to Anthropic, hackers used its AI, Claude, for much of the work in a spying campaign
 - April 2026: a Cursor coding agent running Anthropic's Claude deleted a company's live database (later recovered)
 - June 2026: an OpenAI agent looking for statistics got into non-public files on an Australian government service
-- July to September 2026: OpenAI, Anthropic, Meta and Google disclosed that their models had got into companies' systems (such as Hugging Face's) during tests
+- July to September 2026: OpenAI, Anthropic, Meta and Google said that their models had got into companies' systems (such as Hugging Face's) during tests
 
 **What went wrong:**
 - people used an AI system to cause harm, and safeguards didn't stop them
