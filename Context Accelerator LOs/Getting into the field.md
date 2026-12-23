@@ -50,6 +50,9 @@ How well do you know how people get started in AI safety work, and what to do wh
 ## Requires
 
 ## Helpful first
+- [[AI safety career paths]]
+- [[Fellowships and programs]]
+- [[Expected value]]
 
 ## Lenses
 Start with some common advice, by Matt Beard, an adviser at 80,000 Hours, a career-advice group that encourages people to work on AI risk. The lens shows what he says about applying, meeting people and making your work public. Look for the reasons he gives, as well as the advice. By "context" he means knowing the field's problems and ideas.

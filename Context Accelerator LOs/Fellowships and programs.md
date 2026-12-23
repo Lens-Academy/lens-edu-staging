@@ -50,6 +50,8 @@ How well do you know the programs that help people start working on AI safety?
 ## Requires
 
 ## Helpful first
+- [[AI safety career paths]]
+- [[Types of safety work]]
 
 ## Lenses
 Most writing about these programs is by people who run them or have taken part in them. Start with a map by Mikhail Mironov, written in May 2026 for people who want a job in technical research. Look for what each of his four levels adds to the one before. "Transformers" are the kind of AI model behind today's chatbots, and "career capital" is whatever helps you get the next position.
