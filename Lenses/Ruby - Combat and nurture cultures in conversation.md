@@ -9,11 +9,6 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/ruby-conversational-cultures-combat-vs-nurture]]
 from:: # Combat Culture ^combat-culture
-to:: it made the author feel respected and included. _I’ve found a home._
-
-#### Article
-source:: [[../articles/ruby-conversational-cultures-combat-vs-nurture]]
-from:: # Nurture Culture ^nurture-culture
 to:: or that I don’t wish to continue to hear your ideas.
 
 #### Article
