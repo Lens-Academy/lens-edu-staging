@@ -132,7 +132,7 @@ A passing answer could be: "The people who fixed the server didn't know what the
 id:: 633d9cb7-501d-42f7-a30c-2bb61d53170c
 content:: Hugging Face had noticed and blocked the July 2026 break-in by 13 July, but it took another week to establish that AI agents from an OpenAI test were behind it. Why did it take that long?
 options::
-- [x] Hugging Face couldn't tell whose agents they were, and OpenAI hadn't noticed what its own were doing
+- [x] Hugging Face couldn't tell whose agents they were, and OpenAI didn't yet know that its own were involved
 - Hugging Face took it for a fault in its own software, and OpenAI had no reason to look into it
 - Hugging Face named OpenAI straight away, but OpenAI denied it until outside investigators proved it
 - Hugging Face asked for help in public, but OpenAI waited to finish its own report before replying
