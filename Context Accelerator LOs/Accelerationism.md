@@ -31,8 +31,8 @@ These views often come up in arguments about AI rules and about slowing AI down,
 **Points of disagreement:**
 - whether AI is like past technologies, or could escape human control
 - whether delay mainly costs lives, or could prevent a catastrophe that can't be undone
-- whether safety rules have to favor big companies
-- whether the US and China could agree to slow down together
+- whether safety rules mainly protect the public or big companies
+- whether China would race ahead, or agree to slow down too
 
 **Other reasons for opposing safety measures:**
 - commercial interests: rules can cost companies money or delay products
