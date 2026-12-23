@@ -73,14 +73,14 @@ People who test AI models for danger face the question all the time. This July 2
 
 - [[../Lenses/Canadian AI Safety Institute - What evaluators should withhold|What information should AI evaluators share? (Canadian AI Safety Institute)]]
 
-Beren Millidge, who has worked on AI alignment, thinks that people in the field keep too much secret. "Infohazard" is short for information hazard. Some people use "exfohazard" for information that harms others when it spreads, and "infohazard" only for what harms the person who learns it. Look for his test of when to withhold something, and for what he says happens to ideas that nobody else gets to see.
+Beren Millidge, who has worked on AI alignment, thinks that people in the field keep too much secret. "Infohazard" is short for information hazard. Some people use "exfohazard" for information that harms others when it spreads, and "infohazard" only for what harms the person who learns it. Look for his test of when to withhold something, and for what he says happens to ideas that nobody else gets to see. NeurIPS is a large AI research conference.
 
 - [[../Lenses/Millidge - How strong infohazard norms go wrong|Strong infohazard norms lead to predictable failure modes (Beren Millidge)]]
 
-The cards below add an AI safety group that chose secrecy, and a longer list of things to weigh.
+The cards below add an AI safety group that chose to keep most of its research private, and a longer list of things to weigh.
 
 - Going further: [[../Lenses/Soares - Why MIRI stopped publishing most of its research|Nondisclosed-by-default research (Machine Intelligence Research Institute)]]: in 2018 Nate Soares explained why his institute would keep most of its results private, and what it expected this to cost. The lens shows the short version of his reasons and the list of costs. "Deconfusion" is his word for getting clear about basic concepts.
-- Going further: [[../Lenses/Crootof - Factors to weigh before publishing AI research|Artificial intelligence research needs responsible publication norms (Lawfare)]]: law professor Rebecca Crootof lists factors to weigh before publishing, then discusses two problems: secrecy with a false excuse, and caution that stops everything. The lens shows the middle part of her 2019 article.
+- Going further: [[../Lenses/Crootof - Factors to weigh before publishing AI research|Artificial intelligence research needs responsible publication norms (Lawfare)]]: law professor Rebecca Crootof lists factors to weigh before publishing, then discusses two problems: danger used as an excuse for secrecy, and so much caution that useful work stops. The lens shows the middle part of her 2019 article.
 
 ## Tests
 #### Question: Open
