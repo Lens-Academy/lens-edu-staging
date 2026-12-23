@@ -37,7 +37,7 @@ Researchers, funders and founders who worry about AI risk meet this question whe
 
 %% Not covered here: speeding up protective technologies on purpose ([[Differential technological development]]); the reasons companies give for building AI ([[Why AI gets built]]); working out what would have happened anyway, in general ([[Counterfactual impact]]); whether to take a job at an AI company (Working at AI companies); harm from sharing true information in general ([[Information hazards]]); other ways that projects backfire ([[Net-negative projects]]). %%
 
-%% Why this node, and why these parts: "But isn't that capabilities work?" is one of the most common objections to a safety project, and several earlier nodes mention it in a line (Prosaic alignment, Interpretability, AI control, Types of safety work). This node gives the general idea once. The term is jargon, so the first two sentences explain it. The ways it can happen are the scope note's five, each worded as something that can happen, not as something that did. The questions are a list because the answer depends on the project, and because both sides use much the same questions. The debate is one list of points, each with both answers in one line, so that neither side has a list of its own. The scope note's two sides are there in full: that great harm has been done already (size), and that the worry blocks useful work (caution). Publication gets an ability of its own because it's the decision that most people doing safety work really face. No company is named in the lists or questions. Left out: whether faster AI progress is bad in the first place (Pause debate, Accelerationism, Benefits vs. risks), which the node assumes only as the view of people who worry about AI risk; whether faster progress now makes later jumps smaller, which is in the readings and in Pause debate; and which past projects did more good than harm, which nobody has settled. %%
+%% Why this node, and why these parts: "But isn't that capabilities work?" is one of the most common objections to a safety project, and several earlier nodes mention it in a line (Prosaic alignment, Interpretability, AI control, Types of safety work). This node gives the general idea once. The term is jargon, so the first two sentences explain it. The ways it can happen are the scope note's five, each worded as something that can happen, not as something that did. The questions are a list because the answer depends on the project, and because both sides use much the same questions. The debate is one list of points, each with both answers in one line, so that neither side has a list of its own. The scope note's two sides are there in full: that great harm has been done already (size), and that the worry blocks useful work (caution). Publication gets an ability of its own because it's the decision that most people doing safety work really face. No company is named in the lists or questions. Left out: whether faster AI progress is bad in the first place (Pause debate, Accelerationism, Benefits vs. risks), which the node assumes only as the view of people who worry about AI risk; whether faster progress now makes later jumps smaller, which is in Pause debate; and which past projects did more good than harm, which nobody has settled. %%
 
 ## Self-check
 If someone objected that an AI safety project would only speed up AI, how well could you judge the objection?
@@ -68,6 +68,7 @@ Is it a bad sign if safety work makes AI more capable? In this part of a 2025 in
 - [[../Lenses/Nanda - Should safety work make AI more capable|Should safety work make AI more capable? (80,000 Hours)]]
 
 This stop is for you if you work on tests of AI, or on telling the public about it. METR, a nonprofit that tests AI models, publishes a well-known graph of how long the tasks are that AI can do. Lennart Finke, who made a task for METR's tests, asked in July 2026 whether the graph speeds up AI. Look for who has used it, and for what.
+
 - Optional: [[../Lenses/Finke - Can measuring AI progress speed it up|Measuring is not enough anymore (LessWrong)]]
 
 If a result could speed up AI, should it be published? Nate Soares of the Machine Intelligence Research Institute wrote this short post in 2023 about interpretability, research into what goes on inside AI models. Look for what he'd like researchers to do, and what he thinks it would cost.
@@ -126,16 +127,6 @@ options::
 - The method is now used by every large AI company
 - The method made chatbots safer in some ways, but not in others
 - The researchers knew that the method could speed up AI
-shuffle:: true
-
-#### Question: Choice
-id:: ae0c64bb-d057-403d-ba0a-951a3dd874b9
-content:: An AI company has found a new training method and is about to publish it in a month. A safety group, which found the same method on its own, publishes it today. By about how much has the group brought forward the day when everyone can use the method?
-options::
-- [x] By one month
-- By nothing, since the company was going to publish it anyway
-- By as long as the company spent developing the method
-- By as long as the group spent developing the method
 shuffle:: true
 
 #### Question: Open
