@@ -60,19 +60,16 @@ Vitalik Buterin co-founded the cryptocurrency platform Ethereum. In these parts 
 
 - [[../Lenses/Buterin - The case for technology and why AI may differ|My techno-optimism (Vitalik Buterin)]]
 
-These parts of an essay from early 2024 cover how effective accelerationism began, what it's for and against, and what its founders say about risk. The writer, Nadia Asparouhova, is sympathetic to it.
+This essay from early 2024 is by a writer sympathetic to effective accelerationism. These parts cover how it began, what it's for and against, and what its founders say about risk.
 
-- [[../Lenses/Asparouhova - What effective accelerationism is|Tech Strikes Back (The New Atlantis)]]
+- [[../Lenses/Asparouhova - What effective accelerationism is|Tech Strikes Back (Nadia Asparouhova, The New Atlantis)]]
 
-In these sections of a 2023 essay, the venture capitalist Marc Andreessen gives his view of who gains from AI rules, of China, and of what governments should do. He is blunt about people he disagrees with.
+Matthew Barnett helped launch Mechanize, a company that aims to automate work with AI. In this January 2026 post, look for how he weighs delay against risk, and how he thinks technologies become safer. The lens leaves out his argument about the far future.
+At the end of a 2023 essay, the venture capitalist Marc Andreessen turns to China and to what governments should do. Notice what he says about rules that favor big companies.
 
 - [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]
 
-Matthew Barnett helped launch Mechanize, a company that aims to automate work with AI. He wrote this in January 2026 on a forum where many readers worry about AI risk. Look for how he weighs delay against risk. The lens leaves out his argument about the far future.
-
-- [[../Lenses/Barnett - Why delay is costly and AI gets safer through use|Why I reject the longtermist argument against accelerating AI (Matthew Barnett)]]
-
-Last, a short section of an NPR guide from September 2026 on who holds these views in US politics. Since then, President Trump has repeated that he opposes slowing AI down. Leading the Future, the political group it mentions, was outspent in the November elections by groups that support AI safety rules. In a September poll by Quinnipiac University, 5% of US adults wanted powerful AI to be developed faster, and 77% wanted it slowed or stopped until its safety can be evaluated.
+Last, a short section of an NPR guide from September 2026 says who holds these views in US politics. That month, President Trump rejected calls to slow AI down. In a Quinnipiac University poll, 5% of US adults wanted companies to develop powerful AI faster, and 77% wanted them to slow down or stop until its safety can be evaluated.
 
 - [[../Lenses/McQue - Effective accelerationists and the tech right|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
 
