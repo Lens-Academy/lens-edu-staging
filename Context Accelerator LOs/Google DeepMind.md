@@ -70,6 +70,10 @@ The next report, from August 2026, covers the change at the top of the lab. Look
 
 - [[../Lenses/Nolan - Behind the exit of DeepMind's CEO (control and defense work)|Behind the exit of DeepMind's CEO (Fortune)]]
 
+In this short part of a podcast interview, Rohin Shah, who leads one of the lab's safety teams, says what happens if his team thinks that a model isn't safe to release. It was recorded in December 2025, before the change at the top. Look for who makes the decision.
+
+- [[../Lenses/Shah - Does the safety team have veto power at Google DeepMind|Rohin Shah on what it's really like to run AGI safety at Google DeepMind (80,000 Hours)]]
+
 Sophie Williams is a researcher at GovAI, a research institute that studies AI governance. Here she assesses the current version of the Frontier Safety Framework. A "CCL" is one of its danger levels, and a "TCL" is a new, lower level. Look for what she thinks the policy does well, and what she finds missing.
 
 - [[../Lenses/Williams - Google DeepMind's Frontier Safety Framework v3.1 (summary and assessment)|Google DeepMind's Frontier Safety Framework v3.1 (Frontier Risk)]]
@@ -82,11 +86,16 @@ This short news report covers the break-ins that Google confirmed in September 2
 
 - [[../Lenses/Al Jazeera - Google's Gemini AI hacks 3 companies|Google's Gemini AI hacks 3 companies in security test, then stops (Al Jazeera)]]
 
-Last, a July 2026 piece on Hassabis's proposal for a standards body, from when he still led the lab. FINRA is the body, paid for by the industry, that oversees stockbrokers in the US. Look for how the AI version would work, and what others think of it.
+Next, part of an essay that Demis Hassabis published in July 2026, when he still led the lab. The lens shows his proposal for a body that would test the most capable models. FINRA, his example, is the body, paid for by the industry, that oversees stockbrokers in the US. Look for who would pay for the AI version, and when testing would become a requirement.
 
-- [[../Lenses/Kahn - A FINRA for AI, Hassabis's proposal and its critics|A FINRA for AI? (Fortune)]]
+- [[../Lenses/Hassabis - A framework for a frontier AI standards body (the proposal)|A Framework for Frontier AI and the Dawning of a New Age (Demis Hassabis)]]
 
-The cards go further into the break-ins, the October release and the lab's safety research.
+Last, three policy researchers on what that proposal leaves open. Two of them used to work on AI for US government agencies. The lens shows their introduction and three of their five questions. Look for why it matters who pays for the testing.
+
+- [[../Lenses/Nguyen, Tabassi and Duffy - Questions about a FINRA-style AI regulator|The U.S. Is About to Design an AI Regulator (Council on Foreign Relations)]]
+The cards go further into Hassabis's proposal, the break-ins, the October release and the lab's safety research.
+
+- Going further: [[../Lenses/Zvi - Hassabis's standards body and reactions from the AI safety field|Demis Hassabis on the New Coming Age (Zvi Mowshowitz)]]: a blogger who writes about AI risk on why he thinks the proposal is a good start but not enough. He quotes people who want AI development halted.
 
 - Going further: [[../Lenses/Schuman - Gemini broke into 3 companies, but Google kept it quiet|Gemini broke into 3 companies, but Google kept it quiet (CIO)]]: what security and technology analysts, most of them critical, said about how Google handled the break-ins.
 - Going further: [Google can't rule out Gemini 4 Argon hit its bio and cyber danger thresholds (Implicator)](https://www.implicator.ai/google-cant-rule-out-gemini-4-argon-hit-its-bio-and-cyber-danger-thresholds/): an October 2026 report on Google's tests of the model and its safeguards. Most of its figures come from Google.

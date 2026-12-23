@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what the AI ethics community is: a loose network of researchers, advocates and organizations that study harms from AI and other automated systems, mostly systems already in use, and try to reduce them. Know its main concerns, how its members work, and some of what their work has found and led to. Know what it has in common with the AI safety community, what the two disagree about, and how people from both have worked together.
+Know what the AI ethics community is: a loose network of researchers, advocates and organizations that study harms from AI and other automated systems, mostly systems already in use, and try to reduce them. Know its main concerns, how its members work, and some well-known findings and results in this area. Know what it has in common with the AI safety community, what the two disagree about, and one case where people from both asked for the same thing.
 
-This community is behind some well-known findings about how AI systems treat people, and some practices that AI developers now use. Its members and people in AI safety often deal with the same companies and the same laws, so whichever you work on, you're likely to meet people from the other.
+Research of this kind has shown how AI systems can treat people unequally, and has led to practices that many AI developers now use. The community and the AI safety field often deal with the same companies and laws, so it's useful for people in each to know what the other works on.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what the AI ethics community is and what kinds of harm it works on.
@@ -37,10 +37,10 @@ This community is behind some well-known findings about how AI systems treat peo
 - model cards (proposed in 2018): short documents on a model's uses, limits and test results
 
 **AI ethics and AI safety:**
-- shared ground: transparency, independent testing, and holding companies responsible
-- priorities: which harms should get the most attention and money
-- mutual criticism: some in each call the other's concerns overstated or less important
-- cooperation: a 2024 open letter asking AI companies to protect outside testers
+- shared ground: people in both want transparency, independent testing, and companies held responsible
+- priorities: many in AI ethics put present harms first; many in AI safety, possible future catastrophes
+- mutual criticism: some in AI ethics call existential risk speculative; some in AI safety play down present harms
+- cooperation: people from both signed a 2024 letter asking AI companies to protect outside testers
 
 %% Not covered here: whether attention to existential risk distracts from present harms ([[Present harms vs. x-risk]]); what "AI ethics" and "responsible AI" mean as labels ([[AI safety terminology]]); the claim that talk of AI risk is hype ([[AI risk as hype]]). %%
 
