@@ -10,16 +10,10 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two how scout mindset differs from soldier mindset.
-- Given one of the **key ideas**, say in a sentence what it means.
 - Given an example of how someone handles evidence, use the **signs of each mindset** to say which one it suggests, and why.
 - Given a person's situation, say how one of the **common sources of motivated reasoning** could affect what they believe.
 - Given a belief and the person who holds it, suggest one of the **questions that can reveal motivated reasoning**, and say what the answer would show.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
-
-**Key ideas:**
-- scout mindset: wanting to see what's true, whether or not it's welcome
-- soldier mindset, or motivated reasoning: judging evidence so as to protect what you believe or hope, usually without noticing
-- rationalization: settling on a conclusion first, then looking for reasons for it
 
 **Signs of each mindset:**
 - soldier: checking unwelcome evidence much harder than welcome evidence
