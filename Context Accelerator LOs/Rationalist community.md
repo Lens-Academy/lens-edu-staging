@@ -73,11 +73,11 @@ The next two readings go further into the common criticisms. In the first, publi
 
 - [[../Lenses/McLean - Abstract arguments and insularity in AI safety|What mistakes has the AI safety movement made? Abstract arguments and insularity (LessWrong)]]
 
-The second is about the comparison with a cult. Despite its title, it's about a few small groups in and around the community, some of which harmed their members, and not about the community as a whole. Ozy Brennan, who is a rationalist, interviewed people connected with them. The lens shows the more general parts. Look for why Brennan thinks such groups form.
+The second is about the comparison with a cult. The "cults" in its title are a few small groups in and around the community, some of which harmed their members. Ozy Brennan, who is a rationalist, interviewed people connected with them. The lens shows the more general parts. Look for which features of the wider community Brennan thinks played a part.
 
 - [[../Lenses/Brennan - Why some rationalist groups go wrong|Why are there so many rationalist cults? (Asterisk)]]
 
-You may also see the community mentioned in news about violence. The reports are about a small group whose leader had been part of the community and had broken with it by 2019. Authorities have linked the group to six deaths since 2022, two of them of its own members. Several people have been charged, but as of December 2026 we found no report that anyone had been tried over the deaths.
+You may also see the community mentioned in news about violence. The reports are about a small group whose leader had been part of the community and had broken with it by 2019. Authorities have linked the group to six deaths since 2022, two of them of its own members. Several people have been charged, but as of December 2026 no trial over the deaths had been reported.
 
 If you'd like to know how rationalists and other people in AI safety work together, read these parts of an August 2026 blog post. Jenn, who counts herself as a rationalist, describes two kinds of regulars at a shared office.
 
@@ -112,15 +112,15 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: c2cd8555-4d1d-418e-9577-56b7c23250b6
-content:: Asked whether a project will finish on time, a colleague who spends a lot of time with rationalists says: "About 70%, and I'd bet on it." What does this tell you that "probably" wouldn't? And what does the offer to bet add? Answer in two or three sentences.
+id:: 92015cec-862b-4e69-ab4e-c0cbb4fe79ab
+content:: At lunch, two colleagues disagree about whether an AI bill will pass this year. One of them, who spends a lot of time with rationalists, says: "Want to bet $20 on it?" What might the offer be for, apart from winning money? And how might someone who doesn't know this habit take it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: What the number adds, any one of: it says how likely the colleague thinks it is, while people mean very different things by "probably"; it can be compared with other people's estimates, or with the colleague's own later one; it makes clear that the colleague sees a real chance of the project being late; over many such statements, it's possible to check how good the colleague's estimates are.
-- 50: What the bet adds, any one of: it shows that the colleague means the number, because being wrong would cost something; it gives a reason to think carefully before naming a number; it invites anyone who disagrees to say so; it requires agreeing on what would count as finishing on time.
+- 50: What it's for, any one of: it shows that the person means what they say, because being wrong would cost something; it makes both of them think about how sure they really are; it tests whether the other person really believes what they say; it makes them agree on what exactly would settle the question; it means that someone will check later who was right.
+- 50: How someone else might take it, any one of: as a challenge, or as rude or aggressive; as showing off how sure the person is; as not taking a serious subject seriously; as gambling, which some people object to; as a joke, or as a way to end the conversation.
 
 The learner may add that a precise number can sound more certain than it is. That is fine, but isn't needed.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It tells me how likely they think it is, while 'probably' could mean anything from 55% to 95%. Offering to bet shows that they mean it, because they would lose something if they were wrong."
+A passing answer could be: "Offering a bet shows that they mean it, and makes both people think about how sure they are. Someone who isn't used to it could hear it as a challenge, or think that they aren't taking the bill seriously."
 
 #### Question: Open
 id:: f4f3c883-9bb9-4566-b2d2-251e1c2e5140

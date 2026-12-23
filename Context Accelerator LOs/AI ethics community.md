@@ -44,7 +44,7 @@ Research of this kind has shown how AI systems can treat people unequally, and h
 
 %% Not covered here: whether attention to existential risk distracts from present harms ([[Present harms vs. x-risk]]); what "AI ethics" and "responsible AI" mean as labels ([[AI safety terminology]]); the claim that talk of AI risk is hype ([[AI risk as hype]]). %%
 
-%% Why this node, and why these parts: Learners who come to AI through AI safety may hear about the AI ethics community mainly through its arguments with AI safety, and not know what it does. So three of the four lists are about its own work: what it is concerned about, how it works, and results that people in it often cite. The results include things that changed, not only problems found. The relationship is one short list with shared ground first, one point each on priorities and mutual criticism, and one real example of cooperation. The argument about distraction belongs to Present harms vs. x-risk. The course is made by people in AI safety, so the text says what both sides criticize and doesn't rank present and future harms. Few names: Gender Shades is the only study named, because people refer to it by name, and no person or organization is on a list. Left out: Timnit Gebru's departure from Google and the "stochastic parrots" paper (the first is a dispute about an employer, the second is in AI capabilities skepticism), and the TESCREAL critique. %%
+%% Why this node, and why these parts: Learners who come to AI through AI safety may hear about the AI ethics community mainly through its arguments with AI safety, and not know what it does. So three of the four lists are about its own work: what it is concerned about, how it works, and results that people in it often cite. The results include things that changed, not only problems found. The relationship is one short list with shared ground first, one point each on priorities and mutual criticism that say who holds what, and one real example of cooperation. The health care study was done by health and economics researchers, so the text doesn't call it the community's own. The argument about distraction belongs to Present harms vs. x-risk. The course is made by people in AI safety, so the text says what both sides criticize and doesn't rank present and future harms. Few names: Gender Shades is the only study named, because people refer to it by name, and no person or organization is on a list. Left out: Timnit Gebru's departure from Google and the "stochastic parrots" paper (the first is a dispute about an employer, the second is in AI capabilities skepticism), and the TESCREAL critique. %%
 
 ## Self-check
 How well do you know what the AI ethics community works on and how?
@@ -78,14 +78,14 @@ Last, the relationship with AI safety. Zachary Arnold and Helen Toner, of a poli
 
 - [[../Lenses/Arnold and Toner - Two camps and their common ground|AI Regulation's Champions Can Seize Common Ground (Lawfare)]]
 
-If you'd like to see a case of cooperation, this is the text of a 2024 open letter. Its signers include researchers who study bias and accountability, and the heads of organizations that work on AI safety.
+If you'd like to see a case of cooperation, this is the text of a 2024 open letter. Its signers include researchers who study bias and accountability, and people from organizations that work on AI safety.
 
 - Optional: [[../Lenses/Open letter - A safe harbor for independent AI evaluation|A Safe Harbor for Independent AI Evaluation]]
 
 The cards below go further into methods, and into how research in the two fields compares.
 
-- Going further: [[../Lenses/Miller - Raji's proposal for third-party AI audits|Third-Party Auditor Access for AI Accountability (Stanford HAI)]]: Deborah Raji, who worked on the Gender Shades follow-up, on why outside audits are difficult and what laws could help. From 2021.
-- Going further: [[../Lenses/DAIR - Research philosophy|Research Philosophy (DAIR)]]: how the Distributed AI Research Institute, which Timnit Gebru founded, wants to work with the communities it studies.
+- Going further: [Actionable Auditing (MIT Media Lab)](https://www.media.mit.edu/projects/actionable-auditing-coordinated-bias-disclosure-study/overview): a one-page summary of the 2019 follow-up to Gender Shades, by its authors, on what changed and what better accuracy doesn't solve.
+- Going further: [[../Lenses/Miller - Raji's proposal for third-party AI audits|Third-Party Auditor Access for AI Accountability (Stanford HAI)]]: Deborah Raji, who worked on that follow-up, on why outside audits are difficult and what laws could help. From 2021.
 - Going further: [Bridging the Gap in the Responsible AI Divides (arXiv)](https://arxiv.org/abs/2603.14495): two researchers compare about 3,500 papers from AI ethics and AI safety, to find what the fields share. An academic paper from March 2026; read the introduction.
 
 ## Tests
@@ -107,15 +107,15 @@ An answer that says only that the data was biased, without connecting this to co
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Less was spent on Black patients who were just as sick, so predicting costs made them look healthier than they were. The algorithm could predict illness instead of cost."
 
-#### Question: Choice
-id:: bb379017-5c76-47ce-bb2c-3ff413c147f9
-content:: The 2018 study Gender Shades tested three companies' software for guessing a person's gender from a photo. For which group did the software make the most mistakes?
-options::
-- [x] Darker-skinned women
-- Darker-skinned men
-- Lighter-skinned women
-- Lighter-skinned men
-shuffle:: true
+#### Question: Open
+id:: 08ec6a64-8598-4775-b1ef-fc8e01cdeaed
+content:: A company reports that its face-analysis software is right 97% of the time. Outside researchers find that it's wrong about one time in three for darker-skinned women. How can both be true? And what should the company report in future, so that people would see such a problem? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How both can be true, any one of: the company's test photos included few darker-skinned women, so mistakes on them hardly changed the overall figure; an average can hide a high error rate in a small group; the company tested on different photos, which were less varied or easier.
+- 50: What to report, any one of: error rates for each group, including combinations such as darker-skinned women; results on a test set in which all groups are well represented; who was in the test set, and how many of each group; the groups or uses for which the software works less well.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The test photos were probably mostly of lighter-skinned people and men, so the average looked good. The company should report the error rate for each group separately."
 
 #### Question: Choice
 id:: ac48bb78-7602-4d2e-8e84-111b14e2e960
@@ -139,14 +139,14 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The police could follow people's movements all day, although nobody agreed to that. They could also use it to find out who attended a protest, which might scare people away from protesting."
 
 #### Question: Open
-id:: bc1d6f8c-f6de-4124-aa0e-37202093d293
-content:: A company sells software that ranks job applicants. It says that its own tests found no bias. What could an audit by outside researchers add? And what could make such an audit hard to carry out? Answer in two or three sentences.
+id:: cd079f15-2365-4f8a-beae-707c325546f0
+content:: A company sells software that ranks job applicants. It says that its own tests found no bias. What could an audit by outside researchers add? And what would the researchers need in order to do it well? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it adds, any one of: outside researchers have less reason to play down problems; they can publish what they find, so that applicants, employers or regulators can act on it; they may test for groups or problems that the company didn't consider; they can check whether the company's tests were done well; they can look at how the software works in real use, and not only before it was sold.
-- 50: What makes it hard, any one of: the researchers may not get access to the software, its data or the real applications; the company may forbid testing, block their accounts or threaten legal action; they may lack money or time; data about applicants may be private, or may not record the groups to compare; there is no agreed standard for what a good audit is, or for what counts as fair.
+- 50: What they need, any one of: access to the software, or a way to run many test applications through it; real applications and rankings, or realistic made-up ones; information about which groups applicants belong to, so that results can be compared; freedom to publish what they find, or protection from being sued or blocked; money and time that don't depend on what they find; a clear standard for what counts as unfair.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Outside researchers have no product to sell, so people may trust their results more, and they may check things that the company missed. But they need access to the software and data, and the company can refuse."
+A passing answer could be: "Outside researchers have no product to sell, so people may trust their results more, and they may check things that the company missed. They would need access to the software and to data on who was ranked where."
 
 #### Question: Choice
 id:: 739745ed-8371-48d1-a4d6-691b0c883643
@@ -170,7 +170,7 @@ A passing answer could be: "Drivers might say that the app's targets push them t
 
 #### Question: Open
 id:: 01279220-d3de-4d09-9ea7-7463d1b1436d
-content:: AI companies pay many people, often through contractors in poorer countries, to label training data and to review harmful images and text. What problems with this work have AI ethics researchers pointed out? Give two. Answer in one or two sentences.
+content:: AI companies pay many people, often through contractors in poorer countries, to label training data and to review harmful images and text. What problems can this work cause for the people who do it? Give two. Answer in one or two sentences.
 assessment-instructions:: Score out of 100.
 - 50: One problem, any one of: low pay; psychological harm from looking at violent or abusive material, or too little support for it; close monitoring, or strict time limits; insecure work, such as short contracts or losing the job without warning; little power to complain or organize; the work is hidden, so the public and users don't know about it, or the workers get no credit.
 - 50: A second, different problem from the same list.
@@ -179,14 +179,14 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Many of these workers are paid very little. Those who review violent material can be traumatized by it, and often get little help."
 
 #### Question: Open
-id:: 15075f95-1274-4537-93c2-d9f123a1957d
-content:: In 2024, people from both AI ethics and AI safety signed an open letter to AI companies. It asked them to promise not to sue or ban outside researchers who test their models in good faith. Why might researchers need such a promise? And why would people in both communities want it? Answer in two or three sentences.
+id:: 80a7285b-4e76-4fbc-8398-8003cd07e673
+content:: In 2024, people from both AI ethics and AI safety signed an open letter to AI companies. It asked them not to sue or ban outside researchers who test their models in good faith. Some of the companies already had programs in which researchers could apply for access. Why could such a program not be enough? And how could testing a model for problems get a researcher banned? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why they need it, any one of: testing a model for problems can mean trying to make it do things that the company's terms of use forbid; a company could close their accounts or take legal action; fear of this can stop researchers from testing at all; companies otherwise decide who may test their models, and could leave out critics.
-- 50: Why both want it: both depend on independent testing to find problems, whichever problems they care about most, or both don't want to rely only on what companies say about their own models. An answer that gives each community's own reason, such as finding bias and finding dangerous abilities, also gets full marks.
+- 50: Why a program might not be enough, any one of: the company chooses who gets in, and could leave out critics; it may limit what can be tested or published; it may be slow or have few places; researchers outside it still risk being banned or sued; the company can end it.
+- 50: How testing could get a researcher banned: it can mean trying to make the model do things that the company's rules forbid, such as produce biased, harmful or dangerous content, so it can look like misuse.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Testing a model's weaknesses can break a company's rules, so researchers risk losing their accounts. Both communities need outside tests, whether they're looking for bias or for dangerous abilities."
+A passing answer could be: "The company decides who gets in, so it could turn down its critics. Testing often means trying to get harmful answers out of a model, which breaks the company's rules."
 
 #### Question: Open
 id:: 81ac6358-1d9f-4686-95ad-c9e821a74a11

@@ -40,7 +40,7 @@ Chinese developers come up in most discussions of slowing AI down, chip export c
 
 **What is known about safety:**
 - pledges: Zhipu and MiniMax signed international safety commitments, and DeepSeek and others similar Chinese ones
-- DeepSeek's December 2026 policy: models that lead in dangerous abilities stay closed without a documented safety margin
+- DeepSeek's December 2026 policy: limits on publishing its most capable models' weights, taken offline within days
 - Future of Life Institute rating: D or D-minus for five of them, C to F for US and European companies
 
 %% Not covered here: the state of play between the two countries in chips, talent and models ([[US–China AI competition]]); the Chinese government's own rules and strategy ([[China's AI policy]]); how US chip controls work and whether they do ([[Export controls]]); whether the US should race China or slow down ([[China and slowing down]]); the arguments for and against publishing weights ([[Open vs. closed weights]]). %%
@@ -72,28 +72,36 @@ Next, a December 2026 report by Rhodium Group, a US research firm. The lens show
 
 - [[../Lenses/Qi and Tian - Winter is coming (openness and the performance gap)|Winter Is Coming: The Diminishing Edge of Chinese AI Models (Rhodium Group)]]
 
-This May 2026 news report looks at one estimate of the gap, by a US government institute, and at the questions people raised about it. Look for what the estimate depends on. The report doesn't mention that the institute says it chose its tests before seeing the results.
+The next two readings give different estimates of the gap. The first is a US government institute's report of May 2026 on one of DeepSeek's models. Look for why its result differs from DeepSeek's own. You don't need to know the names of the tests.
 
-- [[../Lenses/Lanz - US government says China's best AI models lag behind|US Government Says China's Best AI Models Lag Behind. Experts Aren't So Sure (Decrypt)]]
+- [[../Lenses/CAISI - Evaluation of DeepSeek V4 Pro (key findings and comparison)|CAISI Evaluation of DeepSeek V4 Pro (US Center for AI Standards and Innovation)]]
+
+The second is by Nathan Lambert, an American researcher who works on open models and wants the US to invest more in them. The lens shows three paragraphs from September 2026. Look for the abilities in which he thinks the gap is smallest and largest. He also thinks that distillation matters less than Rhodium's sources do.
+- [[../Lenses/Lambert - How far Chinese open models are behind|The current balance of power in open models (Interconnects)]]
 
 The next report is from July 2026, when the US accused Moonshot AI of distillation. In September it accused six Chinese companies, and China's government rejected that too. Look for what each side says.
 
 - [[../Lenses/Stan - China accuses the US of AI hegemonism|China accuses the US of "AI hegemonism" and threatens countermeasures (The Next Web)]]
 
-Last, a news report on DeepSeek's safety policy of December 2026. Look for what decides whether a model's weights are published.
+The last two readings are about safety. First, two paragraphs from October 2025 by three researchers who study AI policy in China. Look for what the companies promised, and how far they and others had kept such promises. The Seoul commitments that it mentions are the international ones.
 
-- [[../Lenses/Constantin - DeepSeek may stop releasing its most powerful models|DeepSeek may stop releasing its most powerful AI models as open weights (The Next Web)]]
+- [[../Lenses/Elmgren, Singer and Guest - Safety commitments by Chinese developers|Is China Serious About AI Safety? (AI Frontiers)]]
+
+Then a summary of what changed in 2026, by Tony Peng, a former technology reporter who writes a newsletter on Chinese AI. Look for what the companies now do before they release a model, and what DeepSeek's policy said about publishing weights. DeepSeek took the policy off its website within about two days and hasn't said why, so it isn't clear whether it still applies.
+
+- [[../Lenses/Peng - AI safety concerns gain traction in China (2026)|Top 10 China AI Stories in 2026 (Recode China AI)]]
 
 If you want to know more about state investors, two law professors who study Chinese companies looked at company records. The lens shows three paragraphs of their December 2026 commentary, which argues for changing how the US screens these companies.
 
 - Optional: [[../Lenses/Milhaupt and Lin - State ties of Chinese AI companies|Beijing Is Woven into China's AI Ecosystem, Even Without State Ownership (Stanford FSI)]]
 
-The cards add a founder's own account, how the companies earn money, and more on safety.
+The cards add a founder's own account, how the companies earn money, how distillation works, and more on safety.
 
 - Going further: [[../Lenses/Liang Wenfeng - DeepSeek's investor call (open source and compute)|DeepSeek Founder Liang Wenfeng in His Own Words (Geopolitechs)]]: what DeepSeek's founder told investors in 2026, translated from a transcript published in China. The lens shows his reasons for open source, and what he says about chips and the gap with the US.
 - Going further: [[../Lenses/Wu and Ho - How Chinese AI companies make money, takeaways, overview and summary|How do Chinese AI companies make money? (Epoch AI)]]: a research group's October 2026 report, if you didn't read it in Module 4. The lens shows the takeaways, overview and summary.
 - Going further: [[../Lenses/AISI - Kimi K3.1 Pro on cyber ranges (findings, limits and the gap)|Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (UK AI Security Institute)]]: the UK government's test of Moonshot AI's model from December 2026, with the limits of the test. It reports that the model refused none of the tasks; the US model was tested with its safeguards turned off, so the two can't be compared on this.
-- Going further: [[../Lenses/Stan - Z.ai and Concordia AI on managing open-weight risk|Z.ai and Concordia AI propose six stages for managing open-weight AI risk (The Next Web)]]: a short report on a framework that Zhipu wrote with a safety consultancy in Beijing.
+- Going further: [[../Lenses/Miller and Shea-Blymyer - Distillation and what is known about it|How Black-Box Distillation Works (CSET)]]: two researchers at a US think tank on what distillation is, and why nobody outside the companies knows how much it helps them. They take it as established that Chinese companies do it.
+- Going further: [[../Lenses/Wagner - China is open-sourcing its best AI models (reasons and the labs' view)|China is open-sourcing its best AI models. Is that safe? (Concordia AI)]]: why China supports open models, and how its developers handle the risks. The author works at a safety consultancy in Beijing that wrote a risk framework with Zhipu and has tested a model for DeepSeek. He mentions a July 2026 hack of the company Hugging Face by OpenAI's AI agents, which it investigated with a Chinese open model.
 - Going further: [Beijing Will Not Pace the Frontier (SemiAnalysis)](https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier): a critical October 2026 review, by a US research firm, of what Chinese developers publish about safety and what their leaders say. It gives no matching figures for Western developers. The end is for paying readers.
 
 ## Tests
@@ -180,11 +188,11 @@ A passing answer could be: "Most of them are privately owned and compete with ea
 
 #### Question: Open
 id:: 437160d9-9b8b-438b-9083-86393ca9bda1
-content:: In December 2026 DeepSeek published a policy on releasing its models. What does it say will happen if a new model is among the most capable in the world in a dangerous area, such as cyberattacks? And what is one reason why outsiders can't be sure how well the policy will work? Answer in two or three sentences.
+content:: In December 2026 DeepSeek published a policy on releasing its models. What did it say would happen if a new model was among the most capable in the world in a dangerous area, such as cyberattacks? And what is one reason why outsiders can't be sure that DeepSeek will hold back such a model? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What happens: the company won't publish the model's weights unless it has documented a sufficient margin of safety (evidence that the model is safely below its limits). Give 25 if the answer says only that it will never publish such a model, or only that it will test it first.
-- 50: A reason, any one of: it's the company's own voluntary policy, so it could change it or not follow it; the company itself judges whether the margin is enough, with no outside check that the policy requires; the limits rest mainly on expert judgment, and there's no agreement on where they should be; the policy is new and hasn't been tested on a model that reaches this level; tests can miss dangerous abilities; it's hard to follow what happens to a model after release; it covers what gets published more than what the company builds or uses itself.
+- 50: A reason, any one of: DeepSeek took the policy off its website soon after publishing it, without saying why, so it may no longer apply; it's the company's own voluntary policy, so it could change it or not follow it; the company itself judges whether the margin is enough, with no outside check that the policy requires; the limits rest mainly on expert judgment, and there's no agreement on where they should be; the policy is new and hasn't been tested on a model that reaches this level; tests can miss dangerous abilities; it's hard to follow what happens to a model after release; it covers what gets published more than what the company builds or uses itself.
 
-Facts: DeepSeek itself says that its limits rest mainly on expert judgment and that there's no consensus yet on where they should be. The policy covers four areas: cyberattacks, chemical and biological threats, harmful manipulation, and loss of control. Companies elsewhere also set and judge their own safety policies.
+Facts: DeepSeek published the policy on 3 December 2026 and removed it from its website by 5 December. It gave no reason, and as of 22 December 2026 it's unclear whether the policy still applies. The policy said that its limits rest mainly on expert judgment and that there's no consensus yet on where they should be. It covered four areas: cyberattacks, chemical and biological threats, harmful manipulation, and loss of control. Companies elsewhere also set and judge their own safety policies.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It says that it won't publish the weights unless it has documented a margin of safety. But it's a voluntary policy, and DeepSeek decides for itself whether the margin is big enough."
+A passing answer could be: "It said that it wouldn't publish the weights unless it had documented a margin of safety. But it's a voluntary policy, and DeepSeek took it off its website a few days later."
