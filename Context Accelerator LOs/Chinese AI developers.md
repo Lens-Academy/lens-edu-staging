@@ -33,7 +33,7 @@ Most discussions of slowing AI down, chip export controls and open models mentio
 **How they stand with the two governments:**
 - state investors: investors linked to the state hold minority stakes in most of the companies
 - Chinese law: public chatbots must pass a security assessment and follow rules on political content
-- distillation: US accusations that they trained on US models' answers without permission, which China's government rejects
+- distillation: US accusations that several companies trained on US models' answers without permission, which China's government rejects
 
 **What is known about safety:**
 - pledges: Zhipu and MiniMax signed international safety commitments, and DeepSeek and others signed similar Chinese ones
@@ -81,7 +81,7 @@ The next report is from July 2026, when the US accused Moonshot AI of distillati
 
 - [[../Lenses/Stan - China accuses the US of AI hegemonism|China accuses the US of "AI hegemonism" and threatens countermeasures (The Next Web)]]
 
-The last reading, on what changed on safety in 2026, is by Tony Peng, a former technology reporter who writes a newsletter on Chinese AI. Look for what the companies now do before they release a model, and what DeepSeek's policy said about publishing weights. DeepSeek took the policy offline within about two days without saying why, so it isn't clear whether it still applies.
+The last reading, on what changed on safety in 2026, is by Tony Peng, a former technology reporter who writes a newsletter on Chinese AI. Look for what the companies now do before they release a model, and what DeepSeek's policy said about publishing weights. DeepSeek took the policy offline within about two days and hasn't said why, so it isn't clear whether it still applies.
 
 - [[../Lenses/Peng - AI safety concerns gain traction in China (2026)|Top 10 China AI Stories in 2026 (Recode China AI)]]
 
