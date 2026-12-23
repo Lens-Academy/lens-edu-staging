@@ -52,7 +52,7 @@ How much should you learn from one dramatic event? The blogger Scott Alexander s
 
 - [[../Lenses/Alexander - How much to learn from a dramatic event|Against Learning From Dramatic Events (Astral Codex Ten)]]
 
-Last, an example about AI risk. This is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk himself. "Doom" is his word for an existential catastrophe caused by misaligned AI. Look for what he thinks is odd about people who become more worried with each new model.
+Last, an example about AI risk. This is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk himself. "Doom" is his word for an existential catastrophe caused by misaligned AI. Look for when he thinks it makes sense to become more worried after trying a new model, and when it doesn't.
 
 - [[../Lenses/Carlsmith - Predictable updating about AI risk (opening)|Predictable updating about AI risk (LessWrong)]]
 
