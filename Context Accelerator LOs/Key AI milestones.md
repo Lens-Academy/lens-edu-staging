@@ -10,7 +10,7 @@ People often mention these events when they discuss how fast AI is moving and wh
 
 **What you'll be able to do:**
 - Given one of the **milestones**, say in a sentence or two what happened, and what it showed or changed.
-- Given one of the **milestones**, name one thing that it didn't show.
+- Given a claim that one of the **milestones** proves something about AI in general, such as that AI can now do most jobs, say whether it does, and why.
 - When asked, say in a sentence or two how the AI systems behind later milestones differ from Deep Blue.
 - When asked, say in two or three sentences **what was behind the advances** since 2012.
 
