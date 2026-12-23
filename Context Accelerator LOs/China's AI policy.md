@@ -78,7 +78,7 @@ The cards go further into the checks on chatbots, the export controls, the histo
 id:: 6d978ebd-91ea-4269-a0d7-102e34839607
 level:: basic
 content:: How does China regulate AI? Say what its binding rules mostly cover, and what has to happen before a company can offer a new chatbot to the public there.
-example-answer:: China has separate rules for particular uses of AI, such as public chatbots, labels on AI-generated content and companion chatbots. Before a company can offer a chatbot to the public, regulators check it and it has to be registered. The check looks mainly at what the chatbot says, including on political subjects.
+example-answer:: China's binding rules mostly cover AI services offered to the public and the content that they produce. Before a company can offer a chatbot to the public, regulators check it and it has to be registered. The check looks mainly at what the chatbot says, including on political subjects.
 assessment-instructions:: Target mental model: China's binding AI rules mostly cover particular uses and services offered to the public, such as chatbots, recommendation feeds, AI-generated content and companion chatbots. Before a chatbot is offered to the public, it goes through a government security check and registration, which focus mainly on the content it produces, including political content. A correct answer says that the rules cover particular uses or public services, and that the government checks or registers a chatbot before launch. It doesn't need agencies, dates or names of rules.
 Facts: As of 23 December 2026 China had no general AI law. A draft was on the agenda of its legislature's session of 28–31 December, and its text hadn't been published.
 
