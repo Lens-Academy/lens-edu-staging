@@ -183,7 +183,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It needs only one yes, and one of the ten will probably be more optimistic than the rest. The funders could share their reasons for turning a project down, so that the last one hears them before deciding."
 
 #### Question: Open
-id:: %ID4%
+id:: 2b9121c7-49b8-464d-ba55-fcb87aacdeae
 content:: Most people in a field believe that a certain safety test for AI is reliable. Sofia finds signs that it isn't. She tells nobody, because she thinks: "If I'm the only one who sees this, I'm probably wrong." What could the field lose if she stays silent? And how could she act on the chance that she's wrong, without staying silent? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What the field could lose, any one of: it goes on using a test that doesn't work, so dangerous systems may pass it; nobody checks the test, because everyone thinks that the others are sure of it; others who have seen similar signs don't learn that they aren't alone; it misses the chance to improve the test.
