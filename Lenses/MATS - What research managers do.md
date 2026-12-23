@@ -9,11 +9,6 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/lemien-writing-about-my-job-research-manager]]
 from:: Being a research manager at MATS exists somewhere between
-to:: while playing a very hands-on role helping people grow and develop.
-
-#### Article
-source:: [[../articles/lemien-writing-about-my-job-research-manager]]
-from:: # Avery Griffin ^avery-griffin
 to:: including what they’re thinking about that they aren’t necessarily telling you.
 
 #### Article
