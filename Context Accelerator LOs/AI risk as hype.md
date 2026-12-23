@@ -37,8 +37,8 @@ The claim often comes up in the news and in conversations about AI, and people w
 
 **Three separate questions:**
 - whether companies gain: look at investment, sales and lobbying
-- whether someone who warns is sincere: look at what they said and did before, and what it cost them
-- whether the risk is real: look at AI itself, and at the arguments and evidence about it
+- whether someone who warns is sincere: look at their past words and actions
+- whether the risk is real: look at the arguments and evidence about AI itself
 
 %% Not covered here: whether current AI is overhyped ([[AI capabilities skepticism]]); whether attention to future risks distracts from present harms ([[Present harms vs. x-risk]]); lobbying and election spending in detail ([[Politics of AI]]). %%
 
