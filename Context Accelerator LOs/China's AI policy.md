@@ -106,7 +106,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: 4b9db8ec-a78c-4b5f-8c4f-dce356bc73d9
-content:: In September 2026 a Chinese standards body published version 3.0 of the AI Safety Governance Framework, which describes many risks from AI, including loss of human control. What did this change for AI developers in China at the time?
+content:: In September 2026 a Chinese standards body published a new version of the country's AI Safety Governance Framework, which describes many risks from AI, including loss of human control. What did this change for AI developers in China at the time?
 options::
 - [x] They got guidance that later rules may draw on
 - They had to test their models for these risks before release
