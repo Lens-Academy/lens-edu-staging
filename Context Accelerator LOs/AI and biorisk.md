@@ -21,9 +21,9 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - AI tools that design biological molecules
 
 **The evidence by December 2026:**
-- written tests: a leading model beat most virologists (2025); beginners did far better with AI (2026)
+- written tests by SecureBio and others: a leading model beat most virologists (2025); beginners did far better with AI (2026)
 - laboratory trial by Active Site: AI gave beginners no clear overall advantage (February 2026)
-- UK government testers: beginners can do hard laboratory tasks with AI help (December 2025)
+- UK AI Security Institute, a government body: beginners can do hard laboratory tasks with AI help (December 2025)
 - Anthropic and OpenAI: safeguards added as a precaution, without definite evidence of meaningful help (2025)
 
 **Defenses:**
@@ -43,10 +43,10 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - for less: publicity may spread dangerous ideas, and restrictions may slow useful research
 
 **Kinds of work:**
-- biosecurity policy
-- testing how much AI models help
-- building detection tools, vaccines and protective equipment
-- preparing health systems
+- testing: measuring how much AI models help people in biology
+- defense: building detection tools, vaccines and protective equipment
+- preparation: getting health systems and supplies ready
+- policy: rules and funding for screening, safeguards and preparation
 
 %% Not covered here: how safeguards in AI models work ([[Preventing misuse]]); how AI models are tested ([[AI evaluations]]); what to publish about dangers ([[Information hazards]]); speeding up defenses ahead of dangers in general ([[Differential technological development]]); AI's benefits for biology and medicine ([[AI in science]]). %%
 
@@ -76,7 +76,7 @@ Researchers at RAND, a policy research organization, think that AI does lower ba
 
 - [[../Lenses/RAND - A layered defense against AI-enabled biological attacks|A layered defense strategy (RAND)]]
 
-One of those parts is already becoming policy in the United States. This briefing for Congress is from November 2026. Look for who has to follow the new rules on synthetic DNA, and for why a biological design made by AI may turn out to be harmless. "In silico" means done on a computer.
+One of those parts is already becoming policy in the United States. This briefing for Congress is from November 2026. Look for who has to follow the new rules on synthetic DNA, and for why a biological design made by AI doesn't show by itself whether it's useful or dangerous. "In silico" means done on a computer.
 
 - [[../Lenses/Kuiken - US policy on AI and biosecurity|Artificial Intelligence and Biosecurity Issues (Congressional Research Service)]]
 
@@ -84,7 +84,7 @@ Other defenses work after an outbreak has started, whatever caused it. Jeff Kauf
 
 - [[../Lenses/Kaufman - Everyday clean air as pandemic defense|Everyday Clean Air (Effective Altruism Forum)]]
 
-Last, Sania Nishtar looks at vaccines and health systems. She leads Gavi, which helps lower-income countries get vaccines, and she argues for more funding, including for work that Gavi does. Look for the three things that she wants done now, before the next outbreak.
+Last, Sania Nishtar looks at vaccines and health systems. She leads Gavi, which helps lower-income countries get vaccines and depends on donors. Look for the three things that she wants done now, before the next outbreak.
 
 - [[../Lenses/Nishtar - Preparing for outbreaks whatever their cause|Preparing for AI-Enabled Bioweapons (Gavi)]]
 

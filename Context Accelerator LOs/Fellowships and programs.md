@@ -18,9 +18,9 @@ Names say little about programs: a "fellowship" can mean a few hours a week onli
 **Types of program (examples as of December 2026):**
 - introductory courses: the main ideas and debates, in days or weeks (BlueDot Impact)
 - technical bootcamps: a few weeks of intensive training in machine learning (ARENA)
-- part-time research programs: a project with a mentor or project leader, alongside work or study (SPAR, AI Safety Camp)
+- part-time research programs: a project with a mentor or project leader, often online and unpaid (SPAR, AI Safety Camp)
 - full-time research fellowships: months of paid, mentored research (MATS, GovAI); some are run by AI companies
-- policy placements: paid work in government or at a think tank (Horizon in the US, Talos in Europe)
+- placements: paid work in government, at a think tank or in a newsroom (Horizon, Talos, Tarbell)
 - founder programs: help with starting an organization (Constellation's Founders Residency)
 
 **What a program can add:**
@@ -38,7 +38,7 @@ Names say little about programs: a "fellowship" can mean a few hours a week onli
 
 %% Not covered here: which kind of work suits you ([[AI safety career paths]]); first steps outside programs ([[Getting into the field]]); what programs do for the field, and how they can go wrong ([[Field-building]]). %%
 
-%% Why this node, and why these parts: Many learners will consider applying to a program next, and the names tell them little. Level 1 lists the types; this node adds what each is for, whom it fits and how to choose, so that learners can place a program they haven't heard of. The types are grouped by what participants do, not by topic, because that decides whom a program suits. Company fellowships aren't a separate type, since participants do the same thing there as in other full-time fellowships. Policy placements were added to the scope note's types, because without them the list would suggest that every route goes through research; the two examples are in the US and Europe, and a short search found none elsewhere. Examples are kept to one or two per type, since programs come and go, and no question asks for a name. MATS has a core reading because it is one of the best known of the full-time fellowships, and the scope note asks for it to be prominent. What a program can add extends Level 1's three things that people entering the field need, with skills added; it is what learners compare with what they already have. The things to find out are what applicants can check for themselves. How people move between programs, and where they get stuck, is an ability without a list, because the readings cover it and a list would give the answers away. Left out: hackathons (Level 1), career advising (AI safety career paths), pay, deadlines, acceptance rates and cohort sizes, how to write an application, and whether programs work for the field as a whole (Field-building). %%
+%% Why this node, and why these parts: Many learners will consider applying to a program next, and the names tell them little. Level 1 lists the types; this node adds what each is for, whom it fits and how to choose, so that learners can place a program they haven't heard of. The types are grouped by what participants do, not by topic, because that decides whom a program suits. Company fellowships aren't a separate type, since participants do the same thing there as in other full-time fellowships. Placements were added to the scope note's types, because without them the list would suggest that every route goes through research; most of the ones we know are in the US and Europe, so the last card points to programs elsewhere. Examples are kept to one or two per type, since programs come and go, and no question asks for a name. MATS has a core reading because it is one of the best known of the full-time fellowships, and the scope note asks for it to be prominent. What a program can add extends Level 1's three things that people entering the field need, with skills added; it is what learners compare with what they already have. The things to find out are what applicants can check for themselves. How people move between programs, and where they get stuck, is an ability without a list, because the readings cover it and a list would give the answers away. Left out: hackathons (Level 1), career advising (AI safety career paths), pay, deadlines, acceptance rates and cohort sizes, how to write an application, and whether programs work for the field as a whole (Field-building). %%
 
 ## Self-check
 How well do you know the programs that help people start working on AI safety?
@@ -60,7 +60,7 @@ MATS is one of the best-known full-time fellowships. Three of its staff wrote th
 
 - [[../Lenses/Thimmiah - What the MATS fellowship is like and whom it suits|Applying to MATS: What the Program Is Like, and Who It's For (LessWrong)]]
 
-What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what the mentor, the staff and the other fellows each contributed.
+What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. He liked it, and recommends such fellowships. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what the mentor, the staff and the other fellows each contributed.
 
 - [My reflections on doing a research fellowship (EA Forum)](https://forum.effectivealtruism.org/posts/zoT8AxzEnjWruFCgE/my-reflections-on-doing-a-research-fellowship)
 
@@ -75,7 +75,7 @@ What happens after a fellowship? This short page is from The Safety Apprentice, 
 The cards below add another fellow's account and a place to look for programs.
 
 - Going further: [[../Lenses/Reddy - Choosing a project and a mentor in a fellowship|LASR Retrospective and Advice (LessWrong)]]: Kaushik Reddy, a student, wrote this in September 2026 after a technical fellowship in London that he recommends. The lens shows why he thinks fellows shouldn't just pick the most popular project, and how much mentors differ.
-- Going further: [Training programs (AISafety.com)](https://aisafety.com/training): a regularly updated list of courses, bootcamps and fellowships, with dates and deadlines.
+- Going further: [Training programs (AISafety.com)](https://aisafety.com/training): a regularly updated list of courses, bootcamps and fellowships, with places, dates and deadlines. Some programs are online or outside the US and Europe. ILINA, for example, an African-led organization, offered recent graduates a part-time, mostly remote fellowship in 2026, with a scholarship and a track that isn't technical.
 
 ## Tests
 #### Question: Open
@@ -148,24 +148,24 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It's a good step if the first one was part-time and the next is a bigger project with a mentor in the area they want to work in. But it may also mean that there are hardly any jobs for people who have only done fellowships."
 
 #### Question: Open
-id:: 54105aea-8112-43e4-8861-1b5e4a1412f7
-content:: Grace has managed budgets and staff at charities for twelve years, and has completed a course on AI risk. She wants to do the same kind of job at an AI safety organization, but thinks that she must do a research fellowship first. Why might she not need one? And what could she do instead to improve her chances? Answer in two or three sentences.
+id:: 269a6236-4a5e-4cc4-a0ad-ed11ccb23521
+content:: Grace has managed budgets and staff at charities for twelve years, and has completed a short course on AI risk. She wants to do the same kind of job at an AI safety organization, but thinks that she must do a research fellowship first. Why might she not need one? And what might she still lack that such an employer would look for? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why she might not need it, any one of: the job she wants isn't research, and she already has the experience that it needs; such a fellowship is made to train researchers and selects for research ability; it would cost her months, and possibly a job, without adding what employers would ask about; the course may already have given her enough knowledge of the field.
-- 50: What she could do instead, any one of: apply for such jobs now; do some work for an AI safety organization, such as a short contract, part-time help or volunteering; meet people in the field who could later recommend her; look for a program meant for managers or other people who don't do research; deepen her knowledge of the field, for example by reading, discussing or going to events; show in her application how her experience fits such an organization.
+- 50: What she might still lack, any one of: people in the field who know her work and can recommend her; deeper knowledge of the field, such as its organizations, plans and disagreements, than a short course gives; work that she has done for an AI safety organization or on AI risk; a way to show that she cares about the organization's aims.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "She already has the experience for the job, and a fellowship would mostly teach her research. She could offer to help a small AI safety group with its budget, so that people there get to know her work."
+A passing answer could be: "She already has the experience for the job, and a fellowship would mostly teach her research. But perhaps nobody in the field knows her yet, so nobody can say how well she works."
 
 #### Question: Open
-id:: 3198de37-783b-42f0-b374-8504a0f44f45
-content:: Tariq is a software engineer who has just finished an introductory course on AI safety. He has never done research. He plans to apply only to the most selective full-time research fellowships. Why might it help him to do a part-time research program first? And what is one thing that speaks for applying to the full-time ones now anyway? Answer in two or three sentences.
+id:: 0a918f1e-09f2-45b1-a44f-ca00f9cf8bab
+content:: Tariq is a software engineer who has just finished an introductory course on AI safety. He has never done research, and hopes to get into a selective full-time research fellowship. Why might it help him to do a part-time online research program first? And what could the full-time fellowship give him that the part-time program probably couldn't? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why part-time first, any one of: he'd get a first research project, and so work to show; selective fellowships often choose people who already have research results; he'd find out whether he likes research, and is good at it, before he gives up his job; he can do it beside his job; it's usually easier to get in; he'd get a mentor who could recommend him.
-- 50: Why apply now anyway, any one of: applying costs little compared with what he'd gain; people often misjudge their chances, and he may be accepted; his engineering skills may be what some mentors are looking for; he may learn from the application or the tests; he can do both; if he expects very powerful AI soon, he may not want to wait.
+- 50: What the full-time fellowship could add, any one of: pay, so that he can work on research all day; time for a larger or more demanding project; daily contact with other fellows and researchers in the same place, not only his own mentor and team; more support, such as staff who help with plans and problems; a result or a recommendation that counts for more with employers.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "In a part-time program he could find out whether he likes research without quitting his job, and he'd have a project to show. But an application takes only a few hours, and his engineering skills might be enough."
+A passing answer could be: "In a part-time program he could find out whether he likes research without quitting his job, and he'd have a project to show. A full-time fellowship would pay him to do research all day, and he'd meet many more people who work in the field."
 
 #### Question: Open
 id:: 1e3e579e-077c-4b63-acce-662ca7498648

@@ -172,21 +172,21 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "In a team of ten he'd help to decide whom to hire and what to spend money on, and for that he'd need to know what matters for AI safety. It would matter less for an accountant at a large organization."
 
 #### Question: Open
-id:: d4298ff0-d903-4200-b854-7e9243537572
-content:: In interviews, people who hire for AI safety organizations often say that they're short of experienced managers. A junior researcher who loves doing research decides to become a manager for this reason. What speaks for her plan? And what should she find out before she gives up research? Answer in two or three sentences.
+id:: e4dbb030-7160-4749-9fc7-b58896edee2f
+content:: In interviews, people who hire for AI safety organizations often say that they're short of experienced managers. A junior researcher who loves doing research decides to become a manager for this reason. What speaks for her plan? And why might it still be the wrong plan for her, even if the shortage is real? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What speaks for it, any one of: organizations need such people, so she might add more there than as one more researcher; there may be fewer good candidates for these jobs; a good manager can help several researchers do better work; knowing research helps in managing researchers.
-- 50: What she should find out, any one of: whether she likes managing, for example by trying it on a small scale; whether she's good at it; whether organizations would hire her, since they're short of experienced managers and she is junior; how she could get the experience; whether the shortage is likely to last until she's ready; how good she is, or could become, at research, and so what would be lost.
+- 50: Why it might still be wrong for her, any one of: organizations are short of experienced managers, and she is junior, so they may not hire her; she loves research and may not enjoy managing; she may not be good at it; the shortage may be over by the time she has the experience; she may be, or become, so good at research that more would be lost than gained.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "A good manager can help a whole team, and fewer people want that job. But she should first manage a small project to see whether she enjoys it, and ask whether anyone would hire a manager with so little experience."
+A passing answer could be: "A good manager can help a whole team, and fewer people want that job. But the organizations want people with experience, which she doesn't have, and she might miss doing research."
 
 #### Question: Open
-id:: 8cf2cbef-d395-4715-bf8a-bc6d048f1469
-content:: A biologist plans to become a journalist and write about AI. She hopes that her articles will lead her country's government to make better rules for AI. Name one thing that would have to be true for this plan to work. And how could she check it without first spending years on the new career? Answer in two or three sentences.
+id:: dcbf9365-2fa0-489f-8899-8617b776baaf
+content:: A biologist plans to become a journalist and write about AI. She hopes that her articles will lead her country's government to make better rules for AI. Name two different things that would have to be true for this plan to work. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Something that would have to be true, any one of: she can write well enough for people to read her; newspapers or other media want articles on AI and will pay for them; the people who make or influence the rules read such articles, or react to public opinion; articles change what readers think or do; her country's rules make a difference to the risk; she understands AI well enough to get it right.
-- 50: A way to check that same thing fairly soon, for example: write a few articles in her spare time and offer them to editors; ask editors what they look for; ask officials or their advisers what they read and what influences them; look at whether earlier articles led to changes in the rules; take a short course or internship in journalism; ask people who know AI well to check a draft.
+- 50: One thing that would have to be true, any one of: she can write well enough for people to read her; newspapers or other media want articles on AI and will pay for them; the people who make or influence the rules read such articles, or react to public opinion; articles change what readers think or do; her country's rules make a difference to the risk; she understands AI well enough to get it right.
+- 50: A second, different thing from the same list.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The people who write the rules would have to pay attention to articles like hers. She could ask a few officials or their advisers what has changed their minds in the past."
+A passing answer could be: "She would have to find a newspaper that wants articles on AI. And the people who write the rules would have to pay attention to what such articles say."

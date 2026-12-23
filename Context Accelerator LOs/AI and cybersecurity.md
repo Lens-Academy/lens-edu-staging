@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how AI is changing cybersecurity. It helps attackers find weak points in computer systems and use them, with less skill, time and money than before. It also helps defenders find and fix the same weak points. Understand why people disagree about which side will gain more, and why the answer may differ from one kind of system to another. Know roughly what AI could do in this area by December 2026.
+Know how AI is changing cybersecurity. It helps attackers find weak points in computer systems and use them, with less skill, time and money than before. It also helps defenders find and fix the same weak points. Understand why people disagree about which side will gain more, and why the answer may differ from one kind of system to another. Know what tests and reports had shown by December 2026.
 
 Banks, hospitals and power grids run on software, and nearly all software has flaws. News about AI and hacking is often alarming, and some people dismiss it as hype. If you know the basics, you can judge what a new test result or attack means, and see what kinds of work could lower the risk.
 
@@ -12,7 +12,7 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 - Given one of the **ways AI helps attackers** or the **ways AI helps defenders**, say in a sentence or two what it changes.
 - When asked, give one reason to expect attackers to gain more from AI, and one reason to expect defenders to.
 - Given a kind of computer system, say whether AI is likely to make it safer or less safe, and why.
-- Given a claim or test result about AI and hacking, say what it shows and what it leaves open, using **what AI could do** where it helps.
+- Given one of the findings in **the evidence by December 2026**, or a similar test result, say what it suggests and what it leaves open.
 - Given a description of an attack, say whether people directed it or an AI system started it on its own.
 - Given one of the **kinds of work**, say in a sentence or two how it could reduce the risk.
 
@@ -27,13 +27,14 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 - writing new software with fewer flaws
 - sorting through large amounts of data for signs of an attack
 
-**What AI could do (as of December 2026):**
-- find serious flaws in widely used, well-tested software
-- break into a well-secured practice network that nobody was watching, in UK government tests
-- speed up familiar kinds of attack, more than create new ones
-- find weaknesses in some encryption, though with no immediate, widespread threat yet, according to US security agencies
+**The evidence by December 2026:**
+- Mozilla, using Anthropic's model: AI found hundreds of flaws in its well-tested web browser (April 2026)
+- Google's security researchers: attackers mostly use AI to speed up familiar kinds of attack (November 2026)
+- UK AI Security Institute, a government body: AI broke into a well-secured practice network that nobody was watching (December 2026)
+- US security agencies: AI has found weaknesses in some encryption, but no immediate, widespread threat (December 2026)
 
 **Kinds of work:**
+- testing: measuring what new models can do before they're released
 - security at AI companies: protecting their models, and keeping AI agents within limits
 - defense: building tools and services that find and fix flaws
 - testing: measuring what new models can do before they're released
@@ -41,7 +42,7 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 
 %% Not covered here: the July 2026 break-in by OpenAI's agents ([[Hugging Face hack]]); protecting AI models from theft ([[Securing model weights]]); an AI getting out of its developer's control ([[Self-exfiltration]]); safeguards in models ([[Preventing misuse]]); whether a technology favors attack or defense, in general ([[Differential technological development]]); the habit of asking how things could fail ([[Security mindset]]). %%
 
-%% Why this node, and why these parts: Hacking is the danger from AI that is most in the news, and several earlier nodes name it and leave the explanation to this one. The two lists of what AI changes stand side by side because the same abilities serve both sides, and learners need that to follow the disagreement. The reasons for expecting attackers or defenders to gain more aren't a list: they come from the readings, one by someone on each side, and a list would give the answers away. Judging by kind of system is there because it explains much of the disagreement: systems that can be updated quickly are better placed than systems that can't. What AI could do is short and dated, says who tested or said it where that matters, and includes two items that temper the news. People-directed attacks and attacks that an AI starts get one ability, because the response differs and learners mix them up; what a misaligned AI would want is left to earlier nodes. Prompt injection is one item. The kinds of work close the node, as the scope note asks, without organizations or job openings. Nothing here says how an attack is done: no techniques, tools or targets, in the lists, questions, marking or readings. Left out: the Hugging Face hack (one mention in a reading), scores and model names, which date within months, cyberwar between states (Military AI), and crime statistics. %%
+%% Why this node, and why these parts: Hacking is the danger from AI that is most in the news, and several earlier nodes name it and leave the explanation to this one. The two lists of what AI changes stand side by side because the same abilities serve both sides, and learners need that to follow the disagreement. The reasons for expecting attackers or defenders to gain more aren't a list: they come from the readings, one by someone on each side, and a list would give the answers away. Judging by kind of system is there because it explains much of the disagreement: systems that can be updated quickly are better placed than systems that can't. The evidence list has the same name and form as in the other risk-area nodes: who found something, what, and when. Two of its items temper the news. People-directed attacks and attacks that an AI starts get one ability, because the response differs and learners mix them up; what a misaligned AI would want is left to earlier nodes. Prompt injection is one item. The kinds of work close the node, as the scope note asks, without organizations or job openings. Nothing here says how an attack is done: no techniques, tools or targets, in the lists, questions, marking or readings. Left out: the Hugging Face hack (one mention in a reading), scores and model names, which date within months, cyberwar between states (Military AI), and crime statistics. %%
 
 ## Self-check
 How well could you explain what AI changes for people who attack computer systems and people who defend them?
@@ -75,7 +76,7 @@ The readings so far are mostly about attacks that people direct. Aaron Gertler a
 
 - [[../Lenses/Gertler and Hausdorff - When the attacker is the AI itself|AI security: when the attacker is the AI itself (80,000 Hours)]]
 
-Last, a test that was reported in December 2026. The UK's AI Security Institute had OpenAI models try to break into a practice network. Peter Haigh works at the NCSC, which helped with the test, and says what the result means. Look for what he says that it doesn't show.
+Last, a test that was reported in December 2026. The UK's AI Security Institute, a government body that tests AI models, had OpenAI models try to break into a practice network. Peter Haigh works at the NCSC, which helped with the test, and says what the result means. Look for what he says that it doesn't show.
 
 - [[../Lenses/Haigh - What the UK's hacking tests of AI show|A major step change in AI's offensive cyber capability demands a response (NCSC)]]
 
