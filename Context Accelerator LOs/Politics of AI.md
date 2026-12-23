@@ -1,0 +1,203 @@
+---
+id: 65c5f0d8-b27e-4b8a-885b-3dad6e20f978
+priority: medium
+courses:
+  - "[[../courses/user-facing/Context Accelerator]]"
+---
+Know how AI fits into party politics as of late 2026, mainly in the US: what leaders of each party propose, what divides each party, and where Republicans and Democrats want similar things. Know which issues make AI matter to voters and politicians, and who spends money to influence AI policy, and for what. Have an idea of how the politics differs in some other places.
+
+Rules about AI risk have to pass through politics, and so far a person's party often doesn't tell you what they think about AI. Knowing where people stand, and why, helps you follow news about AI laws and talk about AI risk with people whose politics differ from yours.
+
+**What you'll be able to do:**
+- When asked, say in a few sentences how the main **proposals by US party leaders** differ, and name something that both parties want.
+- Given one of the **divisions within the US parties**, say in two or three sentences what each side wants and why.
+- Given one of the **issues that draw attention to AI**, say in a sentence or two why it matters to voters or politicians.
+- Given one of the **groups that try to influence US policy**, say in a sentence or two what it asks for and how it tries to get it.
+- When asked, give an example of how party politics on AI looks outside the US.
+
+**Proposals by US party leaders (2026):**
+- Republicans: one national standard that overrides many state AI laws
+- Republicans: existing agencies and voluntary commitments by companies, not a new AI regulator
+- Democrats: government review of the most powerful models before release
+- Democrats: a right for communities to reject data centers, and no tax breaks for them
+- both: protecting children, training workers and staying ahead of China
+
+**Divisions within the US parties:**
+- Republicans: whether to override state AI laws
+- Republicans: whether to require safety measures, such as a way to shut AI down
+- Democrats: whether to pause data center construction nationwide
+- Democrats: whether to override some state laws in exchange for federal rules
+
+**Issues that draw attention to AI:**
+- data centers: electricity bills, water, noise and land
+- jobs that AI might replace
+- children's safety
+- competition with China
+- the power of a few large companies
+- catastrophic risk, such as AI escaping human control
+
+**Groups that try to influence US policy:**
+- AI companies: lobby lawmakers directly, including for national rules that override some state laws
+- Leading the Future: campaign groups for a single national framework, funded by investors and OpenAI's president
+- Public First: campaign groups for stronger safeguards, funded by Anthropic and others
+- unions, civil liberties groups and AI safety groups: lobby too, often against overriding state laws
+
+**Examples from outside the US (2026):**
+- European Union: the largest groups on the left and right voted together to delay some AI rules
+- United Kingdom: lawmakers from several parties want superintelligence banned; the Labour government opposes their bill
+- South Korea: every party in parliament made promises about AI in local elections
+
+%% Not covered here: what US measures do once they are made ([[US AI policy]]); what polls say ([[Public opinion on AI]]); whether talk of AI risk serves AI companies ([[AI risk as hype]]). %%
+
+%% Why this node, and why these parts: Learners who want to do anything about AI policy, or just follow it, need to know where the parties stand, and many expect AI to divide them as other issues do. The proposals come from each side's own document from 2026, in the same number of items, with one item for what they share. The divisions are given two for each party, each as a question that people in the party disagree about. "Republicans" in the proposals means the White House and House Republican leaders, who endorsed the White House's framework; "Democrats" means the House Democratic leadership. The issues are listed because AI reaches politics through them more than through catastrophic risk; polls are left to Public opinion on AI. The groups get the same form: what they want and who pays. AI companies are one item without names, because OpenAI, Google and Anthropic have each proposed that federal law override some state laws, on different terms; the notes have the details. Amounts are in the story path, on the same measure for both sides, and aren't tested. The two campaign networks are named because news stories name them. Countries outside the US are examples, since most of the politics that affects the leading developers is American. Left out: names of politicians, who won which race and whether the money worked, forecasts about the next Congress, presidential candidates, the use of AI in campaigns, federal purchasing and the dispute between the government and Anthropic, and China, where one party rules and the politics is of another kind (China's AI policy). %%
+
+## Self-check
+How well do you know where US political parties and interest groups stand on AI?
+- I could explain each party's position and its internal divisions so that people in both would accept my account, and say who funds which side. → mastered
+- I know roughly what each party's leaders want, but not much about divisions within the parties or the groups that try to influence them. → check
+- I've seen news about politicians and AI, but I couldn't say how the parties' positions differ. → prime
+- I haven't followed the politics of AI. → learn
+
+## Requires
+
+## Helpful first
+
+## Lenses
+In the November 2026 elections, Democrats won control of both chambers of Congress from January 2027. The president, Donald Trump, is a Republican. The first reading, by two Newsweek reporters, is from just before the elections. They scored every member of Congress on AI, from 1 (skeptic) to 5 (booster). Look for where the parties agree and where they don't. "Smith" is a pollster. Two weeks after the House vote on electricity costs, the bill failed in the Senate: Republicans supported it, and most Democrats said it was too weak.
+
+- [[../Lenses/Mills and Rouhandeh - Where the parties agree and split on AI|How AI upended politics and left lawmakers scrambling to pick a side (Newsweek)]]
+
+Next, read what each side proposes in its own words. These are parts of the White House's recommendations to Congress from March 2026, which Republican leaders in the House endorsed. To "preempt" state laws is to override them.
+
+- [[../Lenses/White House - AI proposals to Congress (communities, innovation and state laws)|A National Policy Framework for Artificial Intelligence (White House)]]
+
+House Democrats published their framework in December 2026. These parts cover safety and data centers. As you read, compare how each document deals with powerful AI models, with data centers and with the states.
+
+- [[../Lenses/House Democrats - AI Bill of Rights (safety and data centers)|AI Bill of Rights (House Democrats)]]
+
+This CNBC article from July 2026 explains what the two largest campaign networks on AI want. They work through political action committees (PACs), which collect money and spend it on elections. Look for what the two agree on, and what they don't.
+
+- [[../Lenses/Wilkins - What AI campaign groups want|What AI companies want for the millions they're spending on elections (CNBC)]]
+
+By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about $16 million more. OpenAI says that its president's gift of $25 million, made with his wife, was personal. Anthropic, which has now given $40 million, says that its money can't be used to influence elections.
+
+Last, an example from Europe: a news report on the European Parliament's vote in June 2026 to delay some of the EU's AI rules. Renew is a group of liberal parties, and the EPP is the main center-right group. The largest center-left group and most Greens voted for the delay too. Most of the Left group voted against it, and most members to the right of the EPP abstained.
+
+- [[../Lenses/Soares J - European Parliament vote to delay AI rules|EU hits pause on key AI rules (EU Perspectives)]]
+
+The cards below show divisions within each US party, an alliance across parties, and a debate in the UK.
+
+- Going further: [[../Lenses/Chow - Republicans split over state AI laws|How Trump's Bid to Crush State AI Laws Splits His Own Party (TIME)]]: on the president's December 2025 order against state AI laws, his reasons for it, and conservatives who object. Most of the people quoted are against the order.
+- Going further: [[../Lenses/Mollenkamp - Democrats split over compromise on AI rules|Rush to regulate AI divides Democrats in Congress (Roll Call)]]: on Democrats who disagree about overriding state laws for three years as part of a deal with Republicans, from June 2026. The last paragraph is about Senator Bernie Sanders.
+- Going further: [[../Lenses/Safriet - Bannon and Sanders against AI companies|The AI Bogeyman Brings Steve Bannon and Bernie Sanders Together (National Review)]]: a conservative magazine reports on a former adviser to President Trump and a left-wing senator who both want AI companies regulated, from September 2026.
+- Going further: [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]: the case for the bill, and why the government and a Conservative lawmaker oppose it, from September 2026.
+
+## Tests
+#### Question: Open
+id:: 580d2d44-27f1-4339-be6a-a5a894841363
+level:: basic
+content:: As of late 2026, how do the main proposals on AI by Republican and Democratic leaders in the US differ? And why doesn't knowing a politician's party tell you everything about their view of AI?
+example-answer:: Republican leaders want one national standard that overrides many state AI laws, and they don't want a new AI regulator. Democratic leaders want the government to review the most powerful models before release, and they want communities to be able to reject data centers. But each party is divided: some Republicans want to keep state laws, for example, and Democrats disagree about pausing data center construction. The parties also agree on some things, such as protecting children.
+assessment-instructions:: Target mental model: Republican leaders (the White House and House Republican leaders) favor a light, single national standard that overrides many state AI laws, no new AI regulator, voluntary commitments by companies, and faster building of data centers. Democratic leaders favor binding federal rules, such as government review of the most powerful models before release, and more limits on data centers. Party isn't a full guide, because each party is divided and the parties overlap on some questions. A correct answer gives at least one real difference between the leaders' proposals, and says that there are divisions within a party or agreement between the parties. Names, dates and further details aren't needed. Don't reward or penalize a view on which party is right.
+Facts: these are the White House's recommendations of March 2026, endorsed by House Republican leaders, and the House Democrats' framework of December 2026.
+
+#### Question: Choice
+id:: 10186fad-c540-4466-9f08-14b3d14b2997
+content:: In 2026, on which of these questions did Republicans and Democrats in the US Congress differ most?
+options::
+- [x] How much to support the building of data centers
+- How seriously to take safety risks from AI
+- How important it is to stay ahead of China
+- How worried to be about AI's effects on jobs
+shuffle:: true
+
+#### Question: Open
+id:: 692af45f-711c-4936-bca7-9f18b154ea0c
+content:: A Republican and a Democrat in the US Congress both want stricter rules for large AI companies. They agree on the rules, but not on why these are needed. Give one reason that would fit concerns common among Republicans, and one that would fit concerns common among Democrats. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A reason that fits concerns common among Republicans, any one of: a small elite gaining power over ordinary people's lives; harm to children or families; companies censoring or shaping what people can say; loss of jobs in working-class communities; states' right to protect their residents; threats to national security, including from China; large projects forced on local communities.
+- 50: A reason that fits concerns common among Democrats, any one of: wealth and power concentrated in a few companies or their owners; workers losing jobs or bargaining power; discrimination or civil rights; privacy; harm to children; effects on electricity bills, water or the environment; dangers to public safety from systems that nobody checks.
+
+Many concerns are common in both parties, so the same concern can count for either side if the answer gives two different reasons. Doesn't count: a reason that mocks a party or that its members wouldn't recognize as theirs.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The Republican might worry that a small tech elite is gaining control over how families live. The Democrat might worry about workers losing their jobs while a few owners get richer."
+
+#### Question: Open
+id:: 4b4a0baa-0462-4dd9-b443-96d6b2dedc4c
+content:: In the US, a Republican governor opposes a Republican president's effort to override state AI laws. In Congress, a Democrat supports a bill that would override some state AI laws for three years, although most leading Democrats oppose it. Give one reason that the governor could have, and one that the Democrat could have. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A reason for the governor, any one of: states should be free to make their own laws, a principle many conservatives hold; the state needs to protect its residents, such as children or consumers, while there's no federal law; distrust of large tech companies; voters in the state want the protections; one national approach may not suit the state.
+- 50: A reason for the Democrat, any one of: the bill also brings federal safety rules, which would cover the whole country; a compromise is the only way to get enough votes to pass anything; the override is limited in time or covers only some laws; one set of rules is clearer for companies, or helps US companies compete; the most powerful AI crosses state lines, so it's better dealt with nationally.
+
+Don't reward or penalize a view on whether state laws should be overridden.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The governor may think that states have the right to protect their own residents. The Democrat may accept the override because the bill would also create safety rules for the whole country."
+
+#### Question: Open
+id:: b5964805-e44b-459c-b914-1699fff6267f
+content:: In the 2026 US elections, AI data centers were a bigger campaign issue than the danger of AI escaping human control. Give one reason why data centers would get more attention from voters. Then give one way in which this attention could help, or get in the way of, someone who wants rules against AI escaping control. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why data centers get more attention, any one of: people can see them, and they affect particular places; they can affect electricity bills, water, noise or land now; local officials can approve or reject them, so voters can do something about them; they stand in for wider worries about AI or large companies; losing control of AI is harder to picture, less certain or seems far off.
+- 50: One way it could help or get in the way, any one of: help, because politicians pay more attention to AI in general, or because people worried about data centers may support other AI rules or join a wider alliance; help, because fewer data centers could slow AI development; get in the way, because lawmakers may think that they have dealt with AI once they act on data centers; get in the way, because time, votes and bargaining go to electricity costs and not to safety; get in the way, because the issue divides the parties more than safety does.
+
+Don't reward or penalize a view on whether data centers should be built.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "A data center can raise your electricity bill or use land near your home, while AI escaping control is hard to imagine. The attention could make politicians feel that they've dealt with AI once they've passed a law about electricity costs."
+
+#### Question: Open
+id:: 0446b170-a23b-4244-8065-0acc931dbfd7
+content:: Two networks of campaign groups spent tens of millions of dollars on the 2026 US elections. One, funded by technology investors and an AI executive, wants a single national framework for AI. The other, funded by an AI company and other donors, wants stronger safeguards for AI. Both say that they accept some regulation. What do they mainly disagree about? And describe a federal law that both might accept. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What they disagree about, any one of: whether federal law should override state AI laws, or what federal rules would have to contain before it does; how strict the rules should be, for example how much companies must report or how large the penalties are.
+- 50: A law that both might accept: one that sets a single national standard and overrides some or all state laws on the same subject, and also contains real safety rules. Also accept a law on a subject on which they agree, such as protecting children online.
+
+Facts: a leader of the first network, Leading the Future, has said that it wants a broad national framework, and that it isn't against state laws; it supported New York's final AI safety law, but not an earlier, stricter version. A leader of the second, Public First, has said that overriding state laws would be acceptable if the federal approach is comprehensive.
+Don't reward or penalize a view on which network is right, or on its donors' motives.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They disagree about whether federal law should replace state AI laws, and on what terms. Both might accept a national law that replaces the state laws but includes serious safety requirements."
+
+#### Question: Open
+id:: 44f600f2-1035-4768-bdcf-ee5327c52f09
+content:: In 2026, campaign groups on both sides of the debate about AI rules paid for ads in races for the US Congress. A newspaper reviewed 95 of these ads and found that only seven mentioned AI or an AI company. Give one likely reason why the groups left AI out. And what could a voter who sees such an ad fail to learn? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: A likely reason, any one of: the aim of an ad is to get a candidate elected or defeated, and other issues, such as the cost of living, move more votes; few voters choose a candidate because of AI policy; being linked to AI money or AI companies could hurt the candidate; the groups don't want to draw attention to their own interest in the race.
+- 50: What the voter could fail to learn, any one of: that the ad was paid for with money from people or companies with an interest in AI rules; what the candidate thinks about AI; why the group supports or opposes the candidate; that AI policy is at stake in the race.
+
+The review was by the New York Times, published around 1 October 2026, and covered groups for lighter and for stronger AI rules.
+Don't reward or penalize a view on whether such ads should be allowed.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Most voters care more about prices or crime than about AI rules, so ads on those subjects work better. A voter may never find out that the ad was paid for by people who want to influence AI policy."
+
+#### Question: Open
+id:: fcb02c28-ddbd-4457-b70a-bd19eb5815f3
+content:: Someone says: "AI companies all want the same thing from the US government: no rules." How far is this right for the largest AI developers, as of late 2026? Name one thing about it that is wrong, and one thing that several of them have asked for that would limit some rules. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What is wrong, any one of: some have asked for federal rules, such as safety tests or reporting for the most powerful models; they don't all want the same thing, for example on how strict rules should be or on particular state laws; some have supported state safety laws; people and companies in the industry have funded campaign groups on different sides.
+- 50: What several have asked for that would limit some rules, any one of: federal law that overrides some or all state AI laws; narrow limits on when the government can block a model; rules lighter than those that critics or some lawmakers want.
+
+Facts: in March 2025, OpenAI and Google each asked the federal government to override state AI laws. In June 2026, Anthropic said that Congress shouldn't block state laws without a rigorous federal law; in October 2026, a draft bill that it had been circulating was published, which would override some state safety laws and let the government block a model only in narrow cases. After criticism, Anthropic said that it would revise parts of it. OpenAI has asked Congress for federal safety requirements.
+The answer needn't name a company. Don't reward or penalize a view on whether the companies are sincere.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It's wrong that they want no rules: some have asked Congress for safety requirements for the most powerful models. But several have also asked for a federal law that would override state AI laws."
+
+#### Question: Choice
+id:: a6997fa3-6e49-40b7-831f-177e73491183
+content:: From January 2027, Democrats have a majority in both chambers of the US Congress, and the president is a Republican. Suppose that Congress passes an AI safety bill and the president vetoes it. What would it take for the bill to become law?
+options::
+- [x] Votes from many Republicans in both chambers
+- Another majority vote in both chambers
+- A ruling by the Supreme Court that the bill is valid
+- Approval of the bill by most of the states
+shuffle:: true
+
+#### Question: Open
+id:: 7e6417ae-9a27-47ab-a7d4-e4e8f8474489
+content:: In 2026, more than 70 members of the UK Parliament, from several parties, backed a bill to ban superintelligence. The government, led by the party of the bill's own sponsor, opposed it. How can support from several parties help such a bill? And why might it not be enough? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How it can help, any one of: the issue is less likely to be seen as belonging to one party, so more lawmakers can support it; the law or idea is more likely to survive a change of government; it draws attention and puts pressure on the government to respond; it shows that people with different politics share the concern.
+- 50: Why it might not be enough, any one of: the governing party usually has the most votes and controls which bills get time; the supporters are still a minority of all lawmakers; members of the governing party usually vote with their leaders; supporters may agree on the aim but not on the details; the government may think that the measure is wrong, or that a ban in one country does little; other issues matter more to the government or voters.
+
+Facts: the UK Parliament has about 650 members in the House of Commons alone. The government said that it didn't consider the bill the right approach, but was exploring other targeted measures.
+Don't reward or penalize a view on whether superintelligence should be banned.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "If several parties support it, nobody can dismiss it as one party's idea. But the government has most of the votes in Parliament, so the bill is unlikely to pass if the government is against it."
