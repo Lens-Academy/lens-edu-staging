@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what polls find about how people see AI as of late 2026: what people in the US say about its effects, its speed and its regulation, how much it matters to them next to other issues, and how views differ between parties and countries. Know what to check before you rely on a poll result.
+Know what polls find, as of late 2026, about how people see AI: what people in the US say about its effects, its speed and its regulation, how much it matters to them compared with other issues, and how views differ between parties and countries. Know what to check before you rely on a poll result.
 
-People on different sides of the debate about AI policy quote polls to show that the public agrees with them. Knowing the main findings, and how much they depend on what was asked, helps you judge such claims and describe public opinion accurately yourself.
+People on different sides of the debate about AI policy quote polls to show that the public agrees with them. To judge such claims, and to describe public opinion accurately yourself, you need to know the main findings and how much they depend on what was asked.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how people in the US see AI, according to polls.
