@@ -32,8 +32,7 @@ The claim often comes up in the news and in conversations about AI, and people w
 **Points of disagreement:**
 - who warns: mostly people tied to AI companies, or also many with nothing to gain
 - what the warnings rest on: speculation, or good arguments and early evidence
-- what warnings do for companies: attract investors, or invite regulation and public fear
-- why companies ask for rules: to suit themselves, or to reduce a danger
+- what warnings bring companies: investors and rules that suit them, or strict rules and public fear
 - why companies that warn keep building: disbelief in their own warnings, or fear of less careful rivals
 - how to judge companies' warnings: only with outside proof, or by their arguments, like anyone's
 
