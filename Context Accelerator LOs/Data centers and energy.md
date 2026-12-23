@@ -4,24 +4,24 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how large AI data centers are getting, why the supply of power does so much to decide where they're built, and how they get that power. Know what is known about their effects on electricity prices, water, emissions and the places around them, and which of these effects are mainly local. Know why people support or oppose new ones near them.
+Know how large AI data centers are getting, why their location depends so much on the supply of power, and how they get that power. Know what the evidence says about their effects on electricity prices, water, emissions and the places around them, and which of these effects are mainly local. Know why people support or oppose new data centers near where they live.
 
-Data centers are where the computing power behind AI physically sits, and plans for new ones are debated in many towns. They also matter for AI safety: the largest ones are hard to hide, so outsiders can see where large amounts of computing power are being built. Some proposals for limiting AI development, or for checking that limits are kept, rely on that.
+The computers that AI runs on are housed in data centers, and plans for new ones are debated in many towns. Data centers also matter for AI safety: the largest ones are hard to hide, so outsiders can see where large amounts of computing power are being built. Some proposals for limiting AI development, or for checking that limits are kept, rely on that.
 
 **What you'll be able to do:**
 - When asked, compare the power used by the largest AI data centers with something familiar, and say roughly what share of the world's electricity all data centers use (as of late 2026).
-- When asked, say in a sentence or two why power does more than distance from users to decide where the largest AI data centers are built.
+- When asked, say in a sentence or two why the supply of power matters more than distance from users when companies decide where to build the largest AI data centers.
 - Given one of the **sources of power**, say in a sentence or two why a developer might choose it, and name a drawback.
 - Given one of the **effects of data centers**, say in two or three sentences what is known about it, and whether it's felt mainly nearby, across a region, or worldwide.
 - When asked, give two reasons that people have for supporting a new data center near them, and two for opposing it.
 
 **Scale, as of late 2026:**
-- the largest sites: just over 1 gigawatt for the computers alone; Seattle uses about 1 on average
-- all data centers, used for AI or not: about 1.5% of the world's electricity and 5% of US electricity
+- the largest sites: just over 1 gigawatt each for the computers alone; Seattle uses about 1 gigawatt on average
+- all data centers, including those not used for AI: about 1.5% of the world's electricity and 5% of US electricity
 
 **Sources of power:**
-- the electricity grid: no plant to build, but connecting a large site can take years
-- gas turbines on site: quicker, but they emit carbon dioxide and air pollutants
+- the electricity grid: no power plant to build, but connecting a large site can take years
+- gas turbines on site: quicker to set up, but they emit carbon dioxide and air pollutants
 - solar and wind: low emissions, but output varies
 - nuclear: steady, with low emissions, but new plants take many years
 
@@ -29,7 +29,7 @@ Data centers are where the computing power behind AI physically sits, and plans 
 - electricity prices: can rise or fall across a region, depending on spare supply and who pays for upgrades
 - water: a small share of national use, but can strain local supplies, above all in dry places
 - emissions: under 1% of the world's carbon dioxide, and expected to grow
-- noise and air pollution: for neighbors of some sites, from cooling equipment, generators and gas turbines
+- noise and air pollution: affect neighbors of some sites, and come from cooling equipment, generators and gas turbines
 - jobs and taxes: few permanent local jobs for the money invested, but sometimes large tax payments
 
 %% Not covered here: what a data center is ([[Compute]]); governing AI through chips and data centers ([[Compute governance]]); where the chips come from ([[AI chip supply chain]]); spending on data centers ([[Economics of frontier AI]]); elections and party politics over data centers ([[Politics of AI]]). %%
@@ -38,7 +38,7 @@ Data centers are where the computing power behind AI physically sits, and plans 
 
 ## Self-check
 How well do you know how AI data centers are powered and what effects they have on the places around them?
-- I could explain to people on either side of a dispute over a planned data center what is known about its effects, and where the evidence is unclear. → mastered
+- If people disagreed about a planned data center, I could explain to either side what is known about its effects, and where the evidence is unclear. → mastered
 - I know why they need so much power and some of the effects, but not which effects are mainly local or why people disagree. → check
 - I've seen news about data centers using a lot of power or water, but I couldn't say how much or why it matters. → prime
 - I've never looked into it. → learn

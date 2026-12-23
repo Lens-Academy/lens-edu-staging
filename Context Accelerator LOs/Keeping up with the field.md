@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know where AI safety is discussed, from online forums and papers to newsletters and podcasts, and what each kind of source is good for. Know how to follow the field in a limited amount of time, and how to judge how far you can rely on what you read.
+Know where AI safety is discussed, from online forums and papers to newsletters and podcasts, and what each kind of source is good for. Know how to follow the field in a limited amount of time, and how to decide how far to rely on what you read.
 
 Much of the discussion is in forum posts, blog posts and preprints, which often haven't been peer-reviewed. New ideas appear there quickly, but readers have to do more of the checking themselves.
 
@@ -12,7 +12,7 @@ Much of the discussion is in forum posts, blog posts and preprints, which often 
 - When asked, say in two or three sentences what the **forums** are for and how they differ.
 - Given something that a person wants to find out, say which of the **forums** or **other sources** suits it, and why.
 - When asked, describe in two or three sentences a way to follow the field in a limited amount of time.
-- Given a claim in a post, thread, newsletter or preprint, say what checking it has had, and which of the **checks before relying on a claim** you would make.
+- Given a claim in a post, thread, newsletter or preprint, say what kind of checking the claim has been through, and which of the **checks before relying on a claim** you would make.
 
 **Forums:**
 - LessWrong: AI, reasoning and many other topics; home of the rationalist community

@@ -6,12 +6,12 @@ courses:
 ---
 Know the main kinds of work that people do with the aim of reducing risks from AI: technical research, governance and policy, activism and advocacy, communication, and field-building. Know what each one tries to change and how that is meant to reduce risk, and understand the most common doubts about each.
 
-"AI safety work" can mean things as different as testing a model in a lab and organizing a protest. Knowing the kinds helps you see what a project or organization is trying to do, and what people disagree about when they discuss where money and effort should go.
+"AI safety work" can mean things as different as testing a model in a lab and organizing a protest. Once you can tell the kinds apart, it's easier to see what a project or organization is trying to do, and what people disagree about when they discuss where money and effort should go.
 
 **What you'll be able to do:**
 - Given a project, say which of the **kinds of safety work** it is, or which ones it combines.
 - Given one of the **kinds of safety work**, or a project, say in a sentence or two how the people doing it expect it to reduce risk from AI.
-- Given a project, name one thing that would have to be true for it to help.
+- Given a project, name one thing that would have to be true for the project to reduce risk.
 - Given one of the **common doubts**, say in a sentence or two why people have it.
 - When asked, give an example of one kind of safety work depending on another.
 
@@ -23,11 +23,11 @@ Know the main kinds of work that people do with the aim of reducing risks from A
 - field-building: training, connecting and funding people, to change who works on AI risk
 
 **Common doubts:**
-- technical research: it may speed up AI progress, or not work on more powerful AI
+- technical research: it may speed up AI progress, or its methods may not work on more powerful AI
 - governance and policy: rules may be weak or outdated, or burden careful developers for little gain
 - activism and advocacy: campaigns may turn people against the cause, or back the wrong measures
 - communication: messages may oversimplify, sound like false alarms or change nothing
-- field-building: newcomers may end up speeding up AI, or find no one to guide them
+- field-building: newcomers may end up speeding up AI progress, or find no one to guide them
 
 %% Not covered here: which problem each kind of technical research addresses ([[Safety research agendas]]); activism in detail ([[AI safety activism]]); growing the field in detail ([[Field-building]]). %%
 
@@ -37,7 +37,7 @@ Know the main kinds of work that people do with the aim of reducing risks from A
 How well do you know the different kinds of work that people do to reduce risks from AI?
 - For almost any project, I could say what kind of work it is, how it's meant to help, what that depends on and where it might fail. → mastered
 - I know the main kinds, but I couldn't always say how each is meant to help or what doubts people have about it. → check
-- I know that there's more to it than technical research, but I couldn't describe the other kinds. → prime
+- I know that AI safety work is more than technical research, but I couldn't describe the other kinds. → prime
 - I've never thought about what kinds of work there are. → learn
 
 ## Requires
@@ -45,7 +45,7 @@ How well do you know the different kinds of work that people do to reduce risks 
 ## Helpful first
 
 ## Lenses
-These four examples show how different the work can be, and how each project is meant to help. Brenton Mayer works at 80,000 Hours, a career-advice group focused mainly on AI risk, which runs the YouTube channel in the second example. He wrote the post to argue that AI safety work has clear plans for making a difference, so he covers what each project has achieved or could achieve, and not the doubts about it. As you read, decide which kind of work each example is; some combine two.
+These four examples show how different the work can be, and how each project is meant to help. Brenton Mayer wrote the post to argue that AI safety work has clear plans for making a difference, so he doesn't go into doubts about the projects. He works at 80,000 Hours, a career-advice group focused mainly on AI risk, which runs the YouTube channel in the second example. As you read, decide which kind of work each example is. Some combine two kinds.
 
 - [[../Lenses/Mayer - Four theories of change in AI safety|Theories of change in AI safety: four examples (EA Forum)]]
 
@@ -53,11 +53,11 @@ Governance and policy work includes several different jobs. In these two short e
 
 - [[../Lenses/Clarke - From governance research to policy|The longtermist AI governance landscape: from research to policy (EA Forum)]]
 
-Field-building works on AI risk through other people. These two sections of a career guide by Aaron Gertler, also for 80,000 Hours, cover what field-builders do and how their work can go wrong. He counts public communication as field-building, while the list above keeps them apart.
+Field-builders work on AI risk by helping other people to work on it. These two sections of a career guide by Aaron Gertler, also for 80,000 Hours, cover what field-builders do and how their work can go wrong. He counts public communication as field-building, while the list above keeps them apart.
 
 - [[../Lenses/Gertler - What field-builders do and how it can backfire|AI safety fieldbuilding (80,000 Hours)]]
 
-Last, two parts of another 80,000 Hours career guide, by Matt Beard, on advocacy. Look for how the four kinds of job differ, and for how advocacy can harm its own cause.
+Last, read two parts of another 80,000 Hours career guide, this one by Matt Beard on advocacy. Look for how the four kinds of job that he describes differ, and for how advocacy can harm its own cause.
 
 - [[../Lenses/Beard - What advocates do and how advocacy can backfire|AI safety advocacy (80,000 Hours)]]
 

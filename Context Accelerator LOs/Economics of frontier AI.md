@@ -12,14 +12,14 @@ How fast AI gets more capable depends partly on how much money goes into it, so 
 - When asked, say roughly how spending on AI compares with the revenue that AI brings in, and where the rest of the money comes from.
 - When asked, explain in two or three sentences how an AI company can earn more from its models than it costs to run them, and still lose money.
 - Given one of the **sources of money**, say in a sentence or two what happens to the people or companies that provide the money if AI earns less than expected.
-- When asked, give a reason why wide use of AI at work might not show up in figures on productivity, and say why productivity matters for whether the spending pays off.
-- Given one of the **arguments about whether the spending will pay off**, explain it in a sentence or two as the people who make it would.
+- When asked, give a reason why many people could be using AI at work without it showing up in productivity figures, and say why productivity matters for whether the spending pays off.
+- Given one of the **arguments about whether the spending will pay off**, explain it in a sentence or two, the way that people who make this argument would.
 - When asked, name two ways a crash in AI investment could affect risks from AI, and say why it wouldn't settle whether AI is dangerous.
 
 **Spending and revenue (2026, in US dollars):**
 - capital spending by four large technology companies, much of it on AI chips and data centers: hundreds of billions
-- revenue from generative AI worldwide: several times less, by outside estimates
-- OpenAI and Anthropic: revenue of tens of billions each, and higher costs, above all for computing power
+- revenue from generative AI worldwide: several times less than that, by outside estimates
+- OpenAI and Anthropic: revenue of tens of billions each, and costs above their revenue, mostly for computing power
 
 **Sources of money:**
 - large technology companies' profits from their other businesses
@@ -39,7 +39,7 @@ How fast AI gets more capable depends partly on how much money goes into it, so 
 
 ## Self-check
 How well do you know where the money for frontier AI comes from, what it's spent on, and why people disagree about whether it will pay off?
-- I could take someone through the rough sums, who would lose money if AI disappointed, both sides of the bubble debate, and what a crash would mean for AI risk. → mastered
+- I could explain roughly how much is spent and earned, who would lose money if AI disappointed, both sides of the bubble debate, and what a crash would mean for AI risk. → mastered
 - I know that spending is far ahead of revenue, but not much about who pays or what each side of the debate says. → check
 - I've heard that huge sums are being spent and that some people call it a bubble, but little more. → prime
 - I haven't followed this at all. → learn
@@ -49,19 +49,19 @@ How well do you know where the money for frontier AI comes from, what it's spent
 ## Helpful first
 
 ## Lenses
-Start with the size of the spending. These parts of a September 2026 article by David Rotman, of MIT Technology Review, compare it with what AI earns, and look at borrowing and at how fast chips go out of date. Rotman thinks that AI is in a bubble. "Hyperscalers" are companies that run very large data centers, such as Microsoft, Amazon and Google.
+Start with the size of the spending. In these parts of a September 2026 article, David Rotman of MIT Technology Review compares it with what AI earns. Look for what he says about borrowing, and about how fast chips go out of date. Rotman thinks that AI is in a bubble. "Hyperscalers" are companies that run very large data centers, such as Microsoft, Amazon and Google.
 
 - [[../Lenses/Rotman - How much is spent on AI data centers and who pays|What's at stake in AI's trillion-dollar gamble (MIT Technology Review)]]
 
-Next, the companies that develop the models. In January 2026, researchers at Epoch AI estimated what OpenAI earned and spent on GPT-5, its main model in late 2025. The lens shows their findings, and why they think that AI companies could well become profitable. Look for the difference between the cost of running a model and the cost of developing one. Epoch AI has commercial relationships with several AI companies, including OpenAI and Anthropic.
+Next, the companies that develop the models. In January 2026, researchers at Epoch AI estimated what OpenAI earned and spent on GPT-5, its main model in late 2025. Look for the difference between the cost of running a model and the cost of developing one, and for why they think that AI companies could well become profitable. Epoch AI has commercial relationships with several AI companies, including OpenAI and Anthropic.
 
 - [[../Lenses/Sevilla - Can AI companies become profitable (summary and outlook)|Can AI companies become profitable? (Epoch AI)]]
 
-How fast is revenue growing? In August 2026, Josh You and Lynette Bye, also of Epoch AI, looked at the two companies' figures, some of them from news reports. Look for why they think that AI could become a very large industry even if models stopped improving. A "run rate" is recent revenue turned into a yearly figure.
+How fast is revenue growing? In August 2026, Josh You and Lynette Bye, also of Epoch AI, looked at figures for OpenAI and Anthropic, some of them from news reports. Look for why they think that AI could become a very large industry even if models stopped improving. A "run rate" is recent revenue turned into a yearly figure.
 
 - [[../Lenses/You and Bye - How fast AI companies' revenue is growing|An update on AI's most important number (Epoch AI)]]
 
-Who uses all this? Four economists asked US workers whether they use AI in their jobs, and for which tasks. "Adoption" here means the share who use it.
+Who uses all this? Four economists asked US workers whether they use AI in their jobs, and for which tasks. "Adoption" here means the share of people who use AI.
 
 - [[../Lenses/Bick - Who uses AI at work and for what|What Work Does Generative AI Do? (Federal Reserve Bank of St. Louis)]]
 

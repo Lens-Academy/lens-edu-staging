@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know who pays for AI safety work, how concentrated the money is, and how it compares with what is spent on building AI. Know how grants work: what kinds there are, and how the people who give them decide. Understand how the source of money can affect which work gets done and how independent it is.
+Know who pays for AI safety work, how concentrated the money is, and how it compares with what is spent on building AI. Know how grants work: what kinds there are, and how the people who give them decide. Understand how the source of money can affect which work gets done and how independent that work is.
 
-Many AI safety organizations and researchers depend on grants, so decisions by funders affect who works in the field and on what. Knowing how this works gives you useful context when you read about an AI safety organization, or see in a report who paid for the work.
+Many AI safety organizations and researchers depend on grants, so decisions by funders affect who works in the field and on what. This is useful context when you read about an AI safety organization, or see in a report who paid for the work.
 
 **What you'll be able to do:**
 - When asked, name the main **kinds of funder**, and say how concentrated the philanthropic money is.
 - When asked, say roughly how philanthropic money for AI safety compares with spending on building AI.
-- Given one of the **kinds of grant**, say in a sentence or two how it works, and why a funder or grantee might prefer it.
-- When asked, say in two or three sentences how grantmakers find and choose projects, and why some fund projects that may well fail.
+- Given one of the **kinds of grant**, say in a sentence or two how it works, and why a funder, or whoever gets the money, might prefer it.
+- When asked, say in two or three sentences how grantmakers find and choose projects, and why some grantmakers fund projects that may well fail.
 - Given one of the **ways the source of money can matter**, or a case that shows it, say in two or three sentences how the effect comes about.
 
 **Kinds of funder:**
@@ -33,9 +33,9 @@ Many AI safety organizations and researchers depend on grants, so decisions by f
 
 **Ways the source of money can matter:**
 - a large funder's priorities affect which work and which views get support
-- an organization with one main funder is exposed if that funder changes course
-- AI companies' money pays for outside research, and raises questions about its independence
-- several large funders give organizations alternatives, but are harder to coordinate
+- an organization with one main funder is at risk if that funder changes its plans
+- money from AI companies pays for outside research, and raises questions about how independent that research is
+- having several large funders gives organizations alternatives, but coordinating the funders is harder
 
 %% Not covered here: the movement that several large funders have ties to, and the debate about their influence on AI policy ([[Effective altruism]]); what companies spend on building AI ([[Economics of frontier AI]]); applying for grants as a way into the field (AI safety career paths, Module 6). %%
 
@@ -43,7 +43,7 @@ Many AI safety organizations and researchers depend on grants, so decisions by f
 
 ## Self-check
 How well do you know who funds AI safety work, how grants work and why the source of the money can matter?
-- I could explain to someone new to it who the funders are, how they choose projects, and what follows from where the money comes from, with examples of my own. → mastered
+- I could explain to a newcomer who the funders are, how they choose projects, and how the source of the money can matter, with examples of my own. → mastered
 - I know who the main kinds of funder are, but not much about how grants are made or how the source of money can matter. → check
 - I know that some AI safety work is paid for by grants, but not who gives them. → prime
 - I've never thought about who pays for it. → learn
@@ -53,19 +53,19 @@ How well do you know who funds AI safety work, how grants work and why the sourc
 ## Helpful first
 
 ## Lenses
-Start with how grants get made. Aaron Gertler wrote this guide in 2026 for 80,000 Hours, a career-advice group. Its main funder is Coefficient Giving, where he used to work. The lens shows what grantmakers do, and two difficulties of the job. Good Ventures, mentioned near the end, is the foundation that provides most of Coefficient Giving's money.
+Start with how grants get made. Aaron Gertler wrote this guide in 2026 for 80,000 Hours, a career-advice group whose main funder is Coefficient Giving, where he used to work. The lens shows what grantmakers do, and two difficulties of the job. Good Ventures, mentioned near the end, is the foundation that provides most of Coefficient Giving's money.
 
 - [[../Lenses/Gertler - What AI safety grantmakers do|Grantmaking for AI safety: what grantmakers do (80,000 Hours)]]
 
-Why would anyone fund a project that may well fail? This is how Coefficient Giving explains its own approach, and what it looks for in a project.
+Why would anyone fund a project that may well fail? Here Coefficient Giving explains its own approach, and what it looks for in a project.
 
 - [[../Lenses/Coefficient Giving - Hits-based giving (idea and principles)|Hits-Based Giving (Coefficient Giving)]]
 
-Next, does it matter if one funder is much larger than the rest? Jack Lewars argues for having several large funders, and also goes through the arguments against. He advises donors and manages a fund, and says in the full post that this gives him a conflict of interest. GiveWell, which he also mentions, funds global health charities. A "monopsony" is a market with only one buyer; here, one funder.
+Next, does it matter if one funder is much larger than the rest? Jack Lewars argues for having several large funders, and also goes through the arguments against. He advises donors and manages a fund, which he says gives him a conflict of interest. GiveWell, which he mentions, funds global health charities. A "monopsony" is a market with only one buyer, or here, only one funder.
 
 - [[../Lenses/Lewars - One dominant funder or several|Two Coefficient Givings beat one twice as big (LessWrong)]]
 
-The last stop is about money linked to an AI company. Jeff Kaufman works on detecting pandemics early at SecureBio, a nonprofit with a separate division that tests AI models. Here he discusses his team's grant from the OpenAI Foundation, the nonprofit that controls OpenAI. Look for what he worries it could change.
+The last stop is about money linked to an AI company. Jeff Kaufman works on detecting pandemics early at SecureBio, a nonprofit with a separate division that tests AI models. Here he discusses his team's grant from the OpenAI Foundation, the nonprofit that controls OpenAI. Look for what he worries the grant could change.
 
 - [[../Lenses/Kaufman - Taking OpenAI Foundation funding|Thoughts on Taking OpenAI Foundation Funding (LessWrong)]]
 
