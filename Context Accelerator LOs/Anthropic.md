@@ -24,7 +24,6 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 
 **What the Responsible Scaling Policy says (as of December 2026):**
 - models with more dangerous capabilities need stronger safeguards
-- since February 2026: it no longer promises to pause whenever required safeguards aren't in place
 - it promises to delay a model not yet shown safe enough, but only in some situations
 
 **Main safety news about Anthropic:**
@@ -77,11 +76,7 @@ Dario Amodei is Anthropic's CEO and one of its founders, and this excerpt gives 
 
 - [[../Lenses/Amodei - We must pace the frontier, part 2 (Race to the Top)|We Must Pace the Frontier, Part 2 (Dario Amodei)]]
 
-Last, a short news report on the steps that Amodei announced in the same essay.
-
-- [[../Lenses/CNN - Anthropic is pausing the release of advanced AI models|Anthropic is pausing the release of advanced AI models to improve safety (CNN)]]
-
-The cards cover the policy change and the other main safety news of 2026, what going public could mean for the company, and its reasons for doing safety research on the most capable models.
+The cards cover the policy change and the other main safety news of 2026.
 
 - Going further: [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]: a news report on the February 2026 change, with an Anthropic co-founder's reasons and an outside expert's view. TIME's owner runs Salesforce, which has invested in Anthropic, and TIME has a business agreement with OpenAI.
 - Going further: [[../Lenses/Anthropic - When AI builds itself (What should we do)|When AI builds itself: What should we do? (Anthropic)]]: the June 2026 statement in the company's own words, with what it thinks a pause would need and why it doubts that one developer pausing alone would achieve much.
@@ -142,16 +137,6 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Most of the board is chosen by a trust whose members have no money in the company, so the investors can't take over the board. And the founders have a special share with over half of the votes, so they can outvote the investors."
-
-#### Question: Choice
-id:: 799102b3-6f9a-48a0-9bf8-8ebdd4543915
-content:: In June 2026 Anthropic published a statement about slowing down or pausing the development of frontier AI. What did it say that it would probably do?
-options::
-- [x] Slow or pause if other leading developers verifiably did the same
-- Slow or pause first, to set an example for other leading developers
-- Slow or pause once a law required it of all leading developers
-- Keep its pace, so that less careful developers didn't take the lead
-shuffle:: true
 
 #### Question: Open
 id:: a39b7051-34ee-47fd-a462-5484c0ffc008

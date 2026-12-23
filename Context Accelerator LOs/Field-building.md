@@ -16,14 +16,6 @@ You've already met field-building, since this course is an example of it. Knowin
 - Given one of the **ways field-building can go wrong**, say in a sentence or two how it could happen.
 - When asked, say why it's hard to tell how much a field-building program has achieved.
 
-**What field-builders do:**
-- run courses that introduce people to AI risk and the field
-- run fellowships, in which people do a project with an experienced mentor
-- support groups at universities, in cities or in professions
-- organize events and shared offices where people in the field meet
-- give career advice, or money to change careers
-- help people start new organizations
-
 **Kinds of people in short supply (according to interviews and posts by people in the field, 2025–2026):**
 - senior researchers who can guide and manage others
 - experienced managers and heads of operations
@@ -102,16 +94,6 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "If ten people become good researchers because of her program, they can do much more than she could alone. But if they would all have become researchers anyway, the field only loses her own work."
-
-#### Question: Open
-id:: a9982886-2dcc-4ac5-8211-3b9788f7e1b3
-content:: In 2026 many AI safety fellowships turned away more than nine in ten applicants. In the same year, AI safety organizations said that they struggled to fill jobs. Give two reasons why both can be true. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: One reason, any one of: most applicants are at the start of their careers, while organizations look for experienced people; applicants mostly want to do research, while some of the empty jobs are in management, operations, policy or running programs; there are too few experienced people to guide newcomers, so programs and organizations can't take more of them; organizations are very cautious, and leave a job empty when they aren't sure of a candidate; the way applicants are selected misses capable people, or people from other fields don't know how to show what they can do; some jobs need rare combinations, such as knowledge of both AI and government.
-- 50: A second, different reason from the same list.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Most applicants are young and want to do research, but many of the empty jobs are for experienced managers. And there aren't enough senior people to train the young ones."
 
 #### Question: Choice
 id:: 10b1b2ea-b9bf-4a72-9507-4ff2fc6ebd87

@@ -128,16 +128,6 @@ If the answer is correct by a route this element doesn't list, give it full mark
 A passing answer could be: "The national total says little about one place. If the town's supply is small or already short, one large user can take a big part of it."
 
 #### Question: Choice
-id:: e699be1f-85fd-41c3-b0c8-d558badf1e2d
-content:: To save water, a developer changes its plans for a data center from a cooling system that evaporates water to one that uses almost none. What is the usual cost of this change?
-options::
-- [x] The site uses more electricity
-- The chips do fewer calculations per second
-- The site releases more hot water into rivers
-- The building has to be closer to a power plant
-shuffle:: true
-
-#### Question: Choice
 id:: 5af378f2-7e58-46cd-a0a0-fbb10d3a1778
 content:: As of 2026, roughly what share of the world's electricity do all data centers use, including those that aren't used for AI?
 options::
