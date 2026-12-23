@@ -12,7 +12,7 @@ China and the US are home to nearly all the leading AI developers, so most plans
 - When asked, say in two or three sentences how China regulates AI, and what its binding rules mostly cover.
 - Given a description of a Chinese AI measure, say whether it is a binding rule, guidance or a draft, and whether companies have to follow it.
 - Given one of the **government's stated aims**, say in a sentence or two what the government wants and why.
-- When asked, say in two or three sentences what China has done about risks such as losing control of AI, and what its binding rules mostly leave out.
+- When asked, say in two or three sentences what China has done about risks such as losing control of AI, and how its binding rules for the most capable models differ from those in the EU and California.
 
 **How China governs AI (as of 23 December 2026):**
 - binding rules: mostly on public services and content, with checks on what chatbots say before launch
@@ -28,7 +28,7 @@ China and the US are home to nearly all the leading AI developers, so most plans
 
 %% Not covered here: the Chinese companies and what they do about safety ([[Chinese AI developers]]); chips, talent and the comparison with the US ([[US–China AI competition]]); whether China would slow down ([[China and slowing down]]); China-led and UN bodies in detail ([[International AI governance]]); China's counterpart to the AI safety institutes ([[AI safety institutes]]). %%
 
-%% Why this node, and why these parts: We're including this node because China is one of the two countries where nearly all the leading developers are based, and people often say either that it ignores AI risk or that it already controls AI tightly. Both are partly wrong, and the facts are easy to state. The first list says what is binding, what is guidance and what is a draft, because news reports often leave this out, and what the binding rules don't cover, because that matters most for AI risk. The aims are the government's own, from official texts, worded as it would put them. Giving safety as much weight as development is a stated aim; some outside researchers say that development comes first in practice. We kept only what someone working on AI safety would miss, so we left out the separate rules on recommendation feeds, labels for AI-generated content and companion chatbots; the draft export controls, the call for incident reporting, support for open models and the objection to US chip controls (in the readings); the goal of leading the world in AI by 2030 (US–China AI competition); the filing categories, agencies and penalties, which are trivia here; numbers of registered models; the May 2026 guidance on AI agents and the planned mandatory standard, which a reading covers; ethics review rules; military AI (Module 6); state use of AI in policing, which is about how a government uses AI and not how it governs developers; and DeepSeek's December 2026 policy, which is a company's (Chinese AI developers). %%
+%% Why this node, and why these parts: We're including this node because China is one of the two countries where nearly all the leading developers are based, and people often say either that it ignores AI risk or that it already controls AI tightly. Both are partly wrong, and the facts are easy to state. The first list says what is binding, what is guidance and what is a draft, because news reports often leave this out, and what the binding rules don't cover, because that matters most for AI risk. US AI policy and EU AI Act start with a list of the same form, and one ability and question here ask for the comparison. The aims are the government's own, from official texts, worded as it would put them. Giving safety as much weight as development is a stated aim; some outside researchers say that development comes first in practice. We kept only what someone working on AI safety would miss, so we left out the separate rules on recommendation feeds, labels for AI-generated content and companion chatbots; the draft export controls, the call for incident reporting, support for open models and the objection to US chip controls (in the readings); the goal of leading the world in AI by 2030 (US–China AI competition); the filing categories, agencies and penalties, which are trivia here; numbers of registered models; the May 2026 guidance on AI agents and the planned mandatory standard, which a reading covers; ethics review rules; military AI (Module 6); state use of AI in policing, which is about how a government uses AI and not how it governs developers; and DeepSeek's December 2026 policy, which is a company's (Chinese AI developers). %%
 
 ## Self-check
 How well do you know what China's government requires of AI companies, and what it says about AI?
@@ -83,16 +83,17 @@ assessment-instructions:: Target mental model: China's binding AI rules mostly c
 Facts: As of 23 December 2026 China had no general AI law. A draft was on the agenda of its legislature's session of 28–31 December, and its text hadn't been published.
 
 #### Question: Open
-id:: 81ba9835-8111-49b9-9760-72957ab4ba94
-content:: A Chinese chatbot has passed the government's check and is open to the public. Name one thing about the chatbot that the check probably looked at closely, and one risk from it that might still not have been tested. Answer in two or three sentences.
+id:: 16d0e7fb-d7a6-4c76-ba79-79083b54ad2f
+content:: The EU makes companies that develop the most capable AI models assess and reduce the models' most serious risks. California makes such companies publish a safety plan and follow it. As of December 2026, how do China's binding rules for the most capable models differ from these? And what does China's government check before a chatbot opens to the public that the EU and California don't? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Something that the check looks at, any one of: whether it produces content that Chinese law bans, including political content; whether it refuses questions that it should refuse, or answers ones that it should answer; discriminatory content; use of banned keywords; whether its training data was lawful, or respect for intellectual property and personal information.
-- 50: A risk that might not have been tested, any one of: help with cyberattacks; help with biological, chemical or other weapons; the model acting on its own, deceiving people or escaping human control; abilities added in a later update, since updates don't need a new registration; what happens when it is used as an agent; its use inside the company.
+- 50: How China's rules differ, any one of: China has few or no binding duties to test for or reduce the dangerous abilities of the most capable models; its documents on such risks are guidance, which companies don't have to follow; its binding rules depend on whether a service is offered to the public, not on how capable the model is; a general AI law was only a draft.
+- 50: What China's government checks, any one of: what the chatbot says, including on politics; whether it produces content that Chinese law bans; whether it refuses the questions that it should refuse. Also accept that a public chatbot has to be checked and registered before launch at all, since the EU and California don't require approval before release.
 
-Facts: Researchers who have studied the system say that testing focuses on content and not on dangerous abilities (Safe AI Forum and Institute for Law & AI, 2026).
-Don't reward or penalize a view on whether the check is a good one.
+Doesn't count: that China has no AI rules, or that it has no interest in these risks.
+Facts: Researchers who have studied the Chinese system say that testing focuses on content and not on dangerous abilities (Safe AI Forum and Institute for Law & AI, 2026).
+Don't reward or penalize a view on which rules are better.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It was probably tested on whether it says anything illegal, including about politics. It might not have been tested on whether it could help someone carry out a cyberattack."
+A passing answer could be: "China mostly has guidance on the dangers of the most capable models, so companies don't have to test for them. But its government checks what a chatbot says, including about politics, before the public can use it."
 
 #### Question: Choice
 id:: 9ab90bea-37e5-4b38-b2b9-1cbe7e5da0f3

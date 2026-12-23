@@ -9,38 +9,32 @@ Know what the EU AI Act is: the European Union's main law on AI, which also appl
 The Act is one of the few laws in force that set safety duties for developers of the most capable models. Its parts cover different things and start at different times. If you know which part a news story is about, you can tell whether it concerns those models.
 
 **What you'll be able to do:**
+- When asked, say in two or three sentences how the EU regulates AI, and why the Act has rules for general-purpose models and not only for uses of AI.
 - Given a use of AI, say which of the **levels of risk** it probably falls under, and what that means for the company offering it.
-- When asked, say in a sentence or two why the Act has separate rules for general-purpose AI models.
-- Given one of the **duties for model developers**, say in a sentence or two what the developer has to do and what the duty is for.
-- When asked, say what the EU's code of practice for general-purpose models is, and what a developer that doesn't sign it still has to do.
-- When asked, say in two or three sentences who enforces the rules for model developers, what that body can do, and whether developers need its permission to release a model.
-- Given one of the **parts of the Act**, say whether it applies as of December 2026.
+- When asked, say in two or three sentences what the Act requires of **developers of the most capable models**, and whether they need permission to release a model.
+- Given a news story about the Act, say which part of it the story concerns, whether companies have to follow that part, and whether it applies as of December 2026.
+- When asked, say in a sentence or two who enforces the rules for model developers, and what that body can do.
 - When asked, give one reason to think that the Act covers models used only inside a company, and one reason to think that it doesn't.
-- When asked, give the main reason that supporters offer for the Act's rules on models, and the main reason that companies critical of them offer for lighter ones.
+
+**How the EU governs AI (as of 23 December 2026):**
+- the Act's stated aims: protect health, safety and rights, and support innovation
+- rules for uses of AI: depend on the level of risk; those for high-risk uses are postponed to 2027 and 2028
+- rules for general-purpose models: apply since August 2025, enforceable since August 2026
+- guidance: a voluntary code of practice on how to follow the rules for models
 
 **Levels of risk for uses of AI:**
-- banned, such as reading employees' emotions at work (except for medical or safety reasons)
-- high-risk: could seriously affect health, safety or rights, such as hiring; allowed under strict rules
-- transparency risk: people must be told, for example, that they're talking to a chatbot
+- banned, such as reading employees' emotions at work, with few exceptions
+- high-risk, such as hiring: allowed under strict rules
+- transparency risk, such as chatbots: people must be told that it's AI
 - minimal risk, such as spam filters: no specific rules
 
-**Duties for model developers:**
-- all general-purpose models: document the model, and inform companies that build on it (with exceptions for open-source models)
-- all general-purpose models: follow EU copyright law, and publish a summary of the training data
-- models with systemic risk: notify the European Commission
-- models with systemic risk: test the model, and assess and reduce its risks
-- models with systemic risk: report serious incidents
-- models with systemic risk: protect the model against theft and attacks
-
-**Parts of the Act (as of December 2026):**
-- bans: apply since February 2025; a newer ban, on AI that makes sexual images of people without consent, since December 2026
-- rules for general-purpose models: apply since August 2025, enforceable since August 2026 (models released before August 2025 have until August 2027)
-- transparency rules: apply since August 2026
-- high-risk rules: postponed in 2026, to December 2027 for most uses and August 2028 for AI built into products
+**What the Act requires of developers of the most capable models:**
+- tell the European Commission about the model
+- test the model, and assess and reduce its risks
 
 %% Not covered here: the kinds of legal tool in general and the case for and against each ([[Regulatory proposals]]); US rules ([[US AI policy]]); China's rules ([[China's AI policy]]); how use inside a company bears on risk ([[Internal deployment]]); what government testing bodies do ([[AI safety institutes]]); agreements between countries ([[International AI governance]]). %%
 
-%% Why this node, and why these parts: We're including this node because the Act is one of the few laws in force that bind developers of the most capable models, it reaches developers outside the EU, and it comes up whenever people discuss regulating frontier AI. Most of the weight is on the rules for general-purpose models, since these bear on the most capable systems; the levels of risk get one short list, because they are what most people have heard of and are easily mistaken for the whole Act. The duties are listed with whom they apply to, because the step from "all general-purpose models" to "models with systemic risk" is the main thing to understand about them. The list of parts exists because the 2026 postponement of the high-risk rules is easily read as a postponement of the whole Act. The powers of the EU AI Office are in an ability and not a list, since AI safety institutes covers them in part. That the Act has no approval step before release is in because people often assume that it works like a license. The dispute over internal use is one ability, since it matters for frontier AI and the law's text leaves room for it. The disagreement about the Act itself is one ability, with each side's own reason, because learners meet it in the news, but the node is about what the Act does. We left out article numbers, the size of fines and the computing threshold for systemic risk, which are details to look up; which companies have signed the code of practice, which isn't needed to understand it (a reading mentions it); the first enforcement steps, which change month by month (in the readings and the notes); and the Act's rules for high-risk uses in detail, which have little to do with frontier models. %%
+%% Why this node, and why these parts: We're including this node because the Act is one of the few laws in force that bind developers of the most capable models, it reaches developers outside the EU, and it comes up whenever people discuss regulating frontier AI. The first list has the same form as the first lists in US AI policy and China's AI policy (stated aims, what is binding, what isn't, what is still to come), so that learners can compare the three. It gives dates by part, because the 2026 postponement of the high-risk rules is easily read as a postponement of the whole Act. Most of the weight is on the rules for general-purpose models, since these bear on the most capable systems; the levels of risk get one short list, because they are what most people have heard of and are easily mistaken for the whole Act. The duties listed are those for the most capable models, which matter most for AI risk. The powers of the EU AI Office are in an ability and not a list, since AI safety institutes covers them in part. That the Act has no approval step before release is in because people often assume that it works like a license. The dispute over internal use is one ability, since it matters for frontier AI and the law's text leaves room for it. We kept only what someone working on AI safety would miss, so we left out the duties for all general-purpose models (documentation, copyright, a summary of the training data), the ban of December 2026 on sexual images made without consent, and the debate over whether the rules should be lighter, which are all in the readings. We also left out article numbers, the size of fines and the computing threshold for systemic risk, which are details to look up; which companies have signed the code of practice, which isn't needed to understand it (a reading mentions it); the first enforcement steps, which change month by month (in the readings and the notes); and the Act's rules for high-risk uses in detail, which have little to do with frontier models. %%
 
 ## Self-check
 How well do you know what the EU AI Act requires, above all of companies that develop the most capable AI models?
