@@ -4,45 +4,42 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the claim that talk of AI risk is hype: that warnings about dangerous AI serve the companies that build it, for example by making their products seem powerful or by winning them rules that suit them. Know why people make the claim, why others doubt it, and what AI companies have said and lobbied for. Understand the difference between three questions: whether companies gain from talk of AI risk, whether the people who warn are sincere, and whether the risk is real.
+Know the claim that talk of AI risk is hype: that warnings of an AI catastrophe are exaggerated and serve the companies that build AI, for example by making their products seem powerful or by winning them rules that suit them. Know why people make the claim, why others doubt it, and what AI companies have said and lobbied for. Understand the difference between three questions: whether companies gain from talk of AI risk, whether the people who warn are sincere, and whether the risk is real.
 
-The claim often comes up in the news and in conversations about AI, and people with very different politics make it. Much of what the public hears about AI comes from the companies that build it, so it helps to know what they could gain from talking about risk, and which questions that helps to answer.
+The claim often comes up in the news and in conversations about AI, and people with very different politics make it. Much of what the public hears about AI comes from the companies that build it, so it helps to know what they could gain from talking about risk, and when that matters for judging what they say.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences the claim that talk of AI risk is hype, in a way that someone who makes it would accept.
 - Given one of the **ways companies could gain**, explain in a sentence or two how talk of AI risk could lead to it.
 - Given something that an AI company has said or lobbied for, say how someone who makes the claim and someone who doubts it could each explain it.
 - Given one of the **points of disagreement**, say in a sentence or two what each side thinks.
-- Given a piece of evidence, say which of the **three separate questions** it helps to answer.
+- Given a piece of evidence, say whether it bears on what companies gain, on whether the people who warn are sincere, or on whether the risk is real.
 
 **Ways companies could gain from talk of AI risk:**
 - attention and investment: a product that could threaten humanity sounds powerful
-- influence on rules: companies that warn can help shape rules that burden smaller rivals
+- influence on rules: companies that warn can help write rules that burden smaller rivals
 - trust: a company that warns can seem like the careful one
 - distraction: talk of future disasters can draw attention from harms happening now
 
 **What AI companies have said and lobbied for:**
 - 2023: the heads of OpenAI, Google DeepMind and Anthropic signed a statement on extinction risk
-- 2023: OpenAI's head asked US senators to require licenses for the most powerful AI
+- 2023: OpenAI's head asked US senators to consider licenses for the most powerful AI
 - 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got parts of it changed
-- 2025: OpenAI and Google asked the US government to override some state AI laws
-- 2026: Anthropic told investors about concerns that AI could pose "existential risks to humanity"
-- 2026: Nvidia's head said there was no chance of AI wiping out humanity by 2030
+- 2025–2026: OpenAI and Google, and later Anthropic, proposed overriding some state AI laws
+- 2026: Anthropic warned investors that AI could pose "existential risks to humanity"
+- 2026: Nvidia's head said there was no chance of AI ending the world by 2030
 
 **Points of disagreement:**
-- where warnings come from: mostly companies, or also many people with nothing to gain
+- who warns: mostly people tied to AI companies, or also many with nothing to gain
+- what the warnings rest on: speculation, or good arguments and early evidence
 - what warnings do for companies: attract investors, or invite regulation and public fear
 - why companies ask for rules: to suit themselves, or to reduce a danger
-- what companies' interests show: that their warnings need outside proof, or little about the risk itself
-
-**Three separate questions:**
-- whether companies gain: look at investment, sales and lobbying
-- whether someone who warns is sincere: look at their past words and actions
-- whether the risk is real: look at the arguments and evidence about AI itself
+- why companies that warn keep building: disbelief in their own warnings, or fear of less careful rivals
+- how to judge companies' warnings: only with outside proof, or by their arguments, like anyone's
 
 %% Not covered here: whether current AI is overhyped ([[AI capabilities skepticism]]); whether attention to future risks distracts from present harms ([[Present harms vs. x-risk]]); lobbying and election spending in detail ([[Politics of AI]]). %%
 
-%% Why this node, and why these parts: The claim is one of the most common responses to AI risk, so learners need to know what the people who make it mean, what they point to, and what others say. The course is made by people in AI safety, and the node was drafted by an AI model made by Anthropic, one of the companies that the claim is about, so the claim comes first and is given in the terms of people who make it, and each disagreement is one item with both sides. The list of what companies have said and lobbied for has items that fit the claim, items that don't, and items that both sides explain in their own way; it treats all companies by the same standard and says nothing about their motives. The three questions are there because evidence about one is often used to answer another, by people on both sides: "they profit, so it isn't real", and "serious scientists are worried, so companies aren't profiting". Company interests do matter for the third question when only the company can check a claim, which is why the last point of disagreement and one question are about that. "Distraction" is one line because Present harms vs. x-risk covers it. We left out the claim that AI risk is an ideology (Effective altruism, Rationalist community), claims about individuals' motives, and election spending (Politics of AI). %%
+%% Why this node, and why these parts: The claim is one of the most common responses to AI risk, so learners need to know what the people who make it mean, what they point to, and what others say. The course is made by people in AI safety, and the node was drafted by an AI model made by Anthropic, one of the companies that the claim is about, so the claim comes first and is given in the terms of people who make it, and each disagreement is one item with both sides. The list of what companies have said and lobbied for has items that fit the claim, items that don't, and items that both sides explain in their own way; it treats all companies by the same standard and says nothing about their motives. The proposals to override state laws are one item because all three companies made one; they differed in what they wanted instead (OpenAI a voluntary framework, Google a national framework, Anthropic federal safety rules). The outcome text names three questions because evidence about one is often used to answer another, by people on both sides: "they profit, so it isn't real", and "serious scientists are worried, so companies aren't profiting". Company interests do matter for the third question when only the company can check a claim, which is why the last point of disagreement and one question are about that. "What the warnings rest on" is one line because other nodes cover the arguments, but it is a main reason why people make the claim. "Distraction" is one line because Present harms vs. x-risk covers it. We left out the claim that AI risk is an ideology (Effective altruism, Rationalist community), claims about individuals' motives, and election spending (Politics of AI). %%
 
 ## Self-check
 How well do you know the claim that talk of AI risk is hype that serves AI companies?
@@ -56,15 +53,15 @@ How well do you know the claim that talk of AI risk is hype that serves AI compa
 ## Helpful first
 
 ## Lenses
-Start with the claim, as people who make it put it. This is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity, in September 2026. The lens shows the parts about companies. Look for how warnings could help a company with investors and with rules.
+Start with the claim, as people who make it put it. This is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity, in September 2026. The lens shows the parts about companies and a short part about evidence. Boyan Milanov, one of the people quoted, is a researcher at the AI Now Institute, which studies the power of tech companies. Look for how warnings could help a company with investors and with rules, and for why these critics doubt the warnings themselves.
 
 - [[../Lenses/Goudarzi - Why critics say AI companies gain from doom talk|How the bad science of AI doomerism is good for big business (Bulletin of the Atomic Scientists)]]
 
-Garrison Lovely, a journalist who takes AI risk seriously, doubts the claim. He looks at what the heads of large tech companies say in public, and at what they want from governments. He wrote this in December 2024. Since then, the heads of OpenAI and Anthropic have warned about AI and called for slowing it down.
+Garrison Lovely, a journalist who takes AI risk seriously, doubts the claim. He looks at what the heads of large tech companies say in public, and at what they want from governments. He wrote this in December 2024, when he saw company heads playing down the danger. In September 2026, the heads of OpenAI and Anthropic called for slowing AI down, so consider which of his points still hold.
 
 - [[../Lenses/Lovely - What tech executives say about AI risk|Is the AI doomsday narrative the product of a Big Tech conspiracy? (Garrison Lovely)]]
 
-Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. Notice which questions he says his evidence can't answer.
+Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. He wrote this in October 2026, before Anthropic's prospectus was public, so he relies on news reports about it. Notice which questions he says his evidence can't answer.
 
 - [[../Lenses/Chalmers - Can AI doom be a form of hype|Can AI doom be a form of hype? (Global Policy Journal)]]
 
