@@ -67,11 +67,11 @@ Research managers help researchers do their work. Two people who have done this 
 
 - [[../Lenses/MATS - What research managers do|Writing about my job: research manager (EA Forum)]]
 
-Next, security. This is part of a guide by 80,000 Hours, a career-advice group that encourages people to work on AI risk. Look for which is easier to learn on the job: security or AI.
+Next, security. This is part of a guide by 80,000 Hours, a career-advice group focused mainly on AI risk. Look for which is easier to learn on the job: security or AI.
 
 - [[../Lenses/Gertler and Hausdorff - What AI security work is like|AI security: what the work is like and who it suits (80,000 Hours)]]
 
-Charbel-Raphaël co-founded CeSIA, a French AI safety organization, and works with officials in Europe. He prefers what he calls the "insider game", and says so. Look for what he does in meetings, and what kind of person might like this work. The "Overton window" and similar terms can be skipped.
+Charbel-Raphaël co-founded CeSIA, a French AI safety organization, and works with officials in Europe. He prefers what he calls the "insider game", and says so. Look for what he does in meetings, and what kind of person might like this work. By "Swiss cheese" he means several safeguards stacked together, each with holes.
 
 - [[../Lenses/Charbel-Raphaël - What insider policy work is like|The invisible side of AI governance: what insider policy work is like (LessWrong)]]
 
