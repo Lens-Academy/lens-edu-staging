@@ -60,7 +60,7 @@ What happens when the numbers are rough guesses? The blogger titotal explains a 
 
 - [[../Lenses/titotal - The optimiser's curse explained simply|The best cause will disappoint you: the optimiser's curse explained simply (titotal)]]
 
-If a choice turns out badly, was it a bad choice? Annie Duke played poker professionally and writes about decision-making. In this part of a 2017 interview, she would gladly take a bet on a coin that pays her $2 if she's right and costs her $1 if she's wrong. Look for what losing ten times in a row would tell her about that decision, and for when results do tell you something. Her last example is a risky play that lost a football final.
+If a choice turns out badly, was it a bad choice? Annie Duke played poker professionally and writes about decision-making. In this part of a 2017 interview, she says she'd gladly bet on a coin flip that pays her $2 if she's right and costs her $1 if she's wrong. Look for what losing ten times in a row would tell her about that decision, and for when results do tell you something. Her last example is a risky play that lost a football final.
 
 - [[../Lenses/Duke - Judging a decision by its result|The Resulting Fallacy Is Ruining Your Decisions (Nautilus)]]
 

@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know why many people worry that AI could make biological attacks easier, what tests and studies had found by December 2026, and why experts still disagree about how much AI adds to the risk. Know the main defenses, from safeguards in AI models to spotting outbreaks early, and the arguments about how much priority this work should get.
+Know why many people worry that AI could make biological attacks easier, what tests and studies had found by December 2026, and why experts still disagree about how much AI adds to the risk. Know the main defenses, from safeguards in AI models to spotting outbreaks early, and the arguments about how much priority to give this risk.
 
-Biological risk is one of the main reasons that AI companies give for restricting what their models will do, and governments are writing rules about it. If you know what the evidence shows and what each defense can do, you can judge such decisions, and see where more work would help.
+Biological risk is one of the main reasons that AI companies give for restricting what their models will do, and governments are writing rules about it. If you know what the evidence shows and what each defense can do, you can judge these restrictions and rules, and see where more work would help.
 
 **What you'll be able to do:**
 - When asked, say in general terms, using the **kinds of help people worry about**, why AI could add to biological risk, and why others doubt that it adds much.
@@ -23,11 +23,11 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 **The evidence by December 2026:**
 - written tests by SecureBio and others: AI beat most virologists (2025) and greatly helped beginners (2026)
 - laboratory trial by Active Site: AI gave beginners no clear overall advantage (February 2026)
-- UK AI Security Institute, a government body: beginners can do hard laboratory tasks with AI; no comparison given (December 2025)
-- Anthropic and OpenAI: safeguards added as a precaution, without definite evidence of meaningful help (2025)
+- UK government's AI Security Institute: beginners can do hard laboratory tasks with AI; no comparison group reported (December 2025)
+- Anthropic and OpenAI: safeguards added as a precaution, without definite evidence that AI helps meaningfully (2025)
 
 **Defenses:**
-- safeguards in AI models, such as refusals and limits on access
+- safeguards in AI models, such as refusals and access limits
 - screening: suppliers of synthetic DNA check orders and customers
 - early warning: watching for unusual outbreaks
 - medical preparation: vaccines, treatments and plans
@@ -35,16 +35,15 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - deterrence: making attackers likelier to be identified
 
 **Arguments about priority:**
-- for more: a pandemic could kill millions, perhaps before misaligned AI becomes a danger
+- for more: a pandemic could kill millions, perhaps before misaligned AI becomes dangerous
 - for more: many defenses also help against natural outbreaks
 - for more: some defenses take years to build
 - for less: AI may add little while other obstacles remain
-- for less: focusing on AI may draw effort from more general defenses
-- for less: publicity may spread dangerous ideas, and restrictions may slow useful research
+- for less: publicity may spread dangerous ideas; restrictions may slow useful research
 
 **Kinds of work:**
-- testing: measuring how much AI models help people in biology
-- defense: building detection tools, vaccines and protective equipment, and preparing health systems
+- testing: measuring how much AI helps people in biology
+- defense: building detection tools, vaccines and protective equipment; preparing health systems
 - policy: rules and funding for screening, safeguards and preparation
 
 %% Not covered here: how safeguards in AI models work ([[Preventing misuse]]); how AI models are tested ([[AI evaluations]]); what to publish about dangers ([[Information hazards]]); speeding up defenses ahead of dangers in general ([[Differential technological development]]); AI's benefits for biology and medicine ([[AI in science]]). %%
@@ -53,7 +52,7 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 
 ## Self-check
 How well could you explain what is known about AI and biological risk, and what people are doing about it?
-- I could weigh the main studies, compare the defenses, and argue for more or less priority with people on either side. → mastered
+- I could weigh the main studies, compare the defenses, and discuss how much priority this risk should get with people on either side. → mastered
 - I know why people worry, and one or two defenses, but not what the studies found or why experts disagree. → check
 - I've heard that AI might help someone make a biological weapon, but I know little more than that. → prime
 - It's new to me. → learn
@@ -71,15 +70,15 @@ The computer scientists Arvind Narayanan and Sayash Kapoor think that biological
 
 - [[../Lenses/Narayanan and Kapoor - Biorisk and defenses that don't depend on AI models|AI as Normal Technology: defense and biorisk (Narayanan and Kapoor)]]
 
-Researchers at RAND, a policy research organization, think that AI does lower barriers. This press release from August 2026 sums up their plan. Look for how the parts of the plan differ, and for what they say about waiting for more evidence.
+Researchers at RAND, a policy research organization, think that AI does lower the barriers to biological attacks. This press release from August 2026 sums up their plan for defense. Notice how the parts of the plan differ, and what the researchers say about waiting for more evidence.
 
 - [[../Lenses/RAND - A layered defense against AI-enabled biological attacks|A layered defense strategy (RAND)]]
 
-One of those parts is already becoming policy in the United States. This briefing for Congress is from November 2026. Look for who has to follow the new rules on synthetic DNA, and for why a biological design made by AI doesn't show by itself whether it's useful or dangerous. "In silico" means done on a computer.
+One part of that plan, checking orders of synthetic DNA, is already becoming policy in the United States. This briefing for Congress is from November 2026. Look for who has to follow the new rules, and why a biological design made by AI doesn't show by itself whether it's useful or dangerous. "In silico" means done on a computer.
 
 - [[../Lenses/Kuiken - US policy on AI and biosecurity|Artificial Intelligence and Biosecurity Issues (Congressional Research Service)]]
 
-Other defenses work after an outbreak has started, whatever caused it. Jeff Kaufman works on spotting pandemics early at SecureBio, a nonprofit that also tests AI models. This 2025 post is about cleaner indoor air. Look for why he thinks that storing equipment for an emergency isn't enough. "Far-UVC" is a kind of ultraviolet light that inactivates germs.
+Other defenses work after an outbreak has started, whatever caused it. Jeff Kaufman works on spotting pandemics early at SecureBio, a nonprofit that also tests AI models. This 2025 post is about cleaner indoor air. As you read, ask why he thinks that storing equipment for an emergency isn't enough. "Far-UVC" is a kind of ultraviolet light that inactivates germs.
 
 - [[../Lenses/Kaufman - Everyday clean air as pandemic defense|Everyday Clean Air (Effective Altruism Forum)]]
 

@@ -25,16 +25,16 @@ You don't have to be a researcher to work on AI safety, and some of the work can
 - management and operations: hiring, planning and budgets, or supporting researchers
 
 **What most employers look for:**
-- some understanding of AI risk; how much depends on the job
+- some understanding of AI risk (how much depends on the job)
 - evidence that you can do the work, such as past jobs or projects
 - skills specific to the path
 - for some government jobs: citizenship, a security clearance or a particular degree
 
 **Ways the work differs:**
 - how much of the day is spent with other people
-- how soon you find out whether something worked
+- how soon you find out whether something you did worked
 - whether the results are public or behind the scenes
-- how much technical knowledge it takes
+- how much technical knowledge the work takes
 
 **Other places to do this work:**
 - ministries, regulators and parliaments
@@ -75,7 +75,7 @@ What is policy work like inside a government? Andy Morgan, who has a degree in p
 
 - [[../Lenses/Morgan - A day in the life of a policy analyst|Writing about my job: policy analyst (EA Forum)]]
 
-Last, what do policy and operations jobs require? Weronika Żurek, a field-builder, put together this overview in spring 2026 from posts and interviews. Few jobs need everything on her list for policy work. Look for the limits set by where people live and which citizenship they have, and for when operations staff need to know the field.
+Last, what do policy and operations jobs require? Weronika Żurek, a field-builder, put together this overview in spring 2026 from posts and interviews. Few jobs need everything on her list for policy work. Look for how people's options are limited by where they live and which citizenship they have, and for when operations staff need to know the AI safety field.
 
 - [[../Lenses/Żurek - What policy and operations jobs need|What policy and operations jobs need (EA Forum)]]
 
@@ -87,8 +87,8 @@ If you'd like to talk through your own options, you can apply for a free call wi
 
 - Going further: [[../Lenses/Charbel-Raphaël - What insider policy work is like|The invisible side of AI governance: what insider policy work is like (LessWrong)]]: a co-founder of CeSIA, a French AI safety organization, on advising officials in private. He now does more of this than public campaigning, and thinks that both are needed. By "Swiss cheese" he means several safeguards stacked together, each with holes.
 - Going further: [[../Lenses/Beard - What advocates do and how advocacy can backfire|AI safety advocacy (80,000 Hours)]]: four kinds of advocacy job, from meeting lawmakers to organizing protests, and how advocacy can harm its own cause. It's also a reading in Types of safety work.
-- Going further: [[../Lenses/Hazell - What it's like to be an AI safety grantmaker|What it's like to be an AI safety grantmaker (LessWrong)]]: how Julian Hazell spent his time in two and a half years as a grantmaker, and two downsides of the job. He wrote the post in March 2026 to encourage more people to do this work; the lens leaves that argument out.
-- Going further: [[../Lenses/Heramb - AI policy work for the Global Majority|Why engaging with Global Majority AI policy matters (LessWrong)]]: a policy worker who helped to draft recommendations to governments in countries such as Chile, Lesotho and Malaysia argues, in 2025, that few people do this work and that it's easier to start than it seems. "Global Majority" means Africa, Asia, Latin America and the Middle East. The lens shows the opening and one of the post's four reasons.
+- Going further: [[../Lenses/Hazell - What it's like to be an AI safety grantmaker|What it's like to be an AI safety grantmaker (LessWrong)]]: how Julian Hazell spent his time in two and a half years as a grantmaker, and two downsides of the job. He wrote the post in March 2026 to encourage more people to do this work. The lens leaves that argument out.
+- Going further: [[../Lenses/Heramb - AI policy work for the Global Majority|Why engaging with Global Majority AI policy matters (LessWrong)]]: a 2025 post by a policy worker who helped to draft recommendations to governments in countries such as Chile, Lesotho and Malaysia. It argues that few people do this work and that it's easier to start than it seems. "Global Majority" means Africa, Asia, Latin America and the Middle East. The lens shows the opening and one of the post's four reasons.
 
 ## Tests
 #### Question: Open

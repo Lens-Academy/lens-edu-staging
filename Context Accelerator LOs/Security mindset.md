@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what security mindset is: the habit of asking how a plan or system could fail, or be made to fail, and not only how it's supposed to work. Know the difference that the AI researcher Eliezer Yudkowsky draws between blocking each failure you can think of, which he calls ordinary paranoia, and making a plan's safety depend on fewer assumptions. Know two ways to look for weak points in your own plans: premortems and red-teaming.
+Know what security mindset is: the habit of asking how a plan or system could fail, or be made to fail, and not only how it's supposed to work. Know the difference between two things that the AI researcher Eliezer Yudkowsky tells apart: blocking each failure that you can think of, which he calls ordinary paranoia, and changing a plan so that its safety depends on fewer assumptions. Know two ways to look for weak points in your own plans: premortems and red-teaming.
 
-The habit helps you see what a safety proposal, or a project of your own, depends on while there's still time to change it. The idea comes from computer security, and people disagree about how well it fits work on AI.
+With this habit, you can see what a safety proposal or a project of your own depends on while there's still time to change it. The idea comes from computer security, and people disagree about how well it fits work on AI.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what security mindset is, and what it asks for beyond ordinary paranoia.
 - Given one of the **key ideas**, say in a sentence what it means.
 - Given a short description of a plan, name an assumption that its safety depends on, and suggest a change that would keep it safe even if the assumption were false.
-- When asked, say how a premortem or red-teaming works, and why it can turn up problems that asking for concerns doesn't.
+- When asked, say how a premortem or red-teaming works, and why it can turn up problems that you wouldn't hear about if you only asked people for their concerns.
 - Given one of the **views on computer security as a model for AI**, say in a sentence or two what the reasoning behind it is.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -49,15 +49,15 @@ How well could you look for the ways a plan could fail, before it does?
 ## Helpful first
 
 ## Lenses
-What do some people notice about an ordinary system that others miss? In this short essay from 2008, Bruce Schneier, a computer security expert, describes how people in his field look at everyday things. Look for the question that they ask and engineers often don't.
+What do some people notice about an ordinary system that others miss? In this short essay from 2008, Bruce Schneier, a computer security expert, describes how people in his field look at everyday things. Look for the question that they ask but engineers often don't.
 
 - [[../Lenses/Schneier - Inside the Twisted Mind of the Security Professional|Inside the Twisted Mind of the Security Professional (Bruce Schneier)]]
 
-Eliezer Yudkowsky, an AI researcher who thinks that advanced AI is very dangerous, divides the habit into two parts. He does it as a conversation between Amber, a philanthropist, and Coral, a security professional. The lens shows three passages. You don't need to follow the technical details: compare Amber's ideas for protecting the passwords with Coral's. In the last passage, he applies the same thinking to AI.
+Eliezer Yudkowsky, an AI researcher who thinks that advanced AI is very dangerous, divides the habit into two parts. He explains them through an invented conversation between Amber, a philanthropist, and Coral, a security professional. The lens shows three passages. You don't need to follow the technical details. Just compare Amber's ideas for protecting a system's passwords with Coral's. The last passage applies the same thinking to AI.
 
 - [[../Lenses/Yudkowsky - Ordinary paranoia and removing assumptions|Security Mindset and Ordinary Paranoia (LessWrong)]]
 
-How can you do this with a plan of your own? The psychologist Gary Klein, who developed the premortem, explains how to run one with a team. Look for how it changes what people are willing to say. The study that he mentions is by his own group.
+How can you do this with a plan of your own? The psychologist Gary Klein, who developed the premortem, explains how to run one with a team. Look for how a premortem changes what people are willing to say. The study that he mentions is by his own group.
 
 - [[../Lenses/Klein - The Pre-Mortem Method|The Pre-Mortem Method (Gary Klein, Psychology Today)]]
 
@@ -65,7 +65,7 @@ A premortem uses the people who know the plan, and they may all take the same th
 
 - [[../Lenses/Stanley - Red Teams|Red Teams (Martin Stanley, Understanding the Civil Service)]]
 
-Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Look for where he sees an opponent and where he doesn't. "Adversarial" means working against you.
+Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Look for where he thinks that someone is searching for flaws to exploit, and where he thinks that nobody is. "Adversarial" means working against you.
 
 - [[../Lenses/Pope - Alignment research is not like computer security|My Objections to "We're All Gonna Die with Eliezer Yudkowsky" (LessWrong)]]
 

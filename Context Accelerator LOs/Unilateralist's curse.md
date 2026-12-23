@@ -30,7 +30,7 @@ In AI safety, one person or group can often publish a finding, release a model o
 - wait, if the step can't be undone and waiting costs little
 
 **Reasons to act although others hold back:**
-- they hold back for reasons that have nothing to do with whether it's a good idea
+- the others hold back for reasons that have nothing to do with whether the step is a good idea
 - you've checked, and you know something important that they don't
 - the step is small, or easy to undo
 - waiting would do serious harm
@@ -57,13 +57,13 @@ This is the unilateralist's curse. Ben Bucknall explains it in this 2021 article
 
 - [[../Lenses/Bucknall - What the unilateralist's curse is|The Unilateralist's Curse: how altruistic intentions can cause harm (Existential Risk Observatory)]]
 
-The name comes from a 2016 paper by Nick Bostrom, Thomas Douglas and Anders Sandberg, who were then at the University of Oxford. The lens shows three short extracts. Look for what the curse has in common with an auction, and for two things that could help. An "initiative" is any step that someone could take, and an "agent" is a person or group who could take it. The last extract mentions two earlier models: the first is sharing information, and the second, which is mathematical, is left out.
+The name comes from a 2016 paper by Nick Bostrom, Thomas Douglas and Anders Sandberg, then at the University of Oxford. In these three short extracts, look for what the curse has in common with an auction, and for two things that could help. An "initiative" is any step that someone could take, and an "agent" is a person or group who could take it. The last extract mentions two earlier models: sharing information, and a mathematical one that is left out here.
 
 - [[../Lenses/Bostrom et al. - Why the unilateralist's curse happens and what could help|The Unilateralist's Curse and the Case for a Principle of Conformity (Bostrom, Douglas and Sandberg)]]
 
-Would it help to let anyone in the group say no? That has the opposite fault: if a plan needs everyone's yes, one person who wrongly thinks it harmful is enough to stop a good plan.
+Would it help to let anyone in the group block a plan? That has the opposite fault: if everyone has to say yes, a good plan is stopped as soon as one person wrongly thinks that it's harmful.
 
-What can the curse look like in AI? In 2019, OpenAI held back the largest version of a language model called GPT-2, because it was worried about misuse. A student set out to build a copy and release it. Ben Pace, of the team behind the forum LessWrong, tells the story, mostly in quotes. Look for what the student did before the planned release date, and for which argument mattered most in the end. "Nerfed" means weakened, "1.5B" is the size of the largest version, and MIRI is an AI safety research group.
+What can the curse look like in AI? In 2019, OpenAI held back the largest version of its language model GPT-2, because it was worried about misuse. A student set out to build a copy and release it. Ben Pace, of the team behind the forum LessWrong, tells the story, mostly in quotes. Look for what the student did before the planned release date, and for which argument mattered most in the end. "Nerfed" means weakened, "1.5B" is the size of the largest version, and MIRI is an AI safety research group.
 
 - [[../Lenses/Pace - A student decides whether to release a copy of GPT-2|The Hacker Learns to Trust (LessWrong)]]
 
