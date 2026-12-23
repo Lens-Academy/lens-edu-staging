@@ -1559,7 +1559,7 @@ Voluntary reporting mechanisms for whistleblowers can provide useful intelligenc
 National leaders can improve the effectiveness of whistleblower programs by promoting the reporting of concealed compute as a patriotic or humanitarian duty. While domestic programs can use whistleblower programs, international verification benefits most from these efforts, as they provide intelligence otherwise inaccessible to foreign inspectors. Even carefully compartmentalized state projects will likely involve many personnel, creating opportunities for disclosure even if individuals are selected for discretion.
 
 Table 1: Domestic round-up.  
-Key: $\bullet$ = very useful for this purpose; $\circ$ = somewhat useful, but can’t be relied on.
+Key: {--{"author":"AI","timestamp":1797993463904}@@$\bullet$--}{++{"author":"AI","timestamp":1797993463904}@@∙++} = very useful for this purpose; {--{"author":"AI","timestamp":1797993463904}@@$\circ$--}{++{"author":"AI","timestamp":1797993463904}@@∘++} = somewhat useful, but can’t be relied on.
 
 | #H100-equivalents | 100,000 | 10,000 | 1,000 | 100 | 16 | 1 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1581,7 +1581,7 @@ Key: $\bullet$ = very useful for this purpose; $\circ$ = somewhat useful, but ca
 | Whistleblower programs | {--{"author":"Lens EA's AI","timestamp":1796149816676}@@∘\circ--}{++{"author":"Lens EA's AI","timestamp":1796149816676}@@∘++} | {--{"author":"Lens EA's AI","timestamp":1796149816676}@@∘\circ--}{++{"author":"Lens EA's AI","timestamp":1796149816676}@@∘++} | {--{"author":"Lens EA's AI","timestamp":1796149816676}@@∘\circ--}{++{"author":"Lens EA's AI","timestamp":1796149816676}@@∘++} | {--{"author":"Lens EA's AI","timestamp":1796149816676}@@∘\circ--}{++{"author":"Lens EA's AI","timestamp":1796149816676}@@∘++} | {--{"author":"Lens EA's AI","timestamp":1796149816676}@@∘\circ--}{++{"author":"Lens EA's AI","timestamp":1796149816676}@@∘++} |  |
 
 Table 2: International verification.  
-Key: $\bullet$ = very useful for this purpose; $\circ$ = somewhat useful, but can’t be relied on.
+Key: {--{"author":"AI","timestamp":1797993463904}@@$\bullet$--}{++{"author":"AI","timestamp":1797993463904}@@∙++} = very useful for this purpose; {--{"author":"AI","timestamp":1797993463904}@@$\circ$--}{++{"author":"AI","timestamp":1797993463904}@@∘++} = somewhat useful, but can’t be relied on.
 
 | #H100-equivalents | 100,000 | 10,000 | 1,000 | 100 | 16 | 1 |
 | --- | --- | --- | --- | --- | --- | --- |
