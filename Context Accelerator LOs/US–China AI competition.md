@@ -190,6 +190,6 @@ assessment-instructions:: Score out of 100.
 - 50: China: it wants rules to be discussed in international organizations in which many countries take part, including developing countries; it doesn't want the rules to be made mainly by the US or by a few rich countries; it has set up an international AI organization of its own. Any one of these is enough.
 
 Don't reward or penalize a view on which position is better or more sincere.
-Facts: In December 2026 Trump told the G20 that the US rejects a "globalist regime" for AI, and said that the US would adopt guardrails if China did. Xi called for international cooperation on AI. Neither government has accepted outside inspection of its AI companies.
+Facts: In December 2026 Trump told the G20 that the US rejects a "globalist regime" for AI, and said that the US would adopt guardrails if China did. Xi called for international cooperation on AI. Neither government has agreed to let other countries inspect its AI companies.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The US doesn't want an international body to regulate AI, and says that it will accept guardrails only if China does too. China says that many countries, including developing ones, should have a say in the rules."
