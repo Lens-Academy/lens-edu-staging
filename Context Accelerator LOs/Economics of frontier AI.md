@@ -47,6 +47,11 @@ How well do you know where the money for frontier AI comes from, what it's spent
 ## Requires
 
 ## Helpful first
+- [[AI companies]]
+- [[Why AI gets built]]
+- [[Growth in training compute]]
+- [[Training vs. inference]]
+- [[AI capabilities skepticism]]
 
 ## Lenses
 Start with the size of the spending. In these parts of a September 2026 article, David Rotman of MIT Technology Review compares it with what AI earns. Look for what he says about borrowing, and about how fast chips go out of date. Rotman thinks that AI is in a bubble. "Hyperscalers" are companies that run very large data centers, such as Microsoft, Amazon and Google.

@@ -49,6 +49,10 @@ How well do you know what the EU AI Act requires, above all of companies that de
 ## Requires
 
 ## Helpful first
+- [[AI governance]]
+- [[Regulatory proposals]]
+- [[Frontier safety frameworks]]
+- [[AI safety institutes]]
 
 ## Lenses
 Start with the European Commission's own overview. The lens shows the four levels of risk, the rules for general-purpose models and the dates when each part starts to apply. "GPAI" is short for general-purpose AI. You don't need to remember the examples.
