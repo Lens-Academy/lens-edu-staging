@@ -30,9 +30,9 @@ Friends, colleagues or readers may ask you about AI risk, and many of them can't
 - sounding like a closed group, with insider words and no room for doubt
 
 **Findings so far:**
-- extinction (US, 2025): messages about it came last at making people want to act; study by Seismic Foundation and others, who want public pressure for AI rules
-- extinction (UK, 2026): texts about it raised concern least; study by Social Change Lab, which advises campaigners
-- balance (UK, 2022): doubters trusted balanced messages about vaccines and nuclear power more; study by Cambridge researchers who recommend such messages
+- extinction, US 2025: messages about it came last at making people want to act (Seismic Foundation and others, who want public pressure for AI rules)
+- extinction, UK 2026: texts about it raised concern least (Social Change Lab, which advises campaigners)
+- balance, UK 2022: people with doubts about vaccines or nuclear power trusted balanced messages more than persuasive ones (Cambridge researchers who recommend balance)
 
 **Views on starting with extinction:**
 - mention it early: if it's your main worry, leaving it out hides what you think
