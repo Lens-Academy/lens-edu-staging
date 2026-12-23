@@ -29,7 +29,7 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 **Defenses:**
 - safeguards in AI models, such as refusals and limits on access
 - screening: suppliers of synthetic DNA check orders and customers
-- early warning: watching for unusual outbreaks, for example in wastewater
+- early warning: watching for unusual outbreaks
 - medical preparation: vaccines, treatments and plans ready in advance
 - protective equipment and cleaner indoor air
 - deterrence: making attackers likelier to be identified
