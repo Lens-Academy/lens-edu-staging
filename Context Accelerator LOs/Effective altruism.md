@@ -46,11 +46,11 @@ How well do you know what effective altruism is and how it's connected to AI saf
 ## Helpful first
 
 ## Lenses
-Start with this explainer from the news agency AFP, published in October 2026. It covers where effective altruism came from, which causes it focuses on and how AI became one of them.
+Start with this short explainer from January 2023 by Jacob Bauer, who teaches philosophy at the University of Dayton. It covers where effective altruism came from and which causes its members support. Look for the questions they ask when they choose a cause, and for what divides the two groups that he describes.
 
-- [[../Lenses/AFP - Facts about effective altruism|Effective Altruism: the philosophy behind Silicon Valley's AI fears (AFP)]]
+- [[../Lenses/Bauer - What effective altruism is and how it chooses causes|What's effective altruism? A philosopher explains (The Conversation)]]
 
-These parts of a Fortune article from September 2026 go into the movement's connections with AI safety, AI companies and AI policy, and the arguments about them. The people quoted include US officials who criticize the movement, two academics, and two people from AI safety organizations, one of whom is part of the movement. Open Philanthropy is now called Coefficient Giving.
+How did AI become one of the causes? These parts of a Fortune article from September 2026 answer that first. Then they go into the movement's connections with AI safety, AI companies and AI policy, and the arguments about them. The people quoted include US officials who criticize the movement, two academics, and two people from AI safety organizations, one of whom is part of the movement. Open Philanthropy is now called Coefficient Giving.
 
 - [[../Lenses/Nolan - Effective altruism, AI safety and AI policy|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
