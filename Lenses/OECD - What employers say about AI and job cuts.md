@@ -4,7 +4,7 @@ title: "The employment impact of AI: what employers say about job cuts"
 reading_minutes: 2
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node AI and jobs (Nodes 13, lens swap). Shows the first two key messages, on headcount and early-career workers, and the opening section on the issue and the surveys, article only. Leaves out the key messages on workers' worries and policy, the detailed results, the figures, and the policy section. %%
+%% Created 23 December 2026 for the Context Accelerator node AI and jobs (Nodes 13, lens swap). Shows the first two key messages, on headcount and early-career workers, and the paragraph on the issue, article only. Leaves out the description of the surveys, the key messages on workers' worries and policy, the detailed results, the figures, and the policy section. %%
 
 #### Article
 source:: [[../articles/oecd-the-employment-impact-of-ai-en]]
