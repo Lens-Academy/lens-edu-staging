@@ -19,7 +19,7 @@ to:: set back other people in your community, area of research, or profession, t
 #### Article
 source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
 from:: For instance, imagine you’re excited about a totally new way to improve the world
-to:: just one factor to consider among many when making choices in your career.
+to:: only makes a small direct contribution to the problem at hand.
 
 #### Article
 source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
