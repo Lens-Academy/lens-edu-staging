@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the first steps that people are often advised to take if they want to work on AI safety, such as doing small projects, showing their work and meeting people in the field, and the reasons for each. Know how to test whether a kind of work suits you before you commit to it. Know why capable applicants are often turned down, and what someone can do when applications keep failing.
+Know the first steps that people are often advised to take if they want to work on AI safety, such as doing small projects, showing their work and meeting people in the field, and the reasons for each. Know how to test whether a kind of work suits you before you commit to it. Know why a single rejection usually says little about whether you could do the work, and what someone can do when applications keep failing.
 
 This advice often comes from career advisers or from people for whom it worked, and some of it assumes that you can work unpaid or move to another city. If you know the reason for each step, you can look for a version that fits your own situation, including one that lets you keep your current job.
 
@@ -13,7 +13,7 @@ This advice often comes from career advisers or from people for whom it worked, 
 - Given a first step that someone can't afford or can't travel for, suggest another way to get some of the same benefit.
 - Given a kind of work that someone is considering, suggest a cheap way to find out whether it suits them.
 - Given someone's plan for a career change, use the **ways to limit the risk** to suggest what they could do or decide before the costly part.
-- When asked, say why a rejection usually tells an applicant little, and how they could find out more.
+- When asked, say why a single rejection usually tells an applicant little, and how they could find out more.
 - Given someone whose applications keep failing, suggest one of the **options when applications keep failing**, and say why it could suit them.
 
 **First steps:**
@@ -38,7 +38,7 @@ This advice often comes from career advisers or from people for whom it worked, 
 
 %% Not covered here: which kinds of work there are and whom they suit ([[AI safety career paths]]); courses and fellowships ([[Fellowships and programs]]); forums, newsletters and events as sources ([[Keeping up with the field]]); grants ([[Funding for AI safety]]); why the field turns people away and is short of people at the same time ([[Field-building]]); coping with setbacks {--{"author":"Steven's AI","timestamp":1798002379635}@@([[../../Lens/03-Product/C-Acc/Generated objectives/Nodes 13/On hold/Living--}{++{"author":"Steven's AI","timestamp":1798002379635}@@(Living++} with AI {--{"author":"Steven's AI","timestamp":1798002379635}@@risk]])--}{++{"author":"Steven's AI","timestamp":1798002379635}@@risk)++}. %%
 
-%% Why this node, and why these parts: Many learners will try to work in the field after the course, and most applications to popular jobs and fellowships fail. Level 1 gives much of the advice; this node adds the reason for each step, so that learners can adapt the advice when they can't follow it as given. That is why one ability asks for another way to get the same benefit: people who can't work unpaid or travel are the ones whom the usual advice serves worst. The first steps are what employers, advisers and people who got in most often name. The ways to limit the risk are kept to three, since value of information in general is in Expected value. The options when applications keep failing include stopping, stated as an option like the others, because leaving it out would suggest that persistence always pays; the order isn't a ranking. Why capable people get turned down is an ability without a list, because the readings cover it and a list would give the answers away. Left out: acceptance rates, names of events and advisers, how to write a CV or prepare for interviews, which skills each path needs, and the learner's own feelings about rejection. %%
+%% Why this node, and why these parts: Many learners will try to work in the field after the course, and most applications to popular jobs and fellowships fail. Level 1 gives much of the advice; this node adds the reason for each step, so that learners can adapt the advice when they can't follow it as given. That is why one ability asks for another way to get the same benefit: people who can't work unpaid or travel are the ones whom the usual advice serves worst. The first steps are what employers, advisers and people who got in most often name. The ways to limit the risk are kept to three, since value of information in general is in Expected value. The options when applications keep failing include stopping, stated as an option like the others, because leaving it out would suggest that persistence always pays; the order isn't a ranking. What a single rejection can and can't tell an applicant is an ability without a list, because the readings cover it and a list would give the answers away; why the field as a whole turns so many people away is in Field-building. Left out: acceptance rates, names of events and advisers, how to write a CV or prepare for interviews, which skills each path needs, and the learner's own feelings about rejection. %%
 
 ## Self-check
 How well do you know how people get started in AI safety work, and what to do when it doesn't work out?
@@ -52,7 +52,7 @@ How well do you know how people get started in AI safety work, and what to do wh
 ## Helpful first
 
 ## Lenses
-Start with some common advice, by Matt Beard, who advises people on their careers at 80,000 Hours, a group focused mainly on AI risk. The lens shows what he says about applying, meeting people and making your work public. Look for the reasons he gives, as well as the advice. By "context" he means knowing the field's problems and ideas.
+Start with some common advice, by Matt Beard, an adviser at 80,000 Hours, a career-advice group that encourages people to work on AI risk. The lens shows what he says about applying, meeting people and making your work public. Look for the reasons he gives, as well as the advice. By "context" he means knowing the field's problems and ideas.
 
 - [[../Lenses/Beard - Applying widely, meeting people and working in public|How to speedrun your AI safety job search and upskilling: three of the steps (EA Forum)]]
 
