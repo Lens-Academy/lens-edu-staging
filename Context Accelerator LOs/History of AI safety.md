@@ -20,7 +20,7 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 - 2000 and 2005: Eliezer Yudkowsky co-founds what is now MIRI; Nick Bostrom founds the Future of Humanity Institute
 - 2010: DeepMind is founded; its founders later speak of both great benefits and serious risks
 - 2014: Bostrom's book *Superintelligence* brings arguments about AI risk to a wider audience
-- January 2015: many AI researchers sign an open letter on research to keep AI beneficial
+- January 2015: many AI researchers sign an open letter on keeping AI beneficial
 - December 2015: OpenAI is founded as a nonprofit; its stated aim is to advance AI for humanity's benefit
 - 2016: the paper "Concrete Problems in AI Safety" describes practical problems in machine learning
 - 2021: former OpenAI staff found Anthropic; its stated aim is more capable, reliable and steerable AI
