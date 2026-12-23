@@ -82,8 +82,9 @@ If you want to see how views of the most extreme risk have changed, and how they
 
 - Optional: [[../Lenses/Montgomery - Worry about AI ending humanity|Liberals are increasingly likely to worry about AI ending humanity (YouGov)]]
 
-The card below shows how one poll's results on pausing AI changed with the question.
+The cards below give results for more countries, and show how one poll's results on pausing AI changed with the question.
 
+- Going further: [Views of AI in 37 countries (Pew Research Center)](https://www.pewresearch.org/wp-content/uploads/sites/20/2026/09/pg_2026.09.17_global-views-of-ai_report.pdf): the full September 2026 report. The chart on page 11 shows concern and excitement in each country, so you can look up your own. China wasn't surveyed.
 - Going further: [[../Lenses/Jackson - Support for a pause, with and without China|Poll: Voters want the next president to back an AI slowdown (Transformer)]]: part of a December 2026 article on a poll that Transformer paid for, about slowing or pausing AI, with and without a mention of China.
 
 ## Tests
@@ -92,7 +93,7 @@ id:: c51f74c9-39f3-43d9-b65e-53ac065ccc77
 level:: basic
 content:: According to polls from late 2026, how do people in the US feel about AI, and how much does it matter to them compared with other political issues?
 example-answer:: Far more people are concerned about AI than excited about it, and most say that it's advancing too fast. But few name it among their top issues: things like the cost of living and healthcare matter more to them.
-assessment-instructions:: Target mental model: US polls from late 2026 find that many more people are mainly concerned about AI than mainly excited, and that most say it's advancing too fast. Many also expect some benefits. At the same time, few people name AI among their most important issues; the economy, the cost of living and healthcare come well ahead. A correct answer says that views are more negative than positive (or that most want AI to go slower) and that AI is a low priority for most voters compared with other issues. Figures aren't needed. An answer may add that AI's importance is growing.
+assessment-instructions:: Target mental model: US polls from late 2026 find that many more people are mainly concerned about AI than mainly excited, and that most say it's advancing too fast. Many also expect some benefits. At the same time, few people name AI among their most important issues; the economy, the cost of living and healthcare come well ahead. A correct answer says that views are more negative than positive (or that most want AI to go slower) and that AI is a low priority for most voters compared with other issues. Figures aren't needed. An answer may add that more people call AI important when they are asked about it directly, or that its importance is growing.
 Facts: Pew, 22–28 June 2026: 52% more concerned than excited, 9% more excited, 37% equally both. Pew, 12–18 October 2026: 72% say AI is advancing too quickly. Washington Post-Ipsos, 4–8 December 2026: 6% named AI when asked for their top three priorities for Congress.
 
 #### Question: Choice
@@ -138,7 +139,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 1f20d711-36ff-4dd6-bd2e-27dc45109f98
-content:: In a US poll from late 2026, over 60% of people supported a temporary pause on developing the most advanced AI. When the question said that a pause would mean that AI used around the world was built by Chinese companies and reflected the Chinese government's values, support was about 40%. What does the difference suggest about people's views on a pause? And how could a journalist report these results fairly in one sentence? Answer in two or three sentences.
+content:: In a US poll from late 2026, paid for by a publication about AI policy, over 60% of people supported a temporary pause on developing the most advanced AI. When the question said that a pause would mean that AI used around the world was built by Chinese companies and reflected the Chinese government's values, support was about 40%. What does the difference suggest about people's views on a pause? And how could a journalist report these results fairly in one sentence? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it suggests, any one of: for many people, support depends on what they think a pause would lead to; many people care both about safety and about China not leading; some of the support isn't firm, or people hadn't thought about this consequence; a pause that China also joined might get more support than one that it didn't.
 - 50: A fair report, any one that: gives both results; or gives one result together with what people were told or asked; or says that support for a pause is high in general but lower if China would take the lead. A report that gives only one figure as what "Americans want" gets no credit for this element.
@@ -150,9 +151,9 @@ A passing answer could be: "Many people's support depends on whether they think 
 
 #### Question: Open
 id:: 9cead53b-1a81-4bf6-87aa-a1158d98044c
-content:: Two large US polls in September 2026 asked about AI and human extinction. One asked how concerned people were that AI "will cause the end of the human race", and 50% said very or somewhat concerned. The other asked how concerned they were that future AI systems "could potentially threaten human survival", and 73% said very or somewhat concerned. Give one likely reason for the difference. Then say in one sentence what the two polls together tell us about people's concern. Answer in two or three sentences.
+content:: Two large US polls in September 2026 asked about AI and human extinction. One asked how concerned people were about "the possibility that AI will cause the end of the human race on Earth", and 50% said very or somewhat concerned. The other asked how concerned they were that future AI systems "could potentially threaten human survival", and 73% said very or somewhat concerned. Give one likely reason for the difference. Then say in one sentence what the two polls together tell us about people's concern. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: A likely reason, any one of: "could potentially threaten" is a weaker claim than "will cause", so it's easier to be concerned about; a threat to survival needn't end in extinction; the second question is about future AI systems, and the first doesn't say so; the polls reached people in different ways (one online, one by phone) or offered different answers (such as "not sure"); the other questions in the survey may have put people in a different frame of mind.
+- 50: A likely reason, any one of: a threat to survival needn't end in extinction, so it's easier to be concerned about; "could potentially threaten" sounds weaker than "will cause the end" (both questions ask about something possible, but accept this); the second question is about future AI systems, and the first doesn't say so; the polls reached people in different ways (one online, one by phone) or offered different answers (such as "not sure"); the other questions in the survey may have put people in a different frame of mind.
 - 50: What they tell us together, any one of: at least about half of people in the US are somewhat concerned that AI could end or threaten humanity; the share is between about half and three-quarters, depending on the question; concern is widespread, but its exact size is uncertain. It doesn't count to say that this share of people thinks extinction is likely, because being concerned isn't the same as expecting it.
 
 Facts: YouGov, 11–14 September 2026, online, 18,238 adults; Quinnipiac University, 24–27 September 2026, by phone, 1,202 adults.
