@@ -130,7 +130,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Nothing, because he'll say he was right either way. He could make sure that the problems are new, and agree in advance that a good score would count against his view."
 
 #### Question: Open
-id:: @@ID1@@
+id:: a3e5049a-6e66-4e1c-8154-0ea542b026e3
 content:: A friend who is usually right about the news tells you two things: an AI company has released a new chatbot, and an AI has taken control of a country's power grid. You've heard nothing else about either. Why does it make sense to believe the first and to doubt the second, although both come from the same friend? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Says that the second claim was much less likely before the friend said anything, so the same evidence leaves it much less likely. Accept any wording of this, such as: new chatbots come out all the time, and an AI taking over a power grid would be a first; or it's more likely that the friend is mistaken this time than that it happened. Accept also: if the second were true, you'd expect to have heard it from many other sources. An answer that says only that the second claim is more serious, or matters more, gets 20.
