@@ -16,38 +16,36 @@ Laws about AI risk need support from politicians, and so far a politician's part
 - When asked, give an example of how party politics on AI looks outside the US.
 
 **Proposals by US party leaders (2026):**
-- Republicans: one national standard that overrides many state AI laws
-- Republicans: existing agencies and voluntary commitments by companies, not a new AI regulator
+- Republicans: one light national standard in place of state rules on AI development
+- Republicans: voluntary commitments by companies, and no new AI regulator
 - Republicans: faster permits for data centers, without raising household electricity bills
 - Democrats: federal safety rules, with states free to add consumer protections
-- Democrats: government review of the most powerful models before release
-- Democrats: a right for communities to reject data centers, and no tax breaks
+- Democrats: required government review of the most powerful models before release
+- Democrats: data centers only where communities accept them, without tax breaks
 - both: protecting children, training workers and staying ahead of China
 
-**Divisions within the US parties:**
-- Republicans: whether to override state AI laws
-- Republicans: whether to require safety measures, such as a way to shut AI down
-- Democrats: whether to pause data center construction nationwide
-- Democrats: whether to override some state laws in exchange for federal rules
+**Divisions within both US parties:**
+- whether federal law should override state AI laws
+- how strict safety rules for powerful AI should be
+- whether to pause data center construction
 
 **Issues that draw attention to AI:**
 - data centers: electricity bills, water, noise and land
 - jobs that AI might replace
 - children's safety
 - competition with China
-- the power of a few large companies
-- catastrophic risk, such as AI escaping human control
+- the power of large AI companies
+- catastrophic risk, such as losing control of AI
 
 **Groups that try to influence US policy:**
-- AI companies: lobby lawmakers directly, including for national rules that override some state laws
-- Leading the Future: campaign groups for a single national framework, funded by investors and OpenAI's president
-- Public First: campaign groups for stronger safeguards, funded by Anthropic and others
-- unions, civil liberties groups and AI safety groups: lobby too, for example against overriding state laws
+- AI companies: lobby, often for national rules that override some state laws
+- groups funded by AI investors and executives: campaign for a single national framework
+- groups funded by an AI company and other donors: campaign for stronger safeguards
+- unions, civil liberties groups and AI safety groups: often lobby against overriding state laws
 
 **Examples from outside the US (2026):**
-- European Union: the largest groups on the left and right voted together to delay some AI rules
-- United Kingdom: lawmakers from several parties want superintelligence banned; the Labour government opposes their bill
-- South Korea: every party in parliament made promises about AI in local elections
+- European Union: the largest left and right groups both voted to delay some AI rules
+- United Kingdom: lawmakers from several parties want superintelligence banned; the government disagrees
 
 %% Not covered here: what US measures do once they are made ([[US AI policy]]); what polls say ([[Public opinion on AI]]); whether talk of AI risk serves AI companies ([[AI risk as hype]]). %%
 
