@@ -63,7 +63,7 @@ Andrea Miotti and a co-author replied to him a few weeks later. Miotti now runs 
 
 - [[../Lenses/Miotti - Don't accelerate problems you're trying to solve|Don't accelerate problems you're trying to solve (LessWrong)]]
 
-Caspar Oesterheld, who does AI safety research, thinks that researchers worry about this too much. This is the main argument of his post from September 2026. "Opportunity cost" means what you give up by not doing something else. You can skip the formulas: the sentences around them say the same.
+Caspar Oesterheld, who does AI safety research, thinks that researchers worry about this too much. This is the main argument of his post from September 2026. "Opportunity cost" means what you give up by not doing something else. Look for the two things he assumes. You can skip the formulas: the sentences around them say the same.
 
 - [[../Lenses/Oesterheld - Why speeding up AI is rarely a project's main cost|Capabilities externalities versus opportunity costs (LessWrong)]]
 
