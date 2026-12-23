@@ -103,57 +103,16 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The state law stays in force. The order can tell the Justice Department to sue the state, or tell agencies to hold back some funding. The law could be overridden if Congress passed a federal law that does so, or if a court ruled it unconstitutional."
 
 #### Question: Open
-id:: 9fc44173-e860-4d81-9976-15378aeceeee
-content:: New York's and Illinois's AI safety laws say that a large developer can't develop or deploy a frontier model in the state unless it has filed a statement giving its ownership and contact details. How does this differ from needing a license for the model? And name two other things that state AI safety laws like these make large developers publish or report. Answer in two or three sentences.
+id:: b443b20d-23c2-4cab-809f-bd7b6638e806
+content:: One person says, "In the US, companies that build the most capable AI models have no safety rules to follow." Another says, "In the US, these companies need the government's approval before they release a new model." Give one fact that counts against each claim, as of late 2026. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 40: The difference, any one of: with a license, an official decides whether to allow the model and can say no, while here the developer only has to file the information; the filing is about who the developer is, not about whether its model is safe; no one reviews or approves the model before release. Doesn't count if it says that the state must approve the model.
-- 60: Two other things (30 each), any two of: a safety plan (a "frontier AI framework") saying how the developer handles catastrophic risks; a report on each new model, with a summary of its risk assessments; serious safety incidents, reported to the state; summaries of risk assessments for models used inside the company, sent to the state; in Illinois, from 2028, a summary of the yearly outside audit.
+- 50: Against the first claim, any one of: California has a law that requires the largest developers to publish a safety plan and follow it, to report on new models, or to report serious safety incidents; New York and Illinois have passed similar laws; companies can be fined for breaking such a law. General laws, such as consumer protection law, also count.
+- 50: Against the second claim, any one of: no federal law requires approval, and Congress has passed no law on the safety of these models; the state laws require plans and reports, but not permission; government testing before release is voluntary; the White House accord is voluntary and gives the government no power to block a model; bills that would require approval are only proposals.
 
-Both filing rules start on 1 January 2027, and California's SB 53 has none. The laws also require developers to follow their own published plans. An answer that adds this is right, but it isn't something to publish or report.
+Doesn't count: that the White House accord or an executive order legally binds the companies to safety rules.
+Facts: California's law has been in force since January 2026. New York's takes effect in January 2027, and so do most duties in Illinois's. New York and Illinois also make the largest developers file a statement about who they are before they offer a model there; this isn't an approval.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "A license can be refused, but this is only a filing: nobody judges whether the model is safe. Developers also have to publish a plan for handling catastrophic risks and report serious safety incidents to the state."
-
-#### Question: Choice
-id:: 2155a01c-d478-4876-88a8-18e88503ffd1
-content:: From 2028, Illinois's AI safety law makes the largest developers hire an independent outside auditor every year. Suppose an auditor reports no problems at a developer. What has the auditor confirmed?
-options::
-- [x] The developer is doing what the law requires
-- The developer's safety plan could prevent a catastrophe
-- The developer's newest models are safe enough to release
-- The developer's models pass the federal government's tests
-shuffle:: true
-
-#### Question: Open
-id:: f37de855-9d93-4010-90fb-b4e8db1b4c3a
-content:: A June 2026 executive order set up a way for the US government to get early access to AI models with advanced cyber capabilities, before their wider release. Suppose a developer releases such a model without telling the government first. What could the government do about it under this order? And what would it take to make early access a requirement? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Under the order, nothing that forces or punishes the developer: taking part is voluntary, so the developer hasn't broken any rule in it. Also accept answers that add that the government could ask, persuade or criticize the developer, or use other laws. Doesn't count if it says that the order lets the government fine the developer or block the release.
-- 50: What it would take, any one of: a law passed by Congress that requires it; a state law that requires access or testing; an agency rule or an order that rests on a power Congress has already given the government; for companies that sell to the government, a condition in federal contracts. Doesn't count if the only answer is another executive order, with nothing about the legal power behind it.
-
-The order (EO 14409, 2 June 2026) calls the framework voluntary and says that nothing in that section authorizes mandatory licensing, preclearance or permits for AI models.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Nothing under the order, because early access is voluntary. To make it a requirement, Congress would have to pass a law."
-
-#### Question: Open
-id:: 76133684-8056-4fef-a104-66d8b6c5c62b
-content:: Two US executive orders from 2025 promote AI development. One makes US dominance in AI the goal and tells agencies to remove policies that stand in its way; the other speeds up federal permits for large data centers. What do these orders require of a company that is training a new frontier model? And give one way they could affect how fast frontier AI advances. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 40: They require nothing of the company about its model: their instructions go to federal agencies. Also accept "nothing about safety or testing". Doesn't count if it says that they set safety duties for developers, or that they require companies to build faster.
-- 60: One way they could affect the pace, any one of: data centers get built sooner, so more computing power is available for training and running models; federal rules or policies that might slow developers are removed or not made; a clear signal of government support encourages investment or racing; they set a direction for agencies that makes new federal limits less likely. Also accept a reasoned case that the effect is small, for example because chips, electricity or money hold development back more than permits do.
-
-The orders are EO 14179 (January 2025), which revoked the previous president's order on AI safety, and EO 14318 (July 2025). Learners needn't name them.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Nothing: the orders tell federal agencies what to do, not AI companies. But if data centers get permits faster, companies could have more computing power sooner, which could speed up progress."
-
-#### Question: Choice
-id:: 98ff2760-992c-4fd7-ac24-fe59e8f627ce
-content:: In September 2026 the US president signed an executive order called "Inaugurating the Era of Super Intelligence". What did it change?
-options::
-- [x] The words that federal agencies use for AI
-- The safety tests that the most capable models must pass
-- The government's official finding on how AI compares with humans
-- The limits on how capable US companies may make their models
-shuffle:: true
+A passing answer could be: "California's law makes the largest companies publish a safety plan and report serious incidents. But no law says that the government has to approve a model before it comes out."
 
 #### Question: Open
 id:: d43e5837-852e-44d0-b95e-716e5be86980
