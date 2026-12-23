@@ -14,11 +14,6 @@ to:: They still think of LLMs as chatbots that can sometimes help with writing e
 #### Article
 source:: [[../articles/todd-the-case-for-agi-by-2030]]
 from:: GPT-4 resembled a coworker on their first day
-to:: the resulting magnitude-nine earthquake is rocking the profession.”
-
-#### Article
-source:: [[../articles/todd-the-case-for-agi-by-2030]]
-from:: The rate of progress is illustrated by what’s likely the world’s most important benchmark
 to:: METR can’t make new tasks fast enough.
 
 #### Article
