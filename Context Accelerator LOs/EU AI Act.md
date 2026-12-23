@@ -185,7 +185,7 @@ A passing answer could be: "The duty to assess risks is supposed to apply from t
 
 #### Question: Open
 id:: 17f2ebff-8b4a-492f-aa42-26b7b4a809a6
-content:: People disagree about the EU AI Act's rules for companies that develop general-purpose AI models. What is a main reason that supporters give for having these rules? And what is a main reason that companies critical of the rules give for making them lighter? Answer in two sentences.
+content:: People disagree about the EU AI Act's rules for companies that develop general-purpose AI models, such as the ones behind chatbots. What is a main reason that supporters give for having these rules? And what is a main reason that companies critical of the rules give for making them lighter? Answer in two sentences.
 assessment-instructions:: Score out of 100.
 - 50: A reason that supporters give, any one of: the most capable models could cause harm on a large scale, and companies shouldn't be the only ones to decide how much risk is acceptable; voluntary promises can be dropped, while a law binds every developer; regulators and the public need information about the models; people can trust and use AI more if it has to meet safety rules; one set of rules for the whole EU gives companies clarity; people's rights or creators' work need protection.
 - 50: A reason that critical companies give, any one of: following the rules costs money and staff time that could go into building better products; the costs weigh most on small companies and startups; the rules are unclear, or go further than the law requires; they delay new models and products in Europe; they put companies in Europe behind those in the US and China; other laws already cover many of the risks.
