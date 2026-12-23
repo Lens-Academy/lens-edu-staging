@@ -52,6 +52,7 @@ How well do you know what polls say about people's views of AI?
 ## Requires
 
 ## Helpful first
+- [[Expert opinion on AI]]
 
 ## Lenses
 Start with this November 2026 article by Max Roser of Our World in Data, a website that explains research data. He compares five US surveys about AI. Look for what changes with the wording of the question, and what stays the same.
