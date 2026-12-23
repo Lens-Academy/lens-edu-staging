@@ -61,7 +61,11 @@ How can you do this with a plan of your own? The psychologist Gary Klein, who de
 
 - [[../Lenses/Klein - The Pre-Mortem Method|The Pre-Mortem Method (Gary Klein, Psychology Today)]]
 
-Not everyone thinks that this way of thinking suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Look for where he sees an opponent and where he doesn't.
+A premortem uses the people who know the plan, and they may all take the same things for granted. Red-teaming brings in people who didn't write it, and gives them the job of finding what's wrong with it. Martin Stanley, who runs a website of advice for British civil servants, sums up what a red team can and can't do.
+
+- [[../Lenses/Stanley - Red Teams|Red Teams (Martin Stanley, Understanding the Civil Service)]]
+
+Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Look for where he sees an opponent and where he doesn't.
 
 - [[../Lenses/Pope - Alignment research is not like computer security|My Objections to "We're All Gonna Die with Eliezer Yudkowsky" (LessWrong)]]
 

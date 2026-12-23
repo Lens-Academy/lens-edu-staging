@@ -6,7 +6,7 @@ courses:
 ---
 Know what people mean when they call a project "net-negative": taken as a whole, it does more harm than good, even if some of its effects are good or it reaches its own goals. Know the main ways in which this can happen to well-meant work on AI safety, which projects call for the most care, and some habits that lower the risk.
 
-Most small projects, such as a reading group or a first research project, do little harm even when they go badly, so the idea isn't a reason to avoid starting things. It's useful when you plan something that would be hard to undo or that many people will see, or when someone asks whether a project could backfire.
+The idea isn't a reason to avoid starting things. If a reading group or a first research project goes badly, it usually affects few people, and it's easy to change or stop. It's useful when you plan something that would be hard to undo or that many people will see, or when someone asks whether a project could backfire.
 
 **What you'll be able to do:**
 - When asked, say what it means to call a project net-negative, and how that differs from saying that it failed.
@@ -19,10 +19,10 @@ Most small projects, such as a reading group or a first research project, do lit
 **Ways a project can do harm:**
 - putting people off: poor work or clumsy advocacy makes a good idea look bad ("poisoning the well")
 - losing goodwill: officials, companies or allies stop listening, to other groups too
-- crowding out: others stay away from a problem because it seems to be taken care of
+- crowding out: others don't start a better project, because this one seems to fill the gap
 - fixing a bad choice in place: an early name, rule or message becomes hard to change
-- false reassurance: people take less care because a danger seems to be dealt with
-- harmful side effects: the project works, but people respond to it in a harmful way
+- false reassurance: people take less care, because a danger seems smaller than it is
+- harmful reactions: the project works, but what people do in response causes harm
 
 **Signs that a project needs more care:**
 - it would be hard to undo
@@ -39,7 +39,7 @@ Most small projects, such as a reading group or a first research project, do lit
 
 %% Not covered here: safety work that speeds up AI progress ([[Capabilities externalities]]); harm from sharing true information ([[Information hazards]]); one person going ahead when others think it unwise ([[Unilateralist's curse]]); growing the field badly ([[Field-building]]); how radical tactics affect moderate groups ([[AI safety activism]]); working out what would have happened anyway ([[Counterfactual impact]]); premortems and red-teaming ([[Security mindset]]). %%
 
-%% Why this node, and why these parts: "Could this be net-negative?" is a common question when people in AI safety discuss a new project, and the phrase puzzles newcomers, who often take it to mean "a failure". So the first thing taught is the difference between failing and doing harm. The ways a project can do harm are the scope note's, without the two that have nodes of their own. False reassurance was added because it's often raised about tests, labels and voluntary promises. "Attracting the wrong people" is left to Field-building, and drawing money or people away from better work to Counterfactual impact. The signs are there so that learners don't treat every project as dangerous: they say when checking is worth the time, and the second paragraph, one ability, one core reading and one question are about the cost of too much caution. The habits are few and cheap, and none of them asks for permission from the field, since how far to defer to others is the subject of Unilateralist's curse and Forming inside views. No real project, group or person is given as an example of failure; the examples are invented, or come from authors writing about their own work. Left out: whether AI safety as a whole has done more good than harm, which is disputed and can't be tested fairly; fraud and rule-breaking; and doing harm on purpose for a greater good. %%
+%% Why this node, and why these parts: "Could this be net-negative?" is a common question when people in AI safety discuss a new project, and the phrase puzzles newcomers, who often take it to mean "a failure". So the first thing taught is the difference between failing and doing harm. The ways a project can do harm are the scope note's, without the two that have nodes of their own. False reassurance was added because it's often raised about tests, labels and voluntary promises, and because it differs from crowding out: there a better project isn't started, here people are less careful about the danger itself. "Attracting the wrong people" is left to Field-building, and drawing money or people away from better work to Counterfactual impact. The signs are there so that learners don't treat every project as dangerous: they say when checking is worth the time, and the second paragraph, one ability, one core reading and one question are about the cost of too much caution. The habits are few and cheap, and none of them asks for permission from the field, since how far to defer to others is the subject of Unilateralist's curse and Forming inside views. No real project, group or person is given as an example of failure; the examples are invented, or come from authors writing about their own work. Left out: whether AI safety as a whole has done more good than harm, which is disputed and can't be tested fairly; fraud and rule-breaking; and doing harm on purpose for a greater good. %%
 
 ## Self-check
 If a friend told you about a plan for an AI safety project, how well could you say whether it might do more harm than good?
@@ -57,11 +57,11 @@ How can a project that helps people leave the world worse off? Robert Wiblin and
 
 - [[../Lenses/Wiblin and Todd - How good projects can make things worse|Ways people trying to do good accidentally make things worse (80,000 Hours)]]
 
-Is starting a project on existential risk ("x-risk") like starting a company? Jan Kulveit, an AI safety researcher, explains in this short post from 2019 where he thinks the comparison breaks down. Look for which projects he thinks could do the most harm. "EA" is effective altruism, and "vetting constrained" means short of people who can judge projects well.
+Is starting a project on existential risk ("x-risk") like starting a company? Jan Kulveit, an AI safety researcher, explains in this short post from 2019 where he thinks the comparison breaks down. Look for which projects he thinks could do the most harm. "EA" is effective altruism, a "unicorn" is a startup that comes to be worth over a billion dollars, and "vetting constrained" means short of people who can judge projects well.
 
 - [[../Lenses/Kulveit - How x-risk projects are different from startups|How x-risk projects are different from startups (EA Forum)]]
 
-What could this look like in AI safety? These short extracts are from a long catalog that Dawn Drescher published in October 2026, while she was setting up an organization to start new AI safety projects. Decide which of the ways listed above fits each of her three examples, and look for what she says about her own last startup. "Labs" are AI companies.
+What could this look like in AI safety? These short extracts are from a long catalog that Dawn Drescher published in October 2026, while she was setting up an organization to start new AI safety projects. Her first example is about the field's reputation, and the other two are about false reassurance. Look for what might reassure people wrongly, and for what she says about her own last startup. "Labs" are AI companies.
 
 - [[../Lenses/Drescher - Three ways AI safety work can backfire|Robustness: Backfire Risks in AI Safety and Governance (LessWrong)]]
 
@@ -76,7 +76,7 @@ So how much checking does a project need? This is more of the article by Wiblin 
 The cards below add a longer list of ways to backfire, and an argument that AI safety has been too cautious about new projects.
 
 - Going further: [[../Lenses/Drescher - Sixteen ways an intervention can backfire|Backfire risks: the list of mechanisms (LessWrong)]]: the sixteen kinds of backfire in Drescher's catalog, in a few sentences each. Most are about laws and technical safety measures, and some of it assumes that you know the field's terms.
-- Going further: [[../Lenses/Kidd - Fear of risky growth holds back new projects|AI safety undervalues founders (LessWrong)]]: Ryan Kidd, who helps to run a large training program for AI safety researchers, argues in 2025 that worry about growing too fast has held the field back. He notes his own stake in the question.
+- Going further: [[../Lenses/Kidd - Fear of risky growth holds back new projects|AI safety undervalues founders (LessWrong)]]: Ryan Kidd, who runs a large training program for AI safety researchers, argues in 2025 that worry about growing too fast has held the field back. He notes his own stake in the question.
 
 ## Tests
 #### Question: Open
@@ -139,13 +139,13 @@ A passing answer could be: "If every problem becomes public, companies may stop 
 
 #### Question: Open
 id:: 62caa162-181c-4855-a2e4-1fef8164f6f7
-content:: At a meeting with government officials, a researcher from a small AI safety group makes a claim about AI that turns out to be greatly exaggerated. How could this harm other AI safety groups that weren't at the meeting? And what could the researcher do afterwards to limit the damage? Answer in two or three sentences.
+content:: In a hurry, a small group publishes the first report on AI risk for teachers in its country. Thousands of teachers read it, and experts soon point out that it's full of mistakes. How could this harm other people there who work on AI safety and had nothing to do with the report? And what could the group do now to limit the damage? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: How it could harm other groups, any one of: the officials trust the whole field less, or see all such groups as one; they turn down meetings with other groups; they take later warnings less seriously, even accurate ones; they or others quote the claim to make the field look foolish.
-- 50: What the researcher could do, any one of: tell the officials about the mistake quickly and openly, and give the correct facts; point them to better sources, or to people who know more; tell the other groups what happened, so that they can prepare; have someone check the facts before the next meeting; take back the claim wherever else it was made.
+- 50: How it could harm others, any one of: teachers, schools or experts judge the whole field by the report, and trust or listen to others less; it's the first thing that many teachers learn about AI risk, and first impressions are hard to change; teachers pass on the mistakes, and others have to correct them; a better report by someone else gets less attention; capable people don't want to be connected with the field.
+- 50: What the group could do, any one of: admit the mistakes quickly and openly, and say what is correct; withdraw the report, or replace it with a corrected one; tell the people who read it, not only those who ask; have experts check the next version before it comes out; point teachers to better sources; make clear that the report was its own work and not the whole field's.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The officials may decide that people who warn about AI can't be trusted, and refuse to meet other groups. The researcher should write to them soon, admit the mistake and give the right facts."
+A passing answer could be: "Teachers may decide that people who talk about AI risk don't know what they're doing, and ignore better material later. The group should say openly what was wrong and send out a version that experts have checked."
 
 #### Question: Choice
 id:: e8ef2b1e-537b-48a5-a19f-0d0a5459dab4
