@@ -1,0 +1,27 @@
+---
+id: '3709f0e6-9379-4208-8b61-3f911dcee04c'
+title: "Ways people trying to do good accidentally make things worse: four parts"
+reading_minutes: 8
+tutor_minutes: 0
+---
+%% Created 23 December 2026 for the Context Accelerator node Net-negative projects (Nodes 13, lens swap): four parts of Robert Wiblin and Benjamin Todd's 80,000 Hours article (2018, last updated March 2023), article only: why harm can be hard to notice, "Fragile fields", part of "Reputational harm", and "Locking in suboptimal choices" with "Crowding out". Leaves out the introduction, mistakes through lack of expertise, the unilateralist's curse, the example of a named person under "Reputational harm", resource diversion, coordination problems and the advice (part of which is in "Wiblin and Todd - Matching care to the stakes"). %%
+
+#### Article
+source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
+from:: ## Why knowing when you’re having a negative (counterfactual) impact is harder than it first seems ^why-knowing-when-youre
+to:: since random shocks are more likely to make things worse rather than better
+
+#### Article
+source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
+from:: ### 2\. Reputational harm ^2-reputational-harm
+to:: set back other people in your community, area of research, or profession, too.
+
+#### Article
+source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
+from:: For instance, imagine you’re excited about a totally new way to improve the world
+to:: just one factor to consider among many when making choices in your career.
+
+#### Article
+source:: [[../articles/wiblin-ways-people-trying-to-do-good-accidentally-make-things-worse-and-how-to-avoid-them]]
+from:: ### 4\. Locking in suboptimal choices ^4-locking-in-suboptimal
+to:: but then the existing group soon becomes neglected or entirely inactive.
