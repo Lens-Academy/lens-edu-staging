@@ -48,6 +48,8 @@ How well do you know where AI safety is discussed, and how to judge what you rea
 ## Requires
 
 ## Helpful first
+- [[AI safety ecosystem]]
+- [[Rationalist community]]
 
 ## Lenses
 Where does research on AI safety appear, and who checks it? This short part of a 2024 paper by academics who study the AI safety community describes where the work is published and how it gets reviewed. The "Web forums" it mentions are LessWrong, the Alignment Forum and the EA Forum.

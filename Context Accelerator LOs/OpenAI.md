@@ -53,6 +53,11 @@ How well do you know OpenAI: what it is, who controls it, what its safety policy
 ## Requires
 
 ## Helpful first
+- [[AI companies]]
+- [[Frontier safety frameworks]]
+- [[Why AI gets built]]
+- [[AI race dynamics]]
+- [[AGI and superintelligence]]
 
 ## Lenses
 Start with this report from TIME, published in August 2026, a month after the Hugging Face hack became public. It draws on interviews with OpenAI's leaders. The lens shows less than half of it. Look for what had changed at the company, and what reasons the author gives for doubt. TIME has a business agreement with OpenAI, and its owner runs Salesforce, which has invested in Anthropic.

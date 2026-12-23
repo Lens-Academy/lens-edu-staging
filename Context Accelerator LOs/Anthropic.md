@@ -54,6 +54,11 @@ How well do you know Anthropic: what it is, who controls it, what it has done on
 ## Requires
 
 ## Helpful first
+- [[AI companies]]
+- [[Frontier safety frameworks]]
+- [[Why AI gets built]]
+- [[AI race dynamics]]
+- [[Pause debate]]
 
 ## Lenses
 Start with this news report, published when Anthropic went public in November 2026. It covers what the company is and why people argue about it. Look for what its leaders say about building AI when they think that it could be dangerous, and what others say.

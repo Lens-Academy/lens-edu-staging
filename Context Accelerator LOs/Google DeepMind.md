@@ -56,6 +56,11 @@ How well do you know Google DeepMind: what it is, who decides what it does, what
 ## Requires
 
 ## Helpful first
+- [[AI companies]]
+- [[Frontier safety frameworks]]
+- [[Why AI gets built]]
+- [[AI race dynamics]]
+- [[AI in science]]
 
 ## Lenses
 Start with this two-minute explainer from July 2026, which says what the lab is and what it's known for. The leadership has changed since then, as the list above says.
