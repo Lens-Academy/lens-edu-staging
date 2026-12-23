@@ -21,9 +21,9 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - AI tools that design biological molecules
 
 **The evidence by December 2026:**
-- written tests by SecureBio and others: a leading model beat most virologists (2025); beginners did far better with AI (2026)
+- written tests by SecureBio and others: AI beat most virologists (2025) and greatly helped beginners (2026)
 - laboratory trial by Active Site: AI gave beginners no clear overall advantage (February 2026)
-- UK AI Security Institute, a government body: beginners can do hard laboratory tasks with AI help, but no comparison given (December 2025)
+- UK AI Security Institute, a government body: beginners can do hard laboratory tasks with AI; no comparison given (December 2025)
 - Anthropic and OpenAI: safeguards added as a precaution, without definite evidence of meaningful help (2025)
 
 **Defenses:**
