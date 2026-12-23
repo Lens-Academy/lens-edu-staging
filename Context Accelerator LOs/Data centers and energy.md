@@ -6,7 +6,7 @@ courses:
 ---
 Know how large AI data centers are getting, why the supply of power does so much to decide where they're built, and how they get that power. Know what is known about their effects on electricity prices, water, emissions and the places around them, and which of these effects are mainly local. Know why people support or oppose new ones near them.
 
-Data centers are where the computing power behind AI physically sits, and plans for new ones are debated in many towns. They also matter for AI safety: the largest ones are hard to hide, so outsiders can see where large amounts of computing power are being built.
+Data centers are where the computing power behind AI physically sits, and plans for new ones are debated in many towns. They also matter for AI safety: the largest ones are hard to hide, so outsiders can see where large amounts of computing power are being built. Some proposals for limiting AI development, or for checking that limits are kept, rely on that.
 
 **What you'll be able to do:**
 - When asked, compare the power used by the largest AI data centers with something familiar, and say roughly what share of the world's electricity all data centers use (as of late 2026).

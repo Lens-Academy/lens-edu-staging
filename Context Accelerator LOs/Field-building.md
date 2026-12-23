@@ -9,7 +9,7 @@ Know what field-building is: work to increase the number and the skills of peopl
 You've already met field-building, since this course is an example of it. Knowing how it's meant to work helps you judge calls to join the field, and understand how programs can turn away most applicants while organizations struggle to hire.
 
 **What you'll be able to do:**
-- Given a field-building project, say in a sentence or two how it's expected to reduce risk from AI.
+- When asked, say how helping others to work on AI safety could achieve more than doing such work yourself, and when it would achieve less.
 - Given one of the **kinds of people in short supply**, say in a sentence or two why they're hard to find, or what is held up without them.
 - When asked, say in two or three sentences how the field can turn away many applicants and still be short of people.
 - When asked, give a reason for a program to reach many people and a reason to select a few.
