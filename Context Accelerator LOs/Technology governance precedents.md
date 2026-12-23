@@ -142,7 +142,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It suggests that researchers can agree to stop risky work before anything goes wrong. But AI companies are competing for a lot of money, and most of those biologists weren't."
 
 #### Question: Open
-id:: 0c6e2f0b-7a53-4d0e-9b1f-5e8a3c94d217
+id:: 94866a00-fcdc-4def-87b1-9e41b842dab4
 content:: Someone says: "Countries just break weapons treaties, so a treaty on AI would achieve nothing." Leave AI aside for now. What in the history of the treaties on chemical and biological weapons fits the first half of this claim, and what doesn't? Give one point for each. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What fits, any one of: Syria used chemical weapons after joining the treaty, or didn't declare everything it had; the Soviet Union ran a large secret biological weapons program after signing the treaty. Accept a general description, such as "a member secretly kept making them".
