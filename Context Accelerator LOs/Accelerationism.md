@@ -56,29 +56,24 @@ How well do you know what people who want AI to be developed faster think, and w
 ## Helpful first
 
 ## Lenses
-Vitalik Buterin co-founded the cryptocurrency platform Ethereum. In these parts of a 2023 essay, he explains his optimism about technology, and why he makes an exception for AI. Many accelerationists don't.
+This section of an NPR guide from September 2026 gives an outside overview of these views and of who holds them in US politics. That month, President Trump rejected calls to slow AI down. In a Quinnipiac University poll, 5% of US adults wanted companies to develop powerful AI faster, and 77% wanted them to slow down or stop until its safety can be evaluated.
+Vitalik Buterin, who co-founded the cryptocurrency platform Ethereum, stands in between. In these parts of a 2023 essay, he explains his optimism about technology, and why he makes an exception for AI.
 
 - [[../Lenses/Buterin - The case for technology and why AI may differ|My techno-optimism (Vitalik Buterin)]]
 
-This essay from early 2024 is by a writer sympathetic to effective accelerationism. These parts cover how it began, what it's for and against, and what its founders say about risk.
-
-- [[../Lenses/Asparouhova - What effective accelerationism is|Tech Strikes Back (Nadia Asparouhova, The New Atlantis)]]
-
-Matthew Barnett helped launch Mechanize, a company that aims to automate work with AI. In this January 2026 post, look for how he weighs delay against risk, and how he thinks technologies become safer. The lens leaves out his argument about the far future.
+Matthew Barnett supports faster AI, and helped launch Mechanize, a company that aims to automate work with it. In this January 2026 post, look for how he weighs delay against risk, and how he thinks technologies become safer. The lens leaves out his argument about the far future.
 
 - [[../Lenses/Barnett - Why delay is costly and AI gets safer through use|Why I reject the longtermist argument against accelerating AI (Matthew Barnett)]]
 
-At the end of a 2023 essay, the venture capitalist Marc Andreessen turns to China and to what governments should do. Notice what he says about rules that favor big companies.
+The blogger Scott Alexander worries about AI risk, but agrees that fear of new technology has often done great harm. In this 2023 essay, look for why he treats AI differently.
 
-- [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]
-
-Last, an NPR guide from September 2026 says who holds these views in US politics. That month, President Trump rejected calls to slow AI down. In a Quinnipiac University poll, 5% of US adults wanted companies to develop powerful AI faster, and 77% wanted them to slow down or stop until its safety can be evaluated.
-
-- [[../Lenses/McQue - Effective accelerationists and the tech right|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
+- [[../Lenses/Alexander - Kelly bets on civilization|Kelly Bets On Civilization (Scott Alexander)]]
 
 The cards below go further.
 
-- Going further: [[../Lenses/Jezos and bayes - Notes on e-acc principles and tenets|Notes on e/acc principles and tenets (Beff Jezos and bayes)]]: two of the founders set out the ideas behind the movement in 2022, drawing on physics and evolution. They include the view that intelligence needn't stay biological, which not all supporters of faster AI share.
+- Going further: [[../Lenses/Asparouhova - What effective accelerationism is|Tech Strikes Back (Nadia Asparouhova, The New Atlantis)]]: a writer sympathetic to effective accelerationism describes, in early 2024, how it began, what it's for and against, and what its founders say about risk.
+- Going further: [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]: a venture capitalist who supports faster AI on China and on what governments should do, including about rules that favor big companies. From 2023.
+- Going further: [[../Lenses/IABIED - QA - Anti-Technology|Are you anti-technology? (Eliezer Yudkowsky and Nate Soares)]]: two authors who want to stop the race to superintelligence name technologies they support, and say why they see AI as different.
 - Going further: [[../Lenses/Leicht - Accelerationists in US politics|Failing the Future (Anton Leicht)]]: a policy writer argues, in April 2026, that accelerationists' political strategy isn't working and that they should become more moderate. The lens shows the opening and the first section.
 
 ## Tests
