@@ -20,7 +20,6 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - the nonprofit OpenAI Foundation, which appoints and can replace the company's directors, though others own most shares
 - the Foundation's Safety and Security Committee, which can hold back a model's release
 - a public benefit corporation, whose directors must put its mission first on safety
-- investors and staff, who own most of it but don't choose its directors
 
 **What the Preparedness Framework says (as of December 2026):**
 - "High" level: a model needs sufficient safeguards before release
@@ -37,7 +36,6 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - autumn 2026: it dismissed three safety researchers, who dispute its reasons
 
 **What people disagree about:**
-- how much the nonprofit limits the company in practice
 - how much weight it gives to safety while competing with other companies
 - whether releasing more capable models step by step makes AI safer or more dangerous
 
