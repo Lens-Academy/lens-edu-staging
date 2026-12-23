@@ -6,39 +6,39 @@ courses:
 ---
 Know who the leading Chinese AI developers are: large technology companies such as Alibaba and ByteDance, and startups such as DeepSeek and Moonshot AI. Know roughly how far their best models are behind the leading US ones, and why estimates differ. Know what shapes the models they build, and why several of them publish their models' weights. Know how they stand with the Chinese and US governments, and what they have said and done about safety.
 
-Chinese developers come up in most discussions of slowing AI down, chip export controls and open models. Knowing the basics makes those discussions easier to follow.
+Most discussions of slowing AI down, chip export controls and open models mention Chinese developers. The basics will help you follow those discussions.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences who the leading Chinese AI developers are, and roughly how far their best models are behind the leading US ones.
 - Given one of the **reasons why estimates of the gap differ**, say in a sentence or two how it can make the gap look larger or smaller.
 - Given one of the items in **what shapes the models they build and release**, say in a sentence or two how it affects a Chinese developer.
-- When asked, say why several Chinese developers publish their models' weights, and why some now hold back.
+- When asked, say why several Chinese developers publish their models' weights, and why some now keep new models closed.
 - Given one of the items in **how they stand with the two governments** or **what is known about safety**, say in a sentence or two what is known, and who says so if it's disputed.
 
 **Leading Chinese developers (as of December 2026):**
 - large technology companies: Alibaba (Qwen models), ByteDance (Doubao chatbot), Tencent and Baidu
 - startups focused on AI models: DeepSeek, Moonshot AI (Kimi), Zhipu or Z.ai (GLM), and MiniMax
 
-**Reasons why estimates of the gap differ:** (most estimates from tests in 2026 were about two to eight months)
-- which abilities are tested, since the gap is larger in some
+**Reasons why estimates of the gap differ:** (most estimates from tests in 2026 put it at about two to eight months)
+- which abilities are tested, since the gap is larger in some than in others
 - which tests are used, and who chooses them
 - which models are compared, such as all Chinese models or only open ones
 
 **What shapes the models they build and release:**
-- chips: US rules limit access to advanced ones, and Chinese-made ones are weaker and scarce
+- chips: US rules limit access to advanced chips, and Chinese-made chips are weaker and scarce
 - money: they earn far less from AI than OpenAI and Anthropic, and some now keep new models closed
 - users: publishing weights has won them users and developers around the world
 - Chinese government policy: it encourages open-source AI, but may restrict exports of top models
 
 **How they stand with the two governments:**
-- state investors: investors linked to the state hold minority stakes in most of them
+- state investors: investors linked to the state hold minority stakes in most of the companies
 - Chinese law: public chatbots must pass a security assessment and follow rules on political content
-- distillation: US accusations, rejected by China's government, of training on US models' answers without permission
+- distillation: US accusations that they trained on US models' answers without permission, which China's government rejects
 
 **What is known about safety:**
-- pledges: Zhipu and MiniMax signed international safety commitments, and DeepSeek and others similar Chinese ones
+- pledges: Zhipu and MiniMax signed international safety commitments, and DeepSeek and others signed similar Chinese ones
 - DeepSeek's December 2026 policy: limits on publishing its top models' weights, taken offline within days
-- Future of Life Institute rating: D or D-minus for five of them, C to F for Western companies
+- Future of Life Institute rating: D or D-minus for five Chinese companies, C to F for Western companies
 
 %% Not covered here: the state of play between the two countries in chips, talent and models ([[US–China AI competition]]); the Chinese government's own rules and strategy ([[China's AI policy]]); how US chip controls work and whether they do ([[Export controls]]); whether the US should race China or slow down ([[China and slowing down]]); the arguments for and against publishing weights ([[Open vs. closed weights]]). %%
 
@@ -77,11 +77,11 @@ The second is by Nathan Lambert, an American researcher who works on open models
 
 - [[../Lenses/Lambert - How far Chinese open models are behind|The current balance of power in open models (Interconnects)]]
 
-The next report is from July 2026, when the US accused Moonshot AI of distillation. In September it accused six Chinese companies, and China's government rejected that too. Look for what each side says.
+The next report is from July 2026, when the US accused Moonshot AI of distillation. Look for what each side says. In September the US accused six Chinese companies, and China's government rejected those accusations too.
 
 - [[../Lenses/Stan - China accuses the US of AI hegemonism|China accuses the US of "AI hegemonism" and threatens countermeasures (The Next Web)]]
 
-The last reading is about safety: a summary of what changed in 2026, by Tony Peng, a former technology reporter who writes a newsletter on Chinese AI. Look for what the companies now do before they release a model, and what DeepSeek's policy said about publishing weights. DeepSeek took the policy off its website within about two days and hasn't said why, so it isn't clear whether it still applies.
+The last reading, on what changed on safety in 2026, is by Tony Peng, a former technology reporter who writes a newsletter on Chinese AI. Look for what the companies now do before they release a model, and what DeepSeek's policy said about publishing weights. DeepSeek took the policy offline within about two days without saying why, so it isn't clear whether it still applies.
 
 - [[../Lenses/Peng - AI safety concerns gain traction in China (2026)|Top 10 China AI Stories in 2026 (Recode China AI)]]
 

@@ -66,7 +66,7 @@ How much does AI matter to people when they vote? Shakeel Hashim wrote this just
 
 - [[../Lenses/Hashim - How much AI mattered in the 2026 midterms|Was this the AI election? (Transformer)]]
 
-The last two readings are short, and belong together. They report two US polls from the same week in November 2025, about whether states should make their own AI laws or whether national policy should replace them ("preemption"). Each was published by a group with a stake in the answer.
+The last two readings are short, and belong together. They report two US polls, published within a week of each other in November 2025, about whether states should make their own AI laws or whether national policy should replace them ("preemption"). Each was published by a group with a stake in the answer.
 
 The first is from TechNet, an association of technology companies, which wants a single national policy. People had to choose between "a single national development policy" and "50 individual states mandating their own development policies", with no "not sure" option. They were asked twice. The headline gives the second result, from after a series of questions that mostly described problems with separate state laws. The first result was slightly lower.
 

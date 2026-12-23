@@ -6,7 +6,7 @@ courses:
 ---
 Know what the EU AI Act is: the European Union's main law on AI, which also applies to companies from elsewhere that offer AI in the EU. Know how it sorts uses of AI by risk, and what it requires of companies that develop general-purpose AI models: models that can do many different tasks, such as the ones behind chatbots. The Act treats the most capable of these as carrying "systemic risk", a risk of harm on a large scale, and gives their developers extra duties. Know who enforces the rules, and which of them apply as of December 2026.
 
-The Act is one of the few laws in force that set safety duties for developers of the most capable models. Its parts cover different things and start at different times. If you know which part a news story is about, you can tell whether it concerns those models.
+The Act is one of the few laws in force that set safety duties for developers of the most capable models. Its parts cover different things and start to apply at different times. If you know which part a news story is about, you can tell whether it concerns those models.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how the EU regulates AI, and why the Act has rules for general-purpose models and not only for uses of AI.
@@ -55,7 +55,7 @@ Start with the European Commission's own overview. The lens shows the four level
 
 - [[../Lenses/European Commission - The AI Act's levels of risk and model rules|AI Act (European Commission)]]
 
-Next, the journalist Luca Bertuzzi explains the rules for models, written when the Commission gained the power to enforce them in August 2026. Look for how these rules came to be added, and what they might mean for companies and for people in Europe.
+Next, the journalist Luca Bertuzzi explains the rules for models. He wrote this in August 2026, when the Commission gained the power to enforce them. Look for how these rules came to be added, and what they might mean for companies and for people in Europe.
 
 - [[../Lenses/Bertuzzi - EU rules on AI models become enforceable|EU rules on AI models become enforceable. What's going to change? (Euronews)]]
 

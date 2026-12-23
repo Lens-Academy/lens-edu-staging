@@ -46,7 +46,7 @@ How well do you know what China's government requires of AI companies, and what 
 - [[Chinese AI developers]]
 
 ## Lenses
-Start with an overview of China's rules from July 2026, by Concordia AI, an AI safety consultancy based in Beijing and Singapore that also advises AI companies. Look for how the subjects of the rules have changed since 2023, and for which kinds of risk have binding rules so far. You don't need to remember the names of the rules.
+Start with an overview of China's rules from July 2026, by Concordia AI, an AI safety consultancy based in Beijing and Singapore that also advises AI companies. Look for how the topics that the rules cover have changed since 2023, and for which kinds of risk there are binding rules so far. You don't need to remember the names of the rules.
 
 - [[../Lenses/Wagner and Lindblad - China's domestic AI rules (State of AI Safety in China 2026)|State of AI Safety in China (2026) (Concordia AI)]]
 

@@ -6,7 +6,7 @@ courses:
 ---
 Know the claim that talk of AI risk is hype: that warnings of an AI catastrophe are exaggerated and serve the companies that build AI, for example by making their products seem powerful or by winning them rules that suit them. Know why people make the claim, why others doubt it, and what AI companies have said and lobbied for. Understand the difference between three questions: whether companies gain from talk of AI risk, whether the people who warn are sincere, and whether the risk is real.
 
-The claim often comes up in the news and in conversations about AI, and people with very different politics make it. Much of what the public hears about AI comes from the companies that build it, so it helps to know what they could gain from talking about risk, and when that matters for judging what they say.
+The claim often comes up in the news and in conversations about AI, and people with very different politics make it. Much of what the public hears about AI comes from the companies that build it, so it helps to know what those companies could gain from talking about risk, and when that should affect how you judge what they say.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences the claim that talk of AI risk is hype, in a way that someone who makes it would accept.
@@ -24,17 +24,17 @@ The claim often comes up in the news and in conversations about AI, and people w
 **What AI companies have said and lobbied for:**
 - 2023: the heads of OpenAI, Google DeepMind and Anthropic signed a statement on extinction risk
 - 2023: OpenAI's head asked US senators to consider licenses for the most powerful AI
-- 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got parts changed
-- 2025–2026: OpenAI and Google, and later Anthropic, proposed overriding some state AI laws
+- 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got parts of the bill changed
+- 2025–2026: OpenAI and Google, and later Anthropic, proposed that the federal government override some state AI laws
 - 2026: Anthropic warned investors that AI could pose "existential risks to humanity"
 - 2026: Nvidia's head said there was no chance of AI ending the world by 2030
 
 **Points of disagreement:**
-- who warns: mostly people tied to AI companies, or also many with nothing to gain
+- who warns: mostly people tied to AI companies, or also many people with nothing to gain
 - what the warnings rest on: speculation, or good arguments and early evidence
-- what warnings bring companies: investors and rules that suit them, or strict rules and public fear
-- why companies that warn keep building: disbelief in their own warnings, or fear of less careful rivals
-- how to judge companies' warnings: only with outside proof, or by their arguments, like anyone's
+- what companies get from warnings: investors and favorable rules, or strict rules and public fear
+- why companies that warn keep building AI: they don't believe their own warnings, or they fear that less careful rivals would get ahead
+- how to judge companies' warnings: believe them only with outside proof, or weigh their arguments like anyone else's
 
 %% Not covered here: whether current AI is overhyped ([[AI capabilities skepticism]]); whether attention to future risks distracts from present harms ([[Present harms vs. x-risk]]); lobbying and election spending in detail ([[Politics of AI]]). %%
 
@@ -42,7 +42,7 @@ The claim often comes up in the news and in conversations about AI, and people w
 
 ## Self-check
 How well do you know the claim that talk of AI risk is hype that serves AI companies?
-- I could put the claim and the main replies in terms that each side would accept, and say what the companies' record does and doesn't fit. → mastered
+- I could put the claim and the main replies in terms that each side would accept, and say which parts of the companies' record fit the claim and which don't. → mastered
 - I know roughly why people make the claim, but not what others reply or what companies have lobbied for. → check
 - I've heard people call AI risk hype or marketing, but I couldn't explain what they mean. → prime
 - I haven't come across the claim. → learn
@@ -52,7 +52,7 @@ How well do you know the claim that talk of AI risk is hype that serves AI compa
 ## Helpful first
 
 ## Lenses
-Start with the claim, as people who make it put it. This is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity, in September 2026. The lens shows the parts about companies and a short part about evidence. Boyan Milanov, one of the people quoted, is a researcher at the AI Now Institute, which studies the power of tech companies. Look for how warnings could help a company with investors and with rules, and for why these critics doubt the warnings themselves.
+Start with the claim, as people who make it put it. This September 2026 article is from the Bulletin of the Atomic Scientists, a magazine about threats to humanity. Boyan Milanov, one of the people quoted, is a researcher at the AI Now Institute, which studies the power of tech companies. Look for how warnings could help a company with investors and with rules, and for why these critics doubt the warnings themselves.
 
 - [[../Lenses/Goudarzi - Why critics say AI companies gain from doom talk|How the bad science of AI doomerism is good for big business (Bulletin of the Atomic Scientists)]]
 
@@ -60,11 +60,11 @@ Next, two replies from people who work on AI risk. In the first, from April 2026
 
 - [[../Lenses/Grace - AI risk before the AI companies|AI risk was not invented by AI CEOs to hype their companies (Katja Grace)]]
 
-The second is by Eliezer Yudkowsky and Nate Soares, who wrote a 2025 book arguing that the race to build superintelligence should stop. They don't defend the heads of AI companies. Look for what they say the motives of these people can and can't tell us.
+The second is by Eliezer Yudkowsky and Nate Soares, who wrote a 2025 book arguing that the race to build superintelligence should stop. They don't defend the heads of AI companies. Look for what, in their view, the motives of company heads can and can't tell us.
 
 - [[../Lenses/Yudkowsky and Soares - Company motives and the facts about AI|Isn't this all just fear-mongering by AI leaders? (Eliezer Yudkowsky and Nate Soares)]]
 
-The last piece doesn't take a side. Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. He wrote this in October 2026, before Anthropic's prospectus was public, so he relies on news reports about it. Notice which questions he says his evidence can't answer.
+The last piece, from October 2026, doesn't take a side. Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. Anthropic's wasn't public yet, so he relies on news reports about it. Notice which questions, according to him, his evidence can't answer.
 
 - [[../Lenses/Chalmers - Can AI doom be a form of hype|Can AI doom be a form of hype? (Global Policy Journal)]]
 

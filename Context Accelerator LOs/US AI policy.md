@@ -30,8 +30,8 @@ Most of the leading AI developers are American, so US rules reach them directly.
 - in Illinois only: hire an outside auditor every year, from 2028
 
 **Options for state laws:**
-- override them, and add few federal rules
-- replace them with federal safety rules
+- override state laws, and add few federal rules
+- replace state laws with federal safety rules
 - set federal safety rules, and let states go further
 
 %% Not covered here: the kinds of legal tool in general and the case for and against each ([[Regulatory proposals]]); lobbying, elections and party positions ([[Politics of AI]]); controls on chip exports ([[Export controls]]). %%
@@ -58,11 +58,11 @@ Next, the voluntary side: a short report on the agreement, or accord, that leadi
 
 - [[../Lenses/Hirschfeld - What the White House AI accord does|How does Trump's White House AI accord work? (Al Jazeera)]]
 
-Should federal law override state AI laws? Here is the White House's case, in one section of its recommendations to Congress from March 2026. To "preempt" state laws is to override them. Look for which state laws it would override, which it would leave alone, and why.
+Should federal law override state AI laws? Here is the White House's case that it should, in one section of its recommendations to Congress from March 2026. To "preempt" state laws is to override them. Look for which state laws it would override, which it would leave alone, and why.
 
 - [[../Lenses/White House - The case for one national AI standard|A National Policy Framework for Artificial Intelligence (White House)]]
 
-Last, where this stood in December 2026, after Democrats won control of Congress from January 2027. Three authors at Lawfare, a US site on law and security, explain what the president's order of December 2025 can and can't do about state laws, and what Congress might do. Look for the difference between "ceiling" and "floor" preemption. You don't need to remember the names of the bills. "GOP" means the Republican Party.
+The last reading shows where this dispute stood in December 2026, after Democrats had won control of Congress from January 2027. Three authors at Lawfare, a US site on law and security, explain what the president's order of December 2025 can and can't do about state laws, and what Congress might do. Look for the difference between "ceiling" and "floor" preemption. You don't need to remember the names of the bills. "GOP" means the Republican Party.
 
 - [[../Lenses/Klaassen et al - Will there be a federal AI law|What the Blue Wave Means for AI Policy (Lawfare)]]
 

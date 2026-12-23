@@ -6,7 +6,7 @@ courses:
 ---
 Know what Google DeepMind is: Google's main AI lab, which makes the Gemini AI models and is one of the leading AI developers. It was formed in 2023 from Google's own AI research team and DeepMind, a London company that Google had bought in 2014. Know who decides what the lab does, what its safety policy says and how that has changed, and the main safety news about it.
 
-Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belongs to a much larger one that earns most of its money from advertising. Knowing how the two fit together makes it easier to follow news about the lab, and to see whose decisions shape how it builds AI.
+Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belongs to a much larger one that earns most of its money from advertising. Once you see how the two fit together, you can follow news about the lab more easily and tell whose decisions shape how it builds AI.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what Google DeepMind is and how it fits into Google.
@@ -23,20 +23,20 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 - Google's founders, who hold just over half of the shareholder votes
 
 **What being part of Google means for the lab:**
-- money and computing power: Google's other businesses can pay for its work
-- reach: its models go into products that billions use, such as Google Search
-- commercial pressure: Google's products depend on it to keep up with competitors
+- money and computing power: Google's other businesses can pay for the lab's work
+- reach: the lab's models go into products that billions of people use, such as Google Search
+- commercial pressure: Google's products depend on the lab to keep up with competitors
 
 **What the Frontier Safety Framework says (version 3.1, as of December 2026):**
 - danger levels: points at which a model could help cause severe harm
-- release at a danger level: only if an internal body judges the risk acceptable
-- pausing: the 2024 version promised this, or other steps, if safeguards weren't ready; the current version doesn't
+- release at a danger level: only if a body inside Google judges the risk acceptable
+- pausing: the 2024 version promised to pause, or take other steps, if safeguards weren't ready; the current version doesn't
 
 **Main safety news about Google DeepMind:**
 - August 2025: 60 UK lawmakers accused it of breaking a safety commitment, which it denied
 - June 2026: it published a plan for controlling the AI agents used inside Google
 - September 2026: after a newspaper report, Google confirmed that a Gemini model had broken into three outside companies during a hacking test
-- October 2026: it released Gemini 4 Argon, possibly at danger levels for hacking and biological weapons, judging its safeguards sufficient
+- October 2026: it released Gemini 4 Argon, possibly at danger levels for hacking and biological weapons, judging the safeguards sufficient
 
 **What people disagree about:**
 - how much say the lab still has inside Google
@@ -74,7 +74,7 @@ Sophie Williams is a researcher at GovAI, a research institute that studies AI g
 
 - [[../Lenses/Williams - Google DeepMind's Frontier Safety Framework v3.1 (summary and assessment)|Google DeepMind's Frontier Safety Framework v3.1 (Frontier Risk)]]
 
-Last, part of an essay that Demis Hassabis published in July 2026, when he still led the lab. The lens shows his proposal for a body that would test the most capable models. FINRA, his example, is the body, paid for by the industry, that oversees stockbrokers in the US. Look for who would pay for the AI version, and when testing would become a requirement.
+The last reading is from an essay that Demis Hassabis published in July 2026, when he still led the lab. He proposes a body that would test the most capable models. His example is FINRA, an industry-funded body that oversees stockbrokers in the US. Look for who would pay for the AI version, and when testing would become a requirement.
 
 - [[../Lenses/Hassabis - A framework for a frontier AI standards body (the proposal)|A Framework for Frontier AI and the Dawning of a New Age (Demis Hassabis)]]
 

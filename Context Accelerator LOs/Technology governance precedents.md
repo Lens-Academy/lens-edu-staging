@@ -4,14 +4,14 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how several earlier technologies that people considered dangerous came to be governed, with nuclear weapons as the main case. Know what scientists, companies and governments did in each case, and how it turned out. Know some of the main ways AI is like and unlike these technologies.
+Know how people came to govern several earlier technologies that were considered dangerous, with nuclear weapons as the main case. Know what scientists, companies and governments did in each case, and how it turned out. Know some of the main ways AI is like and unlike these technologies.
 
-These cases come up often when people discuss what could be done about AI, for example in proposals for an agency like the one that inspects nuclear programs. If you know what happened, you can follow the comparison and say what it does and doesn't suggest for AI.
+When people discuss what could be done about AI, they often point to these cases, for example when they propose an agency like the one that inspects nuclear programs. If you know how a case turned out, you can say what it does and doesn't suggest for AI.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how the world has dealt with nuclear weapons, and what that has and hasn't achieved.
 - Given one of the **cases**, say in a sentence or two what was done and how it turned out.
-- Given one of the **cases**, say one thing it suggests for AI, and one reason that might not carry over.
+- Given one of the **cases**, say one thing it suggests for AI, and one reason why that might not hold for AI.
 - Given one of the points in **how AI compares**, say in a sentence or two how it could make AI easier or harder to govern.
 
 **Cases:**
@@ -23,13 +23,13 @@ These cases come up often when people discuss what could be done about AI, for e
 - human cloning: banned in many countries, with no binding worldwide treaty; no confirmed case of a cloned person
 
 **How AI compares:**
-- like nuclear weapons: rival countries compete over it, and many experts see a risk of catastrophe
+- like nuclear weapons: rival countries compete over AI, and many experts see a risk of catastrophe
 - like nuclear weapons: the most advanced versions need scarce inputs (for AI, specialized chips)
-- like ozone-destroying chemicals: a few companies lead
-- unlike recombinant DNA in the 1970s: it's built mainly by competing companies
-- unlike the weapons and human cloning: it's widely used across the economy
-- unlike most of them: a trained model is a file that can be copied
-- unlike most of them: it changes fast, and experts disagree about which systems are dangerous
+- like ozone-destroying chemicals: a few companies lead the field
+- unlike recombinant DNA in the 1970s: AI is built mainly by competing companies
+- unlike the weapons and human cloning: AI is widely used across the economy
+- unlike most of the cases: a trained AI model is a file that can be copied
+- unlike most of the cases: AI changes fast, and experts disagree about which systems are dangerous
 
 %% Not covered here: what an AI treaty could borrow from these treaties and how it could be checked ([[International AI treaty]]); deterrence between states racing for advanced AI ([[Endgame strategies]]); military uses of AI (Military AI). %%
 
@@ -47,15 +47,15 @@ How well do you know how earlier dangerous technologies, such as nuclear weapons
 ## Helpful first
 
 ## Lenses
-Start with the main case. In this 2023 article, Carl Robichaud, who leads work on nuclear weapons policy at the grantmaker Longview Philanthropy, describes why few countries have nuclear weapons, although many could have built them. At the end he gives his view of what this means for AI. Since he wrote it, the last treaty limiting US and Russian nuclear arsenals, New START, has expired (February 2026).
+Start with nuclear weapons. Carl Robichaud leads work on nuclear weapons policy at the grantmaker Longview Philanthropy. Look for his reasons why few countries have nuclear weapons, although many could have built them, and for his view, at the end, of what this means for AI. He wrote this in 2023. In February 2026, New START, the last treaty limiting US and Russian nuclear arsenals, expired.
 
 - [[../Lenses/Robichaud - Why so few countries have nuclear weapons|The Puzzle of Non-Proliferation (Asterisk)]]
 
-The next lens is a short part of an article by the journalist Matt Field about the treaty that bans biological weapons. It covers how the treaty differs from the nuclear and chemical ones, and how it was broken.
+The next lens is a short part of an article by the journalist Matt Field about the treaty that bans biological weapons. Look for how this treaty differs from the nuclear and chemical ones, and how it was broken.
 
 - [[../Lenses/Field - The biological weapons treaty and the Soviet program|Can a 1975 bioweapons ban handle today's biothreats? (Bulletin of the Atomic Scientists)]]
 
-In the recombinant DNA case, scientists acted before governments did. The science writer Eva Amsen describes the pause, the 1975 meeting at Asilomar in California and what came of it.
+Recombinant DNA is made by combining genes from different organisms. In this case, scientists acted before governments did. The science writer Eva Amsen describes the pause, the 1975 meeting at Asilomar in California and what came of it.
 
 - [[../Lenses/Amsen - How biologists paused recombinant DNA research|The Legacy of Asilomar (JSTOR Daily)]]
 
@@ -63,7 +63,7 @@ If you don't know how countries agreed to phase out the chemicals that damage th
 
 - Optional: [[../Lenses/Jehn - How the ozone treaty came about|The success and failure of the Montreal Protocol (EA Forum)]]
 
-Last, a comparison of AI with nuclear weapons from 2024. Kevin Klyman and Raphael Piliero think that the differences matter more than the similarities. Compare their points with Robichaud's, and notice which of the differences also apply to the other cases.
+Last, a 2024 article compares AI with nuclear weapons. Its authors, Kevin Klyman and Raphael Piliero, think that the differences matter more than the similarities. Compare their points with Robichaud's, and notice which of the differences also apply to the other cases.
 
 - [[../Lenses/Klyman and Piliero - How AI is like and unlike nuclear weapons|AI and the A-bomb: what the analogy captures and misses (Bulletin of the Atomic Scientists)]]
 
