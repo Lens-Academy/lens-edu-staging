@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand the disagreement over whether attention to existential risk from AI distracts from harms that AI is already causing, such as discrimination, surveillance and poor conditions for workers. Some people, many of them in AI ethics, say that it does: they find a catastrophe too speculative, and say that people who are being harmed now, and the companies responsible, should come first. Others, many of them in AI safety, say that the danger is serious and has to be prevented before it happens, and that society can deal with both. Know which remedies would help with both concerns, where the two compete, and what the evidence says so far.
+Understand the disagreement over whether attention to existential risk from AI distracts from harms that AI is already causing, such as discrimination, surveillance and poor conditions for workers. Some people, many of them in AI ethics, say that it does: they find a catastrophe too speculative, put people who are being harmed now first, and want companies held responsible for that harm. Others, many of them in AI safety, say that the danger is serious and has to be prevented before it happens, and that society can deal with both. Know which remedies would help with both concerns, where the two compete, and what the evidence says so far.
 
 This disagreement comes up when people discuss what AI laws should cover, what to fund, and who should work together. If you know what each side is worried about, you can talk with people on both sides, and tell when a decision really means choosing between the two.
 
