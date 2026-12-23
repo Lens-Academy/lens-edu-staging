@@ -34,6 +34,7 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 - February–July 2026: it gave $40 million to Public First Action, a political group favoring AI regulation
 - July–September 2026: it disclosed four break-ins by its models at outside organizations during tests, one initially missed
 - September 2026: a researcher, Jacob Coxon, resigned, saying Anthropic and OpenAI put competition ahead of safety
+- October 2026: its draft of a federal AI law leaked; critics called it too weak, and it said it would revise part of it
 - November 2026: METR found its risk report understated its AI research speed-up, but agreed catastrophic risk was low
 - November 2026: it delayed training its next frontier model and paused general release of new ones
 - December 2026: it reported more misalignment risk, and less certainty about automated AI research
