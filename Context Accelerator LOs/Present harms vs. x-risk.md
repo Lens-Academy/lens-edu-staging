@@ -147,7 +147,7 @@ A passing answer could be: "If it happens, it may be impossible to undo, so we c
 id:: 7c2511d0-de9e-422b-84e7-d8b8a536969b
 content:: In which of these situations do work on AI's present harms and work on existential risk compete most directly?
 options::
-- [x] A foundation divides its AI budget between testing hiring tools and controlling future AI
+- [x] The hosts of a one-day summit on AI decide which of its dangers to discuss
 - A law makes AI companies publish the results of tests for bias and for dangerous abilities
 - A regulator hires experts who can examine any AI system that a company wants to sell
 - Two groups campaign for the same rules on outside testing, each for its own reasons
