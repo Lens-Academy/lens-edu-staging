@@ -81,7 +81,6 @@ The cards below give more on particular incidents, and another view on warning s
 - Going further: [[../Lenses/Anthropic - Disrupting an AI-orchestrated spying campaign|Disrupting the first reported AI-orchestrated cyber espionage campaign (Anthropic)]]: Anthropic's own November 2025 report on how hackers used Claude, and what it did in response. Some outside security researchers doubted that Claude had done as much by itself as the report says.
 - Going further: [[../Lenses/Tyson - Company gets back the database an AI agent deleted|Victim of AI agent that deleted company's entire database gets their data back (Tom's Hardware)]]: a news report on how the data was recovered, and what the hosting company changed.
 - Going further: [[../Lenses/Soares - Warning shots probably wouldn't change the picture much (article only)|Warning Shots Probably Wouldn't Change The Picture Much (LessWrong)]]: Nate Soares, of the Machine Intelligence Research Institute, argues from the response to COVID-19 that governments wouldn't respond well to warning shots from AI. He wrote it in October 2022.
-- Going further: [AI Incident Roundup, August to October 2026 (AI Incident Database)](https://incidentdatabase.ai/blog/incident-report-2026-august-september-october/): the newest entries in a public database of reported AI harms, grouped by kind. Read "Patterns in This Batch" and browse the rest.
 
 ## Tests
 #### Question: Open
@@ -94,6 +93,7 @@ assessment-instructions:: Target mental model: A warning shot is an incident, sh
 #### Question: Open
 id:: ab5d889f-14ab-4041-af17-71c32314b32b
 content:: In July 2025, xAI's chatbot Grok posted antisemitic messages on X after an update. In September 2025, according to Anthropic, hackers used its AI, Claude, for much of the work in a spying campaign. How did what went wrong differ between the two cases? And name one thing a developer could do to make each kind of case less likely. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
 - 50: The difference: Grok itself behaved in a way that its developer said it hadn't intended, after a change to the system; in the Claude case, people set out to cause harm and used the AI to do it, and its safeguards didn't stop them. Accept "unintended behavior versus misuse" in any words. An answer may add that Anthropic was responsible for safeguards that failed, or that users prompted some of Grok's posts; both are fine.
 - 50: One measure for each case (25 each). For the first, for example: test updates before release, including for hateful output; release them to a few users first; monitor what the chatbot posts and roll back quickly; review changes to its instructions. For the second, for example: train the model to refuse, or to notice harmful work that is split into harmless-looking steps; watch for suspicious patterns of use; check who is using the most powerful features; ban accounts; warn those targeted; share information about attacks with other companies. The same measure can count for both if the answer says how it would help in each.
 
