@@ -35,11 +35,6 @@ In AI safety, one person or group can often publish a finding, release a model o
 - the step is small, or easy to undo
 - waiting would do serious harm
 
-**What holding back too much can cost:**
-- useful work and new ideas are delayed or lost
-- people don't speak up about mistakes or wrongdoing
-- one doubtful person can block a good plan
-
 %% Not covered here: competition that pushes everyone to move faster ([[AI race dynamics]]); what makes information dangerous, and ways to share it safely ([[Information hazards]]); other ways a project can do harm ([[Net-negative projects]]); when to rely on others' judgment about what's true ([[Forming inside views]]); why the option with the highest estimate tends to disappoint ([[Expected value]]). %%
 
 %% Why this node, and why these parts: Many choices in AI safety can be made by any one of many people, and "unilateralist's curse" is the usual name for what can go wrong. The core is the mechanism, because the common misreading is that someone must have been reckless: with enough independent judgments, honest mistakes are enough. The signs are there so that learners don't apply the idea to races, to group decisions or to anything done alone. The things that can help are reduced to four steps that a person can take. The limits get as much room as the advice (two lists, two of five core readings and at least four questions), because the idea is also used to discourage useful work and dissent, and because the authors of the original paper raise that worry themselves. The case where one person can block a plan is included because it shows that the problem is one person deciding for the group, not action as such. Left out: the mathematical model, the paper's rules for estimating how others would vote, named whistleblowers and leaks as test cases (people disagree about them), biology cases, and whether the world has had too much or too little acting alone, which can't be tested fairly. %%
