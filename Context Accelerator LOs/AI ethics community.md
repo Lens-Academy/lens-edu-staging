@@ -32,7 +32,7 @@ Research of this kind has shown how AI systems can treat people unequally, and h
 
 **Findings and results:**
 - Gender Shades (2018): face-analysis systems misjudged gender most often for darker-skinned women
-- its follow-up (2019): the companies tested had narrowed the gaps
+- its follow-up (2019): the three companies first tested had narrowed the gaps
 - a health care algorithm (2019): it underrated Black patients' needs by predicting costs
 - model cards (proposed in 2018): short documents on a model's uses, limits and test results
 
