@@ -6,7 +6,7 @@ courses:
 ---
 Know the importance, tractability and neglectedness (ITN) framework: a rough way to compare problems by how much good it would do to solve them, how much progress extra work would make, and how little work is already being done. Understand how the three fit together, why it can matter that a problem is neglected, and how such comparisons go wrong.
 
-The framework comes from effective altruism, a movement whose stated aim is to find the ways of doing the most good. People in AI safety use it to compare risks, research areas and projects, sometimes only by calling something "neglected". Knowing it helps you follow and check such arguments, and make a rough comparison yourself.
+The framework comes from effective altruism, a movement whose stated aim is to find the ways of doing the most good. People in AI safety use it to compare risks, research areas and projects, and calling something "neglected" is often shorthand for such a comparison. Knowing it helps you follow and check such arguments, and make a rough comparison yourself.
 
 **What you'll be able to do:**
 - Given a fact about a problem, say which of the **three factors** it bears on, and whether it makes extra work on the problem look more or less worthwhile.
@@ -28,7 +28,7 @@ The framework comes from effective altruism, a movement whose stated aim is to f
 
 %% Not covered here: what changes because one particular person does the work ([[Counterfactual impact]]); weighing uncertain outcomes by their probability ([[Expected value]]); what each kind of safety work tries to change ([[Types of safety work]]); how much money goes where ([[Funding for AI safety]]); which skills are in short supply ([[AI safety career paths]]). %%
 
-%% Why this node, and why these parts: "It's important, tractable and neglected" is a standard form of argument in AI safety, for the field as a whole and for areas within it, and "neglected" is often used alone as praise. Learners need the three factors to follow such arguments, and the common mistakes to check them. The factors are given with the other names that readings use (scale, solvability). The mistakes are ones that people who like the framework point out themselves, so the list doesn't take a side on whether the framework is good. Why neglectedness counts, and when neglect is a bad sign, share one ability, because knowing only the first half leads to the most common mistake. Multiplying the factors is left to a reading and one question, since learners need the idea that strength on one factor can be cancelled out by weakness on another, not the formula. Personal fit is one ability, because the framework compares problems and learners will use it to choose work. Left out: scoring scales, logarithmic returns, the history of the framework, other frameworks, funding and headcount figures, and whether AI risk itself scores well, which other nodes give the material for. %%
+%% Why this node, and why these parts: "It's important, tractable and neglected" is a standard form of argument in AI safety, for the field as a whole and for areas within it, and "neglected" is often used alone as praise. Learners need the three factors to follow such arguments, and the common mistakes to check them. The factors are given with the other names that readings use (scale, solvability). The mistakes are ones that people who like the framework point out themselves, so the list doesn't take a side on whether the framework is good. Why neglectedness counts, and when neglect is a bad sign, share one ability, because knowing only the first half leads to the most common mistake. Multiplying the factors is left to a reading and two questions, since learners need the idea that strength on one factor can be cancelled out by weakness on another, not the formula. Personal fit is one ability, because the framework compares problems and learners will use it to choose work. Left out: scoring scales, logarithmic returns, the history of the framework, other frameworks, funding and headcount figures, and whether AI risk itself scores well, which other nodes give the material for. %%
 
 ## Self-check
 How well do you know the importance, tractability and neglectedness (ITN) framework?
@@ -66,7 +66,7 @@ If you wonder whether extra work always adds less as more people join in, read t
 
 - Optional: [[../Lenses/Feng - When neglectedness misleads|Is neglectedness a reliable criterion? (EA Forum)]]
 
-The cards below add more advice on using the framework, and an example of a funder using it.
+The card below shows a funder using the framework.
 
 - Going further: [[../Lenses/Vaintrob - Pitfalls in importance, tractability and neglectedness estimates (outline)|ITN 201: pitfalls (EA Forum)]]: Lizka Vaintrob's 2025 outline of four ways in which these comparisons mislead, with advice on each. It's written for people who already use the framework. A "BOTEC" is a back-of-the-envelope calculation.
 - Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why the foundation he led, now called Coefficient Giving, would make AI risk a priority. The lens shows the opening, which sums up his reasons.
@@ -81,7 +81,7 @@ assessment-instructions:: Target mental model: Importance (or scale) is how much
 
 #### Question: Choice
 id:: 050752da-04e6-489f-8836-e7ebf7660a5f
-content:: A group is comparing AI safety problems by importance, tractability and neglectedness. Which new finding would change its rating of one problem's tractability?
+content:: A group is comparing AI safety problems by importance, tractability and neglectedness. Which new finding would most directly change its rating of one problem's tractability?
 options::
 - [x] A small team made quick progress on the problem with a new method
 - The problem would affect twice as many people as was thought
@@ -153,14 +153,14 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It counts the importance of all AI risk, but only the people working on one kind of test. It should say how much this test would help, or else count everyone who works on AI risk."
 
 #### Question: Open
-id:: 3a7f6302-b4dd-41ca-b20b-0881db003d8c
-content:: Staff at a foundation score two problems from 1 to 10 on importance, tractability and neglectedness, after an hour's discussion. They multiply the scores, and get 504 for one problem and 448 for the other. Why could it be a mistake to fund the first problem because of these totals? And what could the staff learn from the scoring anyway? Answer in two or three sentences.
+id:: 87666da2-fd48-40f0-8c12-f3378ced80ff
+content:: After an hour's discussion, staff at a foundation score two problems from 1 to 10 on importance, tractability and neglectedness. The first problem gets 9, 8 and 7, and the second gets 7, 6 and 6. They multiply the scores, get 504 and 252, and report that work on the first problem does twice as much good. Why is this conclusion too strong? And what could the staff learn from the scoring anyway? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why it could be a mistake, any one of: the scores are quick guesses, so a slightly different guess on one factor could reverse the order; the totals look more precise than they are; one fact may have been counted under several factors; the scores compare whole problems, and say nothing about the projects that the foundation could fund.
-- 50: What they could learn, any one of: where they disagree with each other, and why; which factor makes the difference between the two problems; which facts they don't know and should look up; that the two problems are about equally promising; that both, or neither, look good compared with other problems they have scored.
+- 50: Why the conclusion is too strong, any one of: the scores are quick guesses, and a point or two either way on each would change the totals a lot, or even reverse the order; multiplying makes small differences between guesses look large; a score of 8 doesn't mean twice as much as a score of 4, so "twice as much good" doesn't follow from the totals; one fact may have been counted under several factors; the scores compare whole problems, and work on one part of the second problem could do more good.
+- 50: What they could learn, any one of: where they disagree with each other, and why; which factor makes the most difference between the two problems; which facts they don't know and should look up; that the first problem may be somewhat more promising, since it scored higher on every factor; how both compare with other problems that they have scored in the same way.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If they had given one score a point more or less, the order could be the other way round. But the scoring can show them where they disagree, and what they still need to find out."
+A passing answer could be: "The scores are guesses, and if a few of them were a point off, the totals could be much closer. But the scoring can show the staff where they disagree, and what they still need to find out."
 
 #### Question: Open
 id:: 2b485dc5-4ead-4e36-8cfc-46264699b752
