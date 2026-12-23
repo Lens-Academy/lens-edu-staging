@@ -13,11 +13,11 @@ China and the US are home to nearly all the leading AI developers, so most plans
 - Given one of the **main binding rules**, say in a sentence or two what it requires and what problem it is meant to deal with.
 - Given one of the **parts of its AI strategy**, say in a sentence or two what the government is trying to do and why.
 - Given one of the **moves of late 2026**, say what it would change, and whether anyone had to follow it as of December 2026.
-- Given one of the **stated positions**, say in a sentence or two what the government says and what it applies this to.
+- Given one of the **stated positions**, say in a sentence or two what the government means by it.
 - When asked, say in two or three sentences what China has done about risks such as losing control of AI, and what its binding rules leave out.
 
 **Main binding rules:**
-- public chatbots: a government check and registration before launch, including for political content (2023)
+- public chatbots: a government check and registration before launch, and limits on political content (2023)
 - AI-generated content: visible labels, and hidden ones in the file (2025)
 - recommendation feeds: registration, and a way to switch off personalization (2022)
 - companion chatbots: limits for minors, and steps against dependence and self-harm (2026)
@@ -26,7 +26,7 @@ China and the US are home to nearly all the leading AI developers, so most plans
 - adoption: the "AI Plus" plan to spread AI through the economy
 - self-reliance: state support for Chinese-made chips and software
 - open source: encouragement for developers to share their models
-- leadership: a goal, set in 2017, of leading the world in AI by 2030
+- leadership: a goal, set in 2017, of being the world's main AI innovation center by 2030
 
 **Moves of late 2026 (as of 23 December):**
 - AI Safety Governance Framework 3.0 (September): guidance, not binding
@@ -38,7 +38,7 @@ China and the US are home to nearly all the leading AI developers, so most plans
 - AI should always be under human control
 - development and safety deserve equal weight
 - the UN should be central to governing AI, with a strong voice for developing countries
-- countries shouldn't overuse national security to restrict AI, as it says US chip controls do
+- countries shouldn't overuse national security to restrict AI, as China says US chip controls do
 
 **What is known about practice on safety:**
 - checks before launch focus on content, not on dangerous abilities such as hacking
