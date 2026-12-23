@@ -1,0 +1,176 @@
+---
+id: 53f7651e-3cfa-432d-8616-488858de0ad0
+priority: medium
+courses:
+  - "[[../courses/user-facing/Context Accelerator]]"
+---
+Know some common ways that people react when they take AI risk seriously, such as anxiety, overwork, guilt or avoiding the subject. Know what psychologists, health services and people in the field say can help, and why. Understand why the strength of a fear is a poor guide to how likely the danger is.
+
+If worry keeps getting in the way of your sleep, work or relationships, talking to a doctor, a therapist or someone you trust is a good step. If you ever feel unsafe, contact your local emergency number or a crisis line.
+
+Many people find this subject hard at times, and reacting strongly to it isn't a sign of weakness. Knowing the common patterns makes them easier to notice early, in yourself or in the people you work with, while small changes can still help.
+
+**What you'll be able to do:**
+- Given a short description of someone, say which of the **common reactions** it shows, and what in the description shows it.
+- Given one of the **things that can help**, say in a sentence or two why it can help.
+- When asked, say why the strength of a fear is a poor guide to how likely the danger is.
+- Given a big decision that someone is about to make while very worried, say why it can help to wait and talk it over first.
+- When asked, say when it's a good idea for someone to get professional help.
+
+**Common reactions:**
+- anxiety: worry that keeps coming back and is hard to set aside
+- overwork: pushing on without rest, which can lead to burnout
+- guilt about resting, or about not doing enough
+- avoidance or numbness: staying away from the subject, or feeling little about it
+- giving up: deciding that nothing anyone does will matter
+- rushed decisions: big, sudden changes made while very worried
+
+**Things that can help:**
+- a working pace that someone could keep up for years
+- enough sleep, and time off that is really free of work
+- friends, family and interests that have nothing to do with AI
+- limits on when and how much to follow the news about AI
+- a small, concrete step on something that matters to them
+- a sense of worth that doesn't depend on results at work
+- talking to someone they trust, or to a professional
+
+%% Not covered here: how likely an AI catastrophe is ([[Probability of AI catastrophe]]) and forming your own view of it ([[Forming inside views]]); how drastic action by one person or group can backfire ([[Unilateralist's curse]], [[Net-negative projects]]); how to choose what to follow ([[Keeping up with the field]]). %%
+
+%% Why this node, and why these parts: The course asks people to think hard about a frightening subject, and some of them will work on it for years, so they should know the common reactions and what tends to help. Some readers will be struggling when they open it. That is why the line about getting help comes near the top, in plain words, and why the node says nothing about how things will turn out, for better or worse. The reactions are described as things that people do or feel, not as conditions, and are neither ranked nor diagnosed. The things that can help are limited to those that health services, psychologists or research support (see the notes file); people in the field are used for experience. Fear and likelihood has its own ability because it runs both ways: strong fear doesn't show that a danger is likely, and calm doesn't show that it's unlikely. Rushed decisions are included because people later regret some of them, and the strategic side is left to Unilateralist's curse and Net-negative projects. Questions are about other people in short, ordinary situations. Left out: anything about crises beyond the line at the top, symptoms and treatments, grief and trauma as frameworks, survey figures, breathing and other exercises (the NHS reading has one), and arguments about the odds. %%
+
+## Self-check
+How well do you know the common ways that people react to taking AI risk seriously, and what can help?
+- I could explain the common reactions to a friend or colleague, and give the reasons behind the usual advice. → mastered
+- I know some of the reactions and some of the advice, but not always why the advice helps. → check
+- I've heard about burnout and anxiety, but I haven't looked into how they relate to work on AI risk. → prime
+- It's new to me. → learn
+
+## Requires
+
+## Helpful first
+
+## Lenses
+Start with worry about the news. This 2022 article is from the magazine of the American Psychological Association. It was written for psychologists, and many of its examples are about Covid-19. Read the sections "Installing media guardrails" and "Better processing strategies", and the two short lists after them. Look for why the psychologists suggest limits on the news, and what they suggest doing besides reading it.
+
+- [Media overload is hurting our mental health (Monitor on Psychology)](https://www.apa.org/monitor/2022/11/strain-media-overload)
+
+Next, a short page from the NHS, the UK's public health service, on stress at work and on burnout. Look for how the two differ. A "GP" is a family doctor. The services it names are in the UK, but the advice applies elsewhere too.
+
+- [Work-related stress (NHS)](https://www.nhs.uk/every-mind-matters/lifes-challenges/work-related-stress/)
+
+What does this look like for someone who works on problems like AI risk? Helen Toner, who works on AI policy, gave this talk at an effective altruism conference; it was published in 2020. She describes a time when she had taken on too much, and what she changed. Read up to the moderator's first question. Look for how she decides whether a way of working can last.
+
+- [Sustainable motivation (Helen Toner, EA Forum)](https://forum.effectivealtruism.org/posts/WuWDS4SmtLNd6sKtb/helen-toner-sustainable-motivation)
+
+You don't have to read these in one go. It's fine to take a break and come back later.
+
+## Tests
+#### Question: Open
+id:: d3fbf8be-d154-4963-b7d8-7c9da6e5bd02
+level:: basic
+content:: People who work on a serious, long-term problem such as AI risk are often advised to rest and keep a steady pace. Why?
+example-answer:: The work may take many years, and people who push on without rest can burn out. Then they are exhausted, do worse work and may have to stop altogether. Rest also matters for its own sake, because their health and the people close to them matter too.
+assessment-instructions:: Target mental model: Work on a problem like this may go on for years, so what counts is a pace that someone can keep up. Long periods of work without enough rest can lead to burnout: exhaustion, loss of motivation and worse work, which can take a long time to recover from. So resting doesn't show a lack of care about the problem. A correct answer says that the work may last a long time, or that overwork can lead to burnout or worse work, and links this to rest or pace. It may add that health and relationships matter in themselves, but doesn't need to.
+
+#### Question: Open
+id:: f06a0b0b-9f25-4eca-a5a5-124ed7169931
+content:: Ines and Paul both became worried about AI risk last year. Ines now works on it every evening and weekend. Paul has stopped reading about it, and changes the subject when it comes up. How could the same worry explain what both of them do? And what might a friend get wrong about Paul? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 60: How worry could explain both, for example: working all the time can be a way to feel in control, to ease guilt or to keep the worry away; staying away from the subject can also be a way to keep the worry away. The answer needs a word on each of them; give 30 if it covers only one.
+- 40: What the friend might get wrong, any one of: that Paul doesn't care about the risk; that he no longer believes in it, or thinks it's small; that he's fine and never thinks about it.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Working all the time may make Ines feel that she's doing something about her worry, and avoiding the subject may keep Paul from feeling his. A friend might think that Paul doesn't care, when in fact it upsets him."
+
+#### Question: Choice
+id:: 465e8e55-be1b-4d74-9dea-98aaf4a60cdf
+content:: Four colleagues took Sunday off. Whose Sunday gave them the least rest from work?
+options::
+- [x] Ana's: she planned to finish a report, kept putting it off and felt bad all day
+- Ben's: he went on a long hike with friends and came home with sore legs
+- Caro's: she spent the day cooking a complicated dinner for ten people
+- Dev's: he slept late, read a novel and didn't do anything useful
+shuffle:: true
+
+#### Question: Open
+id:: 0399d6e0-17e5-491f-8510-9e76406c85a1
+content:: Priya feels very frightened when she thinks about AI, and concludes that a catastrophe is almost certain. Omar feels calm when he thinks about AI, and concludes that there's almost no risk. What do their two ways of reaching a conclusion have in common? And what could they look at instead to judge how likely it is? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What they have in common: both use how they feel as evidence of how likely a catastrophe is. Any wording of this counts, such as that they treat a feeling as a fact about the world.
+- 50: What to look at instead, any one of: the arguments for and against, or the evidence behind them; what experts or forecasters estimate, and why; what would have to happen for it to come about; how AI systems behave in tests; how similar predictions have turned out.
+
+Don't reward or penalize a view on how likely a catastrophe is. Adding that feelings can be a reason to pay attention to something is fine.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "They both read the size of the risk off their own feelings. They could look at the arguments and at what experts estimate, and ask what those estimates are based on."
+
+#### Question: Open
+id:: 143fbbe8-8b46-408e-9572-d0c327af3d2f
+content:: Leo gets anxious because he checks the news about AI many times a day. One friend suggests that he stop following it completely. Another suggests that he read it for twenty minutes each evening before dinner. How could either suggestion help Leo? And what is one advantage of the second over the first? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How either could help, any one of: he would be reminded of the worry less often; more of his day would be free for other things; news tends to pick out what is alarming, so less of it means a less one-sided picture; he would break the habit of checking.
+- 50: An advantage of the second, any one of: he still knows what's going on, so he doesn't have to wonder or imagine the worst; it's easier to keep to than a complete ban; he doesn't start avoiding the subject altogether; he can still follow what he needs for his work, or for taking part in discussions; it gives the worry a set time and place.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "Both would mean fewer alarming headlines during the day. With twenty minutes he'd still know what is happening, so he wouldn't have to imagine it."
+
+#### Question: Open
+id:: 88e74b1b-9090-46ee-831a-a614f9364169
+content:: Mina's team decides to work long hours for three weeks to finish a report before a vote on an AI law. Name two things that would make this less likely to end in burnout than simply working long hours whenever there is a lot to do. Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: One thing, any one of: it has a clear end date; they chose it on purpose, for something that is worth it; they plan time to recover afterwards; they put off or drop other work during those weeks; everyone agreed to it, and people can say when it's too much; the people they live with know about it and know that it's temporary; it stays an exception and doesn't become the normal way of working; they still protect sleep or a day off.
+- 50: A second, different thing from the same list.
+
+The learner may name things that the question already implies, such as the end date, or things that the team could add.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It has an end date, so people know that it won't go on forever. It would also help if they took a few quiet days afterwards."
+
+#### Question: Open
+id:: 40471217-3000-45c5-aa04-85b5835e4e03
+content:: Nadia's work on AI policy is the only thing in her life that she takes pride in. Tom does the same work, and is also proud of his choir and of being a good friend. Both have a proposal turned down in the same week. Why might this be harder for Nadia? And how could Tom's other interests help him in his work? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it might be harder for Nadia, any one of: the setback affects how she sees herself, and not only one project; she has nothing else to feel good about that week; she has fewer people or activities to turn to.
+- 50: How Tom's interests could help him in his work, any one of: he can recover from the setback sooner; he gets real rest from the work; he can take criticism, or see what was wrong with the proposal, with less fear; he can keep doing the work for longer; he has people to talk to who see things from outside.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "For Nadia it can feel like a judgment on her as a person, because she has nothing else to be proud of. Tom can go to choir, get his mind off it and come back to the proposal with fresh eyes."
+
+#### Question: Open
+id:: 658d4f13-093b-4c70-8db8-cef82b962720
+content:: After a week of alarming news about AI, Kofi decides to drop out of university tomorrow, a year before he finishes, and move abroad to campaign. Without judging the plan itself, why could it help him to wait a few weeks before he decides? And what could he do in that time? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why waiting could help, any one of: people who are very stressed or worried tend to decide before they have considered all the options; he can see whether he still wants this when the worry has eased; the decision is hard to undo, and little is lost by waiting; one week of news may give a one-sided picture; he may be trying to get away from the worry more than choosing the best way to help.
+- 50: What he could do, any one of: talk it over with someone he trusts, or with someone who does this kind of work; try campaigning part-time or near home; ask the university whether he could take a break and come back; write down the reasons for and against; find out what the groups abroad need, or what it would cost; rest and take a break from the news.
+
+Don't reward or penalize a view on whether he should go in the end.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "When you're very worried, it's easy to jump at the first plan, and leaving is hard to undo. He could talk to a friend and to someone in the campaign, and see whether he still wants to go in a few weeks."
+
+#### Question: Open
+id:: c1f9342f-7677-4fa6-a5e1-799a62ca8794
+content:: Sara felt powerless about AI risk, so she started helping a local group that explains AI policy to residents, for two hours a week. The group is small and has little influence. Why could this still help Sara to feel better? And what could turn it into a new source of stress? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why it could help, any one of: she is doing something, and not only watching or reading; it gives her a part of the problem that she can do something about; she meets people who share her concern, so she's less alone with it; it fits what she cares about, which gives a sense of purpose.
+- 50: What could turn it into stress, any one of: taking on more and more hours; feeling that everything depends on her; judging it, or herself, only by whether it changes the big picture; feeling guilty whenever she isn't doing it; giving up rest, friends or other interests for it; conflict in the group.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "She's doing something with other people and not just worrying alone. It could become stressful if two hours turned into twenty, or if she felt like a failure whenever the group didn't change anything."
+
+#### Question: Open
+id:: 7784592b-4747-4fd3-aaa3-93017350ba9c
+content:: Marcus works on AI safety and feels guilty whenever he takes an evening off. A colleague tells him: "Don't feel guilty. Rest makes you work better." How could this help Marcus? And why might it not be enough, if it's the only reason that he has for resting? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: How it could help, any one of: it shows him that resting doesn't go against his work, or that he isn't letting anyone down; it's a reason that fits what he cares about, so he may accept it; it's broadly true, since tired people tend to do worse work.
+- 50: Why it might not be enough, any one of: he still judges his free time by what it does for his work; he may feel guilty about any rest that doesn't make him work better; he may keep checking whether his evening off was useful, so it isn't really rest; his health, friends and enjoyment matter for their own sake too.
+
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It tells him that an evening off isn't a betrayal of his work. But he may still feel guilty about any evening that doesn't make him more productive, when he's allowed to enjoy it for its own sake."
+
+#### Question: Choice
+id:: 3aa83a39-0ec5-4eb1-a163-25dc22967c1c
+content:: Four people are worried about AI. Who has the strongest reason to talk to a doctor or a therapist about it?
+options::
+- [x] Emma, who has slept badly and struggled at work for the past month
+- Farid, who was uneasy for an evening after he watched a documentary
+- Greta, who thinks that the risk is far higher than her friends think
+- Hugo, who has decided to read about AI only on Saturday mornings
+shuffle:: true
