@@ -89,7 +89,7 @@ assessment-instructions:: Target mental model: Counterfactual impact is the diff
 
 #### Question: Choice
 id:: 369558f2-1b11-44c8-a923-37f158de0d09
-content:: Two foundations were each ready to pay for the same AI safety project. The first one paid, so the second gave its money to another project instead, which nobody else would have funded. What happened because of the first foundation's grant that wouldn't have happened without it?
+content:: Two foundations were each ready to pay for the same AI safety project. The first one paid, so the second gave its money to another project instead, which nobody else would have funded. Which of these happened only because the first foundation paid?
 options::
 - [x] The second project went ahead
 - The first project went ahead
