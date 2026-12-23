@@ -146,16 +146,6 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "People said what would make them sign, and nobody checked what they had understood. And a danger to children may simply feel closer to people, which doesn't tell us how big it is."
 
 #### Question: Open
-id:: 3594a3c8-c67a-444c-ab42-d7ba1cf48c0e
-content:: The main worry of a small charity is that advanced AI could escape human control. It finds that posts about job losses get far more support. From then on, all its posts and requests for donations are about jobs, and it no longer mentions its main worry. What is the problem with this for the people who support the charity? And how could the charity still talk about jobs without this problem? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: The problem, any one of: supporters don't know what the charity really cares about; they may give money or time for work on jobs that goes to something else, or that they wouldn't have chosen to support; they can't judge the charity's main concern, because they never hear it; they may feel tricked when they find out, and trust it less.
-- 50: How to talk about jobs honestly, any one of: say openly that loss of control is its main worry, and that it also cares about jobs, if it does; explain how the two are connected, if it thinks they are; work on jobs in earnest, and use donations for jobs for that; work with a group whose main concern is jobs, and be open about what each wants.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "People think that they're paying for help with jobs, when the charity mostly cares about something else. It could say that both worry it, explain which one it works on most, and let people decide."
-
-#### Question: Open
 id:: 17f7ab0e-d21e-4ec2-a756-285579de0539
 content:: A writer is explaining how AI could cause a catastrophe. She thinks about adding a vivid description of people suffering. What could she ask herself to decide whether it belongs in the article? And what could go wrong if she adds it only so that readers take the danger more seriously? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
