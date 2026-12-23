@@ -1,6 +1,6 @@
 ---
 id: b562aba6-0b41-448f-b162-324eb74ca840
-priority: medium
+priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
