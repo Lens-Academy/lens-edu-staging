@@ -134,26 +134,6 @@ options::
 - It was much larger, because few people noticed
 shuffle:: true
 
-#### Question: Choice
-id:: 493e8b78-6924-40ee-bf3d-22ca43b189c0
-content:: In a 2024 study, people who believed a conspiracy theory chatted with an AI that answered the reasons they gave for it. How strongly did they believe the theory afterwards, on average?
-options::
-- [x] Less strongly, and this was still so two months later
-- Less strongly at first, but as before two months later
-- About as strongly as before, both at first and later
-- More strongly, because they defended what they believed
-shuffle:: true
-
-#### Question: Choice
-id:: 0ca3142d-2ead-46a3-b1ed-fd1b5d507f25
-content:: In a US study, everyone read a persuasive message about a policy, written by AI. Some were told that AI had written it, and most of them believed this. How did the label affect how far the message changed their opinions?
-options::
-- [x] It made no clear difference to the change
-- It cut the change to about half
-- It took away nearly all of the change
-- It turned people against the policy
-shuffle:: true
-
 #### Question: Open
 id:: bb09e407-b39a-41f6-9192-441685b60718
 content:: Someone says: "The world already has brilliant speakers and advertisers, and we cope. So an AI that is only as persuasive as they are would change nothing." Give one reason to agree that the effect could be limited. Then give one way in which such an AI could still have more influence than a brilliant human speaker. Answer in two or three sentences.
