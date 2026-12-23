@@ -16,14 +16,10 @@ How fast AI develops depends partly on how much money goes into it, and that dep
 - Given one of the **arguments about whether the spending will pay off**, explain it in a sentence or two as the people who make it would.
 - When asked, name two ways a crash in AI investment could affect risks from AI, and say why it wouldn't settle whether AI is dangerous.
 
-**Orders of magnitude (2026, in US dollars):**
-- capital spending by four large technology companies, much of it for AI: hundreds of billions a year
-- revenue from generative AI worldwide: under $200 billion a year, by outside estimates
-- OpenAI and Anthropic: revenue of tens of billions a year each, and operating losses
-
-**Main costs:**
-- for large technology companies: chips, and the data centers that house them
-- for AI developers: above all computing power, to develop new models and run existing ones
+**Spending and revenue (2026, in US dollars):**
+- capital spending by four large technology companies, much of it on AI chips and data centers: hundreds of billions
+- revenue from generative AI worldwide: several times less, by outside estimates
+- OpenAI and Anthropic: revenue of tens of billions each, and higher costs, above all for computing power
 
 **Sources of money:**
 - large technology companies' profits from their other businesses
@@ -45,7 +41,7 @@ How fast AI develops depends partly on how much money goes into it, and that dep
 
 %% Not covered here: how AI companies earn money, and why so few of them lead ([[AI companies]]); building and powering data centers ([[Data centers and energy]]); whether AI's abilities are overhyped ([[AI capabilities skepticism]]); what more advanced AI could do to economic growth ([[AI-driven economic growth]]); money for AI safety ([[Funding for AI safety]]); jobs (AI and jobs, Module 6). %%
 
-%% Why this node, and why these parts: Money is one of the main inputs to AI progress, and news about AI spending, losses and bubbles is hard to follow without a rough picture of the sums and who pays. The orders of magnitude are there for the gap between them, not as figures to learn. OpenAI and Anthropic share one line, so that they are described in the same way. The costs are split by who bears them, because the large technology companies buy the chips and mostly rent them to the developers, so counting both would count the same money twice. The sources of money are listed because they decide who loses if AI disappoints. Use is there because revenue depends on it; the figures are for the US, where the data are best. The debate is one short list with two arguments a side, each as the people who make it would put it. The last ability covers what a crash would mean for AI risk; it has no list, because the readings cover it and a list would give the answers away. Left out: share prices and valuations beyond one reading, predictions and investment advice, how each kind of product earns (AI companies), pressure on companies to keep building (Why AI gets built), and wider effects on jobs and growth. %%
+%% Why this node, and why these parts: Money is one of the main inputs to AI progress, and news about AI spending, losses and bubbles is hard to follow without a rough picture of the sums and who pays. The sums are there for the gap between them, not as figures to learn. OpenAI and Anthropic share one line, so that they are described in the same way. Their costs overlap with the large technology companies' spending, because they mostly rent computing power from such companies, so the two shouldn't be added up. The sources of money are listed because they decide who loses if AI disappoints. Use is an ability without a list: revenue depends on it, but the reading covers it, and a list would be survey figures that soon date. The debate is one short list with two arguments a side, each as the people who make it would put it. The last ability covers what a crash would mean for AI risk; it has no list, because the readings cover it and a list would give the answers away. Left out: share prices and valuations beyond one reading, predictions and investment advice, how each kind of product earns (AI companies), pressure on companies to keep building (Why AI gets built), and wider effects on jobs and growth. %%
 
 ## Self-check
 How well do you know where the money for frontier AI comes from, what it's spent on, and why people disagree about whether it will pay off?
@@ -59,13 +55,17 @@ How well do you know where the money for frontier AI comes from, what it's spent
 ## Helpful first
 
 ## Lenses
-Start with the size of the spending. These parts of a September 2026 article by David Rotman, of MIT Technology Review, compare it with what AI earns, and look at borrowing and at how fast chips go out of date. "Hyperscalers" are companies that run very large data centers, such as Microsoft, Amazon and Google.
+Start with the size of the spending. These parts of a September 2026 article by David Rotman, of MIT Technology Review, compare it with what AI earns, and look at borrowing and at how fast chips go out of date. Rotman thinks that AI is in a bubble. "Hyperscalers" are companies that run very large data centers, such as Microsoft, Amazon and Google.
 
 - [[../Lenses/Rotman - How much is spent on AI data centers and who pays|What's at stake in AI's trillion-dollar gamble (MIT Technology Review)]]
 
-Next, the companies that develop the models. Researchers at Epoch AI estimated what OpenAI earned and spent on GPT-5, its main model in late 2025. The lens shows their findings and their view of the future. Look for the difference between the cost of running a model and the cost of developing one. Epoch AI has commercial relationships with several AI companies, including OpenAI and Anthropic.
+Next, the companies that develop the models. In January 2026, researchers at Epoch AI estimated what OpenAI earned and spent on GPT-5, its main model in late 2025. The lens shows their findings, and why they think that AI companies could well become profitable. Look for the difference between the cost of running a model and the cost of developing one. Epoch AI has commercial relationships with several AI companies, including OpenAI and Anthropic.
 
 - [[../Lenses/Sevilla - Can AI companies become profitable (summary and outlook)|Can AI companies become profitable? (Epoch AI)]]
+
+How fast is revenue growing? In August 2026, Josh You and Lynette Bye, also of Epoch AI, looked at the two companies' figures, some of them from news reports. Look for why they think that AI could become a very large industry even if models stopped improving. A "run rate" is recent revenue turned into a yearly figure.
+
+- [[../Lenses/You and Bye - How fast AI companies' revenue is growing|An update on AI's most important number (Epoch AI)]]
 
 Who uses all this? Four economists asked US workers whether they use AI in their jobs, and for which tasks. "Adoption" here means the share who use it.
 

@@ -14,4 +14,4 @@ to:: or help someone _develop_ those abilities — you could make a big differen
 #### Article
 source:: [[../articles/gertler-ai-safety-fieldbuilding]]
 from:: ### Helping others lets you multiply your impact ^helping-others-lets-you-multiply-your-impact
-to:: applying the same sharp thinking on career choice across three different fields.
+to:: (depending on what they would have done without you).
