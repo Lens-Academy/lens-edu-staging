@@ -37,7 +37,7 @@ Many claims about AI risk rest on judgment, and most readers don't have time to 
 - "If I can't cite a source, I should leave the claim out."
 - "A long list of sources makes a claim easy to check."
 
-%% Not covered here: disagreeing in conversation ([[Conversation norms]]); explaining AI risk to newcomers ([[Communicating AI risk]]); judging what a safety study shows ([[Interpreting safety findings]]); telling what you know from what you've heard ([[Calibration]]); seeing how AI models work inside ([[Interpretability]]). %%
+%% Not covered here: disagreeing in conversation ([[Conversation norms]]); explaining AI risk to newcomers ([[Communicating AI risk]]); judging what a safety study shows ([[Interpreting safety findings]]); telling what you know from what you've heard ([[Calibration]]); telling your own impression from what others think ([[Forming inside views]]); seeing how AI models work inside ([[Interpretability]]). %%
 
 %% Why this node, and why these parts: Much of the writing on AI risk is argument and judgment that readers can't test directly, and people in the field use the term "reasoning transparency", for example in advice to grantmakers. The list of things readers need to see is the core, because it gives learners something definite to look for when they compare passages. It follows Muehlhauser's guide, with the opposing view added from the scope note. The costs and limits, and two of the confusions, are there because the idea is easily taken as "add more caveats": hedging everything hides what the writer thinks, and a writer who knows something should say so plainly. The name is easily confused with transparency of AI systems, so the outcome says which is meant. Left out: why numbers are clearer than words such as "likely" (Subjective probability), knowing vs. having heard (Calibration), how to read a safety study (Interpreting safety findings), the forum habit of giving an "epistemic status" (Rationalist community), steelmanning and the ideological Turing test (Conversation norms), and practice in writing, which belongs to course activities. %%
 
@@ -57,7 +57,7 @@ What would you want to know before you relied on someone's report? Luke Muehlhau
 
 - [[../Lenses/Muehlhauser - Reasoning transparency (what readers want to know, confidence and support)|Reasoning Transparency (Open Philanthropy)]]
 
-Next, a reader's side of the story. Elizabeth, who writes a blog on which she checks the claims in nonfiction books, uses the name "epistemic legibility" for much the same quality. The lens shows her introduction, what she thinks it costs, and her first tips. Compare what a reader can do with each kind of argument that she describes.
+Next, a reader's side of the story. Elizabeth, who writes a blog on which she checks the claims in nonfiction books, uses the name "epistemic legibility" for much the same quality; "legible" here means easy to check. The lens shows her introduction, what she thinks it costs, and her first tips. Compare what a reader can do with each kind of argument that she describes.
 
 - [[../Lenses/Elizabeth - Why arguments should be easy to check, and how|Epistemic Legibility (LessWrong)]]
 
