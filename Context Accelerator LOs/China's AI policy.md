@@ -6,7 +6,7 @@ courses:
 ---
 Know how China governs AI. Its binding rules mostly cover services offered to the public and the content they produce, including political content. Official guidance covers risks such as losing control of AI, but developers of the most capable models have few binding safety duties. In December 2026 the government sent a draft of a general AI law to the legislature. Know what the government says it wants from AI, and what it says about AI safety.
 
-China and the US are home to nearly all the leading AI developers, so most plans for international limits on AI depend on China too. Knowing what its rules and statements say helps you follow news about China, and tell a rule in force from a draft, a piece of guidance or a stated position.
+China and the US are home to nearly all the leading AI developers, so most plans for international limits on AI depend on China too. When you read news about China, it helps to know what its rules and statements say, and to be able to tell a rule in force from a draft, a piece of guidance or a stated position.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how China regulates AI, and what its binding rules mostly cover.

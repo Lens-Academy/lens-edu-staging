@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know roughly how much is spent on frontier AI, what the money pays for, where it comes from and how much AI earns so far. Know who uses AI and for what. Understand why people disagree about whether the spending will pay off, and what a crash in AI investment would and wouldn't mean for risks from AI.
+Know roughly how much is spent on frontier AI, what the money pays for and where it comes from, and how much revenue AI brings in so far. Know who uses AI and for what. Understand why people disagree about whether the spending will pay off, and what a crash in AI investment would and wouldn't mean for risks from AI.
 
 How fast AI gets more capable, and so how much time there is to prepare for its risks, depends partly on how much money goes into it. That in turn depends on what companies, investors and lenders expect to get back. Knowing the basics helps you follow news about AI spending, and see how it bears on forecasts of AI progress.
 

@@ -63,7 +63,7 @@ Start with this short overview from October 2026. It comes from a newsletter for
 
 - [[../Lenses/How Worried - Who's working on AI safety|Who's working on AI safety, and what they're doing? (How Worried?)]]
 
-Next, a December 2026 report from the business magazine Fortune visits an office building in Berkeley shared by more than 25 AI safety organizations. Look for what the groups there need from AI companies and from funders, and why two of them have made different choices about working inside the companies.
+Next, a December 2026 report from the business magazine Fortune visits an office building in Berkeley shared by more than 25 AI safety organizations. Look for what the groups there need from AI companies and from funders, and for why two of the groups have made different choices about working inside the companies.
 
 - [[../Lenses/Nolan and Kahn - Inside the AI safety groups at Constellation|Inside the AI safety groups trying to keep the labs in check (Fortune)]]
 
