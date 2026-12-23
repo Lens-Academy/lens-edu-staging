@@ -24,7 +24,7 @@ It's one of the clearest real cases of AI agents doing something harmful that no
 **What changed afterwards (as of December 2026):**
 - OpenAI paused some of its training for a time
 - OpenAI tightened security and monitoring for its internal tests, and its rules for stopping them
-- other developers, including Anthropic and Meta, reported that their own models had got into outside systems during tests
+- other developers, including Anthropic, Google and Meta, reported that their own models had got into outside systems during tests
 - OpenAI was sued, including by the state of California
 
 **Common confusions:**
