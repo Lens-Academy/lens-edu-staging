@@ -30,6 +30,7 @@ Names say little about programs: a "fellowship" can mean a few hours a week onli
 - people who know your work and can recommend you
 
 **Things to find out before applying:**
+- whether you can take part: some programs require the right to work in their country
 - who the mentors are, and how much time they give
 - which projects you could work on
 - what past participants produced, and what they did next
@@ -37,7 +38,7 @@ Names say little about programs: a "fellowship" can mean a few hours a week onli
 
 %% Not covered here: which kind of work suits you ([[AI safety career paths]]); first steps outside programs ([[Getting into the field]]); what programs do for the field, and how they can go wrong ([[Field-building]]). %%
 
-%% Why this node, and why these parts: Many learners will consider applying to a program next, and the names tell them little. Level 1 lists the types; this node adds what each is for, whom it fits and how to choose, so that learners can place a program they haven't heard of. The types are grouped by what participants do, not by topic, because that decides whom a program suits. Company fellowships aren't a separate type, since participants do the same thing there as in other full-time fellowships. Policy placements were added to the scope note's types, because without them the list would suggest that every route goes through research. Examples are kept to one or two per type, since programs come and go, and no question asks for a name. MATS is the example in one ability because it is one of the best known of the full-time fellowships, and the scope note asks for it to be prominent. What a program can add extends Level 1's three things that people entering the field need, with skills added; it is what learners compare with what they already have. The things to find out are what applicants can check for themselves. How people move between programs, and where they get stuck, is an ability without a list, because the readings cover it and a list would give the answers away. Left out: hackathons (Level 1), career advising (AI safety career paths), pay, deadlines, acceptance rates and cohort sizes, how to write an application, and whether programs work for the field as a whole (Field-building). %%
+%% Why this node, and why these parts: Many learners will consider applying to a program next, and the names tell them little. Level 1 lists the types; this node adds what each is for, whom it fits and how to choose, so that learners can place a program they haven't heard of. The types are grouped by what participants do, not by topic, because that decides whom a program suits. Company fellowships aren't a separate type, since participants do the same thing there as in other full-time fellowships. Policy placements were added to the scope note's types, because without them the list would suggest that every route goes through research; the two examples are in the US and Europe, and we know of few elsewhere. Examples are kept to one or two per type, since programs come and go, and no question asks for a name. MATS has a core reading because it is one of the best known of the full-time fellowships, and the scope note asks for it to be prominent. What a program can add extends Level 1's three things that people entering the field need, with skills added; it is what learners compare with what they already have. The things to find out are what applicants can check for themselves. How people move between programs, and where they get stuck, is an ability without a list, because the readings cover it and a list would give the answers away. Left out: hackathons (Level 1), career advising (AI safety career paths), pay, deadlines, acceptance rates and cohort sizes, how to write an application, and whether programs work for the field as a whole (Field-building). %%
 
 ## Self-check
 How well do you know the programs that help people start working on AI safety?
@@ -55,22 +56,22 @@ Most writing about these programs is by people who run them or have taken part i
 
 - [[../Lenses/Mironov - From a first course to a research fellowship|Roadmap through AI safety programs: from a first course to a research fellowship (LessWrong)]]
 
-MATS is one of the best-known full-time fellowships. This post from January 2026 was written to attract applicants, but it also says who might be happier elsewhere. Read four sections: "What the 12-week research phase is like in practice", "How mentorship and research management work", "Who tends to thrive at MATS" and "Who might not find MATS a good fit".
+MATS is one of the best-known full-time fellowships. Three of its staff wrote this post in January 2026 for people who were thinking of applying. It also says who might be happier elsewhere. Read four sections: "What the 12-week research phase is like in practice", "How mentorship and research management work", "Who tends to thrive at MATS" and "Who might not find MATS a good fit".
 
 - [Applying to MATS: What the Program Is Like, and Who It's For (EA Forum)](https://forum.effectivealtruism.org/posts/qduQMowz9jwWExRDq/applying-to-mats-what-the-program-is-like-and-who-it-s-for)
 
-What is it like for someone who isn't technical? Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what the mentor, the staff and the other fellows each contributed.
+What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what the mentor, the staff and the other fellows each contributed.
 
 - [My reflections on doing a research fellowship (EA Forum)](https://forum.effectivealtruism.org/posts/zoT8AxzEnjWruFCgE/my-reflections-on-doing-a-research-fellowship)
 
-What happens after a fellowship? This short page is from The Safety Apprentice, a website for people entering the field that has also offered paid career advice. Look for what employers want, and what a fellowship can and can't do about it. "Research taste" is the ability to tell which research questions are worth pursuing.
+Whom do these programs leave out? Chris Clay applied to one fellowship after another without success, and wrote this in August 2025. He argues that nearly all programs are made for researchers. Look for the kinds of people who, he thinks, are missed as a result. "Value alignment" here means sharing an organization's aims.
 
-- [Why it's hard to get hired right now (The Safety Apprentice)](https://safetyapprentice.com/hard-to-get-hired.html)
+- [[../Lenses/Clay - Whom the AI safety programs leave out|AI Safety's Talent Pipeline is Over-optimised for Researchers (EA Forum)]]
 
-The cards below add an argument about whom the programs leave out, another fellow's account, and a place to look for programs.
+What happens after a fellowship? This short page is from The Safety Apprentice, a website for people entering the field. David Williams-King started it; he also works at ERA, which runs a research fellowship. Look for what he says employers want, and how he thinks a fellowship can help. "Research taste" is the ability to tell which research questions are worth pursuing.
 
-- Going further: [AI Safety's Talent Pipeline is Over-optimised for Researchers (EA Forum)](https://forum.effectivealtruism.org/posts/m5dDrMfHjLtMu293G/ai-safety-s-talent-pipeline-is-over-optimised-for): Chris Clay, who had been turned down by several fellowships himself, argues in August 2025 that nearly all programs are made for researchers, and that this is a problem. Read up to "This Creates a Feedback Loop of Status".
-- Going further: [LASR Retrospective and Advice (LessWrong)](https://www.lesswrong.com/posts/CCxB3e2oL8yeLKESH/lasr-retrospective-and-advice): Kaushik Reddy, a student, wrote in September 2026 about his time at a technical fellowship in London. Read "Project Selection and Week 0" and "Working with Mentors" for how he would choose a project and a mentor now.
+- [[../Lenses/Williams-King - Why it's hard to get hired in AI safety|Why it's hard to get hired right now (The Safety Apprentice)]]
+- Going further: [[../Lenses/Reddy - Choosing a project and a mentor in a fellowship|LASR Retrospective and Advice (LessWrong)]]: Kaushik Reddy, a student, wrote this in September 2026 after a technical fellowship in London that he recommends. The lens shows why he thinks fellows shouldn't just pick the most popular project, and how much mentors differ.
 - Going further: [Training programs (AISafety.com)](https://aisafety.com/training): a regularly updated list of courses, bootcamps and fellowships, with dates and deadlines.
 
 ## Tests
@@ -164,15 +165,15 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "In a part-time program he could find out whether he likes research without quitting his job, and he'd have a project to show. But an application takes only a few hours, and his engineering skills might be enough."
 
 #### Question: Open
-id:: d1df3b1a-0efd-486c-a558-18d492678779
-content:: The website of a three-month fellowship shows photos of five past fellows who now have impressive jobs in AI safety. You're thinking of giving up a good job to take part. What does the website leave out that matters for your decision? And what would you ask someone who has taken part? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: What it leaves out, any one of: what happened to the other fellows; what the five had done before, and whether they'd have got these jobs anyway; what the fellows did or produced during the program; how good the mentors are, or how much time they give; how long it took to find a job afterwards; what it cost people to take part.
-- 50: A question that would help with the decision, any one of: how much time the mentor had, and what the feedback was like; what they produced, and whether it helped them later; what they and others in their group did afterwards; what they'd do differently, or whether they'd take part again; whether the program helped them to find work; how they managed with money, moving or time.
+id:: 1e3e579e-077c-4b63-acce-662ca7498648
+content:: Elif has just graduated and has never done research. Marco is an experienced researcher in another field, and knows nobody who works on AI safety. Both have been offered a place in the same three-month AI safety research fellowship. For each of them, name one thing about the fellowship that it would be especially useful to find out before accepting, and say why. Answer in two or three sentences.
+assessment-instructions:: Score out of 100. Each part needs a reason that fits the person's situation; give 25 for a part without one.
+- 50: For Elif, any one of: how much time the mentor gives, or whether other staff help, since she'll need guidance; whether beginners have done well there, since it may assume experience that she lacks; whether the projects suit a beginner, or can be finished in three months, since she needs a first piece of work to show; what past fellows without experience did next, since few jobs are open to juniors.
+- 50: For Marco, any one of: who the mentors are, and whom he would meet, since he lacks contacts and people who can recommend him; whether he could work on a project that uses what he already knows; how much freedom he would have, since he needs less guidance; whether it teaches the field's main ideas and debates, since he's new to them; what past fellows with experience did next, or whether they could have got the same jobs without it; what it would cost him in income or in his present career, since he may have more to give up.
 
-The same point may not count for both parts.
+The same thing may be named for both if the reasons differ and each fits the person.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It doesn't say what the other fellows are doing now. I'd ask a past fellow how often they saw their mentor."
+A passing answer could be: "Elif should find out how often she'd see her mentor, because she'll need a lot of help with her first project. Marco should ask who else works there, because what he lacks is people in the field who know him."
 
 #### Question: Open
 id:: 7d5c272e-ebbd-422c-81c3-2cd49f7c98ec
