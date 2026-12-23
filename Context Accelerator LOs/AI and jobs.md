@@ -6,7 +6,7 @@ courses:
 ---
 Know what studies had found by late 2026 about AI's effect on jobs, and why it's hard to tell how much of a change AI caused. Understand what decides whether there is more or less work for people when a technology takes over some of their tasks, and why AI that could do nearly every task might be different. Know what economists and others expect, and what the main policy ideas are meant to do.
 
-AI's effect on work also matters for AI safety. Jobs are one of the main reasons that people and politicians pay attention to AI, so they affect who supports rules for AI or a slowdown. And if AI did most work, people could lose some of the influence that they have because their work is needed.
+AI's effect on work also matters for AI safety. Jobs are one of the issues that make people and politicians pay attention to AI, so they affect who supports rules for AI or a slowdown. And if AI did most work, people could lose some of the influence that they have because their work is needed.
 
 **What you'll be able to do:**
 - When asked, say in a few sentences what **studies had found by late 2026** about AI and jobs.
@@ -58,7 +58,7 @@ How well do you know what is known about AI's effect on jobs, and why people exp
 ## Helpful first
 
 ## Lenses
-Start with what has been measured. In October 2026, economists at France's central bank and French universities looked at who gets hired. A job is "exposed" to AI if AI could do or help with many of its tasks. The authors sorted occupations into five groups ("quintiles") by exposure. Look for how age changes the picture, how other countries compare, and what else could explain the change.
+Start with what has been measured. In this post from October 2026, published by France's central bank, five economists look at who gets hired. A job is "exposed" to AI if AI could do or help with many of its tasks. The authors sorted occupations into five groups ("quintiles") by exposure. Look for how age changes the picture, how other countries compare, and what else could explain the change.
 
 - [[../Lenses/Banque de France - Hiring of young people in jobs exposed to AI|Generative AI: the first changes in the labour market are affecting young people (Banque de France)]]
 
@@ -74,11 +74,11 @@ What if AI could one day do nearly every task? The economist Pascual Restrepo ha
 
 - [[../Lenses/Strathmann - Restrepo on AI that can do nearly every task|Pascual Restrepo on AI, automation, and the future of work (Yale University)]]
 
-Last, what could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants the benefits of AI to be widely shared, and they expect large changes in the long run. As you read, ask of each idea whether it would help while there is other work to move to, or also if there were little work left. A "token tax" is a tax on the amount of AI output that is used or sold.
+Last, what could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants the benefits of AI to be widely shared, and they expect large changes in the long run. As you read, sort their ideas: which ones help people to find or keep work, and which ones would give people an income without it? A "token tax" is a tax on the amount of AI output that is used or sold.
 
 - [[../Lenses/Cheng and Schaal - Policy ideas for AI and jobs|A Roadmap for the Upcoming Labor Transition (AI Frontiers)]]
 
-If you want to know what economists think of such policies, read this short part of a survey of US economists, AI experts and the public from early 2026. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
+If you want to know what economists think of such policies, read this short part of a study published in March 2026, which surveyed economists, AI experts and members of the public about the US. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
 
 - Optional: [[../Lenses/Forecasting Research Institute - Which AI job policies economists support|Forecasting the Economic Effects of AI (Forecasting Research Institute)]]
 
