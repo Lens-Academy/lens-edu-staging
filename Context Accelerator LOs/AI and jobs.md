@@ -40,6 +40,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - wage insurance: tops up pay after a move to a lower-paid job; but doesn't help the unemployed
 - taxes on AI or capital: raise money if wages shrink; but may discourage useful investment
 - basic income: pays everyone a regular sum; but is expensive
+- slowing automation: gives people time to adjust; but delays benefits
 
 %% Not covered here: how fast an economy run by AI could grow ([[AI-driven economic growth]]); how people could lose control as AI replaces their work ([[Gradual disempowerment]]); what robots can do ([[../Context Accelerator LOs/Robotics|Robotics]]); what political parties propose on AI ([[Politics of AI]]). %%
 
