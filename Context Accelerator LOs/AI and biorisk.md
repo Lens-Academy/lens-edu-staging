@@ -37,13 +37,14 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 **Arguments about priority:**
 - for more: a pandemic could kill millions, perhaps before misaligned AI becomes a danger
 - for more: many defenses also help against natural outbreaks and accidents
-- for more: some defenses take years to build, so waiting for proof is risky
+- for more: some defenses take years to build
 - for less: AI may add little while other obstacles remain
 - for less: focusing on AI may draw effort from more general defenses
 - for less: publicity may spread dangerous ideas, and restrictions can slow useful research
 
 **Kinds of work:**
 - biosecurity policy, national and international
+- testing AI models and studying how much they help
 - building detection tools, vaccines and protective equipment
 - preparing health systems to respond
 
