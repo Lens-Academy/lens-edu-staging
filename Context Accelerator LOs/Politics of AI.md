@@ -18,6 +18,8 @@ Rules about AI risk have to pass through politics, and so far a person's party o
 **Proposals by US party leaders (2026):**
 - Republicans: one national standard that overrides many state AI laws
 - Republicans: existing agencies and voluntary commitments by companies, not a new AI regulator
+- Republicans: faster permits for data centers, without raising household electricity bills
+- Democrats: federal safety rules, with states free to add consumer protections
 - Democrats: government review of the most powerful models before release
 - Democrats: a right for communities to reject data centers, and no tax breaks for them
 - both: protecting children, training workers and staying ahead of China

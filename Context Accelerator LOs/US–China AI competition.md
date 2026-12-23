@@ -16,9 +16,8 @@ Many arguments about AI policy start from a claim about how the US and China com
 - Given one item from **what the two governments have said about AI risk**, say in a sentence or two what was said or agreed, and what was left open.
 
 **How the two countries compare (December 2026):**
-- chips: US companies design the best ones, and Chinese-made ones are weaker and fewer
-- computing power: data centers in the US have several times as much as those in China
-- researchers: more of the top ones work in China than in the US, by one study
+- chips: US companies design the best ones; Chinese-made ones are weaker and fewer
+- computing power: data centers in the US have several times as much as China's
 - models: the best US ones are about two to eight months ahead in most tests
 - power and industry: China adds more electricity supply and installs more industrial robots
 
