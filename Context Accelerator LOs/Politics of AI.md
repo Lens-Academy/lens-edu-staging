@@ -79,6 +79,8 @@ These parts of a CNBC article from July 2026 explain what the two largest campai
 
 By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about $17 million more. Both networks also include nonprofits, which don't have to report all that they spend.
 
+The largest known gifts to Leading the Future are $50 million from the investment firm Andreessen Horowitz and its founders, and $25 million from OpenAI's president and his wife, which OpenAI calls personal. The largest known gift to Public First is $40 million from Anthropic, which says that this money can't be used to influence elections.
+
 Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. Look for why supporters want the ban, and why the government and a Conservative lawmaker don't. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. The debate planned for November was later postponed.
 
 - [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]
