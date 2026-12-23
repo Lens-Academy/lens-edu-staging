@@ -15,6 +15,7 @@ to:: based usually on a specific anticipated safety upside from their release.
 source:: [[../articles/soares-2018-update-our-new-research-directions]]
 from:: However, it is also plausible to us that a successful theory of alignable optimization
 to:: a neutral impact), even in those sorts of worlds.
+
 #### Article
 source:: [[../articles/soares-2018-update-our-new-research-directions]]
 from:: In sum, if we continue to make progress on, and eventually substantially succeed at,

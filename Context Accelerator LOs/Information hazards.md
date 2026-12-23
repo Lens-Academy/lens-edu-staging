@@ -88,9 +88,8 @@ Beren Millidge argued in 2023 that AI safety researchers kept too many such idea
 
 - [[../Lenses/Millidge - How strong infohazard norms go wrong|Strong infohazard norms lead to predictable failure modes (Beren Millidge)]]
 
-The cards below add an AI safety group that chose to keep most of its research private, and a longer list of things to weigh.
+The card below adds a longer list of things to weigh.
 
-- Going further: [[../Lenses/Soares - Why MIRI stopped publishing most of its research|Nondisclosed-by-default research (Machine Intelligence Research Institute)]]: in 2018 Nate Soares explained why his institute would keep most of its results private, and what it expected this to cost. The lens shows the short version of his reasons and the list of costs. "Deconfusion" is his word for getting clear about basic concepts.
 - Going further: [[../Lenses/Crootof - Factors to weigh before publishing AI research|Artificial intelligence research needs responsible publication norms (Lawfare)]]: law professor Rebecca Crootof lists factors to weigh before publishing, then discusses two problems: danger used as an excuse for secrecy, and so much caution that useful work stops. The lens shows the middle part of her 2019 article.
 
 ## Tests
