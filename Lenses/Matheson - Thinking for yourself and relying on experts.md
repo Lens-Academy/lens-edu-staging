@@ -1,10 +1,10 @@
 ---
 id: 'd90c7ec1-f104-4971-bc29-281aebaf7732'
 title: "Why Think for Yourself?: experts, understanding, and doing both"
-reading_minutes: 5
+reading_minutes: 6
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node Forming inside views (Nodes 13, lens swap): the comparison with home repair, the reasons to think for yourself, and how to do both. Leaves out the opening, the passages on COVID-19 and on autonomy as relational, the part on humility and the summary. %%
+%% Created 23 December 2026 for the Context Accelerator node Forming inside views (Nodes 13, lens swap): the opening, the comparison with home repair, the reasons to think for yourself, and how to do both. Leaves out the passages on COVID-19 and on autonomy as relational, the part on humility and the summary. %%
 
 #### Article
 source:: [[../articles/admin-why-think-for-yourself]]

@@ -72,7 +72,7 @@ The case they mention is GPT-2, a language model from 2019. By today's standards
 
 - [[../Lenses/OpenAI - Why GPT-2 was released in stages|Better language models and their implications: release strategy (OpenAI)]]
 
-OpenAI called this "responsible disclosure", a term from computer security. In this reply from March 2019, Sydney Li and Danny O'Brien of the Electronic Frontier Foundation, a digital rights group, object to the comparison. Look for why they think that it doesn't fit, and for what they fear will happen to research. OpenAI released the full model that November, and said it had seen no strong evidence of misuse so far.
+OpenAI called this "responsible disclosure", a term from computer security. In March 2019, before OpenAI announced its release in stages, Sydney Li and Danny O'Brien of the Electronic Frontier Foundation, a digital rights group, objected to the comparison. Look for why they think that it doesn't fit, and for what they fear will happen to research. OpenAI released the full model that November. It said that it had seen no strong evidence of misuse so far, but that the model could be adapted for misuse and that its text was hard to detect.
 
 - [[../Lenses/Li and O'Brien - Withholding GPT-2 and responsible disclosure|OpenAI's recent announcement: what went wrong (Electronic Frontier Foundation)]]
 
@@ -80,7 +80,11 @@ People who test AI models for danger face the question all the time. This July 2
 
 - [[../Lenses/Canadian AI Safety Institute - What evaluators should withhold|What information should AI evaluators share? (Canadian AI Safety Institute)]]
 
-Beren Millidge, who has worked on AI alignment, thinks that people in the field keep too much secret. "Infohazard" is short for information hazard. Some people use "exfohazard" for information that harms others when it spreads, and "infohazard" only for what harms the person who learns it. Look for his test of when to withhold something, and for what he says happens to ideas that nobody else gets to see. NeurIPS is a large AI research conference.
+Some safety researchers worry that their own findings could help others to build powerful AI. In 2018 Nate Soares announced that his group, the Machine Intelligence Research Institute (MIRI), would keep most of its research private. Look for why he thinks that it's hard to know which findings are dangerous, and for what he expects the policy to cost. "Deconfusion" is his word for getting clear about basic concepts.
+
+- [[../Lenses/Soares - Why MIRI stopped publishing most of its research|Nondisclosed-by-default research (Machine Intelligence Research Institute)]]
+
+Beren Millidge argued in 2023 that AI safety researchers kept too many such ideas secret. He has led research at an AI safety company, and is now a cofounder of an AI developer. Look for his test of when to withhold an idea, and for what he says happens to ideas that nobody else gets to see. "Infohazard" is short for information hazard; some people say "exfohazard" when the harm comes from spreading. NeurIPS is a large AI research conference.
 
 - [[../Lenses/Millidge - How strong infohazard norms go wrong|Strong infohazard norms lead to predictable failure modes (Beren Millidge)]]
 
@@ -154,7 +158,7 @@ options::
 - [x] The wording of the prompts that worked
 - The number of prompts that they tried
 - The version of the model that they tested
-- The things that they weren't able to test
+- The amount of time that the testers had
 shuffle:: true
 
 #### Question: Open
@@ -189,12 +193,11 @@ A passing answer could be: "The staff can't tell a good secret reason from a bad
 
 #### Question: Open
 id:: f742e240-21c7-4b39-80c4-203772614338
-content:: An organization that studies how safeguards on AI models fail decides to keep all its findings private unless there is a special reason to publish one. What harm could this rule prevent? And what are two things that it could cost? Answer in two to four sentences.
+content:: An organization that studies how safeguards on AI models fail decides to keep all its findings private unless there is a special reason to publish one. Give two ways in which this rule could prevent harm, and two things that it could cost. Answer in three or four sentences.
 assessment-instructions:: Score out of 100.
-- 40: The harm, any one of: people who want to misuse AI models don't learn how to get around the safeguards; nothing harmful gets published by mistake or in a hurry, and publishing can't be undone; it avoids drawing attention to weaknesses that nobody can fix yet.
-- 30: One cost, any one of: outsiders can't find mistakes in the findings; other researchers can't build on them, or repeat work that has already been done; developers don't learn about the weaknesses, so they stay unfixed; users, lawmakers or the public don't know about the risks and can't prepare or act; people can't tell whether the organization's work is any good, so it may lose trust, money or applicants; knowledge stays with a few people.
-- 30: A second, different cost from the same list.
+- 50 (25 each): Two different ways it could prevent harm, any two of: people who want to misuse AI models don't learn how to get around the safeguards; nothing harmful gets published by mistake or in a hurry, and publishing can't be undone; it avoids drawing attention to weaknesses that nobody can fix yet; there is time to find a fix, or to work out how dangerous a finding is; staff can study dangerous questions freely without worrying about who will read the results.
+- 50 (25 each): Two different costs, any two of: outsiders can't find mistakes in the findings; other researchers can't build on them, or they repeat work that has already been done; developers don't learn about the weaknesses, so they stay unfixed; users, lawmakers or the public don't know about the risks and can't prepare or act; people can't tell whether the organization's work is any good, so it may lose trust, money or applicants; knowledge stays with a few people.
 
 The answer isn't marked up or down for a view on whether the rule is a good one.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It keeps ways around the safeguards from people who would misuse them. But nobody outside can spot mistakes in the findings, and other researchers may waste time finding the same things again."
+A passing answer could be: "It keeps ways around the safeguards from people who would misuse them, and nothing dangerous slips out in a hurry. But nobody outside can spot mistakes in the findings, and other researchers may waste time finding the same things again."
