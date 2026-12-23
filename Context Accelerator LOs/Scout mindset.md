@@ -18,7 +18,7 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 
 **Key ideas:**
 - scout mindset: wanting to see what's true, whether or not it's welcome
-- soldier mindset, or motivated reasoning: judging evidence by what you'd like to be true, usually without noticing
+- soldier mindset, or motivated reasoning: judging evidence so as to protect what you believe or hope, usually without noticing
 - rationalization: settling on a conclusion first, then looking for reasons for it
 
 **Signs of each mindset:**

@@ -48,11 +48,11 @@ When does something count as evidence, and how strong is it? Spencer Greenberg a
 
 - [[../Lenses/Greenberg - The Question of Evidence|How to sort evidence from B.S. (Clearer Thinking)]]
 
-If you'd like to see how a test result combines with what you knew before the test, read this short example with pictures and round numbers. It comes from a guide that Eliezer Yudkowsky and Nate Soares wrote for beginners.
+Why does it matter how likely the claim seemed before? This short example, from a guide that Eliezer Yudkowsky and Nate Soares wrote for beginners, follows 100 students who take a medical test. You don't need to work anything out: the pictures show the counts. Look for why most of the students who test positive aren't sick.
 
-- Optional: [[../Lenses/Yudkowsky and Soares - Bayes in pictures|Frequency diagrams: A first look at Bayes (LessWrong)]]
+- [[../Lenses/Yudkowsky and Soares - Bayes in pictures|Frequency diagrams: A first look at Bayes (LessWrong)]]
 
-How much should you learn from one dramatic event? The blogger Scott Alexander starts with the question of whether COVID came from a lab. He then compares two crises in the effective altruism movement, which he belongs to: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's firing of its CEO in 2023, which was soon reversed. The extracts end with his exceptions. Compare those with his main advice.
+How much should you learn from one dramatic event? The blogger Scott Alexander starts with the question of whether COVID came from a lab, and says why a report of a UFO needs more support than a report of a yellow car. He then compares two crises in the effective altruism movement, which he belongs to: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's firing of its CEO in 2023, which was soon reversed. The extracts end with his exceptions. Compare those with his main advice.
 
 - [[../Lenses/Alexander - How much to learn from a dramatic event|Against Learning From Dramatic Events (Astral Codex Ten)]]
 
