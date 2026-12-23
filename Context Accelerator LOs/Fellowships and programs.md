@@ -75,7 +75,7 @@ What happens after a fellowship? This short page is from The Safety Apprentice, 
 The cards below add another fellow's account and a place to look for programs.
 
 - Going further: [[../Lenses/Reddy - Choosing a project and a mentor in a fellowship|LASR Retrospective and Advice (LessWrong)]]: Kaushik Reddy, a student, wrote this in September 2026 after a technical fellowship in London that he recommends. The lens shows why he thinks fellows shouldn't just pick the most popular project, and how much mentors differ.
-- Going further: [Training programs (AISafety.com)](https://aisafety.com/training): a regularly updated list of courses, bootcamps and fellowships, with places, dates and deadlines. Some programs are online or outside the US and Europe. ILINA, for example, an African-led organization, offered recent graduates a part-time, mostly remote fellowship in 2026, with a scholarship and a track that isn't technical.
+- Going further: [Training programs (AISafety.com)](https://aisafety.com/training): a regularly updated list of courses, bootcamps and fellowships, with places, dates and deadlines. Some programs are online or outside the US and Europe. ILINA, for example, an African-led organization, offered recent graduates a part-time, mostly remote fellowship in 2026, with a scholarship and tracks in technical work and governance.
 
 ## Tests
 #### Question: Open

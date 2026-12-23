@@ -1,5 +1,5 @@
 ---
-id: 'GOLDIN_ID'
+id: '0fd3e80b-c012-4557-a782-b16357a6ec9d'
 title: "Steel-Manning Can Be More Useful Than Fact-Checking: what steelmanning is and what it's for"
 reading_minutes: 3
 tutor_minutes: 0
