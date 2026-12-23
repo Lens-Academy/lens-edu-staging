@@ -42,7 +42,7 @@ Nobody has time to check everything they believe about AI, and the experts disag
 - talk to people who disagree, and find out where you differ
 - start with the questions that matter most for your work
 
-%% Not covered here: the inside view in forecasting ([[Inside vs. outside view]]); how to find what a disagreement turns on ([[Finding cruxes]]); what experts think about AI risk ([[Expert opinion on AI]]); when to hold back from a risky action because others disagree ([[Unilateralist's curse]]). %%
+%% Not covered here: the inside view in forecasting ([[Inside vs. outside view]]); how to find what a disagreement turns on ([[Finding cruxes]]); what experts think about AI risk ([[Expert opinion on AI]]); showing readers what a view rests on and how sure you are of it ([[Reasoning transparency]]); when to hold back from a risky action because others disagree ([[Unilateralist's curse]]). %%
 
 %% Why this node, and why these parts: People who work on AI risk are often told to "form an inside view", and the phrase also has an older meaning in forecasting, so the node starts by saying which one is meant. The core is the distinction between your own impression and your all-things-considered view, because it settles a common worry: you can say what you think and still give weight to people who know more. Information cascades explain why it matters to a group. Reasons to defer and reasons to work it out yourself have four items each, on purpose: deferring is often the sensible thing, and the node shouldn't suggest that people who rely on others are thinking less well. The ways to build a view are mostly Neel Nanda's advice from 2022, reduced to steps that others would also accept. Left out: deferring to a boss or an organization, which is about coordination more than belief; formal results on disagreement between equals; which experts on AI are right; and Nanda's opinion that inside views are overrated, which is in his piece and given there as his. %%
 
@@ -66,7 +66,7 @@ What do you say when your own thinking points one way and most experts point the
 
 - [[../Lenses/EA Intro - Independent Impressions|Independent impressions (EA Forum)]]
 
-What happens in a group that doesn't keep the two apart? In 2022, Sam Clarke described what he suspected was happening with AI timelines, which are estimates of when very advanced AI will arrive. Look for what he asks people to say when they give a date. The survey he mentions is over.
+What happens in a group that doesn't keep the two apart? In 2022, Sam Clarke described what he suspected was happening with AI timelines, which are estimates of when very advanced AI will arrive. Look for what he asks people to say when they give a date. "Updating on" someone's view means letting it change your own. The survey he mentions is over.
 
 - [[../Lenses/Clarke - Say who you're deferring to on AI timelines|When reporting AI timelines, be clear who you're deferring to (EA Forum)]]
 
@@ -74,7 +74,7 @@ If you do rely on others, how do you choose them? The philosopher Julian Baggini
 
 - [[../Lenses/Baggini - Which experts to trust|The triage of truth: do not take expert opinion lying down (Aeon)]]
 
-How do you start on a view of your own? The AI safety researcher Neel Nanda wrote this advice in 2022. It's his opinion: another researcher, Rohin Shah, replied that he couldn't think of anyone who does great independent safety research without an inside view. Look for who Nanda thinks can do without an inside view, and for the example at the end, where he splits up one big claim. A "gears-level model" is an understanding detailed enough to show how the parts fit together.
+How do you start on a view of your own? The AI safety researcher Neel Nanda wrote this advice in 2022. It's his opinion: another researcher, Rohin Shah, replied that he couldn't think of anyone who does great independent safety research without an inside view. Look for who Nanda thinks can do without an inside view, and for the example at the end, where he splits up one big claim. A "gears-level model" is an understanding detailed enough to show how the parts fit together, and "x-risk" is existential risk.
 
 - [[../Lenses/Nanda - Why inside views are overrated and how to start one|Concrete Advice for Forming Inside Views on AI Safety (AI Alignment Forum)]]
 
