@@ -68,12 +68,11 @@ The last piece doesn't take a side. Adam Chalmers, who studies corporate lobbyin
 
 - [[../Lenses/Chalmers - Can AI doom be a form of hype|Can AI doom be a form of hype? (Global Policy Journal)]]
 
-The cards below add two more people who make the claim or find it plausible, and two replies from people who work on AI risk.
+The cards below add two more people who make the claim or find it plausible, and a journalist who doubts it.
 
 - Going further: [[../Lenses/Whittle - Explanations for talk of AI doom|What's really behind all the AI doom and gloom? (Jon Whittle)]]: an AI researcher who thinks that claims of extinction are nonsense goes through possible explanations for them, including that they're right. From September 2026.
 - Going further: [[../Lenses/Andreessen - Baptists and bootleggers in AI regulation|The Baptists and Bootleggers of AI (Marc Andreessen)]]: an investor in AI companies who wants AI developed faster compares calls for AI rules with the campaign to ban alcohol in the US. From 2023.
-- Going further: [[../Lenses/Grace - AI risk before the AI companies|AI risk was not invented by AI CEOs to hype their companies (Katja Grace)]]: a researcher who has worked on AI risk since before today's AI companies existed describes those years.
-- Going further: [[../Lenses/Yudkowsky and Soares - Company motives and the facts about AI|Isn't this all just fear-mongering by AI leaders? (Eliezer Yudkowsky and Nate Soares)]]: two authors who want to stop the race to superintelligence on what company leaders' motives can and can't tell us.
+- Going further: [[../Lenses/Lovely - What tech executives say about AI risk|Is the AI doomsday narrative the product of a Big Tech conspiracy? (Garrison Lovely)]]: a journalist who takes AI risk seriously finds that most heads of large tech companies play down the danger. From December 2024, before the heads of OpenAI and Anthropic called for slowing AI down in September 2026.
 
 ## Tests
 #### Question: Open
