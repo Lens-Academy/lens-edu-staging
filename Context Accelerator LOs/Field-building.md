@@ -46,8 +46,12 @@ How well do you know what field-building in AI safety is for, who the field is s
 - It's new to me. → learn
 
 ## Requires
+- [[Types of safety work]]
 
 ## Helpful first
+- [[Theory of change]]
+- [[AI safety ecosystem]]
+- [[Funding for AI safety]]
 
 ## Lenses
 Start with an example. This Fortune report from December 2026 is about BlueDot Impact, a nonprofit that runs courses on AI safety and pays people to change careers. Look for whom BlueDot wants to bring in, and why its CEO says that AI companies' own safety teams aren't enough.

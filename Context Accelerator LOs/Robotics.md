@@ -49,6 +49,9 @@ How well do you know what robots can and can't do, and why?
 ## Requires
 
 ## Helpful first
+- [[AI-driven economic growth]]
+- [[Jagged capabilities]]
+- [[Ability to overpower humanity]]
 
 ## Lenses
 Start with a robot at work in a home. In this article from November 2026, the journalist Grace Huckins hires a cleaning robot from the startup Tau Robotics. Notice who is controlling the robot, and what the company gets out of each visit. The Waymos she mentions are driverless taxis.
