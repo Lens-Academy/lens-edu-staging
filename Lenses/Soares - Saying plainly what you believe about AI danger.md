@@ -9,6 +9,11 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/so8res-a-case-for-courage-when-speaking-of-ai-danger]]
 from:: I think more people should say what they actually believe about AI dangers, loudly and often.
+to:: If you act as if it’s an obvious serious threat, they’re more likely to take it seriously too.
+
+#### Article
+source:: [[../articles/so8res-a-case-for-courage-when-speaking-of-ai-danger]]
+from:: And in the last year or so I’ve started collecting anecdotes
 to:: which makes it a little harder to share my evidence.
 
 #### Article
