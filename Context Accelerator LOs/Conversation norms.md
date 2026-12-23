@@ -14,7 +14,6 @@ People who think about AI risk come from research, government, companies and cam
 - Given a disagreement, say which of the **kinds of disagreement** it involves, and what could help to move it forward.
 - Recognize steelmanning (answering the strongest version of someone's argument that you can think of), and say what can be good about it and what can go wrong.
 - Given a misunderstanding between people from different groups, use the **ways that groups differ** to say what each side may have misread.
-- Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Norms for disagreeing:**
 - say the other person's view back to them, and ask whether you got it right
@@ -36,12 +35,6 @@ People who think about AI risk come from research, government, companies and cam
 **Ways that groups differ:**
 - how directly people say that someone is wrong, and whether they do it in front of others
 - whether they take blunt criticism as respect or as an attack
-
-**Common confusions:**
-- "If you can state a view that well, you must partly agree with it."
-- "My strongest version of your argument is your argument."
-- "If we agreed on the facts, we'd agree on what to do."
-- "She put it gently, so it can't matter much to her."
 
 %% Not covered here: finding the belief that a disagreement turns on ([[Finding cruxes]]); wanting to see what's true ([[Scout mindset]]); explaining AI risk to someone new to it ([[Communicating AI risk]]). %%
 
