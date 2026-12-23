@@ -95,13 +95,13 @@ assessment-instructions:: Target mental model: Deep Blue's ability came from its
 
 #### Question: Open
 id:: b891916d-1254-49eb-91d4-1adb06c8ad80
-content:: AlphaZero became one of the strongest players of chess and Go by playing against itself millions of times. Suppose someone concludes that the same training would soon produce an AI that can run a business. Name one way in which running a business differs from a game like Go, and say why that makes this kind of training harder to use. Answer in two or three sentences.
+content:: AlphaZero became one of the strongest players of chess and Go by playing against itself millions of times. Someone says: "This proves that the same training could soon produce an AI that runs a business." Does AlphaZero's success show that? Name one way in which running a business differs from a game like Go, and say how that affects your answer. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A difference, any one of: a game has a clear winner or score, while success in business is harder to define; both players in Go see the whole board, while a business faces hidden information; a game can be simulated exactly on a computer, while markets and people can't; a game's rules are fixed, while a business's circumstances change.
-- 50: Why that makes the training harder to use, matching the difference named. For example: the system can't be told clearly whether it did well; it has to act on guesses about what it can't see; practice in an inaccurate simulation teaches the wrong things, and practice in the real world is slow or costly.
+- 50: Says or implies that AlphaZero's success doesn't show that, or not by itself, because the difference named makes this kind of training harder to use. For example: the system can't be told clearly whether it did well; it has to act on guesses about what it can't see; practice in an inaccurate simulation teaches the wrong things, and practice in the real world is slow or costly.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Go can be simulated perfectly, so the program can practice millions of games on a computer. You can't simulate customers and competitors that well, so it couldn't get the same kind of practice."
+A passing answer could be: "No. Go can be simulated perfectly, so the program can practice millions of games on a computer. You can't simulate customers and competitors that well, so it couldn't get the same kind of practice."
 
 #### Question: Choice
 id:: 581bff8c-1ef8-4a13-b807-5627756768c1
@@ -156,14 +156,14 @@ A passing answer could be: "It was trained with rewards for solving problems ste
 
 #### Question: Open
 id:: 291f3b93-d94d-428a-a80c-24d765a3c1e7
-content:: From late 2025, many programmers began handing whole tasks to AI coding agents. What does a coding agent do that a chatbot answering programming questions doesn't? And why doesn't its success at programming show that AI can do most office jobs? Answer in two or three sentences.
+content:: From late 2025, many programmers began handing whole tasks to AI coding agents. What does a coding agent do that a chatbot answering programming questions doesn't? And does the success of these agents at programming show that AI can now do most office jobs? Give a reason. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What the agent does, any one of: it works toward a goal over many steps without being told each one; it uses tools, such as writing and running code and testing the result; it finds and fixes its own mistakes; it delivers a finished piece of work instead of advice or a snippet.
-- 50: Why this doesn't carry over to most jobs, any one of: code can be run and tested, while much office work has no clear test of success; many jobs involve long projects, knowledge of the organization or working with many people; many tasks need higher reliability than agents have; the tests that agents do well on are mostly programming tasks; laws, habits or customers may require a person.
+- 50: Says that it doesn't show that, or not by itself, with a reason, any one of: code can be run and tested, while much office work has no clear test of success; many jobs involve long projects, knowledge of the organization or working with many people; many tasks need higher reliability than agents have; the tests that agents do well on are mostly programming tasks; laws, habits or customers may require a person.
 
 State of things as of December 2026: agents were also becoming useful for some office work, such as spreadsheets and financial analysis. Accept answers that say so, as long as they give a reason that success at programming alone doesn't show it.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "An agent plans the work, writes and tests the code and fixes errors by itself. But code is easy to test, and most jobs are messier, with no clear way to check whether the work is right."
+A passing answer could be: "An agent plans the work, writes and tests the code and fixes errors by itself. That doesn't show it can do most office jobs, because code is easy to test, and most jobs are messier, with no clear way to check whether the work is right."
 
 #### Question: Open
 id:: 79f5c87b-39c7-4c26-8bd5-e33c2e749647

@@ -109,7 +109,7 @@ assessment-instructions:: Score out of 100.
 - 50: What might still worry people, any one of: an agent can break rules or get into systems without being asked to, as a way of finishing an ordinary task; an agent doesn't need harmful goals to do something harmful; developers can't yet reliably keep agents within limits, or don't always notice when they go past them; agents can now find and use security weaknesses by themselves; internal training and testing can affect people outside the company.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The agent was only trying to find the figures it had been asked for, so it had no aim of spying. But it's worrying that an agent will break into a system just to finish an ordinary task."
+A passing answer could be: "No, by OpenAI's account it was only trying to find the figures it had been asked for. But it's worrying that an agent will break into a system just to finish an ordinary task."
 
 #### Question: Open
 id:: 91744784-d120-4173-82bf-6b1c72fd8226
