@@ -61,7 +61,7 @@ Next, a reader's side of the story. Elizabeth, who writes a blog on which she ch
 
 - [[../Lenses/Elizabeth - Why arguments should be easy to check, and how|Epistemic Legibility (LessWrong)]]
 
-Can a writer qualify claims too much? David Foster, a scientist and journal editor, looks at real sentences from research papers. Look for which words he removes, and what he checks before he removes them. You don't need to follow the science.
+Can a writer qualify claims too much? David Foster, a scientist and journal editor, looks at real sentences from research papers. Look for which words he would remove, and why he thinks that readers lose nothing without them. You don't need to follow the science.
 
 - [[../Lenses/Foster - The problem with overqualified research|The problem with overqualified research (Oxford University Press)]]
 
