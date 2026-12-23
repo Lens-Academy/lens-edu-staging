@@ -4,7 +4,7 @@ title: "A case for courage, when speaking of AI danger: opening and conclusion"
 reading_minutes: 2
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node Communicating AI risk (Nodes 13, lens swap): the opening paragraphs and the last paragraph. Leaves out the part on responses to his book, the disagreement about the bill SB 1047, and the request to order the book. %%
+%% Created 23 December 2026 for the Context Accelerator node Communicating AI risk (Nodes 13, lens swap): most of the opening paragraphs and the last paragraph. Leaves out a paragraph on answering dismissive people by pointing to authorities, the part on responses to his book, the disagreement about the bill SB 1047, and the request to order the book. %%
 
 #### Article
 source:: [[../articles/so8res-a-case-for-courage-when-speaking-of-ai-danger]]
