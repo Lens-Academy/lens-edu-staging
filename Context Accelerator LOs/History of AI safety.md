@@ -30,6 +30,8 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 
 **Changes in the field:**
 - methods: from mostly theory to mostly experiments on real AI systems
+- members: from a few small institutes to universities, companies and governments
+- standing: from a fringe topic among AI researchers to a common, disputed one
 - politics: from a specialist subject to a public, political one
 
 %% Not covered here: landmarks in what AI can do ([[Key AI milestones]]); the communities that many early members came from ([[Rationalist community]], [[Effective altruism]]); what the summits and government institutes do now ([[International AI governance]], [[AI safety institutes]]). %%

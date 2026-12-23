@@ -16,6 +16,7 @@ These cases come up often when people discuss what could be done about AI, for e
 
 **Cases:**
 - nuclear weapons: a 1946 plan for international control failed; after an arms race, treaties, inspections and alliances helped limit their spread
+- recombinant DNA: scientists paused some experiments in 1974, then resumed under safety rules, later relaxed
 - biological weapons: banned by a 1972 treaty without inspections; the Soviet Union joined but kept a large secret program
 - chemical weapons: banned by a 1993 treaty with inspections; declared stockpiles were destroyed, but one member, Syria, used such weapons
 - ozone-destroying chemicals: almost entirely phased out under a 1987 treaty, helped by substitutes; the ozone layer is recovering
@@ -24,8 +25,8 @@ These cases come up often when people discuss what could be done about AI, for e
 **How AI compares:**
 - like nuclear weapons: rival countries compete over it, and many experts see a risk of catastrophe
 - like nuclear weapons: the most advanced versions need scarce inputs (for AI, specialized chips)
-- like ozone-destroying chemicals: a few companies lead (for AI, in the most advanced models)
-- unlike recombinant DNA in the 1970s: it's built mainly by competing companies, not public institutions
+- like ozone-destroying chemicals: a few companies lead
+- unlike recombinant DNA in the 1970s: it's built mainly by competing companies
 - unlike the weapons and human cloning: it's widely used across the economy
 - unlike most of them: a trained model is a file that can be copied
 - unlike most of them: it changes fast, and experts disagree about which systems are dangerous
@@ -77,15 +78,6 @@ level:: basic
 content:: In what ways have people limited dangerous technologies in the past? Describe two different ways, with an example of each.
 example-answer:: Countries have signed treaties, some with inspections, such as the ones on nuclear and chemical weapons. Scientists have also limited their own work: in the 1970s, biologists paused some experiments with recombinant DNA until they had agreed on safety rules.
 assessment-instructions:: Target mental model: Dangerous technologies have been limited in several ways: by international treaties, with or without inspections (nuclear, chemical and biological weapons, ozone-destroying chemicals); by scientists agreeing to pause or set rules for their own work (recombinant DNA); by national laws (human cloning); and by other pressure between countries, such as export controls, sanctions and promises to protect allies (nuclear weapons). A correct answer describes any two different ways, each with a fitting example. Two treaties count as different ways if the answer says how they differ, for example that one has inspections. Other real examples count too. The learner doesn't need names or dates, or to say how well each worked.
-
-#### Question: Choice
-id:: abaed60b-cc81-40bc-b459-987b0e34a9e1
-content:: In 1963, US President Kennedy warned that 15 to 25 countries might be able to make nuclear weapons by the 1970s. About how many countries have nuclear weapons today?
-options::
-- [x] Fewer than 10
-- About 20
-- About 30
-shuffle:: true
 
 #### Question: Open
 id:: 270cdc47-e9c6-41f6-9862-8a4c262bb2aa
