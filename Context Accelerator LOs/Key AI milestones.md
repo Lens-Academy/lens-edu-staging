@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the main milestones in AI since 1997, from a chess computer that beat the world champion to AI systems that produce new mathematical proofs. Know what each one showed or changed, and how people sometimes read too much into it. Know what most of the advances since 2012 have in common: methods that learn, given much more computing power and data than before.
+Know the main milestones in AI since 1997, from a chess computer that beat the world champion to AI systems that produce new mathematical proofs. Know what each one showed or changed, and how people sometimes read too much into it. Know what most of the advances since 2012 have in common: they use methods that learn, with much more computing power and data than before.
 
-People often mention these events when they discuss how fast AI is moving and where it might go next. If you know what happened, you can follow the comparison and judge whether it fits.
+People often mention these events when they discuss how fast AI is moving and where it might go next. When someone compares a new result with one of them, you'll be able to follow the comparison and judge whether it fits.
 
 **What you'll be able to do:**
 - Given one of the **milestones**, say in a sentence or two what happened, and what it showed or changed.

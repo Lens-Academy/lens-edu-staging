@@ -16,7 +16,7 @@ Much of the discussion is in forum posts, blog posts and preprints, which often 
 
 **Forums:**
 - LessWrong: AI, reasoning and many other topics; home of the rationalist community
-- the Alignment Forum: technical AI alignment research; only approved members post directly
+- the Alignment Forum: technical AI alignment research; only approved members can post directly
 - the EA Forum: effective altruism and the causes its members work on, such as AI safety
 
 **Other sources:**

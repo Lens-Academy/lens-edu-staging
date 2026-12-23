@@ -48,7 +48,7 @@ How well do you know how AI data centers are powered and what effects they have 
 ## Helpful first
 
 ## Lenses
-Start with parts of an overview by Epoch AI, a research group that tracks AI data centers. It explains why power decides where they're built and where the power comes from. The short last part is about why their location is hard to hide. It was published in November 2025, when no site had yet reached a gigawatt.
+Start with parts of an overview by Epoch AI, a research group that tracks AI data centers. Look for how data centers get their power, and why power decides where they're built. The short last part is about why their location is hard to hide. The overview was published in November 2025, when no site had yet reached a gigawatt.
 
 - [[../Lenses/Cottier and Edelman - Power, siting and visibility of AI data centers|What you need to know about AI data centers (Epoch AI)]]
 
@@ -56,7 +56,7 @@ The next lens is part of a second Epoch AI overview, from July 2026. It covers A
 
 - [[../Lenses/Ostrovsky - Climate and local impacts of AI energy use|What you need to know about AI energy use (Epoch AI)]]
 
-Water is the subject of many conflicting claims. In this part of an article written for WIRED in December 2025, the journalist Molly Taft asks researchers what data centers use water for and when it becomes a problem. She also mentions Andy Masley, a writer who argues that concern about AI's water use is overblown.
+People make conflicting claims about how much water data centers use. In this part of an article written for WIRED in December 2025, the journalist Molly Taft asks researchers what data centers use water for and when it becomes a problem. She also mentions Andy Masley, a writer who argues that concern about AI's water use is overblown.
 
 - [[../Lenses/Taft - How data centers use water|How much water do AI data centers really use? (Undark)]]
 
