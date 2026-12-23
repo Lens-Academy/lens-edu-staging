@@ -44,7 +44,7 @@ Laws about AI risk need support from politicians, and so far a politician's part
 - unions, civil liberties and AI safety groups: often oppose overriding state laws
 
 **Examples from outside the US (2026):**
-- European Union: the largest center-right and center-left groups voted together to delay some rules
+- European Union: the largest center-right and center-left groups voted together to delay AI rules
 - United Kingdom: lawmakers from several parties want superintelligence banned; the government disagrees
 
 %% Not covered here: what US measures do once they are made ([[US AI policy]]); what polls say ([[Public opinion on AI]]); whether talk of AI risk serves AI companies ([[AI risk as hype]]). %%
