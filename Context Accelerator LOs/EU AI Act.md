@@ -91,12 +91,12 @@ assessment-instructions:: Target mental model: The rules for uses sort AI by wha
 
 #### Question: Choice
 id:: 637215bc-d74c-4487-9c2e-5e93c0614739
-content:: A company sells software that uses AI to rank job applicants for employers. How does the EU AI Act treat this use of AI?
+content:: A company sells software that uses AI to rank job applicants for employers. Once all of the EU AI Act's rules apply, how will it treat this use of AI?
 options::
-- [x] It's allowed, under strict rules that start to apply in 2027
-- It's banned, because it affects people's access to work
-- It's allowed, and the only duty is to tell the applicants
-- It's allowed without specific rules, if a person decides
+- [x] As allowed, if the software meets strict requirements
+- As banned, because it affects people's access to work
+- As allowed, if applicants are told that AI is being used
+- As allowed, without any rules made specifically for AI
 shuffle:: true
 
 #### Question: Open
