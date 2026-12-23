@@ -8,12 +8,12 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/katspartz-what-is-it-like-doing-ai-safety-work]]
-from:: ## **Scott Emmons** ^scott-emmons
+from:: Scott talked about a few different categories of day-to-day work:
 to:: After this he might spend a few hours coding on an existing project, followed by some admin work.
 
 #### Article
 source:: [[../articles/katspartz-what-is-it-like-doing-ai-safety-work]]
-from:: ## **William Saunders** ^william-saunders
+from:: OpenAI, where William works, has three days a week
 to:: write it up in a paper, put it on arXiv, and submit it to a conference.
 
 #### Article

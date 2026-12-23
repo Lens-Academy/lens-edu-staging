@@ -124,11 +124,11 @@ A passing answer could be: "She could mean that her own chance of preventing the
 
 #### Question: Choice
 id:: 7da8e55f-88e2-4da8-8f5c-0dc243b891b2
-content:: "Even if the risk from AI is large, nothing that I do will change the outcome." Which reply speaks to this version of the objection?
+content:: "The risk from AI only seems to matter so much because people count trillions of lives that may never exist." Which reply speaks most directly to this objection?
 options::
-- [x] Small contributions from many people can add up to a large effect
+- [x] A catastrophe would be bad enough for the people alive today
 - Many AI researchers put the risk at several percent or more
-- A catastrophe would be bad enough for the people alive today
+- Small contributions from many people can add up to a large effect
 - People often insure themselves against things that are unlikely
 shuffle:: true
 
