@@ -12,7 +12,7 @@ People who think about AI risk come from research, government, companies and cam
 - When asked, say in a sentence or two what the ideological Turing test is and what it's for.
 - Given a short conversation, say how following one of the **norms for disagreeing**, or not following it, affects what the people learn.
 - Given a disagreement, say which of the **kinds of disagreement** it involves, and what could help to move it forward.
-- Recognize steelmanning (answering the strongest version of someone's argument that you can think of), and say what can be good about it and what can go wrong.
+- Recognize steelmanning (answering the strongest version of someone's argument that you can think of), and use the **views on steelmanning** to say what can be good about it and what can go wrong.
 - Given a misunderstanding between people from different groups, use the **ways that groups differ** to say what each side may have misread.
 
 **Norms for disagreeing:**

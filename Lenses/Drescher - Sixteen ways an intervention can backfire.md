@@ -9,4 +9,4 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/drescher-robustness-backfire-risks-in-ai-safety-and-governance]]
 from:: ### **Mechanisms** ^mechanisms
-to:: cease to be adaptive for the new one.
+to:: **Regime mismatch (modifier).** Discontinuous transitions between regimes mean that a lot of measures that were adaptive for the old regime cease to be adaptive for the new one.
