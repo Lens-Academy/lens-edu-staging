@@ -138,7 +138,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "If every problem becomes public, companies may stop looking for problems. The campaigners could have asked safety staff at some companies how their bosses would react."
 
 #### Question: Open
-id:: %ID2%
+id:: 62caa162-181c-4855-a2e4-1fef8164f6f7
 content:: At a meeting with government officials, a researcher from a small AI safety group makes a claim about AI that turns out to be greatly exaggerated. How could this harm other AI safety groups that weren't at the meeting? And what could the researcher do afterwards to limit the damage? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: How it could harm other groups, any one of: the officials trust the whole field less, or see all such groups as one; they turn down meetings with other groups; they take later warnings less seriously, even accurate ones; they or others quote the claim to make the field look foolish.
@@ -148,7 +148,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The officials may decide that people who warn about AI can't be trusted, and refuse to meet other groups. The researcher should write to them soon, admit the mistake and give the right facts."
 
 #### Question: Choice
-id:: %ID3%
+id:: e8ef2b1e-537b-48a5-a19f-0d0a5459dab4
 content:: An AI safety group makes four decisions in one month. If they all turn out to be mistakes, which will be the hardest to correct two years later?
 options::
 - [x] What to call a new kind of risk, in a campaign that millions of people see
