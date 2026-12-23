@@ -23,8 +23,7 @@ How fast AI develops depends partly on how much money goes into it, and that dep
 
 **Main costs:**
 - for large technology companies: chips, and the data centers that house them
-- for AI developers: computing power, to develop new models and to run existing ones
-- for AI developers: staff, marketing and other costs, smaller than computing power
+- for AI developers: above all computing power, to develop new models and run existing ones
 
 **Sources of money:**
 - large technology companies' profits from their other businesses
@@ -181,7 +180,7 @@ A passing answer could be: "In both cases, investors paid for growth that hadn't
 
 #### Question: Open
 id:: 4d6896f7-a6ba-4660-bb3d-0e7c934cbba5
-content:: Suppose the price of running an AI model with the abilities of today's best ones falls by 90% within two years. Give one reason why this could lower AI companies' total revenue, and one reason why it could raise it. Answer in two or three sentences.
+content:: Suppose that within two years, the price customers pay to use an AI model as capable as today's best ones falls by 90%. Give one reason why this could lower AI companies' total revenue, and one reason why it could raise it. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why revenue could fall, any one of: customers pay much less for the same work, and don't use enough extra to make up for it; cheaper models are good enough, so fewer customers pay for the most expensive ones; rivals can offer the same abilities, so prices are pushed down further; customers can run such models themselves.
 - 50: Why revenue could rise, any one of: people and businesses use AI much more when it is cheap; uses that cost too much before become worthwhile, such as agents that work for hours; more people and smaller businesses can afford it; customers spend what they save on newer and more capable models.
