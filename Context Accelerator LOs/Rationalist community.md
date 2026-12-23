@@ -34,13 +34,6 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 - activities: mostly writing, discussion and meetups, where effective altruism also directs donations and careers
 - overlap: rationalists influenced effective altruism early on, and some people belong to both
 
-**Common criticisms:**
-- overconfidence in long, abstract arguments with little evidence behind them
-- insularity: relying on its own writers and paying too little attention to other fields
-- jargon that is hard for outsiders to follow
-- cult-like dynamics, such as deference to a few leaders and some closed, high-pressure groups
-- giving a hearing to views that many people find offensive, for example on race
-
 %% Not covered here: the forums as sources ([[Keeping up with the field]]); effective altruism itself ([[Effective altruism]]); how the field of AI safety developed ([[History of AI safety]]). %%
 
 %% Why this node, and why these parts: We're including this node because learners meet the community's forum, terms and habits as soon as they read about AI safety, often without being told where they come from. The connections are described without saying whether they have been good or bad for the field. The habits are the ones a newcomer is most likely to run into; practicing them belongs to Module 6. The comparison with effective altruism is there because people often treat the two as one group. The criticisms are the four in the scope note, plus one that comes up often in press coverage of the community (offensive views). Each is described once, and the ability asks what critics point to and what people who disagree say, so that neither account stands alone. Left out: the community's early history beyond its founder, names of other writers and organizations, and members' lifestyles. The violent group in the news gets a few sentences in the readings and isn't tested: learners who look the community up will come across it, and may otherwise take it for the community itself. %%
