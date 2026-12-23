@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-In AI safety, "having an inside view" of a question usually means that you've thought through the reasons and reached a view of your own. (In forecasting, "inside view" means something else.) Know the difference between your own impression and your all-things-considered view, which also takes into account what other people believe. Know when it makes sense to defer, which means relying on someone else's judgment, when to work a question out yourself, and how to begin.
+Know what people in AI safety usually mean by an "inside view": a view of your own, which you reached by thinking through the reasons yourself. (Forecasters use the same words for something else: a prediction based on the details of a case.) Know the difference between your own impression and your all-things-considered view, which also takes into account what other people believe. Know when it makes sense to defer, which means relying on someone else's judgment, when to work a question out yourself, and how to begin.
 
 Nobody has time to check everything they believe about AI, and the experts disagree. If you keep track of what you've worked out and what you've taken from others, you can tell people what your view rests on, and choose which questions are worth your own time.
 
