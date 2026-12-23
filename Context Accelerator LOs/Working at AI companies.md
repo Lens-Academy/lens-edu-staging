@@ -21,13 +21,13 @@ Many people who want to work on AI risk consider a job at one of these companies
 
 **Arguments for taking a job there:**
 - access: some safety research needs the company's newest models and computing power
-- influence: even a few concerned staff can improve safety decisions from inside
-- example: a careful company among the leaders can raise standards across the industry
+- influence: concerned staff can make the company's models and decisions safer
+- example: a careful leading company can raise standards across the industry
 - replacement: otherwise the job may go to someone who cares less about safety
-- skills: staff learn how frontier AI is built, and can use that elsewhere
+- skills: staff learn how frontier AI is built, which can help them elsewhere
 
 **Arguments against:**
-- speed: the work, even on safety, can help more powerful AI arrive sooner
+- speed: even safety work can help the company build dangerous AI sooner
 - credibility: concerned staff can make a company look safer than it is
 - limits: staff can rarely change decisions when safety conflicts with commercial goals
 - changing views: pay, shares and colleagues can shift how staff see the risks
@@ -37,12 +37,12 @@ Many people who want to work on AI risk consider a job at one of these companies
 - how much of the work would make models more capable
 - whether the safety team can delay or change a release
 - what happened when safety findings conflicted with commercial goals
-- what staff may publish, and what they may say after leaving
-- how hard it would be to leave, for example because of unvested shares
+- what staff may publish, or say after leaving
+- how hard leaving would be, for example because of unvested shares
 
 %% Not covered here: the companies themselves ([[AI companies]], [[OpenAI]], [[Anthropic]], [[Google DeepMind]]); the reasons companies give for building AI ([[Why AI gets built]]); working out what difference one person makes ([[Counterfactual impact]]); safety work that speeds up capabilities in general ([[Capabilities externalities]]). %%
 
-%% Why this node, and why these parts: We're including this node because the choice comes up for many people who want to work on AI risk, and because the field disagrees about it in public. It's about a decision, so the arguments are the content; the node gives each one as the people who make it would, five for and five against, in lists of nearly equal length, and doesn't say which side is stronger. No company is named, because the arguments apply to all of them and facts about any one date fast; the company nodes hold those. The kinds of role come first because much of the disagreement disappears once people say which job they mean: many who favor safety roles advise against capabilities roles. "General" is there because most jobs at a company are neither, and some advice treats them like capabilities roles. Replacement is on the list of arguments for, where it's usually made; that a safety-minded person might be replaced by someone nearly as good, so that taking the job changes little, is in the questions, and the reasoning in general belongs to Counterfactual impact. The list of what to find out goes beyond the three questions in the Level 1 lens with publishing, speaking after leaving, and the cost of leaving, which bear on "limits", "credibility" and "changing views". Left out: whether to quit in protest or to let warning shots happen, whistleblowing, which company is best, pay figures, and getting hired (Getting into the field). %%
+%% Why this node, and why these parts: We're including this node because the choice comes up for many people who want to work on AI risk, and because the field disagrees about it in public. It's about a decision, so the arguments are the content; the node gives each one as the people who make it would, five for and five against, in lists of nearly equal length, and doesn't say which side is stronger. The lists and questions name no company, because the arguments apply to all of them and facts about any one date fast; the company nodes hold those. The kinds of role come first because some of the disagreement disappears once people say which job they mean: many who favor safety roles advise against capabilities roles, though others advise against both. "General" is there because most jobs at a company are neither, and some advice treats them like capabilities roles. Replacement is on the list of arguments for, where it's usually made; that a safety-minded person might be replaced by someone nearly as good, so that taking the job changes little, is in the questions, and the reasoning in general belongs to Counterfactual impact. The list of what to find out goes beyond the three questions in the Level 1 lens with publishing, speaking after leaving, and the cost of leaving, which bear on "limits", "credibility" and "changing views". Left out: whether to quit in protest or to let warning shots happen, whistleblowing, which company is best, pay figures, and getting hired (Getting into the field). %%
 
 ## Self-check
 How well do you know the arguments over whether people worried about AI risk should work at the companies building it?
@@ -56,7 +56,7 @@ How well do you know the arguments over whether people worried about AI risk sho
 ## Helpful first
 
 ## Lenses
-Start with these parts of a career guide by Arden Koehler and others at 80,000 Hours, a career-advice group focused mainly on AI risk. It was written in 2023 and updated in 2024. In a note on its page, the group says that it would now be less positive about jobs that make AI more capable. "Career capital" means the skills, contacts and reputation that help you later. Look for what separates the roles it recommends from those it advises most readers to avoid.
+Start with these parts of a guide by 80,000 Hours, a career-advice group focused mainly on AI risk. It was last updated in 2024, and the group says that it would now be less positive about jobs that make AI more capable. The group also advertises jobs at these companies, and a co-founder of its largest funder now works at one, Anthropic. "Career capital" means skills, contacts and reputation that help you later. Look for what separates the roles it recommends from those it advises most readers to avoid.
 
 - [[../Lenses/Koehler - Roles at AI companies and the case for and against|Should you work at a frontier AI company? (80,000 Hours)]]
 
@@ -64,7 +64,11 @@ The next two readings are by people who come to opposite conclusions. Joe Rogero
 
 - [[../Lenses/Rogero - The case against working at a frontier AI lab|So You Want to Work at a Frontier AI Lab (Joe Rogero)]]
 
-Rohin Shah leads one of the safety teams at Google DeepMind, and thinks that such teams are worth joining. This interview was recorded in December 2025. Look for how he says his team affects what the company does, and what limits it. The last paragraph is his answer when he was asked for a pitch for working there.
+Yair Halberstadt, a software engineer who says that he left Google because of the risks from AI, argues in this short post from November 2026 that people who worry about them should take safety jobs at these companies. "Prosaic alignment" means making today's kinds of AI model safer with today's methods, and "GDM" is Google DeepMind. Look for what he thinks happens if you turn the job down, and what he says to do before you start.
+
+- [[../Lenses/Halberstadt - The case for taking alignment jobs at AI companies|Stop boycotting alignment roles! (Yair Halberstadt)]]
+
+What is such a job like? Rohin Shah was leading one of Google DeepMind's safety teams when this interview was recorded in December 2025. He has just been asked whether his team can veto a release, and has said that it can only advise: Google's chief executive has the final say. Look for how he tries to get safety measures adopted, and what makes it hard. The last paragraph is his pitch for joining such a team.
 
 - [[../Lenses/Shah - What a company safety team can do|Rohin Shah on running AGI safety at Google DeepMind (80,000 Hours)]]
 
@@ -72,14 +76,14 @@ What could a few concerned people do at a company that isn't very interested in 
 
 - Optional: [[../Lenses/Shlegeris - What ten concerned staff could do|Ten people on the inside (Buck Shlegeris)]]
 
-If you're considering such a job, read these three points from a post by Bilal Chughtai. He wrote it in January 2025, just before he joined an AI company's safety team. He left Google DeepMind's in July 2026, and has since warned about the race between companies.
+If you're considering such a job, read these three points from a post by Bilal Chughtai. He wrote it in January 2025, just before he joined an AI company's safety team. In July 2026 he left the safety team at Google DeepMind, and he has since warned about the race between AI companies.
 
 - Optional: [[../Lenses/Chughtai - Changing views, influence and safetywashing|Reasons for and against working on technical AI safety at a frontier AI lab (LessWrong)]]
 
-The cards add advice on having influence inside a company, a debate about leaving, and a case for staying in universities.
+In 2026, some safety staff left Anthropic, Google DeepMind and OpenAI and criticized how AI is being developed, while others stayed. The cards add advice on having influence inside a company, a debate about leaving, and a case for staying in universities.
 
 - Going further: [[../Lenses/Nanda - How safety staff can influence an AI company|Neel Nanda on advice if you want to work at an AI company (80,000 Hours)]]: two parts of a 2025 interview, on how safety staff can affect decisions, and on who might do well at a company that cares less about safety. Nanda led a team at Google DeepMind then. He left for METR, an independent evaluator, in December 2026, saying that AI is moving too fast.
-- Going further: [[../Lenses/Kidd - Should safety researchers quit frontier labs (article only)|Should safety researchers quit frontier labs re. warning shots? (LessWrong)]]: Ryan Kidd's September 2026 reply to the argument that researchers should leave, so that early AI accidents build support for a pause. He runs MATS, a program that trains safety researchers, some of whom go on to work at AI companies.
+- Going further: [[../Lenses/Kidd - Should safety researchers quit frontier labs (article only)|Should safety researchers quit frontier labs re. warning shots? (LessWrong)]]: Ryan Kidd's September 2026 reply to the argument that researchers should leave, because their work prevents smaller accidents that could build support for a pause. He runs MATS, a program that trains safety researchers, some of whom go on to work at AI companies.
 - Going further: [[../Lenses/Chandar and Frazier - Why we opted not to work at the AI labs|Why We Opted Not to Work at the AI Labs (Lawfare)]]: two academics who turned down such jobs, on what society loses when experts leave universities for AI companies.
 
 ## Tests

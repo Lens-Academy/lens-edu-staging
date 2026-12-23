@@ -14,7 +14,7 @@ to:: some of these roles are probably among the highest-impact jobs out there.
 #### Article
 source:: [[../articles/koehler-should-you-work-at-a-frontier-ai-company-career-review]]
 from:: ### It could be very good career capital (though there may also be career capital downsides) ^it-could-be-very
-to:: hence the term “golden handcuffs.”
+to:: as well as do impactful work.
 
 #### Article
 source:: [[../articles/koehler-should-you-work-at-a-frontier-ai-company-career-review]]
