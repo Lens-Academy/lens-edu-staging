@@ -111,7 +111,7 @@ A passing answer could be: "The same model can write poems or screen job applica
 
 #### Question: Open
 id:: adb8645b-713f-46cc-8226-671a43154f0c
-content:: A small company wants to build a medical advice app on top of a general-purpose AI model that another company developed. The EU AI Act makes developers of such models give information about them to companies that build on them. What might the small company not know without this information? And how could having it make the app safer? Answer in two or three sentences.
+content:: A small company wants to build a medical advice app on top of a general-purpose AI model (one that can do many different tasks) that another company developed. The EU AI Act makes developers of such models give information about them to companies that build on them. What might the small company not know without this information? And how could having it make the app safer? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it might not know, any one of: what the model can and can't do well; in which situations it makes mistakes; which uses it was or wasn't designed or tested for; what kind of data it was trained on; how it was tested, and with what results; how to connect it to other software correctly.
 - 50: How having the information could make the app safer, any one of: the company can decide that the model isn't suitable, or choose another; it can add checks, limits or warnings where the model is weak; it can test the app for the known problems; it can tell users or doctors what not to rely on; it can meet its own legal duties for the app.
@@ -121,7 +121,7 @@ A passing answer could be: "It might not know that the model often gets drug dos
 
 #### Question: Choice
 id:: f3f6cd0e-1435-45d2-8bbd-1b569250c73e
-content:: A company wants to release a new general-purpose AI model in the EU. The model is so capable that it counts as having "systemic risk" under the EU AI Act. What does the Act require before the release?
+content:: A company wants to release a new general-purpose AI model, such as the ones behind chatbots, in the EU. The model is so capable that the EU AI Act treats it as having "systemic risk", a risk of harm on a large scale. What does the Act require before the release?
 options::
 - [x] The company has to assess the model's risks and reduce them
 - The EU AI Office has to test the model and approve its release
