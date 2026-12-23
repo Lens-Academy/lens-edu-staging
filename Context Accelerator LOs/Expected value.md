@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand expected value: a way to compare choices when you don't know how they will turn out. You weigh each possible outcome by how likely it is, and add up the results. Know why this can favor a project that will probably fail, when there are reasons to look beyond the numbers, and which mistakes are common.
+Understand expected value: a way to compare choices when you don't know how they will turn out. You weigh each possible outcome by how likely it is, and add up the results. Know why expected value can favor a project that will probably fail, when there are reasons to look beyond the numbers, and which mistakes are common.
 
 People in AI safety often use expected value to explain why they fund a project, take a job or worry about a risk. If you know how it works, you can follow their reasoning and question the numbers behind it. It can also help with your own decisions, even if you never write a number down.
 
