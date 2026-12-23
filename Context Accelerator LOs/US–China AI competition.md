@@ -24,7 +24,7 @@ Many arguments about AI policy start from a claim about how the US and China com
 
 **Policies on each side:**
 - US aim: "global AI dominance", with few federal rules and faster data-center building
-- China's aims: world leadership in AI by 2030, wide use across the economy, and its own chips
+- China's aims: world leadership in AI by 2030, wide use of AI, and its own chips
 - US limits: on advanced chips for China, and on visas for some Chinese graduate students
 - Chinese limits: on buying some US chips and, reportedly, on foreign travel by top AI staff
 - a US government project to build AGI: proposed by a commission in 2024, but not set up
