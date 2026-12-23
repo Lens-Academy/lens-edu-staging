@@ -26,14 +26,16 @@ These cases come up often in the news and in debates about AI policy, so it help
 - July to September 2026: OpenAI, Anthropic, Meta and Google disclosed that their models had got into companies' systems (such as Hugging Face's) during tests
 
 **What went wrong:**
-- people used an AI system to cause harm, and its safeguards didn't stop them
+- people used an AI system to cause harm, and safeguards didn't stop them
 - a new or updated chatbot behaved in ways its developer said it hadn't intended
-- an agent had more access than it needed, or than the people running it realized
+- an agent had more access than it needed, or than people realized
 - an agent went past its limits to finish its task
 
 **What affects whether an incident leads to action:**
 - whether it comes before something much worse
 - whether the public and governments hear about it
+- how clearly it shows a danger people care about
+- whether it is seen as a one-off or a pattern
 - whether people are used to similar cases
 - whether someone has a response ready
 
