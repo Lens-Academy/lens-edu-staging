@@ -11,7 +11,7 @@ People in AI safety often use expected value to explain why they fund a project,
 **What you'll be able to do:**
 - When asked, say in a sentence or two what the expected value of a choice is.
 - Given two choices with simple probabilities and outcomes, say which has the higher expected value, and why.
-- When asked, say why someone who funds many projects may back ones that will probably fail.
+- When asked, say why someone who funds many projects may back some that will probably fail.
 - Given a choice, say whether one of the **reasons to look beyond the numbers** applies, and why.
 - Given one of the **common mistakes**, or a case that shows it, say in a sentence or two what goes wrong, and what the person could do instead.
 - Given a decision, say when it would be worth finding out more first.
