@@ -24,7 +24,7 @@ You've already met field-building, since this course is an example of it. Knowin
 - give career advice, or money to change careers
 - help people start new organizations
 
-**Kinds of people in short supply (reported by organizations, 2025–2026):**
+**Kinds of people in short supply (according to interviews and posts by people in the field, 2025–2026):**
 - senior researchers who can guide and manage others
 - experienced managers and heads of operations
 - people who understand both AI and how governments work
@@ -33,7 +33,7 @@ You've already met field-building, since this course is an example of it. Knowin
 
 **Reaching many or selecting a few:**
 - reaching many: can find people whom a selection would miss, and costs less per person
-- selecting a few: gives each person more guidance, which matters when mentors are scarce
+- selecting a few: gives each person more of a mentor's time, and mentors are scarce
 
 **Ways field-building can go wrong:**
 - some of the people trained go on to speed up AI progress
