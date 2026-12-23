@@ -175,12 +175,13 @@ Don't reward or penalize a view on whether the reasons are good.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "An AI company might oppose it because it would raise costs and delay its products. A researcher who thinks that today's AI is far from dangerous might see no need for it."
 
-#### Question: Choice
-id:: d92d07dd-2c9f-4951-815c-17f2e4c0ee10
-content:: A professor opposes a law on catastrophic AI risk. She says: "Language models are useful tools, but this technology won't lead to machines that could threaten humanity. The law deals with a danger that isn't coming." What is her objection mainly based on?
-options::
-- [x] Doubt about how powerful AI will become
-- The view that delay costs lives
-- Fear of losing a race with rival countries
-- Distrust of rules that favor big companies
-shuffle:: true
+#### Question: Open
+id:: 0975005e-7729-433f-a497-82ec29c26f01
+content:: A company that sells medical AI opposes a new AI safety law. It says: "This law would delay our products by a year, and patients would die waiting for them." Which part of this is an argument that people who want faster AI in general often make? And why doesn't it show that the company wants that too? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: The argument that delay costs lives, because the benefits of AI, such as better medicine, come later.
+- 50: Why it doesn't show that, any one of: the company may mainly want to protect its own sales or avoid costs; it may object only to this law, or only to delays for its own products, and have no view on how fast AI in general should go; it may even support other safety rules, such as rules for the most powerful AI.
+
+Don't reward or penalize a view on whether the law is good, or on whether the company is sincere.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The claim that patients would die because of the delay is a common argument for faster AI. But the company would also lose sales under this law, and it may not care how fast other AI is developed."
