@@ -62,7 +62,7 @@ Next, someone who tries to do this for AI risk. Jan Kulveit, an AI alignment res
 
 - [[../Lenses/Kulveit - Explaining AI risk without persuading or spreading doom|Talking publicly about AI risk (LessWrong)]]
 
-Why can an explanation that seems clear to you make no sense to someone else? This 2007 essay by Eliezer Yudkowsky, who founded LessWrong, isn't about AI. Look for what each person thinks of the other when a step is missing.
+Why can an explanation that seems clear to you make no sense to someone else? This 2007 essay by Eliezer Yudkowsky, who founded LessWrong, isn't about AI. An "inferential step" is one step in a line of reasoning. Look for what each person thinks of the other when a step is missing.
 
 - [[../Lenses/Yudkowsky - Expecting Short Inferential Distances (article only)|Expecting Short Inferential Distances (LessWrong)]]
 

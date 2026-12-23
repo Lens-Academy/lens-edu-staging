@@ -69,7 +69,7 @@ Last, an example from AI. METR, a nonprofit that tests AI models, estimates each
 
 - [[../Lenses/Kwa - What METR's time horizons do and don't show|Clarifying limitations of time horizon (METR)]]
 
-If you hold back from sharing ideas because you can't prove them, read this post by John Wentworth, who does research on AI alignment. It's about what to write instead of a proof.
+If you hold back from sharing ideas because you can't prove them, read this post by John Wentworth, who does research on AI alignment. It's about what to write instead of a proof. He wrote it for people who post on the forum LessWrong, but the advice fits other writing too.
 
 - Optional: [[../Lenses/Wentworth - How to write quickly while maintaining epistemic rigor|How To Write Quickly While Maintaining Epistemic Rigor (LessWrong)]]
 

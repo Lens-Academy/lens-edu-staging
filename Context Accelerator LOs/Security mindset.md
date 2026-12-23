@@ -65,7 +65,7 @@ A premortem uses the people who know the plan, and they may all take the same th
 
 - [[../Lenses/Stanley - Red Teams|Red Teams (Martin Stanley, Understanding the Civil Service)]]
 
-Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Look for where he sees an opponent and where he doesn't.
+Not everyone thinks that security mindset suits work on AI. Quintin Pope, an AI researcher who thinks that alignment is much easier than Yudkowsky does, wrote this reply to him in 2023. The lens shows three passages. Look for where he sees an opponent and where he doesn't. "Adversarial" means working against you.
 
 - [[../Lenses/Pope - Alignment research is not like computer security|My Objections to "We're All Gonna Die with Eliezer Yudkowsky" (LessWrong)]]
 
@@ -73,7 +73,7 @@ The cards add a view between Yudkowsky's and Pope's, more on applying the habit 
 
 - Going further: [[../Lenses/Worst-Case Thinking|Worst-case thinking in AI alignment (LessWrong)]]: Buck Shlegeris, who works on AI control, separates several reasons for assuming the worst, and says when each one applies. Some of it is technical.
 - Going further: [[../Lenses/Yudkowsky - AI safety mindset, presumption of failure|AI safety mindset (LessWrong)]]: Yudkowsky on treating every safety idea, including your own, as flawed until it has been tested hard. The lens shows one section, with a little mathematical language.
-- Going further: [[../Lenses/CFAR - The Murphyjitsu technique (article only)|Murphyjitsu (CFAR Handbook)]]: a short exercise for testing a personal plan, from a group that teaches reasoning skills. "Inner sim" is its name for your intuitive sense of what will happen.
+- Going further: [[../Lenses/CFAR - The Murphyjitsu technique (article only)|Murphyjitsu (CFAR Handbook)]]: a short exercise for testing a personal plan, from a group that teaches reasoning skills. The name is a play on Murphy's law ("anything that can go wrong, will go wrong") and the martial art jiu-jitsu. "Inner sim" is its name for your intuitive sense of what will happen.
 
 ## Tests
 #### Question: Open
