@@ -57,6 +57,11 @@ How well do you know what kinds of organization work on AI safety, and how they 
 ## Requires
 
 ## Helpful first
+- [[AI safety terminology]]
+- [[Theory of change]]
+- [[AI governance]]
+- [[AI companies]]
+- [[AI safety institutes]]
 
 ## Lenses
 Start with this short overview from October 2026. It comes from a newsletter for general readers called How Worried? and goes through three of the main kinds of organization, with a limitation of each. It says that AI companies' safety policies describe what would make the companies pause, but not every company's policy does this.
