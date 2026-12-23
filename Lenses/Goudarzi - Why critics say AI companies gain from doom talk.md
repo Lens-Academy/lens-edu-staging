@@ -4,7 +4,7 @@ title: "How the bad science of AI doomerism is good for big business"
 reading_minutes: 4
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node AI risk as hype (Nodes 12, batch 5, lens swap): the opening paragraph, the core claim, the first part of "The case for self-regulation" and most of "Pre-IPO hype", article only. Leaves out the history of effective altruism, the section on probability estimates, the paragraphs on METR, the section on present harms, and the paragraph on individual researchers' motives. %%
+%% Created 23 December 2026 for the Context Accelerator node AI risk as hype (Nodes 12, batch 5, lens swap): the opening paragraph, the core claim, Emily Bender's two paragraphs on evidence, the first part of "The case for self-regulation" and most of "Pre-IPO hype", article only. Leaves out the history of effective altruism, the rest of the section on probability estimates, the paragraphs on METR, the section on present harms, and the paragraph on individual researchers' motives. %%
 
 #### Article
 source:: [[../articles/goudarzi-how-the-bad-science-of-ai-doomerism-is-good-for-big-business]]
