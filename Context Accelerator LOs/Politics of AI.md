@@ -22,7 +22,7 @@ Laws about AI risk need support from politicians, and so far a politician's part
 - Democrats: federal safety rules, with states free to add consumer protections
 - Democrats: required government review of the most powerful models before release
 - Democrats: data centers only where communities accept them, without tax breaks
-- both: protecting children, training workers and staying ahead of China
+- both: protecting children, training workers, staying ahead of China
 
 **Divisions within both US parties:**
 - whether federal law should override state AI laws

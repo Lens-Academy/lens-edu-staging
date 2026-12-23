@@ -11,39 +11,29 @@ China and the US are home to nearly all the leading AI developers, so most plans
 **What you'll be able to do:**
 - When asked, say in two or three sentences how China regulates AI, and what its binding rules mostly cover.
 - Given one of the **main binding rules**, say in a sentence or two what it requires and what problem it is meant to deal with.
-- Given one of the **parts of its AI strategy**, say in a sentence or two what the government is trying to do and why.
-- Given one of the **moves of late 2026**, say what it would change, and whether anyone had to follow it as of December 2026.
-- Given one of the **stated positions**, say in a sentence or two what the government means by it.
-- When asked, say in two or three sentences what China has done about risks such as losing control of AI, and what its binding rules leave out.
+- Given one of the **newer steps**, say in a sentence or two what it is about, and whether companies had to follow it as of December 2026.
+- Given one of the **government's stated aims**, say in a sentence or two what the government wants and what reason it gives.
+- When asked, say in two or three sentences what China has done about risks such as losing control of AI, and which risks its checks on chatbots mostly leave out.
 
 **Main binding rules:**
-- public chatbots: a government check and registration before launch, and limits on political content (2023)
-- AI-generated content: visible labels, and hidden ones in the file (2025)
 - recommendation feeds: registration, and a way to switch off personalization (2022)
+- public chatbots: a government check and registration before launch, and limits on political content (2023)
+- AI-generated content: a visible label, and a hidden one in the file (2025)
 - companion chatbots: limits for minors, and steps against dependence and self-harm (2026)
 
-**Parts of its AI strategy:**
-- adoption: the "AI Plus" plan to spread AI through the economy
-- self-reliance: state support for Chinese-made chips and software
-- open source: encouragement for developers to share their models
-- leadership: a goal, set in 2017, of being the world's main AI innovation center by 2030
+**Newer steps (as they stood on 23 December 2026):**
+- AI Safety Governance Framework 3.0 (September): guidance on many risks, including loss of control
+- export controls on the most capable models (October): a draft, but exporters already have to register
+- reporting of AI incidents (November): officials called on companies to do it
+- a general AI law (December): a draft sent to the legislature, text not yet published
 
-**Moves of late 2026 (as of 23 December):**
-- AI Safety Governance Framework 3.0 (September): guidance, not binding
-- export controls on the most capable models (October): a draft
-- a call for developers to report AI incidents (November): no rule yet
-- a general AI law: a draft on the legislature's agenda for 28–31 December
-
-**Stated positions:**
-- AI should always be under human control
-- development and safety deserve equal weight
-- the UN should be central to governing AI, with a strong voice for developing countries
-- countries shouldn't overuse national security to restrict AI, as China says US chip controls do
-
-**What is known about practice on safety:**
-- checks before launch focus on content, not on dangerous abilities such as hacking
-- official guidance covers loss of control, but few binding rules do
-- China has backed new UN bodies on AI and agreed to talks with the US
+**The government's stated aims:**
+- adoption: AI used throughout the economy (the "AI Plus" plan)
+- self-reliance: less dependence on foreign chips and software
+- open source: developers sharing their models
+- safety: AI always under human control, and safety given as much weight as development
+- global rules: made mainly through the UN, with a strong voice for developing countries
+- technology trade: no overuse of "national security", which it says US chip controls are
 
 %% Not covered here: the Chinese companies and what they do about safety ([[Chinese AI developers]]); chips, talent and the comparison with the US ([[US–China AI competition]]); whether China would slow down ([[China and slowing down]]); China-led and UN bodies in detail ([[International AI governance]]); China's counterpart to the AI safety institutes ([[AI safety institutes]]). %%
 
