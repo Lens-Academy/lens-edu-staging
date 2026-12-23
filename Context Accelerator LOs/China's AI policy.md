@@ -18,9 +18,12 @@ China and the US are home to nearly all the leading AI developers, so most plans
 - binding rules: mostly on public services and content, with checks on what chatbots say before launch
 - guidance: covers risks such as loss of control, but isn't binding
 - the most capable models: few binding duties to test for or reduce dangerous abilities
+- a general AI law: a draft sent to the legislature, text not yet published
 
 **The government's stated aims:**
 - fast adoption of AI throughout the economy
+- less dependence on foreign chips and software
+- global rules made mainly through the UN, with a strong voice for developing countries
 - AI kept under human control, with safety given as much weight as development
 
 %% Not covered here: the Chinese companies and what they do about safety ([[Chinese AI developers]]); chips, talent and the comparison with the US ([[US–China AI competition]]); whether China would slow down ([[China and slowing down]]); China-led and UN bodies in detail ([[International AI governance]]); China's counterpart to the AI safety institutes ([[AI safety institutes]]). %%
