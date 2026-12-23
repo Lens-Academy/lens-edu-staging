@@ -62,7 +62,7 @@ Last, an example about AI risk. This is the opening of a 2023 essay by the philo
 
 The card below is about evidence that you expected to find and didn't.
 
-- Going further: [[../Lenses/Yudkowsky - Absence of Evidence Is Evidence of Absence (article only)|Absence of Evidence Is Evidence of Absence (LessWrong)]]: a short essay from 2007 by Eliezer Yudkowsky, that starts from an argument made in 1942, just before the United States interned Japanese Americans. It uses some symbols, which you can skip.
+- Going further: [[../Lenses/Yudkowsky - Absence of Evidence Is Evidence of Absence (article only)|Absence of Evidence Is Evidence of Absence (LessWrong)]]: a short essay from 2007 by Eliezer Yudkowsky. It starts from an argument made in 1942, just before the United States interned Japanese Americans. It uses some symbols, which you can skip.
 
 ## Tests
 #### Question: Open
