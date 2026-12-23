@@ -12,7 +12,7 @@ Many arguments about AI policy start from a claim about how the US and China com
 - When asked, say in two or three sentences how the US and China compare in AI, including something that each is ahead in.
 - Given two different estimates of a country's computing power or of the gap between the two countries' models, name a reason why they could differ.
 - When asked, say in two or three sentences how Chinese companies can build models close to the best US ones with much less computing power.
-- Given one of the **policies on each side**, say in a sentence or two what it does, or would do, and the reason given for it.
+- Given one of the **policies on each side**, say in a sentence or two what it does, or would do, and what reason has been given for it, if any.
 - Given one item from **what the two governments have said about AI risk**, say in a sentence or two what was said or agreed, and what was left open.
 
 **How the two countries compare (December 2026):**

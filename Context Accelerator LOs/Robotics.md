@@ -6,10 +6,10 @@ courses:
 ---
 Know what robots could do by December 2026: what they do in everyday use, what companies are trying out at work, and what has mostly been shown in demonstrations. Understand why robots lag behind AI that works with language and software, and why physical ability matters for AI's effect on the economy and for the risks from AI.
 
-A short video of a robot can make it look much more capable, or much less, than it is. If you know what to check, you can tell what a video shows. It also helps you follow discussions of when AI might do physical work without people, which many forecasts depend on.
+Much of what people see of robots is short videos, often made by the companies that build them. If you know what to check, you can tell what a video shows and what it leaves open. You can also follow discussions of when AI might do physical work without people, which many forecasts about AI depend on.
 
 **What you'll be able to do:**
-- Given a task, say whether robots were doing it in everyday use, being tried out on it, or mostly doing it in demonstrations, going by the list of **what robots do**.
+- Given a kind of physical work, use the list of **what robots do** to say whether robots did it in everyday use, mostly in trials or mostly in demonstrations.
 - Given a description of a robot video, say what you'd want to check before drawing conclusions from it, and what each answer would tell you.
 - When asked, say in two or three sentences how the AI models that control robots are usually trained.
 - Given one of the **reasons robots lag**, say in a sentence or two how it slows progress.
@@ -19,9 +19,9 @@ A short video of a robot can make it look much more capable, or much less, than 
 - in everyday use: factory arms, most of them repeating fixed movements
 - in everyday use: warehouse robots that carry, sort or pick goods
 - in everyday use: driverless taxis in parts of some US and Chinese cities
-- being tried out at work: humanoid robots that move boxes or sort parts
-- mostly in demonstrations: household chores such as folding laundry and washing pans
-- not yet shown to work reliably: housework in any home, or jobs that take hours
+- mostly in trials at work: humanoid robots that move boxes or sort parts
+- mostly in demonstrations: household chores such as tidying rooms and washing pans
+- not yet shown to work reliably: chores in any home, or long jobs with many different steps
 
 **What to check in a robot video:**
 - whether a person is controlling the robot remotely
@@ -59,15 +59,43 @@ How well do you know what robots can and can't do, and why?
 ## Helpful first
 
 ## Lenses
+Start with a robot in a home. In this clip from October 2025, Joanna Stern of the Wall Street Journal spends a day with Neo, a humanoid robot made by the company 1X. Watch for who is doing the work, and why the company wants the robot in people's homes.
+
+- [[../Lenses/Stern - A remotely controlled home robot (video only)|I Tried the First Humanoid Home Robot. It Got Weird. (Wall Street Journal)]]
+
+Next, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. Compare the kinds of work that are in everyday use with those that aren't.
+
+- [[../Lenses/Rivière and Denain - What robots can do in 2026|Where autonomy works: evaluating robot capabilities in 2026 (Epoch AI)]]
+
+In this interview, the roboticist Benjie Holson explains how robots are trained and what surprised him about their progress. To "teleoperate" a robot is to control it remotely.
+
+- [[../Lenses/Béchard - Robots learning everyday tasks faster than expected|Why humanoid robots are learning everyday tasks faster than expected (Scientific American)]]
+
+The journalist Kai Williams, who expects progress to take longer, covers what robots still find hard and how a demonstration differs from a product.
+
+- [[../Lenses/Williams - From robot demonstrations to useful robots|Why humanoid robots won't catch up to human workers any time soon (Understanding AI)]]
+
+If you'd like to hear why a developer of AI for robots expects them to spread faster than self-driving cars did, read this part of a 2025 interview with Sergey Levine, a co-founder of Physical Intelligence.
+
+- Optional: [[../Lenses/Levine - Why robots could spread faster than self-driving cars|Fully autonomous robots are much closer than you think (Dwarkesh Podcast)]]
+
+Last, a conversation about when AI could keep itself running without people, and what that has to do with AI risk. Ajeya Cotra works at METR, which tests AI models, and Timothy B. Lee is a technology journalist. The Starship that Lee mentions makes small delivery robots. The final paragraph is Cotra speaking.
+
+- [[../Lenses/Cotra and Lee - When AI could do without people|How Long Until AI Doesn't Need Humans? (Asterisk)]]
+
+The cards below add recent news and more on the link to AI risk.
+
+- Going further: [[../Lenses/Shao - Robotics and general AI models in December 2026|Physical Intelligence unveils a new robot brain (Fortune)]]: a news report from December 2026 on whether general AI models can control robots, with researchers and company founders who disagree about how close a breakthrough is.
+- Going further: [[../Lenses/janvi - Why robotics matters for AI risk|Understanding and tracking developments in robotics (LessWrong)]]: a short research note by a member of the AI team at Coefficient Giving, a funder of AI safety work, on why progress in robotics matters for AI takeover and for the economy.
 
 ## Tests
 #### Question: Open
 id:: be11a326-a252-4b92-b59b-4e8da60cc25e
 level:: basic
 content:: As of December 2026, what kinds of work do robots do in everyday use? And what have they mostly done only in demonstrations?
-example-answer:: Robots are in everyday use where the setting is controlled or the job is narrow: arms in factories, robots that move goods in warehouses, and driverless taxis in parts of some cities. Household chores in ordinary homes, such as folding laundry or cleaning a kitchen, have mostly been shown in demonstrations.
+example-answer:: Robots are in everyday use where the setting is controlled or the job is narrow: arms in factories, robots that move goods in warehouses, and driverless taxis in parts of some cities. Household chores in ordinary homes, such as tidying a room or cleaning a kitchen, have mostly been shown in demonstrations.
 assessment-instructions:: Target mental model: In everyday use, robots do narrow jobs, or work in places set up or mapped for them: factory arms that mostly repeat fixed movements, robots that carry, sort or pick goods in warehouses, and driverless taxis in parts of some cities. General physical work in changing, unfamiliar places, above all household chores, has mostly been shown in demonstrations, and humanoid robots at work are few and mostly on trial. A correct answer gives at least one kind of everyday use and one kind of work that has mostly been demonstrated.
-Facts: As of December 2026, factories had about five million industrial robots; Waymo and several Chinese companies ran paid taxi rides with no driver in some cities (Waymo's freeway rides were paused in November 2026); a few hundred humanoid robots or more were working or on trial in warehouses and factories. Robot vacuum cleaners, robot lawn mowers and surgical robots controlled by surgeons are also in everyday use; accept them.
+Facts: As of December 2026, factories had about five million industrial robots; Waymo and several Chinese companies ran paid taxi rides with no driver in some cities (Waymo's freeway rides were paused in November 2026); humanoid robots were working at a small number of warehouses and factories, mostly on trial. Robot vacuum cleaners, lawn mowers and small delivery robots are also in everyday use, as are surgical robots controlled by surgeons, and some laundries use robots to fold towels; accept them.
 
 #### Question: Choice
 id:: 850a4597-93da-4119-9478-e92de820ccfd
@@ -143,7 +171,7 @@ A passing answer could be: "If the code is wrong, you run a test, see the error 
 
 #### Question: Open
 id:: f8753b6a-eebf-405a-bd5d-32b78fb58ffc
-content:: In September 2025 a roboticist published 15 everyday tasks for robots, such as making a peanut butter sandwich, and expected most of them to take years. Within about four months, one company's robot had done most of them. It took several times as long as a person and failed about half the time. What does this suggest about how fast robots are improving? And what does it suggest about how soon they'll do such tasks in people's homes? Answer in two or three sentences.
+content:: In September 2025 a roboticist published 15 everyday tasks for robots, such as making a peanut butter sandwich, and expected the hardest to take a year or more. Within about four months, one company's robots had done most of them. They took several times as long as a person and failed about half the time. What does this suggest about how fast robots are improving? And what does it suggest about how soon they'll do such tasks in people's homes? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: How fast: progress was faster than at least one expert expected, or robots can now learn tasks that seemed out of reach shortly before. Doesn't count if the answer says that the result shows no real progress.
 - 50: How soon in homes, any one of: doing a task once or half the time is far from doing it reliably, so everyday use may be a good way off; the robot was trained for these tasks, so other homes and objects could still defeat it; it's still too slow to be very useful; if progress continues at this pace, home use could come sooner than people had thought, though speed and reliability still have to improve a lot. Doesn't count if the answer says that the robot is ready for homes now.
@@ -165,7 +193,7 @@ A passing answer could be: "Houses and power plants would still be built by peop
 id:: 127a52ca-7aa2-4047-98c2-a4d6a9e5ea48
 content:: AI systems run on computers that people build, supply with power and repair. Suppose an advanced AI wanted to act against people's interests. How could this dependence hold it back? And how could capable robots change that? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: How the dependence holds it back, any one of: if it harmed or fought people on a large scale, it would lose the work that keeps it running; people could refuse to do that work, or cut the power; it would need to keep enough people willing, paid, deceived or forced to do the work, which makes its plans harder or easier to notice.
+- 50: How the dependence holds it back, any one of: if it harmed or fought people on a large scale, it would lose the work that keeps it running; people could refuse to do that work, or cut the power; it would have to keep enough people doing the work, by paying, deceiving or forcing them, which gives people a chance to notice or resist.
 - 50: How robots could change that: robots under its control could do that work, so it could keep running, or grow, without people. Accept that it would then need far fewer people.
 
 The answer may add that an AI could get around the dependence without robots, such as by paying or deceiving people; that's fine but not required.
