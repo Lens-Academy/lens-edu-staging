@@ -96,15 +96,6 @@ example-answer:: Studies hadn't found a clear fall in total employment because o
 assessment-instructions:: Target mental model: By late 2026, studies hadn't found a clear fall in total employment caused by AI. Some found less hiring of young workers in the work most exposed to AI, for example in the US and France, while studies in Norway and Denmark found no clear effect. It's hard to say how much AI caused, because other things changed at the same time and could affect the same jobs, such as interest rates, technology companies cutting back after hiring a lot in the pandemic, remote work, or a shrinking number of young people. A correct answer says that the overall effect was small or unclear, that young workers in exposed work were the main group for whom a change was found, and that other causes are hard to rule out. Names of countries and figures aren't needed. An answer may add that few employers call AI a major reason for cutting staff, or that a small overall effect so far doesn't show what will happen later.
 Facts: Stanford researchers (August 2026): employment of US workers aged 22–25 in highly exposed occupations was about 19% below where it would have been if it had kept pace with that of people their age in less exposed work, mainly because of less hiring; the authors say that they can't yet tell how much of this AI caused. Banque de France (October 2026): permanent hires of people aged 21–29 were about 28% lower than in November 2022 in the most exposed fifth of occupations, and 8% lower in the least exposed. Norway (June 2026): no clear difference for workers aged 21–30, though the estimate is imprecise. Denmark: no effect on pay or hours larger than 2%, measured two years after ChatGPT's launch.
 
-#### Question: Choice
-id:: 23296f49-4b99-46b3-b6cf-84e027b063b0
-content:: In 2026, the OECD, an organization of mostly richer countries, surveyed employers in about a dozen of them. Among those that used AI and had cut staff in the past year, what did most say about AI's role in the cuts?
-options::
-- [x] It played no role
-- It played a minor role
-- It played a major role
-shuffle:: true
-
 #### Question: Open
 id:: 4eea8d10-09ef-4703-81d1-61369a673558
 content:: In one country, hiring for office work that AI can do much of has fallen by a quarter since 2022. Hiring for work that AI can't do has hardly changed. A headline says: "AI has wiped out a quarter of new office jobs." Name something other than AI that could explain part of the fall. And name one further finding that would make it more likely that AI is the main cause. Answer in two or three sentences.
