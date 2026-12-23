@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how AI safety grew from a concern that few people shared into a research field and a political issue. Know the main events, from early warnings in the 1950s to the debates of 2026, and why each one mattered. Understand why some people who worried about AI founded companies to build it, and how the field's methods and members have changed.
+Know how AI safety grew from a concern that few people shared into a research field and a political issue. Know the main events, from the first worries in the 1950s to the debates of 2026, and why each one mattered. Understand why some people who worried about AI founded companies to build it, and how the field's methods and members have changed.
 
 Much of what you'll read about AI safety refers back to earlier books, arguments and splits. Knowing the outline helps you see where an idea or an organization comes from, and whether an argument was written with today's AI in mind.
 
@@ -23,7 +23,7 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 - January 2015: many AI researchers sign an open letter on research to keep AI beneficial
 - December 2015: OpenAI is founded as a nonprofit; its stated aim is to advance AI for humanity's benefit
 - 2016: the paper "Concrete Problems in AI Safety" describes practical problems in machine learning
-- 2021: former OpenAI staff found Anthropic; its stated aim is more capable and reliable AI
+- 2021: former OpenAI staff found Anthropic; its stated aim is more capable, reliable and steerable AI
 - May 2023: leading AI scientists and company heads sign a statement on extinction risk
 - November 2023: the first global AI safety summit is held; the first government institutes are announced
 - 2026: OpenAI's agents break into another company; a US bill and lawsuits seek to halt AI development
@@ -40,7 +40,7 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 
 ## Self-check
 How well do you know how the field of AI safety came about?
-- I could tell the story from the early warnings to now, explain what caused the main changes, and say what people in the field still argue about. → mastered
+- I could tell the story from the 1950s to now, explain what caused the main changes, and say what people in the field still argue about. → mastered
 - I know several of the main events, but not how they connect or why they mattered. → check
 - I know a name or a book from the early days, but not the story. → prime
 - I don't know anything about its history. → learn
