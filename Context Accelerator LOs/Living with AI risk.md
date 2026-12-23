@@ -146,14 +146,14 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "When you're very worried, it's easy to jump at the first plan, and leaving is hard to undo. He could talk to a friend and to someone in the campaign, and see whether he still wants to go in a few weeks."
 
 #### Question: Open
-id:: c1f9342f-7677-4fa6-a5e1-799a62ca8794
-content:: Sara felt powerless about AI risk, so she started helping a local group that explains AI policy to residents, for two hours a week. The group is small and has little influence. Why could this still help Sara to feel better? And what could turn it into a new source of stress? Answer in two or three sentences.
+id:: 31c54a5f-b9e6-4d84-a14e-c5452cc287b8
+content:: Sara felt powerless about AI risk, so she started helping a local group that explains AI policy to residents, for two hours a week. It's a small group, working on one small part of the problem. Why could this still help Sara to feel better? And what could she do to keep it from becoming a new source of stress? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why it could help, any one of: she is doing something, and not only watching or reading; it gives her a part of the problem that she can do something about; she meets people who share her concern, so she's less alone with it; it fits what she cares about, which gives a sense of purpose.
-- 50: What could turn it into stress, any one of: taking on more and more hours; feeling that everything depends on her; judging it, or herself, only by whether it changes the big picture; feeling guilty whenever she isn't doing it; giving up rest, friends or other interests for it; conflict in the group.
+- 50: What she could do, any one of: keep to about two hours a week, or say no when she's asked for more than she has time for; remember that the problem doesn't depend on her alone; judge it by what the group can do, and not by whether it solves the whole problem; keep time for rest, friends and other interests; take a break, or do less, when she needs to; tell the others when it gets too much.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "She's doing something with other people and not just worrying alone. It could become stressful if two hours turned into twenty, or if she felt like a failure whenever the group didn't change anything."
+A passing answer could be: "She's doing something with other people and not just worrying alone. She could keep it to two hours, and remind herself that nobody expects her to solve the whole problem."
 
 #### Question: Open
 id:: 7784592b-4747-4fd3-aaa3-93017350ba9c
@@ -165,12 +165,13 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It tells him that an evening off isn't a betrayal of his work. But he may still feel guilty about any evening that doesn't make him more productive, when he's allowed to enjoy it for its own sake."
 
-#### Question: Choice
-id:: 3aa83a39-0ec5-4eb1-a163-25dc22967c1c
-content:: Four people are worried about AI. Who has the strongest reason to talk to a doctor or a therapist about it?
-options::
-- [x] Emma, who has slept badly and struggled at work for the past month
-- Farid, who was uneasy for an evening after he watched a documentary
-- Greta, who thinks that the risk is far higher than her friends think
-- Hugo, who has decided to read about AI only on Saturday mornings
-shuffle:: true
+#### Question: Open
+id:: 5e602cfe-f2f2-441a-b211-47dd4030e9ef
+content:: Emma worries about AI. She has slept badly for a few weeks, and finds it harder to concentrate at work. A friend suggests that she talk to her doctor, but Emma says that other people have bigger problems. What in this description suggests that talking to a doctor could help her? And why are other people's problems not a good reason for her to wait? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: What suggests that it could help, any one of: the worry affects her sleep; it affects her work or concentration; it has gone on for a few weeks.
+- 50: Why other people's problems aren't a reason to wait, any one of: people don't have to reach a certain level of distress before they ask for help; her own difficulties are real, whatever others are dealing with; asking for help doesn't stop others from getting it; doctors and therapists see people with worries like hers, and with milder ones; getting help sooner can be easier for her than waiting until she feels worse.
+
+Don't expect a diagnosis or a treatment. Adding that she could also talk to a friend or try things herself is fine. If an answer says that only people with severe problems should ask for help, it doesn't earn the second element: people with milder or shorter worries can ask too.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "The worry has affected her sleep and her work for weeks, and a doctor could help with that. Asking for help isn't a competition, and she doesn't have to be the worst off to deserve it."
