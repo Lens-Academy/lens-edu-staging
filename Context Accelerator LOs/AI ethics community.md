@@ -62,9 +62,12 @@ Start with one well-known finding. This article from the University of Californi
 
 - [[../Lenses/Manke - Racial bias in a health care algorithm|Widely used health care prediction algorithm biased against black people (UC Berkeley)]]
 
-Next, two methods: auditing systems from outside, and documenting datasets and models. Rachel Thomas, a data ethics researcher, wrote this in 2020 in praise of Timnit Gebru, who worked on most of the projects it describes. The first of them, Gender Shades, tested software that guesses a person's gender from a photo.
+Next, an audit: testing systems from outside. This 2018 article from MIT's news office is about the study known as Gender Shades, led by Joy Buolamwini, which tested software that guesses a person's gender from a photo. The lens shows the results and how the test was set up. Notice why earlier tests could miss the problem.
 
-- [[../Lenses/Thomas - Audits, datasheets and model cards|Audits, datasheets and model cards (The Gradient)]]
+- [[../Lenses/Hardesty - Gender Shades and how it was tested|Study finds gender and skin-type bias in commercial AI systems (MIT News)]]
+
+Another method is documentation. In this 2023 guide for people who manage privacy and AI in organizations, a lawyer explains model cards. The lens shows what they're for and what they usually contain.
+- [[../Lenses/Desai - What model cards are and contain|5 things to know about AI model cards (IAPP)]]
 
 These parts of a 2022 essay are about labor. The authors are a former Amazon driver and two researchers, and they argue that AI ethics should pay more attention to the workers behind AI. The last part covers how researchers can work together with them.
 
