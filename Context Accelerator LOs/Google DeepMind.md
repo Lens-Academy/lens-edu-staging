@@ -20,8 +20,7 @@ Unlike OpenAI and Anthropic, Google DeepMind isn't a company of its own. It belo
 **Who decides what Google DeepMind does (as of December 2026):**
 - the head of the lab, Koray Kavukcuoglu, who replaced co-founder Demis Hassabis in August 2026
 - Google's chief executive, Sundar Pichai, to whom the head of the lab reports
-- Google's founders, Larry Page and Sergey Brin, who hold just over half of the shareholder votes
-- no separate legal structure: Google reportedly ended talks about giving the lab one
+- Google's founders, who hold just over half of the shareholder votes
 
 **What being part of Google means for the lab:**
 - money and computing power: Google's other businesses can pay for its work
