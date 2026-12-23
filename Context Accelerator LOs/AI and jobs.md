@@ -126,16 +126,6 @@ options::
 - Customers buy as many as before and spend the savings on other products
 shuffle:: true
 
-#### Question: Choice
-id:: 99fa3ed4-48a7-4b85-bb38-59521b5fcffb
-content:: AI makes a service much cheaper to provide. Which of these effects creates jobs in other industries?
-options::
-- [x] Customers spend the money they save on other things
-- Customers use the service more often than they did before
-- Workers who provide the service get more done each day
-- Companies that provide the service hire people to check AI's work
-shuffle:: true
-
 #### Question: Open
 id:: a358f7ff-09b5-4def-a566-5e7dee1485c8
 content:: Over the past two centuries, machines took over most farm work and much factory work, and yet most people who want a job today have one. Why did people as a whole not run out of work? And why might it go differently if AI and robots could one day do nearly every task as well as people, and more cheaply? Answer in two or three sentences.
