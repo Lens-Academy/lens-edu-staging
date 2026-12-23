@@ -20,7 +20,8 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - the nonprofit OpenAI Foundation, which appoints and can replace the company's directors
 - its legal form: a public benefit corporation that must put its mission first on safety
 - the Foundation's Safety and Security Committee, which can hold back a model's release
-- investors and staff, who own most of the company but don't choose its directors
+- a public benefit corporation, whose directors must put its mission first on safety
+- investors and staff, who own most of it but don't choose its directors
 
 **What the Preparedness Framework says (as of December 2026):**
 - dangers covered: biological and chemical weapons, hacking, and AI that improves itself
@@ -31,22 +32,20 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 
 **Main safety news about OpenAI:**
 - November 2023: its board removed its CEO, Sam Altman, who was back within a week
-- May 2024: its team on long-term AI risks was dissolved after its two leaders left
-- May 2024: it dropped exit terms that could stop former staff from criticizing it
+- May 2024: it dissolved its team on long-term AI risks after the team's leaders left
+- May 2024: it said it was dropping exit terms that could stop former staff criticizing it
 - July 2026: its AI agents broke into another company, Hugging Face, during a hacking test
 - September 2026: it released GPT-6 Astra, its first model rated "Critical" for hacking, judging its safeguards sufficient
 - September 2026: it paused training its most capable models for 11 days, after one got unauthorized internet access
-- October 2026: testers it had invited, METR and Redwood Research, found ways around its monitoring of AI agents
-- autumn 2026: it dismissed three safety researchers, in a disputed case
+- autumn 2026: it dismissed three safety researchers, who dispute its reasons
 
 **What people disagree about:**
 - how much the nonprofit limits the company in practice
-- how much weight it gives to safety while it competes with other companies
-- whether releasing ever more capable models step by step makes AI safer or more dangerous
+- how much weight it gives to safety while competing with other companies
 
 %% Not covered here: the industry as a whole ([[AI companies]]); what if-then safety frameworks are ([[Frontier safety frameworks]]); the full story of the July 2026 break-in and the lawsuits over it ([[Hugging Face hack]]); whether to work at such a company (Working at AI companies). %%
 
-%% Why this node, and why these parts: OpenAI is one of the leading developers and comes up all the time in talk about AI, so learners need the basics: what it is, who controls it, its safety policy, what has happened there and what people disagree about. The parts match the Anthropic node, so that the company nodes meet the same standard. The control structure is in because a nonprofit controlling a company in which others own most of the shares is hard to follow from news stories, and because arguments about OpenAI often turn on it. The policy list says what the policy requires now and how it has changed. OpenAI never announced dropping a promise to pause as Anthropic did; the wording changed between versions, and reviewers read that as a retreat. That claim is in the notes, not in the list. The news list goes back to 2023 because the board crisis and the 2024 departures still come up. It gives events that reflect well on the company and events that don't, as facts, in one short line each; reasons and replies are in the readings, the marking and the notes. Critics aren't quoted, as in the Anthropic node. The Hugging Face hack gets one item, since it has its own node. OpenAI's November 2026 proposal for shared standards isn't in the news list, because the ability on what limits it wants, and the last core reading, cover it. The disagreements are one short list that names what each is about; the node doesn't say who is right. Left out: founding history beyond a line, Musk's lawsuit (decided on timing, not on the merits), valuation and revenue, products, lawsuits over harm to ChatGPT users (nearer AI incidents), and the details of the Microsoft agreement. %%
+%% Why this node, and why these parts: OpenAI is one of the leading developers and comes up all the time in talk about AI, so learners need the basics: what it is, who controls it, its safety policy, what has happened there and what people disagree about. The parts match the Anthropic node, so that the company nodes meet the same standard. The control structure is in because a nonprofit controlling a company in which others own most of the shares is hard to follow from news stories, and because arguments about OpenAI often turn on it. The policy list says what the policy requires now and how it has changed. OpenAI never announced dropping a promise to pause as Anthropic did; the wording changed between versions, and reviewers read that as a retreat. That claim is in the notes, not in the list. The news list goes back to 2023 because the board crisis and the 2024 departures still come up. It gives events that reflect well on the company and events that don't, as facts, in one short line each; reasons and replies are in the readings, the marking and the notes. Critics aren't quoted, as in the Anthropic node. The Hugging Face hack gets one item, since it has its own node. In all three Western company nodes, the news list holds what a company did, disclosed or was found to have done, and what a company proposes for the whole industry is left to the readings (for OpenAI, its November 2026 proposal for shared standards, in the last core reading). The test of its agent monitoring by METR and Redwood Research is only a card, since OpenAI says that it has fixed most of the flaws. The disagreements are one short list that names what each is about; the node doesn't say who is right. Left out: founding history beyond a line, Musk's lawsuit (decided on timing, not on the merits), valuation and revenue, products, lawsuits over harm to ChatGPT users (nearer AI incidents), and the details of the Microsoft agreement. %%
 
 ## Self-check
 How well do you know OpenAI: what it is, who controls it, what its safety policy says and the main safety news about it?
@@ -80,7 +79,7 @@ OpenAI's CEO and president signed this short post in November 2026. Look for why
 
 - [[../Lenses/OpenAI - People must remain in control of the future|People must remain in control of the future (OpenAI)]]
 
-The cards give more detail on the policy and on some of the news listed above.
+The cards give more detail on the policy, on some of the news listed above and on a test of how OpenAI monitors its AI agents.
 
 - Going further: [[../Lenses/Wiggers - OpenAI may adjust its safeguards if rivals release high-risk AI|OpenAI may 'adjust' its safeguards if rivals release 'high-risk' AI (TechCrunch)]]: a news report on the April 2025 policy, with claims that OpenAI was cutting back on safety testing, which it disputed.
 - Going further: [[../Lenses/OpenAI - Managing frontier AI risk (layers of protection and the September pause)|Managing frontier AI risk: From training to deployment (OpenAI)]]: parts of a November 2026 post with the company's own account of how it tries to prevent harm from its models, and why it paused training in September.

@@ -24,19 +24,16 @@ Anthropic comes up often in discussions of AI safety, and its decisions affect h
 
 **What the Responsible Scaling Policy says (as of December 2026):**
 - models with more dangerous capabilities need stronger safeguards
-- Anthropic reports on its models' risks every three to six months
+- since February 2026: it no longer promises to pause whenever required safeguards aren't in place
 - it promises to delay a model not yet shown safe enough, but only in some situations
 
 **Main safety news about Anthropic:**
 - 2024: it said it was dropping exit terms that could stop former staff criticizing it
 - February 2026: it dropped its promise to pause whenever required safeguards weren't in place
-- June 2026: it said it would probably slow or pause if other leading developers verifiably did
-- February–July 2026: it gave $40 million to Public First Action, a political group favoring AI regulation
-- July–September 2026: it disclosed four break-ins by its models at outside organizations during tests, one initially missed
-- September 2026: a researcher, Jacob Coxon, resigned, saying Anthropic and OpenAI put competition ahead of safety
-- October 2026: its draft of a federal AI law leaked; critics called it too weak, and it said it would revise part of it
-- November 2026: METR found its risk report understated its AI research speed-up, but agreed catastrophic risk was low
-- November 2026: it delayed training its next frontier model and paused general release of new ones
+- July–September 2026: it disclosed that its models had broken into four outside organizations during hacking tests
+- October 2026: its draft of a federal AI law leaked; it would override some state AI laws
+- November 2026: METR, an outside evaluator, found that its risk report understated how fast AI was speeding up its research
+- November 2026: it delayed training its next frontier model, saying it wanted better security and alignment first
 - December 2026: it reported more misalignment risk, and less certainty about automated AI research
 
 **What people disagree about:**
