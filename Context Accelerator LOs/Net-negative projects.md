@@ -6,7 +6,7 @@ courses:
 ---
 Know what people mean when they call a project "net-negative": taken as a whole, it does more harm than good, even if some of its effects are good or it reaches its own goals. Know the main ways in which this can happen to well-meant work on AI safety, which projects call for the most care, and some habits that lower the risk.
 
-The idea is useful when you plan something that would be hard to undo or that many people will see, or when someone asks whether a project could backfire. It isn't a reason to avoid starting things: if a reading group or a first research project goes badly, that usually affects few people, and the project is easy to change or stop.
+The idea is useful when you plan something that would be hard to undo or that many people will see, or when someone asks whether a project could backfire. It isn't a reason to avoid starting things. Holding back a good project has a cost too, and if a reading group or a first research project goes badly, that usually affects few people, and the project is easy to change or stop.
 
 **What you'll be able to do:**
 - When asked, say what it means to call a project net-negative, and how that differs from saying that it failed.
