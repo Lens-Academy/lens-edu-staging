@@ -23,7 +23,7 @@ People who test AI models or study how safeguards fail sometimes learn things th
 **Questions to ask before sharing:**
 - How much harm could it help to cause, and how likely is that?
 - Is it already widely known, or about to be?
-- Would it help people who want to prevent harm more than those who want to cause it?
+- Would it do more to prevent harm or to cause it?
 - Could the problem be fixed first?
 - What would be lost by not sharing it?
 

@@ -6,14 +6,13 @@ courses:
 ---
 Know some norms that help people who disagree to find out what's true, and not only try to win. Know what the ideological Turing test and steelmanning are, and why people disagree about steelmanning. Be able to tell disagreements about facts, values and words apart, and know that groups differ in how openly they disagree.
 
-People who think about AI risk come from research, government, companies and campaigning, and from many countries, and they often disagree about basic things. These norms make it easier to find out what someone thinks before you argue with it. Knowing how groups differ makes it less likely that you'll take a blunt remark as an insult, or miss a polite objection.
+People who think about AI risk come from research, government, companies and campaigning, and from many countries, and they often disagree about basic things. These norms make it easier to find out what people think before you argue with them. Knowing how groups differ makes it less likely that you'll take a blunt remark as an insult, or miss a polite objection.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what the ideological Turing test is and what it's for.
 - Given a short conversation, say how following one of the **norms for disagreeing**, or not following it, affects what the people learn.
 - Given a disagreement, say which of the **kinds of disagreement** it involves, and what could help to move it forward.
-- Given a reply to someone's argument, say whether it restates the argument, weakens it or steelmans it (puts forward the strongest version that the person replying can think of).
-- Given one of the **views on steelmanning**, say in a sentence or two why people hold it.
+- Recognize steelmanning (answering the strongest version of someone's argument that you can think of), and say what can be good about it and what can go wrong.
 - Given a misunderstanding between people from different groups, use the **ways that groups differ** to say what each side may have misread.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -21,8 +20,7 @@ People who think about AI risk come from research, government, companies and cam
 - say the other person's view back to them, and ask whether you got it right
 - ask what their view is based on before you argue against it
 - work out what kind of disagreement you're having
-- aim to pass the ideological Turing test: stating a view so well that its supporters could take you for one of them
-- say so when you switch to a different argument
+- aim to pass the ideological Turing test: stating a view that you don't hold so well that its supporters could take you for one of them
 
 **Kinds of disagreement:**
 - facts: what's true, or what will happen
@@ -36,8 +34,7 @@ People who think about AI risk come from research, government, companies and cam
 - against: it can hide a mistake in the person's own reasoning
 
 **Ways that groups differ:**
-- whether people disagree in front of others or in private
-- how directly they say that someone is wrong
+- how directly people say that someone is wrong, and whether they do it in front of others
 - whether they take blunt criticism as respect or as an attack
 
 **Common confusions:**
