@@ -9,11 +9,6 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/beard-how-to-speedrun-your-ai-safety-job-search-and-upskilling]]
 from:: Of course, you should apply for a few
-to:: that will let you develop specific skills for a year [outside](https://forum.effectivealtruism.org/posts/ZvXBSs9Nz3dKBKcAo/maybe-let-the-non-ea-world-train-you) of AI safety.
-
-#### Article
-source:: [[../articles/beard-how-to-speedrun-your-ai-safety-job-search-and-upskilling]]
-from:: **4\. ‘Networking’ is cliche, but seriously, go talk to people**
 to:: You can get this from attending conferences like [EA Global](https://www.effectivealtruism.org/ea-global/events) or [FAR.AI](http://far.ai/).
 
 #### Article
