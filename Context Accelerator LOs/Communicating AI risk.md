@@ -52,6 +52,11 @@ How well could you explain AI risk to someone who has never thought about it?
 ## Requires
 
 ## Helpful first
+- [[Risk argument structure]]
+- [[Ability to overpower humanity]]
+- [[Public opinion on AI]]
+- [[Reasoning transparency]]
+- [[Conversation norms]]
 
 ## Lenses
 What's the difference between informing people and persuading them? This text from 2020 isn't about AI. Its authors worked with the Winton Centre at the University of Cambridge, which studied how to communicate risk and evidence. Look for what you have to find out, include and admit if you want to inform people.

@@ -61,6 +61,12 @@ How well could you explain what is known about AI and biological risk, and what 
 ## Requires
 
 ## Helpful first
+- [[AI in science]]
+- [[Threat models]]
+- [[Risk argument structure]]
+- [[Ability to overpower humanity]]
+- [[Preventing misuse]]
+- [[Information hazards]]
 
 ## Lenses
 How much does AI add to the risk of biological attacks? One way to find out is a controlled trial. Luca Righetti, who works at the testing organization METR, helped to run one in 2025. Look for what the result changed, and what he thinks it can't settle. "RCT" means randomized controlled trial, "uplift" is how much AI improves people's results, and "CBRN" covers chemical, biological, radiological and nuclear weapons.

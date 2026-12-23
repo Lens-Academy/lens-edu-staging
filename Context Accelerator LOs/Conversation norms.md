@@ -50,6 +50,8 @@ How well do you know the norms that people use to disagree productively?
 ## Requires
 
 ## Helpful first
+- [[Finding cruxes]]
+- [[Scout mindset]]
 
 ## Lenses
 What should you do before you argue with someone? Amanda Ripley, a journalist who wrote a book about conflict, answers two questions in this interview from 2021. One of her answers describes a method that she learned from a mediator. Look for what each answer suggests asking the other person. A "crockpot" is a slow cooker, and by "crux" she just means the main point.
