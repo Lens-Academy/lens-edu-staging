@@ -30,7 +30,7 @@ Many arguments about AI policy start from a claim about how the US and China com
 - a US government project to build AGI: proposed in 2024, but not set up
 
 **What the two governments have said about AI risk:**
-- November 2024: Presidents Biden and Xi agreed that humans should control decisions to use nuclear weapons
+- November 2024: Biden and Xi agreed that humans should control decisions to use nuclear weapons
 - September 2026: an agreement to set up talks on AI and a channel for AI incidents
 - November 2026: Trump said that he and Xi agreed on "some joint guardrails", but no text was published
 - December 2026: Trump and Xi met again, but announced no agreement on AI risks
