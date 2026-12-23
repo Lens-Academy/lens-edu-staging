@@ -64,7 +64,7 @@ The next report, from October 2026, explains who controls the company. Look for 
 
 - [[../Lenses/Fernholz - Who's really in charge at Anthropic after the IPO|Who's really in charge at Anthropic after the IPO? (TechCrunch)]]
 
-Two researchers at GovAI, a nonprofit that takes no donations from companies, assess the February 2026 rewrite of the Responsible Scaling Policy (RSP). Look for what the policy used to promise, why Anthropic changed it, by its own account, and what worries and reassures the authors. The "escape clause" they mention let Anthropic lower its safeguards if competitors didn't have similar ones. The list above gives the current version. If you read this in Module 4, you could read TIME's report on the change instead (the first card below).
+Two researchers at GovAI, a nonprofit that takes no donations from companies, assess the February 2026 rewrite of the Responsible Scaling Policy (RSP). Look for what the policy used to promise, what reason Anthropic gave for the change, and what worries and reassures the authors. The "escape clause" they mention let Anthropic lower its safeguards if competitors didn't have similar ones. The list above says what the current version promises. If you read this in Module 4, you could read TIME's report on the change instead (the first card below).
 
 - [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
