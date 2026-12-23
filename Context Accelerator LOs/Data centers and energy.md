@@ -46,7 +46,7 @@ Data centers are where the computing power behind AI physically sits, and many p
 
 %% Not covered here: what a data center is ([[Compute]]); governing AI through chips and data centers ([[Compute governance]]); where the chips come from ([[AI chip supply chain]]); spending on data centers (Economics of frontier AI); elections and party politics over data centers (Politics of AI). %%
 
-%% Why this node, and why these parts: We're including this node because data centers are the part of the AI buildout that people see, and because many claims about their use of water and electricity are wrong in one direction or the other. The scale list has three figures and one comparison, since the point is the order of magnitude, and the difference between a small world share and a large local one. Power comes first among the site factors because it decides most. The effects are given as what is known, and the disagreements are kept to three that turn on something a learner can understand: who pays, what to compare with, and what a place gets in return. Whether to pause construction is left to Politics of AI. Tax breaks are not a site factor here, because research on large tech companies' sites finds that power, land and fiber decide the location. The link with AI safety is one sentence and one question, because Compute governance teaches it. Left out: energy per chatbot question (covered in an optional reading's source, and not about data centers as places), cooling technology, chip efficiency, and forecasts beyond 2030, which differ widely. %%
+%% Why this node, and why these parts: We're including this node because data centers are the part of the AI buildout that people see, and because many claims about their use of water and electricity are wrong in one direction or the other. The scale list has three figures and one comparison, since the point is the order of magnitude, and the difference between a small world share and a large local one. Power comes first among the site factors because it decides most. The effects are given as what is known, and the disagreements are kept to three that turn on something a learner can understand: who pays, what to compare with, and what a place gets in return. Whether to pause construction is left to Politics of AI. Tax breaks are not a site factor here, because research on large tech companies' sites finds that power, land and fiber decide the location. The link with AI safety is one sentence and one question, because Compute governance teaches it. Left out: fiber-optic connections as a site factor, energy per chatbot question (it isn't about data centers as places), cooling technology, chip efficiency, and forecasts beyond 2030, which differ widely. %%
 
 ## Self-check
 How well do you know how AI data centers are powered and what effects they have on the places around them?
@@ -101,12 +101,12 @@ assessment-instructions:: Target mental model: The largest AI data centers are f
 
 #### Question: Choice
 id:: db1affac-40c1-48f2-8ed8-36fafcd9b6f8
-content:: A company wants to build a very large data center to train and run its AI models. It has found four possible sites, which cost about the same. Which one best fits what companies usually look for?
+content:: A company is choosing a site for a very large data center to train and run language models. Which of these usually matters least for the choice?
 options::
-- [x] A rural site far from its users, with enough power within a year
-- A site near its largest group of users, with enough power in six years
-- A site next to its main research office, with enough power in six years
-- A site in a cold region that cuts cooling costs, with enough power in six years
+- [x] How far the site is from the company's users
+- How soon the site can be connected to the grid
+- How much electricity the site can be supplied with
+- How quickly the site can get its building permits
 shuffle:: true
 
 #### Question: Open
