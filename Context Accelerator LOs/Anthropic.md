@@ -82,6 +82,7 @@ The cards cover the policy change and the other main safety news of 2026.
 - Going further: [[../Lenses/Anthropic - When AI builds itself (What should we do)|When AI builds itself: What should we do? (Anthropic)]]: the June 2026 statement in the company's own words, with what it thinks a pause would need and why it doubts that one developer pausing alone would achieve much.
 - Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: the company's own report on the break-ins that it disclosed in July, with what the models did and how Anthropic explains it.
 - Going further: [[../Lenses/Al Jazeera - Anthropic discloses fourth incident as researcher quits|Anthropic discloses 4th AI hacking incident as researcher quits over safety (Al Jazeera)]]: a short news report from September on the break-in that the first review missed, and on Jacob Coxon's resignation.
+- Going further: [[../Lenses/Stanciuc - Anthropic to rewrite part of its leaked AI bill|Anthropic to rewrite part of its leaked AI bill after safety backlash (The Next Web)]]: an October 2026 news report on what the leaked draft law would do, what critics said about it, and how Anthropic answered.
 - Going further: [[../Lenses/METR - AI research acceleration at Anthropic (executive summary)|Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 (METR)]]: the summary of a study by METR, a nonprofit that evaluates AI models, of how much AI is speeding up Anthropic's research. Anthropic gave METR access and could redact what it published. The finding about the risk report, in the list above, is from a separate METR review.
 - Going further: [[../Lenses/Anthropic - December 2026 risk update (whole post)|Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)]]: the company's own summary of its December risk ratings and why they changed. Read from the start to "Our risk mitigations".
 - Going further: [[../Lenses/CNN - Anthropic is pausing the release of advanced AI models|Anthropic is pausing the release of advanced AI models to improve safety (CNN)]]: a short news report on the steps that Amodei announced in November, in the essay excerpted above.
@@ -149,6 +150,18 @@ Facts: This comes from Anthropic's own report of 30 July 2026. In the report, on
 The answer isn't marked up or down for whether it blames the setup or the models.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The testers could have checked that the machines were really cut off from the internet before they started. The model could have stopped and told someone as soon as it thought that the target was real."
+
+#### Question: Open
+id:: 0923e6e2-5a72-42cf-822e-b12a7dfe5869
+content:: In October 2026 a draft of a federal AI law that Anthropic had written leaked to the press. It would let the US government block a dangerous AI model only by going to court and showing that the danger was foreseeable, imminent and very large. AI safety advocates called the draft weak. Why might they worry about a rule like that? And why might it matter to people outside the company what laws an AI company proposes? Answer in two or three sentences.
+assessment-instructions:: Score out of 100.
+- 50: Why they might worry, any one of: a dangerous model would be hard to stop, or couldn't be stopped in time; the danger may be hard to prove before harm happens; a court case takes time; serious dangers that don't meet the threshold wouldn't count.
+- 50: Why it might matter to outsiders, any one of: the company would have to follow the law itself, so it has a stake in what it says; lawmakers may rely on AI companies' knowledge, so their drafts can shape the law; it shows what the company wants in practice, which people can compare with what it says about safety; the law would affect the public or other companies.
+
+Facts: The draft would also override some state AI laws and have independent evaluators check models. Anthropic said that it wanted a reasonable balance on blocking models, that the draft could be improved, and that it would revise the part on state laws. Others, such as former White House adviser David Sacks, objected that the draft would cover too many companies.
+The answer isn't marked up or down for whether it finds the draft too weak, too strict or about right.
+If the answer is correct by a route these elements don't list, give it full marks.
+A passing answer could be: "It can be hard to prove that a disaster is about to happen, so the government might not be able to stop a model in time. The company would have to follow the law itself, so people may want to know whether it's asking for rules that suit it."
 
 #### Question: Choice
 id:: d5b5dfa4-4fd5-4042-a961-cf768b399fbe
