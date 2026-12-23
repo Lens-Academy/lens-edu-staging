@@ -75,8 +75,7 @@ Last, what would a crash mean for people who worry about AI risk? Benjamin Todd,
 
 The cards below give more on productivity and past crashes, and more detail on costs and use.
 
-- Going further: [[../Lenses/You and Bye - How fast AI companies' revenue is growing|An update on AI's most important number (Epoch AI)]]: Josh You and Lynette Bye on how fast OpenAI's and Anthropic's revenue grew up to August 2026, and what could keep it growing or slow it down.
-- Going further: [[../Lenses/Rotman - Productivity and what happens after a bubble|What's at stake in AI's trillion-dollar gamble: productivity and after the bubble (MIT Technology Review)]]: two more sections of the first article, on what would have to go right for the spending to pay off, and on what followed earlier crashes. Rotman thinks that AI is in a bubble.
+- Going further: [[../Lenses/Rotman - Productivity and what happens after a bubble|What's at stake in AI's trillion-dollar gamble: productivity and after the bubble (MIT Technology Review)]]: two more sections of the first article, on what would have to go right for the spending to pay off, and on what followed earlier crashes.
 - Going further: [[../Lenses/You - What OpenAI and Anthropic spend on compute|What OpenAI and Anthropic spend on compute (Epoch AI)]]: a chart and a short explanation from November 2026. Anthropic's figures come from its stock market filing, and OpenAI's mostly from news reports.
 - Going further: [[../Lenses/OpenAI - What people use ChatGPT for|What people use ChatGPT for (OpenAI)]]: a short section of the company's 2025 summary of a study of its users. It doesn't cover business accounts.
 

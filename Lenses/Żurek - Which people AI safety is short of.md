@@ -10,6 +10,9 @@ tutor_minutes: 0
 source:: [[../articles/talent-constraints-in-ai-safety-what-we-know-and-what-we-dont]]
 from:: ## Summary ^summary
 to:: In many cases, the only available sources are outdated or unreliable.
+
+#### Article
+source:: [[../articles/talent-constraints-in-ai-safety-what-we-know-and-what-we-dont]]
 from:: While the high selectivity is partially by design
 to:: many of the most promising candidates might be lost due to quite random reasons.
 
