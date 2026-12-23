@@ -90,16 +90,6 @@ content:: Some people say that attention to existential risk from AI is a distra
 example-answer:: They mean that warnings about a possible future catastrophe take attention, money and political effort away from harms that AI is already causing, such as discrimination and surveillance. Others say that a catastrophe could kill or disempower everyone and couldn't be undone, so it has to be prevented before it happens, and that too few people work on this.
 assessment-instructions:: Target mental model: People who call it a distraction think that attention to a possible AI catastrophe, which many of them find too speculative, takes attention, money or political effort from harms that AI is causing now, or hides who is responsible for them. People who put existential risk first, or want more attention for it, think that it's likely enough to act on, and that the harm could affect everyone and be impossible to undo, has to be prevented before it happens, may come soon because AI is advancing fast, or is worked on by too few people. Many of them also think that attention to one concern doesn't have to reduce attention to the other. A correct answer gives one reason for each side, in any words. For the second side, an answer that says only that both concerns can be dealt with isn't enough, because it doesn't say why existential risk matters. Don't reward or penalize a view on who is right.
 
-#### Question: Choice
-id:: 2a048665-549b-4492-bf00-388213410ed7
-content:: In three experiments, researchers showed some people in the US and the UK headlines saying that AI could threaten humanity. Taking the three together, how did these people's concern about AI's present harms compare with that of people who saw no headlines?
-options::
-- [x] It was about the same
-- It was clearly lower
-- It was lower only among people who feared a catastrophe
-- It was clearly higher for bias, but lower for job losses
-shuffle:: true
-
 #### Question: Open
 id:: f3c6631e-85e3-49f1-a658-a0e7ae516646
 content:: In survey experiments, reading headlines about AI catastrophe didn't consistently make people less concerned about AI's present harms. An organization that helps people who were wrongly turned down for loans by AI fears that lawmakers will spend their time on catastrophes instead. What do the experiments suggest about this fear, and what do they leave open? What other evidence could you look for? Answer in two or three sentences.
