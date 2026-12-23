@@ -13,10 +13,5 @@ to:: when you mentally vary some features of the question that should have been 
 
 #### Article
 source:: [[../articles/bensinger-outline-of-galefs-scout-mindset]]
-from:: _**Chapter 11.**_ **Lean in to Confusion**
-to:: to see them as puzzles to be solved".
-
-#### Article
-source:: [[../articles/bensinger-outline-of-galefs-scout-mindset]]
 from:: _**Chapter 14.**_ **Hold Your Identity Lightly**
 to:: It's a description, not a flag to be waved proudly."
