@@ -59,7 +59,7 @@ How well do you know what kinds of organization work on AI safety, and how they 
 ## Helpful first
 
 ## Lenses
-Start with this short overview from How Worried?, a newsletter for general readers. It goes through three of the main kinds of organization and gives a limitation of each. It was published in October 2026. Two details to know: not every company's safety policy says when it would pause, and the US center it mentions, CAISI, now goes by CAISSI.
+Start with this short overview from How Worried?, a newsletter for general readers. It goes through three of the main kinds of organization and gives a limitation of each. It was published in October 2026. It says that AI companies' safety policies describe what would make them pause, but not every company's policy does.
 
 - [[../Lenses/How Worried - Who's working on AI safety|Who's working on AI safety, and what they're doing? (How Worried?)]]
 
