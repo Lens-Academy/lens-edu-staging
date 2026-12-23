@@ -48,10 +48,10 @@ key:: cacc_study_hours
 content:: About how many hours did you spend on this week's material, including reading elsewhere?
 options::
 - Less than 1 hour
-- 1 to 2 hours
-- 3 to 5 hours
-- 6 to 9 hours
-- 10 hours or more
+- 1 to 3 hours
+- 3 to 6 hours
+- 6 to 10 hours
+- More than 10 hours
 required:: true
 
 #### Question: Open
