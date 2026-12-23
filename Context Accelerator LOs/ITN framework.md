@@ -162,7 +162,7 @@ A passing answer could be: "If they had given one score a point more or less, th
 id:: 2b485dc5-4ead-4e36-8cfc-46264699b752
 content:: Sam has worked in public health for ten years. A comparison by importance, tractability and neglectedness puts the security of AI systems a little ahead of preventing pandemics. Give one reason why Sam might still do more good by working on pandemics, and one reason why switching to AI security could make sense. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: For pandemics, any one of: Sam's skills, knowledge or contacts are worth more there; Sam could get a more influential job there, or be useful sooner; Sam may be more motivated to do that work; the lead is small and the comparison is rough, so what suits Sam can matter more. 
+- 50: For pandemics, any one of: Sam's skills, knowledge or contacts are worth more there; Sam could get a more influential job there, or be useful sooner; Sam may be more motivated to do that work; the lead is small and the comparison is rough, so what suits Sam can matter more.
 - 50: For switching, any one of: Sam's skills, such as managing teams or working with governments, may be useful in AI security too; people can learn a new field, and tend to underestimate this; over the rest of a career, a more pressing problem could make up for a slow start; Sam may be a good fit for AI security, or more interested in it; one person's fit can be tested cheaply before deciding.
 
 Don't reward or penalize a view on which choice is better.
