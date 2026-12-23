@@ -137,27 +137,6 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It hopes that AI will raise productivity as the workforce ages. But if companies adopt it very quickly, many people could lose their jobs before new ones appear."
 
 #### Question: Open
-id:: ecd6e8bc-a6fa-47dd-99f0-11b12b01123c
-content:: China's government encourages companies to publish their AI models for anyone to use. In October 2026 it also proposed controls on exporting the most capable models. Give one reason that a government could have for encouraging open models, and one for wanting a say over which models leave the country. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: A reason to encourage open models, any one of: companies at home can use and build on them cheaply, so AI spreads faster; they win users, developers and influence abroad; they set standards that others follow; they help the country's companies catch up with or compete against closed foreign models; other countries, including poorer ones, benefit and may see the country as a partner.
-- 50: A reason to want a say over exports, any one of: criminals, terrorists or hostile states could misuse them, for example for cyberattacks; rivals could copy or benefit from valuable technology; the models could reveal sensitive data that they were trained on; it could stop a company or its technology from being sold abroad; it gives the government something to bargain with, or a way to answer other countries' controls; it lets the government know what is leaving.
-
-Facts: The draft would add the most capable models to a list of technologies whose export needs a license. It promises "automatic licenses" for publishing models openly, and doesn't cover models that are already public. The commerce ministry gave misuse as a reason. Since 16 October 2026 exporters have had to register technologies on the draft list. As of 23 December 2026 no final version had been found.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Open models spread quickly, so companies at home can use them and the country gains influence abroad. But a very capable model could help someone carry out cyberattacks, so the government may want to decide which ones leave."
-
-#### Question: Choice
-id:: 102590ea-5672-483d-8f0a-87657d7a9328
-content:: China's government often says that countries shouldn't "overstretch" national security when it comes to AI. What is it usually objecting to?
-options::
-- [x] US limits on China's access to advanced chips
-- Security checks on chatbots before they launch
-- UN plans to assess the risks of advanced AI
-- US companies' plans to publish model weights
-shuffle:: true
-
-#### Question: Open
 id:: ce55e530-38e6-4171-b94b-943d9162fb3a
 content:: One person says, "China ignores the risks of advanced AI." Another says, "China already has advanced AI under strict control." Give one fact that counts against each claim. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
