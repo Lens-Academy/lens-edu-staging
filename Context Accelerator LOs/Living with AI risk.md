@@ -30,9 +30,9 @@ Many people find this subject hard at times, and there's no right or wrong way t
 - enough sleep, and time off that is really free of work
 - friends, family and interests that have nothing to do with AI
 - limits on when and how much to follow the news about AI
-- a small, concrete step on something that matters to them
+- when feeling powerless, a small, concrete step, ideally with other people
 - a sense of worth that doesn't depend on results at work
-- talking to someone they trust, or to a professional
+- talking to a friend or someone else you trust, or to a professional
 
 %% Not covered here: how likely an AI catastrophe is ([[Probability of AI catastrophe]]) and forming your own view of it ([[Forming inside views]]); how drastic action by one person or group can backfire ([[Unilateralist's curse]], [[Net-negative projects]]); how to choose what to follow ([[Keeping up with the field]]). %%
 
