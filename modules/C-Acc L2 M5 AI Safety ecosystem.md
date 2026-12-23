@@ -30,8 +30,3 @@ slug:: 2-3-communities-and-movements
 ## LO: [[../Context Accelerator LOs/Accelerationism]]
 ## LO: [[../Context Accelerator LOs/AI safety activism]]
 
-
-# Submodule: 2.4 The safety community
-slug:: 2-4-the-safety-community
-%%
-
