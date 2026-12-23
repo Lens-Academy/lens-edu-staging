@@ -21,7 +21,7 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 - 2010: DeepMind is founded; its founders later speak of both great benefits and serious risks
 - 2014: Bostrom's book *Superintelligence* brings arguments about AI risk to a wider audience
 - January 2015: many AI researchers sign an open letter on research to keep AI beneficial
-- December 2015: OpenAI is founded as a nonprofit; its stated aim is AI that benefits humanity
+- December 2015: OpenAI is founded as a nonprofit; its stated aim is to advance AI for humanity's benefit
 - 2016: the paper "Concrete Problems in AI Safety" describes practical problems in machine learning
 - 2021: former OpenAI staff found Anthropic; its stated aim is more capable and reliable AI
 - May 2023: leading AI scientists and company heads sign a statement on extinction risk
@@ -54,9 +54,9 @@ Start with the early history, up to about 2014, in parts of a 2023 book chapter 
 
 - [[../Lenses/Burden - Early history of AI existential safety|A history of AI existential safety: from the first warnings to the 2010s]]
 
-Next, parts of a 2023 New York Times report on how three AI companies were founded. Look for what each group of founders was worried about. The article uses "effective altruists" loosely, for several overlapping groups. It also links Anthropic's founding to OpenAI's deal with Microsoft; Anthropic's CEO, Dario Amodei, has since said that the deal wasn't the reason.
+Next, why did some people who worried about AI start companies to build it, and why did others object? Scott Alexander, a blogger who worries about risks from AI himself, wrote this in August 2022, before ChatGPT. It includes his guesses about the founders' motives and his doubts about the companies. Look for the reasons on each side, and for what he means by a race. "Capabilities" is work on making AI more powerful.
 
-- [[../Lenses/Metz - How DeepMind, OpenAI and Anthropic were founded|Ego, fear and money (The New York Times)]]
+- [[../Lenses/Alexander - Why people worried about AI founded AI companies|Why Not Slow AI Progress? (Astral Codex Ten)]]
 
 Meanwhile, how did other AI researchers see the subject? David Krueger, an AI professor who has long worried about extinction, describes what he saw from 2016 to the early 2020s. "Yoshua" is Yoshua Bengio, a pioneer of deep learning. Look for what made other researchers take up alignment.
 
@@ -66,9 +66,9 @@ Last, a Washington Post article from September 2026 compares a private conferenc
 
 - [[../Lenses/Tiku - How extinction scenarios reached the public debate|Is this how the world ends? (The Washington Post)]]
 
-If you want to know why some people who worried about AI were unhappy about OpenAI's founding, read these three paragraphs by Richard Ngo, a researcher who has worked at DeepMind and OpenAI.
+If you'd like the story of how the three companies were founded, and who was involved, read these parts of a 2023 New York Times report. It uses "effective altruists" loosely, for several overlapping groups. It also links Anthropic's founding to OpenAI's deal with Microsoft; Anthropic's CEO, Dario Amodei, has since said that the deal wasn't the reason.
 
-- Optional: [[../Lenses/Ngo - Reaching out to Silicon Valley and the founding of OpenAI|What just happened? (LessWrong)]]
+- Optional: [[../Lenses/Metz - How DeepMind, OpenAI and Anthropic were founded|Ego, fear and money (The New York Times)]]
 
 If you don't remember how AI risk got into the news in 2023, watch these minutes of a video by Robert Miles, who makes videos about AI safety and welcomed the attention. The "Overton window" is the range of views that people can voice without being dismissed.
 
