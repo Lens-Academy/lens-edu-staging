@@ -47,7 +47,7 @@ How well do you know how earlier dangerous technologies, such as nuclear weapons
 ## Helpful first
 
 ## Lenses
-Start with the main case. In this 2023 article, Carl Robichaud, who was then leading work on nuclear risks at Longview Philanthropy, describes why few countries have nuclear weapons, although many could have built them. At the end he gives his view of what this means for AI. Since he wrote it, the last treaty limiting US and Russian nuclear arsenals, New START, has expired (February 2026).
+Start with the main case. In this 2023 article, Carl Robichaud, who leads work on nuclear weapons policy at the grantmaker Longview Philanthropy, describes why few countries have nuclear weapons, although many could have built them. At the end he gives his view of what this means for AI. Since he wrote it, the last treaty limiting US and Russian nuclear arsenals, New START, has expired (February 2026).
 
 - [[../Lenses/Robichaud - Why so few countries have nuclear weapons|The Puzzle of Non-Proliferation (Asterisk)]]
 
@@ -63,7 +63,7 @@ If you don't know how countries agreed to phase out the chemicals that damage th
 
 - Optional: [[../Lenses/Jehn - How the ozone treaty came about|The success and failure of the Montreal Protocol (EA Forum)]]
 
-Last, a comparison of AI with nuclear weapons from 2024. Kevin Klyman and Raphael Piliero think that the differences matter more than the similarities. Compare their points with Robichaud's.
+Last, a comparison of AI with nuclear weapons from 2024. Kevin Klyman and Raphael Piliero think that the differences matter more than the similarities. Compare their points with Robichaud's, and notice which of the differences also apply to the other cases.
 
 - [[../Lenses/Klyman and Piliero - How AI is like and unlike nuclear weapons|AI and the A-bomb: what the analogy captures and misses (Bulletin of the Atomic Scientists)]]
 
@@ -81,12 +81,11 @@ assessment-instructions:: Target mental model: Dangerous technologies have been 
 
 #### Question: Choice
 id:: abaed60b-cc81-40bc-b459-987b0e34a9e1
-content:: In 1963, US President Kennedy warned that 15 to 25 countries might be able to make nuclear weapons by the 1970s. How many countries have nuclear weapons in 2026?
+content:: In 1963, US President Kennedy warned that 15 to 25 countries might be able to make nuclear weapons by the 1970s. About how many countries have nuclear weapons today?
 options::
-- [x] 9
-- 5
-- 18
-- 31
+- [x] Fewer than 10
+- About 20
+- About 30
 shuffle:: true
 
 #### Question: Open
@@ -143,16 +142,16 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It suggests that researchers can agree to stop risky work before anything goes wrong. But AI companies are competing for a lot of money, and most of those biologists weren't."
 
 #### Question: Open
-id:: 7141f771-b66d-4bd5-81e2-6faa98bb24f2
-content:: Treaties ban both chemical and biological weapons, but only the one on chemical weapons has inspectors. What is one thing that the chemical weapons treaty has achieved? And how has each of the two treaties been broken? Answer in two or three sentences.
+id:: 0c6e2f0b-7a53-4d0e-9b1f-5e8a3c94d217
+content:: Someone says: "Countries just break weapons treaties, so a treaty on AI would achieve nothing." Leave AI aside for now. What in the history of the treaties on chemical and biological weapons fits the first half of this claim, and what doesn't? Give one point for each. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 34: What the chemical weapons treaty has achieved, any one of: all the stockpiles that members declared have been destroyed, with inspectors checking; almost every country has joined; inspectors have visited sites in many countries; investigators found out that a member had used chemical weapons; it has strengthened the view that using them is unacceptable.
-- 33: How the chemical weapons treaty has been broken: Syria used chemical weapons after joining, or didn't declare everything it had. Accept a general description, such as "a member used them in a civil war".
-- 33: How the biological weapons treaty has been broken: the Soviet Union had a large secret program after it signed. Accept a general description, such as "a member secretly kept making them".
+- 50: What fits, any one of: Syria used chemical weapons after joining the treaty, or didn't declare everything it had; the Soviet Union ran a large secret biological weapons program after signing the treaty. Accept a general description, such as "a member secretly kept making them".
+- 50: What doesn't fit, any one of: all the chemical weapons that members declared have been destroyed, with inspectors checking; almost every country has joined, and most aren't known to have broken either treaty; investigators found out that a member had used chemical weapons; many experts think that the treaties strengthened the view that using such weapons is unacceptable.
 
 Facts: the destruction of all declared chemical weapons was completed in 2023. Syria joined the treaty in 2013, and international investigators found that it used chemical weapons after that.
+Don't reward or penalize a view on whether there should be a treaty on AI.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Under the chemical weapons treaty, countries destroyed the stockpiles that they had declared, but Syria still used such weapons after it joined. The Soviet Union signed the biological weapons treaty and ran a big secret program."
+A passing answer could be: "The Soviet Union signed the biological weapons treaty and ran a big secret program anyway. But under the chemical weapons treaty, countries did destroy the stockpiles that they had declared."
 
 #### Question: Open
 id:: 4f41c3e1-c325-4d81-832f-d78406a2f4ec
