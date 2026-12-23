@@ -36,12 +36,12 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 
 %% Not covered here: the forums as sources ([[Keeping up with the field]]); effective altruism itself ([[Effective altruism]]); how the field of AI safety developed ([[History of AI safety]]). %%
 
-%% Why this node, and why these parts: We're including this node because learners meet the community's forum, terms and habits as soon as they read about AI safety, often without being told where they come from. The connections are described without saying whether they have been good or bad for the field. The habits are the ones a newcomer is most likely to run into; practicing them belongs to Module 6. The comparison with effective altruism is there because people often treat the two as one group. The criticisms are the four in the scope note, plus one that comes up often in press coverage of the community (offensive views). Each is described once, and the ability asks what critics point to and what people who disagree say, so that neither account stands alone. Left out: the community's early history beyond its founder, names of other writers and organizations, and members' lifestyles. The violent group in the news gets a few sentences in the readings and isn't tested: learners who look the community up will come across it, and may otherwise take it for the community itself. %%
+%% Why this node, and why these parts: We're including this node because learners meet the community's forum, terms and habits as soon as they read about AI safety, often without being told where they come from. The connections are described without saying whether they have been good or bad for the field. The habits are the ones a newcomer is most likely to run into; practicing them belongs to Module 6. The comparison with effective altruism is there because people often treat the two as one group. The node describes the community and doesn't argue for or against it. Left out: criticisms and praise of the community, because they don't help learners follow discussions of AI risk; its early history beyond its founder; names of other writers and organizations; members' lifestyles; and a small breakaway group in the news for violence, which has nothing to do with AI safety work. %%
 
 ## Self-check
 How well do you know what the rationalist community is and how it's connected to AI safety?
-- I could tell someone new to it what it is, how it's connected to AI safety, how it differs from effective altruism and what people criticize about it. → mastered
-- I know roughly what it is and that it's connected to AI safety, but not much about its habits or the criticisms. → check
+- I could tell someone new to it what it is, how it's connected to AI safety, which habits it's known for and how it differs from effective altruism. → mastered
+- I know roughly what it is and that it's connected to AI safety, but not much about its habits or how it differs from effective altruism. → check
 - I've heard of LessWrong or of "rationalists", but I couldn't say what the community is about. → prime
 - It's new to me. → learn
 
