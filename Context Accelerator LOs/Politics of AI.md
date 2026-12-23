@@ -106,16 +106,6 @@ example-answer:: Republican leaders want one light national standard in place of
 assessment-instructions:: Target mental model: Republican leaders (the White House and House Republican leaders) favor a light national standard in place of state rules on AI development, no new AI regulator, voluntary commitments by companies, and faster building of data centers without higher household bills. Democratic leaders favor binding federal rules, such as government review of the most powerful models before release, with states free to add consumer protections, and data centers only where communities accept them. Party isn't a full guide, because each party is divided and the parties overlap on some questions. A correct answer gives at least one real difference between the leaders' proposals, and says that there are divisions within a party or agreement between the parties. Names, dates and further details aren't needed. Don't reward or penalize a view on which party is right.
 Facts: these are the White House's recommendations of March 2026, endorsed by House Republican leaders, and the House Democrats' framework of December 2026. Both leave states a role in protecting consumers and in deciding where data centers are built.
 
-#### Question: Choice
-id:: 10186fad-c540-4466-9f08-14b3d14b2997
-content:: In 2026, on which of these questions did Republicans and Democrats in the US Congress differ most?
-options::
-- [x] How much to support the building of data centers
-- How seriously to take safety risks from AI
-- How important it is to stay ahead of China
-- How worried to be about AI's effects on jobs
-shuffle:: true
-
 #### Question: Open
 id:: 692af45f-711c-4936-bca7-9f18b154ea0c
 content:: A Republican and a Democrat in the US Congress both want stricter rules for large AI companies. They agree on the rules, but not on why these are needed. Give one reason that would fit concerns common among Republicans, and one that would fit concerns common among Democrats. Answer in two or three sentences.
