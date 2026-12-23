@@ -57,7 +57,7 @@ How much of what a job or a grant achieves is really down to the person who took
 
 - [[../Lenses/probablygood-counterfactual-impact-why-considering-alternatives-can-boost-your-impact|Counterfactual impact (Probably Good)]]
 
-When would nobody have taken your place? Kirsten, who works in government policy, lists four situations in this part of a 2021 post, and gives a warning about one of them. By "tangible impact" she means the good that a job does directly.
+When would nobody have taken your place? Kirsten, who writes from a career in policy, lists four situations in this part of a 2021 post, and gives a warning about one of them. By "tangible impact" she means the good that a job does directly.
 
 - [[../Lenses/Kirsten - Jobs that no one else would do|Jobs that no one else would do (EA Forum)]]
 
@@ -65,7 +65,7 @@ But what if hundreds of people apply for the same job? Robert Wiblin of 80,000 H
 
 - [[../Lenses/Wiblin - When top candidates are replaceable|How replaceable are the top candidates in large hiring rounds? (80,000 Hours)]]
 
-Brenton Mayer, who helps to run 80,000 Hours, wrote the next post in October 2026 to persuade people to work at large AI safety organizations like his. Follow what happens to each person in his payroll example. The footnotes say what he is assuming.
+Brenton Mayer, who works at 80,000 Hours, wrote the next post in October 2026 to persuade people to work at large AI safety organizations like his. Follow what happens to each person in his payroll example. The footnotes say what he is assuming.
 
 - [[../Lenses/Mayer - Replaceability at large AI safety organizations|Your work at a large AI safety organization is not replaceable (EA Forum)]]
 
