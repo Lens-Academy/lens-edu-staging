@@ -32,7 +32,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - new tasks: technology can create new work
 
 **Views on what comes next:**
-- large losses within about ten years: AI improves fast, new work comes slowly
+- large losses within about ten years: AI improves fast, new work appears too slowly
 - gradual change over decades: AI makes mistakes, organizations change slowly
 - more jobs created than lost: lower costs raise demand, new businesses appear
 
