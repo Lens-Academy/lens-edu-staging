@@ -6,10 +6,11 @@ courses:
 ---
 Know the difference between scout mindset, which is wanting to see what's true, and soldier mindset, which is wanting to defend what you already believe. The terms come from the writer Julia Galef. Be able to recognize motivated reasoning and rationalization in examples, and know some questions that help people notice them.
 
-Many questions about AI can't be settled quickly by checking, and people with very different views have jobs, friendships or hopes that depend on the answer. It helps to be able to tell when someone is trying to find out what's true and when they're protecting a conclusion.
+Many questions about AI can't be settled quickly by checking, and people with very different views have jobs, friendships or hopes that depend on the answer. It helps to be able to tell when someone is trying to find out what's true and when they're protecting a conclusion, whichever side they're on.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two how scout mindset differs from soldier mindset.
+- Given one of the **key ideas**, or an example of it, say in a sentence what it means.
 - Given an example of how someone handles evidence, say whether it shows one of the **signs of motivated reasoning** or one of the **signs of scout mindset**, and why.
 - Given a person's situation, say how one of the **things that make an answer welcome** could affect what they believe.
 - Given a belief and the person who holds it, suggest one of the **questions that can reveal motivated reasoning**, and say what the answer would show.
