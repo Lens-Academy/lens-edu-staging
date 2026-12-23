@@ -65,7 +65,7 @@ In the course file, add a `survey::` wikilink under the `# Meeting:` marker (see
 
 ## Validation
 
-Run the content validator after writing. These are hard errors: missing/unquoted frontmatter `id`; a response segment without `id::`; duplicate segment ids (or duplicate legacy keys); an answerable segment without `content::`; fewer than 2 options or `[x]` syntax in `options::`; `scale::` outside 2–10; `assessment-instructions::` in a survey; a survey with no answerable segments; a `survey::` link pointing at a missing or broken file; a production course linking a `wip`-tagged survey.
+Run the content validator after writing. These are hard errors: missing/unquoted frontmatter `id`; a response segment with neither `id::` nor `key::`; duplicate segment ids (or duplicate legacy keys); an answerable segment without `content::`; fewer than 2 options or `[x]` syntax in `options::`; `scale::` outside 2–10; `assessment-instructions::` in a survey; a survey with no answerable segments; a `survey::` link pointing at a missing or broken file; a production course linking a `wip`-tagged survey.
 
 ## Complete example
 
