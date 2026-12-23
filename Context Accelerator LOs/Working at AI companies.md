@@ -56,7 +56,7 @@ How well do you know the arguments over whether people worried about AI risk sho
 ## Helpful first
 
 ## Lenses
-Start with these parts of a career guide by Arden Koehler and others at 80,000 Hours, a career-advice group focused mainly on AI risk. It was written in 2023 and updated in 2024. In a note on its page, the group says that it would now be less positive about jobs that make AI more capable. Look for what separates the roles it recommends from those it advises most readers to avoid.
+Start with these parts of a career guide by Arden Koehler and others at 80,000 Hours, a career-advice group focused mainly on AI risk. It was written in 2023 and updated in 2024. In a note on its page, the group says that it would now be less positive about jobs that make AI more capable. "Career capital" means the skills, contacts and reputation that help you later. Look for what separates the roles it recommends from those it advises most readers to avoid.
 
 - [[../Lenses/Koehler - Roles at AI companies and the case for and against|Should you work at a frontier AI company? (80,000 Hours)]]
 
