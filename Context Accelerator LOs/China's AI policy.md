@@ -4,36 +4,24 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how China governs AI. Its binding rules cover particular uses, such as public chatbots, AI-generated content and companion chatbots, and regulators check public chatbots before launch, including what they say about politics. In December 2026 the government sent a draft of a general AI law to the legislature. Know what the government says it wants from AI, at home and internationally, and what it has done so far about risks such as losing control of AI.
+Know how China governs AI. Its binding rules mostly cover services offered to the public and the content they produce, including political content. Official guidance covers risks such as losing control of AI, but developers of the most capable models have few binding safety duties. In December 2026 the government sent a draft of a general AI law to the legislature. Know what the government says it wants from AI, and what it says about AI safety.
 
 China and the US are home to nearly all the leading AI developers, so most plans for international limits on AI depend on China too. Knowing what its rules and statements say helps you follow news about China, and tell a rule in force from a draft, a piece of guidance or a stated position.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how China regulates AI, and what its binding rules mostly cover.
-- Given one of the **main binding rules**, say in a sentence or two what it requires and what problem it is meant to deal with.
-- Given one of the **newer steps**, say in a sentence or two what it is about, and whether companies had to follow it as of December 2026.
+- Given a description of a Chinese AI measure, say whether it is a binding rule, guidance or a draft, and whether companies have to follow it.
 - Given one of the **government's stated aims**, say in a sentence or two what the government wants and why.
-- When asked, say in two or three sentences what China has done about risks such as losing control of AI, and which risks its checks on chatbots mostly leave out.
+- When asked, say in two or three sentences what China has done about risks such as losing control of AI, and what its binding rules mostly leave out.
 
-**Main binding rules:**
-- recommendation feeds: registration, and a way to switch off personalization (2022)
-- public chatbots: a government check and registration before launch, and limits on political content (2023)
-- AI-generated content: a visible label, and a hidden one in the file (2025)
-- companion chatbots: limits for minors, and steps against dependence and self-harm (2026)
-
-**Newer steps (as they stood on 23 December 2026):**
-- AI Safety Governance Framework 3.0 (September): guidance on many risks, including loss of control
-- export controls on the most capable models (October): a draft, but exporters already have to register
-- reporting of AI incidents (November): officials called on companies to do it
-- a general AI law (December): a draft sent to the legislature, text not yet published
+**How China governs AI (as of 23 December 2026):**
+- binding rules: mostly on public services and content, with checks on what chatbots say before launch
+- guidance: covers risks such as loss of control, but isn't binding
+- the most capable models: few binding duties to test for or reduce dangerous abilities
 
 **The government's stated aims:**
-- adoption: AI used throughout the economy (the "AI Plus" plan)
-- self-reliance: less dependence on foreign chips and software
-- open source: developers sharing their models
-- safety: AI always under human control, and safety given as much weight as development
-- global rules: made mainly through the UN, with a strong voice for developing countries
-- technology trade: no overuse of national security to restrict it, as China says the US does
+- fast adoption of AI throughout the economy
+- AI kept under human control, with safety given as much weight as development
 
 %% Not covered here: the Chinese companies and what they do about safety ([[Chinese AI developers]]); chips, talent and the comparison with the US ([[US–China AI competition]]); whether China would slow down ([[China and slowing down]]); China-led and UN bodies in detail ([[International AI governance]]); China's counterpart to the AI safety institutes ([[AI safety institutes]]). %%
 
