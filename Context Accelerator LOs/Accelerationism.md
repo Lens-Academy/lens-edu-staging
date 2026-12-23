@@ -91,7 +91,7 @@ assessment-instructions:: Target mental model: Accelerationists think that AI, a
 
 #### Question: Open
 id:: ae5c9fa0-dbc0-41d0-9c2b-7ec13d5a992f
-content:: Two people both say that technology is the main reason why life has improved over the past 200 years. One is a techno-optimist who supports some safety rules for the most powerful AI. The other is part of effective accelerationism (e/acc). What would the second person probably say about those rules, and why? Answer in two or three sentences.
+content:: Two people both say that technology is the main reason why life has improved over the past 200 years. One of them supports some safety rules for the most powerful AI. The other is part of effective accelerationism (e/acc), a movement that began online in 2022. What would the second person probably say about those rules, and why? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 40: The person would probably oppose the rules, or be much more doubtful about them than the first person. Accept an answer that they'd accept only very light rules.
 - 60: Why, any one of: AI and growth should go as fast as possible, and rules slow them down; delay costs lives or benefits; people learn to make technology safe by building and using it; free competition finds better solutions than central control or regulators do; rules would favor big companies or concentrate power over AI; fear shouldn't guide technology; the risks are exaggerated.
@@ -134,7 +134,7 @@ A passing answer could be: "She may think that the diseases AI could cure would 
 
 #### Question: Open
 id:: a904c998-699e-4b98-bd16-5bae62a8dffe
-content:: Some accelerationists agree that criminals could misuse powerful AI, but they still want anyone to be able to build and use it. What danger do they see in letting only a few approved companies or agencies have it? And what do people who want tighter limits say in reply? Answer in two or three sentences.
+content:: Some people who want AI to be developed faster agree that criminals could misuse powerful AI, but they still want anyone to be able to build and use it. What danger do they see in letting only a few approved companies or agencies have it? And what do people who want tighter limits say in reply? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The danger they see, any one of: a few companies or officials would hold too much power over everyone else; that power could be used for surveillance, censorship or political control; the approved companies would be protected from competition; people outside the group couldn't defend themselves, or couldn't check what the few are doing; central control makes worse decisions than many people trying different things.
 - 50: A reply, any one of: if everyone has very powerful AI, one criminal, group or careless developer could cause great harm; attacks may be easier than defense, so spreading AI widely could help attackers more; once a model has been released to everyone, it can't be taken back; limits can apply to only the few most powerful systems, and leave the rest open; the few can be held in check by laws, courts or independent inspectors.
@@ -145,7 +145,7 @@ A passing answer could be: "They worry that a small group with sole access to po
 
 #### Question: Open
 id:: 08aa7a37-7ffb-4805-b5e0-904adc05cf7f
-content:: An accelerationist and an AI safety researcher both hope that AI will cure many diseases, and both care about people who are ill now. The first wants AI to go faster and the second wants it to slow down. Name two things they might disagree about that would explain this. Answer in two or three sentences.
+content:: Two people both hope that AI will cure many diseases, and both care about people who are ill now. One wants AI to be developed faster, and the other wants it slowed down. Name two things they might disagree about that would explain this. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: One disagreement, any one of: how likely AI is to cause a catastrophe; whether slowing down would make a catastrophe less likely; whether AI is like earlier technologies, or could escape human control; whether problems with AI can be fixed after they appear; how much a loss that can't be undone, or the lives of future people, should count against lives lost to delay; whether other companies or countries would go ahead anyway; whether the cures need the most powerful AI; whether governments can be trusted to make good rules.
 - 50: A second, different disagreement from the same list.
@@ -156,7 +156,7 @@ A passing answer could be: "They may disagree about how likely it is that AI cau
 
 #### Question: Choice
 id:: a3a689cb-3688-40bb-9693-ff7fb96f6d00
-content:: As of December 2026, how much support did developing AI faster have in the US?
+content:: In late 2026, how much support did developing AI faster have in the US?
 options::
 - [x] Strong support in the White House, and little in public polls
 - Strong support in the White House, and in public polls too
