@@ -10,6 +10,7 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two how scout mindset differs from soldier mindset.
+- Given one of the **key ideas**, say in a sentence what it means.
 - Given an example of how someone handles evidence, use the **signs of each mindset** to say which one it suggests, and why.
 - Given a person's situation, say how one of the **common sources of motivated reasoning** could affect what they believe.
 - Given a belief and the person who holds it, suggest one of the **questions that can reveal motivated reasoning**, and say what the answer would show.
