@@ -10,7 +10,7 @@ You don't have to be a researcher to work on AI safety, and some of the work can
 
 **What you'll be able to do:**
 - When asked, describe what people do from day to day on two of the **career paths**.
-- Given one of the **career paths**, say in a sentence or two what it requires.
+- Given one of the **career paths**, use **what most employers look for** to say in a sentence or two what it requires.
 - Given a person's skills, situation and preferences, suggest one of the **career paths** and use the **ways the work differs** to say why it could suit them.
 - Given a person who can't or doesn't want to join an AI safety organization, name one of the **other places to do this work** and what they could do there.
 - Given someone's reason for choosing a path, name one thing that would have to be true for the choice to work out.
@@ -67,7 +67,7 @@ Research managers help researchers do their work. Two people who have done this 
 
 - [[../Lenses/MATS - What research managers do|Writing about my job: research manager (EA Forum)]]
 
-Next, security. This is part of a guide by 80,000 Hours, a career-advice group focused mainly on AI risk. Look for how the work compares with other security jobs, and what the authors think is harder to pick up: security skills or knowledge of AI.
+Next, security. This is part of a guide by 80,000 Hours, a career-advice group that encourages people to work on AI risk. Look for how the work compares with other security jobs, and what the authors think is harder to pick up: security skills or knowledge of AI.
 
 - [[../Lenses/Gertler and Hausdorff - What AI security work is like|AI security: what the work is like and who it suits (80,000 Hours)]]
 
@@ -83,7 +83,7 @@ If operations work interests you, read what it was like for Lucie Philippon, a f
 
 - Optional: [[../Lenses/Philippon - What an AI policy operations job was like|From software engineer to AI policy operations: the job (LessWrong)]]
 
-If you'd like to talk through your own options, you can apply for a free call with 80,000 Hours, or with Probably Good, a nonprofit that gives career advice on many causes. Neither can speak with everyone who applies. The cards below add two ways of influencing policy from outside government, another path, what employers said they look for, and policy work outside the richest countries.
+If you'd like to talk through your own options, you can apply for a free call with 80,000 Hours, or with Probably Good, a nonprofit that gives career advice on many causes. Neither can speak with everyone who applies. The cards below add two ways of influencing policy from outside government, the work of a grantmaker, and policy work outside the richest countries.
 
 - Going further: [[../Lenses/Charbel-Raphaël - What insider policy work is like|The invisible side of AI governance: what insider policy work is like (LessWrong)]]: a co-founder of CeSIA, a French AI safety organization, on advising officials in private. He now does more of this than public campaigning, and thinks that both are needed. By "Swiss cheese" he means several safeguards stacked together, each with holes.
 - Going further: [[../Lenses/Beard - What advocates do and how advocacy can backfire|AI safety advocacy (80,000 Hours)]]: four kinds of advocacy job, from meeting lawmakers to organizing protests, and how advocacy can harm its own cause. It's also a reading in Types of safety work.
