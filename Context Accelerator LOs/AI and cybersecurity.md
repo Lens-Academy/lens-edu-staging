@@ -6,7 +6,7 @@ courses:
 ---
 Know how AI is changing cybersecurity. It helps attackers find weak points in computer systems and use them, with less skill, time and money than before. It also helps defenders find and fix the same weak points. Understand why people disagree about which side will gain more, and why the answer may differ from one kind of system to another. Know what tests and reports had shown by December 2026.
 
-Banks, hospitals and power grids run on software, and nearly all software has flaws. News about AI and hacking is often alarming, and some people dismiss it as hype. If you know the basics, you can judge what a new test result or attack means, and see what kinds of work could lower the risk.
+Banks, hospitals and power grids run on software, and nearly all software has flaws. News about AI and hacking is often alarming, and some people dismiss it as hype. Knowing the basics makes it easier to judge what a new test result or attack means, and which kinds of work could lower the risk.
 
 **What you'll be able to do:**
 - Given one of the **ways AI helps attackers** or the **ways AI helps defenders**, say in a sentence or two what it changes.
@@ -31,7 +31,7 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 - Mozilla, using Anthropic's model: AI found hundreds of flaws in its well-tested web browser (April 2026)
 - Google's security researchers: attackers mostly use AI to speed up familiar kinds of attack (November 2026)
 - UK AI Security Institute: AI broke into a well-secured practice network that nobody was watching (December 2026)
-- US security agencies: AI has found weaknesses in some encryption, but no immediate, widespread threat (December 2026)
+- US security agencies: AI has found weaknesses in some encryption, but isn't yet an immediate, widespread threat to it (December 2026)
 
 **Kinds of work:**
 - testing: measuring what new models can do before they're released
@@ -55,15 +55,15 @@ How well could you explain what AI changes for people who attack computer system
 ## Helpful first
 
 ## Lenses
-What were attackers doing with AI by late 2026? This part of an article from November 2026 by the journalist Maria Korolov, in a magazine for security managers, compares the headlines with what researchers and companies saw. Look for what had changed and what hadn't. "LLMs" are large language models, and a "zero-day" is a flaw that the software's makers don't know about yet.
+What were attackers doing with AI by late 2026? In this part of a November 2026 article for a security managers' magazine, the journalist Maria Korolov compares the headlines with what researchers and companies saw. Look for what had changed and what hadn't. "LLMs" are large language models, and a "zero-day" is a flaw that the software's makers don't know about yet.
 
 - [[../Lenses/Korolov - How attackers were using AI in late 2026|Despite doom and gloom headlines, AI attacks are thin on the ground (CSO)]]
 
-The next two pieces give different views of who gains more. Dave Chismon works at the UK's National Cyber Security Centre (NCSC), a government body that advises organizations on defense and is part of the intelligence agency GCHQ. He explains why he thinks that AI is easier to use for attack than for defense. "Agentic" means using AI agents. Look for what holds defenders back.
+The next two pieces give different views of who gains more. Dave Chismon works at the UK's National Cyber Security Centre (NCSC), which advises organizations on defense and is part of the intelligence agency GCHQ. He thinks that AI is easier to use for attack than for defense. Look for what holds defenders back. "Agentic" means using AI agents.
 
 - [[../Lenses/Chismon - Why defenders can't use AI as attackers can|One does not simply defend agentically (NCSC)]]
 
-Bobby Holley is the technology chief for the web browser Firefox. His team had early access to a model from Anthropic, and used it to look for flaws in their own code. He writes as a partner of that company. You can skip the names of security methods, and look for why he thinks that defenders can win.
+Bobby Holley is the technology chief for the web browser Firefox. His team, a partner of Anthropic, had early access to one of its models and used it to look for flaws in Firefox's own code. You can skip the names of security methods. Notice why he thinks that defenders can win.
 
 - [[../Lenses/Holley - The zero-days are numbered|The zero-days are numbered (Mozilla)]]
 
@@ -71,11 +71,11 @@ Both could be right about different systems. In these two passages from April 20
 
 - [[../Lenses/Schneier and Raghavan - Which systems can be fixed in time|What Anthropic's Mythos means for the future of cybersecurity (Schneier on Security)]]
 
-The readings so far are mostly about attacks that people direct. Aaron Gertler and Ezra Hausdorff wrote this for 80,000 Hours, a nonprofit that gives career advice and focuses on risks from AI. They describe how an AI system could itself act like an attacker. "Misaligned" means pursuing goals that its developers or users didn't intend. Look for what could make it harder to stop than a person.
+The readings so far are mostly about attacks that people direct. In this part of a career guide, Aaron Gertler and Ezra Hausdorff describe how an AI system could itself act like an attacker. They write for 80,000 Hours, a nonprofit that focuses on risks from AI. Look for what could make such a system harder to stop than a person. "Misaligned" means pursuing goals that its developers or users didn't intend.
 
 - [[../Lenses/Gertler and Hausdorff - When the attacker is the AI itself|AI security: when the attacker is the AI itself (80,000 Hours)]]
 
-Last, a test that was reported in December 2026. The UK's AI Security Institute, a government body that tests AI models, had OpenAI models try to break into a practice network. Peter Haigh works at the NCSC, which helped with the test, and says what the result means. Look for what he says that it doesn't show.
+The last core reading is about a test reported in December 2026. The UK's AI Security Institute, a government body that tests AI models, had OpenAI models try to break into a practice network. Peter Haigh, of the NCSC, which helped with the test, explains what the result means. Look also for what he says it doesn't show.
 
 - [[../Lenses/Haigh - What the UK's hacking tests of AI show|A major step change in AI's offensive cyber capability demands a response (NCSC)]]
 

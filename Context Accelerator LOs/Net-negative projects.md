@@ -6,7 +6,7 @@ courses:
 ---
 Know what people mean when they call a project "net-negative": taken as a whole, it does more harm than good, even if some of its effects are good or it reaches its own goals. Know the main ways in which this can happen to well-meant work on AI safety, which projects call for the most care, and some habits that lower the risk.
 
-The idea is useful when you plan something that would be hard to undo or that many people will see, or when someone asks whether a project could backfire. It isn't a reason to avoid starting things. Holding back a good project has a cost too, and if a reading group or a first research project goes badly, that usually affects few people, and the project is easy to change or stop.
+The idea is useful when you plan something that would be hard to undo or that many people will see, or when someone asks whether a project could backfire. It isn't a reason to avoid starting things: holding back a good project has a cost too. If a reading group or a first research project goes badly, that usually affects few people, and the project is easy to change or stop.
 
 **What you'll be able to do:**
 - When asked, say what it means to call a project net-negative, and how that differs from saying that it failed.
@@ -18,7 +18,7 @@ The idea is useful when you plan something that would be hard to undo or that ma
 
 **Ways a project can do harm:**
 - putting people off: poor work or clumsy advocacy makes a good idea look bad ("poisoning the well")
-- losing goodwill: officials, companies or allies stop listening, to other groups too
+- losing goodwill: officials, companies or allies stop listening to you, and to other groups too
 - crowding out: others don't start a better project, because this one seems to fill the gap
 - fixing a bad choice in place: an early name, rule or message becomes hard to change
 - false reassurance: people take less care, because a danger seems smaller than it is
@@ -32,7 +32,7 @@ The idea is useful when you plan something that would be hard to undo or that ma
 
 **Habits that lower the risk:**
 - ask how the project could backfire, as part of its theory of change
-- ask people who know the area, including some who may disagree
+- ask people who know the area, including some who may disagree with you
 - find out who else is doing something similar, or plans to
 - start small, in a form that you can change or stop
 - decide in advance what would make you stop
@@ -57,15 +57,15 @@ How can a project that helps people leave the world worse off? Robert Wiblin and
 
 - [[../Lenses/Wiblin and Todd - How good projects can make things worse|Ways people trying to do good accidentally make things worse (80,000 Hours)]]
 
-Is starting a project on existential risk ("x-risk") like starting a company? Jan Kulveit, an AI safety researcher, explains in this short post from 2019 where he thinks the comparison breaks down. Look for which projects he thinks could do the most harm. "EA" is effective altruism, a "unicorn" is a startup that comes to be worth over a billion dollars, and "vetting constrained" means short of people who can judge projects well.
+Is starting a project on existential risk ("x-risk") like starting a company? Jan Kulveit, an AI safety researcher, explains in this short post from 2019 where he thinks that the comparison breaks down. Look for which projects he thinks could do the most harm. "EA" is effective altruism, a "unicorn" is a startup worth over a billion dollars, and "vetting constrained" means short of people who can judge projects well.
 
 - [[../Lenses/Kulveit - How x-risk projects are different from startups|How x-risk projects are different from startups (EA Forum)]]
 
-What could this look like in AI safety? These short extracts are from a long catalog that Dawn Drescher published in October 2026, while she was setting up an organization to start new AI safety projects. Her first example is about the field's reputation, and the other two are about false reassurance. Look for what might reassure people wrongly, and for what she says about her own last startup. "Labs" are AI companies.
+How could AI safety work do harm? These three short examples are from a long catalog that Dawn Drescher published in October 2026, while she was setting up an organization to start new AI safety projects. The first is about the field's reputation, and the other two are about false reassurance. Look for what might reassure people wrongly, and for what she says about her own last startup. "Labs" are AI companies.
 
 - [[../Lenses/Drescher - Three ways AI safety work can backfire|Robustness: Backfire Risks in AI Safety and Governance (LessWrong)]]
 
-Can people worry about this too much? Lizka Vaintrob helped to run conferences for the effective altruism community. In these parts of a 2022 post, she describes a decision in which she looked at only one side. Look for what she had missed, and for when she thinks that extra care is right. The "unilateralist's curse" in her list means that when several people could each do something risky, the most optimistic one does it.
+Can people worry too much about doing harm? In these parts of a 2022 post, Lizka Vaintrob, who helped to run conferences for the effective altruism community, describes a decision in which she looked at only one side. Look for what she had missed, and for when she thinks that extra care is right. The "unilateralist's curse" in her list means that when several people could each do something risky, the most optimistic one does it.
 
 - [[../Lenses/Vaintrob - What we lose by being too careful|Invisible impact loss, and why we can be too error-averse (EA Forum)]]
 

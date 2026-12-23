@@ -63,11 +63,11 @@ The name comes from a 2016 paper by Nick Bostrom, Thomas Douglas and Anders Sand
 
 Would it help to let anyone in the group block a plan? That has the opposite fault: if everyone has to say yes, a good plan is stopped as soon as one person wrongly thinks that it's harmful.
 
-What can the curse look like in AI? In 2019, OpenAI held back the largest version of its language model GPT-2, because it was worried about misuse. A student set out to build a copy and release it. Ben Pace, of the team behind the forum LessWrong, tells the story, mostly in quotes. Look for what the student did before the planned release date, and for which argument mattered most in the end. "Nerfed" means weakened, "1.5B" is the size of the largest version, and MIRI is an AI safety research group.
+What can the curse look like in AI? In 2019, OpenAI held back the largest version of its language model GPT-2, because it was worried about misuse. A student set out to build a copy and release it. Ben Pace, of the team behind the forum LessWrong, tells the story, mostly in quotes. Look for what the student did before the planned release date, and for which argument mattered most to the student in the end. "Nerfed" means weakened, "1.5B" is the size of the largest version, and MIRI is an AI safety research group.
 
 - [[../Lenses/Pace - A student decides whether to release a copy of GPT-2|The Hacker Learns to Trust (LessWrong)]]
 
-Would it be safer if one group made all the decisions? Jack Lewars, who advises large donors and runs a small fund, wants AI safety and other causes to have more big funders. In these extracts from July 2026, he answers people who raise the curse as an objection. Coefficient Giving is the largest philanthropic funder of AI safety.
+Would it be safer if one group made all the decisions? Jack Lewars, who advises large donors and runs a small fund, wants AI safety and other causes to have more big funders. In these extracts from July 2026, he answers the objection that more funders would make the curse worse. Look for why he thinks that a single funder is risky too. Coefficient Giving is the largest philanthropic funder of AI safety.
 
 - [[../Lenses/Lewars - Several funders and the unilateralist's curse|Two Coefficient Givings beat one twice as big: the unilateralist's curse (LessWrong)]]
 

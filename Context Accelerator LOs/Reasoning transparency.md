@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand what reasoning transparency is: writing so that readers can see what your conclusion rests on and how sure you are of it, and can check it for themselves. Be able to say which of two versions of a passage is easier to check, and to tell a useful qualification from one that says nothing. "Transparency" here is about people's arguments, not about seeing how an AI system works inside.
+Understand what reasoning transparency is: writing so that readers can see what your conclusion rests on and how sure you are of it, and can check it for themselves. Be able to say which of two versions of a passage is easier to check, and to tell a useful caveat from one that says nothing. "Transparency" here is about people's arguments, not about seeing how an AI system works inside.
 
 Many claims about AI risk rest on judgment, and most readers don't have time to redo the work behind them. When a memo, post or grant application shows its reasoning, they can find the weak step, accept one part and question another, and decide how far to rely on the whole.
 
@@ -12,8 +12,8 @@ Many claims about AI risk rest on judgment, and most readers don't have time to 
 - When asked, say in a sentence or two what reasoning transparency is, and how it differs from the transparency of an AI system.
 - Given two or more versions of a passage, say which is easiest to check, and which of the **things readers need to see** makes the difference.
 - Given a passage, name one of the **things readers need to see** that is missing, and say what the writer could add.
-- Given a qualification, such as "we may be wrong", say whether it helps readers decide how far to rely on the claim.
-- Given a writer's situation, use the **costs and limits** to say what to explain in detail and what to leave short.
+- Given a caveat, such as "we may be wrong", say whether it helps readers decide how far to rely on the claim.
+- Given a writer's situation, use the **costs and limits** to say what the writer should explain in detail and what they can keep short.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Things readers need to see:**
@@ -26,8 +26,8 @@ Many claims about AI risk rest on judgment, and most readers don't have time to 
 - the main opposing view, as the people who hold it would put it
 
 **Costs and limits:**
-- it takes time, so it matters most for the claims that the conclusion depends on
-- qualifications that add no information bury the main point
+- showing your reasoning takes time, so it matters most for the claims that the conclusion depends on
+- caveats that add no information bury the main point
 - some reasons are hard to explain or can't be shared, but the writer can say so
 - an argument can be easy to check and still be wrong
 
@@ -53,19 +53,19 @@ How well do you know what makes a piece of writing easy for readers to check?
 ## Helpful first
 
 ## Lenses
-What would you want to know before you relied on someone's report? Luke Muehlhauser wrote this guide in 2017 for Open Philanthropy (now Coefficient Giving), a large funder of AI safety work. The lens shows about a third of it. Look for the different kinds of support that a claim can have. Many of his examples come from a report on sleep: "CBT-I" is a treatment for insomnia, and "PSG" and "actigraphy" are ways of measuring sleep.
+What would you want to know before you relied on someone's report? Luke Muehlhauser wrote this guide in 2017 for Open Philanthropy (now Coefficient Giving), a large funder of AI safety work. The lens shows about a third of it. Look for the different kinds of support that a claim can have. Many of his examples are about sleep: "CBT-I" is an insomnia treatment, and "PSG" and "actigraphy" are ways of measuring sleep.
 
 - [[../Lenses/Muehlhauser - Reasoning transparency (what readers want to know, confidence and support)|Reasoning Transparency (Open Philanthropy)]]
 
-Next, a reader's side of the story. Elizabeth, who writes a blog on which she checks the claims in nonfiction books, uses the name "epistemic legibility" for much the same quality; "legible" here means easy to check. The lens shows her introduction, what she thinks it costs, and her first tips. Compare what a reader can do with each kind of argument that she describes.
+Next, a similar idea from a reader's side. Elizabeth, a blogger who checks the claims in nonfiction books, calls much the same quality "epistemic legibility" ("legible" here means easy to check). The lens shows her introduction, what she thinks legibility costs, and her first tips. Compare what a reader can do with each kind of argument that she describes.
 
 - [[../Lenses/Elizabeth - Why arguments should be easy to check, and how|Epistemic Legibility (LessWrong)]]
 
-Can a writer qualify claims too much? David Foster, a scientist and journal editor, looks at real sentences from research papers. Look for which words he would remove, and why he thinks that readers lose nothing without them. You don't need to follow the science.
+Can a writer add too many caveats? David Foster, a scientist and journal editor, looks at real sentences from research papers. Look for which words he would remove, and why he thinks that readers lose nothing without them. You don't need to follow the science.
 
 - [[../Lenses/Foster - The problem with overqualified research|The problem with overqualified research (Oxford University Press)]]
 
-Last, an example from AI. METR, a nonprofit that tests AI models, estimates each model's "time horizon". A time horizon of two hours means that the model succeeds about half of the time on tasks that take a person two hours. In January 2026, Thomas Kwa, one of the researchers, wrote about how people were reading the numbers. Look for which claims he is sure of and which he isn't. Skip the details of the statistics.
+Last, an example from AI. METR, a nonprofit that tests AI models, estimates each model's "time horizon". If it's two hours, the model succeeds about half of the time on tasks that take a person two hours. In January 2026, Thomas Kwa, one of METR's researchers, wrote about how people were reading these numbers. Look for which claims he is sure of and which he isn't. Skip the statistical details.
 
 - [[../Lenses/Kwa - What METR's time horizons do and don't show|Clarifying limitations of time horizon (METR)]]
 

@@ -4,13 +4,13 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the main types of program that help people start working on AI safety, from short courses to full-time research fellowships. Know what each type is for and whom it suits, and how people often move from one to the next. Be able to choose a program by what it would add to what a person already has.
+Know the main types of program that help people start working on AI safety, from short courses to full-time research fellowships. Know what each type is for and whom it suits, and how people often move from one to the next. Be able to choose a program for someone by asking what it would add to what they already have.
 
-Names say little about programs: a "fellowship" can mean a few hours a week online, or several months of full-time work in another city. Knowing the types helps you spend your time on applications that fit, and notice when you don't need a program at all.
+A program's name says little about it: a "fellowship" can mean a few hours a week online, or several months of full-time work in another city. Once you know the types, it's easier to spend your time on applications that fit, and to notice when you don't need a program at all.
 
 **What you'll be able to do:**
 - Given one of the **types of program**, say in a sentence or two what it's for and whom it suits.
-- Given a person's background and aims, use **what a program can add** to say which type would suit them, or why they may not need one.
+- Given a person's background and aims, use **what a program can add** to say which type would suit them, or why they may not need a program.
 - When asked, say what a bootcamp or a research fellowship offers that studying by yourself doesn't.
 - When asked, describe in two or three sentences how newcomers to technical research often move from one program to the next, and where many get stuck.
 - Given a program that someone is considering, say which of the **things to find out before applying** matter for them, and why.
@@ -30,11 +30,11 @@ Names say little about programs: a "fellowship" can mean a few hours a week onli
 - people who know your work and can recommend you
 
 **Things to find out before applying:**
-- whether you can take part: some programs require the right to work in their country
-- who the mentors are, and how much time they give
+- whether you can take part: some programs require the right to work in the country where they're based
+- who the mentors are, and how much time they give each participant
 - which projects you could work on
 - what past participants produced, and what they did next
-- what it would cost you in time, income and moving
+- what it would cost you in time, lost income and moving
 
 %% Not covered here: which kind of work suits you ([[AI safety career paths]]); first steps outside programs ([[Getting into the field]]); what programs do for the field, and how they can go wrong ([[Field-building]]). %%
 
@@ -56,26 +56,26 @@ Most writing about these programs is by people who run them or have taken part i
 
 - [[../Lenses/Mironov - From a first course to a research fellowship|Roadmap through AI safety programs: from a first course to a research fellowship (LessWrong)]]
 
-MATS is one of the best-known full-time fellowships. Three of its staff wrote this post in January 2026 for people who were thinking of applying. Look for what fellows do during the twelve weeks, and who, the authors say, might be happier elsewhere.
+MATS is one of the best-known full-time fellowships. Three of its staff wrote this post in January 2026 for people who were thinking of applying. Look for what fellows do during the twelve weeks, and what kind of person the authors say might be happier elsewhere.
 
 - [[../Lenses/Thimmiah - What the MATS fellowship is like and whom it suits|Applying to MATS: What the Program Is Like, and Who It's For (LessWrong)]]
 
-What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. He writes as someone who enjoyed it. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what the mentor, the staff and the other fellows each contributed.
+What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. He writes as someone who enjoyed it. Read "Weeks 1-3: Orient" and the last section, which gives his advice. Look for what the mentor, the staff and the other fellows each contributed.
 
 - [My reflections on doing a research fellowship (EA Forum)](https://forum.effectivealtruism.org/posts/zoT8AxzEnjWruFCgE/my-reflections-on-doing-a-research-fellowship)
 
-Whom do these programs leave out? Chris Clay applied to one fellowship after another without success, and wrote this in August 2025. He argues that nearly all programs are made for researchers. Look for the kinds of people who, he thinks, are missed as a result. "Value alignment" here means sharing an organization's aims.
+Whom do these programs leave out? Chris Clay applied to one fellowship after another without success, and wrote this in August 2025. He argues that nearly all programs are made for researchers. Look for the kinds of people that he thinks are missed as a result. "Value alignment" here means sharing an organization's aims.
 
 - [[../Lenses/Clay - Whom the AI safety programs leave out|AI Safety's Talent Pipeline is Over-optimised for Researchers (EA Forum)]]
 
-What happens after a fellowship? This short page is from The Safety Apprentice, a website for people entering the field. David Williams-King started it; he also works at ERA, which runs a research fellowship. Look for what he says employers want, and how he thinks a fellowship can help. "Research taste" is the ability to tell which research questions are worth pursuing.
+What happens after a fellowship? This short page is from The Safety Apprentice, a website for people entering the field. Its founder, David Williams-King, also works at ERA, which runs a research fellowship. Look for what he says employers want, and how he thinks a fellowship can help. "Research taste" is the ability to tell which research questions are worth pursuing.
 
 - [[../Lenses/Williams-King - Why it's hard to get hired in AI safety|Why it's hard to get hired right now (The Safety Apprentice)]]
 
 The cards below add another fellow's account and a place to look for programs.
 
 - Going further: [[../Lenses/Reddy - Choosing a project and a mentor in a fellowship|LASR Retrospective and Advice (LessWrong)]]: Kaushik Reddy, a student, wrote this in September 2026 after a technical fellowship in London that he recommends. The lens shows why he thinks fellows shouldn't just pick the most popular project, and how much mentors differ.
-- Going further: [Training programs (AISafety.com)](https://aisafety.com/training): a regularly updated list of courses, bootcamps and fellowships, with places, dates and deadlines. Some programs are online or outside the US and Europe. ILINA, for example, an African-led organization, offered recent graduates a part-time, mostly remote fellowship in 2026, with a scholarship and tracks in technical work and governance.
+- Going further: [Training programs (AISafety.com)](https://aisafety.com/training): a regularly updated list of courses, bootcamps and fellowships, with places, dates and deadlines. Some programs are online or outside the US and Europe. For example, ILINA, an African-led organization, offered recent graduates a part-time, mostly remote fellowship in 2026. It came with a scholarship, and had tracks in technical work and governance.
 
 ## Tests
 #### Question: Open

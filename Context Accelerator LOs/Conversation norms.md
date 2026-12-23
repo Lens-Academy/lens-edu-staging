@@ -4,13 +4,13 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know some norms that help people who disagree to find out what's true, and not only try to win. Know what the ideological Turing test and steelmanning are, and why people disagree about steelmanning. Be able to tell disagreements about facts, values and words apart, and know that groups differ in how openly they disagree.
+Know some norms that help people who disagree to find out what's true, instead of only trying to win. Know what the ideological Turing test and steelmanning are, and why people disagree about steelmanning. Be able to tell whether a disagreement is about facts, values or words, and know that groups differ in how openly they disagree.
 
 People who think about AI risk come from research, government, companies and campaigning, and from many countries, and they often disagree about basic things. These norms make it easier to find out what people think before you argue with them. Knowing how groups differ makes it less likely that you'll take a blunt remark as an insult, or miss a polite objection.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what the ideological Turing test is and what it's for.
-- Given a short conversation, say how following one of the **norms for disagreeing**, or not following it, affects what the people learn.
+- Given a short conversation, say how following one of the **norms for disagreeing**, or not following it, affects what the people in it learn.
 - Given a disagreement, say which of the **kinds of disagreement** it involves, and what could help to move it forward.
 - Recognize steelmanning (answering the strongest version of someone's argument that you can think of), and use the **views on steelmanning** to say what can be good about it and what can go wrong.
 - Given a misunderstanding between people from different groups, use the **ways that groups differ** to say what each side may have misread.
@@ -56,7 +56,7 @@ What should you do before you argue with someone? Amanda Ripley, a journalist wh
 
 - [[../Lenses/Ripley - Finding out what a disagreement is about|How to turn a toxic conflict into a good one (Greater Good Magazine)]]
 
-Next, a writer called silentbob sorts disagreements into four types, in a post on LessWrong, a forum about reasoning. The list above calls "labels" words, and leaves out "strategy", which overlaps with facts. Compare what the post suggests doing about each type. To "taboo" a word is to agree not to use it.
+Next, a writer called silentbob sorts disagreements into four types, in a post on LessWrong, a forum about reasoning. Where the post says "labels", the list above says "words". The list leaves out "strategy", which overlaps with facts. Compare what the post suggests doing about each type. To "taboo" a word is to agree not to use it.
 
 - [[../Lenses/silentbob - Four types of disagreement|Four types of disagreement (LessWrong)]]
 
@@ -64,15 +64,15 @@ The next two writers disagree about steelmanning. Hana Lee Goldin, who trained a
 
 - [[../Lenses/Goldin - What steelmanning is and what it's for|Steel-manning can be more useful than fact-checking (Card Catalog)]]
 
-Rob Bensinger, writing in 2022, would use steelmanning much less. The lens shows his summary, a quote from the grantmaker Holden Karnofsky and one more comment. Goldin expects people to recognize a good steelman as their own view: compare that with what Bensinger and Karnofsky say. "Object-level" means about the subject itself, and a "crux" is a point that would change someone's mind.
+Rob Bensinger, writing in 2022, would use steelmanning much less. The lens shows his summary, a quote from the grantmaker Holden Karnofsky and an earlier comment by Bensinger. Goldin expects people to recognize a good steelman as their own view. Compare that with what these two say. "Object-level" means about the subject itself, and a "crux" is a point that would change someone's mind.
 
 - [[../Lenses/Bensinger - The ideological Turing test and steelmanning|ITT-passing and civility are good; "charity" is bad; steelmanning is niche (LessWrong)]]
 
-Last, how can people misread each other when they disagree? Erin Meyer, who teaches at the business school INSEAD, writes about work across cultures. She tells two stories about particular people. They come from experience, not from a study, and don't show what everyone in a country is like. In each story, compare what the people who disagree mean by it with how others take it.
+Last, how can people misread each other when they disagree? Erin Meyer, who teaches at the business school INSEAD, writes about work across cultures. She tells two stories about particular people. They come from experience, not from a study, and don't show what everyone in a country is like. In each story, compare what people mean when they disagree openly with how others take it.
 
 - [[../Lenses/Meyer - What open disagreement means in different cultures|The most productive ways to disagree across cultures (INSEAD Knowledge)]]
 
-If you'd like an example that isn't about countries, read these parts of a post by Ruby, a LessWrong writer who also goes by experience. They compare two styles of discussion, starting with the one at Ruby's school, and say when the blunter one works.
+If you'd like an example that isn't about countries, read these parts of a post by Ruby, a LessWrong writer who also draws on experience. They compare two styles of discussion, starting with the one at Ruby's school, and say when the blunter one works.
 
 - Optional: [[../Lenses/Ruby - Combat and nurture cultures in conversation|Conversational cultures: combat vs nurture (LessWrong)]]
 

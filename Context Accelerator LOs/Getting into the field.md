@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the first steps that people are often advised to take if they want to work on AI safety, such as doing small projects, showing their work and meeting people in the field, and the reasons for each. Know how to test whether a kind of work suits you before you commit to it. Know why a single rejection usually says little about whether you could do the work, and what someone can do when applications keep failing.
+Know the first steps that people are often advised to take if they want to work on AI safety, such as doing small projects, showing their work and meeting people in the field. Know the reasons for each step. Know how to test whether a kind of work suits you before you commit to it. Know why a single rejection usually says little about whether you could do the work, and what someone can do when applications keep failing.
 
-This advice often comes from career advisers or from people for whom it worked, and some of it assumes that you can work unpaid or move to another city. If you know the reason for each step, you can look for a version that fits your own situation, including one that lets you keep your current job.
+Advice on getting started often comes from career advisers or from people it worked for, and some of it assumes that you can work unpaid or move to another city. If you know the reason for each step, you can look for a version that fits your own situation, such as one that lets you keep your current job.
 
 **What you'll be able to do:**
 - Given one of the **first steps**, say in a sentence or two what it's good for.
@@ -18,10 +18,10 @@ This advice often comes from career advisers or from people for whom it worked, 
 
 **First steps:**
 - do a small project that resembles the work you want to do
-- show it to others, online or by sending it to someone who can judge it
+- show your work to others, online or by sending it to someone who can judge it
 - talk with people in the field, at events, online or by writing to them
 - find a mentor, or an experienced person who will give you feedback
-- apply for several things, some ambitious and some within reach
+- apply for several jobs or programs, some ambitious and some within reach
 
 **Ways to limit the risk of a career change:**
 - start with cheap tests, such as a conversation or a weekend project
@@ -56,11 +56,11 @@ Start with some common advice, by Matt Beard, an adviser at 80,000 Hours, a care
 
 - [[../Lenses/Beard - Applying widely, meeting people and working in public|How to speedrun your AI safety job search and upskilling: three of the steps (EA Forum)]]
 
-What was it like for people who got in? For a project at the German AI safety group SAIGE, a writer called Melanie interviewed 14 people who had lived in Germany and now work on AI safety. She published this in September 2026. Look for what many of them did before anyone hired them, and for whom this route is hard to follow. "EA" is effective altruism, and Studienstiftung is a German scholarship foundation.
+What was it like for people who got in? For a project at the German AI safety group SAIGE, a writer called Melanie interviewed 14 people who had lived in Germany and now work on AI safety. Her post is from September 2026. Look for what many of them did before anyone hired them, and what kinds of people would find this route hard to follow. "EA" is effective altruism, and Studienstiftung is a German scholarship foundation.
 
 - [[../Lenses/Melanie - How 14 people got into AI safety from Germany|Germany's Got Talent: how 14 people got in, and what nearly stopped them (LessWrong)]]
 
-How can you find out whether a kind of work suits you without risking much? This list is by Probably Good, a nonprofit that gives career advice on many causes, and it starts with what takes the least time. Look for what each step could show you that reading about a job wouldn't.
+How can you find out whether a kind of work suits you without risking much? This list is by Probably Good, a nonprofit that gives career advice on many causes. The list starts with the steps that take the least time. Look for what each step could show you that reading about a job wouldn't.
 
 - [[../Lenses/Probably Good - Ways to test whether a kind of work suits you|Personal fit: ways to test whether a kind of work suits you (Probably Good)]]
 
@@ -76,7 +76,7 @@ If you want or need to keep your current job, or can't move, read how Steven Byr
 
 - Optional: [[../Lenses/Byrnes - Working on AI safety in your free time|Changing the world through slack & hobbies: AI safety in your free time (LessWrong)]]
 
-If your skills aren't in research or writing, or you can't do much unpaid work, read this account from June 2026. Emily Marais, a freelance web designer, had spent six months volunteering for AI safety groups beside her paid work, and had no paid work from the field yet. Look for which common advice she doubts, and why.
+If your skills aren't in research or writing, or you can't do much unpaid work, read this account from June 2026 by Emily Marais, a freelance web designer. She had spent six months volunteering for AI safety groups beside her paid work, and the field hadn't paid her for anything yet. Look for which common advice she doubts, and why.
 
 - Optional: [[../Lenses/Marais - A designer's move toward AI safety, and what it cost|Experience of a "generalist" transitioning into AI safety in 2026 (EA Forum)]]
 
