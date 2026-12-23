@@ -36,16 +36,17 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 
 **Arguments about priority:**
 - for more: a pandemic could kill millions, perhaps before misaligned AI becomes a danger
-- for more: many defenses also help against natural outbreaks and accidents
+- for more: many defenses also help against natural outbreaks
 - for more: some defenses take years to build
 - for less: AI may add little while other obstacles remain
 - for less: focusing on AI may draw effort from more general defenses
 - for less: publicity may spread dangerous ideas, and restrictions may slow useful research
 
 **Kinds of work:**
+- biosecurity policy
 - testing how much AI models help
 - building detection tools, vaccines and protective equipment
-- preparing health systems to respond
+- preparing health systems
 
 %% Not covered here: how safeguards in AI models work ([[Preventing misuse]]); how AI models are tested ([[AI evaluations]]); what to publish about dangers ([[Information hazards]]); speeding up defenses ahead of dangers in general ([[Differential technological development]]); AI's benefits for biology and medicine ([[AI in science]]). %%
 
@@ -94,16 +95,6 @@ level:: basic
 content:: Why do some people worry that AI could add to the risk of biological attacks, and why do others doubt that it adds much?
 example-answer:: People worry because AI can give expert advice to people who aren't experts, and help with planning and design, so more people might be able to cause great harm. Others doubt that it adds much, because information isn't the only thing that stands in the way, and in a careful trial beginners with AI did no better overall than beginners with only the internet.
 assessment-instructions:: Target mental model: The worry is that AI makes expert knowledge or skill easier to get (through advice, planning or design tools), so that more people could cause harm, or cause worse harm. The doubt is that AI may add little to what is already possible: information is available elsewhere, knowing isn't the same as being able to do it in practice, and evidence of real help is mixed. A correct answer gives one reason for the worry and one for the doubt, in general terms. It doesn't need, and shouldn't be asked for, any detail about how an attack would be carried out.
-
-#### Question: Choice
-id:: f210d4cc-31c8-4300-8060-ccfa1ce87069
-content:: In a controlled trial in 2025, beginners tried a series of basic laboratory tasks. Some could use the leading AI models of the time, and others only the internet. How did the two groups compare on completing the core tasks?
-options::
-- [x] There was no clear difference between them
-- The AI group completed them about twice as often
-- The AI group completed them about five times as often
-- The internet group completed them about twice as often
-shuffle:: true
 
 #### Question: Choice
 id:: 5cbd327e-2454-45ab-b443-6ac213c4686b
