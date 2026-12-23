@@ -153,7 +153,7 @@ A passing answer could be: "It can demand access to the model and test it. If th
 
 #### Question: Open
 id:: 18de0948-120c-40df-983c-98c77b3c06af
-content:: In 2026 the EU postponed one part of its AI Act. Which part was it? And what did the change mean for companies that develop the most capable AI models: which duties, if any, did they have at the end of 2026? Name one. Answer in two or three sentences.
+content:: In 2026 the EU postponed one part of its AI Act. Which part was it? And did companies that develop the most capable AI models have duties under the Act at the end of 2026? If so, name one; if not, say why not. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The part: the rules for high-risk uses of AI, such as hiring, exams or medical devices. Naming a few such uses without the term "high-risk" is enough.
 - 50: The duties for developers of these models weren't postponed, with one duty, any one of: testing the model; assessing and reducing its risks; reporting serious incidents; protecting the model against theft or attacks; notifying the European Commission; documenting the model or informing companies that build on it; having a policy to follow EU copyright law; publishing a summary of the training data. Naming a duty that they had at the end of 2026 is enough to show that it wasn't postponed. Doesn't count if the answer says that they had no duties under the Act until 2027 or later.
