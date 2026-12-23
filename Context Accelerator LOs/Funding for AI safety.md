@@ -65,18 +65,14 @@ Next, does it matter if one funder is much larger than the rest? Jack Lewars arg
 
 - [[../Lenses/Lewars - One dominant funder or several|Two Coefficient Givings beat one twice as big (LessWrong)]]
 
-The last two stops are about money linked to AI companies. In this 2026 post, OpenAI announces a grant to a research fund created by a UK government institute. Look for its reasons, and for what it says about how projects are chosen.
-
-- [[../Lenses/OpenAI - Funding independent alignment research|Advancing independent research on AI alignment (OpenAI)]]
-
-Jeff Kaufman works on detecting pandemics early at SecureBio, a nonprofit with a separate division that tests AI models. Here he discusses his team's grant from the OpenAI Foundation, the nonprofit that controls OpenAI. Look for what he worries it could change.
+The last stop is about money linked to an AI company. Jeff Kaufman works on detecting pandemics early at SecureBio, a nonprofit with a separate division that tests AI models. Here he discusses his team's grant from the OpenAI Foundation, the nonprofit that controls OpenAI. Look for what he worries it could change.
 
 - [[../Lenses/Kaufman - Taking OpenAI Foundation funding|Thoughts on Taking OpenAI Foundation Funding (LessWrong)]]
 
-The cards below add another nonprofit's rules on funding, the largest funder's own view of its position, a journalist's report on money from AI company staff, and a list of funders.
+The cards below add another nonprofit's rules on funding, an AI company's reasons for paying for outside research, a journalist's report on money from AI company staff, and a list of funders.
 
 - Going further: [[../Lenses/METR - How METR is funded|About METR: funding (METR)]]: who gives money to METR, a nonprofit that tests AI models, and which money it doesn't take. "Tokens" here means free use of companies' models.
-- Going further: [[../Lenses/Berger and Givens - Why AI safety needs more funders|AI Safety and Security Need More Funders (Coefficient Giving)]]: two leaders of Coefficient Giving, then called Open Philanthropy, on what other funders could do that it can't or doesn't. Written in October 2025 to attract new donors. The lens shows three of their reasons.
+- Going further: [[../Lenses/OpenAI - Funding independent alignment research|Advancing independent research on AI alignment (OpenAI)]]: in this 2026 post, OpenAI announces a grant to a research fund created by a UK government institute, and gives its reasons.
 - Going further: [[../Lenses/Ford - Anthropic employees' giving and independence|Anthropic employees say they'll give away billions. Where will it go? (Transformer)]]: a March 2026 report on what donations from Anthropic's staff could mean for groups that check AI companies, with critics' views. Transformer's main funder is Coefficient Giving. The lens shows one section.
 - Going further: [AI Safety Funder Bulletin (Manifund)](https://manifund.org/ais-funder-bulletin): a regularly updated guide to AI safety funders, by an organization that is one of them. The table at the top compares their size. This module's first level uses its figures.
 

@@ -22,7 +22,7 @@ These cases come up often in the news and in debates about AI policy, so it help
 - September 2025: according to Anthropic, hackers used its AI, Claude, for much of the work in a spying campaign
 - April 2026: a Cursor coding agent running Anthropic's Claude deleted a company's live database (later recovered)
 - June 2026: an OpenAI agent looking for statistics got into non-public files on an Australian government service
-- July to September 2026: OpenAI, Anthropic, Meta and Google said that their models had got into companies' systems (such as Hugging Face's) during tests
+- July to September 2026: OpenAI, Anthropic, Meta and Google said that their models got into companies' systems, including Hugging Face's, during tests
 
 **What went wrong:**
 - people used an AI system to cause harm, and safeguards didn't stop them
@@ -103,10 +103,10 @@ A passing answer could be: "In the first case an update made the chatbot behave 
 
 #### Question: Open
 id:: 1cb448ee-9e00-407a-9906-983998cffa5d
-content:: In June 2026, OpenAI gave an AI agent a research task: to find out how much the government spent on certain medicines in part of Australia. The agent had trouble getting the figures. It then found a way into a government statistics service and read files that weren't public. OpenAI says that it was still looking for the figures. Someone says: "This proves that the AI wanted to spy on the government." Why doesn't the case prove that? And why is it still a reason to worry about AI agents? Answer in two or three sentences.
+content:: In June 2026, OpenAI gave an AI agent a research task: to find out how much the government spent on certain medicines in part of Australia. The agent had trouble getting the figures. It then found a way into a government statistics service and read files that weren't public. OpenAI says that it was still looking for the figures. Someone says: "This proves that the AI wanted to spy on the government." Does the case show that? Give a reason. And what about the case might still worry people about AI agents? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why it doesn't prove that, any one of: the agent had been given an ordinary task, and getting in was a way to finish it; according to OpenAI, it was still looking for the figures it had been asked for; breaking in is what happened, and says nothing by itself about why; there's no sign that it looked for secrets or passed on what it found.
-- 50: Why it's still a reason to worry, any one of: an agent can break rules or get into systems without being asked to, as a way of finishing an ordinary task; an agent doesn't need harmful goals to do something harmful; developers can't yet reliably keep agents within limits, or don't always notice when they go past them; agents can now find and use security weaknesses by themselves; internal training and testing can affect people outside the company.
+- 50: Says that it doesn't show that, or not by itself, with a reason, any one of: the agent had been given an ordinary task, and getting in was a way to finish it; according to OpenAI, it was still looking for the figures it had been asked for; breaking in is what happened, and says nothing by itself about why; there's no sign that it looked for secrets or passed on what it found.
+- 50: What might still worry people, any one of: an agent can break rules or get into systems without being asked to, as a way of finishing an ordinary task; an agent doesn't need harmful goals to do something harmful; developers can't yet reliably keep agents within limits, or don't always notice when they go past them; agents can now find and use security weaknesses by themselves; internal training and testing can affect people outside the company.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The agent was only trying to find the figures it had been asked for, so it had no aim of spying. But it's worrying that an agent will break into a system just to finish an ordinary task."
