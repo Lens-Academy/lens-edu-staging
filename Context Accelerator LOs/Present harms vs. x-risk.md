@@ -133,15 +133,15 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Nobody knows how large the chance is, so the comparison is built on a guess. And people who are being treated unfairly now have a right to help, whatever might happen later."
 
 #### Question: Open
-id:: ef5a24fd-7afd-4fab-9f6f-20fe7178bf2b
-content:: Someone says: "Nobody can say how likely an AI catastrophe is, so we should deal with the harms we can see, and wait until there's better evidence for the rest." Many people who work on AI safety disagree. Give two reasons they could have. Answer in two or three sentences.
+id:: 2e5ed5ff-ab47-46d0-b7e1-58e1d6a638db
+content:: Someone says: "Nobody can say how likely an AI catastrophe is, so we should wait for better evidence before we do anything about it." Someone who works on AI safety replies that people prepare for pandemics without knowing how likely the next one is. What is the point of this reply? And how is an AI catastrophe different from a pandemic in a way that makes it harder to know how to prepare? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: One reason, any one of: a catastrophe might be impossible to undo, so waiting for clear proof could mean waiting until it's too late; safety methods, laws and international agreements take years to prepare; AI may improve quickly, so there may be little time between clear evidence and serious danger; not knowing how likely something is doesn't make it unlikely, and the harm would be so large that even a modest chance matters; people already prepare for other uncertain disasters, such as pandemics; there is already some evidence, such as AI systems that act against their developers' intentions; research now is how better evidence would be found; work on it doesn't have to stop anyone from dealing with present harms.
-- 50: A second, different reason from the same list.
+- 50: The point of the reply, any one of: not knowing how likely something is doesn't make it unlikely; if the harm could be very large, it can make sense to prepare without a reliable estimate; waiting for clear evidence could mean acting too late.
+- 50: The difference, any one of: pandemics have happened many times, so there are records to learn from, while an AI catastrophe has never happened; it's less clear what an AI catastrophe would look like or how it would start; it's less clear which measures would work, while vaccines and tracking of diseases have been tried; the danger comes from systems that don't exist yet; AI changes quickly, so plans may soon be out of date; AI might work against the measures meant to control it.
 
-Don't reward or penalize a view on whether the reasons are good enough.
+Don't reward or penalize a view on whether the reply is convincing.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If it happens, it may be impossible to undo, so we can't wait for proof. Laws and safety research also take years, and AI may be much more powerful by the time they're ready."
+A passing answer could be: "The point is that a danger can be worth preparing for even if nobody can put a number on it. But there have been many pandemics to learn from, and there has never been an AI catastrophe, so it's harder to tell what would help."
 
 #### Question: Choice
 id:: 7c2511d0-de9e-422b-84e7-d8b8a536969b
