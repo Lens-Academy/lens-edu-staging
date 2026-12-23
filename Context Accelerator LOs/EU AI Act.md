@@ -13,9 +13,9 @@ The Act is one of the few laws in force that set safety duties for developers of
 - When asked, say in a sentence or two why the Act has separate rules for general-purpose AI models.
 - Given one of the **duties for model developers**, say in a sentence or two what the developer has to do and what the duty is for.
 - When asked, say what the EU's code of practice for general-purpose models is, and what a developer that doesn't sign it still has to do.
-- When asked, say in two or three sentences who enforces the rules for model developers, what they can do, and whether a developer needs their permission to release a model.
+- When asked, say in two or three sentences who enforces the rules for model developers, what that body can do, and whether developers need its permission to release a model.
 - Given one of the **parts of the Act**, say whether it applies as of December 2026.
-- When asked, give one reason why people disagree about whether the Act covers models used only inside a company.
+- When asked, give one reason to think that the Act covers models used only inside a company, and one reason to think that it doesn't.
 - When asked, give the main reason that supporters offer for the Act's rules on models, and the main reason that companies critical of them offer for lighter ones.
 
 **Levels of risk for uses of AI:**
