@@ -74,17 +74,14 @@ Haoxing Du has worked at two AI safety research groups, and writes about the peo
 
 - [[../Lenses/Du - Stop telling people to pivot to AI safety|Stop telling people to pivot to AI safety, I beg you (LessWrong)]]
 
-Should programs take more people, then? Boyd Kane wrote this in December 2025, shortly before joining a selective research fellowship. Look for when he thinks that turning most applicants away is a problem, and for how he compares selective programs with large ones. "More dakka" is slang for doing more of what already works.
+Last, how can anyone tell what a program has achieved? Laura Thomas-Walters, an expert in evaluating programs who is new to AI safety, looked in 2026 at what 17 AI safety programs publish about their results. Look for why the share of graduates who now work in AI safety doesn't show how much a program changed. One sentence uses research terms: it says that a program may be measuring whom it picked, not what it did for them. A "comparison group" is a similar group of people who didn't take part.
 
-- [[../Lenses/Kane - Selective programs and programs that reach many|AI Safety has a scaling problem (LessWrong)]]
+- [[../Lenses/Thomas-Walters - Do AI safety talent programs work|Do AI safety talent programmes work? (EA Forum)]]
 
-Last, Jamie Bernardi, who co-founded BlueDot, looks back in 2024 on its course AI Safety Fundamentals ("AISF"). The lens shows two objections that people raised, his answers, and why the course's effect is hard to measure. "AGI" is AI that can do most of what people can.
-
-- [[../Lenses/Bernardi - Doubts about an AI safety course, and measuring its effect|How Educational Courses Help Build Fields (Jamie Bernardi)]]
-
-The cards below add the interviews behind one of the shortages, a view of what newcomers run into after a course, and survey results.
+The cards below add the interviews behind one of the shortages, a course founder's answers to people who doubted it, a view of what newcomers run into after a course, and survey results.
 
 - Going further: [[../Lenses/Teichman - Why AI safety organizations hire so selectively|AI Safety Talent Needs in 2026 (EA Forum)]]: findings from 23 interviews with people who hire for or fund AI safety work, held in late 2025 by MATS, which runs a research fellowship. The lens shows why organizations hire so selectively, and which skills they found missing.
+- Going further: [[../Lenses/Bernardi - Doubts about an AI safety course, and measuring its effect|How Educational Courses Help Build Fields (Jamie Bernardi)]]: a co-founder of BlueDot looks back in 2024 on its course AI Safety Fundamentals ("AISF"). The lens shows two objections that people raised, one of them that it could speed up AI, and his answers.
 - Going further: [[../Lenses/Hallgren - What field-builders should know first|Now What? Why Field Builders Need More Skin In The Game (LessWrong)]]: Jonas Hallgren argues, in September 2026, that field-builders should first have done research in the field themselves. The lens shows the first half.
 - Going further: [[../Lenses/Bergal - How people came to work on AI safety|The case for AI safety capacity-building work (EA Forum)]]: a 2023 survey and personal stories about what led people to work on AI safety. The author works at Coefficient Giving, which funds many field-building groups, and says that the survey results may be skewed.
 
@@ -122,7 +119,7 @@ content:: An AI safety research group has just received a large grant. Many rece
 options::
 - [x] They had too few senior researchers to supervise more juniors
 - They expected most graduates to leave for AI companies
-- They found that graduates asked for higher pay than seniors
+- They thought that few graduates cared about AI risk
 - They weren't allowed to spend grant money on new staff
 shuffle:: true
 
