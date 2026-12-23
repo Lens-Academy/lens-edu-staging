@@ -33,7 +33,7 @@ Many arguments about AI policy start from a claim about how the US and China com
 - November 2024: Presidents Biden and Xi agreed that humans should control decisions to use nuclear weapons
 - September 2026: an agreement to hold regular talks and set up a channel for AI incidents
 - November 2026: Trump said that he and Xi had agreed on "some joint guardrails", but no text was published
-- December 2026: both leaders said that they were open to more talks, but announced no agreement
+- December 2026: both leaders said that they were open to talks on AI, but they announced no agreement on AI risk
 
 %% Not covered here: whether the US should race China, slow down or cooperate ([[China and slowing down]]); how US chip controls work and whether they do ([[Export controls]]); why a few firms hold the chip supply chain ([[AI chip supply chain]]); the Chinese companies, and why estimates of the gap between models differ in detail ([[Chinese AI developers]]); China's rules for AI at home ([[China's AI policy]]); US rules ([[US AI policy]]); how races work in general ([[AI race dynamics]]); military uses (Military AI). %%
 
@@ -115,7 +115,7 @@ A passing answer could be: "One may have included chips that Chinese companies r
 id:: da7623a1-f7a6-49e7-9a68-b5756e1c734c
 content:: The US has several times as much AI computing power as China, but the best Chinese AI models are only months behind the best US ones. Give two reasons how this is possible. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50 for each of two different reasons, any two of: Chinese companies have found ways to get more out of the computing power that they have; ideas spread, through published research, open models or people who change jobs, so it takes less to follow than to lead; China has many skilled AI researchers; some companies train on the answers of US models (distillation), as US companies and officials say and China's government disputes; Chinese companies have used advanced chips bought before the rules tightened, rented abroad or smuggled; much of the US computing power is used to run models for customers, or is spread over many companies, and not used to train one model; the tests may not show everything that more computing power gives, such as serving many users.
+- 50 for each of two different reasons, any two of: Chinese companies have found ways to get more out of the computing power that they have; ideas spread, through published research, open models or people who change jobs, so it takes less to follow than to lead; China has many skilled AI researchers; some companies train on the answers of US models (distillation), as US companies and officials say and China's government disputes; Chinese companies have used advanced chips bought before the rules tightened, rented abroad or, by outside estimates, smuggled in; much of the US computing power is used to run models for customers, or is spread over many companies, and not used to train one model; the tests may not show everything that more computing power gives, such as serving many users.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Chinese companies have worked hard on methods that need less computing power. They can also learn from research and models that others have already published, which is easier than being first."

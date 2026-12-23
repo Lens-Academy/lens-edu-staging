@@ -63,7 +63,7 @@ AlgorithmWatch, an organization that studies how automated systems affect people
 
 - [[../Lenses/AlgorithmWatch - Attention to AGI and present accountability|Focus attention on accountability for AI (AlgorithmWatch)]]
 
-Next, a reply from the other side. Yoshua Bengio is a well-known AI scientist who works on AI safety, and he signed the pause letter. Here he answers people who asked him to stop talking about catastrophic risks. His reasons don't depend on longtermism. Notice what would have to be true for him to agree with them.
+Next, a reply from the other side. Yoshua Bengio is a well-known AI scientist who works on AI safety, and he signed the pause letter. Here he answers people who asked him to stop talking about catastrophic risks. He doesn't appeal to longtermism. Notice what would have to be true for him to agree with them.
 
 - [[../Lenses/Bengio - Catastrophic risks and present human-rights harms|Reasoning through arguments against taking AI safety seriously (Yoshua Bengio)]]
 
