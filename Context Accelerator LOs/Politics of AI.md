@@ -67,7 +67,7 @@ In the November 2026 elections, Democrats won control of both chambers of Congre
 
 - [[../Lenses/Mills and Rouhandeh - Where the parties agree and split on AI|How AI upended politics and left lawmakers scrambling to pick a side (Newsweek)]]
 
-Next, read what each side proposes in its own words. These are parts of the White House's recommendations to Congress from March 2026, which Republican leaders in the House endorsed. To "preempt" state laws is to override them.
+Next, read what each side proposes in its own words. These are parts of the White House's recommendations to Congress from March 2026, which Republican leaders in the House endorsed. To "preempt" state laws is to override them. In September 2026 the White House added a voluntary agreement on safety with leading AI companies.
 
 - [[../Lenses/White House - AI proposals to Congress (communities, innovation and state laws)|A National Policy Framework for Artificial Intelligence (White House)]]
 
@@ -105,7 +105,7 @@ level:: basic
 content:: As of late 2026, how do the main proposals on AI by Republican and Democratic leaders in the US differ? And why doesn't knowing a politician's party tell you everything about their view of AI?
 example-answer:: Republican leaders want one light national standard in place of state rules on AI development, and they don't want a new AI regulator. Democratic leaders want the government to review the most powerful models before release, and they want communities to be able to reject data centers. But each party is divided: for example, people in both disagree about overriding state laws and about pausing data center construction. The parties also agree on some things, such as protecting children.
 assessment-instructions:: Target mental model: Republican leaders (the White House and House Republican leaders) favor a light national standard in place of state rules on AI development, no new AI regulator, voluntary commitments by companies, and faster building of data centers without higher household bills. Democratic leaders favor binding federal rules, such as government review of the most powerful models before release, with states free to add consumer protections, and data centers only where communities accept them. Party isn't a full guide, because each party is divided and the parties overlap on some questions. A correct answer gives at least one real difference between the leaders' proposals, and says that there are divisions within a party or agreement between the parties. Names, dates and further details aren't needed. Don't reward or penalize a view on which party is right.
-Facts: these are the White House's recommendations of March 2026, endorsed by House Republican leaders, and the House Democrats' framework of December 2026.
+Facts: these are the White House's recommendations of March 2026, endorsed by House Republican leaders, and the House Democrats' framework of December 2026. Both leave states a role in protecting consumers and in deciding where data centers are built.
 
 #### Question: Choice
 id:: 10186fad-c540-4466-9f08-14b3d14b2997
