@@ -133,12 +133,12 @@ shuffle:: true
 
 #### Question: Choice
 id:: 32485de7-bb01-4e03-89b3-754ce7c59e76
-content:: In November 2026, the UK's cybersecurity agency and Google's researchers each described how AI was changing real attacks. What did both say was the main change?
+content:: By late 2026, how had AI mainly changed the real attacks that companies and government agencies were seeing on computer systems?
 options::
-- [x] Familiar kinds of attack became faster and larger in scale
-- New kinds of attack appeared that known defenses can't stop
-- AI systems replaced the people who had carried out attacks
-- Attacks stayed about the same, as few attackers used AI
+- [x] Familiar kinds of attack had become faster and larger in scale
+- New kinds of attack had appeared that known defenses couldn't stop
+- AI systems had replaced the people behind most of the attacks
+- Attacks had hardly changed, as few attackers were using AI
 shuffle:: true
 
 #### Question: Open
