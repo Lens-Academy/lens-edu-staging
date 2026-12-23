@@ -1,7 +1,7 @@
 ---
 id: '8beb9443-0e87-4659-a536-f607b14509cd'
 title: "A Roadmap for the Upcoming Labor Transition: policy ideas"
-reading_minutes: 3
+reading_minutes: 2
 tutor_minutes: 0
 ---
 %% Created 23 December 2026 for the Context Accelerator node AI and jobs (Nodes 13, lens swap). Shows the parts on helping people find and keep jobs, on taxes, and on income from ownership, article only. Leaves out the introduction, what the authors expect in each phase, industrial policy, labor subsidies, wealth funds, public services and the conclusion. %%

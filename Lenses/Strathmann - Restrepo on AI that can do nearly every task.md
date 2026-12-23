@@ -1,7 +1,7 @@
 ---
 id: 'a1f7c6b1-af04-4219-ac5b-2a09777bd60b'
 title: "Pascual Restrepo on AI, automation, and the future of work: if AI could do nearly every task"
-reading_minutes: 3
+reading_minutes: 2
 tutor_minutes: 0
 ---
 %% Created 23 December 2026 for the Context Accelerator node AI and jobs (Nodes 13, lens swap). Shows what Restrepo's paper assumes and finds, why the change could be slow, and wages compared with living standards, article only. Leaves out his background, the questions on what automation is, whether AI could automate everything, today's predictions, and measurement. %%
