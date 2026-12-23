@@ -56,11 +56,14 @@ Start with the claim, as people who make it put it. This is from the Bulletin of
 
 - [[../Lenses/Goudarzi - Why critics say AI companies gain from doom talk|How the bad science of AI doomerism is good for big business (Bulletin of the Atomic Scientists)]]
 
-Garrison Lovely, a journalist who takes AI risk seriously, doubts the claim. He looks at what the heads of large tech companies say in public, and at what they want from governments. He wrote this in December 2024, when he found that most of them played down the danger. In September 2026, the heads of OpenAI and Anthropic called for slowing AI down, so consider which of his points still hold.
+Next, two replies from people who work on AI risk. In the first, from April 2026, the researcher Katja Grace lists her own experiences year by year, starting before today's AI companies existed. MIRI, where she once worked, is an institute that studies the risks of advanced AI. Notice which form of the claim her story answers.
 
-- [[../Lenses/Lovely - What tech executives say about AI risk|Is the AI doomsday narrative the product of a Big Tech conspiracy? (Garrison Lovely)]]
+- [[../Lenses/Grace - AI risk before the AI companies|AI risk was not invented by AI CEOs to hype their companies (Katja Grace)]]
 
-Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. He wrote this in October 2026, before Anthropic's prospectus was public, so he relies on news reports about it. Notice which questions he says his evidence can't answer.
+The second is by Eliezer Yudkowsky and Nate Soares, who wrote a 2025 book arguing that the race to build superintelligence should stop. They don't defend the heads of AI companies. Look for what they say the motives of these people can and can't tell us.
+- [[../Lenses/Yudkowsky and Soares - Company motives and the facts about AI|Isn't this all just fear-mongering by AI leaders? (Eliezer Yudkowsky and Nate Soares)]]
+
+The last piece doesn't take a side. Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. He wrote this in October 2026, before Anthropic's prospectus was public, so he relies on news reports about it. Notice which questions he says his evidence can't answer.
 
 - [[../Lenses/Chalmers - Can AI doom be a form of hype|Can AI doom be a form of hype? (Global Policy Journal)]]
 
