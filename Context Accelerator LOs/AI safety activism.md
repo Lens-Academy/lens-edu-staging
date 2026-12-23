@@ -65,7 +65,7 @@ Next, PauseAI explains its own work. The lens shows parts of the group's page on
 
 - [[../Lenses/PauseAI - How PauseAI campaigns|Theory of Change (PauseAI)]]
 
-What works in other movements? This summary comes from Social Change Lab, a nonprofit that studies protest. Many of the studies are about climate protests, and none is about AI. Look for which effects are well supported and which are disputed. The motorway protest it dates to 2024 took place in November 2022.
+What works in other movements? This summary comes from Social Change Lab, a nonprofit that studies protest. Many of the studies are about climate protests, and none is about AI. Look for which effects are well supported and which are disputed.
 
 - [[../Lenses/Nadel - Research on disruptive protest|Disruptive Protest Tactics: Helpful or Harmful? (Social Change Lab)]]
 
