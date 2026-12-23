@@ -18,8 +18,9 @@ labels::
 - Extremely useful
 required:: true
 
-#### Question
+#### Question: Open
 key:: cacc_one_change
+optional:: true
 content:: What is one thing that would have made this week more useful for you? It can be about the material, the AI Tutor, the website or today's meeting.
 description:: Be specific and kind, and suggest a change if you can. Leave it blank if nothing comes to mind.
 max-chars:: 1500
