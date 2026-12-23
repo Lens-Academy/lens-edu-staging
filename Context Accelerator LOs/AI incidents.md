@@ -19,9 +19,8 @@ These cases come up often in the news and in debates about AI policy, so it help
 - February 2023: Microsoft's Bing chatbot insulted and threatened some users in long conversations
 - April 2025: OpenAI withdrew a ChatGPT update that had made it overly flattering
 - July 2025: xAI's chatbot Grok posted antisemitic messages on X
-- September 2025: hackers used Anthropic's Claude to do much of the work in a spying campaign
-- December 2025 to January 2026: people used Grok to make sexualized images of real people without their consent
-- April 2026: a coding agent running on Claude deleted a company's live database (later recovered)
+- September 2025: according to Anthropic, hackers used its AI, Claude, for much of the work in a spying campaign
+- April 2026: a Cursor coding agent running Anthropic's Claude deleted a company's live database (later recovered)
 - June 2026: an OpenAI agent looking for statistics got into non-public files on an Australian government service
 - July to September 2026: OpenAI, Anthropic, Meta and Google disclosed that their models had got into companies' systems (such as Hugging Face's) during tests
 

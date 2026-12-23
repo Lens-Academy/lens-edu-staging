@@ -19,15 +19,17 @@ These cases come up often when people discuss what could be done about AI, for e
 - recombinant DNA: scientists paused some experiments in 1974, then resumed under safety rules, which were later relaxed
 - biological weapons: banned by a 1972 treaty without inspections; the Soviet Union, a member, kept a large secret program
 - chemical weapons: banned by a 1993 treaty with inspections; declared stockpiles were destroyed, but Syria used such weapons after joining
-- ozone-destroying chemicals: almost entirely phased out under a 1987 treaty; the ozone layer is recovering
+- ozone-destroying chemicals: almost entirely phased out under a 1987 treaty, helped by substitutes; the ozone layer is recovering
 - human cloning: banned in many countries, with no binding worldwide treaty; no confirmed case of a cloned person
 
-**How AI compares with nuclear weapons:**
-- like them: rival countries compete over it, and many experts see a risk of catastrophe
-- like them: the most advanced versions need scarce inputs (for AI, specialized chips)
-- unlike them: it's built mainly by companies, and used across the economy
-- unlike them: a trained model is a file that can be copied and shared
-- unlike them: it changes fast, and experts disagree about which systems are dangerous
+**How AI compares:**
+- like nuclear weapons: rival countries compete over it, and many experts see a risk of catastrophe
+- like nuclear weapons: the most advanced versions need scarce inputs (for AI, specialized chips)
+- like ozone-destroying chemicals: a few companies lead (for AI, in the most advanced models)
+- unlike recombinant DNA in the 1970s: it's built mainly by competing companies, not public institutions
+- unlike the weapons and human cloning: it's widely used across the economy
+- unlike most of them: a trained model is a file that can be copied and shared
+- unlike most of them: it changes fast, and experts disagree about which systems are dangerous
 
 %% Not covered here: what an AI treaty could borrow from these treaties and how it could be checked ([[International AI treaty]]); deterrence between states racing for advanced AI ([[Endgame strategies]]); military uses of AI (Military AI). %%
 
