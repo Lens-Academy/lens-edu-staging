@@ -12,6 +12,7 @@ Most of the leading AI developers are American, so US rules reach them directly.
 - When asked, say in two or three sentences how the US governs the most capable AI models, and which of its rules companies have to follow.
 - Given a description of a US measure, say whether it is a law, an order to federal agencies, a voluntary commitment or a bill, and whether AI companies have to follow it.
 - When asked, say in two or three sentences what the **state safety laws** require of the largest developers, and whether developers need permission to release a model.
+- When asked whether the president can cancel a state's AI law by executive order, say what such an order can and can't do.
 - Given one of the **options for state laws**, say in a sentence or two what it would change, and give the main reason that its supporters offer.
 
 **How the US governs AI (as of 23 December 2026):**
@@ -87,16 +88,6 @@ options::
 - Senators from both parties introduce a bill to ban superintelligence
 - Several states sue AI developers to halt risky training runs
 - The president orders agencies to design safety tests for AI models
-shuffle:: true
-
-#### Question: Choice
-id:: a6828d6e-117b-4e10-9fb9-ac277c929c16
-content:: A US president signs an executive order setting up a program in which federal agencies test new AI models. The next president wants to end the program. What does the new president need in order to do so?
-options::
-- [x] A new executive order of their own
-- A vote in Congress to repeal the order
-- A court ruling that strikes the order down
-- The consent of the agencies running the program
 shuffle:: true
 
 #### Question: Open
