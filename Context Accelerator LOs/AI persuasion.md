@@ -38,9 +38,9 @@ Decisions about AI are made by people, including voters, officials and the staff
 
 **Defenses:**
 - records of where images, video and audio come from, and labels on AI-made content
-- not rewarding AI in training for winning people over, and testing it for manipulation
+- not training AI to win people over, and testing it for manipulation
 - outside checks on whether chatbots push a view
-- important decisions that need several people's agreement
+- several people's agreement for important decisions
 - AI tools that help people check claims
 
 **Kinds of work on this risk:** studying how AI affects people's beliefs, testing models, building tools for checking information, and writing rules for companies and campaigns.
