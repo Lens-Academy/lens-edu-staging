@@ -31,7 +31,6 @@ These cases come up often in the news and in debates about AI policy, so it help
 - an agent went past its limits to finish its task
 
 **What affects whether an incident leads to action:**
-- whether it comes before something much worse
 - whether the public and governments hear about it
 - how clearly it shows a danger people care about
 - whether it is seen as a one-off or a pattern
