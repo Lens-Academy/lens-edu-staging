@@ -61,7 +61,7 @@ When would nobody have taken your place? Kirsten, who writes from a career in po
 
 - [[../Lenses/Kirsten - Jobs that no one else would do|Jobs that no one else would do (EA Forum)]]
 
-But what if hundreds of people apply for the same job? Robert Wiblin of 80,000 Hours, a career-advice group, tried this out with a simple model in 2019. The lens shows his short answer. Look for what the answer depends on, and how sure he is of it. "Variance" here means how much applicants differ in how well they'd do the job.
+But what if hundreds of people apply for the same job? Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, tried this out with a simple model in 2019. The lens shows his short answer. Look for what the answer depends on, and how sure he is of it. "Variance" here means how much applicants differ in how well they'd do the job.
 
 - [[../Lenses/Wiblin - When top candidates are replaceable|How replaceable are the top candidates in large hiring rounds? (80,000 Hours)]]
 
