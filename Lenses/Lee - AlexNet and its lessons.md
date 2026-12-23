@@ -18,5 +18,5 @@ to:: But she provided the training data that large neural networks needed to rea
 
 #### Article
 source:: [[../articles/lee-why-the-deep-learning-boom-caught-almost-everyone-by-surprise]]
-from:: Today leading AI labs believe the key to progress in AI is to train huge models on vast data sets.
-to:: to notice that the old approach isn’t working and try something different.
+from:: “That moment was pretty symbolic to the world of AI
+to:: And the third element was GPU computing.”
