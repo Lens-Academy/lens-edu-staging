@@ -27,12 +27,11 @@ Research of this kind has shown how AI systems can treat people unequally, and h
 **Methods:**
 - audits: testing systems for errors and unequal results, often from outside
 - documentation: standard descriptions of a dataset's or model's uses and limits
-- participatory research: giving affected people a say in what is studied or built
-- policy work: proposing and campaigning for rules, often on particular uses
+- participatory research: giving affected people a say in research and design
 
 **Findings and results:**
 - Gender Shades (2018): face-analysis systems misjudged gender most often for darker-skinned women
-- its follow-up (2019): the companies it had named had narrowed the gaps
+- its follow-up (2019): the companies tested had narrowed the gaps
 - a health care algorithm (2019): it underrated Black patients' needs by predicting costs
 - model cards (proposed in 2018): short documents on a model's uses, limits and test results
 
