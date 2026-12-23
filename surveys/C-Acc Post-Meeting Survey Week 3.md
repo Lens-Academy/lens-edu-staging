@@ -54,8 +54,9 @@ options::
 - 10 hours or more
 required:: true
 
-#### Question
+#### Question: Open
 key:: navigator_feedback
+optional:: true
 content:: Is there anything your facilitator could do differently to make these meetings more useful for you?
 description:: Optional. Your facilitator sees a summary of the group's answers once at least 3 people have written something, and the comments themselves, without names, a week after the course ends.
 max-chars:: 1000
