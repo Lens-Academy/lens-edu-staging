@@ -48,6 +48,11 @@ How well do you know how the field of AI safety came about?
 ## Requires
 
 ## Helpful first
+- [[Pre-paradigmatic alignment]]
+- [[Expert opinion on AI]]
+- [[Why AI gets built]]
+- [[Rationalist community]]
+- [[Effective altruism]]
 
 ## Lenses
 Start with the early history, up to about 2014, in parts of a 2023 book chapter by John Burden, Sam Clarke and Jess Whittlestone, who study risks from AI. Look for what the first writers based their worries on, and how the aim of Eliezer Yudkowsky's institute (now MIRI) changed.

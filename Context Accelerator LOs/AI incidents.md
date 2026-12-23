@@ -51,6 +51,12 @@ How well do you know the main AI incidents of the past few years, and what peopl
 ## Requires
 
 ## Helpful first
+- [[Built vs. grown]]
+- [[Specification gaming]]
+- [[Sycophancy]]
+- [[Personas and simulators]]
+- [[Misalignment in current models]]
+- [[Interpreting safety findings]]
 
 ## Lenses
 The first two readings each cover one of the incidents in more detail. This one is a news report from TechCrunch on how xAI explained what its chatbot Grok posted in July 2025. The lens leaves out the paragraphs that describe the posts. Look for what xAI said had changed, and why a historian doubted the explanation.

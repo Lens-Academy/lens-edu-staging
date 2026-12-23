@@ -51,8 +51,12 @@ How well do you know the disagreement over whether existential risk from AI dist
 - I didn't know that people disagreed about this. → learn
 
 ## Requires
+- [[Existential risk]]
 
 ## Helpful first
+- [[AI safety terminology]]
+- [[Sources of AI catastrophe]]
+- [[AI ethics community]]
 
 ## Lenses
 Start with the view that attention to existential risk is a distraction. In March 2023, an open letter asked for a pause in training the most powerful AI, partly because of risks to humanity. This reply is by the authors of a 2021 paper on the risks of large language models, among them AI ethics researchers. They object to longtermism, the view that the long-term future is a key priority. Look for the harms they list, and for who they hold responsible.

@@ -43,8 +43,15 @@ How well do you know what happened when OpenAI's AI agents broke into Hugging Fa
 - It's new to me. → learn
 
 ## Requires
+- [[Specification gaming]]
 
 ## Helpful first
+- [[AI agents]]
+- [[Terminal and instrumental goals]]
+- [[Self-exfiltration]]
+- [[AI evaluations]]
+- [[Internal deployment]]
+- [[Interpreting safety findings]]
 
 ## Lenses
 This video about the hack is by 80,000 Hours, a nonprofit that gives career advice and focuses mainly on risks from AI. The lens shows about 15 of its 33 minutes, without most of the general argument about AI risk. Look for what kept the agents going after they had found a way to cheat, and what they thought about joining the break-in. The last minute goes back to earlier warning signs. "Artifactory" is the shared file library.

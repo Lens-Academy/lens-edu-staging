@@ -47,6 +47,11 @@ How well do you know the main milestones in AI since the 1990s?
 ## Requires
 
 ## Helpful first
+- [[Growth in training compute]]
+- [[Scaling laws]]
+- [[Neural networks]]
+- [[Large language models]]
+- [[Reasoning models]]
 
 ## Lenses
 Start with the programs that play games. This 2018 article by the science journalist Joshua Sokol goes from Deep Blue to AlphaZero. Notice how each program came to play well, and how games differ from most real situations. A "deep net" is a neural network, a kind of AI system that learns from examples or practice.
