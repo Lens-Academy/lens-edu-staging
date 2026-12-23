@@ -156,7 +156,7 @@ A passing answer could be: "Wind and traffic aren't trying to break the bridge, 
 id:: 09ff26f5-3021-4cc9-9ac0-f47db0d6ecc0
 content:: A spam filter blocks 99% of new spam. A method of training AI models produces a model with good values 99% of the time. Some researchers expect the training method's figure to hold up much better over the years than the filter's. What is their reason?
 options::
-- [x] Spammers adapt to beat the filter, but nothing in training adapts to beat the method
+- [x] Spammers adapt to beat the filter, but training usually has nothing that adapts to beat it
 - Training methods are tested much more carefully than spam filters are before people rely on them
 - A model that has good values helps its developers to keep the training method working well
 - New AI models are more capable than old ones, but spam filters stay about the same

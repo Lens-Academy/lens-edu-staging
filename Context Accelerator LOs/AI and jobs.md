@@ -129,7 +129,7 @@ options::
 - [x] Customers buy three times as many as before
 - Customers buy one and a half times as many as before
 - Customers buy as many as before and save the difference
-- Customers buy as many as before and spend the savings on other products
+- Customers buy as many as before and spend more elsewhere
 shuffle:: true
 
 #### Question: Open
