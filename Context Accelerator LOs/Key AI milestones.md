@@ -69,7 +69,7 @@ This explainer from February 2023 covers the language models that led to ChatGPT
 
 - [[../Lenses/Heaven - From transformers to ChatGPT|ChatGPT is everywhere. Here's where it came from (MIT Technology Review)]]
 
-Benjamin Todd of 80,000 Hours covers reasoning models, starting with o1 (released in September 2024, not October as he writes), and coding agents. The lens is taken from an article in which he argues that AI may reach human level by around 2030. A "base model" is a language model before this extra training.
+Benjamin Todd of 80,000 Hours covers reasoning models, starting with o1, and coding agents. The lens is taken from an article in which he argues that AI may reach human level by around 2030. A "base model" is a language model before this extra training.
 
 - [[../Lenses/Todd - Reasoning models and coding agents|When will AGI arrive?: reasoning models and coding agents (80,000 Hours)]]
 
