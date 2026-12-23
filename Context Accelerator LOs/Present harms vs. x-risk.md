@@ -36,7 +36,7 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 **Evidence so far:**
 - public opinion: in three 2024 experiments, reading headlines about existential risk didn't consistently lower concern about present harms
 - policy: in 2023, a major US order covered both, while a UK summit focused more on catastrophes
-- funding: in November 2023, ten foundations announced joint funding for AI work on rights, workers and accountability
+- funding: in November 2023, ten foundations said they were funding AI work on rights, workers and accountability
 - still unknown: whether present harms would have got more money or political attention without warnings of catastrophe
 
 %% Not covered here: what the AI ethics community is and does ([[AI ethics community]]); the claim that talk of AI risk serves companies ([[AI risk as hype]]); what makes a risk existential ([[Existential risk]]); how likely an AI catastrophe is ([[Probability of AI catastrophe]]). %%
