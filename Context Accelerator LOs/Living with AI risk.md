@@ -30,7 +30,7 @@ Many people find this subject hard at times, and there's no right or wrong way t
 - enough sleep, and time off that is really free of work
 - friends, family and interests that have nothing to do with AI
 - limits on when and how much to follow the news about AI
-- when feeling powerless, a small, concrete step, ideally with other people
+- when feeling powerless, a small, concrete step on the problem, alone or with others
 - a sense of worth that doesn't depend on results at work
 - talking to a friend or someone else you trust, or to a professional
 
