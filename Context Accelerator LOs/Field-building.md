@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what field-building is: work to increase the number and the skills of people working on AI safety, for example through courses, fellowships, groups and career advice. Know how the people who do it expect it to reduce risk from AI, which kinds of people AI safety organizations were short of in 2026, and how field-building can go wrong. Understand the choice between reaching many people and selecting a few.
+Know what field-building is: work to increase the number and the skills of people working on AI safety, for example through courses, fellowships, groups and career advice. Know how the people who do it expect it to reduce risk from AI, which kinds of people AI safety organizations said they were short of in 2025 and 2026, and how field-building can go wrong. Understand the choice between reaching many people and selecting a few.
 
 You've already met field-building, since this course is an example of it. Knowing how it's meant to work helps you judge calls to join the field, and understand how programs can turn away most applicants while organizations struggle to hire.
 
