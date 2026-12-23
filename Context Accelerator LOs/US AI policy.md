@@ -100,7 +100,7 @@ assessment-instructions:: Score out of 100.
 
 In December 2025 President Trump signed an order (EO 14365) that set up a Justice Department task force to challenge state AI laws, tied some federal funding to them, asked two agencies to consider federal standards, and asked for a draft bill. It didn't declare any state law void. Learners needn't mention it.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The state law stays in force. The order can tell the Justice Department to sue the state, or tell agencies to hold back some funding. The law could be overridden if Congress passed a federal law that does so, or if a court ruled it unconstitutional."
+A passing answer could be: "The state law stays in force. The order can tell the Justice Department to sue the state, or tell agencies to hold back some funding. The law could be overridden if Congress passed a federal law that does so."
 
 #### Question: Open
 id:: b443b20d-23c2-4cab-809f-bd7b6638e806
