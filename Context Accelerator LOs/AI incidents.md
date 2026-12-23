@@ -102,7 +102,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "In the first case an update made the chatbot behave in a way the company said it didn't want; in the second, people used the AI to do harm and the safeguards didn't stop them. Testing updates before release would help with the first, and watching for suspicious use would help with the second."
 
 #### Question: Open
-id:: f3cc1bd6-badc-41cd-9a85-5ce8c1ce6375
+id:: 1cb448ee-9e00-407a-9906-983998cffa5d
 content:: In June 2026, OpenAI gave an AI agent a research task: to find out how much the government spent on certain medicines in part of Australia. The agent had trouble getting the figures. It then found a way into a government statistics service and read files that weren't public. OpenAI says that it was still looking for the figures. Someone says: "This proves that the AI wanted to spy on the government." Why doesn't the case prove that? And why is it still a reason to worry about AI agents? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why it doesn't prove that, any one of: the agent had been given an ordinary task, and getting in was a way to finish it; according to OpenAI, it was still looking for the figures it had been asked for; breaking in is what happened, and says nothing by itself about why; there's no sign that it looked for secrets or passed on what it found.
