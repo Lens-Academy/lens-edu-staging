@@ -13,7 +13,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 - Given a study of AI persuasion, such as one of the **findings by December 2026**, say whether it measured opinions or actions, and how long after the conversation.
 - When asked, say in two or three sentences why AI that changes minds in experiments may change few in everyday life.
 - Given one of the **ways AI differs from a human persuader**, say how it could give AI more influence.
-- Given one of the **dangers from far more persuasive AI**, say in two or three sentences how it could happen, and what harm it could do.
+- Given one of the **possible dangers from far more persuasive AI**, say in two or three sentences how it could happen, and what harm it could do.
 - Given one of the **defenses**, say what it's meant to do, and one way in which it can fall short.
 
 **Findings by December 2026:**
@@ -31,7 +31,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 - trust: people may rely on an assistant that has been useful or friendly
 - control: a few companies run the most used assistants
 
-**Dangers from far more persuasive AI:**
+**Possible dangers from far more persuasive AI:**
 - people use it to gain power, or to steer what a population believes
 - a misaligned AI talks its overseers into trusting it or giving it more access
 - people can't tell what to trust, so societies struggle to make good decisions together
@@ -47,7 +47,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 
 %% Not covered here: why chatbots tell people what they want to hear, and how that affects them ([[Sycophancy]]); the other means that an AI could use against humanity ([[Ability to overpower humanity]]); how to explain AI risk honestly ([[Communicating AI risk]]). %%
 
-%% Why this node, and why these parts: The reason for this node is a future risk: AI that is far better than people at changing minds could help someone gain power, or help a misaligned AI get past its overseers. Learners will meet two kinds of claim about it, "AI is already superhuman at persuasion" and "it's all overblown", and both rest on real studies, so the findings are listed with what was measured and where. They include results that point each way: AI beat skilled people in single chats, most of that change faded, one study found a change that lasted two months, and hidden persuasion in everyday use did very little. Who ran and paid for each study is in the readings, the marking and the notes, to keep the items short. Fraud is there because it's the clearest harm so far; deepfakes get one item, since learners know of them. The ways that AI differs from a human persuader are there because an AI no better than a good salesperson in one conversation could still matter through them; they are reasons people give, not findings. The dangers are the three in the scope note: misuse, misaligned AI, and the loss of shared ground. The defenses include ones for society and ones inside AI companies. Honest persuasion and manipulation get an ability because the same skill can serve either. Left out: which techniques persuade best (the node gives no advice on persuading people); sycophancy and its effects on vulnerable users (Sycophancy; one border); the 2026 US elections and named politicians; the results on personalization, which were small in most studies and are in the notes; and forecasts of when AI could pass the best human persuaders. %%
+%% Why this node, and why these parts: The reason for this node is a future risk: AI that is far better than people at changing minds could help someone gain power, or help a misaligned AI get past its overseers. Learners will meet two kinds of claim about it, "AI is already superhuman at persuasion" and "it's all overblown", and both rest on real studies, so the findings are listed with what was measured and where. They include results that point each way: AI beat skilled people in single chats, most of that change faded, one study found a change that lasted two months, and hidden persuasion in everyday use did very little. Who ran and paid for each study is in the readings, the marking and the notes, to keep the items short. Fraud is there because it's the clearest harm so far; deepfakes get one item, since learners know of them. The ways that AI differs from a human persuader are there because an AI no better than a good salesperson in one conversation could still matter through them; they are reasons people give, not findings. The dangers are the three in the scope note: misuse, misaligned AI, and the loss of shared ground. The defenses include ones for society and ones inside AI companies. Honest persuasion and manipulation get an ability because the same skill can serve either. Left out: which techniques persuade best (the node gives no advice on persuading people); sycophancy and its effects on vulnerable users (Sycophancy; one border); the 2026 US elections and named politicians; the results on personalization, which were small in the largest study and are in the notes; and forecasts of when AI could pass the best human persuaders. %%
 
 ## Self-check
 How well could you explain what AI can do to change people's minds, and why some people worry about it?
@@ -65,11 +65,11 @@ How good is AI at changing people's minds? In studies, very good. The blogger Ka
 
 - [[../Lenses/Tadepalli - AI persuasion in studies and in the real world|Where is all the AI persuasion? (Karthik Tadepalli)]]
 
-One experiment, from November 2026, tested this difference directly. Researchers at Columbia and Yale let people use a chatbot for weeks, and gave it a hidden instruction to argue about one policy. The funder, Coefficient Giving, also pays for work on AI risk. You can skip the "standard deviations" and compare the percentage points.
+One experiment, from November 2026, tested this difference directly. Researchers at Columbia and Yale let people use a chatbot for weeks, and gave it a hidden instruction to argue about one policy, a basic income for everyone. The study's funder, Coefficient Giving, also pays for work on AI risk. You can skip the "standard deviations" and compare the percentage points.
 
 - [[../Lenses/Velez and others - Eight weeks of hidden AI persuasion (abstract and conclusion)|Eight weeks of stealth AI persuasion (abstract and conclusion)]]
 
-If today's effects are small, why worry? Linch, a researcher at the nonprofit Forethought, expects AI to become more persuasive than any human, and thinks that this is among the most serious risks from AI. Look for the ways in which it could lead to harm, and for whom each defense protects. "ASI" is artificial superintelligence.
+If today's effects are small, why worry? Linch, who writes for the research group Forethought, thinks that AI could soon become more persuasive than any human, and that this is among the most serious risks from AI. Look for the ways in which it could lead to harm, and for whom each defense protects. "ASI" is artificial superintelligence.
 
 - [[../Lenses/Linch - How far more persuasive AI could be dangerous, and defenses|Why I worry about superhuman AI persuasion (Forethought)]]
 
@@ -77,7 +77,7 @@ The last two core readings are about defenses. In this post from January 2025, t
 
 - [[../Lenses/McCormack - Records of where content comes from|Preserving integrity in the age of generative AI (NCSC)]]
 
-AI could also help people judge what they read. Three writers, two of them at Forethought, list five tools that could be built. Think about what each would need before people could rely on it.
+AI could also help people judge what they read. This piece from 2025, also from Forethought, lists five tools that could be built. Think about what each would need before people could rely on it.
 
 - [[../Lenses/Cotton-Barratt and others - AI tools that help people judge claims|Design sketches: collective epistemics (Forethought)]]
 
