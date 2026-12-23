@@ -17,7 +17,7 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - Given one of the items in **what people disagree about**, say in a sentence or two what the disagreement is.
 
 **Parts of OpenAI's control structure (as of December 2026):**
-- the nonprofit OpenAI Foundation, which appoints and can replace the company's directors
+- the nonprofit OpenAI Foundation, which appoints and can replace the company's directors, though others own most shares
 - the Foundation's Safety and Security Committee, which can hold back a model's release
 - a public benefit corporation, whose directors must put its mission first on safety
 - investors and staff, who own most of it but don't choose its directors
