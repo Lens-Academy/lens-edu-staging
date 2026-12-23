@@ -124,11 +124,11 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "I'd ask what made her think about it. If she's worried about her job, I'd talk about what AI can do in her line of work. If she saw a headline about human extinction, I'd explain why some experts think that's possible and why others don't."
 
 #### Question: Open
-id:: 99f890d0-ffe5-4376-a23f-25b057f5fed2
-content:: You set out to help a friend understand the case that AI could cause a catastrophe and judge it for herself. Afterwards, she can state the main argument accurately, and she knows where experts disagree. She isn't very worried. How well did you do what you set out to do, and why? And what is one reason that someone who understands the argument could have for being less worried than you? Answer in two or three sentences.
+id:: d411afd5-5555-46e6-b0a1-18c99f18f8dc
+content:: Ravi sets out to help two friends understand the case that AI could cause a catastrophe, and judge it for themselves. Afterwards, both can state the main argument accurately, and both know where experts disagree. One is worried, and the other isn't. How well did Ravi do what he set out to do, and why? And what is one reason why two people who both understand the argument could differ in how worried they are? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Says that it went well, because she understands the argument and has judged it for herself, which was the aim. Agreeing or being worried wasn't the aim. An answer that says it failed because she isn't worried gets no credit for this element.
-- 50: A reason that doesn't rest on misunderstanding, any one of: she thinks that one of the steps in the argument is unlikely; she expects advanced AI to take a long time, or expects problems to be noticed and fixed; she gives more weight to the experts who doubt it; she thinks that the evidence so far is weak; she thinks that it's a real risk but that other problems are more urgent; she thinks that there's little she can do about it. Accept also that people who agree on how likely something is can differ in how worried they feel.
+- 50: Says that it went well with both friends, because both understand the argument and have judged it for themselves, which was the aim. Making them agree or worry wasn't the aim. An answer that says it went wrong with either friend, because one is worried or because the other isn't, gets no credit for this element.
+- 50: A reason that doesn't rest on one of them misunderstanding, any one of: they differ on how likely one of the steps in the argument is; they differ on how soon advanced AI will come, or on whether problems would be noticed and fixed in time; they give weight to different experts; they judge the evidence so far differently; they differ on how urgent it is compared with other problems, or on whether they can do anything about it; they agree on how likely it is, but one feels more worried by it.
 
 Don't reward or penalize a view on whether people should be worried.
 If the answer is correct by a route these elements don't list, give it full marks.
