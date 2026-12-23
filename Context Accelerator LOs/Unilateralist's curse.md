@@ -49,6 +49,9 @@ When many people could each take a risky step without asking the others, how wel
 ## Requires
 
 ## Helpful first
+- [[Information hazards]]
+- [[Calibration]]
+- [[Scout mindset]]
 
 ## Lenses
 Ten people are making soup, and it already has enough salt. Each tastes it alone, and adds salt if it seems to need some. Each of them judges this correctly nine times out of ten. Even so, the chance that at least one of them adds salt is about two in three, and nobody can take the salt out again. No one was careless. There were ten chances for an honest mistake, and one was enough to spoil the soup, however many of the others judged it correctly.

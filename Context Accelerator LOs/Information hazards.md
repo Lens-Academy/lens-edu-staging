@@ -60,6 +60,10 @@ If you found out something that might be dangerous to publish, how well could yo
 ## Requires
 
 ## Helpful first
+- [[Risk argument structure]]
+- [[Threat models]]
+- [[Preventing misuse]]
+- [[AI evaluations]]
 
 ## Lenses
 How can something true be dangerous? The philosopher Nick Bostrom described many kinds of information hazard in a 2011 paper, and three of them come up often. Think of a burglar. The code to your alarm is a dangerous detail (Bostrom's "data hazard"). The news that alarms like yours can be switched off from outside is a dangerous idea ("idea hazard"), even if nobody says how. And if someone posts a tip for burglars, saying that people's public vacation photos show whose house is empty, the post draws attention ("attention hazard"): anyone could see the photos before, but few burglars had thought of looking.
