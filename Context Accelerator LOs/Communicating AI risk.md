@@ -132,7 +132,7 @@ assessment-instructions:: Score out of 100.
 
 Don't reward or penalize a view on whether people should be worried.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It went well, because she understands the argument and made up her own mind. She may think that companies would notice a dangerous AI in time to fix it."
+A passing answer could be: "It went well, because both understand the argument and made up their own minds. One may think that companies would notice a dangerous AI in time to fix it, and the other may doubt that."
 
 #### Question: Open
 id:: 00516cc1-4a5e-4f7b-99ec-ac59860103c3
