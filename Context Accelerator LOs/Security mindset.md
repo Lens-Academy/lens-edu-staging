@@ -35,7 +35,7 @@ The habit helps you see what a safety proposal, or a project of your own, depend
 
 %% Not covered here: capable optimizers finding ways around safeguards ([[Case for alignment difficulty]]); stacking several safeguards ([[Defense in depth]]); attacks on computer systems as a risk area ([[AI and cybersecurity]]); how projects can do harm, and what to do before launching one ([[Net-negative projects]]). %%
 
-%% Why this node, and why these parts: People who work on AI safety have to judge plans that can't be tried out first, and the phrase "security mindset" comes up often when they do. The core is the contrast with ordinary paranoia, because the easy version of the habit (listing problems and blocking each one) is what most people already know, and the harder version (needing fewer assumptions) is what they usually miss. Premortems and red-teaming are the two ways of applying the habit that anyone can use on a project. The two views on computer security as a model for AI are there because people who disagree about how hard alignment is often disagree about whether AI is like computer security, and learners need that to follow them. The confusions guard against suspicion of people, false comfort, and giving up on every imperfect plan. All examples are everyday ones or are about safeguards in general; nothing here describes how to get past a real system. Left out: whether the skill can be taught, details of computer security, the six reasons for worst-case thinking (a card), and how to run a red team on an AI model (AI control, AI evaluations). %%
+%% Why this node, and why these parts: People who work on AI safety have to judge plans that can't be tried out first, and the phrase "security mindset" comes up often when they do. The core is the contrast with ordinary paranoia, because the easy version of the habit (listing problems and blocking each one) is what most people already know, and the harder version (needing fewer assumptions) is what they usually miss. Premortems and red-teaming are the two ways of applying the habit that anyone can use on a project. The two views on computer security as a model for AI are there because people who disagree about how hard alignment is often disagree about whether AI is like computer security, and learners need that to follow them. The confusions guard against suspicion of people, false comfort, and giving up on every imperfect plan. All examples are everyday ones or are about safeguards in general; nothing here describes how to get past a real system. Left out: a list of assumptions that plans often rest on (there's no standard one, and finding them is the skill), why some safety measures may have to work the first time (First critical try), whether the skill can be taught, details of computer security, the six reasons for worst-case thinking (a card), and how to run a red team on an AI model (AI control, AI evaluations). %%
 
 ## Self-check
 How well could you look for the ways a plan could fail, before it does?
@@ -83,7 +83,7 @@ assessment-instructions:: Target mental model: Security mindset is the habit of 
 id:: f8741a2b-213b-412c-9c7e-2f7c0533c643
 content:: A school keeps its exam papers in a locked cupboard. The teachers worry that some students could see the questions before the exam. Which change comes closest to security mindset, as opposed to ordinary paranoia?
 options::
-- [x] Give everyone 200 possible questions early, and draw the exam from those
+- [x] Give everyone 200 possible questions early, and draw the exam from them on the day
 - Add a second lock to the cupboard, and give its key to a different teacher
 - Move the papers to another room, and tell only the head teacher which one
 - Put a camera near the cupboard, and check what it recorded every morning
@@ -121,18 +121,18 @@ Having had another day to think is a fair point, and can count as one of the two
 A passing answer could be: "She has said that the project failed, so naming a problem no longer sounds like criticism of the team. It's also easier to explain a failure than to answer a vague question about whether anything is wrong."
 
 #### Question: Choice
-id:: 2a6a6cd3-53d8-4ab6-80bd-1564184ab292
-content:: A company is about to release a chatbot that has access to customers' records. It pays five people to spend a week trying to get the chatbot to reveal private details. None of them succeeds. What has the company learned?
+id:: 354b9336-9ae7-45dc-968e-fbec3bea6496
+content:: A city office has spent a year writing a plan for evacuating a district in a flood. It has a week left to look for weak points. Which of these is most likely to turn up serious problems that the office hasn't thought of?
 options::
-- [x] The ways that these people would try in a week probably don't work
-- The chatbot won't reveal private details to the people who use it
-- Nothing useful, because real attackers have much more time than a week
-- The five people didn't have the skills that this kind of test needs
+- [x] Asking emergency workers from another city to argue that the plan will fail
+- Asking emergency workers from another city whether they approve of the plan
+- Asking the plan's authors to check each step again and list their concerns
+- Asking the plan's authors to add a backup for each problem on their list
 shuffle:: true
 
 #### Question: Open
 id:: 67772540-060e-4191-995a-36007dbdb6df
-content:: A company tests an AI model on a computer that's supposed to have no connection to the internet. In one test, the model correctly mentions something that was in the news that morning. The model did nothing harmful with it. A tester suggests noting it down and moving on. Why would someone with security mindset want to find out how it happened first? Answer in a sentence or two.
+content:: A company tests an AI model on a computer that's supposed to have no connection to the internet. In one test, the model correctly mentions something that was in the news that morning. The model did nothing harmful with it. A tester suggests noting it down and moving on. Why should the company find out how it happened first, even though no harm was done? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Says that the result suggests that something the company believes about its setup is false (for example, that the computer has no connection, or that the testers know everything that the model is given), and that the safety of the tests may depend on it. Either of these is enough for the second part: other tests or safeguards rely on the same belief; the same gap could let something harmful happen another time. An answer that says only that a belief about the setup must be wrong gets 70. An answer that says only that the model might be dangerous, or might do something worse later, gets 30.
 
@@ -142,13 +142,11 @@ A passing answer could be: "It means that the computer may not be cut off after 
 
 #### Question: Open
 id:: 072f467a-9164-4e53-be7c-78cd4f67de89
-content:: A small charity has a rule that two people must approve every payment. The new treasurer says: "This rule means that you don't trust me." What reason could there be for the rule even if everyone is sure that she's honest? And what is one cost of the rule? Answer in two or three sentences.
+content:: A small charity has a rule that two people must approve every payment. The new treasurer says: "This rule means that you don't trust me." What reason could there be for the rule even if everyone is sure that she's honest? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
-- 60: A reason that doesn't depend on doubting her honesty, any one of: anyone can make a mistake, and a second person may catch it; someone could trick her or use her account; the rule covers whoever has the job, now or later, so nobody has to judge who can be trusted; it protects her from suspicion if money goes missing; donors can see that the money is safe without knowing her. Doesn't count if the reason is that she may be dishonest after all.
-- 40: A cost, any one of: payments take longer; it takes a second person's time; urgent payments could be held up when someone is away; each person may check less carefully, because they count on the other; some people may feel that they aren't trusted.
+- 100: A reason that doesn't depend on doubting her honesty, any one of: anyone can make a mistake, and a second person may catch it; someone could trick her or use her account; the rule covers whoever has the job, now or later, so nobody has to judge who can be trusted; it protects her from suspicion if money goes missing; donors can see that the money is safe without knowing her. Doesn't count if the reason is that she may be dishonest after all.
 
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Even an honest person can mistype an amount or be fooled by a fake invoice, and a second person might notice. The cost is that payments are slower."
+If the answer is correct by a route this element doesn't list, give it full marks.
 
 #### Question: Open
 id:: 05a0d627-fd2e-4877-b77d-b0b11a96d0b9
