@@ -49,7 +49,7 @@ How well do you know the main milestones in AI since the 1990s?
 ## Helpful first
 
 ## Lenses
-This path goes through the milestones in order. It starts with a two-minute clip from Crash Course, made in partnership with the Future of Life Institute, on early chess programs and Deep Blue. It shows how computers played chess before they could learn.
+This path goes through the milestones in order. It starts with a two-minute clip from Crash Course, made in partnership with the Future of Life Institute, on early chess programs and Deep Blue. Watch it for how these programs chose their moves.
 
 - [[../Lenses/Crash Course - From early chess programs to Deep Blue (video only)|The History of AI Explained: up to Deep Blue (Crash Course)]]
 
