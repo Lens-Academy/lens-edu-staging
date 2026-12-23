@@ -158,7 +158,7 @@ A passing answer could be: "It helps, because she can look at each step and see 
 
 #### Question: Open
 id:: bcc02def-f6bd-46bc-a161-cdde20c38b27
-content:: Priya has written a report on flood risk. It recommends building a wall, mainly because of her estimate of how high the river will rise. Before the deadline she has time for only one of two tasks: explaining how she made the estimate, or finding sources for forty background facts that she wrote from memory. Which should she do, and why? And what could she tell readers, in one sentence, about the part that she doesn't get to? Answer in two or three sentences.
+content:: Priya has written a report on flood risk. It recommends building a three-meter wall. She chose that height from her own estimate of how far the river will rise. Before the deadline she has time for only one of two tasks: explaining how she made the estimate, or finding sources for forty background facts that she wrote from memory. Which should she do, and why? And what could she tell readers, in one sentence, about the part that she doesn't get to? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: Says that she should explain the estimate, because the recommendation depends on it: if it's wrong, the wall may not be needed, while most of the background facts could be wrong without changing the recommendation. Give 30 for the right choice without a reason.
 - 40: Says that she could tell readers that the background facts are from memory, or haven't been checked.

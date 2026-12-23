@@ -22,7 +22,7 @@ People who think about AI risk come from research, government, companies and cam
 - ask what their view is based on before you argue against it
 - work out what kind of disagreement you're having
 - aim to pass the ideological Turing test: stating a view so well that its supporters could take you for one of them
-- say so when you move on to a different argument from the one they made
+- say so when you switch to a different argument
 
 **Kinds of disagreement:**
 - facts: what's true, or what will happen
