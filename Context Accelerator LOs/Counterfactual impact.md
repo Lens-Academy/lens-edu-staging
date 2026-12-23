@@ -16,7 +16,7 @@ The idea often comes up when people in AI safety choose jobs or decide what to f
 - Given what an organization has achieved, say why this doesn't show what one more person or dollar would add.
 
 **Key terms:**
-- counterfactual impact: what changes because of an action (not an imagined impact, though "counterfactual" often means "imagined")
+- counterfactual impact: the real difference an action makes, though elsewhere "counterfactual" describes things that didn't happen
 - replaceability: how easily someone else could do the same work as well as you
 - marginal impact: what one more person or dollar adds, which may differ from the average
 - leverage: influence over how other people's time or money is used
