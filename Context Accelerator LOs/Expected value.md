@@ -44,11 +44,15 @@ How well could you use expected value to compare two choices when you don't know
 ## Helpful first
 
 ## Lenses
-You already weigh how likely something is against how much it matters, for example when you decide whether to take an umbrella. Expected value makes this explicit. Start with these parts of an introduction by Benjamin Todd of 80,000 Hours, a career-advice group. Look for when he thinks you should work with numbers, and when you shouldn't.
+You already weigh how likely something is against how much it matters, for example when you decide whether to take an umbrella. Expected value makes this explicit. Start with these parts of an introduction by Benjamin Todd of 80,000 Hours, a career-advice group. Look for when he thinks it helps to work with numbers, and when it doesn't.
 
 - [[../Lenses/Todd - What expected value is and how to use it|Expected value: what it is and how to use it (80,000 Hours)]]
 
-Now an example from AI safety. One project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help nobody. Here Coefficient Giving, the largest philanthropic funder of AI safety work and the main funder of 80,000 Hours, explains why it backs projects like the second one. "Hits" are the few that succeed in a big way.
+Now an example about AI. How much is it worth spending to make a catastrophe less likely? Charles Jones, an economist at Stanford who has since gone on leave to work at Anthropic, an AI company, argues that it's a lot. This part of a January 2026 article in his business school's magazine shows how he reasons. Look for the simple sum that he starts from, and for what his result depends on.
+
+- [[../Lenses/Gilson - Weighing a small risk of a very bad outcome|What's the price tag for preventing an AI apocalypse? The reasoning (Stanford Graduate School of Business)]]
+
+Expected value can also favor a project that will probably fail. Say that one project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help nobody. Here Coefficient Giving, the largest philanthropic funder of AI safety work and the largest donor to 80,000 Hours, explains why it backs projects like the second one. "Hits" are the few that succeed in a big way.
 
 - [[../Lenses/Coefficient Giving - Why fund projects that may fail|Hits-Based Giving: why fund projects that may fail (Coefficient Giving)]]
 
@@ -56,13 +60,13 @@ What happens when the numbers are rough guesses? The blogger titotal explains a 
 
 - [[../Lenses/titotal - The optimiser's curse explained simply|The best cause will disappoint you: the optimiser's curse explained simply (titotal)]]
 
-Last, Holden Karnofsky, who helped to found Coefficient Giving, works through a personal decision and then describes two ways in which the habit has led people astray. He calls it the "Bayesian mindset". "EUM" means choosing whatever has the highest expected value.
+Next, a personal decision. Holden Karnofsky, a co-founder of Coefficient Giving who now also works at Anthropic, wrote this in 2021. He works out whether to move to another city, and then describes two ways in which thinking like this can lead people astray. He calls the habit the "Bayesian mindset". "EUM" means choosing whatever has the highest expected value.
 
 - [[../Lenses/Karnofsky - An expected value example, and when the habit misleads|Bayesian Mindset: an example, and when the habit misleads (Cold Takes)]]
 
-Sometimes the best choice is to find out more before you decide. If you're unsure when that's worth the trouble, read this paragraph by the writer Gwern Branwen.
+Last, sometimes the best choice is to find out more before you decide. When is that worth the trouble? The writer Gwern Branwen answers in one paragraph.
 
-- Optional: [[../Lenses/Gwern - What information is worth|What information is worth (LessWrong)]]
+- [[../Lenses/Gwern - What information is worth|What information is worth (LessWrong)]]
 
 ## Tests
 #### Question: Open
