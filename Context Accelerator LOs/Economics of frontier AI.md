@@ -65,15 +65,15 @@ Who uses all this? Four economists asked US workers whether they use AI in their
 
 - [[../Lenses/Bick - Who uses AI at work and for what|What Work Does Generative AI Do? (Federal Reserve Bank of St. Louis)]]
 
-Is it a bubble? In this December 2026 report, John Power of Al Jazeera asks economists and an investment company director. Look for what each of them would watch to find out.
+Is it a bubble? In these parts of a December 2026 report, John Power of Al Jazeera asks economists, who don't all agree. Look for how today differs from the internet boom of the late 1990s, and for what could still go wrong.
 
 - [[../Lenses/Power - Is AI a bubble|Fears of an AI bubble burst have waned but not gone (Al Jazeera)]]
 
-Last, what would a crash mean for people who worry about AI risk? Benjamin Todd, a co-founder of the career-advice group 80,000 Hours, wrote about this in 2024. "Timelines" are estimates of when very capable AI will arrive.
+Last, what would a crash mean for people who worry about AI risk? Benjamin Todd, a co-founder of the career-advice group 80,000 Hours, wrote about this in 2024, when he owned shares in AI companies. Look for three things that a crash could change. "Timelines" are estimates of when very capable AI will arrive, and Good Ventures is a foundation that funds AI safety work.
 
 - [[../Lenses/Todd - What an AI crash could mean for AI safety|AI stocks could crash: why does this matter? (Benjamin Todd)]]
 
-The cards below give more on both sides of the debate, and more detail on costs and use.
+The cards below give more on productivity and past crashes, and more detail on costs and use.
 
 - Going further: [[../Lenses/You and Bye - How fast AI companies' revenue is growing|An update on AI's most important number (Epoch AI)]]: Josh You and Lynette Bye on how fast OpenAI's and Anthropic's revenue grew up to August 2026, and what could keep it growing or slow it down.
 - Going further: [[../Lenses/Rotman - Productivity and what happens after a bubble|What's at stake in AI's trillion-dollar gamble: productivity and after the bubble (MIT Technology Review)]]: two more sections of the first article, on what would have to go right for the spending to pay off, and on what followed earlier crashes. Rotman thinks that AI is in a bubble.
@@ -87,7 +87,7 @@ level:: basic
 content:: How does the money being spent on AI compare with the money that AI earns so far? And where does the rest of the money come from?
 example-answer:: Several times as much is being spent on AI, above all on chips and data centers, as AI earns so far. The rest comes mainly from the profits that large technology companies make in their other businesses, from investors who buy shares in AI companies, and from loans.
 assessment-instructions:: Target mental model: Spending on AI, above all on chips and data centers, is several times larger than the revenue from AI so far. The difference is covered mainly by large technology companies' profits from their other businesses, by investors who buy shares in AI companies, and by borrowing. A correct answer says that spending is much larger than revenue and names at least two of these sources. The learner doesn't need to give figures.
-Facts: In 2026 Microsoft, Alphabet, Amazon and Meta expected about $720–740 billion of capital spending, much of it for AI. Outside estimates put revenue from generative AI at about $150–200 billion a year.
+Facts: In October 2026 Microsoft, Alphabet, Amazon and Meta expected about $720–740 billion of capital spending for the year, much of it for AI. Outside estimates from mid-2026 put revenue from generative AI at about $150–200 billion a year.
 
 #### Question: Choice
 id:: feb7c577-f8be-481a-8689-cf51d9a26131
@@ -168,7 +168,7 @@ assessment-instructions:: Score out of 100.
 - 50: A difference, any one of: the companies that spend the most now are large and very profitable, while many internet companies had little revenue; AI developers' revenue is already large and has grown very fast; share prices were lower compared with profits than at the peak in 2000; chips go out of date within years, while the cables stayed useful for much longer; the sums are larger; more depends on a few companies.
 
 Don't reward or penalize a view on whether AI is a bubble.
-Facts: OpenAI and Anthropic both had operating losses in the third quarter of 2026. An answer that calls AI companies profitable counts only if it means large technology companies, such as Microsoft or Google.
+Facts: OpenAI (according to press reports) and Anthropic (according to its stock market filing) both had operating losses in the third quarter of 2026. An answer that calls AI companies profitable counts only if it means large technology companies, such as Microsoft or Google.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "In both cases, investors paid for growth that hadn't happened yet. But today's biggest spenders, such as Microsoft and Google, already make large profits from other products."
 
