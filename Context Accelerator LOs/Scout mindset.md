@@ -48,7 +48,7 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 
 %% Not covered here: how to change a belief when evidence arrives ([[Bayesian updating]]); norms for disagreeing well ([[Conversation norms]]); forming your own view ([[Forming inside views]]). %%
 
-%% Why this node, and why these parts: People who work on AI risk have to judge claims that can't be checked soon, made by people with something at stake, themselves included. The contrast between scout and soldier is the core, because it's the shared vocabulary for this and makes the rest easy to remember. The signs are things a person does, so that learners can recognize them in examples; nothing asks them to report on themselves. The things that make an answer welcome are given in general terms with both directions in mind, because the same pressures act on people who warn about AI and people who build or promote it. The questions are three of Galef's five thought experiments, the ones that apply most directly to beliefs about AI. The confusions guard against the main misuse of the idea: calling an opponent's motives a reason to reject the claim. Left out: the case that scout mindset makes people happier or more successful, the size of the effects in experiments, other biases, and advice on changing your own feelings. %%
+%% Why this node, and why these parts: People who work on AI risk have to judge claims that can't be checked soon, made by people with something at stake, themselves included. The contrast between scout and soldier is the core, because it's the shared vocabulary for this and makes the rest easy to remember. The signs are things a person does, so that learners can recognize them in examples; nothing asks them to report on themselves. The sources of motivated reasoning are given in general terms, because the same pressures act on people who warn about AI and people who build or promote it. The questions are three of Galef's five thought experiments, the ones that apply most directly to beliefs about AI. The confusions guard against the main misuse of the idea: calling an opponent's motives a reason to reject the claim. Left out: the case that scout mindset makes people happier or more successful, the size of the effects in experiments, other biases, and advice on changing your own feelings. %%
 
 ## Self-check
 How well do you know what scout and soldier mindset are, and how to recognize them?
@@ -66,7 +66,7 @@ How can people look at the same evidence and be sure of opposite things? In this
 
 - [[../Lenses/Galef - Why you think you're right (video only)|Why you think you're right, even if you're wrong (Julia Galef, TED)]]
 
-Galef later wrote a book on the subject. Rob Bensinger, who recommends the book, wrote these notes on it. The lens shows the notes on parts of four chapters. They list things that scouts do, and five thought experiments for noticing bias. Compare the thought experiments: what does each one change, and what does it keep the same?
+Galef later wrote a book on the subject. Rob Bensinger, who recommends the book, wrote these notes on it. The lens shows his notes on parts of three chapters. They list things that scouts do, and five thought experiments for noticing bias. Compare the thought experiments: what does each one change, and what does it keep the same?
 
 - [[../Lenses/Bensinger - Signs of a scout and noticing bias|Notes on The Scout Mindset: signs of a scout and noticing bias (LessWrong)]]
 
@@ -102,22 +102,22 @@ shuffle:: true
 
 #### Question: Choice
 id:: 6f836d4e-b7cf-4dd6-9fb5-5fe907bac64c
-content:: Tomas writes a popular blog about why AI will do far more good than harm. A reader shows him that one of his favorite arguments rests on a mistake. He thanks her in public and stops using the argument. He keeps his overall view, because his other reasons don't depend on that argument. What does his response show?
+content:: Tomas writes a popular blog about why AI could cause a catastrophe. A reader shows him that one of his favorite arguments rests on a mistake. He thanks her in public and stops using the argument. He keeps his overall view, because his other reasons don't depend on that argument. What does his response show?
 options::
 - [x] Scout mindset, because he gave up what the evidence counted against
 - Soldier mindset, because he ended up with the view that he started with
-- Soldier mindset, because he has readers who expect him to be hopeful
+- Soldier mindset, because he has readers who expect him to be worried
 - Neither, because a person in scout mindset wouldn't argue for one side
 shuffle:: true
 
 #### Question: Choice
 id:: 5cbe7f50-c410-4983-ac01-ddccde09a9b7
-content:: Ravi works for a group that campaigns against building superintelligence. Everyone on his team expects it within five years, and so does he. Which question would best help him find out whether he believes this because they do?
+content:: Ravi works at an AI company. Everyone on his team expects that very advanced AI will be easy to keep under control, and so does he. Which question would best help him find out whether he believes this because they do?
 options::
 - [x] What would I expect if my whole team changed their minds?
-- What are the best arguments for expecting it within five years?
+- What are the best arguments that it will be easy to control?
 - How sure do the other people on my team say that they are?
-- How long has my team been following the progress of AI?
+- How long have the other people on my team worked on AI?
 shuffle:: true
 
 #### Question: Open
