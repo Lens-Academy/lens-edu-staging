@@ -4,20 +4,19 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how large AI data centers are getting, what decides where they're built, and how they get their power. Know what is known about their effects on electricity prices, water, emissions and the places around them, and which of these effects are mainly local. Know what people disagree about when a new one is planned.
+Know how large AI data centers are getting, why the supply of power does so much to decide where they're built, and how they get that power. Know what is known about their effects on electricity prices, water, emissions and the places around them, and which of these effects are mainly local. Know why people support or oppose new ones near them.
 
-Data centers are where the computing power behind AI physically sits, and many people meet AI first as a building planned near their town. They also matter for AI safety: the largest ones are too big and use too much power to hide easily, so outsiders can see where large amounts of computing power are being built.
+Data centers are where the computing power behind AI physically sits, and plans for new ones are debated in many towns. They also matter for AI safety: the largest ones are hard to hide, so outsiders can see where large amounts of computing power are being built.
 
 **What you'll be able to do:**
 - When asked, compare the power used by the largest AI data centers with something familiar, and say roughly what share of the world's electricity all data centers use (as of late 2026).
-- Given one of the **factors in choosing a site**, say in a sentence why it matters.
+- When asked, say in a sentence or two why power does more than distance from users to decide where the largest AI data centers are built.
 - Given one of the **sources of power**, say in a sentence or two why a developer might choose it, and name a drawback.
 - Given one of the **effects of data centers**, say in two or three sentences what is known about it, and whether it's felt mainly nearby, across a region, or worldwide.
-- Given one of the **disagreements over new data centers**, give each side's view in a sentence.
+- When asked, give two reasons that people have for supporting a new data center near them, and two for opposing it.
 
 **Scale, as of late 2026:**
-- the largest sites: just over 1 gigawatt, about the average electricity use of Seattle
-- sites under construction: several are planned to reach around 2 gigawatts by about 2030
+- the largest sites: just over 1 gigawatt for the computers alone; Seattle uses about 1 on average
 - all data centers, used for AI or not: about 1.5% of the world's electricity and 5% of US electricity
 
 **Factors in choosing a site:**
@@ -26,26 +25,21 @@ Data centers are where the computing power behind AI physically sits, and many p
 - permits: how quickly building is allowed
 
 **Sources of power:**
-- the electricity grid: connecting a large site can take years
+- the electricity grid: no plant to build, but connecting a large site can take years
 - gas turbines on site: quicker, but they emit carbon dioxide and air pollutants
 - solar and wind: low emissions, but output varies
 - nuclear: steady, with low emissions, but new plants take many years
 
 **Effects of data centers:**
-- electricity prices: can rise or fall, depending on spare supply and who pays for upgrades
-- water: a small share nationally, but can strain supplies in dry places
+- electricity prices: can rise or fall across a region, depending on spare supply and who pays for upgrades
+- water: a small share of national use, but can strain local supplies, above all in dry places
 - emissions: under 1% of the world's carbon dioxide, and expected to grow
-- noise and air pollution: at some sites, mostly from turbines and generators
-- jobs and taxes: few permanent jobs, but sometimes large tax payments
+- noise and air pollution: for neighbors of some sites, from cooling equipment, generators and gas turbines
+- jobs and taxes: few permanent local jobs for the money invested, but sometimes large tax payments
 
-**Disagreements over new data centers:**
-- electricity bills: opponents expect households to pay for new lines and plants; developers say they'll cover their own costs
-- water: opponents say dry areas can't spare it; supporters say many other industries use more
-- local benefit: supporters point to taxes and investment; opponents to noise, lost land and few jobs
+%% Not covered here: what a data center is ([[Compute]]); governing AI through chips and data centers ([[Compute governance]]); where the chips come from ([[AI chip supply chain]]); spending on data centers ([[Economics of frontier AI]]); elections and party politics over data centers (Politics of AI). %%
 
-%% Not covered here: what a data center is ([[Compute]]); governing AI through chips and data centers ([[Compute governance]]); where the chips come from ([[AI chip supply chain]]); spending on data centers (Economics of frontier AI); elections and party politics over data centers (Politics of AI). %%
-
-%% Why this node, and why these parts: We're including this node because data centers are the part of the AI buildout that people see, and because many claims about their use of water and electricity are wrong in one direction or the other. The scale list has three figures and one comparison, since the point is the order of magnitude, and the difference between a small world share and a large local one. Power comes first among the site factors because it decides most. The effects are given as what is known, and the disagreements are kept to three that turn on something a learner can understand: who pays, what to compare with, and what a place gets in return. Whether to pause construction is left to Politics of AI. Tax breaks are not a site factor here, because research on large tech companies' sites finds that power, land and fiber decide the location. The link with AI safety is one sentence and one question, because Compute governance teaches it. Left out: fiber-optic connections as a site factor, energy per chatbot question (it isn't about data centers as places), cooling technology, chip efficiency, and forecasts beyond 2030, which differ widely. %%
+%% Why this node, and why these parts: We're including this node because data centers are the part of the AI buildout that people see, and because many claims about their use of water and electricity are wrong in one direction or the other. The scale list has two items, since the point is the order of magnitude, and the difference between a small world share and a large local one. Siting is an ability without a list, because power decides most and the other factors (cheap land, quick permits) need no teaching. The effects are given as what is known. The reasons for and against a new site have no list either, because they mostly follow from the effects. Whether to pause construction is left to Politics of AI. The link with AI safety is one sentence, because Compute governance teaches it. Left out: planned site sizes, tax breaks and fiber-optic connections as site factors, energy per chatbot question (it isn't about data centers as places), cooling technology, chip efficiency, and forecasts, which differ widely. %%
 
 ## Self-check
 How well do you know how AI data centers are powered and what effects they have on the places around them?
@@ -59,7 +53,7 @@ How well do you know how AI data centers are powered and what effects they have 
 ## Helpful first
 
 ## Lenses
-Start with parts of an overview by Epoch AI, a research group that tracks AI data centers. It explains why power decides where they're built and where the power comes from. The last part is about whether a data center can be kept hidden. It was published in November 2025, when no site had yet reached a gigawatt.
+Start with parts of an overview by Epoch AI, a research group that tracks AI data centers. It explains why power decides where they're built and where the power comes from. The short last part is about why their location is hard to hide. It was published in November 2025, when no site had yet reached a gigawatt.
 
 - [[../Lenses/Cottier and Edelman - Power, siting and visibility of AI data centers|What you need to know about AI data centers (Epoch AI)]]
 

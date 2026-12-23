@@ -35,12 +35,13 @@ How fast AI develops depends partly on how much money goes into it, and that dep
 **Who uses AI (US, 2026):**
 - more than half of adults, at work or outside it
 - a bit under half of workers, most of all in computing and professional jobs
+- at work, often to find information, write reports, analyze data or write software
 - about a fifth of businesses, more often large ones
 
 **Arguments about whether the spending will pay off:**
 - no: spending is far ahead of revenue, and economic statistics show little gain in productivity
 - no: chips and models soon become outdated, and cheaper models may be good enough
-- yes: revenue is growing very fast, and data centers have to be built before they can earn
+- yes: revenue has grown very fast, and data centers must be built before they can earn
 - yes: AI could do so much valuable work that today's spending will look small
 
 %% Not covered here: how AI companies earn money, and why so few of them lead ([[AI companies]]); building and powering data centers ([[Data centers and energy]]); whether AI's abilities are overhyped ([[AI capabilities skepticism]]); what more advanced AI could do to economic growth ([[AI-driven economic growth]]); money for AI safety ([[Funding for AI safety]]); jobs (AI and jobs, Module 6). %%
@@ -174,7 +175,7 @@ assessment-instructions:: Score out of 100.
 - 50: A difference, any one of: the companies that spend the most now are large and very profitable, while many internet companies had little revenue; AI developers' revenue is already large and has grown very fast; share prices were lower compared with profits than at the peak in 2000; chips go out of date within years, while the cables stayed useful for much longer; the sums are larger; more depends on a few companies.
 
 Don't reward or penalize a view on whether AI is a bubble.
-Facts: OpenAI and Anthropic, which are less profitable than the large technology companies, had operating losses in the third quarter of 2026.
+Facts: OpenAI and Anthropic both had operating losses in the third quarter of 2026. An answer that calls AI companies profitable counts only if it means large technology companies, such as Microsoft or Google.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "In both cases, investors paid for growth that hadn't happened yet. But today's biggest spenders, such as Microsoft and Google, already make large profits from other products."
 
