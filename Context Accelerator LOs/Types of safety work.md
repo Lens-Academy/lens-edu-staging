@@ -43,6 +43,11 @@ How well do you know the different kinds of work that people do to reduce risks 
 ## Requires
 
 ## Helpful first
+- [[Theory of change]]
+- [[AI safety ecosystem]]
+- [[AI governance]]
+- [[Safety research agendas]]
+- [[Endgame strategies]]
 
 ## Lenses
 These four examples show how different the work can be, and how each project is meant to help. Brenton Mayer wrote the post to argue that AI safety work has clear plans for making a difference, so he doesn't go into doubts about the projects. He works at 80,000 Hours, a career-advice group focused mainly on AI risk, which runs the YouTube channel in the second example. As you read, decide which kind of work each example is. Some combine two kinds.
