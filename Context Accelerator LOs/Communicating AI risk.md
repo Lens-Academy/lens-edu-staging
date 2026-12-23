@@ -66,9 +66,9 @@ Why can an explanation that seems clear to you make no sense to someone else? Th
 
 - [[../Lenses/Yudkowsky - Expecting Short Inferential Distances (article only)|Expecting Short Inferential Distances (LessWrong)]]
 
-Next, how it can sound from outside. In 2026, Zhang Yue told friends about a move into AI safety, influenced by effective altruism (EA). Some thought of Sam Bankman-Fried (SBF), an EA donor convicted of fraud. The lens shows that reaction, and a summary of advice that Zhang collected.
+Not everyone who isn't worried is missing a step. Jon Whittle has worked in AI for over 30 years, and thinks that claims of extinction are nonsense. In September 2026 he wrote about why other people make them. The lens shows his own view and the first explanation that he considers. Think about what you'd ask him before you explained anything.
 
-- [[../Lenses/Zhang - How AI safety can sound to outsiders, and explaining it simply|I told my non-EA friends I'm moving into AI safety (The Loose Ends)]]
+- [[../Lenses/Whittle - Why an AI researcher isn't worried about extinction|What's really behind all the AI doom and gloom? (Jon Whittle)]]
 
 Should you say it plainly if you think that AI could kill everyone? Nate Soares, of the Machine Intelligence Research Institute, thinks so and argues for saying it openly. He wrote this in 2025, before his book on the subject came out. Compare how he and Kulveit expect listeners to react, and what each bases this on.
 
