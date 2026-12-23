@@ -103,7 +103,7 @@ options::
 - [x] Lower it a lot, since you'd expect to see a jump if the rumor were true
 - Leave it the same, since finding nothing tells you nothing about a rumor
 - Raise it a little, since a company would want to hide a project like this
-- Lower it only slightly, since you've found no direct proof against the rumor
+- Lower it slightly, since you've found no direct proof against the rumor
 shuffle:: true
 
 #### Question: Open
