@@ -56,9 +56,9 @@ Most writing about these programs is by people who run them or have taken part i
 
 - [[../Lenses/Mironov - From a first course to a research fellowship|Roadmap through AI safety programs: from a first course to a research fellowship (LessWrong)]]
 
-MATS is one of the best-known full-time fellowships. Three of its staff wrote this post in January 2026 for people who were thinking of applying. It also says who might be happier elsewhere. Read four sections: "What the 12-week research phase is like in practice", "How mentorship and research management work", "Who tends to thrive at MATS" and "Who might not find MATS a good fit".
+MATS is one of the best-known full-time fellowships. Three of its staff wrote this post in January 2026 for people who were thinking of applying. Look for what fellows do during the twelve weeks, and who, the authors say, might be happier elsewhere.
 
-- [Applying to MATS: What the Program Is Like, and Who It's For (EA Forum)](https://forum.effectivealtruism.org/posts/qduQMowz9jwWExRDq/applying-to-mats-what-the-program-is-like-and-who-it-s-for)
+- [[../Lenses/Thimmiah - What the MATS fellowship is like and whom it suits|Applying to MATS: What the Program Is Like, and Who It's For (LessWrong)]]
 
 What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. Read "Weeks 1-3: Orient" and the last section, with his advice. Look for what the mentor, the staff and the other fellows each contributed.
 
