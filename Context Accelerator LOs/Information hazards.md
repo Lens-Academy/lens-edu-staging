@@ -84,7 +84,7 @@ Some safety researchers worry that their own findings could help others to build
 
 - [[../Lenses/Soares - Why MIRI stopped publishing most of its research|Nondisclosed-by-default research (Machine Intelligence Research Institute)]]
 
-Beren Millidge argued in 2023 that AI safety researchers kept too many such ideas secret. He has led research at an AI safety company, and is now a cofounder of an AI developer. Look for his test of when to withhold an idea, and for what he says happens to ideas that nobody else gets to see. "Infohazard" is short for information hazard; some people say "exfohazard" when the harm comes from spreading. NeurIPS is a large AI research conference.
+Beren Millidge argued in 2023 that AI safety researchers kept too many such ideas secret. He has led research at an AI safety company, and is now a cofounder of an AI developer. Look for his test of when to withhold an idea, and for what he says happens to ideas that nobody else gets to see. "Infohazard" is short for information hazard; some people call it an "exfohazard" if it does harm by spreading, and keep "infohazard" for what harms the person who learns it. NeurIPS is a large AI research conference.
 
 - [[../Lenses/Millidge - How strong infohazard norms go wrong|Strong infohazard norms lead to predictable failure modes (Beren Millidge)]]
 
