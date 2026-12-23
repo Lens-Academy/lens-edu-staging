@@ -104,17 +104,6 @@ options::
 - Get a license, since the rules cover all AI research
 shuffle:: true
 
-#### Question: Open
-id:: 910bd6e0-c02a-487a-af55-af3ed98096fc
-content:: China requires two kinds of label on AI-generated images and videos: one that people can see, and one hidden in the file that software can read. What can each kind do that the other can't? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: The visible label: anyone who sees the image or video knows at once that AI made it, without special software; it can stop people from being fooled by a deepfake as they look at it.
-- 50: The hidden label, any one of: apps and websites can detect AI-generated content automatically, in large amounts, and add a notice; it can show which company or service made the content; it can remain when the visible label is cropped out or covered; it doesn't spoil the picture.
-
-Facts: China's labeling rules took effect in September 2025. Platforms have to check for the hidden label. Either kind can be removed by someone determined to; an answer that says so is right, but this isn't needed.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The visible label tells people right away that a video is AI-made. The hidden one lets a platform's software find AI content automatically, even if someone has cropped out the visible label."
-
 #### Question: Choice
 id:: 4b9db8ec-a78c-4b5f-8c4f-dce356bc73d9
 content:: In September 2026 a Chinese standards body published version 3.0 of the AI Safety Governance Framework, which describes many risks from AI, including loss of human control. What did this change for AI developers in China at the time?
