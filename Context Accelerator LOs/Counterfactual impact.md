@@ -51,6 +51,8 @@ If someone told you that a job or a grant would make a big difference, how well 
 ## Requires
 
 ## Helpful first
+- [[Theory of change]]
+- [[Expected value]]
 
 ## Lenses
 How much of what a job or a grant achieves is really down to the person who took the job, or the funder who paid? This introduction comes from Probably Good, a nonprofit that gives career advice. Its examples are a soup kitchen and a medical career. Look for the two questions it asks about the person who would have taken your place.
