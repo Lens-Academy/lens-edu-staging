@@ -14,4 +14,4 @@ to:: must also conduct model evaluations and risk assessments and mitigations, t
 #### Article
 source:: [[../articles/artificialintelligenceact-high-level-summary-of-the-ai-act-eu-artificial-intelligence-act]]
 from:: ### General-Purpose AI (GPAI) ^general-purpose-ai-gpai
-to:: (Article 6(1) and Annex I AI Act will come into play on 2 August 2028.
+to:: under Article 6(1) and Annex I AI Act will come into play on 2 August 2028.
