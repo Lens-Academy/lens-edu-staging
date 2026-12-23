@@ -67,7 +67,7 @@ How good is AI at changing people's minds? In studies, very good. The blogger Ka
 
 - [[../Lenses/Tadepalli - AI persuasion in studies and in the real world|Where is all the AI persuasion? (Karthik Tadepalli)]]
 
-An experiment from November 2026 tested this difference directly. Researchers at Columbia and Yale paid people to use a chatbot for everyday questions. For eight weeks, some people's chatbot had a hidden instruction to argue against their view of one policy. Others had a single chat that was openly about the policy. Read the summary at the top of the page, and compare the "1 and 21 percentage points". You can skip the "standard deviations". It's a preprint: other scientists haven't formally reviewed it yet.
+An experiment from November 2026, by researchers at Columbia and Yale, tested this difference. People were paid to use a chatbot for everyday questions. For eight weeks, some people's chatbot had a hidden instruction to argue against their view of one policy. Others had a single chat openly about it. Read the summary at the top of the page, and compare the "1 and 21 percentage points". You can skip the "standard deviations". It's a preprint: other scientists haven't formally reviewed it yet.
 
 - [Eight weeks of stealth AI persuasion has little effect on political views (arXiv, abstract)](https://arxiv.org/abs/2611.36730)
 
