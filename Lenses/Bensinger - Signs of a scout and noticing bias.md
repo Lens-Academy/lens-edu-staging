@@ -1,7 +1,7 @@
 ---
 id: '2947c897-e3c8-4fec-ba57-0fec4e553358'
 title: "Outline of Galef's \"Scout Mindset\": signs of a scout and noticing bias"
-reading_minutes: 5
+reading_minutes: 4
 tutor_minutes: 0
 ---
 %% Created 23 December 2026 for the Context Accelerator node Scout mindset (Nodes 13, lens swap): the notes on chapters 4 and 5 in full and the first point on chapter 14. Leaves out the introduction and the other chapters. %%

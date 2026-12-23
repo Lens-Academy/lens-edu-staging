@@ -54,7 +54,11 @@ The three factors can overlap. In this extract from a 2016 post, Wiblin describe
 
 - [[../Lenses/Wiblin - Counting one fact under several factors|The framework needs to be applied with care (EA Forum)]]
 
-Last, here is the framework used within AI safety. In 2022 Dan Hendrycks, who directs the Center for AI Safety, and a coauthor rated research areas from one dot to three. The lens shows the whole table, and their reasons for three areas. "Transparency" is now usually called interpretability. The ratings are from 2022, so read them as an example, not as a guide to today's field. For each reason, ask whether it's about the factor that it is listed under.
+What else can go wrong? Lizka Vaintrob, who has worked as a researcher at Forethought, finds the framework useful but often doubts the estimates that people make with it. These parts of her 2025 post use improving how institutions make decisions ("IIDM") as an example. A "BOTEC" is a back-of-the-envelope calculation. Look for how a problem can seem more neglected than it is, and for why she'd often trust her own intuition more than the final number.
+
+- [[../Lenses/Vaintrob - How ITN estimates go wrong|How these estimates go wrong (EA Forum)]]
+
+Last, here is an example from AI safety. In 2022 Dan Hendrycks, the executive director of the Center for AI Safety, and a coauthor rated research areas from one dot to three. Hendrycks had already argued in a 2021 paper that many of these areas deserve more research. The lens shows their table, and their reasons for three areas. "Transparency" is now usually called interpretability. The field has changed since, so look at how they reason, not at which areas come out on top. Is each reason really about the factor that it's listed under?
 
 - [[../Lenses/Hendrycks - Rating AI safety problems by importance, neglectedness and tractability|Open problems in AI x-risk: the ratings (LessWrong)]]
 
