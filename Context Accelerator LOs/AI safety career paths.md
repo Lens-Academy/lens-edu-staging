@@ -78,6 +78,7 @@ What is policy work like inside a government? Andy Morgan, who has a degree in p
 Last, what do policy and operations jobs require? Weronika Żurek, a field-builder, put together this overview in spring 2026 from posts and interviews. Few jobs need everything on her list for policy work. Look for the limits set by where people live and which citizenship they have, and for when operations staff need to know the field.
 
 - [[../Lenses/Żurek - What policy and operations jobs need|What policy and operations jobs need (EA Forum)]]
+
 If operations work interests you, read what it was like for Lucie Philippon, a former software engineer, to organize two international events on AI policy. Look for how much of the job needed knowledge of AI safety, and what made it hard.
 
 - Optional: [[../Lenses/Philippon - What an AI policy operations job was like|From software engineer to AI policy operations: the job (LessWrong)]]
