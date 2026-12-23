@@ -29,7 +29,7 @@ You've already met field-building, since this course is an example of it. If you
 
 **Ways field-building can go wrong:**
 - some of the people trained go on to speed up AI progress
-- people give up other work, hoping for AI safety jobs, but don't get one
+- people give up other work, hoping for an AI safety job, but don't get one
 - more newcomers arrive than experienced people can guide, and the quality of work falls
 - newcomers adopt their teachers' views without examining them
 - a bad first impression puts capable people off

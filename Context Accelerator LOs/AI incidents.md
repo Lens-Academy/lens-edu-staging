@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know about some well-known cases since 2023 in which AI systems caused harm, were used to cause harm, or went beyond what they were meant to do, and what went wrong in each. Understand what cases like these tell us about AI risk, and what they don't. Know what people mean by a "warning shot", what affects whether an incident leads to action, and what the preparedness paradox is.
+Know some well-known cases since 2023 in which AI systems caused harm, were used to cause harm, or went beyond what they were meant to do. Know what went wrong in each case. Understand what cases like these tell us about AI risk, and what they don't. Know what people mean by a "warning shot", what affects whether an incident leads to action, and what the preparedness paradox is.
 
-These cases come up often in the news and in debates about AI policy, so it helps to know what happened. Some plans for making AI safe also count on a serious incident to bring about action, and this helps you think about when that might work.
+News reports and debates about AI policy often refer to these cases, so it helps to know what happened. Some plans for making AI safe also count on a serious incident to get people to act. If you know what affects the response to an incident, you can think about when such a plan might work.
 
 **What you'll be able to do:**
 - Given one of the **AI incidents**, say in a sentence or two what happened, and which of the points under **what went wrong** apply.
-- Given a claim about what one of the **AI incidents** shows, such as that the AI wanted to do harm, say whether the incident supports it, and why.
-- When asked, say what a warning shot is, and why some people doubt that a clear one will come while others expect partial ones.
-- Given an incident, real or made up, say how one of the points under **what affects whether an incident leads to action** could change the response to it.
+- Given a claim about what one of the **AI incidents** shows, such as that the AI wanted to do harm, say whether the incident supports the claim, and why.
+- When asked, say what a warning shot is, and why some people doubt that a clear one will come, while others expect smaller failures first.
+- Given an incident, real or made up, say how one of the points under **what affects whether an incident leads to action** could change how people respond to the incident.
 - When asked, explain the preparedness paradox with an example.
 
 **AI incidents (as of December 2026):**

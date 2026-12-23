@@ -10,7 +10,7 @@ Laws about AI risk need support from politicians, and so far a politician's part
 
 **What you'll be able to do:**
 - When asked, say in a few sentences how the main **proposals by US party leaders** differ, and name something that both parties want.
-- Given one of the **divisions within both US parties**, say in two or three sentences what each side wants and why.
+- Given one of the **divisions within both US parties**, say in two or three sentences what the people on each side of it want, and why.
 - Given one of the **issues that draw attention to AI**, say in a sentence or two why it matters to voters or politicians.
 - Given one of the **groups that try to influence US policy**, say in a sentence or two what it asks for and how it tries to get it.
 - When asked, say in two or three sentences who supports and who opposes the 2026 UK bill to ban superintelligence, and why.
@@ -38,7 +38,7 @@ Laws about AI risk need support from politicians, and so far a politician's part
 - catastrophes, such as losing control of AI
 
 **Groups that try to influence US policy:**
-- AI companies: lobby, often for national rules overriding some state laws
+- AI companies: lobby, often for national rules that would override some state laws
 - groups funded by AI investors and executives: campaign for a single national framework
 - groups funded by an AI company and other donors: campaign for stronger safeguards
 - unions, civil liberties and AI safety groups: often oppose overriding state laws
@@ -59,7 +59,9 @@ How well do you know where US political parties and interest groups stand on AI?
 ## Helpful first
 
 ## Lenses
-In the November 2026 elections, Democrats won control of both chambers of Congress, the House of Representatives and the Senate, from January 2027. The president, Donald Trump, is a Republican. The first reading, by two Newsweek reporters, is from just before the elections. They scored every member of Congress on AI, from 1 ("skeptic", who wants more limits) to 5 ("booster", who wants fast progress and few rules). Look for where the parties agree and where they don't. "Smith" is a pollster. Two weeks after the House vote on electricity costs, the bill failed in the Senate: Republicans voted for it, and most Democrats voted against it, saying that it was too weak.
+In the November 2026 elections, Democrats won control of both chambers of Congress, the House of Representatives and the Senate, from January 2027. The president, Donald Trump, is a Republican. 
+
+The first reading is from just before those elections. Two Newsweek reporters scored every member of Congress on AI, from 1 ("skeptic", who wants more limits) to 5 ("booster", who wants fast progress and few rules). Look for where the parties agree and where they don't. "Smith" is a pollster. The bill on electricity costs that the House passed later failed in the Senate: Republicans voted for it, and most Democrats voted against it, saying that it was too weak.
 
 - [[../Lenses/Mills and Rouhandeh - Where the parties agree and split on AI|How AI upended politics and left lawmakers scrambling to pick a side (Newsweek)]]
 
@@ -71,13 +73,13 @@ House Democrats published their framework in December 2026. These parts cover sa
 
 - [[../Lenses/House Democrats - AI Bill of Rights (safety and data centers)|AI Bill of Rights (House Democrats)]]
 
-These parts of a CNBC article from July 2026 explain what the two largest campaign networks on AI want: Leading the Future and Public First. They work through political action committees (PACs), which collect money and spend it on elections. Look for what the two agree on, and what they don't. Alex Bores is a New York state lawmaker who ran for Congress and lost.
+These parts of a CNBC article from July 2026 explain what the two largest campaign networks on AI want: Leading the Future and Public First. They work through political action committees (PACs), which collect money and spend it on elections. Look for what the two networks agree on, and what they don't. Alex Bores is a New York state lawmaker who ran for Congress and lost.
 
 - [[../Lenses/Wilkins - What AI campaign groups want|What AI companies want for the millions they're spending on elections (CNBC)]]
 
-By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about $17 million more. Both networks also include nonprofits, which don't have to report all that they spend. The largest known gifts to Leading the Future are $50 million from the investment firm Andreessen Horowitz and its founders, and $25 million from OpenAI's president and his wife, which OpenAI calls personal. The largest known gift to Public First is $40 million from Anthropic, which says that this money can't be used to influence elections.
+By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about $17 million more. Both networks also include nonprofits, which don't have to report all that they spend.
 
-Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. Look for why supporters want the ban, and why the government and a Conservative lawmaker don't. The debate planned for November was later postponed.
+Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. Look for why supporters want the ban, and why the government and a Conservative lawmaker don't. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. The debate planned for November was later postponed.
 
 - [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]
 
