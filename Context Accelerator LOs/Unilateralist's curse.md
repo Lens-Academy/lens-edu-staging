@@ -91,7 +91,7 @@ assessment-instructions:: Target mental model: When several people or groups cou
 id:: 279cdf7e-b14d-4b48-b304-bda724ba8f6b
 content:: Twenty labs each have a copy of the same AI tool. Releasing it would do more harm than good. Each lab decides for itself, without knowing what the others think, and has a 5% chance of wrongly concluding that a release would do good. About how likely is it that at least one lab releases the tool?
 options::
-- [x] Well over 50%, because there are twenty chances for a mistake
+- [x] Over 60%, because there are twenty chances for a mistake
 - About 5%, because each of the labs is equally careful
 - Well under 5%, because nineteen other labs see the danger
 - 100%, because twenty chances of 5% add up to certainty
