@@ -27,7 +27,7 @@ Export controls are among the few measures in force that limit who can build fro
 - October 2023: tighter US rules that close gaps, such as chips designed to fall just under the limits
 - December 2024: controls extended to high-bandwidth memory and more chipmaking tools
 - January 2025: the AI Diffusion Rule, setting limits on AI chips for most countries and on exporting the weights of the most powerful closed models; set aside in May 2025 before companies had to comply, and formally rescinded in November 2026
-- 2025–2026: the US lets Nvidia sell China some less advanced chips (the H20, then the H200) in return for a share of the revenue, while Beijing pushes its companies toward Chinese {--{"author":"Steven's AI","timestamp":1797990621063}@@chips--}{++{"author":"Steven's AI","timestamp":1797990621063}@@chips; in November 2026 Nvidia stops shipping them++}
+- 2025–2026: the US lets Nvidia sell China some less advanced chips (the H20, then the H200) in return for a share of the revenue, while Beijing pushes its companies toward Chinese chips; in November 2026 Nvidia stops shipping them
 - November 2026: the remote-access rule, requiring licenses for chips in data centers abroad that serve Chinese companies, and for chips sent to countries seen as diversion risks
 
 **Arguments for the controls:**
