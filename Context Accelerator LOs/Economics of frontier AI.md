@@ -12,7 +12,7 @@ How fast AI develops depends partly on how much money goes into it, and that dep
 - When asked, say roughly how spending on AI compares with the revenue it brings in, and where the rest of the money comes from.
 - When asked, explain in two or three sentences how an AI company can earn more from its models than it costs to run them, and still lose money.
 - Given one of the **sources of money**, say in a sentence or two what happens to those who provide it if AI earns less than expected.
-- When asked, say which kinds of workers and businesses use AI most, and what for.
+- When asked, say which kinds of workers use AI most, and what for.
 - Given one of the **arguments about whether the spending will pay off**, explain it in a sentence or two as the people who make it would.
 - When asked, name two ways a crash in AI investment could affect risks from AI, and say why it wouldn't settle whether AI is dangerous.
 
@@ -26,12 +26,6 @@ How fast AI develops depends partly on how much money goes into it, and that dep
 - investors who buy shares in AI companies
 - loans and bonds, often for data centers
 - "circular" deals, in which suppliers invest in companies that buy from them
-
-**Who uses AI (US, 2026):**
-- more than half of adults, at work or outside it
-- a bit under half of workers, most of all in computing and professional jobs
-- at work, often to find information, write reports, analyze data or write software
-- about a fifth of businesses, more often large ones
 
 **Arguments about whether the spending will pay off:**
 - no: spending is far ahead of revenue, and economic statistics show little gain in productivity
