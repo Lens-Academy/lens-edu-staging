@@ -28,7 +28,7 @@ The framework comes from effective altruism, a movement whose stated aim is to f
 
 %% Not covered here: what changes because one particular person does the work ([[Counterfactual impact]]); weighing uncertain outcomes by their probability ([[Expected value]]); what each kind of safety work tries to change ([[Types of safety work]]); how much money goes where ([[Funding for AI safety]]); which skills are in short supply ([[AI safety career paths]]). %%
 
-%% Why this node, and why these parts: "It's important, tractable and neglected" is a standard form of argument in AI safety, for the field as a whole and for areas within it, and "neglected" is often used alone as praise. Learners need the three factors to follow such arguments, and the common mistakes to check them. The factors are given with the other names that readings use (scale, solvability). The mistakes are ones that people who like the framework point out themselves, so the list doesn't take a side on whether the framework is good. Why neglectedness counts, and when neglect is a bad sign, share one ability, because knowing only the first half leads to the most common mistake. Multiplying the factors is left to a reading and two questions, since learners need the idea that strength on one factor can be cancelled out by weakness on another, not the formula. Personal fit is one ability, because the framework compares problems and learners will use it to choose work. Left out: scoring scales, logarithmic returns, the history of the framework, other frameworks, funding and headcount figures, and whether AI risk itself scores well, which other nodes give the material for. %%
+%% Why this node, and why these parts: "It's important, tractable and neglected" is a standard form of argument in AI safety, for the field as a whole and for areas within it, and "neglected" is often used alone as praise. Learners need the three factors to follow such arguments, and the common mistakes to check them. The factors are given with the other names that readings use (scale, solvability). The mistakes are ones that people who like the framework point out themselves, so the list doesn't take a side on whether the framework is good. Why neglectedness counts, and when neglect is a bad sign, share one ability, because knowing only the first half leads to the most common mistake. Treating rough scores as precise is listed but has no question, because Expected value tests the same point. Multiplying the factors is left to a reading and one question, since learners need the idea that strength on one factor can be cancelled out by weakness on another, not the formula. Personal fit is one ability, because the framework compares problems and learners will use it to choose work. Left out: scoring scales, logarithmic returns, the history of the framework, other frameworks, funding and headcount figures, and whether AI risk itself scores well, which other nodes give the material for. %%
 
 ## Self-check
 How well do you know the importance, tractability and neglectedness (ITN) framework?
@@ -46,7 +46,7 @@ There are far more problems than anyone can work on, so how do people compare th
 
 - [[../Lenses/probablygood-the-itn-framework-a-tool-for-prioritizing-global-problems|The ITN framework (Probably Good)]]
 
-Next, look more closely at why each factor counts. Robert Wiblin wrote this guide for 80,000 Hours, a career-advice group with roots in effective altruism. The lens shows how he defines the factors, how the way you define a problem changes the result, and why neglectedness and solvability matter. Don't worry about the formulas: the plain-English list below them is enough.
+Next, look more closely at why each factor counts. Robert Wiblin wrote this guide for 80,000 Hours, a career-advice group focused mainly on AI risk. The lens shows how he defines the factors, how the way you define a problem changes the result, and why neglectedness and solvability matter. Don't worry about the formulas: the plain-English list below them is enough.
 
 - [[../Lenses/Wiblin - Why neglectedness and solvability count|How to compare global problems: the three factors (80,000 Hours)]]
 
@@ -68,7 +68,7 @@ If you wonder whether extra work always adds less as more people join in, read t
 
 The card below shows a funder using the framework.
 
-- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why the foundation he led, now called Coefficient Giving, would make AI risk a priority. The lens shows the opening, which sums up his reasons.
+- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why the foundation he led, now called Coefficient Giving, would make AI risk a priority. He now works at Anthropic, an AI company. The lens shows the opening, which sums up his reasons.
 
 ## Tests
 #### Question: Open

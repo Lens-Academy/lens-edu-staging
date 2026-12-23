@@ -80,16 +80,13 @@ People who test AI models for danger face the question all the time. This July 2
 
 - [[../Lenses/Canadian AI Safety Institute - What evaluators should withhold|What information should AI evaluators share? (Canadian AI Safety Institute)]]
 
-Some safety researchers worry that their own findings could help others to build powerful AI. In 2018 Nate Soares announced that his group, the Machine Intelligence Research Institute (MIRI), would keep most of its research private. Look for why he thinks that it's hard to know which findings are dangerous, and for what he expects the policy to cost. "Deconfusion" is his word for getting clear about basic concepts.
-
-- [[../Lenses/Soares - Why MIRI stopped publishing most of its research|Nondisclosed-by-default research (Machine Intelligence Research Institute)]]
-
-Beren Millidge argued in 2023 that AI safety researchers kept too many such ideas secret. He has led research at an AI safety company, and is now a cofounder of an AI developer. Look for his test of when to withhold an idea, and for what he says happens to ideas that nobody else gets to see. "Infohazard" is short for information hazard; some people call it an "exfohazard" if it does harm by spreading, and keep "infohazard" for what harms the person who learns it. NeurIPS is a large AI research conference.
+Some AI safety researchers keep ideas private because the ideas could help others to build more powerful AI. Beren Millidge argued in 2023 that they did this too often. He has led research at an AI safety company, and is now a cofounder of an AI developer. Look for his test of when to withhold an idea, and for what he says happens to ideas that nobody else gets to see. "Infohazard" is short for information hazard; some people call it an "exfohazard" if it does harm by spreading, and keep "infohazard" for what harms the person who learns it. NeurIPS is a large AI research conference.
 
 - [[../Lenses/Millidge - How strong infohazard norms go wrong|Strong infohazard norms lead to predictable failure modes (Beren Millidge)]]
 
-The card below adds a longer list of things to weigh.
+The cards below add a case for keeping research private, and a longer list of things to weigh.
 
+- Going further: [[../Lenses/Soares - Why MIRI stopped publishing most of its research|Nondisclosed-by-default research (Machine Intelligence Research Institute)]]: in 2018 Nate Soares announced that his AI safety group would keep most of its research private. He explains why it's hard to know in advance which findings could help others to build powerful AI, and what he expects the policy to cost. "Deconfusion" is his word for getting clear about basic concepts.
 - Going further: [[../Lenses/Crootof - Factors to weigh before publishing AI research|Artificial intelligence research needs responsible publication norms (Lawfare)]]: law professor Rebecca Crootof lists factors to weigh before publishing, then discusses two problems: danger used as an excuse for secrecy, and so much caution that useful work stops. The lens shows the middle part of her 2019 article.
 
 ## Tests

@@ -49,7 +49,7 @@ How well do you understand what it means for someone's probability estimates to 
 ## Helpful first
 
 ## Lenses
-If someone says they're 90% sure, how often are they right? Start with these two short extracts by Luke Muehlhauser, written in 2016 for Open Philanthropy (now Coefficient Giving), a funder that relies on such estimates when it makes grants. They explain what calibration is, what most people get wrong and how practice helps. In the second extract, look for what a good forecaster needs besides calibration.
+If someone says they're 90% sure, how often are they right? Start with these two short extracts by Luke Muehlhauser, written in 2016 for Open Philanthropy, now called Coefficient Giving, the largest philanthropic funder of AI safety work. It relies on such estimates when it makes grants. They explain what calibration is, what most people get wrong and how practice helps. In the second extract, look for what a good forecaster needs besides calibration.
 
 - [[../Lenses/Muehlhauser - What calibration is and how to train it|Calibration training (Open Philanthropy)]]
 

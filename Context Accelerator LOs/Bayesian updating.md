@@ -56,11 +56,11 @@ How much should you learn from one dramatic event? The blogger Scott Alexander s
 
 - [[../Lenses/Alexander - How much to learn from a dramatic event|Against Learning From Dramatic Events (Astral Codex Ten)]]
 
-Next, two examples about AI. In the first, Rob Wiblin of 80,000 Hours, a nonprofit that encourages people to work on AI risk, explains why many people came to expect AGI later than they had thought. He recorded it in January 2026; soon afterwards, new models led many to expect it sooner again. Look for what people had expected to see in 2025, and what they saw instead.
+Next, two examples about AI. In the first, Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, explains why many people came to expect AGI later than they had thought. He recorded it in January 2026; soon afterwards, new models led many to expect it sooner again. Look for what people had expected to see in 2025, and what they saw instead.
 
 - [[../Lenses/Wiblin - Why AGI timelines got longer in 2025|What the hell happened with AGI timelines in 2025? (80,000 Hours)]]
 
-The second is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk himself. He now works at Anthropic, which makes the Claude AI models. "Doom" is his word for an existential catastrophe caused by misaligned AI. Look for when he thinks it makes sense to become more worried after trying a new model, and when it doesn't.
+The second is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk himself. He now works at Anthropic, an AI company. "Doom" is his word for an existential catastrophe caused by misaligned AI. Look for when he thinks it makes sense to become more worried after trying a new model, and when it doesn't.
 
 - [[../Lenses/Carlsmith - Predictable updating about AI risk (opening)|Predictable updating about AI risk (LessWrong)]]
 

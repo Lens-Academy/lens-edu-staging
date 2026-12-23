@@ -75,7 +75,7 @@ If an organization is doing well, how much would one more person or one more dol
 
 The cards below apply the idea to grants, warn about how it gets misused, and say more about leverage.
 
-- Going further: [[../Lenses/Gertler - Would grants happen without the grantmaker|Grantmaking for AI safety: what about marginal impact? (80,000 Hours)]]: Aaron Gertler of 80,000 Hours argues that many good projects wouldn't get funded, or not in time, without more grantmakers. It's part of a guide that encourages people to become grantmakers. The two people he quotes work at Coefficient Giving, the main funder of 80,000 Hours.
+- Going further: [[../Lenses/Gertler - Would grants happen without the grantmaker|Grantmaking for AI safety: what about marginal impact? (80,000 Hours)]]: Aaron Gertler of 80,000 Hours argues that many good projects wouldn't get funded, or not in time, without more grantmakers. It's part of a guide that encourages people to become grantmakers. The two people he quotes work at Coefficient Giving, his former employer and the largest donor to 80,000 Hours.
 - Going further: [[../Lenses/Todd - Two misuses of the replaceability argument|"Replaceability" isn't as important as you might think (80,000 Hours)]]: in 2015, Benjamin Todd of 80,000 Hours described two ways in which people misuse an argument that his own organization had made popular. One is about jobs that do harm. The lens shows the first half.
 - Going further: [[../Lenses/probablygood-leverage-why-its-often-best-to-aim-big|Leverage (Probably Good)]]: which kinds of job give you influence over other people's time and money, and why such jobs can also do more harm.
 
