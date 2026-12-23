@@ -29,7 +29,7 @@ People who think about AI risk come from research, government, companies and cam
 - values: what matters, and how much
 - words: what someone means by a term
 
-**Views on steelmanning** (answering the strongest version of an argument that you can think of)**:**
+**Views on steelmanning:**
 - for: it can turn up good ideas in a view that you'd otherwise dismiss
 - for: it keeps you from answering only a weak version of the view
 - against: the stronger version may not be what the person thinks
