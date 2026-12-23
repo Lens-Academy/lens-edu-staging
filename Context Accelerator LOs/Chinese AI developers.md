@@ -23,19 +23,16 @@ Chinese developers come up in most discussions of slowing AI down, chip export c
 - which abilities are tested, since the gap is larger in some
 - which tests are used, and who chooses them
 - which models are compared, such as all Chinese models or only open ones
-- whether the figure comes from tests or from someone's overall judgment
 
 **What shapes the models they build and release:**
 - chips: US rules limit access to advanced ones, and Chinese-made ones are weaker and scarce
 - money: they earn far less from AI than OpenAI and Anthropic, and some now keep new models closed
 - users: publishing weights has won them users and developers around the world
-- purpose: DeepSeek's founder says that sharing AI is part of what it is for
 - Chinese government policy: it encourages open-source AI, but may restrict exports of the most capable models
 
 **How they stand with the two governments:**
 - state investors: investors linked to the state hold minority stakes in most of them
 - Chinese law: public chatbots must pass a security assessment and follow rules on political content
-- the Pentagon's list: it names Alibaba, Baidu and Tencent as tied to China's military, which they reject
 - distillation: US accusations, rejected by China's government, of training on US models' answers without permission
 
 **What is known about safety:**
