@@ -6,7 +6,7 @@ courses:
 ---
 Know why many people worry that AI could make biological attacks easier, what tests and studies had found by December 2026, and why experts still disagree about how much AI adds to the risk. Know the main defenses, from safeguards in AI models to spotting outbreaks early, and the arguments about how much priority this work should get.
 
-Biological risk is one of the main reasons that AI companies give for holding back or restricting their models, and governments are writing rules about it. If you know what the evidence shows and what each defense can do, you can judge such decisions, and see where more work would help.
+Biological risk is one of the main reasons that AI companies give for restricting what their models will do, and governments are writing rules about it. If you know what the evidence shows and what each defense can do, you can judge such decisions, and see where more work would help.
 
 **What you'll be able to do:**
 - When asked, say in general terms why people worry that AI could add to biological risk, and why others doubt that it adds much.

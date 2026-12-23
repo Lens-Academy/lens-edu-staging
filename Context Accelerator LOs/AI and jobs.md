@@ -62,7 +62,7 @@ Start with what has been measured. In this post from October 2026, published by 
 
 - [[../Lenses/Banque de France - Hiring of young people in jobs exposed to AI|Generative AI: the first changes in the labour market are affecting young people (Banque de France)]]
 
-The next study asked employers directly. It was published in December 2026 by the OECD, an organization of mostly richer countries. "Headcount" is the number of people that an organization employs. Studies like these describe averages, so they can't tell you what will happen to your own job.
+The next study asked employers directly. It was published in December 2026 by the OECD, an organization of mostly richer countries. "Headcount" is the number of people that an organization employs. The survey shows what employers say about AI's role, which may differ from the role that it had. And studies like these two describe averages, so they can't tell you what will happen to your own job.
 
 - [[../Lenses/OECD - What employers say about AI and job cuts|The employment impact of AI (OECD)]]
 
