@@ -10,7 +10,7 @@ These cases come up often in the news and in debates about AI policy, so it help
 
 **What you'll be able to do:**
 - Given one of the **AI incidents**, say in a sentence or two what happened, and which of the points under **what went wrong** apply.
-- Given one of the **AI incidents**, say one thing it tells us about AI risk, and one thing it doesn't.
+- Given a claim about what one of the **AI incidents** shows, such as that the AI wanted to do harm, say whether the incident supports it, and why.
 - When asked, say what a warning shot is, and why some people doubt that a clear one will come while others expect partial ones.
 - Given an incident, real or made up, say how one of the points under **what affects whether an incident leads to action** could change the response to it.
 - When asked, explain the preparedness paradox with an example.
