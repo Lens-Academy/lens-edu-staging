@@ -30,22 +30,21 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - safeguards in AI models: refusals, filters and limits on who can use them
 - screening: suppliers of synthetic DNA check orders and customers
 - early warning: watching for unusual outbreaks, for example in wastewater
-- medical preparation: vaccines, treatments and plans that can be ready quickly
+- medical preparation: vaccines, treatments and plans ready in advance
 - protective equipment and cleaner indoor air
-- deterrence: making it likelier that attackers are found and held responsible
+- deterrence: finding out who was responsible for an attack
 
 **Arguments about priority:**
 - for more: a pandemic could kill millions, perhaps before misaligned AI becomes a danger
 - for more: many defenses also help against natural outbreaks and accidents
 - for more: some defenses take years to build, so waiting for proof is risky
 - for less: AI may add little while other obstacles remain
-- for less: a focus on AI may draw effort from defenses that work whatever the cause
-- for less: publicity may draw attention to the danger, and restrictions slow useful research
+- for less: focusing on AI may draw effort from more general defenses
+- for less: publicity may spread dangerous ideas, and restrictions can slow useful research
 
 **Kinds of work:**
-- biosecurity policy, in one country or between countries
-- testing AI models and studying how much they help people
-- building defensive technology, such as detection, vaccines and protective equipment
+- biosecurity policy, national and international
+- building detection tools, vaccines and protective equipment
 - preparing health systems to respond
 
 %% Not covered here: how safeguards in AI models work ([[Preventing misuse]]); how AI models are tested ([[AI evaluations]]); what to publish about dangers ([[Information hazards]]); speeding up defenses ahead of dangers in general ([[Differential technological development]]); AI's benefits for biology and medicine ([[AI in science]]). %%
