@@ -81,9 +81,10 @@ Last, what the two governments say about AI risk. George Chen, a consultant who 
 
 - [[../Lenses/Chen - What the US and China say about AI risk|Trump and Xi at G20: An AI Dialogue Going Nowhere? (George Chen)]]
 
-If you want to see what was agreed in September in an official text, these are the two points on AI in the White House's account. "SI" is the US government's term for AI. China's foreign ministry reported the same talks and channel, but kept the word "AI".
+If you want to see what was agreed in September in the governments' own words, each published an account, and the parts on AI take a minute to read. "SI" stands for "super intelligence", which the US government now uses in place of "artificial intelligence". China's account says "AI".
 
 - Optional: [[../Lenses/The White House - AI in the US account of the September 2026 summit|Fact sheet on President Xi's state visit (The White House)]]
+- Optional: [[../Lenses/China's foreign ministry - AI in the Chinese account of the September 2026 summit|Eight Deliverables and Understandings (China's foreign ministry)]]
 
 The cards go further into China's approach, its chips, and where figures for the gap between models come from.
 
