@@ -10,7 +10,7 @@ Laws about AI risk need support from politicians, and so far a politician's part
 
 **What you'll be able to do:**
 - When asked, say in a few sentences how the main **proposals by US party leaders** differ, and name something that both parties want.
-- Given one of the **divisions within the US parties**, say in two or three sentences what each side wants and why.
+- Given one of the **divisions within both US parties**, say in two or three sentences what each side wants and why.
 - Given one of the **issues that draw attention to AI**, say in a sentence or two why it matters to voters or politicians.
 - Given one of the **groups that try to influence US policy**, say in a sentence or two what it asks for and how it tries to get it.
 - When asked, give an example of how party politics on AI looks outside the US.
