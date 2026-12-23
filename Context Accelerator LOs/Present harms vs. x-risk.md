@@ -4,13 +4,13 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand the disagreement over whether attention to existential risk from AI distracts from harms that AI is already causing, such as discrimination, surveillance and poor conditions for workers. Some people, many of them in AI ethics, say that it does: they find a catastrophe too speculative, put people who are being harmed now first, and want companies held responsible for that harm. Others, many of them in AI safety, say that the danger is serious and has to be prevented before it happens, and that society can deal with both. Know which remedies would help with both concerns, where the two compete, and what the evidence says so far.
+Understand the disagreement over whether attention to existential risk from AI distracts from harms that AI is already causing, such as discrimination, surveillance and poor conditions for workers. Some people, many of them in AI ethics, say that it does: they find a catastrophe too speculative, put people who are being harmed now first, and want companies held responsible for that harm. Others, many of them in AI safety, say that existential risk should come first or needs more attention than it gets: a catastrophe could kill or disempower everyone, couldn't be undone, and has to be prevented before it happens. Many of them add that society can deal with both. Know which remedies would help with both concerns, where the two compete, and what the evidence says so far.
 
 This disagreement comes up when people discuss what AI laws should cover, what to fund, and who should work together. If you know what each side is worried about, you can talk with people on both sides, and tell when a decision really means choosing between the two.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences why some people think that attention to existential risk distracts from present harms, in a way that they would accept.
-- When asked, explain in two or three sentences why others think that existential risk needs attention now, in a way that they would accept.
+- When asked, explain in two or three sentences why others put existential risk first or think that it needs more attention, in a way that they would accept.
 - Given one of the **points of disagreement**, say in a sentence or two what each side thinks.
 - Given one of the **shared remedies**, say how it could help with a present harm and with a possible catastrophe.
 - Given a decision about money, laws or people's time, say whether the two concerns compete in it, and why.
@@ -18,8 +18,8 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 
 **Points of disagreement:**
 - likelihood: whether an AI catastrophe is too speculative to plan for, or likely enough to act on
-- priority: whether to put people being harmed now first, or a harm that could affect everyone
-- attention: whether warnings of catastrophe crowd out present harms, or concern about both can grow
+- priority: whether to put people being harmed now first, or a harm to everyone that couldn't be undone
+- attention: whether warnings of catastrophe crowd out present harms, or both can grow and catastrophes still get too little
 - responsibility: whether such warnings hide companies' responsibility for harm, or strengthen the case for oversight
 
 **Shared remedies:**
@@ -41,7 +41,7 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 
 %% Not covered here: what the AI ethics community is and does ([[AI ethics community]]); the claim that talk of AI risk serves companies ([[AI risk as hype]]); what makes a risk existential ([[Existential risk]]); how likely an AI catastrophe is ([[Probability of AI catastrophe]]). %%
 
-%% Why this node, and why these parts: The disagreement shapes how people in AI ethics and AI safety talk about each other, and learners who come to AI through AI safety may only have heard one account of it. The course is made by people in AI safety, so the view that attention to existential risk is a distraction comes first, and each view is given in terms that its holders would accept. The points of disagreement are one list with both sides in each item, because they're the same disagreement seen from two sides, and because "distraction" is only one part of it: people who disagree about how likely a catastrophe is will also disagree about how much attention it deserves. The shared remedies and the places where the two compete are both there, so that the node suggests neither that the conflict is imaginary nor that it is total. The evidence gets its own list because both sides often state their claim about attention as a fact. It is limited: survey experiments on what people think after reading headlines, and examples from policy and funding in one year, with no comparison to what would have happened otherwise. The last item says so. Left out: the claim that risk talk serves companies (AI risk as hype), the TESCREAL critique and longtermism, which are about where the concern comes from, the idea that present harms could build up into an existential catastrophe (Gradual disempowerment is close), and names of people. %%
+%% Why this node, and why these parts: The disagreement shapes how people in AI ethics and AI safety talk about each other, and learners who come to AI through AI safety may only have heard one account of it. The course is made by people in AI safety, so the view that attention to existential risk is a distraction comes first, and each view is given in terms that its holders would accept. The second view is given as a view about priority, with its own reasons, and not only as the reply that both can be done. The points of disagreement are one list with both sides in each item, because they're the same disagreement seen from two sides, and because "distraction" is only one part of it: people who disagree about how likely a catastrophe is will also disagree about how much attention it deserves. The shared remedies and the places where the two compete are both there, so that the node suggests neither that the conflict is imaginary nor that it is total. The evidence gets its own list because both sides often state their claim about attention as a fact. It is limited: survey experiments on what people think after reading headlines, and examples from policy and funding in one year, with no comparison to what would have happened otherwise. The last item says so. Left out: the claim that risk talk serves companies (AI risk as hype), the TESCREAL critique and longtermism, which are about where the concern comes from, the idea that present harms could build up into an existential catastrophe (Gradual disempowerment is close), and names of people. %%
 
 ## Self-check
 How well do you know the disagreement over whether existential risk from AI distracts from present harms?
@@ -59,13 +59,9 @@ Start with a statement by people who think that attention to existential risk is
 
 - [[../Lenses/Gebru and others - Statement on the AI pause letter|Statement on the "AI pause" letter (Timnit Gebru, Emily M. Bender and others)]]
 
-AlgorithmWatch, an organization that studies how automated systems affect people, gave another reason for this view in September 2025. It says that it takes long-term risks seriously. But it objects to comparing harms by expected value, which means multiplying how bad something would be by how likely it is. Look for why it thinks that this method puts present harms second.
+Next, the view that existential risk needs more attention. This 2026 article is from 80,000 Hours, a nonprofit that gives career advice and puts risks from advanced AI at the top of its list of world problems. The lens shows what it thinks is at stake, how it answers people who say that the real danger is today's AI, and why it thinks that the work can't wait. AGI is AI that can do almost any mental task about as well as people. Look for its reasons to put future risks first, and for what it says about present dangers.
 
-- [[../Lenses/AlgorithmWatch - Attention to AGI and present accountability|Focus attention on accountability for AI (AlgorithmWatch)]]
-
-Next, a reply from the other side. Yoshua Bengio is a well-known AI scientist who works on AI safety, and he signed the pause letter. Here he answers people who asked him to stop talking about catastrophic risks. He doesn't appeal to longtermism. Notice what would have to be true for him to agree with them.
-
-- [[../Lenses/Bengio - Catastrophic risks and present human-rights harms|Reasoning through arguments against taking AI safety seriously (Yoshua Bengio)]]
+- [[../Lenses/Qureshi - Present dangers and the case for prioritizing future AI risks|How AI could create the world's biggest problems (80,000 Hours)]]
 
 Does attention to one concern really reduce attention to the other? Political scientists at the University of Zurich tested part of this question. This is the university's news release about the study. Notice whose attention they measured, and how.
 
@@ -79,8 +75,10 @@ If you haven't read about policies that could suit both sides, see this 2024 art
 
 - Optional: [[../Lenses/Arnold and Toner - Two camps and their common ground|AI Regulation's Champions Can Seize Common Ground (Lawfare)]]
 
-The cards below go further into the evidence and the arguments.
+The cards below go further into the arguments and the evidence.
 
+- Going further: [[../Lenses/AlgorithmWatch - Attention to AGI and present accountability|Focus attention on accountability for AI (AlgorithmWatch)]]: an organization that studies how automated systems affect people says that it takes long-term risks seriously, but objects to ranking harms by multiplying how bad they'd be by how likely they are. From 2025.
+- Going further: [[../Lenses/Bengio - Catastrophic risks and present human-rights harms|Reasoning through arguments against taking AI safety seriously (Yoshua Bengio)]]: a well-known AI scientist who works on AI safety, and who signed the pause letter, answers people who asked him to stop talking about catastrophic risks. From 2024.
 - Going further: [Existential risk narratives about AI do not distract from its immediate harms (PNAS)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12037001/): the Zurich study itself. Read the results for what was asked, and for how the findings differ between its three experiments.
 - Going further: [[../Lenses/Swoboda and others - The distraction argument|Examining Popular Arguments Against AI Existential Risk: the Distraction Argument (arXiv)]]: seven academics, one of them also at the Future of Life Institute, which published the pause letter, write out the argument in steps and judge each one.
 
@@ -88,9 +86,9 @@ The cards below go further into the evidence and the arguments.
 #### Question: Open
 id:: 5485fe55-1c2c-4f62-9f5b-f02723c99426
 level:: basic
-content:: Some people say that attention to existential risk from AI is a distraction. What do they mean, and why do others disagree?
-example-answer:: They mean that warnings about a possible future catastrophe take attention, money and political effort away from harms that AI is already causing, such as discrimination and surveillance. Others say that a catastrophe could affect everyone and has to be prevented before it happens, and that caring about it doesn't stop people from dealing with present harms.
-assessment-instructions:: Target mental model: People who call it a distraction think that attention to a possible AI catastrophe, which many of them find too speculative, takes attention, money or political effort from harms that AI is causing now, or hides who is responsible for them. People who disagree think that the risk is serious enough to need work now, because the harm would be very large or impossible to undo, or that attention to one concern doesn't have to reduce attention to the other. A correct answer gives one reason for each side, in any words. Don't reward or penalize a view on who is right.
+content:: Some people say that attention to existential risk from AI is a distraction. What do they mean? And why do others think that this risk should come first, or needs more attention?
+example-answer:: They mean that warnings about a possible future catastrophe take attention, money and political effort away from harms that AI is already causing, such as discrimination and surveillance. Others say that a catastrophe could kill or disempower everyone and couldn't be undone, so it has to be prevented before it happens, and that too few people work on this.
+assessment-instructions:: Target mental model: People who call it a distraction think that attention to a possible AI catastrophe, which many of them find too speculative, takes attention, money or political effort from harms that AI is causing now, or hides who is responsible for them. People who put existential risk first, or want more attention for it, think that it's likely enough to act on, and that the harm could affect everyone and be impossible to undo, has to be prevented before it happens, may come soon because AI is advancing fast, or is worked on by too few people. Many of them also think that attention to one concern doesn't have to reduce attention to the other. A correct answer gives one reason for each side, in any words. For the second side, an answer that says only that both concerns can be dealt with isn't enough, because it doesn't say why existential risk matters. Don't reward or penalize a view on who is right.
 
 #### Question: Choice
 id:: 2a048665-549b-4492-bf00-388213410ed7
