@@ -6,13 +6,13 @@ courses:
 ---
 Know what AI safety activism is: organized efforts to get governments and AI companies to act on risks from advanced AI, for example through protests, petitions, lobbying and lawsuits. Know what the best-known groups ask for and how their methods differ. Understand what research on other movements suggests about which methods work, and the main ways that activism could backfire.
 
-Protests about AI risk have grown, and people who worry about AI disagree about whether they help. Knowing the groups, their demands and the research helps you follow that discussion, and decide what you think of a particular campaign.
+Protests about AI risk have grown, and people who worry about AI disagree about whether protests help. It's easier to follow that discussion, and to decide what you think of a particular campaign, when you know the groups, their demands and the research.
 
 **What you'll be able to do:**
 - Given one of the **kinds of action**, say in a sentence or two how it's meant to get governments or AI companies to act.
 - Given one of the **main groups**, say in a sentence or two what it asks for and how it campaigns.
 - When asked, say how campaigning from outside differs from working inside companies or governments.
-- Given one of the **findings from other movements**, say in a sentence or two whether you'd expect it to hold for AI safety too, and why.
+- Given one of the **findings from other movements**, say in a sentence or two whether you'd expect it to be true of AI safety activism too, and why.
 - Given one of the **main risks**, say in a sentence or two how activism could lead to it.
 
 **Kinds of action:**
@@ -24,7 +24,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 - media work, such as interviews and videos
 
 **Main groups (December 2026):**
-- PauseAI: volunteers in many countries who want a global pause on frontier AI; lawful protests and lobbying
+- PauseAI: volunteers in many countries who want a global pause on frontier AI; uses lawful protests and lobbying
 - ControlAI: a nonprofit that lobbies and campaigns for a ban on superintelligence
 - Stop AI: wants a permanent global ban on frontier AI development; uses civil disobedience
 - Stop the AI Race: organizes marches for an international treaty to limit advanced AI
@@ -39,7 +39,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 - backlash: people who dislike the tactics turn against the cause
 - polarization: AI safety becomes tied to one political side
 - lost credibility: exaggerated warnings make later ones easier to dismiss
-- harm to insiders: officials or companies stop listening to quieter groups too
+- harm to quieter groups: officials or companies stop listening to them too
 
 %% Not covered here: the arguments for and against pausing ([[Pause debate]]); what the public thinks about AI ([[Public opinion on AI]]); how to explain AI risk well (Communicating AI risk). %%
 
@@ -47,7 +47,7 @@ Protests about AI risk have grown, and people who worry about AI disagree about 
 
 ## Self-check
 How well do you know what AI safety activists do, and what could make their work succeed or backfire?
-- I could compare the main groups and their methods, and discuss what research on other movements does and doesn't tell us about them. → mastered
+- I could compare the main groups and their methods, and discuss what research on other movements does and doesn't tell us about AI safety activism. → mastered
 - I know what some of the groups want, but not much about the research or the risks. → check
 - I've seen protests or campaigns about AI in the news, but I couldn't say who was behind them or what they wanted. → prime
 - It's new to me. → learn

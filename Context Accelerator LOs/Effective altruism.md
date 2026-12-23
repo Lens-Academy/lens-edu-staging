@@ -6,7 +6,7 @@ courses:
 ---
 Know what effective altruism (EA) is: a movement whose stated aim is to use evidence and reasoning to find the ways of doing the most good. Know which causes its members and donors focus on, how AI risk became one of them, and how the movement is connected to AI safety through money, organizations and people. Know what the main controversies about it are.
 
-EA often comes up in discussions of AI risk, because many people and organizations in AI safety have ties to it, and because it's part of the political argument about AI. Knowing the basics helps you follow what people mean when they mention it, and see where the movement and the field overlap and where they don't.
+Discussions of AI risk often mention EA, because many people and organizations in AI safety have ties to it, and because it's part of the political argument about AI. If you know the basics, you can follow what people mean when they mention EA, and see where the movement and the field overlap and where they don't.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what effective altruism is, and how its members say they choose causes.
@@ -28,7 +28,7 @@ EA often comes up in discussions of AI risk, because many people and organizatio
 **Main controversies about EA:**
 - the 2022 collapse of FTX, a cryptocurrency exchange whose founder, a major EA donor, was convicted of fraud
 - the 2023 firing of Sam Altman by OpenAI's board, some of whose members had ties to EA
-- influence on AI policy: whether funders with ties to EA have too much of it
+- whether funders with ties to EA have too much influence on AI policy
 
 %% Not covered here: how AI safety is funded in detail ([[Funding for AI safety]]); the community around LessWrong ([[Rationalist community]]); whether attention to AI catastrophes distracts from present harms ([[Present harms vs. x-risk]]) or holds back progress ([[Accelerationism]]); the moral view that the long-term future is a key priority ([[Longtermism]]). %%
 
@@ -36,7 +36,7 @@ EA often comes up in discussions of AI risk, because many people and organizatio
 
 ## Self-check
 How well do you know what effective altruism is and how it's connected to AI safety?
-- I could tell someone new to it what it is, how AI risk became one of its causes, how it's connected to AI safety and what the main controversies are. → mastered
+- I could explain to someone new what the movement is, how AI risk became one of its causes, how it's connected to AI safety and what the main controversies are. → mastered
 - I know the basic idea and that it's connected to AI safety, but not much about how, or about the controversies. → check
 - I've come across the name, but I couldn't say what the movement is about. → prime
 - It's new to me. → learn
@@ -50,7 +50,7 @@ Start with this short explainer from January 2023 by Jacob Bauer, who teaches ph
 
 - [[../Lenses/Bauer - What effective altruism is and how it chooses causes|What's effective altruism? A philosopher explains (The Conversation)]]
 
-How did AI become one of the causes? These parts of a Fortune article from September 2026 answer that first. Then they go into the movement's connections with AI safety, AI companies and AI policy, and the arguments about them. The people quoted include US officials who criticize the movement, two academics, and two people from AI safety organizations, one of whom is part of the movement. Open Philanthropy is now called Coefficient Giving.
+How did AI become one of the causes? These parts of a Fortune article from September 2026 answer that first, and then cover the movement's connections with AI safety, AI companies and AI policy, and the arguments about those connections. The people quoted include US officials who criticize the movement, two academics, and two people from AI safety organizations, one of whom is part of the movement. Open Philanthropy is now called Coefficient Giving.
 
 - [[../Lenses/Nolan - Effective altruism, AI safety and AI policy|How "Effective Altruism" went from fringe philosophy to Trump's AI villain (Fortune)]]
 
@@ -70,7 +70,7 @@ If you don't know the story of Sam Altman's firing, read these parts of a column
 
 - Optional: [[../Lenses/Newton - The firing of Sam Altman and who sat on the board|OpenAI's alignment problem (Platformer)]]
 
-If you'd like to hear from someone else in AI safety about identifying with the movement, this is a short post by Neel Nanda, a researcher at Google DeepMind who considers himself an effective altruist.
+If you'd like to hear from someone else in AI safety about identifying with the movement, read this short post by Neel Nanda, a researcher at Google DeepMind who considers himself an effective altruist.
 
 - Optional: [[../Lenses/Nanda - On identifying as an effective altruist|On identifying as an effective altruist (Neel Nanda)]]
 

@@ -6,23 +6,23 @@ courses:
 ---
 Know how AI safety grew from a concern that few people shared into a research field and a political issue. Know the main events, from the first worries in the 1950s to the debates of 2026, and why each one mattered. Understand why some people who worried about AI founded companies to build it, and how the field's methods and members have changed.
 
-Much of what you'll read about AI safety refers back to earlier books, arguments and splits. Knowing the outline helps you see where an idea or an organization comes from, and whether an argument was written with today's AI in mind.
+Much of what you'll read about AI safety refers back to earlier books, arguments and splits within the field. If you know the outline of its history, you can see where an idea or an organization comes from, and whether an argument was written with today's AI in mind.
 
 **What you'll be able to do:**
 - When asked, tell the history of AI safety in four or five sentences.
 - Given one of the **main events**, say in a sentence or two what happened and why it mattered for the field.
-- Given one of the **changes in the field**, say what it was like before, what it's like now, and one thing that helped to cause the change.
+- Given one of the **changes in the field**, say how things were before, how they are now, and one thing that helped to cause the change.
 - When asked, say in two or three sentences why some people who worried about AI founded companies to build it, and why others with the same worry objected.
-- Given an argument about AI risk and roughly when it was written, say how the AI of that time may have shaped it.
+- Given an argument about AI risk and roughly when it was written, say how the AI of that time may have shaped the argument.
 
 **Main events:**
 - 1951–1965: Alan Turing, Norbert Wiener and I. J. Good write that machines could escape human control
-- 2000 and 2005: Eliezer Yudkowsky co-founds what is now MIRI; Nick Bostrom founds the Future of Humanity Institute
-- 2010: DeepMind is founded; its founders later speak of both great benefits and serious risks
+- 2000 and 2005: Eliezer Yudkowsky co-founds what is now MIRI, then Nick Bostrom founds the Future of Humanity Institute
+- 2010: DeepMind is founded; its founders later say that AI could bring great benefits and serious risks
 - 2014: Bostrom's book *Superintelligence* brings arguments about AI risk to a wider audience
 - January 2015: many AI researchers sign an open letter on keeping AI beneficial
 - December 2015: OpenAI is founded as a nonprofit; its stated aim is to advance AI for humanity's benefit
-- 2016: the paper "Concrete Problems in AI Safety" describes practical problems in machine learning
+- 2016: the paper "Concrete Problems in AI Safety" describes practical safety problems in machine learning
 - 2021: former OpenAI staff found Anthropic; its stated aim is more capable, reliable and steerable AI
 - May 2023: leading AI scientists and company heads sign a statement on extinction risk
 - November 2023: first global AI safety summit; first government AI safety institutes announced
@@ -50,27 +50,27 @@ How well do you know how the field of AI safety came about?
 ## Helpful first
 
 ## Lenses
-Start with the early history, up to about 2014, in parts of a 2023 book chapter by John Burden, Sam Clarke and Jess Whittlestone, who study risks from AI. Look for what the first writers had to go on, and how the aim of Yudkowsky's institute changed.
+Start with the early history, up to about 2014, in parts of a 2023 book chapter by John Burden, Sam Clarke and Jess Whittlestone, who study risks from AI. Look for what the first writers based their worries on, and how the aim of Eliezer Yudkowsky's institute (now MIRI) changed.
 
 - [[../Lenses/Burden - Early history of AI existential safety|A history of AI existential safety: from the first warnings to the 2010s]]
 
-Next, why did some people who worried about AI start companies to build it, and why did others object? Scott Alexander, a blogger who worries about risks from AI himself, wrote this in August 2022, before ChatGPT. It includes his guesses about the founders' motives and his doubts about the companies. Look for the reasons on each side, and for what he means by a race. "Capabilities" is work on making AI more powerful.
+Next, why did some people who worried about AI start companies to build it, and why did others object? Scott Alexander, a blogger who also worries about AI, wrote this in August 2022, before ChatGPT. It includes his guesses about the founders' motives and his doubts about the companies. Look for the reasons on each side, and what he means by a race. "Capabilities" means work on making AI more powerful.
 
 - [[../Lenses/Alexander - Why people worried about AI founded AI companies|Why Not Slow AI Progress? (Astral Codex Ten)]]
 
-Meanwhile, how did other AI researchers see the subject? David Krueger, an AI professor who has long worried about extinction, describes what he saw from 2016 to the early 2020s. "Yoshua" is Yoshua Bengio, a pioneer of deep learning. Look for what made other researchers take up alignment.
+Meanwhile, how did other AI researchers see the subject? David Krueger, an AI professor who has long worried that AI could cause human extinction, describes what he saw from 2016 to the early 2020s. "Yoshua" is Yoshua Bengio, a pioneer of deep learning. Look for what made other researchers start working on alignment.
 
 - [[../Lenses/Krueger - How machine learning researchers came to work on AI safety|Diary of a "Doomer" (LessWrong)]]
 
-Last, a Washington Post article from September 2026 compares a private conference in 2015 with the public debate now. It quotes people who take extinction scenarios seriously and people who doubt that they are useful.
+Last, a Washington Post article from September 2026 compares a private conference in 2015 with the public debate now. It quotes people who take extinction scenarios seriously and people who doubt that such scenarios are useful. Look for how the debate has changed since 2015.
 
 - [[../Lenses/Tiku - How extinction scenarios reached the public debate|Is this how the world ends? (The Washington Post)]]
 
-If you'd like the story of how the three companies were founded, and who was involved, read these parts of a 2023 New York Times report. It uses "effective altruists" loosely, for several overlapping groups. It also links Anthropic's founding to OpenAI's deal with Microsoft; Anthropic's CEO, Dario Amodei, has since said that the deal wasn't the reason.
+If you'd like the story of how DeepMind, OpenAI and Anthropic were founded, and who was involved, read these parts of a 2023 New York Times report. It uses "effective altruists" loosely, for several overlapping groups. It also links Anthropic's founding to OpenAI's deal with Microsoft. Anthropic's CEO, Dario Amodei, has since said that the deal wasn't the reason.
 
 - Optional: [[../Lenses/Metz - How DeepMind, OpenAI and Anthropic were founded|Ego, fear and money (The New York Times)]]
 
-If you don't remember how AI risk got into the news in 2023, watch these minutes of a video by Robert Miles, who makes videos about AI safety and welcomed the attention. The "Overton window" is the range of views that people can voice without being dismissed.
+If you don't remember how AI risk got into the news in 2023, watch these excerpts from a video by Robert Miles, who makes videos about AI safety and welcomed the attention it got. The "Overton window" is the range of views that people can voice without being dismissed.
 
 - Optional: [[../Lenses/Miles - How AI safety went mainstream in 2023 (video excerpts)|AI Ruined My Year (Robert Miles)]]
 

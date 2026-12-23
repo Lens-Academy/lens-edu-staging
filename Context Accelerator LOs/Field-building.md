@@ -4,13 +4,13 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what field-building is: work to increase the number and the skills of people working on AI safety, for example through courses, fellowships, groups and career advice. Know how the people who do it expect it to reduce risk from AI, which kinds of people AI safety organizations said they were short of in 2025 and 2026, and how field-building can go wrong. Understand the choice between reaching many people and selecting a few.
+Know what field-building is: work to get more people working on AI safety and to build their skills, for example through courses, fellowships, groups and career advice. Know how field-builders expect this to reduce risk from AI, and how it can go wrong. Know which kinds of people AI safety organizations said they were short of in 2025 and 2026. Understand the choice between reaching many people and selecting a few.
 
-You've already met field-building, since this course is an example of it. Knowing how it's meant to work helps you judge calls to join the field, and understand how programs can turn away most applicants while organizations struggle to hire.
+You've already met field-building, since this course is an example of it. If you know how it's meant to work, you can better judge calls to join the field, and see how programs can turn away most applicants while organizations struggle to hire.
 
 **What you'll be able to do:**
 - When asked, say how helping others to work on AI safety could achieve more than doing such work yourself, and when it would achieve less.
-- Given one of the **kinds of people in short supply**, say in a sentence or two why they're hard to find, or what is held up without them.
+- Given one of the **kinds of people in short supply**, say in a sentence or two why they're hard to find, or what work is held up without them.
 - When asked, say in two or three sentences how the field can turn away many applicants and still be short of people.
 - When asked, give a reason for a program to reach many people and a reason to select a few.
 - Given one of the **ways field-building can go wrong**, say in a sentence or two how it could happen.
@@ -24,14 +24,14 @@ You've already met field-building, since this course is an example of it. Knowin
 - grantmakers, who choose which projects to fund
 
 **Reaching many or selecting a few:**
-- reaching many: can find people whom a selection would miss, and costs less per person
+- reaching many: can find people whom a selective program would miss, and costs less per person
 - selecting a few: gives each person more of a mentor's time, and mentors are scarce
 
 **Ways field-building can go wrong:**
 - some of the people trained go on to speed up AI progress
-- people give up other work for AI safety jobs that they don't get
+- people give up other work, hoping for AI safety jobs, but don't get one
 - more newcomers arrive than experienced people can guide, and the quality of work falls
-- newcomers take over their teachers' views without examining them
+- newcomers adopt their teachers' views without examining them
 - a bad first impression puts capable people off
 
 %% Not covered here: what field-builders do from day to day, and how field-building compares with other kinds of work ([[Types of safety work]]); who pays for it ([[Funding for AI safety]]); which programs exist and how to get into the field (Fellowships and programs, Getting into the field, Module 6); how to explain AI risk to others (Communicating AI risk, Module 6); safety work that speeds up AI progress (Capabilities externalities, Module 6). %%
@@ -58,22 +58,22 @@ Next, the argument for this kind of work, by Aaron Gertler of 80,000 Hours, a ca
 
 - [[../Lenses/Gertler - Why field-building could reduce risk|AI safety fieldbuilding: the case for it (80,000 Hours)]]
 
-Which people is the field short of? Weronika Żurek, a field-builder, collected what had been published about this up to spring 2026, much of it interviews and posts by a few organizations. The lens shows her summary, and paragraphs on what selective programs may miss and on two of the shortages. By her count, many research fellowships accept fewer than 3% of applicants. "Pipelines" are the programs that lead people into the field. "Operations" is the work of running an organization.
+Which people is the field short of? Weronika Żurek, a field-builder, collected what had been published about this up to spring 2026, much of it interviews and posts by a few organizations. Look for whom selective programs may miss, and for why two kinds of people are scarce. By her count, many research fellowships accept fewer than 3% of applicants. "Pipelines" are the programs that lead people into the field, and "operations" is the work of running an organization.
 
 - [[../Lenses/Żurek - Which people AI safety is short of|Talent Constraints in AI Safety: What We Know and What We Don't (EA Forum)]]
 
-Haoxing Du has worked at two AI safety research groups, and writes about the people who apply. This post from October 2026, written in frustration, objects to calls for people to drop everything and move into AI safety. Look for whom such calls could harm, and how they could hold back the field itself, according to Du. "Talent-constrained" means held back by a lack of skilled people.
+Haoxing Du, who has worked at two AI safety research groups, wrote the next post in frustration in October 2026. It objects to calls for people to drop everything and move into AI safety. Look for whom such calls could harm, according to Du, and how they could hold back the field itself. "Talent-constrained" means held back by a lack of skilled people.
 
 - [[../Lenses/Du - Stop telling people to pivot to AI safety|Stop telling people to pivot to AI safety, I beg you (LessWrong)]]
 
-Last, how can anyone tell what a program has achieved? Laura Thomas-Walters, an expert in evaluating programs who is new to AI safety, looked in 2026 at what 17 AI safety programs publish about their results. Look for why the share of graduates who now work in AI safety doesn't show how much a program changed. One sentence uses research terms: it says that a program may be measuring whom it picked, not what it did for them. A "comparison group" is a similar group of people who didn't take part.
+Last, how can anyone tell what a program has achieved? Laura Thomas-Walters, an expert in evaluating programs who is new to AI safety, looked in 2026 at what 17 AI safety programs publish about their results. Look for why the share of graduates who now work in AI safety doesn't show how much difference a program made: it may reflect whom the program picked, not what it did for them. A "comparison group" is a similar group of people who didn't take part.
 
 - [[../Lenses/Thomas-Walters - Do AI safety talent programs work|Do AI safety talent programmes work? (EA Forum)]]
 
-The cards below add the interviews behind one of the shortages, a course founder's answers to people who doubted it, a view of what newcomers run into after a course, and survey results.
+The cards below add the interviews behind one of the shortages, a course founder's answers to people who doubted the course, a view of what newcomers run into after a course, and survey results.
 
 - Going further: [[../Lenses/Teichman - Why AI safety organizations hire so selectively|AI Safety Talent Needs in 2026 (EA Forum)]]: findings from 23 interviews with people who hire for or fund AI safety work, held in late 2025 by MATS, which runs a research fellowship. The lens shows why organizations hire so selectively, and which skills they found missing.
-- Going further: [[../Lenses/Bernardi - Doubts about an AI safety course, and measuring its effect|How Educational Courses Help Build Fields (Jamie Bernardi)]]: a co-founder of BlueDot looks back in 2024 on its course AI Safety Fundamentals ("AISF"). The lens shows two objections that people raised, one of them that it could speed up AI, and his answers.
+- Going further: [[../Lenses/Bernardi - Doubts about an AI safety course, and measuring its effect|How Educational Courses Help Build Fields (Jamie Bernardi)]]: a co-founder of BlueDot looks back in 2024 on its course AI Safety Fundamentals ("AISF"). The lens shows two objections that people raised, one of them that the course could speed up AI, and his answers.
 - Going further: [[../Lenses/Hallgren - What field-builders should know first|Now What? Why Field Builders Need More Skin In The Game (LessWrong)]]: Jonas Hallgren argues, in September 2026, that field-builders should first have done research in the field themselves. The lens shows the first half.
 - Going further: [[../Lenses/Bergal - How people came to work on AI safety|The case for AI safety capacity-building work (EA Forum)]]: a 2023 survey and personal stories about what led people to work on AI safety. The author works at Coefficient Giving, which funds many field-building groups, and says that the survey results may be skewed.
 

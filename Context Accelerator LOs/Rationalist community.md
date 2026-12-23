@@ -6,7 +6,7 @@ courses:
 ---
 Know what the rationalist community is: a loose community, centered on the online forum LessWrong, whose stated aim is to think more clearly and make better decisions. Know how it's connected to AI safety, which of its habits you're likely to meet there, and how it differs from effective altruism.
 
-Some of the terms, arguments and ways of writing used in AI safety come from this community, though many people in the field aren't part of it. Knowing the background makes posts and conversations in the field easier to follow.
+Some of the terms, arguments and ways of writing used in AI safety come from this community, though many people in the field aren't part of it. With this background, posts and conversations in the field are easier to follow.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what the rationalist community is.
@@ -16,22 +16,22 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 
 **Connections with AI safety:**
 - ideas: LessWrong's founder, Eliezer Yudkowsky, wrote some of the early arguments about AI risk
-- organizations: he co-founded the Machine Intelligence Research Institute (MIRI), one of the first AI safety organizations
+- organizations: Yudkowsky co-founded the Machine Intelligence Research Institute (MIRI), one of the first AI safety organizations
 - people: some AI safety researchers found the field through the community
 - forums: much AI safety work is posted on LessWrong and the linked Alignment Forum
 
 **Common habits:**
 - stating beliefs as probabilities, and sometimes betting on them
 - giving an "epistemic status": how sure the writer is, and why
-- steelmanning: looking for the strongest version of a view they disagree with
+- steelmanning: looking for the strongest version of a view you disagree with
 - praising people who say openly that they were wrong
-- asking for things and disagreeing directly
+- being direct when asking for something or disagreeing
 - arguing in long public posts and comment threads
 - using shared terms, such as "updating": changing how likely you think something is
 
 **Compared with effective altruism:**
-- stated aim: thinking and deciding well, where effective altruism's is doing the most good
-- activities: mostly writing, discussion and meetups, where effective altruism also directs donations and careers
+- stated aim: thinking and deciding well, while effective altruism's aim is doing the most good
+- activities: mostly writing, discussion and meetups, while effective altruism also guides donations and careers
 - overlap: rationalists influenced effective altruism early on, and some people belong to both
 
 %% Not covered here: the forums as sources ([[Keeping up with the field]]); effective altruism itself ([[Effective altruism]]); how the field of AI safety developed ([[History of AI safety]]). %%
@@ -40,7 +40,7 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 
 ## Self-check
 How well do you know what the rationalist community is and how it's connected to AI safety?
-- I could tell someone new to it what it is, how it's connected to AI safety, which habits it's known for and how it differs from effective altruism. → mastered
+- I could tell a newcomer what the community is, how it's connected to AI safety, which habits it's known for and how it differs from effective altruism. → mastered
 - I know roughly what it is and that it's connected to AI safety, but not much about its habits or how it differs from effective altruism. → check
 - I've heard of LessWrong or of "rationalists", but I couldn't say what the community is about. → prime
 - It's new to me. → learn
@@ -50,7 +50,7 @@ How well do you know what the rationalist community is and how it's connected to
 ## Helpful first
 
 ## Lenses
-This short guide describes the community, and effective altruism next to it. Sam Bowman, an AI researcher, wrote it in 2022 for people new to AI safety. It dates from before the collapse of the cryptocurrency exchange FTX, and lists FTX's founder, Sam Bankman-Fried, among effective altruism's influential people. Compare what each group is for, and how each is connected to AI safety.
+This short guide describes both the rationalist community and effective altruism. Sam Bowman, an AI researcher, wrote it in 2022 for people new to AI safety. It dates from before the collapse of the cryptocurrency exchange FTX, and lists FTX's founder, Sam Bankman-Fried, among effective altruism's influential people. Compare what each group is for, and how each is connected to AI safety.
 
 - [[../Lenses/Bowman - The rationalist community and effective altruism|AI safety and neighboring communities: the rationalists and effective altruism (LessWrong)]]
 

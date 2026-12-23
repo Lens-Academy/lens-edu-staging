@@ -17,7 +17,7 @@ People often mention these events when they discuss how fast AI is moving and wh
 **Milestones:**
 - 1997, Deep Blue: IBM's chess computer beats world champion Garry Kasparov in a match
 - 2012, AlexNet: a neural network wins an image-recognition contest by a wide margin
-- 2016–17, AlphaGo and AlphaZero: DeepMind's programs beat a top Go player, then learn several games through self-play
+- 2016–17, AlphaGo and AlphaZero: DeepMind's AlphaGo beats a top Go player; AlphaZero learns several games by playing against itself
 - 2017, the transformer: Google researchers publish the network design that most language models now use
 - 2020, GPT-3: a language model does many tasks after seeing a few examples in its prompt
 - 2020, AlphaFold 2: a DeepMind system predicts many proteins' shapes about as accurately as lab experiments
@@ -39,7 +39,7 @@ People often mention these events when they discuss how fast AI is moving and wh
 
 ## Self-check
 How well do you know the main milestones in AI since the 1990s?
-- I could tell the story from Deep Blue to this year, and say what each milestone showed and what people read into it wrongly. → mastered
+- I could tell the story from Deep Blue to this year, and say what each milestone showed and what people wrongly read into it. → mastered
 - I know most of the big events, but I couldn't always say why each one mattered. → check
 - I know a few names, such as ChatGPT, but not how they fit together. → prime
 - I haven't followed the history of AI. → learn
@@ -49,7 +49,7 @@ How well do you know the main milestones in AI since the 1990s?
 ## Helpful first
 
 ## Lenses
-Start with the games. This 2018 article by the science journalist Joshua Sokol goes from Deep Blue to AlphaZero. Notice how each program came to play well, and how games differ from most real situations. A "deep net" is a neural network, a kind of AI system that learns from examples or practice.
+Start with the programs that play games. This 2018 article by the science journalist Joshua Sokol goes from Deep Blue to AlphaZero. Notice how each program came to play well, and how games differ from most real situations. A "deep net" is a neural network, a kind of AI system that learns from examples or practice.
 
 - [[../Lenses/Sokol - From Deep Blue to AlphaZero|Why Artificial Intelligence Like AlphaZero Has Trouble With the Real World (Quanta Magazine)]]
 
@@ -57,11 +57,11 @@ If you'd like to see how early chess programs and Deep Blue chose their moves, w
 
 - Optional: [[../Lenses/Crash Course - From early chess programs to Deep Blue (video only)|The History of AI Explained: up to Deep Blue (Crash Course)]]
 
-Next, the technology journalist Timothy B. Lee tells how AlexNet came about, and why it worked in 2012 and not earlier. ImageNet is a large collection of labeled photos.
+Next, the technology journalist Timothy B. Lee explains how AlexNet came about, and why it worked in 2012 and not earlier. ImageNet is a large collection of labeled photos.
 
 - [[../Lenses/Lee - AlexNet and its lessons|Why the deep learning boom caught almost everyone by surprise (Understanding AI)]]
 
-If AlphaFold is new to you, these parts of the Nobel Prize's own account explain the problem it worked on and how its results were tested.
+If AlphaFold is new to you, these parts of the Nobel Prize's own account explain the problem it was built to solve and how its results were tested.
 
 - Optional: [[../Lenses/Fernholm - How AlphaFold 2 predicted protein shapes|They have revealed proteins' secrets through computing and artificial intelligence (Nobel Prize)]]
 
@@ -69,7 +69,7 @@ This explainer from February 2023 covers the language models that led to ChatGPT
 
 - [[../Lenses/Heaven - From transformers to ChatGPT|ChatGPT is everywhere. Here's where it came from (MIT Technology Review)]]
 
-Benjamin Todd of 80,000 Hours covers reasoning models, starting with o1, and coding agents. The lens is taken from an article in which he argues that AI may reach human level by around 2030. A "base model" is a language model before this extra training.
+Benjamin Todd of 80,000 Hours covers reasoning models, starting with o1, and coding agents. The lens is taken from an article in which he argues that AI may reach human level by around 2030. Look for how reasoning models are trained. A "base model" is a language model before it is trained to reason.
 
 - [[../Lenses/Todd - Reasoning models and coding agents|When will AGI arrive?: reasoning models and coding agents (80,000 Hours)]]
 

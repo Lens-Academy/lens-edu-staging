@@ -13,21 +13,21 @@ People on different sides of the debate about AI policy quote polls to show that
 - Given one of the **main findings in the US**, say in a sentence or two what people were asked and how they mostly answered.
 - When asked, say how much AI matters to US voters compared with other issues.
 - Given one of the **differences between groups**, say in a sentence what the difference is.
-- Given a poll, use the **things to check** to name a feature that could have changed the result, and say how.
+- Given a poll, use the **things to check** to name one feature of it that could have changed the result, and say how.
 - Given two polls on the same topic with different results, say how both could be accurate.
 
 **Main findings in the US (late 2026):**
-- effects: far more people are mainly concerned than mainly excited; over a third are equally both
+- effects: far more people are mainly concerned than mainly excited; over a third are equally concerned and excited
 - benefits: many expect some, above all in medicine
 - speed: most say that AI is advancing too fast; very few say too slowly
 - slowing or stopping: more people want AI development slowed than stopped
-- regulation: more people worry that the government will regulate AI too little than too much
-- China: most say it's at least somewhat important that the US keeps up
-- extinction: between half and three-quarters are at least somewhat concerned, depending on the question
+- regulation: more people worry about too little government regulation of AI than about too much
+- China: most say it's at least somewhat important that the US keeps up with China in AI
+- human extinction: between half and three-quarters are at least somewhat concerned, depending on the question
 - priority: few name AI as a top issue; many call it important when asked about it directly
 
 **Differences between groups:**
-- parties: concern far outweighs excitement in both; Democrats are now more concerned, but until 2024 Republicans were
+- parties: concern far outweighs excitement in both; until 2024 Republicans were more concerned, and now Democrats are
 - countries: concern is more common in high-income countries, but outweighs excitement in nearly all countries surveyed
 
 **Things to check in a poll:**
@@ -62,15 +62,17 @@ Those surveys were all from the US. This part of a September 2026 report by the 
 
 - [[../Lenses/Silver - Views of AI in high- and middle-income countries|Concerns about AI are especially widespread in high-income countries (Pew Research Center)]]
 
-How much does AI matter to people when they vote? Shakeel Hashim wrote this just before the US midterm elections of November 2026. He edits Transformer, a publication about AI policy whose main funder also funds AI safety work. The article covers what AI safety groups said, what groups backed by the AI industry said, and what the polls showed.
+How much does AI matter to people when they vote? Shakeel Hashim wrote this just before the US midterm elections of November 2026. He edits Transformer, a publication about AI policy whose main funder also funds AI safety work. Look for what AI safety groups said, what groups backed by the AI industry said, and what the polls showed.
 
 - [[../Lenses/Hashim - How much AI mattered in the 2026 midterms|Was this the AI election? (Transformer)]]
 
-The last two readings are short, and belong together. They report two US polls, published within a week of each other in November 2025, about whether states should make their own AI laws or whether national policy should replace them ("preemption"). Each was published by a group with a stake in the answer. TechNet, an association of technology companies, wants a single national policy. Its poll had people choose between "a single national development policy" and "50 individual states mandating their own development policies", with no "not sure" option. It asked this twice. The headline gives the second result, from after people had answered a series of questions that mostly described problems with separate state laws. The first result was slightly lower.
+The last two readings are short, and belong together. They report two US polls from the same week in November 2025, about whether states should make their own AI laws or whether national policy should replace them ("preemption"). Each was published by a group with a stake in the answer.
+
+The first is from TechNet, an association of technology companies, which wants a single national policy. People had to choose between "a single national development policy" and "50 individual states mandating their own development policies", with no "not sure" option. They were asked twice. The headline gives the second result, from after a series of questions that mostly described problems with separate state laws. The first result was slightly lower.
 
 - [[../Lenses/TechNet - Poll on a single national AI policy|New poll: large bipartisan majority want a single national AI development policy (TechNet)]]
 
-The Institute for Family Studies, a think tank that studies marriage and family life, opposes blocking state AI laws. The "NDAA" is the yearly US military spending bill. As you read, compare what the two polls asked.
+The second is from the Institute for Family Studies, a think tank that studies marriage and family life, which opposes blocking state AI laws. The "NDAA" is the yearly US military spending bill. As you read, compare what the two polls asked.
 
 - [[../Lenses/Toscano - Poll on blocking state AI laws|Poll: Americans reject AI preemption in NDAA 3-to-1 (Institute for Family Studies)]]
 
