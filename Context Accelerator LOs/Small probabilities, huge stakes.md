@@ -17,12 +17,12 @@ The objection comes up in debates about how much money and effort AI risk should
 - When asked, name one of the **unsettled questions** and say how it bears on AI risk.
 
 **Forms of the objection:**
-- the stakes decide everything: a big enough loss could justify almost any sacrifice, however unlikely it is
+- if huge stakes are enough, any far-fetched threat could justify almost any sacrifice
 - the probabilities are guesses, too weak a basis for costly decisions
-- even if the risk is large, one person's chance of changing the outcome is tiny
+- even if the risk is large, one person or group has only a tiny chance of changing the outcome
 
 **Replies:**
-- many estimates aren't tiny: the median was 10% in a survey of AI researchers published in 2026
+- many estimates of the risk aren't tiny: AI researchers' median was 10% in a survey published in 2026
 - people routinely guard against unlikely disasters, for example in aviation and with insurance
 - the lives of people alive today are reason enough, without counting future generations
 - one person's chance is small but not tiny, and many people's efforts add up
