@@ -21,10 +21,10 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - AI tools that design biological molecules
 
 **The evidence by December 2026:**
-- written tests: leading models beat most experts on laboratory questions (2025)
-- a controlled trial: AI gave beginners no clear overall advantage over the internet (February 2026)
-- UK government testers: beginners completed hard laboratory tasks with AI help (December 2025)
-- Anthropic and OpenAI: safeguards added as a precaution, without proof of meaningful help (2025)
+- written tests: a leading model beat most virologists (2025); beginners did far better with AI (2026)
+- laboratory trial by Active Site: AI gave beginners no clear overall advantage (February 2026)
+- UK government testers: beginners can do hard laboratory tasks with AI help (December 2025)
+- Anthropic and OpenAI: safeguards added as a precaution, without definite evidence of meaningful help (2025)
 
 **Defenses:**
 - safeguards in AI models: refusals, filters and limits on who can use them
@@ -32,7 +32,7 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - early warning: watching for unusual outbreaks, for example in wastewater
 - medical preparation: vaccines, treatments and plans ready in advance
 - protective equipment and cleaner indoor air
-- deterrence: finding out who was responsible for an attack
+- deterrence: making it likelier that attackers are identified
 
 **Arguments about priority:**
 - for more: a pandemic could kill millions, perhaps before misaligned AI becomes a danger
@@ -40,11 +40,10 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - for more: some defenses take years to build
 - for less: AI may add little while other obstacles remain
 - for less: focusing on AI may draw effort from more general defenses
-- for less: publicity may spread dangerous ideas, and restrictions can slow useful research
+- for less: publicity may spread dangerous ideas, and restrictions may slow useful research
 
 **Kinds of work:**
-- biosecurity policy, national and international
-- testing AI models and studying how much they help
+- testing how much AI models help
 - building detection tools, vaccines and protective equipment
 - preparing health systems to respond
 
@@ -72,21 +71,21 @@ The computer scientists Arvind Narayanan and Sayash Kapoor think that biological
 
 - [[../Lenses/Narayanan and Kapoor - Biorisk and defenses that don't depend on AI models|AI as Normal Technology: defense and biorisk (Narayanan and Kapoor)]]
 
-Researchers at RAND, a policy research organization, think that AI does lower barriers. This press release sums up their plan. Look for how the parts of the plan differ, and for what they say about waiting for more evidence.
+Researchers at RAND, a policy research organization, think that AI does lower barriers. This press release from August 2026 sums up their plan. Look for how the parts of the plan differ, and for what they say about waiting for more evidence.
 
 - [[../Lenses/RAND - A layered defense against AI-enabled biological attacks|A layered defense strategy (RAND)]]
 
-One of those parts is already becoming policy in the United States. This briefing for Congress is from November 2026. Look for who has to follow the new rules on synthetic DNA, and for the doubts about the risk that it reports.
+One of those parts is already becoming policy in the United States. This briefing for Congress is from November 2026. Look for who has to follow the new rules on synthetic DNA, and for why a biological design made by AI may turn out to be harmless. "In silico" means done on a computer.
 
 - [[../Lenses/Kuiken - US policy on AI and biosecurity|Artificial Intelligence and Biosecurity Issues (Congressional Research Service)]]
 
-Last, the economist Alex Tabarrok looks at what happens after an outbreak starts. Look for what he wants to have ready in advance.
+Other defenses work after an outbreak has started, whatever caused it. Jeff Kaufman works on spotting pandemics early at SecureBio, a nonprofit that also tests AI models. This 2025 post is about cleaner indoor air. Look for why he thinks that storing equipment for an emergency isn't enough. "Far-UVC" is a kind of ultraviolet light that inactivates germs.
 
-- [[../Lenses/Tabarrok - Pandemic preparation is AI safety|Pandemic Preparation is AI Safety (Marginal Revolution)]]
+- [[../Lenses/Kaufman - Everyday clean air as pandemic defense|Everyday Clean Air (Effective Altruism Forum)]]
 
-The card below takes the same question to the whole world.
+Last, Sania Nishtar looks at vaccines and health systems. She leads Gavi, which helps lower-income countries get vaccines, and she argues for more funding, including for work that Gavi does. Look for the three things that she wants done now, before the next outbreak.
 
-- Going further: [[../Lenses/Nishtar - Preparing for outbreaks whatever their cause|Preparing for AI-Enabled Bioweapons (Gavi)]]: Sania Nishtar leads Gavi, which helps lower-income countries get vaccines. She sets out what health systems need, and argues for more funding, including for work that Gavi does. The lens leaves out the opening of her March 2026 essay.
+- [[../Lenses/Nishtar - Preparing for outbreaks whatever their cause|Preparing for AI-Enabled Bioweapons (Gavi)]]
 
 ## Tests
 #### Question: Open
@@ -168,14 +167,14 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "The danger is older than AI, and vaccines or early warning help whatever the cause. But every defense can fail, so it's worth having safeguards in the models too."
 
 #### Question: Open
-id:: 06e4320e-374e-4dc2-9828-be57bedb2eba
-content:: AI could help scientists to find new vaccines much faster. Why might people still not be protected much sooner in the next pandemic? And what is one thing that a government could do now to change that? Answer in two or three sentences.
+id:: 9ff0e82a-c68c-4d6c-a08d-40b32c8a5748
+content:: In the next pandemic, scientists using AI might find a vaccine within weeks. It would still have to be tested, approved, produced and delivered. What is one thing that a government could do now to make these steps faster? And what is one thing, other than a vaccine, that could protect people in the meantime? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Why not, any one of: vaccines still have to be tested, approved, produced and delivered, which takes time; governments and other institutions may be slow to decide or to pay; there may be too little capacity to make or distribute them; people may not accept them; the outbreak may be noticed too late.
-- 50: Something to do now, any one of: develop vaccines in advance for likely kinds of disease; plan trials and approval ahead of time; set money aside that is released when an outbreak starts; build or reserve production capacity; make agreements with companies in advance; hold regular exercises; watch for outbreaks, so that work starts sooner; stock protective equipment for the time before a vaccine exists.
+- 50: Something to do now, any one of: plan trials and approval ahead of time; build or reserve production capacity; make agreements with companies in advance; set money aside that is released when an outbreak starts; prepare supply chains and delivery; hold regular exercises; test vaccines in advance for likely kinds of disease.
+- 50: Protection in the meantime, any one of: masks or other protective equipment; cleaner indoor air; spotting the outbreak early, so that its spread can be slowed; treatments that already exist; keeping infected people apart from others, or closing some places for a time.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "A new vaccine still has to be tested, produced and delivered to millions of people. A government could plan the trials and reserve factories before the next pandemic."
+A passing answer could be: "A government could plan the trials and reserve factories before the next pandemic. Until the vaccine arrives, good masks and cleaner indoor air could slow the spread."
 
 #### Question: Open
 id:: a4dc1762-d67e-45cd-862f-69519edb822a

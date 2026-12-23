@@ -4,12 +4,12 @@ title: "Artificial Intelligence and Biosecurity Issues: the concern, the new scr
 reading_minutes: 3
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node AI and biorisk (Nodes 13, lens swap): two paragraphs on the concern and the doubts, two on screening orders for synthetic DNA, and two on what Congress could do, article only. Leaves out the background on AI in biology, the July 2026 policy on high-risk research, the companies' own measures and the list of bills. %%
+%% Created 23 December 2026 for the Context Accelerator node AI and biorisk (Nodes 13, lens swap): the doubts and the start of the paragraph on the concern, two paragraphs on screening orders for synthetic DNA, and two on what Congress could do, article only. Leaves out the background on AI in biology, the July 2026 policy on high-risk research, the companies' own measures and the list of bills. %%
 
 #### Article
 source:: [[../articles/kuiken-artificial-intelligence-and-biosecurity-issues]]
 from:: While proponents and certain developers of AI models have argued
-to:: assert that they intended harm.”
+to:: raising certain biosafety and biosecurity concerns.
 
 #### Article
 source:: [[../articles/kuiken-artificial-intelligence-and-biosecurity-issues]]
