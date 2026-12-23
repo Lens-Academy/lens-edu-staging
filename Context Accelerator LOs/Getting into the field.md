@@ -72,7 +72,7 @@ Now an attempt that didn't lead to a job. Alex Chalk, a former software develope
 
 - [[../Lenses/Chalk - A career switch that didn't work out|An AI Safety Career Switch Postmortem (EA Forum)]]
 
-If you want or need to keep your current job, read how Steven Byrnes began studying AI safety in his free time, with a full-time job and two young children. He later became a full-time researcher. He wrote this in 2022, and it's one person's experience.
+If you want or need to keep your current job, or can't move, read how Steven Byrnes began studying AI safety in his free time, with a full-time job and two young children. He later became a full-time researcher. He wrote this in 2022, and it's one person's experience.
 
 - Optional: [[../Lenses/Byrnes - Working on AI safety in your free time|Changing the world through slack & hobbies: AI safety in your free time (LessWrong)]]
 

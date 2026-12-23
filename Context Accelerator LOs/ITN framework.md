@@ -65,7 +65,7 @@ If you wonder whether extra work always adds less as more people join in, read t
 The cards below add more advice on using the framework, and an example of a funder using it.
 
 - Going further: [[../Lenses/Vaintrob - Pitfalls in importance, tractability and neglectedness estimates (outline)|ITN 201: pitfalls (EA Forum)]]: Lizka Vaintrob's 2025 outline of four ways in which these comparisons mislead, with advice on each. It's written for people who already use the framework. A "BOTEC" is a back-of-the-envelope calculation.
-- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why his foundation, now called Coefficient Giving, would make AI risk a priority. The lens shows the opening, which sums up his reasons.
+- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why the foundation he led, now called Coefficient Giving, would make AI risk a priority. The lens shows the opening, which sums up his reasons.
 
 ## Tests
 #### Question: Open
@@ -150,13 +150,13 @@ A passing answer could be: "It counts the importance of all AI risk, but only th
 
 #### Question: Open
 id:: 3a7f6302-b4dd-41ca-b20b-0881db003d8c
-content:: Staff at a foundation score two problems from 1 to 10 on importance, tractability and neglectedness, after an hour's discussion. They multiply the scores, and get 504 for one problem and 448 for the other. How much should this difference count when they decide which one to fund? And what is one thing they could do before deciding? Answer in two or three sentences.
+content:: Staff at a foundation score two problems from 1 to 10 on importance, tractability and neglectedness, after an hour's discussion. They multiply the scores, and get 504 for one problem and 448 for the other. Why could it be a mistake to fund the first problem because of these totals? And what could the staff learn from the scoring anyway? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: How much it should count: little, because the scores are rough guesses, and a slightly different guess on one factor could reverse the order. Accept also that the scores show the two problems to be roughly equal. An answer that treats the first problem as clearly better doesn't get these points.
-- 50: Something to do, any one of: look for evidence behind the scores, or ask people who know the problems; see whether the order changes with other reasonable scores; have staff score separately and discuss where they differ; look at the actual projects they could fund on each problem; compare the problems in another way.
+- 50: Why it could be a mistake, any one of: the scores are quick guesses, so a slightly different guess on one factor could reverse the order; the totals look more precise than they are; one fact may have been counted under several factors; the scores compare whole problems, and say nothing about the projects that the foundation could fund.
+- 50: What they could learn, any one of: where they disagree with each other, and why; which factor makes the difference between the two problems; which facts they don't know and should look up; that the two problems are about equally promising; that both, or neither, look good compared with other problems they have scored.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Very little: if they had given one score a point more or less, the order could be the other way round. They could look at which good projects each problem has for them to fund."
+A passing answer could be: "If they had given one score a point more or less, the order could be the other way round. But the scoring can show them where they disagree, and what they still need to find out."
 
 #### Question: Open
 id:: 2b485dc5-4ead-4e36-8cfc-46264699b752
