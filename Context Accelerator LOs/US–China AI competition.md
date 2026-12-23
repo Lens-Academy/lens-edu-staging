@@ -120,7 +120,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 28e253f7-8750-40ea-8291-531533ffdae6
-content:: In 2026 the US allowed some of its AI chips to be sold in China, but China's government limited how many of them Chinese companies could buy, even though advanced chips were scarce there. Give one reason why it might do this, and one cost of doing it. Answer in two or three sentences.
+content:: In 2026 the US allowed some of its AI chips to be sold in China, but China's government limited how many of them Chinese companies could buy. Give one reason why it might do this, and one cost of doing it. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A reason, any one of: it wants Chinese companies to buy Chinese-made chips, so that Chinese chipmakers earn money and improve; it doesn't want its AI companies to depend on a supplier that the US could cut off at any time; it worries about the security of foreign chips; it can use the purchases as leverage in trade talks; the chips on offer weren't the best ones, so accepting them brings less.
 - 50: A cost, any one of: its AI companies have less computing power, so their models improve more slowly or serve fewer users; they have to use weaker chips; they have to spend time and money on adapting their software to other chips; the chips that they can get cost more; some may turn to smuggling or to renting abroad.
