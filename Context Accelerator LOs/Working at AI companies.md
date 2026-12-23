@@ -31,7 +31,7 @@ Many people who want to work on AI risk consider a job at one of these companies
 - credibility: concerned staff can make a company look safer than it is
 - limits: staff can rarely change decisions when safety conflicts with commercial goals
 - changing views: pay, shares and colleagues can shift how staff see the risks
-- alternatives: people outside can criticize companies freely, and do work that companies won't
+- alternatives: people outside can criticize companies freely, and do work companies won't
 
 **What to find out before accepting:**
 - how much of the work would make models more capable
