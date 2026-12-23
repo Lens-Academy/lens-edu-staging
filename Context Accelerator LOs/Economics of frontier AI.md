@@ -6,12 +6,12 @@ courses:
 ---
 Know roughly how much is spent on frontier AI, what the money pays for and where it comes from, and how much revenue AI brings in so far. Know who uses AI and for what. Understand why people disagree about whether the spending will pay off, and what a crash in AI investment would and wouldn't mean for risks from AI.
 
-How fast AI gets more capable, and so how much time there is to prepare for its risks, depends partly on how much money goes into it. That in turn depends on what companies, investors and lenders expect to get back. Knowing the basics helps you follow news about AI spending, and see how it bears on forecasts of AI progress.
+How fast AI gets more capable depends partly on how much money goes into it, so money also affects how much time there is to prepare for AI's risks. How much goes in depends in turn on what companies, investors and lenders expect to get back. The basics will help you follow news about AI spending, and see how it bears on forecasts of AI progress.
 
 **What you'll be able to do:**
-- When asked, say roughly how spending on AI compares with the revenue it brings in, and where the rest of the money comes from.
+- When asked, say roughly how spending on AI compares with the revenue that AI brings in, and where the rest of the money comes from.
 - When asked, explain in two or three sentences how an AI company can earn more from its models than it costs to run them, and still lose money.
-- Given one of the **sources of money**, say in a sentence or two what happens to those who provide it if AI earns less than expected.
+- Given one of the **sources of money**, say in a sentence or two what happens to the people or companies that provide the money if AI earns less than expected.
 - When asked, give a reason why wide use of AI at work might not show up in figures on productivity, and say why productivity matters for whether the spending pays off.
 - Given one of the **arguments about whether the spending will pay off**, explain it in a sentence or two as the people who make it would.
 - When asked, name two ways a crash in AI investment could affect risks from AI, and say why it wouldn't settle whether AI is dangerous.

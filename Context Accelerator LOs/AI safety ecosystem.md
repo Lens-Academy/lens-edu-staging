@@ -67,11 +67,11 @@ Next, a December 2026 report from the business magazine Fortune visits an office
 
 - [[../Lenses/Nolan and Kahn - Inside the AI safety groups at Constellation|Inside the AI safety groups trying to keep the labs in check (Fortune)]]
 
-The next piece looks at the same divide from a researcher's side. Bilal Chughtai wrote it in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points, on what is easier inside the companies and what is easier outside.
+The next piece is a researcher's view of the choice between working inside and outside AI companies. Bilal Chughtai wrote it in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points about what is easier inside and what is easier outside.
 
 - [[../Lenses/Chughtai - Safety research inside and outside AI companies|Reasons for and against working on technical AI safety at a frontier AI lab (LessWrong)]]
 
-The last stop is about where the field is. Seth Lifland argues for setting up AI safety offices in more cities, and lists the main arguments against.
+The last stop is about where the field is based. Seth Lifland argues for setting up AI safety offices in more cities, and also lists the main arguments against doing so.
 
 - [[../Lenses/Lifland - There should be more AI safety hubs|There Should Be More AI Safety Hubs (LessWrong)]]
 
