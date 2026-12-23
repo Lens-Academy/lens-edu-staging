@@ -66,11 +66,11 @@ What do you say when your own thinking points one way and most experts point the
 
 - [[../Lenses/EA Intro - Independent Impressions|Independent impressions (EA Forum)]]
 
-What happens in a group that doesn't keep the two apart? Sam Clarke wrote this post in 2022 about AI timelines, which are estimates of when very advanced AI will arrive. He says that he suspects this is happening, and doesn't claim to have shown it. Look for what he asks people to say when they give a date. The survey that he mentions is over.
+What happens in a group that doesn't keep the two apart? In 2022, Sam Clarke described what he suspected was happening with AI timelines, which are estimates of when very advanced AI will arrive. Look for what he asks people to say when they give a date. The survey he mentions is over.
 
 - [[../Lenses/Clarke - Say who you're deferring to on AI timelines|When reporting AI timelines, be clear who you're deferring to (EA Forum)]]
 
-So when should you defer? In these extracts from 2022, the researcher Owen Cotton-Barratt says why it's useful and lists the situations in which he recommends it. A "paradigm" here is a subject with agreed ways to measure progress.
+So when should you defer? In these extracts from 2022, the researcher Owen Cotton-Barratt says why it's useful and lists the situations in which he recommends it. Compare them with the **reasons to defer** above.
 
 - [[../Lenses/Cotton-Barratt - When to defer to other people's judgment|Deferring (LessWrong)]]
 
