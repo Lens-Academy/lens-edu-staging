@@ -140,16 +140,6 @@ Don't reward or penalize a view on whether the investment is wise.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The investor may expect the company to grow so much that it makes big profits later. That could fail if rivals have models that are just as good, because the company would have to keep its prices low."
 
-#### Question: Choice
-id:: 9cebad11-a03f-4c72-b10b-23501b81366b
-content:: In a survey of US workers from August 2025 to May 2026, which of these jobs had the largest share of people using AI at work?
-options::
-- [x] Personal financial advisor
-- Receptionist or information clerk
-- Medical secretary
-- Licensed practical nurse
-shuffle:: true
-
 #### Question: Open
 id:: 2d03fab1-d612-49fb-94ae-bf9dfb39d20a
 content:: By 2026 nearly half of US workers used AI in their jobs. But most economists who study it saw little or no effect yet on productivity (how much the economy produces per hour worked) in national statistics. Give one reason why both could be true. And why does productivity matter for whether the spending on AI pays off? Answer in two or three sentences.
@@ -171,16 +161,6 @@ Don't reward or penalize a view on whether AI is a bubble.
 Facts: OpenAI (according to press reports) and Anthropic (according to its stock market filing) both had operating losses in the third quarter of 2026. An answer that calls AI companies profitable counts only if it means large technology companies, such as Microsoft or Google.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "In both cases, investors paid for growth that hadn't happened yet. But today's biggest spenders, such as Microsoft and Google, already make large profits from other products."
-
-#### Question: Open
-id:: 4d6896f7-a6ba-4660-bb3d-0e7c934cbba5
-content:: Suppose that within two years, the price customers pay to use an AI model as capable as today's best ones falls by 90%. Give one reason why this could lower AI companies' total revenue, and one reason why it could raise it. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Why revenue could fall, any one of: customers pay much less for the same work, and don't use enough extra to make up for it; cheaper models are good enough, so fewer customers pay for the most expensive ones; rivals can offer the same abilities, so prices are pushed down further; customers can run such models themselves.
-- 50: Why revenue could rise, any one of: people and businesses use AI much more when it is cheap; uses that cost too much before become worthwhile, such as agents that work for hours; more people and smaller businesses can afford it; customers spend what they save on newer and more capable models.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If customers do the same amount of work with AI as before, they pay a tenth of what they did. But at that price they may use it for many new things, so the total could go up."
 
 #### Question: Open
 id:: a2cdc7fb-cbb7-4960-8c76-135a10daea22
