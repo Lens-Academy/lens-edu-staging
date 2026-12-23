@@ -44,7 +44,7 @@ People who test AI models or study how safeguards fail sometimes learn things th
 - progress: others can't correct the work or build on it
 - warning: people who don't know about a danger can't prepare
 - trust: "too dangerous to share" is hard to check, and can hide bad reasons
-- fairness: knowledge, and the power it brings, stays with a few
+- power: knowledge, and the advantage it brings, stays with a few groups
 
 %% Not covered here: why one person in a group may publish against the judgment of the rest ([[Unilateralist's curse]]); safety findings that speed up AI progress ([[Capabilities externalities]]); the biological and cyber risks themselves ([[AI and biorisk]], [[AI and cybersecurity]]); the safeguards in AI models ([[Preventing misuse]]); how AI models are tested for danger ([[AI evaluations]]); releasing model weights ([[Open vs. closed weights]]). %%
 

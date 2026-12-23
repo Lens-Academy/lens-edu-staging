@@ -12,7 +12,7 @@ Nobody has time to check everything they believe about AI, and the experts disag
 - When asked, say in a sentence or two how your own impression of a question differs from your all-things-considered view.
 - Given one of the **key ideas**, say in a sentence what it means.
 - Given a conversation or a decision, say which of the two views to share or act on, and why.
-- Given a view that many people share, say how much their agreement tells you, and what you'd ask them to find out.
+- Given a view that many people share, say what would make their agreement strong or weak evidence, and what you could ask them to check.
 - Given a person and a question, use the **reasons to defer** and the **reasons to work it out yourself** to say how far they should rely on others.
 - Given a claim about AI, use one of the **ways to build your own view** to make a start on it.
 
