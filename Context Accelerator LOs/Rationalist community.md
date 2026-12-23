@@ -73,19 +73,15 @@ The next two readings go further into the common criticisms. In the first, publi
 
 - [[../Lenses/McLean - Abstract arguments and insularity in AI safety|What mistakes has the AI safety movement made? Abstract arguments and insularity (LessWrong)]]
 
-The second is about the charge that the community is like a cult. Ozy Brennan, a member, interviewed people from groups in and around the community that had harmed some of those involved. The lens shows the more general parts.
+The second is about the comparison with a cult. Despite its title, it's about a few small groups in and around the community, some of which harmed their members, and not about the community as a whole. Ozy Brennan, who is a rationalist, interviewed people connected with them. The lens shows the more general parts. Look for why Brennan thinks such groups form.
 
 - [[../Lenses/Brennan - Why some rationalist groups go wrong|Why are there so many rationalist cults? (Asterisk)]]
 
-You may also come across news about violence: in 2025, news reports linked six deaths to a small group that grew out of the community but had fallen out with it, and that a post on LessWrong had warned about in 2023.
+You may also see the community mentioned in news about violence. The reports are about a small group whose leader had been part of the community and had broken with it by 2019. Authorities have linked the group to six deaths since 2022, two of them of its own members. Several people have been charged, but as of December 2026 we found no report that anyone had been tried over the deaths.
 
-If you'd like the view of a reader who never joined, these parts of a 2024 essay by the journalist Sheon Han cover the community's writing, reputation and politics.
+If you'd like to know how rationalists and other people in AI safety work together, read these parts of an August 2026 blog post. Jenn, who counts herself as a rationalist, describes two kinds of regulars at a shared office.
 
-- Optional: [[../Lenses/Han - Rationalist writing and its habits|Rat Traps (Asterisk)]]
-
-The card below adds a reporter's visit to one of the community's main meeting places.
-
-- Going further: [[../Lenses/Shugerman - A conference at Lighthaven|In the den of the Doomers (The San Francisco Standard)]]: a September 2026 report from an AI risk conference at Lighthaven, the center in Berkeley run by the organization behind LessWrong. The tone is joking in places. It covers the suspicions about the community's funding, and an organizer's reply.
+- Optional: [[../Lenses/Jenn - Rationalists and professionals in AI safety|AI safety acculturation is neglected (Jenn)]]
 
 ## Tests
 #### Question: Open
