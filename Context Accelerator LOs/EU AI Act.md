@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what the EU AI Act is: the European Union's main law on AI, which also applies to companies from outside the EU that offer AI there. Know how it sorts uses of AI by risk, and what it requires of companies that develop general-purpose AI models: models that can do many different tasks, such as the ones behind chatbots. The Act treats the most capable of these as carrying "systemic risk", a risk of harm on a large scale, and gives their developers extra duties. Know who enforces the rules, and which of them apply as of December 2026.
+Know what the EU AI Act is: the European Union's main law on AI, which also applies to companies from elsewhere that offer AI in the EU. Know how it sorts uses of AI by risk, and what it requires of companies that develop general-purpose AI models: models that can do many different tasks, such as the ones behind chatbots. The Act treats the most capable of these as carrying "systemic risk", a risk of harm on a large scale, and gives their developers extra duties. Know who enforces the rules, and which of them apply as of December 2026.
 
 The Act is one of the few laws in force that set safety duties for developers of the most capable models. Its parts cover different things and start at different times. If you know which part a news story is about, you can tell whether it concerns those models.
 
