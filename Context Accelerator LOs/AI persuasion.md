@@ -28,9 +28,9 @@ Decisions about AI are made by people, including voters, officials and the staff
 - people can't tell what to trust, and struggle to decide things together
 
 **The evidence by December 2026:**
-- study backed by the UK AI Security Institute: in one chat, AI changed opinions and raised money better than skilled people (2026)
+- UK AI Security Institute and others: in one chat, AI changed opinions and raised money better than experts (2026)
 - the same study, months later: most of the change in opinions was gone
-- US study on conspiracy theories: one chat cut belief by about a fifth, still so two months later (2024)
+- US study on conspiracy theories: one chat weakened belief, still so two months later (2024)
 - US study of everyday use: eight weeks of hidden persuasion changed opinions very little (2026)
 - fraud: fake voices and faces have tricked people into sending money (since at least 2024)
 - International AI Safety Report: little evidence that manipulation campaigns using AI work (February 2026)
@@ -42,7 +42,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 - AI tools that help people check claims
 
 **Kinds of work:**
-- research: measuring how AI changes beliefs, above all outside experiments
+- research: measuring how AI changes beliefs in everyday life
 - testing: checking new models for manipulation
 - defense: building tools for checking claims and tracing content
 - policy: rules on labels, and on what assistants may do

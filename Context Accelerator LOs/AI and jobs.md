@@ -19,9 +19,9 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 
 **The evidence by December 2026:**
 - total employment: no clear fall caused by AI in the countries studied (2026)
-- young workers in the US and France: less hiring where AI can do much of the work (Stanford and Banque de France, 2026)
-- young workers in Norway: no clear effect on jobs (2026)
-- workers in Denmark: no clear effect on hours and pay, two years after ChatGPT's launch
+- studies in the US and France: fewer young people hired where AI can do much of the work (2026)
+- study in Norway: no clear effect on young workers' jobs (2026)
+- study in Denmark: no clear effect on hours or pay, two years after ChatGPT's launch
 - OECD survey: few employers that had cut staff called AI a major reason (December 2026)
 
 **Things that affect the number of jobs:**
