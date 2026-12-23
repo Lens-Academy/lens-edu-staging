@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand what it means for someone's probability estimates to be well calibrated: of all the things they call 70% likely, about 70% turn out to be true. Know how a record of past estimates shows whether someone tends to be too sure or not sure enough, and why such a record tells you less about one-off, long-run questions, such as whether AI will cause a catastrophe. Be able to tell what you know from what you've only heard.
+Understand what it means for someone's probability estimates to be well calibrated: of all the things they call 70% likely, about 70% turn out to be true. Know how a record of past estimates shows whether someone tends to be too sure or not sure enough. Know why such a record tells you less about one-off, long-run questions, such as whether AI will cause a catastrophe. Be able to tell what you know from what you've only heard.
 
 When someone gives a probability for something about AI, it helps to ask how their past estimates turned out, and on what kind of question. The answers help you decide how much weight to give the number, and you can ask the same about your own estimates.
 
@@ -13,7 +13,7 @@ When someone gives a probability for something about AI, it helps to ask how the
 - Given how often someone's estimates came true at a certain level of confidence, say whether they were overconfident, underconfident or well calibrated, and how they should adjust.
 - Given two well-calibrated forecasters, say whose forecasts are more useful, and why.
 - When asked, say why a good scoring method gives forecasters a reason to state the probability they really believe.
-- Given a forecaster's record and a new question, use the **limits of a track record** to say how much the record tells you about their answer.
+- Given a forecaster's record and a new question, use the **limits of a track record** to say how much the record tells you about their answer to the new question.
 - Given a claim that someone has heard, use the **questions to ask about a claim** to say how sure they should be of it, or what they should find out.
 
 **Key ideas:**
@@ -49,11 +49,11 @@ How well do you understand what it means for someone's probability estimates to 
 ## Helpful first
 
 ## Lenses
-If someone says they're 90% sure, how often are they right? Start with these two short extracts by Luke Muehlhauser, written in 2016 for Open Philanthropy, now called Coefficient Giving, the largest philanthropic funder of AI safety work. It relies on such estimates when it makes grants. They explain what calibration is, what most people get wrong and how practice helps. In the second extract, look for what a good forecaster needs besides calibration.
+If someone says they're 90% sure, how often are they right? These two short extracts explain what calibration is, what most people get wrong and how practice helps. Luke Muehlhauser wrote them in 2016 for Open Philanthropy (now Coefficient Giving, the largest philanthropic funder of AI safety work), which relies on such estimates when it makes grants. In the second extract, look for what a good forecaster needs besides calibration.
 
 - [[../Lenses/Muehlhauser - What calibration is and how to train it|Calibration training (Open Philanthropy)]]
 
-What does a record of estimates look like? Katja Grace, who runs surveys of AI researchers, wrote down predictions over four years, many of them about daily life, and checked how a thousand of them turned out. Read up to "Example predictions". Compare her first graph, mostly about other events, with her third, mostly about her own behavior. Blue bars show how often things happened, and the pink steps show perfect calibration.
+What does a record of estimates look like? Katja Grace, who runs surveys of AI researchers, wrote down predictions over four years, many of them about daily life, and checked how a thousand of them turned out. Read up to "Example predictions". In her graphs, blue bars show how often things happened, and the pink steps show perfect calibration. Compare the first graph, mostly about other events, with the third, mostly about her own behavior.
 
 - [[../Lenses/Grace - Calibration of a thousand predictions|Calibration of a thousand predictions (LessWrong)]]
 
@@ -61,17 +61,17 @@ Next, a case that involves AI. In 2022, the Forecasting Research Institute asked
 
 - [[../Lenses/Forecasting Research Institute - Short-run accuracy and long-run risk|What did forecasters get right and wrong? (Forecasting Research Institute)]]
 
-Much of what we believe comes from other people, so it's easy to be surer of a claim than the evidence behind it allows. In these extracts, a writer called DaystarEld, who teaches classes on this, describes how to trace a belief to its source. The essay compares false beliefs to viruses, which is why it talks about "coughing" ideas.
+Much of what we believe comes from other people, so it's easy to be surer of a claim than the evidence behind it justifies. In these extracts, a writer called DaystarEld, who teaches classes on this subject, describes how to trace a belief to its source. The essay compares false beliefs to viruses, which is why it talks about "coughing" ideas.
 
 - [[../Lenses/DaystarEld - Where beliefs come from|Information Hygiene: where beliefs come from (LessWrong)]]
 
-If you'd like to test your own calibration, try this quiz by Michael Mauboussin, who writes about decision-making. You say whether each statement is true and how sure you are, and it compares the two. There are 50 statements, but you can skip any. Some are about American geography and sports.
+If you'd like to test your own calibration, try this quiz by Michael Mauboussin, who writes about decision-making. You say whether each statement is true and how sure you are, and the quiz compares how sure you were with how often you were right. There are 50 statements, but you can skip any. Some are about American geography and sports.
 
 - Optional: [Do you know what you know? (The Success Equation)](https://confidence.success-equation.com/)
 
 The card below goes further into why estimates of AI risk are hard to check.
 
-- Going further: [[../Lenses/Narayanan and Kapoor - Measuring forecast skill on rare events|Forecast skill on unique or rare events (AI as Normal Technology)]]: Arvind Narayanan and Sayash Kapoor, who think that estimates of extinction risk from AI are too unreliable to guide policy, argue that a forecaster's record can't show whose estimate to trust. The lens shows one section, and some of it is technical.
+- Going further: [[../Lenses/Narayanan and Kapoor - Measuring forecast skill on rare events|Forecast skill on unique or rare events (AI as Normal Technology)]]: Arvind Narayanan and Sayash Kapoor think that estimates of extinction risk from AI are too unreliable to guide policy. Here they argue that a forecaster's record can't show whose estimate to trust. The lens shows one section, and some of it is technical.
 
 ## Tests
 #### Question: Open

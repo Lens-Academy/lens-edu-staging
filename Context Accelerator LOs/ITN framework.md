@@ -6,18 +6,18 @@ courses:
 ---
 Know the importance, tractability and neglectedness (ITN) framework: a rough way to compare problems by how much good it would do to solve them, how much progress extra work would make, and how little work is already being done. Understand how the three fit together, why it can matter that a problem is neglected, and how such comparisons go wrong.
 
-The framework comes from effective altruism, a movement whose stated aim is to find the ways of doing the most good. People in AI safety use it to compare risks, research areas and projects, and calling something "neglected" is often shorthand for such a comparison. Knowing it helps you follow and check such arguments, and make a rough comparison yourself.
+The framework comes from effective altruism, a movement whose stated aim is to find the ways of doing the most good. People in AI safety use it to compare risks, research areas and projects, and calling something "neglected" is often shorthand for such a comparison. Once you know the three factors, you can follow and check these arguments, and make a rough comparison yourself.
 
 **What you'll be able to do:**
 - Given a fact about a problem, say which of the **three factors** it bears on, and whether it makes extra work on the problem look more or less worthwhile.
 - Given two problems, or two parts of one problem, compare them on the three factors, and say what else you'd need to find out.
 - When asked, say in a sentence or two why extra work often does more good on a neglected problem, and why a problem's neglect can also be a bad sign.
-- Given a comparison that makes one of the **common mistakes**, say in a sentence or two how the mistake affects it, and how to avoid it.
+- Given a comparison that makes one of the **common mistakes**, say in a sentence or two how the mistake affects the result, and how to avoid the mistake.
 - When asked, say why the problem that comes out on top may not be the best one for a particular person to work on.
 
 **Three factors:**
 - importance, or scale: how much good it would do to solve the problem
-- tractability, or solvability: how much of the problem extra work would solve
+- tractability, or solvability: how much of the problem would be solved by extra work
 - neglectedness: how little work is already being done on it
 
 **Common mistakes:**
@@ -42,11 +42,11 @@ How well do you know the importance, tractability and neglectedness (ITN) framew
 ## Helpful first
 
 ## Lenses
-There are far more problems than anyone can work on, so how do people compare them? This short introduction is by Probably Good, a nonprofit that gives career advice. Look for how climate change does on each of the three factors, and for what the framework leaves out when you choose your own work.
+There are far more problems than anyone can work on, so how do people compare them? This short introduction is by Probably Good, a nonprofit that gives career advice. Look for how climate change rates on each of the three factors, and for what the framework leaves out when you choose your own work.
 
 - [[../Lenses/probablygood-the-itn-framework-a-tool-for-prioritizing-global-problems|The ITN framework (Probably Good)]]
 
-Next, look more closely at why each factor counts. Robert Wiblin wrote this guide for 80,000 Hours, a career-advice group focused mainly on AI risk. The lens shows how he defines the factors, how the way you define a problem changes the result, and why neglectedness and solvability matter. Don't worry about the formulas: the plain-English list below them is enough.
+Next, look more closely at why each factor counts. Robert Wiblin wrote this guide for 80,000 Hours, a career-advice group focused mainly on AI risk. Look for how the result changes with the way you define a problem, and for why neglectedness and solvability matter. Don't worry about the formulas: the plain-English list below them is enough.
 
 - [[../Lenses/Wiblin - Why neglectedness and solvability count|How to compare global problems: the three factors (80,000 Hours)]]
 
@@ -54,11 +54,11 @@ The three factors can overlap. In this extract from a 2016 post, Wiblin describe
 
 - [[../Lenses/Wiblin - Counting one fact under several factors|The framework needs to be applied with care (EA Forum)]]
 
-What else can go wrong? Lizka Vaintrob, who has worked as a researcher at the nonprofit Forethought, finds the framework useful but often doubts the estimates that people make with it. These parts of her 2025 post use improving how institutions make decisions ("IIDM") as an example. A "BOTEC" is a back-of-the-envelope calculation. Look for how a problem can seem more neglected than it is, and for why she'd often trust her own intuition more than the final number.
+What else can go wrong? Lizka Vaintrob, who has worked as a researcher at the nonprofit Forethought, finds the framework useful but often doubts the estimates that people make with it. In these parts of her 2025 post, look for how a problem can seem more neglected than it is, and for why she'd often trust her own intuition more than the final number. Her example, "IIDM", is improving how institutions make decisions. A "BOTEC" is a back-of-the-envelope calculation.
 
 - [[../Lenses/Vaintrob - How ITN estimates go wrong|How these estimates go wrong (EA Forum)]]
 
-Last, here is an example from AI safety. In 2022 Dan Hendrycks, now executive director of the Center for AI Safety, and a coauthor rated research areas from one dot to three. Hendrycks had already recommended many of these areas to researchers in a 2021 paper. The lens shows their table, and their reasons for three areas. "Transparency" is now usually called interpretability. The field has changed since, so look at how they reason, not at which areas come out on top. Is each reason really about the factor that it's listed under?
+Last, here is an example from AI safety. In 2022 Dan Hendrycks, now executive director of the Center for AI Safety, and a coauthor rated research areas from one dot to three. Hendrycks had already recommended many of them in a 2021 paper. The lens shows the ratings, and the reasons for three areas. "Transparency" is now usually called interpretability. The field has changed since, so look at the reasoning, not at which areas come out on top. Is each reason really about the factor that it's listed under?
 
 - [[../Lenses/Hendrycks - Rating AI safety problems by importance, neglectedness and tractability|Open problems in AI x-risk: the ratings (LessWrong)]]
 

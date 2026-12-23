@@ -4,15 +4,15 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the difference between scout mindset, which is wanting to see what's true, and soldier mindset, or motivated reasoning, which is wanting to defend what you already believe, usually without noticing. "Scout" and "soldier" are the writer Julia Galef's terms. Be able to recognize both mindsets in examples, and know some questions that help people notice their own motivated reasoning.
+Know the difference between scout mindset and soldier mindset, two terms from the writer Julia Galef. Scout mindset is wanting to see what's true. Soldier mindset, or motivated reasoning, is wanting to defend what you already believe, usually without noticing that you're doing it. Be able to recognize both mindsets in examples, and know some questions that help people notice their own motivated reasoning.
 
 Many questions about AI can't be settled quickly by checking, and people with very different views have jobs, friendships or hopes that depend on the answer. It helps to be able to tell when someone is trying to find out what's true and when they're protecting a conclusion, whichever side they're on.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two how scout mindset differs from soldier mindset.
-- Given an example of how someone handles evidence, use the **signs of each mindset** to say which one it suggests, and why.
+- Given an example of how someone handles evidence, use the **signs of each mindset** to say which mindset it suggests, and why.
 - Given a person's situation, say how one of the **common sources of motivated reasoning** could affect what they believe.
-- Given a belief and the person who holds it, suggest one of the **questions that can reveal motivated reasoning**, and say what the answer would show.
+- Given a belief and the person who holds it, suggest one of the **questions that can reveal motivated reasoning** for that person to ask themselves, and say what the answer would show.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Signs of each mindset:**
@@ -26,7 +26,7 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 **Common sources of motivated reasoning:**
 - identity: being known for a view, or seeing it as part of who you are
 - work and money: a job, a grant or shares in a company
-- belonging: agreeing with friends and colleagues
+- belonging: wanting to agree with friends and colleagues
 - feelings: hope, fear, or not wanting past work to be wasted
 
 **Questions that can reveal motivated reasoning:**
@@ -35,8 +35,8 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 - Would I believe this if the people around me didn't?
 
 **Common confusions:**
-- "Smart, well-informed people don't reason like this."
-- "People who reason like this are being dishonest."
+- "Smart, well-informed people don't fall into soldier mindset."
+- "People in soldier mindset are being dishonest."
 - "He gains from believing it, so it must be false."
 - "Someone in scout mindset wouldn't hold strong views."
 
@@ -64,15 +64,15 @@ Galef later wrote a book on the subject. Rob Bensinger, who recommends the book,
 
 - [[../Lenses/Bensinger - Signs of a scout and noticing bias|Notes on The Scout Mindset: signs of a scout and noticing bias (LessWrong)]]
 
-What does this look like among people who think about AI? Seth Herd did research on cognitive biases before he moved to AI alignment. In these extracts from a long post from 2026, he describes motivated reasoning from the inside, and says how it affects disagreements about AI. An "ugh field" is an urge to avoid an unpleasant thought.
+What does this look like among people who think about AI? Seth Herd did research on cognitive biases before he moved to AI alignment. In these extracts from a long 2026 post, he describes motivated reasoning from the inside, and says how it affects disagreements about AI. An "ugh field" is an urge to avoid an unpleasant thought.
 
 - [[../Lenses/Herd - Motivated reasoning in views about AI risk|Motivated reasoning, confirmation bias, and AI risk theory (AI Alignment Forum)]]
 
-If you're unsure what identity has to do with any of this, read this short essay by Paul Graham, a programmer and investor, about why some topics lead to such poor discussions. His advice goes further than Galef's.
+If you're unsure what identity has to do with motivated reasoning, read this short essay by Paul Graham, a programmer and investor, about why some topics lead to such poor discussions. His advice goes further than Galef's.
 
 - Optional: [[../Lenses/Graham - Keep Your Identity Small|Keep Your Identity Small (Paul Graham)]]
 
-The card below is about how this kind of knowledge can be misused.
+The card below is about how knowledge of biases can be misused.
 
 - Going further: [[../Lenses/Yudkowsky - Knowing About Biases Can Hurt People (article only)|Knowing About Biases Can Hurt People (LessWrong)]]: a short essay from 2007 by Eliezer Yudkowsky, who founded LessWrong, on what can happen when people learn about biases and then argue with others.
 

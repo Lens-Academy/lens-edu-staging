@@ -4,22 +4,22 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what people in AI safety usually mean by an "inside view": a view of your own, which you reached by thinking through the reasons yourself. (Forecasters use the same words for something else: a prediction based on the details of a case.) Know the difference between your own impression and your all-things-considered view, which also takes into account what other people believe. Know when it makes sense to defer, which means relying on someone else's judgment, when to work a question out yourself, and how to begin.
+Know what people in AI safety usually mean by an "inside view": a view that you've reached by thinking through the reasons yourself. (Forecasters use the same words for something else: a prediction based on the details of a case.) Know the difference between your own impression and your all-things-considered view, which also takes into account what other people believe. Know when it makes sense to defer (to rely on someone else's judgment) and when to work a question out yourself, and know how to begin.
 
-Nobody has time to check everything they believe about AI, and the experts disagree. If you keep track of what you've worked out and what you've taken from others, you can tell people what your view rests on, and choose which questions are worth your own time.
+Nobody has time to check everything they believe about AI, and the experts disagree. If you keep track of what you've worked out yourself and what you've taken from others, you can tell people what your view rests on, and choose which questions are worth your own time.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two how your own impression of a question differs from your all-things-considered view.
 - Given one of the **key ideas**, say in a sentence what it means.
-- Given a conversation or a decision, say which of the two views to share or act on, and why.
-- Given a view that many people share, say what would make their agreement strong or weak evidence, and what you could ask them to check.
+- Given a conversation or a decision, say which view to share or act on (your own impression or your all-things-considered view), and why.
+- Given a view that many people share, say what would make their agreement strong or weak evidence, and what question to them would help you tell which it is.
 - Given a person and a question, use the **reasons to defer** and the **reasons to work it out yourself** to say how far they should rely on others.
-- Given a claim about AI, use one of the **ways to build your own view** to make a start on it.
+- Given a claim about AI, use one of the **ways to build your own view** to start working out what you think of it.
 
 **Key ideas:**
 - inside view, in AI safety: your own view, worked out from the reasons
 - inside view, in forecasting: a prediction based on the details of a case
-- independent impression, or your own impression: what the reasons you know suggest, leaving aside who believes what
+- independent impression, or your own impression: what you'd believe from the reasons that you know, leaving aside who believes what
 - all-things-considered view: what you believe after also weighing others' views
 - information cascade: people adopt a view because others hold it, so it looks better supported than it is
 
@@ -39,7 +39,7 @@ Nobody has time to check everything they believe about AI, and the experts disag
 - break a big claim into smaller ones
 - mark which parts you're taking on trust
 - make sure you understand someone's view before you judge it
-- talk to people who disagree, and find out where you differ
+- talk to people who disagree with you, and find out where you differ
 - start with the questions that matter most for your work
 
 %% Not covered here: the inside view in forecasting ([[Inside vs. outside view]]); how to find what a disagreement turns on ([[Finding cruxes]]); what experts think about AI risk ([[Expert opinion on AI]]); showing readers what a view rests on and how sure you are of it ([[Reasoning transparency]]); when to hold back from a risky action because others disagree ([[Unilateralist's curse]]). %%
@@ -58,23 +58,23 @@ How well do you know when to rely on other people's judgment about a question, a
 ## Helpful first
 
 ## Lenses
-If experts know more than you do, why think about a question yourself? Jonathan Matheson, a philosopher who studies disagreement, compares it with deciding whether to call a plumber. "Intellectual autonomy" is his term for thinking for yourself. Look for what you can only get by doing it.
+If experts know more than you do, why think about a question yourself? Jonathan Matheson, a philosopher who studies disagreement, compares this choice with deciding whether to call a plumber. "Intellectual autonomy" is his term for thinking for yourself. Look for what he says you can get only by thinking a question through yourself.
 
 - [[../Lenses/Matheson - Thinking for yourself and relying on experts|Why Think for Yourself? (The Philosophers' Magazine)]]
 
-What do you say when your own thinking points one way and most experts point the other? In this short post from 2021, the researcher Michael Aird names the two views. Look for which one he shares and which one he uses for decisions. "Peer disagreement" means that people whose judgment you respect see it differently.
+What do you say when your own thinking points one way and most experts point the other? In this short post from 2021, the researcher Michael Aird gives names to the two views that this leaves you with. Look for which one he tells other people and which one he uses for decisions. "Peer disagreement" means that people whose judgment you respect see it differently.
 
 - [[../Lenses/EA Intro - Independent Impressions|Independent impressions (EA Forum)]]
 
-What happens in a group that doesn't keep the two apart? In 2022, Sam Clarke described what he suspected was happening with AI timelines, which are estimates of when very advanced AI will arrive. Look for what he asks people to say when they give a date. "Updating on" someone's view means letting it change your own. The survey he mentions is over.
+What happens in a group whose members don't keep these two views apart? In 2022, Sam Clarke described what he suspected was happening with AI timelines (estimates of when very advanced AI will arrive). Look for what he asks people to say when they give a date. "Updating on" someone's view means letting it change your own. The survey he mentions is over.
 
 - [[../Lenses/Clarke - Say who you're deferring to on AI timelines|When reporting AI timelines, be clear who you're deferring to (EA Forum)]]
 
-If you do rely on others, how do you choose them? The philosopher Julian Baggini suggests three questions in this short essay from 2017, which isn't about AI. "Triage" means sorting by urgency or quality. As you read, try his questions on AI: who, if anyone, is an expert on when very advanced AI will arrive?
+If you do rely on others, how do you choose them? The philosopher Julian Baggini suggests three questions in this short essay from 2017, which isn't about AI. "Triage" means sorting by urgency or quality. As you read, try asking his questions about AI: who, if anyone, is an expert on when very advanced AI will arrive?
 
 - [[../Lenses/Baggini - Which experts to trust|The triage of truth: do not take expert opinion lying down (Aeon)]]
 
-How do you start on a view of your own? The AI safety researcher Neel Nanda wrote this advice in 2022. It's his opinion: another researcher, Rohin Shah, replied that he couldn't think of anyone who does great independent safety research without an inside view. Look for who Nanda thinks can do without an inside view, and for the example at the end, where he splits up one big claim. A "gears-level model" is an understanding detailed enough to show how the parts fit together, and "x-risk" is existential risk.
+How do you start on a view of your own? The AI safety researcher Neel Nanda gives his opinion in this 2022 post. Look for who he thinks can do without an inside view. (Another researcher, Rohin Shah, replied that he couldn't think of anyone who does great independent safety research without one.) At the end, look at how Nanda splits up one big claim. A "gears-level model" shows in detail how the parts fit together, and "x-risk" is existential risk.
 
 - [[../Lenses/Nanda - Why inside views are overrated and how to start one|Concrete Advice for Forming Inside Views on AI Safety (AI Alignment Forum)]]
 

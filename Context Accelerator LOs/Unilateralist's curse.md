@@ -4,17 +4,17 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand the unilateralist's curse: when many people could each take a risky step alone, it takes only one who misjudges it, so harmful steps are taken more often than if the group had decided together. Know why this can happen even when everyone is careful and means well. Know what can help, and when it makes sense to act although others hold back.
+Understand the unilateralist's curse: when many people could each take a risky step alone, it happens as soon as one of them wrongly thinks that it's a good idea. So harmful steps are taken more often than if the group had decided together. Know why this can happen even when everyone is careful and means well. Know what can help, and when it makes sense to act even though others hold back.
 
-In AI safety, one person or group can often publish a finding, release a model or start a campaign without asking anyone. The idea helps you tell when to check with others first. People also bring it up to talk others out of acting, so it's worth knowing where it stops applying.
+In AI safety, one person or group can often publish a finding, release a model or start a campaign without asking anyone. The idea helps you tell when to check with others first. People also bring it up to talk others out of acting, so it's worth knowing when it doesn't apply.
 
 **What you'll be able to do:**
 - When asked, say what the unilateralist's curse is, and why it doesn't depend on anyone being careless, selfish or biased.
 - Given a situation, use the **signs that the curse applies** to say whether it does.
-- Given a change to such a situation, say whether it makes a harmful step more or less likely.
+- Given a change to such a situation, say whether the change makes a harmful step more or less likely.
 - Given someone who is thinking of acting alone, suggest one of the **things that can help**, and say how.
-- Given a step that others could have taken but didn't, say what their holding back may tell you, and what else could explain it.
-- Given a person who is told not to act alone, use the **reasons to act although others hold back** to say how far the advice fits.
+- Given a step that others could have taken but didn't, say what this may tell you about the step, and what else could explain why they held back.
+- Given a person who is told not to act alone, use the **reasons to act although others hold back** to say how well the advice fits.
 - When asked, say what can be lost when people hold back too easily, or when any one person can block a plan.
 
 **Signs that the curse applies:**
@@ -24,7 +24,7 @@ In AI safety, one person or group can often publish a finding, release a model o
 - nobody can be sure whether it would do good or harm
 
 **Things that can help:**
-- ask the others why they haven't done it
+- ask the others why they haven't taken the step
 - if you're the only one in favor, take that as a sign that you may be wrong
 - agree on how to decide together, such as by a vote, and stick to the result
 - wait, if the step can't be undone and waiting costs little

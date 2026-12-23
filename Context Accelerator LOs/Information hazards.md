@@ -4,33 +4,33 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand what an information hazard is: a risk that true information, by spreading, causes harm or helps someone to cause it. Know the main kinds, what to ask before you share something that might be dangerous, and which options lie between publishing everything and telling nobody. Know what secrecy can prevent, and what it can cost.
+Understand what an information hazard is: a risk that true information will cause harm if it spreads, or help someone to cause harm. Know the main kinds, what to ask before you share something that might be dangerous, and which options lie between publishing everything and telling nobody. Know what secrecy can prevent, and what it can cost.
 
 People who test AI models or study how safeguards fail sometimes learn things that could help someone to do harm. Publishing can't be undone, but keeping quiet can leave mistakes uncorrected and people unprotected. If you can think such a case through, you're less likely to publish something you regret, or to hold back something that others need.
 
 **What you'll be able to do:**
 - When asked, say what an information hazard is, and how information can do harm even though it's true.
 - Given a case, say which of the **kinds of information hazard** it involves, and how harm could follow.
-- Given something that a person wants to publish, use the **questions to ask before sharing** to say what they should find out, and how the answer would matter.
-- Given such a case, suggest one of the **options between publishing everything and telling nobody**, and say what it protects and what it gives up.
+- Given something that a person wants to publish, use the **questions to ask before sharing** to say what they should find out, and how the answer would affect the decision.
+- Given something that might be dangerous to publish, suggest one of the **options between publishing everything and telling nobody**, and say what it protects and what it gives up.
 - Given a decision to keep something secret, say **what secrecy can prevent** and **what secrecy can cost** in that case, and suggest a way to make the cost smaller.
 
 **Kinds of information hazard:**
 - dangerous details: specifics that someone could use to cause harm
-- dangerous ideas: a general idea from which skilled people could work out the rest
+- dangerous ideas: a general idea from which skilled people could work out the details
 - drawing attention: showing people that something already public is useful for causing harm
 
 **Questions to ask before sharing:**
 - How much harm could it help to cause, and how likely is that?
 - Is it already widely known, or about to be?
-- Would it do more to prevent harm or to cause it?
-- Could the problem be fixed first?
+- Would sharing it prevent more harm than it causes?
+- If it reveals a problem, could the problem be fixed first?
 - What would be lost by not sharing it?
 
 **Options between publishing everything and telling nobody:**
 - ask people who understand the risks before you decide
 - publish the finding without the dangerous details
-- tell only those who can act on it, such as the AI model's developer
+- tell only those who can act on it, such as the company that made the AI model
 - publish later, once the problem is fixed
 - release it in stages, and watch what happens
 
@@ -38,7 +38,7 @@ People who test AI models or study how safeguards fail sometimes learn things th
 - misuse: someone uses the information to do harm
 - bad timing: a danger becomes known before it's fixed
 - copying: others build something dangerous sooner
-- regret: what is published can't be taken back
+- regret: publishing turns out to be a mistake, and can't be undone
 
 **What secrecy can cost:**
 - progress: others can't correct the work or build on it
@@ -62,25 +62,25 @@ If you found out something that might be dangerous to publish, how well could yo
 ## Helpful first
 
 ## Lenses
-How can something true be dangerous? The philosopher Nick Bostrom described many kinds of information hazard in a 2011 paper, and three of them come up often. Think of a burglar. The code to your alarm is a dangerous detail (Bostrom's "data hazard"). The news that alarms like yours can be switched off from outside is a dangerous idea ("idea hazard"), even if nobody says how. A post telling burglars that public holiday photos show whose house is empty draws attention ("attention hazard"): anyone could see the photos before, but few burglars had thought of looking.
+How can something true be dangerous? The philosopher Nick Bostrom described many kinds of information hazard in a 2011 paper, and three of them come up often. Think of a burglar. The code to your alarm is a dangerous detail (Bostrom's "data hazard"). The news that alarms like yours can be switched off from outside is a dangerous idea ("idea hazard"), even if nobody says how. And if someone posts a tip for burglars, saying that people's public vacation photos show whose house is empty, the post draws attention ("attention hazard"): anyone could see the photos before, but few burglars had thought of looking.
 
 When could it be right not to publish a true finding? Jess Whittlestone and Aviv Ovadya don't take a side in this 2019 paper about AI research. They call caution "prudence". Look for the three kinds of belief that lead people to different answers, and for the three things that can vary when research is released.
 
 - [[../Lenses/Whittlestone and Ovadya - Why people disagree about openness|The tension between openness and prudence in AI research (Whittlestone and Ovadya)]]
 
-The case they mention is GPT-2, a language model from 2019. By today's standards it's weak, but it could write more convincing text than earlier models. Here OpenAI explains why it held the full model back at first. Look for what it hoped to gain from the extra time. Numbers such as 345M say how large each version is.
+Their paper mentions GPT-2, a language model from 2019. It's weak by today's standards, but it could write more convincing text than earlier models. Here OpenAI explains why it held the full model back at first. Look for what it hoped to gain from the extra time. Numbers such as 345M say how large each version is.
 
 - [[../Lenses/OpenAI - Why GPT-2 was released in stages|Better language models and their implications: release strategy (OpenAI)]]
 
-OpenAI called this "responsible disclosure", a term from computer security. In March 2019, before OpenAI announced its release in stages, Sydney Li and Danny O'Brien of the Electronic Frontier Foundation, a digital rights group, objected to the comparison. Look for why they think that it doesn't fit, and for what they fear will happen to research. OpenAI released the full model that November. It said that it had seen no strong evidence of misuse so far, but that the model could be adapted for misuse and that its text was hard to detect.
+OpenAI called this "responsible disclosure", a term from computer security. Sydney Li and Danny O'Brien of the Electronic Frontier Foundation, a digital rights group, objected in March 2019, before OpenAI announced its release in stages. Look for why they think that the term doesn't fit, and for what they fear will happen to research. OpenAI released the full model that November, saying that it had seen no strong evidence of misuse so far, but that the model could be adapted for misuse and its text was hard to detect.
 
 - [[../Lenses/Li and O'Brien - Withholding GPT-2 and responsible disclosure|OpenAI's recent announcement: what went wrong (Electronic Frontier Foundation)]]
 
-People who test AI models for danger face the question all the time. This July 2026 advice comes from a network of government AI testers, and was published by Canada's AI safety institute. Look for what it says different audiences should get, and for what testers can tell the public instead of the sensitive parts. "Adversarial testing" means trying to make a model misbehave.
+People who test AI models for danger often have to decide what to publish. This July 2026 advice comes from a network of government AI testers, and was published by Canada's AI safety institute. Look for what it says each audience should be told, and for what testers can tell the public instead of the sensitive parts. "Adversarial testing" means trying to make a model misbehave.
 
 - [[../Lenses/Canadian AI Safety Institute - What evaluators should withhold|What information should AI evaluators share? (Canadian AI Safety Institute)]]
 
-Some AI safety researchers keep ideas private because the ideas could help others to build more powerful AI. Beren Millidge argued in 2023 that they did this too often. He has led research at an AI safety company, and is now a cofounder of an AI developer. Look for his test of when to withhold an idea, and for what he says happens to ideas that nobody else gets to see. "Infohazard" is short for information hazard; some people call it an "exfohazard" if it does harm by spreading, and keep "infohazard" for what harms the person who learns it. NeurIPS is a large AI research conference.
+Some AI safety researchers keep ideas private because the ideas could help others to build more powerful AI. Beren Millidge, who has led research at an AI safety company and is now a cofounder of an AI developer, argued in 2023 that they did this too often. Look for his test of when to withhold an idea, and for what he says happens to ideas that nobody else gets to see. "Infohazard" is short for information hazard. (Some people say "exfohazard" for information that does harm by spreading, and "infohazard" only for information that harms the person who learns it.) NeurIPS is a large AI research conference.
 
 - [[../Lenses/Millidge - How strong infohazard norms go wrong|Strong infohazard norms lead to predictable failure modes (Beren Millidge)]]
 
