@@ -46,6 +46,11 @@ How well do you know how AI data centers are powered and what effects they have 
 ## Requires
 
 ## Helpful first
+- [[Compute]]
+- [[Growth in training compute]]
+- [[AI chip supply chain]]
+- [[Compute governance]]
+- [[Economics of frontier AI]]
 
 ## Lenses
 Start with parts of an overview by Epoch AI, a research group that tracks AI data centers. Look for how data centers get their power, and why power decides where they're built. The short last part is about why their location is hard to hide. The overview was published in November 2025, when no site had yet reached a gigawatt.
