@@ -24,7 +24,7 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 - written tests: leading models beat most experts on questions about laboratory problems (2025)
 - a controlled trial: beginners with AI did no better overall than beginners with only the internet (published February 2026)
 - UK government testers: beginners with AI help could complete hard laboratory tasks (December 2025)
-- AI companies: several added safeguards because they couldn't rule out meaningful help (since 2025)
+- Anthropic and OpenAI: both added safeguards as a precaution, without proof of meaningful help (2025)
 
 **Defenses:**
 - safeguards in AI models: refusals, filters and limits on who can use them

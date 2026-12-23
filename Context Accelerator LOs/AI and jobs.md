@@ -74,7 +74,7 @@ What if AI could one day do nearly every task? The economist Pascual Restrepo ha
 
 - [[../Lenses/Strathmann - Restrepo on AI that can do nearly every task|Pascual Restrepo on AI, automation, and the future of work (Yale University)]]
 
-Last, what could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants the benefits of AI to be widely shared, and they expect large changes in the long run. As you read, sort their ideas: which ones help people to find or keep work, and which ones would give people an income without it? A "token tax" is a tax on the amount of AI output that is used or sold.
+What could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants the benefits of AI to be widely shared. They expect large changes in the long run, favor governments doing a lot about them, and say little about drawbacks. As you read, sort their ideas: which ones are meant to help people find or keep work, and which ones would give people an income without it? A "token tax" is a tax on the amount of AI output that is used or sold.
 
 - [[../Lenses/Cheng and Schaal - Policy ideas for AI and jobs|A Roadmap for the Upcoming Labor Transition (AI Frontiers)]]
 
