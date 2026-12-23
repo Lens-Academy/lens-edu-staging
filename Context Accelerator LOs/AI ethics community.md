@@ -40,7 +40,7 @@ Research of this kind has shown how AI systems can treat people unequally, and h
 - shared ground: support for transparency, independent testing and company accountability
 - priorities: AI ethics mostly puts present harms first; AI safety, possible future catastrophes
 - mutual criticism: some in AI ethics call existential risk speculative; some in AI safety play down present harms
-- cooperation: a 2024 letter, signed by both, asking AI companies to protect outside testers
+- cooperation: people from both signed a 2024 letter asking AI companies to protect outside testers
 
 %% Not covered here: whether attention to existential risk distracts from present harms ([[Present harms vs. x-risk]]); what "AI ethics" and "responsible AI" mean as labels ([[AI safety terminology]]); the claim that talk of AI risk is hype ([[AI risk as hype]]). %%
 

@@ -85,7 +85,7 @@ The cards below add a founding text of e/acc and a closer look at the politics.
 #### Question: Open
 id:: a740c8df-44e8-4a3a-bf20-7997b6798632
 level:: basic
-content:: What do accelerationists think about how fast AI should be developed, and what are two of the main reasons they give?
+content:: People called accelerationists share a view about how fast AI should be developed. What is it, and what are two of the main reasons they give?
 example-answer:: They think that AI should be developed faster, and that efforts to slow it down mostly do harm. They say that faster AI would bring cures and prosperity sooner, so delay costs lives, and that technologies become safer by being used and improved, not by being held back.
 assessment-instructions:: Target mental model: Accelerationists think that AI, and usually technology in general, should be developed faster and not slowed down. A correct answer says this and gives any two of their main reasons, in any words: benefits such as cures and economic growth would come sooner, so delay costs lives; technology has done far more good than harm in the past; technologies become safer through use; an AI catastrophe is unlikely; strict rules protect big companies or put control of AI in few hands; if the US or democracies slow down, China could take the lead. Don't reward or penalize a view on whether they're right.
 
