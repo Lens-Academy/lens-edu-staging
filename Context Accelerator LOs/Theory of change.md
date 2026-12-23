@@ -34,7 +34,7 @@ Many AI safety projects sound useful, but nobody has said how they would reduce 
 - backchaining: working backward from the goal to what must happen first
 - forward-chaining: working forward from what you can do now, building general advantage
 
-%% Not covered here: concrete stories of how AI harm happens ([[Threat models]]); end-to-end plans for getting safely through the transition ([[Endgame strategies]]); planning your own career (Module 6). %%
+%% Not covered here: concrete stories of how AI harm happens ([[Threat models]]); end-to-end plans for getting safely through the transition ([[Endgame strategies]]); planning your own career {--{"author":"Steven's AI","timestamp":1798036844383}@@(Module 6).--}{++{"author":"Steven's AI","timestamp":1798036844383}@@([[AI safety career paths]]).++} %%
 
 %% Why this node, and why these parts: "What's your theory of change (or theory of impact)?" is one of the most common questions in AI safety strategy, because it's easy to work on something that sounds relevant but has no believable path to reducing risk. The Level 1 lens covers what a theory of change is, so the parts list is short and recognition-level; the weight is on reading one critically, since spotting weak links is what people most need when judging projects, and the weaknesses list holds the mistakes everyone would agree are mistakes. Backchaining is included as the standard method in the field; forward-chaining because the end state for AI is unclear and far away, which is a real limit on pure backchaining. Left out: formal tools such as logframes and outcome maps, impact evaluation methods, specific organisations' theories of change, and applying this to your own career (Module 6). %%
 
