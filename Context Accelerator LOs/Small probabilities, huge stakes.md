@@ -119,7 +119,7 @@ id:: 26f7d9e7-8e6c-4383-97b2-a878fb6c5d67
 content:: Someone accepts that there's a 10% chance of an AI catastrophe, and still says that giving up her career to work on AI safety would be a Pascal's mugging. What could she mean? And what could someone say in reply? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What she could mean: the chance that matters for her decision is the chance that her own work prevents a catastrophe, and she thinks that this is tiny, however large the total risk is.
-- 50: A reply, any one of: her chance of making a difference may be small but not tiny, for example because few people work on the problem or because she could influence important decisions; many people's efforts add up, as with voting, so small contributions can be worth making; her work could help in ways short of preventing the whole catastrophe, such as making it a little less likely or less severe; if each person reasoned this way, nobody would work on it; acting on small chances of helping is normal, for example in medical research.
+- 50: A reply, any one of: her chance of making a difference may be small but not tiny, for example because few people work on the problem or because she could influence important decisions; many people's efforts add up, so small contributions can be worth making; her work could help in ways short of preventing the whole catastrophe, such as making it a little less likely or less severe; if each person reasoned this way, nobody would work on it; acting on small chances of helping is normal, for example in medical research.
 
 Don't reward or penalize a view on who is right.
 If the answer is correct by a route these elements don't list, give it full marks.
