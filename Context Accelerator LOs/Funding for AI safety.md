@@ -25,7 +25,6 @@ Many AI safety organizations and researchers depend on grants, so decisions by f
 - Coefficient Giving: hundreds of millions of dollars in 2025, about a billion expected in 2026
 - each of the next largest philanthropic funders: tens of millions in 2025
 - capital spending by four large technology companies, much of it for AI: hundreds of billions a year
-- AI companies' own safety spending: rarely published, so estimates are rough
 
 **Kinds of grant:**
 - project grants, for one piece of work
