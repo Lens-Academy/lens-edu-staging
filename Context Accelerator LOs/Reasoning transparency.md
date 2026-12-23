@@ -39,7 +39,7 @@ Many claims about AI risk rest on judgment, and most readers don't have time to 
 
 %% Not covered here: disagreeing in conversation ([[Conversation norms]]); explaining AI risk to newcomers ([[Communicating AI risk]]); seeing how AI models work inside ([[Interpretability]]). %%
 
-%% Why this node, and why these parts: Much of the writing on AI risk is argument and judgment that readers can't test directly, and people in the field ask for "reasoning transparency" by name, in research and in grant applications. The list of things readers need to see is the core, because it gives learners something definite to look for when they compare passages. It follows Muehlhauser's guide, with the opposing view added from the scope note. The costs and limits, and two of the confusions, are there because the idea is easily taken as "add more caveats": hedging everything hides what the writer thinks, and a writer who knows something should say so plainly. The name is easily confused with transparency of AI systems, so the outcome says which is meant. Left out: why numbers are clearer than words such as "likely" (Subjective probability), knowing vs. having heard (Calibration), how to read a safety study (Interpreting safety findings), the forum habit of giving an "epistemic status" (Rationalist community), steelmanning and the ideological Turing test (Conversation norms), and practice in writing, which belongs to course activities. %%
+%% Why this node, and why these parts: Much of the writing on AI risk is argument and judgment that readers can't test directly, and people in the field use the term "reasoning transparency", for example in advice to grantmakers. The list of things readers need to see is the core, because it gives learners something definite to look for when they compare passages. It follows Muehlhauser's guide, with the opposing view added from the scope note. The costs and limits, and two of the confusions, are there because the idea is easily taken as "add more caveats": hedging everything hides what the writer thinks, and a writer who knows something should say so plainly. The name is easily confused with transparency of AI systems, so the outcome says which is meant. Left out: why numbers are clearer than words such as "likely" (Subjective probability), knowing vs. having heard (Calibration), how to read a safety study (Interpreting safety findings), the forum habit of giving an "epistemic status" (Rationalist community), steelmanning and the ideological Turing test (Conversation norms), and practice in writing, which belongs to course activities. %%
 
 ## Self-check
 How well do you know what makes a piece of writing easy for readers to check?
@@ -53,7 +53,7 @@ How well do you know what makes a piece of writing easy for readers to check?
 ## Helpful first
 
 ## Lenses
-What would you want to know before you relied on someone's report? Luke Muehlhauser wrote this guide in 2017 for Open Philanthropy (now Coefficient Giving), a funder that has to judge many reports it can't redo. The lens shows about a third of it. Look for the different kinds of support that a claim can have. Many of his examples come from a report on sleep, but you don't need to know the subject.
+What would you want to know before you relied on someone's report? Luke Muehlhauser wrote this guide in 2017 for Open Philanthropy (now Coefficient Giving), a large funder of AI safety work. The lens shows about a third of it. Look for the different kinds of support that a claim can have. Many of his examples come from a report on sleep, but you don't need to know the subject.
 
 - [[../Lenses/Muehlhauser - Reasoning transparency (what readers want to know, confidence and support)|Reasoning Transparency (Open Philanthropy)]]
 
@@ -65,11 +65,11 @@ Can a writer qualify claims too much? David Foster, a scientist and journal edit
 
 - [[../Lenses/Foster - The problem with overqualified research|The problem with overqualified research (Oxford University Press)]]
 
-Last, an example from AI. METR, a nonprofit that tests AI models, estimates a model's "time horizon": how long the tasks that it completes half of the time would take a person. In 2026 Thomas Kwa, one of the researchers, wrote about how people were reading the numbers. Look for which claims he is sure of and which he isn't. Skip the details of the statistics.
+Last, an example from AI. METR, a nonprofit that tests AI models, estimates each model's "time horizon". A time horizon of two hours means that the model succeeds about half of the time on tasks that take a person two hours. In January 2026, Thomas Kwa, one of the researchers, wrote about how people were reading the numbers. Look for which claims he is sure of and which he isn't. Skip the details of the statistics.
 
 - [[../Lenses/Kwa - What METR's time horizons do and don't show|Clarifying limitations of time horizon (METR)]]
 
-If you hold back from sharing ideas because you can't prove them, read this post by John Wentworth, an independent AI alignment researcher. It's about what to write instead of a proof.
+If you hold back from sharing ideas because you can't prove them, read this post by John Wentworth, who does research on AI alignment. It's about what to write instead of a proof.
 
 - Optional: [[../Lenses/Wentworth - How to write quickly while maintaining epistemic rigor|How To Write Quickly While Maintaining Epistemic Rigor (LessWrong)]]
 
