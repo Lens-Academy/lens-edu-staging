@@ -113,9 +113,9 @@ shuffle:: true
 
 #### Question: Open
 id:: 8294a941-183e-41ed-8cd8-37f94d652d11
-content:: Some of the best-known people who warn about AI have never worked for an AI company, and some warned before today's AI companies existed. Some people who call AI risk hype make a strong version of the claim, which this counts against. What does that version say? And how could someone who knows this still think that talk of AI risk mostly serves the companies? Answer in two or three sentences.
+content:: Some of the best-known people who warn about AI have never worked for an AI company, and some warned before today's AI companies existed. What might someone say about AI risk and AI companies that these facts count against? And how could someone who knows these facts still think that talk of AI risk mostly serves the companies? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: The version it counts against, any one of: that AI companies invented the idea of AI risk; that everyone who warns does so for profit or to promote a company; that the warnings are nothing but marketing.
+- 50: What the facts count against, any one of: that AI companies invented the idea of AI risk; that everyone who warns does so for profit or to promote a company; that the warnings are nothing but marketing.
 - 50: How someone could still think so, any one of: companies can gain from warnings that they didn't start, for example by repeating them or because they make AI sound powerful; the warnings that get the most attention may be those from company leaders, or those that suit companies; people with nothing to gain can be sincere and still spread an exaggerated picture of what AI can do; some people outside the companies have other ties to them, such as funding or former jobs; the claim is about who benefits, not about who said it first.
 
 Don't reward or penalize a view on whether the claim is right.
