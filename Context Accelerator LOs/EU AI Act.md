@@ -131,7 +131,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 1164fc9f-e9ad-47f5-b5b0-94521aec190e
-content:: The EU has a code of practice for developers of general-purpose AI models. Signing it is voluntary. If a developer that offers its models in the EU decides not to sign, what does it still have to do under the EU AI Act? And what is one advantage that signing would have given it? Answer in two or three sentences.
+content:: The EU has a code of practice for developers of general-purpose AI models, such as the ones behind chatbots. It describes how they can follow the EU AI Act's rules, and signing it is voluntary. If a developer that offers its models in the EU decides not to sign, what does it still have to do under the Act? And what is one advantage that signing would have given it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: What it still has to do: follow the Act's rules for its models, which are binding whether or not it signs. Saying that it has to show in another way that it follows the rules is also enough. Doesn't count if the answer says that a developer that doesn't sign is free of the Act's duties.
 - 40: An advantage of signing, any one of: a clear or recognized way to show that it follows the rules; more certainty about what regulators expect; less paperwork, or fewer questions from regulators; more trust from regulators, customers or the public.
