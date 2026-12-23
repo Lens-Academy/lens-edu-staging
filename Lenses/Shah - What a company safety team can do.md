@@ -8,7 +8,7 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/wiblin-rohin-shah-on-what-its-really-like-to-run-agi-safety-at-google-deepmind-and-where-i-disagree-with-doomers]]
-from:: **Rob Wiblin:** The most common question from the audience was:
+from:: I see my job as making sure that I am producing
 to:: Also just because everyone is busy.
 
 #### Article
