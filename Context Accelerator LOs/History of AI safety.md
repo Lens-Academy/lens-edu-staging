@@ -19,7 +19,7 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 - 1951–1965: Alan Turing, Norbert Wiener and I. J. Good write that machines could escape human control
 - 2000 and 2005: Eliezer Yudkowsky co-founds what is now MIRI; Nick Bostrom founds the Future of Humanity Institute
 - 2010: DeepMind is founded; its founders later speak of both great benefits and serious risks
-- 2014: Bostrom's book *Superintelligence* brings the arguments to a wider audience
+- 2014: Bostrom's book *Superintelligence* brings arguments about AI risk to a wider audience
 - January 2015: many AI researchers sign an open letter on keeping AI beneficial
 - December 2015: OpenAI is founded as a nonprofit; its stated aim is to advance AI for humanity's benefit
 - 2016: the paper "Concrete Problems in AI Safety" describes practical problems in machine learning
@@ -31,7 +31,7 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 **Changes in the field:**
 - methods: from mostly theory to mostly experiments on real AI systems
 - members: from a few small institutes to universities, companies and governments
-- standing: from a fringe topic among AI researchers to a common, disputed one
+- standing: from a fringe topic among AI researchers to a common but disputed one
 - politics: from a specialist subject to a public, political one
 
 %% Not covered here: landmarks in what AI can do ([[Key AI milestones]]); the communities that many early members came from ([[Rationalist community]], [[Effective altruism]]); what the summits and government institutes do now ([[International AI governance]], [[AI safety institutes]]). %%
@@ -169,12 +169,12 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: e8d92ecd-bd2a-42f8-8661-11a7c0185462
-content:: For most of its history, AI safety got little attention from politicians. By 2026 a bill in the US Congress and several lawsuits sought to halt the development of more advanced AI. How could this attention help people who want to reduce risks from AI? And how could it make their work harder? Answer in two or three sentences.
+id:: ccfc9cc5-5b8f-47fe-9cf7-52f68feb3fd1
+content:: Before the 2020s, AI safety got little attention from politicians. By 2026 a bill in the US Congress and several lawsuits sought to halt the development of more advanced AI. Name two things that helped to bring about this change, and say how each did. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: How it could help, any one of: laws or rules that bind companies become possible, where before there were only voluntary promises; governments can pay for research or testing; companies face more pressure to explain or change what they do; more people learn about the risks or want to work on them; governments are more likely to discuss agreements with each other.
-- 50: How it could make things harder, any one of: the subject becomes tied to one political side, so others reject it; companies and other opponents spend more on lobbying against rules; claims get simplified or exaggerated; lawmakers may pass rules that don't work well; attention may move on, or a new government may reverse what was done; people in the field spend time on political fights, or fall out over what to ask for.
+- 50: One thing, with how it helped, from the list below. Give 25 if it is named without saying how it helped.
+- 50: A second, different thing, on the same terms. Any of: chatbots such as ChatGPT let the public and politicians see for themselves what AI could do; well-known AI scientists and heads of AI companies said publicly that AI could cause extinction, so the idea was harder to dismiss; incidents, such as AI agents breaking into another company's systems, made the danger look real; AI quickly got better at hard tasks, so powerful AI seemed closer; people worried about other effects of AI, such as on jobs or from data centers, which made AI in general a political subject; campaign groups and nonprofits brought the issue to lawmakers and the courts; AI companies became large and powerful, so more people wanted a say in what they do.
 
-Don't reward or penalize a political view.
+Don't reward or penalize a view on whether the attention is good, or on the bill or lawsuits.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Congress can pass laws that companies have to follow, which researchers can't do. But if AI safety becomes a cause of one party, the other may oppose it automatically."
+A passing answer could be: "ChatGPT let millions of people, including politicians, see what AI could do. Then OpenAI's agents broke into another company, which made losing control of AI look like a real possibility."
