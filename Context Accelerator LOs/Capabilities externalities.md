@@ -163,7 +163,7 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Publishing would let other safety researchers build on the discovery. But it would also let more companies train powerful models sooner."
 
 #### Question: Open
-id:: 447704ab-53b4-466a-ad7b-96fdedf0b77f
+id:: 2d7157ef-4487-457f-acde-60b304dd013b
 content:: An AI safety group's best-known project also makes AI models more capable, and brings in most of the group's money. Its leaders have thought about this, and say that the benefit for safety is larger than the harm. Why might someone outside the group doubt their judgment? And what could the leaders do to make it easier to trust? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Why someone might doubt it, any one of: the group would lose money, jobs or status if the leaders concluded otherwise, so they have a reason to see the benefit as larger, perhaps without noticing it; benefits and harms like these are hard to measure, so it's easy to find an argument for either answer; the leaders are proud of the project or used to it; people who disagreed may have left or kept quiet.

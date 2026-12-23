@@ -147,12 +147,12 @@ If the answer is correct by a route this element doesn't list, give it full mark
 A passing answer could be: "New chatbots come out all the time, so my friend's word is enough. An AI taking over a power grid is so unlikely to begin with that my friend being mistaken is still the better explanation."
 
 #### Question: Open
-id:: e9a4a99a-b47a-476a-976d-5bf16e8760db
-content:: Mia says: "I think there's about a 5% chance that AI will cause a catastrophe. But I'm sure that when I see the models that come out next year, I'll think it's far more likely than that." If she means both sentences, what should she change about her 5% now, and why? Answer in two or three sentences.
+id:: 6afab536-36b6-41c1-bde0-3bad481e248b
+content:: Mia says: "I think there's about a 40% chance that AI will cause a catastrophe. But I'm sure that when I see next year's safety research, I'll think it's far less likely than that." If she means both sentences, what should she change about her 40% now, and why? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Says that she should raise her estimate now. Accept also: if she really thinks that 5% is right, she should stop being sure that she'll end up much higher.
-- 50: Explains why: if she already knows which way the evidence will move her, she already has the reason to move. Accept also: she's treating evidence that she fully expects as if it were a surprise; or a 5% estimate should already take into account what she expects next year's models to be like.
+- 50: Says that she should lower her estimate now. Accept also: if she really thinks that 40% is right, she should stop being sure that she'll end up much lower.
+- 50: Explains why: if she already knows which way the evidence will move her, she already has the reason to move. Accept also: she's treating evidence that she fully expects as if it were a surprise; or a 40% estimate should already take into account what she expects next year's research to show.
 
-Don't reward or penalize a view on whether 5% is too high or too low.
+Don't reward or penalize a view on whether 40% is too high or too low.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "She should raise it now. If she's sure that next year's models will convince her, she already knows enough to be more worried, and waiting to see them adds nothing."
+A passing answer could be: "She should lower it now. If she's sure that next year's research will reassure her, she already knows enough to be less worried, and waiting to see it adds nothing."
