@@ -85,10 +85,16 @@ Last, an example from Europe: a news report on the European Parliament's vote in
 
 - [[../Lenses/Soares J - European Parliament vote to delay AI rules|EU hits pause on key AI rules (EU Perspectives)]]
 
-The cards below show divisions within each US party, an alliance across parties, and a debate in the UK.
+If you'd like to know more about the divisions within each party, read these two short pieces. The first, from June 2026, is about Democrats who disagree over a bill, written with a Republican, that would override some state laws for three years. Its last paragraph is about Senator Bernie Sanders and data centers.
 
-- Going further: [[../Lenses/Chow - Republicans split over state AI laws|How Trump's Bid to Crush State AI Laws Splits His Own Party (TIME)]]: on the president's December 2025 order against state AI laws, his reasons for it, and conservatives who object. Most of the people quoted are against the order.
-- Going further: [[../Lenses/Mollenkamp - Democrats split over compromise on AI rules|Rush to regulate AI divides Democrats in Congress (Roll Call)]]: on Democrats who disagree about overriding state laws for three years as part of a deal with Republicans, from June 2026. The last paragraph is about Senator Bernie Sanders.
+- Optional: [[../Lenses/Mollenkamp - Democrats split over compromise on AI rules|Rush to regulate AI divides Democrats in Congress (Roll Call)]]
+
+The second is about the president's December 2025 order against state AI laws: his reasons for it, and conservatives who object. Most of the people quoted are against the order.
+
+- Optional: [[../Lenses/Chow - Republicans split over state AI laws|How Trump's Bid to Crush State AI Laws Splits His Own Party (TIME)]]
+
+The cards below show an alliance across parties, and a debate in the UK.
+
 - Going further: [[../Lenses/Safriet - Bannon and Sanders against AI companies|The AI Bogeyman Brings Steve Bannon and Bernie Sanders Together (National Review)]]: a conservative magazine reports on a former adviser to President Trump and a left-wing senator who both want AI companies regulated, from September 2026.
 - Going further: [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]: the case for the bill, and why the government and a Conservative lawmaker oppose it, from September 2026.
 
@@ -97,8 +103,8 @@ The cards below show divisions within each US party, an alliance across parties,
 id:: 580d2d44-27f1-4339-be6a-a5a894841363
 level:: basic
 content:: As of late 2026, how do the main proposals on AI by Republican and Democratic leaders in the US differ? And why doesn't knowing a politician's party tell you everything about their view of AI?
-example-answer:: Republican leaders want one national standard that overrides many state AI laws, and they don't want a new AI regulator. Democratic leaders want the government to review the most powerful models before release, and they want communities to be able to reject data centers. But each party is divided: some Republicans want to keep state laws, for example, and Democrats disagree about pausing data center construction. The parties also agree on some things, such as protecting children.
-assessment-instructions:: Target mental model: Republican leaders (the White House and House Republican leaders) favor a light, single national standard that overrides many state AI laws, no new AI regulator, voluntary commitments by companies, and faster building of data centers. Democratic leaders favor binding federal rules, such as government review of the most powerful models before release, and more limits on data centers. Party isn't a full guide, because each party is divided and the parties overlap on some questions. A correct answer gives at least one real difference between the leaders' proposals, and says that there are divisions within a party or agreement between the parties. Names, dates and further details aren't needed. Don't reward or penalize a view on which party is right.
+example-answer:: Republican leaders want one light national standard in place of state rules on AI development, and they don't want a new AI regulator. Democratic leaders want the government to review the most powerful models before release, and they want communities to be able to reject data centers. But each party is divided: for example, people in both disagree about overriding state laws and about pausing data center construction. The parties also agree on some things, such as protecting children.
+assessment-instructions:: Target mental model: Republican leaders (the White House and House Republican leaders) favor a light national standard in place of state rules on AI development, no new AI regulator, voluntary commitments by companies, and faster building of data centers without higher household bills. Democratic leaders favor binding federal rules, such as government review of the most powerful models before release, with states free to add consumer protections, and data centers only where communities accept them. Party isn't a full guide, because each party is divided and the parties overlap on some questions. A correct answer gives at least one real difference between the leaders' proposals, and says that there are divisions within a party or agreement between the parties. Names, dates and further details aren't needed. Don't reward or penalize a view on which party is right.
 Facts: these are the White House's recommendations of March 2026, endorsed by House Republican leaders, and the House Democrats' framework of December 2026.
 
 #### Question: Choice
@@ -124,7 +130,7 @@ A passing answer could be: "The Republican might worry that a small tech elite i
 
 #### Question: Open
 id:: 4b4a0baa-0462-4dd9-b443-96d6b2dedc4c
-content:: In the US, a Republican governor opposes a Republican president's effort to override state AI laws. In Congress, a Democrat supports a bill that would override some state AI laws for three years, although most leading Democrats oppose it. Give one reason that the governor could have, and one that the Democrat could have. Answer in two or three sentences.
+content:: In the US, a Republican governor opposes a Republican president's effort to override state AI laws. In Congress, a Democrat supports a bill that would override some state AI laws for three years, although many other Democrats oppose it. Give one reason that the governor could have, and one that the Democrat could have. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: A reason for the governor, any one of: states should be free to make their own laws, a principle many conservatives hold; the state needs to protect its residents, such as children or consumers, while there's no federal law; distrust of large tech companies; voters in the state want the protections; one national approach may not suit the state.
 - 50: A reason for the Democrat, any one of: the bill also brings federal safety rules, which would cover the whole country; a compromise is the only way to get enough votes to pass anything; the override is limited in time or covers only some laws; one set of rules is clearer for companies, or helps US companies compete; the most powerful AI crosses state lines, so it's better dealt with nationally.
@@ -175,7 +181,7 @@ assessment-instructions:: Score out of 100.
 - 50: What is wrong, any one of: some have asked for federal rules, such as safety tests or reporting for the most powerful models; they don't all want the same thing, for example on how strict rules should be or on particular state laws; some have supported state safety laws; people and companies in the industry have funded campaign groups on different sides.
 - 50: What several have asked for that would limit some rules, any one of: federal law that overrides some or all state AI laws; narrow limits on when the government can block a model; rules lighter than those that critics or some lawmakers want.
 
-Facts: in March 2025, OpenAI and Google each asked the federal government to override state AI laws. In June 2026, Anthropic said that Congress shouldn't block state laws without a rigorous federal law; in October 2026, a draft bill that it had been circulating was published, which would override some state safety laws and let the government block a model only in narrow cases. After criticism, Anthropic said that it would revise parts of it. OpenAI has asked Congress for federal safety requirements.
+Facts: in March 2025, OpenAI and Google each asked the federal government to override state AI laws. In June 2026, Anthropic said that Congress shouldn't block state laws without a rigorous federal law; in October 2026, a draft bill that it had been circulating was published, which would override some state safety laws and let the government block a model only in narrow cases. After criticism, Anthropic said that it would revise parts of it. By September 2026, OpenAI had asked Congress for mandatory federal safety requirements, but not for approval before a model is released.
 The answer needn't name a company. Don't reward or penalize a view on whether the companies are sincere.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It's wrong that they want no rules: some have asked Congress for safety requirements for the most powerful models. But several have also asked for a federal law that would override state AI laws."
