@@ -44,8 +44,7 @@ Biological risk is one of the main reasons that AI companies give for restrictin
 
 **Kinds of work:**
 - testing: measuring how much AI models help people in biology
-- defense: building detection tools, vaccines and protective equipment
-- preparation: getting health systems and supplies ready
+- defense: building detection tools, vaccines and protective equipment, and preparing health systems
 - policy: rules and funding for screening, safeguards and preparation
 
 %% Not covered here: how safeguards in AI models work ([[Preventing misuse]]); how AI models are tested ([[AI evaluations]]); what to publish about dangers ([[Information hazards]]); speeding up defenses ahead of dangers in general ([[Differential technological development]]); AI's benefits for biology and medicine ([[AI in science]]). %%
