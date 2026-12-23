@@ -19,16 +19,15 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 
 **What studies had found by late 2026:**
 - total employment: no clear fall caused by AI in the countries studied
-- young workers in the US, France and South Korea: less hiring or fewer jobs where AI can do much of the work
-- Norway and Denmark: no clear effect on employment (Norway) or on hours and pay (Denmark)
-- employers in about a dozen countries: few called AI a major reason for cutting staff
+- young workers in the US and France: less hiring where AI can do much of the work
+- Norway and Denmark: no clear effect on young workers' jobs (Norway) or on hours and pay (Denmark)
+- employers that had cut staff: few called AI a major reason
 
 **Things that affect the number of jobs:**
 - replacing: AI does tasks that people were paid to do
-- assisting: people who use AI get more done in the same time
-- demand: when something gets cheaper, people may buy more of it
+- demand: people may buy more of what gets cheaper
 - spending elsewhere: money saved on one thing pays for other work
-- new tasks: technology can create work that didn't exist before
+- new tasks: technology can create new kinds of work
 
 **Views on what comes next:**
 - large job losses within about ten years: AI improves fast, and new work appears too slowly
