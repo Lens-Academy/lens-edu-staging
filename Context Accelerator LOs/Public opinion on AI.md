@@ -22,13 +22,13 @@ People on different sides of the debate about AI policy quote polls to show that
 - speed: most say that AI is advancing too fast; very few say too slowly
 - slowing or stopping: more people want AI development slowed than stopped
 - regulation: more people worry that the government will regulate AI too little than too much
-- China: most say that it's important for the US to keep up
+- China: most say it's at least somewhat important that the US keeps up
 - extinction: between half and three-quarters are at least somewhat concerned, depending on the question
-- priority: few people name AI among their top issues, though the share has grown since 2025
+- priority: few name AI as a top issue; many call it important when asked about it directly
 
 **Differences between groups:**
-- parties: Democrats are more worried than Republicans, and the gap has grown
-- countries: concern is more common in high-income countries than in middle-income ones
+- parties: concern far outweighs excitement in both; Democrats are now more concerned, but until 2024 Republicans were
+- countries: concern is more common in high-income countries, but outweighs excitement in nearly all countries surveyed
 
 **Things to check in a poll:**
 - wording: what people were asked, and what they were told first
@@ -66,7 +66,7 @@ How much does AI matter to people when they vote? Shakeel Hashim wrote this just
 
 - [[../Lenses/Hashim - How much AI mattered in the 2026 midterms|Was this the AI election? (Transformer)]]
 
-The last two readings are short, and belong together. They report two US polls, published within a week of each other in November 2025, about whether states should make their own AI laws or whether national policy should replace them ("preemption"). Each was published by a group with a stake in the answer. TechNet, an association of technology companies, wants a single national policy. Its poll had people choose between "a single national development policy" and "50 individual states mandating their own development policies", with no "not sure" option.
+The last two readings are short, and belong together. They report two US polls, published within a week of each other in November 2025, about whether states should make their own AI laws or whether national policy should replace them ("preemption"). Each was published by a group with a stake in the answer. TechNet, an association of technology companies, wants a single national policy. Its poll had people choose between "a single national development policy" and "50 individual states mandating their own development policies", with no "not sure" option. It asked this twice. The headline gives the second result, 75%, from after people had answered a series of questions that mostly described problems with separate state laws. The first time, it was 71%.
 
 - [[../Lenses/TechNet - Poll on a single national AI policy|New poll: large bipartisan majority want a single national AI development policy (TechNet)]]
 
