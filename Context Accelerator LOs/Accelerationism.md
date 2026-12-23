@@ -72,7 +72,7 @@ At the end of a 2023 essay, the venture capitalist Marc Andreessen turns to Chin
 
 - [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]
 
-Last, a short section of an NPR guide from September 2026 says who holds these views in US politics. That month, President Trump rejected calls to slow AI down. In a Quinnipiac University poll, 5% of US adults wanted companies to develop powerful AI faster, and 77% wanted them to slow down or stop until its safety can be evaluated.
+Last, an NPR guide from September 2026 says who holds these views in US politics. That month, President Trump rejected calls to slow AI down. In a Quinnipiac University poll, 5% of US adults wanted companies to develop powerful AI faster, and 77% wanted them to slow down or stop until its safety can be evaluated.
 
 - [[../Lenses/McQue - Effective accelerationists and the tech right|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
 
