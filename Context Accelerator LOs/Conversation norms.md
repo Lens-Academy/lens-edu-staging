@@ -46,7 +46,7 @@ People who think about AI risk come from research, government, companies and cam
 - "If we agreed on the facts, we'd agree on what to do."
 - "She put it gently, so it can't matter much to her."
 
-%% Not covered here: finding the belief that a disagreement turns on ([[Finding cruxes]]); wanting to see what's true ([[Scout mindset]]); explaining AI risk to someone new to it (Communicating AI risk). %%
+%% Not covered here: finding the belief that a disagreement turns on ([[Finding cruxes]]); wanting to see what's true ([[Scout mindset]]); explaining AI risk to someone new to it ([[Communicating AI risk]]). %%
 
 %% Why this node, and why these parts: People with very different views have to reason together about AI risk, and much of that happens in conversation. The first norms are the ones that show what the other person thinks, because people often argue against a view that nobody in the room holds. The ideological Turing test is the core idea, since it gives a clear standard for having understood someone. Steelmanning gets its own short list because learners will meet it as advice and also as something to avoid, and people on both sides have reasons worth knowing. The kinds of disagreement are there because more evidence helps with only some of them. The ways that groups differ are there because these norms are mostly described by one community, and the same words can mean respect in one group and an attack in another; the list doesn't say which style is better. Left out: cruxes and double crux (Finding cruxes), offering bets and giving an epistemic status (Rationalist community), showing your reasoning in writing (Reasoning transparency), advice on persuading people or calming a quarrel, a fourth kind of disagreement about strategy (it overlaps with facts), and "charity", which people use in several senses. Practicing the norms belongs to course activities. %%
 
@@ -66,7 +66,7 @@ What should you do before you argue with someone? These two short sections come 
 
 - [[../Lenses/Camille B. - Restate and ask before you argue|Basics of handling disagreements with people (LessWrong)]]
 
-Next, a writer called silentbob sorts disagreements into four types. The list above calls "labels" words, and leaves out "strategy", which he says is close to facts. Compare what he suggests doing about each type.
+Next, a writer called silentbob sorts disagreements into four types. The list above calls "labels" words, and leaves out "strategy", which overlaps with facts. Compare what the post suggests doing about each type.
 
 - [[../Lenses/silentbob - Four types of disagreement|Four types of disagreement (LessWrong)]]
 
@@ -82,7 +82,7 @@ Those four pieces come from one online community. Erin Meyer, who teaches at the
 
 - [[../Lenses/Meyer - What open disagreement means in different cultures|The most productive ways to disagree across cultures (INSEAD Knowledge)]]
 
-If you'd like to see that groups within one country can differ just as much, read these parts of a post by Ruby, who has been part of groups of both kinds.
+If you'd like an example that isn't about countries, read these parts of a post by Ruby, another LessWrong writer. They compare two styles of discussion, starting with the one at Ruby's school, and say when the blunter one works.
 
 - Optional: [[../Lenses/Ruby - Combat and nurture cultures in conversation|Conversational cultures: combat vs nurture (LessWrong)]]
 
