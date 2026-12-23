@@ -71,7 +71,7 @@ Both could be right about different systems. In these two passages from April 20
 
 - [[../Lenses/Schneier and Raghavan - Which systems can be fixed in time|What Anthropic's Mythos means for the future of cybersecurity (Schneier on Security)]]
 
-Last, a test from December 2026. The UK's AI Security Institute had OpenAI's newest models try to break into a practice network. Peter Haigh, of the National Cyber Security Centre, which worked on the test, says what the result means. Look for what he says that it doesn't show.
+Last, a test that was reported in December 2026. The UK's AI Security Institute had OpenAI's strongest models try to break into a practice network. Peter Haigh, of the National Cyber Security Centre, which worked on the test, says what the result means. Look for what he says that it doesn't show.
 
 - [[../Lenses/Haigh - What the UK's hacking tests of AI show|A major step change in AI's offensive cyber capability demands a response (NCSC)]]
 
