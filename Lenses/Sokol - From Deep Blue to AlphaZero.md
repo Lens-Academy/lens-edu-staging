@@ -9,11 +9,6 @@ tutor_minutes: 0
 #### Article
 source:: [[../articles/sokol-why-artificial-intelligence-like-alphazero-has-trouble-with-the-real-world]]
 from:: Until very recently, the machines that could trounce champions
-to:: “Games are a very, very unusual thing.”
-
-#### Article
-source:: [[../articles/sokol-why-artificial-intelligence-like-alphazero-has-trouble-with-the-real-world]]
-from:: ## Perfect Goals for an Imperfect World ^perfect-goals-for-an
 to:: “I feel like that’s been neglected by the majority of the AI community.”
 
 #### Article
