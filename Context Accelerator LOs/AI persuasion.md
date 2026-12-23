@@ -21,12 +21,12 @@ Decisions about AI are made by people, including voters, officials and the staff
 - one chat (UK, 2026): AI changed opinions more, and raised more money for charity, than skilled people did
 - the same chats, months later: most of the change in opinions was gone
 - conspiracy theories (US, 2024): one chat cut belief by about a fifth, still so two months later
+- everyday use (US, 2026): eight weeks of hidden persuasion changed opinions very little
 - fraud: fake voices and faces have tricked people into sending money
-- manipulation campaigns using AI: little evidence so far that they're widespread or work
+- manipulation campaigns using AI: little evidence so far that they work
 
 **Ways AI differs from a human persuader:**
 - scale: it can talk with millions of people at once
-- fit: it can adapt to each person
 - trust: people may rely on an assistant that they find useful
 - control: a few companies run the most used assistants
 
