@@ -20,7 +20,7 @@ Names say little about programs: a "fellowship" can mean a few hours a week onli
 - technical bootcamps: a few weeks of intensive training in machine learning (ARENA)
 - part-time research programs: a project led by someone more experienced, alongside work or study (SPAR, AI Safety Camp)
 - full-time research fellowships: months of paid, mentored research (MATS, GovAI); some are run by AI companies
-- policy placements: paid work in government or at a think tank (Horizon Fellowship, in the US)
+- policy placements: paid work in government or at a think tank (Horizon in the US, Talos in Europe)
 - founder programs: help with starting an organization (Constellation's Founders Residency)
 
 **What a program can add:**
