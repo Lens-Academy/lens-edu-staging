@@ -24,7 +24,7 @@ The claim often comes up in the news and in conversations about AI, and people w
 **What AI companies have said and lobbied for:**
 - 2023: the heads of OpenAI, Google DeepMind and Anthropic signed a statement on extinction risk
 - 2023: OpenAI's head asked US senators to require licenses for the most powerful AI
-- 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got changes, then cautiously supported it
+- 2024: OpenAI, Google and Meta opposed SB 1047, a California safety bill; Anthropic got changes, then said its benefits likely outweighed its costs
 - 2025: OpenAI and Google asked the US government to override state AI laws
 - 2026: Anthropic told investors that AI could pose "existential risks to humanity"
 - 2026: Nvidia's head said there was no chance of AI wiping out humanity by 2030
@@ -33,7 +33,7 @@ The claim often comes up in the news and in conversations about AI, and people w
 - where the warnings come from: mostly companies and people close to them, or also many people with nothing to gain
 - what warnings do for companies: attract investors and customers, or invite regulation and public fear
 - why companies ask for rules: to shape them in their own favor, or to reduce a danger they believe in
-- what a company's interests tell us: that its warnings need outside proof, or little, because arguments can be checked whoever makes them
+- what a company's interests tell us: that its warnings need outside proof, or little about the risk itself, since anyone can check the arguments
 
 **Three separate questions:**
 - whether companies gain: look at investment, sales and lobbying

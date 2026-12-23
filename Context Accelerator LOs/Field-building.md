@@ -32,13 +32,13 @@ You've already met field-building, since this course is an example of it. Knowin
 - grantmakers, who choose which projects to fund
 
 **Reaching many or selecting a few:**
-- reaching many: finds people whom a selection would miss, and costs less per person
-- selecting a few: gives each person more guidance, and uses scarce mentors' time carefully
+- reaching many: can find people whom a selection would miss, and costs less per person
+- selecting a few: gives each person more guidance, which matters when mentors are scarce
 
 **Ways field-building can go wrong:**
 - some of the people trained go on to speed up AI progress
 - people give up other work for AI safety jobs that they don't get
-- newcomers outnumber the people who can guide them
+- more newcomers arrive than experienced people can guide, and the quality of work falls
 - newcomers take over their teachers' views without examining them
 - a bad first impression puts capable people off
 
@@ -70,7 +70,7 @@ Which people is the field short of? Weronika Żurek, a field-builder, collected 
 
 - [[../Lenses/Żurek - Which people AI safety is short of|Talent Constraints in AI Safety: What We Know and What We Don't (EA Forum)]]
 
-Haoxing Du, who has worked at two AI safety research groups, sees it differently. In this post from October 2026, written in frustration, she objects to telling people that the field needs them. Look for who she thinks is harmed. "Talent-constrained" means held back by a lack of skilled people.
+Haoxing Du has worked at two AI safety research groups, and writes about the people who apply. This post from October 2026, written in frustration, objects to calls for people to drop everything and move into AI safety. Look for whom such calls harm, according to the post. "Talent-constrained" means held back by a lack of skilled people.
 
 - [[../Lenses/Du - Stop telling people to pivot to AI safety|Stop telling people to pivot to AI safety, I beg you (LessWrong)]]
 
