@@ -10,7 +10,7 @@ People on different sides of the debate about AI policy quote polls to show that
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences how people in the US see AI, according to polls.
-- Given one of the **main findings in the US**, say in a sentence or two what people were asked about, and whether few, about half or most of them gave that answer.
+- Given one of the **main findings in the US**, say in a sentence or two what people were asked and how they mostly answered.
 - When asked, say how much AI matters to US voters compared with other issues.
 - Given one of the **differences between groups**, say in a sentence what the difference is.
 - Given a poll, use the **things to check** to name a feature that could have changed the result, and say how.
@@ -21,7 +21,7 @@ People on different sides of the debate about AI policy quote polls to show that
 - benefits: many expect some, above all in medicine
 - speed: most say that AI is advancing too fast; very few say too slowly
 - slowing or stopping: more people want AI development slowed than stopped
-- regulation: more people expect too little of it than too much
+- regulation: more people worry that the government will regulate AI too little than too much
 - China: most say that it's important for the US to keep up
 - extinction: between half and three-quarters are at least somewhat concerned, depending on the question
 - priority: few name AI among their top issues, but more than a year ago
