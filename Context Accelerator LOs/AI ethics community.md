@@ -67,6 +67,7 @@ Next, an audit: testing systems from outside. This 2018 article from MIT's news 
 - [[../Lenses/Hardesty - Gender Shades and how it was tested|Study finds gender and skin-type bias in commercial AI systems (MIT News)]]
 
 Another method is documentation. In this 2023 guide for people who manage privacy and AI in organizations, a lawyer explains model cards. The lens shows what they're for and what they usually contain.
+
 - [[../Lenses/Desai - What model cards are and contain|5 things to know about AI model cards (IAPP)]]
 
 These parts of a 2022 essay are about labor. The authors are a former Amazon driver and two researchers, and they argue that AI ethics should pay more attention to the workers behind AI. The last part covers how researchers can work together with them.
