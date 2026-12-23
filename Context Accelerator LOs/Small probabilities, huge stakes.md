@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the "Pascal's mugging" objection to working on AI risk: that the case for it takes a tiny chance of an enormous loss and lets the size of the loss decide. Know the main replies, and which questions stay unsettled. Be able to tell whether an argument really rests on a tiny probability, or only has large stakes.
+Know the "Pascal's mugging" objection to working on AI risk: that the case for it takes a tiny or merely guessed chance of an enormous loss and lets the size of the loss decide. Know the main replies, and which questions stay unsettled. Be able to tell whether an argument really rests on a tiny probability, or only has large stakes.
 
 The objection comes up in debates about how much money and effort AI risk should get. People disagree about which arguments for working on AI risk it applies to. To judge one, it helps to ask how likely the harm is, how likely it is that acting would help, and what those numbers are based on.
 
