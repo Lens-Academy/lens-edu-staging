@@ -96,30 +96,10 @@ assessment-instructions:: Target mental model: Explaining aims at understanding:
 id:: e78bf0bc-4597-4ef2-b892-c0cba0b73311
 content:: A friend says: "I'm not worried about AI. If it goes wrong, someone will switch it off." Which topic would respond most directly to the doubt that he has?
 options::
-- [x] Why people might not notice in time, or might not want to switch it off
+- [x] What would make it easy or hard to notice a problem and switch an AI off
 - How an AI could end up with goals that its developers didn't intend
 - How quickly AI systems have been getting better at difficult tasks
-- How many well-known researchers say that advanced AI is dangerous
-shuffle:: true
-
-#### Question: Choice
-id:: 12247524-e83d-4c69-9621-85422eba2db8
-content:: Two studies, one in the US (2025) and one in the UK (2026), compared how strongly messages about different AI dangers moved people to worry or to act. How did messages about human extinction do?
-options::
-- [x] They came last in both studies
-- They came first in both studies
-- They came first in the US study and last in the UK study
-- They came close to the middle in both studies
-shuffle:: true
-
-#### Question: Choice
-id:: 440a8f07-9b0d-42fb-a423-15a446b910d8
-content:: In experiments, people read news stories with an estimated number. Some stories gave a range ("between 3.7% and 4.1%"). Others gave a vague caveat ("it could be somewhat higher or lower"). How did this affect trust in the number, compared with stories that didn't mention uncertainty?
-options::
-- [x] The vague caveat lowered trust more than the range did
-- The range lowered trust more than the vague caveat did
-- Both lowered trust by about the same amount
-- Both raised trust by about the same amount
+- What well-known researchers say about how dangerous advanced AI is
 shuffle:: true
 
 #### Question: Open
