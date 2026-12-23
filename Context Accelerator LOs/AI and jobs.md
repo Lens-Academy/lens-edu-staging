@@ -6,7 +6,7 @@ courses:
 ---
 Know what studies had found by December 2026 about AI's effect on jobs, and why it's hard to tell how much of any change was caused by AI. Understand what decides whether people end up with more or less work when a technology takes over some of their tasks, and why AI that could do nearly every task might be different. Know what economists and others expect, and what the main policy ideas are meant to do.
 
-AI's effect on work also matters for AI safety. Jobs are one of the issues that make people and politicians pay attention to AI, so they affect who supports rules for AI or a slowdown. And people have some influence because their work is needed. If AI did most work, they could lose some of it.
+AI's effect on work also matters for AI safety. Jobs are one of the issues that make people and politicians pay attention to AI, so they affect who supports rules for AI or a slowdown. People also have influence because their work is needed. If AI did most work, they could lose some of that influence.
 
 **What you'll be able to do:**
 - Given one of the findings in **the evidence by December 2026**, or a similar one, say what it suggests, and what it leaves open about AI's role.
