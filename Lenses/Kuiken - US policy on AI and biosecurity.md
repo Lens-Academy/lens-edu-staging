@@ -15,8 +15,3 @@ to:: raising certain biosafety and biosecurity concerns.
 source:: [[../articles/kuiken-artificial-intelligence-and-biosecurity-issues]]
 from:: Earlier in 2026, a group of life sciences researchers
 to:: not necessarily on the developers of in silico biological design tools or AI models supporting those design tools.
-
-#### Article
-source:: [[../articles/kuiken-artificial-intelligence-and-biosecurity-issues]]
-from:: AI’s ability to enhance biological science research can present both benefits and risks.
-to:: Congress may also consider whether to codify such policies into law or develop alternative legislation.
