@@ -69,16 +69,13 @@ Brenton Mayer, who works at 80,000 Hours, wrote the next post in October 2026 to
 
 - [[../Lenses/Mayer - Replaceability at large AI safety organizations|Your work at a large AI safety organization is not replaceable (EA Forum)]]
 
-The same question comes up with money. In this section of a guide that encourages people to become grantmakers, Aaron Gertler, also of 80,000 Hours, asks whether good projects would find funding without them. Look for the part that time plays. He quotes two people from Coefficient Giving, the largest philanthropic funder of AI safety work and the main funder of 80,000 Hours.
+If an organization is doing well, how much would one more person or one more dollar add? This page by Probably Good is more cautious than Mayer about joining large organizations. Look for why Wikipedia's success says little about what the next donation will do, and for when the next dollar can add more than the average one.
 
-- [[../Lenses/Gertler - Would grants happen without the grantmaker|Grantmaking for AI safety: what about marginal impact? (80,000 Hours)]]
+- [Marginal impact (Probably Good)](https://probablygood.org/core-concepts/marginal-impact/)
 
-If you're unsure how an organization can do excellent work and still have little use for your donation, this short page explains it, with Wikipedia as the example.
+The cards below apply the idea to grants, warn about how it gets misused, and say more about leverage.
 
-- Optional: [Marginal impact (Probably Good)](https://probablygood.org/core-concepts/marginal-impact/)
-
-The cards below add a warning about how the idea gets misused, and more on leverage.
-
+- Going further: [[../Lenses/Gertler - Would grants happen without the grantmaker|Grantmaking for AI safety: what about marginal impact? (80,000 Hours)]]: Aaron Gertler of 80,000 Hours argues that many good projects wouldn't get funded, or not in time, without more grantmakers. It's part of a guide that encourages people to become grantmakers. The two people he quotes work at Coefficient Giving, the main funder of 80,000 Hours.
 - Going further: [[../Lenses/Todd - Two misuses of the replaceability argument|"Replaceability" isn't as important as you might think (80,000 Hours)]]: in 2015, Benjamin Todd of 80,000 Hours described two ways in which people misuse an argument that his own organization had made popular. One is about jobs that do harm. The lens shows the first half.
 - Going further: [[../Lenses/probablygood-leverage-why-its-often-best-to-aim-big|Leverage (Probably Good)]]: which kinds of job give you influence over other people's time and money, and why such jobs can also do more harm.
 
