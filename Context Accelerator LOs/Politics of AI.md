@@ -63,7 +63,7 @@ How well do you know where US political parties and interest groups stand on AI?
 ## Helpful first
 
 ## Lenses
-In the November 2026 elections, Democrats won control of both chambers of Congress, the House of Representatives and the Senate, from January 2027. The president, Donald Trump, is a Republican. The first reading, by two Newsweek reporters, is from just before the elections. They scored every member of Congress on AI, from 1 (skeptic) to 5 (booster). Look for where the parties agree and where they don't. "Smith" is a pollster. Two weeks after the House vote on electricity costs, the bill failed in the Senate: Republicans supported it, and most Democrats said it was too weak.
+In the November 2026 elections, Democrats won control of both chambers of Congress, the House of Representatives and the Senate, from January 2027. The president, Donald Trump, is a Republican. The first reading, by two Newsweek reporters, is from just before the elections. They scored every member of Congress on AI, from 1 ("skeptic", who wants more limits) to 5 ("booster", who wants fast progress and few rules). Look for where the parties agree and where they don't. "Smith" is a pollster. Two weeks after the House vote on electricity costs, the bill failed in the Senate: Republicans voted for it, and most Democrats voted against it, saying that it was too weak.
 
 - [[../Lenses/Mills and Rouhandeh - Where the parties agree and split on AI|How AI upended politics and left lawmakers scrambling to pick a side (Newsweek)]]
 
@@ -75,11 +75,11 @@ House Democrats published their framework in December 2026. These parts cover sa
 
 - [[../Lenses/House Democrats - AI Bill of Rights (safety and data centers)|AI Bill of Rights (House Democrats)]]
 
-This CNBC article from July 2026 explains what the two largest campaign networks on AI want. They work through political action committees (PACs), which collect money and spend it on elections. Look for what the two agree on, and what they don't.
+These parts of a CNBC article from July 2026 explain what the two largest campaign networks on AI want: Leading the Future and Public First. They work through political action committees (PACs), which collect money and spend it on elections. Look for what the two agree on, and what they don't. Alex Bores is a New York state lawmaker who ran for Congress and lost.
 
 - [[../Lenses/Wilkins - What AI campaign groups want|What AI companies want for the millions they're spending on elections (CNBC)]]
 
-By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about $16 million more. OpenAI says that its president's gift of $25 million, made with his wife, was personal. Anthropic, which has now given $40 million, says that its money can't be used to influence elections.
+By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about $17 million more. Both networks also include nonprofits, which don't have to report all that they spend. The largest known gifts to Leading the Future are $50 million from the investment firm Andreessen Horowitz and its founders, and $25 million from OpenAI's president and his wife, which OpenAI calls personal. The largest known gift to Public First is $40 million from Anthropic, which says that this money can't be used to influence elections.
 
 Last, an example from Europe: a news report on the European Parliament's vote in June 2026 to delay some of the EU's AI rules. Renew is a group of liberal parties, and the EPP is the main center-right group. The largest center-left group and most Greens voted for the delay too. Most of the Left group voted against it, and most members to the right of the EPP abstained.
 

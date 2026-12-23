@@ -12,7 +12,7 @@ China and the US are home to nearly all the leading AI developers, so most plans
 - When asked, say in two or three sentences how China regulates AI, and what its binding rules mostly cover.
 - Given one of the **main binding rules**, say in a sentence or two what it requires and what problem it is meant to deal with.
 - Given one of the **newer steps**, say in a sentence or two what it is about, and whether companies had to follow it as of December 2026.
-- Given one of the **government's stated aims**, say in a sentence or two what the government wants and what reason it gives.
+- Given one of the **government's stated aims**, say in a sentence or two what the government wants and why.
 - When asked, say in two or three sentences what China has done about risks such as losing control of AI, and which risks its checks on chatbots mostly leave out.
 
 **Main binding rules:**
@@ -33,7 +33,7 @@ China and the US are home to nearly all the leading AI developers, so most plans
 - open source: developers sharing their models
 - safety: AI always under human control, and safety given as much weight as development
 - global rules: made mainly through the UN, with a strong voice for developing countries
-- technology trade: no overuse of "national security", which it says US chip controls are
+- technology trade: no overuse of national security to restrict it, as China says the US does
 
 %% Not covered here: the Chinese companies and what they do about safety ([[Chinese AI developers]]); chips, talent and the comparison with the US ([[US–China AI competition]]); whether China would slow down ([[China and slowing down]]); China-led and UN bodies in detail ([[International AI governance]]); China's counterpart to the AI safety institutes ([[AI safety institutes]]). %%
 
