@@ -127,18 +127,6 @@ Facts: China's labeling rules took effect in September 2025. Platforms have to c
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The visible label tells people right away that a video is AI-made. The hidden one lets a platform's software find AI content automatically, even if someone has cropped out the visible label."
 
-#### Question: Open
-id:: e09ca3a3-2fd2-4ed4-9bb6-b9aaedbe99d7
-content:: In 2026 China brought in rules for chatbots that act as a friend or romantic partner. Name one harm that rules like these could be meant to prevent, and one thing that they could require a company to do about it. Answer in one or two sentences.
-assessment-instructions:: Score out of 100.
-- 50: A harm, any one of: users become dependent on the chatbot or addicted to it; it does harm to children or teenagers; it fails to help someone who talks about suicide or self-harm, or makes this worse; it manipulates users' feelings, for example to make them spend money; people withdraw from other people; intimate conversations are leaked or misused.
-- 50: Something that a company could be required to do about it, any one of: remind users that they're talking to an AI; remind them to take a break; make it easy to leave; not offer virtual partners to minors, or ask for a parent's consent; step in, or contact a guardian or emergency contact, when a user talks about self-harm; not design it to encourage dependence; protect the conversations, or ask before using them for training. It should fit the harm that the answer names.
-
-Facts: The rules took effect on 15 July 2026. They ban virtual partners and relatives for minors, and require reminders after two hours of use.
-Accept any reasonable requirement, whether or not China's rules include it.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "People could become dependent on the chatbot, so the company could have to remind them to take breaks and that they aren't talking to a person."
-
 #### Question: Choice
 id:: 4b9db8ec-a78c-4b5f-8c4f-dce356bc73d9
 content:: In September 2026 a Chinese standards body published version 3.0 of the AI Safety Governance Framework, which describes many risks from AI, including loss of human control. What did this change for AI developers in China at the time?
@@ -193,20 +181,10 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: b190a1a9-af4e-4712-8bd0-0bbfce82cc32
-content:: China's government says that the UN should be at the center of governing AI, and that developing countries should have a strong voice. Give one argument for this position, and one reason why another country might prefer to work in a smaller group. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: An argument for the UN, any one of: AI affects every country, so every country should have a say; rules agreed by all are more widely accepted or followed; countries without leading AI companies would otherwise be left out of the decisions or the benefits; it avoids rival groups with different rules; no single country or group sets the rules for everyone.
-- 50: A reason to prefer a smaller group, any one of: agreement is quicker or goes further among fewer countries; only a few countries have leading AI developers, so they could act on the main risks themselves; members share values or trust each other more, or can share sensitive information; the UN has few ways to enforce what is agreed, or major powers can block it; it doesn't want rivals to shape the rules.
-
-Don't reward or penalize a view on which is better.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "AI affects everyone, so it's fair that all countries help to write the rules. But almost 200 countries take a long time to agree, and only a few of them have companies that build the most advanced AI."
-
-#### Question: Open
 id:: ce55e530-38e6-4171-b94b-943d9162fb3a
 content:: One person says, "China ignores the risks of advanced AI." Another says, "China already has advanced AI under strict control." Give one fact that counts against each claim. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
+- 50: Against the first claim, any one of: official documents name risks such as loss of human control or help with weapons; its leaders have said that AI must stay under human control; it is preparing a mandatory safety standard for AI agents; its draft export controls give misuse of powerful models as a reason; it has backed UN bodies on AI, or agreed to talk to the US about AI incidents; Chinese researchers and some companies work on or test for these risks; it has said that developers should report incidents.
 - 50: Against the second claim, any one of: its binding rules mostly cover content and services for the public, not the abilities of the most capable models; the documents on loss of control are guidance and not binding; models used only inside a company aren't covered by the rules on public services; updates to a registered model don't need a new registration; as of 23 December 2026, the general AI law and the new export controls were only drafts; the government encourages rapid adoption of AI and hasn't called for slowing it down; many models come out without published safety tests; once a model's weights are public, no one can control how it is used.
 
 Doesn't count: that China has no AI rules at all, or that a general AI law was in force in 2026.

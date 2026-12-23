@@ -23,13 +23,6 @@ Much of what people see of robots is short videos, often made by the companies t
 - mostly in demonstrations: household chores such as tidying rooms and washing pans, with no person controlling the robot
 - not yet shown to work reliably: a range of chores in an unfamiliar home, or long jobs with many steps
 
-**What to check in a robot video:**
-- whether a person is controlling the robot remotely
-- whether the video is sped up, or cut to leave out failures
-- how often the robot succeeds
-- whether it was trained in that place, with those objects
-- who made the video, and whether anyone else has tested the robot
-
 **Reasons robots lag:**
 - data: there's no internet-sized record of robots' actions to learn from, and making one is slow
 - variety: a skill learned with some objects and places often fails with others
@@ -63,7 +56,9 @@ Start with a robot at work in a home. In this article from November 2026, the jo
 - [[../Lenses/Huckins - A remotely controlled cleaning robot in customers' homes|I watched a humanoid robot clean my apartment (MIT Technology Review)]]
 
 If you'd like to see what controlling a robot remotely looks like, watch this clip from October 2025, in which Joanna Stern of the Wall Street Journal tries an early version of another company's home robot.
+
 - Optional: [[../Lenses/Stern - A remotely controlled home robot (video only)|I Tried the First Humanoid Home Robot. It Got Weird. (Wall Street Journal)]]
+
 Next, in a report from February 2026, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. Compare the kinds of work that are in everyday use with those that aren't.
 
 - [[../Lenses/Rivière and Denain - What robots can do in 2026|Where autonomy works: evaluating robot capabilities in 2026 (Epoch AI)]]
