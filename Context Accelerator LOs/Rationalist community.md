@@ -99,14 +99,14 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 92015cec-862b-4e69-ab4e-c0cbb4fe79ab
-content:: At lunch, two colleagues disagree about whether an AI bill will pass this year. One of them, who spends a lot of time with rationalists, says: "Want to bet $20 on it?" What might the offer be for, apart from winning money? And how might someone who doesn't know this habit take it? Answer in two or three sentences.
+id:: fe69ef17-eefd-49b3-a980-9727ae333ad9
+content:: At lunch, two colleagues disagree about whether an AI bill will pass this year. One of them, who spends a lot of time with rationalists, says: "Want to bet $20 on it?" Apart from winning money, what might the offer be for? Give two purposes. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: What it's for, any one of: it shows that the person means what they say, because being wrong would cost something; it makes both of them think about how sure they really are; it tests whether the other person really believes what they say; it makes them agree on what exactly would settle the question; it means that someone will check later who was right.
-- 50: How someone else might take it, any one of: as a challenge, or as rude or aggressive; as showing off how sure the person is; as not taking a serious subject seriously; as gambling, which some people object to; as a joke, or as a way to end the conversation.
+- 50: One purpose, any one of: to show that the person means what they say, because being wrong would cost something; to make one or both of them think about how sure they really are; to find out whether the other person really believes what they say; to make them agree on what exactly would settle the question; to make sure that someone checks later who was right.
+- 50: A second, different purpose from the same list.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Offering a bet shows that they mean it, and makes both people think about how sure they are. Someone who isn't used to it could hear it as a challenge, or think that they aren't taking the bill seriously."
+A passing answer could be: "Offering a bet shows that they mean what they say, because they'd lose money if they were wrong. It also makes both people think about how sure they really are."
 
 #### Question: Open
 id:: f4f3c883-9bb9-4566-b2d2-251e1c2e5140
