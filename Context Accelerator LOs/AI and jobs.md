@@ -4,14 +4,14 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what studies had found by December 2026 about AI's effect on jobs, and why it's hard to tell how much of a change AI caused. Understand what decides whether there is more or less work for people when a technology takes over some of their tasks, and why AI that could do nearly every task might be different. Know what economists and others expect, and what the main policy ideas are meant to do.
+Know what studies had found by December 2026 about AI's effect on jobs, and why it's hard to tell how much of any change was caused by AI. Understand what decides whether people end up with more or less work when a technology takes over some of their tasks, and why AI that could do nearly every task might be different. Know what economists and others expect, and what the main policy ideas are meant to do.
 
-AI's effect on work also matters for AI safety. Jobs are one of the issues that make people and politicians pay attention to AI, so they affect who supports rules for AI or a slowdown. And if AI did most work, people could lose some of the influence that they have because their work is needed.
+AI's effect on work also matters for AI safety. Jobs are one of the issues that make people and politicians pay attention to AI, so they affect who supports rules for AI or a slowdown. And people have some influence because their work is needed. If AI did most work, they could lose some of it.
 
 **What you'll be able to do:**
 - Given one of the findings in **the evidence by December 2026**, or a similar one, say what it suggests, and what it leaves open about AI's role.
 - Given one of the **things that affect the number of jobs**, or an example of one, say how it can lead to more or less work for people.
-- Given one of the **views on what comes next**, say in a sentence or two why people hold it, the way that they would put it.
+- Given one of the **views on what comes next**, say in a sentence or two why people hold it, as they would put it themselves.
 - When asked, say why AI that could do nearly every task might affect work differently from earlier technology.
 - Given one of the **policy ideas**, say what it's meant to do, and explain one doubt about it.
 - When asked, name two ways in which AI's effect on jobs could matter for risks from advanced AI.
@@ -19,16 +19,14 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 
 **The evidence by December 2026:**
 - total employment: no clear fall caused by AI in the countries studied (2026)
-- studies in the US and France: fewer young people hired where AI can do much of the work (2026)
-- study in Norway: no clear effect on young workers' jobs (2026)
-- study in Denmark: no clear effect on hours or pay, two years after ChatGPT's launch
-- OECD survey: few employers that had cut staff called AI a major reason (December 2026)
+- US and French studies: fewer young people hired where AI can do much of the work (2026)
+- Norwegian study: no clear effect on young workers' jobs (2026)
+- Danish study: no clear effect on hours or pay two years after ChatGPT's launch
 
 **Things that affect the number of jobs:**
-- replacing: AI does tasks that people were paid to do
-- assisting: people who use AI get more done
+- assisting: people get more done with AI
 - demand: people may buy more of what gets cheaper
-- spending elsewhere: savings on one thing pay for other work
+- spending elsewhere: money saved on one thing pays for other work
 - new tasks: technology can create new work
 
 **Views on what comes next:**
@@ -37,11 +35,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - more jobs created than lost: lower costs raise demand, new businesses appear
 
 **Policy ideas, each with its aim and a common doubt:**
-- retraining: to help people change jobs; but which skills will last?
-- wage insurance: to top up pay in a worse-paid new job; but not for the unemployed
-- taxes on AI or capital: to raise money; but may discourage investment
-- basic income: to give everyone a regular sum; but expensive
-- slowing automation: to give people time to adjust; but delays benefits
+- wage insurance: to top up lower pay in a new job; doesn't help the unemployed
 
 **Kinds of work:**
 - research: measuring and forecasting AI's effect on jobs
@@ -53,7 +47,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 %% Why this node, and why these parts: Jobs are the AI issue that many people meet first, and learners will be asked about them. Many learners worry about their own work, so the node keeps what has been measured apart from what people expect, makes no predictions about occupations, and offers no comfort that the evidence doesn't support. The evidence list has the same name and form as in the other risk-area nodes, and leaves out figures, because they date within months; sizes and sources are in the readings, the marking and the notes. It includes studies that found an effect and studies that didn't. Causes aren't a list item, because an ability, the first reading and two questions cover them. The list of things that affect the number of jobs holds the standard ideas from economics in plain words; without them the three views sound like moods, not arguments. The three views follow a paper by the Carnegie Endowment, and each gets one item of the same length. AI that could do nearly every task has its own ability, because arguments from past technology may not carry over to it. Each policy item says what the idea is meant to do and gives one doubt, because the first reading on policy is by people who favor sharing AI's gains and says little about doubts; the second, a survey of economists, shows which ideas they support, reject or disagree about. The link to AI safety is in the outcome text and one ability, and the arguments themselves belong to Gradual disempowerment and Power concentration. Left out: which occupations are most at risk, career advice, party positions, effects on productivity (Economics of frontier AI), the meaning of life without work, and forecasts for full automation. The kinds of work are there because the group's nodes are meant to help someone choose what to work on. %%
 
 ## Self-check
-How well do you know what is known about AI's effect on jobs, and why people expect different things?
+How well could you explain what is known about AI's effect on jobs, and why people expect different things?
 - I could sum up the main studies and their limits, explain why economists disagree about what comes next, and compare the main policy ideas. → mastered
 - I know roughly what studies have found, but I couldn't explain why experts expect such different things. → check
 - I've seen news stories about AI and jobs, but I don't know what the evidence says. → prime
@@ -64,11 +58,11 @@ How well do you know what is known about AI's effect on jobs, and why people exp
 ## Helpful first
 
 ## Lenses
-Start with what has been measured. In this post from October 2026, published by France's central bank, five economists look at who gets hired. A job is "exposed" to AI if AI could do or help with many of its tasks. The authors sorted occupations into five groups ("quintiles") by exposure. Look for how age changes the picture, how other countries compare, and what else could explain the change.
+Start with what has been measured. In this October 2026 post from France's central bank, five economists look at who gets hired. A job is "exposed" to AI if AI could do or help with many of its tasks. The authors sort occupations into five groups ("quintiles") by exposure. Look for how age changes the picture, how other countries compare, and what else could explain the change.
 
 - [[../Lenses/Banque de France - Hiring of young people in jobs exposed to AI|Generative AI: the first changes in the labour market are affecting young people (Banque de France)]]
 
-The next study asked over 8,000 employers directly. It was published in December 2026 by the OECD, an organization of mostly richer countries. "Headcount" is the number of people that an organization employs. The survey shows what employers say about AI's role, which may differ from the role that it had. And studies like these two describe averages, so they can't tell you what will happen to your own job.
+The next study, from December 2026, asked over 8,000 employers directly. It's by the OECD, an organization of mostly richer countries. Notice how often employers say that AI played a role, which may differ from the role it really had. Studies like these two describe averages, so they can't tell you what will happen to your own job. "Headcount" is the number of people employed.
 
 - [[../Lenses/OECD - What employers say about AI and job cuts|The employment impact of AI (OECD)]]
 
@@ -80,11 +74,11 @@ What if AI could one day do nearly every task? The economist Pascual Restrepo ha
 
 - [[../Lenses/Strathmann - Restrepo on AI that can do nearly every task|Pascual Restrepo on AI, automation, and the future of work (Yale University)]]
 
-What could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants the benefits of AI to be widely shared. They expect large changes in the long run, favor governments doing a lot about them, and say little about drawbacks. As you read, sort their ideas: which ones are meant to help people find or keep work, and which ones would give people an income without it? A "token tax" is a tax on the amount of AI output that is used or sold.
+What could governments do? Deric Cheng and Jacob Schaal work with the Windfall Trust, a nonprofit that wants the benefits of AI to be widely shared. They expect large changes in the long run, want governments to do a lot, and say little about drawbacks. As you read, sort their ideas: which are meant to help people find or keep work, and which would give people an income without it? A "token tax" is a tax on the amount of AI output used or sold.
 
 - [[../Lenses/Cheng and Schaal - Policy ideas for AI and jobs|A Roadmap for the Upcoming Labor Transition (AI Frontiers)]]
 
-Last, what do economists think of such ideas? This is a short part of a study published in March 2026, which asked economists, AI experts and members of the public about the US. Look for which ideas most economists support, which ones they reject or disagree about, and where the public's view differs. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
+Last, what do economists think of such ideas? This short part of a March 2026 study gives the views of economists, AI experts and the public on policy in the US. Look for which ideas most economists support, which they reject or disagree about, and where the public's view differs. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
 
 - [[../Lenses/Forecasting Research Institute - Which AI job policies economists support|Forecasting the Economic Effects of AI (Forecasting Research Institute)]]
 

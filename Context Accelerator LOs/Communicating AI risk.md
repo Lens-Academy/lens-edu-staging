@@ -17,7 +17,7 @@ Friends, colleagues or readers may ask you about AI risk, and many of them can't
 
 **What helps a listener:**
 - being asked what they already know and think
-- an explanation that starts there and skips no steps
+- an explanation that starts from what they know and skips no steps
 - everyday words, or terms that are explained
 - an answer to the doubt that they really have
 - hearing how sure you are, and what people who disagree with you say
@@ -25,13 +25,13 @@ Friends, colleagues or readers may ask you about AI risk, and many of them can't
 **Common mistakes:**
 - presenting a possible outcome, good or bad, as certain
 - adding frightening details that explain nothing
-- hiding your main worry and talking only about another
+- hiding your main worry and talking only about a different one
 - assuming that anyone who isn't worried hasn't understood
 - sounding like a closed group, with insider words and no room for doubt
 
 **Findings so far:**
 - extinction, US 2025: messages about it came last at making people want to act (Seismic Foundation and others, who want public pressure for AI rules)
-- extinction, UK 2026: texts about it raised concern least (Social Change Lab, which advises campaigners)
+- extinction, UK 2026: texts about it raised the least concern (Social Change Lab, which advises campaigners)
 - balance, UK 2022: people with doubts about vaccines or nuclear power trusted balanced messages more than persuasive ones (Cambridge researchers who recommend balance)
 
 **Views on starting with extinction:**
@@ -54,11 +54,11 @@ How well could you explain AI risk to someone who has never thought about it?
 ## Helpful first
 
 ## Lenses
-What's the difference between informing people and persuading them? This text from 2020 isn't about AI. Its authors worked with the Winton Centre at the University of Cambridge, which studied how to communicate risk and evidence. Look for what someone who wants to inform has to find out, include and admit.
+What's the difference between informing people and persuading them? This text from 2020 isn't about AI. Its authors worked with the Winton Centre at the University of Cambridge, which studied how to communicate risk and evidence. Look for what you have to find out, include and admit if you want to inform people.
 
 - [[../Lenses/Blastland and others - Informing or persuading, and being open about uncertainty|Evidence communication: a different way to communicate science (Nature)]]
 
-Next, someone who tries to do this for AI risk. Jan Kulveit, an AI alignment researcher, wrote these notes in 2023, after many interviews in the Czech media. The quotes are from those interviews. By "doom memeplex" he means a set of ideas about doom that spreads from person to person. Look for how he answers a doubt, and for why he's wary of fear.
+Next, someone who tries to inform people about AI risk. Jan Kulveit, an AI alignment researcher, wrote these notes in 2023, after many interviews in the Czech media, and quotes from them. By "doom memeplex" he means a set of ideas about doom that spreads from person to person. Look for how he answers a doubt, and for why he's wary of fear.
 
 - [[../Lenses/Kulveit - Explaining AI risk without persuading or spreading doom|Talking publicly about AI risk (LessWrong)]]
 
@@ -66,15 +66,15 @@ Why can an explanation that seems clear to you make no sense to someone else? Th
 
 - [[../Lenses/Yudkowsky - Expecting Short Inferential Distances (article only)|Expecting Short Inferential Distances (LessWrong)]]
 
-Not everyone who isn't worried is missing a step. Jon Whittle has worked in AI for over 30 years, and thinks that claims of extinction are nonsense. In September 2026 he wrote about why other people make them. The lens shows his own view and the first explanation that he considers. Think about what you'd ask him before you explained anything.
+Not everyone who isn't worried is missing a step. Jon Whittle has worked in AI for over 30 years, and thinks that claims of extinction are nonsense. In September 2026 he wrote about why other people make them. The lens shows his own view and the first explanation that he considers. Think about what you'd ask him before you explained anything to him.
 
 - [[../Lenses/Whittle - Why an AI researcher isn't worried about extinction|What's really behind all the AI doom and gloom? (Jon Whittle)]]
 
-Should you say it plainly if you think that AI could kill everyone? Nate Soares, of the Machine Intelligence Research Institute, thinks so and argues for saying it openly. He wrote this in 2025, before his book on the subject came out. Compare how he and Kulveit expect listeners to react, and what each bases this on.
+Should you say it plainly if you think that AI could kill everyone? Nate Soares, of the Machine Intelligence Research Institute, thinks so and argues for saying it openly. He wrote this in 2025, before his book on the subject came out. Compare how he and Kulveit expect listeners to react, and what each of them bases that on.
 
 - [[../Lenses/Soares - Saying plainly what you believe about AI danger|A case for courage, when speaking of AI danger (LessWrong)]]
 
-Last, a study from 2026. Social Change Lab, a nonprofit that studies protest movements, compared how people in the UK reacted to short texts about different AI dangers. It wrote this summary for campaigners, so "mobiliser" here means something that gets people to act. As you read, keep track of what was measured, and of what wasn't.
+Last, a study from 2026. Social Change Lab, a nonprofit that studies protest movements, compared how people in the UK reacted to short texts about different AI dangers. This summary is for campaigners, and a "mobiliser" is something that gets people to act. As you read, keep track of what was measured, and of what wasn't.
 
 - [[../Lenses/Social Change Lab - Which AI harms move people to act|Which AI harms & risks will mobilise the public to act? (Social Change Lab)]]
 
@@ -82,7 +82,7 @@ The cards add an outsider's reaction to AI safety, advice on preparing an explan
 
 - Going further: [[../Lenses/Zhang - How AI safety can sound to outsiders, and explaining it simply|I told my non-EA friends I'm moving into AI safety (The Loose Ends)]]: how a move into AI safety sounded to the author's friends, and a summary of advice that the author collected. "EA" is effective altruism, and "SBF" is Sam Bankman-Fried, an EA donor convicted of fraud. From October 2026.
 - Going further: [[../Lenses/Bricker - Knowing your audience and practicing out loud|AI Safety Communication Tips (LessWrong)]]: two short sections by Brett Bricker, who has a PhD in rhetoric, on thinking about what your audience knows and on trying out an explanation with someone from outside the field. From September 2026.
-- Going further: [Transparent communication of evidence does not undermine public trust in evidence (PNAS Nexus)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9802351/): the 2022 study of balanced and persuasive messages. It tests the advice in the first reading, and shares some of its authors. It gets technical; the abstract and discussion are enough.
+- Going further: [Transparent communication of evidence does not undermine public trust in evidence (PNAS Nexus)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9802351/): the 2022 study of balanced and persuasive messages. It tests the advice in the first reading, and shares some of its authors. It gets technical, but the abstract and discussion are enough.
 
 ## Tests
 #### Question: Open
