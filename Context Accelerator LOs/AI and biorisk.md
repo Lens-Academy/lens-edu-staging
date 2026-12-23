@@ -108,9 +108,9 @@ shuffle:: true
 
 #### Question: Choice
 id:: 5cbd327e-2454-45ab-b443-6ac213c4686b
-content:: In 2025 several AI companies added stronger safeguards to their newest models because of biological risk. What reason did they give?
+content:: In 2025 Anthropic and OpenAI added stronger safeguards to new models because of biological risk. What reason did they give?
 options::
-- [x] They could no longer rule out that the models would give meaningful help
+- [x] They couldn't be sure that the models wouldn't give meaningful help
 - Tests had shown that the models could turn beginners into experts
 - Someone had carried out an attack with help from one of the models
 - New laws in the United States required these safeguards
