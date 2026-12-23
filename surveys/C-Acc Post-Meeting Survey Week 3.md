@@ -25,8 +25,9 @@ content:: What is one thing that would have made this week more useful for you? 
 description:: Be specific and kind, and suggest a change if you can. Leave it blank if nothing comes to mind.
 max-chars:: 1500
 
-#### Question
+#### Question: Open
 key:: cacc_still_unclear
+optional:: true
 content:: What is one idea from this week's material or today's discussion that is still unclear to you?
 description:: A few words is enough. Leave it blank if nothing comes to mind.
 max-chars:: 1000
