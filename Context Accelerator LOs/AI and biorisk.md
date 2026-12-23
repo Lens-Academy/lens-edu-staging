@@ -64,7 +64,7 @@ How well could you explain what is known about AI and biological risk, and what 
 ## Helpful first
 
 ## Lenses
-How much does AI add to the risk of biological attacks? In 2025 several AI companies, including Anthropic, OpenAI and Google DeepMind, said that they could no longer rule out that their newest models would give meaningful help, and added safeguards. One way to find out more is a controlled trial. Luca Righetti, who works at the testing organization METR, helped to run one in the summer of 2025. Look for what the result changed, and for what he thinks it can't settle. "RCT" means randomized controlled trial, "uplift" is how much AI improves people's results, and "CBRN" covers chemical, biological, radiological and nuclear weapons.
+How much does AI add to the risk of biological attacks? One way to find out is a controlled trial. Luca Righetti, who works at the testing organization METR, helped to run one in the summer of 2025. Look for what the result changed, and for what he thinks it can't settle. "RCT" means randomized controlled trial, "uplift" is how much AI improves people's results, and "CBRN" covers chemical, biological, radiological and nuclear weapons.
 
 - [[../Lenses/Righetti - What a trial of AI help in biology showed|Five lessons from having helped run an AI-Biology RCT (METR)]]
 

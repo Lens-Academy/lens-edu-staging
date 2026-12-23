@@ -80,7 +80,7 @@ What could governments do? Deric Cheng and Jacob Schaal work with the Windfall T
 
 Last, what do economists think of such ideas? This is a short part of a study published in March 2026, which asked economists, AI experts and members of the public about the US. Look for which ideas most economists support, which ones divide them, and where the public disagrees. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
 
-- Optional: [[../Lenses/Forecasting Research Institute - Which AI job policies economists support|Forecasting the Economic Effects of AI (Forecasting Research Institute)]]
+- [[../Lenses/Forecasting Research Institute - Which AI job policies economists support|Forecasting the Economic Effects of AI (Forecasting Research Institute)]]
 
 The cards below give more on young workers in the US, and on how workers and governments in Asia are responding.
 
