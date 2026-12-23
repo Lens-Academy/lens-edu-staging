@@ -43,7 +43,7 @@ Some of the terms, arguments and ways of writing used in AI safety come from thi
 
 %% Not covered here: the forums as sources ([[Keeping up with the field]]); effective altruism itself ([[Effective altruism]]); how the field of AI safety developed ([[History of AI safety]]). %%
 
-%% Why this node, and why these parts: We're including this node because learners meet the community's forum, terms and habits as soon as they read about AI safety, often without being told where they come from. The connections are described without saying whether they have been good or bad for the field. The habits are the ones a newcomer is most likely to run into; practicing them belongs to Module 6. The comparison with effective altruism is there because people often treat the two as one group. The criticisms are the four in the scope note, each described once, and the ability asks what critics point to and what people who disagree say, so that neither account stands alone. Left out: the community's early history beyond its founder, names of other writers and organizations, members' lifestyles, and the criticism that the community gives a hearing to offensive views, for example on race, which has little to do with AI risk (an optional reading touches on it). The violent group in the news gets one sentence in the readings, because learners who look the community up will come across it. %%
+%% Why this node, and why these parts: We're including this node because learners meet the community's forum, terms and habits as soon as they read about AI safety, often without being told where they come from. The connections are described without saying whether they have been good or bad for the field. The habits are the ones a newcomer is most likely to run into; practicing them belongs to Module 6. The comparison with effective altruism is there because people often treat the two as one group. The criticisms are the four in the scope note, plus one that comes up often in press coverage of the community (offensive views). Each is described once, and the ability asks what critics point to and what people who disagree say, so that neither account stands alone. Left out: the community's early history beyond its founder, names of other writers and organizations, and members' lifestyles. The violent group in the news gets a few sentences in the readings and isn't tested: learners who look the community up will come across it, and may otherwise take it for the community itself. %%
 
 ## Self-check
 How well do you know what the rationalist community is and how it's connected to AI safety?
@@ -65,11 +65,11 @@ Next, how LessWrong describes itself. These parts of its 2023 guide for new user
 
 - [[../Lenses/Ruby - What LessWrong is about|New User's Guide to LessWrong]]
 
-The next reading is about rationalists working alongside other people in AI safety. Jenn, a blogger who counts herself as a rationalist, wrote it in August 2026 about the regulars at a shared office. Look for what she thinks each group does differently.
+The next reading is by someone outside the community. Sheon Han, a writer, read rationalist blogs for years but never joined. The lens shows parts of his 2024 essay on their writing, reputation and politics. Look for what he found worth reading, and what he thinks puts people off. You don't need to know the names and movements he mentions in passing.
 
-- [[../Lenses/Jenn - Rationalists and professionals in AI safety|AI safety acculturation is neglected (Jenn)]]
+- [[../Lenses/Han - Rationalist writing and its habits|Rat Traps (Asterisk)]]
 
-The next two readings cover the common criticisms. In the first, Euan McLean sums up what 17 people working on AI safety told him in 2024. They were asked about AI safety as a whole, so not every point is about rationalists.
+The next two readings go further into the common criticisms. In the first, published in 2024, Euan McLean sums up interviews with 17 people who work on AI safety. They were asked about AI safety as a whole, so not every point is about rationalists.
 
 - [[../Lenses/McLean - Abstract arguments and insularity in AI safety|What mistakes has the AI safety movement made? Abstract arguments and insularity (LessWrong)]]
 
