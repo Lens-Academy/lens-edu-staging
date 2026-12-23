@@ -68,7 +68,7 @@ Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, ch
 The cards below add two more people who make the claim or find it plausible, and two replies from people who work on AI risk.
 
 - Going further: [[../Lenses/Whittle - Explanations for talk of AI doom|What's really behind all the AI doom and gloom? (Jon Whittle)]]: an AI researcher who thinks that claims of extinction are nonsense goes through possible explanations for them, including that they're right. From September 2026.
-- Going further: [[../Lenses/Andreessen - Baptists and bootleggers in AI regulation|The Baptists and Bootleggers of AI (Marc Andreessen)]]: an investor who wants AI developed faster compares calls for AI rules with the campaign to ban alcohol in the US. From 2023.
+- Going further: [[../Lenses/Andreessen - Baptists and bootleggers in AI regulation|The Baptists and Bootleggers of AI (Marc Andreessen)]]: an investor in AI companies who wants AI developed faster compares calls for AI rules with the campaign to ban alcohol in the US. From 2023.
 - Going further: [[../Lenses/Grace - AI risk before the AI companies|AI risk was not invented by AI CEOs to hype their companies (Katja Grace)]]: a researcher who has worked on AI risk since before today's AI companies existed describes those years.
 - Going further: [[../Lenses/Yudkowsky and Soares - Company motives and the facts about AI|Isn't this all just fear-mongering by AI leaders? (Eliezer Yudkowsky and Nate Soares)]]: two authors who want to stop the race to superintelligence on what company leaders' motives can and can't tell us.
 
@@ -113,7 +113,7 @@ shuffle:: true
 
 #### Question: Open
 id:: 8294a941-183e-41ed-8cd8-37f94d652d11
-content:: Some of the best-known people who warn about AI have never worked for an AI company, and some warned before today's AI companies existed. Which version of the claim that AI risk is hype does this count against? And how could someone who knows this still think that talk of AI risk mostly serves the companies? Answer in two or three sentences.
+content:: Some of the best-known people who warn about AI have never worked for an AI company, and some warned before today's AI companies existed. Some people who call AI risk hype make a strong version of the claim, which this counts against. What does that version say? And how could someone who knows this still think that talk of AI risk mostly serves the companies? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The version it counts against, any one of: that AI companies invented the idea of AI risk; that everyone who warns does so for profit or to promote a company; that the warnings are nothing but marketing.
 - 50: How someone could still think so, any one of: companies can gain from warnings that they didn't start, for example by repeating them or because they make AI sound powerful; the warnings that get the most attention may be those from company leaders, or those that suit companies; people with nothing to gain can be sincere and still spread an exaggerated picture of what AI can do; some people outside the companies have other ties to them, such as funding or former jobs; the claim is about who benefits, not about who said it first.
@@ -133,25 +133,15 @@ Don't reward or penalize a view on who is right.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "By asking for rules, the company can help write them so that they suit it. But the rules would only bind the biggest companies, so smaller rivals could move faster while it pays for tests."
 
-#### Question: Choice
-id:: 4adf9f65-58f4-45c1-ab3d-af1071de11e5
-content:: In 2023, OpenAI's head told the US Senate that the most powerful AI should need a license. In 2024, California's lawmakers passed a safety bill for the most advanced AI models, which the governor then vetoed. What position did OpenAI, Google and Meta take on the bill?
-options::
-- [x] They opposed the bill
-- They supported the bill
-- They asked for a stricter bill
-- They took no public position
-shuffle:: true
-
 #### Question: Open
-id:: 3daf246d-1fc1-4d73-b148-eda954c21e8a
-content:: Before it sells shares to the public, an AI company writes in its information for investors that its technology could be a danger to humanity. How could this sentence attract investors? And why might the company include it even if it expected the sentence to put investors off? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: How it could attract investors: it suggests that the technology is extremely powerful or important, and so could be worth a lot. Accept also that it makes the company look honest or careful.
-- 50: Why include it anyway, any one of: the law requires companies to tell investors about serious risks; leaving it out could lead to lawsuits or penalties if something goes wrong; the company believes it and wants to be honest; it has said the same in public for years, so leaving it out would look inconsistent.
+id:: 0d7e2f57-bf9b-400f-b3e9-35e4d8f70605
+content:: The head of an AI company says that the most powerful AI should need a government license. A year later, the company opposes a state bill that would set safety rules for such AI. How could someone who thinks that the company's warnings are hype explain this? And how could someone who thinks that its worry is sincere explain it? Give one explanation for each. Answer in two or three sentences.
+- 50: How someone who thinks it's hype could explain it, any one of: calling for licenses brought attention or made the company look responsible, and cost it nothing; the company wants rules only if it can help write them, or if they burden rivals more than itself; it likes rules in general but resists ones that would bind it soon; what it does about a real bill shows what it wants better than what it says.
+- 50: How someone who thinks the worry is sincere could explain it, any one of: the company thinks that such rules should be national, not different in each state; it thinks that this bill is badly written, or wouldn't reduce the danger; it thinks that the bill would do harm, for example by slowing useful work or helping less careful developers elsewhere; people in the company disagree, or its worry is real but business pressure won this time; it changed its mind about which rules are needed.
 
+Don't reward or penalize a view on who is right.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Investors may think that anything so dangerous must be very powerful, and so very valuable. But companies are also required by law to warn investors about serious risks."
+A passing answer could be: "Someone who thinks it's hype would say that asking for licenses was good publicity, and that the company fights any rule that would really bind it. Someone else could say that it wants one set of national rules, not a different law in every state."
 
 #### Question: Open
 id:: 5f8e7394-c983-49cb-be5f-d9c2522c9758
