@@ -66,8 +66,9 @@ If you missed the news of November 2026, this short report covers what a governm
 
 - Optional: [[../Lenses/Bloomberg - China plans broad AI guardrails (November 2026)|China plans broad AI guardrails after global security lapses (Bloomberg)]]
 
-The cards go further into the export controls, the history, and how official statements on safety compare with practice.
+The cards go further into the checks on chatbots, the export controls, the history, and how official statements on safety compare with practice.
 
+- Going further: [[../Lenses/Qian - What China checks before a chatbot launches|China's AI Services Registry System, A Complete Guide (Oxford China Policy Lab)]]: parts of a guide by Zilan Qian (January 2026) on what regulators test before a public chatbot launches, and why they focus on services that reach many people. "AIGC" means AI-generated content.
 - Going further: [[../Lenses/Wagner and Lindblad - China's proposed AI export controls|What China's new AI export controls really mean (Concordia AI)]]: what the draft of October 2026 would control, the reasons given for it, and what it could mean for open models.
 - Going further: [[../Lenses/Singer and Sheehan - Cycles in China's AI policy (introduction)|China's AI Policy at the Crossroads (Carnegie)]]: two researchers at a US think tank on why China's AI policy has been stricter at some times than at others (July 2025). The lens shows most of the introduction.
 - Going further: [Beijing Will Not Pace the Frontier (SemiAnalysis)](https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier): a US research firm argues that China puts speed ahead of safety (October 2026). It was written before the government sent its draft AI law to the legislature. The end is for paying readers.
