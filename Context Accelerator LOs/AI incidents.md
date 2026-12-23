@@ -32,8 +32,8 @@ News reports and debates about AI policy often refer to these cases, so it helps
 
 **What affects whether an incident leads to action:**
 - whether the public and governments hear about it
-- how clearly it shows a danger people care about
-- whether it is seen as a one-off or a pattern
+- how clearly it shows a danger that people care about
+- whether it is seen as a one-off or as part of a pattern
 - whether people are used to similar cases
 - whether someone has a response ready
 
@@ -53,32 +53,32 @@ How well do you know the main AI incidents of the past few years, and what peopl
 ## Helpful first
 
 ## Lenses
-These readings cover two of the incidents in more detail, and then what incidents can lead to. The first is a news report from TechCrunch on xAI's explanation of what Grok posted in July 2025. The lens leaves out the paragraphs that describe the posts. Look for what xAI said had changed, and why a historian doubted the explanation.
+The first two readings each cover one of the incidents in more detail. This one is a news report from TechCrunch on how xAI explained what its chatbot Grok posted in July 2025. The lens leaves out the paragraphs that describe the posts. Look for what xAI said had changed, and why a historian doubted the explanation.
 
 - [[../Lenses/Ha - xAI's account of Grok's July 2025 posts|xAI and Grok apologize for 'horrific behavior' (TechCrunch)]]
 
-Next, OpenAI's account of how one of its agents got into an Australian health statistics service. This is the company describing its own agent, in an apology written while it was being criticized over the case. The lens shows what happened and the main changes OpenAI says it made. Look for what the agent had been asked to do.
+Next, OpenAI's account of how one of its agents got into an Australian health statistics service. This is the company describing its own agent, in an apology written while it was being criticized over the case. The lens shows what happened and the main changes that OpenAI says it made. Look for what the agent had been asked to do.
 
 - [[../Lenses/OpenAI - How an agent got into an Australian health statistics service|How we will do better for Australia (OpenAI)]]
 
-OpenAI told the Australian government in September. The prime minister said that this was much too late. The government also said that no personal records are known to have been taken. In November 2026 it accepted a review's advice to make AI companies report such incidents. As of December, that wasn't yet law.
+OpenAI told the Australian government about the incident in September 2026. The prime minister said that this was much too late. The government also said that no personal records are known to have been taken. In November it accepted a review's advice to make AI companies report such incidents. As of December, this requirement wasn't yet law.
 
 The next two readings are about warning shots. In this LessWrong post from February 2026, Noah Birnbaum explains why early writers on AI safety didn't expect any, and why he thinks some are now more likely. A "treacherous turn" is when an AI behaves well while it is weak and turns against people once it is strong enough.
 
 - [[../Lenses/Birnbaum - Will there be warning shots, and how might people respond|Preparing for a Warning Shot (LessWrong)]]
 
-Matthew Mittelsteadt, a researcher at the think tank Institute for AI Policy and Strategy, wrote this in August 2026, soon after the Hugging Face hack became public. He asks why that case got more attention than earlier ones. He covers the 2025 spying campaign too, under the name GTG-1002.
+Matthew Mittelsteadt, a researcher at the think tank Institute for AI Policy and Strategy, wrote this in August 2026, soon after the Hugging Face hack became public. He asks why that case got more attention than earlier ones. He also discusses the 2025 spying campaign in which hackers used Claude, and calls it GTG-1002.
 
 - [[../Lenses/Mittelsteadt - What makes a warning shot|What Makes a Warning Shot? (Digital Spirits)]]
 
-Last, an example from outside AI of the preparedness paradox: when people prevent a disaster, it can look as if there was never any danger. Computer scientist Nir Oren describes the "millennium bug", or Y2K, the work done to fix it, and what people concluded when little went wrong. He argues that the work was needed. Look for why many people decided afterwards that the bug had never been a real problem. That reaction is the paradox, though he doesn't call it that.
+Last, an example from outside AI. The preparedness paradox is that when people prevent a disaster, it can look as if there was never any danger. The computer scientist Nir Oren describes the "millennium bug" (Y2K) and the work done to fix it, which he argues was needed. Look for why many people decided afterwards that the bug had never been a real problem.
 
 - [[../Lenses/Oren - The millennium bug and the work to prevent it|If you think the millennium bug was a hoax, here comes a history lesson (The Conversation)]]
 
 The cards below give more on particular incidents, and another view on warning shots.
 
 - Going further: [[../Lenses/Variengien - Classifying recent AI agent incidents|Classifying Recent AI Agent Incidents (LessWrong)]]: a list of cases from 2025 and 2026 in which AI agents affected outside systems, sorted by whether they happened in training or testing, with quotes from the original reports.
-- Going further: [[../Lenses/Anthropic - Disrupting an AI-orchestrated spying campaign|Disrupting the first reported AI-orchestrated cyber espionage campaign (Anthropic)]]: Anthropic's own November 2025 report on how hackers used Claude, and what it did in response. Some outside security researchers doubted that Claude had done as much by itself as the report says.
+- Going further: [[../Lenses/Anthropic - Disrupting an AI-orchestrated spying campaign|Disrupting the first reported AI-orchestrated cyber espionage campaign (Anthropic)]]: Anthropic's own November 2025 report on how hackers used Claude, and what the company did in response. Some outside security researchers doubted that Claude had done as much by itself as the report says.
 - Going further: [[../Lenses/Tyson - Company gets back the database an AI agent deleted|Victim of AI agent that deleted company's entire database gets their data back (Tom's Hardware)]]: a news report on how the data was recovered, and what the hosting company changed.
 - Going further: [[../Lenses/Soares - Warning shots probably wouldn't change the picture much (article only)|Warning Shots Probably Wouldn't Change The Picture Much (LessWrong)]]: Nate Soares, of the Machine Intelligence Research Institute, argues from the response to COVID-19 that governments wouldn't respond well to warning shots from AI. He wrote it in October 2022.
 

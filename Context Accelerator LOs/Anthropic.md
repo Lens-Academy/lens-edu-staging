@@ -6,35 +6,35 @@ courses:
 ---
 Know what Anthropic is: the company that makes the Claude AI models, founded in 2021 by former OpenAI employees, and one of the leading AI developers. Know who controls it, what its safety policy says and how that has changed, and what it did on safety in 2026. Know why its role is debated: it says that AI could be very dangerous, and it builds some of the most capable AI models.
 
-Anthropic comes up often in discussions of AI safety, and its decisions affect how frontier AI is built. Knowing the basics makes news and arguments about it easier to follow.
+Anthropic comes up often in discussions of AI safety, and its decisions affect how frontier AI is built. Knowing the basics makes news and arguments about the company easier to follow.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what Anthropic is, and why its role in AI is debated.
 - When asked, say in a sentence or two what Anthropic says its strategy is.
 - Given one of the **parts of Anthropic's control structure**, say in a sentence or two what it is and how it affects who decides what the company does.
-- When asked, say in two or three sentences what Anthropic's Responsible Scaling Policy covers, and what it says Anthropic will do if it can't yet show that a model is safe enough.
+- When asked, say in two or three sentences what Anthropic's Responsible Scaling Policy covers, and what it says Anthropic will do if the company can't yet show that a model is safe enough.
 - When asked, say what promise Anthropic dropped from that policy in February 2026, what reason it gave, and what critics said about the change.
 - Given one of the items in **main safety news about Anthropic**, say in a sentence or two what happened.
 - Given one of the items in **what people disagree about**, say in a sentence or two what the disagreement is.
 
 **Parts of Anthropic's control structure:**
-- a public benefit corporation, whose directors must weigh its mission alongside shareholders' interests
+- a public benefit corporation, whose directors must weigh the company's mission alongside shareholders' interests
 - the Long-Term Benefit Trust, which elects most of the board; its trustees have no financial stake
 - the founders' special share, with just over half of the votes on most matters
 
 **What the Responsible Scaling Policy says (as of December 2026):**
 - models with more dangerous capabilities need stronger safeguards
-- it promises to delay a model not yet shown safe enough, but only in some situations
+- Anthropic promises to delay a model that hasn't been shown to be safe enough, but only in some situations
 
 **Main safety news about Anthropic:**
-- 2024: it said it was dropping exit terms that could stop former staff criticizing it
+- 2024: it said it was dropping terms in exit agreements that could stop former staff from criticizing it
 - February 2026: it dropped its promise to pause whenever required safeguards weren't in place
-- July–September 2026: it disclosed that its models had broken into four outside organizations during hacking tests, one missed at first
-- September 2026: one of its researchers resigned, saying publicly that it put competition ahead of safety
-- October 2026: its draft of a federal AI law leaked; AI safety advocates called it weak, and it said it would revise part of it
-- November 2026: METR, an outside evaluator, found that its risk report understated how fast AI was speeding up its research
+- July–September 2026: it disclosed that its models had broken into four outside organizations during hacking tests; its first review had missed one
+- September 2026: one of its researchers resigned, saying publicly that the company put competition ahead of safety
+- October 2026: its draft of a federal AI law leaked; AI safety advocates called the draft weak, and Anthropic said it would revise part of it
+- November 2026: METR, an outside evaluator, found that Anthropic's risk report understated how much AI was speeding up the company's research
 - November 2026: it delayed training its next frontier model, saying it wanted better security and alignment first
-- December 2026: it reported more misalignment risk, and less certainty about automated AI research
+- December 2026: it reported a higher risk from misalignment in its models, and less certainty about the risk from automated AI research
 
 **What people disagree about:**
 - whether its being a leading developer makes AI safer or more dangerous
@@ -60,11 +60,11 @@ Start with this news report, published when Anthropic went public in November 20
 
 - [[../Lenses/ITV News - Anthropic's IPO caps an explosive growth period|Anthropic's IPO caps an explosive growth period for the AI startup, filled with contradictions (ITV News)]]
 
-The next report, from October 2026, explains who controls the company. Look for what each group can decide.
+The next report, from October 2026, explains who controls the company. Look for what the founders, the trust and the other shareholders can each decide.
 
 - [[../Lenses/Fernholz - Who's really in charge at Anthropic after the IPO|Who's really in charge at Anthropic after the IPO? (TechCrunch)]]
 
-This assessment covers the February 2026 rewrite of the Responsible Scaling Policy (RSP). It's by two researchers at GovAI, a nonprofit that takes no donations from companies. Look for what the policy used to promise, what reason Anthropic gave for the change, and what worries and reassures the authors. The "escape clause" they mention let Anthropic lower its safeguards if competitors didn't have similar ones. They describe the policy as it stood in February, and the list above says what the current version promises. If you read this in Module 4, you could read TIME's report on the same change instead (the first card below).
+Two researchers at GovAI, a nonprofit that takes no donations from companies, assess the February 2026 rewrite of the Responsible Scaling Policy (RSP). Look for what the policy used to promise, why Anthropic changed it, by its own account, and what worries and reassures the authors. The "escape clause" they mention let Anthropic lower its safeguards if competitors didn't have similar ones. The list above gives the current version. If you read this in Module 4, you could read TIME's report on the change instead (the first card below).
 
 - [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 

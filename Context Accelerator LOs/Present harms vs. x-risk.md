@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand the disagreement over whether attention to existential risk from AI distracts from harms that AI is already causing, such as discrimination, surveillance and poor conditions for workers. Some people, many of them in AI ethics, say that it does: they find a catastrophe too speculative, put people who are being harmed now first, and want companies held responsible for that harm. Others, many of them in AI safety, say that existential risk should come first or needs more attention than it gets: a catastrophe could kill or disempower everyone, couldn't be undone, and has to be prevented before it happens. Many of them add that society can deal with both. Know which remedies would help with both concerns, where the two compete, and what the evidence says so far.
+Understand the disagreement over whether attention to existential risk from AI distracts from harms that AI is already causing, such as discrimination, surveillance and poor conditions for workers. Some people, many of them in AI ethics, say that it does. They find the risk of a catastrophe too speculative, think that people who are being harmed now should come first, and want companies held responsible for that harm. Others, many of them in AI safety, say that existential risk should come first, or needs more attention than it gets. In their view, a catastrophe could kill or disempower everyone and couldn't be undone, so it has to be prevented before it happens. Many of them add that society can deal with both problems. Know which remedies would help with both concerns, where the two compete, and what the evidence so far says about distraction.
 
 This disagreement comes up when people discuss what AI laws should cover, what to fund, and who should work together. If you know what each side is worried about, you can talk with people on both sides, and tell when a decision really means choosing between the two.
 
@@ -18,9 +18,9 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 
 **Points of disagreement:**
 - likelihood: whether an AI catastrophe is too speculative to plan for, or likely enough to act on
-- priority: whether to put people being harmed now first, or a harm to everyone that couldn't be undone
-- attention: whether warnings of catastrophe crowd out present harms, or both can grow and catastrophes still get too little
-- responsibility: whether such warnings hide companies' responsibility for harm, or strengthen the case for oversight
+- priority: whether helping people who are being harmed now comes first, or preventing a harm to everyone that couldn't be undone
+- attention: whether warnings of catastrophe take attention from present harms, or attention to both can grow and catastrophe still gets too little
+- responsibility: whether warnings of catastrophe hide companies' responsibility for present harms, or strengthen the case for oversight of companies
 
 **Shared remedies:**
 - outside testing of AI systems
@@ -29,13 +29,13 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 - regulators with enough money and expertise
 
 **Where the two can compete:**
-- money and people: a fund or a researcher often has to choose one
+- money and people: a fund or a researcher often has to choose one concern
 - political time: lawmakers and summits can take up only a few issues
-- scope of rules: covering only the most powerful AI, or everyday uses such as hiring
+- scope of rules: whether a law covers only the most powerful AI, or everyday uses such as hiring
 
 **Evidence so far:**
 - public opinion: in three 2024 experiments, people who had just read headlines about existential risk weren't consistently less concerned about present harms
-- policy: in 2023, a major US order covered both, while a UK summit focused more on catastrophes
+- policy: in 2023, a major US executive order covered both concerns, while a UK summit focused more on catastrophes
 - funding: in November 2023, ten foundations said they were funding AI work on rights, workers and accountability
 - still unknown: whether present harms would have got more money or political attention without warnings of catastrophe
 
@@ -55,23 +55,23 @@ How well do you know the disagreement over whether existential risk from AI dist
 ## Helpful first
 
 ## Lenses
-Start with a statement by people who think that attention to existential risk is a distraction. In March 2023, an open letter asked for a six-month pause in training the most powerful AI, partly because of risks to humanity. This reply is by the authors of a well-known 2021 paper on the risks of large language models, among them AI ethics researchers. They object to longtermism, the view that the long-term future is a key priority. Look for the harms they list, and for who they think should be held responsible.
+Start with the view that attention to existential risk is a distraction. In March 2023, an open letter asked for a pause in training the most powerful AI, partly because of risks to humanity. This reply is by the authors of a 2021 paper on the risks of large language models, among them AI ethics researchers. They object to longtermism, the view that the long-term future is a key priority. Look for the harms they list, and for who they hold responsible.
 
 - [[../Lenses/Gebru and others - Statement on the AI pause letter|Statement on the "AI pause" letter (Timnit Gebru, Emily M. Bender and others)]]
 
-Next, the view that existential risk needs more attention. This 2026 article is from 80,000 Hours, a nonprofit that gives career advice and puts risks from advanced AI at the top of its list of world problems. The lens shows what it thinks is at stake, how it answers people who say that the real danger is today's AI, and why it thinks that the work can't wait. AGI is AI that can do almost any mental task about as well as people. Look for its reasons to put future risks first, and for what it says about present dangers.
+Next, the view that existential risk needs more attention. This 2026 article is from 80,000 Hours, a nonprofit that gives career advice and puts risks from advanced AI at the top of its list of world problems. Look for its reasons to put future risks first, and for what it says about present dangers. AGI is AI that can do almost any mental task about as well as people.
 
 - [[../Lenses/Qureshi - Present dangers and the case for prioritizing future AI risks|How AI could create the world's biggest problems (80,000 Hours)]]
 
-Does attention to one concern really reduce attention to the other? Political scientists at the University of Zurich tested part of this question. This is the university's own news release about the study, which concludes that warnings of catastrophe don't distract. The researchers measured what members of the public said right after reading headlines. As you read, think about what this can't show about lawmakers, journalists or funders.
+Does attention to one concern really reduce attention to the other? Political scientists at the University of Zurich measured what members of the public said right after reading headlines. They concluded that warnings of catastrophe don't distract. This is the university's own news release about the study. As you read, think about what the study can't show about lawmakers, journalists or funders.
 
 - [[../Lenses/University of Zurich - Do warnings of AI catastrophe distract|Current AI risks more alarming than apocalyptic future scenarios (University of Zurich)]]
 
-Last, Erich Grunewald looks at what governments and foundations did in 2023, when warnings about existential risk were spreading. He works on AI governance and says that he is closer to the AI safety side. He wrote this in December 2023, and the US executive order that he discusses has since been revoked. He concludes that these warnings probably haven't taken attention from present harms. Look for the evidence that fits this and the evidence that doesn't, and think about how much a few months of policy and grants can show.
+Last, a post from December 2023 about what governments and foundations did that year, when warnings about existential risk were spreading. Erich Grunewald, who works on AI governance and says that he is closer to the AI safety side, concludes that the warnings probably haven't taken attention from present harms. Look for evidence for and against this, and think about how much a few months can show. The US executive order that he discusses has since been revoked.
 
 - [[../Lenses/Grunewald - Policy, funding and the distraction claim|Attention on AI x-risk likely hasn't distracted from current harms (EA Forum)]]
 
-If you haven't read about policies that could suit both sides, see this 2024 article by two policy researchers. They call the groups "ethicists" and "doomers", labels that many people in them wouldn't choose.
+If you haven't read about policies that could suit both sides, see this 2024 article by two policy researchers. They call the groups "ethicists" and "doomers", though many people in these groups wouldn't use those names.
 
 - Optional: [[../Lenses/Arnold and Toner - Two camps and their common ground|AI Regulation's Champions Can Seize Common Ground (Lawfare)]]
 
@@ -147,7 +147,7 @@ A passing answer could be: "The point is that a danger can be worth preparing fo
 id:: 7c2511d0-de9e-422b-84e7-d8b8a536969b
 content:: In which of these situations do work on AI's present harms and work on existential risk compete most directly?
 options::
-- [x] The hosts of a one-day summit on AI decide which of its dangers to discuss
+- [x] The hosts of a one-day summit on AI must decide which of its dangers to discuss
 - A law makes AI companies publish the results of tests for bias and for dangerous abilities
 - A regulator hires experts who can examine any AI system that a company wants to sell
 - Two groups campaign for the same rules on outside testing, each for its own reasons

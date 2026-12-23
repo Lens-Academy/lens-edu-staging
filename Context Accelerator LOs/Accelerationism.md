@@ -74,7 +74,7 @@ The blogger Scott Alexander worries about AI risk, but agrees that fear of new t
 The cards below go further.
 
 - Going further: [[../Lenses/Asparouhova - What effective accelerationism is|Tech Strikes Back (Nadia Asparouhova, The New Atlantis)]]: a writer sympathetic to effective accelerationism describes, in early 2024, how it began, what it's for and against, and what its founders say about risk.
-- Going further: [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]: a venture capitalist who supports faster AI on China and on what governments should do, including about rules that favor big companies. From 2023.
+- Going further: [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]: a venture capitalist who supports faster AI gives his views on China and on what governments should do, including about rules that favor big companies. From 2023.
 - Going further: [[../Lenses/IABIED - QA - Anti-Technology|Are you anti-technology? (Eliezer Yudkowsky and Nate Soares)]]: two authors who want to stop the race to superintelligence name technologies they support, and say why they see AI as different.
 - Going further: [[../Lenses/Leicht - Accelerationists in US politics|Failing the Future (Anton Leicht)]]: a policy writer argues, in April 2026, that accelerationists' political strategy isn't working and that they should become more moderate. The lens shows the opening and the first section.
 

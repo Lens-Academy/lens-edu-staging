@@ -11,19 +11,19 @@ Many arguments about AI policy start from a claim about how the US and China com
 **What you'll be able to do:**
 - When asked, say in two or three sentences how the US and China compare in AI, including one thing that each country is ahead in.
 - When asked, say in two or three sentences how Chinese companies can build models close to the best US ones with much less computing power.
-- Given one of the **policies on each side**, say in a sentence or two what it does, or would do, and what reason has been given for it, if any.
+- Given one of the **policies on each side**, say in a sentence or two what it does, or would do, and the reason given for it, if there is one.
 - Given one item from **what the two governments have said about AI risk**, say in a sentence or two what was said or agreed, and what was left open.
 
 **How the two countries compare (December 2026):**
-- chips: US companies design the best ones; Chinese-made ones are weaker and fewer
+- chips: US companies design the best; Chinese-made chips are weaker and fewer
 - computing power: data centers in the US have several times as much as China's
-- researchers: more of the top ones work in China, by one study
-- models: the best US ones are about two to eight months ahead in most tests
-- power and industry: China adds more electricity supply and industrial robots
+- researchers: more top researchers work in China than in the US, by one study
+- models: the best US models are about two to eight months ahead in most tests
+- power and industry: China adds more electricity supply and industrial robots than the US
 
 **Policies on each side:**
 - US aims: "global AI dominance", with few new rules and faster data-center building
-- China's aims: world leadership in AI by 2030, wide use of AI, and its own chips
+- China's aims: world leadership in AI by 2030, wide use of AI, and making its own chips
 - US limits: on selling advanced chips to China
 - Chinese limits: on buying some US chips
 - a US government project to build AGI: proposed in 2024, but not set up
@@ -31,7 +31,7 @@ Many arguments about AI policy start from a claim about how the US and China com
 **What the two governments have said about AI risk:**
 - November 2024: Biden and Xi agreed that humans should control decisions to use nuclear weapons
 - September 2026: an agreement to set up talks on AI and a channel for AI incidents
-- November 2026: Trump said that he and Xi agreed on "some joint guardrails" (no text by 23 December)
+- November 2026: Trump said that he and Xi agreed on "some joint guardrails" (no text published by 23 December)
 
 %% Not covered here: whether the US should race China, slow down or cooperate ([[China and slowing down]]); how US chip controls work and whether they do ([[Export controls]]); why a few firms hold the chip supply chain ([[AI chip supply chain]]); the Chinese companies, and why estimates of the gap between models differ in detail ([[Chinese AI developers]]); China's rules for AI at home ([[China's AI policy]]); US rules ([[US AI policy]]); how races work in general ([[AI race dynamics]]); military uses (Military AI). %%
 
@@ -55,7 +55,7 @@ How well do you know how the US and China compare in AI, and what their governme
 - [[Endgame strategies]]
 
 ## Lenses
-Start with an overview by Anadolu, Turkey's state news agency, from September 2026. It goes through five areas in which the two countries compete. For each, look for what the US has more of and what China has more of. Its section on talent says that the US has the most AI talent, but a study published two days later came to a different result, and you'll read that next.
+Start with an overview by Anadolu, Turkey's state news agency, from September 2026. It goes through five areas in which the two countries compete. For each, look for what the US has more of and what China has more of. The article says that the US has the most AI talent. The next reading, a study published two days later, came to a different result.
 
 - [[../Lenses/Sunnetci - Five fronts of US–China AI competition|What are the 5 fronts shaping the US-China AI race? (Anadolu Agency)]]
 
@@ -79,14 +79,14 @@ Last, what the two governments say about AI risk. George Chen, a consultant who 
 
 - [[../Lenses/Chen - What the US and China say about AI risk|Trump and Xi at G20: An AI Dialogue Going Nowhere? (George Chen)]]
 
-If you want to see what was agreed in September in the governments' own words, each published an account, and the parts on AI take a minute to read. "SI" stands for "super intelligence", which the US government now uses in place of "artificial intelligence". China's account says "AI".
+Each government published its own account of what was agreed in September. If you want to see how they put it, the parts on AI take a minute to read. "SI" stands for "super intelligence", which the US government now uses in place of "artificial intelligence". China's account says "AI".
 
 - Optional: [[../Lenses/The White House - AI in the US account of the September 2026 summit|Fact sheet on President Xi's state visit (The White House)]]
 - Optional: [[../Lenses/China's foreign ministry - AI in the Chinese account of the September 2026 summit|Eight Deliverables and Understandings (China's foreign ministry)]]
 
 The cards go further into China's approach, its chips, and where figures for the gap between models come from.
 
-- Going further: [[../Lenses/Chan - China's approach to AI (efficiency, adoption and chips)|Competing AI strategies for the US and China (Brookings)]]: Kyle Chan, a researcher at a US think tank, told a committee of the US Congress in April 2026 how China works with less computing power, spreads its models and builds its own chips. He treats distillation by Chinese companies as established, which China's government disputes.
+- Going further: [[../Lenses/Chan - China's approach to AI (efficiency, adoption and chips)|Competing AI strategies for the US and China (Brookings)]]: Kyle Chan, a researcher at a US think tank, told a committee of the US Congress in April 2026 how China works with less computing power, spreads its models and builds its own chips. He treats it as established that Chinese companies train their models on the answers of US ones ("distillation"), which China's government disputes.
 - Going further: [[../Lenses/Somala - How far Huawei's AI chips trail Nvidia's|Will Huawei catch up to Nvidia by 2030? (Epoch AI)]]: the main findings of a September 2026 report on China's leading maker of AI chips. HBM is the fast memory that AI chips need.
 - Going further: [[../Lenses/Steckler - Where figures for the US lead in AI come from|The AI "lead" over China is a misleading concept (Jake Steckler)]]: how people get figures such as "six months ahead", and why they think these matter. The author, an American who studies military uses of AI, says at the end of this part that he disagrees with those reasons.
 

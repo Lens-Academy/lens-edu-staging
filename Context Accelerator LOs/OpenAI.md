@@ -59,7 +59,7 @@ Start with this report from TIME, published in August 2026, a month after the Hu
 
 - [[../Lenses/Heath - Inside OpenAI's reboot (setbacks, slowdown and safety rules)|Inside OpenAI's Reboot (TIME)]]
 
-The next article explains the structure that OpenAI adopted in October 2025. It's from Transformer, a nonprofit publication about AI, mostly funded by Coefficient Giving, which also funds much AI safety work. A public benefit corporation (PBC) is a for-profit company that also has a public mission. Look for what the nonprofit controls even though it owns only about a quarter of the company, what its safety committee can do, and what the author finds doubtful. The ownership shares and board members are from that time. The lens leaves out a part about Microsoft's agreement with OpenAI, which has changed since.
+The next article, from October 2025, explains OpenAI's new structure as a public benefit corporation (PBC), a for-profit company that also has a public mission. It's from Transformer, a nonprofit publication mostly funded by Coefficient Giving, which also funds much AI safety work. Look for what the nonprofit and its safety committee control, though the nonprofit owns only about a quarter of the company, and what the author finds doubtful. The ownership shares and board members are from that time.
 
 - [[../Lenses/Ford - OpenAI's restructure (control, committee and returns)|What you need to know about the OpenAI restructure (Transformer)]]
 
@@ -67,7 +67,7 @@ In these parts of a post from April 2025, OpenAI describes the version of its Pr
 
 - [[../Lenses/OpenAI - Updated Preparedness Framework (dangers, levels and rivals)|Our updated Preparedness Framework (OpenAI)]]
 
-The last two readings also come from people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. The full report covers Anthropic too; the lens shows mainly the part on OpenAI. OpenAI had dismissed the two people quoted here, for reasons that they dispute. Look for what they say about how safety decisions were made, and for OpenAI's reply.
+The last two readings give the views of people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. The full report covers Anthropic too, but the lens shows mainly the part on OpenAI. OpenAI had dismissed the two people quoted here, for reasons that they dispute. Look for what they say about how safety decisions were made, and for OpenAI's reply.
 
 - [[../Lenses/Huo - Former employees on OpenAI before the Hugging Face hack|Former employees say OpenAI and Anthropic prioritized winning over safety (NPR)]]
 
