@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what accelerationism is: the view that technological progress, and AI in particular, should be sped up and not slowed down. Know the range of views it covers, from broad optimism about technology to the movement called effective accelerationism (e/acc), the main reasons people give for them, and where people who worry about AI risk disagree. Know how much influence these views had in late 2026, and that AI safety measures are also opposed for other reasons.
+Know what accelerationism is: the view that technological progress, and AI in particular, should be sped up and not slowed down. Know the range of views it covers, from broad optimism about technology to the movement called effective accelerationism (e/acc), the main reasons people give for them, and where people who worry about AI risk disagree. Know how much influence these views had in the US in late 2026, and that AI safety measures are also opposed for other reasons.
 
 These views often come up in arguments about AI rules and about slowing AI down, and some people close to the US government hold them. Knowing what supporters think, and why, helps you follow those arguments and talk with people who want AI to move faster.
 
