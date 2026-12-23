@@ -36,7 +36,6 @@ The idea often comes up when people in AI safety choose jobs or decide what to f
 - "The project we paid for went well, so our grant made a big difference."
 - "Someone else would have done it, so my work made no difference."
 - "Many people applied, so whoever gets the job must be easy to replace."
-- "Work is only worth doing if nobody else would do it."
 
 %% Not covered here: comparing problems, including why extra work on a crowded problem tends to add less ([[ITN framework]]); whether to take a job at a frontier AI company ([[Working at AI companies]]); safety work that speeds up AI progress ([[Capabilities externalities]]). %%
 
