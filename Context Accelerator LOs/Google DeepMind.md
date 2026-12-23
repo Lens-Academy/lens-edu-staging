@@ -93,6 +93,7 @@ Next, part of an essay that Demis Hassabis published in July 2026, when he still
 Last, three policy researchers on what that proposal leaves open. Two of them used to work on AI for US government agencies. The lens shows their introduction and three of their five questions. Look for why it matters who pays for the testing.
 
 - [[../Lenses/Nguyen, Tabassi and Duffy - Questions about a FINRA-style AI regulator|The U.S. Is About to Design an AI Regulator (Council on Foreign Relations)]]
+
 The cards go further into Hassabis's proposal, the break-ins, the October release and the lab's safety research.
 
 - Going further: [[../Lenses/Zvi - Hassabis's standards body and reactions from the AI safety field|Demis Hassabis on the New Coming Age (Zvi Mowshowitz)]]: a blogger who writes about AI risk on why he thinks the proposal is a good start but not enough. He quotes people who want AI development halted.
