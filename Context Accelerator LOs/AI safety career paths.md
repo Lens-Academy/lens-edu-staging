@@ -87,8 +87,7 @@ If you'd like to talk through your own options, you can apply for a free call wi
 
 - Going further: [[../Lenses/Charbel-Raphaël - What insider policy work is like|The invisible side of AI governance: what insider policy work is like (LessWrong)]]: a co-founder of CeSIA, a French AI safety organization, on advising officials in private. He now does more of this than public campaigning, and thinks that both are needed. By "Swiss cheese" he means several safeguards stacked together, each with holes.
 - Going further: [[../Lenses/Beard - What advocates do and how advocacy can backfire|AI safety advocacy (80,000 Hours)]]: four kinds of advocacy job, from meeting lawmakers to organizing protests, and how advocacy can harm its own cause. It's also a reading in Types of safety work.
-- Going further: [[../Lenses/Gertler - What AI safety grantmakers do|Grantmaking for AI safety: what grantmakers do (80,000 Hours)]]: how grantmakers spend their time, and two downsides of the job. The author has worked at a large funder.
-- Going further: [[../Lenses/Barnes - What AI safety organizations look for in a hire|Survey results: what AI safety orgs want in a hire (80,000 Hours)]]: what 38 leaders of organizations told 80,000 Hours in 2025 about the skills and experience they look for.
+- Going further: [[../Lenses/Hazell - What it's like to be an AI safety grantmaker|What it's like to be an AI safety grantmaker (LessWrong)]]: how Julian Hazell spent his time in two and a half years as a grantmaker, and two downsides of the job. He wrote the post in March 2026 to encourage more people to do this work; the lens leaves that argument out.
 - Going further: [[../Lenses/Heramb - AI policy work for the Global Majority|Why engaging with Global Majority AI policy matters (LessWrong)]]: a policy worker who helped to draft recommendations to governments in countries such as Chile, Lesotho and Malaysia argues, in 2025, that few people do this work and that it's easier to start than it seems. "Global Majority" means Africa, Asia, Latin America and the Middle East. The lens shows the opening and one of the post's four reasons.
 
 ## Tests
@@ -142,14 +141,14 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "An engineer can run an experiment overnight and see the result in the morning. A policy researcher may wait years, because laws take a long time and many other people influence them."
 
 #### Question: Open
-id:: 7e2a9baa-e3bd-496d-b8ed-0a7af367659b
-content:: A teacher in Kenya wants to work on reducing risks from AI. He has no technical background and doesn't want to move abroad. Suggest one kind of work that he could do from there. And what could he do to show an employer or a partner that he's good at it? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: A kind of work that could be done from Kenya without a technical background, any one of: running courses or a local group, or teaching online; advising, or working for, the country's government, a regulator, a standards body or a regional body such as the African Union; writing or making videos about AI risk for local audiences; policy research at a university or think tank; operations or event work for an organization that hires remotely.
-- 50: Evidence that fits this work, any one of: a small project of the same kind, such as a pilot course, an event, articles or a policy note; results or references from his teaching; volunteer or part-time work for an organization; a comment sent to a government consultation; something he made or wrote during a course on AI risk. An answer that says only that he should learn about AI risk gets 25 for this part, unless it says how he would show it.
+id:: 18be9cdf-ef46-4efe-b9d1-c11375848495
+content:: A teacher in Kenya wants to work on reducing risks from AI. He has no technical background and doesn't want to move abroad. Suggest two different kinds of work that he could do from there, and say briefly what he would do in each. Answer in two or three sentences.
+assessment-instructions:: Score out of 100. Give 25 for a kind of work without a word on what he would do.
+- 50: One kind of work that could be done from Kenya without a technical background, any one of: running courses or a local group, or teaching online; advising or working for the country's government, a regulator, a standards body or a regional body such as the African Union, or commenting on draft rules; writing or making videos about AI risk for local audiences; policy research at a university or think tank; operations or event work for an organization that hires remotely.
+- 50: A second, different kind of work from the same list.
 
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "He could run a course on AI risk for students or teachers in Kenya, since he already knows how to teach. He could run it once with a small group and show what the participants learned."
+A passing answer could be: "He could run a course on AI risk for students in Kenya and lead the discussions. He could also work for a ministry or a regulator there, where he would help to write the country's rules for AI."
 
 #### Question: Open
 id:: f3d57beb-22dd-46ba-9375-a808a2204d6d

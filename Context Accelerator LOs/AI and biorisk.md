@@ -9,11 +9,11 @@ Know why many people worry that AI could make biological attacks easier, what te
 Biological risk is one of the main reasons that AI companies give for restricting what their models will do, and governments are writing rules about it. If you know what the evidence shows and what each defense can do, you can judge such decisions, and see where more work would help.
 
 **What you'll be able to do:**
-- When asked, say in general terms why people worry that AI could add to biological risk, and why others doubt that it adds much.
+- When asked, say in general terms, using the **kinds of help people worry about**, why AI could add to biological risk, and why others doubt that it adds much.
 - Given one of the findings in **the evidence by December 2026**, say what it suggests and what it leaves open.
 - Given one of the **defenses**, say in a sentence or two how it could prevent or limit harm, and whether it also helps when AI played no part.
 - Given a choice about where money or effort should go, use the **arguments about priority** to give a reason on each side.
-- Given a project, say which of the **kinds of work** it belongs to and which defense it supports.
+- Given one of the **kinds of work**, say in a sentence or two how it could reduce the risk.
 
 **Kinds of help people worry about:**
 - advice and explanations
