@@ -4,31 +4,31 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand what counterfactual impact is: the difference an action makes, compared with what would have happened without it. Be able to make a rough judgment of it for a job, a grant or a project. Know why people get it wrong in both directions: some forget that others might have done the same work, and some assume too quickly that others would have.
+Understand what counterfactual impact is: the difference an action makes, compared with what would have happened without it. Be able to judge roughly how large it is for a job, a grant or a project. Know why people get it wrong in both directions: some forget that others might have done the same work, and some assume too quickly that others would have.
 
-The idea often comes up when people in AI safety choose jobs or decide what to fund. It can show you where your time or money would add the most. It can also mislead you: work that somebody else could have done may still be well worth doing.
+When people in AI safety choose jobs or decide what to fund, they often ask what would happen anyway. The question can show you where your time or money would add the most. It can also mislead you: work that somebody else could have done may still be well worth doing.
 
 **What you'll be able to do:**
 - Given one of the **key terms**, say in a sentence what it means.
 - Given a job, grant or project, say what would probably have happened without it, and what difference it therefore makes.
 - Given a job, grant or project, name a **reason the difference may be smaller than it looks** and a **reason it may be larger**.
 - Given one of the **common mistakes**, or a new remark that makes the same mistake, say in a sentence or two what it leaves out.
-- Given what an organization has achieved, say why this doesn't show what one more person or dollar would add.
+- Given an organization's achievements, say why they don't show what one more person or dollar would add.
 
 **Key terms:**
-- counterfactual impact: the real difference an action makes, though elsewhere "counterfactual" describes things that didn't happen
+- counterfactual impact: the difference an action really makes (elsewhere, "counterfactual" describes things that didn't happen)
 - replaceability: how easily someone else could do your work equally well
-- marginal impact: what one more person or dollar adds, which may differ from the average
+- marginal impact: what one more person or dollar adds, which may differ from what each adds on average
 - leverage: influence over how other people's time or money is used
 
 **Reasons the difference may be smaller than it looks:**
 - someone else would have done the work about as well
 - someone else would have paid for it
-- it draws people or money away from other useful work
+- the work draws people or money away from other useful work
 
 **Reasons the difference may be larger than it looks:**
-- the next-best person is much weaker, or nobody else would have done the work
-- whoever would have done or funded it is free to do something else useful
+- the next-best person would do the work much less well, or nobody else would have done it
+- whoever would have done or funded the work is free to do something else useful
 - the work gets done sooner
 
 **Common mistakes:**

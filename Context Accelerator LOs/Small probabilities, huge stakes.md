@@ -4,27 +4,27 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know the "Pascal's mugging" objection to working on AI risk: that the case for it takes a tiny or merely guessed chance of an enormous loss and lets the size of the loss decide. Know the main replies, and which questions stay unsettled. Be able to tell whether an argument really rests on a tiny probability, or only has large stakes.
+Know the "Pascal's mugging" objection to working on AI risk: that the case for this work takes a tiny or merely guessed chance of an enormous loss, and lets the size of the loss decide. Know the main replies, and which questions stay unsettled. Be able to tell whether an argument really rests on a tiny probability, or only involves large stakes.
 
-The objection comes up in debates about how much money and effort AI risk should get. People disagree about which arguments for working on AI risk it applies to. To judge one, it helps to ask how likely the harm is, how likely it is that acting would help, and what those numbers are based on.
+The objection comes up in debates about how much money and effort AI risk should get. People disagree about which arguments it applies to. To judge an argument for working on AI risk, it helps to ask how likely the harm is, how likely it is that acting would help, and what those estimates are based on.
 
 **What you'll be able to do:**
 - When asked, explain in two or three sentences what a Pascal's mugging is, and how people use the idea to object to work on AI risk.
 - Given one of the **forms of the objection** or one of the **replies**, say in a sentence or two what it claims and what it depends on.
-- Given an argument for acting on a risk, say whether it rests on a tiny probability, and what you'd need to know to tell.
+- Given an argument for acting on a risk, say whether it rests on a tiny probability, and what you'd need to know to be sure.
 - Given one of the **common confusions**, or a new remark that makes the same mistake, say in a sentence or two what is wrong with it.
 - When asked, name one of the **unsettled questions** and say how it bears on AI risk.
 
 **Forms of the objection:**
-- if huge stakes are enough, any far-fetched threat could justify almost any sacrifice
-- the probabilities are guesses, too weak a basis for costly decisions
+- if huge stakes are enough reason to act, any far-fetched threat could justify almost any sacrifice
+- the probabilities are guesses, and guesses are too weak a basis for costly decisions
 - even if the risk is large, one person or group has only a tiny chance of changing the outcome
 
 **Replies:**
-- many estimates of the risk aren't tiny: AI researchers' median was 10% in a survey published in 2026
+- many estimates of the risk aren't tiny: AI researchers' median estimate was 10% in a survey published in 2026
 - people routinely guard against unlikely disasters, for example in aviation and with insurance
-- the lives of people alive today are reason enough, without counting future generations
-- one person's chance is small but not tiny, and many people's efforts add up
+- the lives of people alive today are reason enough to act, without counting future generations
+- one person's chance of making a difference is small but not tiny, and many people's efforts add up
 
 **Common confusions:**
 - "The stakes are enormous, so it's a Pascal's mugging."
@@ -52,23 +52,23 @@ How well could you explain and judge the objection that working on AI risk is a 
 ## Helpful first
 
 ## Lenses
-Start with the puzzle that gave the objection its name. This short dialogue is by the philosopher Nick Bostrom. "Pascal" is Blaise Pascal, who argued in the 17th century that you should believe in God because the possible reward is infinite. Follow what happens each time Pascal says that he doesn't believe the mugger. A "util" is a made-up unit for how good something is.
+Start with the puzzle that gave the objection its name, a short dialogue by the philosopher Nick Bostrom. "Pascal" is Blaise Pascal, who argued in the 17th century that you should believe in God because the possible reward is infinite. Follow what happens each time Pascal says that he doesn't believe the mugger. A "util" is a made-up unit for how good something is.
 
 - [[../Lenses/Bostrom - Pascal's Mugging|Pascal's Mugging (Nick Bostrom)]]
 
-Two computer scientists at Princeton, Arvind Narayanan and Sayash Kapoor, see a similar problem in arguments about AI. This is a short part of a 2024 essay, in which they argue that nobody has a reliable way to estimate the chance that AI ends humanity. Look for the two different worries, one in each of the last two paragraphs.
+Two computer scientists at Princeton, Arvind Narayanan and Sayash Kapoor, see a similar problem in arguments about AI. This short extract comes from a 2024 essay in which they argue that nobody has a reliable way to estimate the chance that AI ends humanity. Look for the two different worries, one in each of the last two paragraphs.
 
 - [[../Lenses/Narayanan and Kapoor - Pascal's wager and AI risk estimates|Pascal's wager and AI risk estimates (Arvind Narayanan and Sayash Kapoor)]]
 
-Yoshua Bengio, a leading AI researcher who warns about the risks, answers the comparison in this passage, also from 2024. "The report" is an international scientific report on AI safety that he led. Look for what he says about the size of the probability and the size of the loss.
+Yoshua Bengio, a leading AI researcher who warns about the risks, answers the comparison with Pascal's argument in this passage, also from 2024. "The report" is an international scientific report on AI safety that he led. Look for what he says about the size of the probability and the size of the loss.
 
 - [[../Lenses/Bengio - Is worrying about AGI Pascal's wager|Is worrying about advanced AI falling for Pascal's wager? (Yoshua Bengio)]]
 
-How small does a chance have to be before acting on it is like being mugged, or "Pascalian"? Gregory Lewis, who works on existential risk himself, answers with an example from flying in this first part of a 2022 post. "10^-2" means one in a hundred, "10^-10" means one in ten billion, and "x-risk" is short for existential risk. Look for where he puts the line, and how sure he is of it.
+How small does a chance have to be before acting on it is like being mugged, or "Pascalian"? In this first part of a 2022 post, Gregory Lewis, who works on existential risk ("x-risk") himself, answers with an example from flying. "10^-2" means one in a hundred, and "10^-10" one in ten billion. Look for where he puts the line, and how sure he is of it.
 
 - [[../Lenses/Lewis - Most small probabilities aren't Pascalian|Most small probabilities aren't Pascalian (Gregory Lewis, EA Forum)]]
 
-The objection can also be about the chance that the work succeeds. In 2012, Holden Karnofsky, then at the charity evaluator GiveWell, explained why he wouldn't recommend the Singularity Institute (SI), an early AI safety group. He later co-founded Coefficient Giving, the largest philanthropic funder of AI safety work, and now works at Anthropic, an AI company. Look for the argument that he rejects, and who else he says rejects it.
+The objection can also be about the chance that the work succeeds. In 2012, Holden Karnofsky, then at the charity evaluator GiveWell, explained why he wouldn't recommend the Singularity Institute (SI), an early AI safety group. He later co-founded Coefficient Giving, the largest philanthropic funder of AI safety work, and now works at Anthropic, an AI company. Look for the argument that he rejects, and for who else, he says, rejects it too.
 
 - [[../Lenses/Karnofsky - But if there's even a chance|But if there's even a chance… (Holden Karnofsky)]]
 

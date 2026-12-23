@@ -48,15 +48,15 @@ You already weigh how likely something is against how much it matters, for examp
 
 - [[../Lenses/Todd - What expected value is and how to use it|Expected value: what it is and how to use it (80,000 Hours)]]
 
-Now an example about AI. How much is it worth spending to make a catastrophe less likely? Charles Jones, an economist at Stanford who has since gone on leave to work at Anthropic, an AI company, argues that it's a lot. This part of a January 2026 article from his business school shows how he reasons. Look for the simple sum that he starts from, and for what his result depends on.
+Now an example about AI. How much is it worth spending to make a catastrophe less likely? A lot, argues Charles Jones, a Stanford economist who has since gone on leave to work at Anthropic, an AI company. This part of a January 2026 article from his business school shows how he reasons. Look for the simple sum that he starts from, and for what his result depends on.
 
 - [[../Lenses/Gilson - Weighing a small risk of a very bad outcome|What's the price tag for preventing an AI apocalypse? The reasoning (Stanford Graduate School of Business)]]
 
-Expected value can also favor a project that will probably fail. Say that one project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help nobody. Here Coefficient Giving, the largest philanthropic funder of AI safety work and the largest donor to 80,000 Hours, explains why it backs projects like the second one. "Hits" are the few that succeed in a big way.
+Expected value can also favor a project that will probably fail. Suppose one project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help none. Look for why Coefficient Giving, the largest philanthropic funder of AI safety work and the largest donor to 80,000 Hours, backs projects like the second one. "Hits" are the few that succeed in a big way.
 
 - [[../Lenses/Coefficient Giving - Why fund projects that may fail|Hits-Based Giving: why fund projects that may fail (Coefficient Giving)]]
 
-What happens when the numbers are rough guesses? The blogger titotal explains a problem that comes up whenever you rank options and pick the top one. The "interventions" here are charity projects. Follow the example with projects A and B.
+What happens when the numbers are rough guesses? The blogger titotal explains a problem that comes up whenever you rank options and pick the top one. In this post, "interventions" are charity projects. Follow the example with projects A and B.
 
 - [[../Lenses/titotal - The optimiser's curse explained simply|The best cause will disappoint you: the optimiser's curse explained simply (titotal)]]
 
