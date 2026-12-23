@@ -8,7 +8,7 @@ tutor_minutes: 0
 
 #### Article
 source:: [[../articles/admin-why-think-for-yourself]]
-from:: However, the values of intellectual autonomy and a love of truth sometimes pull in different directions.
+from:: Several years ago, a collection of scholars from Princeton, Harvard, and Yale banded together
 to:: When it comes to truth, the experts about such matters know best.
 
 #### Article
