@@ -124,11 +124,11 @@ A passing answer could be: "People said that they cared more, but nobody checked
 
 #### Question: Choice
 id:: 57ca8890-97f2-4f10-8586-7a07d5a18ec0
-content:: Researchers gave a chatbot a hidden instruction to argue for one side of a policy whenever the topic fitted into people's everyday chats. After eight weeks, how did the change in people's opinions compare with the change after one conversation that was openly about the policy?
+content:: Researchers gave a chatbot a hidden instruction to argue for one side of a policy whenever the topic fitted into people's everyday chats, for eight weeks. How did the change in people's opinions compare with the change after one conversation that was openly about the policy?
 options::
-- [x] It was much smaller, at about a tenth of the size
-- It was about the same size, as the weeks added up
-- It was much larger, as people didn't notice the arguments
+- [x] It was much smaller, even after all that time
+- It was about as large, once the weeks added up
+- It was much larger, because few people noticed
 shuffle:: true
 
 #### Question: Choice
