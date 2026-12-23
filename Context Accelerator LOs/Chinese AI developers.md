@@ -37,8 +37,8 @@ Chinese developers come up in most discussions of slowing AI down, chip export c
 
 **What is known about safety:**
 - pledges: Zhipu and MiniMax signed international safety commitments, and DeepSeek and others similar Chinese ones
-- DeepSeek's December 2026 policy: limits on publishing its most capable models' weights, taken offline within days
-- Future of Life Institute rating: D or D-minus for five of them, C to F for US and European companies
+- DeepSeek's December 2026 policy: limits on publishing its top models' weights, taken offline within days
+- Future of Life Institute rating: D or D-minus for five of them, C to F for Western companies
 
 %% Not covered here: the state of play between the two countries in chips, talent and models ([[US–China AI competition]]); the Chinese government's own rules and strategy ([[China's AI policy]]); how US chip controls work and whether they do ([[Export controls]]); whether the US should race China or slow down ([[China and slowing down]]); the arguments for and against publishing weights ([[Open vs. closed weights]]). %%
 
