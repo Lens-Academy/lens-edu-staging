@@ -4,46 +4,37 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand how the US governs frontier AI, and how the work is split between the federal government and the states. As of late 2026, the federal side consists mainly of executive orders and voluntary commitments, and Congress has passed no law on the safety of frontier models. California, New York and Illinois have passed laws of their own. Know what these measures do, and what the dispute over whether federal law should override state laws is about.
+Know how the US governs AI. As of December 2026, Congress has passed no law on the safety of the most capable AI models. The president has given orders to federal agencies, and leading companies have signed a voluntary safety agreement with the White House. The binding rules made for the safety of these models come from a few states, such as California. Know what these measures do, and what the dispute over whether federal law should override state laws is about.
 
-An announcement from Washington can be a law, an order to federal agencies, a promise by companies or a bill that may never pass, and headlines often don't make clear which. Once you can tell, you can work out what a company actually has to do, and who would have to act to change it.
+Most of the leading AI developers are American, so US rules reach them directly. An announcement can be a law, an order to federal agencies, a promise by companies or a bill that may never pass. If you can tell which it is, you can work out what a company actually has to do.
 
 **What you'll be able to do:**
-- Given a news item or a description of a US measure, say which of the **kinds of US measure** it is, whom it binds, if anyone, and who could change or end it.
-- Given one of the **federal measures on frontier AI**, say in a sentence or two what it does and what it leaves up to the companies.
-- Given one of the **state safety laws**, or a claim about one, say what it requires of the largest developers: what they must publish, what they must report, and who, if anyone, has to check their compliance. Say also whether they need permission to release a model.
-- When asked whether the president can cancel a state's AI law by executive order, say what such an order can and can't do, and name two other ways a state law could be blocked or overridden.
-- Given a bill or proposal in Congress, say which of the **options for state laws** it would choose, and give the main reason its supporters offer and the main reason its opponents offer.
+- When asked, say in two or three sentences how the US governs the most capable AI models, and which of its rules companies have to follow.
+- Given a description of a US measure, say whether it is a law, an order to federal agencies, a voluntary commitment or a bill, and whether AI companies have to follow it.
+- When asked, say in two or three sentences what the **state safety laws** require of the largest developers, and whether developers need permission to release a model.
+- Given one of the **options for state laws**, say in a sentence or two what it would change, and give the main reason that its supporters offer.
 
-**Kinds of US measure:**
-- a law passed by a state
-- a law passed by Congress
-- an executive order: the president's instructions to federal agencies
-- a voluntary commitment by companies
-- a bill that hasn't been passed (such as the Ban Artificial Superintelligence Act, proposed in 2026)
-- a lawsuit that hasn't been decided
+**How the US governs AI (as of 23 December 2026):**
+- the president's stated aims: US dominance in AI, with few new rules
+- federal law: none passed on the safety of the most capable models, but several bills proposed
+- executive orders: instruct federal agencies, for example to challenge state AI laws in court
+- voluntary measures: government testing of models, and the safety agreement of September 2026
+- state safety laws: in force in California, and from January 2027 in New York and Illinois
 
-**Federal measures on frontier AI (2025–2026):**
-- the orders promoting AI development: one makes US dominance in AI the goal, and another speeds up permits for large data centers
-- the order directing agencies to challenge state AI laws (December 2025)
-- government testing that companies can volunteer for, including early access to models with advanced cyber capabilities (June 2026 order)
-- the White House Accord on Super Intelligence, signed by leading AI companies (September 2026)
-- the order telling agencies to say "Super Intelligence" instead of "Artificial Intelligence" (September 2026)
-
-**State safety laws:**
-- California's SB 53 (in effect from January 2026)
-- New York's RAISE Act (in effect from January 2027)
-- Illinois's Artificial Intelligence Safety Measures Act (most duties from January 2027, the rest from January 2028)
+**What the state safety laws require of the largest developers:**
+- publish a safety plan and follow it (in Illinois, from 2028)
+- publish a report with each new model
+- report serious safety incidents to the state
+- in Illinois only: hire an outside auditor every year, from 2028
 
 **Options for state laws:**
-- override state rules on AI development, and add few new federal rules in their place
-- replace state rules on frontier safety with federal ones
-- set federal rules and leave state laws in place
-- pass no federal law, so that states go on setting their own rules
+- override them, and add few federal rules
+- replace them with federal safety rules
+- set federal safety rules, and let states go further
 
 %% Not covered here: the kinds of legal tool in general and the case for and against each ([[Regulatory proposals]]); lobbying, elections and party positions ([[Politics of AI]]); controls on chip exports ([[Export controls]]). %%
 
-%% Why this node, and why these parts: We're including this node because most of the leading developers are American, so US rules reach them directly, and because people often treat an executive order, a pledge, a bill and a law as if they had the same force. The kinds of measure come first because they will still be true when the current measures have changed; questions should lean on them. The federal list holds the measures that bear on frontier developers, chosen to show the range: promoting development, acting against state laws, voluntary testing, a voluntary accord and a change of wording. The terminology order is in because its name suggests far more than it does. The three state laws are the ones that make large developers publish and follow a safety framework. Regulatory proposals names them as examples of legal tools; here learners say what each requires. The dispute over preemption is given as four options for state laws, not as two camps, because both parties are split and because "for or against preemption" hides whether federal rules would replace the state ones. Learners give each side's reason and aren't asked who is right. We left out the order on "woke AI" in federal purchasing, which is about what agencies buy, not frontier safety; Connecticut's 2026 law, which protects whistleblowers at frontier developers but doesn't require a published framework; details of the government's testing body, which belong to AI safety institutes; and thresholds, penalties and deadlines, which are trivia here and change. The government's stated opposition to slowing AI is for readings and questions on the first item of the federal list. %%
+%% Why this node, and why these parts: We're including this node because most of the leading developers are American, so US rules reach them directly, and because people often treat an executive order, a pledge, a bill and a law as if they had the same force. The first list has the same form as the first lists in EU AI Act and China's AI policy (stated aims, what is binding, what isn't, what is still planned), so that learners can compare the three. The president's aims are in his own terms, from the order of January 2025 and the recommendations to Congress of March 2026. The second list says what the state laws have in common, because that is what a developer has to do; Regulatory proposals names the laws as examples of legal tools. The dispute over state laws is given as options, not as two camps, because both parties are split and because "for or against preemption" hides whether federal rules would replace the state ones. Learners give a reason for each option and aren't asked who is right. We kept only what someone working on AI safety would miss, so we left out the names of the orders and laws; the orders on data center permits and on what agencies buy; the order telling agencies to say "Super Intelligence", which AGI and superintelligence covers; the filings that New York and Illinois require; Connecticut's 2026 law, which protects whistleblowers but doesn't require a published plan; the government's testing body (AI safety institutes); lawsuits against the companies; single bills; and thresholds, penalties and deadlines. %%
 
 ## Self-check
 When you see news about a US measure on AI, how well can you tell what it does and whom it binds?
@@ -57,30 +48,27 @@ When you see news about a US measure on AI, how well can you tell what it does a
 ## Helpful first
 
 ## Lenses
-Who sets the rules for frontier AI in the US? Start with a law firm's overview from November 2026. Read "US federal AI safety measures remain limited but are evolving" and "State AI safety laws are beginning to impose mandatory obligations".
+Start with the rules that companies have to follow. In these parts of an article from February 2026, two researchers at Carnegie, a US think tank, compare the safety laws of California (SB-53) and New York (the RAISE Act). Look for what a company has to publish and report, and for who chooses the safety methods. Illinois passed a similar law later in 2026.
 
-- [Emerging Frontier AI Safety Requirements (Baker McKenzie)](https://www.bakermckenzie.com/en/insight/publications/2026/11/united-states-emerging-frontier-ai-safety-requirements)
+- [[../Lenses/Phillips-Robins and Singer - What state frontier AI laws require|With the RAISE Act, New York Aligns With California on Frontier AI Laws (Carnegie)]]
 
-The overview leaves out the December 2025 order on state AI laws. Carnegie researchers, mostly skeptical of it, discussed it days later. The lens shows "What does this EO do?" and "What motivated it?", where three of them speak.
+Next, the voluntary side: a short report on the agreement, or accord, that leading AI companies signed at the White House in September 2026. Look for what they promised, and for what happens if one of them breaks its promise.
 
-- [[../Lenses/Bateman et al - What Trump's order on state AI laws does|The Most Likely Outcomes of Trump's Order Targeting State AI Laws (Carnegie)]]
+- [[../Lenses/Hirschfeld - What the White House AI accord does|How does Trump's White House AI accord work? (Al Jazeera)]]
 
-The next two readings take opposite sides on overriding state laws. Daniel Castro, of the technology think tank ITIF, puts the case for it. The lens shows his opening paragraph and questions 1 to 8. He wrote in November 2025, before the order.
+Should federal law override state AI laws? Here is the White House's case, in one section of its recommendations to Congress from March 2026. To "preempt" state laws is to override them. Look for which state laws it would override, which it would leave alone, and why.
 
-- [[../Lenses/Castro - The case for overriding state AI laws|Why Objections to Federal Preemption of State AI Laws Are Wrong (ITIF)]]
+- [[../Lenses/White House - The case for one national AI standard|A National Policy Framework for Artificial Intelligence (White House)]]
 
-Noah Knapp puts the case against (October 2026). The lens stops before he turns to who pays for duties placed on states. His two kinds of preemption, a ceiling and a floor, don't match the four options above one for one.
+Last, where this stood in December 2026, after Democrats won control of Congress from January 2027. Three authors at Lawfare, a US site on law and security, explain what the president's order of December 2025 can and can't do about state laws, and what Congress might do. Look for the difference between "ceiling" and "floor" preemption. You don't need to remember the names of the bills. "GOP" means the Republican Party.
 
-- [[../Lenses/Knapp - The case for a federal floor on AI rules|The Hidden Costs of AI Preemption (The Regulatory Review)]]
+- [[../Lenses/Klaassen et al - Will there be a federal AI law|What the Blue Wave Means for AI Policy (Lawfare)]]
 
-If you're unsure what the September 2026 White House accord covers, read this short explainer.
+The first two cards make the full case for and against overriding state laws. The others compare US and EU rules, and list US measures for looking things up.
 
-- Optional: [[../Lenses/Hirschfeld - What the White House AI accord does|How does Trump's White House AI accord work? (Al Jazeera)]]
-
-The cards give two views of federal bills and add a reference page.
-
-- Going further: [[../Lenses/Obernolte - The FRONTIER Act press release|Obernolte, Trahan Introduce Bipartisan FRONTIER Act (US House)]]: the sponsors' own account, from July 2026, of a bill to set national rules for frontier developers. The whole release is short.
-- Going further: [[../Lenses/Bullock - Preemption in the Great American AI Act|Congress Should Do Something: The Case for (Fixing) the Great American AI Act (Lawfare)]]: Charlie Bullock, of the Institute for Law & AI, on an earlier draft from the same two sponsors, which he calls GAAIA (July 2026). The lens shows "Preemption" and "The Takeaway", in which a supporter of federal rules says why he wants the draft changed.
+- Going further: [[../Lenses/Castro - The case for overriding state AI laws|Why Objections to Federal Preemption of State AI Laws Are Wrong (ITIF)]]: Daniel Castro, of a technology think tank, answers common objections to overriding state laws (November 2025).
+- Going further: [[../Lenses/Knapp - The case for a federal floor on AI rules|The Hidden Costs of AI Preemption (The Regulatory Review)]]: Noah Knapp argues that federal rules should be a minimum that states can add to (October 2026).
+- Going further: [[../Lenses/Caroli and Mehta - US state laws and the EU's rules compared|Toward a Federal Framework (CSIS)]]: two researchers at a US think tank on what US state laws and bills have in common with the EU's rules, and where they differ (August 2026). The lens shows most of the summary.
 - Going further: [AI policy fact sheet (FutureSearch)](https://futuresearch.ai/fact-sheets/ai-policy/): a dated list of US measures, from late 2026. Look things up in sections 1 to 4, which include the government's testing body; section 8 has the administration's position on limiting AI.
 
 ## Tests
@@ -113,11 +101,11 @@ shuffle:: true
 
 #### Question: Open
 id:: 7caa58fd-d3cd-4bf6-bf2e-1a20f1447a2d
-content:: A president signs an executive order aimed at state AI laws. What happens to a state's AI safety law once the order is signed, and what can the order do about that law? Then name two ways, other than an executive order, that the state law could be blocked or overridden. Answer in three or four sentences.
+content:: A US president signs an executive order aimed at state AI laws. What happens to a state's AI safety law once the order is signed, and what can the order do about that law? Then name one way, other than an executive order, that the state law could be blocked or overridden. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 20: The state law stays in force: signing the order doesn't cancel or suspend it. Doesn't count if the answer says that the order voids the law.
+- 30: The state law stays in force: signing the order doesn't cancel or suspend it. Doesn't count if the answer says that the order voids the law.
 - 40: What the order can do, any one of: tell the Justice Department to challenge state laws in court; tell agencies to attach conditions to federal funding, or withhold some of it, within existing law; tell agencies to list the state laws they object to; ask agencies to consider federal rules or policies that would conflict with state laws; have officials draft a bill for Congress; put political pressure on states.
-- 40: Two other ways (20 each), any two of: Congress passes a law that overrides it; a court blocks it or strikes it down (for example because it conflicts with the Constitution or with federal law), whoever brings the case; a federal agency makes a rule that overrides it, using power Congress has already given the agency; the state itself repeals or weakens it.
+- 30: Another way, any one of: Congress passes a law that overrides it; a court blocks it or strikes it down (for example because it conflicts with the Constitution or with federal law), whoever brings the case; a federal agency makes a rule that overrides it, using power Congress has already given the agency; the state itself repeals or weakens it.
 
 In December 2025 President Trump signed an order (EO 14365) that set up a Justice Department task force to challenge state AI laws, tied some federal funding to them, asked two agencies to consider federal standards, and asked for a draft bill. It didn't declare any state law void. Learners needn't mention it.
 If the answer is correct by a route these elements don't list, give it full marks.
