@@ -58,9 +58,11 @@ How well do you know when to rely on other people's judgment about a question, a
 ## Helpful first
 
 ## Lenses
-MATHESON
+If experts know more than you do, why think about a question yourself? Jonathan Matheson, a philosopher who studies disagreement, compares it with deciding whether to call a plumber. "Intellectual autonomy" is his term for thinking for yourself. Look for what you can only get by doing it.
 
-What do you tell other people when your own thinking points one way and most of the experts point the other? This short post by Michael Aird, written in 2021 when he did research on risks to humanity's future, gives a name to each of the two views. Look for which one he shares with others and which one he uses for decisions. "Peer disagreement" means that people whose judgment you respect see it differently.
+- [[../Lenses/Matheson - Thinking for yourself and relying on experts|Why Think for Yourself? (The Philosophers' Magazine)]]
+
+What do you say when your own thinking points one way and most experts point the other? In this short post from 2021, the researcher Michael Aird names the two views. Look for which one he shares and which one he uses for decisions. "Peer disagreement" means that people whose judgment you respect see it differently.
 
 - [[../Lenses/EA Intro - Independent Impressions|Independent impressions (EA Forum)]]
 
