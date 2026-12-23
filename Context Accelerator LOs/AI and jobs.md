@@ -78,7 +78,7 @@ What could governments do? Deric Cheng and Jacob Schaal work with the Windfall T
 
 - [[../Lenses/Cheng and Schaal - Policy ideas for AI and jobs|A Roadmap for the Upcoming Labor Transition (AI Frontiers)]]
 
-Last, what do economists think of such ideas? This is a short part of a study published in March 2026, which asked economists, AI experts and members of the public about the US. Look for which ideas most economists support, which ones divide them, and where the public disagrees. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
+Last, what do economists think of such ideas? This is a short part of a study published in March 2026, which asked economists, AI experts and members of the public about the US. Look for which ideas most economists support, which ones they reject or disagree about, and where the public's view differs. "LFPR" is the share of adults who have a job or are looking for one, and "p.p." means percentage points.
 
 - [[../Lenses/Forecasting Research Institute - Which AI job policies economists support|Forecasting the Economic Effects of AI (Forecasting Research Institute)]]
 
@@ -149,24 +149,16 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "If AI began to run whole projects without anyone checking it, employers could replace people fast, which fits the first view. If it kept making errors that staff have to catch, companies would still need those staff, which fits the second."
 
 #### Question: Open
-id:: 7625fe83-26da-4837-9948-a53c6f87aed7
-content:: Suppose AI becomes able to do most work very cheaply, and wages fall. How could people whose wages have fallen still be able to buy more than they can today? And what could leave many of them worse off instead? Answer in two or three sentences.
+id:: 1edcf9cb-22d5-498a-ba8b-2de4f84d29a2
+content:: After AI takes over their work, one person takes a job that pays much less, and another finds no work at all. Their country is considering wage insurance and a basic income. Which of the two people would wage insurance help, and why? And what is one reason to support a basic income, and one reason to doubt it? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: How they could buy more: AI makes many goods and services much cheaper, so a lower wage buys more. Also accept: they receive other income, such as payments from the government or a share in the profits of companies that use AI.
-- 50: What could leave them worse off, any one of: the things that they need most, such as housing, land or energy, don't get cheaper; only some jobs are affected, so those wages fall while prices stay the same; wages fall faster than prices, or people find no work at all; most of the gains go to the owners of AI and computers, and aren't shared.
+- 40: Wage insurance would help the first person, because it makes up part of the difference in pay after a move to a lower-paid job. The second has no pay to add to.
+- 30: A reason to support a basic income, any one of: it also reaches people who find no work; everyone gets it, so nobody has to prove that AI took their job; it's simple; people can choose how to use the money, or have time to learn or care for others; it shares the gains from AI; people can keep buying things, which supports other jobs.
+- 30: A reason to doubt it, any one of: it's expensive, or needs much higher taxes; it also pays people who don't need it; some people might work less; it may be too small to live on; it doesn't replace other things that people get from work, such as purpose or contact with others; a later government could cut it.
 
+Don't reward or penalize a view on whether either policy is a good idea.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "If AI makes most things very cheap, a small wage could buy more than a large one does now. But if rent and energy stay expensive and the owners of AI keep the profits, many people would be worse off."
-
-#### Question: Open
-id:: 7889c493-8989-41af-b145-54a365484087
-content:: Many governments offer retraining to people whose work has been automated. Under what conditions does retraining help such people? And why might it help much less if AI could do nearly every task? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: When it helps, any one of: there are enough jobs of another kind that need people; it's known which skills those jobs need, and these stay useful for long enough; the training teaches those skills well, and people can afford the time to take part; the new jobs are within reach, for example in the same region or at similar pay.
-- 50: Why it might help less: there would be few jobs left to retrain for, or AI would soon be able to do the new job too. Also accept: no one could tell which skills would stay useful.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "Retraining works if there are jobs that need people and we know what skills they take. If AI could do nearly everything, there would be hardly any jobs to train for."
+A passing answer could be: "Wage insurance would help the first person, because it tops up the pay in a worse job, and the second has no pay to top up. A basic income would reach both, but paying everyone costs a lot."
 
 #### Question: Open
 id:: 0bdf7a0a-f504-4dcd-a47e-8cc1a3f789a1
