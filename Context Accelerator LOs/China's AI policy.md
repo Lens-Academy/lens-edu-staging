@@ -99,7 +99,7 @@ A passing answer could be: "China mostly has guidance on the dangers of the most
 id:: 9ab90bea-37e5-4b38-b2b9-1cbe7e5da0f3
 content:: A company in China trains a powerful new AI model and uses it only for its own research. What do China's 2023 rules on generative AI require it to do before staff start using the model?
 options::
-- [x] Nothing, since the rules cover services for the public
+- [x] Nothing, since the rules cover only services for the public
 - Register it, since the rules cover every new model
 - Have it tested, since the rules cover powerful models
 - Get a license, since the rules cover all AI research
@@ -112,7 +112,7 @@ options::
 - [x] They got guidance that later rules may draw on
 - They had to test their models for these risks before release
 - They had to report cases of lost control to the government
-- They had to stop training any model that showed these risks
+- They had to stop training models that showed these risks
 shuffle:: true
 
 #### Question: Open

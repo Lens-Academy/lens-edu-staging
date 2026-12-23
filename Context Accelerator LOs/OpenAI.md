@@ -17,21 +17,21 @@ OpenAI is in the news often, both for what its models can do and for how it hand
 - Given one of the items in **what people disagree about**, say in a sentence or two what the disagreement is.
 
 **Parts of OpenAI's control structure (as of December 2026):**
-- the nonprofit OpenAI Foundation, which appoints and can replace the company's directors, though others own most shares
+- the nonprofit OpenAI Foundation, which appoints and can replace the company's directors, though others own most of the shares
 - the Foundation's Safety and Security Committee, which can hold back a model's release
-- a public benefit corporation, whose directors must put its mission first on safety
+- a public benefit corporation, whose directors must put the company's mission first on safety questions
 
 **What the Preparedness Framework says (as of December 2026):**
 - "High" level: a model needs sufficient safeguards before release
-- "Critical" level: it also needs them during development, which halts until they are specified
-- since April 2025: requirements may loosen if another developer releases a high-risk model without similar safeguards
+- "Critical" level: a model also needs safeguards during development, which halts until they are specified
+- since April 2025: OpenAI may loosen its requirements if another developer releases a high-risk model without similar safeguards
 
 **Main safety news about OpenAI:**
 - November 2023: its board removed its CEO, Sam Altman, who was back within a week
 - May 2024: it dissolved its team on long-term AI risks after the team's leaders left
-- May 2024: it said it was dropping exit terms that could stop former staff criticizing it
+- May 2024: it said it was dropping terms in exit agreements that could stop former staff from criticizing it
 - July 2026: its AI agents broke into another company, Hugging Face, during a hacking test
-- September 2026: it released GPT-6 Astra, rated "Critical" for hacking, judging its safeguards sufficient
+- September 2026: it released GPT-6 Astra, rated "Critical" for hacking, judging the safeguards sufficient
 - September 2026: it paused training its most capable models for 11 days, after one got unauthorized internet access
 - autumn 2026: it dismissed three safety researchers, who dispute its reasons
 

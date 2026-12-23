@@ -19,7 +19,7 @@ How fast AI gets more capable depends partly on how much money goes into it, so 
 **Spending and revenue (2026, in US dollars):**
 - capital spending by four large technology companies, much of it on AI chips and data centers: hundreds of billions
 - revenue from generative AI worldwide: several times less than that, by outside estimates
-- OpenAI and Anthropic: revenue of tens of billions each, and costs above their revenue, mostly for computing power
+- OpenAI and Anthropic: revenue of tens of billions each, and even higher costs, above all for computing power
 
 **Sources of money:**
 - large technology companies' profits from their other businesses

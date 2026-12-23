@@ -9,7 +9,7 @@ Know how the US and China compare in AI as of December 2026: in chips, computing
 Many arguments about AI policy start from a claim about how the US and China compare. If you know the basic facts, you can follow these arguments more easily and notice when a claim is out of date or covers only one part of the picture.
 
 **What you'll be able to do:**
-- When asked, say in two or three sentences how the US and China compare in AI, including something that each is ahead in.
+- When asked, say in two or three sentences how the US and China compare in AI, including one thing that each country is ahead in.
 - When asked, say in two or three sentences how Chinese companies can build models close to the best US ones with much less computing power.
 - Given one of the **policies on each side**, say in a sentence or two what it does, or would do, and what reason has been given for it, if any.
 - Given one item from **what the two governments have said about AI risk**, say in a sentence or two what was said or agreed, and what was left open.

@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what accelerationism is: the view that technological progress, and AI in particular, should be sped up and not slowed down. Know the range of views it covers, from broad optimism about technology to the movement called effective accelerationism (e/acc), the main reasons people give for them, and where people who worry about AI risk disagree. Know that AI safety measures are also opposed for other reasons.
+Know what accelerationism is: the view that technological progress, and AI in particular, should be sped up and not slowed down. Know the range of views it covers, from broad optimism about technology to the movement called effective accelerationism (e/acc). Know the main reasons that people give for these views, and where people who worry about AI risk disagree with them. Know that some people oppose AI safety measures for other reasons.
 
-These views often come up in arguments about AI rules and about slowing AI down, and some people close to the US government hold them. Knowing what supporters think, and why, helps you follow those arguments and talk with people who want AI to move faster.
+These views are often part of arguments about AI rules and about slowing AI down, and some people close to the US government hold them. If you know what supporters think and why, it's easier to follow those arguments and to talk with people who want AI to move faster.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what accelerationism is, and how effective accelerationism differs from general optimism about technology.
@@ -28,8 +28,8 @@ These views often come up in arguments about AI rules and about slowing AI down,
 - if the US slows down, China could take the lead
 
 **Points of disagreement:**
-- whether AI is like past technologies, or could escape human control
-- whether delay mainly costs lives, or could prevent a catastrophe that can't be undone
+- whether AI is like past technologies, or is different because it could escape human control
+- whether slowing AI down mainly costs lives, or could prevent a catastrophe that can't be undone
 - whether limits on who can have powerful AI prevent misuse, or give a few people too much power
 - whether China would race ahead if the US slowed down, or could agree to slow down too
 
@@ -44,7 +44,7 @@ These views often come up in arguments about AI rules and about slowing AI down,
 %% Why this node, and why these parts: Learners keep meeting people who want AI to move faster, and often know the view only through its critics or its memes. The node says what the views are and why people hold them, in words that supporters would use, because that is what learners are least likely to have heard. The list of views runs from broad to specific, so that e/acc isn't taken for the whole. "AI is unlikely to cause a catastrophe" is a separate reason because some supporters rely on it and others don't. Replies are kept to one short list of disagreements that gives both sides at once, since Benefits vs. risks, Pause debate and China and slowing down cover the arguments in full. The last list is there because people often take all opposition to safety measures for accelerationism. It overlaps with the reasons on China, which the fourth ability allows for. How influential the views are is one line in the outcome text and the first reading, because it dates fast; polls are in Public opinion on AI, and party positions in Politics of AI. We left out e/acc's ideas about thermodynamics and the view that AI could rightly succeed humanity, because many supporters don't hold them, and Why AI gets built covers the second. We also left out the older political and philosophical meanings of "accelerationism". %%
 
 ## Self-check
-How well do you know what people who want AI to be developed faster think, and why?
+How well do you know the views of people who want AI to be developed faster, and their reasons?
 - I could explain their main reasons so that they'd agree with my account, say how the views differ from each other, and say who opposes AI safety measures for other reasons. → mastered
 - I know one or two of their reasons, but not how the views differ or who else opposes AI safety measures. → check
 - I've come across the word "accelerationist" or "e/acc", but I couldn't say what these people think. → prime
@@ -55,7 +55,7 @@ How well do you know what people who want AI to be developed faster think, and w
 ## Helpful first
 
 ## Lenses
-This section of an NPR guide from September 2026 gives an outside overview of these views and of who holds them in US politics. That month, President Trump rejected calls to slow AI down.
+This section of a September 2026 guide by NPR, a US public radio network, gives an outsider's overview of these views and of who holds them in US politics. That month, President Trump rejected calls to slow AI down.
 
 - [[../Lenses/McQue - Effective accelerationists and the tech right|The AI safety debate is confusing. Here's our guide to the different factions (NPR)]]
 

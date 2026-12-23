@@ -28,11 +28,11 @@ Some practices proposed by people in this community are now common among AI deve
 - audits: testing systems for errors and unequal results, often from outside
 - documentation: standard descriptions of a dataset's or model's uses and limits
 - participatory research: giving affected people a say in research and design
-- policy work: campaigning for rules, often on particular uses
+- policy work: campaigning for rules, often for particular uses of AI
 
 **Findings and results:**
 - Gender Shades (2018): face-analysis systems misjudged gender most often for darker-skinned women; by 2019, the gaps had narrowed
-- a health care algorithm (2019): it underrated Black patients' needs by predicting costs
+- a health care algorithm (2019): it predicted patients' costs, not their needs, and so underrated Black patients' needs
 - model cards (proposed in 2018): a kind of documentation now common among AI developers
 
 **AI ethics and AI safety:**
@@ -47,7 +47,7 @@ Some practices proposed by people in this community are now common among AI deve
 
 ## Self-check
 How well do you know what the AI ethics community works on and how?
-- I could describe its concerns, its methods and several of its results, and say how it relates to AI safety, to someone who works in it. → mastered
+- I could describe its concerns, its methods and several of its results to someone who works in it, and say how it relates to AI safety. → mastered
 - I know what kinds of harm it works on, but not much about its methods or results. → check
 - I've heard of AI ethics, but I couldn't say what people in it do. → prime
 - I didn't know there was such a community. → learn
@@ -57,7 +57,7 @@ How well do you know what the AI ethics community works on and how?
 ## Helpful first
 
 ## Lenses
-Start with one well-known finding. This article from the University of California, Berkeley, describes a 2019 study by health and economics researchers, who tested software that hospitals use to choose patients for extra care. Follow how the bias got in, and what could be done about it.
+Start with one well-known finding. This article from the University of California, Berkeley, describes a 2019 study by health and economics researchers, who tested software that hospitals use to choose patients for extra care. Look for how the bias got into the software, and what could be done about it.
 
 - [[../Lenses/Manke - Racial bias in a health care algorithm|Widely used health care prediction algorithm biased against black people (UC Berkeley)]]
 
@@ -69,11 +69,11 @@ Another method is documentation. In this 2023 guide for people who manage privac
 
 - [[../Lenses/Desai - What model cards are and contain|5 things to know about AI model cards (IAPP)]]
 
-These parts of a 2022 essay are about labor. The authors are a former Amazon driver and two researchers, and they argue that AI ethics should pay more attention to the workers behind AI. The last part covers how researchers can work together with them.
+These parts of a 2022 essay are about labor. The authors are a former Amazon driver and two researchers, and they argue that AI ethics should pay more attention to the workers behind AI. The last part covers how researchers can work together with these workers.
 
 - [[../Lenses/Williams, Miceli and Gebru - Labor behind AI|The Exploited Labor Behind Artificial Intelligence (Noema)]]
 
-Last, the relationship with AI safety. Zachary Arnold and Helen Toner, of a policy research center at Georgetown University, wrote this in 2024. They call the two groups "ethicists" and "doomers", labels that many people in them wouldn't choose. The lens shows how they describe the groups, and three policies that could suit both.
+Last, the relationship with AI safety. Zachary Arnold and Helen Toner, of a policy research center at Georgetown University, wrote this in 2024. They call the two groups "ethicists" and "doomers", labels that many people in these groups wouldn't choose. The lens shows how they describe the groups, and three policies that could suit both.
 
 - [[../Lenses/Arnold and Toner - Two camps and their common ground|AI Regulation's Champions Can Seize Common Ground (Lawfare)]]
 
