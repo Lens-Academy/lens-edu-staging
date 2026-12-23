@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how several earlier technologies that people considered dangerous came to be governed, with nuclear weapons as the main case. Know what scientists, companies and governments did in each case, and how it turned out. Know some of the main ways AI is like nuclear weapons and unlike them.
+Know how several earlier technologies that people considered dangerous came to be governed, with nuclear weapons as the main case. Know what scientists, companies and governments did in each case, and how it turned out. Know some of the main ways AI is like and unlike these technologies.
 
 These cases come up often when people discuss what could be done about AI, for example in proposals for an agency like the one that inspects nuclear programs. If you know what happened, you can follow the comparison and say what it does and doesn't suggest for AI.
 

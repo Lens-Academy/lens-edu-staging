@@ -1,10 +1,10 @@
 ---
 id: 'a334b77f-290c-436d-b814-aa8c8851b082'
 title: "The Puzzle of Non-Proliferation"
-reading_minutes: 11
+reading_minutes: 9
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node Technology governance precedents (Nodes 12, lens swap): Carl Robichaud's Asterisk article of June 2023, article only. Shows nearly all of it, with its footnotes: the opening, the early nuclear age, the Non-Proliferation Treaty, what strengthened it after 1974, and the lessons for AI up to "those that could escape human control." Leaves out one paragraph on how a careful cheater could succeed, and the last two paragraphs, on opinion and AI leaders' statements in 2023 and the author's closing hopes. %%
+%% Created 23 December 2026 for the Context Accelerator node Technology governance precedents (Nodes 12, lens swap): Carl Robichaud's Asterisk article of June 2023, article only. Shows most of it, with its footnotes: the opening, the first years, Kennedy's 1963 warning, the Non-Proliferation Treaty, what strengthened it after 1974, and the lessons for AI up to "those that could escape human control." Leaves out the other forecasts of the 1950s and 1960s, the paragraphs on nuclear-weapon-free zones, inspection rules and how a careful cheater could succeed, and the last two paragraphs, on opinion and AI leaders' statements in 2023 and the author's closing hopes. Shortened in review, 23 December 2026. %%
 
 #### Article
 source:: [[../articles/robichaud-the-puzzle-of-non-proliferation]]
