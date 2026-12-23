@@ -4,9 +4,9 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how AI fits into party politics as of late 2026, mainly in the US: what leaders of each party propose, what divides each party, and where Republicans and Democrats want similar things. Know which issues make AI matter to voters and politicians, and who spends money to influence AI policy, and for what. Know one example from outside the US: the debate in the UK about banning superintelligence.
+Know how AI fits into party politics as of late 2026, mainly in the US: what leaders of each party propose, what divides each party, and where Republicans and Democrats want similar things. Know which issues make AI matter to voters and politicians. Know who spends money to influence AI policy, and what they want. Know one example from outside the US: the debate in the UK about banning superintelligence.
 
-Laws about AI risk need support from politicians, and so far a politician's party often doesn't tell you what they think about AI. Knowing where people stand, and why, helps you follow news about AI laws and talk about AI risk with people whose politics differ from yours.
+Laws about AI risk need support from politicians, and so far a politician's party often doesn't tell you what they think about AI. It's easier to follow news about AI laws, and to talk about AI risk with people whose politics differ from yours, when you know where people stand and why.
 
 **What you'll be able to do:**
 - When asked, say in a few sentences how the main **proposals by US party leaders** differ, and name something that both parties want.

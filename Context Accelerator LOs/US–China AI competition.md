@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how the US and China compare in AI as of December 2026: in chips, computing power, researchers, AI models and government policy. Know what each government is trying to achieve, and how each restricts trade in chips. Know what the two governments have said to each other about the risks of AI, and what they have and haven't agreed.
+Know how the US and China compare in AI as of December 2026: in chips, computing power, researchers, AI models and government policy. Know what each government is trying to achieve, and how each restricts trade in chips. Know what the two governments have said to each other about the risks of AI, and what they have and haven't agreed on.
 
 Many arguments about AI policy start from a claim about how the US and China compare. If you know the basic facts, you can follow these arguments more easily and notice when a claim is out of date or covers only one part of the picture.
 
