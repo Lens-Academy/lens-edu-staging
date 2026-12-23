@@ -30,7 +30,7 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 
 **Changes in the field:**
 - methods: from mostly theory to mostly experiments on real AI systems
-- members: from a few nonprofits to universities, AI companies and governments too
+- members: from a few small institutes to many universities, AI companies and governments
 - standing: from a fringe topic among AI researchers to a common, still disputed one
 - politics: from a specialist subject to a public and political argument
 
@@ -83,7 +83,7 @@ The card below goes through the years since 2005 in more detail.
 id:: 89d8df62-739e-4fb0-b0c7-095c0663639b
 level:: basic
 content:: How has the field of AI safety changed since the early 2000s? Describe two changes.
-example-answer:: In the early 2000s a few people at small nonprofits wrote mostly theoretical arguments about AI that didn't exist yet. Now many researchers run experiments on real AI systems, and AI companies, universities and governments work on safety too.
+example-answer:: In the early 2000s a few people at small institutes wrote mostly theoretical arguments about AI that didn't exist yet. Now many researchers run experiments on real AI systems, and AI companies and governments work on safety too.
 assessment-instructions:: Target mental model: In the early 2000s, AI safety was the concern of a small number of people, mostly at a few nonprofits, who worked mainly with theory and philosophy. Since then its methods have shifted towards experiments on real AI systems; universities, AI companies and governments have joined in; the subject has gone from unusual to common among AI researchers, though they still disagree about how large the risk is; and it has become a public and political issue. A correct answer describes any two of these changes, or another real one such as growth in people or money, and says roughly what it was like before and after. Dates and names aren't needed. Don't reward or penalize a view on whether the changes were good.
 
 #### Question: Choice
