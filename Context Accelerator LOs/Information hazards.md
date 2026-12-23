@@ -72,7 +72,7 @@ Their paper mentions GPT-2, a language model from 2019. It's weak by today's sta
 
 - [[../Lenses/OpenAI - Why GPT-2 was released in stages|Better language models and their implications: release strategy (OpenAI)]]
 
-OpenAI called this "responsible disclosure", a term from computer security. Sydney Li and Danny O'Brien of the Electronic Frontier Foundation, a digital rights group, objected in March 2019, before OpenAI announced its release in stages. Look for why they think that the term doesn't fit, and for what they fear will happen to research. OpenAI released the full model that November, saying that it had seen no strong evidence of misuse so far, but that the model could be adapted for misuse and its text was hard to detect.
+OpenAI called this "responsible disclosure", a term from computer security. Sydney Li and Danny O'Brien of the Electronic Frontier Foundation, a digital rights group, objected to the term in March 2019, before OpenAI announced its release in stages. Look for why they think that it doesn't fit, and for what they fear will happen to research. OpenAI released the full model that November, saying that it had seen no strong evidence of misuse so far, but that the model could be adapted for misuse and its text was hard to detect.
 
 - [[../Lenses/Li and O'Brien - Withholding GPT-2 and responsible disclosure|OpenAI's recent announcement: what went wrong (Electronic Frontier Foundation)]]
 

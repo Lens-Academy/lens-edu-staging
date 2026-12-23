@@ -132,7 +132,7 @@ A passing answer could be: "She should find out how much each problem matters, b
 
 #### Question: Open
 id:: abc0825c-c20f-4792-9884-35947167b6e6
-content:: A report compares health problems. It rates snakebite as important "because so little is done about it that it still kills many people", as tractable "because so little is done that easy options are left", and as neglected "because so little is done". How does this affect snakebite's place in the comparison? And how could the authors rate its importance differently? Answer in two or three sentences.
+content:: A report compares health problems. It notes that very little is being done about snakebite, and uses this one fact to rate snakebite high on all three factors: important, because it therefore still kills many people; tractable, because easy options are left; and neglected. How does this affect snakebite's place in the comparison? And how could the authors rate its importance differently? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The effect: one fact, that little is done, is counted three times (or more than once), so snakebite comes out higher than it should, or its place rests mostly on how neglected it is. Accept any clear statement that the ratings aren't independent and that this inflates the result.
 - 50: A different way to rate importance, any one of: rate how much harm it would do if nobody worked on any of the problems, or if all of them got the same attention; compare it with problems that are equally neglected; use a measure of the harm that doesn't depend on how much is being done; use the same method for every problem on the list. Accept also dropping one factor, or combining those that overlap.
