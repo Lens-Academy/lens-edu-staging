@@ -75,7 +75,7 @@ If you hold back from sharing ideas because you can't prove them, read this post
 
 The card below adds evidence on how readers react when a writer admits to being unsure.
 
-- Going further: [Uncertainty about facts can be reported without damaging public trust in news (University of Cambridge)](https://www.cam.ac.uk/research/news/uncertainty-about-facts-can-be-reported-without-damaging-public-trust-in-news-study): the university's 2020 summary of experiments, one of them on the BBC News website, that compared several ways of telling readers that a number is uncertain.
+- Going further: [[../Lenses/University of Cambridge - Reporting uncertainty and public trust|Uncertainty about facts can be reported without damaging public trust in news (University of Cambridge)]]: the university's 2020 summary of experiments, one of them on the BBC News website, that compared several ways of telling readers that a number is uncertain.
 
 ## Tests
 #### Question: Open
