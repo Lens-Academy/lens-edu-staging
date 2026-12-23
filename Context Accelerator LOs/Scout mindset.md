@@ -27,7 +27,6 @@ Many questions about AI can't be settled quickly by checking, and people with ve
 - soldier: explaining away whatever doesn't fit
 - scout: looking for evidence that you're wrong
 - scout: telling people when they were right and you weren't
-- scout: being curious about things that don't fit
 
 **Common sources of motivated reasoning:**
 - identity: being known for a view, or seeing it as part of who you are
