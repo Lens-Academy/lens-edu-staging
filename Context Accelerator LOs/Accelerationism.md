@@ -46,7 +46,7 @@ These views often come up in arguments about AI rules and about slowing AI down,
 ## Self-check
 How well do you know what people who want AI to be developed faster think, and why?
 - I could explain their main reasons so that they'd agree with my account, say how the views differ from each other, and say who opposes AI safety measures for other reasons. → mastered
-- I know one or two of their reasons, but not the range of views or how the views differ. → check
+- I know one or two of their reasons, but not how the views differ or who else opposes AI safety measures. → check
 - I've come across the word "accelerationist" or "e/acc", but I couldn't say what these people think. → prime
 - It's new to me. → learn
 
