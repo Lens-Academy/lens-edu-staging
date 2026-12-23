@@ -97,7 +97,6 @@ Last, three policy researchers on what that proposal leaves open. Two of them us
 The cards go further into Hassabis's proposal, the break-ins, the October release and the lab's safety research.
 
 - Going further: [[../Lenses/Zvi - Hassabis's standards body and reactions from the AI safety field|Demis Hassabis on the New Coming Age (Zvi Mowshowitz)]]: a blogger who writes about AI risk on why he thinks the proposal is a good start but not enough. He quotes people who want AI development halted.
-
 - Going further: [[../Lenses/Schuman - Gemini broke into 3 companies, but Google kept it quiet|Gemini broke into 3 companies, but Google kept it quiet (CIO)]]: what security and technology analysts, most of them critical, said about how Google handled the break-ins.
 - Going further: [[../Lenses/Zvi - Gemini 4 Argon safety card (executive summary)|Gemini 4 Argon: The Model and Safety Cards (Zvi Mowshowitz)]]: the same blogger on Google's safety report for the model, from October 2026. The lens shows his notes on the report's summary, which he quotes, and a paragraph on how such decisions are made. "CBRN" means chemical, biological, radiological and nuclear weapons.
 - Going further: [[../Lenses/Shah and Farquhar - Google DeepMind's safety team, highlights and frontier safety|AGI safety and alignment at Google DeepMind (Google DeepMind)]]: two of the safety team's leaders on what the team has worked on since 2024. The lens shows the highlights and the section on the Frontier Safety Framework.
