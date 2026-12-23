@@ -124,7 +124,7 @@ id:: f3f6cd0e-1435-45d2-8bbd-1b569250c73e
 content:: A company wants to release a new general-purpose AI model, such as the ones behind chatbots, in the EU. The model is so capable that the EU AI Act treats it as having "systemic risk", a risk of harm on a large scale. What does the Act require before the release?
 options::
 - [x] The company has to assess the model's risks and reduce them
-- The EU AI Office has to test the model and approve its release
+- An EU regulator has to test the model and approve its release
 - An outside laboratory has to certify that the model is safe
 - Regulators in each EU country have to agree to the release
 shuffle:: true
