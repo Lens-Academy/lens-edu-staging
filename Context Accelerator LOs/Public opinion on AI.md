@@ -24,7 +24,7 @@ People on different sides of the debate about AI policy quote polls to show that
 - regulation: more people worry that the government will regulate AI too little than too much
 - China: most say that it's important for the US to keep up
 - extinction: between half and three-quarters are at least somewhat concerned, depending on the question
-- priority: few name AI among their top issues, but more than a year ago
+- priority: few people name AI among their top issues, though the share has grown since 2025
 
 **Differences between groups:**
 - parties: Democrats are more worried than Republicans, and the gap has grown
@@ -58,7 +58,7 @@ Start with this November 2026 article by Max Roser of Our World in Data, a websi
 
 - [[../Lenses/Roser - Five surveys on how Americans see AI|No matter how you ask, more Americans are negative than positive about AI (Our World in Data)]]
 
-Most polls about AI are from the US. This part of a September 2026 report by the Pew Research Center, a nonpartisan research organization, compares richer and poorer countries. A "median" here is the middle country's result.
+Those surveys were all from the US. This part of a September 2026 report by the Pew Research Center, a nonpartisan research organization, compares richer and poorer countries. A "median" here is the middle country's result.
 
 - [[../Lenses/Silver - Views of AI in high- and middle-income countries|Concerns about AI are especially widespread in high-income countries (Pew Research Center)]]
 
@@ -66,15 +66,19 @@ How much does AI matter to people when they vote? Shakeel Hashim wrote this just
 
 - [[../Lenses/Hashim - How much AI mattered in the 2026 midterms|Was this the AI election? (Transformer)]]
 
-The last two readings are short, and belong together. They report two US polls from the same week in November 2025, about whether states should make their own AI laws or whether national policy should replace them ("preemption"). Each was published by a group with a stake in the answer. TechNet, an association of technology companies, wants a single national policy. Its poll had people choose between "a single national development policy" and "50 individual states mandating their own development policies", with no "not sure" option.
+The last two readings are short, and belong together. They report two US polls, published within a week of each other in November 2025, about whether states should make their own AI laws or whether national policy should replace them ("preemption"). Each was published by a group with a stake in the answer. TechNet, an association of technology companies, wants a single national policy. Its poll had people choose between "a single national development policy" and "50 individual states mandating their own development policies", with no "not sure" option.
 
 - [[../Lenses/TechNet - Poll on a single national AI policy|New poll: large bipartisan majority want a single national AI development policy (TechNet)]]
 
-The Institute for Family Studies, a think tank, wants states to be able to protect families from harm by AI. The "NDAA" is the yearly US military spending bill. As you read, compare what the two polls asked.
+The Institute for Family Studies, a think tank that studies marriage and family life, opposes blocking state AI laws. The "NDAA" is the yearly US military spending bill. As you read, compare what the two polls asked.
 
 - [[../Lenses/Toscano - Poll on blocking state AI laws|Poll: Americans reject AI preemption in NDAA 3-to-1 (Institute for Family Studies)]]
 
-If you want to see how views of the most extreme risk have changed, and how they compare with worry about jobs, read this September 2026 article by the polling company YouGov.
+The first article says little about the good that people expect from AI. If you want to know more about that, read this short September 2026 article by the polling company YouGov.
+
+- Optional: [[../Lenses/Montgomery - Expected benefits and risks of AI|Many Americans expect big benefits from AI but concerns are rising quickly (YouGov)]]
+
+If you want to see how views of the most extreme risk have changed, and how they compare with worry about jobs, read this one, also by YouGov.
 
 - Optional: [[../Lenses/Montgomery - Worry about AI ending humanity|Liberals are increasingly likely to worry about AI ending humanity (YouGov)]]
 
