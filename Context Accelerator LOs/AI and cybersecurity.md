@@ -63,7 +63,7 @@ The next two pieces give different views of who gains more. Dave Chismon works a
 
 - [[../Lenses/Chismon - Why defenders can't use AI as attackers can|One does not simply defend agentically (NCSC)]]
 
-Bobby Holley leads work on the web browser Firefox. His team used a model from Anthropic, before its release, to look for flaws in their own code. He writes as a partner of that company. You can skip the names of security methods, and look for why he thinks that defenders can win.
+Bobby Holley is the technology chief for the web browser Firefox. His team had early access to a model from Anthropic, and used it to look for flaws in their own code. He writes as a partner of that company. You can skip the names of security methods, and look for why he thinks that defenders can win.
 
 - [[../Lenses/Holley - The zero-days are numbered|The zero-days are numbered (Mozilla)]]
 
