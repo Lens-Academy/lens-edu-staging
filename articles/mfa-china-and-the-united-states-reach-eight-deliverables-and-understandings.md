@@ -1,15 +1,22 @@
 ---
 title: "China and the United States Reach Eight Deliverables and Understandings"
 author:
-  - "Mfa"
+  - "Ministry of Foreign Affairs of the People's Republic of China"
 source_url: "https://www.mfa.gov.cn/eng/xw/zyxw/202609/t20260926_12031663.html"
-published:
+published: 2026-09-26
 created: 2026-12-23
 accessed: 2026-12-23
+allowAuthorInTitle: true
+llm-review:
+  date: 2026-12-23
+  model: "sonnet"
+  version: "article-qc-v1.6"
+  source:
+    fetched: 2026-12-23
+    kind: "live"
 description: "China and the United States Reach Eight Deliverables and Understandings"
 tags:
-  - "article-stub"
-  - "validator-ignore"
+  - "article-importer"
 ---
 
 %%
@@ -18,3 +25,23 @@ Add discussion note here:
 ...
 
 %%
+
+From September 23 to 25 local time, President Xi Jinping paid a state visit to the United States. During the visit, the two heads of state had in-depth discussions on the constructive China-U.S. relationship of strategic stability and major international and regional issues, and reached eight deliverables and understandings:
+
+1\. The two sides agree to build “a constructive China-U.S. relationship of strategic stability on the basis of respect, fairness, and reciprocity.”
+
+2\. China and the United States support each other in successfully hosting the APEC Economic Leaders’ Meeting and the G20 Summit. The two heads of state intend to attend each other’s meetings.
+
+3\. The two heads of state agree that Iran should honor its commitment to not developing nuclear weapons, and no country or institution can be allowed to impose tolls on international waterways. 
+
+4\. The two heads of state recall that China and the U.S. were allies in World War II and fought side by side to win the war. 
+
+5\. The two heads of state recognize the positive role of the China-U.S. economic and trade consultation mechanism, endorse the outcomes of the consultations between the two economic and trade teams, including establishing and taking forward the Board of Trade and other mechanisms, reaching an arrangement for a US$30 billion reciprocal tariff reduction, and the extension of the outcomes of economic and trade consultations in Kuala Lumpur, and give instructions that they be implemented. 
+
+6\. The two sides note that cooperation between the counter-narcotics and law enforcement agencies of China and the U.S. has produced visible outcomes. Recently, the two sides working closely together have jointly cracked multiple cases involving New Psychoactive Substances (NPS) and precursor chemicals, and apprehended dozens of relevant criminal suspects in the two countries. 
+
+7\. The two sides agree on the establishment of the China-U.S. AI Dialogue to exchange views on risks and benefits related to AI. The next exchange will occur in November 2026. China and the U.S. also agree to establish a bilateral communication channel for AI incidents.
+
+8\. The United States welcomes the arrival of two giant pandas, leased by China to Zoo Atlanta.
+
+In addition, the Chinese and U.S. militaries agree to conclude a memorandum of understanding on crisis communication and prevention as soon as possible, and continue their cooperation to search for the remains of missing U.S. servicemembers in China.
