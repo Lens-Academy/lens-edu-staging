@@ -49,11 +49,11 @@ How well do you understand what it means for someone's probability estimates to 
 ## Helpful first
 
 ## Lenses
-If someone says they're 90% sure, how often are they right? Start with these two short extracts by Luke Muehlhauser, written in 2016 for Open Philanthropy (now Coefficient Giving), a funder that relies on such estimates when it makes grants. It explains what calibration is, what most people get wrong and how practice helps. Near the end, look for what a good forecaster needs besides calibration.
+If someone says they're 90% sure, how often are they right? Start with these two short extracts by Luke Muehlhauser, written in 2016 for Open Philanthropy (now Coefficient Giving), a funder that relies on such estimates when it makes grants. They explain what calibration is, what most people get wrong and how practice helps. In the second extract, look for what a good forecaster needs besides calibration.
 
 - [[../Lenses/Muehlhauser - What calibration is and how to train it|Calibration training (Open Philanthropy)]]
 
-What does a record of estimates look like? Katja Grace, who runs surveys of AI researchers, wrote down predictions over four years, many of them about daily life, and checked how a thousand of them turned out. Read up to "Example predictions". Compare her graph for events in general with her graph for her own behavior.
+What does a record of estimates look like? Katja Grace, who runs surveys of AI researchers, wrote down predictions over four years, many of them about daily life, and checked how a thousand of them turned out. Read up to "Example predictions". Compare her first graph, mostly about other events, with her third, mostly about her own behavior. Blue bars show how often things happened, and the pink steps show perfect calibration.
 
 - [[../Lenses/Grace - Calibration of a thousand predictions|Calibration of a thousand predictions (LessWrong)]]
 
@@ -102,9 +102,9 @@ shuffle:: true
 
 #### Question: Open
 id:: 1d60e2a6-3118-47ae-a2ea-a0987404137d
-content:: In one city it rains on 30% of days. Forecaster A gives a 30% chance of rain every day. Forecaster B gives 90% on some days and 10% on the others. It rains on 90% of the days when B says 90%, and on 10% of the days when B says 10%. Which of the two is well calibrated, and whose forecasts are more useful? Explain both answers in two or three sentences.
+content:: In one city it rains on 30% of days. Forecaster A gives a 30% chance of rain every day. Forecaster B gives 90% on some days and 10% on the others. It rains on 90% of the days when B says 90%, and on 10% of the days when B says 10%. For each forecaster, say whether the forecasts are well calibrated. Then say whose forecasts are more useful, and why. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: Says that both are well calibrated, because for each of them it rains about as often as they say. Doesn't count if it says that A is badly calibrated because the forecast never changes.
+- 50: Says that both are well calibrated. A reason isn't needed; if one is given, it should be that it rains about as often as each of them says. Doesn't count if it says that A is badly calibrated because the forecast never changes.
 - 50: Says that B's forecasts are more useful, with a reason, any one of: they tell rainy days from dry ones; they help people decide what to do on a particular day; A's forecast says no more than the city's average. The learner doesn't need the word "discrimination" or "resolution".
 
 If the answer is correct by a route these elements don't list, give it full marks.
