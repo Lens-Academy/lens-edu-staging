@@ -57,7 +57,7 @@ Start with the claim, as people who make it put it. This is from the Bulletin of
 
 - [[../Lenses/Goudarzi - Why critics say AI companies gain from doom talk|How the bad science of AI doomerism is good for big business (Bulletin of the Atomic Scientists)]]
 
-Garrison Lovely, a journalist who takes AI risk seriously, doubts the claim. He looks at what the heads of large tech companies say in public, and at what they want from governments. He wrote this in December 2024, when he saw company heads playing down the danger. In September 2026, the heads of OpenAI and Anthropic called for slowing AI down, so consider which of his points still hold.
+Garrison Lovely, a journalist who takes AI risk seriously, doubts the claim. He looks at what the heads of large tech companies say in public, and at what they want from governments. He wrote this in December 2024, when he found that most of them played down the danger. In September 2026, the heads of OpenAI and Anthropic called for slowing AI down, so consider which of his points still hold.
 
 - [[../Lenses/Lovely - What tech executives say about AI risk|Is the AI doomsday narrative the product of a Big Tech conspiracy? (Garrison Lovely)]]
 
