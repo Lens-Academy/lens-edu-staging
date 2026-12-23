@@ -27,8 +27,7 @@ Decisions about AI are made by people, including voters, officials and the staff
 
 **Ways AI differs from a human persuader:**
 - scale: it can talk with millions of people at once
-- fit: it can adapt to each person, and remember them
-- trust: people may rely on an assistant that has been useful or friendly
+- trust: people may rely on an assistant that they find useful
 - control: a few companies run the most used assistants
 
 **Possible dangers from far more persuasive AI:**
