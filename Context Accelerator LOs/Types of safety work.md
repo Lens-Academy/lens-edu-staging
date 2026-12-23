@@ -147,13 +147,3 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route this element doesn't list, give it full marks.
 A passing answer could be: "If a serious accident makes governments want rules quickly, there will already be a worked-out proposal that they can use."
-
-#### Question: Open
-id:: b1633c61-fa62-4e6c-801b-0924788f0096
-content:: University students set up clubs where other students read and talk about AI risk. The clubs do no research and don't campaign. How do people who start clubs like these expect them to reduce risk from AI? And what is one thing that would have to be true for this to work? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: How it's meant to help: some members go on to work on AI risk (for example in research, policy or advocacy), or to support that work in other jobs, so more people, or more skilled people, work on the problem.
-- 50: Something that would have to be true, any one of: some members do go on to such work, and wouldn't have done so without the club; there are jobs, money or experienced people to guide them when they get there; there's enough time before very powerful AI arrives for students to finish their training and contribute; they don't end up mainly making AI more capable; the club gives a good impression of the field and doesn't put capable people off; the work that they go on to do reduces risk.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "They hope that some members will choose careers in AI safety, so more people work on the problem. That only helps if there's enough time for students to get trained before AI becomes very powerful."
