@@ -71,17 +71,16 @@ Next, security. This is part of a guide by 80,000 Hours, a career-advice group f
 
 - [[../Lenses/Gertler and Hausdorff - What AI security work is like|AI security: what the work is like and who it suits (80,000 Hours)]]
 
-Charbel-Raphaël co-founded CeSIA, a French AI safety organization, and works with officials in Europe. He prefers what he calls the "insider game", and says so. Look for what he does in meetings, and what kind of person might like this work. By "Swiss cheese" he means several safeguards stacked together, each with holes.
+What is policy work like inside a government? Andy Morgan, who has a degree in philosophy, wrote this in 2022, when he worked at a ministry in New Zealand. His subject was genetic modification, not AI. Look for what he spent his time on, and whom he wrote for.
 
-- [[../Lenses/Charbel-Raphaël - What insider policy work is like|The invisible side of AI governance: what insider policy work is like (LessWrong)]]
+- [[../Lenses/Morgan - A day in the life of a policy analyst|Writing about my job: policy analyst (EA Forum)]]
 
-Operations work can be close to policy too. Lucie Philippon, a former software engineer, organized two international events on AI policy. Look for how much of the job needed knowledge of AI safety, and what made it hard.
-
-- [[../Lenses/Philippon - What an AI policy operations job was like|From software engineer to AI policy operations: the job (LessWrong)]]
-
-Last, what do such jobs require? Weronika Żurek, a field-builder, put together this overview in spring 2026 from posts and interviews. Few jobs need everything on her list for policy work. Look for the limits set by where people live and which citizenship they have, and for when operations staff need to know the field.
+Last, what do policy and operations jobs require? Weronika Żurek, a field-builder, put together this overview in spring 2026 from posts and interviews. Few jobs need everything on her list for policy work. Look for the limits set by where people live and which citizenship they have, and for when operations staff need to know the field.
 
 - [[../Lenses/Żurek - What policy and operations jobs need|What policy and operations jobs need (EA Forum)]]
+If operations work interests you, read what it was like for Lucie Philippon, a former software engineer, to organize two international events on AI policy. Look for how much of the job needed knowledge of AI safety, and what made it hard.
+
+- Optional: [[../Lenses/Philippon - What an AI policy operations job was like|From software engineer to AI policy operations: the job (LessWrong)]]
 
 If you'd like to talk through your own options, you can apply for a free call with 80,000 Hours, or with Probably Good, a nonprofit that gives career advice on many causes. Neither can speak with everyone who applies. The cards below add another path, what employers said they look for, and policy work outside the richest countries.
 
