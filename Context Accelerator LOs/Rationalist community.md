@@ -54,27 +54,21 @@ This short guide describes the community, and effective altruism next to it. Sam
 
 - [[../Lenses/Bowman - The rationalist community and effective altruism|AI safety and neighboring communities: the rationalists and effective altruism (LessWrong)]]
 
-Next, how LessWrong describes itself. These parts of its 2023 guide for new users are by Ruby, who was its lead moderator. Look for which of the habits listed above it mentions, and for why the site has so much about AI.
+What happens on LessWrong and the forums linked to it? This short part of a 2024 paper is by academics who study the AI safety community. "Epistemic culture" is their term for how a group produces and shares knowledge. Look for what people in AI safety use the forums for.
 
-- [[../Lenses/Ruby - What LessWrong is about|New User's Guide to LessWrong]]
+- [[../Lenses/Ahmed - LessWrong and the forums of AI safety|Field-building and the epistemic culture of AI safety: LessWrong and the other forums]]
 
-The next reading is by someone outside the community. Sheon Han, a writer, read rationalist blogs for years but never joined. The lens shows parts of his 2024 essay on their writing, reputation and politics. Look for what he found worth reading, and what he thinks puts people off. You don't need to know the names and movements he mentions in passing.
+The next page, from this module's first level, explains some of the habits. A few of them come from effective altruism, or from both communities. Focus on asking directly, epistemic status and steelmanning, and skim the rest. If you remember the page well, skip it.
 
-- [[../Lenses/Han - Rationalist writing and its habits|Rat Traps (Asterisk)]]
+- [[../Lenses/C-Acc L1 M5 - Less obvious norms and practices of the AI safety community|Less obvious norms and practices of the AI safety community]]
 
-The next two readings go further into the common criticisms. In the first, published in 2024, Euan McLean sums up interviews with 17 people who work on AI safety. They were asked about AI safety as a whole, so not every point is about rationalists.
+Last, an example of rationalists and other people working on AI safety in the same place. Jenn, who counts herself as a rationalist, wrote this blog post in August 2026 about the regulars at a shared office. Look for what each group brings, and where their expectations differ.
 
-- [[../Lenses/McLean - Abstract arguments and insularity in AI safety|What mistakes has the AI safety movement made? Abstract arguments and insularity (LessWrong)]]
+- [[../Lenses/Jenn - Rationalists and professionals in AI safety|AI safety acculturation is neglected (Jenn)]]
 
-The second is about the comparison with a cult. The "cults" in its title are a few small groups in and around the community, some of which harmed their members. Ozy Brennan, who is a rationalist, interviewed people connected with them. The lens shows the more general parts. Look for which features of the wider community Brennan thinks played a part.
+If you'd like to see how LessWrong describes its own aims and habits, these are parts of its 2023 guide for new users. Ruby, who wrote it, was its lead moderator.
 
-- [[../Lenses/Brennan - Why some rationalist groups go wrong|Why are there so many rationalist cults? (Asterisk)]]
-
-You may also see the community mentioned in news about violence. The reports are about a small group whose leader had been part of the community and had broken with it by 2019. Authorities have linked the group to six deaths since 2022, two of them of its own members. Several people have been charged, but as of December 2026 no trial over the deaths had been reported.
-
-If you'd like to know how rationalists and other people in AI safety work together, read these parts of an August 2026 blog post. Jenn, who counts herself as a rationalist, describes two kinds of regulars at a shared office.
-
-- Optional: [[../Lenses/Jenn - Rationalists and professionals in AI safety|AI safety acculturation is neglected (Jenn)]]
+- Optional: [[../Lenses/Ruby - What LessWrong is about|New User's Guide to LessWrong]]
 
 ## Tests
 #### Question: Open
