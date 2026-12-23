@@ -1,7 +1,7 @@
 ---
 id: '1b688bb6-570d-4cd0-88d4-7a7a94a0f095'
 title: "Generative AI: the first changes in the labour market are affecting young people: hiring and possible causes"
-reading_minutes: 3
+reading_minutes: 2
 tutor_minutes: 0
 ---
 %% Created 23 December 2026 for the Context Accelerator node AI and jobs (Nodes 13, lens swap). Shows how the authors track hiring, the drop in hiring of young people in France, how studies in other countries compare, and other possible causes, article only. Leaves out the summary, Chart 1 and how the exposure index is built, contract terminations, the comparison of firms (Chart 3) and the section on careers. %%
