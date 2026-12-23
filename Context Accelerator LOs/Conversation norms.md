@@ -167,12 +167,3 @@ assessment-instructions:: Score out of 100.
 An answer that says that one of the two styles is wrong or worse can still get full marks if it explains both misreadings.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "Helen thought that being blunt meant being hostile, but for the group it's a normal way to talk. The group thought that a gentle comment meant a small problem, but that's how she raises a serious one."
-
-#### Question: Open
-id:: dc4bdb51-0348-4570-bab9-a78ee14ee46f
-content:: Grace doesn't believe that an international agency for AI would work. Alone at her desk, she tries to build the best case for one that she can, and uses arguments that its supporters have never made. Many people who object to steelmanning in a conversation wouldn't object to this. Why not? Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 100: Any one of: she isn't telling anyone that this is what they think, so she can't misrepresent a person's view; she isn't using it in place of listening to someone or answering what they said; her aim is to test or improve her own view, or to find new ideas, and not to understand a particular person. An answer that says only that it's good to think about the other side, without saying how this differs from steelmanning in a conversation, gets 40.
-
-If the answer is correct by a route this element doesn't list, give it full marks.
-A passing answer could be: "She's trying to find out whether there's a good case, not claiming that this is what the supporters think. Nobody's real argument gets replaced or ignored."
