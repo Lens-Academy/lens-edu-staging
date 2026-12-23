@@ -65,7 +65,7 @@ This explainer from February 2023 covers the language models that led to ChatGPT
 
 - [[../Lenses/Heaven - From transformers to ChatGPT|ChatGPT is everywhere. Here's where it came from (MIT Technology Review)]]
 
-Benjamin Todd of 80,000 Hours covers reasoning models, starting with o1, and coding agents. The lens is taken from an article in which he argues that AI may reach human level by around 2030. A "base model" is a language model before this extra training.
+Benjamin Todd of 80,000 Hours covers reasoning models, starting with o1 (released in September 2024, not October as he writes), and coding agents. The lens is taken from an article in which he argues that AI may reach human level by around 2030. A "base model" is a language model before this extra training.
 
 - [[../Lenses/Todd - Reasoning models and coding agents|When will AGI arrive?: reasoning models and coding agents (80,000 Hours)]]
 
@@ -73,12 +73,10 @@ The last core reading is a news report on one of the 2026 results in mathematics
 
 - [[../Lenses/Brumfiel - An AI proof and what mathematicians make of it|AI solved one of math's hardest problems (NPR)]]
 
-If you'd like to read more on what these advances have in common, this short essay from 2019 is the best-known statement of one answer. Its author, Rich Sutton, is a pioneer of reinforcement learning.
+The cards below go further into what the advances have in common, and into some of the milestones.
 
-- Optional: [[../Lenses/incompleteideas-the-bitter-lesson|The Bitter Lesson (Rich Sutton)]]
-
-The cards below go further into the most recent milestones.
-
+- Going further: [[../Lenses/incompleteideas-the-bitter-lesson|The Bitter Lesson (Rich Sutton)]]: a short, much-cited essay from 2019 by a pioneer of reinforcement learning, on what 70 years of AI research have in common.
+- Going further: [[../Lenses/Hassabis - AlphaGo, AlphaZero and AlphaFold|10 years of AlphaGo's impact (Google DeepMind)]]: DeepMind's co-founder Demis Hassabis on his own company's work, from AlphaGo to AlphaFold.
 - Going further: [[../Lenses/Willison - Three inflection points in twelve months|Three LLM inflection points in twelve months (Simon Willison)]]: a programmer's account, from November 2026, of when AI models became useful for his own work, starting with coding agents in late 2025.
 - Going further: [[../Lenses/kakaes-ai-proved-the-quasi-riemann-hypothesis-what-happens-now|AI Proved the Quasi-Riemann Hypothesis. What Happens Now? (Quanta Magazine)]]: an October 2026 report on another AI proof, which mathematicians have worked through in detail. You can skip the section "To Zeta and Beyond" if the mathematics is too much.
 - Going further: [[../Lenses/skuse-when-is-a-computer-verified-result-truly-called-a-mathematical-proof|When Is a Computer Verified Result Truly Called a Mathematical Proof? (IEEE Spectrum)]]: how mathematicians responded to the proof of the Riemann hypothesis announced in November 2026 by a mathematician at Anthropic working with Claude.
@@ -89,7 +87,7 @@ id:: c32d53e9-1294-4585-9a49-e791eb671d26
 level:: basic
 content:: In 1997 the computer Deep Blue beat the world chess champion. How do the AI systems behind later milestones, such as AlphaGo and ChatGPT, differ from Deep Blue in where their abilities come from?
 example-answer:: Deep Blue followed instructions that people had written: it searched through huge numbers of moves and scored positions by rules its designers had built in. Later systems are neural networks that got their abilities from training, by learning from large amounts of data or from their own practice.
-assessment-instructions:: Target mental model: Deep Blue's ability came from its designers. It searched very many possible moves quickly and scored positions with rules that people wrote and tuned, and it didn't learn from playing. The systems behind later milestones are neural networks whose abilities come mostly from training: they learn from data, such as human games or large amounts of text, or from practice with feedback, such as games against themselves. The learner doesn't need to use the term "neural network".
+assessment-instructions:: Target mental model: Deep Blue's ability came from its designers. It searched very many possible moves quickly and scored positions with a formula that people designed. Some of the formula's settings were adjusted using records of human games, so don't mark down an answer that says so, but it didn't learn the game from data or practice the way later systems do. The systems behind later milestones are neural networks whose abilities come mostly from training: they learn from data, such as human games or large amounts of text, or from practice with feedback, such as games against themselves. The learner doesn't need to use the term "neural network".
 
 #### Question: Open
 id:: 95a64ddb-beef-405d-a821-d1264ec0c1b4
