@@ -90,16 +90,6 @@ options::
 shuffle:: true
 
 #### Question: Open
-id:: 6a176c71-0a15-41c5-9bdb-574f24f3a84a
-content:: A family with a small child keeps a poisonous cleaning product on a high shelf. Name one thing that has to be true for this to keep the child safe. Then suggest a change that would keep the child safe even if that thing turned out to be false. Answer in a sentence or two.
-assessment-instructions:: Score out of 100.
-- 40: Something that has to be true, any one of: the child can't reach or climb to the shelf; everyone always puts the product back; nobody leaves it out while using it; it won't fall or leak; the child won't be given it by someone else, such as an older brother or sister.
-- 60: A change that works even if the thing named is false, any one of: use a cleaning product that isn't poisonous; don't keep the product in the home; keep it somewhere that the child never goes, if that deals with the thing named. A container that a child can't open gets full marks if the thing named was about reaching the product or leaving it out. A change that only makes the same thing more likely to be true, such as a higher shelf or a reminder to put it back, gets 20.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It assumes that the child can't climb up to the shelf. If they bought a cleaner that isn't poisonous, it wouldn't matter whether the child could reach it."
-
-#### Question: Open
 id:: 4c916680-1577-4671-8d98-fa2b41163b98
 content:: A company lets an AI agent work through the night. If the agent starts doing something that it shouldn't, an engineer gets a message on her phone and can press a stop button. Name two things that have to go right for this to prevent harm. Then suggest a change to the setup so that preventing harm no longer depends on one of them. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -147,6 +137,7 @@ assessment-instructions:: Score out of 100.
 - 100: A reason that doesn't depend on doubting her honesty, any one of: anyone can make a mistake, and a second person may catch it; someone could trick her or use her account; the rule covers whoever has the job, now or later, so nobody has to judge who can be trusted; it protects her from suspicion if money goes missing; donors can see that the money is safe without knowing her. Doesn't count if the reason is that she may be dishonest after all.
 
 If the answer is correct by a route this element doesn't list, give it full marks.
+A passing answer could be: "Even an honest person can mistype an amount or be fooled by a fake invoice, and a second person might notice."
 
 #### Question: Open
 id:: 05a0d627-fd2e-4877-b77d-b0b11a96d0b9
