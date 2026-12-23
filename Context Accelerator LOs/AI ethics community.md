@@ -6,7 +6,7 @@ courses:
 ---
 Know what the AI ethics community is: a loose network of researchers, advocates and organizations that study harms from AI and other automated systems, mostly systems already in use, and try to reduce them. Know its main concerns, how its members work, and some well-known findings and results in this area. Know what it has in common with the AI safety community, what the two disagree about, and one case where people from both asked for the same thing.
 
-Research of this kind has shown how AI systems can treat people unequally, and has led to practices that many AI developers now use. The community and the AI safety field often deal with the same companies and laws, so it's useful for people in each to know what the other works on.
+Some practices proposed by people in this community are now common among AI developers. The community and the AI safety field often deal with the same companies and laws, so it's useful for people in each to know what the other works on.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what the AI ethics community is and what kinds of harm it works on.

@@ -16,9 +16,8 @@ These cases come up often when people discuss what could be done about AI, for e
 
 **Cases:**
 - nuclear weapons: a 1946 plan for international control failed; after an arms race, treaties, inspections and alliances helped limit their spread
-- recombinant DNA: scientists paused some experiments in 1974, then resumed under safety rules, which were later relaxed
-- biological weapons: banned by a 1972 treaty without inspections; the Soviet Union, a member, kept a large secret program
-- chemical weapons: banned by a 1993 treaty with inspections; declared stockpiles were destroyed, but Syria used such weapons after joining
+- biological weapons: banned by a 1972 treaty without inspections; the Soviet Union joined but kept a large secret program
+- chemical weapons: banned by a 1993 treaty with inspections; declared stockpiles were destroyed, but one member, Syria, used such weapons
 - ozone-destroying chemicals: almost entirely phased out under a 1987 treaty, helped by substitutes; the ozone layer is recovering
 - human cloning: banned in many countries, with no binding worldwide treaty; no confirmed case of a cloned person
 

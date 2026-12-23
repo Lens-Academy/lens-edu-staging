@@ -19,20 +19,18 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 - 1951–1965: Alan Turing, Norbert Wiener and I. J. Good write that machines could escape human control
 - 2000 and 2005: Eliezer Yudkowsky co-founds what is now MIRI; Nick Bostrom founds the Future of Humanity Institute
 - 2010: DeepMind is founded; its founders later speak of both great benefits and serious risks
-- 2014: Bostrom's book *Superintelligence* brings arguments about AI risk to a wider audience
+- 2014: Bostrom's book *Superintelligence* brings the arguments to a wider audience
 - January 2015: many AI researchers sign an open letter on keeping AI beneficial
 - December 2015: OpenAI is founded as a nonprofit; its stated aim is to advance AI for humanity's benefit
 - 2016: the paper "Concrete Problems in AI Safety" describes practical problems in machine learning
 - 2021: former OpenAI staff found Anthropic; its stated aim is more capable, reliable and steerable AI
 - May 2023: leading AI scientists and company heads sign a statement on extinction risk
-- November 2023: the first global AI safety summit is held; the first government institutes are announced
+- November 2023: first global AI safety summit; first government AI safety institutes announced
 - 2026: OpenAI's agents break into another company; a US bill and lawsuits seek to halt AI development
 
 **Changes in the field:**
 - methods: from mostly theory to mostly experiments on real AI systems
-- members: from a few small institutes to many universities, AI companies and governments
-- standing: from a fringe topic among AI researchers to a common, still disputed one
-- politics: from a specialist subject to a public and political argument
+- politics: from a specialist subject to a public, political one
 
 %% Not covered here: landmarks in what AI can do ([[Key AI milestones]]); the communities that many early members came from ([[Rationalist community]], [[Effective altruism]]); what the summits and government institutes do now ([[International AI governance]], [[AI safety institutes]]). %%
 
