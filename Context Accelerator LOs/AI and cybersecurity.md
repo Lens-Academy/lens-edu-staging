@@ -30,7 +30,7 @@ Banks, hospitals and power grids run on software, and nearly all software has fl
 **The evidence by December 2026:**
 - Mozilla, using Anthropic's model: AI found hundreds of flaws in its well-tested web browser (April 2026)
 - Google's security researchers: attackers mostly use AI to speed up familiar kinds of attack (November 2026)
-- UK AI Security Institute, a government body: AI broke into a well-secured practice network that nobody was watching (December 2026)
+- UK AI Security Institute: AI broke into a well-secured practice network that nobody was watching (December 2026)
 - US security agencies: AI has found weaknesses in some encryption, but no immediate, widespread threat (December 2026)
 
 **Kinds of work:**
