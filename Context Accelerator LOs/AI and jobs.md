@@ -28,6 +28,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - assisting: people who use AI get more done
 - demand: people may buy more of what gets cheaper
 - spending elsewhere: savings on one thing pay for other work
+- new tasks: technology can create new work
 
 **Views on what comes next:**
 - large job losses within about ten years: AI improves fast, and new work appears too slowly
