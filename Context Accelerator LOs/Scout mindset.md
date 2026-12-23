@@ -179,13 +179,3 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The notes don't mention the rent, and he hasn't looked at any other apartment."
-
-#### Question: Open
-id:: 3e651038-2b51-4256-8334-ef42a04ac482
-content:: Noor told her company that AI tools would make her team faster. After six months, the team is slower. She tells her manager: "It's been an unusual six months." She may be right. What in her response could be a sign of motivated reasoning? And what is one thing she could do to find out whether she's right? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: The sign: she explains away a result that she didn't want, without looking into it. Accept also: she had reasons to want the tools to work, since she had recommended them, and she reached for an explanation that protects that.
-- 50: Something that would help her find out, any one of: look at what was unusual and whether it would have slowed the team down; compare with similar teams that didn't use the tools, or with teams that did; ask the team what slowed them down; look at which tasks got slower; try the tools for another period and say in advance what result would show that they don't help. Doesn't count if the step looks only for evidence that the tools work.
-
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "She explained away a bad result without checking it. She could compare her team with a similar one that didn't use the tools over the same six months."
