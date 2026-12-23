@@ -17,22 +17,19 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 
 **Main events:**
 - 1951–1965: Alan Turing, Norbert Wiener and I. J. Good write that machines could escape human control
-- 2000 and 2005: Eliezer Yudkowsky co-founds what is now MIRI; Nick Bostrom founds Oxford's Future of Humanity Institute
+- 2000 and 2005: Eliezer Yudkowsky co-founds what is now MIRI; Nick Bostrom founds the Future of Humanity Institute
 - 2010: DeepMind is founded; its founders said that AI could bring great benefits and serious risks
 - 2014: Bostrom's book *Superintelligence* brings arguments about AI risk to a wider audience
-- January 2015: an open letter, signed by many AI researchers, calls for research to keep AI beneficial
-- December 2015: OpenAI is founded as a nonprofit; it said that it wanted AI to benefit all of humanity
-- 2016: the paper "Concrete Problems in AI Safety" describes safety as practical problems in machine learning
-- 2021: former OpenAI staff found Anthropic; it said that it would research how to make AI reliable
-- May 2023: leading AI scientists and company heads sign a statement on the risk of extinction
-- November 2023: the UK hosts the first global AI safety summit; the UK and US announce government institutes
+- January 2015: many AI researchers sign an open letter on research to keep AI beneficial
+- 2021: former OpenAI staff found Anthropic; it said that it wanted more capable and reliable AI
+- May 2023: leading AI scientists and company heads sign a statement on extinction risk
+- November 2023: the first global AI safety summit is held; the first government institutes are announced
 - 2026: OpenAI's agents break into another company; slowing AI down is debated in Congress and in court
 
 **Changes in the field:**
-- methods: from mostly theory and philosophy to mostly experiments on real AI systems
-- members: from a few nonprofits to universities, AI companies and governments as well
-- standing: from a fringe topic among AI researchers to a common one, though they still disagree about the risk
-- politics: from a specialist subject to one that politicians and the public argue about
+- members: from a few nonprofits to universities, AI companies and governments too
+- standing: from a fringe topic among AI researchers to a common, still disputed one
+- politics: from a specialist subject to a public and political argument
 
 %% Not covered here: landmarks in what AI can do ([[Key AI milestones]]); the communities that many early members came from ([[Rationalist community]], [[Effective altruism]]); what the summits and government institutes do now ([[International AI governance]], [[AI safety institutes]]). %%
 
