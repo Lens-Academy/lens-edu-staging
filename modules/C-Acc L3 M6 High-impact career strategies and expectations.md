@@ -5,24 +5,34 @@ title: "Level 3"
 tags:
   - wip
 ---
-# Lens:
-source:: [[../Lenses/C-Acc - Level still being created]]
+# Submodule: 3.1 When good work backfires
+slug:: 3-1-when-good-work-backfires
 
-%% Planned submodules, restore when their content exists:
-# Submodule: 3.1 Where the field came from
-slug:: 3-1-where-the-field-came-from
+## LO: [[../Context Accelerator LOs/Capabilities externalities]]
+## LO: [[../Context Accelerator LOs/Information hazards]]
+## LO: [[../Context Accelerator LOs/Unilateralist's curse]]
+## LO: [[../Context Accelerator LOs/Net-negative projects]]
 
+# Submodule: 3.2 Thinking for yourself
+slug:: 3-2-thinking-for-yourself
 
-# Submodule: 3.2 The field today
-slug:: 3-2-the-field-today
+## LO: [[../Context Accelerator LOs/Forming inside views]]
+## LO: [[../Context Accelerator LOs/Security mindset]]
 
+# Submodule: 3.3 Explaining and disagreeing
+slug:: 3-3-explaining-and-disagreeing
 
-# Submodule: 3.3 Geopolitics
-slug:: 3-3-geopolitics
+## LO: [[../Context Accelerator LOs/Reasoning transparency]]
+## LO: [[../Context Accelerator LOs/Conversation norms]]
+## LO: [[../Context Accelerator LOs/Communicating AI risk]]
 
+# Submodule: 3.4 Risk areas to work on
+slug:: 3-4-risk-areas-to-work-on
 
-# Submodule: 3.4 Choosing well
-slug:: 3-4-choosing-well
+## LO: [[../Context Accelerator LOs/AI and biorisk]]
+## LO: [[../Context Accelerator LOs/AI and cybersecurity]]
+## LO: [[../Context Accelerator LOs/AI persuasion]]
+## LO: [[../Context Accelerator LOs/AI and jobs]]
 
 
 # Submodule: 3.5 Good discussion

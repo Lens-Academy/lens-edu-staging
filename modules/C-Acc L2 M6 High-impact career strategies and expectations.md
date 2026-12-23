@@ -5,19 +5,25 @@ title: "Level 2"
 tags:
   - wip
 ---
-# Lens:
-source:: [[../Lenses/C-Acc - Level still being created]]
+# Submodule: 2.1 Choosing what to work on
+slug:: 2-1-choosing-what-to-work-on
 
-%% Planned submodules, restore when their content exists:
-# Submodule: 2.1 Thinking clearly
-slug:: 2-1-thinking-clearly
+## LO: [[../Context Accelerator LOs/Expected value]]
+## LO: [[../Context Accelerator LOs/Small probabilities, huge stakes]]
+## LO: [[../Context Accelerator LOs/Counterfactual impact]]
+## LO: [[../Context Accelerator LOs/ITN framework]]
 
+# Submodule: 2.2 Updating beliefs
+slug:: 2-2-updating-beliefs
 
-# Submodule: 2.2 Disagreements about AI risk
-slug:: 2-2-disagreements-about-ai-risk
+## LO: [[../Context Accelerator LOs/Bayesian updating]]
+## LO: [[../Context Accelerator LOs/Calibration]]
+## LO: [[../Context Accelerator LOs/Scout mindset]]
 
+# Submodule: 2.3 Careers in AI safety
+slug:: 2-3-careers-in-ai-safety
 
-# Submodule: 2.3 Choosing your work
-slug:: 2-3-choosing-your-work
-%%
+## LO: [[../Context Accelerator LOs/AI safety career paths]]
+## LO: [[../Context Accelerator LOs/Fellowships and programs]]
+## LO: [[../Context Accelerator LOs/Getting into the field]]
 
