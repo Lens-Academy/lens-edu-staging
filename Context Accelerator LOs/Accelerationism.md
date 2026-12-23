@@ -32,7 +32,7 @@ These views often come up in arguments about AI rules and about slowing AI down,
 - whether AI is like past technologies, or could escape human control
 - whether delay mainly costs lives, or could prevent a catastrophe that can't be undone
 - whether safety rules mostly protect big companies, or can be written so that they don't
-- whether slowing down means falling behind China, or can be agreed with it
+- whether slowing down means falling behind China, or could be agreed with China
 
 **Other reasons for opposing safety measures:**
 - commercial interests: rules can cost companies money or delay products
@@ -56,7 +56,7 @@ How well do you know what people who want AI to be developed faster think, and w
 ## Helpful first
 
 ## Lenses
-Many people who want AI to move faster start from optimism about technology in general. Vitalik Buterin, who co-founded the cryptocurrency platform Ethereum, explains that optimism in this part of a 2023 essay. He then says why he makes an exception for AI, which many accelerationists don't.
+Vitalik Buterin co-founded the cryptocurrency platform Ethereum. In these parts of a 2023 essay, he explains his optimism about technology, and why he makes an exception for AI. Many accelerationists don't.
 
 - [[../Lenses/Buterin - The case for technology and why AI may differ|My techno-optimism (Vitalik Buterin)]]
 
