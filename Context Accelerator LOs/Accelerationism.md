@@ -65,6 +65,9 @@ This essay from early 2024 is by a writer sympathetic to effective accelerationi
 - [[../Lenses/Asparouhova - What effective accelerationism is|Tech Strikes Back (Nadia Asparouhova, The New Atlantis)]]
 
 Matthew Barnett helped launch Mechanize, a company that aims to automate work with AI. In this January 2026 post, look for how he weighs delay against risk, and how he thinks technologies become safer. The lens leaves out his argument about the far future.
+
+- [[../Lenses/Barnett - Why delay is costly and AI gets safer through use|Why I reject the longtermist argument against accelerating AI (Matthew Barnett)]]
+
 At the end of a 2023 essay, the venture capitalist Marc Andreessen turns to China and to what governments should do. Notice what he says about rules that favor big companies.
 
 - [[../Lenses/Andreessen - Regulation, China and what to do about AI|Why AI Will Save the World (Marc Andreessen)]]
