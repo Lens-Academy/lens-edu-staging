@@ -18,7 +18,7 @@ Names say little about programs: a "fellowship" can mean a few hours a week onli
 **Types of program (examples as of December 2026):**
 - introductory courses: the main ideas and debates, in days or weeks (BlueDot Impact)
 - technical bootcamps: a few weeks of intensive training in machine learning (ARENA)
-- part-time research programs: a project with a mentor, alongside work or study (SPAR, AI Safety Camp)
+- part-time research programs: a project led by someone more experienced, alongside work or study (SPAR, AI Safety Camp)
 - full-time research fellowships: months of paid, mentored research (MATS, GovAI); some are run by AI companies
 - policy placements: paid work in government or at a think tank (Horizon Fellowship, in the US)
 - founder programs: help with starting an organization (Constellation's Founders Residency)
