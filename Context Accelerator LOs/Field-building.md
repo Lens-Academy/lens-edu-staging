@@ -78,7 +78,7 @@ Should programs take more people, then? Boyd Kane wrote this in December 2025, s
 
 - [[../Lenses/Kane - Selective programs and programs that reach many|AI Safety has a scaling problem (LessWrong)]]
 
-Last, Jamie Bernardi, who co-founded BlueDot, looks back in 2024 on its first course, AI Safety Fundamentals ("AISF"). The lens shows two objections that people raised, his answers, and why the course's effect is hard to measure. "AGI" is AI that can do most of what people can.
+Last, Jamie Bernardi, who co-founded BlueDot, looks back in 2024 on its course AI Safety Fundamentals ("AISF"). The lens shows two objections that people raised, his answers, and why the course's effect is hard to measure. "AGI" is AI that can do most of what people can.
 
 - [[../Lenses/Bernardi - Doubts about an AI safety course, and measuring its effect|How Educational Courses Help Build Fields (Jamie Bernardi)]]
 
