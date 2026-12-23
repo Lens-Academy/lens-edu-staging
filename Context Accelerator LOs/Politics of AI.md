@@ -42,7 +42,7 @@ Laws about AI risk need support from politicians, and so far a politician's part
 - AI companies: lobby lawmakers directly, including for national rules that override some state laws
 - Leading the Future: campaign groups for a single national framework, funded by investors and OpenAI's president
 - Public First: campaign groups for stronger safeguards, funded by Anthropic and others
-- unions, civil liberties groups and AI safety groups: lobby too, often against overriding state laws
+- unions, civil liberties groups and AI safety groups: lobby too, for example against overriding state laws
 
 **Examples from outside the US (2026):**
 - European Union: the largest groups on the left and right voted together to delay some AI rules
@@ -65,7 +65,7 @@ How well do you know where US political parties and interest groups stand on AI?
 ## Helpful first
 
 ## Lenses
-In the November 2026 elections, Democrats won control of both chambers of Congress from January 2027. The president, Donald Trump, is a Republican. The first reading, by two Newsweek reporters, is from just before the elections. They scored every member of Congress on AI, from 1 (skeptic) to 5 (booster). Look for where the parties agree and where they don't. "Smith" is a pollster. Two weeks after the House vote on electricity costs, the bill failed in the Senate: Republicans supported it, and most Democrats said it was too weak.
+In the November 2026 elections, Democrats won control of both chambers of Congress, the House of Representatives and the Senate, from January 2027. The president, Donald Trump, is a Republican. The first reading, by two Newsweek reporters, is from just before the elections. They scored every member of Congress on AI, from 1 (skeptic) to 5 (booster). Look for where the parties agree and where they don't. "Smith" is a pollster. Two weeks after the House vote on electricity costs, the bill failed in the Senate: Republicans supported it, and most Democrats said it was too weak.
 
 - [[../Lenses/Mills and Rouhandeh - Where the parties agree and split on AI|How AI upended politics and left lawmakers scrambling to pick a side (Newsweek)]]
 
