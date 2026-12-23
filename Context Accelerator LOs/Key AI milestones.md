@@ -25,13 +25,13 @@ People often mention these events when they discuss how fast AI is moving and wh
 - 2023, GPT-4: OpenAI's next model does well on many professional and academic exams
 - 2024, reasoning models: starting with OpenAI's o1, models are trained to reason step by step before answering
 - 2025–26, coding agents: AI systems start completing programming tasks that take people hours
-- 2025–26, mathematics: AI systems reach gold-medal level at the olympiad, then produce computer-checked proofs of open problems
+- 2025–26, mathematics: AI systems reach gold-medal level at the International Mathematical Olympiad, then produce computer-checked proofs of open problems
 
 **What was behind the advances:**
 - more computing power
 - more training data
 - general methods that learn, instead of rules written by hand
-- new designs and ways of training, such as the transformer and reinforcement learning
+- better designs and ways of training, such as the transformer and reinforcement learning
 
 %% Not covered here: what AI can do now ([[Current AI capabilities]]); why more computing power leads to better AI ([[Scaling laws]]); events in AI safety ([[History of AI safety]]). %%
 
