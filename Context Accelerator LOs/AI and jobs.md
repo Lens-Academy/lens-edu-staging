@@ -4,24 +4,25 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what studies had found by late 2026 about AI's effect on jobs, and why it's hard to tell how much of a change AI caused. Understand what decides whether there is more or less work for people when a technology takes over some of their tasks, and why AI that could do nearly every task might be different. Know what economists and others expect, and what the main policy ideas are meant to do.
+Know what studies had found by December 2026 about AI's effect on jobs, and why it's hard to tell how much of a change AI caused. Understand what decides whether there is more or less work for people when a technology takes over some of their tasks, and why AI that could do nearly every task might be different. Know what economists and others expect, and what the main policy ideas are meant to do.
 
 AI's effect on work also matters for AI safety. Jobs are one of the issues that make people and politicians pay attention to AI, so they affect who supports rules for AI or a slowdown. And if AI did most work, people could lose some of the influence that they have because their work is needed.
 
 **What you'll be able to do:**
-- When asked, say in a few sentences what **studies had found by late 2026** about AI and jobs.
-- Given a finding about AI and jobs, say what was measured, and name something other than AI that could explain it.
+- Given one of the findings in **the evidence by December 2026**, or a similar one, say what it suggests, and what it leaves open about AI's role.
 - Given one of the **things that affect the number of jobs**, or an example of one, say how it can lead to more or less work for people.
 - Given one of the **views on what comes next**, say in a sentence or two why people hold it, the way that they would put it.
 - When asked, say why AI that could do nearly every task might affect work differently from earlier technology.
 - Given one of the **policy ideas**, say what it's meant to do, and explain one doubt about it.
 - When asked, name two ways in which AI's effect on jobs could matter for risks from advanced AI.
+- Given one of the **kinds of work**, say in a sentence or two how it could help.
 
-**What studies had found by late 2026:**
-- total employment: no clear fall caused by AI in the countries studied
-- young workers in the US and France: less hiring where AI can do much of the work
-- Norway and Denmark: no clear effect on young workers' jobs (Norway) or on hours and pay (Denmark)
-- employers that had cut staff: few called AI a major reason
+**The evidence by December 2026:**
+- total employment: no clear fall caused by AI in the countries studied (2026)
+- young workers in the US and France: less hiring where AI can do much of the work (Stanford and Banque de France, 2026)
+- young workers in Norway: no clear effect on jobs (2026)
+- workers in Denmark: no clear effect on hours and pay, two years after ChatGPT's launch
+- OECD survey: few employers that had cut staff called AI a major reason (December 2026)
 
 **Things that affect the number of jobs:**
 - replacing: AI does tasks that people were paid to do
@@ -42,9 +43,13 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 - basic income: to give everyone a regular sum; but expensive
 - slowing automation: to give people time to adjust; but delays benefits
 
+**Kinds of work:**
+- research: measuring and forecasting AI's effect on jobs
+- policy: designing and testing ideas like those above
+- support: helping workers to train, find jobs or negotiate
 %% Not covered here: how fast an economy run by AI could grow ([[AI-driven economic growth]]); how people could lose control as AI replaces their work ([[Gradual disempowerment]]); what robots can do ([[../Context Accelerator LOs/Robotics|Robotics]]); what political parties propose on AI ([[Politics of AI]]). %%
 
-%% Why this node, and why these parts: Jobs are the AI issue that many people meet first, and learners will be asked about them. Many learners worry about their own work, so the node keeps what has been measured apart from what people expect, makes no predictions about occupations, and offers no comfort that the evidence doesn't support. The findings are listed as kinds of finding, without figures, because the figures date within months; dates, sizes and sources are in the readings, the marking and the notes. They include studies that found an effect and studies that didn't. Causes aren't a list item, because an ability, the first reading and two questions cover them. The list of things that affect the number of jobs holds the standard ideas from economics in plain words; without them the three views sound like moods, not arguments. The three views follow a paper by the Carnegie Endowment, and each gets one item of the same length. AI that could do nearly every task has its own ability, because arguments from past technology may not carry over to it. Each policy item says what the idea is meant to do and gives one doubt, because the first reading on policy is by people who favor sharing AI's gains and says little about doubts; the second, a survey of economists, shows which ideas they support, reject or disagree about. The link to AI safety is in the outcome text and one ability, and the arguments themselves belong to Gradual disempowerment and Power concentration. Left out: which occupations are most at risk, career advice, party positions, effects on productivity (Economics of frontier AI), the meaning of life without work, forecasts for full automation, and the kinds of work that address the issue beyond the policy ideas. %%
+%% Why this node, and why these parts: Jobs are the AI issue that many people meet first, and learners will be asked about them. Many learners worry about their own work, so the node keeps what has been measured apart from what people expect, makes no predictions about occupations, and offers no comfort that the evidence doesn't support. The evidence list has the same name and form as in the other risk-area nodes, and leaves out figures, because they date within months; sizes and sources are in the readings, the marking and the notes. It includes studies that found an effect and studies that didn't. Causes aren't a list item, because an ability, the first reading and two questions cover them. The list of things that affect the number of jobs holds the standard ideas from economics in plain words; without them the three views sound like moods, not arguments. The three views follow a paper by the Carnegie Endowment, and each gets one item of the same length. AI that could do nearly every task has its own ability, because arguments from past technology may not carry over to it. Each policy item says what the idea is meant to do and gives one doubt, because the first reading on policy is by people who favor sharing AI's gains and says little about doubts; the second, a survey of economists, shows which ideas they support, reject or disagree about. The link to AI safety is in the outcome text and one ability, and the arguments themselves belong to Gradual disempowerment and Power concentration. Left out: which occupations are most at risk, career advice, party positions, effects on productivity (Economics of frontier AI), the meaning of life without work, and forecasts for full automation. The kinds of work are there because the group's nodes are meant to help someone choose what to work on. %%
 
 ## Self-check
 How well do you know what is known about AI's effect on jobs, and why people expect different things?
@@ -62,11 +67,11 @@ Start with what has been measured. In this post from October 2026, published by 
 
 - [[../Lenses/Banque de France - Hiring of young people in jobs exposed to AI|Generative AI: the first changes in the labour market are affecting young people (Banque de France)]]
 
-The next study asked employers directly. It was published in December 2026 by the OECD, an organization of mostly richer countries. "Headcount" is the number of people that an organization employs. The survey shows what employers say about AI's role, which may differ from the role that it had. And studies like these two describe averages, so they can't tell you what will happen to your own job.
+The next study asked over 8,000 employers directly. It was published in December 2026 by the OECD, an organization of mostly richer countries. "Headcount" is the number of people that an organization employs. The survey shows what employers say about AI's role, which may differ from the role that it had. And studies like these two describe averages, so they can't tell you what will happen to your own job.
 
 - [[../Lenses/OECD - What employers say about AI and job cuts|The employment impact of AI (OECD)]]
 
-What comes next is disputed. In this paper from April 2026, Teddy Tawil of the Carnegie Endowment, a US think tank, sorts the main views into three groups. Look for the reasons that each group gives, and for what they disagree about. Some of the people he quotes run or invest in AI companies.
+What comes next is disputed. In this paper from April 2026, Teddy Tawil of the Carnegie Endowment, a US think tank, sorts the main views into three groups. Look for the reasons that each group gives, and for what they disagree about. The first and third groups include people who run or invest in technology companies.
 
 - [[../Lenses/Tawil - Three views on AI and the future of work|The AI Labor Debate: Three Views on the Future of Work (Carnegie Endowment)]]
 
