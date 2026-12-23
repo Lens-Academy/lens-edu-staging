@@ -1,5 +1,5 @@
 ---
-id: 'b7d9e0c4-52a6-4f18-8c3d-1e94a7f06b25'
+id: '2c5936da-0d94-44d9-b959-92bafe32c981'
 title: "What's really behind all the AI doom and gloom?: where the author stands"
 reading_minutes: 2
 tutor_minutes: 0
