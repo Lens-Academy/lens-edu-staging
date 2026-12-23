@@ -61,6 +61,7 @@ Next, two replies from people who work on AI risk. In the first, from April 2026
 - [[../Lenses/Grace - AI risk before the AI companies|AI risk was not invented by AI CEOs to hype their companies (Katja Grace)]]
 
 The second is by Eliezer Yudkowsky and Nate Soares, who wrote a 2025 book arguing that the race to build superintelligence should stop. They don't defend the heads of AI companies. Look for what they say the motives of these people can and can't tell us.
+
 - [[../Lenses/Yudkowsky and Soares - Company motives and the facts about AI|Isn't this all just fear-mongering by AI leaders? (Eliezer Yudkowsky and Nate Soares)]]
 
 The last piece doesn't take a side. Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. He wrote this in October 2026, before Anthropic's prospectus was public, so he relies on news reports about it. Notice which questions he says his evidence can't answer.
