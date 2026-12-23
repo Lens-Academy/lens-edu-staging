@@ -19,7 +19,7 @@ Nobody has time to check everything they believe about AI, and the experts disag
 **Key ideas:**
 - inside view, in AI safety: your own view, worked out from the reasons
 - inside view, in forecasting: a prediction based on the details of a case
-- independent impression: what you'd believe if you left out what others believe, but not their reasons
+- independent impression, or your own impression: what the reasons you know suggest, leaving aside who believes what
 - all-things-considered view: what you believe after also weighing others' views
 - information cascade: people adopt a view because others hold it, so it looks better supported than it is
 
@@ -70,16 +70,17 @@ What happens in a group that doesn't keep the two apart? In 2022, Sam Clarke des
 
 - [[../Lenses/Clarke - Say who you're deferring to on AI timelines|When reporting AI timelines, be clear who you're deferring to (EA Forum)]]
 
-So when should you defer? In these extracts from 2022, the researcher Owen Cotton-Barratt says why it's useful and lists the situations in which he recommends it. Compare them with the **reasons to defer** above.
+If you do rely on others, how do you choose them? The philosopher Julian Baggini suggests three questions in this short essay from 2017, which isn't about AI. "Triage" means sorting by urgency or quality. As you read, try his questions on AI: who, if anyone, is an expert on when very advanced AI will arrive?
 
-- [[../Lenses/Cotton-Barratt - When to defer to other people's judgment|Deferring (LessWrong)]]
+- [[../Lenses/Baggini - Which experts to trust|The triage of truth: do not take expert opinion lying down (Aeon)]]
 
-How do you start on a view of your own? The AI safety researcher Neel Nanda wrote this advice in 2022. It's his opinion, and another researcher, Rohin Shah, wrote a reply that disagrees with parts of it. Look for who Nanda thinks can do without an inside view, and for the example at the end, where he splits up one big claim. A "gears-level model" is an understanding detailed enough to show how the parts fit together.
+How do you start on a view of your own? The AI safety researcher Neel Nanda wrote this advice in 2022. It's his opinion: another researcher, Rohin Shah, replied that he couldn't think of anyone who does great independent safety research without an inside view. Look for who Nanda thinks can do without an inside view, and for the example at the end, where he splits up one big claim. A "gears-level model" is an understanding detailed enough to show how the parts fit together.
 
 - [[../Lenses/Nanda - Why inside views are overrated and how to start one|Concrete Advice for Forming Inside Views on AI Safety (AI Alignment Forum)]]
 
-In the cards below, one person says how he decides whom to trust, and Nanda suggests some exercises.
+The cards below go further into when to defer and how to practice forming a view.
 
+- Going further: [[../Lenses/Cotton-Barratt - When to defer to other people's judgment|Deferring (LessWrong)]]: extracts from a 2022 post in which the researcher Owen Cotton-Barratt says why deferring is useful, and lists the situations in which he recommends it. Compare them with the **reasons to defer** above.
 - Going further: [[../Lenses/englander-epistemic-modesty-and-how-i-think-about-ai-risk|Epistemic modesty and how I think about AI risk (LessWrong)]]: Aryeh Englander, who was doing a PhD on AI risk in 2022, explains why he gives other people's judgment a lot of weight, and what makes it hard to say who the experts are.
 - Going further: [[../Lenses/nanda-concrete-advice-for-forming-inside-views-on-ai-safety|Concrete Advice for Forming Inside Views, in full (AI Alignment Forum)]]: the rest of Nanda's post, with four short exercises. Start at "Exercise 1: Practice Zooming In!".
 
