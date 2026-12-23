@@ -73,6 +73,7 @@ The objection can also be about the chance that the work succeeds. In 2012, Hold
 - [[../Lenses/Karnofsky - But if there's even a chance|But if there's even a chance… (Holden Karnofsky)]]
 
 The last piece, from 2026, is by the philosopher Elliott Thornley. He disagrees with people who call AI safety a Pascal's mugging, and also with a common reply to them. "p(doom)" means the chance that AI ends in catastrophe. Look for which probability he thinks matters, and what his own estimate of it is based on.
+
 - [[../Lenses/Thornley - AI safety can be a Pascal's mugging|AI safety can be a Pascal's mugging even if p(doom) is high (Elliott Thornley, EA Forum)]]
 
 If you'd like another example of the difference between a small chance and a tiny one, watch this part of a video by Robert Miles, who makes videos about AI safety.
