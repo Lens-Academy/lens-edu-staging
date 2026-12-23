@@ -136,17 +136,6 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Eli takes on what he thinks is a stronger argument, so his own view gets a harder test. But Dana didn't say that, so her real reason goes unanswered."
 
 #### Question: Open
-id:: 6c62b7c5-2a23-4648-892a-c5536fcd5b16
-content:: Rosa tells a friend that she won't fly because it's too dangerous. The friend sends her statistics which show that flying is safer than driving. Rosa already knew them, and she isn't persuaded. Name two different things that her belief could be based on. For each, say what her friend could ask or talk about. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: One possible basis, with something to ask or talk about that fits it. Any one of: a frightening flight or another experience of her own (ask what happened); a story from someone she trusts, or a crash in the news (ask what it was about the story that stays with her); fear, or not being in control (ask which part of flying is worst, and not whether it's safe); doubt about the numbers or who publishes them (ask which source she would trust); something particular to her, such as an illness or the airline that she'd use (ask about that risk); a different idea of "dangerous", such as how bad a crash would be and not how likely it is (ask what she means); another reason that she hasn't mentioned, such as cost or the climate (ask whether she'd fly if it were completely safe).
-- 50: A second, different basis, with something that fits it.
-
-Give 25 for a basis without anything to ask or talk about.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "She may have had a terrifying flight, so her friend could ask what happened. Or she may mean that a crash would be worse than a car accident, so her friend could ask what she means by dangerous."
-
-#### Question: Open
 id:: 8e76ea7e-622a-4b35-b8f0-3e0266d5777a
 content:: Nia: "I don't trust safety tests of AI models." Victor, who sells AI products: "Let me check that I understand. You think the tests tell us nothing about how a model will behave when people use it?" Nia: "No, they're good at finding ordinary mistakes. I don't trust them to catch a model that behaves well only because it's being tested." What did Victor find out by asking, and how will it change what he should say next? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
@@ -156,17 +145,6 @@ assessment-instructions:: Score out of 100.
 An answer that says only that asking was polite, or made Nia feel heard, gets 20 in all.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "He found out that she thinks tests work for ordinary mistakes, but not for a model that acts differently when it's tested. So he shouldn't defend testing in general, but talk about whether tests can catch that."
-
-#### Question: Open
-id:: 0e805042-0201-4873-a224-25b01659b51a
-content:: A city is debating whether its police should use facial recognition. Amir is in favor. He explains the case against it so well that the people who oppose it thank him, and then he says that he's still in favor. One of them says: "Then you can't have understood us." What does Amir's explanation show about how well he understands them? And how can he understand them and still disagree? Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: Says that he does seem to understand them, because the people who hold the view accepted his account of it.
-- 50: How he can still disagree, any one of: understanding a view isn't the same as agreeing with it; he may weigh things differently, such as safety against privacy; he may disagree about a fact, such as how often the system makes mistakes; he may know their reasons and think that other reasons are stronger.
-
-Don't reward or penalize a view on facial recognition.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The opponents recognized their own view in what he said, so he seems to understand it well. He can still care more about catching criminals than about the risks to privacy."
 
 #### Question: Open
 id:: 210c8c4f-d892-479c-9811-b8fcb2be2526
