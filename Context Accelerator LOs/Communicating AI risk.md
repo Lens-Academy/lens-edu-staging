@@ -135,14 +135,15 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "It went well, because both understand the argument and made up their own minds. One may think that companies would notice a dangerous AI in time to fix it, and the other may doubt that."
 
 #### Question: Open
-id:: 00516cc1-4a5e-4f7b-99ec-ac59860103c3
-content:: In a study, people read messages about different dangers of AI and say which ones would make them sign a petition. Messages about AI and children do best, and messages about AI escaping human control do worst. A teacher wants her students to understand the dangers of AI. What can she learn from this study, and what does it not tell her? Answer in two or three sentences.
+id:: 06d7c28d-84bf-4c6a-a434-5e4daf8f88d4
+content:: In a study, people read messages about different dangers of AI and say which ones would make them sign a petition. Messages about AI and children do best, and messages about AI escaping human control do worst. A teacher says: "So the messages about children explain their subject best, and children face the greatest danger from AI." Why doesn't the study show either of these things? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
-- 50: What she can learn, any one of: which dangers people say would move them to act; that people may find some dangers closer, more familiar or easier to believe than others; that loss of control may need more explanation, or may be a hard place to start.
-- 50: What it doesn't tell her, any one of: which danger is the greatest or most likely; whether people understood the messages, or which message explains its subject best; whether people would really sign, since they only said so; why some messages did better; whether her students would react in the same way; whether another message about loss of control would do better; how long the effect lasts.
+- 50: Why it doesn't show which message explains its subject best: the study asked what would make people sign, not what they understood. A message can move people without explaining anything, and a clear explanation may move few people. Either way of saying this counts.
+- 50: Why it doesn't show which danger is greatest, any one of: it measured how people react to messages, not how likely or how serious the dangers are; people may react more to a danger that is familiar, close or easy to imagine; the people asked needn't know how big each danger is; the result may depend on how each message was worded.
 
+Don't reward or penalize a view on which danger is greater.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "She learns that people feel more moved by dangers to children than by AI escaping control, so she may have to explain the second one more. But the study doesn't show which danger is bigger, or what helps students understand it."
+A passing answer could be: "People said what would make them sign, and nobody checked what they had understood. And a danger to children may simply feel closer to people, which doesn't tell us how big it is."
 
 #### Question: Open
 id:: 3594a3c8-c67a-444c-ab42-d7ba1cf48c0e
