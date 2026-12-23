@@ -4,7 +4,7 @@ title: "Why Artificial Intelligence Like AlphaZero Has Trouble With the Real Wor
 reading_minutes: 5
 tutor_minutes: 0
 ---
-%% Created 23 December 2026 for the Context Accelerator node Key AI milestones (Nodes 12, batch 4, review): five parts of Joshua Sokol's article (Quanta Magazine, February 2018, updated December 2018), article only: Deep Blue, AlphaGo, AlphaGo Zero and AlphaZero; how games differ from real situations; how learned networks replaced Deep Blue's formula. Leaves out poker, StarCraft, Tay, the history of self-play, Watson and protein folding. %%
+%% Created 23 December 2026 for the Context Accelerator node Key AI milestones (Nodes 12, batch 4, review): four parts of Joshua Sokol's article (Quanta Magazine, February 2018, updated December 2018), article only: Deep Blue, AlphaGo, AlphaGo Zero and AlphaZero; how games differ from real situations; how learned networks replaced Deep Blue's formula. Leaves out poker, StarCraft, Tay, the history of self-play, Watson and protein folding. %%
 
 #### Article
 source:: [[../articles/sokol-why-artificial-intelligence-like-alphazero-has-trouble-with-the-real-world]]
