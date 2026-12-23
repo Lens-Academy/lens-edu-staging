@@ -64,7 +64,7 @@ The next two readings are by people who come to opposite conclusions. Joe Rogero
 
 - [[../Lenses/Rogero - The case against working at a frontier AI lab|So You Want to Work at a Frontier AI Lab (Joe Rogero)]]
 
-Yair Halberstadt, a software engineer who says that he left Google because of the risks from AI, argues in this short post from November 2026 that people who worry about them should take safety jobs at these companies. "Prosaic alignment" means making today's kinds of AI model safer with today's methods, and "GDM" is Google DeepMind. Look for what he thinks happens if you turn the job down, and what he says to do before you start.
+Yair Halberstadt, a software engineer, says that he left Google because of the risks from AI. In this short post from November 2026 he argues that people with the same worry should take safety jobs at these companies. "Prosaic alignment" means making today's kinds of AI model safer with today's methods, and "GDM" is Google DeepMind. Look for what he thinks happens if you turn the job down, and what he says to do before you start.
 
 - [[../Lenses/Halberstadt - The case for taking alignment jobs at AI companies|Stop boycotting alignment roles! (Yair Halberstadt)]]
 
