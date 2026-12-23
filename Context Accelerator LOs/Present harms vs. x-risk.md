@@ -24,7 +24,7 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 
 **Shared remedies:**
 - outside testing of AI systems
-- openness about how systems are built and tested, and about incidents
+- transparency about how systems are built and tested, and about incidents
 - legal liability for companies whose AI causes harm
 - regulators with enough money and expertise
 
@@ -36,8 +36,8 @@ This disagreement comes up when people discuss what AI laws should cover, what t
 **Evidence so far:**
 - public opinion: in 2025 studies, headlines about existential risk didn't consistently lower concern about present harms
 - policy: in 2023, a major US order covered both, while a UK summit focused more on catastrophes
-- funding: some large foundations made new grants for work on present harms after warnings of catastrophe spread
-- still unknown: whether present harms would have got more money or political attention without those warnings
+- funding: later in 2023, the Ford Foundation still made new grants for work on present harms
+- still unknown: whether present harms would have got more money or political attention without warnings of catastrophe
 
 %% Not covered here: what the AI ethics community is and does ([[AI ethics community]]); the claim that talk of AI risk serves companies ([[AI risk as hype]]); what makes a risk existential ([[Existential risk]]); how likely an AI catastrophe is ([[Probability of AI catastrophe]]). %%
 
