@@ -50,15 +50,11 @@ Start with an overview of China's rules from July 2026, by Concordia AI, an AI s
 
 - [[../Lenses/Wagner and Lindblad - China's domestic AI rules (State of AI Safety in China 2026)|State of AI Safety in China (2026) (Concordia AI)]]
 
-Next, parts of a guide by Zilan Qian of the Oxford China Policy Lab (January 2026). They cover the three regulations that the system began with, why regulators focus on services that reach many people, and the check that a public chatbot has to pass. Look for what the check tests, and what it doesn't mention. You don't need to remember the numbers. "AIGC" means AI-generated content.
-
-- [[../Lenses/Qian - What China checks before a chatbot launches|China's AI Services Registry System, A Complete Guide (Oxford China Policy Lab)]]
-
-What does the government want from AI? Alicia García-Herrero and Théo Storella, of the European think tank Bruegel, explain its goals in parts of an article from September 2026. Look for why it wants AI used across the economy, why it wants to depend less on foreign chips, and why, in the authors' view, it supports open models.
+What does the government want from AI? Alicia García-Herrero and Théo Storella, of the European think tank Bruegel, explain its goals in parts of an article from September 2026. Look for why it wants AI used across the economy, and why it wants to depend less on foreign chips.
 
 - [[../Lenses/García-Herrero and Storella - China's AI goals (adoption, self-reliance, open models)|China's artificial intelligence goals and strategic choices for Europe (Bruegel)]]
 
-The last two readings are about safety and cooperation. First, the government's own words: the central part of a speech that President Xi Jinping gave in Shanghai in July 2026, in the official translation. Look for what he says about risk, national security and the UN.
+The last two readings are about safety and cooperation. First, the government's own words: the central part of a speech that President Xi Jinping gave in Shanghai in July 2026, in the official translation. Look for what he says about risk and about the UN.
 
 - [[../Lenses/Xi - Four observations on global AI governance (July 2026)|Keynote speech at the 2026 World AI Conference (Chinese government)]]
 
