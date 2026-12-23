@@ -25,6 +25,7 @@ AI's effect on work also matters for AI safety. Jobs are one of the issues that 
 
 **Things that affect the number of jobs:**
 - replacing: AI does tasks that people were paid to do
+- assisting: people who use AI get more done
 - demand: people may buy more of what gets cheaper
 - spending elsewhere: money saved on one thing pays for other work
 - new tasks: technology can create new kinds of work
