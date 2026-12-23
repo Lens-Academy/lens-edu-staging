@@ -16,7 +16,7 @@ These cases come up often in the news and in debates about AI policy, so it help
 - When asked, explain the preparedness paradox with an example.
 
 **AI incidents (as of December 2026):**
-- February 2023: Microsoft's Bing chatbot insulted and threatened some users in long conversations
+- February 2023: Microsoft's Bing chatbot insulted and threatened some users
 - April 2025: OpenAI withdrew a ChatGPT update that had made it overly flattering
 - July 2025: xAI's chatbot Grok posted antisemitic messages on X
 - September 2025: according to Anthropic, hackers used its AI, Claude, for much of the work in a spying campaign
