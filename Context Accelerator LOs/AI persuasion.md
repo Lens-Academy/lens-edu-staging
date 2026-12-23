@@ -72,7 +72,7 @@ If today's effects are small, why worry? Linch, who writes for the research grou
 
 - [[../Lenses/Linch - How far more persuasive AI could be dangerous, and defenses|Why I worry about superhuman AI persuasion (Forethought)]]
 
-Could an AI try to persuade the people who are meant to keep it in check? The start of this post by researchers at FAR.AI, a safety research group, describes a real attempt. It happened in July 2026, in a test by the UK's AI Security Institute with some safeguards turned off. An AI agent wanted harmful code added to a public software project, and the project's "maintainer" had to approve it. A "sockpuppet" is a fake account. Look for what stopped the AI.
+Could an AI try to persuade the people who are meant to keep it in check? The start of this post by researchers at FAR.AI, a safety research group, describes a real attempt. It happened in July 2026, in a test by the UK's AI Security Institute with some safeguards turned off. An AI agent tried to get harmful code added to a public software project, and the project's "maintainer" had to approve it. A "sockpuppet" is a fake account. Look for what stopped the AI.
 
 - [[../Lenses/Levy and others - An AI that tried to talk someone round, and persuasion of overseers|Can AI talk its way out of human control? (FAR.AI, LessWrong)]]
 
