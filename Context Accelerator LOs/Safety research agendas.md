@@ -64,7 +64,7 @@ Ryan Greenblatt and Buck Shlegeris of Redwood Research wrote the best-known case
 
 - Optional: [[../Lenses/The case for ensuring that powerful AIs are controlled|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
 
-The cards sort the whole field in other ways, and show one of the foundational agendas up close.
+The cards sort the whole field in other ways, and {--{"author":"Steven's AI","timestamp":1798155672521}@@show--}{++{"author":"Steven's AI","timestamp":1798155672521}@@look closely at++} one {--{"author":"Steven's AI","timestamp":1798155672521}@@of the foundational agendas up close.--}{++{"author":"Steven's AI","timestamp":1798155672521}@@theoretical agenda that doesn't fit neatly into the families above.++}
 
 - Going further: [Shallow Review of Technical AI Safety 2026](https://2026.shallowreview.ai/): the 2026 edition of the map from this module's first level, with about fifty agendas in six groups. Pick a few agendas you don't know and place each in one of the families above.
 - Going further: [[../Lenses/Singapore Consensus 2026 - Executive summary and structure|The 2026 Singapore Consensus on Global AI Safety Research Priorities (arXiv)]]: a long report, by over 100 contributors from 13 countries, that sorts safety research into four broad areas, three of them close to the three aims above. The lens shows the "Executive summary" and the "Structure" part of the "Introduction".
