@@ -96,7 +96,7 @@ As the red team, explain the most plausible evasion strategy, its assumptions, a
 
 As the blue team, explain how evidence from the hardware, cloud, intelligence, and human layers could be combined, and recommend a proportionate response.
 
-The answers below show what excellent student work might look like. Write your own answer to a prompt before you open its model answer, or open the model answer straight away so that you see the whole shape of the reasoning before you use it in the Unit 10 review. Open all six prompts to complete the exercise.
+The answers below show what excellent student work might look like. Write your own answer to a prompt before you open its model answer, or open the model answer straight away so that you see the whole shape of the reasoning before you use it in the Unit 10 review. {--{"author":"James's AI","timestamp":1798079825873}@@Open --}{++{"author":"James's AI","timestamp":1798079825873}@@All six prompts are on the page from the start. Work through them in any order, and open ++}all six{--{"author":"James's AI","timestamp":1798079825873}@@ prompts--} to complete the exercise.
 
 #### Widget
 source:: [[../widgets/covert-worked-example]]
