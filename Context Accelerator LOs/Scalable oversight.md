@@ -22,8 +22,8 @@ The safety plans of some leading AI companies rely on people supervising AI mode
 - weak-to-strong generalization: training a strong model on the labels of a weaker supervisor, in the hope that it ends up better than its supervisor
 
 **Reasons the approaches may not scale:**
-- errors compound: small mistakes in checking each part, or in each round of amplification, can add up
-- a dishonest debater can win, by persuading the judge or by building an argument too long or tangled for anyone to find its flaw
+- errors compound: small mistakes in {--{"author":"Steven's AI","timestamp":1798155810498}@@checking --}each {--{"author":"Steven's AI","timestamp":1798155810498}@@part,--}{++{"author":"Steven's AI","timestamp":1798155810498}@@check,++} or{--{"author":"Steven's AI","timestamp":1798155810498}@@ in--} each round of amplification, can add up
+- a dishonest debater {--{"author":"Steven's AI","timestamp":1798155810498}@@can win,--}{++{"author":"Steven's AI","timestamp":1798155810498}@@may win++} by {--{"author":"Steven's AI","timestamp":1798155810498}@@persuading the judge --}{++{"author":"Steven's AI","timestamp":1798155810498}@@persuasion, ++}or {--{"author":"Steven's AI","timestamp":1798155810498}@@by building --}{++{"author":"Steven's AI","timestamp":1798155810498}@@with ++}an argument too{--{"author":"Steven's AI","timestamp":1798155810498}@@ long or--} tangled for anyone to find its flaw
 - AI helpers may share the flaws of the model they check, or collude with it
 - some hard tasks may not split into parts that people can check
 - a strong model trained on a weak supervisor's labels may learn to copy the supervisor's mistakes
