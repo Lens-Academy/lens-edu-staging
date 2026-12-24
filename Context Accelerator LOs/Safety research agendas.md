@@ -22,7 +22,7 @@ Most technical safety papers and projects fall within one or more of these famil
 - evaluations
 - AI control
 - misuse safeguards
-- foundational research, such as agent foundations, ARC's work on mathematical explanations of model behavior, and the science of deep learning
+- {--{"author":"Steven's AI","timestamp":1798155663000}@@foundational research, such as --}agent {--{"author":"Steven's AI","timestamp":1798155663000}@@foundations, ARC's work on--}{++{"author":"Steven's AI","timestamp":1798155663000}@@foundations:++} mathematical {--{"author":"Steven's AI","timestamp":1798155663000}@@explanations--}{++{"author":"Steven's AI","timestamp":1798155663000}@@theory++} of {--{"author":"Steven's AI","timestamp":1798155663000}@@model behavior, --}{++{"author":"Steven's AI","timestamp":1798155663000}@@agency ++}and {--{"author":"Steven's AI","timestamp":1798155663000}@@the science of deep learning--}{++{"author":"Steven's AI","timestamp":1798155663000}@@goals++}
 
 **Problems:**
 - a model that ends up with goals other than the ones intended
@@ -74,7 +74,7 @@ The cards sort the whole field in other ways, and show one of the foundational a
 #### Question: Open
 id:: 8200a156-51d7-4057-8b55-584e3edc01cd
 level:: basic
-content:: Technical AI safety research is often split into work that tries to make a model safe and work that aims to keep things safe even if the model isn't. Explain the difference, give a kind of research on each side, and say where testing models and looking inside them fit.
+content:: {--{"author":"Steven's AI","timestamp":1798155667989}@@Technical AI safety research--}{++{"author":"Steven's AI","timestamp":1798155667989}@@What++} is {--{"author":"Steven's AI","timestamp":1798155667989}@@often split into work--}{++{"author":"Steven's AI","timestamp":1798155667989}@@the difference between safety research++} that tries to make a model safe and {--{"author":"Steven's AI","timestamp":1798155667989}@@work--}{++{"author":"Steven's AI","timestamp":1798155667989}@@research++} that aims to keep things safe even if the model{--{"author":"Steven's AI","timestamp":1798155667989}@@ isn't. Explain the difference, give a kind--}{++{"author":"Steven's AI","timestamp":1798155667989}@@ isn't? Give an example++} of{--{"author":"Steven's AI","timestamp":1798155667989}@@ research on each side, and say where testing models and looking inside them fit.--}{++{"author":"Steven's AI","timestamp":1798155667989}@@ each.++}
 example-answer:: Making a model safe means shaping what it tries to do, as alignment training does, so that it doesn't try to cause harm. Staying safe even if it isn't means limiting what the model, or someone using it, can do, as AI control and misuse safeguards do. Evaluations and interpretability find out whether a model is safe and what it can do, and that informs both sides.
 assessment-instructions:: Target mental model: Work on making a model safe tries to give it the intended goals and behavior, so that it doesn't try to cause harm (for example alignment training or scalable oversight). Work on staying safe even if it isn't limits what the model, or a person using it, can do, so that harm is prevented whatever the model is trying to do (for example AI control or misuse safeguards such as classifiers and access controls). Testing models (evaluations) and looking inside them (interpretability) mainly find out whether a model is safe and what it can do, and they inform both sides rather than belonging to only one.
 
