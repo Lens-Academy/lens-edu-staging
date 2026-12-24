@@ -22,7 +22,7 @@ Most technical safety papers and projects fall within one or more of these famil
 - evaluations
 - AI control
 - misuse safeguards
-- {--{"author":"Steven's AI","timestamp":1798155663000}@@foundational research, such as --}agent {--{"author":"Steven's AI","timestamp":1798155663000}@@foundations, ARC's work on--}{++{"author":"Steven's AI","timestamp":1798155663000}@@foundations:++} mathematical {--{"author":"Steven's AI","timestamp":1798155663000}@@explanations--}{++{"author":"Steven's AI","timestamp":1798155663000}@@theory++} of {--{"author":"Steven's AI","timestamp":1798155663000}@@model behavior, --}{++{"author":"Steven's AI","timestamp":1798155663000}@@agency ++}and {--{"author":"Steven's AI","timestamp":1798155663000}@@the science of deep learning--}{++{"author":"Steven's AI","timestamp":1798155663000}@@goals++}
+- agent foundations: mathematical theory of agency and goals
 
 **Problems:**
 - a model that ends up with goals other than the ones intended
