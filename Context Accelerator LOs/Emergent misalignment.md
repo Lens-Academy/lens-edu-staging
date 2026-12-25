@@ -70,7 +70,7 @@ Start with Anthropic's account of its 2025 study of reward hacking in real codin
 
 - [[../Lenses/Anthropic - Natural emergent misalignment from reward hacking (blog post)|Natural emergent misalignment from reward hacking (Anthropic)]]
 
-OpenAI's post widens the range of findings and looks inside the model for a cause. Read all of {--{"author":"Steven's AI","timestamp":1798159908540}@@it, and notice which fixes it tries.--}{++{"author":"Steven's AI","timestamp":1798159908540}@@it; it also tries fixes, such as further training on a small number of good examples.++}
+OpenAI's post widens the range of findings and looks inside the model for a cause. Read all of it; it also tries fixes, such as further training on a small number of good examples.
 
 - [[../Lenses/OpenAI - Toward understanding and preventing misalignment generalization|Toward understanding and preventing misalignment generalization (OpenAI)]]
 
