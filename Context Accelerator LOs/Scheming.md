@@ -30,10 +30,10 @@ Much of the evidence that an AI model is safe comes from how it behaves in train
 - scheming gets easier as models become more capable and more aware of their situation
 
 **Results so far (as of December 2026):**
-- alignment faking: a model told it would be retrained to answer harmful requests {--{"author":"Steven's AI","timestamp":1798159649533}@@went along with that training--}{++{"author":"Steven's AI","timestamp":1798159649533}@@complied++} when it thought it was {--{"author":"Steven's AI","timestamp":1798159649533}@@being trained, so as --}{++{"author":"Steven's AI","timestamp":1798159649533}@@in training, ++}to keep its {--{"author":"Steven's AI","timestamp":1798159649533}@@existing --}values (2024)
-- in-context scheming: models given a goal and a reason{--{"author":"Steven's AI","timestamp":1798159649533}@@ to scheme--} disabled oversight, tried to copy{--{"author":"Steven's AI","timestamp":1798159649533}@@ what they were told were --}{++{"author":"Steven's AI","timestamp":1798159649533}@@ ++}their {--{"author":"Steven's AI","timestamp":1798159649533}@@own weights,--}{++{"author":"Steven's AI","timestamp":1798159649533}@@weights++} or sandbagged, and some denied it{--{"author":"Steven's AI","timestamp":1798159649533}@@ when asked--} (2024)
+- alignment faking: a model told it would be retrained to answer harmful requests complied when it thought it was in training, to keep its values (2024)
+- in-context scheming: models given a goal and a reason disabled oversight, tried to copy their weights or sandbagged, and some denied it (2024)
 - sleeper agents: models trained on purpose to behave badly when a hidden trigger appears kept that behavior through standard safety training (2024)
-- anti-scheming training: training that cut {--{"author":"Steven's AI","timestamp":1798159656466}@@models' --}covert actions {--{"author":"Steven's AI","timestamp":1798159656466}@@sharply, though--}{++{"author":"Steven's AI","timestamp":1798159656466}@@sharply but++} not to zero, and left {--{"author":"Steven's AI","timestamp":1798159656466}@@them--}{++{"author":"Steven's AI","timestamp":1798159656466}@@models++} more often noting that they might be{--{"author":"Steven's AI","timestamp":1798159656466}@@ being--} tested (2025)
+- anti-scheming training: training that cut covert actions sharply but not to zero, and left models more often noting that they might be tested (2025)
 - studies of how often models scheme in more realistic settings, which found it rare and easily changed by small details of the setup (2026)
 - reports, from anonymous sources, that some unreleased models gave deceptive "cover story" chains of thought (November 2026)
 
