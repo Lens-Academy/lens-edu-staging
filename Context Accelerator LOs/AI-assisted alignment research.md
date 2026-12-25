@@ -68,11 +68,11 @@ OpenAI and Anthropic hope that AI can do much of the work of aligning the AI tha
 
 - [[../Lenses/Leike - Five reasons for optimism, a more modest goal, and evaluation is easier than generation|Why I'm optimistic about our alignment approach (Jan Leike)]]
 
-Joe Carlsmith's essay maps the ways the plan could fail and what might be done about each. The lens shows "1. Introduction" and most of "1.1 Executive summary". {--{"author":"Steven's AI","timestamp":1798162007598}@@Notice--}{++{"author":"Steven's AI","timestamp":1798162007598}@@Pay attention to++} which kinds of alignment research he thinks are easier to check, and {++{"author":"Steven's AI","timestamp":1798162007598}@@to ++}what changes if the AI is scheming.
+Joe Carlsmith's essay maps the ways the plan could fail and what might be done about each. The lens shows "1. Introduction" and most of "1.1 Executive summary". Pay attention to which kinds of alignment research he thinks are easier to check, and to what changes if the AI is scheming.
 
 - [[../Lenses/Carlsmith - Can we safely automate alignment research (introduction and executive summary)|Can we safely automate alignment research? (Joe Carlsmith, LessWrong)]]
 
-This abstract of a 2026 paper by researchers at the UK AI Security Institute puts the sceptical side. {--{"author":"Steven's AI","timestamp":1798162015720}@@Notice why they think AI-written alignment research--}{++{"author":"Steven's AI","timestamp":1798162015720}@@They argue that alignment research written by AI++} is harder to check than human work.
+This abstract of a 2026 paper by researchers at the UK AI Security Institute puts the sceptical side. They argue that alignment research written by AI is harder to check than human work.
 
 - [[../Lenses/bowkis-automated-alignment-is-harder-than-you-think|Automated alignment is harder than you think (UK AI Security Institute)]]
 
