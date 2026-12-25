@@ -56,7 +56,7 @@ How well do you know the main ways governments could regulate frontier AI develo
 - [[AI evaluations]]
 
 ## Lenses
-Calls to "regulate AI" can mean very different rules. Start with a survey of the tools, written in 2024 for newcomers to AI governance. The lens shows its sections "Licensing", "Third-party auditing", "Transparency requirements" and "Whistleblowing". {--{"author":"Steven's AI","timestamp":1798163480747}@@For each tool, look for what it--}{++{"author":"Steven's AI","timestamp":1798163480747}@@Pay attention to what each tool++} asks of developers and, where the section {--{"author":"Steven's AI","timestamp":1798163480747}@@gives one,--}{++{"author":"Steven's AI","timestamp":1798163480747}@@says,++} what can go wrong with it.
+Calls to "regulate AI" can mean very different rules. Start with a survey of the tools, written in 2024 for newcomers to AI governance. The lens shows its sections "Licensing", "Third-party auditing", "Transparency requirements" and "Whistleblowing". Pay attention to what each tool asks of developers and, where the section says, what can go wrong with it.
 
 - [[../Lenses/Jones - The AI regulator's toolbox (licensing, auditing, transparency, whistleblowing)|The AI regulator's toolbox (LessWrong)]]
 
