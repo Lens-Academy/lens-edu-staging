@@ -9,7 +9,7 @@ Know what government AI safety institutes are and what they do. These bodies tes
 These institutes are among the few outside checks on what frontier companies release, and many proposals for laws or international agreements would build on them. If you know their terms and limits, you can judge what "tested by the government" tells you, and what it would take for the institutes to do more.
 
 **What you'll be able to do:**
-- When asked, say in two or three sentences how a government AI safety institute is meant to reduce risk.{--{"author":"Steven's AI","timestamp":1798163795403}@@ For example, it gives a government its own expertise to test frontier models, so the government learns of dangerous capabilities before release and has a capable tester ready if it later makes rules.--}
+- When asked, say in two or three sentences how a government AI safety institute is meant to reduce risk.
 - Given the name of one of the **main institutes**, say which government or body it belongs to and what sets it apart, if anything. For example, the EU AI Office can require access to the most capable general-purpose models, which most institutes can't.
 - Given one of the **activities**, say in a sentence or two what it involves and give an example of an institute doing it.
 - Given one of the **terms of access**, say what the usual arrangement is for the UK and US institutes, and what that means for how much a government test can establish.
@@ -19,7 +19,7 @@ These institutes are among the few outside checks on what frontier companies rel
 
 **Main institutes:**
 - the UK AI Security Institute (set up in November 2023 as the AI Safety Institute)
-- the US Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), part of the Commerce Department (set up in 2023 as the US AI Safety {--{"author":"Steven's AI","timestamp":1798163780050}@@Institute, and called the Center for AI Standards and Innovation, CAISI, from June 2025)--}{++{"author":"Steven's AI","timestamp":1798163780050}@@Institute)++}
+- the US Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), part of the Commerce Department (set up in 2023 as the US AI Safety Institute)
 - the EU AI Office, which also enforces the EU AI Act's rules for general-purpose models
 - the institutes of other countries in the international network, such as Japan, South Korea, Singapore, Canada and France
 - China's AI Safety and Development Association, a group of research institutions that presents itself as China's counterpart
