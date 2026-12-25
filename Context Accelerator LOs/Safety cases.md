@@ -66,7 +66,7 @@ Before a company trains or releases a more capable model, someone has to argue t
 
 - [[../Lenses/Buhl et al - Safety cases for frontier AI, executive summary and what a safety case is|Safety cases for frontier AI (GovAI)]]
 
-Clymer and colleagues sort the arguments that a case can rest on into kinds. The lens shows "Safety argument categories" from their Executive Summary: notice what each kind depends on as AI grows more capable. Their fourth kind, deference to AI advisers, is left out above. The lens then shows "Recommendations for Institutions Using Safety Cases", on reviewing cases.
+Clymer and colleagues sort the arguments that a case can rest on into kinds. The lens shows "Safety argument categories" from their Executive Summary: {--{"author":"Steven's AI","timestamp":1798163731249}@@notice--}{++{"author":"Steven's AI","timestamp":1798163731249}@@pay attention to++} what each kind depends on as AI grows more capable. Their fourth kind, deference to AI advisers, is left out above. The lens then shows "Recommendations for Institutions Using Safety Cases", on reviewing cases.
 
 - [[../Lenses/Clymer et al - Safety argument categories and recommendations for institutions|Safety Cases: How to Justify the Safety of Advanced AI Systems (Clymer et al.)]]
 
