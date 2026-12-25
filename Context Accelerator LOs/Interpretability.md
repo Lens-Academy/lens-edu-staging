@@ -32,8 +32,8 @@ Many plans for making advanced AI safe assume that we'll eventually be able to c
 **Where the field stood in December 2026:**
 - features for many concepts found in large production models, and behavior changed by steering them
 - the steps behind some specific behaviors traced, though only part of what the model computes
-- {--{"author":"Steven's AI","timestamp":1798157413182}@@in tests where researchers had trained a--}{++{"author":"Steven's AI","timestamp":1798157413182}@@auditors with interpretability tools sometimes found++} hidden {--{"author":"Steven's AI","timestamp":1798157413182}@@objective into a model, auditors using interpretability tools sometimes found it--}{++{"author":"Steven's AI","timestamp":1798157413182}@@objectives that researchers had trained into test models++}
-- tools used in labs'{--{"author":"Steven's AI","timestamp":1798157413182}@@ pre-release--} audits and {--{"author":"Steven's AI","timestamp":1798157413182}@@in --}monitoring,{--{"author":"Steven's AI","timestamp":1798157413182}@@ where they have flagged things models didn't say,--} but not yet reliable enough to be the main defence
+- auditors with interpretability tools sometimes found hidden objectives that researchers had trained into test models
+- tools used in labs' audits and monitoring, but not yet reliable enough to be the main defence
 - the leading teams moving from trying to fully reverse-engineer models toward narrower, practical uses
 
 **Limits:**
