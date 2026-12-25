@@ -25,9 +25,9 @@ Safety findings make up much of the evidence in arguments over how dangerous AI 
 - how the report compares with the study: what the authors claimed, the caveats they gave, and what the headline says
 
 **Common confusions:**
-- "The model was only playing a role in a made-up story, so what it did doesn't matter."
+- {--{"author":"Steven's AI","timestamp":1798159768095}@@"The --}{++{"author":"Steven's AI","timestamp":1798159768095}@@"If a ++}model was only playing a role in a made-up story,{--{"author":"Steven's AI","timestamp":1798159768095}@@ so--} what it did doesn't matter."
 - "If a model behaves well when it is tested, it will behave at least as well in real use."
-- "The model did this in only a small share of runs, so it doesn't matter."
+- {--{"author":"Steven's AI","timestamp":1798159768095}@@"The model did this --}{++{"author":"Steven's AI","timestamp":1798159768095}@@"Behavior seen ++}in only a small share of {--{"author":"Steven's AI","timestamp":1798159768095}@@runs, so it--}{++{"author":"Steven's AI","timestamp":1798159768095}@@runs++} doesn't matter."
 
 %% Not covered here: the documented cases themselves ([[Misalignment in current models]]); models noticing they are being tested, in general ([[Situational awareness]]); the July 2026 breach of Hugging Face's systems during a cyber evaluation, told in full {--{"author":"Steven's AI","timestamp":1797997338200}@@(Hugging--}{++{"author":"Steven's AI","timestamp":1797997338200}@@([[Hugging++} Face {--{"author":"Steven's AI","timestamp":1797997338200}@@hack)--}{++{"author":"Steven's AI","timestamp":1797997338200}@@hack]])++}; updating beliefs on evidence (Bayesian updating). %%
 
