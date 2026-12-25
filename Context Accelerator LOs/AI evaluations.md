@@ -35,7 +35,7 @@ Many of the safety commitments that AI companies make rest on these tests, and s
 - government institutes, such as the UK AI Security Institute
 
 **Limits of testing:**
-- incomplete elicitation: a test that finds no dangerous capability doesn't show it is absent, since better prompts, tools or fine-tuning, by the developer or by users after release, may bring it out
+- incomplete elicitation: {--{"author":"Steven's AI","timestamp":1798159420066}@@a test that finds--}{++{"author":"Steven's AI","timestamp":1798159420066}@@finding++} no dangerous capability doesn't show it is absent, since better prompts, tools or {--{"author":"Steven's AI","timestamp":1798159420066}@@fine-tuning, by the developer or by users after release,--}{++{"author":"Steven's AI","timestamp":1798159420066}@@fine-tuning++} may bring it out
 - models noticing they are being tested: a model may behave better when it suspects a test, or do worse on purpose on a capability test (sandbagging)
 - distance from real use: tests check only the scenarios someone thought to build, and a score doesn't say directly how much harm a model could cause in the world
 - limited access and independence: outside testers often get little time and partial access, and the developer may review what they publish
