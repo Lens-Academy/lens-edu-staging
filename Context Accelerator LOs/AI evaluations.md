@@ -35,9 +35,9 @@ Many of the safety commitments that AI companies make rest on these tests, and s
 - government institutes, such as the UK AI Security Institute
 
 **Limits of testing:**
-- incomplete elicitation: {--{"author":"Steven's AI","timestamp":1798159420066}@@a test that finds--}{++{"author":"Steven's AI","timestamp":1798159420066}@@finding++} no dangerous capability doesn't show it is absent, since better prompts, tools or {--{"author":"Steven's AI","timestamp":1798159420066}@@fine-tuning, by the developer or by users after release,--}{++{"author":"Steven's AI","timestamp":1798159420066}@@fine-tuning++} may bring it out
+- incomplete elicitation: finding no dangerous capability doesn't show it is absent, since better prompts, tools or fine-tuning may bring it out
 - models noticing they are being tested: a model may behave better when it suspects a test, or do worse on purpose on a capability test (sandbagging)
-- distance from real use: tests {--{"author":"Steven's AI","timestamp":1798159424838}@@check--}{++{"author":"Steven's AI","timestamp":1798159424838}@@cover++} only the scenarios someone{--{"author":"Steven's AI","timestamp":1798159424838}@@ thought to build,--}{++{"author":"Steven's AI","timestamp":1798159424838}@@ built,++} and a score doesn't {--{"author":"Steven's AI","timestamp":1798159424838}@@say --}directly {--{"author":"Steven's AI","timestamp":1798159424838}@@how much--}{++{"author":"Steven's AI","timestamp":1798159424838}@@measure++} harm{--{"author":"Steven's AI","timestamp":1798159424838}@@ a model could cause--} in the world
+- distance from real use: tests cover only the scenarios someone built, and a score doesn't directly measure harm in the world
 - limited access and independence: outside testers often get little time and partial access, and the developer may review what they publish
 
 %% Not covered here: how capability benchmarks are built and read ([[Benchmarks]]); how results trigger safeguards under companies' frameworks ([[Frontier safety frameworks]]); government testers in detail ([[AI safety institutes]]); models' awareness of being trained, tested or deployed in general ([[Situational awareness]]); what tests have found so far ([[Misalignment in current models]]); how to read a particular finding ([[Interpreting safety findings]]). %%
