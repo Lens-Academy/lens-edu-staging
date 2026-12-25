@@ -82,7 +82,7 @@ The cards go further into debate, critique models, and how to measure whether ov
 #### Question: Open
 id:: c10fdf2e-4528-4011-b9f0-e064d09b7c55
 level:: basic
-content:: What is the scalable oversight problem, and why does training AI on people's judgments of its answers run into it?
+content:: What is the scalable oversight problem, and why does training AI on people's judgments of its answers run into it?{++{"author":"Steven's AI","timestamp":1798159341930}@@ Which half of the alignment problem, inner or outer, does work on scalable oversight mainly address?++}
 example-answer:: It's the problem of training and checking AI on tasks where people can no longer reliably tell a good answer from a bad one. Training on people's ratings rewards whatever the raters prefer, so on such tasks it rewards answers that look right to them, including confident or flattering mistakes, rather than answers that are right.
 assessment-instructions:: Target mental model: Scalable oversight is the problem of supervising AI, in training and in checking its work, on tasks where people can't reliably judge the answers, a gap that grows as AI becomes more capable than its overseers. Training on human judgments (such as reinforcement learning from human feedback) rewards what raters judge good, so where they can't tell, it rewards answers that look good to them (confident, persuasive, agreeable or subtly wrong ones) and can teach sycophancy or deception.
 
