@@ -77,7 +77,7 @@ Dario Amodei, Anthropic's CEO, puts the most hopeful view. The lens runs from th
 
 - [[../Lenses/Amodei - Urgency of interpretability, to the 5-10 year bet|The Urgency of Interpretability (Dario Amodei)]]
 
-To see where the field stood in December 2026, read Jack Lindsey's update that month on the priorities of Anthropic's interpretability team. Look for what the team has moved away from, and how much it trusts its tools.
+To see where the field stood in December 2026, read Jack Lindsey's update that month on the priorities of Anthropic's interpretability team. {--{"author":"Steven's AI","timestamp":1798159363992}@@Look for what--}{++{"author":"Steven's AI","timestamp":1798159363992}@@It says++} the team has moved away {--{"author":"Steven's AI","timestamp":1798159363992}@@from, --}{++{"author":"Steven's AI","timestamp":1798159363992}@@from trying to fully reverse-engineer models, ++}and {--{"author":"Steven's AI","timestamp":1798159363992}@@how much it trusts its tools.--}{++{"author":"Steven's AI","timestamp":1798159363992}@@that its monitoring tools aren't yet reliable enough to be the main defence.++}
 
 - [[../Lenses/Lindsey - Interpretability team priorities update|Interpretability team priorities update (Anthropic)]]
 
@@ -102,7 +102,7 @@ The cards go further into the newest tools and into why one team changed course.
 #### Question: Open
 id:: e4d79df6-2b66-4f65-aabc-a5158625d094
 level:: basic
-content:: What does interpretability research try to do, and why could it catch a misaligned model that tests of its behavior would miss? Which half of the alignment problem, inner or outer, does it mainly work on?
+content:: What does interpretability research try to do, and why could it catch a misaligned model that tests of its behavior would miss?{++{"author":"Steven's AI","timestamp":1798159355852}@@ Which half of the alignment problem, inner or outer, does it mainly work on?++} Which half of the alignment problem, inner or outer, does it mainly work on?
 example-answer:: It tries to work out how a model arrives at what it does by examining what goes on inside it, such as the concepts it represents and the steps it computes, instead of judging it only by its outputs. A model with the wrong goals could behave well whenever it is tested, for example because it can tell it is being watched, so behavioral tests would pass it, while its internal activity could still show what is driving it. It mainly works on inner alignment: whether the trained model has actually picked up the goal it was trained toward.
 assessment-instructions:: Target mental model: Interpretability studies a model's internal activity (the concepts it represents and the computations linking them) to understand how it produces its behavior, rather than relying only on its outputs. Behavioral tests see only what the model does, and a model whose real goals differ from what it shows, for example one that behaves well because it recognises it is being tested, can pass them; evidence from inside the model doesn't rely on the model choosing to reveal its goals. It mainly targets inner alignment (whether the trained model learned the intended goal), not outer alignment (whether the training objective itself was right).
 
