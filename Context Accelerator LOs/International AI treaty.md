@@ -82,7 +82,7 @@ Akash Wasil and colleagues survey ten ways to check compliance, which they group
 
 - [[../Lenses/Wasil - Verification methods|Verification methods for international AI agreements (Wasil et al.)]]
 
-Most proposals borrow from nuclear arms control. If you don't know how nuclear treaties were checked, read the Executive Summary of Mauricio Baker's report, which also asks how far that experience carries over to AI chips.
+Most proposals borrow from nuclear arms control. If you don't know how nuclear treaties were checked, read the Executive Summary of Mauricio Baker's report, which also asks {--{"author":"Steven's AI","timestamp":1798166084396}@@how far--}{++{"author":"Steven's AI","timestamp":1798166084396}@@to what extent++} that experience carries over to AI chips.
 
 - Optional: [[../Lenses/Baker - Nuclear arms control verification (executive summary)|Nuclear Arms Control Verification and Lessons for AI Treaties (Mauricio Baker)]]
 
