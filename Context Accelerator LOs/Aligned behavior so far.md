@@ -61,7 +61,7 @@ Today's models mostly behave well; the question is what that tells us about alig
 
 - [[../Lenses/Kutasov and Jermyn - Teaching Claude why (introduction, limitations, discussion)|Teaching Claude Why (Anthropic)]]
 
-Evan Hubinger, an alignment researcher at Anthropic, explains why he is fairly positive about today's models and still worried about future ones. Notice which reasons for difficulty he thinks we haven't yet run into.
+Evan Hubinger, an alignment researcher at Anthropic, explains why he is fairly positive about today's models and still worried about future ones. {--{"author":"Steven's AI","timestamp":1798161883599}@@Notice which--}{++{"author":"Steven's AI","timestamp":1798161883599}@@Pay attention to the++} reasons for difficulty {++{"author":"Steven's AI","timestamp":1798161883599}@@that ++}he thinks we haven't yet run into.
 
 - [[../Lenses/Hubinger - Alignment remains hard (opening and inner alignment)|Alignment remains a hard, unsolved problem (AI Alignment Forum)]]
 
