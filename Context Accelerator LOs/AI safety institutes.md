@@ -19,7 +19,7 @@ These institutes are among the few outside checks on what frontier companies rel
 
 **Main institutes:**
 - the UK AI Security Institute (set up in November 2023 as the AI Safety Institute)
-- the US Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), part of the Commerce Department (set up in 2023 as the US AI Safety Institute, and called the Center for AI Standards and Innovation, CAISI, from June 2025)
+- the US Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), part of the Commerce Department (set up in 2023 as the US AI Safety {--{"author":"Steven's AI","timestamp":1798163780050}@@Institute, and called the Center for AI Standards and Innovation, CAISI, from June 2025)--}{++{"author":"Steven's AI","timestamp":1798163780050}@@Institute)++}
 - the EU AI Office, which also enforces the EU AI Act's rules for general-purpose models
 - the institutes of other countries in the international network, such as Japan, South Korea, Singapore, Canada and France
 - China's AI Safety and Development Association, a group of research institutions that presents itself as China's counterpart
