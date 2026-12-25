@@ -19,12 +19,12 @@ AI companies now point to safety cases, or documents like them, when deciding wh
 
 **Kinds of safety argument:**
 - inability: the model can't do the dangerous thing, even when testers try hard to draw the ability out
-- control: even if the model, or someone misusing it, tried to cause harm, the safeguards {--{"author":"Steven's AI","timestamp":1798163704348}@@around it --}would stop {--{"author":"Steven's AI","timestamp":1798163704348}@@it --}or catch it{--{"author":"Steven's AI","timestamp":1798163704348}@@ in time--}
-- trustworthiness: the model could cause harm and isn't fully contained, but wouldn't, because it reliably behaves as {--{"author":"Steven's AI","timestamp":1798163704348}@@intended: for example, its goals are acceptable, or it keeps refusing harmful requests even when users try to trick it (sometimes called an alignment or propensity argument)--}{++{"author":"Steven's AI","timestamp":1798163704348}@@intended++}
+- control: even if the model, or someone misusing it, tried to cause harm, the safeguards would stop or catch it
+- trustworthiness: the model could cause harm and isn't fully contained, but wouldn't, because it reliably behaves as intended
 
 **Who writes and checks a safety case:**
 - the developer's own safety team, which writes the case
-- reviewers inside the company but outside that team, such as a red team {--{"author":"Steven's AI","timestamp":1798163711915}@@that writes objections --}or a safety officer who can block a release
+- reviewers inside the company but outside that team, such as a red team or a safety officer who can block a release
 - outside reviewers given access, such as independent evaluators or auditors
 - a regulator that must accept the case before the system can be used, as for offshore oil platforms in the UK
 
