@@ -19,16 +19,16 @@ The safety plans of some leading AI companies rely on people supervising AI mode
 - debate: two AI systems argue opposite sides of a question, and a person judges which side is right
 - amplification and task decomposition: breaking a hard task into smaller parts that a person, helped by copies of the AI, can check one at a time
 - AI critiques: a model points out flaws in another model's answer to help a human rater
-- weak-to-strong generalization: training a strong model on {--{"author":"Steven's AI","timestamp":1798155820768}@@the labels of --}a weaker {--{"author":"Steven's AI","timestamp":1798155820768}@@supervisor,--}{++{"author":"Steven's AI","timestamp":1798155820768}@@supervisor's labels,++} in the hope that it ends up better than {--{"author":"Steven's AI","timestamp":1798155820768}@@its--}{++{"author":"Steven's AI","timestamp":1798155820768}@@the++} supervisor
+- weak-to-strong generalization: training a strong model on a weaker supervisor's labels, in the hope that it ends up better than the supervisor
 
 **Reasons the approaches may not scale:**
-- errors compound: small mistakes in {--{"author":"Steven's AI","timestamp":1798155810498}@@checking --}each {--{"author":"Steven's AI","timestamp":1798155810498}@@part,--}{++{"author":"Steven's AI","timestamp":1798155810498}@@check,++} or{--{"author":"Steven's AI","timestamp":1798155810498}@@ in--} each round of amplification, can add up
-- a dishonest debater {--{"author":"Steven's AI","timestamp":1798155810498}@@can win,--}{++{"author":"Steven's AI","timestamp":1798155810498}@@may win++} by {--{"author":"Steven's AI","timestamp":1798155810498}@@persuading the judge --}{++{"author":"Steven's AI","timestamp":1798155810498}@@persuasion, ++}or {--{"author":"Steven's AI","timestamp":1798155810498}@@by building --}{++{"author":"Steven's AI","timestamp":1798155810498}@@with ++}an argument too{--{"author":"Steven's AI","timestamp":1798155810498}@@ long or--} tangled for anyone to find its flaw
+- errors compound: small mistakes in each check, or each round of amplification, can add up
+- a dishonest debater may win by persuasion, or with an argument too tangled for anyone to find its flaw
 - AI helpers may share the flaws of the model they check, or collude with it
 - some hard tasks may not split into parts that people can check
 - a strong model trained on a weak supervisor's labels may learn to copy the supervisor's mistakes
-- on tasks beyond any human, there is no known answer {--{"author":"Steven's AI","timestamp":1798155815864}@@against which --}to {--{"author":"Steven's AI","timestamp":1798155815864}@@check, in use, whether --}{++{"author":"Steven's AI","timestamp":1798155815864}@@check ++}oversight {--{"author":"Steven's AI","timestamp":1798155815864}@@is working--}{++{"author":"Steven's AI","timestamp":1798155815864}@@against++}
-- today's experiments use {--{"author":"Steven's AI","timestamp":1798155815864}@@overseers only a little weaker than the model, --}{++{"author":"Steven's AI","timestamp":1798155815864}@@small gaps in ability, ++}and models that aren't trying to deceive {--{"author":"Steven's AI","timestamp":1798155815864}@@them, so --}their {--{"author":"Steven's AI","timestamp":1798155815864}@@results may not hold for far stronger systems--}{++{"author":"Steven's AI","timestamp":1798155815864}@@overseers++}
+- on tasks beyond any human, there is no known answer to check oversight against
+- today's experiments use small gaps in ability, and models that aren't trying to deceive their overseers
 
 %% Not covered here: having AI do alignment research itself ([[AI-assisted alignment research]]); watching a possibly misaligned model with trusted models ([[AI control]]); AI feedback against written principles as an alignment method ([[Prosaic alignment]]); whether safety methods scale in general ([[Will safety methods scale?]]). %%
 
