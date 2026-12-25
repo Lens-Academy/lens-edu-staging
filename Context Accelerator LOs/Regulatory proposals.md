@@ -25,8 +25,9 @@ Calls to "regulate AI" can mean anything from asking companies to publish their 
 **Laws passed (as of December 2026):**
 - the EU AI Act's obligations for general-purpose AI models (in force since August 2025)
 - California's SB 53 (in force since January 2026)
-- New York's RAISE Act (signed in December 2025; takes effect in January 2027)
-- Illinois's Artificial Intelligence Safety Measures Act (signed in July 2026; takes effect in January 2027, and also requires annual independent audits from 2028)
+- New York's RAISE Act {--{"author":"Steven's AI","timestamp":1798163469831}@@(signed--}{++{"author":"Steven's AI","timestamp":1798163469831}@@(final version signed++} in {--{"author":"Steven's AI","timestamp":1798163469831}@@December 2025;--}{++{"author":"Steven's AI","timestamp":1798163469831}@@March 2026;++} takes effect in January 2027)
+- Illinois's Artificial Intelligence Safety Measures Act {--{"author":"Steven's AI","timestamp":1798163469831}@@(signed--}{++{"author":"Steven's AI","timestamp":1798163469831}@@(takes effect++} in {--{"author":"Steven's AI","timestamp":1798163469831}@@July 2026; takes effect in January 2027, and also requires annual independent audits from 2028)--}{++{"author":"Steven's AI","timestamp":1798163469831}@@January 2027; annual independent audits from 2028)
+- Connecticut's SB 5, narrower: protection for whistleblowers at frontier developers (in force since October 2026)++}
 
 **Objections:**
 - that rules written for a few large companies protect those companies from competitors (regulatory capture)
