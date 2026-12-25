@@ -30,7 +30,7 @@ Many proposals for governing the most capable AI models, including ways of check
 **Weaknesses of the lever:**
 - better algorithms: the compute needed for a given capability keeps falling, so models trained below a fixed threshold grow more capable
 - distillation: training a smaller model on a larger model's outputs gives it much of the larger model's ability for far less compute
-- the shift to inference: more of {--{"author":"Steven's AI","timestamp":1798165842318}@@what --}a {--{"author":"Steven's AI","timestamp":1798165842318}@@model can do--}{++{"author":"Steven's AI","timestamp":1798165842318}@@model's ability++} comes from compute spent while running it,{--{"author":"Steven's AI","timestamp":1798165842318}@@ such as longer reasoning,--} which rules based on training compute don't count
+- the shift to inference: more of a model's ability comes from compute spent while running it, which rules based on training compute don't count
 - decentralized training: training spread across many smaller sites, which is harder to detect than one large data center
 - models already trained: once a model's weights are released or stolen, running or fine-tuning it takes too little compute to control
 - smuggling and diversion: chips reaching buyers the rules are meant to exclude
@@ -69,7 +69,7 @@ Next, go back to the paper by Sastry, Heim and colleagues, part of which is in t
 
 - [[../Lenses/Sastry et al - Risks of compute governance and guardrails|Computing Power and the Governance of Artificial Intelligence (Sastry et al.)]]
 
-Neither reading covers the US state laws passed since. If you want to know which laws use compute thresholds as of 2026, read this short piece from ITIF, a pro-innovation think tank, and {--{"author":"Steven's AI","timestamp":1798165847017}@@notice--}{++{"author":"Steven's AI","timestamp":1798165847017}@@pay attention to++} what it would put in place of a fixed threshold.
+Neither reading covers the US state laws passed since. If you want to know which laws use compute thresholds as of 2026, read this short piece from ITIF, a pro-innovation think tank, and pay attention to what it would put in place of a fixed threshold.
 
 - Optional: [AI's Frontier Is Moving. Its Legal Definition Should Too (ITIF)](https://itif.org/publications/2026/08/28/ais-frontier-is-moving-its-legal-definition-should-too/)
 
