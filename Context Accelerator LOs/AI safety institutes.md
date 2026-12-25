@@ -74,7 +74,7 @@ Since 2023, governments have set up institutes with their own experts to test fr
 
 - [[../Lenses/Araujo, Fort and Guest - First wave of AI safety institutes (executive summary)|Understanding the First Wave of AI Safety Institutes (IAPS)]]
 
-In 2025 the UK and US institutes were renamed. The UK government's announcement gives its {--{"author":"Steven's AI","timestamp":1798163800046}@@reasons; notice--}{++{"author":"Steven's AI","timestamp":1798163800046}@@reasons. Pay attention to++} what the new focus leaves out and what it keeps.
+In 2025 the UK and US institutes were renamed. The UK government's announcement gives its reasons. Pay attention to what the new focus leaves out and what it keeps.
 
 - [[../Lenses/technology-tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change|AI Safety Institute becomes AI Security Institute (UK government)]]
 
@@ -82,11 +82,11 @@ The US followed in June 2025; compare its stated priorities with the UK's.
 
 - [Statement on transforming the US AI Safety Institute (US Department of Commerce)](https://www.commerce.gov/node/7172)
 
-In September 2026 the White House reportedly asked US companies to hold new models back from the UK institute, then reversed course weeks later. If you missed this news, read the lens below: it shows the report's account of the request and the UK's response. Notice {--{"author":"Steven's AI","timestamp":1798163824661}@@who could withhold access.--}{++{"author":"Steven's AI","timestamp":1798163824661}@@that the request came from the companies' own government.++}
+In September 2026 the White House reportedly asked US companies to hold new models back from the UK institute, then reversed course weeks later. If you missed this news, read the lens below: it shows the report's account of the request and the UK's response. Notice that the request came from the companies' own government.
 
 - Optional: [[../Lenses/Stan - White House request to hold models from the UK institute|White House asks OpenAI and Anthropic to hold AI models from UK testers (TNW)]]
 
-In November 2026 the UK institute's directors wrote to the Prime Minister. The letter shows an institute advising its own government; {--{"author":"Steven's AI","timestamp":1798163814078}@@notice--}{++{"author":"Steven's AI","timestamp":1798163814078}@@pay attention to++} what it says about which models the institute can test.
+In November 2026 the UK institute's directors wrote to the Prime Minister. The letter shows an institute advising its own government; pay attention to what it says about which models the institute can test.
 
 - [[../Lenses/AISI - Letter to the Prime Minister (29 November 2026)|Letter to the Prime Minister from the AI Security Institute, 29 November 2026 (UK government)]]
 
