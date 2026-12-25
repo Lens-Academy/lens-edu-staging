@@ -171,7 +171,7 @@ A passing answer could be: "A doubter would say that as models get more capable 
 id:: 12fcb14a-883b-4644-beb0-6b814471bce9
 content:: Which of these findings about current models most clearly supports the case for improving safety methods step by step?
 options::
-- [x] A {--{"author":"Steven's AI","timestamp":1798161807745}@@large--}{++{"author":"Steven's AI","timestamp":1798161807745}@@weaker++} model {--{"author":"Steven's AI","timestamp":1798161807745}@@fine-tuned on a much smaller model's error-filled labels did better than the smaller model--}{++{"author":"Steven's AI","timestamp":1798161807745}@@reading a stronger model's reasoning caught most of its attempts to cheat on coding tasks++}
+- [x] A weaker model reading a stronger model's reasoning caught most of its attempts to cheat on coding tasks
 - A model took covert actions less often in tests where its reasoning said it might be being tested
 - Penalizing signs of cheating in a model's chain of thought made such signs much rarer in its reasoning
 shuffle:: true
