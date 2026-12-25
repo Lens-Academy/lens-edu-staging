@@ -23,14 +23,14 @@ Many proposals for governing the most capable AI models, including ways of check
 - a concentrated supply chain: only a handful of firms design and make advanced AI chips and the machines that make them
 
 **Uses of compute governance:**
-- visibility, knowing who is building what: for example, reporting requirements for training runs above a compute threshold, and know-your-customer checks by cloud providers
-- allocation, shaping who gets compute: for example, public compute for academic and safety researchers, or priority for protective uses
-- enforcement, stopping development or use that is not allowed: for example, restrictions on selling chips, cloud providers cutting off a customer, tracking where chips are, or mechanisms built into chips that limit what they can be used for
+- visibility, knowing who is building what: for example, reporting {--{"author":"Steven's AI","timestamp":1798165837345}@@requirements for --}training runs above a compute threshold, and {--{"author":"Steven's AI","timestamp":1798165837345}@@know-your-customer checks by cloud providers--}{++{"author":"Steven's AI","timestamp":1798165837345}@@cloud providers checking who their customers are++}
+- allocation, shaping who gets compute: for example, public compute for academic and safety {--{"author":"Steven's AI","timestamp":1798165837345}@@researchers, or priority for protective uses--}{++{"author":"Steven's AI","timestamp":1798165837345}@@researchers++}
+- enforcement, stopping{--{"author":"Steven's AI","timestamp":1798165837345}@@ development or use that--}{++{"author":"Steven's AI","timestamp":1798165837345}@@ what++} is not allowed: for example, {--{"author":"Steven's AI","timestamp":1798165837345}@@restrictions on selling chips,--}{++{"author":"Steven's AI","timestamp":1798165837345}@@restricting chip sales,++} cloud providers cutting off a customer, {++{"author":"Steven's AI","timestamp":1798165837345}@@or ++}tracking where chips {--{"author":"Steven's AI","timestamp":1798165837345}@@are, or mechanisms built into chips that limit what they can be used for--}{++{"author":"Steven's AI","timestamp":1798165837345}@@are++}
 
 **Weaknesses of the lever:**
 - better algorithms: the compute needed for a given capability keeps falling, so models trained below a fixed threshold grow more capable
 - distillation: training a smaller model on a larger model's outputs gives it much of the larger model's ability for far less compute
-- the shift to inference: more of what a model can do comes from compute spent while running it, such as longer reasoning, which rules based on training compute don't count
+- the shift to inference: more of {--{"author":"Steven's AI","timestamp":1798165842318}@@what --}a {--{"author":"Steven's AI","timestamp":1798165842318}@@model can do--}{++{"author":"Steven's AI","timestamp":1798165842318}@@model's ability++} comes from compute spent while running it,{--{"author":"Steven's AI","timestamp":1798165842318}@@ such as longer reasoning,--} which rules based on training compute don't count
 - decentralized training: training spread across many smaller sites, which is harder to detect than one large data center
 - models already trained: once a model's weights are released or stolen, running or fine-tuning it takes too little compute to control
 - smuggling and diversion: chips reaching buyers the rules are meant to exclude
