@@ -6,7 +6,7 @@ courses:
 ---
 Understand situational awareness in AI models: a model's knowledge of what it is and of the situation it is in, together with its ability to act on that knowledge. The situation includes whether the model is being trained, tested or used for real. Know what situational awareness includes, what has been found about current models noticing when they are being tested, and why it matters for safety.
 
-A model that can tell a test from real use may not behave in tests as it would in real use. If you know how {--{"author":"Steven's AI","timestamp":1798159864037}@@far--}{++{"author":"Steven's AI","timestamp":1798159864037}@@often++} current models do this, and what evaluators are doing about it, you can judge how much a system card or a safety study tells you about the model that people actually use. You can also see why some expect tests to tell us less as models improve.
+A model that can tell a test from real use may not behave in tests as it would in real use. If you know how often current models do this, and what evaluators are doing about it, you can judge how much a system card or a safety study tells you about the model that people actually use. You can also see why some expect tests to tell us less as models improve.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what situational awareness is, and give an example of a model acting on it. (Leopold Aschenbrenner's 2024 essay on the race to AGI has the same title, but it is about something else.)
