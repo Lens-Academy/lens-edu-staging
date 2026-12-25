@@ -17,14 +17,13 @@ Many plans for getting through advanced AI safely depend, at some point, on coun
 - Given the Pax Silica declaration, WAICO, or a statement on AI that the US and China haven't joined, say what it shows about how countries are lining up on AI, and how that bears on the chances of an agreement that includes both the US and China.
 
 **International efforts:**
-- the AI {--{"author":"Steven's AI","timestamp":1798166023473}@@summits:--}{++{"author":"Steven's AI","timestamp":1798166023473}@@summits, from++} Bletchley Park{--{"author":"Steven's AI","timestamp":1798166023473}@@ (2023), Seoul (2024), Paris (2025) and--}{++{"author":"Steven's AI","timestamp":1798166023473}@@ (2023) to++} New Delhi{--{"author":"Steven's AI","timestamp":1798166023473}@@ (2026), with Geneva next, in June 2027--}{++{"author":"Steven's AI","timestamp":1798166023473}@@ (2026)++}
+- the AI summits, from Bletchley Park (2023) to New Delhi (2026)
 - the International AI Safety Report, written by independent experts and backed by over 30 countries and organisations
-- the UN's Independent International Scientific Panel on AI and its Global Dialogue on AI {--{"author":"Steven's AI","timestamp":1798166023473}@@Governance, set--}{++{"author":"Steven's AI","timestamp":1798166023473}@@Governance (set++} up in{--{"author":"Steven's AI","timestamp":1798166023473}@@ 2025 (the panel's first report and the first dialogue came in July 2026)--}{++{"author":"Steven's AI","timestamp":1798166023473}@@ 2025)++}
+- the UN's Independent International Scientific Panel on AI and its Global Dialogue on AI Governance (set up in 2025)
 - the international network of government AI safety institutes
--{--{"author":"Steven's AI","timestamp":1798166023473}@@ the G7's Hiroshima code of conduct for developers of advanced AI, with a reporting framework run by the OECD
-- --}{++{"author":"Steven's AI","timestamp":1798166023473}@@ ++}joint statements in 2026 by groups of countries calling for control of frontier AI, which neither the US nor China joined
-- the US-led Pax Silica declaration on securing supply chains for chips and AI {--{"author":"Steven's AI","timestamp":1798166023473}@@(from December--}{++{"author":"Steven's AI","timestamp":1798166023473}@@(December++} 2025)
-- the China-led World AI Cooperation Organization {--{"author":"Steven's AI","timestamp":1798166023473}@@(WAICO), set up in Shanghai in --}{++{"author":"Steven's AI","timestamp":1798166023473}@@(WAICO; ++}July {--{"author":"Steven's AI","timestamp":1798166023473}@@2026--}{++{"author":"Steven's AI","timestamp":1798166023473}@@2026)++}
+- joint statements in 2026 by groups of countries calling for control of frontier AI, which neither the US nor China joined
+- the US-led Pax Silica declaration on securing supply chains for chips and AI (December 2025)
+- the China-led World AI Cooperation Organization (WAICO; July 2026)
 - the US–China channel for communicating about serious AI incidents (agreed September 2026)
 
 **Kinds of outcome:**
