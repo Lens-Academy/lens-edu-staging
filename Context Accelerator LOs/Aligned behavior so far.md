@@ -29,12 +29,12 @@ Well-behaved chatbots are often the first thing people point to when they doubt 
 - that current models gain little from misbehaving: a model too weak to get away with defying its overseers does best by behaving well, whatever its goals
 - that good behavior doesn't show which goals produce it: {--{"author":"Steven's AI","timestamp":1798161862501}@@training rewards what looks right, which --}a model{--{"author":"Steven's AI","timestamp":1798161862501}@@ can learn by --}{++{"author":"Steven's AI","timestamp":1798161862501}@@ ++}aiming at something else, such as approval, {--{"author":"Steven's AI","timestamp":1798161862501}@@that happens to match--}{++{"author":"Steven's AI","timestamp":1798161862501}@@could behave the same++} in the situations it was trained on
 - that models may notice they are being tested, and behave better in tests than they would otherwise
-- that future systems will be trained differently, with much more reinforcement learning on long tasks, so what holds for today's models may not carry over
+- that future systems will be trained differently, {++{"author":"Steven's AI","timestamp":1798161867396}@@such as ++}with much more reinforcement {--{"author":"Steven's AI","timestamp":1798161867396}@@learning on long tasks,--}{++{"author":"Steven's AI","timestamp":1798161867396}@@learning,++} so{--{"author":"Steven's AI","timestamp":1798161867396}@@ what holds for--}{++{"author":"Steven's AI","timestamp":1798161867396}@@ lessons from++} today's models may not carry over
 - that behaving well in most cases says little about the rare cases where a failure could be catastrophic
 
 **Common confusions:**
-- "The models behave well, so they must have good goals."
-- "Models misbehave in some tests, so their good behavior in ordinary use is an act."
+- {--{"author":"Steven's AI","timestamp":1798161872105}@@"The models--}{++{"author":"Steven's AI","timestamp":1798161872105}@@"Models that++} behave {--{"author":"Steven's AI","timestamp":1798161872105}@@well, so they--}{++{"author":"Steven's AI","timestamp":1798161872105}@@well++} must have good goals."
+- {--{"author":"Steven's AI","timestamp":1798161872105}@@"Models misbehave--}{++{"author":"Steven's AI","timestamp":1798161872105}@@"If a model misbehaves++} in some tests,{--{"author":"Steven's AI","timestamp":1798161872105}@@ so their--}{++{"author":"Steven's AI","timestamp":1798161872105}@@ its++} good behavior in ordinary use {--{"author":"Steven's AI","timestamp":1798161872105}@@is--}{++{"author":"Steven's AI","timestamp":1798161872105}@@must be++} an act."
 
 %% Not covered here: the record of misbehavior in current models ([[Misalignment in current models]]); the overall debate on how hard alignment is ([[Alignment difficulty debate]]); whether alignment methods will keep working for much more capable systems ([[Will safety methods scale?]]); models noticing they are being tested, in detail ([[Situational awareness]]). %%
 
