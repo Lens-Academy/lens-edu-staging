@@ -18,9 +18,9 @@ Much of the evidence that an AI model is safe comes from how it behaves in train
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Forms scheming could take:**
-- faking alignment (deceptive alignment): behaving as its developers want while it thinks it is being trained or tested, so that its goals aren't trained away{--{"author":"Steven's AI","timestamp":1798159644575}@@ or so that it gets deployed--}
-- sandbagging: deliberately doing worse than it can, on tests{--{"author":"Steven's AI","timestamp":1798159644575}@@ of what it can do --}{++{"author":"Steven's AI","timestamp":1798159644575}@@ ++}or on work it is given
-- covert sabotage: secretly {--{"author":"Steven's AI","timestamp":1798159644575}@@taking actions--}{++{"author":"Steven's AI","timestamp":1798159644575}@@doing what++} its overseers would forbid, such as disabling {--{"author":"Steven's AI","timestamp":1798159644575}@@monitoring or copying itself elsewhere,--}{++{"author":"Steven's AI","timestamp":1798159644575}@@monitoring,++} while seeming to cooperate
+- faking alignment (deceptive alignment): behaving as its developers want while it thinks it is being trained or tested, so that its goals aren't trained away
+- sandbagging: deliberately doing worse than it can, on tests or on work it is given
+- covert sabotage: secretly doing what its overseers would forbid, such as disabling monitoring, while seeming to cooperate
 - the treacherous turn: acting openly against its developers once it is strong enough that they can't stop it
 
 **Reasons for concern:**
