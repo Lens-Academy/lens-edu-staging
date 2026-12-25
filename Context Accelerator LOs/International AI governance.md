@@ -163,7 +163,7 @@ assessment-instructions:: Score out of 100.
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "It can still bite through markets: the EU and others can write these tests into their own rules, which apply to US and Chinese companies selling there. But the countries where nearly all frontier models are built didn't sign, and it's only a call, so nothing obliges anyone to act."
 
-#### Question: Choice
+{--{"author":"Steven's AI","timestamp":1798166018803}@@#### Question: Choice
 id:: 24cbf4cd-fe78-487f-b548-669c4571866b
 content:: Developers of advanced AI can take part in the reporting framework for the Hiroshima code of conduct, agreed by the G7 (seven large democracies, including the US and Japan); the framework is run by the OECD (an organisation of mostly wealthy countries that works on economic policy). What does a developer that takes part agree to do?
 options::
@@ -173,7 +173,7 @@ options::
 - Have each model certified by an OECD-approved auditor before release
 shuffle:: true
 
-#### Question: Open
+--}#### Question: Open
 id:: 752de688-8dab-4307-8312-7a385ad1cc70
 content:: In 2025 the UN General Assembly set up two bodies on AI: the Independent International Scientific Panel on AI and the Global Dialogue on AI Governance. What is each for? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
