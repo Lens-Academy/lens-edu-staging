@@ -24,12 +24,18 @@ Safety methods are developed and tested on AI models weaker than the ones they w
 - chain-of-thought monitoring
 
 **Arguments that methods won't scale:**
-- oversight falling behind: as systems outstrip the people and weaker models that check them, they can produce work that only looks right to their checkers
-- noticing tests: a system that can tell when it is being tested may behave better in tests than in use
-- hidden reasoning: a system may learn to keep its intentions out of its visible reasoning, or out of view of tools that look inside it
-- abilities a method was never tested against: more capable systems may gain abilities, such as planning over long periods or coordinating with copies of themselves, that no current model has
-- capabilities generalizing further than alignment: the sharp left turn
-- different ways of building AI: future systems may be trained differently, for example with far more reinforcement learning, so lessons from today's models may not carry over
+- {--{"author":"Steven's AI","timestamp":1798161802850}@@oversight falling behind: as systems outstrip--}{++{"author":"Steven's AI","timestamp":1798161802850}@@a more capable system could get past++} the {--{"author":"Steven's AI","timestamp":1798161802850}@@people and weaker models that check them, they--}{++{"author":"Steven's AI","timestamp":1798161802850}@@method:
+    - oversight falling behind: it++} can produce work that only looks right to{--{"author":"Steven's AI","timestamp":1798161802850}@@ their checkers
+- noticing tests: a system that can tell when--}{++{"author":"Steven's AI","timestamp":1798161802850}@@ the people and weaker models checking++} it{--{"author":"Steven's AI","timestamp":1798161802850}@@ is being tested--}{++{"author":"Steven's AI","timestamp":1798161802850}@@
+    - noticing tests: it++} may behave better {--{"author":"Steven's AI","timestamp":1798161802850}@@in tests than in use
+--}{++{"author":"Steven's AI","timestamp":1798161802850}@@when it can tell it is being tested
+    ++}- hidden reasoning:{--{"author":"Steven's AI","timestamp":1798161802850}@@ a system--}{++{"author":"Steven's AI","timestamp":1798161802850}@@ it++} may{--{"author":"Steven's AI","timestamp":1798161802850}@@ learn to--} keep its intentions out of its visible reasoning, or out of view of tools that look inside it
+- {++{"author":"Steven's AI","timestamp":1798161802850}@@evidence from today's models may not carry over:
+    - ++}abilities a method was never tested{--{"author":"Steven's AI","timestamp":1798161802850}@@ against: more capable systems may gain abilities,--}{++{"author":"Steven's AI","timestamp":1798161802850}@@ against,++} such as{--{"author":"Steven's AI","timestamp":1798161802850}@@ planning over long periods or --}{++{"author":"Steven's AI","timestamp":1798161802850}@@ ++}coordinating with copies of{--{"author":"Steven's AI","timestamp":1798161802850}@@ themselves, that no current model has
+--}{++{"author":"Steven's AI","timestamp":1798161802850}@@ itself
+    ++}- capabilities generalizing further than alignment: the sharp left turn{--{"author":"Steven's AI","timestamp":1798161802850}@@
+--}{++{"author":"Steven's AI","timestamp":1798161802850}@@
+    ++}- different ways of building{--{"author":"Steven's AI","timestamp":1798161802850}@@ AI: future systems may be trained differently, for example with--}{++{"author":"Steven's AI","timestamp":1798161802850}@@ AI, such as++} far more reinforcement{--{"author":"Steven's AI","timestamp":1798161802850}@@ learning, so lessons from today's models may not carry over--}{++{"author":"Steven's AI","timestamp":1798161802850}@@ learning++}
 
 **Arguments for improving methods step by step:**
 - each generation helps with the next: using today's AI to oversee, test and help align its more capable successors
@@ -169,7 +175,7 @@ A passing answer could be: "A doubter would say that as models get more capable 
 id:: 12fcb14a-883b-4644-beb0-6b814471bce9
 content:: Which of these findings about current models most clearly supports the case for improving safety methods step by step?
 options::
-- [x] A large model fine-tuned on a much smaller model's error-filled labels did better than the smaller model
+- [x] A {--{"author":"Steven's AI","timestamp":1798161807745}@@large--}{++{"author":"Steven's AI","timestamp":1798161807745}@@weaker++} model {--{"author":"Steven's AI","timestamp":1798161807745}@@fine-tuned on a much smaller model's error-filled labels did better than the smaller model--}{++{"author":"Steven's AI","timestamp":1798161807745}@@reading a stronger model's reasoning caught most of its attempts to cheat on coding tasks++}
 - A model took covert actions less often in tests where its reasoning said it might be being tested
 - Penalizing signs of cheating in a model's chain of thought made such signs much rarer in its reasoning
 shuffle:: true
