@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand how frontier AI companies set safety rules for themselves in published frameworks, such as responsible scaling policies. The rules are if-then commitments: once tests show a model has reached a dangerous capability, the framework says which safeguards the model needs. Know the voluntary commitments that governments have brokered with companies since 2023, and the main criticisms of how {--{"author":"Steven's AI","timestamp":1798163430109}@@far--}{++{"author":"Steven's AI","timestamp":1798163430109}@@much++} frameworks and commitments can be relied on.
+Understand how frontier AI companies set safety rules for themselves in published frameworks, such as responsible scaling policies. The rules are if-then commitments: once tests show a model has reached a dangerous capability, the framework says which safeguards the model needs. Know the voluntary commitments that governments have brokered with companies since 2023, and the main criticisms of how much frameworks and commitments can be relied on.
 
 As of late 2026, no major country limits or licenses the training of frontier models. As a result, many of the rules on how the most capable models are built are ones that companies have written for themselves or promised to governments. If you know how these rules work, you can read a company's safety announcement for what it actually commits the company to, and see what outside checks or binding law would add.
 
