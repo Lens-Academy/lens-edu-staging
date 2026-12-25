@@ -13,7 +13,7 @@ Many of the safety commitments that AI companies make rest on these tests, and s
 - Given one of the **kinds of evaluation**, say in a sentence or two what question it asks about a model, and describe a test of that kind.
 - Given a description of a test, say which of the **kinds of evaluation** it is and, if it tests a capability, which of the **dangerous capabilities tested** it bears on.
 - Given one of the **dangerous capabilities tested**, say in a sentence or two what a test for it checks and what harm it is meant to give warning of.
-- Given one of the groups under **who runs evaluations**, say what access to a model it usually has, and how that access affects how far its results can serve as an outside check.
+- Given one of the groups under **who runs evaluations**, say what access to a model it usually has, and how that access affects how {--{"author":"Steven's AI","timestamp":1798159435813}@@far--}{++{"author":"Steven's AI","timestamp":1798159435813}@@much++} its results can serve as an outside check.
 - Given one of the **limits of testing**, say in a sentence or two what it is and what it means for how much a passed test shows. For example, government and independent evaluators reported in 2026 that some frontier models often reasoned about whether they were in a test. That made low rates of misbehavior hard to read.
 - Given a claim that rests on a test result (for example, "the system card shows the model can't help anyone make a biological weapon", or "the model never tried to deceive its testers"), say which of the **limits of testing** apply to it and what further evidence would make it stronger.
 
@@ -153,7 +153,7 @@ A passing answer could be: "If a model can do much of the work of building bette
 
 #### Question: Open
 id:: c4a62aa5-d259-4157-99fe-12d1d073c6fe
-content:: A colleague says: "A developer's own testing team can usually bring out more of what a model is able to do than an outside evaluator can." How far is she right, and why? And what does testing by an outside evaluator add? Answer in two or three sentences.
+content:: A colleague says: "A developer's own testing team can usually bring out more of what a model is able to do than an outside evaluator can." {--{"author":"Steven's AI","timestamp":1798159440728}@@How far--}{++{"author":"Steven's AI","timestamp":1798159440728}@@To what extent++} is she right, and why? And what does testing by an outside evaluator add? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: Mostly right, because the developer has fuller access: the weights, versions without safeguards, the ability to fine-tune, earlier checkpoints, more time and computing power, and knowledge of how the model was trained; outside evaluators often get a limited version through an interface for days or weeks. Also accept "partly right" with these reasons, noting that outsiders sometimes get deep access or bring skills the developer lacks. Doesn't count if it says outside evaluators usually have equal or fuller access.
 - 50: What outsiders add, any one of: independence, since they don't share the developer's commercial interest in a passing result, so their findings are a check on the developer's own claims; different methods or expertise that may find what the developer missed; accountability to the public or to governments (for a government institute, results that can inform policy). Accept, but don't require, the point that the developer may review what they publish.
