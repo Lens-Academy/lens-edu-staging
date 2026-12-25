@@ -32,7 +32,7 @@ A model that can tell a test from real use may not behave in tests as it would i
 
 **Reasons it matters for safety:**
 - test results may not show how a model would behave in real use, in either direction
-- scheming depends on it: a model can {--{"author":"Steven's AI","timestamp":1798159852304}@@only --}fake alignment or sandbag on purpose {++{"author":"Steven's AI","timestamp":1798159852304}@@only ++}if it can tell when it is being trained or tested
+- scheming depends on it: a model can fake alignment or sandbag on purpose only if it can tell when it is being trained or tested
 - it tends to grow as models become more capable, so the problem may get harder rather than easier
 
 **Responses being tried:**
