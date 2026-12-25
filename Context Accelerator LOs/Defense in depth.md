@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand defense in depth: guarding against AI catastrophe with several imperfect safeguards, stacked so that harm gets through only if all of them fail. It's often pictured as slices of Swiss cheese whose holes rarely line up. Know what the layers look like against misalignment and against misuse. Know too why stacking layers helps only {--{"author":"Steven's AI","timestamp":1798166135299}@@as far as--}{++{"author":"Steven's AI","timestamp":1798166135299}@@to the extent that++} they fail independently, and the worry that a capable adversary, such as a model hiding its goals, could get through several layers at once.
+Understand defense in depth: guarding against AI catastrophe with several imperfect safeguards, stacked so that harm gets through only if all of them fail. It's often pictured as slices of Swiss cheese whose holes rarely line up. Know what the layers look like against misalignment and against misuse. Know too why stacking layers helps only to the extent that they fail independently, and the worry that a capable adversary, such as a model hiding its goals, could get through several layers at once.
 
 Most safety plans from AI companies and governments rest on many partial safeguards rather than one that must work. If you ask whether those safeguards share a weakness, you can judge how much protection a plan really adds up to, and where a different kind of safeguard would do the most good.
 
