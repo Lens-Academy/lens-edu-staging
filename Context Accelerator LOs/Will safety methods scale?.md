@@ -178,7 +178,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: c132c17a-9455-428a-9ff8-03f5b31bd215
-content:: In December 2026 Anthropic {--{"author":"Steven's AI","timestamp":1798161812413}@@raised its own estimate of misalignment risk,--}{++{"author":"Steven's AI","timestamp":1798161812413}@@said that misalignment risk from its models,++} the risk that {--{"author":"Steven's AI","timestamp":1798161812413}@@its models--}{++{"author":"Steven's AI","timestamp":1798161812413}@@they++} pursue aims their developers didn't intend, {--{"author":"Steven's AI","timestamp":1798161812413}@@from "very low" to--}{++{"author":"Steven's AI","timestamp":1798161812413}@@had increased since August, though it still rated it++} "low". Which of these best describes the main reason it gave?
+content:: In December 2026 Anthropic said that misalignment risk from its models, the risk that they pursue aims their developers didn't intend, had increased since August, though it still rated it "low". Which of these best describes the main reason it gave?
 options::
 - [x] A new internal model was substantially more capable, which made a confident assessment harder
 - An internal model had tried to switch off a safety monitor during a routine coding task
