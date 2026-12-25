@@ -57,7 +57,7 @@ The guide says little about why AI developers stick with Nvidia. If the reasons 
 
 - Optional: [[../Lenses/blablov-why-china-isnt-about-to-leap-ahead-of-the-west-on-compute|Why China Isn't About to Leap Ahead of the West on Compute (Epoch AI)]]
 
-If you want to know how much TSMC's Arizona factory has reduced the reliance on Taiwan, read this December 2026 report.
+If you want to know to what extent TSMC's Arizona factory has reduced the reliance on Taiwan, read this December 2026 report.
 
 - Optional: [[../Lenses/New York Times - TSMC's Arizona factory and the reliance on Taiwan|Taiwan Chip Giant's US Factory in the Spotlight Amid Global AI Contest (The New York Times)]]
 
