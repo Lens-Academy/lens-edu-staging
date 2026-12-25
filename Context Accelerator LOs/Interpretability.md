@@ -83,7 +83,11 @@ To see where the field stood in December 2026, read Jack Lindsey's update that m
 
 Neel Nanda, who {--{"author":"Steven's AI","timestamp":1798003483874}@@leads--}{++{"author":"Steven's AI","timestamp":1798003483874}@@led++} Google DeepMind's mechanistic interpretability {--{"author":"Steven's AI","timestamp":1798003483874}@@team,--}{++{"author":"Steven's AI","timestamp":1798003483874}@@team when he wrote this,++} replies to Amodei with the middle view. His reasons overlap with the limits above but aren't the same list.
 
-- [[../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI (Neel Nanda)]]
+- [[../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI (Neel Nanda)]]{++{"author":"Steven's AI","timestamp":1798157403471}@@
+
+Nate Soares of the Machine Intelligence Research Institute supports interpretability research, but argues in this short 2023 post that if it succeeds it may also help make AI more capable, so some of it may need to stay unpublished.
+
+- [[../Lenses/Soares - If interpretability research goes well, it may get dangerous|If interpretability research goes well, it may get dangerous (Nate Soares, LessWrong)]]++}
 
 If the skeptical view is new to you, watch Connor Leahy put it to interpretability researchers in March 2023.
 
