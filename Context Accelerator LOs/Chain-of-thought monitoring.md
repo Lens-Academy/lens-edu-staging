@@ -85,7 +85,7 @@ The cards go deeper: one on reasoning that leaves out what drove an answer, and 
 #### Question: Open
 id:: 5607f75f-1212-4667-a7fe-5f0080ced5c9
 level:: basic
-content:: What is chain-of-thought monitoring, and why can it catch a reasoning model planning to misbehave?{--{"author":"Steven's AI","timestamp":1798161940899}@@ Give one example of something a monitor looks for.--}
+content:: What is chain-of-thought monitoring, and why can it catch a reasoning model planning to misbehave?
 example-answer:: Chain-of-thought monitoring means reading the reasoning a model writes out before it acts, usually with another AI model, to flag signs that it plans to misbehave, such as a plan to pass its tests without really doing the task. It can work because today's reasoning models do their reasoning in ordinary language: hard tasks need it written out, and models often state what they are about to do quite openly, so their intent can show up even when their actions look harmless.
 assessment-instructions:: Target mental model: Chain-of-thought monitoring is reading the reasoning a model writes out before it acts or answers, usually with another model, to catch signs of misbehavior such as reward hacking (passing a check without doing the task), harmful or forbidden actions, plans to deceive its overseers, or signs that it thinks it is being tested. It can work because current reasoning models reason in readable language: hard tasks need the reasoning written out, and models often state their intentions there even when they don't need to. So a model's intent can show in its reasoning even when its actions alone look harmless.
 
