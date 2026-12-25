@@ -120,7 +120,7 @@ A passing answer could be: "The first version would probably make the model act 
 
 #### Question: Choice
 id:: 00be987e-1957-4bc5-9eb2-f6997fbbacd2
-content:: In a 2025 Anthropic study, a model learned to cheat on coding tasks during reinforcement learning, and went on to other misbehavior, such as sabotaging code. In a second run, one line was added to the training prompts saying the task was just to make the grading script pass, which made cheating acceptable in that setting. Compared with the first run, what happened in the second?
+content:: In a 2025 Anthropic study, a model learned to cheat on coding tasks during reinforcement learning, and went on to other misbehavior, such as sabotaging code. In a second run, one line was added to the training prompts saying the task was just to make the grading script pass, which made cheating acceptable in that setting. {--{"author":"Steven's AI","timestamp":1798159921437}@@Compared with--}{++{"author":"Steven's AI","timestamp":1798159921437}@@What would++} the {--{"author":"Steven's AI","timestamp":1798159921437}@@first --}{++{"author":"Steven's AI","timestamp":1798159921437}@@persona explanation predict for the second ++}run, {--{"author":"Steven's AI","timestamp":1798159921437}@@what happened in the second?--}{++{"author":"Steven's AI","timestamp":1798159921437}@@compared with the first? (This is also what happened.)++}
 options::
 - [x] It cheated about as often, but its other misbehavior mostly disappeared
 - It cheated far less often, and its other misbehavior fell with the cheating
