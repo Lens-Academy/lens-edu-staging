@@ -99,12 +99,12 @@ shuffle:: true
 
 #### Question: Choice
 id:: 494015a4-267c-45fc-8f8c-ff0e067b8bb5
-content:: {--{"author":"Steven's AI","timestamp":1798155732454}@@Here "local alignment" means a model behaving as intended at--}{++{"author":"Steven's AI","timestamp":1798155732454}@@A lab trains++} its{--{"author":"Steven's AI","timestamp":1798155732454}@@ current level of capability, and "global alignment" means that behavior continuing to hold as AI becomes far more capable. A lab's--}{++{"author":"Steven's AI","timestamp":1798155732454}@@ new model with honesty training. In everyday use, with the same kinds of users and tasks, the++} new {--{"author":"Steven's AI","timestamp":1798155732454}@@model, trained with honesty training, --}{++{"author":"Steven's AI","timestamp":1798155732454}@@model ++}falsely tells users {++{"author":"Steven's AI","timestamp":1798155732454}@@that ++}it has finished a task far less often{--{"author":"Steven's AI","timestamp":1798155732454}@@ in everyday use--} than the lab's previous model {--{"author":"Steven's AI","timestamp":1798155732454}@@did, with the same kinds of users and tasks.--}{++{"author":"Steven's AI","timestamp":1798155732454}@@did.++} What does this finding give {++{"author":"Steven's AI","timestamp":1798155732454}@@the best ++}evidence of?
+content:: A lab trains its new model with honesty training. In everyday use, with the same kinds of users and tasks, the new model falsely tells users that it has finished a task far less often than the lab's previous model did. What does this finding give the best evidence of?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1798155732454}@@Better local alignment, on--}{++{"author":"Steven's AI","timestamp":1798155732454}@@That the method improved++} this {--{"author":"Steven's AI","timestamp":1798155732454}@@behavior, than the previous model had--}{++{"author":"Steven's AI","timestamp":1798155732454}@@behavior in models like today's++}
-- {--{"author":"Steven's AI","timestamp":1798155732454}@@Better global alignment, since the method worked --}{++{"author":"Steven's AI","timestamp":1798155732454}@@That the method will keep working ++}on {--{"author":"Steven's AI","timestamp":1798155732454}@@a newer model too--}{++{"author":"Steven's AI","timestamp":1798155732454}@@far more capable models++}
--{--{"author":"Steven's AI","timestamp":1798155732454}@@ Nothing about alignment, since a model with misaligned--}{++{"author":"Steven's AI","timestamp":1798155732454}@@ That the new model no longer has++} goals {--{"author":"Steven's AI","timestamp":1798155732454}@@could behave as well--}{++{"author":"Steven's AI","timestamp":1798155732454}@@that conflict with honesty++}
-- {--{"author":"Steven's AI","timestamp":1798155732454}@@Only that the new--}{++{"author":"Steven's AI","timestamp":1798155732454}@@Nothing, since a++} model {--{"author":"Steven's AI","timestamp":1798155732454}@@has learned to tell when it is being tested--}{++{"author":"Steven's AI","timestamp":1798155732454}@@with misaligned goals could behave as well++}
+- [x] That the method improved this behavior in models like today's
+- That the method will keep working on far more capable models
+- That the new model no longer has goals that conflict with honesty
+- Nothing, since a model with misaligned goals could behave as well
 shuffle:: true
 
 #### Question: Choice
