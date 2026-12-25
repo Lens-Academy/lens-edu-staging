@@ -67,7 +67,7 @@ Most AI safety plans stack several imperfect safeguards instead of trusting one.
 
 - [[../Lenses/AI Safety Atlas - Socio-Technical Strategies, up to Defensive Acceleration|Socio-Technical Strategies (AI Safety Atlas)]]
 
-If you haven't seen a company's safeguards set out layer by layer, read Anthropic's plan against misuse from October 2024 (the lens shows its planned deployment safeguards). {--{"author":"Steven's AI","timestamp":1798166147159}@@Try placing each layer--}{++{"author":"Steven's AI","timestamp":1798166147159}@@Each of its safeguards fits one of the layers++} in the lists above.
+If you haven't seen a company's safeguards set out layer by layer, read Anthropic's plan against misuse from October 2024 (the lens shows its planned deployment safeguards). {--{"author":"Steven's AI","timestamp":1798166159741}@@Try placing each layer--}{++{"author":"Steven's AI","timestamp":1798166159741}@@Pay attention to which of its safeguards match layers++} in the lists above.
 
 - Optional: [[../Lenses/Anthropic - RSP, planned ASL-3 deployment safeguards (October 2024)|Responsible Scaling Policy (Anthropic)]]
 
