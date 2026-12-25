@@ -26,7 +26,7 @@ The idea keeps coming back, from "just keep it in a box" to recent designs for A
 **Objections to restricting AI:**
 - a capable enough system finds flaws in its restrictions, or persuades the people guarding it to loosen them
 - an oracle's answers are actions: people act on what it says, so a system that chooses its answers can steer the world through them
-- competition: a restricted AI is less {--{"author":"Steven's AI","timestamp":1798162063680}@@useful than an unrestricted one,--}{++{"author":"Steven's AI","timestamp":1798162063680}@@useful,++} so developers have reasons to loosen the limits, and those who keep them can be outpaced{--{"author":"Steven's AI","timestamp":1798162063680}@@ by those who don't--}
+- competition: a restricted AI is less useful, so developers have reasons to loosen the limits, and those who keep them can be outpaced
 - limits built into what an AI wants, such as myopia or satisficing, are hard to check from outside, and may not survive the AI changing itself or building successors
 
 %% Not covered here: whether AI development is heading towards agents, and the case for tool AI ([[Will AI be agentic?]]); control protocols and how they are tested ([[AI control]]); an AI accepting correction or shutdown ([[Corrigibility]]). %%
