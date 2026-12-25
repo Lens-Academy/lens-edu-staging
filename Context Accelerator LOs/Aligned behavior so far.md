@@ -57,11 +57,11 @@ When someone says today's chatbots behave well, so aligning advanced AI may be e
 - [[Misalignment in current models]]
 
 ## Lenses
-Today's models mostly behave well; the question is what that tells us about aligning more capable AI. Start with Anthropic researchers describing how they fixed a failure that testing found in their Claude models. The lens shows the Introduction, then "Limitations" and {--{"author":"Steven's AI","timestamp":1798161878765}@@"Discussion": notice--}{++{"author":"Steven's AI","timestamp":1798161878765}@@"Discussion". Pay attention to++} what they think carries over beyond the cases trained, and {++{"author":"Steven's AI","timestamp":1798161878765}@@to ++}what they say their results don't show.
+Today's models mostly behave well; the question is what that tells us about aligning more capable AI. Start with Anthropic researchers describing how they fixed a failure that testing found in their Claude models. The lens shows the Introduction, then "Limitations" and "Discussion". Pay attention to what they think carries over beyond the cases trained, and to what they say their results don't show.
 
 - [[../Lenses/Kutasov and Jermyn - Teaching Claude why (introduction, limitations, discussion)|Teaching Claude Why (Anthropic)]]
 
-Evan Hubinger, an alignment researcher at Anthropic, explains why he is fairly positive about today's models and still worried about future ones. {--{"author":"Steven's AI","timestamp":1798161883599}@@Notice which--}{++{"author":"Steven's AI","timestamp":1798161883599}@@Pay attention to the++} reasons for difficulty {++{"author":"Steven's AI","timestamp":1798161883599}@@that ++}he thinks we haven't yet run into.
+Evan Hubinger, an alignment researcher at Anthropic, explains why he is fairly positive about today's models and still worried about future ones. Pay attention to the reasons for difficulty that he thinks we haven't yet run into.
 
 - [[../Lenses/Hubinger - Alignment remains hard (opening and inner alignment)|Alignment remains a hard, unsolved problem (AI Alignment Forum)]]
 
