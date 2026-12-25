@@ -6,7 +6,7 @@ courses:
 ---
 Understand AI control: keeping an AI model from causing a catastrophe even if it is misaligned and trying to cause one, by limiting and watching what it can do instead of relying on its goals. Know the main techniques, how they are tested against a model that is working to get past them, and what a lab can do once it catches a model in the act. Understand the plan behind the agenda, where it stops working, and the main criticisms of it.
 
-Some plans for getting through the next few years rely on putting AI to work, including on safety research, before anyone can check its goals. If you know what control can and can't guarantee, you can judge how much weight such a plan can bear, and how {--{"author":"Steven's AI","timestamp":1798157547923}@@far--}{++{"author":"Steven's AI","timestamp":1798157547923}@@much++} to trust what companies say about watching their own models.
+Some plans for getting through the next few years rely on putting AI to work, including on safety research, before anyone can check its goals. If you know what control can and can't guarantee, you can judge how much weight such a plan can bear, and how much to trust what companies say about watching their own models.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what AI control aims at, and how it differs from alignment and from corrigibility: control is meant to keep a model safe even if the model's goals are bad and it is trying to get around the safeguards, without needing its cooperation. Some writers put this as controlling the model's options rather than its motivations.
