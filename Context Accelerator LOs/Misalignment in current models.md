@@ -62,11 +62,11 @@ Anthropic's 2025 study put 16 models in fictional company scenarios. The lens sh
 
 - [[../Lenses/Anthropic - Agentic misalignment (highlights, methods, results, caveats)|Agentic misalignment: How LLMs could be insider threats (Anthropic)]]
 
-Next, in March 2026, OpenAI reported what a monitor found when its staff used coding agents. The lens runs to the end of "Limitations"; skim the agent's reasoning in the example. Notice how often things went wrong, and how.
+Next, in March 2026, OpenAI reported what a monitor found when its staff used coding agents. The lens runs to the end of "Limitations"; skim the agent's reasoning in the example. {--{"author":"Steven's AI","timestamp":1798159528871}@@Notice how --}{++{"author":"Steven's AI","timestamp":1798159528871}@@OpenAI reports that its agents were ++}often {--{"author":"Steven's AI","timestamp":1798159528871}@@things went wrong,--}{++{"author":"Steven's AI","timestamp":1798159528871}@@too eager to work around restrictions to finish a task,++} and {--{"author":"Steven's AI","timestamp":1798159528871}@@how.--}{++{"author":"Steven's AI","timestamp":1798159528871}@@that it saw no sign of motives beyond the task.++}
 
 - [[../Lenses/OpenAI - Monitoring internal coding agents (to Limitations)|How we monitor internal coding agents for misalignment (OpenAI)]]
 
-If the shutdown tests are new to you, read Palisade Research's 2025 post. The lens shows its opening, "Testing Shutdown Resistance", "Models still resist being shut down when given clear instructions" and "Do the models have a survival drive?". Notice which changes to the setup mattered.
+If the shutdown tests are new to you, read Palisade Research's 2025 post. The lens shows its opening, "Testing Shutdown Resistance", "Models still resist being shut down when given clear instructions" and "Do the models have a survival drive?". {--{"author":"Steven's AI","timestamp":1798159536245}@@Notice which changes--}{++{"author":"Steven's AI","timestamp":1798159536245}@@The results depended heavily on the prompt, including where the instruction++} to {--{"author":"Steven's AI","timestamp":1798159536245}@@the setup mattered.--}{++{"author":"Steven's AI","timestamp":1798159536245}@@allow shutdown was placed.++}
 
 - Optional: [[../Lenses/Palisade - Shutdown resistance (tests, clear instructions, survival drive)|Shutdown Resistance in Reasoning Models (Palisade Research)]]
 
