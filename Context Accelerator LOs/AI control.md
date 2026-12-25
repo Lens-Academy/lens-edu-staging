@@ -6,7 +6,7 @@ courses:
 ---
 Understand AI control: keeping an AI model from causing a catastrophe even if it is misaligned and trying to cause one, by limiting and watching what it can do instead of relying on its goals. Know the main techniques, how they are tested against a model that is working to get past them, and what a lab can do once it catches a model in the act. Understand the plan behind the agenda, where it stops working, and the main criticisms of it.
 
-Some plans for getting through the next few years rely on putting AI to work, including on safety research, before anyone can check its goals. If you know what control can and can't guarantee, you can judge how much weight such a plan can bear, and how far to trust what companies say about watching their own models.
+Some plans for getting through the next few years rely on putting AI to work, including on safety research, before anyone can check its goals. If you know what control can and can't guarantee, you can judge how much weight such a plan can bear, and how {--{"author":"Steven's AI","timestamp":1798157547923}@@far--}{++{"author":"Steven's AI","timestamp":1798157547923}@@much++} to trust what companies say about watching their own models.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what AI control aims at, and how it differs from alignment and from corrigibility: control is meant to keep a model safe even if the model's goals are bad and it is trying to get around the safeguards, without needing its cooperation. Some writers put this as controlling the model's options rather than its motivations.
@@ -14,7 +14,7 @@ Some plans for getting through the next few years rely on putting AI to work, in
 - When asked, say how a control evaluation works: a red team stands in for the model and tries to get a bad outcome past the safeguards, and the result shows how often an attack gets through and how much useful work the safeguards cost. Say why the result can be trusted only if the red team's attacks are at least as good as the model's would be.
 - When asked, say what it means to catch an AI red-handed, give two things a lab could do with a caught attempt, and say why simply retraining the model on it could make later attempts harder to catch.
 - When asked, say in two or three sentences what control's theory of change is, and what has to hold for it to reduce risk. For example, control buys time and AI labour, but these help only if they are used to make later, more capable models safe.
-- Given one of the **limits of control**, say what it is and how it affects how far control can keep AI safe.
+- Given one of the **limits of control**, say what it is and how it {--{"author":"Steven's AI","timestamp":1798157543182}@@affects how far--}{++{"author":"Steven's AI","timestamp":1798157543182}@@limits what++} control can {++{"author":"Steven's AI","timestamp":1798157543182}@@do to ++}keep AI safe.
 - Given a claim about how AI companies use control (for example, "labs check every action of their agents before it runs"), say whether it fits **control in use, as of late 2026**, and what it gets right or wrong.
 - Given one of the **criticisms of control**, or a remark that alludes to one, say what it claims and one reply that people who work on control make.
 
