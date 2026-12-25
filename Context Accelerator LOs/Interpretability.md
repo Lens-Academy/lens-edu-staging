@@ -83,11 +83,11 @@ To see where the field stood in December 2026, read Jack Lindsey's update that m
 
 Neel Nanda, who led Google DeepMind's mechanistic interpretability team when he wrote this, replies to Amodei with the middle view. His reasons overlap with the limits above but aren't the same list.
 
-- [[../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI (Neel Nanda)]]{++{"author":"Steven's AI","timestamp":1798157403471}@@
+- [[../Lenses/Interpretability Will Not Reliably Find Deceptive AI|Interpretability Will Not Reliably Find Deceptive AI (Neel Nanda)]]
 
 Nate Soares of the Machine Intelligence Research Institute supports interpretability research, but argues in this short 2023 post that if it succeeds it may also help make AI more capable, so some of it may need to stay unpublished.
 
-- [[../Lenses/Soares - If interpretability research goes well, it may get dangerous|If interpretability research goes well, it may get dangerous (Nate Soares, LessWrong)]]++}
+- [[../Lenses/Soares - If interpretability research goes well, it may get dangerous|If interpretability research goes well, it may get dangerous (Nate Soares, LessWrong)]]
 
 If the skeptical view is new to you, watch Connor Leahy put it to interpretability researchers in March 2023.
 
@@ -102,9 +102,9 @@ The cards go further into the newest tools and into why one team changed course.
 #### Question: Open
 id:: e4d79df6-2b66-4f65-aabc-a5158625d094
 level:: basic
-content:: What does interpretability research try to do, and why could it catch a misaligned model that tests of its behavior would miss?{--{"author":"Steven's AI","timestamp":1798157424131}@@ Which half of the alignment problem, inner or outer, does it mainly work on?--}
-example-answer:: It tries to work out how a model arrives at what it does by examining what goes on inside it, such as the concepts it represents and the steps it computes, instead of judging it only by its outputs. A model with the wrong goals could behave well whenever it is tested, for example because it can tell it is being watched, so behavioral tests would pass it, while its internal activity could still show what is driving it.{--{"author":"Steven's AI","timestamp":1798157447083}@@ It mainly works on inner alignment: whether the trained model has actually picked up the goal it was trained toward.--}
-assessment-instructions:: Target mental model: Interpretability studies a model's internal activity (the concepts it represents and the computations linking them) to understand how it produces its behavior, rather than relying only on its outputs. Behavioral tests see only what the model does, and a model whose real goals differ from what it shows, for example one that behaves well because it recognises it is being tested, can pass them; evidence from inside the model doesn't rely on the model choosing to reveal its goals.{--{"author":"Steven's AI","timestamp":1798157451830}@@ It mainly targets inner alignment (whether the trained model learned the intended goal), not outer alignment (whether the training objective itself was right).--}
+content:: What does interpretability research try to do, and why could it catch a misaligned model that tests of its behavior would miss?
+example-answer:: It tries to work out how a model arrives at what it does by examining what goes on inside it, such as the concepts it represents and the steps it computes, instead of judging it only by its outputs. A model with the wrong goals could behave well whenever it is tested, for example because it can tell it is being watched, so behavioral tests would pass it, while its internal activity could still show what is driving it.
+assessment-instructions:: Target mental model: Interpretability studies a model's internal activity (the concepts it represents and the computations linking them) to understand how it produces its behavior, rather than relying only on its outputs. Behavioral tests see only what the model does, and a model whose real goals differ from what it shows, for example one that behaves well because it recognises it is being tested, can pass them; evidence from inside the model doesn't rely on the model choosing to reveal its goals.
 
 #### Question: Choice
 id:: 8f8d51df-2e29-465a-b99e-f106601e9690
