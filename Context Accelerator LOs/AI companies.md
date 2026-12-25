@@ -37,7 +37,7 @@ Many proposals for governing frontier AI are aimed at this handful of companies,
 - selling cloud computing on which customers run AI
 
 **What keeps the leaders ahead:**
-- compute and the money to pay for it: chips and data centers for the largest training {--{"author":"Steven's AI","timestamp":1798163537989}@@runs, paid for by investors, partner firms or the company's own profits--}{++{"author":"Steven's AI","timestamp":1798163537989}@@runs++}
+- compute and the money to pay for it: chips and data centers for the largest training runs
 - researchers and engineers who know how to train frontier models, of whom there are few
 - training data that only some companies hold, such as data from their own platforms
 - distribution: products, platforms and cloud services that already reach many users and businesses
@@ -45,13 +45,13 @@ Many proposals for governing frontier AI are aimed at this handful of companies,
 
 **Why the small number of leaders matters for governance:**
 - few to oversee: rules can be aimed at a handful of developers, for example through size thresholds
-- easier agreement: a handful of companies can make shared commitments or slow down together, though {--{"author":"Steven's AI","timestamp":1798163542917}@@agreements between competitors--}{++{"author":"Steven's AI","timestamp":1798163542917}@@this++} can raise antitrust questions
+- easier agreement: a handful of companies can make shared commitments or slow down together, though this can raise antitrust questions
 - much depends on each company's own choices, such as its safety framework and what it releases
 - the leaders' influence on the rules: lobbying, political spending and the worry that rules end up suiting them
 - the power that could come with controlling the most capable AI
 - developers that rules aimed at the leaders can miss: newcomers, open-weight developers and companies in other countries
 
-%% Not covered here: each leading company in detail (OpenAI, Anthropic, Google DeepMind, Chinese AI developers); investment, revenue and whether the spending pays off (Economics of frontier AI);{--{"author":"Steven's AI","timestamp":1797979904152}@@ what company leaders believe (Key figures in the AI industry);--} companies' safety frameworks and pledges ([[Frontier safety frameworks]]); why companies race ([[AI race dynamics]]) and why they build AI at all ([[Why AI gets built]]); releasing weights openly ([[Open vs. closed weights]]). %%
+%% Not covered here: each leading company in detail (OpenAI, Anthropic, Google DeepMind, Chinese AI developers); investment, revenue and whether the spending pays off (Economics of frontier AI); companies' safety frameworks and pledges ([[Frontier safety frameworks]]); why companies race ([[AI race dynamics]]) and why they build AI at all ([[Why AI gets built]]); releasing weights openly ([[Open vs. closed weights]]). %%
 
 %% Why this node, and why these parts: Nearly every governance node in this module is about a handful of companies, and learners need a picture of who they are before the instruments make sense. The scope note asks for a survey; we kept it to what kind of organization each developer is, so questions test kinds (independent lab, part of a tech firm, new lab) rather than rankings or valuations, which date within months. OpenAI, Anthropic, Google DeepMind and the Chinese developers get only a name because Module 5 has a node for each. The money list is there because how a company earns shapes what it is pushed to ship (a chatbot with ads, an API for businesses, a cloud), and it is short enough to be complete; figures belong to Economics of frontier AI. The advantages are the core of the "why a few lead" question: they explain why newcomers with money still lag, and why compute is a lever (Compute governance). We merged compute with the money to pay for it, since capital mostly buys compute and the two would overlap in answers, and added data and the leaders' own models (AI speeding up AI research), which a well-informed reader would expect. The governance list is the payoff: it sets out both what a small field makes easier (oversight, coordination) and what it makes harder (dependence on companies' choices, influence over the rules, power concentration, gaps for newcomers), without judging whether the concentration is good overall. We left out company histories, leaders' personalities and market shares. %%
 
