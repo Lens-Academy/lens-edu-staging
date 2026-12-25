@@ -21,7 +21,7 @@ A model that can tell a test from real use may not behave in tests as it would i
 - knowing that it is an AI model, and which one, including facts about its developer and how it was made
 - knowing its own abilities and tendencies, such as predicting what it would do, or recognizing text it wrote
 - telling whether it is being trained, tested or used for real, and whether it is being watched
-- knowing how what it does could affect it, such as how its answers in training shape later versions, or how test results decide {--{"author":"Steven's AI","timestamp":1798161603934}@@its release--}{++{"author":"Steven's AI","timestamp":1798161603934}@@whether it is released++}
+- knowing how what it does could affect it, such as how its answers in training shape later versions, or how test results decide whether it is released
 
 **Findings so far (as of December 2026):**
 - models writing in their reasoning that a scenario may be a test, most often in the newest frontier models (2025–26)
