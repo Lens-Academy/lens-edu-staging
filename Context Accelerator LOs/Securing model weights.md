@@ -144,7 +144,7 @@ A passing answer could be: "A well-resourced criminal group. It targets the lab 
 
 #### Question: Choice
 id:: dfc43f71-ed1e-45b5-b0ad-f8e2a11c34ca
-content:: {--{"author":"Steven's AI","timestamp":1798166191999}@@At--}{++{"author":"Steven's AI","timestamp":1798166191999}@@Suppose that at++} an AI lab, about a thousand researchers can read the full weights of its most capable model, because their work uses the model. Which change would do most to reduce the risk that one of them copies the weights out of the lab?
+content:: Suppose that at an AI lab, about a thousand researchers can read the full weights of its most capable model, because their work uses the model. Which change would do most to reduce the risk that one of them copies the weights out of the lab?
 options::
 - [x] Let most of them use the model only through tools that run it without exposing the weights
 - Require every researcher to use multi-factor sign-in when logging in to the lab's systems
