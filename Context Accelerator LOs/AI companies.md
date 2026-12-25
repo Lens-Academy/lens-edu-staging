@@ -71,7 +71,7 @@ How well do you know the companies that build the most capable AI: who they are,
 - [[Power concentration]]
 
 ## Lenses
-Why do so few companies keep up at the frontier? In an April 2026 essay, Anson Ho of Epoch AI asks whether labs with much less compute can catch up. The lens shows his essay to the end of "Approach 1: Innovate faster than the compute-rich labs", then "Putting things together" and "The bottom line". Notice which advantages besides compute he names.
+Why do so few companies keep up at the frontier? In an April 2026 essay, Anson Ho of Epoch AI asks whether labs with much less compute can catch up. The lens shows his essay to the end of "Approach 1: Innovate faster than the compute-rich labs", then "Putting things together" and "The bottom line". {--{"author":"Steven's AI","timestamp":1798163547555}@@Notice which--}{++{"author":"Steven's AI","timestamp":1798163547555}@@Pay attention to the++} advantages {--{"author":"Steven's AI","timestamp":1798163547555}@@besides compute he names.--}{++{"author":"Steven's AI","timestamp":1798163547555}@@he names besides compute.++}
 
 - [[../Lenses/Ho - Keeping up with the GPTs, to Approach 1 and the conclusions|Keeping up with the GPTs (Epoch AI)]]
 
@@ -79,7 +79,7 @@ If you're new to how AI companies earn money, read this October 2026 piece, whic
 
 - Optional: [[../Lenses/Wu and Ho - How Chinese AI companies make money, takeaways, overview and summary|How do Chinese AI companies make money? (Epoch AI)]]
 
-Next, in 2023, Jai Vipra and the economist Anton Korinek look at what a market with only a few leading developers means for regulators. The lens shows their Brookings page, which summarises a longer paper. Notice how they weigh the risks of such a concentrated market against its possible benefits for safety.
+Next, in 2023, Jai Vipra and the economist Anton Korinek look at what a market with only a few leading developers means for regulators. The lens shows their Brookings page, which summarises a longer paper. {--{"author":"Steven's AI","timestamp":1798163552493}@@Notice--}{++{"author":"Steven's AI","timestamp":1798163552493}@@Pay attention to++} how they weigh the risks of such a concentrated market against its possible benefits for safety.
 
 - [[../Lenses/Vipra and Korinek - Market concentration implications of foundation models|Market concentration implications of foundation models: The Invisible Hand of ChatGPT (Brookings)]]
 
