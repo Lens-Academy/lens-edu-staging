@@ -39,7 +39,7 @@ Some plans for getting through the next few years rely on putting AI to work, in
 - a government team that stress-tested two companies' monitors, working with the companies, found ways past them
 
 **Criticisms of control:**
-- that the main danger from early transformative AI is not {--{"author":"Steven's AI","timestamp":1798157518836}@@a model --}scheming{--{"author":"Steven's AI","timestamp":1798157518836}@@ against us --}{++{"author":"Steven's AI","timestamp":1798157518836}@@ ++}but {--{"author":"Steven's AI","timestamp":1798157518836}@@work that looks right and is subtly wrong,--}{++{"author":"Steven's AI","timestamp":1798157518836}@@subtly wrong work,++} such as flawed alignment research, which control isn't aimed at
+- that the main danger from early transformative AI is not scheming but subtly wrong work, such as flawed alignment research, which control isn't aimed at
 - that by making powerful AI safer to use, control speeds up AI development more than it helps make AI safe
 - that catching misbehavior quietly inside a company removes the visible warning shots that could have pushed the world to act
 
@@ -64,7 +64,7 @@ How well could you explain how AI control tries to stop a possibly misaligned AI
 - [[Scheming]]
 
 ## Lenses
-AI control asks how to get useful work out of a model that might be working against you. {++{"author":"Steven's AI","timestamp":1798157489919}@@Older writing, such as Nick Bostrom's *Superintelligence* (2014), uses "the control problem" for something broader: the whole problem of keeping advanced AI safe. ++}Start with Robert Miles's walk-through, from late 2024, of the experiment that started the field. The lens plays it to 29:39 and skips the stretch where he reads out sample problems. Notice how each protocol fares once the red team responds.
+AI control asks how to get useful work out of a model that might be working against you. Older writing, such as Nick Bostrom's *Superintelligence* (2014), uses "the control problem" for something broader: the whole problem of keeping advanced AI safe. Start with Robert Miles's walk-through, from late 2024, of the experiment that started the field. The lens plays it to 29:39 and skips the stretch where he reads out sample problems. Notice how each protocol fares once the red team responds.
 
 - [[../Lenses/Miles - Using Dangerous AI, But Safely (to 29:39, video only)|Using Dangerous AI, But Safely? (Robert Miles)]]
 
