@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Be able to read a safety demo, paper or news report about AI misbehavior and say how much it really shows, without overclaiming or waving it away. That comes down to a handful of questions: how the behavior came about, what kind of model was tested, what else could explain it, how solid the result is and {--{"author":"Steven's AI","timestamp":1798159753440}@@how far--}{++{"author":"Steven's AI","timestamp":1798159753440}@@whether++} it carries over, and how the coverage compares with the study.
+Be able to read a safety demo, paper or news report about AI misbehavior and say how much it really shows, without overclaiming or waving it away. That comes down to a handful of questions: how the behavior came about, what kind of model was tested, what else could explain it, how solid the result is and whether it carries over, and how the coverage compares with the study.
 
 Safety findings make up much of the evidence in arguments over how dangerous AI is, and most people meet them through headlines that either inflate them or dismiss them. Asking these questions lets you say what a new result does or doesn't add to the case for concern, and defend that reading to people on either side.
 
