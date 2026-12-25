@@ -82,7 +82,7 @@ The US followed in June 2025; compare its stated priorities with the UK's.
 
 - [Statement on transforming the US AI Safety Institute (US Department of Commerce)](https://www.commerce.gov/node/7172)
 
-In September 2026 the White House reportedly asked US companies to hold new models back from the UK institute, then reversed course weeks later. If you missed this news, read the lens below: it shows the report's account of the request and the UK's response. Notice who could withhold access.
+In September 2026 the White House reportedly asked US companies to hold new models back from the UK institute, then reversed course weeks later. If you missed this news, read the lens below: it shows the report's account of the request and the UK's response. Notice {--{"author":"Steven's AI","timestamp":1798163806478}@@who could withhold access.--}{++{"author":"Steven's AI","timestamp":1798163806478}@@that it was the companies' own government, not the companies, that held access back.++}
 
 - Optional: [[../Lenses/Stan - White House request to hold models from the UK institute|White House asks OpenAI and Anthropic to hold AI models from UK testers (TNW)]]
 
