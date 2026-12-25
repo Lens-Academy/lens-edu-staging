@@ -86,7 +86,7 @@ In September 2026 the White House reportedly asked US companies to hold new mode
 
 - Optional: [[../Lenses/Stan - White House request to hold models from the UK institute|White House asks OpenAI and Anthropic to hold AI models from UK testers (TNW)]]
 
-In November 2026 the UK institute's directors wrote to the Prime Minister. The letter shows an institute advising its own government; notice what it says about which models the institute can test.
+In November 2026 the UK institute's directors wrote to the Prime Minister. The letter shows an institute advising its own government; {--{"author":"Steven's AI","timestamp":1798163814078}@@notice--}{++{"author":"Steven's AI","timestamp":1798163814078}@@pay attention to++} what it says about which models the institute can test.
 
 - [[../Lenses/AISI - Letter to the Prime Minister (29 November 2026)|Letter to the Prime Minister from the AI Security Institute, 29 November 2026 (UK government)]]
 
