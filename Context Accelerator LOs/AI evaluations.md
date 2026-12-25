@@ -13,13 +13,13 @@ Many of the safety commitments that AI companies make rest on these tests, and s
 - Given one of the **kinds of evaluation**, say in a sentence or two what question it asks about a model, and describe a test of that kind.
 - Given a description of a test, say which of the **kinds of evaluation** it is and, if it tests a capability, which of the **dangerous capabilities tested** it bears on.
 - Given one of the **dangerous capabilities tested**, say in a sentence or two what a test for it checks and what harm it is meant to give warning of.
-- Given one of the groups under **who runs evaluations**, say what access to a model it usually has, and how that access affects how {--{"author":"Steven's AI","timestamp":1798159435813}@@far--}{++{"author":"Steven's AI","timestamp":1798159435813}@@much++} its results can serve as an outside check.
+- Given one of the groups under **who runs evaluations**, say what access to a model it usually has, and how that access affects how much its results can serve as an outside check.
 - Given one of the **limits of testing**, say in a sentence or two what it is and what it means for how much a passed test shows. For example, government and independent evaluators reported in 2026 that some frontier models often reasoned about whether they were in a test. That made low rates of misbehavior hard to read.
 - Given a claim that rests on a test result (for example, "the system card shows the model can't help anyone make a biological weapon", or "the model never tried to deceive its testers"), say which of the **limits of testing** apply to it and what further evidence would make it stronger.
 
 **Kinds of evaluation:**
 - dangerous-capability evaluations: whether a model can do something dangerous when pushed to do its best
-- propensity evaluations: what a model chooses to do {--{"author":"Steven's AI","timestamp":1798159429331}@@in scenarios that give it--}{++{"author":"Steven's AI","timestamp":1798159429331}@@when given++} a reason and a chance to misbehave, such as {--{"author":"Steven's AI","timestamp":1798159429331}@@deceiving, --}{++{"author":"Steven's AI","timestamp":1798159429331}@@deceiving or ++}sabotaging work{--{"author":"Steven's AI","timestamp":1798159429331}@@ or resisting oversight--}
+- propensity evaluations: what a model chooses to do when given a reason and a chance to misbehave, such as deceiving or sabotaging work
 - alignment audits: open-ended investigations, by people or by AI agents built for auditing, that look for hidden goals or unwanted traits, sometimes with interpretability tools
 - red-teaming of safeguards: people or automated attackers trying to get a model past its refusals and other safeguards against misuse
 
