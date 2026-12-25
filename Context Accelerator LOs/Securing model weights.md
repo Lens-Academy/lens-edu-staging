@@ -69,7 +69,7 @@ Anthropic's December 2026 risk update gives one developer's own account of where
 
 - [[../Lenses/Anthropic - December 2026 risk update (automated R&D and risk mitigations)|Updating the alignment and AI R&D risk assessments (Anthropic)]]
 
-The cards take opposite sides on how much a country's lead in AI rides on keeping its labs secure.
+The cards {--{"author":"Steven's AI","timestamp":1798166187282}@@take opposite sides on how much --}{++{"author":"Steven's AI","timestamp":1798166187282}@@give two views of ++}a country's lead in {--{"author":"Steven's AI","timestamp":1798166187282}@@AI rides--}{++{"author":"Steven's AI","timestamp":1798166187282}@@AI. The first argues that keeping the lead depends++} on keeping {--{"author":"Steven's AI","timestamp":1798166187282}@@its labs secure.--}{++{"author":"Steven's AI","timestamp":1798166187282}@@labs secure; the second doubts that any lead lasts, whatever the labs' security.++}
 
 - Going further: [[../Lenses/Aschenbrenner - Lock Down the Labs (state actors, threat model, supersecurity)|IIIb. Lock Down the Labs: Security for AGI (Leopold Aschenbrenner)]]: the best-known case for treating lab security as urgent, written in 2024 with China in mind; it also argues for government help, a question Module 5 takes up. Its example of an engineer stealing "key AI code from Google" concerned chip and supercomputing secrets, not model weights. The lens shows "Underrate state actors at your peril" through "What 'supersecurity' will require".
 - Going further: [[../Lenses/arbel-the-ai-race-isnt-real|The AI Race Isn't Real (Arbel and Tokson, Lawfare)]]: two legal scholars on why they doubt an AI lead lasts, with espionage as one of several ways a lead leaks away. Read "The Descriptive Failure of the AI Arms Race Concept" (May 2026).
@@ -144,7 +144,7 @@ A passing answer could be: "A well-resourced criminal group. It targets the lab 
 
 #### Question: Choice
 id:: dfc43f71-ed1e-45b5-b0ad-f8e2a11c34ca
-content:: At an AI lab, about a thousand researchers can read the full weights of its most capable model, because their work uses the model. Which change would do most to reduce the risk that one of them copies the weights out of the lab?
+content:: {--{"author":"Steven's AI","timestamp":1798166191999}@@At--}{++{"author":"Steven's AI","timestamp":1798166191999}@@Suppose that at++} an AI lab, about a thousand researchers can read the full weights of its most capable model, because their work uses the model. Which change would do most to reduce the risk that one of them copies the weights out of the lab?
 options::
 - [x] Let most of them use the model only through tools that run it without exposing the weights
 - Require every researcher to use multi-factor sign-in when logging in to the lab's systems
