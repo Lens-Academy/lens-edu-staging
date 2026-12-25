@@ -54,11 +54,11 @@ Releasing a capable model's weights is one of the few AI decisions that a develo
 
 - [[../Lenses/Atlas - Open-weight models (offense-defense and tamper-resistant safeguards boxes)|Misuse Prevention Strategies (AI Safety Atlas)]]
 
-Next, the case for caution, from a 2023 report by Elizabeth Seger and colleagues, written before today's open models. The lens shows the Executive Summary and most of the Introduction. Notice which models they think should stay closed, and what could change that.
+Next, the case for caution, from a 2023 report by Elizabeth Seger and colleagues, written before today's open models. The lens shows the Executive Summary and most of the Introduction. {--{"author":"Steven's AI","timestamp":1798163581675}@@Notice--}{++{"author":"Steven's AI","timestamp":1798163581675}@@Pay attention to++} which models they think should stay closed, and {++{"author":"Steven's AI","timestamp":1798163581675}@@to ++}what could change that.
 
 - [[../Lenses/Seger - Open-sourcing highly capable foundation models, executive summary and introduction|Open-Sourcing Highly Capable Foundation Models (Seger et al.)]]
 
-For the other side, Arvind Narayanan and Sayash Kapoor argue against limiting who can have capable AI. The lens shows only the section "Nonproliferation is infeasible to enforce and leads to single points of failure". Notice which costs of restriction they count besides misuse.
+For the other side, Arvind Narayanan and Sayash Kapoor argue against limiting who can have capable AI. The lens shows only the section "Nonproliferation is infeasible to enforce and leads to single points of failure". {--{"author":"Steven's AI","timestamp":1798163577197}@@Notice which costs of restriction they count besides misuse.--}{++{"author":"Steven's AI","timestamp":1798163577197}@@They argue that limiting who can have capable models would be very hard to enforce, and would leave the world depending on a few points of failure.++}
 
 - [[../Lenses/Narayanan and Kapoor - Nonproliferation is infeasible to enforce|AI as Normal Technology (Narayanan and Kapoor)]]
 
