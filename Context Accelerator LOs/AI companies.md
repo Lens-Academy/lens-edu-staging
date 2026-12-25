@@ -79,7 +79,7 @@ If you're new to how AI companies earn money, read this October 2026 piece, whic
 
 - Optional: [[../Lenses/Wu and Ho - How Chinese AI companies make money, takeaways, overview and summary|How do Chinese AI companies make money? (Epoch AI)]]
 
-Next, in 2023, Jai Vipra and the economist Anton Korinek look at what a market with only a few leading developers means for regulators. The lens shows their Brookings page, which summarises a longer paper. {--{"author":"Steven's AI","timestamp":1798163552493}@@Notice--}{++{"author":"Steven's AI","timestamp":1798163552493}@@Pay attention to++} how they weigh the risks of such a concentrated market against its possible benefits for safety.
+Next, in 2023, Jai Vipra and the economist Anton Korinek look at what a market with only a few leading developers means for regulators. The lens shows their Brookings page, which summarises a longer paper. Pay attention to how they weigh the risks of such a concentrated market against its possible benefits for safety.
 
 - [[../Lenses/Vipra and Korinek - Market concentration implications of foundation models|Market concentration implications of foundation models: The Invisible Hand of ChatGPT (Brookings)]]
 
