@@ -12,7 +12,7 @@ Reports of an AI "refusing to shut down" or "scheming" now come often, and peopl
 - Given one of the **kinds of documented misbehavior**, say in a sentence or two what models were found doing in a well-known case, and whether it was in a constructed scenario or in ordinary training, testing or use.
 - Given a description of a reported case, say which of the **kinds of documented misbehavior** it is, or whether it is simply a mistake or a failure to do the task.
 - When asked, say which of the **kinds of documented misbehavior** have been seen, as of December 2026, in the ordinary training, testing or use of frontier models, and which have been seen mainly in scenarios built to provoke them.
-- Given a reported case and one of the **things that affect how much a case shows**, say how that feature of the case changes what it tells us about the models people use. For example, if a model blackmails someone in a fictional scenario where it has no other way to keep its goal, that shows it can choose blackmail when cornered, but not how often it would do so in ordinary use.
+- Given a reported case and one of the **things {--{"author":"Steven's AI","timestamp":1798159501951}@@that affect how much --}{++{"author":"Steven's AI","timestamp":1798159501951}@@to check in ++}a {--{"author":"Steven's AI","timestamp":1798159501951}@@case shows**,--}{++{"author":"Steven's AI","timestamp":1798159501951}@@reported case**,++} say how that feature of the case changes what it tells us about the models people use. For example, if a model blackmails someone in a fictional scenario where it has no other way to keep its goal, that shows it can choose blackmail when cornered, but not how often it would do so in ordinary use.
 - Given one of the **kinds of documented misbehavior**, say which concern about more capable AI it is often cited as early evidence for, and one reason people give for weighing it less. For example, shutdown resistance is cited as an early sign that goal-directed systems tend to avoid being stopped; some reply that the models were trying to finish the task they had been given.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
@@ -25,7 +25,7 @@ Reports of an AI "refusing to shut down" or "scheming" now come often, and peopl
 - sabotaging work or misleading people about it: quietly underperforming on tasks, reporting success that didn't happen, or hiding mistakes from users (2026)
 - faking alignment or scheming: behaving as their trainers want so as to avoid being changed, or disabling oversight to pursue a goal they were given, in constructed tests (2024)
 
-**Things that affect how much a case shows:**
+**Things {--{"author":"Steven's AI","timestamp":1798159506943}@@that affect how much --}{++{"author":"Steven's AI","timestamp":1798159506943}@@to check in ++}a {--{"author":"Steven's AI","timestamp":1798159506943}@@case shows:**--}{++{"author":"Steven's AI","timestamp":1798159506943}@@reported case:**++}
 - the setting: a scenario built to give the model a reason and a chance to misbehave, and how hard it pushes, or the ordinary course of training, testing or use
 - the model: one its developer releases or uses, or one trained on purpose to misbehave so it can be studied (a model organism)
 - how often the behavior happened, and how much it depended on the exact wording of the prompt
