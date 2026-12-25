@@ -69,7 +69,7 @@ Next, go back to the paper by Sastry, Heim and colleagues, part of which is in t
 
 - [[../Lenses/Sastry et al - Risks of compute governance and guardrails|Computing Power and the Governance of Artificial Intelligence (Sastry et al.)]]
 
-Neither reading covers the US state laws passed since. If you want to know which laws use compute thresholds as of 2026, read this short piece from ITIF, a pro-innovation think tank, and notice what it would put in place of a fixed threshold.
+Neither reading covers the US state laws passed since. If you want to know which laws use compute thresholds as of 2026, read this short piece from ITIF, a pro-innovation think tank, and {--{"author":"Steven's AI","timestamp":1798165847017}@@notice--}{++{"author":"Steven's AI","timestamp":1798165847017}@@pay attention to++} what it would put in place of a fixed threshold.
 
 - Optional: [AI's Frontier Is Moving. Its Legal Definition Should Too (ITIF)](https://itif.org/publications/2026/08/28/ais-frontier-is-moving-its-legal-definition-should-too/)
 
