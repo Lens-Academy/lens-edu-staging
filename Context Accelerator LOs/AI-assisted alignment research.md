@@ -68,7 +68,7 @@ OpenAI and Anthropic hope that AI can do much of the work of aligning the AI tha
 
 - [[../Lenses/Leike - Five reasons for optimism, a more modest goal, and evaluation is easier than generation|Why I'm optimistic about our alignment approach (Jan Leike)]]
 
-Joe Carlsmith's essay maps the ways the plan could fail and what might be done about each. The lens shows "1. Introduction" and most of "1.1 Executive summary". Notice which kinds of alignment research he thinks are easier to check, and what changes if the AI is scheming.
+Joe Carlsmith's essay maps the ways the plan could fail and what might be done about each. The lens shows "1. Introduction" and most of "1.1 Executive summary". {--{"author":"Steven's AI","timestamp":1798162007598}@@Notice--}{++{"author":"Steven's AI","timestamp":1798162007598}@@Pay attention to++} which kinds of alignment research he thinks are easier to check, and {++{"author":"Steven's AI","timestamp":1798162007598}@@to ++}what changes if the AI is scheming.
 
 - [[../Lenses/Carlsmith - Can we safely automate alignment research (introduction and executive summary)|Can we safely automate alignment research? (Joe Carlsmith, LessWrong)]]
 
