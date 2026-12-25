@@ -26,9 +26,9 @@ Some plans for getting through the next few years rely on putting AI to work, in
 - limited permissions: giving the model only the access and abilities its task needs, for example by running it in a sandbox
 
 **Limits of control:**
-- {--{"author":"Steven's AI","timestamp":1798157499585}@@the trusted --}monitors and human reviewers fall{--{"author":"Steven's AI","timestamp":1798157499585}@@ further--} behind as models {--{"author":"Steven's AI","timestamp":1798157499585}@@get more capable,--}{++{"author":"Steven's AI","timestamp":1798157499585}@@improve,++} so control is expected to work only up to some level of capability
-- a control evaluation {--{"author":"Steven's AI","timestamp":1798157499585}@@measures safety--}{++{"author":"Steven's AI","timestamp":1798157499585}@@covers++} only{--{"author":"Steven's AI","timestamp":1798157499585}@@ against--} the attacks the red team thinks of, and a model {--{"author":"Steven's AI","timestamp":1798157499585}@@could--}{++{"author":"Steven's AI","timestamp":1798157499585}@@may++} hide {--{"author":"Steven's AI","timestamp":1798157499585}@@what it can do while it is being tested--}{++{"author":"Steven's AI","timestamp":1798157499585}@@its abilities in tests++}
-- harm spread over many {--{"author":"Steven's AI","timestamp":1798157499585}@@actions that each look harmless,--}{++{"author":"Steven's AI","timestamp":1798157499585}@@harmless-looking actions,++} such as quietly weakening safety research, is harder to catch than one dangerous action
+- monitors and human reviewers fall behind as models improve, so control is expected to work only up to some level of capability
+- a control evaluation covers only the attacks the red team thinks of, and a model may hide its abilities in tests
+- harm spread over many harmless-looking actions, such as quietly weakening safety research, is harder to catch than one dangerous action
 - it costs useful work and money, so companies have to choose to adopt it and keep it up under competitive pressure
 
 **Control in use, as of late 2026:**
