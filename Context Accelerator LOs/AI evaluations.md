@@ -19,7 +19,7 @@ Many of the safety commitments that AI companies make rest on these tests, and s
 
 **Kinds of evaluation:**
 - dangerous-capability evaluations: whether a model can do something dangerous when pushed to do its best
-- propensity evaluations: what a model chooses to do in scenarios that give it a reason and a chance to misbehave, such as deceiving, sabotaging work or resisting oversight
+- propensity evaluations: what a model chooses to do {--{"author":"Steven's AI","timestamp":1798159429331}@@in scenarios that give it--}{++{"author":"Steven's AI","timestamp":1798159429331}@@when given++} a reason and a chance to misbehave, such as {--{"author":"Steven's AI","timestamp":1798159429331}@@deceiving, --}{++{"author":"Steven's AI","timestamp":1798159429331}@@deceiving or ++}sabotaging work{--{"author":"Steven's AI","timestamp":1798159429331}@@ or resisting oversight--}
 - alignment audits: open-ended investigations, by people or by AI agents built for auditing, that look for hidden goals or unwanted traits, sometimes with interpretability tools
 - red-teaming of safeguards: people or automated attackers trying to get a model past its refusals and other safeguards against misuse
 
@@ -37,7 +37,7 @@ Many of the safety commitments that AI companies make rest on these tests, and s
 **Limits of testing:**
 - incomplete elicitation: {--{"author":"Steven's AI","timestamp":1798159420066}@@a test that finds--}{++{"author":"Steven's AI","timestamp":1798159420066}@@finding++} no dangerous capability doesn't show it is absent, since better prompts, tools or {--{"author":"Steven's AI","timestamp":1798159420066}@@fine-tuning, by the developer or by users after release,--}{++{"author":"Steven's AI","timestamp":1798159420066}@@fine-tuning++} may bring it out
 - models noticing they are being tested: a model may behave better when it suspects a test, or do worse on purpose on a capability test (sandbagging)
-- distance from real use: tests check only the scenarios someone thought to build, and a score doesn't say directly how much harm a model could cause in the world
+- distance from real use: tests {--{"author":"Steven's AI","timestamp":1798159424838}@@check--}{++{"author":"Steven's AI","timestamp":1798159424838}@@cover++} only the scenarios someone{--{"author":"Steven's AI","timestamp":1798159424838}@@ thought to build,--}{++{"author":"Steven's AI","timestamp":1798159424838}@@ built,++} and a score doesn't {--{"author":"Steven's AI","timestamp":1798159424838}@@say --}directly {--{"author":"Steven's AI","timestamp":1798159424838}@@how much--}{++{"author":"Steven's AI","timestamp":1798159424838}@@measure++} harm{--{"author":"Steven's AI","timestamp":1798159424838}@@ a model could cause--} in the world
 - limited access and independence: outside testers often get little time and partial access, and the developer may review what they publish
 
 %% Not covered here: how capability benchmarks are built and read ([[Benchmarks]]); how results trigger safeguards under companies' frameworks ([[Frontier safety frameworks]]); government testers in detail ([[AI safety institutes]]); models' awareness of being trained, tested or deployed in general ([[Situational awareness]]); what tests have found so far ([[Misalignment in current models]]); how to read a particular finding ([[Interpreting safety findings]]). %%
