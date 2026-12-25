@@ -104,7 +104,7 @@ A passing answer could be: "Anyone reading its output is a way out: a system far
 
 #### Question: Choice
 id:: 2f7f6bd7-f0a7-4607-8d5e-e44511db3f5a
-content:: An {--{"author":"Steven's AI","timestamp":1798162049600}@@AI --}{++{"author":"Steven's AI","timestamp":1798162049600}@@AI's goal ++}is {--{"author":"Steven's AI","timestamp":1798162049600}@@built to satisfice:--}{++{"author":"Steven's AI","timestamp":1798162049600}@@capped:++} any outcome that reaches its target counts as full success, and going beyond the target earns it nothing more.{++{"author":"Steven's AI","timestamp":1798162049600}@@ (This is one simple way that people have tried to build an AI that satisfices.)++} Several strategies would each reach the target for certain, from modest ones to drastic ones that change much more of the world. Which strategies does its goal favour?
+content:: An {--{"author":"Steven's AI","timestamp":1798162049600}@@AI --}{++{"author":"Steven's AI","timestamp":1798162049600}@@AI's goal ++}is {--{"author":"Steven's AI","timestamp":1798162049600}@@built to satisfice:--}{++{"author":"Steven's AI","timestamp":1798162049600}@@capped:++} any outcome that reaches its target counts as full success, and going beyond the target earns it nothing more. Several strategies would each reach the target for certain, from modest ones to drastic ones that change much more of the world. Which strategies does its goal favour?
 options::
 - [x] No strategy over another, since a drastic one meets its goal as well as a modest one
 - The modest ones, since effort spent beyond what the target needs earns it nothing
