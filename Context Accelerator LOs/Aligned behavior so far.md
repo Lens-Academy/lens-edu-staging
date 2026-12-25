@@ -22,12 +22,12 @@ Well-behaved chatbots are often the first thing people point to when they doubt 
 
 **Arguments that good behavior is evidence:**
 - that models learn human concepts and values from pretraining on human writing, so training only has to point them at values they already represent
-- that training a model's character and the reasons behind its rules carries over well beyond the cases trained, so its good behavior comes from a consistent character rather than a patchwork of rules
+- that training a model's character and the reasons behind its rules carries over well beyond the cases {--{"author":"Steven's AI","timestamp":1798161857719}@@trained, so its good behavior comes from a consistent character rather than a patchwork of rules--}{++{"author":"Steven's AI","timestamp":1798161857719}@@trained++}
 - that problems found in testing have gone away when developers worked on them, which suggests that improving today's methods step by step works
 
 **Replies that it shows less:**
 - that current models gain little from misbehaving: a model too weak to get away with defying its overseers does best by behaving well, whatever its goals
-- that good behavior doesn't show which goals produce it: training rewards what looks right, which a model can learn by aiming at something else, such as approval, that happens to match in the situations it was trained on
+- that good behavior doesn't show which goals produce it: {--{"author":"Steven's AI","timestamp":1798161862501}@@training rewards what looks right, which --}a model{--{"author":"Steven's AI","timestamp":1798161862501}@@ can learn by --}{++{"author":"Steven's AI","timestamp":1798161862501}@@ ++}aiming at something else, such as approval, {--{"author":"Steven's AI","timestamp":1798161862501}@@that happens to match--}{++{"author":"Steven's AI","timestamp":1798161862501}@@could behave the same++} in the situations it was trained on
 - that models may notice they are being tested, and behave better in tests than they would otherwise
 - that future systems will be trained differently, with much more reinforcement learning on long tasks, so what holds for today's models may not carry over
 - that behaving well in most cases says little about the rare cases where a failure could be catastrophic
