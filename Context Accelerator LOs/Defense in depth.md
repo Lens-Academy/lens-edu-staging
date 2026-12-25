@@ -24,7 +24,8 @@ Most safety plans from AI companies and governments rest on many partial safegua
 - security around the model's weights and computers, so that the model can't copy itself out
 
 **Layers against misuse:**
-- refusal training
+- {++{"author":"Steven's AI","timestamp":1798166125600}@@keeping dangerous knowledge out of the model, by filtering its training data or removing the knowledge afterwards (unlearning)
+- ++}refusal {--{"author":"Steven's AI","timestamp":1798166125600}@@training--}{++{"author":"Steven's AI","timestamp":1798166125600}@@training, and circuit breakers that interrupt the model's processing when it starts to produce harmful content++}
 - classifiers that screen requests and responses as they happen
 - detecting and responding to misuse afterwards, such as reviewing usage, rewarding people who report jailbreaks, and banning accounts
 - access controls, such as identity checks, or giving the most dangerous capabilities only to vetted users
