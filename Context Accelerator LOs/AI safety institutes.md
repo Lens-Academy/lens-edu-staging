@@ -39,12 +39,12 @@ These institutes are among the few outside checks on what frontier companies rel
 
 **Changes since 2025:**
 - February 2025: the UK renames its AI Safety Institute the AI Security Institute, focused on risks such as weapons, cyberattacks and crime
-- June 2025: the US renames its AI Safety Institute the Center for AI Standards and {--{"author":"Steven's AI","timestamp":1798163784714}@@Innovation,--}{++{"author":"Steven's AI","timestamp":1798163784714}@@Innovation (CAISI),++} focused on national security, standards and assessing rival countries' AI
+- June 2025: the US renames its AI Safety Institute the Center for AI Standards and Innovation (CAISI), focused on national security, standards and assessing rival countries' AI
 - December 2025: the international network of AI safety institutes renames itself the International Network for Advanced AI Measurement, Evaluation and Science, with the UK as coordinator
 - May 2026: the US institute signs agreements to test models from more companies before release
-- by autumn 2026: the US body's website calls it {--{"author":"Steven's AI","timestamp":1798163789328}@@the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)--}{++{"author":"Steven's AI","timestamp":1798163789328}@@CAISSI++}
-- September–October 2026: the White House reportedly asks US companies to hold new models back from the UK{--{"author":"Steven's AI","timestamp":1798163789328}@@ institute until the US has tested them,--}{++{"author":"Steven's AI","timestamp":1798163789328}@@ institute,++} then reverses{--{"author":"Steven's AI","timestamp":1798163789328}@@ after two to three weeks--}
-- November–December 2026: the UK has its institute draft voluntary standards for frontier {--{"author":"Steven's AI","timestamp":1798163789328}@@developers (first drafts published in December) --}{++{"author":"Steven's AI","timestamp":1798163789328}@@developers, ++}and offers its testing expertise to other {--{"author":"Steven's AI","timestamp":1798163789328}@@countries, without deciding whether to give the institute legal powers--}{++{"author":"Steven's AI","timestamp":1798163789328}@@countries++}
+- by autumn 2026: the US body's website calls it CAISSI
+- September–October 2026: the White House reportedly asks US companies to hold new models back from the UK institute, then reverses
+- November–December 2026: the UK has its institute draft voluntary standards for frontier developers, and offers its testing expertise to other countries
 
 **Limits:**
 - small technical staffs compared with the companies whose models they test
