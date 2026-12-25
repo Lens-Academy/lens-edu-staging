@@ -39,8 +39,8 @@ Some companies' safety plans count on AI to speed up alignment research as much 
 - that checking a result is often easier than producing it, so people can judge research they couldn't have done themselves
 - that AI control can get useful research out of a model that may be misaligned, and catch attempts to sabotage it
 - that scalable oversight methods can help people check AI work beyond their own ability
-- that the plan can start with empirical research, whose results experiments can check, and use it to build better ways of checking harder work
-- that companies can give safety research first use of new models, or a fixed share of AI labour, so that it isn't left behind
+- that the plan can start with empirical {--{"author":"Steven's AI","timestamp":1798161996180}@@research, whose results--}{++{"author":"Steven's AI","timestamp":1798161996180}@@research that++} experiments can check, and use it to build {--{"author":"Steven's AI","timestamp":1798161996180}@@better --}ways of checking harder work
+- that companies can give safety research first use of new models, or a fixed share of AI {--{"author":"Steven's AI","timestamp":1798161996180}@@labour, so that it isn't left behind--}{++{"author":"Steven's AI","timestamp":1798161996180}@@labour++}
 
 %% Not covered here: AI speeding up capabilities research, and how far that has gone ([[Automated AI research]]); the oversight methods themselves and why they may not scale ([[Scalable oversight]]); control techniques and their limits ([[AI control]]); whether safety methods hold for much more capable systems in general ([[Will safety methods scale?]]). %%
 
@@ -158,7 +158,7 @@ id:: c2f9c50c-ba28-4b19-896b-c2343bac8404
 content:: One version of the plan to have AI do alignment research uses AI that may be misaligned, but keeps it under AI control measures such as monitoring and human review of suspicious work. Of these worries about the plan, which is this version mainly meant to answer?
 options::
 - [x] The AI could run weaker experiments or hold back its best ideas, to undermine the research
-- The AI could produce research that is subtly wrong, through honest mistakes
+- The {--{"author":"Steven's AI","timestamp":1798162001091}@@AI--}{++{"author":"Steven's AI","timestamp":1798162001091}@@AI's reasoning++} could {--{"author":"Steven's AI","timestamp":1798162001091}@@produce research that is subtly wrong, through honest mistakes--}{++{"author":"Steven's AI","timestamp":1798162001091}@@be too hard for people to follow++}
 - The AI could favour the findings its researchers hope for, because training rewarded pleasing answers
 - The AI's work could speed up capabilities research as much as safety research
 shuffle:: true
