@@ -24,14 +24,14 @@ AI companies now point to safety cases, or documents like them, when deciding wh
 
 **Who writes and checks a safety case:**
 - the developer's own safety team, which writes the case
-- reviewers inside the company but outside that team, such as a red team that writes objections or a safety officer who can block a release
+- reviewers inside the company but outside that team, such as a red team {--{"author":"Steven's AI","timestamp":1798163711915}@@that writes objections --}or a safety officer who can block a release
 - outside reviewers given access, such as independent evaluators or auditors
 - a regulator that must accept the case before the system can be used, as for offshore oil platforms in the UK
 
 **Limits of safety cases:**
 - written to win approval: its authors want the answer to be "safe", so it can turn into paperwork that misses the real dangers
 - no agreed bar: there is no shared view of how much risk is acceptable, or of how strong the evidence has to be
-- going out of date: it holds only for the model and setting it describes, so it has to be redone when the model is updated, given new tools or used in new ways
+- going out of date: it {--{"author":"Steven's AI","timestamp":1798163717036}@@holds--}{++{"author":"Steven's AI","timestamp":1798163717036}@@covers++} only{--{"author":"Steven's AI","timestamp":1798163717036}@@ for--} the model and setting it describes, so it {--{"author":"Steven's AI","timestamp":1798163717036}@@has to--}{++{"author":"Steven's AI","timestamp":1798163717036}@@must++} be redone when {--{"author":"Steven's AI","timestamp":1798163717036}@@the model is updated, given new tools or used in new ways--}{++{"author":"Steven's AI","timestamp":1798163717036}@@either changes++}
 - no one to say no: unless a reviewer or regulator can reject it, a company can go ahead even when it can't make a strong case
 
 **Safety cases in practice, as of December 2026:**
