@@ -63,11 +63,11 @@ How well do you know US chip export controls on China and the debate over whethe
 - [[China and slowing down]]
 
 ## Lenses
-The controls have been tightened, worked around and partly loosened since 2022, and the same evidence is read both ways. Start with a July 2025 piece by Chris Miller, author of *Chip War*. Read all of it, and notice which effects of the controls he finds and which he doesn't.
+The controls have been tightened, worked around and partly loosened since 2022, and the same evidence is read both ways. Start with a July 2025 piece by Chris Miller, author of *Chip War*. Read all of it, and {--{"author":"Steven's AI","timestamp":1798165940852}@@notice--}{++{"author":"Steven's AI","timestamp":1798165940852}@@pay attention to++} which effects of the controls he finds and which he doesn't.
 
 - [[../Lenses/Miller - How US export controls have and havent curbed Chinese AI|How US Export Controls Have (and Haven't) Curbed Chinese AI (AI Frontiers)]]
 
-Dario Amodei, Anthropic's CEO, wrote the next piece just after DeepSeek's models surprised many in January 2025. The lens shows "DeepSeek's Models" and "Export Controls", where he makes his case for the controls. Notice what he thinks a strong Chinese model does and doesn't show.
+Dario Amodei, Anthropic's CEO, wrote the next piece just after DeepSeek's models surprised many in January 2025. The lens shows "DeepSeek's Models" and "Export Controls", where he makes his case for the controls. {--{"author":"Steven's AI","timestamp":1798165945890}@@Notice--}{++{"author":"Steven's AI","timestamp":1798165945890}@@Pay attention to++} what he thinks a strong Chinese model does and doesn't show.
 
 - [[../Lenses/Amodei - On DeepSeek and export controls, models and controls sections|On DeepSeek and Export Controls (Dario Amodei)]]
 
