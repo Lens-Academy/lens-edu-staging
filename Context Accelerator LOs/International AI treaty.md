@@ -162,12 +162,13 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Unlike uranium, a trained model is just a file that can be copied. But training one at the frontier needs huge numbers of chips from a few makers, and those can be counted and tracked."
 
 #### Question: Choice
-id:: 6d02f647-329f-43f2-96a8-5dfb66717aac
-content:: Which of these weapons treaties has no inspection system for checking that its members comply?
+id:: {--{"author":"Steven's AI","timestamp":1798166068838}@@6d02f647-329f-43f2-96a8-5dfb66717aac--}{++{"author":"Steven's AI","timestamp":1798166068838}@@9e1faee2-517f-45ce-9aa1-83f0f94c11a5++}
+content:: {--{"author":"Steven's AI","timestamp":1798166068838}@@Which of these --}{++{"author":"Steven's AI","timestamp":1798166068838}@@The Biological Weapons Convention bans biological ++}weapons {--{"author":"Steven's AI","timestamp":1798166068838}@@treaties--}{++{"author":"Steven's AI","timestamp":1798166068838}@@but++} has no inspection {--{"author":"Steven's AI","timestamp":1798166068838}@@system --}{++{"author":"Steven's AI","timestamp":1798166068838}@@system, and the Soviet Union ran a large secret bioweapons program while it was a member. What lesson do proposals ++}for {--{"author":"Steven's AI","timestamp":1798166068838}@@checking that its members comply?--}{++{"author":"Steven's AI","timestamp":1798166068838}@@an AI agreement usually draw from this?++}
 options::
-- [x] Biological Weapons Convention
-- Chemical Weapons Convention
-- Nuclear Non-Proliferation Treaty
+- [x] {--{"author":"Steven's AI","timestamp":1798166068838}@@Biological Weapons Convention--}{++{"author":"Steven's AI","timestamp":1798166068838}@@A ban that can't be checked may not stop a country set on cheating++}
+- {--{"author":"Steven's AI","timestamp":1798166068838}@@Chemical Weapons Convention--}{++{"author":"Steven's AI","timestamp":1798166068838}@@A ban works only if every country with the technology joins it++}
+- {--{"author":"Steven's AI","timestamp":1798166068838}@@Nuclear Non-Proliferation Treaty--}{++{"author":"Steven's AI","timestamp":1798166068838}@@A ban is pointless for any technology with civilian uses
+- A ban holds once enough countries have signed it++}
 shuffle:: true
 
 #### Question: Open
