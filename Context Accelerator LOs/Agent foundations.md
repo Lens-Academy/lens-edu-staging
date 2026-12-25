@@ -51,7 +51,7 @@ How well could you explain what agent foundations research studies, and why rese
 - [[Inner and outer alignment]]
 
 ## Lenses
-Agent foundations research tries to work out the mathematics of agency. Start with John Wentworth, one of its researchers, who explains why some think alignment needs it. Look for which concepts he wants exact definitions of, and why.
+Agent foundations research tries to work out the mathematics of agency. Start with John Wentworth, one of its researchers, who explains why some think alignment needs it. {--{"author":"Steven's AI","timestamp":1798162089473}@@Look for--}{++{"author":"Steven's AI","timestamp":1798162089473}@@Pay attention to++} which concepts he wants exact definitions of, and why.
 
 - [[../Lenses/johnswentworth-why-agent-foundations-an-overly-abstract-explanation|Why Agent Foundations? An Overly Abstract Explanation (LessWrong)]]
 
