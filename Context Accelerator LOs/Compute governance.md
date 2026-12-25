@@ -23,9 +23,9 @@ Many proposals for governing the most capable AI models, including ways of check
 - a concentrated supply chain: only a handful of firms design and make advanced AI chips and the machines that make them
 
 **Uses of compute governance:**
-- visibility, knowing who is building what: for example, reporting {--{"author":"Steven's AI","timestamp":1798165837345}@@requirements for --}training runs above a compute threshold, and {--{"author":"Steven's AI","timestamp":1798165837345}@@know-your-customer checks by cloud providers--}{++{"author":"Steven's AI","timestamp":1798165837345}@@cloud providers checking who their customers are++}
-- allocation, shaping who gets compute: for example, public compute for academic and safety {--{"author":"Steven's AI","timestamp":1798165837345}@@researchers, or priority for protective uses--}{++{"author":"Steven's AI","timestamp":1798165837345}@@researchers++}
-- enforcement, stopping{--{"author":"Steven's AI","timestamp":1798165837345}@@ development or use that--}{++{"author":"Steven's AI","timestamp":1798165837345}@@ what++} is not allowed: for example, {--{"author":"Steven's AI","timestamp":1798165837345}@@restrictions on selling chips,--}{++{"author":"Steven's AI","timestamp":1798165837345}@@restricting chip sales,++} cloud providers cutting off a customer, {++{"author":"Steven's AI","timestamp":1798165837345}@@or ++}tracking where chips {--{"author":"Steven's AI","timestamp":1798165837345}@@are, or mechanisms built into chips that limit what they can be used for--}{++{"author":"Steven's AI","timestamp":1798165837345}@@are++}
+- visibility, knowing who is building what: for example, reporting training runs above a compute threshold, and cloud providers checking who their customers are
+- allocation, shaping who gets compute: for example, public compute for academic and safety researchers
+- enforcement, stopping what is not allowed: for example, restricting chip sales, cloud providers cutting off a customer, or tracking where chips are
 
 **Weaknesses of the lever:**
 - better algorithms: the compute needed for a given capability keeps falling, so models trained below a fixed threshold grow more capable
