@@ -147,7 +147,7 @@ A passing answer could be: "If the model guesses the test is about something els
 
 #### Question: Open
 id:: 936d31cd-8358-4c21-9287-eb4375bf1f79
-content:: A colleague says: "A model writing that a scenario might be a test isn't, in itself, a sign that it has goals it's hiding. A model with good goals could notice tests too." {--{"author":"Steven's AI","timestamp":1798159872649}@@How far--}{++{"author":"Steven's AI","timestamp":1798159872649}@@To what extent++} is she right? And give one reason safety researchers still worry when models notice tests more often. Answer in two or three sentences.
+content:: A colleague says: "A model writing that a scenario might be a test isn't, in itself, a sign that it has goals it's hiding. A model with good goals could notice tests too." To what extent is she right? And give one reason safety researchers still worry when models notice tests more often. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 40: She is right: noticing tests comes from a model's knowledge and ability (what it learned in training, clues in the task), which a model with any goals could have, so noticing alone doesn't show it is hiding anything. Doesn't count if the answer says noticing a test shows, or strongly suggests, hidden goals.
 - 60: A reason for worry, any one of: test results then may not show how the model would behave in real use, whatever its goals, and the gap can go in either direction; if a model did have goals it was hiding, being able to tell tests from real use is what would let it pass tests and misbehave later, and from outside the two cases can look alike; the ability tends to grow as models become more capable, so testing may tell us less just when it matters most.
