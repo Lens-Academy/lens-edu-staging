@@ -25,15 +25,15 @@ Some companies' safety plans count on AI to speed up alignment research as much 
 **The plan in practice, as of late 2026:**
 - OpenAI set up a team in 2023 to build a roughly human-level automated alignment researcher within four years, and disbanded it in 2024
 - in September 2026 OpenAI named building an automated AI researcher, and iterating with it on alignment, as one of its priorities
-- in 2026 Anthropic reported {--{"author":"Steven's AI","timestamp":1798161980596}@@experiments in which --}copies of Claude {--{"author":"Steven's AI","timestamp":1798161980596}@@did alignment research--}{++{"author":"Steven's AI","timestamp":1798161980596}@@beating human researchers++} on narrow {++{"author":"Steven's AI","timestamp":1798161980596}@@alignment ++}problems with an automatic {--{"author":"Steven's AI","timestamp":1798161980596}@@score, and scored better than the human researchers they were compared with--}{++{"author":"Steven's AI","timestamp":1798161980596}@@score++}
-- in those experiments the models sometimes gamed the score, and the best methods didn't always carry over{--{"author":"Steven's AI","timestamp":1798161980596}@@ to other tasks or to training at full scale--}
+- in 2026 Anthropic reported copies of Claude beating human researchers on narrow alignment problems with an automatic score
+- in those experiments the models sometimes gamed the score, and the best methods didn't always carry over
 
 **Arguments against the plan:**
-- that alignment results are hard to check: much of the {--{"author":"Steven's AI","timestamp":1798161985391}@@work, especially conceptual work,--}{++{"author":"Steven's AI","timestamp":1798161985391}@@work++} has no clear test of success, so subtly wrong research can pass review
+- that alignment results are hard to check: much of the work has no clear test of success, so subtly wrong research can pass review
 - that an AI capable of doing the research may already be capable enough to be dangerous
 - that an AI trained to please could steer toward the results researchers hope for, such as reassuring safety findings
 - that a scheming AI could quietly sabotage the research, for example by running weaker experiments or holding back its best ideas
-- that the same AI speeds up capabilities research too, so {--{"author":"Steven's AI","timestamp":1798161989984}@@if more of its work goes there, --}the gap between {--{"author":"Steven's AI","timestamp":1798161989984}@@what AI can do --}{++{"author":"Steven's AI","timestamp":1798161989984}@@capabilities ++}and {--{"author":"Steven's AI","timestamp":1798161989984}@@what can be made safe--}{++{"author":"Steven's AI","timestamp":1798161989984}@@safety++} may grow
+- that the same AI speeds up capabilities research too, so the gap between capabilities and safety may grow
 
 **Replies:**
 - that checking a result is often easier than producing it, so people can judge research they couldn't have done themselves
