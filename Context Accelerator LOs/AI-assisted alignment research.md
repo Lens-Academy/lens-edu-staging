@@ -29,11 +29,11 @@ Some companies' safety plans count on AI to speed up alignment research as much 
 - in those experiments the models sometimes gamed the score, and the best methods didn't always carry over{--{"author":"Steven's AI","timestamp":1798161980596}@@ to other tasks or to training at full scale--}
 
 **Arguments against the plan:**
-- that alignment results are hard to check: much of the work, especially conceptual work, has no clear test of success, so subtly wrong research can pass review
+- that alignment results are hard to check: much of the {--{"author":"Steven's AI","timestamp":1798161985391}@@work, especially conceptual work,--}{++{"author":"Steven's AI","timestamp":1798161985391}@@work++} has no clear test of success, so subtly wrong research can pass review
 - that an AI capable of doing the research may already be capable enough to be dangerous
 - that an AI trained to please could steer toward the results researchers hope for, such as reassuring safety findings
 - that a scheming AI could quietly sabotage the research, for example by running weaker experiments or holding back its best ideas
-- that the same AI speeds up capabilities research too, so if more of its work goes there, the gap between what AI can do and what can be made safe may grow
+- that the same AI speeds up capabilities research too, so {--{"author":"Steven's AI","timestamp":1798161989984}@@if more of its work goes there, --}the gap between {--{"author":"Steven's AI","timestamp":1798161989984}@@what AI can do --}{++{"author":"Steven's AI","timestamp":1798161989984}@@capabilities ++}and {--{"author":"Steven's AI","timestamp":1798161989984}@@what can be made safe--}{++{"author":"Steven's AI","timestamp":1798161989984}@@safety++} may grow
 
 **Replies:**
 - that checking a result is often easier than producing it, so people can judge research they couldn't have done themselves
