@@ -33,8 +33,7 @@ Much of the alignment work at AI companies is of this kind, and claims that a mo
 **Arguments about focusing on prosaic alignment:**
 - that advanced AI may well come from current methods, and soon, so work on them is likely to matter in time
 - that work on real models gets feedback from experiments, which theoretical work lacks
-{--{"author":"Steven's AI","timestamp":1798155765443}@@- that methods and lessons from today's models may carry over even if advanced AI is built differently
---}- that if advanced AI needs new ideas, methods tuned to today's models may not apply to it
+- that if advanced AI needs new ideas, methods tuned to today's models may not apply to it
 - that much of this work also makes models more useful, and so speeds up AI development
 
 %% Not covered here: how supervised fine-tuning, RLHF and AI feedback work as training steps ([[Post-training]]); filtering hazardous data and refusal training against misuse ([[Preventing misuse]]); supervising AI on tasks humans can't check ([[Scalable oversight]]); whether the methods will hold for much more capable systems ([[Will safety methods scale?]]); anti-scheming training and inoculation prompting as results in their own right ([[Scheming]]; [[Emergent misalignment]]). %%
