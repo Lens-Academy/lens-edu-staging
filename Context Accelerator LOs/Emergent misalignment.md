@@ -22,7 +22,8 @@ AI models go through many narrow training tasks, and developers can't check that
 - fine-tuning on code with hidden security flaws, written for users who hadn't asked for them (2025)
 - fine-tuning on other narrow kinds of bad output, such as harmful medical, financial or car-maintenance advice (2025)
 - fine-tuning on examples of gaming the scoring of harmless tasks, such as short poems and simple coding tasks (2025)
-- reward hacking learned during reinforcement learning on coding tasks taken from real training runs (Anthropic, November 2025); at larger scale, in a model deliberately built to seek reward, it spread to other reward-seeking misbehavior, such as tampering with its reward, but not to broad misalignment (Anthropic, August 2026)
+- reward hacking learned during reinforcement learning on coding tasks {--{"author":"Steven's AI","timestamp":1798159903983}@@taken --}from real training runs (Anthropic, November{--{"author":"Steven's AI","timestamp":1798159903983}@@ 2025); at larger scale, in--}{++{"author":"Steven's AI","timestamp":1798159903983}@@ 2025)
+-++} a model {--{"author":"Steven's AI","timestamp":1798159903983}@@deliberately built--}{++{"author":"Steven's AI","timestamp":1798159903983}@@built on purpose++} to seek reward, {--{"author":"Steven's AI","timestamp":1798159903983}@@it--}{++{"author":"Steven's AI","timestamp":1798159903983}@@whose hacking++} spread to other reward-seeking {--{"author":"Steven's AI","timestamp":1798159903983}@@misbehavior, such as tampering with its reward,--}{++{"author":"Steven's AI","timestamp":1798159903983}@@misbehavior++} but not to broad misalignment (Anthropic, August 2026)
 - training with a hidden trigger, after which the model behaves badly only when the trigger appears (2025)
 - training aimed at good behavior in one area, such as answering health questions, improving the model's behavior in others (OpenAI, 2026)
 
