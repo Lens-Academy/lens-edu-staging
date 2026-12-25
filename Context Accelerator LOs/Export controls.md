@@ -138,7 +138,7 @@ A passing answer could be: "Since November 2026 exporting advanced chips to Mala
 
 #### Question: Open
 id:: dcedd818-0895-4b02-9110-dafba489dd4b
-content:: In late 2026 the US Justice Department was investigating a company for smuggling Nvidia chips to China, and a congressman said Nvidia's chief executive had acknowledged that some US chips were diverted there. Supporters of the controls {--{"author":"Steven's AI","timestamp":1798165954015}@@say--}{++{"author":"Steven's AI","timestamp":1798165954015}@@argue++} that cases like this {--{"author":"Steven's AI","timestamp":1798165954015}@@needn't defeat them.--}{++{"author":"Steven's AI","timestamp":1798165954015}@@don't make the controls pointless.++} What is their reasoning, and what would you need to know to judge whether they're right about this case? Answer in two or three sentences.
+content:: In late 2026 the US Justice Department was investigating a company for smuggling Nvidia chips to China, and a congressman said Nvidia's chief executive had acknowledged that some US chips were diverted there. Supporters of the controls argue that cases like this don't make the controls pointless. What is their reasoning, and what would you need to know to judge whether they're right about this case? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The reasoning: the aim is to deny China the very large numbers of chips (hundreds of thousands to millions) that frontier AI needs to train models and run them at scale, not every chip, so leakage that is small next to those numbers leaves China well short. Give 25 for "some leakage is acceptable" without saying why quantity is what matters.
 - 50: What you'd need to know, any one of: how many chips were diverted, compared with what Chinese labs need or would buy without the controls; whether diversion is growing or being stopped (how much enforcement catches); how advanced the diverted chips are; how much China gets by other routes, such as renting or its own chips, so that the total adds up.
@@ -148,7 +148,7 @@ A passing answer could be: "The controls aim to keep China from getting millions
 
 #### Question: Choice
 id:: 463ea17d-cfde-4dde-8c7c-bb9d48b1ce07
-content:: Huawei announces a new AI chip that matches, chip for chip, an Nvidia chip from about two years earlier. To judge how {--{"author":"Steven's AI","timestamp":1798165974656}@@far--}{++{"author":"Steven's AI","timestamp":1798165974656}@@much++} this weakens the case for the export controls, which of these would you most need to know?
+content:: Huawei announces a new AI chip that matches, chip for chip, an Nvidia chip from about two years earlier. To judge how much this weakens the case for the export controls, which of these would you most need to know?
 options::
 - [x] How many of the chips Chinese factories can turn out each year
 - How close it comes to Nvidia's newest chip, not a two-year-old one
