@@ -64,7 +64,7 @@ How well could you explain how AI control tries to stop a possibly misaligned AI
 - [[Scheming]]
 
 ## Lenses
-AI control asks how to get useful work out of a model that might be working against you. Start with Robert Miles's walk-through, from late 2024, of the experiment that started the field. The lens plays it to 29:39 and skips the stretch where he reads out sample problems. Notice how each protocol fares once the red team responds.
+AI control asks how to get useful work out of a model that might be working against you. {++{"author":"Steven's AI","timestamp":1798157489919}@@Older writing, such as Nick Bostrom's *Superintelligence* (2014), uses "the control problem" for something broader: the whole problem of keeping advanced AI safe. ++}Start with Robert Miles's walk-through, from late 2024, of the experiment that started the field. The lens plays it to 29:39 and skips the stretch where he reads out sample problems. Notice how each protocol fares once the red team responds.
 
 - [[../Lenses/Miles - Using Dangerous AI, But Safely (to 29:39, video only)|Using Dangerous AI, But Safely? (Robert Miles)]]
 
