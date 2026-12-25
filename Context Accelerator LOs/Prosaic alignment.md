@@ -17,12 +17,12 @@ Much of the alignment work at AI companies is of this kind, and claims that a mo
 - Given one of the **arguments about focusing on prosaic alignment**, or a remark that alludes to one, say in a sentence or two what it claims and one reply that people give to it.
 
 **Named methods:**
-- reinforcement learning from AI feedback (RLAIF), including constitutional {++{"author":"Steven's AI","timestamp":1798155760446}@@AI: training toward the answers an ++}AI{++{"author":"Steven's AI","timestamp":1798155760446}@@ judge prefers under written principles++}
-- deliberative {--{"author":"Steven's AI","timestamp":1798155760446}@@alignment--}{++{"author":"Steven's AI","timestamp":1798155760446}@@alignment: teaching a model the text of safety rules, and training it to reason over them before answering++}
-- adversarial {++{"author":"Steven's AI","timestamp":1798155760446}@@training: searching for inputs that bring out bad behavior, then ++}training{++{"author":"Steven's AI","timestamp":1798155760446}@@ the model on them++}
-- character {++{"author":"Steven's AI","timestamp":1798155760446}@@training: ++}training{++{"author":"Steven's AI","timestamp":1798155760446}@@ broad traits, such as curiosity and honesty, rather than rules++}
-- honesty {++{"author":"Steven's AI","timestamp":1798155760446}@@training: ++}training{++{"author":"Steven's AI","timestamp":1798155760446}@@ a model not to say what it believes is false, or hide what it did++}
-- alignment {++{"author":"Steven's AI","timestamp":1798155760446}@@pretraining: changing the ++}pretraining{++{"author":"Steven's AI","timestamp":1798155760446}@@ data, for example adding text about AI behaving well++}
+- reinforcement learning from AI feedback (RLAIF), including constitutional AI: training toward the answers an AI judge prefers under written principles
+- deliberative alignment: teaching a model the text of safety rules, and training it to reason over them before answering
+- adversarial training: searching for inputs that bring out bad behavior, then training the model on them
+- character training: training broad traits, such as curiosity and honesty, rather than rules
+- honesty training: training a model not to say what it believes is false, or hide what it did
+- alignment pretraining: changing the pretraining data, for example adding text about AI behaving well
 
 **Limits:**
 - training shapes behavior in situations like those it covers, without showing which goals produce that behavior or how it carries over to very different situations
