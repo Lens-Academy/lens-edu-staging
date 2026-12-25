@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand how frontier AI companies set safety rules for themselves in published frameworks, such as responsible scaling policies. The rules are if-then commitments: once tests show a model has reached a dangerous capability, the framework says which safeguards the model needs. Know the voluntary commitments that governments have brokered with companies since 2023, and the main criticisms of how far frameworks and commitments can be relied on.
+Understand how frontier AI companies set safety rules for themselves in published frameworks, such as responsible scaling policies. The rules are if-then commitments: once tests show a model has reached a dangerous capability, the framework says which safeguards the model needs. Know the voluntary commitments that governments have brokered with companies since 2023, and the main criticisms of how {--{"author":"Steven's AI","timestamp":1798163430109}@@far--}{++{"author":"Steven's AI","timestamp":1798163430109}@@much++} frameworks and commitments can be relied on.
 
 As of late 2026, no major country limits or licenses the training of frontier models. As a result, many of the rules on how the most capable models are built are ones that companies have written for themselves or promised to governments. If you know how these rules work, you can read a company's safety announcement for what it actually commits the company to, and see what outside checks or binding law would add.
 
@@ -17,10 +17,10 @@ As of late 2026, no major country limits or licenses the training of frontier mo
 - Given a news item about a company's safety plans, such as a revised framework or a new pledge, say what it commits the company to and which of the **criticisms of frameworks and commitments** apply to it. For example, in November 2026 Anthropic and OpenAI proposed pacing frontier development. Their proposals are plans to slow progress and tie further steps to safeguards; they aren't a pause on all development, and nothing yet makes them binding.
 
 **Parts of a framework:**
-- capability thresholds: the dangerous capabilities that call for stronger safeguards (such as helping to make biological weapons, carrying out cyberattacks, automating AI research or, in some frameworks, undermining its developers' control)
+- capability thresholds: the dangerous capabilities that call for stronger {--{"author":"Steven's AI","timestamp":1798163425576}@@safeguards (such--}{++{"author":"Steven's AI","timestamp":1798163425576}@@safeguards, such++} as helping{--{"author":"Steven's AI","timestamp":1798163425576}@@ to--} make biological {--{"author":"Steven's AI","timestamp":1798163425576}@@weapons, carrying out cyberattacks,--}{++{"author":"Steven's AI","timestamp":1798163425576}@@weapons or++} automating AI research{--{"author":"Steven's AI","timestamp":1798163425576}@@ or, in some frameworks, undermining its developers' control)--}
 - the evaluations that check whether a model is near a threshold, and when they are run
-- the safeguards required at each threshold: security against theft of the model's weights, limits on deployment against misuse and, in some frameworks, measures against a misaligned model
-- what the company does if the safeguards aren't ready: early frameworks promised to pause development or deployment, but several companies have since dropped or weakened that promise (Anthropic and Meta in 2026)
+- the safeguards required at each {--{"author":"Steven's AI","timestamp":1798163425576}@@threshold: security against theft of--}{++{"author":"Steven's AI","timestamp":1798163425576}@@threshold, such as security for++} the model's {--{"author":"Steven's AI","timestamp":1798163425576}@@weights,--}{++{"author":"Steven's AI","timestamp":1798163425576}@@weights and++} limits on deployment{--{"author":"Steven's AI","timestamp":1798163425576}@@ against misuse and, in some frameworks, measures against a misaligned model--}
+- what the company does if the safeguards aren't ready: early frameworks promised to {--{"author":"Steven's AI","timestamp":1798163425576}@@pause development or deployment,--}{++{"author":"Steven's AI","timestamp":1798163425576}@@pause,++} but several companies have since dropped or weakened that promise{--{"author":"Steven's AI","timestamp":1798163425576}@@ (Anthropic and Meta in 2026)--}
 - who decides and who checks: internal sign-off, oversight by the board, outside reviewers
 - how the framework itself gets revised
 
