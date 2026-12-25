@@ -32,7 +32,7 @@ A model that can tell a test from real use may not behave in tests as it would i
 
 **Reasons it matters for safety:**
 - test results may not show how a model would behave in real use, in either direction
-- scheming depends on it: a model can only fake alignment or sandbag on purpose if it can tell when it is being trained or tested
+- scheming depends on it: a model can {--{"author":"Steven's AI","timestamp":1798159852304}@@only --}fake alignment or sandbag on purpose {++{"author":"Steven's AI","timestamp":1798159852304}@@only ++}if it can tell when it is being trained or tested
 - it tends to grow as models become more capable, so the problem may get harder rather than easier
 
 **Responses being tried:**
@@ -76,7 +76,7 @@ If you'd like more examples, the AI Safety Atlas section "Situational Awareness"
 
 - Optional: [[../Lenses/AI Safety Atlas - Situational Awareness (with consciousness box)|Dangerous Capabilities (AI Safety Atlas)]]
 
-Vincent Cheng's post from November 2026 gathers the studies on whether noticing a test changes what models do. It also covers what recent system cards report. The lens shows the "Intro", "Prior Work", "Eval awareness on recent models" and "Concluding thoughts". For each study, look at what it measured, not only its headline.
+Vincent Cheng's post from November 2026 gathers the studies on whether noticing a test changes what models do. It also covers what recent system cards report. The lens shows the "Intro", "Prior Work", "Eval awareness on recent models" and "Concluding thoughts". {--{"author":"Steven's AI","timestamp":1798159857380}@@For each study, look at what it measured, not only its headline.--}{++{"author":"Steven's AI","timestamp":1798159857380}@@The studies measure different things, so their headline results aren't directly comparable.++}
 
 - [[../Lenses/Cheng - Eval awareness remains an unsolved problem (intro, prior work, recent models, conclusion)|Eval awareness remains an unsolved problem (Vincent Cheng, LessWrong)]]
 
