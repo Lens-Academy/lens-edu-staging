@@ -22,7 +22,7 @@ Well-behaved chatbots are often the first thing people point to when they doubt 
 
 **Arguments that good behavior is evidence:**
 - that models learn human concepts and values from pretraining on human writing, so training only has to point them at values they already represent
-- that training a model's character and the reasons behind its rules carries over well beyond the cases {--{"author":"Steven's AI","timestamp":1798161857719}@@trained, so its good behavior comes from a consistent character rather than a patchwork of rules--}{++{"author":"Steven's AI","timestamp":1798161857719}@@trained++}
+- that training a model's character and the reasons behind its rules carries over well beyond the cases trained
 - that problems found in testing have gone away when developers worked on them, which suggests that improving today's methods step by step works
 
 **Replies that it shows less:**
