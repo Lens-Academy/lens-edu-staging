@@ -101,17 +101,7 @@ options::
 - How the framework itself gets revised
 shuffle:: true
 
-{--{"author":"Steven's AI","timestamp":1798163435524}@@#### Question: Choice
-id:: 540bfc05-bcb4-4393-bcd5-9d6798fd50be
-content:: Which company publishes the safety framework called the Preparedness Framework?
-options::
-- [x] OpenAI
-- Anthropic
-- Google DeepMind
-- Meta
-shuffle:: true
-
---}#### Question: Choice
+#### Question: Choice
 id:: aefa6299-6f9f-4560-8799-fbf304ddf7fd
 content:: At the AI Seoul Summit in May 2024, frontier AI companies signed the Frontier AI Safety Commitments, including a promise to publish a safety framework. Who was to set the thresholds at which a model's risks would count as intolerable?
 options::
