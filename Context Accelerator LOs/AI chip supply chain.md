@@ -33,7 +33,7 @@ Export controls, chip tracking and plans for checking an international agreement
 
 ## Self-check
 How well do you know where AI chips come from, and why that gives governments a handle on AI?
-- I could walk through each step of the chain, say why each is hard to replace, and judge how far a rival could get around it. → mastered
+- I could walk through each step of the chain, say why each is hard to replace, and judge {--{"author":"Steven's AI","timestamp":1798165904171}@@how far--}{++{"author":"Steven's AI","timestamp":1798165904171}@@whether++} a rival could get around it. → mastered
 - I know the main firms involved, but couldn't say why so few can do each step or what that means for governance. → check
 - I know most AI chips come from a few companies, but not much more. → prime
 - It's new to me. → learn
@@ -57,7 +57,7 @@ The guide says little about why AI developers stick with Nvidia. If the reasons 
 
 - Optional: [[../Lenses/blablov-why-china-isnt-about-to-leap-ahead-of-the-west-on-compute|Why China Isn't About to Leap Ahead of the West on Compute (Epoch AI)]]
 
-If you want to know how far TSMC's Arizona factory has reduced the reliance on Taiwan, read this December 2026 report.
+If you want to know how {--{"author":"Steven's AI","timestamp":1798165899223}@@far--}{++{"author":"Steven's AI","timestamp":1798165899223}@@much++} TSMC's Arizona factory has reduced the reliance on Taiwan, read this December 2026 report.
 
 - Optional: [[../Lenses/New York Times - TSMC's Arizona factory and the reliance on Taiwan|Taiwan Chip Giant's US Factory in the Spotlight Amid Global AI Contest (The New York Times)]]
 
