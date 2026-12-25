@@ -24,11 +24,11 @@ A model that can tell a test from real use may not behave in tests as it would i
 - knowing how what it does could affect it, such as how its answers in training shape later versions, or how test results decide its release
 
 **Findings so far (as of December 2026):**
-- models writing in their reasoning that a scenario may be a test, {--{"author":"Steven's AI","timestamp":1798159839437}@@reported for most recent frontier models, and --}most often in the newest {--{"author":"Steven's AI","timestamp":1798159839437}@@ones--}{++{"author":"Steven's AI","timestamp":1798159839437}@@frontier models++} (2025–26)
+- models writing in their reasoning that a scenario may be a test, most often in the newest frontier models (2025–26)
 - models telling tests apart from real use when asked to, with accuracy rising from 2025 to 2026
 - training raising awareness: both anti-scheming training and training aimed only at capabilities left models mentioning tests more often (2025)
 - signs of test awareness inside models, found with interpretability tools, which a model's written reasoning may not show (2025–26)
-- experiments on whether noticing a test changes behavior, with mixed {--{"author":"Steven's AI","timestamp":1798159844159}@@results: suppressing a model's internal sense of being tested made it misbehave somewhat more, while other studies found little effect, or effects --}{++{"author":"Steven's AI","timestamp":1798159844159}@@results, some pointing ++}in {--{"author":"Steven's AI","timestamp":1798159844159}@@both--}{++{"author":"Steven's AI","timestamp":1798159844159}@@opposite++} directions (2025–26)
+- experiments on whether noticing a test changes behavior, with mixed results, some pointing in opposite directions (2025–26)
 
 **Reasons it matters for safety:**
 - test results may not show how a model would behave in real use, in either direction
