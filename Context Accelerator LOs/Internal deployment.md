@@ -19,19 +19,19 @@ Debates about AI safety rules often focus on what companies release to the publi
 
 **Features of internal use that bear on risk:**
 - the most capable models are used inside the company first, sometimes for months, and some are never released
-- models often run as agents with wide access to the company's {--{"author":"Steven's AI","timestamp":1798163626744}@@code, computers and internal --}systems, and people review {--{"author":"Steven's AI","timestamp":1798163626744}@@only a small share--}{++{"author":"Steven's AI","timestamp":1798163626744}@@little++} of what they do
+- models often run as agents with wide access to the company's systems, and people review little of what they do
 - much of the work is AI research, so a model with goals its developers didn't intend could influence how its successors are built and tested
 - internal versions may run with fewer safeguards than public products, for example with refusals turned down for testing
 - no outside users, researchers or journalists use the model, so problems come to light only if the company finds and discloses them
 - whoever controls a model far more capable than anything public could use it to gain power without others knowing
 
 **Ways rules can miss internal use:**
-- {++{"author":"Steven's AI","timestamp":1798163622110}@@scope: ++}the rule applies only when a model is released or sold, or {++{"author":"Steven's AI","timestamp":1798163622110}@@it ++}exempts research and{--{"author":"Steven's AI","timestamp":1798163622110}@@ development, so a model used only for the company's own research can fall outside it--}{++{"author":"Steven's AI","timestamp":1798163622110}@@ development++}
-- {++{"author":"Steven's AI","timestamp":1798163622110}@@timing: ++}checks happen once, {--{"author":"Steven's AI","timestamp":1798163622110}@@before--}{++{"author":"Steven's AI","timestamp":1798163622110}@@at++} release, {--{"author":"Steven's AI","timestamp":1798163622110}@@while internal versions keep changing and may have been in use for months by then--}{++{"author":"Steven's AI","timestamp":1798163622110}@@after months of internal use of versions that keep changing++}
-- {++{"author":"Steven's AI","timestamp":1798163622110}@@information: ++}regulators and the public depend on the company to{--{"author":"Steven's AI","timestamp":1798163622110}@@ tell them--}{++{"author":"Steven's AI","timestamp":1798163622110}@@ say++} which models it runs {--{"author":"Steven's AI","timestamp":1798163622110}@@internally--}{++{"author":"Steven's AI","timestamp":1798163622110}@@internally,++} and how
+- scope: the rule applies only when a model is released or sold, or it exempts research and development
+- timing: checks happen once, at release, after months of internal use of versions that keep changing
+- information: regulators and the public depend on the company to say which models it runs internally, and how
 
 **Proposals for governing internal use:**
-- risk assessments before a model is used inside the company, {--{"author":"Steven's AI","timestamp":1798163631309}@@not only before release, --}signed off by someone other than the team that wants to use it
+- risk assessments before a model is used inside the company, signed off by someone other than the team that wants to use it
 - a waiting period between finishing a much more capable model and using it to work on future models
 - control measures for internal agents: monitoring what they do, running them in sandboxes and giving them only the permissions their task needs
 - internal usage rules: who in the company may use the most capable models, and for what
