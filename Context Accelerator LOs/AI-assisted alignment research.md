@@ -158,7 +158,7 @@ id:: c2f9c50c-ba28-4b19-896b-c2343bac8404
 content:: One version of the plan to have AI do alignment research uses AI that may be misaligned, but keeps it under AI control measures such as monitoring and human review of suspicious work. Of these worries about the plan, which is this version mainly meant to answer?
 options::
 - [x] The AI could run weaker experiments or hold back its best ideas, to undermine the research
-- The {--{"author":"Steven's AI","timestamp":1798162001091}@@AI--}{++{"author":"Steven's AI","timestamp":1798162001091}@@AI's reasoning++} could {--{"author":"Steven's AI","timestamp":1798162001091}@@produce research that is subtly wrong, through honest mistakes--}{++{"author":"Steven's AI","timestamp":1798162001091}@@be too hard for people to follow++}
+- The AI's reasoning could be too hard for people to follow
 - The AI could favour the findings its researchers hope for, because training rewarded pleasing answers
 - The AI's work could speed up capabilities research as much as safety research
 shuffle:: true
