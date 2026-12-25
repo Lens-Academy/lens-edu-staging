@@ -35,7 +35,7 @@ When a company says a model is safe to release, much of its case against misuse 
 - splitting a harmful task into pieces that each look harmless
 
 **Limits of safeguards:**
-- no safeguard stops every attempt: testers have {--{"author":"Steven's AI","timestamp":1798157609692}@@found jailbreaks for--}{++{"author":"Steven's AI","timestamp":1798157609692}@@jailbroken++} every major model they have tried, though{--{"author":"Steven's AI","timestamp":1798157609692}@@ for--} the best-defended {--{"author":"Steven's AI","timestamp":1798157609692}@@models finding them has become slower--}{++{"author":"Steven's AI","timestamp":1798157609692}@@now take longer++}
+- no safeguard stops every attempt: testers have jailbroken every major model they have tried, though the best-defended now take longer
 - blocking harmful requests also blocks some harmless ones, especially where defenders need the same knowledge as attackers
 - knowledge kept out of a model can be put back, by fine-tuning on it or by supplying it in the prompt
 - safeguards on one model do little if a similarly capable model without them is easy to get, such as an open-weight model released a little later
