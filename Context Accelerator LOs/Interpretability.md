@@ -77,7 +77,7 @@ Dario Amodei, Anthropic's CEO, puts the most hopeful view. The lens runs from th
 
 - [[../Lenses/Amodei - Urgency of interpretability, to the 5-10 year bet|The Urgency of Interpretability (Dario Amodei)]]
 
-To see where the field stood in December 2026, read Jack Lindsey's update that month on the priorities of Anthropic's interpretability team. {--{"author":"Steven's AI","timestamp":1798157429094}@@Notice--}{++{"author":"Steven's AI","timestamp":1798157429094}@@Look for++} what the team has moved away from, and how {--{"author":"Steven's AI","timestamp":1798157429094}@@far--}{++{"author":"Steven's AI","timestamp":1798157429094}@@much++} it trusts its tools.
+To see where the field stood in December 2026, read Jack Lindsey's update that month on the priorities of Anthropic's interpretability team. Look for what the team has moved away from, and how much it trusts its tools.
 
 - [[../Lenses/Lindsey - Interpretability team priorities update|Interpretability team priorities update (Anthropic)]]
 
