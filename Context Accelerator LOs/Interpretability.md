@@ -25,8 +25,8 @@ Many plans for making advanced AI safe assume that we'll eventually be able to c
 
 **Safety uses:**
 - auditing a model before release for hidden goals or unwanted traits
-- monitoring a model in use for {--{"author":"Steven's AI","timestamp":1798157417880}@@misaligned --}reasoning it doesn't state, such as {--{"author":"Steven's AI","timestamp":1798157417880}@@deception or noticing that it is being tested--}{++{"author":"Steven's AI","timestamp":1798157417880}@@plans to deceive++}
-- checking whether{--{"author":"Steven's AI","timestamp":1798157417880}@@ what--} a {--{"author":"Steven's AI","timestamp":1798157417880}@@model says about itself, such as its --}{++{"author":"Steven's AI","timestamp":1798157417880}@@model's account of its own ++}reasons{--{"author":"Steven's AI","timestamp":1798157417880}@@ for an answer,--} matches what happens inside it
+- monitoring a model in use for reasoning it doesn't state, such as plans to deceive
+- checking whether a model's account of its own reasons matches what happens inside it
 - tracing the cause of a bad behavior so it can be fixed
 
 **Where the field stood in December 2026:**
