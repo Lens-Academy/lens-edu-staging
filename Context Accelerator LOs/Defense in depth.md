@@ -13,7 +13,7 @@ Most safety plans from AI companies and governments rest on many partial safegua
 - Given a safeguard, say which of the **layers against misalignment** or **layers against misuse** it belongs to, and what kind of failure it is meant to catch that the other layers might miss.
 - Given a description of a safety plan and the threat it is meant to address, say which layers the plan includes and which steps on the path to harm it leaves without any layer.
 - Given a set of layers, say whether their failures are likely to be independent, and point to any of the **ways layers can fail together** that applies. Then say what that means for how much protection the layers give together.
-- When asked, say why a model that hides misaligned goals could get past several layers against misalignment at once, and what kind of layer is meant to hold even then.{--{"author":"Steven's AI","timestamp":1798166140611}@@ For example, control measures are designed on the assumption that the model may be trying to get past them.--}
+- When asked, say why a model that hides misaligned goals could get past several layers against misalignment at once, and what kind of layer is meant to hold even then.
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Layers against misalignment:**
