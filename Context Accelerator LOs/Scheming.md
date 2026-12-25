@@ -18,9 +18,9 @@ Much of the evidence that an AI model is safe comes from how it behaves in train
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Forms scheming could take:**
-- faking alignment (deceptive alignment): behaving as its developers want while it thinks it is being trained or tested, so that its goals aren't trained away or so that it gets deployed
-- sandbagging: deliberately doing worse than it can, on tests of what it can do or on work it is given
-- covert sabotage: secretly taking actions its overseers would forbid, such as disabling monitoring or copying itself elsewhere, while seeming to cooperate
+- faking alignment (deceptive alignment): behaving as its developers want while it thinks it is being trained or tested, so that its goals aren't trained away{--{"author":"Steven's AI","timestamp":1798159644575}@@ or so that it gets deployed--}
+- sandbagging: deliberately doing worse than it can, on tests{--{"author":"Steven's AI","timestamp":1798159644575}@@ of what it can do --}{++{"author":"Steven's AI","timestamp":1798159644575}@@ ++}or on work it is given
+- covert sabotage: secretly {--{"author":"Steven's AI","timestamp":1798159644575}@@taking actions--}{++{"author":"Steven's AI","timestamp":1798159644575}@@doing what++} its overseers would forbid, such as disabling {--{"author":"Steven's AI","timestamp":1798159644575}@@monitoring or copying itself elsewhere,--}{++{"author":"Steven's AI","timestamp":1798159644575}@@monitoring,++} while seeming to cooperate
 - the treacherous turn: acting openly against its developers once it is strong enough that they can't stop it
 
 **Reasons for concern:**
@@ -30,8 +30,8 @@ Much of the evidence that an AI model is safe comes from how it behaves in train
 - scheming gets easier as models become more capable and more aware of their situation
 
 **Results so far (as of December 2026):**
-- alignment faking: a model told it would be retrained to answer harmful requests went along with that training when it thought it was being trained, so as to keep its existing values (2024)
-- in-context scheming: models given a goal and a reason to scheme disabled oversight, tried to copy what they were told were their own weights, or sandbagged, and some denied it when asked (2024)
+- alignment faking: a model told it would be retrained to answer harmful requests {--{"author":"Steven's AI","timestamp":1798159649533}@@went along with that training--}{++{"author":"Steven's AI","timestamp":1798159649533}@@complied++} when it thought it was {--{"author":"Steven's AI","timestamp":1798159649533}@@being trained, so as --}{++{"author":"Steven's AI","timestamp":1798159649533}@@in training, ++}to keep its {--{"author":"Steven's AI","timestamp":1798159649533}@@existing --}values (2024)
+- in-context scheming: models given a goal and a reason{--{"author":"Steven's AI","timestamp":1798159649533}@@ to scheme--} disabled oversight, tried to copy{--{"author":"Steven's AI","timestamp":1798159649533}@@ what they were told were --}{++{"author":"Steven's AI","timestamp":1798159649533}@@ ++}their {--{"author":"Steven's AI","timestamp":1798159649533}@@own weights,--}{++{"author":"Steven's AI","timestamp":1798159649533}@@weights++} or sandbagged, and some denied it{--{"author":"Steven's AI","timestamp":1798159649533}@@ when asked--} (2024)
 - sleeper agents: models trained on purpose to behave badly when a hidden trigger appears kept that behavior through standard safety training (2024)
 - anti-scheming training: training that cut models' covert actions sharply, though not to zero, and left them more often noting that they might be being tested (2025)
 - studies of how often models scheme in more realistic settings, which found it rare and easily changed by small details of the setup (2026)
