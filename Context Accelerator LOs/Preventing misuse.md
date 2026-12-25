@@ -35,15 +35,15 @@ When a company says a model is safe to release, much of its case against misuse 
 - splitting a harmful task into pieces that each look harmless
 
 **Limits of safeguards:**
-- no safeguard stops every attempt: testers have found jailbreaks for every major model they have tried, though for the best-defended models finding them has become slower
+- no safeguard stops every attempt: testers have {--{"author":"Steven's AI","timestamp":1798157609692}@@found jailbreaks for--}{++{"author":"Steven's AI","timestamp":1798157609692}@@jailbroken++} every major model they have tried, though{--{"author":"Steven's AI","timestamp":1798157609692}@@ for--} the best-defended {--{"author":"Steven's AI","timestamp":1798157609692}@@models finding them has become slower--}{++{"author":"Steven's AI","timestamp":1798157609692}@@now take longer++}
 - blocking harmful requests also blocks some harmless ones, especially where defenders need the same knowledge as attackers
 - knowledge kept out of a model can be put back, by fine-tuning on it or by supplying it in the prompt
 - safeguards on one model do little if a similarly capable model without them is easy to get, such as an open-weight model released a little later
 
 **Recent examples:**
 - Anthropic giving its Mythos Preview model, which is strong at finding software flaws, only to selected partners who use it to fix them (April 2026)
-- Anthropic suspending access to its Fable 5 model for all users from 12 June to 1 July 2026, to comply with a US export-control directive barring foreign nationals that the government linked to a reported jailbreak, and bringing it back with a classifier that blocks the technique
-- UK government testers building a jailbreak that worked across many cyber requests against a pre-release OpenAI model with about half the effort needed for its predecessor (November 2026)
+- Anthropic suspending {--{"author":"Steven's AI","timestamp":1798157614361}@@access to --}its Fable 5 model{--{"author":"Steven's AI","timestamp":1798157614361}@@ for all users from 12 June to 1 July 2026, to comply with a--}{++{"author":"Steven's AI","timestamp":1798157614361}@@ under++} US {--{"author":"Steven's AI","timestamp":1798157614361}@@export-control directive barring foreign nationals--}{++{"author":"Steven's AI","timestamp":1798157614361}@@export controls++} that the government linked to a reported jailbreak, {--{"author":"Steven's AI","timestamp":1798157614361}@@and bringing--}{++{"author":"Steven's AI","timestamp":1798157614361}@@then restoring++} it {--{"author":"Steven's AI","timestamp":1798157614361}@@back --}with a classifier that blocks the technique{++{"author":"Steven's AI","timestamp":1798157614361}@@ (June–July 2026)++}
+- UK government testers {--{"author":"Steven's AI","timestamp":1798157614361}@@building--}{++{"author":"Steven's AI","timestamp":1798157614361}@@jailbreaking++} a {--{"author":"Steven's AI","timestamp":1798157614361}@@jailbreak that worked across--}{++{"author":"Steven's AI","timestamp":1798157614361}@@pre-release OpenAI model for++} many cyber requests{--{"author":"Steven's AI","timestamp":1798157614361}@@ against a pre-release OpenAI model --}{++{"author":"Steven's AI","timestamp":1798157614361}@@ ++}with about half the effort{--{"author":"Steven's AI","timestamp":1798157614361}@@ needed for --}{++{"author":"Steven's AI","timestamp":1798157614361}@@ ++}its predecessor {++{"author":"Steven's AI","timestamp":1798157614361}@@needed ++}(November 2026)
 - Anthropic pausing general release of new frontier models until its misuse classifiers improve, while updates to existing models continue (announced 30 November 2026)
 
 **Common confusions:**
