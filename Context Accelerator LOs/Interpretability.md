@@ -43,7 +43,7 @@ Many plans for making advanced AI safe assume that we'll eventually be able to c
 - explanations from the tools can be wrong, or include invented details
 - a model trained against the tools could learn to hide from them
 - methods that look strong in demonstrations can do worse than simpler methods on practical tasks
-- what is learned about how models work can also be used to make them more {--{"author":"Steven's AI","timestamp":1798157408083}@@capable--}{++{"author":"Steven's AI","timestamp":1798157408083}@@capable, which some argue is a reason not to publish all of it++}
+- what is learned about how models work can also be used to make them more capable, which some argue is a reason not to publish all of it
 
 **Views on how far to rely on interpretability:**
 - that it is needed to know whether advanced models are safe, and could become a reliable check, an "MRI for AI", within years
