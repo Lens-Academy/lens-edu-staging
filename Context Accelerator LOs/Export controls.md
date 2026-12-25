@@ -28,7 +28,7 @@ Export controls are among the few measures in force that limit who can build fro
 - December 2024: controls extended to high-bandwidth memory and more chipmaking tools
 - January 2025: the AI Diffusion Rule, {--{"author":"Steven's AI","timestamp":1798165935688}@@setting limits on--}{++{"author":"Steven's AI","timestamp":1798165935688}@@limiting++} AI chips for most {--{"author":"Steven's AI","timestamp":1798165935688}@@countries and on exporting the weights of the most powerful closed models; --}{++{"author":"Steven's AI","timestamp":1798165935688}@@countries; ++}set aside in May 2025{--{"author":"Steven's AI","timestamp":1798165935688}@@ before companies had to comply,--} and{--{"author":"Steven's AI","timestamp":1798165935688}@@ formally--} rescinded in November 2026
 - 2025–2026: the US lets Nvidia sell China some less advanced chips{--{"author":"Steven's AI","timestamp":1798165935688}@@ (the H20, then the H200) in return --}{++{"author":"Steven's AI","timestamp":1798165935688}@@ ++}for a share of the {--{"author":"Steven's AI","timestamp":1798165935688}@@revenue, while Beijing pushes its companies toward Chinese chips; --}{++{"author":"Steven's AI","timestamp":1798165935688}@@revenue; Nvidia stops shipping them ++}in November 2026{--{"author":"Steven's AI","timestamp":1798165935688}@@ Nvidia stops shipping them--}
-- November 2026: the remote-access rule, requiring licenses for chips in data centers abroad that serve Chinese {--{"author":"Steven's AI","timestamp":1798165935688}@@companies, and for chips sent to countries seen as diversion risks--}{++{"author":"Steven's AI","timestamp":1798165935688}@@companies++}
+- November 2026: the remote-access rule, requiring licenses for chips in data centers abroad that serve Chinese {--{"author":"Steven's AI","timestamp":1798165969728}@@companies, and for chips sent to countries seen as diversion risks--}{++{"author":"Steven's AI","timestamp":1798165969728}@@companies, and for chips sent to countries seen as diversion risks++}
 
 **Arguments for the controls:**
 - that frontier AI needs huge numbers of chips, both to train models and to run them at scale
@@ -148,7 +148,7 @@ A passing answer could be: "The controls aim to keep China from getting millions
 
 #### Question: Choice
 id:: 463ea17d-cfde-4dde-8c7c-bb9d48b1ce07
-content:: Huawei announces a new AI chip that matches, chip for chip, an Nvidia chip from about two years earlier. To judge how far this weakens the case for the export controls, which of these would you most need to know?
+content:: Huawei announces a new AI chip that matches, chip for chip, an Nvidia chip from about two years earlier. To judge how {--{"author":"Steven's AI","timestamp":1798165974656}@@far--}{++{"author":"Steven's AI","timestamp":1798165974656}@@much++} this weakens the case for the export controls, which of these would you most need to know?
 options::
 - [x] How many of the chips Chinese factories can turn out each year
 - How close it comes to Nvidia's newest chip, not a two-year-old one
