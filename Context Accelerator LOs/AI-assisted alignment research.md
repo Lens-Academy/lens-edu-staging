@@ -72,7 +72,7 @@ Joe Carlsmith's essay maps the ways the plan could fail and what might be done a
 
 - [[../Lenses/Carlsmith - Can we safely automate alignment research (introduction and executive summary)|Can we safely automate alignment research? (Joe Carlsmith, LessWrong)]]
 
-This abstract of a 2026 paper by researchers at the UK AI Security Institute puts the sceptical side. Notice why they think AI-written alignment research is harder to check than human work.
+This abstract of a 2026 paper by researchers at the UK AI Security Institute puts the sceptical side. {--{"author":"Steven's AI","timestamp":1798162015720}@@Notice why they think AI-written alignment research--}{++{"author":"Steven's AI","timestamp":1798162015720}@@They argue that alignment research written by AI++} is harder to check than human work.
 
 - [[../Lenses/bowkis-automated-alignment-is-harder-than-you-think|Automated alignment is harder than you think (UK AI Security Institute)]]
 
