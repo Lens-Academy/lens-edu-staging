@@ -23,7 +23,7 @@ Your honest reflections, about what worked, what didn't, and what you wish had b
 
 #### Text
 content::
-Please check your email, you have been sent an individual link to your post-programme feedback form. Once you've filled it in you'll get a code, which you can enter below as part of your Campus Director / Facilitator certificate process 💚
+This form is only for Campus Directors and Facilitators who led a cohort of the Effective Thesis Accelerator. Please check your email, you have been sent an individual link to your post-programme feedback form. Once you've filled it in you'll get a code, which you can enter below as part of your Campus Director / Facilitator certificate process 💚
 
 </callout>
 
