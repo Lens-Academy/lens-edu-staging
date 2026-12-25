@@ -14,13 +14,13 @@ AI companies now point to safety cases, or documents like them, when deciding wh
 - Given a description of an argument that a model is safe enough, say which of the **kinds of safety argument** it uses, and name a weak point in its evidence. For example, "the model failed our bioweapons tests" is an inability argument, and it is only as strong as the testers' effort to draw out what the model can do.
 - Given one of the **kinds of safety argument**, say why it gets harder to make as models become more capable, and which kind a developer would need instead once that argument can no longer be made. For example, once tests show a model could give real help with a cyberattack, an inability argument for that risk no longer works, and the case has to show that the model would be stopped or wouldn't try.
 - Given one of the roles under **who writes and checks a safety case**, say what that role adds and how independent it is of the company that wants to go ahead.
-- Given one of the **limits of safety cases**, or a remark that alludes to one, say in a sentence or two what it is, and name one change that would reduce it. For example, a regulator that could reject the case would answer the worry that a company can go ahead without a strong one.
+- Given one of the **limits of safety cases**, or a remark that alludes to one, say in a sentence or two what it is, and name one change that would reduce it.{--{"author":"Steven's AI","timestamp":1798163699538}@@ For example, a regulator that could reject the case would answer the worry that a company can go ahead without a strong one.--}
 - Given a claim about how companies or governments use safety cases (for example, "a frontier model can't be released until a regulator accepts its safety case"), say whether it fits **safety cases in practice, as of December 2026**, and what it gets right or wrong.
 
 **Kinds of safety argument:**
 - inability: the model can't do the dangerous thing, even when testers try hard to draw the ability out
-- control: even if the model, or someone misusing it, tried to cause harm, the safeguards around it would stop it or catch it in time
-- trustworthiness: the model could cause harm and isn't fully contained, but wouldn't, because it reliably behaves as intended: for example, its goals are acceptable, or it keeps refusing harmful requests even when users try to trick it (sometimes called an alignment or propensity argument)
+- control: even if the model, or someone misusing it, tried to cause harm, the safeguards {--{"author":"Steven's AI","timestamp":1798163704348}@@around it --}would stop {--{"author":"Steven's AI","timestamp":1798163704348}@@it --}or catch it{--{"author":"Steven's AI","timestamp":1798163704348}@@ in time--}
+- trustworthiness: the model could cause harm and isn't fully contained, but wouldn't, because it reliably behaves as {--{"author":"Steven's AI","timestamp":1798163704348}@@intended: for example, its goals are acceptable, or it keeps refusing harmful requests even when users try to trick it (sometimes called an alignment or propensity argument)--}{++{"author":"Steven's AI","timestamp":1798163704348}@@intended++}
 
 **Who writes and checks a safety case:**
 - the developer's own safety team, which writes the case
