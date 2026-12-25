@@ -33,7 +33,7 @@ Export controls, chip tracking and plans for checking an international agreement
 
 ## Self-check
 How well do you know where AI chips come from, and why that gives governments a handle on AI?
-- I could walk through each step of the chain, say why each is hard to replace, and judge {--{"author":"Steven's AI","timestamp":1798165904171}@@how far--}{++{"author":"Steven's AI","timestamp":1798165904171}@@whether++} a rival could get around it. → mastered
+- I could walk through each step of the chain, say why each is hard to replace, and judge whether a rival could get around it. → mastered
 - I know the main firms involved, but couldn't say why so few can do each step or what that means for governance. → check
 - I know most AI chips come from a few companies, but not much more. → prime
 - It's new to me. → learn
@@ -45,7 +45,7 @@ How well do you know where AI chips come from, and why that gives governments a 
 - [[Compute governance]]
 
 ## Lenses
-A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. The lens starts with the opening of the lithography chapter, shown without its title, then gives "Foundries and Fabs" up to "Key evaluation criteria" and the openings of "Memory and HBM" and "Advanced Packaging". Each opening runs to just after its chokepoint card. At each stage, {--{"author":"Steven's AI","timestamp":1798165893215}@@notice--}{++{"author":"Steven's AI","timestamp":1798165893215}@@pay attention to++} what stops a rival catching up.
+A few firms make the chips that frontier AI runs on. Yashvardhan Sharma's guide, updated in September 2026, takes the chain stage by stage. The lens starts with the opening of the lithography chapter, shown without its title, then gives "Foundries and Fabs" up to "Key evaluation criteria" and the openings of "Memory and HBM" and "Advanced Packaging". Each opening runs to just after its chokepoint card. At each stage, pay attention to what stops a rival catching up.
 
 - [[../Lenses/Sharma - Lithography, foundries, memory and packaging|How AI Chips Are Made (Chip Supply Chain)]]
 
@@ -57,7 +57,7 @@ The guide says little about why AI developers stick with Nvidia. If the reasons 
 
 - Optional: [[../Lenses/blablov-why-china-isnt-about-to-leap-ahead-of-the-west-on-compute|Why China Isn't About to Leap Ahead of the West on Compute (Epoch AI)]]
 
-If you want to know how {--{"author":"Steven's AI","timestamp":1798165899223}@@far--}{++{"author":"Steven's AI","timestamp":1798165899223}@@much++} TSMC's Arizona factory has reduced the reliance on Taiwan, read this December 2026 report.
+If you want to know how much TSMC's Arizona factory has reduced the reliance on Taiwan, read this December 2026 report.
 
 - Optional: [[../Lenses/New York Times - TSMC's Arizona factory and the reliance on Taiwan|Taiwan Chip Giant's US Factory in the Spotlight Amid Global AI Contest (The New York Times)]]
 
