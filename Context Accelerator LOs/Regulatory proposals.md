@@ -34,7 +34,7 @@ Calls to "regulate AI" can mean anything from asking companies to publish their 
 - that the worst harms couldn't be paid for after the fact, so the threat of having to pay may do little to prevent them
 - that publishing and reporting don't by themselves stop a developer from doing anything
 - that tests can miss what a model can do, and regulators may lack the expertise to judge the results
-- that it works only if insiders know about a problem and are willing to speak up
+- that {--{"author":"Steven's AI","timestamp":1798163474958}@@it--}{++{"author":"Steven's AI","timestamp":1798163474958}@@whistleblower protection++} works only if insiders know about a problem and are willing to speak up
 - that the costs fall on careful developers and slow them down, or push development elsewhere, for little gain in safety
 
 %% Not covered here: what specific laws say in detail {--{"author":"Steven's AI","timestamp":1797997339951}@@(EU--}{++{"author":"Steven's AI","timestamp":1797997339951}@@([[EU++} AI {--{"author":"Steven's AI","timestamp":1797997339951}@@Act; US--}{++{"author":"Steven's AI","timestamp":1797997339951}@@Act]]; [[US++} AI {--{"author":"Steven's AI","timestamp":1797997339951}@@policy)--}{++{"author":"Steven's AI","timestamp":1797997339951}@@policy]])++}; companies' own safety rules and voluntary commitments ([[Frontier safety frameworks]]); rules on chips and data centres ([[Compute governance]]); proposals to pause or stop frontier development ([[Pause debate]]); the claim that calls for regulation serve the companies {--{"author":"Steven's AI","timestamp":1797997340526}@@(AI--}{++{"author":"Steven's AI","timestamp":1797997340526}@@([[AI++} risk as {--{"author":"Steven's AI","timestamp":1797997340526}@@hype)--}{++{"author":"Steven's AI","timestamp":1797997340526}@@hype]])++}. %%
@@ -56,7 +56,7 @@ How well do you know the main ways governments could regulate frontier AI develo
 - [[AI evaluations]]
 
 ## Lenses
-Calls to "regulate AI" can mean very different rules. Start with a survey of the tools, written in 2024 for newcomers to AI governance. The lens shows its sections "Licensing", "Third-party auditing", "Transparency requirements" and "Whistleblowing". For each tool, look for what it asks of developers and, where the section gives one, what can go wrong with it.
+Calls to "regulate AI" can mean very different rules. Start with a survey of the tools, written in 2024 for newcomers to AI governance. The lens shows its sections "Licensing", "Third-party auditing", "Transparency requirements" and "Whistleblowing". {--{"author":"Steven's AI","timestamp":1798163480747}@@For each tool, look for what it--}{++{"author":"Steven's AI","timestamp":1798163480747}@@Pay attention to what each tool++} asks of developers and, where the section {--{"author":"Steven's AI","timestamp":1798163480747}@@gives one,--}{++{"author":"Steven's AI","timestamp":1798163480747}@@says,++} what can go wrong with it.
 
 - [[../Lenses/Jones - The AI regulator's toolbox (licensing, auditing, transparency, whistleblowing)|The AI regulator's toolbox (LessWrong)]]
 
