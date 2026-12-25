@@ -39,7 +39,7 @@ Some plans for getting through the next few years rely on putting AI to work, in
 - a government team that stress-tested two companies' monitors, working with the companies, found ways past them
 
 **Criticisms of control:**
-- that the main danger from early transformative AI is not a model scheming against us but work that looks right and is subtly wrong, such as flawed alignment research, which control isn't aimed at
+- that the main danger from early transformative AI is not {--{"author":"Steven's AI","timestamp":1798157518836}@@a model --}scheming{--{"author":"Steven's AI","timestamp":1798157518836}@@ against us --}{++{"author":"Steven's AI","timestamp":1798157518836}@@ ++}but {--{"author":"Steven's AI","timestamp":1798157518836}@@work that looks right and is subtly wrong,--}{++{"author":"Steven's AI","timestamp":1798157518836}@@subtly wrong work,++} such as flawed alignment research, which control isn't aimed at
 - that by making powerful AI safer to use, control speeds up AI development more than it helps make AI safe
 - that catching misbehavior quietly inside a company removes the visible warning shots that could have pushed the world to act
 
