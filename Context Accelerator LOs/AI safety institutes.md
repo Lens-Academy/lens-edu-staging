@@ -9,7 +9,7 @@ Know what government AI safety institutes are and what they do. These bodies tes
 These institutes are among the few outside checks on what frontier companies release, and many proposals for laws or international agreements would build on them. If you know their terms and limits, you can judge what "tested by the government" tells you, and what it would take for the institutes to do more.
 
 **What you'll be able to do:**
-- When asked, say in two or three sentences how a government AI safety institute is meant to reduce risk. For example, it gives a government its own expertise to test frontier models, so the government learns of dangerous capabilities before release and has a capable tester ready if it later makes rules.
+- When asked, say in two or three sentences how a government AI safety institute is meant to reduce risk.{--{"author":"Steven's AI","timestamp":1798163795403}@@ For example, it gives a government its own expertise to test frontier models, so the government learns of dangerous capabilities before release and has a capable tester ready if it later makes rules.--}
 - Given the name of one of the **main institutes**, say which government or body it belongs to and what sets it apart, if anything. For example, the EU AI Office can require access to the most capable general-purpose models, which most institutes can't.
 - Given one of the **activities**, say in a sentence or two what it involves and give an example of an institute doing it.
 - Given one of the **terms of access**, say what the usual arrangement is for the UK and US institutes, and what that means for how much a government test can establish.
@@ -74,7 +74,7 @@ Since 2023, governments have set up institutes with their own experts to test fr
 
 - [[../Lenses/Araujo, Fort and Guest - First wave of AI safety institutes (executive summary)|Understanding the First Wave of AI Safety Institutes (IAPS)]]
 
-In 2025 the UK and US institutes were renamed. The UK government's announcement gives its reasons; notice what the new focus leaves out and what it keeps.
+In 2025 the UK and US institutes were renamed. The UK government's announcement gives its {--{"author":"Steven's AI","timestamp":1798163800046}@@reasons; notice--}{++{"author":"Steven's AI","timestamp":1798163800046}@@reasons. Pay attention to++} what the new focus leaves out and what it keeps.
 
 - [[../Lenses/technology-tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change|AI Safety Institute becomes AI Security Institute (UK government)]]
 
