@@ -64,7 +64,7 @@ How well could you explain what AI scheming is, and what experiments on current 
 - [[Personas and simulators]]
 
 ## Lenses
-A model that schemes would try to hide it, which makes scheming hard to study. Start with what scheming is and what a model would need to do it: the lens shows the AI Safety Atlas section up to "Dimensions".
+{--{"author":"Steven's AI","timestamp":1798159627610}@@A model that schemes would try--}{++{"author":"Steven's AI","timestamp":1798159627610}@@Scheming is hidden by definition, which makes it hard++} to {--{"author":"Steven's AI","timestamp":1798159627610}@@hide it, which makes scheming hard--}{++{"author":"Steven's AI","timestamp":1798159627610}@@study. Writers use the word a little differently: Joe Carlsmith uses it for faking alignment in training so as++} to {--{"author":"Steven's AI","timestamp":1798159627610}@@study.--}{++{"author":"Steven's AI","timestamp":1798159627610}@@gain power later, while Apollo Research uses it for any covert pursuit of misaligned goals.++} Start with what scheming is and what a model would need to do it: the lens shows the AI Safety Atlas section up to "Dimensions".
 
 - [[../Lenses/AI Safety Atlas - Scheming, definition and prerequisites|Scheming (AI Safety Atlas)]]
 
