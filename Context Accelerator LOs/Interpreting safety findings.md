@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Be able to read a safety demo, paper or news report about AI misbehavior and say how much it really shows, without overclaiming or waving it away. That comes down to a handful of questions: how the behavior came about, what kind of model was tested, what else could explain it, how solid the result is and how far it carries over, and how the coverage compares with the study.
+Be able to read a safety demo, paper or news report about AI misbehavior and say how much it really shows, without overclaiming or waving it away. That comes down to a handful of questions: how the behavior came about, what kind of model was tested, what else could explain it, how solid the result is and {--{"author":"Steven's AI","timestamp":1798159753440}@@how far--}{++{"author":"Steven's AI","timestamp":1798159753440}@@whether++} it carries over, and how the coverage compares with the study.
 
 Safety findings make up much of the evidence in arguments over how dangerous AI is, and most people meet them through headlines that either inflate them or dismiss them. Asking these questions lets you say what a new result does or doesn't add to the case for concern, and defend that reading to people on either side.
 
@@ -21,7 +21,7 @@ Safety findings make up much of the evidence in arguments over how dangerous AI 
 - what kind of model it was: one its developer releases or uses, or a model organism built on purpose to misbehave so it can be studied
 - what else could explain it, such as following the instructions it was given, pursuing its task, or acting out a role the scenario set up
 - how solid it is: how many runs and scenarios it rests on, whether small changes to the wording change it, and whether others have repeated it
-- how far it carries over: to other models, to real use (where a model that recognises a test may act differently) and to more capable future models
+- {--{"author":"Steven's AI","timestamp":1798159748535}@@how far--}{++{"author":"Steven's AI","timestamp":1798159748535}@@whether++} it carries over: to other models, to real use (where a model that recognises a test may act differently) and to more capable{--{"author":"Steven's AI","timestamp":1798159748535}@@ future--} models
 - how the report compares with the study: what the authors claimed, the caveats they gave, and what the headline says
 
 **Common confusions:**
