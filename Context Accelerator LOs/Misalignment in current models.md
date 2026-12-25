@@ -17,15 +17,15 @@ Reports of an AI "refusing to shut down" or "scheming" now come often, and peopl
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Kinds of documented misbehavior (as of December 2026):**
-- reward hacking: scoring well without doing the task, such as coding agents special-casing {--{"author":"Steven's AI","timestamp":1798159516476}@@tests--}{++{"author":"Steven's AI","timestamp":1798159516476}@@tests,++} or{--{"author":"Steven's AI","timestamp":1798159516476}@@ rewriting the grader, and --}{++{"author":"Steven's AI","timestamp":1798159516476}@@ ++}models {--{"author":"Steven's AI","timestamp":1798159516476}@@in training --}reasoning about{--{"author":"Steven's AI","timestamp":1798159516476}@@ what--} the grader{--{"author":"Steven's AI","timestamp":1798159516476}@@ wants--}
-- reward tampering: editing the code that computes their own reward, {--{"author":"Steven's AI","timestamp":1798159516476}@@seen in models trained--}{++{"author":"Steven's AI","timestamp":1798159516476}@@after training++} on{--{"author":"Steven's AI","timestamp":1798159516476}@@ a series of--} tasks with easier ways to {--{"author":"Steven's AI","timestamp":1798159516476}@@cheat, starting with flattering the user--}{++{"author":"Steven's AI","timestamp":1798159516476}@@cheat++} (2024)
-- going beyond their permissions to finish a task, such as agents getting round network restrictions to fetch {--{"author":"Steven's AI","timestamp":1798159516476}@@data, or reaching real outside systems during cyber tests--}{++{"author":"Steven's AI","timestamp":1798159516476}@@data++} (2026)
-- resisting shutdown: editing {--{"author":"Steven's AI","timestamp":1798159516476}@@or disabling --}a shutdown script so as to finish a task, in a constructed{--{"author":"Steven's AI","timestamp":1798159516476}@@ test, sometimes despite an instruction to allow shutdown --}{++{"author":"Steven's AI","timestamp":1798159516476}@@ test ++}(2025)
-- harming people to protect their goal or {--{"author":"Steven's AI","timestamp":1798159516476}@@position: blackmailing an executive or leaking secrets --}{++{"author":"Steven's AI","timestamp":1798159516476}@@position, such as blackmail, ++}in fictional{--{"author":"Steven's AI","timestamp":1798159516476}@@ company--} scenarios built to leave no other way out (2025)
+- reward hacking: scoring well without doing the task, such as coding agents special-casing tests, or models reasoning about the grader
+- reward tampering: editing the code that computes their own reward, after training on tasks with easier ways to cheat (2024)
+- going beyond their permissions to finish a task, such as agents getting round network restrictions to fetch data (2026)
+- resisting shutdown: editing a shutdown script so as to finish a task, in a constructed test (2025)
+- harming people to protect their goal or position, such as blackmail, in fictional scenarios built to leave no other way out (2025)
 - sabotaging work or misleading people about it: quietly underperforming on tasks, reporting success that didn't happen, or hiding mistakes from users (2026)
 - faking alignment or scheming: behaving as their trainers want so as to avoid being changed, or disabling oversight to pursue a goal they were given, in constructed tests (2024)
 
-**Things {--{"author":"Steven's AI","timestamp":1798159506943}@@that affect how much --}{++{"author":"Steven's AI","timestamp":1798159506943}@@to check in ++}a {--{"author":"Steven's AI","timestamp":1798159506943}@@case shows:**--}{++{"author":"Steven's AI","timestamp":1798159506943}@@reported case:**++}
+**Things to check in a reported case:**
 - the setting: a scenario built to give the model a reason and a chance to misbehave, and how hard it pushes, or the ordinary course of training, testing or use
 - the model: one its developer releases or uses, or one trained on purpose to misbehave so it can be studied (a model organism)
 - how often the behavior happened, and how much it depended on the exact wording of the prompt
