@@ -28,14 +28,14 @@ Model announcements, forecasts of AI progress and companies' safety commitments 
 - training aimed at the benchmark: tuning models toward its kind of task, so the score rises faster than the wider ability it was meant to measure
 - errors in the benchmark: wrong answer keys, or automatic checks that reject correct answers or accept wrong ones
 - distance from real tasks: benchmark tasks are self-contained, clearly specified and easy to check, unlike much real work
-- different test conditions: {--{"author":"Steven's AI","timestamp":1798159972454}@@the same model can score very differently depending --}{++{"author":"Steven's AI","timestamp":1798159972454}@@scores depend ++}on{--{"author":"Steven's AI","timestamp":1798159972454}@@ its--} tools, number of attempts {--{"author":"Steven's AI","timestamp":1798159972454}@@or time to think,--}{++{"author":"Steven's AI","timestamp":1798159972454}@@and thinking time,++} so scores{--{"author":"Steven's AI","timestamp":1798159972454}@@ reported--} under different conditions can't be compared
+- different test conditions: scores depend on tools, number of attempts and thinking time, so scores under different conditions can't be compared
 - selective reporting: developers publish the benchmarks and model versions that look best and leave out the rest
 
 **Common misreadings:**
-- {--{"author":"Steven's AI","timestamp":1798159979613}@@"It--}{++{"author":"Steven's AI","timestamp":1798159979613}@@"A model that++} beats human experts on {--{"author":"Steven's AI","timestamp":1798159979613}@@this benchmark, so it--}{++{"author":"Steven's AI","timestamp":1798159979613}@@a benchmark++} can do the experts' job."
-- {--{"author":"Steven's AI","timestamp":1798159979613}@@"Scores--}{++{"author":"Steven's AI","timestamp":1798159979613}@@"Flat scores++} on {--{"author":"Steven's AI","timestamp":1798159979613}@@this--}{++{"author":"Steven's AI","timestamp":1798159979613}@@a++} benchmark {--{"author":"Steven's AI","timestamp":1798159979613}@@have stopped rising, so--}{++{"author":"Steven's AI","timestamp":1798159979613}@@mean that++} AI progress has stalled."
-- {--{"author":"Steven's AI","timestamp":1798159979613}@@"Scores rose this fast, so--}{++{"author":"Steven's AI","timestamp":1798159979613}@@"A very fast rise in scores means++} the benchmark must have leaked."
-- {--{"author":"Steven's AI","timestamp":1798159979613}@@"This--}{++{"author":"Steven's AI","timestamp":1798159979613}@@"A++} model {++{"author":"Steven's AI","timestamp":1798159979613}@@that ++}scores higher than {--{"author":"Steven's AI","timestamp":1798159979613}@@that one, so it's--}{++{"author":"Steven's AI","timestamp":1798159979613}@@another on a benchmark is++} better at everything."
+- "A model that beats human experts on a benchmark can do the experts' job."
+- "Flat scores on a benchmark mean that AI progress has stalled."
+- "A very fast rise in scores means the benchmark must have leaked."
+- "A model that scores higher than another on a benchmark is better at everything."
 
 %% Not covered here: testing models for dangerous capabilities ([[AI evaluations]]); what frontier models can do now ([[Current AI capabilities]]); METR's time-horizon graph ([[AI time horizons]]); the skeptical view that benchmark scores overstate real-world ability ([[AI capabilities skepticism]]). %%
 
