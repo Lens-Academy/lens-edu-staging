@@ -37,7 +37,7 @@ Many proposals for governing frontier AI are aimed at this handful of companies,
 - selling cloud computing on which customers run AI
 
 **What keeps the leaders ahead:**
-- compute and the money to pay for it: chips and data centers for the largest training runs, paid for by investors, partner firms or the company's own profits
+- compute and the money to pay for it: chips and data centers for the largest training {--{"author":"Steven's AI","timestamp":1798163537989}@@runs, paid for by investors, partner firms or the company's own profits--}{++{"author":"Steven's AI","timestamp":1798163537989}@@runs++}
 - researchers and engineers who know how to train frontier models, of whom there are few
 - training data that only some companies hold, such as data from their own platforms
 - distribution: products, platforms and cloud services that already reach many users and businesses
@@ -45,7 +45,7 @@ Many proposals for governing frontier AI are aimed at this handful of companies,
 
 **Why the small number of leaders matters for governance:**
 - few to oversee: rules can be aimed at a handful of developers, for example through size thresholds
-- easier agreement: a handful of companies can make shared commitments or slow down together, though agreements between competitors can raise antitrust questions
+- easier agreement: a handful of companies can make shared commitments or slow down together, though {--{"author":"Steven's AI","timestamp":1798163542917}@@agreements between competitors--}{++{"author":"Steven's AI","timestamp":1798163542917}@@this++} can raise antitrust questions
 - much depends on each company's own choices, such as its safety framework and what it releases
 - the leaders' influence on the rules: lobbying, political spending and the worry that rules end up suiting them
 - the power that could come with controlling the most capable AI
