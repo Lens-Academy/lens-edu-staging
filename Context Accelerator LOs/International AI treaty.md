@@ -74,11 +74,11 @@ How well could you judge a proposal for a binding international agreement on adv
 - [[Endgame strategies]]
 
 ## Lenses
-Many plans for slowing AI assume that the leading countries could agree on limits and check that the limits are kept. Start with a draft agreement from MIRI's Technical Governance Team, who argue for halting progress toward superintelligence. Read "The strategic situation" and the first section headed "The Agreement", stopping at "Why this plan in particular?". Notice what it limits, what it sets up and how it would be checked.
+Many plans for slowing AI assume that the leading countries could agree on limits and check that the limits are kept. Start with a draft agreement from MIRI's Technical Governance Team, who argue for halting progress toward superintelligence. Read "The strategic situation" and the first section headed "The Agreement", stopping at "Why this plan in particular?". {--{"author":"Steven's AI","timestamp":1798166073682}@@Notice--}{++{"author":"Steven's AI","timestamp":1798166073682}@@Pay attention to++} what it limits, what it sets up and how it would be checked.
 
 - [[../Lenses/scher-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence-abs|An International Agreement to Prevent the Premature Creation of Artificial Superintelligence (MIRI)]]
 
-Akash Wasil and colleagues survey ten ways to check compliance, which they group differently from the five ways in the list above. The lens shows their "Verification methods" section. Notice what each method could catch.
+Akash Wasil and colleagues survey ten ways to check compliance, which they group differently from the five ways in the list above. The lens shows their "Verification methods" section. {--{"author":"Steven's AI","timestamp":1798166078330}@@Notice--}{++{"author":"Steven's AI","timestamp":1798166078330}@@Pay attention to++} what each method could catch.
 
 - [[../Lenses/Wasil - Verification methods|Verification methods for international AI agreements (Wasil et al.)]]
 
