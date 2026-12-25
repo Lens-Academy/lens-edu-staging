@@ -51,7 +51,7 @@ When you read that an AI model blackmailed someone, cheated or "tried to escape"
 ## Lenses
 Much of the evidence of AI misbehavior comes from tests built to draw it out. The core readings give the case for such tests and a critique of how they are run and read.
 
-In 2023, Evan Hubinger and colleagues at Anthropic set out the research programme behind many such tests. The lens shows the post up to its techniques for building {--{"author":"Steven's AI","timestamp":1798159792831}@@demonstrations; look for how they rank demonstrations by how realistic they are.--}{++{"author":"Steven's AI","timestamp":1798159792831}@@demonstrations.++}
+In 2023, Evan Hubinger and colleagues at Anthropic set out the research programme behind many such tests. The lens shows the post up to its techniques for building demonstrations.
 
 - [[../Lenses/Hubinger - Model organisms of misalignment (problem, plan and roadmap)|Model Organisms of Misalignment (Anthropic, LessWrong)]]
 
@@ -73,7 +73,7 @@ The cards give more to practise on: a close reading of one result, a news report
 #### Question: Open
 id:: 47ebc9e8-d472-44e0-a111-8096f2e99c2e
 level:: basic
-content:: What is a model organism of misalignment, {--{"author":"Steven's AI","timestamp":1798159797957}@@why do researchers build them, --}and what can a result from one show and not show about the AI models people use?
+content:: What is a model organism of misalignment, and what can a result from one show and not show about the AI models people use?
 example-answer:: It is an AI model that researchers deliberately train or set up to misbehave, for example to pursue a hidden goal, so they can study that kind of failure before it turns up on its own. A result from one can show that the failure is possible, how it works, and whether safety methods catch or remove it. It can't show that the models people use have the failure, because this one was put in on purpose.
 assessment-instructions:: Target mental model: A model organism of misalignment is a model that researchers deliberately train or set up to have some kind of misalignment (such as a hidden goal, a hidden trigger for bad behavior, or a habit of gaming its training), so that the failure can be studied in a controlled way instead of waiting for it to appear. Researchers build them to show that a failure is possible, to study how it arises and behaves, and to test whether detection and safety methods catch or remove it. A result from one can show what is possible and how well current tools work against it; it doesn't show that released models have the failure, or how likely ordinary training is to produce it.
 
