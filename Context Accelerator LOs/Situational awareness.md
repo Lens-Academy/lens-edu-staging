@@ -76,7 +76,7 @@ If you'd like more examples, the AI Safety Atlas section "Situational Awareness"
 
 - Optional: [[../Lenses/AI Safety Atlas - Situational Awareness (with consciousness box)|Dangerous Capabilities (AI Safety Atlas)]]
 
-Vincent Cheng's post from November 2026 gathers the studies on whether noticing a test changes what models do. It also covers what recent system cards report. The lens shows the "Intro", "Prior Work", "Eval awareness on recent models" and "Concluding thoughts". {--{"author":"Steven's AI","timestamp":1798159857380}@@For each study, look at what it measured, not only its headline.--}{++{"author":"Steven's AI","timestamp":1798159857380}@@The studies measure different things, so their headline results aren't directly comparable.++}
+Vincent Cheng's post from November 2026 gathers the studies on whether noticing a test changes what models do. It also covers what recent system cards report. The lens shows the "Intro", "Prior Work", "Eval awareness on recent models" and "Concluding thoughts". The studies measure different things, so their headline results aren't directly comparable.
 
 - [[../Lenses/Cheng - Eval awareness remains an unsolved problem (intro, prior work, recent models, conclusion)|Eval awareness remains an unsolved problem (Vincent Cheng, LessWrong)]]
 
