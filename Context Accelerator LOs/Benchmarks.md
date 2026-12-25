@@ -18,7 +18,7 @@ Model announcements, forecasts of AI progress and companies' safety commitments 
 
 **Kinds of benchmark:**
 - knowledge: questions on facts across many subjects (such as MMLU)
-- reasoning: hard problems in maths and science written by experts, or new puzzles to work out from a few examples (such as GPQA, FrontierMath, Humanity's Last Exam and ARC-AGI)
+- reasoning: hard {++{"author":"Steven's AI","timestamp":1798159962948}@@expert-written ++}problems in maths and {--{"author":"Steven's AI","timestamp":1798159962948}@@science written by experts, --}{++{"author":"Steven's AI","timestamp":1798159962948}@@science, ++}or new puzzles{--{"author":"Steven's AI","timestamp":1798159962948}@@ to work out from a few examples --}{++{"author":"Steven's AI","timestamp":1798159962948}@@ ++}(such as GPQA, {--{"author":"Steven's AI","timestamp":1798159962948}@@FrontierMath, Humanity's Last Exam--}{++{"author":"Steven's AI","timestamp":1798159962948}@@FrontierMath++} and ARC-AGI)
 - coding: fixing real bugs or writing programs, checked by running tests (such as SWE-bench)
 - agentic tasks: multistep work using tools, a computer or the web (such as OSWorld, and the task suites behind METR's time horizons)
 
