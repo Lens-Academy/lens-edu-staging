@@ -32,10 +32,10 @@ Some plans for getting through the next few years rely on putting AI to work, in
 - it costs useful work and money, so companies have to choose to adopt it and keep it up under competitive pressure
 
 **Control in use, as of late 2026:**
-- the leading AI companies run AI monitors over many of {--{"author":"Steven's AI","timestamp":1798157505763}@@the agents they use internally,--}{++{"author":"Steven's AI","timestamp":1798157505763}@@their internal agents,++} and the monitors see{--{"author":"Steven's AI","timestamp":1798157505763}@@ the agent's--} whole {--{"author":"Steven's AI","timestamp":1798157505763}@@transcript,--}{++{"author":"Steven's AI","timestamp":1798157505763}@@transcripts,++} including {--{"author":"Steven's AI","timestamp":1798157505763}@@its--}{++{"author":"Steven's AI","timestamp":1798157505763}@@the++} chain of thought
+- the leading AI companies run AI monitors over many of their internal agents, and the monitors see whole transcripts, including the chain of thought
 - most of this monitoring reviews what an agent did after it acted, rather than checking each action before it runs
 - people look only at the small share of transcripts that the monitors flag as most serious
-- {--{"author":"Steven's AI","timestamp":1798157512434}@@at --}OpenAI and {--{"author":"Steven's AI","timestamp":1798157512434}@@Anthropic, the--}{++{"author":"Steven's AI","timestamp":1798157512434}@@Anthropic say that their++} classifiers that block {--{"author":"Steven's AI","timestamp":1798157512434}@@agents' --}actions as they happen {--{"author":"Steven's AI","timestamp":1798157512434}@@are, by the companies' own accounts, not --}{++{"author":"Steven's AI","timestamp":1798157512434}@@aren't ++}built or tested to stop a{--{"author":"Steven's AI","timestamp":1798157512434}@@ capable--} model{--{"author":"Steven's AI","timestamp":1798157512434}@@ that is --}{++{"author":"Steven's AI","timestamp":1798157512434}@@ ++}deliberately {--{"author":"Steven's AI","timestamp":1798157512434}@@trying to get past--}{++{"author":"Steven's AI","timestamp":1798157512434}@@evading++} them
+- OpenAI and Anthropic say that their classifiers that block actions as they happen aren't built or tested to stop a model deliberately evading them
 - a government team that stress-tested two companies' monitors, working with the companies, found ways past them
 
 **Criticisms of control:**
