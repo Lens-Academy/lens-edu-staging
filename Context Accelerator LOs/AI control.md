@@ -26,9 +26,9 @@ Some plans for getting through the next few years rely on putting AI to work, in
 - limited permissions: giving the model only the access and abilities its task needs, for example by running it in a sandbox
 
 **Limits of control:**
-- the trusted monitors and human reviewers fall further behind as models get more capable, so control is expected to work only up to some level of capability
-- a control evaluation measures safety only against the attacks the red team thinks of, and a model could hide what it can do while it is being tested
-- harm spread over many actions that each look harmless, such as quietly weakening safety research, is harder to catch than one dangerous action
+- {--{"author":"Steven's AI","timestamp":1798157499585}@@the trusted --}monitors and human reviewers fall{--{"author":"Steven's AI","timestamp":1798157499585}@@ further--} behind as models {--{"author":"Steven's AI","timestamp":1798157499585}@@get more capable,--}{++{"author":"Steven's AI","timestamp":1798157499585}@@improve,++} so control is expected to work only up to some level of capability
+- a control evaluation {--{"author":"Steven's AI","timestamp":1798157499585}@@measures safety--}{++{"author":"Steven's AI","timestamp":1798157499585}@@covers++} only{--{"author":"Steven's AI","timestamp":1798157499585}@@ against--} the attacks the red team thinks of, and a model {--{"author":"Steven's AI","timestamp":1798157499585}@@could--}{++{"author":"Steven's AI","timestamp":1798157499585}@@may++} hide {--{"author":"Steven's AI","timestamp":1798157499585}@@what it can do while it is being tested--}{++{"author":"Steven's AI","timestamp":1798157499585}@@its abilities in tests++}
+- harm spread over many {--{"author":"Steven's AI","timestamp":1798157499585}@@actions that each look harmless,--}{++{"author":"Steven's AI","timestamp":1798157499585}@@harmless-looking actions,++} such as quietly weakening safety research, is harder to catch than one dangerous action
 - it costs useful work and money, so companies have to choose to adopt it and keep it up under competitive pressure
 
 **Control in use, as of late 2026:**
@@ -132,7 +132,7 @@ A passing answer could be: "The lab could stop using the model until it understa
 
 #### Question: Open
 id:: f702ded8-5679-4370-a65c-0338033f645e
-content:: Supporters of AI control say it can make the first AI systems able to transform research safe enough to use, even though nobody can yet check what those systems are aiming at. What do they hope that use will achieve? And what has to hold for control to reduce the overall risk from AI? Answer in two or three sentences.
+content:: Supporters of AI control {--{"author":"Steven's AI","timestamp":1798157494875}@@say it can make--}{++{"author":"Steven's AI","timestamp":1798157494875}@@want to put to use++} the first AI systems {--{"author":"Steven's AI","timestamp":1798157494875}@@able to transform research safe enough to use,--}{++{"author":"Steven's AI","timestamp":1798157494875}@@that can do much of a researcher's work,++} even though nobody can yet check what those systems are aiming at. What do they hope {--{"author":"Steven's AI","timestamp":1798157494875}@@that use will achieve?--}{++{"author":"Steven's AI","timestamp":1798157494875}@@to gain from using them?++} And what has to hold for control to reduce the overall risk from AI? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 40: The hope: get useful work out of these systems, especially safety and alignment research (also accept security work or evaluating later models), while catching or blocking any attempt to cause harm; that is, buy time and AI labour.
 - 60: What has to hold, any one of: the time and labour gained are actually used to make later, more capable systems safe (for example, real progress on alignment), since control is expected to stop working at some level of capability; the work the controlled systems produce is good and can be checked, not subtly flawed; companies actually adopt control and keep it up despite its cost in useful work and money; the systems stay within the range of capability where monitors and human reviewers can keep up, for long enough to matter. Doesn't count if the answer says control by itself can keep AI of any capability safe.
