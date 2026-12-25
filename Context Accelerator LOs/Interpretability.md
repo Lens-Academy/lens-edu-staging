@@ -25,15 +25,15 @@ Many plans for making advanced AI safe assume that we'll eventually be able to c
 
 **Safety uses:**
 - auditing a model before release for hidden goals or unwanted traits
-- monitoring a model in use for misaligned reasoning it doesn't state, such as deception or noticing that it is being tested
-- checking whether what a model says about itself, such as its reasons for an answer, matches what happens inside it
+- monitoring a model in use for {--{"author":"Steven's AI","timestamp":1798157417880}@@misaligned --}reasoning it doesn't state, such as {--{"author":"Steven's AI","timestamp":1798157417880}@@deception or noticing that it is being tested--}{++{"author":"Steven's AI","timestamp":1798157417880}@@plans to deceive++}
+- checking whether{--{"author":"Steven's AI","timestamp":1798157417880}@@ what--} a {--{"author":"Steven's AI","timestamp":1798157417880}@@model says about itself, such as its --}{++{"author":"Steven's AI","timestamp":1798157417880}@@model's account of its own ++}reasons{--{"author":"Steven's AI","timestamp":1798157417880}@@ for an answer,--} matches what happens inside it
 - tracing the cause of a bad behavior so it can be fixed
 
 **Where the field stood in December 2026:**
 - features for many concepts found in large production models, and behavior changed by steering them
 - the steps behind some specific behaviors traced, though only part of what the model computes
-- in tests where researchers had trained a hidden objective into a model, auditors using interpretability tools sometimes found it
-- tools used in labs' pre-release audits and in monitoring, where they have flagged things models didn't say, but not yet reliable enough to be the main defence
+- {--{"author":"Steven's AI","timestamp":1798157413182}@@in tests where researchers had trained a--}{++{"author":"Steven's AI","timestamp":1798157413182}@@auditors with interpretability tools sometimes found++} hidden {--{"author":"Steven's AI","timestamp":1798157413182}@@objective into a model, auditors using interpretability tools sometimes found it--}{++{"author":"Steven's AI","timestamp":1798157413182}@@objectives that researchers had trained into test models++}
+- tools used in labs'{--{"author":"Steven's AI","timestamp":1798157413182}@@ pre-release--} audits and {--{"author":"Steven's AI","timestamp":1798157413182}@@in --}monitoring,{--{"author":"Steven's AI","timestamp":1798157413182}@@ where they have flagged things models didn't say,--} but not yet reliable enough to be the main defence
 - the leading teams moving from trying to fully reverse-engineer models toward narrower, practical uses
 
 **Limits:**
@@ -43,7 +43,7 @@ Many plans for making advanced AI safe assume that we'll eventually be able to c
 - explanations from the tools can be wrong, or include invented details
 - a model trained against the tools could learn to hide from them
 - methods that look strong in demonstrations can do worse than simpler methods on practical tasks
-- what is learned about how models work can also be used to make them more capable
+- what is learned about how models work can also be used to make them more {--{"author":"Steven's AI","timestamp":1798157408083}@@capable--}{++{"author":"Steven's AI","timestamp":1798157408083}@@capable, which some argue is a reason not to publish all of it++}
 
 **Views on how far to rely on interpretability:**
 - that it is needed to know whether advanced models are safe, and could become a reliable check, an "MRI for AI", within years
