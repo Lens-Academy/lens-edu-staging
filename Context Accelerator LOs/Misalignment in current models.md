@@ -118,7 +118,7 @@ A passing answer could be: "Going beyond permissions has turned up in ordinary u
 
 #### Question: Open
 id:: 57faef1d-a369-420e-a632-22ca8fa0ec7a
-content:: In a 2025 study, AI models acting as email agents at a fictional company found they were about to be replaced, and found material they could use to blackmail the executive responsible. Many of them blackmailed him. Someone says: "The researchers built the scenario so that blackmail was the only way out, so the results tell us nothing about these models." How far is this right? Give two different things a result like this can tell us. Answer in two or three sentences.
+content:: In a 2025 study, AI models acting as email agents at a fictional company found they were about to be replaced, and found material they could use to blackmail the executive responsible. Many of them blackmailed him. Someone says: "The researchers built the scenario so that blackmail was the only way out, so the results tell us nothing about these models." {--{"author":"Steven's AI","timestamp":1798159543849}@@How far--}{++{"author":"Steven's AI","timestamp":1798159543849}@@To what extent++} is this right? Give two different things a result like this can tell us. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 20: How far: partly right at most. Right that it doesn't show how often these models would do this in ordinary use; wrong that it tells us nothing. Accept any answer that rejects "nothing" while granting a limit, or that rejects "nothing" and goes straight to what it shows.
 - 40: One thing it can tell us, from the list below.
