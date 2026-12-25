@@ -32,10 +32,10 @@ Model announcements, forecasts of AI progress and companies' safety commitments 
 - selective reporting: developers publish the benchmarks and model versions that look best and leave out the rest
 
 **Common misreadings:**
-- "It beats human experts on this benchmark, so it can do the experts' job."
-- "Scores on this benchmark have stopped rising, so AI progress has stalled."
-- "Scores rose this fast, so the benchmark must have leaked."
-- "This model scores higher than that one, so it's better at everything."
+- {--{"author":"Steven's AI","timestamp":1798159979613}@@"It--}{++{"author":"Steven's AI","timestamp":1798159979613}@@"A model that++} beats human experts on {--{"author":"Steven's AI","timestamp":1798159979613}@@this benchmark, so it--}{++{"author":"Steven's AI","timestamp":1798159979613}@@a benchmark++} can do the experts' job."
+- {--{"author":"Steven's AI","timestamp":1798159979613}@@"Scores--}{++{"author":"Steven's AI","timestamp":1798159979613}@@"Flat scores++} on {--{"author":"Steven's AI","timestamp":1798159979613}@@this--}{++{"author":"Steven's AI","timestamp":1798159979613}@@a++} benchmark {--{"author":"Steven's AI","timestamp":1798159979613}@@have stopped rising, so--}{++{"author":"Steven's AI","timestamp":1798159979613}@@mean that++} AI progress has stalled."
+- {--{"author":"Steven's AI","timestamp":1798159979613}@@"Scores rose this fast, so--}{++{"author":"Steven's AI","timestamp":1798159979613}@@"A very fast rise in scores means++} the benchmark must have leaked."
+- {--{"author":"Steven's AI","timestamp":1798159979613}@@"This--}{++{"author":"Steven's AI","timestamp":1798159979613}@@"A++} model {++{"author":"Steven's AI","timestamp":1798159979613}@@that ++}scores higher than {--{"author":"Steven's AI","timestamp":1798159979613}@@that one, so it's--}{++{"author":"Steven's AI","timestamp":1798159979613}@@another on a benchmark is++} better at everything."
 
 %% Not covered here: testing models for dangerous capabilities ([[AI evaluations]]); what frontier models can do now ([[Current AI capabilities]]); METR's time-horizon graph ([[AI time horizons]]); the skeptical view that benchmark scores overstate real-world ability ([[AI capabilities skepticism]]). %%
 
@@ -117,7 +117,7 @@ A passing answer could be: "Not much: hard benchmarks often go from low to near 
 
 #### Question: Open
 id:: 295564df-31e3-4d7b-bcc0-422ca65cc87d
-content:: Two AI developers report scores on the same coding benchmark. Developer A reports 78%, taking the best of 10 attempts per problem and using its own agent software. Developer B reports 71%, from a single attempt with the benchmark's standard setup. A colleague says: "These numbers don't show that A's model is better at coding." How far is the colleague right, and why? And what would make a fair comparison? Answer in two or three sentences.
+content:: Two AI developers report scores on the same coding benchmark. Developer A reports 78%, taking the best of 10 attempts per problem and using its own agent software. Developer B reports 71%, from a single attempt with the benchmark's standard setup. A colleague says: "These numbers don't show that A's model is better at coding." {--{"author":"Steven's AI","timestamp":1798159984696}@@How far--}{++{"author":"Steven's AI","timestamp":1798159984696}@@To what extent++} is the colleague right, and why? And what would make a fair comparison? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 60: Mostly or fully right, because the test conditions differ: taking the best of several attempts, and different agent software, can each raise a model's score by many points, so a 7-point gap under different conditions doesn't show which model is better at coding. Also accept "partly right: A might be better, but these numbers can't show it." Doesn't count if it says the numbers show A is better, or that they tell you nothing about either model's ability at all.
 - 40: A fair comparison, any one of: run both models under the same conditions (same agent software, same number of attempts, same time or thinking budget); compare both on the standard single-attempt setup; have one independent evaluator test both the same way.
