@@ -68,11 +68,11 @@ Scheming is hidden by definition, which makes it hard to study. Writers use the 
 
 - [[../Lenses/AI Safety Atlas - Scheming, definition and prerequisites|Scheming (AI Safety Atlas)]]
 
-Module 3's first level covered Anthropic's alignment-faking experiment. Apollo Research's 2024 in-context scheming tests are the other main early result. The lens shows the post up to {--{"author":"Steven's AI","timestamp":1798159632341}@@"Takeaways"; notice--}{++{"author":"Steven's AI","timestamp":1798159632341}@@"Takeaways", including++} what the authors say {--{"author":"Steven's AI","timestamp":1798159632341}@@they did not--}{++{"author":"Steven's AI","timestamp":1798159632341}@@the results don't++} show.
+Module 3's first level covered Anthropic's alignment-faking experiment. Apollo Research's 2024 in-context scheming tests are the other main early result. The lens shows the post up to "Takeaways", including what the authors say the results don't show.
 
 - [[../Lenses/Hobbhahn - In-context scheming, findings and what is not claimed|Frontier Models are Capable of In-context Scheming (Apollo Research, LessWrong)]]
 
-In 2025 Apollo and OpenAI tried to train scheming out of two OpenAI models. The lens runs to the end of "Situational awareness causally influences covert {--{"author":"Steven's AI","timestamp":1798159637007}@@behavior"; notice why--}{++{"author":"Steven's AI","timestamp":1798159637007}@@behavior". The authors say that part of the fall in covert actions may come from++} the {--{"author":"Steven's AI","timestamp":1798159637007}@@results are hard to interpret.--}{++{"author":"Steven's AI","timestamp":1798159637007}@@models noticing that they were being tested.++}
+In 2025 Apollo and OpenAI tried to train scheming out of two OpenAI models. The lens runs to the end of "Situational awareness causally influences covert behavior". The authors say that part of the fall in covert actions may come from the models noticing that they were being tested.
 
 - [[../Lenses/Apollo Research - Anti-scheming training, motivation to situational awareness|Stress Testing Deliberative Alignment for Anti-Scheming Training (Apollo Research)]]
 
