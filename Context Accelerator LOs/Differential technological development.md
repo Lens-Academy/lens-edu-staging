@@ -57,7 +57,7 @@ Many safety projects are justified by timing: get a protection in place before t
 
 - [[../Lenses/Convergence Analysis - Defensive acceleration as a theory of victory|AI governance needs a theory of victory: Defensive acceleration (Convergence Analysis)]]
 
-The AI Safety Atlas looks more closely at d/acc, the best-known version of the idea. The lens shows only "Defensive Acceleration (d/acc)"; the two collapsed boxes at its end are optional. Look for the areas of defense it covers and what it says about central control.
+The AI Safety Atlas looks more closely at d/acc, the best-known version of the idea. The lens shows only "Defensive Acceleration (d/acc)"; the two collapsed boxes at its end are optional. {--{"author":"Steven's AI","timestamp":1798166223944}@@Look for--}{++{"author":"Steven's AI","timestamp":1798166223944}@@Pay attention to++} the areas of defense it covers and {++{"author":"Steven's AI","timestamp":1798166223944}@@to ++}what it says about central control.
 
 - [[../Lenses/AI Safety Atlas - Defensive acceleration (d-acc)|Socio-Technical Strategies (AI Safety Atlas)]]
 
@@ -65,7 +65,7 @@ For a sceptical look at how usable the idea is, the lens shows the section "Is D
 
 - Optional: [[../Lenses/Nielsen - Is DTD a useful category|Notes on Differential Technological Development (Michael Nielsen)]]
 
-Some argue that a safety-focused developer should itself build frontier AI. To see that argument from a developer, the lens shows "The role of frontier models in empirical safety" from Anthropic's 2023 statement of its views; notice the trade-off it describes.
+Some argue that a safety-focused developer should itself build frontier AI. To see that argument from a developer, the lens shows "The role of frontier models in empirical safety" from Anthropic's 2023 statement of its {--{"author":"Steven's AI","timestamp":1798166228671}@@views; notice--}{++{"author":"Steven's AI","timestamp":1798166228671}@@views. Pay attention to++} the trade-off it {--{"author":"Steven's AI","timestamp":1798166228671}@@describes.--}{++{"author":"Steven's AI","timestamp":1798166228671}@@describes between safety research's need for frontier models and the risk of speeding up the development of dangerous AI.++}
 
 - Optional: [[../Lenses/Anthropic - The role of frontier models in empirical safety|Core views on AI safety (Anthropic)]]
 
