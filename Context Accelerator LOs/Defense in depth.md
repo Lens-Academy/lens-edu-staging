@@ -13,7 +13,7 @@ Most safety plans from AI companies and governments rest on many partial safegua
 - Given a safeguard, say which of the **layers against misalignment** or **layers against misuse** it belongs to, and what kind of failure it is meant to catch that the other layers might miss.
 - Given a description of a safety plan and the threat it is meant to address, say which layers the plan includes and which steps on the path to harm it leaves without any layer.
 - Given a set of layers, say whether their failures are likely to be independent, and point to any of the **ways layers can fail together** that applies. Then say what that means for how much protection the layers give together.
-- When asked, say why a model that hides misaligned goals could get past several layers against misalignment at once, and what kind of layer is meant to hold even then. For example, control measures are designed on the assumption that the model may be trying to get past them.
+- When asked, say why a model that hides misaligned goals could get past several layers against misalignment at once, and what kind of layer is meant to hold even then.{--{"author":"Steven's AI","timestamp":1798166140611}@@ For example, control measures are designed on the assumption that the model may be trying to get past them.--}
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Layers against misalignment:**
@@ -67,7 +67,7 @@ Most AI safety plans stack several imperfect safeguards instead of trusting one.
 
 - [[../Lenses/AI Safety Atlas - Socio-Technical Strategies, up to Defensive Acceleration|Socio-Technical Strategies (AI Safety Atlas)]]
 
-If you haven't seen a company's safeguards set out layer by layer, read Anthropic's plan against misuse from October 2024 (the lens shows its planned deployment safeguards). Try placing each layer in the lists above.
+If you haven't seen a company's safeguards set out layer by layer, read Anthropic's plan against misuse from October 2024 (the lens shows its planned deployment safeguards). {--{"author":"Steven's AI","timestamp":1798166147159}@@Try placing each layer--}{++{"author":"Steven's AI","timestamp":1798166147159}@@Each of its safeguards fits one of the layers++} in the lists above.
 
 - Optional: [[../Lenses/Anthropic - RSP, planned ASL-3 deployment safeguards (October 2024)|Responsible Scaling Policy (Anthropic)]]
 
