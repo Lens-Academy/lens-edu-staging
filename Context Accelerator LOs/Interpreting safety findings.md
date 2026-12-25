@@ -17,11 +17,11 @@ Safety findings make up much of the evidence in arguments over how dangerous AI 
 - Given one of the **common confusions**, or a new claim that makes the same mistake, say in a sentence or two what is wrong with it.
 
 **Questions to ask of a safety finding:**
-- how the behavior came about: on its own in ordinary training or use, or drawn out by a setup built to provoke it, and how hard that setup pushed{--{"author":"Steven's AI","timestamp":1798159743804}@@ (a goal to pursue "at all costs", no other way out, the key information placed in plain view)--}
+- how the behavior came about: on its own in ordinary training or use, or drawn out by a setup built to provoke it, and how hard that setup pushed
 - what kind of model it was: one its developer releases or uses, or a model organism built on purpose to misbehave so it can be studied
 - what else could explain it, such as following the instructions it was given, pursuing its task, or acting out a role the scenario set up
 - how solid it is: how many runs and scenarios it rests on, whether small changes to the wording change it, and whether others have repeated it
-- {--{"author":"Steven's AI","timestamp":1798159748535}@@how far--}{++{"author":"Steven's AI","timestamp":1798159748535}@@whether++} it carries over: to other models, to real use (where a model that recognises a test may act differently) and to more capable{--{"author":"Steven's AI","timestamp":1798159748535}@@ future--} models
+- whether it carries over: to other models, to real use (where a model that recognises a test may act differently) and to more capable models
 - how the report compares with the study: what the authors claimed, the caveats they gave, and what the headline says
 
 **Common confusions:**
