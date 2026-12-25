@@ -77,7 +77,7 @@ Dario Amodei, Anthropic's CEO, puts the most hopeful view. The lens runs from th
 
 - [[../Lenses/Amodei - Urgency of interpretability, to the 5-10 year bet|The Urgency of Interpretability (Dario Amodei)]]
 
-To see where the field stood in December 2026, read Jack Lindsey's update that month on the priorities of Anthropic's interpretability team. {--{"author":"Steven's AI","timestamp":1798159363992}@@Look for what--}{++{"author":"Steven's AI","timestamp":1798159363992}@@It says++} the team has moved away {--{"author":"Steven's AI","timestamp":1798159363992}@@from, --}{++{"author":"Steven's AI","timestamp":1798159363992}@@from trying to fully reverse-engineer models, ++}and {--{"author":"Steven's AI","timestamp":1798159363992}@@how much it trusts its tools.--}{++{"author":"Steven's AI","timestamp":1798159363992}@@that its monitoring tools aren't yet reliable enough to be the main defence.++}
+To see where the field stood in December 2026, read Jack Lindsey's update that month on the priorities of Anthropic's interpretability team. It says the team has moved away from trying to fully reverse-engineer models, and that its monitoring tools aren't yet reliable enough to be the main defence.
 
 - [[../Lenses/Lindsey - Interpretability team priorities update|Interpretability team priorities update (Anthropic)]]
 
