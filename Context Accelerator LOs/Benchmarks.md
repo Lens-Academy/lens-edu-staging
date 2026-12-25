@@ -18,14 +18,14 @@ Model announcements, forecasts of AI progress and companies' safety commitments 
 
 **Kinds of benchmark:**
 - knowledge: questions on facts across many subjects (such as MMLU)
-- reasoning: hard {++{"author":"Steven's AI","timestamp":1798159962948}@@expert-written ++}problems in maths and {--{"author":"Steven's AI","timestamp":1798159962948}@@science written by experts, --}{++{"author":"Steven's AI","timestamp":1798159962948}@@science, ++}or new puzzles{--{"author":"Steven's AI","timestamp":1798159962948}@@ to work out from a few examples --}{++{"author":"Steven's AI","timestamp":1798159962948}@@ ++}(such as GPQA, {--{"author":"Steven's AI","timestamp":1798159962948}@@FrontierMath, Humanity's Last Exam--}{++{"author":"Steven's AI","timestamp":1798159962948}@@FrontierMath++} and ARC-AGI)
+- reasoning: hard expert-written problems in maths and science, or new puzzles (such as GPQA, FrontierMath and ARC-AGI)
 - coding: fixing real bugs or writing programs, checked by running tests (such as SWE-bench)
 - agentic tasks: multistep work using tools, a computer or the web (such as OSWorld, and the task suites behind METR's time horizons)
 
 **Ways a score can mislead:**
 - saturation: the best models score near the maximum, so the benchmark can no longer tell them apart
 - contamination: test questions or their answers have leaked into the model's training data
-- training aimed at the benchmark: {--{"author":"Steven's AI","timestamp":1798159967890}@@developers tune--}{++{"author":"Steven's AI","timestamp":1798159967890}@@tuning++} models toward {--{"author":"Steven's AI","timestamp":1798159967890}@@a benchmark's--}{++{"author":"Steven's AI","timestamp":1798159967890}@@its++} kind of task, so the score rises faster than the wider ability it was meant to measure
+- training aimed at the benchmark: tuning models toward its kind of task, so the score rises faster than the wider ability it was meant to measure
 - errors in the benchmark: wrong answer keys, or automatic checks that reject correct answers or accept wrong ones
 - distance from real tasks: benchmark tasks are self-contained, clearly specified and easy to check, unlike much real work
 - different test conditions: {--{"author":"Steven's AI","timestamp":1798159972454}@@the same model can score very differently depending --}{++{"author":"Steven's AI","timestamp":1798159972454}@@scores depend ++}on{--{"author":"Steven's AI","timestamp":1798159972454}@@ its--} tools, number of attempts {--{"author":"Steven's AI","timestamp":1798159972454}@@or time to think,--}{++{"author":"Steven's AI","timestamp":1798159972454}@@and thinking time,++} so scores{--{"author":"Steven's AI","timestamp":1798159972454}@@ reported--} under different conditions can't be compared
