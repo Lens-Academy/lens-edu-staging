@@ -26,7 +26,7 @@ The idea keeps coming back, from "just keep it in a box" to recent designs for A
 **Objections to restricting AI:**
 - a capable enough system finds flaws in its restrictions, or persuades the people guarding it to loosen them
 - an oracle's answers are actions: people act on what it says, so a system that chooses its answers can steer the world through them
-- competition: a restricted AI is less useful than an unrestricted one, so developers have reasons to loosen the limits, and those who keep them can be outpaced by those who don't
+- competition: a restricted AI is less {--{"author":"Steven's AI","timestamp":1798162063680}@@useful than an unrestricted one,--}{++{"author":"Steven's AI","timestamp":1798162063680}@@useful,++} so developers have reasons to loosen the limits, and those who keep them can be outpaced{--{"author":"Steven's AI","timestamp":1798162063680}@@ by those who don't--}
 - limits built into what an AI wants, such as myopia or satisficing, are hard to check from outside, and may not survive the AI changing itself or building successors
 
 %% Not covered here: whether AI development is heading towards agents, and the case for tool AI ([[Will AI be agentic?]]); control protocols and how they are tested ([[AI control]]); an AI accepting correction or shutdown ([[Corrigibility]]). %%
@@ -62,9 +62,9 @@ If satisficing is new to you, watch Robert Miles explain it. The lens shows the 
 
 - Optional: [[../Lenses/Miles - Maximizers and Satisficers, 6.44 to 9.31 (video only)|AI That Doesn't Try Too Hard: Maximizers and Satisficers (Robert Miles, YouTube)]]
 
-Last, AI control: Ryan Greenblatt and Buck Shlegeris of Redwood Research make the case for it. The lens shows the opening of the post, without its last few paragraphs. Notice how they set control apart from earlier proposals and which AIs they expect it to work for.
+{--{"author":"Steven's AI","timestamp":1798162059122}@@Last, --}{++{"author":"Steven's AI","timestamp":1798162059122}@@If you haven't yet read about ++}AI {--{"author":"Steven's AI","timestamp":1798162059122}@@control:--}{++{"author":"Steven's AI","timestamp":1798162059122}@@control,++} Ryan Greenblatt and Buck Shlegeris of Redwood Research make the case for it. The lens shows the opening of the post, without its last few paragraphs. {--{"author":"Steven's AI","timestamp":1798162059122}@@Notice--}{++{"author":"Steven's AI","timestamp":1798162059122}@@Pay attention to++} how they set control apart from earlier {--{"author":"Steven's AI","timestamp":1798162059122}@@proposals--}{++{"author":"Steven's AI","timestamp":1798162059122}@@proposals,++} and {++{"author":"Steven's AI","timestamp":1798162059122}@@to ++}which AIs they expect it to work for.
 
-- [[../Lenses/Greenblatt and Shlegeris - The case for ensuring that powerful AIs are controlled (opening)|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
+- {++{"author":"Steven's AI","timestamp":1798162059122}@@Optional: ++}[[../Lenses/Greenblatt and Shlegeris - The case for ensuring that powerful AIs are controlled (opening)|The case for ensuring that powerful AIs are controlled (Redwood Research)]]
 
 The cards go further into three of the ways to restrict AI, and into a recent design for AI without goals.
 
