@@ -112,7 +112,7 @@ Our theoretical model for a computer then gets embedded into a substrate we call
 
 ![Figure 1.2: A photo of NVIDIA Turing GeForce RTX 2080 die.](https://imgur.com/7ncy1T3.png) **Figure 1.2**: A photo of NVIDIA Turing GeForce RTX 2080 [die](https://www.wikiwand.com/en/Die_\(integrated_circuit\)). (Taken from [Flickr](https://www.flickr.com/photos/130561288@N04/50914917487/in/album-72157650403404920/).)
 
-I would consider this the most complex machine we humans have ever created. I will not get into the details on how we get our theoretical computer model onto an actual working chip. For an introduction to chips, especially AI chips, I can recommend the piece: “[AI Chips: What They Are and Why They Matter](https://cset.georgetown.edu/wp-content/uploads/AI-Chips%E2%80%94What-They-Are-and-Why-They-Matter.pdf)” (Khan 2020).
+I would consider this the most complex machine we humans have ever created. I will not get into the details on how we get our theoretical computer model onto an actual working chip. For an introduction to chips, especially AI chips, I can recommend the piece: “[AI Chips: What They Are and Why They {--{"author":"Lens EA's AI","timestamp":1798259356720}@@Matter](https://cset.georgetown.edu/wp-content/uploads/AI-Chips%E2%80%94What-They-Are-and-Why-They-Matter.pdf)”--}{++{"author":"Lens EA's AI","timestamp":1798259356720}@@Matter](https://cset.georgetown.edu/publication/ai-chips-what-they-are-and-why-they-matter/)”++} (Khan 2020).
 
 # 2\. Compute in AI Systems ^2-compute-in-ai
 
