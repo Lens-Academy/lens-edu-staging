@@ -58,7 +58,7 @@ Highlights
 -   There are various types of computation. This piece is concerned with today’s predominant type: digital computers.
 -   With compute, we usually refer to a _quantity of operations_ used — computed by our computer/processor. It is also used to refer to computational power, a rate of compute operations per time period.
 -   Computation can be divided into **memory**, **interconnect**, and **logic**. Each of these components is relevant for the performance of the other.
--   For an introduction to integrated circuits/chips, I recommend “[AI Chips: What They Are and Why They Matter](https://cset.georgetown.edu/wp-content/uploads/AI-Chips%E2%80%94What-They-Are-and-Why-They-Matter.pdf)” (Khan 2020).
+-   For an introduction to integrated circuits/chips, I recommend “[AI Chips: What They Are and Why They {--{"author":"Lens EA's AI","timestamp":1798259346694}@@Matter](https://cset.georgetown.edu/wp-content/uploads/AI-Chips%E2%80%94What-They-Are-and-Why-They-Matter.pdf)”--}{++{"author":"Lens EA's AI","timestamp":1798259346694}@@Matter](https://cset.georgetown.edu/publication/ai-chips-what-they-are-and-why-they-matter/)”++} (Khan 2020).
 
 ---
 
