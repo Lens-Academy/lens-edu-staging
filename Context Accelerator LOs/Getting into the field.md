@@ -55,11 +55,11 @@ How well do you know how people get started in AI safety work, and what to do wh
 - [[Expected value]]
 
 ## Lenses
-Start with some common advice, by Matt Beard, an adviser at 80,000 Hours, a career-advice group that encourages people to work on AI risk. The lens shows what he says about applying, meeting people and making your work public. {--{"author":"Steven's AI","timestamp":1798500119720}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500119720}@@Pay attention to++} the reasons he gives, as well as the advice. By "context" he means knowing the field's problems and ideas.
+Start with some common advice, by Matt Beard, an adviser at 80,000 Hours, a career-advice group that encourages people to work on AI risk. The lens shows what he says about applying, meeting people and making your work public. Pay attention to the reasons he gives, as well as the advice. By "context" he means knowing the field's problems and ideas.
 
 - [[../Lenses/Beard - Applying widely, meeting people and working in public|How to speedrun your AI safety job search and upskilling: three of the steps (EA Forum)]]
 
-What was it like for people who got in? For a project at the German AI safety group SAIGE, a writer called Melanie interviewed 14 people who had lived in Germany and now work on AI safety. Her post is from September 2026. {--{"author":"Steven's AI","timestamp":1798500120471}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500120471}@@Pay attention to++} what many of them did before anyone hired them, and {++{"author":"Steven's AI","timestamp":1798500120471}@@to ++}what kinds of people would find this route hard to follow. "EA" is effective altruism, and Studienstiftung is a German scholarship foundation.
+What was it like for people who got in? For a project at the German AI safety group SAIGE, a writer called Melanie interviewed 14 people who had lived in Germany and now work on AI safety. Her post is from September 2026. Pay attention to what many of them did before anyone hired them, and to what kinds of people would find this route hard to follow. "EA" is effective altruism, and Studienstiftung is a German scholarship foundation.
 
 - [[../Lenses/Melanie - How 14 people got into AI safety from Germany|Germany's Got Talent: how 14 people got in, and what nearly stopped them (LessWrong)]]
 
