@@ -54,7 +54,7 @@ How well do you know the programs that help people start working on AI safety?
 - [[Types of safety work]]
 
 ## Lenses
-Most writing about these programs is by people who run them or have taken part in them. Start with a map by Mikhail Mironov, written in May 2026 for people who want a job in technical research. Look for what each of his four levels adds to the one before. "Transformers" are the kind of AI model behind today's chatbots, and "career capital" is whatever helps you get the next position.
+Most writing about these programs is by people who run them or have taken part in them. Start with a map by Mikhail Mironov, written in May 2026 for people who want a job in technical research. {--{"author":"Steven's AI","timestamp":1798500043450}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500043450}@@Pay attention to++} what each of his four levels adds to the one before. "Transformers" are the kind of AI model behind today's chatbots, and "career capital" is whatever helps you get the next position.
 
 - [[../Lenses/Mironov - From a first course to a research fellowship|Roadmap through AI safety programs: from a first course to a research fellowship (LessWrong)]]
 
