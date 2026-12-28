@@ -73,7 +73,7 @@ The first is from TechNet, an association of technology companies, which wants a
 
 - [[../Lenses/TechNet - Poll on a single national AI policy|New poll: large bipartisan majority want a single national AI development policy (TechNet)]]
 
-The second is from the Institute for Family Studies, a think tank that studies marriage and family life, which opposes blocking state AI laws. The "NDAA" is the yearly US military spending bill. {--{"author":"Steven's AI","timestamp":1798496439252}@@As you read, compare what the two polls asked.--}{++{"author":"Steven's AI","timestamp":1798496439252}@@Pay attention to how its question differs from TechNet's.++}
+The second is from the Institute for Family Studies, a think tank that studies marriage and family life, which opposes blocking state AI laws. The "NDAA" is the yearly US military spending bill. Pay attention to how its question differs from TechNet's.
 
 - [[../Lenses/Toscano - Poll on blocking state AI laws|Poll: Americans reject AI preemption in NDAA 3-to-1 (Institute for Family Studies)]]
 
