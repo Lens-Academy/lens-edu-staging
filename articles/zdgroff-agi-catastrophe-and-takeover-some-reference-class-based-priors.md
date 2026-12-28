@@ -122,7 +122,7 @@ Reasons not to believe it:
 - AGI might be seen as more speculative than the risks included here (and therefore lower).
 - Observation selection may select for worlds with low natural risks relative to anthropogenic ones.
 
-**🟨 (yellow) Power of Social Organisations (Governments and Corporations)**
+**🟨 Power of Social Organisations (Governments and Corporations)**
 
 _What share of resources are controlled by organised groups of people compared to individuals?_
 
