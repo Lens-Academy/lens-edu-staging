@@ -56,27 +56,27 @@ How well could you explain and judge the objection that working on AI risk is a 
 - [[Longtermism]]
 
 ## Lenses
-Start with the puzzle that gave the objection its name, a short dialogue by the philosopher Nick Bostrom. "Pascal" is Blaise Pascal, who argued in the 17th century that you should believe in God because the possible reward is infinite. {--{"author":"Steven's AI","timestamp":1798499018583}@@Follow--}{++{"author":"Steven's AI","timestamp":1798499018583}@@Pay attention to++} what happens each time Pascal says that he doesn't believe the mugger. A "util" is a made-up unit for how good something is.
+Start with the puzzle that gave the objection its name, a short dialogue by the philosopher Nick Bostrom. "Pascal" is Blaise Pascal, who argued in the 17th century that you should believe in God because the possible reward is infinite. Pay attention to what happens each time Pascal says that he doesn't believe the mugger. A "util" is a made-up unit for how good something is.
 
 - [[../Lenses/Bostrom - Pascal's Mugging|Pascal's Mugging (Nick Bostrom)]]
 
-Two computer scientists at Princeton, Arvind Narayanan and Sayash Kapoor, see a similar problem in arguments about AI. This short extract comes from a 2024 essay in which they argue that nobody has a reliable way to estimate the chance that AI ends humanity. {--{"author":"Steven's AI","timestamp":1798499027100}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499027100}@@Pay attention to++} the two {--{"author":"Steven's AI","timestamp":1798499027100}@@different worries,--}{++{"author":"Steven's AI","timestamp":1798499027100}@@worries they raise,++} one in each of the last two paragraphs.
+Two computer scientists at Princeton, Arvind Narayanan and Sayash Kapoor, see a similar problem in arguments about AI. This short extract comes from a 2024 essay in which they argue that nobody has a reliable way to estimate the chance that AI ends humanity. Pay attention to the two worries they raise, one in each of the last two paragraphs.
 
 - [[../Lenses/Narayanan and Kapoor - Pascal's wager and AI risk estimates|Pascal's wager and AI risk estimates (Arvind Narayanan and Sayash Kapoor)]]
 
-Yoshua Bengio, a leading AI researcher who warns about the risks, answers the comparison with Pascal's argument in this passage, also from 2024. "The report" is an international scientific report on AI safety that he led. {--{"author":"Steven's AI","timestamp":1798499036958}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499036958}@@Pay attention to++} what he says about the size of the probability and the size of the loss.
+Yoshua Bengio, a leading AI researcher who warns about the risks, answers the comparison with Pascal's argument in this passage, also from 2024. "The report" is an international scientific report on AI safety that he led. Pay attention to what he says about the size of the probability and the size of the loss.
 
 - [[../Lenses/Bengio - Is worrying about AGI Pascal's wager|Is worrying about advanced AI falling for Pascal's wager? (Yoshua Bengio)]]
 
-How small does a chance have to be before acting on it is like being mugged, or "Pascalian"? In this first part of a 2022 post, Gregory Lewis, who works on existential risk ("x-risk") himself, answers with an example from flying. "10^-2" means one in a hundred, and "10^-10" one in ten billion. {--{"author":"Steven's AI","timestamp":1798499047785}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499047785}@@Pay attention to++} where he puts the line, and {++{"author":"Steven's AI","timestamp":1798499047785}@@to ++}how sure he is of it.
+How small does a chance have to be before acting on it is like being mugged, or "Pascalian"? In this first part of a 2022 post, Gregory Lewis, who works on existential risk ("x-risk") himself, answers with an example from flying. "10^-2" means one in a hundred, and "10^-10" one in ten billion. Pay attention to where he puts the line, and to how sure he is of it.
 
 - [[../Lenses/Lewis - Most small probabilities aren't Pascalian|Most small probabilities aren't Pascalian (Gregory Lewis, EA Forum)]]
 
-The objection can also be about the chance that the work succeeds. In 2012, Holden Karnofsky, then at the charity evaluator GiveWell, explained why he wouldn't recommend the Singularity Institute (SI), an early AI safety group. He later co-founded Coefficient Giving, the largest philanthropic funder of AI safety {--{"author":"Steven's AI","timestamp":1798499048553}@@work, and now works at Anthropic, an AI company. Look for --}{++{"author":"Steven's AI","timestamp":1798499048553}@@work. Pay attention to ++}the argument that he rejects, and {--{"author":"Steven's AI","timestamp":1798499048553}@@for--}{++{"author":"Steven's AI","timestamp":1798499048553}@@to++} who else, he says, rejects it too.
+The objection can also be about the chance that the work succeeds. In 2012, Holden Karnofsky, then at the charity evaluator GiveWell, explained why he wouldn't recommend the Singularity Institute (SI), an early AI safety group. He later co-founded Coefficient Giving, the largest philanthropic funder of AI safety work. Pay attention to the argument that he rejects, and to who else, he says, rejects it too.
 
 - [[../Lenses/Karnofsky - But if there's even a chance|But if there's even a chance… (Holden Karnofsky)]]
 
-The last piece, from 2026, is by the philosopher Elliott Thornley, who works on AI safety himself. He disagrees with people who call AI safety a Pascal's mugging, and also with a common reply to them. "p(doom)" means the chance that AI ends in catastrophe. {--{"author":"Steven's AI","timestamp":1798499049263}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499049263}@@Pay attention to++} which probability he thinks matters, and {++{"author":"Steven's AI","timestamp":1798499049263}@@to ++}what his own estimate of it is based on.
+The last piece, from 2026, is by the philosopher Elliott Thornley, who works on AI safety himself. He disagrees with people who call AI safety a Pascal's mugging, and also with a common reply to them. "p(doom)" means the chance that AI ends in catastrophe. Pay attention to which probability he thinks matters, and to what his own estimate of it is based on.
 
 - [[../Lenses/Thornley - AI safety can be a Pascal's mugging|AI safety can be a Pascal's mugging even if p(doom) is high (Elliott Thornley, EA Forum)]]
 
