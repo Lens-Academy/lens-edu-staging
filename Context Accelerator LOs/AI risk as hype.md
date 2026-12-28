@@ -65,11 +65,11 @@ Next, two replies from people who work on AI risk. In the first, from April 2026
 
 - [[../Lenses/Grace - AI risk before the AI companies|AI risk was not invented by AI CEOs to hype their companies (Katja Grace)]]
 
-The second is by Eliezer Yudkowsky and Nate Soares, who wrote a 2025 book arguing that the race to build superintelligence should stop. They don't defend the heads of AI companies. {--{"author":"Steven's AI","timestamp":1798496542471}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496542471}@@Pay attention to++} what, in their view, the motives of company heads can and can't tell us.
+The second is by Eliezer Yudkowsky and Nate Soares, who wrote a 2025 book arguing that the race to build superintelligence should stop. They don't defend the heads of AI companies. Pay attention to what, in their view, the motives of company heads can and can't tell us.
 
 - [[../Lenses/Yudkowsky and Soares - Company motives and the facts about AI|Isn't this all just fear-mongering by AI leaders? (Eliezer Yudkowsky and Nate Soares)]]
 
-The last piece, from October 2026, doesn't take a side. Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. Anthropic's wasn't public yet, so he relies on news reports about it. {--{"author":"Steven's AI","timestamp":1798496553311}@@Notice which questions, according to him,--}{++{"author":"Steven's AI","timestamp":1798496553311}@@Pay attention to the questions that he says++} his evidence can't answer.
+The last piece, from October 2026, doesn't take a side. Adam Chalmers, who studies corporate lobbying at the University of Edinburgh, checked how often companies warn investors about harm to humanity. A prospectus is the document that a company publishes before it sells shares to the public. Anthropic's wasn't public yet, so he relies on news reports about it. Pay attention to the questions that he says his evidence can't answer.
 
 - [[../Lenses/Chalmers - Can AI doom be a form of hype|Can AI doom be a form of hype? (Global Policy Journal)]]
 
