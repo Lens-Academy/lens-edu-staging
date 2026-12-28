@@ -65,7 +65,7 @@ The next page, from this module's first level, explains some of the habits. A fe
 
 - [[../Lenses/C-Acc L1 M5 - Less obvious norms and practices of the AI safety community|Less obvious norms and practices of the AI safety community]]
 
-Last, an example of rationalists and other people working on AI safety in the same place. Jenn, who counts herself as a rationalist, wrote this blog post in August 2026 about the regulars at a shared office. Pay attention to what the rationalists and the others bring, and to where their expectations differ.
+Last, an example of rationalists and other people working on AI safety in the same place. Jenn, who counts herself as a rationalist, wrote this blog post in August 2026 about the regulars at a shared office. Pay attention to {--{"author":"Steven's AI","timestamp":1798495343217}@@what--}{++{"author":"Steven's AI","timestamp":1798495343217}@@how++} the rationalists and the {--{"author":"Steven's AI","timestamp":1798495343217}@@others bring, and to where--}{++{"author":"Steven's AI","timestamp":1798495343217}@@other regulars differ in++} their {--{"author":"Steven's AI","timestamp":1798495343217}@@expectations differ.--}{++{"author":"Steven's AI","timestamp":1798495343217}@@habits and expectations.++}
 
 - [[../Lenses/Jenn - Rationalists and professionals in AI safety|AI safety acculturation is neglected (Jenn)]]
 
