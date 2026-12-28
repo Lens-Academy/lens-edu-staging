@@ -40,7 +40,7 @@ When someone gives a probability for something about AI, it helps to ask how the
 ## Self-check
 How well do you understand what it means for someone's probability estimates to be well calibrated?
 - I could explain it and its limits to someone else, and I've kept score of my own predictions. → mastered
-- I could explain the basic idea, but not how {--{"author":"Steven's AI","timestamp":1798499630545}@@far--}{++{"author":"Steven's AI","timestamp":1798499630545}@@much++} a good record can be trusted on new questions. → check
+- I could explain the basic idea, but not how much a good record can be trusted on new questions. → check
 - I've come across the word, but I couldn't explain it. → prime
 - It's new to me. → learn
 
@@ -52,11 +52,11 @@ How well do you understand what it means for someone's probability estimates to 
 - [[Timeline forecasts]]
 
 ## Lenses
-If someone says they're 90% sure, how often are they right? These two short extracts explain what calibration is, what most people get wrong and how practice helps. Luke Muehlhauser wrote them in 2016 for Open Philanthropy (now Coefficient Giving, the largest philanthropic funder of AI safety work), which relies on such estimates when it makes grants. In the second extract, {--{"author":"Steven's AI","timestamp":1798499604350}@@look for--}{++{"author":"Steven's AI","timestamp":1798499604350}@@pay attention to++} what a good forecaster needs besides calibration.
+If someone says they're 90% sure, how often are they right? These two short extracts explain what calibration is, what most people get wrong and how practice helps. Luke Muehlhauser wrote them in 2016 for Open Philanthropy (now Coefficient Giving, the largest philanthropic funder of AI safety work), which relies on such estimates when it makes grants. In the second extract, pay attention to what a good forecaster needs besides calibration.
 
 - [[../Lenses/Muehlhauser - What calibration is and how to train it|Calibration training (Open Philanthropy)]]
 
-{--{"author":"Steven's AI","timestamp":1798499604350}@@What does a record of estimates look like?--}{++{"author":"Steven's AI","timestamp":1798499604350}@@If you'd like to see what one person's record looks like,++} Katja Grace, who runs surveys of AI researchers, wrote down predictions over four years, many of them about daily life, and checked how a thousand of them turned out. Read up to "Example predictions". In her graphs, blue bars show how often things happened, and the pink steps show perfect calibration.{--{"author":"Steven's AI","timestamp":1798499604350}@@ Compare the--}{++{"author":"Steven's AI","timestamp":1798499604350}@@ The++} first {--{"author":"Steven's AI","timestamp":1798499604350}@@graph, --}{++{"author":"Steven's AI","timestamp":1798499604350}@@graph is ++}mostly about other events, {--{"author":"Steven's AI","timestamp":1798499604350}@@with--}{++{"author":"Steven's AI","timestamp":1798499604350}@@and++} the {--{"author":"Steven's AI","timestamp":1798499604350}@@third,--}{++{"author":"Steven's AI","timestamp":1798499604350}@@third++} mostly about her own behavior.
+If you'd like to see what one person's record looks like, Katja Grace, who runs surveys of AI researchers, wrote down predictions over four years, many of them about daily life, and checked how a thousand of them turned out. Read up to "Example predictions". In her graphs, blue bars show how often things happened, and the pink steps show perfect calibration.{--{"author":"Steven's AI","timestamp":1798499604350}@@ Compare the--}{++{"author":"Steven's AI","timestamp":1798499604350}@@ The++} first {--{"author":"Steven's AI","timestamp":1798499604350}@@graph, --}{++{"author":"Steven's AI","timestamp":1798499604350}@@graph is ++}mostly about other events, {--{"author":"Steven's AI","timestamp":1798499604350}@@with--}{++{"author":"Steven's AI","timestamp":1798499604350}@@and++} the {--{"author":"Steven's AI","timestamp":1798499604350}@@third,--}{++{"author":"Steven's AI","timestamp":1798499604350}@@third++} mostly about her own behavior.
 
 - {++{"author":"Steven's AI","timestamp":1798499604350}@@Optional: ++}[[../Lenses/Grace - Calibration of a thousand predictions|Calibration of a thousand predictions (LessWrong)]]
 
