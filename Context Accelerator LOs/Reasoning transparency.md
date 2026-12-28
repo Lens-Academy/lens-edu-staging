@@ -56,19 +56,19 @@ How well do you know what makes a piece of writing easy for readers to check?
 - [[Interpreting safety findings]]
 
 ## Lenses
-What would you want to know before you relied on someone's report? Luke Muehlhauser wrote this guide in 2017 for Open Philanthropy (now Coefficient Giving), a large funder of AI safety work. The lens shows about a third of it. Look for the different kinds of support that a claim can have. Many of his examples are about sleep: "CBT-I" is an insomnia treatment, and "PSG" and "actigraphy" are ways of measuring sleep.
+What would you want to know before you relied on someone's report? Luke Muehlhauser wrote this guide in 2017 for Open Philanthropy (now Coefficient Giving), a large funder of AI safety work. The lens shows about a third of it. {--{"author":"Steven's AI","timestamp":1798501627803}@@Look for the--}{++{"author":"Steven's AI","timestamp":1798501627803}@@It lists++} different kinds of support that a claim can {--{"author":"Steven's AI","timestamp":1798501627803}@@have.--}{++{"author":"Steven's AI","timestamp":1798501627803}@@have, such as a study, an expert's word or a guess.++} Many of his examples are about sleep: "CBT-I" is an insomnia treatment, and "PSG" and "actigraphy" are ways of measuring sleep.
 
 - [[../Lenses/Muehlhauser - Reasoning transparency (what readers want to know, confidence and support)|Reasoning Transparency (Open Philanthropy)]]
 
-Next, a similar idea from a reader's side. Elizabeth, a blogger who checks the claims in nonfiction books, calls much the same quality "epistemic legibility" ("legible" here means easy to check). The lens shows her introduction, what she thinks legibility costs, and her first tips. Compare what a reader can do with each kind of argument that she describes.
+Next, a similar idea from a reader's side. Elizabeth, a blogger who checks the claims in nonfiction books, calls much the same quality "epistemic legibility" ("legible" here means easy to check). The lens shows her introduction, what she thinks legibility costs, and her first tips. {--{"author":"Steven's AI","timestamp":1798501628400}@@Compare--}{++{"author":"Steven's AI","timestamp":1798501628400}@@Notice++} what {++{"author":"Steven's AI","timestamp":1798501628400}@@she says ++}a reader can do with {--{"author":"Steven's AI","timestamp":1798501628400}@@each kind of argument--}{++{"author":"Steven's AI","timestamp":1798501628400}@@an argument that is easy to check, and can't do with one++} that {--{"author":"Steven's AI","timestamp":1798501628400}@@she describes.--}{++{"author":"Steven's AI","timestamp":1798501628400}@@isn't.++}
 
 - [[../Lenses/Elizabeth - Why arguments should be easy to check, and how|Epistemic Legibility (LessWrong)]]
 
-Can a writer add too many caveats? David Foster, a scientist and journal editor, looks at real sentences from research papers. Look for which words he would remove, and why he thinks that readers lose nothing without them. You don't need to follow the science.
+Can a writer add too many caveats? David Foster, a scientist and journal editor, looks at real sentences from research papers. {--{"author":"Steven's AI","timestamp":1798501629043}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501629043}@@Pay attention to++} which words he would remove, and {++{"author":"Steven's AI","timestamp":1798501629043}@@to ++}why he thinks that readers lose nothing without them. You don't need to follow the science.
 
 - [[../Lenses/Foster - The problem with overqualified research|The problem with overqualified research (Oxford University Press)]]
 
-Last, an example from AI. METR, a nonprofit that tests AI models, estimates each model's "time horizon". If it's two hours, the model succeeds about half of the time on tasks that take a person two hours. In January 2026, Thomas Kwa, one of METR's researchers, wrote about how people were reading these numbers. Look for which claims he is sure of and which he isn't. Skip the statistical details.
+Last, an example from AI. METR, a nonprofit that tests AI models, estimates each model's "time horizon". If it's two hours, the model succeeds about half of the time on tasks that take a person two hours. In January 2026, Thomas Kwa, one of METR's researchers, wrote about how people were reading these numbers. {--{"author":"Steven's AI","timestamp":1798501629661}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501629661}@@He says plainly++} which {++{"author":"Steven's AI","timestamp":1798501629661}@@of his ++}claims he is sure of and which he isn't. Skip the statistical details.
 
 - [[../Lenses/Kwa - What METR's time horizons do and don't show|Clarifying limitations of time horizon (METR)]]
 
@@ -151,7 +151,7 @@ A passing answer could be: "He could write: 'Three friends who hire for these jo
 
 #### Question: Open
 id:: 11e9a49e-8c6d-4159-a5da-ff0f62e6644c
-content:: A grantmaker says: "This application says exactly how the applicants reached their conclusion, what evidence they used and how sure they are. That's a good reason to rely on the conclusion." How far is she right? Answer in two or three sentences.
+content:: A grantmaker says: "This application says exactly how the applicants reached their conclusion, what evidence they used and how sure they are. That's a good reason to rely on the conclusion." {--{"author":"Steven's AI","timestamp":1798501627184}@@How far--}{++{"author":"Steven's AI","timestamp":1798501627184}@@To what extent++} is she right? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What is right about it, any one of: she can check the steps and the evidence, or ask someone who knows the subject to do so; mistakes would be easier to find; she can see how sure the applicants are and which parts are weak; being open to checking is some evidence that they are careful or honest.
 - 50: What it leaves out, any one of: the conclusion can still be wrong, because the evidence may be poor or a step may not follow; she still has to look at the evidence and the steps, or have someone do it; how sure the applicants are may not match how good their evidence is.
