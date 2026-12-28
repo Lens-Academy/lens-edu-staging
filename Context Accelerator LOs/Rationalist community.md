@@ -53,11 +53,11 @@ How well do you know what the rationalist community is and how it's connected to
 - [[Schools of thought]]
 
 ## Lenses
-This short guide describes both the rationalist community and effective altruism. Sam Bowman, an AI researcher, wrote it in 2022 for people new to AI safety. It dates from before the collapse of the cryptocurrency exchange FTX, and lists FTX's founder, Sam Bankman-Fried, among effective altruism's influential people. {--{"author":"Steven's AI","timestamp":1798494205894}@@Compare--}{++{"author":"Steven's AI","timestamp":1798494205894}@@Pay attention to++} what {--{"author":"Steven's AI","timestamp":1798494205894}@@each group is--}{++{"author":"Steven's AI","timestamp":1798494205894}@@the two groups are++} for, and {++{"author":"Steven's AI","timestamp":1798494205894}@@to ++}how {--{"author":"Steven's AI","timestamp":1798494205894}@@each is--}{++{"author":"Steven's AI","timestamp":1798494205894}@@they are++} connected to AI safety.
+This short guide describes both the rationalist community and effective altruism. Sam Bowman, an AI researcher, wrote it in 2022 for people new to AI safety. It dates from before the collapse of the cryptocurrency exchange FTX, and lists FTX's founder, Sam Bankman-Fried, among effective altruism's influential people. Pay attention to what the two groups are for, and to how they are connected to AI safety.
 
 - [[../Lenses/Bowman - The rationalist community and effective altruism|AI safety and neighboring communities: the rationalists and effective altruism (LessWrong)]]
 
-What happens on LessWrong and two related forums? This short part of a 2024 paper is by academics who study the AI safety community. "Epistemic culture" is their term for how a group produces and shares knowledge. {--{"author":"Steven's AI","timestamp":1798494216715}@@Look for--}{++{"author":"Steven's AI","timestamp":1798494216715}@@Pay attention to++} what people in AI safety use the forums for.
+What happens on LessWrong and two related forums? This short part of a 2024 paper is by academics who study the AI safety community. "Epistemic culture" is their term for how a group produces and shares knowledge. Pay attention to what people in AI safety use the forums for.
 
 - [[../Lenses/Ahmed - LessWrong and the forums of AI safety|Field-building and the epistemic culture of AI safety: LessWrong and the other forums]]
 
