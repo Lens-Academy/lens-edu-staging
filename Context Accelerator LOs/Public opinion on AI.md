@@ -45,7 +45,7 @@ People on different sides of the debate about AI policy quote polls to show that
 ## Self-check
 How well do you know what polls say about people's views of AI?
 - I could describe the main findings and their limits, and explain why two polls on the same topic can disagree. → mastered
-- I know the general picture, but not how much AI matters to voters or how far the results depend on the question. → check
+- I know the general picture, but not how much AI matters to voters or how {--{"author":"Steven's AI","timestamp":1798496439983}@@far--}{++{"author":"Steven's AI","timestamp":1798496439983}@@much++} the results depend on the question. → check
 - I've seen poll results about AI in the news, but I couldn't say what the overall picture is. → prime
 - I don't know what polls about AI have found. → learn
 
@@ -63,7 +63,7 @@ Those surveys were all from the US. This part of a September 2026 report by the 
 
 - [[../Lenses/Silver - Views of AI in high- and middle-income countries|Concerns about AI are especially widespread in high-income countries (Pew Research Center)]]
 
-How much does AI matter to people when they vote? Shakeel Hashim wrote this just before the US midterm elections of November 2026. He edits Transformer, a publication about AI policy whose main funder also funds AI safety work. Look for what AI safety groups said, what groups backed by the AI industry said, and what the polls showed.
+How much does AI matter to people when they vote? Shakeel Hashim wrote this just before the US midterm elections of November 2026. He edits Transformer, a publication about AI {--{"author":"Steven's AI","timestamp":1798496438477}@@policy whose main funder also funds AI safety work. Look for--}{++{"author":"Steven's AI","timestamp":1798496438477}@@policy. Pay attention to++} what AI safety groups said, what groups backed by the AI industry said, and what the polls showed.
 
 - [[../Lenses/Hashim - How much AI mattered in the 2026 midterms|Was this the AI election? (Transformer)]]
 
@@ -73,7 +73,7 @@ The first is from TechNet, an association of technology companies, which wants a
 
 - [[../Lenses/TechNet - Poll on a single national AI policy|New poll: large bipartisan majority want a single national AI development policy (TechNet)]]
 
-The second is from the Institute for Family Studies, a think tank that studies marriage and family life, which opposes blocking state AI laws. The "NDAA" is the yearly US military spending bill. As you read, compare what the two polls asked.
+The second is from the Institute for Family Studies, a think tank that studies marriage and family life, which opposes blocking state AI laws. The "NDAA" is the yearly US military spending bill. {--{"author":"Steven's AI","timestamp":1798496439252}@@As you read, compare what the two polls asked.--}{++{"author":"Steven's AI","timestamp":1798496439252}@@Pay attention to how its question differs from TechNet's.++}
 
 - [[../Lenses/Toscano - Poll on blocking state AI laws|Poll: Americans reject AI preemption in NDAA 3-to-1 (Institute for Family Studies)]]
 
