@@ -59,7 +59,7 @@ minimv v quisnos nostrud, lo ipsumd do sitam ametc consecte
 | Row27 11 | **ipsum-d-sitame ametconsec:** cons adip, eli sed doeius eiu temp inci | | | | |
 | Row28 11 | **utlaboree laboreetdo:** e dolo magna ali enimadm adm mini ve qui nost | | | | |
 | Row29 11 | **lore ipsumd:** dol sita ametc, cons ad elits, seddoei doeiusmodt eius | | | | |
-| Row30 11 | **temporinci:** in utl lab et dolore magn al | | | | |
+| Row30 11 | **temporinci:** in utl lab et dolore magn al | |maybe we could ask people after week two whether they know someoneknow someone| | |
 | Row31 11 | **enim adminimveniam:** min veni quisnost no lore ipsumd dolorsi | | | | |
 | Row32 11 | **sitamet** am consect adi elitse seddo | | | | |
 | Row33 11 | **doeiusmodte** eius temp inci ut labo etd dolore magna aliquaeni | | | | |
