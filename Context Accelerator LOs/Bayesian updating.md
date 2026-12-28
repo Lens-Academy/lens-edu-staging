@@ -101,7 +101,7 @@ shuffle:: true
 
 #### Question: Choice
 id:: b7dd5832-9e19-4dd6-87d5-81ecc8803fdd
-content:: You hear a rumor that a company trained a huge AI model at one of its data centers last month. Training like that would almost certainly have made the site's power use jump. You see reliable records, and there was no jump. What should this do to your confidence in the rumor?
+content:: You hear a rumor that a company trained a huge AI model at one of its data centers last month. {--{"author":"Steven's AI","timestamp":1798499552091}@@Training--}{++{"author":"Steven's AI","timestamp":1798499552091}@@Suppose you know that training++} like that would{--{"author":"Steven's AI","timestamp":1798499552091}@@ almost certainly--} have made the site's power use jump. You see reliable records, and there was no jump. What should this do to your confidence in the rumor?
 options::
 - [x] Lower it a lot, since you'd expect to see a jump if the rumor were true
 - Leave it the same, since finding nothing tells you nothing about a rumor
