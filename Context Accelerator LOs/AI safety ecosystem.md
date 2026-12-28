@@ -64,7 +64,7 @@ How well do you know what kinds of organization work on AI safety, and how they 
 - [[AI safety institutes]]
 
 ## Lenses
-Start with this short overview from October 2026. It comes from a newsletter for general readers called How Worried? and goes through three of the main kinds of organization, with a limitation of each. It says that AI companies' safety policies describe what would make the companies pause, but not every company's policy does this.
+Start with {--{"author":"Steven's AI","timestamp":1798484976379}@@this short overview from October 2026. It comes from a newsletter for general readers called How Worried? and goes through three of the main kinds of organization, with a limitation of each. It says that AI companies' safety policies describe what would make the companies pause, but not every company's policy does this.
 
 - [[../Lenses/How Worried - Who's working on AI safety|Who's working on AI safety, and what they're doing? (How Worried?)]]
 
@@ -72,7 +72,7 @@ Next, a December 2026 report from the business magazine Fortune visits an office
 
 - [[../Lenses/Nolan and Kahn - Inside the AI safety groups at Constellation|Inside the AI safety groups trying to keep the labs in check (Fortune)]]
 
-The next piece is a researcher's view of the choice between working inside and outside AI companies. Bilal Chughtai wrote it in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points about what is easier inside and what is easier outside.
+The next piece is --}a researcher's view of the choice between working inside and outside AI companies. Bilal Chughtai wrote it in January 2025, when he was about to join an AI company's safety team. The lens shows five of his points about what is easier inside and what is easier outside.
 
 - [[../Lenses/Chughtai - Safety research inside and outside AI companies|Reasons for and against working on technical AI safety at a frontier AI lab (LessWrong)]]
 
