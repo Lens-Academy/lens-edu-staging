@@ -56,19 +56,19 @@ When you see news about a US measure on AI, how well can you tell what it does a
 - [[Export controls]]
 
 ## Lenses
-Start with the rules that companies have to follow. In these parts of an article from February 2026, two researchers at Carnegie, a US think tank, compare the safety laws of California (SB-53) and New York (the RAISE Act). {--{"author":"Steven's AI","timestamp":1798498141570}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498141570}@@Pay attention to++} what a company has to publish and report, and {--{"author":"Steven's AI","timestamp":1798498141570}@@for--}{++{"author":"Steven's AI","timestamp":1798498141570}@@to++} who chooses the safety methods. Illinois passed a similar law later in 2026.
+Start with the rules that companies have to follow. In these parts of an article from February 2026, two researchers at Carnegie, a US think tank, compare the safety laws of California (SB-53) and New York (the RAISE Act). Pay attention to what a company has to publish and report, and to who chooses the safety methods. Illinois passed a similar law later in 2026.
 
 - [[../Lenses/Phillips-Robins and Singer - What state frontier AI laws require|With the RAISE Act, New York Aligns With California on Frontier AI Laws (Carnegie)]]
 
-Next, the voluntary side: a short report on the agreement, or accord, that leading AI companies signed at the White House in September 2026. {--{"author":"Steven's AI","timestamp":1798498149020}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498149020}@@Pay attention to++} what they promised, and {--{"author":"Steven's AI","timestamp":1798498149020}@@for--}{++{"author":"Steven's AI","timestamp":1798498149020}@@to++} what happens if one of them breaks its promise.
+Next, the voluntary side: a short report on the agreement, or accord, that leading AI companies signed at the White House in September 2026. Pay attention to what they promised, and to what happens if one of them breaks its promise.
 
 - [[../Lenses/Hirschfeld - What the White House AI accord does|How does Trump's White House AI accord work? (Al Jazeera)]]
 
-Should federal law override state AI laws? Here is the White House's case that it should, in one section of its recommendations to Congress from March 2026. To "preempt" state laws is to override them. {--{"author":"Steven's AI","timestamp":1798498157164}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498157164}@@Pay attention to++} which state laws it would override, which it would leave alone, and why.
+Should federal law override state AI laws? Here is the White House's case that it should, in one section of its recommendations to Congress from March 2026. To "preempt" state laws is to override them. Pay attention to which state laws it would override, which it would leave alone, and why.
 
 - [[../Lenses/White House - The case for one national AI standard|A National Policy Framework for Artificial Intelligence (White House)]]
 
-The last reading shows where this dispute stood in December 2026, after Democrats had won control of Congress from January 2027. Three authors at Lawfare, a US site on law and security, explain what the president's order of December 2025 can and can't do about state laws, and what Congress might do. {--{"author":"Steven's AI","timestamp":1798498168129}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498168129}@@Pay attention to++} the difference between "ceiling" and "floor" preemption. You don't need to remember the names of the bills. "GOP" means the Republican Party.
+The last reading shows where this dispute stood in December 2026, after Democrats had won control of Congress from January 2027. Three authors at Lawfare, a US site on law and security, explain what the president's order of December 2025 can and can't do about state laws, and what Congress might do. Pay attention to the difference between "ceiling" and "floor" preemption. You don't need to remember the names of the bills. "GOP" means the Republican Party.
 
 - [[../Lenses/Klaassen et al - Will there be a federal AI law|What the Blue Wave Means for AI Policy (Lawfare)]]
 
