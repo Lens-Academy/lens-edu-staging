@@ -151,7 +151,7 @@ A passing answer could be: "He could write: 'Three friends who hire for these jo
 
 #### Question: Open
 id:: 11e9a49e-8c6d-4159-a5da-ff0f62e6644c
-content:: A grantmaker says: "This application says exactly how the applicants reached their conclusion, what evidence they used and how sure they are. That's a good reason to rely on the conclusion." {--{"author":"Steven's AI","timestamp":1798501627184}@@How far--}{++{"author":"Steven's AI","timestamp":1798501627184}@@To what extent++} is she right? Answer in two or three sentences.
+content:: A grantmaker says: "This application says exactly how the applicants reached their conclusion, what evidence they used and how sure they are. That's a good reason to rely on the conclusion." To what extent is she right? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What is right about it, any one of: she can check the steps and the evidence, or ask someone who knows the subject to do so; mistakes would be easier to find; she can see how sure the applicants are and which parts are weak; being open to checking is some evidence that they are careful or honest.
 - 50: What it leaves out, any one of: the conclusion can still be wrong, because the evidence may be poor or a step may not follow; she still has to look at the evidence and the steps, or have someone do it; how sure the applicants are may not match how good their evidence is.
