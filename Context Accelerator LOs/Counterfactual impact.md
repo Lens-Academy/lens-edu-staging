@@ -55,7 +55,7 @@ If someone told you that a job or a grant would make a big difference, how well 
 - [[Expected value]]
 
 ## Lenses
-How much of what a job or a grant achieves is really down to the person who took the job, or the funder who paid? This introduction comes from Probably Good, a nonprofit that gives career advice. Its examples are a soup kitchen and a medical career. Look for the two questions it asks about the person who would have taken your place.
+How much of what a job or a grant achieves is really down to the person who took the job, or the funder who paid? This introduction comes from Probably Good, a nonprofit that gives career advice. Its examples are a soup kitchen and a medical career. {--{"author":"Steven's AI","timestamp":1798499090411}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499090411}@@Pay attention to++} the two questions it asks about the person who would have taken your place.
 
 - [[../Lenses/probablygood-counterfactual-impact-why-considering-alternatives-can-boost-your-impact|Counterfactual impact (Probably Good)]]
 
