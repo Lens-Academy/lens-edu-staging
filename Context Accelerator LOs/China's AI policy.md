@@ -58,7 +58,7 @@ The last two readings are about safety and cooperation. First, the government's 
 
 - [[../Lenses/Xi - Four observations on global AI governance (July 2026)|Keynote speech at the 2026 World AI Conference (Chinese government)]]
 
-Then a Reuters explainer from September 2026 on how China's regulators approach the risk of losing control of AI. Look for how this differs from slowing AI down. The frameworks and the May 2026 policy on AI agents that it describes are guidance, while the standard for agents will be mandatory once it's finished.
+Then a Reuters explainer from September 2026 on how China's regulators approach the risk of losing control of AI. {--{"author":"Steven's AI","timestamp":1798498251260}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498251260}@@Pay attention to++} how this differs from slowing AI down. The frameworks and the May 2026 policy on AI agents that it describes are guidance, while the standard for agents will be mandatory once it's finished.
 
 - [[../Lenses/Reuters - How China is preparing for loss of control over AI|How China is preparing for the risk of AI escaping human control (Reuters)]]
 
