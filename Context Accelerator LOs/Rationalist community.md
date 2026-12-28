@@ -57,7 +57,7 @@ This short guide describes both the rationalist community and effective altruism
 
 - [[../Lenses/Bowman - The rationalist community and effective altruism|AI safety and neighboring communities: the rationalists and effective altruism (LessWrong)]]
 
-What happens on LessWrong and two related forums? This short part of a 2024 paper is by academics who study the AI safety community. "Epistemic culture" is their term for how a group produces and shares knowledge. Look for what people in AI safety use the forums for.
+What happens on LessWrong and two related forums? This short part of a 2024 paper is by academics who study the AI safety community. "Epistemic culture" is their term for how a group produces and shares knowledge. {--{"author":"Steven's AI","timestamp":1798494216715}@@Look for--}{++{"author":"Steven's AI","timestamp":1798494216715}@@Pay attention to++} what people in AI safety use the forums for.
 
 - [[../Lenses/Ahmed - LessWrong and the forums of AI safety|Field-building and the epistemic culture of AI safety: LessWrong and the other forums]]
 
@@ -65,7 +65,7 @@ The next page, from this module's first level, explains some of the habits. A fe
 
 - [[../Lenses/C-Acc L1 M5 - Less obvious norms and practices of the AI safety community|Less obvious norms and practices of the AI safety community]]
 
-Last, an example of rationalists and other people working on AI safety in the same place. Jenn, who counts herself as a rationalist, wrote this blog post in August 2026 about the regulars at a shared office. Look for what each group brings, and where their expectations differ.
+Last, an example of rationalists and other people working on AI safety in the same place. Jenn, who counts herself as a rationalist, wrote this blog post in August 2026 about the regulars at a shared office. {--{"author":"Steven's AI","timestamp":1798494217405}@@Look for--}{++{"author":"Steven's AI","timestamp":1798494217405}@@Pay attention to++} what {--{"author":"Steven's AI","timestamp":1798494217405}@@each group brings,--}{++{"author":"Steven's AI","timestamp":1798494217405}@@the rationalists and the others bring,++} and {++{"author":"Steven's AI","timestamp":1798494217405}@@to ++}where their expectations differ.
 
 - [[../Lenses/Jenn - Rationalists and professionals in AI safety|AI safety acculturation is neglected (Jenn)]]
 
@@ -95,7 +95,7 @@ shuffle:: true
 id:: a423443e-79db-4a82-9a92-3d359df2607d
 content:: A post on LessWrong begins: "Epistemic status: I've thought about this for an afternoon and haven't checked the numbers." What is this line for?
 options::
-- [x] Telling readers how far the author thinks the post can be relied on
+- [x] Telling readers how {--{"author":"Steven's AI","timestamp":1798494218171}@@far--}{++{"author":"Steven's AI","timestamp":1798494218171}@@much++} the author thinks the post can be relied on
 - Telling readers how far the moderators have got with reviewing the post
 - Telling readers how much background knowledge the post will require
 - Telling readers how important the author thinks the post's topic is
