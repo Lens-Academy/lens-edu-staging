@@ -58,11 +58,11 @@ What should you do before you argue with someone? Amanda Ripley is a journalist 
 
 - [[../Lenses/Ripley - Finding out what a disagreement is about|How to turn a toxic conflict into a good one (Greater Good Magazine)]]
 
-Next, a writer called silentbob sorts disagreements into four types, in a post on LessWrong, a forum about reasoning. Where the post says "labels", the list above says "words". The list leaves out "strategy", which overlaps with facts. {--{"author":"Steven's AI","timestamp":1798501675912}@@Compare what the post suggests doing about--}{++{"author":"Steven's AI","timestamp":1798501675912}@@The post suggests a different way forward for++} each type. To "taboo" a word is to agree not to use it.
+Next, a writer called silentbob sorts disagreements into four types, in a post on LessWrong, a forum about reasoning. Where the post says "labels", the list above says "words". The list leaves out "strategy", which overlaps with facts. The post suggests a different way forward for each type. To "taboo" a word is to agree not to use it.
 
 - [[../Lenses/silentbob - Four types of disagreement|Four types of disagreement (LessWrong)]]
 
-The next two writers disagree about steelmanning. Hana Lee Goldin, who trained as a librarian and writes about how to judge information, recommends it. {--{"author":"Steven's AI","timestamp":1798501683482}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501683482}@@Pay attention to++} her two reasons, and {--{"author":"Steven's AI","timestamp":1798501683482}@@for--}{++{"author":"Steven's AI","timestamp":1798501683482}@@to++} how she'd check that a steelman is a good one.
+The next two writers disagree about steelmanning. Hana Lee Goldin, who trained as a librarian and writes about how to judge information, recommends it. Pay attention to her two reasons, and to how she'd check that a steelman is a good one.
 
 - [[../Lenses/Goldin - What steelmanning is and what it's for|Steel-manning can be more useful than fact-checking (Card Catalog)]]
 
