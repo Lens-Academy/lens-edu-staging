@@ -71,11 +71,11 @@ For models, read this part of a review of 2026 by Tony Peng, who writes a newsle
 
 - [[../Lenses/Peng - China's AI models in 2026 and the gap with the US|Top 10 China AI Stories in 2026 (Recode China AI)]]
 
-The next piece is by a scholar in China. Cai Cuihong, who studies the US at Fudan University, a public university in Shanghai, answers questions from the Chinese news site Guancha in August 2026. {--{"author":"Steven's AI","timestamp":1798498095113}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498095113}@@Pay attention to++} how she says the two countries' approaches differ, and {++{"author":"Steven's AI","timestamp":1798498095113}@@to ++}what {++{"author":"Steven's AI","timestamp":1798498095113}@@she says ++}holds each of them back.
+The next piece is by a scholar in China. Cai Cuihong, who studies the US at Fudan University, a public university in Shanghai, answers questions from the Chinese news site Guancha in August 2026. Pay attention to how she says the two countries' approaches differ, and to what she says holds each of them back.
 
 - [[../Lenses/Cai - US and Chinese approaches to AI and what holds each back|Interview with Cai Cuihong (Fudan University)]]
 
-Last, what the two governments say about AI risk. George Chen, a consultant who also teaches in Hong Kong and Beijing, wrote this the day after Trump and Xi met in December 2026. The "AI hotline" is the channel for AI incidents that they agreed on in September. {--{"author":"Steven's AI","timestamp":1798498095746}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498095746}@@Pay attention to++} what they agree on, and {--{"author":"Steven's AI","timestamp":1798498095746}@@for--}{++{"author":"Steven's AI","timestamp":1798498095746}@@to++} the three things that {++{"author":"Steven's AI","timestamp":1798498095746}@@he says ++}divide them.
+Last, what the two governments say about AI risk. George Chen, a consultant who also teaches in Hong Kong and Beijing, wrote this the day after Trump and Xi met in December 2026. The "AI hotline" is the channel for AI incidents that they agreed on in September. Pay attention to what they agree on, and to the three things that he says divide them.
 
 - [[../Lenses/Chen - What the US and China say about AI risk|Trump and Xi at G20: An AI Dialogue Going Nowhere? (George Chen)]]
 
@@ -101,7 +101,7 @@ Facts: Before 2026 the most cited study of top researchers had more of them work
 
 #### Question: Open
 id:: da7623a1-f7a6-49e7-9a68-b5756e1c734c
-content:: The US has several times as much AI computing power as China, but the best Chinese AI models are only months behind the best US ones. Give two reasons {--{"author":"Steven's AI","timestamp":1798498114014}@@how--}{++{"author":"Steven's AI","timestamp":1798498114014}@@why++} this is possible. Answer in two or three sentences.
+content:: The US has several times as much AI computing power as China, but the best Chinese AI models are only months behind the best US ones. Give two reasons why this is possible. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50 for each of two different reasons, any two of: Chinese companies have found ways to get more out of the computing power that they have; ideas spread, through published research, open models or people who change jobs, so it takes less to follow than to lead; China has many skilled AI researchers; some companies train on the answers of US models (distillation), as US companies and officials say and China's government disputes; Chinese companies have used advanced chips bought before the rules tightened, rented abroad or, by outside estimates, smuggled in; much of the US computing power is used to run models for customers, or is spread over many companies, and not used to train one model; the tests may not show everything that more computing power gives, such as serving many users.
 
