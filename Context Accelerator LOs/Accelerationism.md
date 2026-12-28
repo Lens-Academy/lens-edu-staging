@@ -17,7 +17,7 @@ These views are often part of arguments about AI rules and about slowing AI down
 **Views that call for faster progress:**
 - techno-optimism: technology is the main source of human progress, so we need more of it
 - effective accelerationism (e/acc): a movement, started online in 2022, for advancing technology and AI as fast as possible through free competition
-- the "tech right": people in US tech and politics who want fast, lightly regulated AI and American leadership
+- the "tech right": people in US tech and politics who want {--{"author":"Steven's AI","timestamp":1798494357613}@@fast, lightly regulated AI--}{++{"author":"Steven's AI","timestamp":1798494357613}@@fast progress in AI, light regulation++} and American leadership
 
 **Reasons supporters give:**
 - faster AI would bring cures and prosperity sooner, so delay costs lives
