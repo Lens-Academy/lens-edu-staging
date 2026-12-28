@@ -70,7 +70,7 @@ Rob Bensinger, writing in 2022, would use steelmanning much less. The lens shows
 
 - [[../Lenses/Bensinger - The ideological Turing test and steelmanning|ITT-passing and civility are good; "charity" is bad; steelmanning is niche (LessWrong)]]
 
-Last, how can people misread each other when they disagree? Erin Meyer, who teaches at the business school INSEAD, writes about work across cultures. She tells two stories about particular people. They come from experience, not from a study, and don't show what everyone in a country is like. In each story, {--{"author":"Steven's AI","timestamp":1798501694896}@@compare --}what {--{"author":"Steven's AI","timestamp":1798501694896}@@people mean when they disagree openly with--}{++{"author":"Steven's AI","timestamp":1798501694896}@@someone means by disagreeing openly differs from++} how others take it.
+Last, how can people misread each other when they disagree? Erin Meyer, who teaches at the business school INSEAD, writes about work across cultures. She tells two stories about particular people. They come from experience, not from a study, and don't show what everyone in a country is like. In each story, what someone means by disagreeing openly differs from how others take it.
 
 - [[../Lenses/Meyer - What open disagreement means in different cultures|The most productive ways to disagree across cultures (INSEAD Knowledge)]]
 
