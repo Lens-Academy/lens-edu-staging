@@ -50,7 +50,7 @@ Start with an overview of China's rules from July 2026, by Concordia AI, an AI s
 
 - [[../Lenses/Wagner and Lindblad - China's domestic AI rules (State of AI Safety in China 2026)|State of AI Safety in China (2026) (Concordia AI)]]
 
-What does the government want from AI? Alicia García-Herrero and Théo Storella, of the European think tank Bruegel, explain its goals in parts of an article from September 2026. Look for why it wants AI used across the economy, and why it wants to depend less on foreign chips.
+What does the government want from AI? Alicia García-Herrero and Théo Storella, of the European think tank Bruegel, explain its goals in parts of an article from September 2026. {--{"author":"Steven's AI","timestamp":1798498232263}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498232263}@@Pay attention to++} why it wants AI used across the economy, and why it wants to depend less on foreign chips.
 
 - [[../Lenses/García-Herrero and Storella - China's AI goals (adoption, self-reliance, open models)|China's artificial intelligence goals and strategic choices for Europe (Bruegel)]]
 
