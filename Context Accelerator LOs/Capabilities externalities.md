@@ -72,17 +72,17 @@ Is it a bad sign if safety work makes AI more capable? In this part of a 2025 in
 
 - [[../Lenses/Nanda - Should safety work make AI more capable|Should safety work make AI more capable? (80,000 Hours)]]
 
-This stop is for you if you work on tests of AI, or on telling the public about it. METR, a nonprofit that tests AI models, publishes a well-known graph that shows how long a task AI can complete. Lennart Finke, who made a task for METR's tests, asked in July 2026 whether the graph speeds up AI. {--{"author":"Steven's AI","timestamp":1798500612446}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500612446}@@Pay attention to++} who has used the graph, and for what.
+This stop is for you if you work on tests of AI, or on telling the public about it. METR, a nonprofit that tests AI models, publishes a well-known graph that shows how long a task AI can complete. Lennart Finke, who made a task for METR's tests, asked in July 2026 whether the graph speeds up AI. Pay attention to who has used the graph, and for what.
 
 - Optional: [[../Lenses/Finke - Can measuring AI progress speed it up|Measuring is not enough anymore (LessWrong)]]
 
-If a result could speed up AI, should it be published? Nate Soares of the Machine Intelligence Research Institute wrote this short post in 2023 about interpretability, research into what goes on inside AI models. {--{"author":"Steven's AI","timestamp":1798500613064}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500613064}@@Pay attention to++} what he'd like researchers to do, and {++{"author":"Steven's AI","timestamp":1798500613064}@@to ++}what he thinks it would cost.
+If a result could speed up AI, should it be published? Nate Soares of the Machine Intelligence Research Institute wrote this short post in 2023 about interpretability, research into what goes on inside AI models. Pay attention to what he'd like researchers to do, and to what he thinks it would cost.
 
 - [[../Lenses/Soares - If interpretability research goes well, it may get dangerous|If interpretability research goes well, it may get dangerous (LessWrong)]]
 
 The cards below add one more voice on each side.
 
-- Going further: [[../Lenses/Oesterheld - Why speeding up AI is rarely a project's main cost|Capabilities externalities versus opportunity costs (LessWrong)]]: Caspar Oesterheld of Redwood Research, an AI safety nonprofit, argues in 2026 that researchers worry about this too much. {--{"author":"Steven's AI","timestamp":1798500613806}@@His own work includes making AI better at some kinds of reasoning. --}"Opportunity cost" means what you give up by not doing something else. You can skip the formulas.
+- Going further: [[../Lenses/Oesterheld - Why speeding up AI is rarely a project's main cost|Capabilities externalities versus opportunity costs (LessWrong)]]: Caspar Oesterheld of Redwood Research, an AI safety nonprofit, argues in 2026 that researchers worry about this too much. "Opportunity cost" means what you give up by not doing something else. You can skip the formulas.
 - Going further: [[../Lenses/Ngo - How the alignment field sped up AI|What just happened? A retrospective of AI alignment (LessWrong)]]: Richard Ngo, who used to work at DeepMind and OpenAI, argues in 2026 that people working on AI alignment became one of the main forces behind AI progress. The lens shows the opening of the first post in his series, which names people and companies.
 
 ## Tests
