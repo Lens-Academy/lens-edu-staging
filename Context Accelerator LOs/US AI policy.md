@@ -60,7 +60,7 @@ Start with the rules that companies have to follow. In these parts of an article
 
 - [[../Lenses/Phillips-Robins and Singer - What state frontier AI laws require|With the RAISE Act, New York Aligns With California on Frontier AI Laws (Carnegie)]]
 
-Next, the voluntary side: a short report on the agreement, or accord, that leading AI companies signed at the White House in September 2026. Look for what they promised, and for what happens if one of them breaks its promise.
+Next, the voluntary side: a short report on the agreement, or accord, that leading AI companies signed at the White House in September 2026. {--{"author":"Steven's AI","timestamp":1798498149020}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498149020}@@Pay attention to++} what they promised, and {--{"author":"Steven's AI","timestamp":1798498149020}@@for--}{++{"author":"Steven's AI","timestamp":1798498149020}@@to++} what happens if one of them breaks its promise.
 
 - [[../Lenses/Hirschfeld - What the White House AI accord does|How does Trump's White House AI accord work? (Al Jazeera)]]
 
