@@ -59,11 +59,11 @@ How well do you know what the AI ethics community works on and how?
 - [[Existential risk]]
 
 ## Lenses
-Start with one well-known finding. This article from the University of California, Berkeley, describes a 2019 study by health and economics researchers, who tested software that hospitals use to choose patients for extra care. {--{"author":"Steven's AI","timestamp":1798494322769}@@Look for--}{++{"author":"Steven's AI","timestamp":1798494322769}@@Pay attention to++} how the bias got into the software, and {++{"author":"Steven's AI","timestamp":1798494322769}@@to ++}what could be done about it.
+Start with one well-known finding. This article from the University of California, Berkeley, describes a 2019 study by health and economics researchers, who tested software that hospitals use to choose patients for extra care. Pay attention to how the bias got into the software, and to what could be done about it.
 
 - [[../Lenses/Manke - Racial bias in a health care algorithm|Widely used health care prediction algorithm biased against black people (UC Berkeley)]]
 
-Next, an audit: testing systems from outside. This 2018 article from MIT's news office is about the study known as Gender Shades, led by Joy Buolamwini, which tested software that guesses a person's gender from a photo. The lens shows the results and how the test was set up. {--{"author":"Steven's AI","timestamp":1798494323440}@@Notice--}{++{"author":"Steven's AI","timestamp":1798494323440}@@Pay attention to++} why earlier tests could miss the problem.
+Next, an audit: testing systems from outside. This 2018 article from MIT's news office is about the study known as Gender Shades, led by Joy Buolamwini, which tested software that guesses a person's gender from a photo. The lens shows the results and how the test was set up. Pay attention to why earlier tests could miss the problem.
 
 - [[../Lenses/Hardesty - Gender Shades and how it was tested|Study finds gender and skin-type bias in commercial AI systems (MIT News)]]
 
@@ -111,7 +111,7 @@ A passing answer could be: "Less was spent on Black patients who were just as si
 
 #### Question: Open
 id:: 08ec6a64-8598-4775-b1ef-fc8e01cdeaed
-content:: A company reports that its face-analysis software is right 97% of the time. Outside researchers find that it's wrong about one time in three for darker-skinned women. How can both be true? And what {--{"author":"Steven's AI","timestamp":1798494317998}@@should--}{++{"author":"Steven's AI","timestamp":1798494317998}@@could++} the company report in future, so that people would see such a problem? Answer in two or three sentences.
+content:: A company reports that its face-analysis software is right 97% of the time. Outside researchers find that it's wrong about one time in three for darker-skinned women. How can both be true? And what could the company report in future, so that people would see such a problem? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: How both can be true, any one of: the company's test photos included few darker-skinned women, so mistakes on them hardly changed the overall figure; an average can hide a high error rate in a small group; the company tested on different photos, which were less varied or easier.
 - 50: What to report, any one of: error rates for each group, including combinations such as darker-skinned women; results on a test set in which all groups are well represented; who was in the test set, and how many of each group; the groups or uses for which the software works less well.
