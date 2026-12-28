@@ -78,7 +78,7 @@ I collect sets of events that superhuman AGI-caused extinction or takeover would
 
 See the [full document](https://docs.google.com/document/d/1k0FTUSB0yOPVl_nQp9AfcAOxKMM3MwPONw3Mm8imPu8/edit?usp=drive_link) and [spreadsheet](https://docs.google.com/spreadsheets/d/1Dz1V3r-Q0flf9dzA0QH4DRmFxWYzxojU96JQYgusWz4/edit?usp=drive_link) for further details on how I arrive at these figures.
 
-| **Reference Class Descriptions and Summaries**<br>_Color scale: green = most credible and informative, red = least_ |  |  |
+| **Reference Class Descriptions and Summaries**<br>_Color scale: 🟩 green = most credible and informative, 🟥 red = least_ |  |  |
 | --- | --- | --- |
 | What I Estimate | What’s Included | Summary |
 | Emergence of Relatively Superintelligent Species/Genus<br>_What share of species go extinct because a newly capable species or genus arises?_<br>_What share of pre-existing species’ resources do a newly capable species or genera capture?_ |  |  |
