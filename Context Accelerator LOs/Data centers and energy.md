@@ -153,10 +153,10 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "One probably runs on gas or coal and the other on sources like wind or nuclear. Its owner could pay for new solar or wind power with batteries to replace some of the gas."
 
 #### Question: Choice
-id:: b411efb0-2b5e-43f1-987c-6c2739bc4b53
-content:: Loudoun County, Virginia, has one of the world's largest concentrations of data centers. What has been their largest direct benefit to the county?
+id:: {--{"author":"Steven's AI","timestamp":1798498585081}@@b411efb0-2b5e-43f1-987c-6c2739bc4b53--}{++{"author":"Steven's AI","timestamp":1798498585081}@@0fcb737b-3974-4607-904c-6541a3cac943++}
+content::{--{"author":"Steven's AI","timestamp":1798498585081}@@ Loudoun County, Virginia, has one of the world's largest concentrations of--}{++{"author":"Steven's AI","timestamp":1798498585081}@@ In US counties with many large++} data {--{"author":"Steven's AI","timestamp":1798498585081}@@centers. What--}{++{"author":"Steven's AI","timestamp":1798498585081}@@centers, what++} has {++{"author":"Steven's AI","timestamp":1798498585081}@@usually ++}been {--{"author":"Steven's AI","timestamp":1798498585081}@@their--}{++{"author":"Steven's AI","timestamp":1798498585081}@@the++} largest direct benefit {++{"author":"Steven's AI","timestamp":1798498585081}@@of the data centers ++}to the county?
 options::
-- [x] The property taxes that the data centers pay
+- [x] The{--{"author":"Steven's AI","timestamp":1798498585081}@@ property--} taxes that the data centers pay
 - The permanent jobs inside the data centers
 - The lower electricity prices for local homes
 - The faster internet service for local homes
