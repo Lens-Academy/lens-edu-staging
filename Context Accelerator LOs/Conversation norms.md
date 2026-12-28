@@ -62,7 +62,7 @@ Next, a writer called silentbob sorts disagreements into four types, in a post o
 
 - [[../Lenses/silentbob - Four types of disagreement|Four types of disagreement (LessWrong)]]
 
-The next two writers disagree about steelmanning. Hana Lee Goldin, who trained as a librarian and writes about how to judge information, recommends it. Look for her two reasons, and for how she'd check that a steelman is a good one.
+The next two writers disagree about steelmanning. Hana Lee Goldin, who trained as a librarian and writes about how to judge information, recommends it. {--{"author":"Steven's AI","timestamp":1798501683482}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501683482}@@Pay attention to++} her two reasons, and {--{"author":"Steven's AI","timestamp":1798501683482}@@for--}{++{"author":"Steven's AI","timestamp":1798501683482}@@to++} how she'd check that a steelman is a good one.
 
 - [[../Lenses/Goldin - What steelmanning is and what it's for|Steel-manning can be more useful than fact-checking (Card Catalog)]]
 
