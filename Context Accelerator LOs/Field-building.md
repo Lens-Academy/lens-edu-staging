@@ -66,11 +66,11 @@ Which people is the field short of? Weronika Żurek, a field-builder, collected 
 
 - [[../Lenses/Żurek - Which people AI safety is short of|Talent Constraints in AI Safety: What We Know and What We Don't (EA Forum)]]
 
-Haoxing Du, who has worked at two AI safety research groups, wrote the next post in frustration in October 2026. It objects to calls for people to drop everything and move into AI safety. Look for whom such calls could harm, according to Du, and how they could hold back the field itself. "Talent-constrained" means held back by a lack of skilled people.
+Haoxing Du, who has worked at two AI safety research groups, wrote the next post in frustration in October 2026. It objects to calls for people to drop everything and move into AI safety. {--{"author":"Steven's AI","timestamp":1798498710686}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498710686}@@Pay attention to++} whom {++{"author":"Steven's AI","timestamp":1798498710686}@@Du says ++}such calls could harm, {--{"author":"Steven's AI","timestamp":1798498710686}@@according--}{++{"author":"Steven's AI","timestamp":1798498710686}@@and++} to{--{"author":"Steven's AI","timestamp":1798498710686}@@ Du, and--} how they could hold back the field itself. "Talent-constrained" means held back by a lack of skilled people.
 
 - [[../Lenses/Du - Stop telling people to pivot to AI safety|Stop telling people to pivot to AI safety, I beg you (LessWrong)]]
 
-Last, how can anyone tell what a program has achieved? Laura Thomas-Walters, an expert in evaluating programs who is new to AI safety, looked in 2026 at what 17 AI safety programs publish about their results. Look for why the share of graduates who now work in AI safety doesn't show how much difference a program made: it may reflect whom the program picked, not what it did for them. A "comparison group" is a similar group of people who didn't take part.
+Last, how can anyone tell what a program has achieved? Laura Thomas-Walters, an expert in evaluating programs who is new to AI safety, looked in 2026 at what 17 AI safety programs publish about their results. {--{"author":"Steven's AI","timestamp":1798498711389}@@Look for why--}{++{"author":"Steven's AI","timestamp":1798498711389}@@She points out that++} the share of graduates who now work in AI safety doesn't show how much difference a program made: it may reflect whom the program picked, not what it did for them. A "comparison group" is a similar group of people who didn't take part.
 
 - [[../Lenses/Thomas-Walters - Do AI safety talent programs work|Do AI safety talent programmes work? (EA Forum)]]
 
