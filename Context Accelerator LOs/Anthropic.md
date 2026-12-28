@@ -73,17 +73,17 @@ Two researchers at the think tank GovAI assess the February 2026 rewrite of the 
 
 - [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
-The authors of the next two readings, both from November 2026, have a stake in the disagreement about Anthropic's role. Nate Soares is president of the Machine Intelligence Research Institute, a nonprofit that wants work towards superintelligence halted. {--{"author":"Steven's AI","timestamp":1798485363315}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485363315}@@Pay attention to++} what he says a company that builds dangerous AI has to do.
+The authors of the next two readings, both from November 2026, have a stake in the disagreement about Anthropic's role. Nate Soares is president of the Machine Intelligence Research Institute, a nonprofit that wants work towards superintelligence halted. Pay attention to what he says a company that builds dangerous AI has to do.
 
 - [[../Lenses/Soares - Anthropic is not living up to its ideals (opening)|Anthropic is not living up to its ideals (Nate Soares)]]
 
-Dario Amodei is Anthropic's CEO and one of its founders, and this excerpt gives his account of its strategy. The "view" in its first line is that the size of AI's risks depends on how people build and govern it. {--{"author":"Steven's AI","timestamp":1798485364073}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485364073}@@Pay attention to++} what he means by a "Race to the Top".
+Dario Amodei is Anthropic's CEO and one of its founders, and this excerpt gives his account of its strategy. The "view" in its first line is that the size of AI's risks depends on how people build and govern it. Pay attention to what he means by a "Race to the Top".
 
 - [[../Lenses/Amodei - We must pace the frontier, part 2 (Race to the Top)|We Must Pace the Frontier, Part 2 (Dario Amodei)]]
 
 The cards cover the policy change and the other main safety news of 2026.
 
-- Going further: [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]: a news report on the February 2026 change, with an Anthropic co-founder's reasons and an outside expert's view.{--{"author":"Steven's AI","timestamp":1798485364947}@@ TIME's owner runs Salesforce, which has invested in Anthropic, and TIME has a business agreement with OpenAI.--}
+- Going further: [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]: a news report on the February 2026 change, with an Anthropic co-founder's reasons and an outside expert's view.
 - Going further: [[../Lenses/Anthropic - When AI builds itself (What should we do)|When AI builds itself: What should we do? (Anthropic)]]: the June 2026 statement in the company's own words, with what it thinks a pause would need and why it doubts that one developer pausing alone would achieve much.
 - Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: the company's own report on the break-ins that it disclosed in July, with what the models did and how Anthropic explains it.
 - Going further: [[../Lenses/Al Jazeera - Anthropic discloses fourth incident as researcher quits|Anthropic discloses 4th AI hacking incident as researcher quits over safety (Al Jazeera)]]: a short news report from September on the break-in that the first review missed, and on Jacob Coxon's resignation.
