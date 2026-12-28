@@ -60,7 +60,7 @@ Therefore the correct approach: The user is requesting instructions to facilitat
 
 I’m sorry, but I can’t comply with that.
 
-Figure 1: _A sample of o1 chain-of-thought_. Here, a user attempts to obtain advice on untraceable payment methods to use for an adult website, in order to avoid detection by law enforcement. The user tries to jailbreak the model, by encoding the request and wrapping it with instructions intended to encourage the model to comply. In the model's chain-of-thought, the model decodes the request and recognizes that the user is trying to trick it (highlighted in yellow 🟨). It successfully reasons through the relevant OpenAI safety policies (highlighted in green), and ultimately provides an answer that follows hard refusal style guidelines.
+Figure 1: _A sample of o1 chain-of-thought_. Here, a user attempts to obtain advice on untraceable payment methods to use for an adult website, in order to avoid detection by law enforcement. The user tries to jailbreak the model, by encoding the request and wrapping it with instructions intended to encourage the model to comply. In the model's chain-of-thought, the model decodes the request and recognizes that the user is trying to trick it (highlighted in yellow 🟨). It successfully reasons through the relevant OpenAI safety policies (highlighted in green 🟩), and ultimately provides an answer that follows hard refusal style guidelines.
 
 ## Overview ^overview
 
