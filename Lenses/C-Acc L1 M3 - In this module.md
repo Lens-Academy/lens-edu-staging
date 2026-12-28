@@ -41,7 +41,7 @@ What problems can we predict even before we build the systems we expect to encou
 
 We open this section with a short excerpt from Jeremy Gillen and Peter Barnett's work (6 minutes). Why do some researchers believe that making advanced AI safe requires fundamental breakthroughs? What makes them think that what we currently know might not be enough, even in principle?
 
-If you explored Levels 2 and 3 of the previous units, you are already familiar with the orthogonality thesis and instrumental convergence. Here, we go into more detail.
+If you explored Levels 2 and 3 of the previous units, you are already familiar with the [orthogonality thesis](/courses/context-accelerator/module/c-acc-m3-lvl2/2-2-goals-and-the-misalignment-argument#orthogonality-thesis) and [instrumental convergence](/courses/context-accelerator/module/c-acc-m3-lvl2/2-2-goals-and-the-misalignment-argument#instrumental-convergence). Here, we go into more detail.
 
 For the orthogonality thesis, we selected a text that formalises the concept (13 minutes). We removed most of the maths, but we want you to see how precisely we can formulate this idea and what it means in computational terms.
 
