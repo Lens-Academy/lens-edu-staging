@@ -54,23 +54,23 @@ How well do you know what field-building in AI safety is for, who the field is s
 - [[Funding for AI safety]]
 
 ## Lenses
-Start with an example. This Fortune report from December 2026 is about BlueDot Impact, a nonprofit that runs courses on AI safety and pays people to change careers. {--{"author":"Steven's AI","timestamp":1798498681916}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498681916}@@Pay attention to++} whom BlueDot wants to bring in, and {++{"author":"Steven's AI","timestamp":1798498681916}@@to ++}why its CEO says that AI companies' own safety teams aren't enough.
+Start with an example. This Fortune report from December 2026 is about BlueDot Impact, a nonprofit that runs courses on AI safety and pays people to change careers. Pay attention to whom BlueDot wants to bring in, and to why its CEO says that AI companies' own safety teams aren't enough.
 
 - [[../Lenses/Kahn - BlueDot pays people to move into AI safety|This nonprofit is paying people to quit their jobs and switch to working on AI safety (Fortune)]]
 
-Next, the argument for this kind of work, by Aaron Gertler of 80,000 Hours, a career-advice group that does field-building itself. {--{"author":"Steven's AI","timestamp":1798498690648}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498690648}@@Pay attention to++} why he thinks that jobs can stay empty even when hundreds apply, and {--{"author":"Steven's AI","timestamp":1798498690648}@@for--}{++{"author":"Steven's AI","timestamp":1798498690648}@@to++} when helping others could achieve more than doing the work yourself.
+Next, the argument for this kind of work, by Aaron Gertler of 80,000 Hours, a career-advice group that does field-building itself. Pay attention to why he thinks that jobs can stay empty even when hundreds apply, and to when helping others could achieve more than doing the work yourself.
 
 - [[../Lenses/Gertler - Why field-building could reduce risk|AI safety fieldbuilding: the case for it (80,000 Hours)]]
 
-Which people is the field short of? Weronika Żurek, a field-builder, collected what had been published about this up to spring 2026, much of it interviews and posts by a few organizations. {--{"author":"Steven's AI","timestamp":1798498700008}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498700008}@@Pay attention to++} why selective programs may miss good people, and {--{"author":"Steven's AI","timestamp":1798498700008}@@for--}{++{"author":"Steven's AI","timestamp":1798498700008}@@to++} which kinds of people are hard to find. By her count, many research fellowships accept fewer than 3% of applicants. "Pipelines" are the programs that lead people into the field, and "operations" is the work of running an organization.
+Which people is the field short of? Weronika Żurek, a field-builder, collected what had been published about this up to spring 2026, much of it interviews and posts by a few organizations. Pay attention to why selective programs may miss good people, and to which kinds of people are hard to find. By her count, many research fellowships accept fewer than 3% of applicants. "Pipelines" are the programs that lead people into the field, and "operations" is the work of running an organization.
 
 - [[../Lenses/Żurek - Which people AI safety is short of|Talent Constraints in AI Safety: What We Know and What We Don't (EA Forum)]]
 
-Haoxing Du, who has worked at two AI safety research groups, wrote the next post in frustration in October 2026. It objects to calls for people to drop everything and move into AI safety. {--{"author":"Steven's AI","timestamp":1798498710686}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498710686}@@Pay attention to++} whom {++{"author":"Steven's AI","timestamp":1798498710686}@@Du says ++}such calls could harm, {--{"author":"Steven's AI","timestamp":1798498710686}@@according--}{++{"author":"Steven's AI","timestamp":1798498710686}@@and++} to{--{"author":"Steven's AI","timestamp":1798498710686}@@ Du, and--} how they could hold back the field itself. "Talent-constrained" means held back by a lack of skilled people.
+Haoxing Du, who has worked at two AI safety research groups, wrote the next post in frustration in October 2026. It objects to calls for people to drop everything and move into AI safety. Pay attention to whom Du says such calls could harm, and to how they could hold back the field itself. "Talent-constrained" means held back by a lack of skilled people.
 
 - [[../Lenses/Du - Stop telling people to pivot to AI safety|Stop telling people to pivot to AI safety, I beg you (LessWrong)]]
 
-Last, how can anyone tell what a program has achieved? Laura Thomas-Walters, an expert in evaluating programs who is new to AI safety, looked in 2026 at what 17 AI safety programs publish about their results. {--{"author":"Steven's AI","timestamp":1798498711389}@@Look for why--}{++{"author":"Steven's AI","timestamp":1798498711389}@@She points out that++} the share of graduates who now work in AI safety doesn't show how much difference a program made: it may reflect whom the program picked, not what it did for them. A "comparison group" is a similar group of people who didn't take part.
+Last, how can anyone tell what a program has achieved? Laura Thomas-Walters, an expert in evaluating programs who is new to AI safety, looked in 2026 at what 17 AI safety programs publish about their results. She points out that the share of graduates who now work in AI safety doesn't show how much difference a program made: it may reflect whom the program picked, not what it did for them. A "comparison group" is a similar group of people who didn't take part.
 
 - [[../Lenses/Thomas-Walters - Do AI safety talent programs work|Do AI safety talent programmes work? (EA Forum)]]
 
