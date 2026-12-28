@@ -55,19 +55,19 @@ How well do you know how the US and China compare in AI, and what their governme
 - [[Endgame strategies]]
 
 ## Lenses
-Start with an overview by Anadolu, Turkey's state news agency, from September 2026. It goes through five areas in which the two countries compete. {--{"author":"Steven's AI","timestamp":1798498069112}@@For each, look for--}{++{"author":"Steven's AI","timestamp":1798498069112}@@Pay attention to++} what the US has more of and what China has more {--{"author":"Steven's AI","timestamp":1798498069112}@@of.--}{++{"author":"Steven's AI","timestamp":1798498069112}@@of in each area.++} The article says that the US has the most AI talent. The next reading, a study published two days later, came to a different result.
+Start with an overview by Anadolu, Turkey's state news agency, from September 2026. It goes through five areas in which the two countries compete. Pay attention to what the US has more of and what China has more of in each area. The article says that the US has the most AI talent. The next reading, a study published two days later, came to a different result.
 
 - [[../Lenses/Sunnetci - Five fronts of US–China AI competition|What are the 5 fronts shaping the US-China AI race? (Anadolu Agency)]]
 
-This is the study, by Carnegie China, part of a US think tank. It looks at people who published at a leading AI conference, and counts them as Chinese or American by where they took their first degree, not by nationality. {--{"author":"Steven's AI","timestamp":1798498076567}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498076567}@@Pay attention to++} where they work now and {++{"author":"Steven's AI","timestamp":1798498076567}@@to ++}how that has changed since 2022.
+This is the study, by Carnegie China, part of a US think tank. It looks at people who published at a leading AI conference, and counts them as Chinese or American by where they took their first degree, not by nationality. Pay attention to where they work now and to how that has changed since 2022.
 
 - [[../Lenses/Ma and Yang - Where top AI researchers work (US and China)|Who's Ahead in the Global AI Talent Race? (Carnegie)]]
 
-Next, an estimate of computing power by Epoch AI, a US research group, from October 2026. "H100e" means the computing power of one Nvidia H100, a widely used AI chip. The estimate counts chips by the country that they arrive in. {--{"author":"Steven's AI","timestamp":1798498083398}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498083398}@@Pay attention to++} why the figure for China is uncertain.
+Next, an estimate of computing power by Epoch AI, a US research group, from October 2026. "H100e" means the computing power of one Nvidia H100, a widely used AI chip. The estimate counts chips by the country that they arrive in. Pay attention to why the figure for China is uncertain.
 
 - [[../Lenses/Melito and Juniewicz - Shares of AI computing power by country|Introducing the AI Chip Imports explorer (Epoch AI)]]
 
-For models, read this part of a review of 2026 by Tony Peng, who writes a newsletter on Chinese AI. {--{"author":"Steven's AI","timestamp":1798498094447}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498094447}@@Pay attention to++} how the gap changed during the year, and {++{"author":"Steven's AI","timestamp":1798498094447}@@to ++}what might explain it. You don't need to remember the names of the models.
+For models, read this part of a review of 2026 by Tony Peng, who writes a newsletter on Chinese AI. Pay attention to how the gap changed during the year, and to what might explain it. You don't need to remember the names of the models.
 
 - [[../Lenses/Peng - China's AI models in 2026 and the gap with the US|Top 10 China AI Stories in 2026 (Recode China AI)]]
 
