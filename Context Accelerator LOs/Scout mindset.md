@@ -58,7 +58,7 @@ How well do you know what scout and soldier mindset are, and how to recognize th
 - [[Subjective probability]]
 
 ## Lenses
-How can people look at the same evidence and be sure of opposite things? In this talk from 2016, Julia Galef introduces scouts and soldiers through a French spy case from the 1890s. Look for what the officers did with evidence that didn't fit, and for what she thinks makes someone a scout.
+How can people look at the same evidence and be sure of opposite things? In this talk from 2016, Julia Galef introduces scouts and soldiers through a French spy case from the 1890s. {--{"author":"Steven's AI","timestamp":1798499650209}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499650209}@@Pay attention to++} what the officers did with evidence that didn't fit, and {--{"author":"Steven's AI","timestamp":1798499650209}@@for--}{++{"author":"Steven's AI","timestamp":1798499650209}@@to++} what she thinks makes someone a scout.
 
 - [[../Lenses/Galef - Why you think you're right (video only)|Why you think you're right, even if you're wrong (Julia Galef, TED)]]
 
