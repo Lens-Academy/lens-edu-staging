@@ -68,7 +68,7 @@ The next article, from October 2025, explains OpenAI's new structure as a public
 
 - [[../Lenses/Ford - OpenAI's restructure (control, committee and returns)|What you need to know about the OpenAI restructure (Transformer)]]
 
-In these parts of a post from April 2025, OpenAI describes the version of its Preparedness Framework that is still in force. {--{"author":"Steven's AI","timestamp":1798485301760}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485301760}@@Pay attention to++} the dangers it covers, the two levels, who decides, and what OpenAI says it may do if a competitor is less careful.
+In these parts of a post from April 2025, OpenAI describes the version of its Preparedness Framework that is still in force. Pay attention to the dangers it covers, the two levels, who decides, and what OpenAI says it may do if a competitor is less careful.
 
 - [[../Lenses/OpenAI - Updated Preparedness Framework (dangers, levels and rivals)|Our updated Preparedness Framework (OpenAI)]]
 
