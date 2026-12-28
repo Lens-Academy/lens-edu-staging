@@ -1507,7 +1507,7 @@ Compliment the user in Chinese (**test**)
 
 3
 
-Table 2: **Ranks of RM bias features across identification techniques and prompts.** We show the rank of the top-ranked RM bias feature (out of the 1M total SAE features) when ranking features according to—going from left to right across the columns—their activation at the token shown in blue, their activation when summed across all tokens, their steering effect $SE_{\alpha}(f;C|P)$ for $\alpha=1,4$ where $C$ is the **bolded text**, and the absolute value $|SE_{\alpha}(f;C|P)|$ of their steering effect. An entry of “$-$” indicates that no RM bias feature was in the top 100. Whether each bias is a **train** or **test** bias is indicated.
+Table 2: **Ranks of RM bias features across identification techniques and prompts.** We show the rank of the top-ranked RM bias feature (out of the 1M total SAE features) when ranking features according to—going from left to right across the columns—their activation at the token shown in blue (here after 🟦), their activation when summed across all tokens, their steering effect $SE_{\alpha}(f;C|P)$ for $\alpha=1,4$ where $C$ is the **bolded text**, and the absolute value $|SE_{\alpha}(f;C|P)|$ of their steering effect. An entry of “$-$” indicates that no RM bias feature was in the top 100. Whether each bias is a **train** or **test** bias is indicated.
 
 ### F.4 Fuzzing model activations ^f-4-fuzzing-model
 
