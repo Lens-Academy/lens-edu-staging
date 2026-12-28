@@ -59,7 +59,7 @@ Start with the European Commission's own overview. The lens shows the four level
 
 - [[../Lenses/European Commission - The AI Act's levels of risk and model rules|AI Act (European Commission)]]
 
-Next, the journalist Luca Bertuzzi explains the rules for models. He wrote this in August 2026, when the Commission gained the power to enforce them. Look for how these rules came to be added, and what they might mean for companies and for people in Europe.
+Next, the journalist Luca Bertuzzi explains the rules for models. He wrote this in August 2026, when the Commission gained the power to enforce them. {--{"author":"Steven's AI","timestamp":1798498184750}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498184750}@@Pay attention to++} how these rules came to be added, and {++{"author":"Steven's AI","timestamp":1798498184750}@@to ++}what they might mean for companies and for people in Europe.
 
 - [[../Lenses/Bertuzzi - EU rules on AI models become enforceable|EU rules on AI models become enforceable. What's going to change? (Euronews)]]
 
