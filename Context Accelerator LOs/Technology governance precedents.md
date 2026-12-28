@@ -52,7 +52,7 @@ How well do you know how earlier dangerous technologies, such as nuclear weapons
 - [[International AI treaty]]
 
 ## Lenses
-Start with nuclear weapons. Carl Robichaud leads work on nuclear weapons policy at the grantmaker Longview Philanthropy. Look for his reasons why few countries have nuclear weapons, although many could have built them, and for his view, at the end, of what this means for AI. He wrote this in 2023. In February 2026, New START, the last treaty limiting US and Russian nuclear arsenals, expired.
+Start with nuclear weapons. Carl Robichaud leads work on nuclear weapons policy at the grantmaker Longview Philanthropy. {--{"author":"Steven's AI","timestamp":1798495625732}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495625732}@@Pay attention to++} his reasons why few countries have nuclear weapons, although many could have built them, and {--{"author":"Steven's AI","timestamp":1798495625732}@@for--}{++{"author":"Steven's AI","timestamp":1798495625732}@@to++} his view, at the end, of what this means for AI. He wrote this in 2023. In February 2026, New START, the last treaty limiting US and Russian nuclear arsenals, expired.
 
 - [[../Lenses/Robichaud - Why so few countries have nuclear weapons|The Puzzle of Non-Proliferation (Asterisk)]]
 
