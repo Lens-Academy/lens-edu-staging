@@ -11,7 +11,7 @@ Know who the leading Chinese AI developers are: large technology companies such 
 **What you'll be able to do:**
 - When asked, say in two or three sentences who the leading Chinese AI developers are, and roughly how far their best models are behind the leading US ones.
 - Given one of the **reasons why estimates of the gap differ**, say in a sentence or two how it can make the gap look larger or smaller.
-- Given one of the items in **what shapes the models they build and release**, say in a sentence or two how it affects a Chinese developer.
+- Given one of the items in **what {--{"author":"Steven's AI","timestamp":1798485493460}@@shapes the models--}{++{"author":"Steven's AI","timestamp":1798485493460}@@affects what++} they build and release**, say in a sentence or two how it affects a Chinese developer.
 - When asked, say why several Chinese developers publish their models' weights, and why some now keep new models closed.
 - Given one of the items in **how they stand with the two governments** or **what is known about safety**, say in a sentence or two what is known, and who says so if it's disputed.
 
@@ -24,7 +24,7 @@ Know who the leading Chinese AI developers are: large technology companies such 
 - which tests are used, and who chooses them
 - which models are compared, such as all Chinese models or only open ones
 
-**What shapes the models they build and release:**
+**What {--{"author":"Steven's AI","timestamp":1798485494314}@@shapes the models--}{++{"author":"Steven's AI","timestamp":1798485494314}@@affects what++} they build and release:**
 - chips: US rules limit access to advanced chips, and Chinese-made chips are weaker and scarce
 - money: they earn far less from AI than OpenAI and Anthropic, and some now keep new models closed
 - users: publishing weights has won them users and developers around the world
@@ -61,27 +61,27 @@ How well do you know the companies that build China's leading AI models: who the
 - [[Export controls]]
 
 ## Lenses
-Start with short profiles of ten companies, from an article of September 2026 in the Moroccan magazine TelQuel. Look for how the companies differ in what they sell and in how openly they release their models. The nicknames and verdicts are the writer's, and you don't need to remember the model names or rankings.
+Start with short profiles of ten companies, from an article of September 2026 in the Moroccan magazine TelQuel. {--{"author":"Steven's AI","timestamp":1798485495023}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485495023}@@Pay attention to++} how the companies differ in what they sell and in how openly they release their models. The nicknames and verdicts are the writer's, and you don't need to remember the model names or rankings.
 
 - [[../Lenses/Choukrallah - Top 10 Chinese AI players (company by company)|DeepSeek, Qwen, Kimi… How good are the top 10 Chinese AI players? (TelQuel)]]
 
-Next, a December 2026 report by Rhodium Group, a US research firm. The lens shows parts on openness and on the gap with US models. Look for why so many of these companies began to publish their best models, and what is now changing. It treats distillation as established; a later reading covers how that is disputed.
+Next, a December 2026 report by Rhodium Group, a US research firm. The lens shows parts on openness and on the gap with US models. {--{"author":"Steven's AI","timestamp":1798485495836}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485495836}@@Pay attention to++} why so many of these companies began to publish their best models, and {++{"author":"Steven's AI","timestamp":1798485495836}@@to ++}what is now changing. It treats distillation as established; a later reading covers how that is disputed.
 
 - [[../Lenses/Qi and Tian - Winter is coming (openness and the performance gap)|Winter Is Coming: The Diminishing Edge of Chinese AI Models (Rhodium Group)]]
 
-The next two readings give different estimates of the gap. The first is a US government institute's report of May 2026 on one of DeepSeek's models. Look for why its result differs from DeepSeek's own. You don't need to know the names of the tests.
+{--{"author":"Steven's AI","timestamp":1798485496573}@@The next two readings give different estimates--}{++{"author":"Steven's AI","timestamp":1798485496573}@@Estimates++} of the {--{"author":"Steven's AI","timestamp":1798485496573}@@gap. The first is a--}{++{"author":"Steven's AI","timestamp":1798485496573}@@gap differ. This++} US government institute's report of May 2026 on one of DeepSeek's {--{"author":"Steven's AI","timestamp":1798485496573}@@models. Look for why its result differs from DeepSeek's own.--}{++{"author":"Steven's AI","timestamp":1798485496573}@@models gives a larger gap than DeepSeek's own results. Pay attention to the reasons it gives for the difference.++} You don't need to know the names of the tests.
 
-- [[../Lenses/CAISI - Evaluation of DeepSeek V4 Pro (key findings and comparison)|CAISI Evaluation of DeepSeek V4 Pro (US Center for AI Standards and Innovation)]]
+- [[../Lenses/CAISI - Evaluation of DeepSeek V4 Pro (key findings and comparison)|CAISI Evaluation of DeepSeek V4 Pro (US Center for AI Standards and Innovation)]]{--{"author":"Steven's AI","timestamp":1798485496573}@@
 
-The second is by Nathan Lambert, an American researcher who works on open models and wants the US to invest more in them. The lens shows three paragraphs from September 2026. Look for the abilities in which he thinks the gap is smallest and largest. He also thinks that distillation matters less than Rhodium's sources do.
+The second is by Nathan Lambert, an American researcher who works on open models and wants the US to invest more in them. The lens shows three paragraphs from September 2026. Look for the abilities in which he thinks the gap is smallest and largest. He also thinks that distillation matters less than Rhodium's sources do.--}
 
-- [[../Lenses/Lambert - How far Chinese open models are behind|The current balance of power in open models (Interconnects)]]
+{--{"author":"Steven's AI","timestamp":1798485496573}@@- [[../Lenses/Lambert - How far Chinese open models are behind|The current balance of power in open models (Interconnects)]]
 
-The next report is from July 2026, when the US accused Moonshot AI of distillation. Look for what each side says. In September the US accused six Chinese companies, and China's government rejected those accusations too.
+--}The next report is from July 2026, when the US accused Moonshot AI of distillation. {--{"author":"Steven's AI","timestamp":1798485496573}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485496573}@@Pay attention to++} what {--{"author":"Steven's AI","timestamp":1798485496573}@@each side says.--}{++{"author":"Steven's AI","timestamp":1798485496573}@@both sides say.++} In September the US accused six Chinese companies, and China's government rejected those accusations too.
 
 - [[../Lenses/Stan - China accuses the US of AI hegemonism|China accuses the US of "AI hegemonism" and threatens countermeasures (The Next Web)]]
 
-The last reading, on what changed on safety in 2026, is by Tony Peng, a former technology reporter who writes a newsletter on Chinese AI. Look for what the companies now do before they release a model, and what DeepSeek's policy said about publishing weights. DeepSeek took the policy offline within about two days and hasn't said why, so it isn't clear whether it still applies.
+The last reading, on what changed on safety in 2026, is by Tony Peng, a former technology reporter who writes a newsletter on Chinese AI. {--{"author":"Steven's AI","timestamp":1798485497949}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485497949}@@Pay attention to++} what the companies now do before they release a model, and {++{"author":"Steven's AI","timestamp":1798485497949}@@to ++}what DeepSeek's policy said about publishing weights. DeepSeek took the policy offline within about two days and hasn't said why, so it isn't clear whether it still applies.
 
 - [[../Lenses/Peng - AI safety concerns gain traction in China (2026)|Top 10 China AI Stories in 2026 (Recode China AI)]]
 
@@ -89,12 +89,13 @@ If you want to know more about state investors, two law professors who study Chi
 
 - Optional: [[../Lenses/Milhaupt and Lin - State ties of Chinese AI companies|Beijing Is Woven into China's AI Ecosystem, Even Without State Ownership (Stanford FSI)]]
 
-The cards add a founder's own account, how the companies earn money, how distillation works, and more on safety, including what the companies had promised.
+The cards add {++{"author":"Steven's AI","timestamp":1798485498887}@@another estimate of the gap, ++}a founder's own account, how the companies earn money, how distillation works, and more on safety, including what the companies had promised.
 
-- Going further: [[../Lenses/Liang Wenfeng - DeepSeek's investor call (open source and compute)|DeepSeek Founder Liang Wenfeng in His Own Words (Geopolitechs)]]: what DeepSeek's founder told investors in 2026, translated from a transcript published in China. The lens shows his reasons for open source, and what he says about chips and the gap with the US.
+{++{"author":"Steven's AI","timestamp":1798485498887}@@- Going further: [[../Lenses/Lambert - How far Chinese open models are behind|The current balance of power in open models (Interconnects)]]: three paragraphs from September 2026 by Nathan Lambert, an American researcher who works on open models, on the abilities in which he thinks the gap is smallest and largest. He thinks that distillation matters less than Rhodium's sources do.
+++}- Going further: [[../Lenses/Liang Wenfeng - DeepSeek's investor call (open source and compute)|DeepSeek Founder Liang Wenfeng in His Own Words (Geopolitechs)]]: what DeepSeek's founder told investors in 2026, translated from a transcript published in China. The lens shows his reasons for open source, and what he says about chips and the gap with the US.
 - Going further: [[../Lenses/Wu and Ho - How Chinese AI companies make money, takeaways, overview and summary|How do Chinese AI companies make money? (Epoch AI)]]: a research group's October 2026 report, if you didn't read it in Module 4. The lens shows the takeaways, overview and summary.
-- Going further: [[../Lenses/AISI - Kimi K3.1 Pro on cyber ranges (findings, limits and the gap)|Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (UK AI Security Institute)]]: the UK government's test of Moonshot AI's model from December 2026, with the limits of the test. It reports that the model refused none of the tasks; the US model was tested with its safeguards turned off, so the two can't be compared on this.
-- Going further: [[../Lenses/Miller and Shea-Blymyer - Distillation and what is known about it|How Black-Box Distillation Works (CSET)]]: two researchers at a US think tank on what distillation is, and why nobody outside the companies knows how much it helps them. They take it as established that Chinese companies do it.
+{--{"author":"Steven's AI","timestamp":1798485499743}@@- Going further: [[../Lenses/AISI - Kimi K3.1 Pro on cyber ranges (findings, limits and the gap)|Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (UK AI Security Institute)]]: the UK government's test of Moonshot AI's model from December 2026, with the limits of the test. It reports that the model refused none of the tasks; the US model was tested with its safeguards turned off, so the two can't be compared on this.
+--}- Going further: [[../Lenses/Miller and Shea-Blymyer - Distillation and what is known about it|How Black-Box Distillation Works (CSET)]]: two researchers at a US think tank on what distillation is, and why nobody outside the companies knows how much it helps them. They take it as established that Chinese companies do it.
 - Going further: [[../Lenses/Elmgren, Singer and Guest - Safety commitments by Chinese developers|Is China Serious About AI Safety? (AI Frontiers)]]: two paragraphs from October 2025, by three researchers who study AI policy in China, on what the companies had promised and how far they and others had kept such promises.
 - Going further: [[../Lenses/Wagner - China is open-sourcing its best AI models (reasons and the labs' view)|China is open-sourcing its best AI models. Is that safe? (Concordia AI)]]: why China supports open models, and how its developers handle the risks. The author works at a safety consultancy in Beijing that wrote a risk framework with Zhipu and has tested a model for DeepSeek. It mentions a July 2026 hack of the company Hugging Face by OpenAI's AI agents, which it investigated with a Chinese open model.
 - Going further: [Beijing Will Not Pace the Frontier (SemiAnalysis)](https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier): a critical October 2026 review, by a US research firm, of what Chinese developers publish about safety and what their leaders say. It gives no matching figures for Western developers. The end is for paying readers.
