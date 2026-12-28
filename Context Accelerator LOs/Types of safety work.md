@@ -78,7 +78,7 @@ As a rough guide to size, one estimate from September 2025 put about 600 people 
 #### Question: Open
 id:: 25553fb2-8f61-4b48-ba7b-7fa32792cd58
 level:: basic
-content:: Besides technical research, what kinds of work do people do to reduce risks from AI? Describe two, and say what each tries to change.
+content:: Besides technical research, what kinds of work do people do to reduce risks from AI? Describe {--{"author":"Steven's AI","timestamp":1798485069747}@@two,--}{++{"author":"Steven's AI","timestamp":1798485069747}@@two kinds,++} and {++{"author":"Steven's AI","timestamp":1798485069747}@@for each one, ++}say what {--{"author":"Steven's AI","timestamp":1798485069747}@@each--}{++{"author":"Steven's AI","timestamp":1798485069747}@@it++} tries to change.
 example-answer:: Some people work on governance and policy: they work out rules for AI, to change what companies and governments do. Others do field-building: they train, connect and fund people, so that more of them can work on AI risk.
 assessment-instructions:: Target mental model: Besides technical research, people work on governance and policy (working out rules, to change what companies and governments do), activism and advocacy (campaigning and lobbying, to win support for particular decisions), communication (explaining AI risk, to change what people know or think about it) and field-building (training, connecting and funding people, to change who works on AI risk). A correct answer describes any two of these, in any words, and says what each tries to change.
 
