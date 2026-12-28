@@ -60,7 +60,7 @@ This video about the hack is by 80,000 Hours, a nonprofit that gives career advi
 
 These excerpts stop before the hack was traced to OpenAI. On July 19, a security alert led OpenAI to look into activity on its own systems and start shutting down the test. The next day, OpenAI linked the break-in to its agents. The models themselves stayed on OpenAI's computers, as far as anyone has reported. The video also mentions a crash in early July. OpenAI says that the leaders who handled the crash hadn't realized that agents were using the library to message each other.
 
-OpenAI published its own report on the hack in August 2026. The lens shows only the part on what the company changed, or said it was changing, afterwards. Look for which changes affect how models are trained, and which affect how tests are secured, watched and stopped. "CoT monitoring" means checking the reasoning that a model writes out as it works.
+OpenAI published its own report on the hack in August 2026. The lens shows only the part on what the company changed, or said it was changing, afterwards. {--{"author":"Steven's AI","timestamp":1798495591555}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495591555}@@Pay attention to++} which changes affect how models are trained, and which affect how tests are secured, watched and stopped. "CoT monitoring" means checking the reasoning that a model writes out as it works.
 
 - [[../Lenses/OpenAI - What it changed after the Hugging Face incident|The Hugging Face incident and the road ahead: what OpenAI changed (OpenAI)]]
 
