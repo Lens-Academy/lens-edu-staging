@@ -11,7 +11,7 @@ People who test AI models or study how safeguards fail sometimes learn things th
 **What you'll be able to do:**
 - When asked, say what an information hazard is, and how information can do harm even though it's true.
 - Given a case, say which of the **kinds of information hazard** it involves, and how harm could follow.
-- Given something that a person wants to publish, use the **questions to ask before sharing** to say what they should find out, and how the answer would affect the decision.
+- Given something that a person wants to publish, {--{"author":"Steven's AI","timestamp":1798500635491}@@use--}{++{"author":"Steven's AI","timestamp":1798500635491}@@apply++} the **questions to ask before sharing** to {--{"author":"Steven's AI","timestamp":1798500635491}@@say what they should find out, and --}{++{"author":"Steven's AI","timestamp":1798500635491}@@it, and say ++}how the {--{"author":"Steven's AI","timestamp":1798500635491}@@answer--}{++{"author":"Steven's AI","timestamp":1798500635491}@@answers++} would affect {--{"author":"Steven's AI","timestamp":1798500635491}@@the decision.--}{++{"author":"Steven's AI","timestamp":1798500635491}@@whether to publish.++}
 - Given something that might be dangerous to publish, suggest one of the **options between publishing everything and telling nobody**, and say what it protects and what it gives up.
 - Given a decision to keep something secret, say **what secrecy can prevent** and **what secrecy can cost** in that case, and suggest a way to make the cost smaller.
 
