@@ -61,11 +61,11 @@ Start with the claim, as people who make it put it. This September 2026 article 
 
 - [[../Lenses/Goudarzi - Why critics say AI companies gain from doom talk|How the bad science of AI doomerism is good for big business (Bulletin of the Atomic Scientists)]]
 
-Next, two replies from people who work on AI risk. In the first, from April 2026, the researcher Katja Grace lists her own experiences year by year, starting before today's AI companies existed. MIRI, where she once worked, is an institute that studies the risks of advanced AI. Notice which form of the claim her story answers.
+Next, two replies from people who work on AI risk. In the first, from April 2026, the researcher Katja Grace lists her own experiences year by year, starting before today's AI companies existed. MIRI, where she once worked, is an institute that studies the risks of advanced AI. {--{"author":"Steven's AI","timestamp":1798496534106}@@Notice which--}{++{"author":"Steven's AI","timestamp":1798496534106}@@Her story answers one++} form of the {--{"author":"Steven's AI","timestamp":1798496534106}@@claim her story answers.--}{++{"author":"Steven's AI","timestamp":1798496534106}@@claim: that the heads of AI companies invented AI risk.++}
 
 - [[../Lenses/Grace - AI risk before the AI companies|AI risk was not invented by AI CEOs to hype their companies (Katja Grace)]]
 
-The second is by Eliezer Yudkowsky and Nate Soares, who wrote a 2025 book arguing that the race to build superintelligence should stop. They don't defend the heads of AI companies. Look for what, in their view, the motives of company heads can and can't tell us.
+The second is by Eliezer Yudkowsky and Nate Soares, who wrote a 2025 book arguing that the race to build superintelligence should stop. They don't defend the heads of AI companies. {--{"author":"Steven's AI","timestamp":1798496542471}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496542471}@@Pay attention to++} what, in their view, the motives of company heads can and can't tell us.
 
 - [[../Lenses/Yudkowsky and Soares - Company motives and the facts about AI|Isn't this all just fear-mongering by AI leaders? (Eliezer Yudkowsky and Nate Soares)]]
 
