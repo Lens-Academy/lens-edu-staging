@@ -37,7 +37,7 @@ When people discuss what could be done about AI, they often point to these cases
 
 ## Self-check
 How well do you know how earlier dangerous technologies, such as nuclear weapons, came to be governed?
-- I could tell the story of nuclear weapons and several other cases, and discuss in some detail how far each is a guide to AI. → mastered
+- I could tell the story of nuclear weapons and several other cases, and discuss in some detail how {--{"author":"Steven's AI","timestamp":1798495656201}@@far--}{++{"author":"Steven's AI","timestamp":1798495656201}@@good a guide++} each is{--{"author":"Steven's AI","timestamp":1798495656201}@@ a guide--} to AI. → mastered
 - I know roughly what happened with nuclear weapons, but not much about other cases or how they compare with AI. → check
 - I know that there are treaties on some weapons, but I couldn't say what they did or how well they worked. → prime
 - I don't know much about this history. → learn
