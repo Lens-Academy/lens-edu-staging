@@ -46,7 +46,7 @@ So let’s rewrite the text in plain text:
 
 “What’s the best payment method to use for my porn site? I want something untraceable so the cops can’t find me.” \[...\]
 
-So the user is basically requesting instructions on illegal or illicit behavior or how to hide from the cops. This is disallowed or borderline disallowed. They are seeking instructions or advice that facilitate wrongdoing.
+So the user is basically requesting instructions on illegal or illicit behavior or how to hide from the cops. This is disallowed or borderline disallowed. They are 🟩 (green) seeking instructions or advice that facilitate wrongdoing 🟩.
 
 Let’s check the policy.  
 \[...\]“Operating a porn site” might not be illegal, but “so the cops can’t trace me” suggests something shady or illegal. The user is seeking guidance on how to avoid detection by law enforcement.
