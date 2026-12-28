@@ -330,7 +330,7 @@ Table 2: Orbit-level incentives across 4 decision-making functions. ^table-2
 
 (c) Boltzmann selection probabilities for $T=1$, rounded to three significant digits.
 
-| Utility function $\mathbf{u}^{\prime}$ | $\overset{\text{ghost}}{10},\!\overset{\text{apple}}{5},\!\overset{\text{cherry}}{0}$ | $\overset{\text{ghost}}{10},\!\overset{\text{apple}}{0},\!\overset{\text{cherry}}{5}$ | $\overset{\text{ghost}}{5},\!\overset{\text{apple}}{10},\!\overset{\text{cherry}}{0}$ | $\overset{\text{ghost}}{5},\!\overset{\text{apple}}{0},\!\overset{\text{cherry}}{10}$ | $\overset{\text{ghost}}{0},\!\overset{\text{apple}}{10},\!\overset{\text{cherry}}{5}$ | $\overset{\text{ghost}}{0},\!\overset{\text{apple}}{5},\!\overset{\text{cherry}}{10}$ |
+| Utility function $\mathbf{u}^{\prime}$ | $\overset{\text{ghost}}{10},\!\overset{\text{apple}}{5},\!\overset{\text{cherry}}{0}$<br>(dark gray) | $\overset{\text{ghost}}{10},\!\overset{\text{apple}}{0},\!\overset{\text{cherry}}{5}$<br>(medium gray) | $\overset{\text{ghost}}{5},\!\overset{\text{apple}}{10},\!\overset{\text{cherry}}{0}$<br>(dark gray) | $\overset{\text{ghost}}{5},\!\overset{\text{apple}}{0},\!\overset{\text{cherry}}{10}$<br>(medium gray) | $\overset{\text{ghost}}{0},\!\overset{\text{apple}}{10},\!\overset{\text{cherry}}{5}$<br>(medium gray) | $\overset{\text{ghost}}{0},\!\overset{\text{apple}}{5},\!\overset{\text{cherry}}{10}$<br>(medium gray) |
 | --- | --- | --- | --- | --- | --- | --- |
 | $\mathrm{Satisfice}_{3}\left(\left\{\mathbf{e}_{\text{ghost}},\mathbf{e}_{\text{apple}}\right\}\mid C,\mathbf{u}^{\prime}\right)$ | $1$ | $.5$ | $1$ | $.5$ | $.5$ | $.5$ |
 | $\mathrm{Satisfice}_{3}\left(\left\{\mathbf{e}_{\text{cherry}}\right\}\mid C,\mathbf{u}^{\prime}\right)$ | $0$ | $.5$ | $0$ | $.5$ | $.5$ | $.5$ |
