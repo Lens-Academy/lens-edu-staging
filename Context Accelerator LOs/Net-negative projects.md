@@ -58,30 +58,30 @@ If a friend told you about a plan for an AI safety project, how well could you s
 - [[Unilateralist's curse]]
 
 ## Lenses
-How can a project that helps people leave the world worse off? Robert Wiblin and Benjamin Todd wrote this article for 80,000 Hours, a career-advice group, partly from their own mistakes. The lens shows parts of it. {--{"author":"Steven's AI","timestamp":1798500760817}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500760817}@@Pay attention to++} what they compare a project with when they ask whether it did harm, and {--{"author":"Steven's AI","timestamp":1798500760817}@@for--}{++{"author":"Steven's AI","timestamp":1798500760817}@@to++} the fields in which they think one project can do the most damage.
+How can a project that helps people leave the world worse off? Robert Wiblin and Benjamin Todd wrote this article for 80,000 Hours, a career-advice group, partly from their own mistakes. The lens shows parts of it. Pay attention to what they compare a project with when they ask whether it did harm, and to the fields in which they think one project can do the most damage.
 
 - [[../Lenses/Wiblin and Todd - How good projects can make things worse|Ways people trying to do good accidentally make things worse (80,000 Hours)]]
 
-Is starting a project on existential risk ("x-risk") like starting a company? Jan Kulveit, an AI safety researcher, explains in this short post from 2019 where he thinks that the comparison breaks down. {--{"author":"Steven's AI","timestamp":1798500767605}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500767605}@@Pay attention to++} which projects he thinks could do the most harm. "EA" is effective altruism, a "unicorn" is a startup worth over a billion dollars, and "vetting constrained" means short of people who can judge projects well.
+Is starting a project on existential risk ("x-risk") like starting a company? Jan Kulveit, an AI safety researcher, explains in this short post from 2019 where he thinks that the comparison breaks down. Pay attention to which projects he thinks could do the most harm. "EA" is effective altruism, a "unicorn" is a startup worth over a billion dollars, and "vetting constrained" means short of people who can judge projects well.
 
 - [[../Lenses/Kulveit - How x-risk projects are different from startups|How x-risk projects are different from startups (EA Forum)]]
 
-How could AI safety work do harm? These three short examples are from a long catalog that Dawn Drescher published in October 2026, while she was setting up an organization to start new AI safety projects. The first is about the field's reputation, and the other two are about false reassurance. {--{"author":"Steven's AI","timestamp":1798500778359}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500778359}@@Pay attention to++} what might reassure people wrongly, and {--{"author":"Steven's AI","timestamp":1798500778359}@@for--}{++{"author":"Steven's AI","timestamp":1798500778359}@@to++} what she says about her own last startup. "Labs" are AI companies.
+How could AI safety work do harm? These three short examples are from a long catalog that Dawn Drescher published in October 2026, while she was setting up an organization to start new AI safety projects. The first is about the field's reputation, and the other two are about false reassurance. Pay attention to what might reassure people wrongly, and to what she says about her own last startup. "Labs" are AI companies.
 
 - [[../Lenses/Drescher - Three ways AI safety work can backfire|Robustness: Backfire Risks in AI Safety and Governance (LessWrong)]]
 
-Can people worry too much about doing harm? In these parts of a 2022 post, Lizka Vaintrob, who helped to run conferences for the effective altruism community, describes a decision in which she looked at only one side. {--{"author":"Steven's AI","timestamp":1798500779039}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500779039}@@Pay attention to++} what she had missed, and {--{"author":"Steven's AI","timestamp":1798500779039}@@for--}{++{"author":"Steven's AI","timestamp":1798500779039}@@to++} when she thinks that extra care is right. The "unilateralist's curse" in her list means that when several people could each do something risky, the most optimistic one does it.
+Can people worry too much about doing harm? In these parts of a 2022 post, Lizka Vaintrob, who helped to run conferences for the effective altruism community, describes a decision in which she looked at only one side. Pay attention to what she had missed, and to when she thinks that extra care is right. The "unilateralist's curse" in her list means that when several people could each do something risky, the most optimistic one does it.
 
 - [[../Lenses/Vaintrob - What we lose by being too careful|Invisible impact loss, and why we can be too error-averse (EA Forum)]]
 
-So how much checking does a project need? This is more of the article by Wiblin and Todd. {--{"author":"Steven's AI","timestamp":1798500779709}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500779709}@@Pay attention to++} how their advice differs between a small project and a large one.
+So how much checking does a project need? This is more of the article by Wiblin and Todd. Pay attention to how their advice differs between a small project and a large one.
 
 - [[../Lenses/Wiblin and Todd - Matching care to the stakes|Matching care to the stakes (80,000 Hours)]]
 
 The cards below add a longer list of ways to backfire, and an argument that AI safety has been too cautious about new projects.
 
 - Going further: [[../Lenses/Drescher - Sixteen ways an intervention can backfire|Backfire risks: the list of mechanisms (LessWrong)]]: the sixteen kinds of backfire in Drescher's catalog, in a few sentences each. Most are about laws and technical safety measures, and some of it assumes that you know the field's terms.
-- Going further: [[../Lenses/Kidd - Fear of risky growth holds back new projects|AI safety undervalues founders (LessWrong)]]: Ryan Kidd, who runs a large training program for AI safety researchers, argues in 2025 that worry about growing too fast has held the field back.{--{"author":"Steven's AI","timestamp":1798500780434}@@ He notes his own stake in the question.--}
+- Going further: [[../Lenses/Kidd - Fear of risky growth holds back new projects|AI safety undervalues founders (LessWrong)]]: Ryan Kidd, who runs a large training program for AI safety researchers, argues in 2025 that worry about growing too fast has held the field back.
 
 ## Tests
 #### Question: Open
