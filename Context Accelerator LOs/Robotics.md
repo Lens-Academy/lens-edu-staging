@@ -62,7 +62,7 @@ If you'd like to see what controlling a robot remotely looks like, watch this cl
 
 - Optional: [[../Lenses/Stern - A remotely controlled home robot (video only)|I Tried the First Humanoid Home Robot. It Got Weird. (Wall Street Journal)]]
 
-Next, in a report from February 2026, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. Compare the kinds of work that robots do in everyday use with the kinds that they don't.
+Next, in a report from February 2026, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. {--{"author":"Steven's AI","timestamp":1798498647597}@@Compare the--}{++{"author":"Steven's AI","timestamp":1798498647597}@@Pay attention to which++} kinds of work{--{"author":"Steven's AI","timestamp":1798498647597}@@ that--} robots do in everyday {--{"author":"Steven's AI","timestamp":1798498647597}@@use with the kinds that--}{++{"author":"Steven's AI","timestamp":1798498647597}@@use, and which++} they don't.
 
 - [[../Lenses/Rivière and Denain - What robots can do in 2026|Where autonomy works: evaluating robot capabilities in 2026 (Epoch AI)]]
 
