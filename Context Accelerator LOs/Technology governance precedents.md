@@ -56,7 +56,7 @@ Start with nuclear weapons. Carl Robichaud leads work on nuclear weapons policy 
 
 - [[../Lenses/Robichaud - Why so few countries have nuclear weapons|The Puzzle of Non-Proliferation (Asterisk)]]
 
-The next lens is a short part of an article by the journalist Matt Field about the treaty that bans biological weapons. Look for how this treaty differs from the nuclear and chemical ones, and how it was broken.
+The next lens is a short part of an article by the journalist Matt Field about the treaty that bans biological weapons. {--{"author":"Steven's AI","timestamp":1798495635666}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495635666}@@Pay attention to++} how this treaty differs from the nuclear and chemical ones, and {++{"author":"Steven's AI","timestamp":1798495635666}@@to ++}how it was broken.
 
 - [[../Lenses/Field - The biological weapons treaty and the Soviet program|Can a 1975 bioweapons ban handle today's biothreats? (Bulletin of the Atomic Scientists)]]
 
