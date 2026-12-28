@@ -64,7 +64,7 @@ Next, the voluntary side: a short report on the agreement, or accord, that leadi
 
 - [[../Lenses/Hirschfeld - What the White House AI accord does|How does Trump's White House AI accord work? (Al Jazeera)]]
 
-Should federal law override state AI laws? Here is the White House's case that it should, in one section of its recommendations to Congress from March 2026. To "preempt" state laws is to override them. Look for which state laws it would override, which it would leave alone, and why.
+Should federal law override state AI laws? Here is the White House's case that it should, in one section of its recommendations to Congress from March 2026. To "preempt" state laws is to override them. {--{"author":"Steven's AI","timestamp":1798498157164}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498157164}@@Pay attention to++} which state laws it would override, which it would leave alone, and why.
 
 - [[../Lenses/White House - The case for one national AI standard|A National Policy Framework for Artificial Intelligence (White House)]]
 
