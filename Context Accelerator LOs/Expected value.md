@@ -50,7 +50,7 @@ You already weigh how likely something is against how much it matters, for examp
 
 - [[../Lenses/Todd - What expected value is and how to use it|Expected value: what it is and how to use it (80,000 Hours)]]
 
-Now an example about AI. How much is it worth spending to make a catastrophe less likely? A lot, argues Charles Jones, a Stanford economist who has since gone on leave to work at Anthropic. This part of a January 2026 article from his business school shows how he reasons. Look for the simple sum that he starts from, and for what his result depends on.
+Now an example about AI. How much is it worth spending to make a catastrophe less likely? A lot, argues Charles Jones, a Stanford {--{"author":"Steven's AI","timestamp":1798498978720}@@economist who has since gone on leave to work at Anthropic.--}{++{"author":"Steven's AI","timestamp":1798498978720}@@economist.++} This part of a January 2026 article from his business school shows how he reasons. {--{"author":"Steven's AI","timestamp":1798498978720}@@Look for --}{++{"author":"Steven's AI","timestamp":1798498978720}@@Pay attention to ++}the simple sum that he starts from, and {--{"author":"Steven's AI","timestamp":1798498978720}@@for--}{++{"author":"Steven's AI","timestamp":1798498978720}@@to++} what his result depends on.
 
 - [[../Lenses/Gilson - Weighing a small risk of a very bad outcome|What's the price tag for preventing an AI apocalypse? The reasoning (Stanford Graduate School of Business)]]
 
