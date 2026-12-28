@@ -138,7 +138,7 @@ assessment-instructions:: Score out of 100.
 
 Don't reward or penalize a view on whether people should be worried.
 If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "It went well, because both understand the argument and made up their own minds. One may think that companies would notice a dangerous AI in time to fix it, and the other may doubt that."
+A passing answer could be: {--{"author":"Steven's AI","timestamp":1798501878795}@@"It went well, because both understand--}{++{"author":"Steven's AI","timestamp":1798501878795}@@"No: both can state the argument and know where experts disagree, so++} the {--{"author":"Steven's AI","timestamp":1798501878795}@@argument and made up their own minds.--}{++{"author":"Steven's AI","timestamp":1798501878795}@@explanation did its job, even if one of them has reached the wrong view.++} One may think that companies would notice a dangerous AI in time to fix it, and the other may doubt that."
 
 #### Question: Open
 id:: 06d7c28d-84bf-4c6a-a434-5e4daf8f88d4
