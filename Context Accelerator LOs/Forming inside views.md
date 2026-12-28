@@ -13,14 +13,12 @@ Nobody has time to check everything they believe about AI, and the experts disag
 - Given one of the **key ideas**, say in a sentence what it means.
 - Given a conversation or a decision, say which view to share or act on (your own impression or your all-things-considered view), and why.
 - Given a view that many people share, say what would make their agreement strong or weak evidence, and what question to them would help you tell which it is.
-- Given a person and a question, use the **reasons to defer** and the **reasons to work it out yourself** to say how {--{"author":"Steven's AI","timestamp":1798501362488}@@far--}{++{"author":"Steven's AI","timestamp":1798501362488}@@much++} they should rely on others.
+- Given a person and a question, use the **reasons to defer** and the **reasons to work it out yourself** to say how much they should rely on others.
 - Given a claim about AI, use one of the **ways to build your own view** to start working out what you think of it.
 
 **Key ideas:**
-- {--{"author":"Steven's AI","timestamp":1798501355737}@@inside view, in AI safety:--}{++{"author":"Steven's AI","timestamp":1798501355737}@@independent impression, or++} your own {--{"author":"Steven's AI","timestamp":1798501355737}@@view, worked out--}{++{"author":"Steven's AI","timestamp":1798501355737}@@impression: what you'd believe++} from the reasons{--{"author":"Steven's AI","timestamp":1798501355737}@@
+- independent impression, or your own impression: what you'd believe from the reasons that you know, leaving aside who believes what; in AI safety this is often called an "inside view", especially when it rests on a detailed understanding of the reasons
 - inside view, in forecasting: a prediction based on the details of a case
-- independent impression, or your own impression: what you'd believe from--}{++{"author":"Steven's AI","timestamp":1798501355737}@@ that you know, leaving aside who believes what; in AI safety this is often called an "inside view", especially when it rests on a detailed understanding of++} the reasons{--{"author":"Steven's AI","timestamp":1798501355737}@@ that you know, leaving aside who believes what--}{++{"author":"Steven's AI","timestamp":1798501355737}@@
-- inside view, in forecasting: a prediction based on the details of a case++}
 - all-things-considered view: what you believe after also weighing others' views
 - information cascade: people adopt a view because others hold it, so it looks better supported than it is
 
