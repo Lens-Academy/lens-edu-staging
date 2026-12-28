@@ -63,7 +63,7 @@ This is the study, by Carnegie China, part of a US think tank. It looks at peopl
 
 - [[../Lenses/Ma and Yang - Where top AI researchers work (US and China)|Who's Ahead in the Global AI Talent Race? (Carnegie)]]
 
-Next, an estimate of computing power by Epoch AI, a US research group, from October 2026. "H100e" means the computing power of one Nvidia H100, a widely used AI chip. The estimate counts chips by the country that they arrive in. Look for why the figure for China is uncertain.
+Next, an estimate of computing power by Epoch AI, a US research group, from October 2026. "H100e" means the computing power of one Nvidia H100, a widely used AI chip. The estimate counts chips by the country that they arrive in. {--{"author":"Steven's AI","timestamp":1798498083398}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498083398}@@Pay attention to++} why the figure for China is uncertain.
 
 - [[../Lenses/Melito and Juniewicz - Shares of AI computing power by country|Introducing the AI Chip Imports explorer (Epoch AI)]]
 
