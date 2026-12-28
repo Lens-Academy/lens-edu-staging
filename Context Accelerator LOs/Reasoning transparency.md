@@ -6,7 +6,7 @@ courses:
 ---
 Understand what reasoning transparency is: writing so that readers can see what your conclusion rests on and how sure you are of it, and can check it for themselves. Be able to say which of two versions of a passage is easier to check, and to tell a useful caveat from one that says nothing. "Transparency" here is about people's arguments, not about seeing how an AI system works inside.
 
-Many claims about AI risk rest on judgment, and most readers don't have time to redo the work behind them. When a memo, post or grant application shows its reasoning, they can find the weak step, accept one part and question another, and decide how far to rely on the whole.
+Many claims about AI risk rest on judgment, and most readers don't have time to redo the work behind them. When a memo, post or grant application shows its reasoning, they can find the weak step, accept one part and question another, and decide how {--{"author":"Steven's AI","timestamp":1798501605105}@@far--}{++{"author":"Steven's AI","timestamp":1798501605105}@@much++} to rely on the whole.
 
 **What you'll be able to do:**
 - When asked, say in a sentence or two what reasoning transparency is, and how it differs from the transparency of an AI system.
