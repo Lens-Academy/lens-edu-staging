@@ -59,7 +59,7 @@ How well do you know the main AI incidents of the past few years, and what peopl
 - [[Interpreting safety findings]]
 
 ## Lenses
-The first two readings each cover one of the incidents in more detail. This one is a news report from TechCrunch on how xAI explained what its chatbot Grok posted in July 2025. The lens leaves out the paragraphs that describe the posts. Look for what xAI said had changed, and why a historian doubted the explanation.
+The first two readings each cover one of the incidents in more detail. This one is a news report from TechCrunch on how xAI explained what its chatbot Grok posted in July 2025. The lens leaves out the paragraphs that describe the posts. {--{"author":"Steven's AI","timestamp":1798495534995}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495534995}@@Pay attention to++} what xAI said had changed, and {++{"author":"Steven's AI","timestamp":1798495534995}@@to ++}why a historian doubted the explanation.
 
 - [[../Lenses/Ha - xAI's account of Grok's July 2025 posts|xAI and Grok apologize for 'horrific behavior' (TechCrunch)]]
 
