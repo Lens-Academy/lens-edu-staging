@@ -46,7 +46,7 @@ How well do you know the importance, tractability and neglectedness (ITN) framew
 - [[Funding for AI safety]]
 
 ## Lenses
-There are far more problems than anyone can work on, so how do people compare them? This short introduction is by Probably Good, a nonprofit that gives career advice. Look for how climate change rates on each of the three factors, and for what the framework leaves out when you choose your own work.
+There are far more problems than anyone can work on, so how do people compare them? This short introduction is by Probably Good, a nonprofit that gives career advice. {--{"author":"Steven's AI","timestamp":1798499158091}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499158091}@@Pay attention to++} how climate change rates on each of the three factors, and {--{"author":"Steven's AI","timestamp":1798499158091}@@for--}{++{"author":"Steven's AI","timestamp":1798499158091}@@to++} what the framework leaves out when you choose your own work.
 
 - [[../Lenses/probablygood-the-itn-framework-a-tool-for-prioritizing-global-problems|The ITN framework (Probably Good)]]
 
