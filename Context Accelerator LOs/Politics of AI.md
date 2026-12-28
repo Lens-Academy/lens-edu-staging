@@ -65,7 +65,7 @@ How well do you know where US political parties and interest groups stand on AI?
 ## Lenses
 In the November 2026 elections, Democrats won control of both chambers of Congress, the House of Representatives and the Senate, from January 2027. The president, Donald Trump, is a Republican.
 
-The first reading is from just before those elections. Two Newsweek reporters scored every member of Congress on AI, from 1 ("skeptic", who wants more limits) to 5 ("booster", who wants fast progress and few rules). {--{"author":"Steven's AI","timestamp":1798496598760}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496598760}@@Pay attention to++} where the parties agree and where they don't. "Smith" is a pollster. The bill on electricity costs that the House passed later failed in the Senate: Republicans voted for it, and most Democrats voted against it, saying that it was too weak.
+The first reading is from just before those elections. Two Newsweek reporters scored every member of Congress on AI, from 1 ("skeptic", who wants more limits) to 5 ("booster", who wants fast progress and few rules). Pay attention to where the parties agree and where they don't. "Smith" is a pollster. The bill on electricity costs that the House passed later failed in the Senate: Republicans voted for it, and most Democrats voted against it, saying that it was too weak.
 
 - [[../Lenses/Mills and Rouhandeh - Where the parties agree and split on AI|How AI upended politics and left lawmakers scrambling to pick a side (Newsweek)]]
 
@@ -73,19 +73,19 @@ Next, read what each side proposes in its own words. These are parts of the Whit
 
 - [[../Lenses/White House - AI proposals to Congress (communities, innovation and state laws)|A National Policy Framework for Artificial Intelligence (White House)]]
 
-House Democrats published their framework in December 2026. These parts cover safety and data centers. {--{"author":"Steven's AI","timestamp":1798496606360}@@As you read, compare--}{++{"author":"Steven's AI","timestamp":1798496606360}@@Pay attention to++} how {--{"author":"Steven's AI","timestamp":1798496606360}@@each document deals with--}{++{"author":"Steven's AI","timestamp":1798496606360}@@the two documents differ on++} powerful AI models, {--{"author":"Steven's AI","timestamp":1798496606360}@@with--}{++{"author":"Steven's AI","timestamp":1798496606360}@@on++} data centers and {--{"author":"Steven's AI","timestamp":1798496606360}@@with--}{++{"author":"Steven's AI","timestamp":1798496606360}@@on++} the states.
+House Democrats published their framework in December 2026. These parts cover safety and data centers. Pay attention to how the two documents differ on powerful AI models, on data centers and on the states.
 
 - [[../Lenses/House Democrats - AI Bill of Rights (safety and data centers)|AI Bill of Rights (House Democrats)]]
 
-These parts of a CNBC article from July 2026 explain what the two largest campaign networks on AI want: Leading the Future and Public First. They work through political action committees (PACs), which collect money and spend it on elections. {--{"author":"Steven's AI","timestamp":1798496617011}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496617011}@@Pay attention to++} what the two networks agree on, and {++{"author":"Steven's AI","timestamp":1798496617011}@@to ++}what they don't. Alex Bores is a New York state lawmaker who ran for Congress and lost.
+These parts of a CNBC article from July 2026 explain what the two largest campaign networks on AI want: Leading the Future and Public First. They work through political action committees (PACs), which collect money and spend it on elections. Pay attention to what the two networks agree on, and to what they don't. Alex Bores is a New York state lawmaker who ran for Congress and lost.
 
 - [[../Lenses/Wilkins - What AI campaign groups want|What AI companies want for the millions they're spending on elections (CNBC)]]
 
-By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about {++{"author":"Steven's AI","timestamp":1798496591310}@@another ++}$17 million {--{"author":"Steven's AI","timestamp":1798496591310}@@more.--}{++{"author":"Steven's AI","timestamp":1798496591310}@@between them.++} Both networks also include nonprofits, which don't have to report all that they spend.
+By the end of the campaign, Leading the Future's PACs had spent about $38 million on races for Congress, and Public First's between $26 million and $29 million. Smaller groups that favor stronger rules spent about another $17 million between them. Both networks also include nonprofits, which don't have to report all that they spend.
 
 The largest known gifts to Leading the Future are $50 million from the investment firm Andreessen Horowitz and its founders, and $25 million from OpenAI's president and his wife, which OpenAI calls personal. The largest known gift to Public First is $40 million from Anthropic, which says that this money can't be used to influence elections.
 
-Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. {--{"author":"Steven's AI","timestamp":1798496617831}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496617831}@@Pay attention to++} why supporters want the ban, and {++{"author":"Steven's AI","timestamp":1798496617831}@@to ++}why the government and a Conservative lawmaker don't. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. The debate planned for November was later postponed.
+Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. Pay attention to why supporters want the ban, and to why the government and a Conservative lawmaker don't. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. The debate planned for November was later postponed.
 
 - [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]
 
