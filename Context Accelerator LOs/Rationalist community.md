@@ -95,7 +95,7 @@ shuffle:: true
 id:: a423443e-79db-4a82-9a92-3d359df2607d
 content:: A post on LessWrong begins: "Epistemic status: I've thought about this for an afternoon and haven't checked the numbers." What is this line for?
 options::
-- [x] Telling readers how {--{"author":"Steven's AI","timestamp":1798494218171}@@far--}{++{"author":"Steven's AI","timestamp":1798494218171}@@much++} the author thinks the post can be relied on
+- [x] Telling readers how much the author thinks the post can be relied on
 - Telling readers how far the moderators have got with reviewing the post
 - Telling readers how much background knowledge the post will require
 - Telling readers how important the author thinks the post's topic is
