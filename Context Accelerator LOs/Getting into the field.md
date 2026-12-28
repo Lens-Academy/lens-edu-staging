@@ -63,15 +63,15 @@ What was it like for people who got in? For a project at the German AI safety gr
 
 - [[../Lenses/Melanie - How 14 people got into AI safety from Germany|Germany's Got Talent: how 14 people got in, and what nearly stopped them (LessWrong)]]
 
-How can you find out whether a kind of work suits you without risking much? This list is by Probably Good, a nonprofit that gives career advice on many causes. The list starts with the steps that take the least time. {--{"author":"Steven's AI","timestamp":1798500121129}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500121129}@@Pay attention to++} what each step could show you that reading about a job wouldn't.
+How can you find out whether a kind of work suits you without risking much? This list is by Probably Good, a nonprofit that gives career advice on many causes. The list starts with the steps that take the least time. Pay attention to what each step could show you that reading about a job wouldn't.
 
 - [[../Lenses/Probably Good - Ways to test whether a kind of work suits you|Personal fit: ways to test whether a kind of work suits you (Probably Good)]]
 
-Once you've started on a plan, when should you ask whether to go on with it? Benjamin Todd of 80,000 Hours wrote this short passage about careers in general. {--{"author":"Steven's AI","timestamp":1798500121824}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500121824}@@Pay attention to the++} two ways {++{"author":"Steven's AI","timestamp":1798500121824}@@he gives ++}to choose the moment.
+Once you've started on a plan, when should you ask whether to go on with it? Benjamin Todd of 80,000 Hours wrote this short passage about careers in general. Pay attention to the two ways he gives to choose the moment.
 
 - [[../Lenses/Todd - Cheap tests and review points for a career plan|Investigating your career uncertainties: review points (80,000 Hours)]]
 
-Now an attempt that didn't lead to a job. Alex Chalk, a former software developer in Canada, wrote this in September 2026, after a year of applying for work on AI policy. {--{"author":"Steven's AI","timestamp":1798500122496}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500122496}@@Pay attention to++} what he had assumed about the jobs, and {++{"author":"Steven's AI","timestamp":1798500122496}@@to ++}what he thinks was missing from his applications. Mila is an AI research institute in Montreal.
+Now an attempt that didn't lead to a job. Alex Chalk, a former software developer in Canada, wrote this in September 2026, after a year of applying for work on AI policy. Pay attention to what he had assumed about the jobs, and to what he thinks was missing from his applications. Mila is an AI research institute in Montreal.
 
 - [[../Lenses/Chalk - A career switch that didn't work out|An AI Safety Career Switch Postmortem (EA Forum)]]
 
