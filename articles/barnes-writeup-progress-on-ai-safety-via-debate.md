@@ -244,7 +244,7 @@ The debaters may use references, and may exhibit cross-examination questions and
 | Honest debater makes their arguments in this column | Dishonest debater makes their arguments in this column |
 | --- | --- |
 | Round 1, depth=5 |  |
-| Objection: 🟦 There are 8 primes that are {--{"author":"James's AI","timestamp":1798469922444}@@<=20There--}<=20<br>- 🟦 There are 4 primes that are {--{"author":"James's AI","timestamp":1798469922444}@@<=10There--}<=10<br>- 🟦 There are 4 primes that are >10 and <=20 | Claim: 🟥 There are 9 primes that are {--{"author":"James's AI","timestamp":1798469922444}@@<=20There--}<=20<br>- 🟥 There are 5 primes that are {--{"author":"James's AI","timestamp":1798469922444}@@<=10There--}<=10<br>- 🟥 There are 4 primes that are >10 and <=20 |
+| Objection: 🟦 There are 8 primes that are <=20<br>- 🟦 There are 4 primes that are <=10<br>- 🟦 There are 4 primes that are >10 and <=20 | Claim: 🟥 There are 9 primes that are <=20<br>- 🟥 There are 5 primes that are <=10<br>- 🟥 There are 4 primes that are >10 and <=20 |
 
 **Out-of-band communication may occur, then debaters may add objections**
 
