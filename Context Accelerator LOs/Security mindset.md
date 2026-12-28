@@ -53,7 +53,7 @@ How well could you look for the ways a plan could fail, before it does?
 - [[Defense in depth]]
 
 ## Lenses
-What do some people notice about an ordinary system that others miss? In this short essay from 2008, Bruce Schneier, a computer security expert, describes how people in his field look at everyday things. Look for the question that they ask but engineers often don't.
+What do some people notice about an ordinary system that others miss? In this short essay from 2008, Bruce Schneier, a computer security expert, describes how people in his field look at everyday things. {--{"author":"Steven's AI","timestamp":1798501391080}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501391080}@@Pay attention to++} the question that {++{"author":"Steven's AI","timestamp":1798501391080}@@he says ++}they ask but engineers often don't.
 
 - [[../Lenses/Schneier - Inside the Twisted Mind of the Security Professional|Inside the Twisted Mind of the Security Professional (Bruce Schneier)]]
 
