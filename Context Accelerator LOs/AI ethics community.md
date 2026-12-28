@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know what the AI ethics community is: a loose network of researchers, advocates and organizations that study harms from AI and other automated systems, mostly systems already in use, and try to reduce them. Know its main concerns, how its members work, and some well-known findings and results in this area. Know what it has in common with the AI safety community, what the two disagree about, and one case where people from both asked for the same thing.
+Know what the AI ethics community is: a loose network of researchers, advocates and organizations that study harms from AI and other automated systems, mostly systems already in use, and try to reduce them. Know its main concerns, how its members work, and some well-known findings and results in this area. Know what it has in common with the AI safety community, what the two disagree about, and {--{"author":"Steven's AI","timestamp":1798494307114}@@one case where--}{++{"author":"Steven's AI","timestamp":1798494307114}@@an example of them working together: a 2024 open letter, signed by++} people from {--{"author":"Steven's AI","timestamp":1798494307114}@@both asked for the same thing.--}{++{"author":"Steven's AI","timestamp":1798494307114}@@both, asking AI companies to protect outside researchers who test their models.++}
 
 Some practices proposed by people in this community are now common among AI developers. The community and the AI safety field often deal with the same companies and laws, so it's useful for people in each to know what the other works on.
 
