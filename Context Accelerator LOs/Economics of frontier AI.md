@@ -54,7 +54,7 @@ How well do you know where the money for frontier AI comes from, what it's spent
 - [[AI capabilities skepticism]]
 
 ## Lenses
-Start with the size of the spending. In these parts of a September 2026 article, David Rotman of MIT Technology Review compares it with what AI earns. Look for what he says about borrowing, and about how fast chips go out of date. Rotman thinks that AI is in a bubble. "Hyperscalers" are companies that run very large data centers, such as Microsoft, Amazon and Google.
+Start with the size of the spending. In these parts of a September 2026 article, David Rotman of MIT Technology Review compares it with what AI earns. {--{"author":"Steven's AI","timestamp":1798498530530}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498530530}@@Pay attention to++} what he says about borrowing, and about how fast chips go out of date. Rotman thinks that AI is in a bubble. "Hyperscalers" are companies that run very large data centers, such as Microsoft, Amazon and Google.
 
 - [[../Lenses/Rotman - How much is spent on AI data centers and who pays|What's at stake in AI's trillion-dollar gamble (MIT Technology Review)]]
 
