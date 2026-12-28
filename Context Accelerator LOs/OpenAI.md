@@ -6,7 +6,7 @@ courses:
 ---
 Know what OpenAI is: the company behind ChatGPT, which was founded as a nonprofit research lab in 2015 and is now one of the leading AI developers. Know what role {--{"author":"Steven's AI","timestamp":1798485270675}@@a nonprofit--}{++{"author":"Steven's AI","timestamp":1798485270675}@@its nonprofit, the OpenAI Foundation,++} plays in controlling it, what its safety policy says and how that has changed, and the main safety news about it. Know what people disagree about, such as how much weight it gives to safety while it competes with other companies.
 
-OpenAI is in the news often, both for what its models can do and for how it handles their risks. If you know the basics, it's easier to follow that news and the arguments about the company.
+{--{"author":"Steven's AI","timestamp":1798485304094}@@OpenAI is in the news often, both for what its --}{++{"author":"Steven's AI","timestamp":1798485304094}@@Arguments about whether AI companies can be trusted to manage the risks of their own ++}models {--{"author":"Steven's AI","timestamp":1798485304094}@@can do and for how it handles their risks. If you know the basics, it's easier to follow that news and the arguments about the company.--}{++{"author":"Steven's AI","timestamp":1798485304094}@@often use OpenAI as an example: its nonprofit oversight, its safety policy and its incidents. Each of these works differently from what a headline may suggest.++}
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences what OpenAI is and what role {--{"author":"Steven's AI","timestamp":1798485278837}@@a nonprofit--}{++{"author":"Steven's AI","timestamp":1798485278837}@@the OpenAI Foundation++} plays in it.
@@ -72,11 +72,11 @@ In these parts of a post from April 2025, OpenAI describes the version of its Pr
 
 - [[../Lenses/OpenAI - Updated Preparedness Framework (dangers, levels and rivals)|Our updated Preparedness Framework (OpenAI)]]
 
-The last two readings give the views of people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. The full report covers Anthropic too, but the lens shows mainly the part on OpenAI. OpenAI had dismissed the two people quoted here, for reasons that they dispute. Look for what they say about how safety decisions were made, and for OpenAI's reply.
+The last two readings give the views of people with a stake. This NPR report from December 2026 describes statements that former employees made for a lawsuit against OpenAI and other AI developers. The full report covers Anthropic too, but the lens shows mainly the part on OpenAI. OpenAI had dismissed the two people quoted here, for reasons that they dispute. {--{"author":"Steven's AI","timestamp":1798485302554}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485302554}@@Pay attention to++} what they say about how safety decisions were made, and {--{"author":"Steven's AI","timestamp":1798485302554}@@for--}{++{"author":"Steven's AI","timestamp":1798485302554}@@to++} OpenAI's reply.
 
 - [[../Lenses/Huo - Former employees on OpenAI before the Hugging Face hack|Former employees say OpenAI and Anthropic prioritized winning over safety (NPR)]]
 
-OpenAI's CEO and president signed this short post in November 2026. Look for why they say that OpenAI should keep building more capable AI, and what they say should limit it.
+OpenAI's CEO and president signed this short post in November 2026. {--{"author":"Steven's AI","timestamp":1798485303364}@@Look for why they say that OpenAI should keep building--}{++{"author":"Steven's AI","timestamp":1798485303364}@@Pay attention to their reasons for continuing to build++} more capable AI, and {--{"author":"Steven's AI","timestamp":1798485303364}@@what they say should limit it.--}{++{"author":"Steven's AI","timestamp":1798485303364}@@to the limits they propose.++}
 
 - [[../Lenses/OpenAI - People must remain in control of the future|People must remain in control of the future (OpenAI)]]
 
