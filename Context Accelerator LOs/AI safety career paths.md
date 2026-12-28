@@ -84,7 +84,7 @@ Last, what do policy and operations jobs require? Weronika Żurek, a field-build
 
 - [[../Lenses/Żurek - What policy and operations jobs need|What policy and operations jobs need (EA Forum)]]
 
-If operations work interests you, read what it was like for Lucie Philippon, a former software engineer, to organize two international events on AI policy. {--{"author":"Steven's AI","timestamp":1798500011201}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500011201}@@Pay attention to++} how much of the job needed knowledge of AI safety, and {++{"author":"Steven's AI","timestamp":1798500011201}@@to ++}what made it hard.
+If operations work interests you, read what it was like for Lucie Philippon, a former software engineer, to organize two international events on AI policy. Pay attention to how much of the job needed knowledge of AI safety, and to what made it hard.
 
 - Optional: [[../Lenses/Philippon - What an AI policy operations job was like|From software engineer to AI policy operations: the job (LessWrong)]]
 
