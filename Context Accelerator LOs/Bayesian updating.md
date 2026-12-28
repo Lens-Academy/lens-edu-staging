@@ -26,7 +26,7 @@ News about AI often sounds as if it should change your mind: a striking demo, a 
 - "This fits my view, so it supports my view."
 - "It isn't proof, so it isn't evidence."
 - "The test is right 90% of the time, so a positive result is 90% certain."
-- "Whichever way it turns out, it will confirm what I already think."
+- {--{"author":"Steven's AI","timestamp":1798499934328}@@"Whichever way it turns out, it will confirm what I already think."--}{++{"author":"Steven's AI","timestamp":1798499934328}@@"The model passed the safety test, so it's safe."++}
 
 %% Not covered here: what a probability is ([[Subjective probability]]); checking how good someone's estimates are ([[Calibration]]); reading AI safety studies ([[Interpreting safety findings]]); wanting to see what's true ([[Scout mindset]]). %%
 
