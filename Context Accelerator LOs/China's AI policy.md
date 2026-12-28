@@ -54,7 +54,7 @@ What does the government want from AI? Alicia García-Herrero and Théo Storella
 
 - [[../Lenses/García-Herrero and Storella - China's AI goals (adoption, self-reliance, open models)|China's artificial intelligence goals and strategic choices for Europe (Bruegel)]]
 
-The last two readings are about safety and cooperation. First, the government's own words: the central part of a speech that President Xi Jinping gave in Shanghai in July 2026, in the official translation. Look for what he says about risk and about the UN.
+The last two readings are about safety and cooperation. First, the government's own words: the central part of a speech that President Xi Jinping gave in Shanghai in July 2026, in the official translation. {--{"author":"Steven's AI","timestamp":1798498240519}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498240519}@@Pay attention to++} what he says about risk and about the UN.
 
 - [[../Lenses/Xi - Four observations on global AI governance (July 2026)|Keynote speech at the 2026 World AI Conference (Chinese government)]]
 
