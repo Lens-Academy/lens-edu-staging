@@ -97,13 +97,13 @@ options::
 shuffle:: true
 
 #### Question: Choice
-id:: {--{"author":"Steven's AI","timestamp":1798501720422}@@a28212e3-ac72-4adc-bfd0-50387ac1a7bf--}{++{"author":"Steven's AI","timestamp":1798501720422}@@da7cf698-725c-495f-84ae-23648085d80a++}
-content:: Leo says: {--{"author":"Steven's AI","timestamp":1798501720422}@@"AI art should--}{++{"author":"Steven's AI","timestamp":1798501720422}@@"Self-driving cars shouldn't++} be {--{"author":"Steven's AI","timestamp":1798501720422}@@banned,--}{++{"author":"Steven's AI","timestamp":1798501720422}@@allowed on public roads yet,++} because {--{"author":"Steven's AI","timestamp":1798501720422}@@it's ugly."--}{++{"author":"Steven's AI","timestamp":1798501720422}@@they sometimes crash."++} Which reply steelmans his argument?
+id:: da7cf698-725c-495f-84ae-23648085d80a
+content:: Leo says: "Self-driving cars shouldn't be allowed on public roads yet, because they sometimes crash." Which reply steelmans his argument?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1798501720422}@@"What about this case for a ban: artists' work gets used without pay?"--}{++{"author":"Steven's AI","timestamp":1798501720422}@@"So the point is that we can't yet show they crash less often than people do?"++}
-- "So {--{"author":"Steven's AI","timestamp":1798501720422}@@for you, the way these pictures look is reason enough for a ban?"--}{++{"author":"Steven's AI","timestamp":1798501720422}@@you think that cars which have ever crashed should be kept off the roads?"++}
-- "So you'd {--{"author":"Steven's AI","timestamp":1798501720422}@@like to ban every picture that doesn't suit your own taste?"--}{++{"author":"Steven's AI","timestamp":1798501720422}@@ban every kind of car, since cars driven by people crash as well?"++}
-- {--{"author":"Steven's AI","timestamp":1798501720422}@@"Which of these pictures--}{++{"author":"Steven's AI","timestamp":1798501720422}@@"How many crashes by self-driving cars++} have you{--{"author":"Steven's AI","timestamp":1798501720422}@@ seen, and what was ugly about them?"--}{++{"author":"Steven's AI","timestamp":1798501720422}@@ read about in the news?"++}
+- [x] "So the point is that we can't yet show they crash less often than people do?"
+- "So you think that cars which have ever crashed should be kept off the roads?"
+- "So you'd ban every kind of car, since cars driven by people crash as well?"
+- "How many crashes by self-driving cars have you read about in the news?"
 shuffle:: true
 
 #### Question: Choice
