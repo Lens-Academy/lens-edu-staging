@@ -179,14 +179,4 @@ assessment-instructions:: Score out of 100.
 
 If the answer is correct by a route these elements don't list, give it full marks.
 A passing answer could be: "The company decides who gets in, so it could turn down its critics. Testing often means trying to get harmful answers out of a model, which breaks the company's rules."
-{--{"author":"Steven's AI","timestamp":1798494321966}@@
-#### Question: Open
-id:: 81ac6358-1d9f-4686-95ad-c9e821a74a11
-content:: A foundation is thinking about funding two projects. One checks whether AI tools used in hiring and lending discriminate. The other studies how to keep control of AI systems much more capable than today's. Give the best reason you can for funding each one. Answer in two or three sentences.
-assessment-instructions:: Score out of 100.
-- 50: A reason for the first, any one of: people are being harmed now; the harm can be measured, and there are known ways to find and reduce it; it often falls on people who already face discrimination, or who can't easily challenge a decision; results can be used right away by courts, regulators or companies; what is learned about holding companies responsible will also help with later systems.
-- 50: A reason for the second, any one of: if it goes wrong, the harm could be far larger, affect everyone or be impossible to undo; the work may take a long time, so it has to start before such systems exist; few people work on it; AI is improving fast, so there may be little time.
 
-A reason that only criticizes the other project gets 25. Don't reward or penalize a view on which project is better.
-If the answer is correct by a route these elements don't list, give it full marks.
-A passing answer could be: "The first helps people who are being turned down for jobs and loans now, and we know how to test for it. The second could prevent a disaster that affects everyone, and it may be too late to start once such systems exist."--}
