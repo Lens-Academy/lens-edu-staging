@@ -85,7 +85,7 @@ By the end of the campaign, Leading the Future's PACs had spent about $38 millio
 
 The largest known gifts to Leading the Future are $50 million from the investment firm Andreessen Horowitz and its founders, and $25 million from OpenAI's president and his wife, which OpenAI calls personal. The largest known gift to Public First is $40 million from Anthropic, which says that this money can't be used to influence elections.
 
-Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. {--{"author":"Steven's AI","timestamp":1798496617831}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496617831}@@Pay attention to++} why supporters want the ban, and {++{"author":"Steven's AI","timestamp":1798496617831}@@to ++}why the government and a Conservative lawmaker don't. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. The debate planned for November was later postponed.
+Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. Pay attention to why supporters want the ban, and to why the government and a Conservative lawmaker don't. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. The debate planned for November was later postponed.
 
 - [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]
 
