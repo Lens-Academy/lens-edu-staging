@@ -68,7 +68,7 @@ If you don't know how countries agreed to phase out the chemicals that damage th
 
 - Optional: [[../Lenses/Jehn - How the ozone treaty came about|The success and failure of the Montreal Protocol (EA Forum)]]
 
-Last, a 2024 article compares AI with nuclear weapons. Its authors, Kevin Klyman and Raphael Piliero, think that the differences matter more than the similarities. Compare their points with Robichaud's, and notice which of the differences also apply to the other cases.
+Last, a 2024 article compares AI with nuclear weapons. Its authors, Kevin Klyman and Raphael Piliero, think that the differences matter more than the similarities. {--{"author":"Steven's AI","timestamp":1798495645520}@@Compare their points with Robichaud's, and notice--}{++{"author":"Steven's AI","timestamp":1798495645520}@@Pay attention to++} which of the differences {++{"author":"Steven's AI","timestamp":1798495645520}@@they name ++}also apply to the other cases.
 
 - [[../Lenses/Klyman and Piliero - How AI is like and unlike nuclear weapons|AI and the A-bomb: what the analogy captures and misses (Bulletin of the Atomic Scientists)]]
 
