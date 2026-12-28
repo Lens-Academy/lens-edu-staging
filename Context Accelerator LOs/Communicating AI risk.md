@@ -4,7 +4,7 @@ priority: high
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know how to explain AI risk so that people understand it {--{"author":"Steven's AI","timestamp":1798501802317}@@and can judge it for themselves, whether or not they end up worried.--}{++{"author":"Steven's AI","timestamp":1798501802317}@@well enough to judge it.++} That means finding out what they already know and think, not skipping steps, saying how sure you are, and not making the danger sound bigger or smaller than you think it is. Know what a few studies have found about how people respond to such messages, and what the studies measured.
+Know how to explain AI risk so that people understand it well enough to judge it. That means finding out what they already know and think, not skipping steps, saying how sure you are, and not making the danger sound bigger or smaller than you think it is. Know what a few studies have found about how people respond to such messages, and what the studies measured.
 
 Friends, colleagues or readers may ask you about AI risk, and many of them can't easily check what you say. An explanation that skips steps or sounds too certain can leave them confused, needlessly afraid or falsely reassured.
 
