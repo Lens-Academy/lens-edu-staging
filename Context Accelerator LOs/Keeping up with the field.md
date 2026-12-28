@@ -56,15 +56,11 @@ Where does research on AI safety appear, and who checks it? This short part of a
 
 - [[../Lenses/Ahmed - Where AI safety research is published and discussed|Field-building and the epistemic culture of AI safety: where research is published and discussed]]
 
-Next, some practical advice on what to read and what to skip. Nathan Lambert, an AI researcher who writes the newsletter Interconnects, wrote this in 2024 about AI news in general. The lens shows four of his ten tips. {--{"author":"Steven's AI","timestamp":1798485212834}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485212834}@@Pay attention to++} how he limits what he follows, and {++{"author":"Steven's AI","timestamp":1798485212834}@@to ++}what he wants to know about the people he reads. Skip any examples from machine learning research that you don't recognize.
+Next, some practical advice on what to read and what to skip. Nathan Lambert, an AI researcher who writes the newsletter Interconnects, wrote this in 2024 about AI news in general. The lens shows four of his ten tips. Pay attention to how he limits what he follows, and to what he wants to know about the people he reads. Skip any examples from machine learning research that you don't recognize.
 
 - [[../Lenses/Lambert - How to cultivate a high-signal AI feed (focus, incentives and kinds of source)|How to cultivate a high-signal AI feed (Nathan Lambert)]]
 
-{--{"author":"Steven's AI","timestamp":1798485203899}@@Now see how a forum discussion works. METR, a nonprofit that tests AI models, publishes a chart of the longest tasks that AI models can usually complete, measured by how long the tasks take people. In April 2026, two LessWrong users criticized the chart. Read the opening of their post, up to the first heading, and then go to the comments. StanislavKrym points out a mistake in the post. See how Eye You, one of its authors, responds. Last, read the longer comment by LawrenceC, who works at METR. Look for what he accepts and what he disputes.
-
-- [You're gonna need a bigger boat (benchmark), METR, with comments (LessWrong)](https://www.lesswrong.com/posts/3SywPAjGQWCtQFafb/you-re-gonna-need-a-bigger-boat-benchmark-metr)
-
---}If you don't follow any source yet, this April 2026 list by a newsletter writer is a place to start. It's one person's choice. Pick one source from it, and skim its latest issue or episode with a question of your own in mind.
+If you don't follow any source yet, this April 2026 list by a newsletter writer is a place to start. It's one person's choice. Pick one source from it, and skim its latest issue or episode with a question of your own in mind.
 
 - Optional: [[../Lenses/Against Moloch - Who I follow (top 10)|Who I follow: top 10 (Against Moloch, LessWrong)]]
 
