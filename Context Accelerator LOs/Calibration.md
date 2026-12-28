@@ -56,11 +56,11 @@ If someone says they're 90% sure, how often are they right? These two short extr
 
 - [[../Lenses/Muehlhauser - What calibration is and how to train it|Calibration training (Open Philanthropy)]]
 
-If you'd like to see what one person's record looks like, Katja Grace, who runs surveys of AI researchers, wrote down predictions over four years, many of them about daily life, and checked how a thousand of them turned out. Read up to "Example predictions". In her graphs, blue bars show how often things happened, and the pink steps show perfect calibration.{--{"author":"Steven's AI","timestamp":1798499604350}@@ Compare the--}{++{"author":"Steven's AI","timestamp":1798499604350}@@ The++} first {--{"author":"Steven's AI","timestamp":1798499604350}@@graph, --}{++{"author":"Steven's AI","timestamp":1798499604350}@@graph is ++}mostly about other events, {--{"author":"Steven's AI","timestamp":1798499604350}@@with--}{++{"author":"Steven's AI","timestamp":1798499604350}@@and++} the {--{"author":"Steven's AI","timestamp":1798499604350}@@third,--}{++{"author":"Steven's AI","timestamp":1798499604350}@@third++} mostly about her own behavior.
+If you'd like to see what one person's record looks like, Katja Grace, who runs surveys of AI researchers, wrote down predictions over four years, many of them about daily life, and checked how a thousand of them turned out. Read up to "Example predictions". In her graphs, blue bars show how often things happened, and the pink steps show perfect calibration. The first graph is mostly about other events, and the third mostly about her own behavior.
 
-- {++{"author":"Steven's AI","timestamp":1798499604350}@@Optional: ++}[[../Lenses/Grace - Calibration of a thousand predictions|Calibration of a thousand predictions (LessWrong)]]
+- Optional: [[../Lenses/Grace - Calibration of a thousand predictions|Calibration of a thousand predictions (LessWrong)]]
 
-Next, a case that involves AI. In 2022, the Forecasting Research Institute asked specialists and "superforecasters", people with very good forecasting records, about risks to humanity. In this post from 2025, the institute checks the answers that can already be checked. {--{"author":"Steven's AI","timestamp":1798499612242}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499612242}@@Pay attention to++} what it says about using short-run results to judge long-run estimates.
+Next, a case that involves AI. In 2022, the Forecasting Research Institute asked specialists and "superforecasters", people with very good forecasting records, about risks to humanity. In this post from 2025, the institute checks the answers that can already be checked. Pay attention to what it says about using short-run results to judge long-run estimates.
 
 - [[../Lenses/Forecasting Research Institute - Short-run accuracy and long-run risk|What did forecasters get right and wrong? (Forecasting Research Institute)]]
 
