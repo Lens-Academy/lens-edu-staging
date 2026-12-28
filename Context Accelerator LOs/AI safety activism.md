@@ -68,7 +68,7 @@ Next, PauseAI explains its own work. The lens shows parts of the group's page on
 
 - [[../Lenses/PauseAI - How PauseAI campaigns|Theory of Change (PauseAI)]]
 
-What works in other movements? This summary comes from Social Change Lab, a nonprofit that studies protest. Many of the studies are about climate protests, and none is about AI. Look for which effects are well supported and which are disputed.
+What works in other movements? This summary comes from Social Change Lab, a nonprofit that studies protest. Many of the studies are about climate protests, and none is about AI. {--{"author":"Steven's AI","timestamp":1798494422513}@@Look for--}{++{"author":"Steven's AI","timestamp":1798494422513}@@Pay attention to++} which effects {--{"author":"Steven's AI","timestamp":1798494422513}@@are--}{++{"author":"Steven's AI","timestamp":1798494422513}@@it calls++} well supported and which{--{"author":"Steven's AI","timestamp":1798494422513}@@ are--} disputed.
 
 - [[../Lenses/Nadel - Research on disruptive protest|Disruptive Protest Tactics: Helpful or Harmful? (Social Change Lab)]]
 
