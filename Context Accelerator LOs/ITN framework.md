@@ -11,7 +11,7 @@ The framework comes from effective altruism, a movement whose stated aim is to f
 **What you'll be able to do:**
 - Given a fact about a problem, say which of the **three factors** it bears on, and whether it makes extra work on the problem look more or less worthwhile.
 - Given two problems, or two parts of one problem, compare them on the three factors, and say what else you'd need to find out.
-- When asked, say in a sentence or two why extra work often does more good on a neglected problem, and why a problem's neglect can also be a bad sign.
+- When asked, say in a sentence or two why extra work often does more good on a neglected problem, and why {--{"author":"Steven's AI","timestamp":1798499150410}@@a problem's --}neglect can also be a {--{"author":"Steven's AI","timestamp":1798499150410}@@bad sign.--}{++{"author":"Steven's AI","timestamp":1798499150410}@@sign that work on the problem would achieve little.++}
 - Given a comparison that makes one of the **common mistakes**, say in a sentence or two how the mistake affects the result, and how to avoid the mistake.
 - When asked, say why the problem that comes out on top may not be the best one for a particular person to work on.
 
