@@ -169,7 +169,7 @@ A passing answer could be: "Most voters care more about prices or crime than abo
 
 #### Question: Open
 id:: fcb02c28-ddbd-4457-b70a-bd19eb5815f3
-content:: Someone says: "AI companies all want the same thing from the US government: no rules." {--{"author":"Steven's AI","timestamp":1798496618590}@@How far--}{++{"author":"Steven's AI","timestamp":1798496618590}@@To what extent++} is this right for the largest AI developers, as of late 2026? Name one thing about it that is wrong, and one thing that several of them have asked for that would limit some rules. Answer in two or three sentences.
+content:: Someone says: "AI companies all want the same thing from the US government: no rules." To what extent is this right for the largest AI developers, as of late 2026? Name one thing about it that is wrong, and one thing that several of them have asked for that would limit some rules. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What is wrong, any one of: some have asked for federal rules, such as safety tests or reporting for the most powerful models; they don't all want the same thing, for example on how strict rules should be or on particular state laws; some have supported state safety laws; people and companies in the industry have funded campaign groups on different sides.
 - 50: What several have asked for that would limit some rules, any one of: federal law that overrides some or all state AI laws; narrow limits on when the government can block a model; rules lighter than those that critics or some lawmakers want.
