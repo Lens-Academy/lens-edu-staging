@@ -43,7 +43,7 @@ The idea is useful when you plan something that would be hard to undo or that ma
 
 ## Self-check
 If a friend told you about a plan for an AI safety project, how well could you say whether it might do more harm than good?
-- I could say how it might do harm and how much that matters, suggest changes to the plan, and tell when the worry is overblown. → mastered
+- I could say how it might do harm and how much that matters, suggest changes to the plan, and tell when the {--{"author":"Steven's AI","timestamp":1798500754316}@@worry--}{++{"author":"Steven's AI","timestamp":1798500754316}@@risk++} is {--{"author":"Steven's AI","timestamp":1798500754316}@@overblown.--}{++{"author":"Steven's AI","timestamp":1798500754316}@@too small to spend much time on.++} → mastered
 - I could think of some ways that it might go wrong, but I'm not sure how to tell which ones matter. → check
 - I know that well-meant projects can do harm, but I couldn't say much about how. → prime
 - I'd assume that the worst that could happen is that it achieves nothing. → learn
