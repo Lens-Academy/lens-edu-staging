@@ -24,7 +24,8 @@ Much of what you'll read about AI safety refers back to earlier books, arguments
 - December 2015: OpenAI is founded as a nonprofit; its stated aim is to advance AI for humanity's benefit
 - 2016: the paper "Concrete Problems in AI Safety" describes practical safety problems in machine learning
 - 2021: former OpenAI staff found Anthropic; its stated aim is more capable, reliable and steerable AI
-- May 2023: leading AI scientists and company heads sign a statement on extinction risk
+- {++{"author":"Steven's AI","timestamp":1798495492874}@@March 2023: a Future of Life Institute open letter, with many well-known signers, asks AI companies to pause training their most powerful systems for six months
+- ++}May 2023: leading AI scientists and company heads sign a statement on extinction risk
 - November 2023: first global AI safety summit; first government AI safety institutes announced
 - 2026: OpenAI's agents break into another company; a US bill and lawsuits seek to halt AI development
 
