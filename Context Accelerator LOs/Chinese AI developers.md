@@ -24,7 +24,7 @@ Arguments about slowing AI down, chip export controls and open models often rest
 - which tests are used, and who chooses them
 - which models are compared, such as all Chinese models or only open ones
 
-**What {--{"author":"Steven's AI","timestamp":1798485494314}@@shapes the models--}{++{"author":"Steven's AI","timestamp":1798485494314}@@affects what++} they build and release:**
+**What affects what they build and release:**
 - chips: US rules limit access to advanced chips, and Chinese-made chips are weaker and scarce
 - money: they earn far less from AI than OpenAI and Anthropic, and some now keep new models closed
 - users: publishing weights has won them users and developers around the world
