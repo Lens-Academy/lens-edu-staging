@@ -60,7 +60,7 @@ How well {--{"author":"Steven's AI","timestamp":1798501826058}@@could--}{++{"aut
 - [[Conversation norms]]
 
 ## Lenses
-What's the difference between informing people and persuading them? This text from 2020 isn't about AI. Its authors worked with the Winton Centre at the University of Cambridge, which studied how to communicate risk and evidence. Look for what you have to find out, include and admit if you want to inform people.
+What's the difference between informing people and persuading them? This text from 2020 isn't about AI. Its authors worked with the Winton Centre at the University of Cambridge, which studied how to communicate risk and evidence. {--{"author":"Steven's AI","timestamp":1798501836697}@@Look for--}{++{"author":"Steven's AI","timestamp":1798501836697}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798501836697}@@they say ++}you have to find out, include and admit if you want to inform people.
 
 - [[../Lenses/Blastland and others - Informing or persuading, and being open about uncertainty|Evidence communication: a different way to communicate science (Nature)]]
 
