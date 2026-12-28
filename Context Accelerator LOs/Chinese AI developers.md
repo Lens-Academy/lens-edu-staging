@@ -4,14 +4,14 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know who the leading Chinese AI developers are: large technology companies such as Alibaba and ByteDance, and startups such as DeepSeek and Moonshot AI. Know roughly how far their best models are behind the leading US ones, and why estimates differ. Know {++{"author":"Steven's AI","timestamp":1798485472533}@@the main things that affect ++}what {--{"author":"Steven's AI","timestamp":1798485472533}@@shapes--}{++{"author":"Steven's AI","timestamp":1798485472533}@@they build and release, such as limited access to advanced chips and++} the {--{"author":"Steven's AI","timestamp":1798485472533}@@models they build,--}{++{"author":"Steven's AI","timestamp":1798485472533}@@need to earn money,++} and why several of them publish their models' weights. Know how they stand with the Chinese and US governments, and what they have said and done about safety.
+Know who the leading Chinese AI developers are: large technology companies such as Alibaba and ByteDance, and startups such as DeepSeek and Moonshot AI. Know roughly how far their best models are behind the leading US ones, and why estimates differ. Know the main things that affect what they build and release, such as limited access to advanced chips and the need to earn money, and why several of them publish their models' weights. Know how they stand with the Chinese and US governments, and what they have said and done about safety.
 
-{--{"author":"Steven's AI","timestamp":1798485482507}@@Most discussions of--}{++{"author":"Steven's AI","timestamp":1798485482507}@@Arguments about++} slowing AI down, chip export controls and open models {--{"author":"Steven's AI","timestamp":1798485482507}@@mention--}{++{"author":"Steven's AI","timestamp":1798485482507}@@often rest on claims about++} Chinese {--{"author":"Steven's AI","timestamp":1798485482507}@@developers. The basics will help you follow those discussions.--}{++{"author":"Steven's AI","timestamp":1798485482507}@@developers: how close they are to the leading US companies, what holds them back, and what they do about safety.++}
+Arguments about slowing AI down, chip export controls and open models often rest on claims about Chinese developers: how close they are to the leading US companies, what holds them back, and what they do about safety.
 
 **What you'll be able to do:**
 - When asked, say in two or three sentences who the leading Chinese AI developers are, and roughly how far their best models are behind the leading US ones.
 - Given one of the **reasons why estimates of the gap differ**, say in a sentence or two how it can make the gap look larger or smaller.
-- Given one of the items in **what {--{"author":"Steven's AI","timestamp":1798485493460}@@shapes the models--}{++{"author":"Steven's AI","timestamp":1798485493460}@@affects what++} they build and release**, say in a sentence or two how it affects a Chinese developer.
+- Given one of the items in **what affects what they build and release**, say in a sentence or two how it affects a Chinese developer.
 - When asked, say why several Chinese developers publish their models' weights, and why some now keep new models closed.
 - Given one of the items in **how they stand with the two governments** or **what is known about safety**, say in a sentence or two what is known, and who says so if it's disputed.
 
