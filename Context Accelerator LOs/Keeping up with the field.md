@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know where AI safety is discussed, from online forums and papers to newsletters and podcasts, and what each kind of source is good for. Know how to follow the field in a limited amount of time, and how to {--{"author":"Steven's AI","timestamp":1798485223642}@@decide--}{++{"author":"Steven's AI","timestamp":1798485223642}@@judge++} how {--{"author":"Steven's AI","timestamp":1798485223642}@@far--}{++{"author":"Steven's AI","timestamp":1798485223642}@@much++} to rely on what you read.
+Know where AI safety is discussed, from online forums and papers to newsletters and podcasts, and what each kind of source is good for. Know how to follow the field in a limited amount of time, and how to judge how much to rely on what you read.
 
 Much of the discussion is in forum posts, blog posts and preprints, which often haven't been peer-reviewed. New ideas appear there quickly, but readers have to do more of the checking themselves.
 
