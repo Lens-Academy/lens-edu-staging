@@ -65,25 +65,25 @@ Start with this news report, published when Anthropic went public in November 20
 
 - [[../Lenses/ITV News - Anthropic's IPO caps an explosive growth period|Anthropic's IPO caps an explosive growth period for the AI startup, filled with contradictions (ITV News)]]
 
-The next report, from October 2026, explains who controls the company. Look for what the founders, the trust and the other shareholders can each decide.
+The next report, from October 2026, explains who controls the company. {--{"author":"Steven's AI","timestamp":1798485361556}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485361556}@@Pay attention to++} what the founders, the trust and the other shareholders can{--{"author":"Steven's AI","timestamp":1798485361556}@@ each--} decide.
 
 - [[../Lenses/Fernholz - Who's really in charge at Anthropic after the IPO|Who's really in charge at Anthropic after the IPO? (TechCrunch)]]
 
-Two researchers at GovAI, a nonprofit that takes no donations from companies, assess the February 2026 rewrite of the Responsible Scaling Policy (RSP). Look for what the policy used to promise, what reason Anthropic gave for the change, and what worries and reassures the authors. The "escape clause" they mention let Anthropic lower its safeguards if competitors didn't have similar ones. The list above says what the current version promises. If you read this in Module 4, you could read TIME's report on the change instead (the first card below).
+Two researchers at {--{"author":"Steven's AI","timestamp":1798485362361}@@GovAI, a nonprofit that takes no donations from companies, --}{++{"author":"Steven's AI","timestamp":1798485362361}@@the think tank GovAI ++}assess the February 2026 rewrite of the Responsible Scaling Policy (RSP). {--{"author":"Steven's AI","timestamp":1798485362361}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485362361}@@Pay attention to++} what the policy used to promise, what reason Anthropic gave for the change, and what worries and reassures the authors. The "escape clause" they mention let Anthropic lower its safeguards if competitors didn't have similar ones. The list above says what the current version promises. If you read this in Module 4, you could read TIME's report on the change instead (the first card below).
 
 - [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
-The authors of the next two readings, both from November 2026, have a stake in the disagreement about Anthropic's role. Nate Soares is president of the Machine Intelligence Research Institute, a nonprofit that wants work towards superintelligence halted. Look for what he says a company that builds dangerous AI has to do.
+The authors of the next two readings, both from November 2026, have a stake in the disagreement about Anthropic's role. Nate Soares is president of the Machine Intelligence Research Institute, a nonprofit that wants work towards superintelligence halted. {--{"author":"Steven's AI","timestamp":1798485363315}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485363315}@@Pay attention to++} what he says a company that builds dangerous AI has to do.
 
 - [[../Lenses/Soares - Anthropic is not living up to its ideals (opening)|Anthropic is not living up to its ideals (Nate Soares)]]
 
-Dario Amodei is Anthropic's CEO and one of its founders, and this excerpt gives his account of its strategy. The "view" in its first line is that the size of AI's risks depends on how people build and govern it. Look for what he means by a "Race to the Top".
+Dario Amodei is Anthropic's CEO and one of its founders, and this excerpt gives his account of its strategy. The "view" in its first line is that the size of AI's risks depends on how people build and govern it. {--{"author":"Steven's AI","timestamp":1798485364073}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485364073}@@Pay attention to++} what he means by a "Race to the Top".
 
 - [[../Lenses/Amodei - We must pace the frontier, part 2 (Race to the Top)|We Must Pace the Frontier, Part 2 (Dario Amodei)]]
 
 The cards cover the policy change and the other main safety news of 2026.
 
-- Going further: [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]: a news report on the February 2026 change, with an Anthropic co-founder's reasons and an outside expert's view. TIME's owner runs Salesforce, which has invested in Anthropic, and TIME has a business agreement with OpenAI.
+- Going further: [[../Lenses/Perrigo - Anthropic drops flagship safety pledge|Anthropic Drops Flagship Safety Pledge (TIME)]]: a news report on the February 2026 change, with an Anthropic co-founder's reasons and an outside expert's view.{--{"author":"Steven's AI","timestamp":1798485364947}@@ TIME's owner runs Salesforce, which has invested in Anthropic, and TIME has a business agreement with OpenAI.--}
 - Going further: [[../Lenses/Anthropic - When AI builds itself (What should we do)|When AI builds itself: What should we do? (Anthropic)]]: the June 2026 statement in the company's own words, with what it thinks a pause would need and why it doubts that one developer pausing alone would achieve much.
 - Going further: [[../Lenses/Anthropic - Cybersecurity evaluation incidents (summary and analysis)|Investigating three real-world incidents in our cybersecurity evaluations (Anthropic)]]: the company's own report on the break-ins that it disclosed in July, with what the models did and how Anthropic explains it.
 - Going further: [[../Lenses/Al Jazeera - Anthropic discloses fourth incident as researcher quits|Anthropic discloses 4th AI hacking incident as researcher quits over safety (Al Jazeera)]]: a short news report from September on the break-in that the first review missed, and on Jacob Coxon's resignation.
@@ -91,7 +91,7 @@ The cards cover the policy change and the other main safety news of 2026.
 - Going further: [[../Lenses/METR - AI research acceleration at Anthropic (executive summary)|Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 (METR)]]: the summary of a study by METR, a nonprofit that evaluates AI models, of how much AI is speeding up Anthropic's research. Anthropic gave METR access and could redact what it published. The finding about the risk report, in the list above, is from a separate METR review.
 - Going further: [[../Lenses/Anthropic - December 2026 risk update (whole post)|Updating the alignment and AI R&D risk assessments from our August Risk Report (Anthropic)]]: the company's own summary of its December risk ratings and why they changed. Read from the start to "Our risk mitigations".
 - Going further: [[../Lenses/CNN - Anthropic is pausing the release of advanced AI models|Anthropic is pausing the release of advanced AI models to improve safety (CNN)]]: a short news report on the steps that Amodei announced in November, in the essay excerpted above.
-- Going further: [[../Lenses/Huo - Former employees on Anthropic's security standard and use of AI agents|Former employees say OpenAI and Anthropic prioritized winning over safety (NPR)]]: a December 2026 report on statements that former employees made for a lawsuit against several AI developers. The lens shows mainly the part on Anthropic, with its reply. NPR says that Anthropic supports it financially.
+- Going further: [[../Lenses/Huo - Former employees on Anthropic's security standard and use of AI agents|Former employees say OpenAI and Anthropic prioritized winning over safety (NPR)]]: a December 2026 report on statements that former employees made for a lawsuit against several AI developers. The lens shows mainly the part on Anthropic, with its reply.{--{"author":"Steven's AI","timestamp":1798485365783}@@ NPR says that Anthropic supports it financially.--}
 
 ## Tests
 #### Question: Open
