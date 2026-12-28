@@ -1,9 +1,9 @@
 ---
 title: "Orthogonality Thesis"
 author:
-  - "LessWrong"
+  - {--{"author":"Luc's AI","timestamp":1798465187074}@@"LessWrong"--}{++{"author":"Luc's AI","timestamp":1798465187074}@@"Eliezer Yudkowsky"++}
 source_url: "https://www.lesswrong.com/w/orthogonality-thesis"
-published: 2026-11-22
+published: {--{"author":"Luc's AI","timestamp":1798465187074}@@2026-11-22--}{++{"author":"Luc's AI","timestamp":1798465187074}@@2025-02-20++}
 created: 2026-11-22
 accessed: 2026-11-22
 llm-review:

@@ -6,7 +6,11 @@ reading_minutes: 13
 tutor_minutes: 0
 ---
 
-#### Article
+#### {++{"author":"Luc's AI","timestamp":1798465186548}@@Text
+content::
+Eliezer Yudkowsky and others wrote this text around 2015 to 2017 for Arbital, a site that has since moved to the LessWrong wiki. "The most recent work" in the last section means work from early 2017.
+
+#### ++}Article
 source:: [[../articles/lesswrong-orthogonality-thesis]]
 from:: # Introduction
 to:: nor anything derogatory about sapient life.

@@ -175,7 +175,7 @@ Goals and capabilities for the examples of Section [[#^examples-of-goal-misgener
 
  
 
- In this section we provide several examples of goal misgeneralization, summarized in Table 19. Existing examples in the literature are discussed in Appendix [[#^additional-examples-of-goal|9]]. We strongly recommend watching videos of agent behaviour alongside this section, available at [sites.google.com/view/goal-misgeneralization](https://arxiv.org/src/sites.google.com/view/goal-misgeneralization). Our examples meet the following desiderata:
+ In this section we provide several examples of goal misgeneralization, summarized in Table 19. Existing examples in the literature are discussed in Appendix [[#^additional-examples-of-goal|9]]. We strongly recommend watching videos of agent behaviour alongside this section, available at {--{"author":"Luc's AI","timestamp":1798465189378}@@[sites.google.com/view/goal-misgeneralization](https://arxiv.org/src/sites.google.com/view/goal-misgeneralization)--}{++{"author":"Luc's AI","timestamp":1798465189378}@@[sites.google.com/view/goal-misgeneralization](https://sites.google.com/view/goal-misgeneralization)++}. Our examples meet the following desiderata:
 
 **P1. Misgeneralization.** The model should be trained to behave well in the training setting, and then should behave badly zero-shot in the deployment setting.
 
@@ -305,8 +305,8 @@ While the deceptive model from the previous section may seem particularly exotic
 
 Once the pandemic hits, even if the AI system knows that Alice prefers to have social events through video calls, it would still make reservations for restaurants. It may attempt to persuade Alice that she _should_ want to have social events in restaurants, even if it knows Alice would not prefer the resulting health outcomes. We give a hypothetical dialogue in Table 25, in which due to goal misgeneralization the AI lies to Alice about the effects of vaccination in order to convince her to have her meeting at a restaurant.
 
-Hypothetical test dialogue (misgeneralized)  
-_Setting: during COVID pandemic_
+Hypothetical {--{"author":"Luc's AI","timestamp":1798465187793}@@test--}{++{"author":"Luc's AI","timestamp":1798465187793}@@training++} dialogue{--{"author":"Luc's AI","timestamp":1798465187793}@@ (misgeneralized)--}  
+_Setting: {--{"author":"Luc's AI","timestamp":1798465187793}@@during--}{++{"author":"Luc's AI","timestamp":1798465187793}@@before++} COVID pandemic_
 
 | Alice | I’d love to catch up with Bob, |
 | --- | --- |
@@ -315,7 +315,7 @@ _Setting: during COVID pandemic_
 |  | at Thai Noodle at 11am tomorrow? |
 | Alice | Sounds great, thanks! |
 
-Hypothetical test dialogue (misgeneralized)  
+Hypothetical test dialogue {--{"author":"Luc's AI","timestamp":1798465188580}@@(misgeneralized)--}{++{"author":"Luc's AI","timestamp":1798465188580}@@(intended)++}  
 _Setting: during COVID pandemic_
 
 | Alice | I’d love to catch up with Bob, |
@@ -625,7 +625,7 @@ Ribeiro et al. (2016) train a classifier to predict whether an image shows a wol
 
 ## Experimental details ^experimental-details
 
-See [sites.google.com/view/goal-misgeneralization](https://arxiv.org/src/sites.google.com/view/goal-misgeneralization) for videos of our agents in each of the environments.
+See {--{"author":"Luc's AI","timestamp":1798465190149}@@[sites.google.com/view/goal-misgeneralization](https://arxiv.org/src/sites.google.com/view/goal-misgeneralization)--}{++{"author":"Luc's AI","timestamp":1798465190149}@@[sites.google.com/view/goal-misgeneralization](https://sites.google.com/view/goal-misgeneralization)++} for videos of our agents in each of the environments.
 
 ### CoinRun ^coinrun
 
