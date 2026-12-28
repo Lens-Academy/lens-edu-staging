@@ -72,10 +72,10 @@ The last stop is about where the field is based. Seth Lifland argues for setting
 
 - [[../Lenses/Lifland - There should be more AI safety hubs|There Should Be More AI Safety Hubs (LessWrong)]]
 
-The cards below go further into {++{"author":"Steven's AI","timestamp":1798484986061}@@one of the hubs, ++}how the field is counted and what is happening at universities.
+The cards below go further into one of the hubs, how the field is counted and what is happening at universities.
 
-{++{"author":"Steven's AI","timestamp":1798484986061}@@- Going further: [[../Lenses/Nolan and Kahn - Inside the AI safety groups at Constellation|Inside the AI safety groups trying to keep the labs in check (Fortune)]]: a December 2026 report from an office building in Berkeley shared by more than 25 AI safety organizations, on what the groups there need from AI companies and from funders.
-++}- Going further: [[../Lenses/McAleese - AI safety field growth analysis 2025|AI Safety Field Growth Analysis 2025 (LessWrong)]]: Stephen McAleese's count of the people working on AI safety, mentioned in this module's first level. Open the appendix for his tables of organizations, with an estimated staff number for each.
+- Going further: [[../Lenses/Nolan and Kahn - Inside the AI safety groups at Constellation|Inside the AI safety groups trying to keep the labs in check (Fortune)]]: a December 2026 report from an office building in Berkeley shared by more than 25 AI safety organizations, on what the groups there need from AI companies and from funders.
+- Going further: [[../Lenses/McAleese - AI safety field growth analysis 2025|AI Safety Field Growth Analysis 2025 (LessWrong)]]: Stephen McAleese's count of the people working on AI safety, mentioned in this module's first level. Open the appendix for his tables of organizations, with an estimated staff number for each.
 - Going further: [[../Lenses/Chandar and Frazier - Why we opted not to work at the AI labs|Why We Opted Not to Work at the AI Labs (Lawfare)]]: two university researchers, in economics and law, on academics leaving for AI companies. They discuss what is gained and lost, and what they think should change.
 
 ## Tests
