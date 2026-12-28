@@ -64,7 +64,7 @@ How well do you know what kinds of organization work on AI safety, and how they 
 - [[AI safety institutes]]
 
 ## Lenses
-Start with {++{"author":"Steven's AI","timestamp":1798496710454}@@what different kinds of organization can do. In this five-minute part of a 2025 podcast interview, Beth Barnes, who leads METR, ++}a {--{"author":"Steven's AI","timestamp":1798496710454}@@researcher's view of the choice between working inside--}{++{"author":"Steven's AI","timestamp":1798496710454}@@nonprofit that tests AI models, compares nonprofits like hers with AI companies and government institutes. Pay attention to what she says each kind has more of, and what limits it.
+Start with {++{"author":"Steven's AI","timestamp":1798496710454}@@what different kinds of organization can do. In this five-minute part of a 2025 podcast interview, Beth Barnes, who leads METR, ++}a {--{"author":"Steven's AI","timestamp":1798496726295}@@researcher's view of the choice between working inside--}{++{"author":"Steven's AI","timestamp":1798496726295}@@nonprofit that tests AI models, compares nonprofits like hers with AI companies and government institutes. Pay attention to the advantages and limits that she gives for nonprofits, companies and governments.
 
 - [[../Lenses/Barnes - Nonprofits, governments++} and {--{"author":"Steven's AI","timestamp":1798496710454}@@outside--}{++{"author":"Steven's AI","timestamp":1798496710454}@@companies in AI safety (video excerpt)|The Most Important Graph in++} AI {--{"author":"Steven's AI","timestamp":1798496710454}@@companies.--}{++{"author":"Steven's AI","timestamp":1798496710454}@@Right Now: nonprofits, governments and companies (80,000 Hours)]]
 
