@@ -64,7 +64,7 @@ OpenAI published its own report on the hack in August 2026. The lens shows only 
 
 - [[../Lenses/OpenAI - What it changed after the Hugging Face incident|The Hugging Face incident and the road ahead: what OpenAI changed (OpenAI)]]
 
-In the months that followed, more cases came to light at OpenAI and other AI developers. This timeline from the Associated Press lists the main ones up to late October 2026, with the newest first, so start at the bottom. Look for which developers were involved, and which cases happened during a test.
+In the months that followed, more cases came to light at OpenAI and other AI developers. This timeline from the Associated Press lists the main ones up to late October 2026, with the newest first, so start at the bottom. {--{"author":"Steven's AI","timestamp":1798495602514}@@Look for--}{++{"author":"Steven's AI","timestamp":1798495602514}@@Pay attention to++} which developers were involved, and {++{"author":"Steven's AI","timestamp":1798495602514}@@to ++}which cases happened during a test.
 
 - [A timeline of developments in AI safety since the attack on Hugging Face (AP)](https://www.clickorlando.com/business/2026/09/30/a-timeline-of-developments-in-ai-safety-since-the-attack-on-hugging-face/)
 
