@@ -67,7 +67,7 @@ Start with this two-minute explainer from July 2026, which says what the lab is 
 
 - [What is Google DeepMind? (Quartz)](https://qz.com/what-is-google-deepmind)
 
-The next report, from August 2026, covers the change at the top of the lab. Look for who now reports to whom, and what the staff and Google each say about it. The staff are quoted anonymously. Micah Hill-Smith, quoted near the end, runs a company that compares AI models.
+The next report, from August 2026, covers the change at the top of the lab. {--{"author":"Steven's AI","timestamp":1798485398079}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485398079}@@Pay attention to++} who now reports to whom, and {++{"author":"Steven's AI","timestamp":1798485398079}@@to ++}what the staff and Google{--{"author":"Steven's AI","timestamp":1798485398079}@@ each--} say about it. The staff are quoted anonymously. Micah Hill-Smith, quoted near the end, runs a company that compares AI models.
 
 - [[../Lenses/Nolan - Behind the exit of DeepMind's CEO (control and defense work)|Behind the exit of DeepMind's CEO (Fortune)]]
 
