@@ -101,7 +101,7 @@ Facts: Before 2026 the most cited study of top researchers had more of them work
 
 #### Question: Open
 id:: da7623a1-f7a6-49e7-9a68-b5756e1c734c
-content:: The US has several times as much AI computing power as China, but the best Chinese AI models are only months behind the best US ones. Give two reasons how this is possible. Answer in two or three sentences.
+content:: The US has several times as much AI computing power as China, but the best Chinese AI models are only months behind the best US ones. Give two reasons {--{"author":"Steven's AI","timestamp":1798498114014}@@how--}{++{"author":"Steven's AI","timestamp":1798498114014}@@why++} this is possible. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50 for each of two different reasons, any two of: Chinese companies have found ways to get more out of the computing power that they have; ideas spread, through published research, open models or people who change jobs, so it takes less to follow than to lead; China has many skilled AI researchers; some companies train on the answers of US models (distillation), as US companies and officials say and China's government disputes; Chinese companies have used advanced chips bought before the rules tightened, rented abroad or, by outside estimates, smuggled in; much of the US computing power is used to run models for customers, or is spread over many companies, and not used to train one model; the tests may not show everything that more computing power gives, such as serving many users.
 
