@@ -54,7 +54,7 @@ Now an example about AI. How much is it worth spending to make a catastrophe les
 
 - [[../Lenses/Gilson - Weighing a small risk of a very bad outcome|What's the price tag for preventing an AI apocalypse? The reasoning (Stanford Graduate School of Business)]]
 
-Expected value can also favor a project that will probably fail. Suppose one project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help none. Look for why Coefficient Giving, the largest philanthropic funder of AI safety work and the largest donor to 80,000 Hours, backs projects like the second one. "Hits" are the few that succeed in a big way.
+Expected value can also favor a project that will probably fail. Suppose one project is certain to help 10 research teams. Another costs the same, and has a one in five chance of helping 100 teams. On average the second helps 20, though it will probably help none. {--{"author":"Steven's AI","timestamp":1798498989662}@@Look for why --}Coefficient Giving, the largest philanthropic funder of AI safety {--{"author":"Steven's AI","timestamp":1798498989662}@@work and the largest donor to 80,000 Hours,--}{++{"author":"Steven's AI","timestamp":1798498989662}@@work, explains why it++} backs projects like the second one. "Hits" are the few that succeed in a big way.
 
 - [[../Lenses/Coefficient Giving - Why fund projects that may fail|Hits-Based Giving: why fund projects that may fail (Coefficient Giving)]]
 
@@ -62,7 +62,7 @@ What happens when the numbers are rough guesses? The blogger titotal explains a 
 
 - [[../Lenses/titotal - The optimiser's curse explained simply|The best cause will disappoint you: the optimiser's curse explained simply (titotal)]]
 
-If a choice turns out badly, was it a bad choice? Annie Duke played poker professionally and writes about decision-making. In this part of a 2017 interview, she would bet on a coin flip that pays $2 if she's right and costs $1 if she's wrong. Look for what losing ten times in a row would tell her about that decision, and for when results do tell you something. Her last example is a risky play that lost a football final.
+If a choice turns out badly, was it a bad choice? Annie Duke played poker professionally and writes about decision-making. In this part of a 2017 interview, she would bet on a coin flip that pays $2 if she's right and costs $1 if she's wrong. {--{"author":"Steven's AI","timestamp":1798498990429}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498990429}@@Pay attention to++} what {++{"author":"Steven's AI","timestamp":1798498990429}@@she says ++}losing ten times in a row would tell her about that decision, and {--{"author":"Steven's AI","timestamp":1798498990429}@@for--}{++{"author":"Steven's AI","timestamp":1798498990429}@@to++} when results do tell you something. Her last example is a risky play that lost a football final.
 
 - [[../Lenses/Duke - Judging a decision by its result|The Resulting Fallacy Is Ruining Your Decisions (Nautilus)]]
 
