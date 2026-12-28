@@ -54,7 +54,7 @@ How well do you know what robots can and can't do, and why?
 - [[Ability to overpower humanity]]
 
 ## Lenses
-Start with a robot at work in a home. In this article from November 2026, the journalist Grace Huckins hires a cleaning robot from the startup Tau Robotics. {--{"author":"Steven's AI","timestamp":1798498638696}@@Notice--}{++{"author":"Steven's AI","timestamp":1798498638696}@@Pay attention to++} who is controlling the robot, and {++{"author":"Steven's AI","timestamp":1798498638696}@@to ++}what the company gets out of each visit. The Waymos she mentions are driverless taxis.
+Start with a robot at work in a home. In this article from November 2026, the journalist Grace Huckins hires a cleaning robot from the startup Tau Robotics. Pay attention to who is controlling the robot, and to what the company gets out of each visit. The Waymos she mentions are driverless taxis.
 
 - [[../Lenses/Huckins - A remotely controlled cleaning robot in customers' homes|I watched a humanoid robot clean my apartment (MIT Technology Review)]]
 
@@ -62,7 +62,7 @@ If you'd like to see what controlling a robot remotely looks like, watch this cl
 
 - Optional: [[../Lenses/Stern - A remotely controlled home robot (video only)|I Tried the First Humanoid Home Robot. It Got Weird. (Wall Street Journal)]]
 
-Next, in a report from February 2026, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. {--{"author":"Steven's AI","timestamp":1798498647597}@@Compare the--}{++{"author":"Steven's AI","timestamp":1798498647597}@@Pay attention to which++} kinds of work{--{"author":"Steven's AI","timestamp":1798498647597}@@ that--} robots do in everyday {--{"author":"Steven's AI","timestamp":1798498647597}@@use with the kinds that--}{++{"author":"Steven's AI","timestamp":1798498647597}@@use, and which++} they don't.
+Next, in a report from February 2026, the research group Epoch AI looks at what robots can do without human control. "Manipulation" means handling objects, and "transfer" means coping with new objects and places. Pay attention to which kinds of work robots do in everyday use, and which they don't.
 
 - [[../Lenses/Rivière and Denain - What robots can do in 2026|Where autonomy works: evaluating robot capabilities in 2026 (Epoch AI)]]
 
@@ -75,7 +75,7 @@ If you'd like to go further into how fast robots could spread, here are two piec
 - Optional: [[../Lenses/Williams - From robot demonstrations to useful robots|Why humanoid robots won't catch up to human workers any time soon (Understanding AI)]]
 - Optional: [[../Lenses/Levine - Why robots could spread faster than self-driving cars|Fully autonomous robots are much closer than you think (Dwarkesh Podcast)]]
 
-Last, a conversation about when AI could keep itself running without people, and what that has to do with AI risk. Ajeya Cotra works at METR, which tests AI models, and Timothy B. Lee is a technology journalist. {--{"author":"Steven's AI","timestamp":1798498658572}@@Compare--}{++{"author":"Steven's AI","timestamp":1798498658572}@@Pay attention to++} what {--{"author":"Steven's AI","timestamp":1798498658572}@@each--}{++{"author":"Steven's AI","timestamp":1798498658572}@@the two++} of them {--{"author":"Steven's AI","timestamp":1798498658572}@@thinks--}{++{"author":"Steven's AI","timestamp":1798498658572}@@think++} is holding robots {--{"author":"Steven's AI","timestamp":1798498658572}@@back.--}{++{"author":"Steven's AI","timestamp":1798498658572}@@back, and to where they differ.++} The Starship that Lee mentions makes small delivery robots. The final paragraph is Cotra speaking.
+Last, a conversation about when AI could keep itself running without people, and what that has to do with AI risk. Ajeya Cotra works at METR, which tests AI models, and Timothy B. Lee is a technology journalist. Pay attention to what the two of them think is holding robots back, and to where they differ. The Starship that Lee mentions makes small delivery robots. The final paragraph is Cotra speaking.
 
 - [[../Lenses/Cotra and Lee - When AI could do without people|How Long Until AI Doesn't Need Humans? (Asterisk)]]
 
