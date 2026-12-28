@@ -68,7 +68,7 @@ Next, PauseAI explains its own work. The lens shows parts of the group's page on
 
 - [[../Lenses/PauseAI - How PauseAI campaigns|Theory of Change (PauseAI)]]
 
-What works in other movements? This summary comes from Social Change Lab, a nonprofit that studies protest. Many of the studies are about climate protests, and none is about AI. {--{"author":"Steven's AI","timestamp":1798494422513}@@Look for--}{++{"author":"Steven's AI","timestamp":1798494422513}@@Pay attention to++} which effects {--{"author":"Steven's AI","timestamp":1798494422513}@@are--}{++{"author":"Steven's AI","timestamp":1798494422513}@@it calls++} well supported and which{--{"author":"Steven's AI","timestamp":1798494422513}@@ are--} disputed.
+What works in other movements? This summary comes from Social Change Lab, a nonprofit that studies protest. Many of the studies are about climate protests, and none is about AI. Pay attention to which effects it calls well supported and which disputed.
 
 - [[../Lenses/Nadel - Research on disruptive protest|Disruptive Protest Tactics: Helpful or Harmful? (Social Change Lab)]]
 
@@ -78,7 +78,7 @@ Protests have grown since Key's article. If you'd like a more recent example, th
 
 The first card below goes further into the research. The others are arguments about whether AI safety should have a mass movement, and what kind.
 
-- Going further: [Do Disruptive or Violent Protests Work? (Michael Dickens)](https://buttondown.com/mdickens/archive/do-disruptive-or-violent-protests-work/): a November 2025 review of the {--{"author":"Steven's AI","timestamp":1798494433192}@@studies, by a writer who has donated to PauseAI US.--}{++{"author":"Steven's AI","timestamp":1798494433192}@@studies.++} It gets technical; the conclusion sums it up.
+- Going further: [Do Disruptive or Violent Protests Work? (Michael Dickens)](https://buttondown.com/mdickens/archive/do-disruptive-or-violent-protests-work/): a November 2025 review of the studies. It gets technical; the conclusion sums it up.
 - Going further: [[../Lenses/Elmore - Working inside and outside the system|The Case for AI Safety Advocacy to the Public (EA Forum)]]: Holly Elmore, the founder of PauseAI US, on how work inside and outside the system can support each other, and on common worries about advocacy. From September 2023.
 - Going further: [[../Lenses/Leicht - Changing demands and radical flanks|Don't Build An AI Safety Movement (Anton Leicht)]]: a policy researcher's case against a mass movement, from September 2025. The lens shows the parts on changing demands and on harm to quieter groups.
 - Going further: [[../Lenses/Tadepalli - Welcome to AI safety's mass movement era|Welcome to AI safety's mass movement era (LessWrong)]]: Karthik Tadepalli compares AI safety with the climate movement, and suggests what organizers could do differently. From November 2026.
