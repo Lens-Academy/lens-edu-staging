@@ -45,7 +45,7 @@ People on different sides of the debate about AI policy quote polls to show that
 ## Self-check
 How well do you know what polls say about people's views of AI?
 - I could describe the main findings and their limits, and explain why two polls on the same topic can disagree. → mastered
-- I know the general picture, but not how much AI matters to voters or how {--{"author":"Steven's AI","timestamp":1798496439983}@@far--}{++{"author":"Steven's AI","timestamp":1798496439983}@@much++} the results depend on the question. → check
+- I know the general picture, but not how much AI matters to voters or how much the results depend on the question. → check
 - I've seen poll results about AI in the news, but I couldn't say what the overall picture is. → prime
 - I don't know what polls about AI have found. → learn
 
@@ -55,7 +55,7 @@ How well do you know what polls say about people's views of AI?
 - [[Expert opinion on AI]]
 
 ## Lenses
-Start with this November 2026 article by Max Roser of Our World in Data, a website that explains research data. He compares five US surveys about AI. {--{"author":"Steven's AI","timestamp":1798496427711}@@Look for what changes with --}{++{"author":"Steven's AI","timestamp":1798496427711}@@Pay attention to how the results differ when ++}the {--{"author":"Steven's AI","timestamp":1798496427711}@@wording of--}{++{"author":"Steven's AI","timestamp":1798496427711}@@question is worded differently, and to++} the {--{"author":"Steven's AI","timestamp":1798496427711}@@question, and what stays the same.--}{++{"author":"Steven's AI","timestamp":1798496427711}@@finding that holds however it is asked: more Americans are negative than positive about AI.++}
+Start with this November 2026 article by Max Roser of Our World in Data, a website that explains research data. He compares five US surveys about AI. Pay attention to how the results differ when the question is worded differently, and to the finding that holds however it is asked: more Americans are negative than positive about AI.
 
 - [[../Lenses/Roser - Five surveys on how Americans see AI|No matter how you ask, more Americans are negative than positive about AI (Our World in Data)]]
 
@@ -63,7 +63,7 @@ Those surveys were all from the US. This part of a September 2026 report by the 
 
 - [[../Lenses/Silver - Views of AI in high- and middle-income countries|Concerns about AI are especially widespread in high-income countries (Pew Research Center)]]
 
-How much does AI matter to people when they vote? Shakeel Hashim wrote this just before the US midterm elections of November 2026. He edits Transformer, a publication about AI {--{"author":"Steven's AI","timestamp":1798496438477}@@policy whose main funder also funds AI safety work. Look for--}{++{"author":"Steven's AI","timestamp":1798496438477}@@policy. Pay attention to++} what AI safety groups said, what groups backed by the AI industry said, and what the polls showed.
+How much does AI matter to people when they vote? Shakeel Hashim wrote this just before the US midterm elections of November 2026. He edits Transformer, a publication about AI policy. Pay attention to what AI safety groups said, what groups backed by the AI industry said, and what the polls showed.
 
 - [[../Lenses/Hashim - How much AI mattered in the 2026 midterms|Was this the AI election? (Transformer)]]
 
