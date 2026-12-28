@@ -61,15 +61,15 @@ How well do you know Anthropic: what it is, who controls it, what it has done on
 - [[Pause debate]]
 
 ## Lenses
-Start with this news report, published when Anthropic went public in November 2026. It covers what the company is and why people argue about it. {--{"author":"Steven's AI","timestamp":1798485350630}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485350630}@@Pay attention to++} what its leaders say about building AI when they think that it could be dangerous, and {++{"author":"Steven's AI","timestamp":1798485350630}@@to ++}what others say.
+Start with this news report, published when Anthropic went public in November 2026. It covers what the company is and why people argue about it. Pay attention to what its leaders say about building AI when they think that it could be dangerous, and to what others say.
 
 - [[../Lenses/ITV News - Anthropic's IPO caps an explosive growth period|Anthropic's IPO caps an explosive growth period for the AI startup, filled with contradictions (ITV News)]]
 
-The next report, from October 2026, explains who controls the company. {--{"author":"Steven's AI","timestamp":1798485361556}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485361556}@@Pay attention to++} what the founders, the trust and the other shareholders can{--{"author":"Steven's AI","timestamp":1798485361556}@@ each--} decide.
+The next report, from October 2026, explains who controls the company. Pay attention to what the founders, the trust and the other shareholders can decide.
 
 - [[../Lenses/Fernholz - Who's really in charge at Anthropic after the IPO|Who's really in charge at Anthropic after the IPO? (TechCrunch)]]
 
-Two researchers at {--{"author":"Steven's AI","timestamp":1798485362361}@@GovAI, a nonprofit that takes no donations from companies, --}{++{"author":"Steven's AI","timestamp":1798485362361}@@the think tank GovAI ++}assess the February 2026 rewrite of the Responsible Scaling Policy (RSP). {--{"author":"Steven's AI","timestamp":1798485362361}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485362361}@@Pay attention to++} what the policy used to promise, what reason Anthropic gave for the change, and what worries and reassures the authors. The "escape clause" they mention let Anthropic lower its safeguards if competitors didn't have similar ones. The list above says what the current version promises. If you read this in Module 4, you could read TIME's report on the change instead (the first card below).
+Two researchers at the think tank GovAI assess the February 2026 rewrite of the Responsible Scaling Policy (RSP). Pay attention to what the policy used to promise, what reason Anthropic gave for the change, and what worries and reassures the authors. The "escape clause" they mention let Anthropic lower its safeguards if competitors didn't have similar ones. The list above says what the current version promises. If you read this in Module 4, you could read TIME's report on the change instead (the first card below).
 
 - [[../Lenses/Williams and Freund - Anthropic's RSP v3.0, summary and reflections|Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections (GovAI)]]
 
