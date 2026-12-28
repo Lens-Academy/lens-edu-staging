@@ -53,7 +53,7 @@ How well do you know how AI data centers are powered and what effects they have 
 - [[Economics of frontier AI]]
 
 ## Lenses
-Start with parts of an overview by Epoch AI, a research group that tracks AI data centers. Look for how data centers get their power, and why power decides where they're built. The short last part is about why their location is hard to hide. The overview was published in November 2025, when no site had yet reached a gigawatt.
+Start with parts of an overview by Epoch AI, a research group that tracks AI data centers. {--{"author":"Steven's AI","timestamp":1798498601890}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498601890}@@Pay attention to++} how data centers get their power, and {++{"author":"Steven's AI","timestamp":1798498601890}@@to ++}why power decides where they're built. The short last part is about why their location is hard to hide. The overview was published in November 2025, when no site had yet reached a gigawatt.
 
 - [[../Lenses/Cottier and Edelman - Power, siting and visibility of AI data centers|What you need to know about AI data centers (Epoch AI)]]
 
