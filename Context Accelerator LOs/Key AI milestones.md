@@ -40,7 +40,7 @@ People often mention these events when they discuss how fast AI is moving and wh
 ## Self-check
 How well do you know the main milestones in AI since the 1990s?
 - I could tell the story from Deep Blue to this year, and say what each milestone showed and what people wrongly read into it. → mastered
-- I know most of the big events, but I couldn't always say why each one mattered. → check
+- I know most of the big events, but I couldn't always say {--{"author":"Steven's AI","timestamp":1798495438624}@@why each one mattered.--}{++{"author":"Steven's AI","timestamp":1798495438624}@@what they showed or changed.++} → check
 - I know a few names, such as ChatGPT, but not how they fit together. → prime
 - I haven't followed the history of AI. → learn
 
