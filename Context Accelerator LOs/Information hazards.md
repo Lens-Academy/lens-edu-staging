@@ -68,7 +68,7 @@ If you found out something that might be dangerous to publish, how well could yo
 ## Lenses
 How can something true be dangerous? The philosopher Nick Bostrom described many kinds of information hazard in a 2011 paper, and three of them come up often. Think of a burglar. The code to your alarm is a dangerous detail (Bostrom's "data hazard"). The news that alarms like yours can be switched off from outside is a dangerous idea ("idea hazard"), even if nobody says how. And if someone posts a tip for burglars, saying that people's public vacation photos show whose house is empty, the post draws attention ("attention hazard"): anyone could see the photos before, but few burglars had thought of looking.
 
-When could it be right not to publish a true finding? Jess Whittlestone and Aviv Ovadya don't take a side in this 2019 paper about AI research. They call caution "prudence". Look for the three kinds of belief that lead people to different answers, and for the three things that can vary when research is released.
+When could it be right not to publish a true finding? Jess Whittlestone and Aviv Ovadya don't take a side in this 2019 paper about AI research. They call caution "prudence". {--{"author":"Steven's AI","timestamp":1798500651197}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500651197}@@Pay attention to++} the three kinds of belief that lead people to different answers, and {--{"author":"Steven's AI","timestamp":1798500651197}@@for--}{++{"author":"Steven's AI","timestamp":1798500651197}@@to++} the three things that can vary when research is released.
 
 - [[../Lenses/Whittlestone and Ovadya - Why people disagree about openness|The tension between openness and prudence in AI research (Whittlestone and Ovadya)]]
 
