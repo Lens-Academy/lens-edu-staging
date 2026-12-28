@@ -9,7 +9,7 @@ Know what OpenAI is: the company behind ChatGPT, which was founded as a nonprofi
 OpenAI is in the news often, both for what its models can do and for how it handles their risks. If you know the basics, it's easier to follow that news and the arguments about the company.
 
 **What you'll be able to do:**
-- When asked, say in two or three sentences what OpenAI is and what role a nonprofit plays in it.
+- When asked, say in two or three sentences what OpenAI is and what role {--{"author":"Steven's AI","timestamp":1798485278837}@@a nonprofit--}{++{"author":"Steven's AI","timestamp":1798485278837}@@the OpenAI Foundation++} plays in it.
 - When asked, say in two or three sentences why OpenAI says that it should keep building more capable AI, and what limits it says there should be.
 - Given one of the **parts of OpenAI's control structure**, say in a sentence or two what it is and how it affects who decides what the company does.
 - When asked, say in two or three sentences what OpenAI's Preparedness Framework requires when a model reaches the "High" or "Critical" level, and one way that the policy has changed since 2023.
