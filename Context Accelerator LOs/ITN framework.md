@@ -58,11 +58,11 @@ The three factors can overlap. In this extract from a 2016 post, Wiblin describe
 
 - [[../Lenses/Wiblin - Counting one fact under several factors|The framework needs to be applied with care (EA Forum)]]
 
-What else can go wrong? Lizka Vaintrob, who has worked as a researcher at the nonprofit Forethought, finds the framework useful but often doubts the estimates that people make with it. In these parts of her 2025 post, look for how a problem can seem more neglected than it is, and for why she'd often trust her own intuition more than the final number. Her example, "IIDM", is improving how institutions make decisions. A "BOTEC" is a back-of-the-envelope calculation.
+What else can go wrong? Lizka Vaintrob, who has worked as a researcher at the nonprofit Forethought, finds the framework useful but often doubts the estimates that people make with it. In these parts of her 2025 post, {--{"author":"Steven's AI","timestamp":1798499176728}@@look for--}{++{"author":"Steven's AI","timestamp":1798499176728}@@pay attention to++} how a problem can seem more neglected than it is, and {--{"author":"Steven's AI","timestamp":1798499176728}@@for--}{++{"author":"Steven's AI","timestamp":1798499176728}@@to++} why she'd often trust her own intuition more than the final number. Her example, "IIDM", is improving how institutions make decisions. A "BOTEC" is a back-of-the-envelope calculation.
 
 - [[../Lenses/Vaintrob - How ITN estimates go wrong|How these estimates go wrong (EA Forum)]]
 
-Last, here is an example from AI safety. In 2022 Dan Hendrycks, now executive director of the Center for AI Safety, and a coauthor rated research areas from one dot to three. Hendrycks had already recommended many of them in a 2021 paper. The lens shows the ratings, and the reasons for three areas. "Transparency" is now usually called interpretability. The field has changed since, so look at the reasoning, not at which areas come out on top. Is each reason really about the factor that it's listed under?
+Last, here is an example from AI safety. In 2022 Dan Hendrycks, now executive director of the Center for AI Safety, and a coauthor rated research areas from one dot to three. Hendrycks had already recommended many of them in a 2021 paper. The lens shows the ratings, and the reasons for three areas. "Transparency" is now usually called interpretability. The field has changed since, so {--{"author":"Steven's AI","timestamp":1798499177464}@@look at--}{++{"author":"Steven's AI","timestamp":1798499177464}@@pay attention to++} the reasoning, not {--{"author":"Steven's AI","timestamp":1798499177464}@@at--}{++{"author":"Steven's AI","timestamp":1798499177464}@@to++} which areas come out on {--{"author":"Steven's AI","timestamp":1798499177464}@@top. Is--}{++{"author":"Steven's AI","timestamp":1798499177464}@@top, and to whether++} each reason {--{"author":"Steven's AI","timestamp":1798499177464}@@really--}{++{"author":"Steven's AI","timestamp":1798499177464}@@is++} about the factor that it's listed {--{"author":"Steven's AI","timestamp":1798499177464}@@under?--}{++{"author":"Steven's AI","timestamp":1798499177464}@@under.++}
 
 - [[../Lenses/Hendrycks - Rating AI safety problems by importance, neglectedness and tractability|Open problems in AI x-risk: the ratings (LessWrong)]]
 
@@ -72,7 +72,7 @@ If you wonder whether extra work always adds less as more people join in, read t
 
 The card below shows a funder using the framework.
 
-- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why the foundation he led, now called Coefficient Giving, would make AI risk a priority. He now works at Anthropic, an AI company. The lens shows the opening, which sums up his reasons.
+- Going further: [[../Lenses/Karnofsky - AI risk as a philanthropic opportunity (opening)|Potential risks from advanced AI: the philanthropic opportunity (Open Philanthropy)]]: in 2016, Holden Karnofsky used the three factors to explain why the foundation he led, now called Coefficient Giving, would make AI risk a priority. {--{"author":"Steven's AI","timestamp":1798499178184}@@He now works at Anthropic, an AI company. --}The lens shows the opening, which sums up his reasons.
 
 ## Tests
 #### Question: Open
