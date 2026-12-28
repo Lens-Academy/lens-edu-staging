@@ -17,10 +17,10 @@ These views are often part of arguments about AI rules and about slowing AI down
 **Views that call for faster progress:**
 - techno-optimism: technology is the main source of human progress, so we need more of it
 - effective accelerationism (e/acc): a movement, started online in 2022, for advancing technology and AI as fast as possible through free competition
-- the "tech right": people in US tech and politics who want {--{"author":"Steven's AI","timestamp":1798494357613}@@fast, lightly regulated AI--}{++{"author":"Steven's AI","timestamp":1798494357613}@@fast progress in AI, light regulation++} and American leadership
+- the "tech right": people in US tech and politics who want fast progress in AI, light regulation and American leadership
 
 **Reasons supporters give:**
-- faster {++{"author":"Steven's AI","timestamp":1798494368383}@@progress in ++}AI would bring cures and prosperity sooner, so delay costs lives
+- faster progress in AI would bring cures and prosperity sooner, so delay costs lives
 - technology has done far more good than harm, and most past fears proved wrong
 - technologies become safer through use, not by being held back
 - AI is unlikely to cause a catastrophe
@@ -66,11 +66,11 @@ Vitalik Buterin, who co-founded the cryptocurrency platform Ethereum, stands bet
 
 - [[../Lenses/Buterin - The case for technology and why AI may differ|My techno-optimism (Vitalik Buterin)]]
 
-Matthew Barnett supports faster AI, and helped launch Mechanize, a company that aims to automate work with it. In this January 2026 post, {--{"author":"Steven's AI","timestamp":1798494370846}@@look for--}{++{"author":"Steven's AI","timestamp":1798494370846}@@pay attention to++} how he weighs delay against risk, and {++{"author":"Steven's AI","timestamp":1798494370846}@@to ++}how he thinks technologies become safer. The lens leaves out his argument about the far future.
+Matthew Barnett supports faster AI, and helped launch Mechanize, a company that aims to automate work with it. In this January 2026 post, pay attention to how he weighs delay against risk, and to how he thinks technologies become safer. The lens leaves out his argument about the far future.
 
 - [[../Lenses/Barnett - Why delay is costly and AI gets safer through use|Why I reject the longtermist argument against accelerating AI (Matthew Barnett)]]
 
-The blogger Scott Alexander worries about AI risk, but agrees that fear of new technology has often done great harm. In this 2023 essay, {--{"author":"Steven's AI","timestamp":1798494371573}@@look for why he treats--}{++{"author":"Steven's AI","timestamp":1798494371573}@@pay attention to his reasons for treating++} AI differently.
+The blogger Scott Alexander worries about AI risk, but agrees that fear of new technology has often done great harm. In this 2023 essay, pay attention to his reasons for treating AI differently.
 
 - [[../Lenses/Alexander - Kelly bets on civilization|Kelly Bets On Civilization (Scott Alexander)]]
 
