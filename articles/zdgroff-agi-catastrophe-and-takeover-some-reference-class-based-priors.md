@@ -82,7 +82,7 @@ See the [full document](https://docs.google.com/document/d/1k0FTUSB0yOPVl_nQp9Af
 
 _Color scale: 🟩 green = most credible and informative, 🟥 red = least_
 
-**🟩 (green) Emergence of Relatively Superintelligent Species/Genus**
+**🟩 Emergence of Relatively Superintelligent Species/Genus**
 
 _What share of species go extinct because a newly capable species or genus arises?_
 
