@@ -56,7 +56,7 @@ How well do you know who funds AI safety work, how grants work and why the sourc
 - [[Why AI gets built]]
 
 ## Lenses
-Start with how grants get made. Aaron {--{"author":"Steven's AI","timestamp":1798485148249}@@Gertler--}{++{"author":"Steven's AI","timestamp":1798485148249}@@Gertler, who used to work at Coefficient Giving,++} wrote this guide in 2026 for {--{"author":"Steven's AI","timestamp":1798485148249}@@80,000 Hours, a--}{++{"author":"Steven's AI","timestamp":1798485148249}@@the++} career-advice group {--{"author":"Steven's AI","timestamp":1798485148249}@@whose main funder is Coefficient Giving, where he used to work.--}{++{"author":"Steven's AI","timestamp":1798485148249}@@80,000 Hours.++} The lens shows what grantmakers do, and two difficulties of the job. Good Ventures, mentioned near the end, is the foundation that provides most of Coefficient Giving's money.
+Start with how grants get made. Aaron Gertler, who used to work at Coefficient Giving, wrote this guide in 2026 for the career-advice group 80,000 Hours. The lens shows what grantmakers do, and two difficulties of the job. Good Ventures, mentioned near the end, is the foundation that provides most of Coefficient Giving's money.
 
 - [[../Lenses/Gertler - What AI safety grantmakers do|Grantmaking for AI safety: what grantmakers do (80,000 Hours)]]
 
