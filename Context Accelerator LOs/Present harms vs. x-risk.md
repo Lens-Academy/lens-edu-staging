@@ -67,7 +67,7 @@ Next, the view that existential risk needs more attention. This 2026 article is 
 
 - [[../Lenses/Qureshi - Present dangers and the case for prioritizing future AI risks|How AI could create the world's biggest problems (80,000 Hours)]]
 
-Does attention to one concern really reduce attention to the other? Political scientists at the University of Zurich measured what members of the public said right after reading headlines. They concluded that warnings of catastrophe don't distract. This is the university's own news release about the study. As you read, think about what the study can't show about lawmakers, journalists or funders.
+Does attention to one concern really reduce attention to the other? Political scientists at the University of Zurich measured what members of the public said right after reading headlines. They concluded that warnings of catastrophe don't distract. This is the university's own news release about the study. {--{"author":"Steven's AI","timestamp":1798496488617}@@As you read, think about what--}{++{"author":"Steven's AI","timestamp":1798496488617}@@The study measured what members of++} the {--{"author":"Steven's AI","timestamp":1798496488617}@@study can't show about--}{++{"author":"Steven's AI","timestamp":1798496488617}@@public said, not what++} lawmakers, journalists or {--{"author":"Steven's AI","timestamp":1798496488617}@@funders.--}{++{"author":"Steven's AI","timestamp":1798496488617}@@funders did.++}
 
 - [[../Lenses/University of Zurich - Do warnings of AI catastrophe distract|Current AI risks more alarming than apocalyptic future scenarios (University of Zurich)]]
 
