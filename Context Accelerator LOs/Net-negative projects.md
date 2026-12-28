@@ -58,11 +58,11 @@ If a friend told you about a plan for an AI safety project, how well could you s
 - [[Unilateralist's curse]]
 
 ## Lenses
-How can a project that helps people leave the world worse off? Robert Wiblin and Benjamin Todd wrote this article for 80,000 Hours, a career-advice group, partly from their own mistakes. The lens shows parts of it. Look for what they compare a project with when they ask whether it did harm, and for the fields in which they think one project can do the most damage.
+How can a project that helps people leave the world worse off? Robert Wiblin and Benjamin Todd wrote this article for 80,000 Hours, a career-advice group, partly from their own mistakes. The lens shows parts of it. {--{"author":"Steven's AI","timestamp":1798500760817}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500760817}@@Pay attention to++} what they compare a project with when they ask whether it did harm, and {--{"author":"Steven's AI","timestamp":1798500760817}@@for--}{++{"author":"Steven's AI","timestamp":1798500760817}@@to++} the fields in which they think one project can do the most damage.
 
 - [[../Lenses/Wiblin and Todd - How good projects can make things worse|Ways people trying to do good accidentally make things worse (80,000 Hours)]]
 
-Is starting a project on existential risk ("x-risk") like starting a company? Jan Kulveit, an AI safety researcher, explains in this short post from 2019 where he thinks that the comparison breaks down. Look for which projects he thinks could do the most harm. "EA" is effective altruism, a "unicorn" is a startup worth over a billion dollars, and "vetting constrained" means short of people who can judge projects well.
+Is starting a project on existential risk ("x-risk") like starting a company? Jan Kulveit, an AI safety researcher, explains in this short post from 2019 where he thinks that the comparison breaks down. {--{"author":"Steven's AI","timestamp":1798500767605}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500767605}@@Pay attention to++} which projects he thinks could do the most harm. "EA" is effective altruism, a "unicorn" is a startup worth over a billion dollars, and "vetting constrained" means short of people who can judge projects well.
 
 - [[../Lenses/Kulveit - How x-risk projects are different from startups|How x-risk projects are different from startups (EA Forum)]]
 
