@@ -73,7 +73,7 @@ Next, read what each side proposes in its own words. These are parts of the Whit
 
 - [[../Lenses/White House - AI proposals to Congress (communities, innovation and state laws)|A National Policy Framework for Artificial Intelligence (White House)]]
 
-House Democrats published their framework in December 2026. These parts cover safety and data centers. As you read, compare how each document deals with powerful AI models, with data centers and with the states.
+House Democrats published their framework in December 2026. These parts cover safety and data centers. {--{"author":"Steven's AI","timestamp":1798496606360}@@As you read, compare--}{++{"author":"Steven's AI","timestamp":1798496606360}@@Pay attention to++} how {--{"author":"Steven's AI","timestamp":1798496606360}@@each document deals with--}{++{"author":"Steven's AI","timestamp":1798496606360}@@the two documents differ on++} powerful AI models, {--{"author":"Steven's AI","timestamp":1798496606360}@@with--}{++{"author":"Steven's AI","timestamp":1798496606360}@@on++} data centers and {--{"author":"Steven's AI","timestamp":1798496606360}@@with--}{++{"author":"Steven's AI","timestamp":1798496606360}@@on++} the states.
 
 - [[../Lenses/House Democrats - AI Bill of Rights (safety and data centers)|AI Bill of Rights (House Democrats)]]
 
