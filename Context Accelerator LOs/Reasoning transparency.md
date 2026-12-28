@@ -56,7 +56,7 @@ How well do you know what makes a piece of writing easy for readers to check?
 - [[Interpreting safety findings]]
 
 ## Lenses
-What would you want to know before you relied on someone's report? Luke Muehlhauser wrote this guide in 2017 for Open Philanthropy (now Coefficient Giving), a large funder of AI safety work. The lens shows about a third of it. {--{"author":"Steven's AI","timestamp":1798501627803}@@Look for the--}{++{"author":"Steven's AI","timestamp":1798501627803}@@It lists++} different kinds of support that a claim can {--{"author":"Steven's AI","timestamp":1798501627803}@@have.--}{++{"author":"Steven's AI","timestamp":1798501627803}@@have, such as a study, an expert's word or a guess.++} Many of his examples are about sleep: "CBT-I" is an insomnia treatment, and "PSG" and "actigraphy" are ways of measuring sleep.
+What would you want to know before you relied on someone's report? Luke Muehlhauser wrote this guide in 2017 for Open Philanthropy (now Coefficient Giving), a large funder of AI safety work. The lens shows about a third of it. It lists different kinds of support that a claim can have, such as a study, an expert's word or a guess. Many of his examples are about sleep: "CBT-I" is an insomnia treatment, and "PSG" and "actigraphy" are ways of measuring sleep.
 
 - [[../Lenses/Muehlhauser - Reasoning transparency (what readers want to know, confidence and support)|Reasoning Transparency (Open Philanthropy)]]
 
