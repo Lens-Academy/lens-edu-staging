@@ -133,7 +133,7 @@ shuffle:: true
 id:: ffb71c77-a1dd-432d-92fa-3e061ca84612
 content:: An AI safety nonprofit published 20 well-regarded reports last year. A donor is thinking of giving it $200,000 on top of the money it already has. Which fact would tell the donor most about what the gift would achieve?
 options::
-- [x] {--{"author":"Steven's AI","timestamp":1798499122218}@@What--}{++{"author":"Steven's AI","timestamp":1798499122218}@@What work++} the {--{"author":"Steven's AI","timestamp":1798499082998}@@nonprofit--}{++{"author":"Steven's AI","timestamp":1798499082998}@@gift++} would {--{"author":"Steven's AI","timestamp":1798499082998}@@do with--}{++{"author":"Steven's AI","timestamp":1798499082998}@@pay for that++} {--{"author":"Steven's AI","timestamp":1798499122218}@@the gift that it can't afford--}{++{"author":"Steven's AI","timestamp":1798499122218}@@would otherwise not happen++}{--{"author":"Steven's AI","timestamp":1798499082998}@@ now--}
+- [x] What work the gift would pay for that would otherwise not happen
 - What its average report cost to research and publish last year
 - How much its reports have influenced lawmakers so far
 - How its cost per report compares with that of similar groups
