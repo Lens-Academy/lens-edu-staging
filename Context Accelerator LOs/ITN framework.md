@@ -50,7 +50,7 @@ There are far more problems than anyone can work on, so how do people compare th
 
 - [[../Lenses/probablygood-the-itn-framework-a-tool-for-prioritizing-global-problems|The ITN framework (Probably Good)]]
 
-Next, look more closely at why each factor counts. Robert Wiblin wrote this guide for 80,000 Hours, a career-advice group focused mainly on AI risk. Look for how the result changes with the way you define a problem, and for why neglectedness and solvability matter. Don't worry about the formulas: the plain-English list below them is enough.
+Next, look more closely at why each factor counts. Robert Wiblin wrote this guide for 80,000 Hours, a career-advice group focused mainly on AI risk. {--{"author":"Steven's AI","timestamp":1798499165961}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499165961}@@Pay attention to++} how the result changes with the way you define a problem, and {--{"author":"Steven's AI","timestamp":1798499165961}@@for--}{++{"author":"Steven's AI","timestamp":1798499165961}@@to++} why neglectedness and solvability matter. Don't worry about the formulas: the plain-English list below them is enough.
 
 - [[../Lenses/Wiblin - Why neglectedness and solvability count|How to compare global problems: the three factors (80,000 Hours)]]
 
