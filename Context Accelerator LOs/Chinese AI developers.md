@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Know who the leading Chinese AI developers are: large technology companies such as Alibaba and ByteDance, and startups such as DeepSeek and Moonshot AI. Know roughly how far their best models are behind the leading US ones, and why estimates differ. Know what shapes the models they build, and why several of them publish their models' weights. Know how they stand with the Chinese and US governments, and what they have said and done about safety.
+Know who the leading Chinese AI developers are: large technology companies such as Alibaba and ByteDance, and startups such as DeepSeek and Moonshot AI. Know roughly how far their best models are behind the leading US ones, and why estimates differ. Know {++{"author":"Steven's AI","timestamp":1798485472533}@@the main things that affect ++}what {--{"author":"Steven's AI","timestamp":1798485472533}@@shapes--}{++{"author":"Steven's AI","timestamp":1798485472533}@@they build and release, such as limited access to advanced chips and++} the {--{"author":"Steven's AI","timestamp":1798485472533}@@models they build,--}{++{"author":"Steven's AI","timestamp":1798485472533}@@need to earn money,++} and why several of them publish their models' weights. Know how they stand with the Chinese and US governments, and what they have said and done about safety.
 
 Most discussions of slowing AI down, chip export controls and open models mention Chinese developers. The basics will help you follow those discussions.
 
