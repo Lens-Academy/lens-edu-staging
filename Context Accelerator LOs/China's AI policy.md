@@ -46,19 +46,19 @@ How well do you know what China's government requires of AI companies, and what 
 - [[Chinese AI developers]]
 
 ## Lenses
-Start with an overview of China's rules from July 2026, by Concordia AI, an AI safety consultancy based in Beijing and {--{"author":"Steven's AI","timestamp":1798498225643}@@Singapore that also advises AI companies. Look for --}{++{"author":"Steven's AI","timestamp":1798498225643}@@Singapore. Pay attention to ++}how the topics that the rules cover have changed since 2023, and {--{"author":"Steven's AI","timestamp":1798498225643}@@for--}{++{"author":"Steven's AI","timestamp":1798498225643}@@to++} which kinds of risk there are binding rules {++{"author":"Steven's AI","timestamp":1798498225643}@@for ++}so far. You don't need to remember the names of the rules.
+Start with an overview of China's rules from July 2026, by Concordia AI, an AI safety consultancy based in Beijing and Singapore. Pay attention to how the topics that the rules cover have changed since 2023, and to which kinds of risk there are binding rules for so far. You don't need to remember the names of the rules.
 
 - [[../Lenses/Wagner and Lindblad - China's domestic AI rules (State of AI Safety in China 2026)|State of AI Safety in China (2026) (Concordia AI)]]
 
-What does the government want from AI? Alicia García-Herrero and Théo Storella, of the European think tank Bruegel, explain its goals in parts of an article from September 2026. {--{"author":"Steven's AI","timestamp":1798498232263}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498232263}@@Pay attention to++} why it wants AI used across the economy, and why it wants to depend less on foreign chips.
+What does the government want from AI? Alicia García-Herrero and Théo Storella, of the European think tank Bruegel, explain its goals in parts of an article from September 2026. Pay attention to why it wants AI used across the economy, and why it wants to depend less on foreign chips.
 
 - [[../Lenses/García-Herrero and Storella - China's AI goals (adoption, self-reliance, open models)|China's artificial intelligence goals and strategic choices for Europe (Bruegel)]]
 
-The last two readings are about safety and cooperation. First, the government's own words: the central part of a speech that President Xi Jinping gave in Shanghai in July 2026, in the official translation. {--{"author":"Steven's AI","timestamp":1798498240519}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498240519}@@Pay attention to++} what he says about risk and about the UN.
+The last two readings are about safety and cooperation. First, the government's own words: the central part of a speech that President Xi Jinping gave in Shanghai in July 2026, in the official translation. Pay attention to what he says about risk and about the UN.
 
 - [[../Lenses/Xi - Four observations on global AI governance (July 2026)|Keynote speech at the 2026 World AI Conference (Chinese government)]]
 
-Then a Reuters explainer from September 2026 on how China's regulators approach the risk of losing control of AI. {--{"author":"Steven's AI","timestamp":1798498251260}@@Look for--}{++{"author":"Steven's AI","timestamp":1798498251260}@@Pay attention to++} how this differs from slowing AI down. The frameworks and the May 2026 policy on AI agents that it describes are guidance, while the standard for agents will be mandatory once it's finished.
+Then a Reuters explainer from September 2026 on how China's regulators approach the risk of losing control of AI. Pay attention to how this differs from slowing AI down. The frameworks and the May 2026 policy on AI agents that it describes are guidance, while the standard for agents will be mandatory once it's finished.
 
 - [[../Lenses/Reuters - How China is preparing for loss of control over AI|How China is preparing for the risk of AI escaping human control (Reuters)]]
 
