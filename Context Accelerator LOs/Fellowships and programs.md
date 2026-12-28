@@ -58,19 +58,19 @@ Most writing about these programs is by people who run them or have taken part i
 
 - [[../Lenses/Mironov - From a first course to a research fellowship|Roadmap through AI safety programs: from a first course to a research fellowship (LessWrong)]]
 
-MATS is one of the best-known full-time fellowships. Three of its staff wrote this post in January 2026 for people who were thinking of applying. Look for what fellows do during the twelve weeks, and what kind of person the authors say might be happier elsewhere.
+MATS is one of the best-known full-time fellowships. Three of its staff wrote this post in January 2026 for people who were thinking of applying. {--{"author":"Steven's AI","timestamp":1798500054196}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500054196}@@Pay attention to++} what fellows do during the twelve weeks, and {++{"author":"Steven's AI","timestamp":1798500054196}@@to ++}what kind of person the authors say might be happier elsewhere.
 
 - [[../Lenses/Thimmiah - What the MATS fellowship is like and whom it suits|Applying to MATS: What the Program Is Like, and Who It's For (LessWrong)]]
 
-What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. He writes as someone who enjoyed it. Read "Weeks 1-3: Orient" and the last section, which gives his advice. Look for what the mentor, the staff and the other fellows each contributed.
+What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. He writes as someone who enjoyed it. Read "Weeks 1-3: Orient" and the last section, which gives his advice. {--{"author":"Steven's AI","timestamp":1798500054849}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500054849}@@Pay attention to++} what the mentor, the staff and the other fellows{--{"author":"Steven's AI","timestamp":1798500054849}@@ each--} contributed.
 
 - [My reflections on doing a research fellowship (EA Forum)](https://forum.effectivealtruism.org/posts/zoT8AxzEnjWruFCgE/my-reflections-on-doing-a-research-fellowship)
 
-Whom do these programs leave out? Chris Clay applied to one fellowship after another without success, and wrote this in August 2025. He argues that nearly all programs are made for researchers. Look for the kinds of people that he thinks are missed as a result. "Value alignment" here means sharing an organization's aims.
+Whom do these programs leave out? Chris Clay applied to one fellowship after another without success, and wrote this in August 2025. He argues that nearly all programs are made for researchers. {--{"author":"Steven's AI","timestamp":1798500055495}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500055495}@@Pay attention to++} the kinds of people that he thinks are missed as a result. "Value alignment" here means sharing an organization's aims.
 
 - [[../Lenses/Clay - Whom the AI safety programs leave out|AI Safety's Talent Pipeline is Over-optimised for Researchers (EA Forum)]]
 
-What happens after a fellowship? This short page is from The Safety Apprentice, a website for people entering the field. Its founder, David Williams-King, also works at ERA, which runs a research fellowship. Look for what he says employers want, and how he thinks a fellowship can help. "Research taste" is the ability to tell which research questions are worth pursuing.
+What happens after a fellowship? This short page is from The Safety Apprentice, a website for people entering the field. Its {--{"author":"Steven's AI","timestamp":1798500056152}@@founder,--}{++{"author":"Steven's AI","timestamp":1798500056152}@@founder is++} David{--{"author":"Steven's AI","timestamp":1798500056152}@@ Williams-King, also works at ERA, which runs a research fellowship. Look for --}{++{"author":"Steven's AI","timestamp":1798500056152}@@ Williams-King. Pay attention to ++}what he says employers want, and {++{"author":"Steven's AI","timestamp":1798500056152}@@to ++}how he thinks a fellowship can help. "Research taste" is the ability to tell which research questions are worth pursuing.
 
 - [[../Lenses/Williams-King - Why it's hard to get hired in AI safety|Why it's hard to get hired right now (The Safety Apprentice)]]
 
