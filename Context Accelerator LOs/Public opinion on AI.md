@@ -55,7 +55,7 @@ How well do you know what polls say about people's views of AI?
 - [[Expert opinion on AI]]
 
 ## Lenses
-Start with this November 2026 article by Max Roser of Our World in Data, a website that explains research data. He compares five US surveys about AI. Look for what changes with the wording of the question, and what stays the same.
+Start with this November 2026 article by Max Roser of Our World in Data, a website that explains research data. He compares five US surveys about AI. {--{"author":"Steven's AI","timestamp":1798496427711}@@Look for what changes with --}{++{"author":"Steven's AI","timestamp":1798496427711}@@Pay attention to how the results differ when ++}the {--{"author":"Steven's AI","timestamp":1798496427711}@@wording of--}{++{"author":"Steven's AI","timestamp":1798496427711}@@question is worded differently, and to++} the {--{"author":"Steven's AI","timestamp":1798496427711}@@question, and what stays the same.--}{++{"author":"Steven's AI","timestamp":1798496427711}@@finding that holds however it is asked: more Americans are negative than positive about AI.++}
 
 - [[../Lenses/Roser - Five surveys on how Americans see AI|No matter how you ask, more Americans are negative than positive about AI (Our World in Data)]]
 
