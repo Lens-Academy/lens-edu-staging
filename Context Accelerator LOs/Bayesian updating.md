@@ -121,7 +121,7 @@ A passing answer could be: "Only slightly, because unsafe models pass this test 
 
 #### Question: Open
 id:: 5a60f881-fd4e-4ca7-a8f3-d523a8a398f3
-content:: A company's monitoring tool checks every request that people send to its {--{"author":"Steven's AI","timestamp":1798499562759}@@AI. It gives--}{++{"author":"Steven's AI","timestamp":1798499562759}@@AI, and flags++} the {--{"author":"Steven's AI","timestamp":1798499562759}@@right answer--}{++{"author":"Steven's AI","timestamp":1798499562759}@@ones that it judges dangerous. It flags++} 90% of the {--{"author":"Steven's AI","timestamp":1798499562759}@@time, for dangerous requests and for--}{++{"author":"Steven's AI","timestamp":1798499562759}@@dangerous requests, and wrongly flags 10% of the++} harmless ones. Even so, most of the requests that it flags{--{"author":"Steven's AI","timestamp":1798499562759}@@ as dangerous--} turn out to be harmless. How is that possible? Answer in a sentence or two.
+content:: A company's monitoring tool checks every request that people send to its AI, and flags the ones that it judges dangerous. It flags 90% of the dangerous requests, and wrongly flags 10% of the harmless ones. Even so, most of the requests that it flags turn out to be harmless. How is that possible? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Says that harmless requests are far more common than dangerous ones, so the small share of them that gets flagged by mistake outnumbers the dangerous requests that are caught. An answer that says only that dangerous requests are rare, without connecting this to the number of false alarms, gets 70. An answer that says only that the tool makes mistakes 10% of the time gets 20.
 
@@ -142,7 +142,7 @@ A passing answer could be: "Nothing, because he'll say he was right either way. 
 
 #### Question: Open
 id:: a3e5049a-6e66-4e1c-8154-0ea542b026e3
-content:: A friend who {--{"author":"Steven's AI","timestamp":1798499563476}@@is usually right about the news--}{++{"author":"Steven's AI","timestamp":1798499563476}@@sometimes passes on rumors without checking them++} tells you two things: an AI company has released a new chatbot, and an AI has taken control of a country's power grid. You've heard nothing else about either. Why does it make sense to believe the first and to doubt the second, although both come from the same friend? Answer in a sentence or two.
+content:: A friend who sometimes passes on rumors without checking them tells you two things: an AI company has released a new chatbot, and an AI has taken control of a country's power grid. You've heard nothing else about either. Why does it make sense to believe the first and to doubt the second, although both come from the same friend? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Says that the second claim was much less likely before the friend said anything, so the same evidence leaves it much less likely. Accept any wording of this, such as: new chatbots come out all the time, and an AI taking over a power grid would be a first; or it's more likely that the friend is mistaken this time than that it happened. Accept also: if the second were true, you'd expect to have heard it from many other sources. An answer that says only that the second claim is more serious, or matters more, gets 20.
 
