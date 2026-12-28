@@ -62,7 +62,7 @@ MATS is one of the best-known full-time fellowships. Three of its staff wrote th
 
 - [[../Lenses/Thimmiah - What the MATS fellowship is like and whom it suits|Applying to MATS: What the Program Is Like, and Who It's For (LessWrong)]]
 
-What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. He writes as someone who enjoyed it. Read "Weeks 1-3: Orient" and the last section, which gives his advice. {--{"author":"Steven's AI","timestamp":1798500054849}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500054849}@@Pay attention to++} what the mentor, the staff and the other fellows{--{"author":"Steven's AI","timestamp":1798500054849}@@ each--} contributed.
+What is a fellowship like for someone who isn't technical? Aryan Yadav, who has a background in law, spent nine weeks at the Pivotal fellowship in London in 2025, writing about the legal liability of AI companies. {--{"author":"Steven's AI","timestamp":1798500069278}@@He writes as someone who enjoyed it. --}Read "Weeks 1-3: Orient" and the last section, which gives his advice. {--{"author":"Steven's AI","timestamp":1798500054849}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500054849}@@Pay attention to++} what the mentor, the staff and the other fellows{--{"author":"Steven's AI","timestamp":1798500054849}@@ each--} contributed.
 
 - [My reflections on doing a research fellowship (EA Forum)](https://forum.effectivealtruism.org/posts/zoT8AxzEnjWruFCgE/my-reflections-on-doing-a-research-fellowship)
 
