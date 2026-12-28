@@ -60,7 +60,7 @@ Start with the puzzle that gave the objection its name, a short dialogue by the 
 
 - [[../Lenses/Bostrom - Pascal's Mugging|Pascal's Mugging (Nick Bostrom)]]
 
-Two computer scientists at Princeton, Arvind Narayanan and Sayash Kapoor, see a similar problem in arguments about AI. This short extract comes from a 2024 essay in which they argue that nobody has a reliable way to estimate the chance that AI ends humanity. Look for the two different worries, one in each of the last two paragraphs.
+Two computer scientists at Princeton, Arvind Narayanan and Sayash Kapoor, see a similar problem in arguments about AI. This short extract comes from a 2024 essay in which they argue that nobody has a reliable way to estimate the chance that AI ends humanity. {--{"author":"Steven's AI","timestamp":1798499027100}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499027100}@@Pay attention to++} the two {--{"author":"Steven's AI","timestamp":1798499027100}@@different worries,--}{++{"author":"Steven's AI","timestamp":1798499027100}@@worries they raise,++} one in each of the last two paragraphs.
 
 - [[../Lenses/Narayanan and Kapoor - Pascal's wager and AI risk estimates|Pascal's wager and AI risk estimates (Arvind Narayanan and Sayash Kapoor)]]
 
