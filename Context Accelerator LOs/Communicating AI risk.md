@@ -30,9 +30,10 @@ Friends, colleagues or readers may ask you about AI risk, and many of them can't
 - sounding like a closed group, with insider words and no room for doubt
 
 **Findings so far:**
-- extinction, US 2025: messages about it came last at making people want to act (Seismic Foundation and others, who want public pressure for AI rules)
-- extinction, UK 2026: texts about it raised the least concern (Social Change Lab, which advises campaigners)
-- balance, UK 2022: people with doubts about vaccines or nuclear power trusted balanced messages more than persuasive ones (Cambridge researchers who recommend balance)
+- extinction, US 2025: {++{"author":"Steven's AI","timestamp":1798501809167}@@of the ++}messages {++{"author":"Steven's AI","timestamp":1798501809167}@@tested, the ones ++}about {--{"author":"Steven's AI","timestamp":1798501809167}@@it came last at making--}{++{"author":"Steven's AI","timestamp":1798501809167}@@extinction did least to make++} people want to act (Seismic Foundation and{--{"author":"Steven's AI","timestamp":1798501809167}@@ others, who want public pressure for AI rules)--}{++{"author":"Steven's AI","timestamp":1798501809167}@@ others)++}
+- extinction, UK 2026: {++{"author":"Steven's AI","timestamp":1798501809167}@@of the short ++}texts {++{"author":"Steven's AI","timestamp":1798501809167}@@tested, the ones ++}about {--{"author":"Steven's AI","timestamp":1798501809167}@@it--}{++{"author":"Steven's AI","timestamp":1798501809167}@@extinction++} raised the least concern (Social Change {--{"author":"Steven's AI","timestamp":1798501809167}@@Lab, which advises campaigners)
+- balance,--}{++{"author":"Steven's AI","timestamp":1798501809167}@@Lab)
+- giving both sides,++} UK 2022: {--{"author":"Steven's AI","timestamp":1798501809167}@@people with doubts about--}{++{"author":"Steven's AI","timestamp":1798501809167}@@information on++} vaccines or nuclear power {++{"author":"Steven's AI","timestamp":1798501809167}@@was ++}trusted {--{"author":"Steven's AI","timestamp":1798501809167}@@balanced messages more--}{++{"author":"Steven's AI","timestamp":1798501809167}@@more when it set out the evidence on both sides++} than {--{"author":"Steven's AI","timestamp":1798501809167}@@persuasive ones (Cambridge researchers--}{++{"author":"Steven's AI","timestamp":1798501809167}@@when it argued for one, including by people++} who {--{"author":"Steven's AI","timestamp":1798501809167}@@recommend balance)--}{++{"author":"Steven's AI","timestamp":1798501809167}@@had doubts about them (Cambridge researchers)++}
 
 **Views on starting with extinction:**
 - mention it early: if it's your main worry, leaving it out hides what you think
