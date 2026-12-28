@@ -4,7 +4,7 @@ priority: medium
 courses:
   - "[[../courses/user-facing/Context Accelerator]]"
 ---
-Understand the idea behind Bayesian updating, a way of deciding how far new evidence should change your mind. The idea is to ask how much more likely you'd be to see the evidence if a claim were true than if it were false, and then to shift your confidence to match. Know why it also matters how likely the claim seemed before you saw the evidence.
+Understand the idea behind Bayesian updating, a way of deciding how {--{"author":"Steven's AI","timestamp":1798499563964}@@far--}{++{"author":"Steven's AI","timestamp":1798499563964}@@much++} new evidence should change your mind. The idea is to ask how much more likely you'd be to see the evidence if a claim were true than if it were false, and then to shift your confidence to match. Know why it also matters how likely the claim seemed before you saw the evidence.
 
 News about AI often sounds as if it should change your mind: a striking demo, a passed safety test, a company's announcement. If you ask how strong the evidence is, and how likely the claim was before, you can work out which news tells you a lot and which tells you little. You don't need any calculations.
 
@@ -33,7 +33,7 @@ News about AI often sounds as if it should change your mind: a striking demo, a 
 %% Why this node, and why these parts: Learners keep meeting news about AI that is presented as important evidence, and people in the field talk about "priors" and "updating". The core is one question, how much more likely the evidence is if the claim is true than if it's false, because it does most of the work without any calculation. Priors are included because strong-looking evidence for an unlikely claim can still leave it unlikely; the example with a test that is right 90% of the time is the usual case. Missing evidence and expected evidence are one line each: they follow from the same question, and both come up in arguments about AI. The mistakes are ones that people on any side would accept as mistakes. The last one is {--{"author":"Steven's AI","timestamp":1798499544421}@@about someone who worries about AI, and the questions have a matching case about--}{++{"author":"Steven's AI","timestamp":1798499544421}@@stated in general terms; one question applies it to++} someone who doubts {--{"author":"Steven's AI","timestamp":1798499544421}@@it.--}{++{"author":"Steven's AI","timestamp":1798499544421}@@AI.++} Left out: the formula, and the passage on ratios in the first reading (the second reading has a worked example with counts out of 100); several reports that share one source (Calibration, Keeping up with the field); how base rates are chosen (Inside vs. outside view); and why people resist evidence (Scout mindset). %%
 
 ## Self-check
-How well do you know Bayesian updating, a way of deciding how far new evidence should change your mind?
+How well do you know Bayesian updating, a way of deciding how {--{"author":"Steven's AI","timestamp":1798499564602}@@far--}{++{"author":"Steven's AI","timestamp":1798499564602}@@much++} new evidence should change your mind?
 - I could teach it to someone else, and I use it when I read the news. → mastered
 - I could explain the basic idea, but I'd struggle to apply it to a real piece of news. → check
 - I've heard people talk about "priors" or "updating", but I couldn't explain what they mean. → prime
@@ -47,23 +47,23 @@ How well do you know Bayesian updating, a way of deciding how far new evidence s
 - [[Finding cruxes]]
 
 ## Lenses
-When does something count as evidence, and how strong is it? Spencer Greenberg and Travis M. answer both with a single question. They write for Clearer Thinking, a website that Greenberg founded and that makes free tools for better reasoning. Look for the questions that people often ask instead, and why those don't work.
+When does something count as evidence, and how strong is it? Spencer Greenberg and Travis M. answer both with a single question. They write for Clearer Thinking, a website that Greenberg founded and that makes free tools for better reasoning. {--{"author":"Steven's AI","timestamp":1798499565305}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499565305}@@Pay attention to++} the questions that people often ask instead, and {++{"author":"Steven's AI","timestamp":1798499565305}@@to ++}why those don't work.
 
 - [[../Lenses/Greenberg - The Question of Evidence|How to sort evidence from B.S. (Clearer Thinking)]]
 
-Why does it matter how likely the claim seemed before? This short example, from a guide that Eliezer Yudkowsky and Nate Soares wrote for beginners, follows 100 students who take a medical test. You don't need to work anything out: the pictures show the counts. Look for why most of the students who test positive aren't sick.
+Why does it matter how likely the claim seemed before? This short example, from a guide that Eliezer Yudkowsky and Nate Soares wrote for beginners, follows 100 students who take a medical test. You don't need to work anything out: the pictures show the counts. {--{"author":"Steven's AI","timestamp":1798499566215}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499566215}@@Pay attention to++} why most of the students who test positive aren't sick.
 
 - [[../Lenses/Yudkowsky and Soares - Bayes in pictures|Frequency diagrams: A first look at Bayes (LessWrong)]]
 
-How much should you learn from one dramatic event? The blogger Scott Alexander starts with the question of whether COVID came from a lab. He then compares two crises in effective altruism, a movement that he belongs to: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's brief firing of its CEO in 2023. Look for why a report of a UFO needs more support than a report of a yellow car. At the end, compare his exceptions with his main advice.
+How much should you learn from one dramatic event? The blogger Scott Alexander starts with the question of whether COVID came from a lab. He then compares two crises in effective altruism, a movement that he belongs to: the collapse of the cryptocurrency exchange FTX in 2022, and the OpenAI board's brief firing of its CEO in 2023. {--{"author":"Steven's AI","timestamp":1798499566843}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499566843}@@Pay attention to++} why a report of a UFO needs more support than a report of a yellow car. At the {--{"author":"Steven's AI","timestamp":1798499566843}@@end, compare his--}{++{"author":"Steven's AI","timestamp":1798499566843}@@end he gives some++} exceptions {--{"author":"Steven's AI","timestamp":1798499566843}@@with--}{++{"author":"Steven's AI","timestamp":1798499566843}@@to++} his main advice.
 
 - [[../Lenses/Alexander - How much to learn from a dramatic event|Against Learning From Dramatic Events (Astral Codex Ten)]]
 
-Next, two examples about AI. In the first, recorded in January 2026, Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, explains why many people came to expect AGI later than they had thought. Soon afterwards, new AI models led many to expect AGI sooner again. Look for what people had expected to see in 2025, and what they saw instead.
+Next, two examples about AI. In the first, recorded in January 2026, Robert Wiblin of 80,000 Hours, a career-advice group focused mainly on AI risk, explains why many people came to expect AGI later than they had thought. Soon afterwards, new AI models led many to expect AGI sooner again. {--{"author":"Steven's AI","timestamp":1798499567545}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499567545}@@Pay attention to++} what people had expected to see in 2025, and {++{"author":"Steven's AI","timestamp":1798499567545}@@to ++}what they saw instead.
 
 - [[../Lenses/Wiblin - Why AGI timelines got longer in 2025|What the hell happened with AGI timelines in 2025? (80,000 Hours)]]
 
-The second is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk himself and now works at Anthropic, an AI company. "Doom" is his word for an existential catastrophe caused by misaligned AI. Look for when he thinks it makes sense to become more worried after trying a new AI model, and when he thinks it doesn't.
+The second is the opening of a 2023 essay by the philosopher Joe Carlsmith, who is worried about AI risk {--{"author":"Steven's AI","timestamp":1798499568169}@@himself and now works at Anthropic, an AI company. --}{++{"author":"Steven's AI","timestamp":1798499568169}@@himself. ++}"Doom" is his word for an existential catastrophe caused by misaligned AI. {--{"author":"Steven's AI","timestamp":1798499568169}@@Look for--}{++{"author":"Steven's AI","timestamp":1798499568169}@@Pay attention to++} when he thinks it makes sense to become more worried after trying a new AI model, and when he thinks it doesn't.
 
 - [[../Lenses/Carlsmith - Predictable updating about AI risk (opening)|Predictable updating about AI risk (LessWrong)]]
 
@@ -121,7 +121,7 @@ A passing answer could be: "Only slightly, because unsafe models pass this test 
 
 #### Question: Open
 id:: 5a60f881-fd4e-4ca7-a8f3-d523a8a398f3
-content:: A company's monitoring tool checks every request that people send to its AI. It gives the right answer 90% of the time, for dangerous requests and for harmless ones. Even so, most of the requests that it flags as dangerous turn out to be harmless. How is that possible? Answer in a sentence or two.
+content:: A company's monitoring tool checks every request that people send to its {--{"author":"Steven's AI","timestamp":1798499562759}@@AI. It gives--}{++{"author":"Steven's AI","timestamp":1798499562759}@@AI, and flags++} the {--{"author":"Steven's AI","timestamp":1798499562759}@@right answer--}{++{"author":"Steven's AI","timestamp":1798499562759}@@ones that it judges dangerous. It flags++} 90% of the {--{"author":"Steven's AI","timestamp":1798499562759}@@time, for dangerous requests and for--}{++{"author":"Steven's AI","timestamp":1798499562759}@@dangerous requests, and wrongly flags 10% of the++} harmless ones. Even so, most of the requests that it flags{--{"author":"Steven's AI","timestamp":1798499562759}@@ as dangerous--} turn out to be harmless. How is that possible? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Says that harmless requests are far more common than dangerous ones, so the small share of them that gets flagged by mistake outnumbers the dangerous requests that are caught. An answer that says only that dangerous requests are rare, without connecting this to the number of false alarms, gets 70. An answer that says only that the tool makes mistakes 10% of the time gets 20.
 
@@ -142,7 +142,7 @@ A passing answer could be: "Nothing, because he'll say he was right either way. 
 
 #### Question: Open
 id:: a3e5049a-6e66-4e1c-8154-0ea542b026e3
-content:: A friend who is usually right about the news tells you two things: an AI company has released a new chatbot, and an AI has taken control of a country's power grid. You've heard nothing else about either. Why does it make sense to believe the first and to doubt the second, although both come from the same friend? Answer in a sentence or two.
+content:: A friend who {--{"author":"Steven's AI","timestamp":1798499563476}@@is usually right about the news--}{++{"author":"Steven's AI","timestamp":1798499563476}@@sometimes passes on rumors without checking them++} tells you two things: an AI company has released a new chatbot, and an AI has taken control of a country's power grid. You've heard nothing else about either. Why does it make sense to believe the first and to doubt the second, although both come from the same friend? Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 100: Says that the second claim was much less likely before the friend said anything, so the same evidence leaves it much less likely. Accept any wording of this, such as: new chatbots come out all the time, and an AI taking over a power grid would be a first; or it's more likely that the friend is mistaken this time than that it happened. Accept also: if the second were true, you'd expect to have heard it from many other sources. An answer that says only that the second claim is more serious, or matters more, gets 20.
 
