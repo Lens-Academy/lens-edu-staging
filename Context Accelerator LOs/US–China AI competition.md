@@ -55,7 +55,7 @@ How well do you know how the US and China compare in AI, and what their governme
 - [[Endgame strategies]]
 
 ## Lenses
-Start with an overview by Anadolu, Turkey's state news agency, from September 2026. It goes through five areas in which the two countries compete. For each, look for what the US has more of and what China has more of. The article says that the US has the most AI talent. The next reading, a study published two days later, came to a different result.
+Start with an overview by Anadolu, Turkey's state news agency, from September 2026. It goes through five areas in which the two countries compete. {--{"author":"Steven's AI","timestamp":1798498069112}@@For each, look for--}{++{"author":"Steven's AI","timestamp":1798498069112}@@Pay attention to++} what the US has more of and what China has more {--{"author":"Steven's AI","timestamp":1798498069112}@@of.--}{++{"author":"Steven's AI","timestamp":1798498069112}@@of in each area.++} The article says that the US has the most AI talent. The next reading, a study published two days later, came to a different result.
 
 - [[../Lenses/Sunnetci - Five fronts of US–China AI competition|What are the 5 fronts shaping the US-China AI race? (Anadolu Agency)]]
 
