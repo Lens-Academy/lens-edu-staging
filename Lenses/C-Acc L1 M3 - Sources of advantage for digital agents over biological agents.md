@@ -9,7 +9,7 @@ tldr: "Nick Bostrom lists ten advantages digital minds could have over biologica
 
 #### Text
 content::
-And still we are only seeing the tip of the iceberg. Perhaps you'll want to sit down and think of a few more advantages you could imagine an artificial mind having over us yourself, before you read the following non-exhaustive list.
+What advantages could an artificial mind have over us? Perhaps you'll want to sit down and think of a few yourself, before you read the following non-exhaustive list.
 
 #### Article
 source:: [[../articles/bostrom-sources-of-advantage-for-digital-agents-over-biological-agents]]
