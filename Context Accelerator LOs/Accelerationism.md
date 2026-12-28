@@ -20,7 +20,7 @@ These views are often part of arguments about AI rules and about slowing AI down
 - the "tech right": people in US tech and politics who want {--{"author":"Steven's AI","timestamp":1798494357613}@@fast, lightly regulated AI--}{++{"author":"Steven's AI","timestamp":1798494357613}@@fast progress in AI, light regulation++} and American leadership
 
 **Reasons supporters give:**
-- faster AI would bring cures and prosperity sooner, so delay costs lives
+- faster {++{"author":"Steven's AI","timestamp":1798494368383}@@progress in ++}AI would bring cures and prosperity sooner, so delay costs lives
 - technology has done far more good than harm, and most past fears proved wrong
 - technologies become safer through use, not by being held back
 - AI is unlikely to cause a catastrophe
@@ -66,11 +66,11 @@ Vitalik Buterin, who co-founded the cryptocurrency platform Ethereum, stands bet
 
 - [[../Lenses/Buterin - The case for technology and why AI may differ|My techno-optimism (Vitalik Buterin)]]
 
-Matthew Barnett supports faster AI, and helped launch Mechanize, a company that aims to automate work with it. In this January 2026 post, look for how he weighs delay against risk, and how he thinks technologies become safer. The lens leaves out his argument about the far future.
+Matthew Barnett supports faster AI, and helped launch Mechanize, a company that aims to automate work with it. In this January 2026 post, {--{"author":"Steven's AI","timestamp":1798494370846}@@look for--}{++{"author":"Steven's AI","timestamp":1798494370846}@@pay attention to++} how he weighs delay against risk, and {++{"author":"Steven's AI","timestamp":1798494370846}@@to ++}how he thinks technologies become safer. The lens leaves out his argument about the far future.
 
 - [[../Lenses/Barnett - Why delay is costly and AI gets safer through use|Why I reject the longtermist argument against accelerating AI (Matthew Barnett)]]
 
-The blogger Scott Alexander worries about AI risk, but agrees that fear of new technology has often done great harm. In this 2023 essay, look for why he treats AI differently.
+The blogger Scott Alexander worries about AI risk, but agrees that fear of new technology has often done great harm. In this 2023 essay, {--{"author":"Steven's AI","timestamp":1798494371573}@@look for why he treats--}{++{"author":"Steven's AI","timestamp":1798494371573}@@pay attention to his reasons for treating++} AI differently.
 
 - [[../Lenses/Alexander - Kelly bets on civilization|Kelly Bets On Civilization (Scott Alexander)]]
 
@@ -86,7 +86,7 @@ The cards below go further.
 id:: a740c8df-44e8-4a3a-bf20-7997b6798632
 level:: basic
 content:: People called accelerationists share a view about how fast AI should be developed. What is it, and what are two of the main reasons they give?
-example-answer:: They think that AI should be developed faster, and that efforts to slow it down mostly do harm. They say that faster AI would bring cures and prosperity sooner, so delay costs lives, and that technologies become safer by being used and improved, not by being held back.
+example-answer:: They think that AI should be developed faster, and that efforts to slow it down mostly do harm. They say that faster {++{"author":"Steven's AI","timestamp":1798494369036}@@progress in ++}AI would bring cures and prosperity sooner, so delay costs lives, and that technologies become safer by being used and improved, not by being held back.
 assessment-instructions:: Target mental model: Accelerationists think that AI, and usually technology in general, should be developed faster and not slowed down. A correct answer says this and gives any two of their main reasons, in any words: benefits such as cures and economic growth would come sooner, so delay costs lives; technology has done far more good than harm in the past; technologies become safer through use; an AI catastrophe is unlikely; strict rules protect big companies or put control of AI in few hands; if the US or democracies slow down, China could take the lead. Don't reward or penalize a view on whether they're right.
 
 #### Question: Open
@@ -167,7 +167,7 @@ A passing answer could be: "An AI company might oppose it because it would raise
 
 #### Question: Open
 id:: 0975005e-7729-433f-a497-82ec29c26f01
-content:: A company that sells medical AI opposes a new AI safety law. It says: "This law would delay our products by a year, and patients would die waiting for them." Which part of this is an argument that people who want faster AI in general often make? And why doesn't it show that the company wants that too? Answer in two or three sentences.
+content:: A company that sells medical AI opposes a new AI safety law. It says: "This law would delay our products by a year, and patients would die waiting for them." Which part of {--{"author":"Steven's AI","timestamp":1798494369741}@@this --}{++{"author":"Steven's AI","timestamp":1798494369741}@@what the company says ++}is an argument {--{"author":"Steven's AI","timestamp":1798494369741}@@that --}{++{"author":"Steven's AI","timestamp":1798494369741}@@often made by ++}people who want{--{"author":"Steven's AI","timestamp":1798494369741}@@ faster--} AI in general {--{"author":"Steven's AI","timestamp":1798494369741}@@often make?--}{++{"author":"Steven's AI","timestamp":1798494369741}@@to be developed faster?++} And why {--{"author":"Steven's AI","timestamp":1798494369741}@@doesn't it show that the company wants--}{++{"author":"Steven's AI","timestamp":1798494369741}@@does the company's use of this argument not show++} that {--{"author":"Steven's AI","timestamp":1798494369741}@@too?--}{++{"author":"Steven's AI","timestamp":1798494369741}@@it shares their view?++} Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: The argument that delay costs lives, because the benefits of AI, such as better medicine, come later.
 - 50: Why it doesn't show that, any one of: the company may mainly want to protect its own sales or avoid costs; it may object only to this law, or only to delays for its own products, and have no view on how fast AI in general should go; it may even support other safety rules, such as rules for the most powerful AI.
