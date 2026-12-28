@@ -56,33 +56,33 @@ If someone objected that an AI safety project would only speed up AI, how well c
 - [[Differential technological development]]
 
 ## Lenses
-Did people who worried about AI risk help to bring powerful AI closer? Start with this part of a July 2026 post by Henry Stanley, a tech founder and longtime member of the effective altruism movement (its members are "EAs"). Look for the ways in which he thinks that they did, and for what he says nobody knows. RLHF, reinforcement learning from human feedback, trains a model to give answers that people rate highly.
+Did people who worried about AI risk help to bring powerful AI closer? Start with this part of a July 2026 post by Henry Stanley, a tech founder and longtime member of the effective altruism movement (its members are "EAs"). {--{"author":"Steven's AI","timestamp":1798500609882}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500609882}@@Pay attention to++} the ways in which he thinks that they did, and {--{"author":"Steven's AI","timestamp":1798500609882}@@for--}{++{"author":"Steven's AI","timestamp":1798500609882}@@to++} what he says nobody knows. RLHF, reinforcement learning from human feedback, trains a model to give answers that people rate highly.
 
 - [[../Lenses/Stanley - How people worried about AI helped to build it|Maybe it was worse to be right about AI (Henry Stanley)]]
 
-Paul Christiano worked on RLHF at OpenAI, partly to prepare for harder safety problems. In this post from January 2023, he defends that work against the charge that it sped up AI. Look for how large he thinks the speed-up was. Since September 2026 he has been on the board of the foundation that controls OpenAI. "Overdetermined" means that something would have happened anyway, for several other reasons.
+Paul Christiano worked on RLHF at OpenAI, partly to prepare for harder safety problems. In this post from January 2023, he defends that work against the charge that it sped up AI. {--{"author":"Steven's AI","timestamp":1798500610528}@@Look for --}{++{"author":"Steven's AI","timestamp":1798500610528}@@Pay attention to ++}how large he thinks the speed-up was.{--{"author":"Steven's AI","timestamp":1798500610528}@@ Since September 2026 he has been on the board of the foundation that controls OpenAI.--} "Overdetermined" means that something would have happened anyway, for several other reasons.
 
 - [[../Lenses/Christiano - Did RLHF research speed up AI|Thoughts on the impact of RLHF research (LessWrong)]]
 
-Andrea Miotti and a co-author replied to him a few weeks later. Miotti now runs ControlAI, which campaigns for a ban on superintelligence. Look for why they think that small speed-ups matter, and for why they want stronger arguments than usual for work that speeds up AI.
+Andrea {--{"author":"Steven's AI","timestamp":1798500611144}@@Miotti--}{++{"author":"Steven's AI","timestamp":1798500611144}@@Miotti, who now runs the campaign group ControlAI,++} and a co-author replied to him a few weeks later. {--{"author":"Steven's AI","timestamp":1798500611144}@@Miotti now runs ControlAI, which campaigns for a ban on superintelligence. Look for --}{++{"author":"Steven's AI","timestamp":1798500611144}@@Pay attention to ++}why they think that small speed-ups matter, and {--{"author":"Steven's AI","timestamp":1798500611144}@@for--}{++{"author":"Steven's AI","timestamp":1798500611144}@@to++} why they want stronger arguments than usual for work that speeds up AI.
 
 - [[../Lenses/Miotti - Don't accelerate problems you're trying to solve|Don't accelerate problems you're trying to solve (LessWrong)]]
 
-Is it a bad sign if safety work makes AI more capable? In this part of a 2025 interview, Neel Nanda explains why he expects good safety work to do so. He led a safety research team at Google DeepMind at the time, and left in December 2026. Look for what he'd ask about a project instead.
+Is it a bad sign if safety work makes AI more capable? In this part of a 2025 interview, Neel Nanda explains why he expects good safety work to do so. He led a safety research team at Google DeepMind at the {--{"author":"Steven's AI","timestamp":1798500611769}@@time, and left in December 2026. Look for--}{++{"author":"Steven's AI","timestamp":1798500611769}@@time. Pay attention to++} what he'd ask about a project instead.
 
 - [[../Lenses/Nanda - Should safety work make AI more capable|Should safety work make AI more capable? (80,000 Hours)]]
 
-This stop is for you if you work on tests of AI, or on telling the public about it. METR, a nonprofit that tests AI models, publishes a well-known graph that shows how long a task AI can complete. Lennart Finke, who made a task for METR's tests, asked in July 2026 whether the graph speeds up AI. Look for who has used the graph, and for what.
+This stop is for you if you work on tests of AI, or on telling the public about it. METR, a nonprofit that tests AI models, publishes a well-known graph that shows how long a task AI can complete. Lennart Finke, who made a task for METR's tests, asked in July 2026 whether the graph speeds up AI. {--{"author":"Steven's AI","timestamp":1798500612446}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500612446}@@Pay attention to++} who has used the graph, and for what.
 
 - Optional: [[../Lenses/Finke - Can measuring AI progress speed it up|Measuring is not enough anymore (LessWrong)]]
 
-If a result could speed up AI, should it be published? Nate Soares of the Machine Intelligence Research Institute wrote this short post in 2023 about interpretability, research into what goes on inside AI models. Look for what he'd like researchers to do, and what he thinks it would cost.
+If a result could speed up AI, should it be published? Nate Soares of the Machine Intelligence Research Institute wrote this short post in 2023 about interpretability, research into what goes on inside AI models. {--{"author":"Steven's AI","timestamp":1798500613064}@@Look for--}{++{"author":"Steven's AI","timestamp":1798500613064}@@Pay attention to++} what he'd like researchers to do, and {++{"author":"Steven's AI","timestamp":1798500613064}@@to ++}what he thinks it would cost.
 
 - [[../Lenses/Soares - If interpretability research goes well, it may get dangerous|If interpretability research goes well, it may get dangerous (LessWrong)]]
 
 The cards below add one more voice on each side.
 
-- Going further: [[../Lenses/Oesterheld - Why speeding up AI is rarely a project's main cost|Capabilities externalities versus opportunity costs (LessWrong)]]: Caspar Oesterheld of Redwood Research, an AI safety nonprofit, argues in 2026 that researchers worry about this too much. His own work includes making AI better at some kinds of reasoning. "Opportunity cost" means what you give up by not doing something else. You can skip the formulas.
+- Going further: [[../Lenses/Oesterheld - Why speeding up AI is rarely a project's main cost|Capabilities externalities versus opportunity costs (LessWrong)]]: Caspar Oesterheld of Redwood Research, an AI safety nonprofit, argues in 2026 that researchers worry about this too much. {--{"author":"Steven's AI","timestamp":1798500613806}@@His own work includes making AI better at some kinds of reasoning. --}"Opportunity cost" means what you give up by not doing something else. You can skip the formulas.
 - Going further: [[../Lenses/Ngo - How the alignment field sped up AI|What just happened? A retrospective of AI alignment (LessWrong)]]: Richard Ngo, who used to work at DeepMind and OpenAI, argues in 2026 that people working on AI alignment became one of the main forces behind AI progress. The lens shows the opening of the first post in his series, which names people and companies.
 
 ## Tests
@@ -147,7 +147,7 @@ A passing answer could be: "It protects her from talking herself into work that 
 
 #### Question: Open
 id:: 2bb6f236-ed90-4857-9202-9fd006650628
-content:: Researchers find a way to stop AI agents from claiming that they've finished a task when they haven't. A funder has to decide whether to pay for more of this work, and worries that it will speed up AI progress. Name two things that the funder should find out, and say how each would affect the decision. Answer in two to four sentences.
+content:: Researchers find a way to stop AI agents from claiming that they've finished a task when they haven't. A funder has to decide whether to pay for more of this work, and worries that it will speed up AI progress. Name two things that the funder {--{"author":"Steven's AI","timestamp":1798500614436}@@should--}{++{"author":"Steven's AI","timestamp":1798500614436}@@could++} find out, and say how each would affect the decision. Answer in two to four sentences.
 assessment-instructions:: Score out of 100.
 - 50: One thing to find out, with how it would affect the decision, any one of: how much the work helps with serious risks, for example whether it would also work on more powerful AI that is trying to deceive people (the more it helps, the better the case for funding); how much more useful or more widely sold it would make AI agents (the more, the weaker the case); whether AI companies would soon solve this themselves for commercial reasons (if so, funding changes less in either direction); whether companies would use the results, and for what; what the researchers would do without the money; what else the funder could pay for; whether the results could be shared in a way that helps safety more than progress. Give 25 for something relevant without how it would affect the decision.
 - 50: A second, different thing, with how it would affect the decision, on the same terms.
