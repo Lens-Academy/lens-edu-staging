@@ -75,11 +75,11 @@ In this short part of a podcast interview, Rohin Shah, who leads one of the lab'
 
 - [[../Lenses/Shah - Does the safety team have veto power at Google DeepMind|Rohin Shah on what it's really like to run AGI safety at Google DeepMind (80,000 Hours)]]
 
-Sophie Williams is a researcher at GovAI, a research institute that studies AI governance. Here she assesses the current version of the Frontier Safety Framework. A "CCL" is one of its danger levels, and a "TCL" is a new, lower level. Look for what she thinks the policy does well, and what she finds missing.
+Sophie Williams is a researcher at GovAI, a research institute that studies AI governance. Here she assesses the current version of the Frontier Safety Framework. A "CCL" is one of its danger levels, and a "TCL" is a new, lower level. {--{"author":"Steven's AI","timestamp":1798485418661}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485418661}@@Pay attention to++} what she thinks the policy does well, and {++{"author":"Steven's AI","timestamp":1798485418661}@@to ++}what she finds missing.
 
 - [[../Lenses/Williams - Google DeepMind's Frontier Safety Framework v3.1 (summary and assessment)|Google DeepMind's Frontier Safety Framework v3.1 (Frontier Risk)]]
 
-The last reading is from an essay that Demis Hassabis published in July 2026, when he still led the lab. He proposes a body that would test the most capable models. His example is FINRA, an industry-funded body that oversees stockbrokers in the US. Look for who would pay for the AI version, and when testing would become a requirement.
+The last reading is from an essay that Demis Hassabis published in July 2026, when he still led the lab. He proposes a body that would test the most capable models. His example is FINRA, an industry-funded body that oversees stockbrokers in the US. {--{"author":"Steven's AI","timestamp":1798485419589}@@Look for--}{++{"author":"Steven's AI","timestamp":1798485419589}@@Pay attention to++} who would pay for the AI version, and {++{"author":"Steven's AI","timestamp":1798485419589}@@to ++}when testing would become a requirement.
 
 - [[../Lenses/Hassabis - A framework for a frontier AI standards body (the proposal)|A Framework for Frontier AI and the Dawning of a New Age (Demis Hassabis)]]
 
