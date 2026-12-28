@@ -167,11 +167,11 @@ If the answer is correct by a route these elements don't list, give it full mark
 A passing answer could be: "Politicians from both parties can back the group without taking on the rest of its politics. But it may miss out on allies, such as unions, that want support for their own causes in return."
 
 #### Question: Open
-id:: 6c20b119-3527-4481-8469-7a5ce74b38c4
-content:: A group campaigning on AI risk is choosing its main message. One option says that a catastrophe is certain unless AI development stops. The other says that many experts see a real chance of a catastrophe. What could the group gain from choosing the first message, and what could it lose? Answer in two or three sentences.
+id:: {--{"author":"Steven's AI","timestamp":1798494404435}@@6c20b119-3527-4481-8469-7a5ce74b38c4--}{++{"author":"Steven's AI","timestamp":1798494404435}@@cc5d201e-8aa2-41ec-85f4-9ecc9048cf4e++}
+content:: {--{"author":"Steven's AI","timestamp":1798494404435}@@A--}{++{"author":"Steven's AI","timestamp":1798494404435}@@The members of a++} group campaigning on AI risk {++{"author":"Steven's AI","timestamp":1798494404435}@@think that a catastrophe is likely, but not certain, unless AI development stops. The group ++}is choosing its main message. One option says that a catastrophe is certain unless {--{"author":"Steven's AI","timestamp":1798494404435}@@AI --}development stops. The other says that many experts see a real chance of a catastrophe. What could the group gain from choosing the first message, and what could it lose? Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What it could gain, any one of: more attention from the news or on social media; a message that is easier to remember or repeat; a stronger sense of urgency, so that more people act now; support from people who already believe it.
-- 50: What it could lose, any one of: trust in later warnings, from this group or others, if years pass and it hasn't happened; support from experts who don't agree that it's certain; credibility with officials or journalists who check the claim; people who find it too extreme to believe, or who feel hopeless and don't act.
+- 50: What it could lose, any one of: {++{"author":"Steven's AI","timestamp":1798494404435}@@it would be claiming more than its own members believe, which is dishonest and could come out; ++}trust in later warnings, from this group or others, if years pass and it hasn't happened; support from experts who don't agree that it's certain; credibility with officials or journalists who check the claim; people who find it too extreme to believe, or who feel hopeless and don't act.
 
 Don't reward or penalize a view on how likely a catastrophe is.
 If the answer is correct by a route these elements don't list, give it full marks.
