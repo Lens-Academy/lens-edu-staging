@@ -168,7 +168,7 @@ shuffle:: true
 
 #### Question: Open
 id:: e3b4f445-e274-476f-b16b-6b00540347a1
-content:: A nonprofit asks some outsiders to look for weaknesses in its plan for a new training program. They find three. A board member says: "Then we should drop the plan." Name two things that the board should find out before it decides. Answer in a sentence or two.
+content:: A nonprofit asks some outsiders to look for weaknesses in its plan for a new training program. They find three. A board member says: "Then we should drop the plan." Name two things that the board {--{"author":"Steven's AI","timestamp":1798501414701}@@should--}{++{"author":"Steven's AI","timestamp":1798501414701}@@could++} find out before it decides. Answer in a sentence or two.
 assessment-instructions:: Score out of 100.
 - 50: One thing to find out, any one of: how likely each weakness is to cause a problem; how bad the result would be, or whether it could be undone; whether the weaknesses can be fixed, or the plan changed so that they don't matter; what fixing them would cost; how much good the plan would do in spite of them; whether the alternatives, including doing nothing, have weaknesses that are as bad; whether the plan could first be tried on a small scale.
 - 50: A second, different thing from that list.
