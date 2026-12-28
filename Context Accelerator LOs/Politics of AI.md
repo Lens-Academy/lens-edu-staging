@@ -77,7 +77,7 @@ House Democrats published their framework in December 2026. These parts cover sa
 
 - [[../Lenses/House Democrats - AI Bill of Rights (safety and data centers)|AI Bill of Rights (House Democrats)]]
 
-These parts of a CNBC article from July 2026 explain what the two largest campaign networks on AI want: Leading the Future and Public First. They work through political action committees (PACs), which collect money and spend it on elections. Look for what the two networks agree on, and what they don't. Alex Bores is a New York state lawmaker who ran for Congress and lost.
+These parts of a CNBC article from July 2026 explain what the two largest campaign networks on AI want: Leading the Future and Public First. They work through political action committees (PACs), which collect money and spend it on elections. {--{"author":"Steven's AI","timestamp":1798496617011}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496617011}@@Pay attention to++} what the two networks agree on, and {++{"author":"Steven's AI","timestamp":1798496617011}@@to ++}what they don't. Alex Bores is a New York state lawmaker who ran for Congress and lost.
 
 - [[../Lenses/Wilkins - What AI campaign groups want|What AI companies want for the millions they're spending on elections (CNBC)]]
 
@@ -85,7 +85,7 @@ By the end of the campaign, Leading the Future's PACs had spent about $38 millio
 
 The largest known gifts to Leading the Future are $50 million from the investment firm Andreessen Horowitz and its founders, and $25 million from OpenAI's president and his wife, which OpenAI calls personal. The largest known gift to Public First is $40 million from Anthropic, which says that this money can't be used to influence elections.
 
-Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. Look for why supporters want the ban, and why the government and a Conservative lawmaker don't. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. The debate planned for November was later postponed.
+Last, an example from the UK, reported in September 2026 by The Next Web, a technology publication. {--{"author":"Steven's AI","timestamp":1798496617831}@@Look for--}{++{"author":"Steven's AI","timestamp":1798496617831}@@Pay attention to++} why supporters want the ban, and {++{"author":"Steven's AI","timestamp":1798496617831}@@to ++}why the government and a Conservative lawmaker don't. Andy Burnham, the prime minister, leads the Labour Party, and the bill's sponsor is a Labour lawmaker too. "MPs" are members of the elected House of Commons, and "peers" sit in the House of Lords. The debate planned for November was later postponed.
 
 - [[../Lenses/Stan - UK lawmakers and the superintelligence bill|More than 70 UK lawmakers ask Burnham to back a superintelligence ban (The Next Web)]]
 
@@ -169,7 +169,7 @@ A passing answer could be: "Most voters care more about prices or crime than abo
 
 #### Question: Open
 id:: fcb02c28-ddbd-4457-b70a-bd19eb5815f3
-content:: Someone says: "AI companies all want the same thing from the US government: no rules." How far is this right for the largest AI developers, as of late 2026? Name one thing about it that is wrong, and one thing that several of them have asked for that would limit some rules. Answer in two or three sentences.
+content:: Someone says: "AI companies all want the same thing from the US government: no rules." {--{"author":"Steven's AI","timestamp":1798496618590}@@How far--}{++{"author":"Steven's AI","timestamp":1798496618590}@@To what extent++} is this right for the largest AI developers, as of late 2026? Name one thing about it that is wrong, and one thing that several of them have asked for that would limit some rules. Answer in two or three sentences.
 assessment-instructions:: Score out of 100.
 - 50: What is wrong, any one of: some have asked for federal rules, such as safety tests or reporting for the most powerful models; they don't all want the same thing, for example on how strict rules should be or on particular state laws; some have supported state safety laws; people and companies in the industry have funded campaign groups on different sides.
 - 50: What several have asked for that would limit some rules, any one of: federal law that overrides some or all state AI laws; narrow limits on when the government can block a model; rules lighter than those that critics or some lawmakers want.
